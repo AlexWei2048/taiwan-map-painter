@@ -12,7 +12,8 @@
     "turnout_pages": "1–3 (PDF page numbers)",
     "printed_at": "2026-11-28T22:19:36+08:00",
     "town_returns": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf",
-    "mayor_town_returns_pages": "1–2 (PDF page numbers)"
+    "mayor_town_returns_pages": "1–2 (PDF page numbers)",
+    "result_register": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf"
   },
   "audit": {
     "contests": 15,
@@ -20,7 +21,7 @@
     "valid_vote_and_seat_reconciliation": "passed all 15 contests",
     "stable_id_match": "passed: 117/117 by original name (normalized separators), contest and ballot number; official party and gender agree with roster",
     "town_returns": "mayor: 29 towns, 87 candidate-town rows; council: 13/13 contests, 87 contest-town groups, 614 candidate-town rows reconcile exactly",
-    "note": "仅来源暂存，不是发布资产。全部117人稳定ID、官方号次、姓名、政党及性别核对；当选标记按官方开票表，尚待正式公告。未修改 availability manifest。",
+    "note": "來源暫存，非發布資產。117人與名冊穩定ID匹配，逐區與投票統計對帳；另以結果清冊文字核對票數及當選標記，但兩份PDF文字轉錄有姓名異文與跨頁選區表頭錯位，原件影像未核，須完成原件或獨立官方結構化資料核驗後方可作為發布輸入。",
     "roster_blob": "7391a918e6ac8cbf9fde106048a59dd5e17b098e",
     "council_town_returns": {
       "verified_contests": 13,
@@ -29,6 +30,187 @@
       "pending_districts": [],
       "source": "縣表2-2 printed 2026-11-28 22:19:40",
       "limitation": "Web PDF text extraction only; original screenshots unavailable. No forced balancing; failing contests left unchanged."
+    },
+    "independent_register_check": {
+      "date": "2026-11-29",
+      "register_source": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf",
+      "register_printed_at": "2026-11-28T22:20:38+08:00",
+      "candidate_table_source": "https://web.cec.gov.tw/api/file/37ded9ac-53a4-4f7d-8ccb-15dd2bd51d0e.pdf",
+      "comparison_method": "Compare ballot number, votes and explicit elected mark against staged roster-grouped rows. Text extraction contains malformed district labels at page boundaries; grouping reconciled against roster and independent district turnout, not asserted as original PDF confirmation.",
+      "compared_candidates": 117,
+      "compared_contests": 15,
+      "numeric_or_elected_discrepancies": [],
+      "name_text_variants": [
+        {
+          "candidate_id": "mayor:65000:003",
+          "district_id": "mayor:65000",
+          "number": 2,
+          "staged_name": "蘇輝湟",
+          "register_text": "蘇輝煌",
+          "votes": 11833
+        },
+        {
+          "candidate_id": "council:65000:01:003",
+          "district_id": "council:65000:01",
+          "number": 1,
+          "staged_name": "呂鈞鴻",
+          "register_text": "呂銘鴻",
+          "votes": 25871
+        },
+        {
+          "candidate_id": "council:65000:02:006",
+          "district_id": "council:65000:02",
+          "number": 2,
+          "staged_name": "戴翎育",
+          "register_text": "戴翊育",
+          "votes": 27186
+        },
+        {
+          "candidate_id": "council:65000:03:007",
+          "district_id": "council:65000:03",
+          "number": 9,
+          "staged_name": "陳岱吟",
+          "register_text": "陳怡吟",
+          "votes": 18490
+        },
+        {
+          "candidate_id": "council:65000:03:009",
+          "district_id": "council:65000:03",
+          "number": 3,
+          "staged_name": "蕭夙玲",
+          "register_text": "蕭風玲",
+          "votes": 2840
+        },
+        {
+          "candidate_id": "council:65000:05:006",
+          "district_id": "council:65000:05",
+          "number": 4,
+          "staged_name": "戴瑋姗",
+          "register_text": "戴瑋姍",
+          "votes": 42731
+        },
+        {
+          "candidate_id": "council:65000:05:005",
+          "district_id": "council:65000:05",
+          "number": 1,
+          "staged_name": "周韋翰",
+          "register_text": "周章輪",
+          "votes": 25008
+        },
+        {
+          "candidate_id": "council:65000:06:003",
+          "district_id": "council:65000:06",
+          "number": 7,
+          "staged_name": "游輝宂",
+          "register_text": "游輝宛",
+          "votes": 17840
+        },
+        {
+          "candidate_id": "council:65000:09:007",
+          "district_id": "council:65000:09",
+          "number": 9,
+          "staged_name": "邸聖德",
+          "register_text": "邱聖德",
+          "votes": 10805
+        },
+        {
+          "candidate_id": "council:65000:09:009",
+          "district_id": "council:65000:09",
+          "number": 2,
+          "staged_name": "張柏詠",
+          "register_text": "張柏謙",
+          "votes": 9875
+        },
+        {
+          "candidate_id": "council:65000:12:005",
+          "district_id": "council:65000:12",
+          "number": 5,
+          "staged_name": "宋雨蓁Nikar‧Falong",
+          "register_text": "宋雨蓁Nikan・Falong",
+          "votes": 3085
+        },
+        {
+          "candidate_id": "council:65000:12:007",
+          "district_id": "council:65000:12",
+          "number": 4,
+          "staged_name": "連祐崧",
+          "register_text": "連祐松",
+          "votes": 321
+        }
+      ],
+      "table1_other_variants": [
+        "第1選區4號 陳健杰（清冊文字及名冊為陳偉杰）",
+        "第2選區2號 戴銘育（清冊文字戴翊育）",
+        "第2選區5號 蔡佩昇（清冊文字蔡佩呈）",
+        "第3選區2號 林美宥（清冊文字林秉宥）",
+        "第4選區2號 彭佳慧（清冊文字彭佳芸）",
+        "第8選區5號 黃永昌，表1網頁轉錄漏當選標記，清冊明示是"
+      ],
+      "district_label_review": "Table 1 and 11 web text occasionally assigns rows continuing from the previous district to the next district; cannot treat extracted district column as exact. Original PDF screenshots unavailable.",
+      "release_review": "pending_original_pdf_visual_review_or_independent_machine_readable_official_result",
+      "unchanged": "No vote counts, names, elected marks, district IDs or town returns altered.",
+      "per_contest": [
+        {
+          "district_id": "mayor:65000",
+          "candidates": 3
+        },
+        {
+          "district_id": "council:65000:01",
+          "candidates": 5
+        },
+        {
+          "district_id": "council:65000:02",
+          "candidates": 7
+        },
+        {
+          "district_id": "council:65000:03",
+          "candidates": 12
+        },
+        {
+          "district_id": "council:65000:04",
+          "candidates": 17
+        },
+        {
+          "district_id": "council:65000:05",
+          "candidates": 12
+        },
+        {
+          "district_id": "council:65000:06",
+          "candidates": 9
+        },
+        {
+          "district_id": "council:65000:07",
+          "candidates": 5
+        },
+        {
+          "district_id": "council:65000:08",
+          "candidates": 12
+        },
+        {
+          "district_id": "council:65000:09",
+          "candidates": 9
+        },
+        {
+          "district_id": "council:65000:10",
+          "candidates": 1
+        },
+        {
+          "district_id": "council:65000:11",
+          "candidates": 9
+        },
+        {
+          "district_id": "council:65000:12",
+          "candidates": 7
+        },
+        {
+          "district_id": "council:65000:13",
+          "candidates": 6
+        },
+        {
+          "district_id": "township:65000:65000290",
+          "candidates": 3
+        }
+      ]
     }
   },
   "contests": [
