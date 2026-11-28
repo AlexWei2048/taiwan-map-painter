@@ -8,17 +8,18 @@
     "index": "https://web.cec.gov.tw/tpcec/article/66416",
     "candidate_results": "https://web.cec.gov.tw/api/file/37ded9ac-53a4-4f7d-8ccb-15dd2bd51d0e.pdf",
     "turnout": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
-    "town_returns_pending": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf",
     "candidate_results_pages": "1–7 (PDF page numbers)",
     "turnout_pages": "1–3 (PDF page numbers)",
-    "printed_at": "2026-11-28T22:19:36+08:00"
+    "printed_at": "2026-11-28T22:19:36+08:00",
+    "town_returns": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf",
+    "mayor_town_returns_pages": "1–2 (PDF page numbers)"
   },
   "audit": {
     "contests": 15,
     "candidates": 117,
     "valid_vote_and_seat_reconciliation": "passed all 15 contests",
     "stable_id_match": "pending; roster JS could not be retrieved",
-    "town_returns": "pending",
+    "town_returns": "mayor: all 29 towns, 87 candidate-town vote rows, all 29 turnout rows reconcile exactly; council town returns pending",
     "note": "仅来源暂存，不是发布资产。姓名按PDF文本转录，仍须与官方公报、稳定ID、号次及政党逐一核对；当选标记按官方开票表，尚待正式公告。未修改 availability manifest。"
   },
   "contests": [
@@ -50,6 +51,675 @@
           "name": "蘇輝湟",
           "votes": 11833,
           "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "石門區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2655
+            },
+            {
+              "number": 2,
+              "votes": 55
+            },
+            {
+              "number": 3,
+              "votes": 2962
+            }
+          ],
+          "turnout": {
+            "registered_voters": 8881,
+            "ballots_cast": 5749,
+            "valid_votes": 5672,
+            "invalid_votes": 77
+          }
+        },
+        {
+          "town": "三芝區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 5184
+            },
+            {
+              "number": 2,
+              "votes": 75
+            },
+            {
+              "number": 3,
+              "votes": 6380
+            }
+          ],
+          "turnout": {
+            "registered_voters": 19622,
+            "ballots_cast": 11792,
+            "valid_votes": 11639,
+            "invalid_votes": 153
+          }
+        },
+        {
+          "town": "淡水區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 50779
+            },
+            {
+              "number": 2,
+              "votes": 512
+            },
+            {
+              "number": 3,
+              "votes": 59757
+            }
+          ],
+          "turnout": {
+            "registered_voters": 181062,
+            "ballots_cast": 111961,
+            "valid_votes": 111048,
+            "invalid_votes": 913
+          }
+        },
+        {
+          "town": "八里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 10878
+            },
+            {
+              "number": 2,
+              "votes": 130
+            },
+            {
+              "number": 3,
+              "votes": 11683
+            }
+          ],
+          "turnout": {
+            "registered_voters": 37553,
+            "ballots_cast": 22886,
+            "valid_votes": 22691,
+            "invalid_votes": 195
+          }
+        },
+        {
+          "town": "林口區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 31869
+            },
+            {
+              "number": 2,
+              "votes": 279
+            },
+            {
+              "number": 3,
+              "votes": 34825
+            }
+          ],
+          "turnout": {
+            "registered_voters": 108561,
+            "ballots_cast": 67517,
+            "valid_votes": 66973,
+            "invalid_votes": 544
+          }
+        },
+        {
+          "town": "五股區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 25401
+            },
+            {
+              "number": 2,
+              "votes": 313
+            },
+            {
+              "number": 3,
+              "votes": 23724
+            }
+          ],
+          "turnout": {
+            "registered_voters": 81056,
+            "ballots_cast": 50018,
+            "valid_votes": 49438,
+            "invalid_votes": 580
+          }
+        },
+        {
+          "town": "泰山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 20623
+            },
+            {
+              "number": 2,
+              "votes": 208
+            },
+            {
+              "number": 3,
+              "votes": 20451
+            }
+          ],
+          "turnout": {
+            "registered_voters": 65442,
+            "ballots_cast": 41604,
+            "valid_votes": 41282,
+            "invalid_votes": 322
+          }
+        },
+        {
+          "town": "新莊區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 116770
+            },
+            {
+              "number": 2,
+              "votes": 1389
+            },
+            {
+              "number": 3,
+              "votes": 104943
+            }
+          ],
+          "turnout": {
+            "registered_voters": 348451,
+            "ballots_cast": 225306,
+            "valid_votes": 223102,
+            "invalid_votes": 2204
+          }
+        },
+        {
+          "town": "蘆洲區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 57543
+            },
+            {
+              "number": 2,
+              "votes": 582
+            },
+            {
+              "number": 3,
+              "votes": 45094
+            }
+          ],
+          "turnout": {
+            "registered_voters": 164763,
+            "ballots_cast": 104277,
+            "valid_votes": 103219,
+            "invalid_votes": 1058
+          }
+        },
+        {
+          "town": "三重區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 114040
+            },
+            {
+              "number": 2,
+              "votes": 1330
+            },
+            {
+              "number": 3,
+              "votes": 95525
+            }
+          ],
+          "turnout": {
+            "registered_voters": 329038,
+            "ballots_cast": 213143,
+            "valid_votes": 210895,
+            "invalid_votes": 2248
+          }
+        },
+        {
+          "town": "板橋區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 152057
+            },
+            {
+              "number": 2,
+              "votes": 1591
+            },
+            {
+              "number": 3,
+              "votes": 148015
+            }
+          ],
+          "turnout": {
+            "registered_voters": 460142,
+            "ballots_cast": 304271,
+            "valid_votes": 301663,
+            "invalid_votes": 2608
+          }
+        },
+        {
+          "town": "中和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 97849
+            },
+            {
+              "number": 2,
+              "votes": 1195
+            },
+            {
+              "number": 3,
+              "votes": 131581
+            }
+          ],
+          "turnout": {
+            "registered_voters": 350228,
+            "ballots_cast": 232772,
+            "valid_votes": 230625,
+            "invalid_votes": 2147
+          }
+        },
+        {
+          "town": "永和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 46397
+            },
+            {
+              "number": 2,
+              "votes": 575
+            },
+            {
+              "number": 3,
+              "votes": 69920
+            }
+          ],
+          "turnout": {
+            "registered_voters": 177889,
+            "ballots_cast": 117817,
+            "valid_votes": 116892,
+            "invalid_votes": 925
+          }
+        },
+        {
+          "town": "樹林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 49969
+            },
+            {
+              "number": 2,
+              "votes": 459
+            },
+            {
+              "number": 3,
+              "votes": 43273
+            }
+          ],
+          "turnout": {
+            "registered_voters": 147819,
+            "ballots_cast": 94549,
+            "valid_votes": 93701,
+            "invalid_votes": 848
+          }
+        },
+        {
+          "town": "鶯歌區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 25754
+            },
+            {
+              "number": 2,
+              "votes": 280
+            },
+            {
+              "number": 3,
+              "votes": 20990
+            }
+          ],
+          "turnout": {
+            "registered_voters": 74903,
+            "ballots_cast": 47505,
+            "valid_votes": 47024,
+            "invalid_votes": 481
+          }
+        },
+        {
+          "town": "土城區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 63763
+            },
+            {
+              "number": 2,
+              "votes": 631
+            },
+            {
+              "number": 3,
+              "votes": 64458
+            }
+          ],
+          "turnout": {
+            "registered_voters": 205891,
+            "ballots_cast": 130044,
+            "valid_votes": 128852,
+            "invalid_votes": 1192
+          }
+        },
+        {
+          "town": "三峽區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 28611
+            },
+            {
+              "number": 2,
+              "votes": 341
+            },
+            {
+              "number": 3,
+              "votes": 29674
+            }
+          ],
+          "turnout": {
+            "registered_voters": 95717,
+            "ballots_cast": 59202,
+            "valid_votes": 58626,
+            "invalid_votes": 576
+          }
+        },
+        {
+          "town": "新店區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 65722
+            },
+            {
+              "number": 2,
+              "votes": 741
+            },
+            {
+              "number": 3,
+              "votes": 105056
+            }
+          ],
+          "turnout": {
+            "registered_voters": 268288,
+            "ballots_cast": 172968,
+            "valid_votes": 171519,
+            "invalid_votes": 1449
+          }
+        },
+        {
+          "town": "深坑區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 6165
+            },
+            {
+              "number": 2,
+              "votes": 81
+            },
+            {
+              "number": 3,
+              "votes": 7288
+            }
+          ],
+          "turnout": {
+            "registered_voters": 20827,
+            "ballots_cast": 13656,
+            "valid_votes": 13534,
+            "invalid_votes": 122
+          }
+        },
+        {
+          "town": "石碇區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2302
+            },
+            {
+              "number": 2,
+              "votes": 32
+            },
+            {
+              "number": 3,
+              "votes": 1910
+            }
+          ],
+          "turnout": {
+            "registered_voters": 6271,
+            "ballots_cast": 4326,
+            "valid_votes": 4244,
+            "invalid_votes": 82
+          }
+        },
+        {
+          "town": "坪林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2109
+            },
+            {
+              "number": 2,
+              "votes": 25
+            },
+            {
+              "number": 3,
+              "votes": 1525
+            }
+          ],
+          "turnout": {
+            "registered_voters": 5580,
+            "ballots_cast": 3713,
+            "valid_votes": 3659,
+            "invalid_votes": 54
+          }
+        },
+        {
+          "town": "烏來區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1457
+            },
+            {
+              "number": 2,
+              "votes": 31
+            },
+            {
+              "number": 3,
+              "votes": 2133
+            }
+          ],
+          "turnout": {
+            "registered_voters": 5032,
+            "ballots_cast": 3676,
+            "valid_votes": 3621,
+            "invalid_votes": 55
+          }
+        },
+        {
+          "town": "平溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1173
+            },
+            {
+              "number": 2,
+              "votes": 10
+            },
+            {
+              "number": 3,
+              "votes": 1279
+            }
+          ],
+          "turnout": {
+            "registered_voters": 3649,
+            "ballots_cast": 2503,
+            "valid_votes": 2462,
+            "invalid_votes": 41
+          }
+        },
+        {
+          "town": "瑞芳區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 7970
+            },
+            {
+              "number": 2,
+              "votes": 146
+            },
+            {
+              "number": 3,
+              "votes": 10234
+            }
+          ],
+          "turnout": {
+            "registered_voters": 31336,
+            "ballots_cast": 18682,
+            "valid_votes": 18350,
+            "invalid_votes": 332
+          }
+        },
+        {
+          "town": "雙溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2016
+            },
+            {
+              "number": 2,
+              "votes": 36
+            },
+            {
+              "number": 3,
+              "votes": 2217
+            }
+          ],
+          "turnout": {
+            "registered_voters": 6771,
+            "ballots_cast": 4332,
+            "valid_votes": 4269,
+            "invalid_votes": 63
+          }
+        },
+        {
+          "town": "貢寮區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 3524
+            },
+            {
+              "number": 2,
+              "votes": 48
+            },
+            {
+              "number": 3,
+              "votes": 2266
+            }
+          ],
+          "turnout": {
+            "registered_voters": 9586,
+            "ballots_cast": 5924,
+            "valid_votes": 5838,
+            "invalid_votes": 86
+          }
+        },
+        {
+          "town": "金山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 5708
+            },
+            {
+              "number": 2,
+              "votes": 74
+            },
+            {
+              "number": 3,
+              "votes": 5153
+            }
+          ],
+          "turnout": {
+            "registered_voters": 17451,
+            "ballots_cast": 11064,
+            "valid_votes": 10935,
+            "invalid_votes": 129
+          }
+        },
+        {
+          "town": "萬里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 4988
+            },
+            {
+              "number": 2,
+              "votes": 60
+            },
+            {
+              "number": 3,
+              "votes": 5238
+            }
+          ],
+          "turnout": {
+            "registered_voters": 17965,
+            "ballots_cast": 10398,
+            "valid_votes": 10286,
+            "invalid_votes": 112
+          }
+        },
+        {
+          "town": "汐止區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 52354
+            },
+            {
+              "number": 2,
+              "votes": 604
+            },
+            {
+              "number": 3,
+              "votes": 63001
+            }
+          ],
+          "turnout": {
+            "registered_voters": 184851,
+            "ballots_cast": 117001,
+            "valid_votes": 115959,
+            "invalid_votes": 1042
+          }
         }
       ]
     },
