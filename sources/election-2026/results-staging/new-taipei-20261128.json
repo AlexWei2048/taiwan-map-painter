@@ -1,0 +1,923 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "county": "新北市",
+  "status": "provisional_source_staging",
+  "source_date": "2026-11-28",
+  "sources": {
+    "index": "https://web.cec.gov.tw/tpcec/article/66416",
+    "candidate_results": "https://web.cec.gov.tw/api/file/37ded9ac-53a4-4f7d-8ccb-15dd2bd51d0e.pdf",
+    "turnout": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+    "town_returns_pending": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf",
+    "candidate_results_pages": "1–7 (PDF page numbers)",
+    "turnout_pages": "1–3 (PDF page numbers)",
+    "printed_at": "2026-11-28T22:19:36+08:00"
+  },
+  "audit": {
+    "contests": 15,
+    "candidates": 117,
+    "valid_vote_and_seat_reconciliation": "passed all 15 contests",
+    "stable_id_match": "pending; roster JS could not be retrieved",
+    "town_returns": "pending",
+    "note": "仅来源暂存，不是发布资产。姓名按PDF文本转录，仍须与官方公报、稳定ID、号次及政党逐一核对；当选标记按官方开票表，尚待正式公告。未修改 availability manifest。"
+  },
+  "contests": [
+    {
+      "office": "mayor",
+      "district": "新北市",
+      "seats": 1,
+      "turnout": {
+        "registered_voters": 3434625,
+        "ballots_cast": 2208656,
+        "valid_votes": 2188018,
+        "invalid_votes": 20638
+      },
+      "candidates": [
+        {
+          "number": 3,
+          "name": "李四川",
+          "votes": 1120555,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "蘇巧慧",
+          "votes": 1055630,
+          "elected": false
+        },
+        {
+          "number": 2,
+          "name": "蘇輝湟",
+          "votes": 11833,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第1選舉區",
+      "seats": 4,
+      "turnout": {
+        "registered_voters": 243396,
+        "ballots_cast": 150787,
+        "valid_votes": 148488,
+        "invalid_votes": 2299
+      },
+      "candidates": [
+        {
+          "number": 3,
+          "name": "鄭宇恩",
+          "votes": 44734,
+          "elected": true
+        },
+        {
+          "number": 4,
+          "name": "陳偉杰",
+          "votes": 35262,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "呂鈞鴻",
+          "votes": 25871,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "陳家琪",
+          "votes": 21432,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "游明諺",
+          "votes": 21189,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第2選舉區",
+      "seats": 5,
+      "turnout": {
+        "registered_voters": 249593,
+        "ballots_cast": 156625,
+        "valid_votes": 154460,
+        "invalid_votes": 2165
+      },
+      "candidates": [
+        {
+          "number": 4,
+          "name": "李宇翔",
+          "votes": 37345,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "蔡淑君",
+          "votes": 31660,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "戴翎育",
+          "votes": 27186,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "陳明義",
+          "votes": 25279,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "蔡佩呈",
+          "votes": 20175,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "鄭丞宏",
+          "votes": 11868,
+          "elected": false
+        },
+        {
+          "number": 7,
+          "name": "張昭隆",
+          "votes": 947,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第3選舉區",
+      "seats": 7,
+      "turnout": {
+        "registered_voters": 343509,
+        "ballots_cast": 222750,
+        "valid_votes": 219403,
+        "invalid_votes": 3347
+      },
+      "candidates": [
+        {
+          "number": 8,
+          "name": "陳世軒",
+          "votes": 59540,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "吳奕萱",
+          "votes": 31807,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "蔣根煌",
+          "votes": 28217,
+          "elected": true
+        },
+        {
+          "number": 12,
+          "name": "翁震州",
+          "votes": 23674,
+          "elected": true
+        },
+        {
+          "number": 7,
+          "name": "蔡健棠",
+          "votes": 18618,
+          "elected": true
+        },
+        {
+          "number": 9,
+          "name": "陳岱吟",
+          "votes": 18490,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "林秉宥",
+          "votes": 18269,
+          "elected": true
+        },
+        {
+          "number": 10,
+          "name": "王珮宇",
+          "votes": 13139,
+          "elected": false
+        },
+        {
+          "number": 1,
+          "name": "甘崇緯",
+          "votes": 3265,
+          "elected": false
+        },
+        {
+          "number": 3,
+          "name": "蕭夙玲",
+          "votes": 2840,
+          "elected": false
+        },
+        {
+          "number": 11,
+          "name": "陳茂嘉",
+          "votes": 1207,
+          "elected": false
+        },
+        {
+          "number": 4,
+          "name": "簡麗花",
+          "votes": 337,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第4選舉區",
+      "seats": 9,
+      "turnout": {
+        "registered_voters": 489114,
+        "ballots_cast": 314619,
+        "valid_votes": 308797,
+        "invalid_votes": 5822
+      },
+      "candidates": [
+        {
+          "number": 15,
+          "name": "顏蔚慈",
+          "votes": 34856,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "黃桂蘭",
+          "votes": 31069,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "彭佳芸",
+          "votes": 28575,
+          "elected": true
+        },
+        {
+          "number": 14,
+          "name": "王威元",
+          "votes": 28160,
+          "elected": true
+        },
+        {
+          "number": 10,
+          "name": "李翁月娥",
+          "votes": 24694,
+          "elected": true
+        },
+        {
+          "number": 7,
+          "name": "李倩萍",
+          "votes": 24127,
+          "elected": true
+        },
+        {
+          "number": 4,
+          "name": "李余典",
+          "votes": 22733,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "陳俊維",
+          "votes": 22307,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "蔡政呈",
+          "votes": 21499,
+          "elected": true
+        },
+        {
+          "number": 17,
+          "name": "蕭告",
+          "votes": 20282,
+          "elected": false
+        },
+        {
+          "number": 5,
+          "name": "陳彥廷",
+          "votes": 19951,
+          "elected": false
+        },
+        {
+          "number": 13,
+          "name": "邱婷蔚",
+          "votes": 19436,
+          "elected": false
+        },
+        {
+          "number": 16,
+          "name": "陳宛毓",
+          "votes": 9012,
+          "elected": false
+        },
+        {
+          "number": 8,
+          "name": "劉成謙",
+          "votes": 1241,
+          "elected": false
+        },
+        {
+          "number": 9,
+          "name": "董俊良",
+          "votes": 397,
+          "elected": false
+        },
+        {
+          "number": 12,
+          "name": "許宏平",
+          "votes": 323,
+          "elected": false
+        },
+        {
+          "number": 11,
+          "name": "陳東雲",
+          "votes": 135,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第5選舉區",
+      "seats": 9,
+      "turnout": {
+        "registered_voters": 455639,
+        "ballots_cast": 301896,
+        "valid_votes": 296663,
+        "invalid_votes": 5233
+      },
+      "candidates": [
+        {
+          "number": 4,
+          "name": "戴瑋姗",
+          "votes": 42731,
+          "elected": true
+        },
+        {
+          "number": 8,
+          "name": "林國春",
+          "votes": 37286,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "山田摩衣",
+          "votes": 31880,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "林子宇",
+          "votes": 27017,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "黃淑君",
+          "votes": 25031,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "周韋翰",
+          "votes": 25008,
+          "elected": true
+        },
+        {
+          "number": 11,
+          "name": "鄧凱勛",
+          "votes": 24987,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "曾煥嘉",
+          "votes": 24832,
+          "elected": true
+        },
+        {
+          "number": 9,
+          "name": "陳俊諺",
+          "votes": 24139,
+          "elected": true
+        },
+        {
+          "number": 12,
+          "name": "李昆穎",
+          "votes": 16589,
+          "elected": false
+        },
+        {
+          "number": 7,
+          "name": "劉美芳",
+          "votes": 15952,
+          "elected": false
+        },
+        {
+          "number": 10,
+          "name": "黃淑珍",
+          "votes": 1211,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第6選舉區",
+      "seats": 6,
+      "turnout": {
+        "registered_voters": 346684,
+        "ballots_cast": 230685,
+        "valid_votes": 226522,
+        "invalid_votes": 4163
+      },
+      "candidates": [
+        {
+          "number": 5,
+          "name": "金瑞龍",
+          "votes": 40469,
+          "elected": true
+        },
+        {
+          "number": 4,
+          "name": "張志豪",
+          "votes": 29653,
+          "elected": true
+        },
+        {
+          "number": 9,
+          "name": "張維倩",
+          "votes": 29319,
+          "elected": true
+        },
+        {
+          "number": 8,
+          "name": "張嘉玲",
+          "votes": 28271,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "陳怡君",
+          "votes": 28082,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "陳錦錠",
+          "votes": 25776,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "邱烽堯",
+          "votes": 24486,
+          "elected": false
+        },
+        {
+          "number": 7,
+          "name": "游輝宂",
+          "votes": 17840,
+          "elected": false
+        },
+        {
+          "number": 2,
+          "name": "林達",
+          "votes": 2626,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第7選舉區",
+      "seats": 3,
+      "turnout": {
+        "registered_voters": 176502,
+        "ballots_cast": 117034,
+        "valid_votes": 115016,
+        "invalid_votes": 2018
+      },
+      "candidates": [
+        {
+          "number": 2,
+          "name": "陳以樂",
+          "votes": 35649,
+          "elected": true
+        },
+        {
+          "number": 4,
+          "name": "羅文崇",
+          "votes": 25912,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "陳鴻源",
+          "votes": 23844,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "許昭興",
+          "votes": 22598,
+          "elected": false
+        },
+        {
+          "number": 3,
+          "name": "蘇昭龍",
+          "votes": 7013,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第8選舉區",
+      "seats": 9,
+      "turnout": {
+        "registered_voters": 510557,
+        "ballots_cast": 324823,
+        "valid_votes": 319361,
+        "invalid_votes": 5462
+      },
+      "candidates": [
+        {
+          "number": 4,
+          "name": "林金結",
+          "votes": 41110,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "高乃芸",
+          "votes": 35767,
+          "elected": true
+        },
+        {
+          "number": 7,
+          "name": "廖宜琨",
+          "votes": 33489,
+          "elected": true
+        },
+        {
+          "number": 8,
+          "name": "洪佳君",
+          "votes": 31444,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "彭一書",
+          "votes": 29924,
+          "elected": true
+        },
+        {
+          "number": 9,
+          "name": "卓冠廷",
+          "votes": 28315,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "吳昇翰",
+          "votes": 28197,
+          "elected": true
+        },
+        {
+          "number": 10,
+          "name": "蘇泓欽",
+          "votes": 24908,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "黃永昌",
+          "votes": 24129,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "呂家愷",
+          "votes": 23753,
+          "elected": false
+        },
+        {
+          "number": 12,
+          "name": "吳亞倫",
+          "votes": 18147,
+          "elected": false
+        },
+        {
+          "number": 11,
+          "name": "陳膺涵",
+          "votes": 178,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第9選舉區",
+      "seats": 5,
+      "turnout": {
+        "registered_voters": 299881,
+        "ballots_cast": 194522,
+        "valid_votes": 191459,
+        "invalid_votes": 3063
+      },
+      "candidates": [
+        {
+          "number": 5,
+          "name": "陳韋任",
+          "votes": 36846,
+          "elected": true
+        },
+        {
+          "number": 7,
+          "name": "陳乃瑜",
+          "votes": 33727,
+          "elected": true
+        },
+        {
+          "number": 4,
+          "name": "劉哲彰",
+          "votes": 28878,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "黃心華",
+          "votes": 28835,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "陳儀君",
+          "votes": 24512,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "游皓麟",
+          "votes": 17505,
+          "elected": false
+        },
+        {
+          "number": 9,
+          "name": "邸聖德",
+          "votes": 10805,
+          "elected": false
+        },
+        {
+          "number": 2,
+          "name": "張柏詠",
+          "votes": 9875,
+          "elected": false
+        },
+        {
+          "number": 8,
+          "name": "張佑輔",
+          "votes": 476,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第10選舉區",
+      "seats": 1,
+      "turnout": {
+        "registered_voters": 50235,
+        "ballots_cast": 30890,
+        "valid_votes": 26162,
+        "invalid_votes": 4728
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林裔綺",
+          "votes": 26162,
+          "elected": true
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第11選舉區",
+      "seats": 4,
+      "turnout": {
+        "registered_voters": 216086,
+        "ballots_cast": 136324,
+        "valid_votes": 134055,
+        "invalid_votes": 2269
+      },
+      "candidates": [
+        {
+          "number": 6,
+          "name": "蔡美華",
+          "votes": 28694,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "何元楷",
+          "votes": 28590,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "白珮茹",
+          "votes": 26704,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "張錦豪",
+          "votes": 23804,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "郭書成",
+          "votes": 13317,
+          "elected": false
+        },
+        {
+          "number": 7,
+          "name": "陳語倢",
+          "votes": 10666,
+          "elected": false
+        },
+        {
+          "number": 9,
+          "name": "劉財鑫",
+          "votes": 1153,
+          "elected": false
+        },
+        {
+          "number": 8,
+          "name": "陳竹音",
+          "votes": 717,
+          "elected": false
+        },
+        {
+          "number": 4,
+          "name": "黃瑞傳",
+          "votes": 410,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第12選舉區",
+      "seats": 4,
+      "turnout": {
+        "registered_voters": 31623,
+        "ballots_cast": 15319,
+        "valid_votes": 14975,
+        "invalid_votes": 344
+      },
+      "candidates": [
+        {
+          "number": 3,
+          "name": "楊春妹",
+          "votes": 5097,
+          "elected": true
+        },
+        {
+          "number": 5,
+          "name": "宋雨蓁Nikar‧Falong",
+          "votes": 3085,
+          "elected": true
+        },
+        {
+          "number": 7,
+          "name": "蘇錦雄Paylang‧Caya",
+          "votes": 2785,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "吳國譽La‧Is‧Amid",
+          "votes": 1979,
+          "elected": true
+        },
+        {
+          "number": 1,
+          "name": "忠仁‧達祿斯",
+          "votes": 1093,
+          "elected": false
+        },
+        {
+          "number": 2,
+          "name": "吳建智咖啡哥",
+          "votes": 615,
+          "elected": false
+        },
+        {
+          "number": 4,
+          "name": "連祐崧",
+          "votes": 321,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "district": "第13選舉區",
+      "seats": 2,
+      "turnout": {
+        "registered_voters": 15011,
+        "ballots_cast": 8193,
+        "valid_votes": 7977,
+        "invalid_votes": 216
+      },
+      "candidates": [
+        {
+          "number": 4,
+          "name": "馬見Lahuy‧Ipin",
+          "votes": 2727,
+          "elected": true
+        },
+        {
+          "number": 6,
+          "name": "何應明",
+          "votes": 2319,
+          "elected": true
+        },
+        {
+          "number": 2,
+          "name": "布落‧馬信",
+          "votes": 1657,
+          "elected": false
+        },
+        {
+          "number": 1,
+          "name": "羅美菁",
+          "votes": 948,
+          "elected": false
+        },
+        {
+          "number": 5,
+          "name": "林啟明",
+          "votes": 182,
+          "elected": false
+        },
+        {
+          "number": 3,
+          "name": "王珍珍",
+          "votes": 144,
+          "elected": false
+        }
+      ]
+    },
+    {
+      "office": "township",
+      "district": "烏來區",
+      "seats": 1,
+      "turnout": {
+        "registered_voters": 5016,
+        "ballots_cast": 3666,
+        "valid_votes": 3561,
+        "invalid_votes": 105
+      },
+      "candidates": [
+        {
+          "number": 2,
+          "name": "施俊雄",
+          "votes": 1986,
+          "elected": true
+        },
+        {
+          "number": 3,
+          "name": "周至剛",
+          "votes": 1259,
+          "elected": false
+        },
+        {
+          "number": 1,
+          "name": "周志國",
+          "votes": 316,
+          "elected": false
+        }
+      ]
+    }
+  ]
+}
