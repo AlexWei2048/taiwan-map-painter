@@ -138,6 +138,20 @@ def main():
     report["quota_review"]=quota_audit
     report["registered_voter_archive_count"]=len(registered_rows)
     report["registered_voter_source_date"]=registered_source["announcement_date"]
+    # The official pre-election electorate notice is valid for this election,
+    # but is not a post-election candidate result. Retain its own provenance.
+    registered_by_id={r["district_id"]:r for r in registered_rows}
+    for contest in snapshot["contests"]:
+        v=registered_by_id.get(contest["contest_id"])
+        if not v: continue
+        old_n=contest.get("registered_voters")
+        if old_n is not None and old_n!=v["registered_voters"]:
+            raise ValueError("registered voter profile conflicts with verified pre-election notice")
+        if contest.get("ballots_cast") is not None and contest["ballots_cast"]>v["registered_voters"]:
+            raise ValueError("ballots exceed official electorate "+contest["contest_id"])
+        contest["registered_voters"]=v["registered_voters"]
+        contest["registered_voters_source"]={"url":v["source_url"],"sourceDate":v["source_date"],"kind":"official_pre_election_registered_voters"}
+    snapshot["provenance"]["registeredVoterSource"]={"url":registered_source["source_url"],"sourceDate":registered_source["announcement_date"],"kind":"official_pre_election_registered_voters","districtCount":len(registered_rows)}
     if report["issues"]: raise ValueError(json.dumps(report["issues"],ensure_ascii=False))
     report.update(war_room_server_time=latest["server_time"],town_pages=368,county_town_reconciliation_failures=town_issues,unresolved_mark_districts=unresolved,changed_counts_since_archive=conflicts,source_api=URL)
     # All candidate-level votes are published as a separate transparent CSV, not an official history asset.
@@ -151,7 +165,7 @@ def main():
     write_csv(STAGING/"war-room-live-district-turnout.csv",turnout,["district_id","registered_voters","ballots_cast","valid_votes","invalid_votes","source_url","source_date"])
     write_csv(STAGING/"war-room-live-mayor-registered-voters.csv",registered_rows,["district_id","county","registered_voters","valid_votes","source_url","source_date"])
     save(report,STAGING/"war-room-live-import-audit.json")
-    if report["readyToPublish"] and not conflicts:
+    if report["readyToPublish"] and not conflicts and not town_issues and not report["warnings"]:
         manifest=ROOT/"assets/history-2026-availability.json"
         verify_publication(snapshot,report,"provisional",publication_day(),read(manifest))
         dest=ROOT/"assets/history-2026.json"
