@@ -1,0 +1,5677 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "status": "provisional_reconciled_overlay_not_release",
+  "base": {
+    "path": "sources/election-2026/results-staging/war-room-cec-20261129.json",
+    "blob": "00102ff6e8dcfca84822359a156750ffd583cac6"
+  },
+  "supplement": {
+    "path": "sources/election-2026/results-staging/new-taipei-20261128.json",
+    "blob": "5d8e9d551d30f99ba32e5c848f0b6fb9050991c2",
+    "sources": {
+      "index": "https://web.cec.gov.tw/tpcec/article/66416",
+      "candidate_results": "https://web.cec.gov.tw/api/file/37ded9ac-53a4-4f7d-8ccb-15dd2bd51d0e.pdf",
+      "turnout": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "candidate_results_pages": "1–7 (PDF page numbers)",
+      "turnout_pages": "1–3 (PDF page numbers)",
+      "printed_at": "2026-11-28T22:19:36+08:00",
+      "town_returns": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf",
+      "mayor_town_returns_pages": "1–2 (PDF page numbers)",
+      "result_register": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf"
+    },
+    "limitations": "來源暫存，非發布資產。117人與名冊穩定ID匹配，逐區與投票統計對帳；另以結果清冊文字核對票數及當選標記，但兩份PDF文字轉錄有姓名異文與跨頁選區表頭錯位，原件影像未核，須完成原件或獨立官方結構化資料核驗後方可作為發布輸入。"
+  },
+  "audit": {
+    "all_reported_contests": 447,
+    "candidate_vote_rows": 2049,
+    "compared_contests": 15,
+    "added_mark_contests": 13,
+    "added_mark_candidates": 111,
+    "remaining_mark_contests": 166,
+    "remaining_mark_candidates": 642,
+    "turnout_contests": 15,
+    "town_vote_rows": 701
+  },
+  "patches": [
+    {
+      "district_id": "mayor:65000",
+      "turnout": {
+        "registered_voters": 3434625,
+        "ballots_cast": 2208656,
+        "valid_votes": 2188018,
+        "invalid_votes": 20638
+      },
+      "official_mark_supplement": [],
+      "town_returns": [
+        {
+          "town": "石門區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2655,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 55,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 2962,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 8881,
+            "ballots_cast": 5749,
+            "valid_votes": 5672,
+            "invalid_votes": 77
+          }
+        },
+        {
+          "town": "三芝區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 5184,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 75,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 6380,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 19622,
+            "ballots_cast": 11792,
+            "valid_votes": 11639,
+            "invalid_votes": 153
+          }
+        },
+        {
+          "town": "淡水區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 50779,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 512,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 59757,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 181062,
+            "ballots_cast": 111961,
+            "valid_votes": 111048,
+            "invalid_votes": 913
+          }
+        },
+        {
+          "town": "八里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 10878,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 130,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 11683,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 37553,
+            "ballots_cast": 22886,
+            "valid_votes": 22691,
+            "invalid_votes": 195
+          }
+        },
+        {
+          "town": "林口區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 31869,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 279,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 34825,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 108561,
+            "ballots_cast": 67517,
+            "valid_votes": 66973,
+            "invalid_votes": 544
+          }
+        },
+        {
+          "town": "五股區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 25401,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 313,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 23724,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 81056,
+            "ballots_cast": 50018,
+            "valid_votes": 49438,
+            "invalid_votes": 580
+          }
+        },
+        {
+          "town": "泰山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 20623,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 208,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 20451,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 65442,
+            "ballots_cast": 41604,
+            "valid_votes": 41282,
+            "invalid_votes": 322
+          }
+        },
+        {
+          "town": "新莊區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 116770,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 1389,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 104943,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 348451,
+            "ballots_cast": 225306,
+            "valid_votes": 223102,
+            "invalid_votes": 2204
+          }
+        },
+        {
+          "town": "蘆洲區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 57543,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 582,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 45094,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 164763,
+            "ballots_cast": 104277,
+            "valid_votes": 103219,
+            "invalid_votes": 1058
+          }
+        },
+        {
+          "town": "三重區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 114040,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 1330,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 95525,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 329038,
+            "ballots_cast": 213143,
+            "valid_votes": 210895,
+            "invalid_votes": 2248
+          }
+        },
+        {
+          "town": "板橋區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 152057,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 1591,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 148015,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 460142,
+            "ballots_cast": 304271,
+            "valid_votes": 301663,
+            "invalid_votes": 2608
+          }
+        },
+        {
+          "town": "中和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 97849,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 1195,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 131581,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 350228,
+            "ballots_cast": 232772,
+            "valid_votes": 230625,
+            "invalid_votes": 2147
+          }
+        },
+        {
+          "town": "永和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 46397,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 575,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 69920,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 177889,
+            "ballots_cast": 117817,
+            "valid_votes": 116892,
+            "invalid_votes": 925
+          }
+        },
+        {
+          "town": "樹林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 49969,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 459,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 43273,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 147819,
+            "ballots_cast": 94549,
+            "valid_votes": 93701,
+            "invalid_votes": 848
+          }
+        },
+        {
+          "town": "鶯歌區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 25754,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 280,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 20990,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 74903,
+            "ballots_cast": 47505,
+            "valid_votes": 47024,
+            "invalid_votes": 481
+          }
+        },
+        {
+          "town": "土城區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 63763,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 631,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 64458,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 205891,
+            "ballots_cast": 130044,
+            "valid_votes": 128852,
+            "invalid_votes": 1192
+          }
+        },
+        {
+          "town": "三峽區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 28611,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 341,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 29674,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 95717,
+            "ballots_cast": 59202,
+            "valid_votes": 58626,
+            "invalid_votes": 576
+          }
+        },
+        {
+          "town": "新店區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 65722,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 741,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 105056,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 268288,
+            "ballots_cast": 172968,
+            "valid_votes": 171519,
+            "invalid_votes": 1449
+          }
+        },
+        {
+          "town": "深坑區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 6165,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 81,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 7288,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 20827,
+            "ballots_cast": 13656,
+            "valid_votes": 13534,
+            "invalid_votes": 122
+          }
+        },
+        {
+          "town": "石碇區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2302,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 32,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 1910,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 6271,
+            "ballots_cast": 4326,
+            "valid_votes": 4244,
+            "invalid_votes": 82
+          }
+        },
+        {
+          "town": "坪林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2109,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 25,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 1525,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 5580,
+            "ballots_cast": 3713,
+            "valid_votes": 3659,
+            "invalid_votes": 54
+          }
+        },
+        {
+          "town": "烏來區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1457,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 31,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 2133,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 5032,
+            "ballots_cast": 3676,
+            "valid_votes": 3621,
+            "invalid_votes": 55
+          }
+        },
+        {
+          "town": "平溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1173,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 10,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 1279,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 3649,
+            "ballots_cast": 2503,
+            "valid_votes": 2462,
+            "invalid_votes": 41
+          }
+        },
+        {
+          "town": "瑞芳區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 7970,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 146,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 10234,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 31336,
+            "ballots_cast": 18682,
+            "valid_votes": 18350,
+            "invalid_votes": 332
+          }
+        },
+        {
+          "town": "雙溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2016,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 36,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 2217,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 6771,
+            "ballots_cast": 4332,
+            "valid_votes": 4269,
+            "invalid_votes": 63
+          }
+        },
+        {
+          "town": "貢寮區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 3524,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 48,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 2266,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 9586,
+            "ballots_cast": 5924,
+            "valid_votes": 5838,
+            "invalid_votes": 86
+          }
+        },
+        {
+          "town": "金山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 5708,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 74,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 5153,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 17451,
+            "ballots_cast": 11064,
+            "valid_votes": 10935,
+            "invalid_votes": 129
+          }
+        },
+        {
+          "town": "萬里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 4988,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 60,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 5238,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 17965,
+            "ballots_cast": 10398,
+            "valid_votes": 10286,
+            "invalid_votes": 112
+          }
+        },
+        {
+          "town": "汐止區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 52354,
+              "candidate_id": "mayor:65000:002"
+            },
+            {
+              "number": 2,
+              "votes": 604,
+              "candidate_id": "mayor:65000:003"
+            },
+            {
+              "number": 3,
+              "votes": 63001,
+              "candidate_id": "mayor:65000:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 184851,
+            "ballots_cast": 117001,
+            "valid_votes": 115959,
+            "invalid_votes": 1042
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:01",
+      "turnout": {
+        "registered_voters": 243396,
+        "ballots_cast": 150787,
+        "valid_votes": 148488,
+        "invalid_votes": 2299
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:01:004",
+          "number": 3,
+          "votes": 44734,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:01:001",
+          "number": 4,
+          "votes": 35262,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:01:003",
+          "number": 1,
+          "votes": 25871,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:01:002",
+          "number": 5,
+          "votes": 21432,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:01:005",
+          "number": 2,
+          "votes": 21189,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "石門區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1232,
+              "candidate_id": "council:65000:01:003"
+            },
+            {
+              "number": 2,
+              "votes": 738,
+              "candidate_id": "council:65000:01:005"
+            },
+            {
+              "number": 3,
+              "votes": 1624,
+              "candidate_id": "council:65000:01:004"
+            },
+            {
+              "number": 4,
+              "votes": 890,
+              "candidate_id": "council:65000:01:001"
+            },
+            {
+              "number": 5,
+              "votes": 1127,
+              "candidate_id": "council:65000:01:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 8826,
+            "ballots_cast": 5722,
+            "valid_votes": 5611,
+            "invalid_votes": 111
+          }
+        },
+        {
+          "town": "三芝區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2015,
+              "candidate_id": "council:65000:01:003"
+            },
+            {
+              "number": 2,
+              "votes": 1503,
+              "candidate_id": "council:65000:01:005"
+            },
+            {
+              "number": 3,
+              "votes": 3471,
+              "candidate_id": "council:65000:01:004"
+            },
+            {
+              "number": 4,
+              "votes": 2341,
+              "candidate_id": "council:65000:01:001"
+            },
+            {
+              "number": 5,
+              "votes": 2107,
+              "candidate_id": "council:65000:01:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 19300,
+            "ballots_cast": 11643,
+            "valid_votes": 11437,
+            "invalid_votes": 206
+          }
+        },
+        {
+          "town": "淡水區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 20598,
+              "candidate_id": "council:65000:01:003"
+            },
+            {
+              "number": 2,
+              "votes": 15924,
+              "candidate_id": "council:65000:01:005"
+            },
+            {
+              "number": 3,
+              "votes": 34244,
+              "candidate_id": "council:65000:01:004"
+            },
+            {
+              "number": 4,
+              "votes": 30262,
+              "candidate_id": "council:65000:01:001"
+            },
+            {
+              "number": 5,
+              "votes": 8248,
+              "candidate_id": "council:65000:01:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 178663,
+            "ballots_cast": 110952,
+            "valid_votes": 109276,
+            "invalid_votes": 1676
+          }
+        },
+        {
+          "town": "八里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2026,
+              "candidate_id": "council:65000:01:003"
+            },
+            {
+              "number": 2,
+              "votes": 3024,
+              "candidate_id": "council:65000:01:005"
+            },
+            {
+              "number": 3,
+              "votes": 5395,
+              "candidate_id": "council:65000:01:004"
+            },
+            {
+              "number": 4,
+              "votes": 1769,
+              "candidate_id": "council:65000:01:001"
+            },
+            {
+              "number": 5,
+              "votes": 9950,
+              "candidate_id": "council:65000:01:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 36607,
+            "ballots_cast": 22470,
+            "valid_votes": 22164,
+            "invalid_votes": 306
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:02",
+      "turnout": {
+        "registered_voters": 249593,
+        "ballots_cast": 156625,
+        "valid_votes": 154460,
+        "invalid_votes": 2165
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:02:005",
+          "number": 4,
+          "votes": 37345,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:02:001",
+          "number": 6,
+          "votes": 31660,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:02:006",
+          "number": 2,
+          "votes": 27186,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:02:002",
+          "number": 1,
+          "votes": 25279,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:02:004",
+          "number": 5,
+          "votes": 20175,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:02:003",
+          "number": 3,
+          "votes": 11868,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:02:007",
+          "number": 7,
+          "votes": 947,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "林口區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 5911,
+              "candidate_id": "council:65000:02:002"
+            },
+            {
+              "number": 2,
+              "votes": 6811,
+              "candidate_id": "council:65000:02:006"
+            },
+            {
+              "number": 3,
+              "votes": 2357,
+              "candidate_id": "council:65000:02:003"
+            },
+            {
+              "number": 4,
+              "votes": 19348,
+              "candidate_id": "council:65000:02:005"
+            },
+            {
+              "number": 5,
+              "votes": 2146,
+              "candidate_id": "council:65000:02:004"
+            },
+            {
+              "number": 6,
+              "votes": 28883,
+              "candidate_id": "council:65000:02:001"
+            },
+            {
+              "number": 7,
+              "votes": 290,
+              "candidate_id": "council:65000:02:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 106415,
+            "ballots_cast": 66535,
+            "valid_votes": 65746,
+            "invalid_votes": 789
+          }
+        },
+        {
+          "town": "五股區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 15208,
+              "candidate_id": "council:65000:02:002"
+            },
+            {
+              "number": 2,
+              "votes": 9746,
+              "candidate_id": "council:65000:02:006"
+            },
+            {
+              "number": 3,
+              "votes": 6653,
+              "candidate_id": "council:65000:02:003"
+            },
+            {
+              "number": 4,
+              "votes": 9867,
+              "candidate_id": "council:65000:02:005"
+            },
+            {
+              "number": 5,
+              "votes": 5089,
+              "candidate_id": "council:65000:02:004"
+            },
+            {
+              "number": 6,
+              "votes": 1404,
+              "candidate_id": "council:65000:02:001"
+            },
+            {
+              "number": 7,
+              "votes": 361,
+              "candidate_id": "council:65000:02:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 79024,
+            "ballots_cast": 49090,
+            "valid_votes": 48328,
+            "invalid_votes": 762
+          }
+        },
+        {
+          "town": "泰山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 4160,
+              "candidate_id": "council:65000:02:002"
+            },
+            {
+              "number": 2,
+              "votes": 10629,
+              "candidate_id": "council:65000:02:006"
+            },
+            {
+              "number": 3,
+              "votes": 2858,
+              "candidate_id": "council:65000:02:003"
+            },
+            {
+              "number": 4,
+              "votes": 8130,
+              "candidate_id": "council:65000:02:005"
+            },
+            {
+              "number": 5,
+              "votes": 12940,
+              "candidate_id": "council:65000:02:004"
+            },
+            {
+              "number": 6,
+              "votes": 1373,
+              "candidate_id": "council:65000:02:001"
+            },
+            {
+              "number": 7,
+              "votes": 296,
+              "candidate_id": "council:65000:02:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 64154,
+            "ballots_cast": 41000,
+            "valid_votes": 40386,
+            "invalid_votes": 614
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:03",
+      "turnout": {
+        "registered_voters": 343509,
+        "ballots_cast": 222750,
+        "valid_votes": 219403,
+        "invalid_votes": 3347
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:03:008",
+          "number": 8,
+          "votes": 59540,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:03:006",
+          "number": 6,
+          "votes": 31807,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:03:001",
+          "number": 5,
+          "votes": 28217,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:03:004",
+          "number": 12,
+          "votes": 23674,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:03:002",
+          "number": 7,
+          "votes": 18618,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:03:007",
+          "number": 9,
+          "votes": 18490,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:03:005",
+          "number": 2,
+          "votes": 18269,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:03:003",
+          "number": 10,
+          "votes": 13139,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:03:010",
+          "number": 1,
+          "votes": 3265,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:03:009",
+          "number": 3,
+          "votes": 2840,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:03:012",
+          "number": 11,
+          "votes": 1207,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:03:011",
+          "number": 4,
+          "votes": 337,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "新莊區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 3265,
+              "candidate_id": "council:65000:03:010"
+            },
+            {
+              "number": 2,
+              "votes": 18269,
+              "candidate_id": "council:65000:03:005"
+            },
+            {
+              "number": 3,
+              "votes": 2840,
+              "candidate_id": "council:65000:03:009"
+            },
+            {
+              "number": 4,
+              "votes": 337,
+              "candidate_id": "council:65000:03:011"
+            },
+            {
+              "number": 5,
+              "votes": 28217,
+              "candidate_id": "council:65000:03:001"
+            },
+            {
+              "number": 6,
+              "votes": 31807,
+              "candidate_id": "council:65000:03:006"
+            },
+            {
+              "number": 7,
+              "votes": 18618,
+              "candidate_id": "council:65000:03:002"
+            },
+            {
+              "number": 8,
+              "votes": 59540,
+              "candidate_id": "council:65000:03:008"
+            },
+            {
+              "number": 9,
+              "votes": 18490,
+              "candidate_id": "council:65000:03:007"
+            },
+            {
+              "number": 10,
+              "votes": 13139,
+              "candidate_id": "council:65000:03:003"
+            },
+            {
+              "number": 11,
+              "votes": 1207,
+              "candidate_id": "council:65000:03:012"
+            },
+            {
+              "number": 12,
+              "votes": 23674,
+              "candidate_id": "council:65000:03:004"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 343509,
+            "ballots_cast": 222750,
+            "valid_votes": 219403,
+            "invalid_votes": 3347
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:04",
+      "turnout": {
+        "registered_voters": 489114,
+        "ballots_cast": 314619,
+        "valid_votes": 308797,
+        "invalid_votes": 5822
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:04:007",
+          "number": 15,
+          "votes": 34856,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:001",
+          "number": 1,
+          "votes": 31069,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:004",
+          "number": 2,
+          "votes": 28575,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:002",
+          "number": 14,
+          "votes": 28160,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:014",
+          "number": 10,
+          "votes": 24694,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:006",
+          "number": 7,
+          "votes": 24127,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:005",
+          "number": 4,
+          "votes": 22733,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:009",
+          "number": 6,
+          "votes": 22307,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:003",
+          "number": 3,
+          "votes": 21499,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:04:017",
+          "number": 17,
+          "votes": 20282,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:04:010",
+          "number": 5,
+          "votes": 19951,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:04:008",
+          "number": 13,
+          "votes": 19436,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:04:013",
+          "number": 16,
+          "votes": 9012,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:04:012",
+          "number": 8,
+          "votes": 1241,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:04:015",
+          "number": 9,
+          "votes": 397,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:04:011",
+          "number": 12,
+          "votes": 323,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:04:016",
+          "number": 11,
+          "votes": 135,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "蘆洲區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 17491,
+              "candidate_id": "council:65000:04:001"
+            },
+            {
+              "number": 2,
+              "votes": 7530,
+              "candidate_id": "council:65000:04:004"
+            },
+            {
+              "number": 3,
+              "votes": 2819,
+              "candidate_id": "council:65000:04:003"
+            },
+            {
+              "number": 4,
+              "votes": 3349,
+              "candidate_id": "council:65000:04:005"
+            },
+            {
+              "number": 5,
+              "votes": 6045,
+              "candidate_id": "council:65000:04:010"
+            },
+            {
+              "number": 6,
+              "votes": 4685,
+              "candidate_id": "council:65000:04:009"
+            },
+            {
+              "number": 7,
+              "votes": 12358,
+              "candidate_id": "council:65000:04:006"
+            },
+            {
+              "number": 8,
+              "votes": 337,
+              "candidate_id": "council:65000:04:012"
+            },
+            {
+              "number": 9,
+              "votes": 58,
+              "candidate_id": "council:65000:04:015"
+            },
+            {
+              "number": 10,
+              "votes": 12439,
+              "candidate_id": "council:65000:04:014"
+            },
+            {
+              "number": 11,
+              "votes": 21,
+              "candidate_id": "council:65000:04:016"
+            },
+            {
+              "number": 12,
+              "votes": 75,
+              "candidate_id": "council:65000:04:011"
+            },
+            {
+              "number": 13,
+              "votes": 4473,
+              "candidate_id": "council:65000:04:008"
+            },
+            {
+              "number": 14,
+              "votes": 4829,
+              "candidate_id": "council:65000:04:002"
+            },
+            {
+              "number": 15,
+              "votes": 14989,
+              "candidate_id": "council:65000:04:007"
+            },
+            {
+              "number": 16,
+              "votes": 3140,
+              "candidate_id": "council:65000:04:013"
+            },
+            {
+              "number": 17,
+              "votes": 6853,
+              "candidate_id": "council:65000:04:017"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 162861,
+            "ballots_cast": 103096,
+            "valid_votes": 101491,
+            "invalid_votes": 1605
+          }
+        },
+        {
+          "town": "三重區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 13578,
+              "candidate_id": "council:65000:04:001"
+            },
+            {
+              "number": 2,
+              "votes": 21045,
+              "candidate_id": "council:65000:04:004"
+            },
+            {
+              "number": 3,
+              "votes": 18680,
+              "candidate_id": "council:65000:04:003"
+            },
+            {
+              "number": 4,
+              "votes": 19384,
+              "candidate_id": "council:65000:04:005"
+            },
+            {
+              "number": 5,
+              "votes": 13906,
+              "candidate_id": "council:65000:04:010"
+            },
+            {
+              "number": 6,
+              "votes": 17622,
+              "candidate_id": "council:65000:04:009"
+            },
+            {
+              "number": 7,
+              "votes": 11769,
+              "candidate_id": "council:65000:04:006"
+            },
+            {
+              "number": 8,
+              "votes": 904,
+              "candidate_id": "council:65000:04:012"
+            },
+            {
+              "number": 9,
+              "votes": 339,
+              "candidate_id": "council:65000:04:015"
+            },
+            {
+              "number": 10,
+              "votes": 12255,
+              "candidate_id": "council:65000:04:014"
+            },
+            {
+              "number": 11,
+              "votes": 114,
+              "candidate_id": "council:65000:04:016"
+            },
+            {
+              "number": 12,
+              "votes": 248,
+              "candidate_id": "council:65000:04:011"
+            },
+            {
+              "number": 13,
+              "votes": 14963,
+              "candidate_id": "council:65000:04:008"
+            },
+            {
+              "number": 14,
+              "votes": 23331,
+              "candidate_id": "council:65000:04:002"
+            },
+            {
+              "number": 15,
+              "votes": 19867,
+              "candidate_id": "council:65000:04:007"
+            },
+            {
+              "number": 16,
+              "votes": 5872,
+              "candidate_id": "council:65000:04:013"
+            },
+            {
+              "number": 17,
+              "votes": 13429,
+              "candidate_id": "council:65000:04:017"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 326253,
+            "ballots_cast": 211523,
+            "valid_votes": 207306,
+            "invalid_votes": 4217
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:05",
+      "turnout": {
+        "registered_voters": 455639,
+        "ballots_cast": 301896,
+        "valid_votes": 296663,
+        "invalid_votes": 5233
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:05:006",
+          "number": 4,
+          "votes": 42731,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:002",
+          "number": 8,
+          "votes": 37286,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:008",
+          "number": 2,
+          "votes": 31880,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:011",
+          "number": 6,
+          "votes": 27017,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:007",
+          "number": 3,
+          "votes": 25031,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:005",
+          "number": 1,
+          "votes": 25008,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:004",
+          "number": 11,
+          "votes": 24987,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:003",
+          "number": 5,
+          "votes": 24832,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:010",
+          "number": 9,
+          "votes": 24139,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:05:009",
+          "number": 12,
+          "votes": 16589,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:05:001",
+          "number": 7,
+          "votes": 15952,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:05:012",
+          "number": 10,
+          "votes": 1211,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "板橋區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 25008,
+              "candidate_id": "council:65000:05:005"
+            },
+            {
+              "number": 2,
+              "votes": 31880,
+              "candidate_id": "council:65000:05:008"
+            },
+            {
+              "number": 3,
+              "votes": 25031,
+              "candidate_id": "council:65000:05:007"
+            },
+            {
+              "number": 4,
+              "votes": 42731,
+              "candidate_id": "council:65000:05:006"
+            },
+            {
+              "number": 5,
+              "votes": 24832,
+              "candidate_id": "council:65000:05:003"
+            },
+            {
+              "number": 6,
+              "votes": 27017,
+              "candidate_id": "council:65000:05:011"
+            },
+            {
+              "number": 7,
+              "votes": 15952,
+              "candidate_id": "council:65000:05:001"
+            },
+            {
+              "number": 8,
+              "votes": 37286,
+              "candidate_id": "council:65000:05:002"
+            },
+            {
+              "number": 9,
+              "votes": 24139,
+              "candidate_id": "council:65000:05:010"
+            },
+            {
+              "number": 10,
+              "votes": 1211,
+              "candidate_id": "council:65000:05:012"
+            },
+            {
+              "number": 11,
+              "votes": 24987,
+              "candidate_id": "council:65000:05:004"
+            },
+            {
+              "number": 12,
+              "votes": 16589,
+              "candidate_id": "council:65000:05:009"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 455639,
+            "ballots_cast": 301896,
+            "valid_votes": 296663,
+            "invalid_votes": 5233
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:06",
+      "turnout": {
+        "registered_voters": 346684,
+        "ballots_cast": 230685,
+        "valid_votes": 226522,
+        "invalid_votes": 4163
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:06:001",
+          "number": 5,
+          "votes": 40469,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:06:007",
+          "number": 4,
+          "votes": 29653,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:06:005",
+          "number": 9,
+          "votes": 29319,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:06:006",
+          "number": 8,
+          "votes": 28271,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:06:008",
+          "number": 6,
+          "votes": 28082,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:06:004",
+          "number": 3,
+          "votes": 25776,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:06:002",
+          "number": 1,
+          "votes": 24486,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:06:003",
+          "number": 7,
+          "votes": 17840,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:06:009",
+          "number": 2,
+          "votes": 2626,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "中和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 24486,
+              "candidate_id": "council:65000:06:002"
+            },
+            {
+              "number": 2,
+              "votes": 2626,
+              "candidate_id": "council:65000:06:009"
+            },
+            {
+              "number": 3,
+              "votes": 25776,
+              "candidate_id": "council:65000:06:004"
+            },
+            {
+              "number": 4,
+              "votes": 29653,
+              "candidate_id": "council:65000:06:007"
+            },
+            {
+              "number": 5,
+              "votes": 40469,
+              "candidate_id": "council:65000:06:001"
+            },
+            {
+              "number": 6,
+              "votes": 28082,
+              "candidate_id": "council:65000:06:008"
+            },
+            {
+              "number": 7,
+              "votes": 17840,
+              "candidate_id": "council:65000:06:003"
+            },
+            {
+              "number": 8,
+              "votes": 28271,
+              "candidate_id": "council:65000:06:006"
+            },
+            {
+              "number": 9,
+              "votes": 29319,
+              "candidate_id": "council:65000:06:005"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 346684,
+            "ballots_cast": 230685,
+            "valid_votes": 226522,
+            "invalid_votes": 4163
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:07",
+      "turnout": {
+        "registered_voters": 176502,
+        "ballots_cast": 117034,
+        "valid_votes": 115016,
+        "invalid_votes": 2018
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:07:002",
+          "number": 2,
+          "votes": 35649,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:07:004",
+          "number": 4,
+          "votes": 25912,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:07:001",
+          "number": 5,
+          "votes": 23844,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:07:003",
+          "number": 1,
+          "votes": 22598,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:07:005",
+          "number": 3,
+          "votes": 7013,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "永和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 22598,
+              "candidate_id": "council:65000:07:003"
+            },
+            {
+              "number": 2,
+              "votes": 35649,
+              "candidate_id": "council:65000:07:002"
+            },
+            {
+              "number": 3,
+              "votes": 7013,
+              "candidate_id": "council:65000:07:005"
+            },
+            {
+              "number": 4,
+              "votes": 25912,
+              "candidate_id": "council:65000:07:004"
+            },
+            {
+              "number": 5,
+              "votes": 23844,
+              "candidate_id": "council:65000:07:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 176502,
+            "ballots_cast": 117034,
+            "valid_votes": 115016,
+            "invalid_votes": 2018
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:08",
+      "turnout": {
+        "registered_voters": 510557,
+        "ballots_cast": 324823,
+        "valid_votes": 319361,
+        "invalid_votes": 5462
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:08:003",
+          "number": 4,
+          "votes": 41110,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:008",
+          "number": 6,
+          "votes": 35767,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:005",
+          "number": 7,
+          "votes": 33489,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:004",
+          "number": 8,
+          "votes": 31444,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:007",
+          "number": 1,
+          "votes": 29924,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:006",
+          "number": 9,
+          "votes": 28315,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:009",
+          "number": 3,
+          "votes": 28197,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:012",
+          "number": 10,
+          "votes": 24908,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:002",
+          "number": 5,
+          "votes": 24129,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:08:001",
+          "number": 2,
+          "votes": 23753,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:08:010",
+          "number": 12,
+          "votes": 18147,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:08:011",
+          "number": 11,
+          "votes": 178,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "樹林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2318,
+              "candidate_id": "council:65000:08:007"
+            },
+            {
+              "number": 2,
+              "votes": 6850,
+              "candidate_id": "council:65000:08:001"
+            },
+            {
+              "number": 3,
+              "votes": 2586,
+              "candidate_id": "council:65000:08:009"
+            },
+            {
+              "number": 4,
+              "votes": 2853,
+              "candidate_id": "council:65000:08:003"
+            },
+            {
+              "number": 5,
+              "votes": 2569,
+              "candidate_id": "council:65000:08:002"
+            },
+            {
+              "number": 6,
+              "votes": 16528,
+              "candidate_id": "council:65000:08:008"
+            },
+            {
+              "number": 7,
+              "votes": 21083,
+              "candidate_id": "council:65000:08:005"
+            },
+            {
+              "number": 8,
+              "votes": 21724,
+              "candidate_id": "council:65000:08:004"
+            },
+            {
+              "number": 9,
+              "votes": 6988,
+              "candidate_id": "council:65000:08:006"
+            },
+            {
+              "number": 10,
+              "votes": 1588,
+              "candidate_id": "council:65000:08:012"
+            },
+            {
+              "number": 11,
+              "votes": 34,
+              "candidate_id": "council:65000:08:011"
+            },
+            {
+              "number": 12,
+              "votes": 5562,
+              "candidate_id": "council:65000:08:010"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 142930,
+            "ballots_cast": 92267,
+            "valid_votes": 90683,
+            "invalid_votes": 1584
+          }
+        },
+        {
+          "town": "鶯歌區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1200,
+              "candidate_id": "council:65000:08:007"
+            },
+            {
+              "number": 2,
+              "votes": 4188,
+              "candidate_id": "council:65000:08:001"
+            },
+            {
+              "number": 3,
+              "votes": 1014,
+              "candidate_id": "council:65000:08:009"
+            },
+            {
+              "number": 4,
+              "votes": 1021,
+              "candidate_id": "council:65000:08:003"
+            },
+            {
+              "number": 5,
+              "votes": 1762,
+              "candidate_id": "council:65000:08:002"
+            },
+            {
+              "number": 6,
+              "votes": 3017,
+              "candidate_id": "council:65000:08:008"
+            },
+            {
+              "number": 7,
+              "votes": 2126,
+              "candidate_id": "council:65000:08:005"
+            },
+            {
+              "number": 8,
+              "votes": 3751,
+              "candidate_id": "council:65000:08:004"
+            },
+            {
+              "number": 9,
+              "votes": 8106,
+              "candidate_id": "council:65000:08:006"
+            },
+            {
+              "number": 10,
+              "votes": 17721,
+              "candidate_id": "council:65000:08:012"
+            },
+            {
+              "number": 11,
+              "votes": 65,
+              "candidate_id": "council:65000:08:011"
+            },
+            {
+              "number": 12,
+              "votes": 1707,
+              "candidate_id": "council:65000:08:010"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 72441,
+            "ballots_cast": 46373,
+            "valid_votes": 45678,
+            "invalid_votes": 695
+          }
+        },
+        {
+          "town": "土城區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 22372,
+              "candidate_id": "council:65000:08:007"
+            },
+            {
+              "number": 2,
+              "votes": 5282,
+              "candidate_id": "council:65000:08:001"
+            },
+            {
+              "number": 3,
+              "votes": 17173,
+              "candidate_id": "council:65000:08:009"
+            },
+            {
+              "number": 4,
+              "votes": 27849,
+              "candidate_id": "council:65000:08:003"
+            },
+            {
+              "number": 5,
+              "votes": 16840,
+              "candidate_id": "council:65000:08:002"
+            },
+            {
+              "number": 6,
+              "votes": 10395,
+              "candidate_id": "council:65000:08:008"
+            },
+            {
+              "number": 7,
+              "votes": 5524,
+              "candidate_id": "council:65000:08:005"
+            },
+            {
+              "number": 8,
+              "votes": 3127,
+              "candidate_id": "council:65000:08:004"
+            },
+            {
+              "number": 9,
+              "votes": 7867,
+              "candidate_id": "council:65000:08:006"
+            },
+            {
+              "number": 10,
+              "votes": 1755,
+              "candidate_id": "council:65000:08:012"
+            },
+            {
+              "number": 11,
+              "votes": 45,
+              "candidate_id": "council:65000:08:011"
+            },
+            {
+              "number": 12,
+              "votes": 7727,
+              "candidate_id": "council:65000:08:010"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 201988,
+            "ballots_cast": 128086,
+            "valid_votes": 125956,
+            "invalid_votes": 2130
+          }
+        },
+        {
+          "town": "三峽區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 4034,
+              "candidate_id": "council:65000:08:007"
+            },
+            {
+              "number": 2,
+              "votes": 7433,
+              "candidate_id": "council:65000:08:001"
+            },
+            {
+              "number": 3,
+              "votes": 7424,
+              "candidate_id": "council:65000:08:009"
+            },
+            {
+              "number": 4,
+              "votes": 9387,
+              "candidate_id": "council:65000:08:003"
+            },
+            {
+              "number": 5,
+              "votes": 2958,
+              "candidate_id": "council:65000:08:002"
+            },
+            {
+              "number": 6,
+              "votes": 5827,
+              "candidate_id": "council:65000:08:008"
+            },
+            {
+              "number": 7,
+              "votes": 4756,
+              "candidate_id": "council:65000:08:005"
+            },
+            {
+              "number": 8,
+              "votes": 2842,
+              "candidate_id": "council:65000:08:004"
+            },
+            {
+              "number": 9,
+              "votes": 5354,
+              "candidate_id": "council:65000:08:006"
+            },
+            {
+              "number": 10,
+              "votes": 3844,
+              "candidate_id": "council:65000:08:012"
+            },
+            {
+              "number": 11,
+              "votes": 34,
+              "candidate_id": "council:65000:08:011"
+            },
+            {
+              "number": 12,
+              "votes": 3151,
+              "candidate_id": "council:65000:08:010"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 93198,
+            "ballots_cast": 58097,
+            "valid_votes": 57044,
+            "invalid_votes": 1053
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:09",
+      "turnout": {
+        "registered_voters": 299881,
+        "ballots_cast": 194522,
+        "valid_votes": 191459,
+        "invalid_votes": 3063
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:09:006",
+          "number": 5,
+          "votes": 36846,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:09:005",
+          "number": 7,
+          "votes": 33727,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:09:002",
+          "number": 4,
+          "votes": 28878,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:09:001",
+          "number": 1,
+          "votes": 28835,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:09:003",
+          "number": 6,
+          "votes": 24512,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:09:004",
+          "number": 3,
+          "votes": 17505,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:09:007",
+          "number": 9,
+          "votes": 10805,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:09:009",
+          "number": 2,
+          "votes": 9875,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:09:008",
+          "number": 8,
+          "votes": 476,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "新店區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 26992,
+              "candidate_id": "council:65000:09:001"
+            },
+            {
+              "number": 2,
+              "votes": 9523,
+              "candidate_id": "council:65000:09:009"
+            },
+            {
+              "number": 3,
+              "votes": 16210,
+              "candidate_id": "council:65000:09:004"
+            },
+            {
+              "number": 4,
+              "votes": 25860,
+              "candidate_id": "council:65000:09:002"
+            },
+            {
+              "number": 5,
+              "votes": 29464,
+              "candidate_id": "council:65000:09:006"
+            },
+            {
+              "number": 6,
+              "votes": 20833,
+              "candidate_id": "council:65000:09:003"
+            },
+            {
+              "number": 7,
+              "votes": 29222,
+              "candidate_id": "council:65000:09:005"
+            },
+            {
+              "number": 8,
+              "votes": 427,
+              "candidate_id": "council:65000:09:008"
+            },
+            {
+              "number": 9,
+              "votes": 9996,
+              "candidate_id": "council:65000:09:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 264717,
+            "ballots_cast": 171081,
+            "valid_votes": 168527,
+            "invalid_votes": 2554
+          }
+        },
+        {
+          "town": "深坑區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1070,
+              "candidate_id": "council:65000:09:001"
+            },
+            {
+              "number": 2,
+              "votes": 204,
+              "candidate_id": "council:65000:09:009"
+            },
+            {
+              "number": 3,
+              "votes": 777,
+              "candidate_id": "council:65000:09:004"
+            },
+            {
+              "number": 4,
+              "votes": 2042,
+              "candidate_id": "council:65000:09:002"
+            },
+            {
+              "number": 5,
+              "votes": 3569,
+              "candidate_id": "council:65000:09:006"
+            },
+            {
+              "number": 6,
+              "votes": 2216,
+              "candidate_id": "council:65000:09:003"
+            },
+            {
+              "number": 7,
+              "votes": 2806,
+              "candidate_id": "council:65000:09:005"
+            },
+            {
+              "number": 8,
+              "votes": 25,
+              "candidate_id": "council:65000:09:008"
+            },
+            {
+              "number": 9,
+              "votes": 564,
+              "candidate_id": "council:65000:09:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 20591,
+            "ballots_cast": 13525,
+            "valid_votes": 13273,
+            "invalid_votes": 252
+          }
+        },
+        {
+          "town": "石碇區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 415,
+              "candidate_id": "council:65000:09:001"
+            },
+            {
+              "number": 2,
+              "votes": 65,
+              "candidate_id": "council:65000:09:009"
+            },
+            {
+              "number": 3,
+              "votes": 227,
+              "candidate_id": "council:65000:09:004"
+            },
+            {
+              "number": 4,
+              "votes": 442,
+              "candidate_id": "council:65000:09:002"
+            },
+            {
+              "number": 5,
+              "votes": 1554,
+              "candidate_id": "council:65000:09:006"
+            },
+            {
+              "number": 6,
+              "votes": 624,
+              "candidate_id": "council:65000:09:003"
+            },
+            {
+              "number": 7,
+              "votes": 741,
+              "candidate_id": "council:65000:09:005"
+            },
+            {
+              "number": 8,
+              "votes": 14,
+              "candidate_id": "council:65000:09:008"
+            },
+            {
+              "number": 9,
+              "votes": 102,
+              "candidate_id": "council:65000:09:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 6228,
+            "ballots_cast": 4303,
+            "valid_votes": 4184,
+            "invalid_votes": 119
+          }
+        },
+        {
+          "town": "坪林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 196,
+              "candidate_id": "council:65000:09:001"
+            },
+            {
+              "number": 2,
+              "votes": 47,
+              "candidate_id": "council:65000:09:009"
+            },
+            {
+              "number": 3,
+              "votes": 161,
+              "candidate_id": "council:65000:09:004"
+            },
+            {
+              "number": 4,
+              "votes": 359,
+              "candidate_id": "council:65000:09:002"
+            },
+            {
+              "number": 5,
+              "votes": 1676,
+              "candidate_id": "council:65000:09:006"
+            },
+            {
+              "number": 6,
+              "votes": 468,
+              "candidate_id": "council:65000:09:003"
+            },
+            {
+              "number": 7,
+              "votes": 626,
+              "candidate_id": "council:65000:09:005"
+            },
+            {
+              "number": 8,
+              "votes": 7,
+              "candidate_id": "council:65000:09:008"
+            },
+            {
+              "number": 9,
+              "votes": 72,
+              "candidate_id": "council:65000:09:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 5554,
+            "ballots_cast": 3709,
+            "valid_votes": 3612,
+            "invalid_votes": 97
+          }
+        },
+        {
+          "town": "烏來區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 162,
+              "candidate_id": "council:65000:09:001"
+            },
+            {
+              "number": 2,
+              "votes": 36,
+              "candidate_id": "council:65000:09:009"
+            },
+            {
+              "number": 3,
+              "votes": 130,
+              "candidate_id": "council:65000:09:004"
+            },
+            {
+              "number": 4,
+              "votes": 175,
+              "candidate_id": "council:65000:09:002"
+            },
+            {
+              "number": 5,
+              "votes": 583,
+              "candidate_id": "council:65000:09:006"
+            },
+            {
+              "number": 6,
+              "votes": 371,
+              "candidate_id": "council:65000:09:003"
+            },
+            {
+              "number": 7,
+              "votes": 332,
+              "candidate_id": "council:65000:09:005"
+            },
+            {
+              "number": 8,
+              "votes": 3,
+              "candidate_id": "council:65000:09:008"
+            },
+            {
+              "number": 9,
+              "votes": 71,
+              "candidate_id": "council:65000:09:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 2791,
+            "ballots_cast": 1904,
+            "valid_votes": 1863,
+            "invalid_votes": 41
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:10",
+      "turnout": {
+        "registered_voters": 50235,
+        "ballots_cast": 30890,
+        "valid_votes": 26162,
+        "invalid_votes": 4728
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:10:002",
+          "number": 1,
+          "votes": 26162,
+          "elected": true
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "平溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2123,
+              "candidate_id": "council:65000:10:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 3621,
+            "ballots_cast": 2487,
+            "valid_votes": 2123,
+            "invalid_votes": 364
+          }
+        },
+        {
+          "town": "瑞芳區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 15218,
+              "candidate_id": "council:65000:10:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 30384,
+            "ballots_cast": 18227,
+            "valid_votes": 15218,
+            "invalid_votes": 3009
+          }
+        },
+        {
+          "town": "雙溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 3666,
+              "candidate_id": "council:65000:10:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 6736,
+            "ballots_cast": 4308,
+            "valid_votes": 3666,
+            "invalid_votes": 642
+          }
+        },
+        {
+          "town": "貢寮區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 5155,
+              "candidate_id": "council:65000:10:002"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 9494,
+            "ballots_cast": 5868,
+            "valid_votes": 5155,
+            "invalid_votes": 713
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:11",
+      "turnout": {
+        "registered_voters": 216086,
+        "ballots_cast": 136324,
+        "valid_votes": 134055,
+        "invalid_votes": 2269
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:11:004",
+          "number": 6,
+          "votes": 28694,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:11:002",
+          "number": 2,
+          "votes": 28590,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:11:001",
+          "number": 5,
+          "votes": 26704,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:11:003",
+          "number": 3,
+          "votes": 23804,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:11:009",
+          "number": 1,
+          "votes": 13317,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:11:005",
+          "number": 7,
+          "votes": 10666,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:11:007",
+          "number": 9,
+          "votes": 1153,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:11:006",
+          "number": 8,
+          "votes": 717,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:11:008",
+          "number": 4,
+          "votes": 410,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "金山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 526,
+              "candidate_id": "council:65000:11:009"
+            },
+            {
+              "number": 2,
+              "votes": 1616,
+              "candidate_id": "council:65000:11:002"
+            },
+            {
+              "number": 3,
+              "votes": 2186,
+              "candidate_id": "council:65000:11:003"
+            },
+            {
+              "number": 4,
+              "votes": 62,
+              "candidate_id": "council:65000:11:008"
+            },
+            {
+              "number": 5,
+              "votes": 2008,
+              "candidate_id": "council:65000:11:001"
+            },
+            {
+              "number": 6,
+              "votes": 3565,
+              "candidate_id": "council:65000:11:004"
+            },
+            {
+              "number": 7,
+              "votes": 709,
+              "candidate_id": "council:65000:11:005"
+            },
+            {
+              "number": 8,
+              "votes": 69,
+              "candidate_id": "council:65000:11:006"
+            },
+            {
+              "number": 9,
+              "votes": 41,
+              "candidate_id": "council:65000:11:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 17336,
+            "ballots_cast": 11012,
+            "valid_votes": 10782,
+            "invalid_votes": 230
+          }
+        },
+        {
+          "town": "萬里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 291,
+              "candidate_id": "council:65000:11:009"
+            },
+            {
+              "number": 2,
+              "votes": 1922,
+              "candidate_id": "council:65000:11:002"
+            },
+            {
+              "number": 3,
+              "votes": 2163,
+              "candidate_id": "council:65000:11:003"
+            },
+            {
+              "number": 4,
+              "votes": 59,
+              "candidate_id": "council:65000:11:008"
+            },
+            {
+              "number": 5,
+              "votes": 2132,
+              "candidate_id": "council:65000:11:001"
+            },
+            {
+              "number": 6,
+              "votes": 2763,
+              "candidate_id": "council:65000:11:004"
+            },
+            {
+              "number": 7,
+              "votes": 577,
+              "candidate_id": "council:65000:11:005"
+            },
+            {
+              "number": 8,
+              "votes": 95,
+              "candidate_id": "council:65000:11:006"
+            },
+            {
+              "number": 9,
+              "votes": 34,
+              "candidate_id": "council:65000:11:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 17709,
+            "ballots_cast": 10267,
+            "valid_votes": 10036,
+            "invalid_votes": 231
+          }
+        },
+        {
+          "town": "汐止區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 12500,
+              "candidate_id": "council:65000:11:009"
+            },
+            {
+              "number": 2,
+              "votes": 25052,
+              "candidate_id": "council:65000:11:002"
+            },
+            {
+              "number": 3,
+              "votes": 19455,
+              "candidate_id": "council:65000:11:003"
+            },
+            {
+              "number": 4,
+              "votes": 289,
+              "candidate_id": "council:65000:11:008"
+            },
+            {
+              "number": 5,
+              "votes": 22564,
+              "candidate_id": "council:65000:11:001"
+            },
+            {
+              "number": 6,
+              "votes": 22366,
+              "candidate_id": "council:65000:11:004"
+            },
+            {
+              "number": 7,
+              "votes": 9380,
+              "candidate_id": "council:65000:11:005"
+            },
+            {
+              "number": 8,
+              "votes": 553,
+              "candidate_id": "council:65000:11:006"
+            },
+            {
+              "number": 9,
+              "votes": 1078,
+              "candidate_id": "council:65000:11:007"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 181041,
+            "ballots_cast": 115045,
+            "valid_votes": 113237,
+            "invalid_votes": 1808
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:12",
+      "turnout": {
+        "registered_voters": 31623,
+        "ballots_cast": 15319,
+        "valid_votes": 14975,
+        "invalid_votes": 344
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:12:001",
+          "number": 3,
+          "votes": 5097,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:12:005",
+          "number": 5,
+          "votes": 3085,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:12:003",
+          "number": 7,
+          "votes": 2785,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:12:002",
+          "number": 6,
+          "votes": 1979,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:12:006",
+          "number": 1,
+          "votes": 1093,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:12:004",
+          "number": 2,
+          "votes": 615,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:12:007",
+          "number": 4,
+          "votes": 321,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "石門區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 6,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 1,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 1,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 2,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 2,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 25,
+            "ballots_cast": 13,
+            "valid_votes": 13,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "三芝區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 3,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 3,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 39,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 2,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 20,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 21,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 10,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 212,
+            "ballots_cast": 100,
+            "valid_votes": 98,
+            "invalid_votes": 2
+          }
+        },
+        {
+          "town": "淡水區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 23,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 20,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 181,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 7,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 109,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 77,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 90,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1178,
+            "ballots_cast": 514,
+            "valid_votes": 507,
+            "invalid_votes": 7
+          }
+        },
+        {
+          "town": "八里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 18,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 13,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 91,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 8,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 31,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 32,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 58,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 581,
+            "ballots_cast": 253,
+            "valid_votes": 251,
+            "invalid_votes": 2
+          }
+        },
+        {
+          "town": "林口區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 45,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 28,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 201,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 6,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 138,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 60,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 116,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1374,
+            "ballots_cast": 610,
+            "valid_votes": 594,
+            "invalid_votes": 16
+          }
+        },
+        {
+          "town": "五股區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 32,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 27,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 181,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 9,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 86,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 56,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 76,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1079,
+            "ballots_cast": 482,
+            "valid_votes": 467,
+            "invalid_votes": 15
+          }
+        },
+        {
+          "town": "泰山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 34,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 16,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 93,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 2,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 73,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 32,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 50,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 640,
+            "ballots_cast": 308,
+            "valid_votes": 300,
+            "invalid_votes": 8
+          }
+        },
+        {
+          "town": "新莊區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 113,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 60,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 614,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 15,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 225,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 168,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 242,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 2913,
+            "ballots_cast": 1461,
+            "valid_votes": 1437,
+            "invalid_votes": 24
+          }
+        },
+        {
+          "town": "蘆洲區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 33,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 37,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 177,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 9,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 124,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 94,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 122,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1223,
+            "ballots_cast": 611,
+            "valid_votes": 596,
+            "invalid_votes": 15
+          }
+        },
+        {
+          "town": "三重區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 32,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 49,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 234,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 7,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 122,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 98,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 160,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1424,
+            "ballots_cast": 718,
+            "valid_votes": 702,
+            "invalid_votes": 16
+          }
+        },
+        {
+          "town": "板橋區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 78,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 62,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 373,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 20,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 245,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 189,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 270,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 2527,
+            "ballots_cast": 1264,
+            "valid_votes": 1237,
+            "invalid_votes": 27
+          }
+        },
+        {
+          "town": "中和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 32,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 45,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 327,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 14,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 180,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 104,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 139,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1651,
+            "ballots_cast": 861,
+            "valid_votes": 841,
+            "invalid_votes": 20
+          }
+        },
+        {
+          "town": "永和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 12,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 7,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 95,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 6,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 48,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 33,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 65,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 534,
+            "ballots_cast": 281,
+            "valid_votes": 266,
+            "invalid_votes": 15
+          }
+        },
+        {
+          "town": "樹林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 207,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 49,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 516,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 10,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 279,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 274,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 342,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 3699,
+            "ballots_cast": 1713,
+            "valid_votes": 1677,
+            "invalid_votes": 36
+          }
+        },
+        {
+          "town": "鶯歌區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 43,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 28,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 228,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 38,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 156,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 81,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 156,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1648,
+            "ballots_cast": 747,
+            "valid_votes": 730,
+            "invalid_votes": 17
+          }
+        },
+        {
+          "town": "土城區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 86,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 37,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 419,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 20,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 337,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 142,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 207,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 2563,
+            "ballots_cast": 1283,
+            "valid_votes": 1248,
+            "invalid_votes": 35
+          }
+        },
+        {
+          "town": "三峽區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 67,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 32,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 266,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 20,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 137,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 85,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 132,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1795,
+            "ballots_cast": 759,
+            "valid_votes": 739,
+            "invalid_votes": 20
+          }
+        },
+        {
+          "town": "新店區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 45,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 28,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 328,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 8,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 295,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 134,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 177,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1995,
+            "ballots_cast": 1033,
+            "valid_votes": 1015,
+            "invalid_votes": 18
+          }
+        },
+        {
+          "town": "深坑區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 6,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 25,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 3,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 16,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 11,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 14,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 145,
+            "ballots_cast": 77,
+            "valid_votes": 76,
+            "invalid_votes": 1
+          }
+        },
+        {
+          "town": "石碇區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 0,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 1,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 0,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 1,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 2,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 3,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 20,
+            "ballots_cast": 7,
+            "valid_votes": 7,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "坪林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 0,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 1,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 0,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 0,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 0,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 10,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "烏來區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 10,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 4,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 36,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 1,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 15,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 12,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 11,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 141,
+            "ballots_cast": 92,
+            "valid_votes": 89,
+            "invalid_votes": 3
+          }
+        },
+        {
+          "town": "平溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 3,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 0,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 1,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 0,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 3,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 15,
+            "ballots_cast": 9,
+            "valid_votes": 9,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "瑞芳區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 23,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 11,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 132,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 12,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 112,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 33,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 62,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 871,
+            "ballots_cast": 397,
+            "valid_votes": 385,
+            "invalid_votes": 12
+          }
+        },
+        {
+          "town": "雙溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 1,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 0,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 1,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 1,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 2,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 16,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "貢寮區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 6,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 2,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 9,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 2,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 4,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 0,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 7,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 53,
+            "ballots_cast": 31,
+            "valid_votes": 30,
+            "invalid_votes": 1
+          }
+        },
+        {
+          "town": "金山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 9,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 1,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 2,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 6,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 5,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 62,
+            "ballots_cast": 25,
+            "valid_votes": 24,
+            "invalid_votes": 1
+          }
+        },
+        {
+          "town": "萬里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 4,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 36,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 6,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 13,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 13,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 18,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 184,
+            "ballots_cast": 95,
+            "valid_votes": 91,
+            "invalid_votes": 4
+          }
+        },
+        {
+          "town": "汐止區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 145,
+              "candidate_id": "council:65000:12:006"
+            },
+            {
+              "number": 2,
+              "votes": 46,
+              "candidate_id": "council:65000:12:004"
+            },
+            {
+              "number": 3,
+              "votes": 475,
+              "candidate_id": "council:65000:12:001"
+            },
+            {
+              "number": 4,
+              "votes": 94,
+              "candidate_id": "council:65000:12:007"
+            },
+            {
+              "number": 5,
+              "votes": 314,
+              "candidate_id": "council:65000:12:005"
+            },
+            {
+              "number": 6,
+              "votes": 219,
+              "candidate_id": "council:65000:12:002"
+            },
+            {
+              "number": 7,
+              "votes": 246,
+              "candidate_id": "council:65000:12:003"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 3045,
+            "ballots_cast": 1568,
+            "valid_votes": 1539,
+            "invalid_votes": 29
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "council:65000:13",
+      "turnout": {
+        "registered_voters": 15011,
+        "ballots_cast": 8193,
+        "valid_votes": 7977,
+        "invalid_votes": 216
+      },
+      "official_mark_supplement": [
+        {
+          "candidate_id": "council:65000:13:004",
+          "number": 4,
+          "votes": 2727,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:13:001",
+          "number": 6,
+          "votes": 2319,
+          "elected": true
+        },
+        {
+          "candidate_id": "council:65000:13:002",
+          "number": 2,
+          "votes": 1657,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:13:006",
+          "number": 1,
+          "votes": 948,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:13:003",
+          "number": 5,
+          "votes": 182,
+          "elected": false
+        },
+        {
+          "candidate_id": "council:65000:13:005",
+          "number": 3,
+          "votes": 144,
+          "elected": false
+        }
+      ],
+      "town_returns": [
+        {
+          "town": "石門區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 2,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 6,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 1,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 3,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 25,
+            "ballots_cast": 13,
+            "valid_votes": 13,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "三芝區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 7,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 8,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 10,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 66,
+            "ballots_cast": 26,
+            "valid_votes": 26,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "淡水區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 69,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 83,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 2,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 156,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 12,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 88,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 830,
+            "ballots_cast": 420,
+            "valid_votes": 410,
+            "invalid_votes": 10
+          }
+        },
+        {
+          "town": "八里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 11,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 19,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 4,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 31,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 3,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 38,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 244,
+            "ballots_cast": 108,
+            "valid_votes": 106,
+            "invalid_votes": 2
+          }
+        },
+        {
+          "town": "林口區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 30,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 66,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 8,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 69,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 5,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 69,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 551,
+            "ballots_cast": 254,
+            "valid_votes": 247,
+            "invalid_votes": 7
+          }
+        },
+        {
+          "town": "五股區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 38,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 43,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 6,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 105,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 3,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 80,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 616,
+            "ballots_cast": 287,
+            "valid_votes": 275,
+            "invalid_votes": 12
+          }
+        },
+        {
+          "town": "泰山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 33,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 25,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 2,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 53,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 3,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 34,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 359,
+            "ballots_cast": 155,
+            "valid_votes": 150,
+            "invalid_votes": 5
+          }
+        },
+        {
+          "town": "新莊區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 77,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 125,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 14,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 211,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 7,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 154,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1264,
+            "ballots_cast": 606,
+            "valid_votes": 588,
+            "invalid_votes": 18
+          }
+        },
+        {
+          "town": "蘆洲區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 36,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 62,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 6,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 76,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 6,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 71,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 491,
+            "ballots_cast": 268,
+            "valid_votes": 257,
+            "invalid_votes": 11
+          }
+        },
+        {
+          "town": "三重區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 34,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 112,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 8,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 124,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 6,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 118,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 804,
+            "ballots_cast": 413,
+            "valid_votes": 402,
+            "invalid_votes": 11
+          }
+        },
+        {
+          "town": "板橋區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 62,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 129,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 9,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 187,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 8,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 209,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1187,
+            "ballots_cast": 625,
+            "valid_votes": 604,
+            "invalid_votes": 21
+          }
+        },
+        {
+          "town": "中和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 61,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 89,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 4,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 165,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 7,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 212,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 992,
+            "ballots_cast": 554,
+            "valid_votes": 538,
+            "invalid_votes": 16
+          }
+        },
+        {
+          "town": "永和區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 16,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 51,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 7,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 64,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 4,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 98,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 419,
+            "ballots_cast": 246,
+            "valid_votes": 240,
+            "invalid_votes": 6
+          }
+        },
+        {
+          "town": "樹林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 67,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 76,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 6,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 155,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 7,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 107,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 919,
+            "ballots_cast": 430,
+            "valid_votes": 418,
+            "invalid_votes": 12
+          }
+        },
+        {
+          "town": "鶯歌區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 39,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 59,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 3,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 113,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 7,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 105,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 720,
+            "ballots_cast": 333,
+            "valid_votes": 326,
+            "invalid_votes": 7
+          }
+        },
+        {
+          "town": "土城區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 43,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 63,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 14,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 139,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 6,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 142,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 799,
+            "ballots_cast": 420,
+            "valid_votes": 407,
+            "invalid_votes": 13
+          }
+        },
+        {
+          "town": "三峽區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 32,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 34,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 4,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 105,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 5,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 90,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 570,
+            "ballots_cast": 276,
+            "valid_votes": 270,
+            "invalid_votes": 6
+          }
+        },
+        {
+          "town": "新店區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 72,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 99,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 22,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 185,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 19,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 197,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 1152,
+            "ballots_cast": 617,
+            "valid_votes": 594,
+            "invalid_votes": 23
+          }
+        },
+        {
+          "town": "深坑區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 10,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 4,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 15,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 1,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 11,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 72,
+            "ballots_cast": 41,
+            "valid_votes": 41,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "石碇區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 5,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 5,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 18,
+            "ballots_cast": 11,
+            "valid_votes": 11,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "坪林區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 0,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 0,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 1,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 10,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "烏來區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 176,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 438,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 19,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 637,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 64,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 320,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 2099,
+            "ballots_cast": 1678,
+            "valid_votes": 1654,
+            "invalid_votes": 24
+          }
+        },
+        {
+          "town": "平溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 0,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 0,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 5,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "瑞芳區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 1,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 10,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 3,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 3,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 13,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 64,
+            "ballots_cast": 30,
+            "valid_votes": 30,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "雙溪區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 2,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 0,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 3,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 8,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "貢寮區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 4,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 1,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 4,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 1,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 9,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 28,
+            "ballots_cast": 19,
+            "valid_votes": 19,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "金山區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 5,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 7,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 3,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 39,
+            "ballots_cast": 15,
+            "valid_votes": 15,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "萬里區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 0,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 3,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 0,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 6,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 0,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 16,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 46,
+            "ballots_cast": 25,
+            "valid_votes": 25,
+            "invalid_votes": 0
+          }
+        },
+        {
+          "town": "汐止區",
+          "candidate_votes": [
+            {
+              "number": 1,
+              "votes": 32,
+              "candidate_id": "council:65000:13:006"
+            },
+            {
+              "number": 2,
+              "votes": 49,
+              "candidate_id": "council:65000:13:002"
+            },
+            {
+              "number": 3,
+              "votes": 6,
+              "candidate_id": "council:65000:13:005"
+            },
+            {
+              "number": 4,
+              "votes": 98,
+              "candidate_id": "council:65000:13:004"
+            },
+            {
+              "number": 5,
+              "votes": 4,
+              "candidate_id": "council:65000:13:003"
+            },
+            {
+              "number": 6,
+              "votes": 113,
+              "candidate_id": "council:65000:13:001"
+            }
+          ],
+          "turnout": {
+            "registered_voters": 614,
+            "ballots_cast": 314,
+            "valid_votes": 302,
+            "invalid_votes": 12
+          }
+        }
+      ]
+    },
+    {
+      "district_id": "township:65000:65000290",
+      "turnout": {
+        "registered_voters": 5016,
+        "ballots_cast": 3666,
+        "valid_votes": 3561,
+        "invalid_votes": 105
+      },
+      "official_mark_supplement": [],
+      "town_returns": []
+    }
+  ]
+}
