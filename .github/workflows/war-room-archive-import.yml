@@ -1,0 +1,31 @@
+name: Import 2026 war-room archive (one-shot)
+on:
+  push:
+    branches: [main]
+    paths: [scripts/import_war_room_archive.py, .github/workflows/war-room-archive-import.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: war-room-archive-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/import_war_room_archive.py
+      - run: python tests/test_official_2026_contract.py
+      - name: Commit validated outputs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/results-2026-provisional.csv sources/election-2026/results-staging/war-room-live-*
+          if test -f assets/history-2026.json; then git add assets/history-2026.json assets/history-2026-availability.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Import reconciled CEC counts and town details from Island War Room'
+          git push origin HEAD:main
