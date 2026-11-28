@@ -39,12 +39,22 @@ def main():
     base=read(BASE)
     old={d["district_id"]:d for d in base["districts"]}
     overlay={d["district_id"]:d for d in read(OVERLAY)["patches"]}
+    prior_csv=ROOT/"assets/results-2026-provisional.csv"
+    prior={}
+    if prior_csv.exists():
+        with prior_csv.open(encoding="utf-8-sig",newline="") as f:
+            prior={r["candidate_id"]:r for r in csv.DictReader(f)}
+    registered_source=read(ROOT/"sources/election-2026/official-registered-voters-20261124.json")
+    def county_key(name):
+        return name.translate(str.maketrans("臺縣園雲義東蓮門連蘭","台县园云义东莲门连兰"))
+    registered={county_key(r[0]):r for r in registered_source["county_rows"]}
+    if len(registered)!=22 or sum(r[1] for r in registered.values())!=19576028: raise ValueError("registered voter source does not reconcile")
     latest=fetch("/api/latest")
     towns=fetch("/api/mayor-towns?county=all")
     cec=latest["sources"]["cec"]["data"]
     if len(ds)!=447 or len(cs)!=2049 or set(old)!=set(ds) or set(cec)!=set(ds): raise ValueError("district or roster coverage mismatch")
     if towns["source"]!="cec" or towns["category"]!="mayor-town" or towns["configured"]!=368 or towns["validated"]!=368 or len(towns["data"])!=368: raise ValueError("town coverage mismatch")
-    result=[]; turnout=[]; detail=[]; profiles=[]; conflicts=[]; unresolved=[]; town_issues=[]
+    result=[]; turnout=[]; detail=[]; profiles=[]; conflicts=[]; unresolved=[]; town_issues=[]; registered_rows=[]; quota_audit=[]
     town_by=defaultdict(list)
     for key,t in towns["data"].items():
         did=t["parent_district"]
@@ -70,6 +80,9 @@ def main():
             elif not changes and did in overlay and overlay[did]["official_mark_supplement"]:
                 wins={c["candidate_id"] for c in overlay[did]["official_mark_supplement"] if c["elected"] is True}
                 mark_source="new_taipei_official_table"
+            elif not changes and all(cid in prior and prior[cid]["elected"] in ("0","1") and int(prior[cid]["votes"])==p["rows"][cid] and int(prior[cid]["number"])==int(cs[cid]["number"]) and trusted_source(prior[cid]["source_url"]) for cid in ids):
+                wins={cid for cid in ids if prior[cid]["elected"]=="1"}
+                mark_source="prior_verified_export"
             else: wins=None
         if wins is not None and len(wins)!=int(d.get("seats") or 1): raise ValueError("winner count "+did)
         if wins is None: unresolved.append(did)
@@ -78,12 +91,19 @@ def main():
         valid=sum(p["rows"].values())
         for cid in sorted(ids):
             if int(cs[cid]["number"])!=original[cid]["number"]: raise ValueError("ballot mismatch "+cid)
-            result.append({"candidate_id":cid,"number":int(cs[cid]["number"]),"votes":p["rows"][cid],"elected":"" if wins is None else str(int(cid in wins)),"source_url":source if mark_source!="new_taipei_official_table" else read(OVERLAY)["supplement"]["sources"]["candidate_results"],"source_date":observed})
+            row_source=source if mark_source!="new_taipei_official_table" else read(OVERLAY)["supplement"]["sources"]["candidate_results"]
+            row_date=observed
+            if mark_source=="prior_verified_export":
+                row_source=prior[cid]["source_url"]; row_date=prior[cid]["source_date"]
+            result.append({"candidate_id":cid,"number":int(cs[cid]["number"]),"votes":p["rows"][cid],"elected":"" if wins is None else str(int(cid in wins)),"source_url":row_source,"source_date":row_date})
         info=overlay.get(did,{}).get("turnout",{}) if not changes else {}
         n=p.get("electorate")
         if n is not None and (not integer(n) or n<valid): raise ValueError("bad electorate "+did)
         turnout.append({"district_id":did,"registered_voters":info.get("registered_voters",n),"ballots_cast":info.get("ballots_cast"),"valid_votes":valid,"invalid_votes":info.get("invalid_votes"),"source_url":read(OVERLAY)["supplement"]["sources"]["turnout"] if info else source,"source_date":observed})
         if d["type"]=="mayor":
+            official_n=registered[county_key(d["county"])][1]
+            if official_n<valid or (n is not None and n!=official_n) or (info.get("registered_voters") is not None and info["registered_voters"]!=official_n): raise ValueError("mayor registered voters mismatch "+did)
+            registered_rows.append({"district_id":did,"county":d["county"],"registered_voters":official_n,"valid_votes":valid,"source_url":registered_source["source_url"],"source_date":registered_source["announcement_date"]})
             group=town_by[did]; totals=defaultdict(int); local=[]; names=set()
             for key,t in group:
                 if set(t["rows"])!=ids or t.get("partial") or not integer(t.get("total")) or t["total"]<=0 or t["sent"]!=t["total"] or not all(integer(v) for v in t["rows"].values()): raise ValueError("incomplete town "+key)
@@ -110,6 +130,14 @@ def main():
                     if len(matches)!=1: raise ValueError("New Taipei town profile match "+t["town"])
                     profiles.append({"county":d["county"],"town":norm(matches[0]["name"]),**t["turnout"],"source_url":read(OVERLAY)["supplement"]["sources"]["town_returns"],"source_date":observed})
     snapshot,report=prepare(directory,result,detail,turnout,"provisional",profiles)
+    for w in report["warnings"]:
+        did=w.split(": review ")[0]
+        if did in ds:
+            d=ds[did]
+            quota_audit.append({"district_id":did,"county":d["county"],"electorate":d.get("electorate"),"seats":d.get("seats"),"womenReserved":d.get("womenReserved"),"district_metadata":{k:v for k,v in d.items() if "women" in k.lower() or "quota" in k.lower()},"elected_women":sum(r["elected"]=="1" and cs[r["candidate_id"]].get("gender")=="女" for r in result if r["candidate_id"] in d["candidateIds"])})
+    report["quota_review"]=quota_audit
+    report["registered_voter_archive_count"]=len(registered_rows)
+    report["registered_voter_source_date"]=registered_source["announcement_date"]
     if report["issues"]: raise ValueError(json.dumps(report["issues"],ensure_ascii=False))
     report.update(war_room_server_time=latest["server_time"],town_pages=368,county_town_reconciliation_failures=town_issues,unresolved_mark_districts=unresolved,changed_counts_since_archive=conflicts,source_api=URL)
     # All candidate-level votes are published as a separate transparent CSV, not an official history asset.
@@ -120,6 +148,8 @@ def main():
         display.append({**r,"office":d["type"],"county":d["county"],"district":d["name"],"candidate_name":c.get("nameOriginal") or c["name"],"party":c["party"]})
     write_csv(out,display,["office","county","district","candidate_name","party","candidate_id","number","votes","elected","source_url","source_date"])
     write_csv(STAGING/"war-room-live-town-votes.csv",detail,["candidate_id","county","town","votes","source_url","source_date"])
+    write_csv(STAGING/"war-room-live-district-turnout.csv",turnout,["district_id","registered_voters","ballots_cast","valid_votes","invalid_votes","source_url","source_date"])
+    write_csv(STAGING/"war-room-live-mayor-registered-voters.csv",registered_rows,["district_id","county","registered_voters","valid_votes","source_url","source_date"])
     save(report,STAGING/"war-room-live-import-audit.json")
     if report["readyToPublish"] and not conflicts:
         manifest=ROOT/"assets/history-2026-availability.json"
