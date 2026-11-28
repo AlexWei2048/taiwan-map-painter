@@ -98,6 +98,30 @@ def prepare(directory,raw,town_raw=(),turnout_raw=(),status="provisional",town_t
         source_set.add(src)
     by_d=defaultdict(list)
     for cid,r in observed.items():by_d[cs[cid]["districtId"]].append((cs[cid],r))
+    quota_groups={}
+    shared_by_d={}
+    for did,d in ds.items():
+        note=str(d.get("womenReservedNote") or "")
+        if d.get("type")=="council" and "全縣" in note and "合計" in note and d.get("electorate") in ("plainsIndigenous","mountainIndigenous"):
+            key=(d["county"],d["electorate"])
+            quota_groups.setdefault(key,[]).append(did)
+    quota_reviews=[]
+    for (county,electorate),ids in quota_groups.items():
+        reserves={int(ds[did].get("womenReserved") or 0) for did in ids}
+        seats=sum(int(ds[did].get("seats") or 1) for did in ids)
+        if len(ids)<2 or len(reserves)!=1 or max(reserves)>seats:
+            issues.append(f"{county}/{electorate}: inconsistent shared quota metadata")
+            continue
+        reserve=reserves.pop()
+        group={"id":f"2026-council:{county}:{electorate}:shared-quota","county":county,
+               "electorate":{"plainsIndigenous":"plains","mountainIndigenous":"mountain"}[electorate],
+               "reserved":reserve,"contestIds":sorted(ids),"source":"https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010","method":"official"}
+        for did in ids: shared_by_d[did]=group
+        complete_group=all(len(by_d.get(did,[]))==len(ds[did]["candidateIds"]) and all(r["elected"] is not None for _,r in by_d[did]) for did in ids)
+        women=sum(r["elected"] is True and c.get("gender")=="女" for did in ids for c,r in by_d.get(did,[]))
+        quota_reviews.append({"county":county,"electorate":group["electorate"],"districts":len(ids),"required":reserve,"elected_women":women,"complete":complete_group})
+        if complete_group and women<reserve:
+            warnings.append(f"{county}/{electorate}: review shared women's reserved seats; do not infer new winners")
     for did,d in ds.items():
         members=by_d.get(did,[]);known={c["id"] for c,_ in members}
         numbers=[r["number"] for _,r in members]
@@ -108,7 +132,7 @@ def prepare(directory,raw,town_raw=(),turnout_raw=(),status="provisional",town_t
             if elected!=seats:issues.append(f"{did}: official winners {elected} != seats {seats}")
             reserve=int(d.get("womenReserved") or 0)
             women=sum(r["elected"] is True and c.get("gender")=="女" for c,r in members)
-            if elected==seats and reserve and women<reserve:
+            if did not in shared_by_d and elected==seats and reserve and women<reserve:
                 warnings.append(f"{did}: review women's reserved seat markers; do not infer new winners")
     for line,row in enumerate(town_raw,2):
         cid=str(row.get("candidate_id") or "").strip()
@@ -211,7 +235,8 @@ def prepare(directory,raw,town_raw=(),turnout_raw=(),status="provisional",town_t
             "county_name":county,"county_name_official":county,"district_id":did,
             "district_name":shorttown if kind=="township" else name,"district_name_official":name,
             "scope_names":[d["scope"]] if d.get("scope") else [],
-            "seats":int(d.get("seats") or 1),"reserved_seats":int(d.get("womenReserved") or 0),
+            "seats":int(d.get("seats") or 1),"reserved_seats":None if did in shared_by_d and shared_by_d[did]["reserved"] else int(d.get("womenReserved") or 0),
+            **({"reserved_seats_group":shared_by_d[did],"reserved_seats_source":shared_by_d[did]["source"],"reserved_seats_method":"official_shared_group"} if did in shared_by_d else {}),
             "electorate":{"plainsIndigenous":"plains","mountainIndigenous":"mountain"}.get(d.get("electorate"),d.get("electorate") or "regional"),
             "registered_voters":info.get("registered_voters"),"ballots_cast":info.get("ballots_cast"),
             "valid_votes":info.get("valid_votes",votes if len(members)==len(d["candidateIds"]) else None),
@@ -242,7 +267,7 @@ def prepare(directory,raw,town_raw=(),turnout_raw=(),status="provisional",town_t
     report={"year":2026,"status":status,"readyToPublish":complete and baseline,"baselineMatches":baseline,
        "coveredCandidates":len(observed),"expectedCandidates":len(cs),"coveredDistricts":len(by_d),"expectedDistricts":len(ds),
        "missingCandidateIds":sorted(missing)[:100],"issues":issues,"warnings":warnings,"byOffice":counts,
-       "sourceCount":len(source_set),"verifiedMayorTownProfiles":len(town_profiles),"recordDigest":digest,"published":False}
+       "sourceCount":len(source_set),"verifiedMayorTownProfiles":len(town_profiles),"recordDigest":digest,"published":False,"shared_quota_reviews":quota_reviews}
     return snapshot,report
 
 def save(data,file):

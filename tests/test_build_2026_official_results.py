@@ -26,6 +26,19 @@ class ImportTests(unittest.TestCase):
   snap,audit=prepare(fixture(),[source("a",15,""),source("b",10,"0")])
   self.assertFalse(audit["readyToPublish"])
   self.assertTrue(any("winner" in s.lower() for s in audit["warnings"]))
+ def test_shared_quota_is_counted_once_per_county_electorate(self):
+  d=fixture()
+  for i,c in enumerate(d["candidates"]):
+   c.update(type="council",districtId="council:"+str(i))
+  d["districts"]=[dict(id="council:"+str(i),type="council",county="台北市",name=str(i),seats=1,electorate="mountainIndigenous",womenReserved=1,womenReservedNote="（全縣山地原住民合計）",candidateIds=[c["id"]]) for i,c in enumerate(d["candidates"])]
+  rows=[source("a",15,"1"),source("b",10,"1")]
+  snap,audit=prepare(d,rows)
+  self.assertFalse(audit["issues"])
+  self.assertFalse(any("reserved seat" in w for w in audit["warnings"]))
+  self.assertEqual(audit["shared_quota_reviews"][0]["elected_women"],1)
+  self.assertTrue(all(c["reserved_seats"] is None and c["reserved_seats_group"]["reserved"]==1 for c in snap["contests"]))
+  d["candidates"][0]["gender"]="男"
+  self.assertTrue(any("shared women's" in w for w in prepare(d,rows)[1]["warnings"]))
  def test_bad_numbers_and_winner_count(self):
   bad=[source("a",15,"1"),source("b",10,"1")]
   self.assertTrue(any("winners" in x for x in prepare(fixture(),bad)[1]["issues"]))
