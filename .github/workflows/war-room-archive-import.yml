@@ -24,7 +24,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/results-2026-provisional.csv sources/election-2026/results-staging/war-room-live-*
+          git add assets/results-2026-provisional.csv
+          git add -f sources/election-2026/results-staging/war-room-live-town-votes.csv sources/election-2026/results-staging/war-room-live-import-audit.json
           if test -f assets/history-2026.json; then git add assets/history-2026.json assets/history-2026-availability.json; fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Import reconciled CEC counts and town details from Island War Room'
