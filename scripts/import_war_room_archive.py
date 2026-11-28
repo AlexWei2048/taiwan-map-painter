@@ -73,12 +73,12 @@ def main():
             else: wins=None
         if wins is not None and len(wins)!=int(d.get("seats") or 1): raise ValueError("winner count "+did)
         if wins is None: unresolved.append(did)
-        source=CEC+previous["source_page"]
+        source=CEC+(previous.get("source_page") or "")
         if not trusted_source(source): raise ValueError("invalid source")
         valid=sum(p["rows"].values())
         for cid in sorted(ids):
             if int(cs[cid]["number"])!=original[cid]["number"]: raise ValueError("ballot mismatch "+cid)
-            result.append({"candidate_id":cid,"number":int(cs[cid]["number"]),"votes":p["rows"][cid],"elected":"" if wins is None else int(cid in wins),"source_url":source if mark_source!="new_taipei_official_table" else read(OVERLAY)["supplement"]["sources"]["candidate_results"],"source_date":observed})
+            result.append({"candidate_id":cid,"number":int(cs[cid]["number"]),"votes":p["rows"][cid],"elected":"" if wins is None else str(int(cid in wins)),"source_url":source if mark_source!="new_taipei_official_table" else read(OVERLAY)["supplement"]["sources"]["candidate_results"],"source_date":observed})
         info=overlay.get(did,{}).get("turnout",{}) if not changes else {}
         n=p.get("electorate")
         if n is not None and (not integer(n) or n<valid): raise ValueError("bad electorate "+did)
@@ -105,7 +105,10 @@ def main():
                     for c in t["candidate_votes"]:
                         detail.append({"candidate_id":c["candidate_id"],"county":d["county"],"town":norm(t["town"]),"votes":c["votes"],"source_url":read(OVERLAY)["supplement"]["sources"]["town_returns"],"source_date":observed})
                 elif d["type"]=="mayor" and not any(x["district"]==did for x in town_issues) and t.get("turnout"):
-                    profiles.append({"county":d["county"],"town":norm(t["town"]),**t["turnout"],"source_url":read(OVERLAY)["supplement"]["sources"]["town_returns"],"source_date":observed})
+                    expected={c["candidate_id"]:c["votes"] for c in t["candidate_votes"]}
+                    matches=[live for _,live in town_by[did] if live["rows"]==expected]
+                    if len(matches)!=1: raise ValueError("New Taipei town profile match "+t["town"])
+                    profiles.append({"county":d["county"],"town":norm(matches[0]["name"]),**t["turnout"],"source_url":read(OVERLAY)["supplement"]["sources"]["town_returns"],"source_date":observed})
     snapshot,report=prepare(directory,result,detail,turnout,"provisional",profiles)
     if report["issues"]: raise ValueError(json.dumps(report["issues"],ensure_ascii=False))
     report.update(war_room_server_time=latest["server_time"],town_pages=368,county_town_reconciliation_failures=town_issues,unresolved_mark_districts=unresolved,changed_counts_since_archive=conflicts,source_api=URL)
