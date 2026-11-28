@@ -190,6 +190,78 @@
       ],
       "official_elected_marks": "not present; never inferred",
       "turnout": "not supplied"
+    },
+    {
+      "district_id": "council:68000:13",
+      "office": "council",
+      "county": "桃園市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T2/68000130000000000.html",
+      "source_date": "2026-11-29",
+      "source_time": "2026-11-29T00:09:00+08:00",
+      "progress": {
+        "reported": 1479,
+        "total": 1479
+      },
+      "valid_votes_derived": 15298,
+      "candidates": [
+        {
+          "candidate_id": "council:68000:13:003",
+          "number": 1,
+          "name": "林志強",
+          "votes": 3269,
+          "previous_partial_votes": 3269,
+          "elected": null,
+          "media_reported_elected": true
+        },
+        {
+          "candidate_id": "council:68000:13:001",
+          "number": 2,
+          "name": "王仙蓮",
+          "votes": 2763,
+          "previous_partial_votes": 2763,
+          "elected": null,
+          "media_reported_elected": true
+        },
+        {
+          "candidate_id": "council:68000:13:006",
+          "number": 3,
+          "name": "李鴻志",
+          "votes": 1161,
+          "previous_partial_votes": 1161,
+          "elected": null,
+          "media_reported_elected": false
+        },
+        {
+          "candidate_id": "council:68000:13:005",
+          "number": 4,
+          "name": "楊進福",
+          "votes": 2855,
+          "previous_partial_votes": 2855,
+          "elected": null,
+          "media_reported_elected": true
+        },
+        {
+          "candidate_id": "council:68000:13:002",
+          "number": 5,
+          "name": "陳卉蓁",
+          "votes": 2943,
+          "previous_partial_votes": 2943,
+          "elected": null,
+          "media_reported_elected": true
+        },
+        {
+          "candidate_id": "council:68000:13:004",
+          "number": 6,
+          "name": "張秀菊",
+          "votes": 2307,
+          "previous_partial_votes": 2307,
+          "elected": null,
+          "media_reported_elected": false
+        }
+      ],
+      "media_winner_source": "https://tyenews.com/2026/11/1425459/",
+      "official_elected_marks": "not present; media reported marks retained separately",
+      "turnout": "not supplied"
     }
   ],
   "secondary_heping": {
@@ -254,15 +326,6 @@
       }
     },
     {
-      "district_id": "council:68000:13",
-      "county": "桃園市",
-      "district": "第13選舉區",
-      "progress": {
-        "reported": 1478,
-        "total": 1479
-      }
-    },
-    {
       "district_id": "council:68000:14",
       "county": "桃園市",
       "district": "第14選舉區",
@@ -319,13 +382,108 @@
   ],
   "notes": [
     "Official complete counts supersede incomplete secondary snapshot only for these two contests; no official elected marks or turnout inferred.",
-    "Heping five candidate numbers confirmed against official bulletin text, screenshot unavailable. Vote counts only from secondary archive; do not import as official."
+    "Heping five candidate numbers confirmed against official bulletin text, screenshot unavailable. Vote counts only from secondary archive; do not import as official.",
+    "Taoyuan council 13 official complete count agrees with media results; council 14 media source conflicts with prior snapshot. Retain both; do not replace until official full count. Media marks are not official elected flags."
   ],
   "summary": {
-    "new_official_complete_contests": 2,
-    "official_candidate_count_rows": 19,
+    "new_official_complete_contests": 3,
+    "official_candidate_count_rows": 25,
     "new_secondary_candidate_rows": 5,
     "secondary_or_official_candidate_vote_coverage": 2049,
-    "remaining_partial_snapshot_contests": 8
+    "remaining_partial_snapshot_contests": 7,
+    "secondary_taoyuan14_review_rows": 8
+  },
+  "secondary_taoyuan14": {
+    "district_id": "council:68000:14",
+    "source_url": "https://tyenews.com/2026/11/1425462/",
+    "source_date": "2026-11-28",
+    "corroboration": "https://news.ebc.net.tw/news/politics/582959",
+    "status": "conflicting media report, not a replacement; official 1479/1479 page not retrieved",
+    "candidates": [
+      {
+        "candidate_id": "council:68000:14:007",
+        "number": 1,
+        "name": "邱伯倫",
+        "votes": 1116,
+        "previous_partial_votes": 1116,
+        "elected": null,
+        "media_reported_elected": false
+      },
+      {
+        "candidate_id": "council:68000:14:003",
+        "number": 2,
+        "name": "張倉豪",
+        "votes": 1421,
+        "previous_partial_votes": 1421,
+        "elected": null,
+        "media_reported_elected": false
+      },
+      {
+        "candidate_id": "council:68000:14:002",
+        "number": 3,
+        "name": "簡志偉",
+        "votes": 3736,
+        "previous_partial_votes": 3736,
+        "elected": null,
+        "media_reported_elected": true
+      },
+      {
+        "candidate_id": "council:68000:14:004",
+        "number": 4,
+        "name": "謝卓儒",
+        "votes": 1537,
+        "previous_partial_votes": 1573,
+        "elected": null,
+        "media_reported_elected": false
+      },
+      {
+        "candidate_id": "council:68000:14:008",
+        "number": 5,
+        "name": "曾庭筠",
+        "votes": 1883,
+        "previous_partial_votes": 1883,
+        "elected": null,
+        "media_reported_elected": true
+      },
+      {
+        "candidate_id": "council:68000:14:001",
+        "number": 6,
+        "name": "陳瑛",
+        "votes": 2396,
+        "previous_partial_votes": 2396,
+        "elected": null,
+        "media_reported_elected": true
+      },
+      {
+        "candidate_id": "council:68000:14:005",
+        "number": 7,
+        "name": "蘇偉恩",
+        "votes": 2125,
+        "previous_partial_votes": 2125,
+        "elected": null,
+        "media_reported_elected": true
+      },
+      {
+        "candidate_id": "council:68000:14:006",
+        "number": 8,
+        "name": "林秋霖",
+        "votes": 407,
+        "previous_partial_votes": 407,
+        "elected": null,
+        "media_reported_elected": false
+      }
+    ],
+    "conflicts": [
+      {
+        "candidate_id": "council:68000:14:004",
+        "number": 4,
+        "name": "謝卓儒",
+        "votes": 1537,
+        "previous_partial_votes": 1573,
+        "elected": null,
+        "media_reported_elected": false
+      }
+    ],
+    "valid_votes_derived": 14621
   }
 }
