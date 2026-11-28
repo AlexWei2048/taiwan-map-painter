@@ -18,9 +18,10 @@
     "contests": 15,
     "candidates": 117,
     "valid_vote_and_seat_reconciliation": "passed all 15 contests",
-    "stable_id_match": "pending; roster JS could not be retrieved",
+    "stable_id_match": "passed: 117/117 by original name (normalized separators), contest and ballot number; official party and gender agree with roster",
     "town_returns": "mayor: all 29 towns, 87 candidate-town vote rows, all 29 turnout rows reconcile exactly; council town returns pending",
-    "note": "仅来源暂存，不是发布资产。姓名按PDF文本转录，仍须与官方公报、稳定ID、号次及政党逐一核对；当选标记按官方开票表，尚待正式公告。未修改 availability manifest。"
+    "note": "仅来源暂存，不是发布资产。全部117人稳定ID、官方号次、姓名、政党及性别核对；当选标记按官方开票表，尚待正式公告。未修改 availability manifest。",
+    "roster_blob": "7391a918e6ac8cbf9fde106048a59dd5e17b098e"
   },
   "contests": [
     {
@@ -38,19 +39,28 @@
           "number": 3,
           "name": "李四川",
           "votes": 1120555,
-          "elected": true
+          "elected": true,
+          "candidate_id": "mayor:65000:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "蘇巧慧",
           "votes": 1055630,
-          "elected": false
+          "elected": false,
+          "candidate_id": "mayor:65000:002",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 2,
           "name": "蘇輝湟",
           "votes": 11833,
-          "elected": false
+          "elected": false,
+          "candidate_id": "mayor:65000:003",
+          "party": "無",
+          "gender": "男"
         }
       ],
       "town_returns": [
@@ -59,15 +69,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 2655
+              "votes": 2655,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 55
+              "votes": 55,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 2962
+              "votes": 2962,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -82,15 +95,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 5184
+              "votes": 5184,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 75
+              "votes": 75,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 6380
+              "votes": 6380,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -105,15 +121,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 50779
+              "votes": 50779,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 512
+              "votes": 512,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 59757
+              "votes": 59757,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -128,15 +147,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 10878
+              "votes": 10878,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 130
+              "votes": 130,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 11683
+              "votes": 11683,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -151,15 +173,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 31869
+              "votes": 31869,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 279
+              "votes": 279,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 34825
+              "votes": 34825,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -174,15 +199,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 25401
+              "votes": 25401,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 313
+              "votes": 313,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 23724
+              "votes": 23724,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -197,15 +225,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 20623
+              "votes": 20623,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 208
+              "votes": 208,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 20451
+              "votes": 20451,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -220,15 +251,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 116770
+              "votes": 116770,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 1389
+              "votes": 1389,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 104943
+              "votes": 104943,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -243,15 +277,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 57543
+              "votes": 57543,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 582
+              "votes": 582,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 45094
+              "votes": 45094,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -266,15 +303,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 114040
+              "votes": 114040,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 1330
+              "votes": 1330,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 95525
+              "votes": 95525,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -289,15 +329,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 152057
+              "votes": 152057,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 1591
+              "votes": 1591,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 148015
+              "votes": 148015,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -312,15 +355,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 97849
+              "votes": 97849,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 1195
+              "votes": 1195,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 131581
+              "votes": 131581,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -335,15 +381,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 46397
+              "votes": 46397,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 575
+              "votes": 575,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 69920
+              "votes": 69920,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -358,15 +407,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 49969
+              "votes": 49969,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 459
+              "votes": 459,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 43273
+              "votes": 43273,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -381,15 +433,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 25754
+              "votes": 25754,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 280
+              "votes": 280,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 20990
+              "votes": 20990,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -404,15 +459,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 63763
+              "votes": 63763,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 631
+              "votes": 631,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 64458
+              "votes": 64458,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -427,15 +485,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 28611
+              "votes": 28611,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 341
+              "votes": 341,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 29674
+              "votes": 29674,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -450,15 +511,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 65722
+              "votes": 65722,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 741
+              "votes": 741,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 105056
+              "votes": 105056,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -473,15 +537,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 6165
+              "votes": 6165,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 81
+              "votes": 81,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 7288
+              "votes": 7288,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -496,15 +563,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 2302
+              "votes": 2302,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 32
+              "votes": 32,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 1910
+              "votes": 1910,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -519,15 +589,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 2109
+              "votes": 2109,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 25
+              "votes": 25,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 1525
+              "votes": 1525,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -542,15 +615,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 1457
+              "votes": 1457,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 31
+              "votes": 31,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 2133
+              "votes": 2133,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -565,15 +641,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 1173
+              "votes": 1173,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 10
+              "votes": 10,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 1279
+              "votes": 1279,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -588,15 +667,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 7970
+              "votes": 7970,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 146
+              "votes": 146,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 10234
+              "votes": 10234,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -611,15 +693,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 2016
+              "votes": 2016,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 36
+              "votes": 36,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 2217
+              "votes": 2217,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -634,15 +719,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 3524
+              "votes": 3524,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 48
+              "votes": 48,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 2266
+              "votes": 2266,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -657,15 +745,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 5708
+              "votes": 5708,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 74
+              "votes": 74,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 5153
+              "votes": 5153,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -680,15 +771,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 4988
+              "votes": 4988,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 60
+              "votes": 60,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 5238
+              "votes": 5238,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -703,15 +797,18 @@
           "candidate_votes": [
             {
               "number": 1,
-              "votes": 52354
+              "votes": 52354,
+              "candidate_id": "mayor:65000:002"
             },
             {
               "number": 2,
-              "votes": 604
+              "votes": 604,
+              "candidate_id": "mayor:65000:003"
             },
             {
               "number": 3,
-              "votes": 63001
+              "votes": 63001,
+              "candidate_id": "mayor:65000:001"
             }
           ],
           "turnout": {
@@ -721,7 +818,8 @@
             "invalid_votes": 1042
           }
         }
-      ]
+      ],
+      "district_id": "mayor:65000"
     },
     {
       "office": "council",
@@ -738,33 +836,49 @@
           "number": 3,
           "name": "鄭宇恩",
           "votes": 44734,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:01:004",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 4,
           "name": "陳偉杰",
           "votes": 35262,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:01:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "呂鈞鴻",
           "votes": 25871,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:01:003",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 5,
           "name": "陳家琪",
           "votes": 21432,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:01:002",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 2,
           "name": "游明諺",
           "votes": 21189,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:01:005",
+          "party": "民主進步黨",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:01"
     },
     {
       "office": "council",
@@ -781,45 +895,67 @@
           "number": 4,
           "name": "李宇翔",
           "votes": 37345,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:02:005",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 6,
           "name": "蔡淑君",
           "votes": 31660,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:02:001",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 2,
           "name": "戴翎育",
           "votes": 27186,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:02:006",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 1,
           "name": "陳明義",
           "votes": 25279,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:02:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 5,
           "name": "蔡佩呈",
           "votes": 20175,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:02:004",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 3,
           "name": "鄭丞宏",
           "votes": 11868,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:02:003",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 7,
           "name": "張昭隆",
           "votes": 947,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:02:007",
+          "party": "無",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:02"
     },
     {
       "office": "council",
@@ -836,75 +972,112 @@
           "number": 8,
           "name": "陳世軒",
           "votes": 59540,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:03:008",
+          "party": "台灣民眾黨",
+          "gender": "男"
         },
         {
           "number": 6,
           "name": "吳奕萱",
           "votes": 31807,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:03:006",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 5,
           "name": "蔣根煌",
           "votes": 28217,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:03:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 12,
           "name": "翁震州",
           "votes": 23674,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:03:004",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 7,
           "name": "蔡健棠",
           "votes": 18618,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:03:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 9,
           "name": "陳岱吟",
           "votes": 18490,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:03:007",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 2,
           "name": "林秉宥",
           "votes": 18269,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:03:005",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 10,
           "name": "王珮宇",
           "votes": 13139,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:03:003",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 1,
           "name": "甘崇緯",
           "votes": 3265,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:03:010",
+          "party": "台灣綠黨",
+          "gender": "男"
         },
         {
           "number": 3,
           "name": "蕭夙玲",
           "votes": 2840,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:03:009",
+          "party": "親民黨",
+          "gender": "女"
         },
         {
           "number": 11,
           "name": "陳茂嘉",
           "votes": 1207,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:03:012",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 4,
           "name": "簡麗花",
           "votes": 337,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:03:011",
+          "party": "無",
+          "gender": "女"
         }
-      ]
+      ],
+      "district_id": "council:65000:03"
     },
     {
       "office": "council",
@@ -921,105 +1094,157 @@
           "number": 15,
           "name": "顏蔚慈",
           "votes": 34856,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:007",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 1,
           "name": "黃桂蘭",
           "votes": 31069,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:001",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 2,
           "name": "彭佳芸",
           "votes": 28575,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:004",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 14,
           "name": "王威元",
           "votes": 28160,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 10,
           "name": "李翁月娥",
           "votes": 24694,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:014",
+          "party": "無",
+          "gender": "女"
         },
         {
           "number": 7,
           "name": "李倩萍",
           "votes": 24127,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:006",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 4,
           "name": "李余典",
           "votes": 22733,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:005",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 6,
           "name": "陳俊維",
           "votes": 22307,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:009",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 3,
           "name": "蔡政呈",
           "votes": 21499,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:04:003",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 17,
           "name": "蕭告",
           "votes": 20282,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:017",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 5,
           "name": "陳彥廷",
           "votes": 19951,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:010",
+          "party": "台灣民眾黨",
+          "gender": "男"
         },
         {
           "number": 13,
           "name": "邱婷蔚",
           "votes": 19436,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:008",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 16,
           "name": "陳宛毓",
           "votes": 9012,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:013",
+          "party": "小民參政歐巴桑聯盟",
+          "gender": "女"
         },
         {
           "number": 8,
           "name": "劉成謙",
           "votes": 1241,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:012",
+          "party": "親民黨",
+          "gender": "男"
         },
         {
           "number": 9,
           "name": "董俊良",
           "votes": 397,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:015",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 12,
           "name": "許宏平",
           "votes": 323,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:011",
+          "party": "台聯黨",
+          "gender": "男"
         },
         {
           "number": 11,
           "name": "陳東雲",
           "votes": 135,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:04:016",
+          "party": "無",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:04"
     },
     {
       "office": "council",
@@ -1036,75 +1261,112 @@
           "number": 4,
           "name": "戴瑋姗",
           "votes": 42731,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:006",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 8,
           "name": "林國春",
           "votes": 37286,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 2,
           "name": "山田摩衣",
           "votes": 31880,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:008",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 6,
           "name": "林子宇",
           "votes": 27017,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:011",
+          "party": "台灣民眾黨",
+          "gender": "女"
         },
         {
           "number": 3,
           "name": "黃淑君",
           "votes": 25031,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:007",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 1,
           "name": "周韋翰",
           "votes": 25008,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:005",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 11,
           "name": "鄧凱勛",
           "votes": 24987,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:004",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 5,
           "name": "曾煥嘉",
           "votes": 24832,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:003",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 9,
           "name": "陳俊諺",
           "votes": 24139,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:05:010",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 12,
           "name": "李昆穎",
           "votes": 16589,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:05:009",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 7,
           "name": "劉美芳",
           "votes": 15952,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:05:001",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 10,
           "name": "黃淑珍",
           "votes": 1211,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:05:012",
+          "party": "司法改革黨",
+          "gender": "女"
         }
-      ]
+      ],
+      "district_id": "council:65000:05"
     },
     {
       "office": "council",
@@ -1121,57 +1383,85 @@
           "number": 5,
           "name": "金瑞龍",
           "votes": 40469,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:06:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 4,
           "name": "張志豪",
           "votes": 29653,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:06:007",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 9,
           "name": "張維倩",
           "votes": 29319,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:06:005",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 8,
           "name": "張嘉玲",
           "votes": 28271,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:06:006",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 6,
           "name": "陳怡君",
           "votes": 28082,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:06:008",
+          "party": "台灣民眾黨",
+          "gender": "女"
         },
         {
           "number": 3,
           "name": "陳錦錠",
           "votes": 25776,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:06:004",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 1,
           "name": "邱烽堯",
           "votes": 24486,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:06:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 7,
           "name": "游輝宂",
           "votes": 17840,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:06:003",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 2,
           "name": "林達",
           "votes": 2626,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:06:009",
+          "party": "無",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:06"
     },
     {
       "office": "council",
@@ -1188,33 +1478,49 @@
           "number": 2,
           "name": "陳以樂",
           "votes": 35649,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:07:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 4,
           "name": "羅文崇",
           "votes": 25912,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:07:004",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 5,
           "name": "陳鴻源",
           "votes": 23844,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:07:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "許昭興",
           "votes": 22598,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:07:003",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 3,
           "name": "蘇昭龍",
           "votes": 7013,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:07:005",
+          "party": "無",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:07"
     },
     {
       "office": "council",
@@ -1231,75 +1537,112 @@
           "number": 4,
           "name": "林金結",
           "votes": 41110,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:003",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 6,
           "name": "高乃芸",
           "votes": 35767,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:008",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 7,
           "name": "廖宜琨",
           "votes": 33489,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:005",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 8,
           "name": "洪佳君",
           "votes": 31444,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:004",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 1,
           "name": "彭一書",
           "votes": 29924,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:007",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 9,
           "name": "卓冠廷",
           "votes": 28315,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:006",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 3,
           "name": "吳昇翰",
           "votes": 28197,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:009",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 10,
           "name": "蘇泓欽",
           "votes": 24908,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:012",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 5,
           "name": "黃永昌",
           "votes": 24129,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:08:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 2,
           "name": "呂家愷",
           "votes": 23753,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:08:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 12,
           "name": "吳亞倫",
           "votes": 18147,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:08:010",
+          "party": "台灣民眾黨",
+          "gender": "女"
         },
         {
           "number": 11,
           "name": "陳膺涵",
           "votes": 178,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:08:011",
+          "party": "愛民黨",
+          "gender": "女"
         }
-      ]
+      ],
+      "district_id": "council:65000:08"
     },
     {
       "office": "council",
@@ -1316,57 +1659,85 @@
           "number": 5,
           "name": "陳韋任",
           "votes": 36846,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:09:006",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 7,
           "name": "陳乃瑜",
           "votes": 33727,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:09:005",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 4,
           "name": "劉哲彰",
           "votes": 28878,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:09:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "黃心華",
           "votes": 28835,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:09:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 6,
           "name": "陳儀君",
           "votes": 24512,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:09:003",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 3,
           "name": "游皓麟",
           "votes": 17505,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:09:004",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 9,
           "name": "邸聖德",
           "votes": 10805,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:09:007",
+          "party": "台灣民眾黨",
+          "gender": "男"
         },
         {
           "number": 2,
           "name": "張柏詠",
           "votes": 9875,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:09:009",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 8,
           "name": "張佑輔",
           "votes": 476,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:09:008",
+          "party": "台灣綠黨",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:09"
     },
     {
       "office": "council",
@@ -1383,9 +1754,13 @@
           "number": 1,
           "name": "林裔綺",
           "votes": 26162,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:10:002",
+          "party": "民主進步黨",
+          "gender": "女"
         }
-      ]
+      ],
+      "district_id": "council:65000:10"
     },
     {
       "office": "council",
@@ -1402,57 +1777,85 @@
           "number": 6,
           "name": "蔡美華",
           "votes": 28694,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:11:004",
+          "party": "民主進步黨",
+          "gender": "女"
         },
         {
           "number": 2,
           "name": "何元楷",
           "votes": 28590,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:11:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 5,
           "name": "白珮茹",
           "votes": 26704,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:11:001",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 3,
           "name": "張錦豪",
           "votes": 23804,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:11:003",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "郭書成",
           "votes": 13317,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:11:009",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 7,
           "name": "陳語倢",
           "votes": 10666,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:11:005",
+          "party": "台灣民眾黨",
+          "gender": "女"
         },
         {
           "number": 9,
           "name": "劉財鑫",
           "votes": 1153,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:11:007",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 8,
           "name": "陳竹音",
           "votes": 717,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:11:006",
+          "party": "勞動黨",
+          "gender": "女"
         },
         {
           "number": 4,
           "name": "黃瑞傳",
           "votes": 410,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:11:008",
+          "party": "無",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:11"
     },
     {
       "office": "council",
@@ -1469,45 +1872,67 @@
           "number": 3,
           "name": "楊春妹",
           "votes": 5097,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:12:001",
+          "party": "中國國民黨",
+          "gender": "女"
         },
         {
           "number": 5,
           "name": "宋雨蓁Nikar‧Falong",
           "votes": 3085,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:12:005",
+          "party": "無",
+          "gender": "女"
         },
         {
           "number": 7,
           "name": "蘇錦雄Paylang‧Caya",
           "votes": 2785,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:12:003",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 6,
           "name": "吳國譽La‧Is‧Amid",
           "votes": 1979,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:12:002",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "忠仁‧達祿斯",
           "votes": 1093,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:12:006",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 2,
           "name": "吳建智咖啡哥",
           "votes": 615,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:12:004",
+          "party": "親民黨",
+          "gender": "男"
         },
         {
           "number": 4,
           "name": "連祐崧",
           "votes": 321,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:12:007",
+          "party": "無",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "council:65000:12"
     },
     {
       "office": "council",
@@ -1524,39 +1949,58 @@
           "number": 4,
           "name": "馬見Lahuy‧Ipin",
           "votes": 2727,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:13:004",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 6,
           "name": "何應明",
           "votes": 2319,
-          "elected": true
+          "elected": true,
+          "candidate_id": "council:65000:13:001",
+          "party": "中國國民黨",
+          "gender": "男"
         },
         {
           "number": 2,
           "name": "布落‧馬信",
           "votes": 1657,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:13:002",
+          "party": "民主進步黨",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "羅美菁",
           "votes": 948,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:13:006",
+          "party": "無",
+          "gender": "女"
         },
         {
           "number": 5,
           "name": "林啟明",
           "votes": 182,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:13:003",
+          "party": "親民黨",
+          "gender": "男"
         },
         {
           "number": 3,
           "name": "王珍珍",
           "votes": 144,
-          "elected": false
+          "elected": false,
+          "candidate_id": "council:65000:13:005",
+          "party": "無",
+          "gender": "女"
         }
-      ]
+      ],
+      "district_id": "council:65000:13"
     },
     {
       "office": "township",
@@ -1573,21 +2017,31 @@
           "number": 2,
           "name": "施俊雄",
           "votes": 1986,
-          "elected": true
+          "elected": true,
+          "candidate_id": "township:65000:65000290:003",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 3,
           "name": "周至剛",
           "votes": 1259,
-          "elected": false
+          "elected": false,
+          "candidate_id": "township:65000:65000290:001",
+          "party": "無",
+          "gender": "男"
         },
         {
           "number": 1,
           "name": "周志國",
           "votes": 316,
-          "elected": false
+          "elected": false,
+          "candidate_id": "township:65000:65000290:002",
+          "party": "無",
+          "gender": "男"
         }
-      ]
+      ],
+      "district_id": "township:65000:65000290"
     }
   ]
 }
