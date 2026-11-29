@@ -250,5 +250,54 @@
   ],
   "newVerifiedNumericFields": 0,
   "issuesClosed": 0,
-  "notes": "Do not allocate invalid ballots proportionally, choose among registration scenarios, infer the women quota from winners, or invent historical polygons."
+  "notes": "Do not allocate invalid ballots proportionally, choose among registration scenarios, infer the women quota from winners, or invent historical polygons.",
+  "followup": {
+    "date": "2026-11-30",
+    "official1992Scope": {
+      "url": "https://web.cec.gov.tw/api/file/76da0087-8fd9-4052-8924-aba139ae8b97.pdf",
+      "printedPage": 650,
+      "kaohsiung": [
+        {
+          "district": 1,
+          "towns": [
+            "盐埕区",
+            "鼓山区",
+            "旗津区",
+            "左营区",
+            "楠梓区",
+            "三民区"
+          ]
+        },
+        {
+          "district": 2,
+          "towns": [
+            "新兴区",
+            "前金区",
+            "苓雅区",
+            "前镇区",
+            "小港区"
+          ]
+        }
+      ],
+      "kinmen": "金门县第一选区",
+      "matsu": "连江县第二选区",
+      "status": "Original election scope corroborated; historical polygon and town-level turnout still unverified."
+    },
+    "pingtung1998": {
+      "ruleTranscription": "https://forum.yam.org.tw/women/backinfo/participate/table.htm",
+      "officialSeats": "https://web.cec.gov.tw/api/file/05a5d3ce-5425-41e6-a01d-32e5dedd3ed1.pdf",
+      "statutoryEstimate": 1,
+      "conflictingSecondaryValue": 2,
+      "officialNoticeFound": false,
+      "reason": "Contemporaneous advocacy text quotes the old regulation; exact 1998 applicable local charter and election notice remain unavailable.",
+      "catalog": "https://digitalarchive.cultural.pthg.gov.tw/muse/digi_object/2e4fc50d0d1cc614db43e694dafe42db"
+    },
+    "tainan": {
+      "officialMerger": "https://web.tainan.gov.tw/tnwcg/cp.aspx?n=37983",
+      "date": "2004-01-01",
+      "status": "Separate historical polygon not obtained; retain separate tabular votes and merged map display."
+    },
+    "newVerifiedNumericFields": 0,
+    "issuesClosed": 0
+  }
 }
