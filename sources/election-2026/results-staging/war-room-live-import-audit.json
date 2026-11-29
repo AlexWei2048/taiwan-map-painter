@@ -722,10 +722,10 @@
     "council:68000:14"
   ],
   "turnout_coverage": {
-    "registered_voters": 411,
-    "ballots_cast": 101,
+    "registered_voters": 412,
+    "ballots_cast": 102,
     "valid_votes": 447,
-    "invalid_votes": 101
+    "invalid_votes": 102
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -1111,9 +1111,9 @@
       "registered_voters": 478966,
       "male": 242507,
       "female": 236459,
-      "known_district_sum": 21513,
-      "missing_district_count": 11,
-      "remaining_aggregate": 457453,
+      "known_district_sum": 185332,
+      "missing_district_count": 10,
+      "remaining_aggregate": 293634,
       "source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
       "scope": "county_aggregate_only_not_allocated"
     },
@@ -1129,5 +1129,32 @@
       "source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
       "scope": "county_aggregate_only_not_allocated"
     }
-  ]
+  ],
+  "official_township_overview_batch": {
+    "added": 1,
+    "entries": [
+      {
+        "contest_id": "township:10004:10004010",
+        "source": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10004000100000000.html",
+        "retrievedOn": "2026-11-29",
+        "sourceDataTime": "11/29 00:21",
+        "registered_voters": 163819,
+        "ballots_cast": 107186,
+        "valid_votes": 105421,
+        "invalid_votes": 1765,
+        "turnout_rate": 65.43,
+        "candidate_votes_by_ballot_number": [
+          33337,
+          44937,
+          27147
+        ],
+        "checks": {
+          "candidateSum": true,
+          "ballotSum": true,
+          "turnoutRate": true
+        },
+        "pendingOfficialTable": false
+      }
+    ]
+  }
 }
