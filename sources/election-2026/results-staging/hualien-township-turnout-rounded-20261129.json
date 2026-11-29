@@ -1,0 +1,131 @@
+{
+  "year": 2026,
+  "base_commit": "fdbc7999fe2ab124e62e48ef7649ffa336abdd98",
+  "county": "花莲县",
+  "election": "township",
+  "retrieved_on": "2026-11-29",
+  "status": "provisional_derived_pending_official_table",
+  "method": "TaiwanVotes 2026乡镇市长历届摘要的两位小数投票率；使用既有官方选举人数，逐个整数验证 20000*b >= (2*r-1)*n 且 20000*b < (2*r+1)*n (r为百分率的百分之一单位)，仅有唯一解时录入；核对候选人票数合计及最高票；无效票为投票数减有效票。未直接取得正式投开票概况表。",
+  "records": [
+    {
+      "contest_id": "township:10015:10015020",
+      "town": "凤林镇",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/鳳林鎮/",
+      "reported_turnout_percent": "71.64",
+      "registered_voters": 8752,
+      "valid_votes": 5994,
+      "ballots_cast": 6270,
+      "invalid_votes": 276,
+      "reported_top_candidate_votes": 3343,
+      "possible_integer_ballots_cast": [
+        6270
+      ]
+    },
+    {
+      "contest_id": "township:10015:10015120",
+      "town": "万荣乡",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/萬榮鄉/",
+      "reported_turnout_percent": "71.81",
+      "registered_voters": 4927,
+      "valid_votes": 3447,
+      "ballots_cast": 3538,
+      "invalid_votes": 91,
+      "reported_top_candidate_votes": 2417,
+      "possible_integer_ballots_cast": [
+        3538
+      ]
+    },
+    {
+      "contest_id": "township:10015:10015080",
+      "town": "丰滨乡",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/豐濱鄉/",
+      "reported_turnout_percent": "67.32",
+      "registered_voters": 3654,
+      "valid_votes": 2390,
+      "ballots_cast": 2460,
+      "invalid_votes": 70,
+      "reported_top_candidate_votes": 923,
+      "possible_integer_ballots_cast": [
+        2460
+      ]
+    },
+    {
+      "contest_id": "township:10015:10015130",
+      "town": "卓溪乡",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/卓溪鄉/",
+      "reported_turnout_percent": "70.65",
+      "registered_voters": 4613,
+      "valid_votes": 3181,
+      "ballots_cast": 3259,
+      "invalid_votes": 78,
+      "reported_top_candidate_votes": 1860,
+      "possible_integer_ballots_cast": [
+        3259
+      ]
+    },
+    {
+      "contest_id": "township:10015:10015100",
+      "town": "富里乡",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/富里鄉/",
+      "reported_turnout_percent": "62.27",
+      "registered_voters": 8190,
+      "valid_votes": 4684,
+      "ballots_cast": 5100,
+      "invalid_votes": 416,
+      "reported_top_candidate_votes": 4684,
+      "possible_integer_ballots_cast": [
+        5100
+      ]
+    },
+    {
+      "contest_id": "township:10015:10015090",
+      "town": "瑞穗乡",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/瑞穗鄉/",
+      "reported_turnout_percent": "65.56",
+      "registered_voters": 9098,
+      "valid_votes": 5775,
+      "ballots_cast": 5965,
+      "invalid_votes": 190,
+      "reported_top_candidate_votes": 2941,
+      "possible_integer_ballots_cast": [
+        5965
+      ]
+    },
+    {
+      "contest_id": "township:10015:10015070",
+      "town": "光复乡",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/光復鄉/",
+      "reported_turnout_percent": "70.82",
+      "registered_voters": 10310,
+      "valid_votes": 7125,
+      "ballots_cast": 7302,
+      "invalid_votes": 177,
+      "reported_top_candidate_votes": 3120,
+      "possible_integer_ballots_cast": [
+        7302
+      ]
+    },
+    {
+      "contest_id": "township:10015:10015060",
+      "town": "寿丰乡",
+      "source_url": "https://www.taiwanvotes.tw/花蓮縣/壽豐鄉/",
+      "reported_turnout_percent": "68.66",
+      "registered_voters": 14646,
+      "valid_votes": 9783,
+      "ballots_cast": 10056,
+      "invalid_votes": 273,
+      "reported_top_candidate_votes": 6650,
+      "possible_integer_ballots_cast": [
+        10056
+      ]
+    }
+  ],
+  "coverage_before": {
+    "electorate": 26,
+    "turnout": 177
+  },
+  "coverage_after": {
+    "electorate": 26,
+    "turnout": 169
+  }
+}
