@@ -157,6 +157,7 @@ def main():
     secondary=apply_mayor_turnout(snapshot,turnout,registered_by_id,old,cec)
     # Reconcile exact Taiwan Votes ballots_cast against the existing CEC baseline.
     report["secondary_mayor_turnout_districts"]=secondary
+    report["derived_mayor_turnout"]=snapshot["provenance"].get("derivedMayorTurnout")
     report["turnout_coverage"]={k:sum(d.get(k) is not None for d in snapshot["contests"]) for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")}
     report["mayor_complete_turnout_count"]=sum(all(d.get(k) is not None for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")) for d in snapshot["contests"] if d["election_id"]=="2026-mayor")
 

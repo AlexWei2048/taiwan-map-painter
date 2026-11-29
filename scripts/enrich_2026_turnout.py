@@ -44,5 +44,30 @@ def apply_mayor_turnout(snapshot, turnout, official_registered, archived_distric
         rows[did]["source_url"]=r["source_url"]
         rows[did]["source_date"]=r["retrieved_on"]
         applied.append(did)
+    residual=source.get("aggregate_reconciliation")
+    if residual:
+        did=residual["target_district_id"]
+        mayors={k:v for k,v in contests.items() if k.startswith("mayor:")}
+        other=[v for k,v in mayors.items() if k!=did]
+        if len(mayors)!=22 or did in seen or len(other)!=21 or any(type(v.get("ballots_cast")) is not int for v in other):
+            raise ValueError("residual requires exactly one unfilled mayor turnout")
+        if sum(v["registered_voters"] for v in mayors.values())!=residual["aggregate_registered_voters"]:
+            raise ValueError("aggregate electorate mismatch")
+        if any(current_districts[k]["sent"]!=current_districts[k]["total"] for k in mayors) or sum(current_districts[k]["total"] for k in mayors)!=residual["total_stations"] or residual["reported_stations"]!=residual["total_stations"]:
+            raise ValueError("aggregate stations mismatch")
+        d=mayors[did]
+        b=residual["aggregate_ballots_cast"]-sum(v["ballots_cast"] for v in other)
+        v=d["valid_votes"]; n=d["registered_voters"]
+        if not 0<=v<=b<=n or round(100*b/n,2)!=residual["reported_target_turnout_pct"]:
+            raise ValueError("residual turnout fails independent rate check")
+        if v!=sum(current_districts[did]["rows"].values()):
+            raise ValueError("residual valid votes mismatch")
+        if d.get("ballots_cast") is not None and d["ballots_cast"]!=b or d.get("invalid_votes") is not None and d["invalid_votes"]!=b-v:
+            raise ValueError("residual conflicts with previously verified profile")
+        if d.get("ballots_cast") is None or d.get("invalid_votes") is None:
+            d.update(ballots_cast=b,invalid_votes=b-v)
+            rows[did].update(registered_voters=n,ballots_cast=b,valid_votes=v,invalid_votes=b-v,source_url=residual["source_url"],source_date=residual["retrieved_on"])
+            d["turnout_source"]={"kind":"derived_aggregate_residual_pending_direct_confirmation","url":residual["source_url"],"rateCrosscheckUrl":residual["rate_crosscheck_url"],"retrievedOn":residual["retrieved_on"],"aggregateBallotsCast":residual["aggregate_ballots_cast"],"other21BallotsCast":sum(x["ballots_cast"] for x in other),"pendingOfficialTable":True}
+        snapshot["provenance"]["derivedMayorTurnout"]={"district":did,"ballots_cast":b,"invalid_votes":b-v,**residual}
     snapshot["provenance"]["secondaryMayorTurnout"]={"path":str(SOURCE.relative_to(ROOT)),"status":source["status"],"districts":sorted(applied),"limitations":source["limitations"]}
     return applied
