@@ -1,0 +1,25 @@
+{
+  "year": 2026,
+  "regression_commit": "584c82841b59be7724c7d1b77b7c96d3349444d9",
+  "restored_snapshot_commit": "a8b0a9847ffb7ead1be51d6f2e1ab392f46a514f",
+  "verification": {
+    "candidate_vote_or_winner_changes": 0,
+    "conflicting_non_null_contest_fields": 0,
+    "conflicting_non_null_town_profile_fields": 0,
+    "new_vote_rows": 0,
+    "official_name_regressions": 3
+  },
+  "coverage_before": {
+    "registered_voters": 269,
+    "ballots_cast": 62,
+    "mayor_town_profiles": 237,
+    "county_electorate_profiles": 0
+  },
+  "coverage_restored": {
+    "registered_voters": 421,
+    "ballots_cast": 289,
+    "mayor_town_profiles": 368,
+    "county_electorate_profiles": 17
+  },
+  "note": "The live import rebuilt a less complete snapshot. Restore the independently enriched snapshot without replacing the newer archived raw source. Disable automatic push-triggered imports and reject any subsequent publication that would lose or silently change existing verified records."
+}

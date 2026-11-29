@@ -9,6 +9,7 @@ from audit_2026_official import load_directory, trusted_source
 from build_2026_official_results import prepare, save, verify_publication, publication_day
 import hashlib
 from enrich_2026_turnout import apply_mayor_turnout
+from guard_2026_snapshot import require_non_regression
 from enrich_2026_three_county_electorates import apply_three_county_electorates
 from enrich_2026_council_turnout import apply_secondary_council_turnout
 from enrich_2026_district_electorates import apply_district_electorates
@@ -249,6 +250,8 @@ def main():
         manifest=ROOT/"assets/history-2026-availability.json"
         verify_publication(snapshot,report,"provisional",publication_day(),read(manifest))
         dest=ROOT/"assets/history-2026.json"
+        if dest.exists():
+            require_non_regression(read(dest),snapshot)
         save(snapshot,dest)
         save({"schemaVersion":1,"year":2026,"status":"published","resultStatus":"provisional","file":"assets/history-2026.json","sha256":hashlib.sha256(dest.read_bytes()).hexdigest(),"candidateCount":len(snapshot["candidacies"]),"districtCount":len(snapshot["contests"])},manifest)
         report["published"]=True

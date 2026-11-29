@@ -1,8 +1,5 @@
 name: Import 2026 war-room archive (one-shot)
 on:
-  push:
-    branches: [main]
-    paths: [scripts/import_war_room_archive.py, scripts/build_2026_official_results.py, scripts/enrich_2026_district_electorates.py, scripts/enrich_2026_mayor_town_electorates.py, history-core.js, tests/official-2026-gate.test.cjs, sources/election-2026/results-staging/official-mayor-town-electorates-20261129.json, sources/election-2026/results-staging/official-district-electorates-20261129.json, sources/election-2026/results-staging/secondary-mayor-town-turnout-20261129.json, .github/workflows/war-room-archive-import.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,6 +18,7 @@ jobs:
       - name: Refresh current archived count and validate
         run: python scripts/import_war_room_archive.py
       - run: python -m unittest discover -s tests -p test_build_2026_official_results.py -v
+      - run: python -m unittest discover -s tests -p test_2026_no_regression.py -v
       - run: python tests/test_official_2026_contract.py
       - run: node --test tests/official-2026-gate.test.cjs
       - name: Commit validated outputs
