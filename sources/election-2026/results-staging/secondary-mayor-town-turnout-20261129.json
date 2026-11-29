@@ -4,7 +4,7 @@
   "office": "mayor",
   "retrieved_on": "2026-11-29",
   "status": "secondary_reconciled_pending_official_table",
-  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。",
+  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。 新竹市三区与官方分区选举人数逐区核对，全市统计及三名候选人票数与归档合计一致；逐区票数由导入程序独立核对。",
   "groups": [
     {
       "county": "澎湖县",
@@ -362,6 +362,60 @@
             72583,
             69269,
             784
+          ]
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "district_id": "mayor:10018",
+      "source_url": "https://zh.wikipedia.org/wiki/2026年新竹市市長選舉",
+      "candidate_groups": [
+        [
+          "mayor:10018:002"
+        ],
+        [
+          "mayor:10018:001"
+        ],
+        [
+          "mayor:10018:003"
+        ]
+      ],
+      "rows": [
+        {
+          "town": "东区",
+          "registered_voters": 169168,
+          "ballots_cast": 105791,
+          "valid_votes": 104698,
+          "invalid_votes": 1093,
+          "group_votes": [
+            61419,
+            40165,
+            3114
+          ]
+        },
+        {
+          "town": "北区",
+          "registered_voters": 127200,
+          "ballots_cast": 79803,
+          "valid_votes": 78925,
+          "invalid_votes": 878,
+          "group_votes": [
+            44517,
+            32197,
+            2211
+          ]
+        },
+        {
+          "town": "香山区",
+          "registered_voters": 67270,
+          "ballots_cast": 41698,
+          "valid_votes": 41219,
+          "invalid_votes": 479,
+          "group_votes": [
+            23223,
+            16899,
+            1097
           ]
         }
       ]
