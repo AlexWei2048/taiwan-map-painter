@@ -267,7 +267,7 @@
   '亲民党':'梅长锜 李廷亚 林政义 陈庆仰 李维灏'
  };
  const hasOfficialSlate=(year,party)=>Boolean(ORDERED_SLATES_2004[party]&&Number(year)===2004||
-  EARLY_ORDERED_SLATES[Number(year)]?.[party]||SLATES_BY_YEAR[Number(year)]?.[party]);
+  EARLY_ORDERED_SLATES[Number(year)]?.[party]||SLATES_BY_YEAR[Number(year)]?.[Number(year)===2020&&party==='绿党'?'台湾绿党':party]);
 
  const OVERSEAS_SLATES_2001={
   '中国国民党':'关沃暖 孙国华 吴松柏 林雪美 薛盛华 吴英毅 申章昌 黄林芝',
@@ -393,7 +393,8 @@
    const winners=new Set((WINNERS[2004]?.[party]||'').split(/\s+/));
    return UNORDERED_SLATES_2004[party].split(/\s+/).map(name=>({rank:null,name,elected:winners.has(name)}));
   }
-  const slate=SLATES_BY_YEAR[Number(year)]?.[party]||EARLY_ORDERED_SLATES[Number(year)]?.[party];
+  const slateParty=Number(year)===2020&&party==='绿党'?'台湾绿党':party;
+  const slate=SLATES_BY_YEAR[Number(year)]?.[slateParty]||EARLY_ORDERED_SLATES[Number(year)]?.[slateParty];
   if(slate){
    const winners=new Set((WINNERS[year]?.[party]||'').split(/\s+/));
    return slate.split(/\s+/).map((name,i)=>({rank:i+1,name,elected:winners.has(name)}));
