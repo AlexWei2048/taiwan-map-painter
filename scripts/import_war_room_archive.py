@@ -10,6 +10,7 @@ from build_2026_official_results import prepare, save, verify_publication, publi
 import hashlib
 from enrich_2026_turnout import apply_mayor_turnout
 from enrich_2026_district_electorates import apply_district_electorates
+from enrich_2026_mayor_town_electorates import apply_mayor_town_electorates
 
 ROOT=Path(__file__).resolve().parents[1]
 STAGING=ROOT/"sources/election-2026/results-staging"
@@ -162,6 +163,8 @@ def main():
     report["additional_official_district_electorates"]=apply_district_electorates(snapshot,turnout,registered,ds,cec)
     # Include the final Kaohsiung release and Miaoli prepared tables.
     report["derived_district_electorates"]=snapshot["provenance"].get("derivedDistrictElectorates",[])
+    report["additional_mayor_town_electorates"]=apply_mayor_town_electorates(snapshot,town_by,registered_by_id,registered)
+    report["mayor_town_registered_coverage"]=sum(p.get("registered_voters") is not None for p in snapshot["townProfiles"])
     report["turnout_coverage"]={k:sum(d.get(k) is not None for d in snapshot["contests"]) for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")}
     report["mayor_complete_turnout_count"]=sum(all(d.get(k) is not None for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")) for d in snapshot["contests"] if d["election_id"]=="2026-mayor")
 

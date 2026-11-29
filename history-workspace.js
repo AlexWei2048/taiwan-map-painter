@@ -180,7 +180,8 @@
     Number.isSafeInteger(profile.valid_votes)&&profile.valid_votes===candidateVotes&&
     profile.valid_votes+profile.invalid_votes===profile.ballots_cast&&
     profile.ballots_cast<=profile.registered_voters?profile:null;
-   const registeredVoters=verifiedProfile?.registered_voters??null;
+   const partialProfile=year===2026&&office==='mayor'&&profile?.profile_status==='registered_and_valid_only'&&Number.isSafeInteger(profile.registered_voters)&&profile.registered_voters>=candidateVotes&&profile.valid_votes===candidateVotes?profile:null;
+   const registeredVoters=verifiedProfile?.registered_voters??partialProfile?.registered_voters??null;
    const ballotsCast=verifiedProfile?.ballots_cast??null;
    const invalidVotes=verifiedProfile?.invalid_votes??null;
    const validVotes=verifiedProfile?.valid_votes??candidateVotes;

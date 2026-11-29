@@ -46,3 +46,12 @@ test('2026 gate accepts complete town details and reconciled mayor turnout',()=>
  snapshot.townProfiles[0].valid_votes=99;snapshot.townProfiles[0].invalid_votes=6;
  assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/乡镇有效票/);
 });
+
+test('2026 partial official town electorates do not invent turnout',()=>{
+ const {snapshot,manifest,directory}=fixture();
+ snapshot.rows.push(...snapshot.rows.slice(0,2).map(row=>({...row,level:'town',town:'乙乡'})));
+ snapshot.townProfiles=[{office:'mayor',county:'甲县',town:'乙乡',profile_status:'registered_and_valid_only',registered_voters:150,registered_voters_male:70,registered_voters_female:80,ballots_cast:null,valid_votes:100,invalid_votes:null,source_url:'https://web.cec.gov.tw/api/file/test.pdf'}];
+ assert.equal(Core.validateOfficial2026(snapshot,manifest,directory),snapshot);
+ snapshot.townProfiles[0].ballots_cast=105;
+ assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/乡镇部分统计/);
+});
