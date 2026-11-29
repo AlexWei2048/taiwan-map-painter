@@ -1,0 +1,34 @@
+name: Verify New Taipei 2026 official overview
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/backfill-2026-new-taipei.yml'
+      - 'scripts/backfill_2026_new_taipei_overview.py'
+      - 'sources/election-2026/results-staging/new-taipei-official-overview-20261130.json'
+permissions:
+  contents: write
+concurrency:
+  group: 2026-new-taipei-backfill
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_2026_no_regression.py'
+      - run: python scripts/backfill_2026_new_taipei_overview.py
+      - name: Commit only reconciled files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/history-2026.json assets/history-2026-availability.json
+          git add -f reports/2026-new-taipei-overview-audit.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Reconcile verified New Taipei official overview"
+            git push origin HEAD:main
+          fi
