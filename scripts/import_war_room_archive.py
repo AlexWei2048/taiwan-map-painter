@@ -140,7 +140,7 @@ def main():
     detail_by_candidate=defaultdict(list)
     for row in detail:
         detail_by_candidate[row["candidate_id"]].append(row)
-    seen_derived=set()
+    seen_derived=set(); pre_election_extras=[]
     for audit_key,filename in (
         ("derived_single_town_council","single-town-council-derived-20261129.json"),
         ("derived_contained_town_council","council-subtown-and-changhua-20261129.json"),
@@ -176,7 +176,7 @@ def main():
             n=extra["registered_voters"]
             if did!="council:66000:15" or extra["source_url"]!="https://web.cec.gov.tw/tcec/article/66061" or not integer(n) or row["valid_votes"]!=extra["valid_votes"] or n<row["valid_votes"] or row["registered_voters"] not in (None,n) or (row["ballots_cast"] is not None and row["ballots_cast"]>n):
                 raise ValueError("Taichung electorate evidence mismatch")
-            row.update(registered_voters=n,source_url=extra["source_url"],source_date="2026-11-27")
+            pre_election_extras.append((did,n,extra["source_url"]))
     snapshot,report=prepare(directory,result,detail,turnout,"provisional",profiles)
     report.update(council_overlay_audit)
     snapshot["provenance"]["councilTownDerivations"]=council_overlay_audit
@@ -208,6 +208,16 @@ def main():
     report["secondary_mayor_turnout_districts"]=secondary
     report["derived_mayor_turnout"]=snapshot["provenance"].get("derivedMayorTurnout")
     report["additional_official_district_electorates"]=apply_district_electorates(snapshot,turnout,registered,ds,cec)
+    for did,n,url in pre_election_extras:
+        contest=next(d for d in snapshot["contests"] if d["contest_id"]==did)
+        row=next(t for t in turnout if t["district_id"]==did)
+        if contest.get("registered_voters") not in (None,n) or row.get("registered_voters") not in (None,n):
+            raise ValueError("conflicting pre-election electorate "+did)
+        if contest.get("registered_voters") is None:
+            report["additional_official_district_electorates"].append(did)
+        contest["registered_voters"]=n
+        contest["registered_voters_source"]={"kind":"sole_contest_for_official_electorate_total","url":url,"sourceDate":"2026-11-27"}
+        row.update(registered_voters=n,source_url=url,source_date="2026-11-27")
     # Include the final Kaohsiung release and Miaoli prepared tables.
     report["derived_district_electorates"]=snapshot["provenance"].get("derivedDistrictElectorates",[])
     # Taoyuan and Tainan official notices include both council and mayor-town electorates.
