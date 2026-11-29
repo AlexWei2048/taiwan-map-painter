@@ -226,16 +226,65 @@
     "township:10005:10005140",
     "township:10005:10005150",
     "township:10005:10005160",
-    "township:10005:10005180"
+    "township:10005:10005180",
+    "council:10018:01",
+    "council:10018:02",
+    "council:10018:03",
+    "council:10018:04",
+    "council:10018:05",
+    "council:10018:06",
+    "council:10018:07",
+    "township:66000:66000290",
+    "township:64000:64000370",
+    "township:09007:09007040"
+  ],
+  "derived_district_electorates": [
+    {
+      "district_id": "township:66000:66000290",
+      "registered_voters": 8955,
+      "kind": "sole_contest_county_total",
+      "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "sourceDate": "2026-11-24",
+      "countyTotal": 8955,
+      "otherDistrictElectorates": {},
+      "pendingDirectTable": false
+    },
+    {
+      "district_id": "township:64000:64000370",
+      "registered_voters": 3377,
+      "kind": "unique_residual",
+      "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "sourceDate": "2026-11-24",
+      "countyTotal": 7345,
+      "otherDistrictElectorates": {
+        "township:64000:64000360": 1582,
+        "township:64000:64000380": 2386
+      },
+      "pendingDirectTable": true
+    },
+    {
+      "district_id": "township:09007:09007040",
+      "registered_voters": 1317,
+      "kind": "unique_residual",
+      "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "sourceDate": "2026-11-24",
+      "countyTotal": 11662,
+      "otherDistrictElectorates": {
+        "township:09007:09007010": 6359,
+        "township:09007:09007020": 2521,
+        "township:09007:09007030": 1465
+      },
+      "pendingDirectTable": true
+    }
   ],
   "turnout_coverage": {
-    "registered_voters": 161,
+    "registered_voters": 171,
     "ballots_cast": 36,
     "valid_votes": 447,
     "invalid_votes": 36
   },
   "mayor_complete_turnout_count": 22,
-  "war_room_server_time": "2026-11-29T08:27:49.919746+08:00",
+  "war_room_server_time": "2026-11-29T08:30:37.425089+08:00",
   "town_pages": 368,
   "county_town_reconciliation_failures": [],
   "unresolved_mark_districts": [],
