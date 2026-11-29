@@ -1,0 +1,34 @@
+name: Historical council township returns reconciliation
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/history-council-town-backfill.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: history-council-town-backfill
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install opencc-python-reimplemented
+      - run: python scripts/backfill_history_council_towns.py
+      - name: Preserve all existing snapshots and publish only verified additions
+        run: |
+          git diff --exit-code -- 'assets/history-local-*.json'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for f in assets/history-council-town-*.json; do
+            if test -f "$f"; then git add "$f"; fi
+          done
+          git add -f reports/history-council-town-backfill-20261130.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Archive verified historical council township returns without altering existing totals'
+          git push origin HEAD:main
