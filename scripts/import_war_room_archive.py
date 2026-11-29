@@ -8,6 +8,7 @@ from urllib.request import Request, urlopen
 from audit_2026_official import load_directory, trusted_source
 from build_2026_official_results import prepare, save, verify_publication, publication_day
 import hashlib
+from enrich_2026_turnout import apply_mayor_turnout
 
 ROOT=Path(__file__).resolve().parents[1]
 STAGING=ROOT/"sources/election-2026/results-staging"
@@ -153,6 +154,11 @@ def main():
         contest["registered_voters_source"]={"url":v["source_url"],"sourceDate":v["source_date"],"kind":"official_pre_election_registered_voters"}
     snapshot["provenance"]["registeredVoterSource"]={"url":registered_source["source_url"],"sourceDate":registered_source["announcement_date"],"kind":"official_pre_election_registered_voters","districtCount":len(registered_rows)}
     if report["issues"]: raise ValueError(json.dumps(report["issues"],ensure_ascii=False))
+    secondary=apply_mayor_turnout(snapshot,turnout,registered_by_id,old,cec)
+    report["secondary_mayor_turnout_districts"]=secondary
+    report["turnout_coverage"]={k:sum(d.get(k) is not None for d in snapshot["contests"]) for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")}
+    report["mayor_complete_turnout_count"]=sum(all(d.get(k) is not None for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")) for d in snapshot["contests"] if d["election_id"]=="2026-mayor")
+
     report.update(war_room_server_time=latest["server_time"],town_pages=368,county_town_reconciliation_failures=town_issues,unresolved_mark_districts=unresolved,changed_counts_since_archive=conflicts,source_api=URL)
     # All candidate-level votes are published as a separate transparent CSV, not an official history asset.
     out=ROOT/"assets/results-2026-provisional.csv"
