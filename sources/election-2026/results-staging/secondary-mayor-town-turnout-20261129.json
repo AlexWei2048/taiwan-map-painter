@@ -4,7 +4,7 @@
   "office": "mayor",
   "retrieved_on": "2026-11-29",
   "status": "secondary_reconciled_pending_official_table",
-  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。 新竹市三区与官方分区选举人数逐区核对，全市统计及三名候选人票数与归档合计一致；逐区票数由导入程序独立核对。 台中市29区投票统计取维基百科分区表；外埔区江启臣票数经《城市学》及走趣玩核对更正为9402（原表9042），全市候选人票数以中央社与CEC归档一致的741231、776310、14113为准。原始官方分区投票统计表仍待取得。 基隆市7区：仁爱区候选人归属按既有官方快照纠正，逐区21项候选人票数和全市四项统计对账一致。",
+  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。 新竹市三区与官方分区选举人数逐区核对，全市统计及三名候选人票数与归档合计一致；逐区票数由导入程序独立核对。 台中市29区投票统计取维基百科分区表；外埔区江启臣票数经《城市学》及走趣玩核对更正为9402（原表9042），全市候选人票数以中央社与CEC归档一致的741231、776310、14113为准。原始官方分区投票统计表仍待取得。 基隆市7区：仁爱区候选人归属按既有官方快照纠正，逐区21项候选人票数和全市四项统计对账一致。 云林县20乡镇市投票统计与官方候选人分区明细及全县四项投票统计对账一致；二手表县级其他候选人合计误写6932，正确5932。",
   "groups": [
     {
       "county": "澎湖县",
@@ -899,6 +899,269 @@
         "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000400000000.html"
       ],
       "source_correction": "仁愛區二手表兩名候選人票數對調；依既存官方開票明細CSV逐ID核實，謝國樑10053、童子瑋10726。其餘六區及全市各候選人票數均吻合；投票統計仍標為二手資料待官方原表。"
+    },
+    {
+      "county": "云林县",
+      "district_id": "mayor:10009",
+      "source_url": "https://zh.wikipedia.org/wiki/2026年雲林縣縣長選舉",
+      "candidate_groups": [
+        [
+          "mayor:10009:001"
+        ],
+        [
+          "mayor:10009:002"
+        ],
+        [
+          "mayor:10009:003",
+          "mayor:10009:004"
+        ]
+      ],
+      "rows": [
+        {
+          "town": "斗六市",
+          "registered_voters": 89938,
+          "ballots_cast": 59817,
+          "valid_votes": 58786,
+          "invalid_votes": 1031,
+          "group_votes": [
+            26716,
+            31107,
+            963
+          ]
+        },
+        {
+          "town": "斗南镇",
+          "registered_voters": 36863,
+          "ballots_cast": 25322,
+          "valid_votes": 24890,
+          "invalid_votes": 432,
+          "group_votes": [
+            11692,
+            12798,
+            400
+          ]
+        },
+        {
+          "town": "虎尾镇",
+          "registered_voters": 58530,
+          "ballots_cast": 38357,
+          "valid_votes": 37503,
+          "invalid_votes": 854,
+          "group_votes": [
+            20480,
+            16381,
+            642
+          ]
+        },
+        {
+          "town": "西螺镇",
+          "registered_voters": 36406,
+          "ballots_cast": 24849,
+          "valid_votes": 24303,
+          "invalid_votes": 546,
+          "group_votes": [
+            10494,
+            13496,
+            313
+          ]
+        },
+        {
+          "town": "土库镇",
+          "registered_voters": 22964,
+          "ballots_cast": 16001,
+          "valid_votes": 15574,
+          "invalid_votes": 427,
+          "group_votes": [
+            8507,
+            6798,
+            269
+          ]
+        },
+        {
+          "town": "北港镇",
+          "registered_voters": 31092,
+          "ballots_cast": 20247,
+          "valid_votes": 19702,
+          "invalid_votes": 545,
+          "group_votes": [
+            9667,
+            9701,
+            334
+          ]
+        },
+        {
+          "town": "古坑乡",
+          "registered_voters": 25529,
+          "ballots_cast": 16820,
+          "valid_votes": 16503,
+          "invalid_votes": 317,
+          "group_votes": [
+            7294,
+            8987,
+            222
+          ]
+        },
+        {
+          "town": "大埤乡",
+          "registered_voters": 15201,
+          "ballots_cast": 10862,
+          "valid_votes": 10647,
+          "invalid_votes": 215,
+          "group_votes": [
+            5012,
+            5471,
+            164
+          ]
+        },
+        {
+          "town": "莿桐乡",
+          "registered_voters": 23215,
+          "ballots_cast": 16531,
+          "valid_votes": 16218,
+          "invalid_votes": 313,
+          "group_votes": [
+            6656,
+            9383,
+            179
+          ]
+        },
+        {
+          "town": "林内乡",
+          "registered_voters": 14043,
+          "ballots_cast": 10208,
+          "valid_votes": 9982,
+          "invalid_votes": 226,
+          "group_votes": [
+            4653,
+            5193,
+            136
+          ]
+        },
+        {
+          "town": "二仑乡",
+          "registered_voters": 20995,
+          "ballots_cast": 14471,
+          "valid_votes": 14179,
+          "invalid_votes": 292,
+          "group_votes": [
+            6096,
+            7866,
+            217
+          ]
+        },
+        {
+          "town": "仑背乡",
+          "registered_voters": 19129,
+          "ballots_cast": 12693,
+          "valid_votes": 12349,
+          "invalid_votes": 344,
+          "group_votes": [
+            5863,
+            6318,
+            168
+          ]
+        },
+        {
+          "town": "麦寮乡",
+          "registered_voters": 39387,
+          "ballots_cast": 24495,
+          "valid_votes": 23724,
+          "invalid_votes": 771,
+          "group_votes": [
+            14070,
+            9173,
+            481
+          ]
+        },
+        {
+          "town": "东势乡",
+          "registered_voters": 11499,
+          "ballots_cast": 8371,
+          "valid_votes": 8062,
+          "invalid_votes": 309,
+          "group_votes": [
+            4286,
+            3599,
+            177
+          ]
+        },
+        {
+          "town": "褒忠乡",
+          "registered_voters": 10086,
+          "ballots_cast": 7920,
+          "valid_votes": 7699,
+          "invalid_votes": 221,
+          "group_votes": [
+            4036,
+            3529,
+            134
+          ]
+        },
+        {
+          "town": "台西乡",
+          "registered_voters": 18304,
+          "ballots_cast": 12415,
+          "valid_votes": 12022,
+          "invalid_votes": 393,
+          "group_votes": [
+            6928,
+            4851,
+            243
+          ]
+        },
+        {
+          "town": "元长乡",
+          "registered_voters": 19914,
+          "ballots_cast": 13500,
+          "valid_votes": 13101,
+          "invalid_votes": 399,
+          "group_votes": [
+            6717,
+            6134,
+            250
+          ]
+        },
+        {
+          "town": "四湖乡",
+          "registered_voters": 18075,
+          "ballots_cast": 11309,
+          "valid_votes": 10948,
+          "invalid_votes": 361,
+          "group_votes": [
+            5932,
+            4810,
+            206
+          ]
+        },
+        {
+          "town": "口湖乡",
+          "registered_voters": 21192,
+          "ballots_cast": 14505,
+          "valid_votes": 14072,
+          "invalid_votes": 433,
+          "group_votes": [
+            7406,
+            6417,
+            249
+          ]
+        },
+        {
+          "town": "水林乡",
+          "registered_voters": 19385,
+          "ballots_cast": 12665,
+          "valid_votes": 12209,
+          "invalid_votes": 456,
+          "group_votes": [
+            5679,
+            6345,
+            185
+          ]
+        }
+      ],
+      "corroboration_urls": [
+        "https://goutplay.com/2026/11/29/2026-yunlin-magistrate-election-results-township-votes/"
+      ],
+      "source_correction": "县级其他候选人合计原表误写6932，实际为3103+2829=5932；20乡镇原始行均与官方候选人分区明细核对，其他候选人按两人合计对账。未改变官方候选人票数；投票统计仍待官方原始表核对。"
     }
   ]
 }
