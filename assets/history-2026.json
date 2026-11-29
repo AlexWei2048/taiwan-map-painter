@@ -1113,7 +1113,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 6
-      }
+      },
+      "registered_voters_male": 192676,
+      "registered_voters_female": 218241
     },
     {
       "contest_id": "council:63000:02",
@@ -1155,7 +1157,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 13
-      }
+      },
+      "registered_voters_male": 144938,
+      "registered_voters_female": 165288
     },
     {
       "contest_id": "council:63000:03",
@@ -1197,7 +1201,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 13
-      }
+      },
+      "registered_voters_male": 147112,
+      "registered_voters_female": 174508
     },
     {
       "contest_id": "council:63000:04",
@@ -1239,7 +1245,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 14
-      }
+      },
+      "registered_voters_male": 125449,
+      "registered_voters_female": 149860
     },
     {
       "contest_id": "council:63000:05",
@@ -1281,7 +1289,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 14
-      }
+      },
+      "registered_voters_male": 121952,
+      "registered_voters_female": 137749
     },
     {
       "contest_id": "council:63000:06",
@@ -1323,7 +1333,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 5
-      }
+      },
+      "registered_voters_male": 199092,
+      "registered_voters_female": 236345
     },
     {
       "contest_id": "council:63000:07",
@@ -1365,7 +1377,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 2
-      }
+      },
+      "registered_voters_male": 3362,
+      "registered_voters_female": 4607
     },
     {
       "contest_id": "council:63000:08",
@@ -1407,7 +1421,9 @@
         "retrievedOn": "2026-11-29",
         "pendingOfficialTable": true,
         "checkedCandidateCount": 3
-      }
+      },
+      "registered_voters_male": 2199,
+      "registered_voters_female": 3431
     },
     {
       "contest_id": "council:65000:01",
@@ -11173,7 +11189,9 @@
           "retrievedOn": "2026-11-29",
           "statisticsDate": null
         }
-      }
+      },
+      "registered_voters_male": 5433,
+      "registered_voters_female": 5072
     },
     {
       "contest_id": "township:66000:66000290",
@@ -11209,7 +11227,9 @@
           "sourceDate": "2026-11-24",
           "scope": "台中市山地原住民区长唯一选区"
         }
-      }
+      },
+      "registered_voters_male": 4787,
+      "registered_voters_female": 4168
     },
     {
       "contest_id": "township:64000:64000360",
@@ -204694,6 +204714,14 @@
     "hsinchuMiaoliElectorate20261130": {
       "path": "sources/election-2026/results-staging/hsinchu-city-miaoli-electorate-20261130.json",
       "method": "unique district match and exact electorate totals; fill null only"
+    },
+    "centralElectorateCoverage20261130": {
+      "path": "sources/election-2026/results-staging/central-county-electorate-reconciliation-20261130.json",
+      "archived_sources": [
+        "sources/election-2026/results-staging/taipei-electorate-gender-20261129.json",
+        "sources/election-2026/results-staging/taichung-heping-electorate-gender-20261129.json"
+      ],
+      "method": "exact district matching and unique county residual only; preserve differences"
     }
   },
   "countyElectorateProfiles": [
