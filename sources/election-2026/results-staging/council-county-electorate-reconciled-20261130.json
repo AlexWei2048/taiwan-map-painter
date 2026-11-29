@@ -1,0 +1,232 @@
+{
+  "year": 2026,
+  "office": "council",
+  "prior_source": "https://web.cec.gov.tw/api/file/8998d12c-82f2-4711-92db-1b49c895be2a.pdf",
+  "updated_source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+  "prior_staging": "sources/election-2026/results-staging/council-county-electorate-20261130.json",
+  "method": "新版官方县市汇总文字与既有选区总数核对；新北采用地方选委会区域、平地及山地议员全类别合计。云林新版增加120人。PDF截图未能取得；不推算缺失分区。",
+  "national_note": "新版全区总表19,486,352仍少计新北市两个少数民族选区46,634人；完整选区口径应为19,532,986。",
+  "records": [
+    {
+      "county": "台北市",
+      "office": "council",
+      "registered_voters": 2026809,
+      "male": 936780,
+      "female": 1090029,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "新北市",
+      "office": "council",
+      "registered_voters": 3427830,
+      "male": 1642917,
+      "female": 1784913,
+      "source_url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202611200834350.pdf&flag=doc",
+      "source_locator": "表一，按选举种类别，新北市议员选举合计，含区域及两个少数民族选区",
+      "corroboration_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "status": "reconciled"
+    },
+    {
+      "county": "桃园市",
+      "office": "council",
+      "registered_voters": 1937935,
+      "male": 941621,
+      "female": 996314,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "台中市",
+      "office": "council",
+      "registered_voters": 2368839,
+      "male": 1139328,
+      "female": 1229511,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "台南市",
+      "office": "council",
+      "registered_voters": 1564523,
+      "male": 767836,
+      "female": 796687,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "高雄市",
+      "office": "council",
+      "registered_voters": 2300909,
+      "male": 1112708,
+      "female": 1188201,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "新竹县",
+      "office": "council",
+      "registered_voters": 479090,
+      "male": 242571,
+      "female": 236519,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "苗栗县",
+      "office": "council",
+      "registered_voters": 445957,
+      "male": 228524,
+      "female": 217433,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "彰化县",
+      "office": "council",
+      "registered_voters": 1012947,
+      "male": 510665,
+      "female": 502282,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "南投县",
+      "office": "council",
+      "registered_voters": 399972,
+      "male": 202041,
+      "female": 197931,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "云林县",
+      "office": "council",
+      "registered_voters": 551377,
+      "male": 282306,
+      "female": 269071,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "嘉义县",
+      "office": "council",
+      "registered_voters": 412830,
+      "male": 213142,
+      "female": 199688,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "屏东县",
+      "office": "council",
+      "registered_voters": 669392,
+      "male": 336154,
+      "female": 333238,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "宜兰县",
+      "office": "council",
+      "registered_voters": 379128,
+      "male": 188704,
+      "female": 190424,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "花莲县",
+      "office": "council",
+      "registered_voters": 264009,
+      "male": 130948,
+      "female": 133061,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "台东县",
+      "office": "council",
+      "registered_voters": 176358,
+      "male": 89097,
+      "female": 87261,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "澎湖县",
+      "office": "council",
+      "registered_voters": 92166,
+      "male": 46838,
+      "female": 45328,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "金门县",
+      "office": "council",
+      "registered_voters": 121059,
+      "male": 59663,
+      "female": 61396,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "连江县",
+      "office": "council",
+      "registered_voters": 11667,
+      "male": 6839,
+      "female": 4828,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "基隆市",
+      "office": "council",
+      "registered_voters": 310247,
+      "male": 152550,
+      "female": 157697,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "新竹市",
+      "office": "council",
+      "registered_voters": 362679,
+      "male": 176398,
+      "female": 186281,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    },
+    {
+      "county": "嘉义市",
+      "office": "council",
+      "registered_voters": 217263,
+      "male": 101987,
+      "female": 115276,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "source_locator": "议员选举县市别合计、男、女",
+      "status": "reconciled"
+    }
+  ]
+}
