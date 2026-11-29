@@ -3,7 +3,7 @@
   "year": 2026,
   "status": "official_pre_election_electorate_text_transcription",
   "retrieved_on": "2026-11-29",
-  "limitations": "官方PDF可读取文本，截图接口返回缓存错误，尚未完成图像复核；全县选举人数、各选区有效票数及既有选举人数交叉验证。无日期的附件不推定发布日期。 高雄市取11月24日市政府發布之選委會確定統計新聞稿；苗栗兩表填造日為11月15日，非公告日，原圖截取失敗。",
+  "limitations": "官方PDF可读取文本，截图接口返回缓存错误，尚未完成图像复核；全县选举人数、各选区有效票数及既有选举人数交叉验证。无日期的附件不推定发布日期。 高雄市取11月24日市政府發布之選委會確定統計新聞稿；苗栗兩表填造日為11月15日，非公告日，原圖截取失敗。 新竹市表二各区男女分项、全市男女合计均一致；PDF原图截图缓存错误。",
   "groups": [
     {
       "county": "台北市",
@@ -511,6 +511,87 @@
         }
       ],
       "source_date_type": "form_prepared_date"
+    },
+    {
+      "county": "新竹市",
+      "code": "10018",
+      "office": "council",
+      "source_url": "https://web.cec.gov.tw/api/file/a54c233d-ae04-4a1f-a6bd-ebf35aac8699.pdf",
+      "source_date": "2026-11-17",
+      "source_date_type": "form_prepared_date",
+      "total": 362679,
+      "records": [
+        {
+          "district_id": "council:10018:01",
+          "registered_voters": 124602,
+          "male": 60213,
+          "female": 64389
+        },
+        {
+          "district_id": "council:10018:02",
+          "registered_voters": 42969,
+          "male": 21058,
+          "female": 21911
+        },
+        {
+          "district_id": "council:10018:03",
+          "registered_voters": 27063,
+          "male": 13098,
+          "female": 13965
+        },
+        {
+          "district_id": "council:10018:04",
+          "registered_voters": 98373,
+          "male": 47332,
+          "female": 51041
+        },
+        {
+          "district_id": "council:10018:05",
+          "registered_voters": 66081,
+          "male": 33216,
+          "female": 32865
+        },
+        {
+          "district_id": "council:10018:06",
+          "registered_voters": 1753,
+          "male": 781,
+          "female": 972
+        },
+        {
+          "district_id": "council:10018:07",
+          "registered_voters": 1838,
+          "male": 700,
+          "female": 1138
+        }
+      ]
     }
-  ]
+  ],
+  "derived_groups": [
+    {
+      "county": "台中市",
+      "code": "66000",
+      "office": "township",
+      "target": "township:66000:66000290",
+      "method": "sole_contest_county_total"
+    },
+    {
+      "county": "高雄市",
+      "code": "64000",
+      "office": "township",
+      "target": "township:64000:64000370",
+      "method": "unique_residual"
+    },
+    {
+      "county": "连江县",
+      "code": "09007",
+      "office": "township",
+      "target": "township:09007:09007040",
+      "method": "unique_residual"
+    }
+  ],
+  "derived_group_source": {
+    "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+    "source_date": "2026-11-24",
+    "note": "仅唯一选区或其余全部选区已有战情室精确选举人数时用官方县市总额闭合，保留推算证据。"
+  }
 }

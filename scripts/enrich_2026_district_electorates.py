@@ -37,5 +37,29 @@ def apply_district_electorates(snapshot,turnout,registered,ds,cec):
             d["registered_voters_source"]={"kind":g.get("source_kind",data["status"]),"url":g["source_url"],"sourceDate":g["source_date"],"sourceDateType":g.get("source_date_type"),"retrievedOn":data["retrieved_on"]}
             seen.add(did)
         groups.append({"county":county,"office":office,"districts":len(ids),"total":g["total"],"source":g["source_url"]})
+    derived=[]
+    for g in data.get("derived_groups",[]):
+        ids={k for k,d in ds.items() if d["type"]==g["office"] and d["county"]==g["county"]}
+        target=g["target"]
+        if target not in ids or ids&seen or g["office"]!="township":
+            raise ValueError("invalid derived electorate group")
+        others=ids-{target}
+        if g["method"]=="sole_contest_county_total" and others or g["method"]=="unique_residual" and not others:
+            raise ValueError("wrong residual method")
+        if any(type(contests[k].get("registered_voters")) is not int or contests[k]["registered_voters"]!=cec[k].get("electorate") for k in others):
+            raise ValueError("missing independently verified electorate for residual")
+        total=registered[g["county"]][7]
+        n=total-sum(contests[k]["registered_voters"] for k in others)
+        d=contests[target]
+        if n<sum(cec[target]["rows"].values()) or d.get("registered_voters") not in (None,n) or d.get("ballots_cast") is not None and d["ballots_cast"]>n:
+            raise ValueError("residual fails electorate bounds")
+        if d.get("registered_voters") is None:
+            d["registered_voters"]=n; rows[target]["registered_voters"]=n
+            touched.append(target)
+        source=data["derived_group_source"]
+        proof={"kind":g["method"],"url":source["url"],"sourceDate":source["source_date"],"countyTotal":total,"otherDistrictElectorates":{k:contests[k]["registered_voters"] for k in sorted(others)},"pendingDirectTable":bool(others)}
+        d["registered_voters_source"]=proof
+        derived.append({"district_id":target,"registered_voters":n,**proof})
+    snapshot["provenance"]["derivedDistrictElectorates"]=derived
     snapshot["provenance"]["districtElectorateSources"]={"path":str(SOURCE.relative_to(ROOT)),"groups":groups,"limitations":data["limitations"]}
     return touched
