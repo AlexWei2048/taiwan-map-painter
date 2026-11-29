@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "previousCommit": "3974c87eb429a4ac9ae9df82610d43026e28eb8f",
+  "previousManifestSha256": "8c17d0dcf81de7fcb1b1910f742cfc8b47894ed53561f687e74a12fb0bfd98ce",
+  "previousActualSha256": "71b641a90f974a3fc7b604e228323b4d8f9998a68bb451d9b0f58fe2650b6383",
+  "newSha256": "299dd5c0efa524f820ab047a7949971f111ee8aad07171e98383a0631706b11f",
+  "verification": {
+    "candidateCsvRowsMatched": 2049,
+    "districts": 447,
+    "previousStructuralAudit": "candidate roster, seat counts, map rows, town sums, valid votes and turnout arithmetic checked; 2049 unique candidates",
+    "newDistricts": 12,
+    "countyTotalReconciled": true
+  },
+  "limitations": "Existing CI failures require separate investigation. No candidate votes or election statuses changed."
+}
