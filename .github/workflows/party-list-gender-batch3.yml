@@ -1,0 +1,57 @@
+name: Backfill verified party-list candidate genders
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/party-list-gender-batch3.yml']
+permissions:
+  contents: write
+concurrency:
+  group: party-list-gender
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - run: python scripts/extract_party_list_gender_batch3.py
+      - run: node scripts/backfill_party_list_gender_batch3.cjs
+      - name: Update party-list cache version
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('history-loader.js')
+          s=p.read_text(encoding='utf-8')
+          s=s.replace("'history-legislative-party.js':'20261130-gender2'","'history-legislative-party.js':'20261130-gender3'")
+          p.write_text(s,encoding='utf-8')
+          p=Path('index.html')
+          s=p.read_text(encoding='utf-8').replace('history-loader.js?v=20261130-gender2','history-loader.js?v=20261130-gender3')
+          p.write_text(s,encoding='utf-8')
+          PY
+      - run: node --check history-legislative-party.js
+      - run: python scripts/audit_data_completeness.py
+      - name: Validate full audit and restored slate
+        run: |
+          node <<'NODE'
+          const assert=require('node:assert/strict'),j=require('./reports/data-completeness.json');
+          const r=j.coverage.find(x=>x.year===2020&&x.electorate==='party_list_nominee');
+          assert.equal(r.candidateRecords,216);
+          assert.equal(j.errors.length,0);
+          assert.equal(j.fieldCounts.nominee_roster_coverage||0,0);
+          console.log('2020 complete slate verified',r);
+          NODE
+      - name: Commit checked source evidence and data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add history-legislative-party.js history-loader.js index.html
+          git add -f reports/party-list-gender-source-batch3-20261130.json reports/party-list-gender-backfill-batch3-20261130.json reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json
+          git commit -m 'Apply third verified party-list candidate gender batch' && git push origin HEAD:main
