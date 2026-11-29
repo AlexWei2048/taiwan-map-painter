@@ -261,9 +261,15 @@
     "council:67000:11",
     "council:67000:12",
     "council:67000:13",
+    "council:09007:01",
+    "council:09007:02",
+    "council:09007:03",
+    "council:09007:04",
+    "township:09007:09007040",
+    "council:10020:01",
+    "council:10020:02",
     "township:66000:66000290",
-    "township:64000:64000370",
-    "township:09007:09007040"
+    "township:64000:64000370"
   ],
   "derived_district_electorates": [
     {
@@ -286,20 +292,6 @@
       "otherDistrictElectorates": {
         "township:64000:64000360": 1582,
         "township:64000:64000380": 2386
-      },
-      "pendingDirectTable": true
-    },
-    {
-      "district_id": "township:09007:09007040",
-      "registered_voters": 1317,
-      "kind": "unique_residual",
-      "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
-      "sourceDate": "2026-11-24",
-      "countyTotal": 11662,
-      "otherDistrictElectorates": {
-        "township:09007:09007010": 6359,
-        "township:09007:09007020": 2521,
-        "township:09007:09007030": 1465
       },
       "pendingDirectTable": true
     }
@@ -420,7 +412,11 @@
     "10005150",
     "10005160",
     "10005170",
-    "10005180"
+    "10005180",
+    "09007010",
+    "09007020",
+    "09007030",
+    "09007040"
   ],
   "additional_secondary_mayor_town_turnout": [
     "澎湖县|马公市",
@@ -488,15 +484,15 @@
     "基隆市|信义区"
   ],
   "mayor_town_complete_turnout_count": 92,
-  "mayor_town_registered_coverage": 193,
+  "mayor_town_registered_coverage": 197,
   "turnout_coverage": {
-    "registered_voters": 198,
+    "registered_voters": 204,
     "ballots_cast": 36,
     "valid_votes": 447,
     "invalid_votes": 36
   },
   "mayor_complete_turnout_count": 22,
-  "war_room_server_time": "2026-11-29T09:46:34.593537+08:00",
+  "war_room_server_time": "2026-11-29T09:50:40.989699+08:00",
   "town_pages": 368,
   "county_town_reconciliation_failures": [],
   "unresolved_mark_districts": [],
