@@ -1,0 +1,498 @@
+{
+  "year": 2026,
+  "source": "視覺化速查選舉資料庫（taiwanvotes.tw）",
+  "source_index": "https://taiwanvotes.tw/download/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "original_license": "https://data.gov.tw/license",
+  "source_version": "2026-07-04+sha256:84740535b1f4",
+  "method": "Aggregate village counts to town, exact candidate identity and vote-total reconciliation; only add missing complete districts; derived secondary source pending official cross-check",
+  "downloads": [
+    {
+      "county": "云林县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+      "sha256": "ef2b086460597190c1e1f4ab73746c8e0a5faf495a0efaa33776e4e1e1902a62",
+      "rows_read": 60,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10009:07",
+          "towns": [
+            "东势乡",
+            "二仑乡",
+            "仑背乡",
+            "元长乡",
+            "北港镇",
+            "口湖乡",
+            "古坑乡",
+            "台西乡",
+            "四湖乡",
+            "土库镇",
+            "大埤乡",
+            "斗六市",
+            "斗南镇",
+            "林内乡",
+            "水林乡",
+            "莿桐乡",
+            "虎尾镇",
+            "褒忠乡",
+            "西螺镇",
+            "麦寮乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 60,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+          "name_aliases": [
+            [
+              "council:10009:07:002",
+              "周志祥 Kacaw Kaco",
+              "周志祥\nKacaw．Kaco",
+              "normalized_exact"
+            ]
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台东县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv",
+      "sha256": "64276df63b048203af7a5177fbca33297b328e06cacfbd2f561d4ac6ca555aae",
+      "rows_read": 41,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10014:14",
+          "towns": [
+            "台东市",
+            "太麻里乡",
+            "绿岛乡",
+            "金峰乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv",
+          "name_aliases": [
+            [
+              "council:10014:14:001",
+              "章正輝 Lemaljiz‧Kusaza",
+              "章正輝\nLemal jiz•Kusaza",
+              "normalized_exact"
+            ]
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台南市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv",
+      "sha256": "e537d619777dc018787605c76811f89b839e3c7ab5e93d12ccf5e30f74b15b87",
+      "rows_read": 74,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:67000:13",
+          "towns": [
+            "七股区",
+            "下营区",
+            "东区",
+            "东山区",
+            "中西区",
+            "仁德区",
+            "佳里区",
+            "六甲区",
+            "关庙区",
+            "北区",
+            "北门区",
+            "南化区",
+            "南区",
+            "后壁区",
+            "善化区",
+            "大内区",
+            "学甲区",
+            "安南区",
+            "安定区",
+            "安平区",
+            "官田区",
+            "将军区",
+            "山上区",
+            "左镇区",
+            "归仁区",
+            "新化区",
+            "新市区",
+            "新营区",
+            "柳营区",
+            "楠西区",
+            "永康区",
+            "玉井区",
+            "白河区",
+            "盐水区",
+            "西港区",
+            "麻豆区",
+            "龙崎区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 74,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv",
+          "name_aliases": [
+            [
+              "council:67000:13:001",
+              "辛晴晴 Langui Tamapima",
+              "辛晴晴（Langui Tamapima）",
+              "normalized_exact"
+            ],
+            [
+              "council:67000:13:002",
+              "施余興望 Tjakumay Tagaw",
+              "施余興望（Tjakumay Tagaw）",
+              "normalized_exact"
+            ]
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "彰化县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv",
+      "sha256": "9d55413aee26ea5295ad2f2bfa96f32729d4461120892224d0c5767cc9fb0bb0",
+      "rows_read": 208,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10007:10",
+          "towns": [
+            "二林镇",
+            "二水乡",
+            "伸港乡",
+            "北斗镇",
+            "员林市",
+            "和美镇",
+            "埔心乡",
+            "埔盐乡",
+            "埤头乡",
+            "大城乡",
+            "大村乡",
+            "彰化市",
+            "永靖乡",
+            "溪州乡",
+            "溪湖镇",
+            "田中镇",
+            "田尾乡",
+            "社头乡",
+            "福兴乡",
+            "秀水乡",
+            "竹塘乡",
+            "线西乡",
+            "芬园乡",
+            "花坛乡",
+            "芳苑乡",
+            "鹿港镇"
+          ],
+          "candidate_count": 8,
+          "added_rows": 208,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv",
+          "name_aliases": [
+            [
+              "council:10007:10:001",
+              "金凱傑 Ilia. Nangavulan",
+              "金凱傑\nIlia．\nNangavulan",
+              "normalized_exact"
+            ]
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "新竹县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv",
+      "sha256": "afa63a0bf5c4f7c113639c969baeb8189d2e8d26baf0c0b24db41ced35cd3d55",
+      "rows_read": 53,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10004:13",
+          "towns": [
+            "关西镇",
+            "尖石乡",
+            "新丰乡",
+            "新埔镇",
+            "横山乡",
+            "湖口乡",
+            "竹北市"
+          ],
+          "candidate_count": 5,
+          "added_rows": 35,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv",
+          "name_aliases": [
+            [
+              "council:10004:13:001",
+              "曾國大 Masaw･Moto",
+              "曾國大\nMasaw．Moto",
+              "normalized_exact"
+            ]
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "花莲县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+      "sha256": "2f79f0a58f9f5d25633dc0de36252e539911035823e456799fe276366d3a5842",
+      "rows_read": 52,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10015:06",
+          "towns": [
+            "万荣乡",
+            "丰滨乡",
+            "光复乡",
+            "凤林镇",
+            "寿丰乡"
+          ],
+          "candidate_count": 4,
+          "added_rows": 20,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+          "name_aliases": [
+            [
+              "council:10015:06:002",
+              "蔡依靜 Lamen‧Panay",
+              "蔡依靜\nLamenǸPanay",
+              "normalized_exact"
+            ]
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "苗栗县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv",
+      "sha256": "6abe247917a1044cd39f83a473dc355b66d1f421a42cc0d2ab2d12c8bd4617bd",
+      "rows_read": 36,
+      "error": null,
+      "accepted": [],
+      "rejected": [
+        {
+          "contest_id": "council:10005:08",
+          "reason": "name mismatch: {\"ballot\": \"1\", \"csv\": \"黃茹君 Haking Yuma’\", \"display\": \"黄茹君 Haking Yumaʼ\", \"official\": \"黃茹君\\nHaking Yumaʼ\"}"
+        }
+      ]
+    }
+  ],
+  "added": [
+    {
+      "contest_id": "council:10009:07",
+      "towns": [
+        "东势乡",
+        "二仑乡",
+        "仑背乡",
+        "元长乡",
+        "北港镇",
+        "口湖乡",
+        "古坑乡",
+        "台西乡",
+        "四湖乡",
+        "土库镇",
+        "大埤乡",
+        "斗六市",
+        "斗南镇",
+        "林内乡",
+        "水林乡",
+        "莿桐乡",
+        "虎尾镇",
+        "褒忠乡",
+        "西螺镇",
+        "麦寮乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 60,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+      "name_aliases": [
+        [
+          "council:10009:07:002",
+          "周志祥 Kacaw Kaco",
+          "周志祥\nKacaw．Kaco",
+          "normalized_exact"
+        ]
+      ]
+    },
+    {
+      "contest_id": "council:10014:14",
+      "towns": [
+        "台东市",
+        "太麻里乡",
+        "绿岛乡",
+        "金峰乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv",
+      "name_aliases": [
+        [
+          "council:10014:14:001",
+          "章正輝 Lemaljiz‧Kusaza",
+          "章正輝\nLemal jiz•Kusaza",
+          "normalized_exact"
+        ]
+      ]
+    },
+    {
+      "contest_id": "council:67000:13",
+      "towns": [
+        "七股区",
+        "下营区",
+        "东区",
+        "东山区",
+        "中西区",
+        "仁德区",
+        "佳里区",
+        "六甲区",
+        "关庙区",
+        "北区",
+        "北门区",
+        "南化区",
+        "南区",
+        "后壁区",
+        "善化区",
+        "大内区",
+        "学甲区",
+        "安南区",
+        "安定区",
+        "安平区",
+        "官田区",
+        "将军区",
+        "山上区",
+        "左镇区",
+        "归仁区",
+        "新化区",
+        "新市区",
+        "新营区",
+        "柳营区",
+        "楠西区",
+        "永康区",
+        "玉井区",
+        "白河区",
+        "盐水区",
+        "西港区",
+        "麻豆区",
+        "龙崎区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 74,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv",
+      "name_aliases": [
+        [
+          "council:67000:13:001",
+          "辛晴晴 Langui Tamapima",
+          "辛晴晴（Langui Tamapima）",
+          "normalized_exact"
+        ],
+        [
+          "council:67000:13:002",
+          "施余興望 Tjakumay Tagaw",
+          "施余興望（Tjakumay Tagaw）",
+          "normalized_exact"
+        ]
+      ]
+    },
+    {
+      "contest_id": "council:10007:10",
+      "towns": [
+        "二林镇",
+        "二水乡",
+        "伸港乡",
+        "北斗镇",
+        "员林市",
+        "和美镇",
+        "埔心乡",
+        "埔盐乡",
+        "埤头乡",
+        "大城乡",
+        "大村乡",
+        "彰化市",
+        "永靖乡",
+        "溪州乡",
+        "溪湖镇",
+        "田中镇",
+        "田尾乡",
+        "社头乡",
+        "福兴乡",
+        "秀水乡",
+        "竹塘乡",
+        "线西乡",
+        "芬园乡",
+        "花坛乡",
+        "芳苑乡",
+        "鹿港镇"
+      ],
+      "candidate_count": 8,
+      "added_rows": 208,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv",
+      "name_aliases": [
+        [
+          "council:10007:10:001",
+          "金凱傑 Ilia. Nangavulan",
+          "金凱傑\nIlia．\nNangavulan",
+          "normalized_exact"
+        ]
+      ]
+    },
+    {
+      "contest_id": "council:10004:13",
+      "towns": [
+        "关西镇",
+        "尖石乡",
+        "新丰乡",
+        "新埔镇",
+        "横山乡",
+        "湖口乡",
+        "竹北市"
+      ],
+      "candidate_count": 5,
+      "added_rows": 35,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv",
+      "name_aliases": [
+        [
+          "council:10004:13:001",
+          "曾國大 Masaw･Moto",
+          "曾國大\nMasaw．Moto",
+          "normalized_exact"
+        ]
+      ]
+    },
+    {
+      "contest_id": "council:10015:06",
+      "towns": [
+        "万荣乡",
+        "丰滨乡",
+        "光复乡",
+        "凤林镇",
+        "寿丰乡"
+      ],
+      "candidate_count": 4,
+      "added_rows": 20,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+      "name_aliases": [
+        [
+          "council:10015:06:002",
+          "蔡依靜 Lamen‧Panay",
+          "蔡依靜\nLamenǸPanay",
+          "normalized_exact"
+        ]
+      ]
+    }
+  ],
+  "missing_before": 7,
+  "missing_after": 1
+}
