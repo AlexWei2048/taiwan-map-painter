@@ -1,19 +1,19 @@
 # 数据完整性审计
 
-数据基准：`55c06bd55730c12de5871cac6d8e2a1842151ac4`。行数为任务记录数，非缺失候选人总数。
+数据基准：`ca5cd132c61f808f71577d8c154b573e55eb55ad`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1415
+- missing: 1414
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 850
-- ballots_cast: 349
-- invalid_votes: 349
+- ballots_cast: 348
+- invalid_votes: 348
 - council_town_returns: 139
 - gender: 135
 - registered_voters: 114
@@ -454,3 +454,8 @@
 ## 2026-11-29 金门及嘉义县议员概况增量核对
 
 - 7个选区补齐投票数、无效票。与既有选举人数、候选人有效票合计对账；官方原始统计表待复核。来源与细目见 sources/election-2026/results-staging/kinmen-chiayi-council-turnout-20261129.json。增量核对，非全量重扫。2026仍为 provisional。
+
+
+## 2026-11-29 东引乡长投票统计增量核对
+
+- 地方开票报道 https://matsu.idv.tw/topicdetail.php?f=1&t=347422 转录两位候选人票数443、438及无效票8；候选人票数与现存记录逐一一致。补录投票数889及无效票8，移除1条缺失任务。此为二手地方报道，尚待官方原件复核，不改变候选人票数或当选结果。2026仍为 provisional；非全量重扫。
