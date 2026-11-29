@@ -55,3 +55,20 @@ test('2026 partial official town electorates do not invent turnout',()=>{
  snapshot.townProfiles[0].ballots_cast=105;
  assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/乡镇部分统计/);
 });
+
+ test('reported Matsu electorates require four exact town profiles, provenance and county reconciliation',()=>{
+ const {snapshot,manifest,directory}=fixture();
+ const d=directory.districts[0];d.id='mayor:09007';d.county='连江县';d.name='连江县';
+ snapshot.contests[0].contest_id=d.id;snapshot.contests[0].county_name=d.county;snapshot.contests[0].district_name=d.name;snapshot.contests[0].registered_voters=150;
+ for(const c of directory.candidates.slice(0,2)){c.districtId=d.id;c.county=d.county;}
+ for(const c of snapshot.candidacies.slice(0,2))c.contest_id=d.id;
+ for(const r of snapshot.rows.slice(0,2))r.county=d.county;
+ const names=['南竿乡','北竿乡','莒光乡','东引乡'];
+ for(const town of names)snapshot.rows.push(...snapshot.rows.slice(0,2).map(r=>({...r,level:'town',town,votes:r.votes/4})));
+ snapshot.townProfiles=names.map((town,i)=>({office:'mayor',county:d.county,town,profile_status:'registered_and_valid_only',source_kind:'reported_election_commission_electorate_pending_original',registered_voters:[40,40,35,35][i],registered_voters_male:null,registered_voters_female:null,ballots_cast:null,valid_votes:25,invalid_votes:null,source_url:'https://www.matsu-news.gov.tw/news/article/246433'}));
+ assert.equal(Core.validateOfficial2026(snapshot,manifest,directory),snapshot);
+ snapshot.townProfiles[0].registered_voters++;
+ assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/全县对账/);
+ snapshot.townProfiles[0].registered_voters--;snapshot.townProfiles[0].source_url='https://example.com';
+ assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/乡镇部分统计/);
+ });

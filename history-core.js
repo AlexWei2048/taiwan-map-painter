@@ -323,7 +323,14 @@
    profiles.add(key);
    const values=[p.registered_voters,p.ballots_cast,p.valid_votes,p.invalid_votes];
    if(p.profile_status==='registered_and_valid_only'){
-    if(![p.registered_voters,p.valid_votes,p.registered_voters_male,p.registered_voters_female].every(v=>Number.isSafeInteger(v)&&v>=0)||p.valid_votes>p.registered_voters||p.registered_voters_male+p.registered_voters_female!==p.registered_voters||p.ballots_cast!==null||p.invalid_votes!==null||typeof p.source_url!=='string'||!['https://web.cec.gov.tw/','https://w3fs.tainan.gov.tw/'].some(prefix=>p.source_url.startsWith(prefix)))fail('乡镇部分统计未对账');
+    const reported=p.source_kind==='reported_election_commission_electorate_pending_original';
+    const nonnegative=v=>Number.isSafeInteger(v)&&v>=0;
+    const sourceOk=reported?d.id==='mayor:09007'&&p.source_url==='https://www.matsu-news.gov.tw/news/article/246433'&&p.registered_voters_male===null&&p.registered_voters_female===null:nonnegative(p.registered_voters_male)&&nonnegative(p.registered_voters_female)&&p.registered_voters_male+p.registered_voters_female===p.registered_voters&&typeof p.source_url==='string'&&['https://web.cec.gov.tw/','https://w3fs.tainan.gov.tw/'].some(prefix=>p.source_url.startsWith(prefix));
+    if(![p.registered_voters,p.valid_votes].every(nonnegative)||p.valid_votes>p.registered_voters||p.ballots_cast!==null||p.invalid_votes!==null||!sourceOk)fail('乡镇部分统计未对账');
+    if(reported){
+     const group=shard.townProfiles.filter(q=>q.county===p.county&&q.source_kind===p.source_kind);
+     if(group.length!==4||group.some(q=>!nonnegative(q.registered_voters))||group.reduce((a,q)=>a+q.registered_voters,0)!==contests.get(d.id).registered_voters||group.some(q=>!towns.get(d.candidateIds[0])?.has(q.town))||towns.get(d.candidateIds[0])?.size!==4)fail('转述选举人数未与全县对账');
+    }
    }else if(values.some(v=>!Number.isSafeInteger(v)||v<0)||p.ballots_cast>p.registered_voters||p.valid_votes+p.invalid_votes!==p.ballots_cast)fail('乡镇投票统计未对账');
    const votes=d.candidateIds.map(id=>towns.get(id)?.get(p.town));
    if(!votes.length||votes.some(v=>v===undefined)||votes.reduce((a,b)=>a+b,0)!==p.valid_votes)fail('乡镇有效票与候选人明细不一致');
