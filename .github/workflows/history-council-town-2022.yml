@@ -1,0 +1,33 @@
+name: Final 1998 council town scope and 2022 town archive verification
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/history-council-town-2022.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: history-council-town-backfill
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install opencc-python-reimplemented requests beautifulsoup4
+      - run: python scripts/backfill_history_council_town_taoyuan.py
+      - run: python scripts/validate_history_council_town_2022.py
+      - run: |
+          git diff --exit-code -- 'assets/history-local-*.json' assets/history-2022.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/history-council-town-1998.json
+          if test -f assets/history-council-town-2022.json; then git add assets/history-council-town-2022.json; fi
+          git add -f reports/history-council-town-taoyuan-1998-20261130.json reports/history-council-town-2022-audit-20261130.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Verify final 1998 single-town scope and normalize 2022 historical council town rows'
+          git push origin HEAD:main
