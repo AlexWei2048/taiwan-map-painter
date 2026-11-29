@@ -5904,15 +5904,39 @@
       ],
       "incumbent_sources": {
         "2": {
-          "value": true,
-          "source_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/097%E5%B9%B4%E7%AC%AC7%E5%B1%86/04%E8%A3%9C%E9%81%B8/%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC%E4%B8%89%E9%81%B8%E5%8D%80%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8.pdf",
-          "source_locator": "同一補選公報3號候選人經歷列桃園縣第12、13、15、16屆議員；公報文字可讀，截圖未取得。",
-          "election_date": "1994-01-29",
-          "method": "documented_previous_term_election_bulletin",
+          "value": null,
+          "method": "identity_conflict_withdrawn",
+          "source_url": "https://www.ly.gov.tw/EngPages/List.aspx?nodeid=1682",
+          "source_locator": "原引用2010年補選公報3號出生1954-01-05、經歷中壢地政事務所，與立法機構履歷黃仁杼相符；不可用於龍潭鄉1994年第9區2號黃仁杞。",
           "original_name": "黃仁杞",
           "ballot_number": 2,
           "votes": 10230,
-          "limitation": "任期履歷非投票日逐日任免資料。"
+          "prior_source": {
+            "value": true,
+            "source_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/097%E5%B9%B4%E7%AC%AC7%E5%B1%86/04%E8%A3%9C%E9%81%B8/%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC%E4%B8%89%E9%81%B8%E5%8D%80%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8.pdf",
+            "source_locator": "同一補選公報3號候選人經歷列桃園縣第12、13、15、16屆議員；公報文字可讀，截圖未取得。",
+            "election_date": "1994-01-29",
+            "method": "documented_previous_term_election_bulletin",
+            "original_name": "黃仁杞",
+            "ballot_number": 2,
+            "votes": 10230,
+            "limitation": "任期履歷非投票日逐日任免資料。"
+          },
+          "identity_crosscheck": [
+            {
+              "url": "https://votetw.com/data/candidate/林忠正",
+              "locator": "2002年龍潭鄉長3號黃仁杞出生1952年、國民黨、現任；不同於中壢1954年出生的黃仁杼。"
+            },
+            {
+              "url": "https://www.president.gov.tw/NEWS/7858",
+              "locator": "2003年官方新聞稱黃仁杞為龍潭鄉長。"
+            },
+            {
+              "url": "https://votetw.com/wiki/健行科技大學",
+              "locator": "校友表列龍潭黃仁杞為第13屆縣議員、第13、14屆鄉長，未列第12屆；二手履歷不保證完整，因此不直接改為非現任。"
+            }
+          ],
+          "limitation": "投票日任職尚無獨立原始證明；保持未知，不變更票數、政黨或當選狀態。"
         },
         "3": {
           "value": false,
