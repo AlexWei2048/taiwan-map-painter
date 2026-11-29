@@ -722,7 +722,7 @@
     "council:68000:14"
   ],
   "turnout_coverage": {
-    "registered_voters": 391,
+    "registered_voters": 411,
     "ballots_cast": 93,
     "valid_votes": 447,
     "invalid_votes": 93
@@ -1008,5 +1008,57 @@
         "method": "direct_official_table"
       }
     ]
-  }
+  },
+  "hsinchu_penghu_council_electorates": {
+    "path": "sources/election-2026/results-staging/hsinchu-penghu-council-electorates-20261129.json",
+    "added": 20,
+    "groups": [
+      {
+        "county": "新竹县",
+        "office": "council",
+        "total": 479090,
+        "added": 14,
+        "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+        "pendingOfficialTable": true
+      },
+      {
+        "county": "澎湖县",
+        "office": "council",
+        "total": 92166,
+        "added": 6,
+        "source": "https://penghudaily.blogspot.com/2026/11/blog-post_44.html",
+        "pendingOfficialTable": true
+      }
+    ],
+    "limitations": "新竹县取二手逐区转录、澎湖县取媒体转述县选委会，逐区范围及有效票校验、县级合计与中选会公告一致；尚待直接原始分区统计表确认。未补投票人数或无效票。南投县总数不一致未导入；新北市旧资料与中选会县级总数存在差异，单独记录待核查。"
+  },
+  "county_electorate_reconciliation_findings": [
+    {
+      "county": "南投县",
+      "office": "council",
+      "observed": 400026,
+      "official": 399972,
+      "difference": 54,
+      "action": "not_imported",
+      "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "candidateValues": [
+        109848,
+        93582,
+        39221,
+        56621,
+        78449,
+        1529,
+        8048,
+        12728
+      ]
+    },
+    {
+      "county": "新北市",
+      "office": "council",
+      "observed": 3427830,
+      "official": 3381196,
+      "action": "existing_data_flagged_for_reconciliation_no_overwrite",
+      "difference": 46634
+    }
+  ]
 }
