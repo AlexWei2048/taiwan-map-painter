@@ -1,0 +1,43 @@
+name: Verify central electorate backfill
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/2026-central-electorate-coverage.yml']
+permissions:
+  contents: write
+concurrency:
+  group: 2026-central-electorate-coverage
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m unittest discover -s tests -p test_2026_no_regression.py -v
+      - run: python scripts/backfill_2026_central_electorate_coverage.py
+      - run: |
+          node <<'NODE'
+          const fs=require('node:fs'),{webcrypto}=require('node:crypto');
+          const Core=require('./history-core.js');
+          const raw=fs.readFileSync('assets/election-2026.js','utf8').trim();
+          const directory=JSON.parse(raw.slice('window.ELECTION_2026_DATA='.length,-1));
+          const manifest=JSON.parse(fs.readFileSync('assets/history-2026-availability.json'));
+          Core.decodeOfficial2026(fs.readFileSync(manifest.file),manifest,directory,webcrypto).catch(e=>{console.error(e);process.exitCode=1});
+          NODE
+      - name: Commit verified changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/history-2026.json assets/history-2026-availability.json
+          git add -f reports/2026-electorate-gender-coverage-20261130.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Apply verified 2026 central electorate backfill'
+            git push origin HEAD:main
+          fi
