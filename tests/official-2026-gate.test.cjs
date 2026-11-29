@@ -72,3 +72,15 @@ test('2026 partial official town electorates do not invent turnout',()=>{
  snapshot.townProfiles[0].registered_voters--;snapshot.townProfiles[0].source_url='https://example.com';
  assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/乡镇部分统计/);
  });
+
+ test('Yilan station partial profiles accept only the documented complete station intervals',()=>{
+ const {snapshot,manifest,directory}=fixture();const d=directory.districts[0];d.id='mayor:10002';d.county='宜兰县';d.name='宜兰县';
+ snapshot.contests[0].contest_id=d.id;snapshot.contests[0].county_name=d.county;snapshot.contests[0].district_name=d.name;
+ for(const c of directory.candidates.slice(0,2)){c.districtId=d.id;c.county=d.county;}
+ for(const c of snapshot.candidacies.slice(0,2))c.contest_id=d.id;
+ for(const r of snapshot.rows.slice(0,2))r.county=d.county;
+ snapshot.rows.push(...snapshot.rows.slice(0,2).map(r=>({...r,level:'town',town:'壮围乡'})));
+ snapshot.townProfiles=[{office:'mayor',county:d.county,town:'壮围乡',profile_status:'registered_and_valid_only',source_kind:'official_station_electorate_partial_transcription',source_url:'https://web.cec.gov.tw/api/file/afd839fc-6d2f-492a-b69d-c88c20afbdf7.pdf',registered_voters:150,registered_voters_male:null,registered_voters_female:null,ballots_cast:null,invalid_votes:null,valid_votes:100,station_first:252,station_last:275,station_count:24}];
+ assert.equal(Core.validateOfficial2026(snapshot,manifest,directory),snapshot);
+ snapshot.townProfiles[0].station_count=23;assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/乡镇部分统计/);
+ });

@@ -20,13 +20,17 @@ def apply_district_electorates(snapshot,turnout,registered,ds,cec):
             raise ValueError("electorate source is not official")
         ids={r["district_id"] for r in g["records"]}
         expected={k for k,d in ds.items() if d["type"]==office and d["county"]==county}
-        if len(ids)!=len(g["records"]) or ids!=expected or ids&seen:
+        partial = g.get("source_kind") == "official_station_electorate_partial_transcription"
+        if partial and (g["code"]!="10002" or county!="宜兰县" or office!="township" or g["source_url"]!="https://web.cec.gov.tw/api/file/afd839fc-6d2f-492a-b69d-c88c20afbdf7.pdf" or g.get("station_range")!=[252,436] or ids!={f"township:10002:10002{i:03d}" for i in range(60,121,10)}): raise ValueError("unexpected partial district group")
+        if len(ids)!=len(g["records"]) or (not ids<=expected if partial else ids!=expected) or ids&seen:
             raise ValueError("incomplete or duplicate electorate group "+county+" "+office)
         idx={"council":4,"township":7}[office]
-        if sum(r["registered_voters"] for r in g["records"])!=g["total"] or registered[county][idx]!=g["total"]:
+        if partial and [s[0] for r in g["records"] for s in r["stations"]]!=list(range(252,437)): raise ValueError("partial station range mismatch")
+        if sum(r["registered_voters"] for r in g["records"])!=g["total"] or (not 0<g["total"]<registered[county][idx] if partial else registered[county][idx]!=g["total"]):
             raise ValueError("electorate group total mismatch "+county+" "+office)
         for r in g["records"]:
             did=r["district_id"]; n=r["registered_voters"]; d=contests[did]
+            if partial and (len(r["stations"])!=cec[did]["total"] or cec[did]["sent"]!=cec[did]["total"] or any(type(s[1]) is not int or s[1]<0 for s in r["stations"]) or sum(s[1] for s in r["stations"])!=n): raise ValueError("partial district station proof mismatch "+did)
             if type(n) is not int or n<sum(cec[did]["rows"].values()) or d["valid_votes"]!=sum(cec[did]["rows"].values()):
                 raise ValueError("electorate incompatible with votes "+did)
             if d.get("registered_voters") not in (None,n) or rows[did].get("registered_voters") not in (None,n):
@@ -37,6 +41,7 @@ def apply_district_electorates(snapshot,turnout,registered,ds,cec):
                 d["registered_voters"]=n; rows[did]["registered_voters"]=n
                 touched.append(did)
             d["registered_voters_source"]={"kind":g.get("source_kind",data["status"]),"url":g["source_url"],"sourceDate":g["source_date"],"sourceDateType":g.get("source_date_type"),"retrievedOn":data["retrieved_on"]}
+            if partial: d["registered_voters_source"].update({"stationCount":len(r["stations"]),"stationFirst":r["stations"][0][0],"stationLast":r["stations"][-1][0],"coverage":"partial_county"})
             seen.add(did)
         groups.append({"county":county,"office":office,"districts":len(ids),"total":g["total"],"source":g["source_url"]})
     derived=[]

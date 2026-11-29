@@ -325,7 +325,11 @@
    if(p.profile_status==='registered_and_valid_only'){
     const reported=p.source_kind==='reported_election_commission_electorate_pending_original';
     const nonnegative=v=>Number.isSafeInteger(v)&&v>=0;
-    const sourceOk=reported?d.id==='mayor:09007'&&p.source_url==='https://www.matsu-news.gov.tw/news/article/246433'&&p.registered_voters_male===null&&p.registered_voters_female===null:nonnegative(p.registered_voters_male)&&nonnegative(p.registered_voters_female)&&p.registered_voters_male+p.registered_voters_female===p.registered_voters&&typeof p.source_url==='string'&&['https://web.cec.gov.tw/','https://w3fs.tainan.gov.tw/'].some(prefix=>p.source_url.startsWith(prefix));
+    const stationPartial=p.source_kind==='official_station_electorate_partial_transcription';
+    const yilanRanges={'壮围乡':[252,275],'员山乡':[276,309],'冬山乡':[310,356],'五结乡':[357,395],'三星乡':[396,419],'大同乡':[420,429],'南澳乡':[430,436]};
+    const range=yilanRanges[p.town];
+    const stationOk=d.id==='mayor:10002'&&p.source_url==='https://web.cec.gov.tw/api/file/afd839fc-6d2f-492a-b69d-c88c20afbdf7.pdf'&&p.registered_voters_male===null&&p.registered_voters_female===null&&range&&p.station_first===range[0]&&p.station_last===range[1]&&p.station_count===range[1]-range[0]+1;
+    const sourceOk=stationPartial?stationOk:reported?d.id==='mayor:09007'&&p.source_url==='https://www.matsu-news.gov.tw/news/article/246433'&&p.registered_voters_male===null&&p.registered_voters_female===null:nonnegative(p.registered_voters_male)&&nonnegative(p.registered_voters_female)&&p.registered_voters_male+p.registered_voters_female===p.registered_voters&&typeof p.source_url==='string'&&['https://web.cec.gov.tw/','https://w3fs.tainan.gov.tw/'].some(prefix=>p.source_url.startsWith(prefix));
     if(![p.registered_voters,p.valid_votes].every(nonnegative)||p.valid_votes>p.registered_voters||p.ballots_cast!==null||p.invalid_votes!==null||!sourceOk)fail('乡镇部分统计未对账');
     if(reported){
      const group=shard.townProfiles.filter(q=>q.county===p.county&&q.source_kind===p.source_kind);
