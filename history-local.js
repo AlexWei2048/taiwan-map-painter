@@ -359,7 +359,54 @@
   if(matched.size!==215||seats!==910)throw Error('2022议员名额总数核验失败');
   return {...shard,contests};
  }
- const api={trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ // Council town archives are supplementary vote details, not extra election
+ // results. Keep them outside shard.rows so seats and turnout cannot be double counted.
+ const councilTownYears=new Set([1998,2002,2005,2006,2009,2010,2014,2018,2022]);
+ function validateCouncilTownArchive(shard,archive){
+  if(!councilTownYears.has(shard.year)||archive?.schemaVersion!==1||archive.year!==shard.year||!Array.isArray(archive.contests))throw Error('议员乡镇明细格式错误');
+  const contests=new Map(shard.contests.filter(c=>c.election_id===shard.year+'-council').map(c=>[c.contest_id,c]));
+  const members=new Map(),seen=new Set(),byContest={};
+  for(const c of shard.candidacies){
+   if(!contests.has(c.contest_id))continue;
+   const m=members.get(c.contest_id)||new Map();if(m.has(c.candidacy_id))throw Error('重复候选人');m.set(c.candidacy_id,c);members.set(c.contest_id,m);
+  }
+  const alias=e=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[e]||e);
+  for(const a of archive.contests){
+   const d=contests.get(a.contest_id),cs=members.get(a.contest_id);
+   if(!d||!cs?.size||seen.has(a.contest_id)||a.county!==d.county_name||alias(a.electorate)!==alias(d.electorate)||a.district!==d.district_name||!Array.isArray(a.rows)||!a.source_url)throw Error('议员乡镇明细选区不符：'+a.contest_id);
+   seen.add(a.contest_id);
+   const votes=new Map(),townsByCandidate=new Map(),keys=new Set(),rows=[];
+   for(const r of a.rows){
+    const c=cs.get(r.candidacy_id);
+    if(!c||String(c.ballot_number)!==String(r.ballot_number)||typeof r.town!=='string'||!r.town.trim()||!Number.isSafeInteger(r.votes)||r.votes<0)throw Error('议员乡镇明细候选人不符：'+a.contest_id);
+    const k=JSON.stringify([r.candidacy_id,r.town]);if(keys.has(k))throw Error('重复议员乡镇得票：'+k);keys.add(k);
+    votes.set(r.candidacy_id,(votes.get(r.candidacy_id)||0)+r.votes);
+    const towns=townsByCandidate.get(r.candidacy_id)||new Set();towns.add(r.town);townsByCandidate.set(r.candidacy_id,towns);
+    rows.push({...r,name:c.candidate_name,party:c.party_name,gender:c.gender,incumbent:c.incumbent_at_election,elected:c.elected_official});
+   }
+   const townSets=[...townsByCandidate.values()].map(t=>JSON.stringify([...t].sort()));
+   if(votes.size!==cs.size||new Set(townSets).size!==1||[...cs].some(([id,c])=>votes.get(id)!==c.votes)||[...votes.values()].reduce((n,v)=>n+v,0)!==d.valid_votes)throw Error('议员乡镇明细未能对账：'+a.contest_id);
+   byContest[a.contest_id]={...a,rows};
+  }
+  if(seen.size!==contests.size)throw Error('议员乡镇明细覆盖不足');
+  return byContest;
+ }
+ const councilTownCache=new Map();
+ async function loadCouncilTownArchive(shard,fetcher=root.fetch){
+  if(!councilTownYears.has(shard.year))return {};
+  // Cache by fetcher and exact shard identity to avoid mixing test fixtures,
+  // changed candidate rosters or the two constituent years of an election cycle.
+  let cache=councilTownCache.get(fetcher);
+  if(!cache){cache=new WeakMap();councilTownCache.set(fetcher,cache)}
+  if(cache.has(shard))return cache.get(shard);
+  const request=(async()=>{
+   const response=await fetcher('assets/history-council-town-'+shard.year+'.json?v=20261130-1');
+   if(!response.ok)throw Error('议员乡镇明细 HTTP '+response.status);
+   return validateCouncilTownArchive(shard,await response.json());
+  })().catch(e=>{cache.delete(shard);throw e});
+  cache.set(shard,request);return request;
+ }
+ const api={validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
