@@ -155,6 +155,7 @@ def main():
     snapshot["provenance"]["registeredVoterSource"]={"url":registered_source["source_url"],"sourceDate":registered_source["announcement_date"],"kind":"official_pre_election_registered_voters","districtCount":len(registered_rows)}
     if report["issues"]: raise ValueError(json.dumps(report["issues"],ensure_ascii=False))
     secondary=apply_mayor_turnout(snapshot,turnout,registered_by_id,old,cec)
+    # Reconcile exact Taiwan Votes ballots_cast against the existing CEC baseline.
     report["secondary_mayor_turnout_districts"]=secondary
     report["turnout_coverage"]={k:sum(d.get(k) is not None for d in snapshot["contests"]) for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")}
     report["mayor_complete_turnout_count"]=sum(all(d.get(k) is not None for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")) for d in snapshot["contests"] if d["election_id"]=="2026-mayor")

@@ -31,7 +31,7 @@ def apply_mayor_turnout(snapshot, turnout, official_registered, archived_distric
         if r["total_stations"] is not None and (r["reported_stations"]!=r["total_stations"] or r["total_stations"]!=old["total"] or r["total_stations"]!=live["total"]):
             raise ValueError("station count mismatch "+did)
         url=urlsplit(r["source_url"])
-        if url.scheme!="https" or url.hostname!="www.opendata.vip" or not url.path.startswith("/tool/election2026"):
+        if url.scheme!="https" or not ((url.hostname=="www.opendata.vip" and url.path.startswith("/tool/election2026")) or url.hostname in ("taiwanvotes.tw","www.taiwanvotes.tw")):
             raise ValueError("unexpected secondary source "+did)
         if any(d.get(k) is not None and d[k]!=r[k] for k in FIELDS):
             raise ValueError("would replace previously sourced turnout "+did)
@@ -40,7 +40,7 @@ def apply_mayor_turnout(snapshot, turnout, official_registered, archived_distric
         for k in FIELDS:
             d[k]=r[k]
             rows[did][k]=r[k]
-        d["turnout_source"]={"kind":"secondary_cec_republication_cross_checked","url":r["source_url"],"retrievedOn":r["retrieved_on"],"verifiedAgainst":["official_registered_voters","war_room_complete_valid_votes"],"pendingOfficialTable":True}
+        d["turnout_source"]={"kind":"secondary_cec_republication_cross_checked","url":r["source_url"],"retrievedOn":r["retrieved_on"],"verifiedAgainst":["official_registered_voters","war_room_complete_valid_votes"],"pendingOfficialTable":True,"invalidVotesMethod":r.get("invalid_votes_method","published_count")}
         rows[did]["source_url"]=r["source_url"]
         rows[did]["source_date"]=r["retrieved_on"]
         applied.append(did)

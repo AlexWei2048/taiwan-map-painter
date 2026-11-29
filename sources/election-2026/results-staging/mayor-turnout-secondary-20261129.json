@@ -3,7 +3,7 @@
   "year": 2026,
   "office": "mayor",
   "status": "secondary_cec_republication_cross_checked",
-  "limitations": "公开转录的中选会计票资料；选举人数与11月24日公告逐县核对，有效票与战情室完整开票归档逐县核对；投票人数和无效票仍待中选会原始统计表独立确认。不得用于替换已经核实的官方统计。台中市未在所取网页片段中直接显示该县市投开票所回报数，因此仅凭选举人数、有效票双重一致及战情室完整回报核验。",
+  "limitations": "公开转录的中选会计票资料；选举人数与11月24日公告逐县核对，有效票与战情室完整开票归档逐县核对；投票人数和无效票仍待中选会原始统计表独立确认。不得用于替换已经核实的官方统计。台中市未在所取网页片段中直接显示该县市投开票所回报数，因此仅凭选举人数、有效票双重一致及战情室完整回报核验。 本輪新增 Taiwan Votes 五縣之投票數，無效票由已核對有效票相減；未直接取得原始投票統計表。",
   "records": [
     {
       "district_id": "mayor:63000",
@@ -184,6 +184,76 @@
       "total_stations": 236,
       "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%87%BA%E6%9D%B1%E7%B8%A3",
       "retrieved_on": "2026-11-29"
+    },
+    {
+      "district_id": "mayor:10007",
+      "county": "彰化縣",
+      "registered_voters": 1013875,
+      "ballots_cast": 668039,
+      "valid_votes": 650833,
+      "invalid_votes": 17206,
+      "reported_stations": null,
+      "total_stations": null,
+      "source_url": "https://taiwanvotes.tw/upcoming/?county=%E5%BD%B0%E5%8C%96%E7%B8%A3",
+      "retrieved_on": "2026-11-29",
+      "invalid_votes_method": "ballots_cast_minus_verified_valid_votes",
+      "source_note": "Taiwan Votes 中選會資料轉錄；投票數和選舉人數明列，無效票為投票數減已核對有效票。"
+    },
+    {
+      "district_id": "mayor:10008",
+      "county": "南投縣",
+      "registered_voters": 400204,
+      "ballots_cast": 276683,
+      "valid_votes": 271863,
+      "invalid_votes": 4820,
+      "reported_stations": null,
+      "total_stations": null,
+      "source_url": "https://taiwanvotes.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/",
+      "retrieved_on": "2026-11-29",
+      "invalid_votes_method": "ballots_cast_minus_verified_valid_votes",
+      "source_note": "Taiwan Votes 中選會資料轉錄；投票數和選舉人數明列，無效票為投票數減已核對有效票。"
+    },
+    {
+      "district_id": "mayor:10009",
+      "county": "雲林縣",
+      "registered_voters": 551747,
+      "ballots_cast": 371358,
+      "valid_votes": 362473,
+      "invalid_votes": 8885,
+      "reported_stations": null,
+      "total_stations": null,
+      "source_url": "https://www.taiwanvotes.tw/%E9%9B%B2%E6%9E%97%E7%B8%A3/",
+      "retrieved_on": "2026-11-29",
+      "invalid_votes_method": "ballots_cast_minus_verified_valid_votes",
+      "source_note": "Taiwan Votes 中選會資料轉錄；投票數和選舉人數明列，無效票為投票數減已核對有效票。"
+    },
+    {
+      "district_id": "mayor:10010",
+      "county": "嘉義縣",
+      "registered_voters": 413028,
+      "ballots_cast": 274977,
+      "valid_votes": 266783,
+      "invalid_votes": 8194,
+      "reported_stations": null,
+      "total_stations": null,
+      "source_url": "https://taiwanvotes.tw/upcoming/?county=%E5%98%89%E7%BE%A9%E7%B8%A3",
+      "retrieved_on": "2026-11-29",
+      "invalid_votes_method": "ballots_cast_minus_verified_valid_votes",
+      "source_note": "Taiwan Votes 中選會資料轉錄；投票數和選舉人數明列，無效票為投票數減已核對有效票。"
+    },
+    {
+      "district_id": "mayor:10015",
+      "county": "花蓮縣",
+      "registered_voters": 264472,
+      "ballots_cast": 169944,
+      "valid_votes": 167302,
+      "invalid_votes": 2642,
+      "reported_stations": null,
+      "total_stations": null,
+      "source_url": "https://taiwanvotes.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/",
+      "retrieved_on": "2026-11-29",
+      "invalid_votes_method": "ballots_cast_minus_verified_valid_votes",
+      "source_note": "Taiwan Votes 中選會資料轉錄；投票數和選舉人數明列，無效票為投票數減已核對有效票。"
     }
   ]
 }
