@@ -1,0 +1,1090 @@
+{
+  "county": "高雄市",
+  "office": "mayor",
+  "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+  "announcement_url": "https://web.cec.gov.tw/khec/article/66207",
+  "source_date": "2026-11-24",
+  "form_date": "2026-11-15",
+  "retrieved_on": "2026-11-29",
+  "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+  "base_commit": "2c669b40b15c666b059764d8612f9c577ed2bb36",
+  "limitations": "官方分区选举人数确定表第1页截图缓存失败，使用PDF文本；逐区男女合计、全市男女合计、现有官方市长统计及五名候选人逐区票数核对。两位小数投票率来自公开转载；仅在保守闭区间与全市合计约束下唯一确定时记录投票人数和无效票，仍待直接官方分区投票统计原表确认。",
+  "county_totals": {
+    "registered_voters": 2307917,
+    "male": 1115682,
+    "female": 1192235,
+    "valid_votes": 1464871,
+    "ballots_cast": 1484602,
+    "invalid_votes": 19731
+  },
+  "county_ballot_interval": [
+    1484525,
+    1484725
+  ],
+  "reported_stations": 2089,
+  "total_stations": 2089,
+  "rows": [
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "盐埕区",
+      "registered_voters": 19456,
+      "valid_votes": 12840,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 9508,
+      "registered_voters_female": 9948,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6693,
+      "ballot_interval": [
+        13021,
+        13022
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "鼓山区",
+      "registered_voters": 114654,
+      "valid_votes": 71434,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 53270,
+      "registered_voters_female": 61384,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6299,
+      "ballot_interval": [
+        72215,
+        72226
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "左营区",
+      "registered_voters": 164907,
+      "valid_votes": 102008,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 76490,
+      "registered_voters_female": 88417,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6246,
+      "ballot_interval": [
+        102993,
+        103009
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "楠梓区",
+      "registered_voters": 160313,
+      "valid_votes": 99711,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 76710,
+      "registered_voters_female": 83603,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6291,
+      "ballot_interval": [
+        100845,
+        100860
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "三民区",
+      "registered_voters": 278880,
+      "valid_votes": 175598,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 130738,
+      "registered_voters_female": 148142,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6367,
+      "ballot_interval": [
+        177549,
+        177576
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "新兴区",
+      "registered_voters": 42540,
+      "valid_votes": 26693,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 19784,
+      "registered_voters_female": 22756,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6354,
+      "ballot_interval": [
+        27028,
+        27032
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "前金区",
+      "registered_voters": 24726,
+      "valid_votes": 14989,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 11382,
+      "registered_voters_female": 13344,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6142,
+      "ballot_interval": [
+        15186,
+        15187
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "苓雅区",
+      "registered_voters": 137573,
+      "valid_votes": 86812,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 63982,
+      "registered_voters_female": 73591,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6379,
+      "ballot_interval": [
+        87751,
+        87764
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "前镇区",
+      "registered_voters": 152432,
+      "valid_votes": 97407,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 73193,
+      "registered_voters_female": 79239,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6471,
+      "ballot_interval": [
+        98632,
+        98646
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "旗津区",
+      "registered_voters": 21785,
+      "valid_votes": 12822,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 11102,
+      "registered_voters_female": 10683,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 5985,
+      "ballot_interval": [
+        13038,
+        13039
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "小港区",
+      "registered_voters": 129609,
+      "valid_votes": 81303,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 62959,
+      "registered_voters_female": 66650,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6359,
+      "ballot_interval": [
+        82412,
+        82424
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "凤山区",
+      "registered_voters": 296024,
+      "valid_votes": 185705,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 141401,
+      "registered_voters_female": 154623,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6349,
+      "ballot_interval": [
+        187931,
+        187960
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "林园区",
+      "registered_voters": 57256,
+      "valid_votes": 36237,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 28362,
+      "registered_voters_female": 28894,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6460,
+      "ballot_interval": [
+        36985,
+        36990
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "大寮区",
+      "registered_voters": 96857,
+      "valid_votes": 61151,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 48652,
+      "registered_voters_female": 48205,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6415,
+      "ballot_interval": [
+        62129,
+        62138
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "大树区",
+      "registered_voters": 35003,
+      "valid_votes": 22540,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 17723,
+      "registered_voters_female": 17280,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6550,
+      "ballot_interval": [
+        22926,
+        22928
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "大社区",
+      "registered_voters": 29554,
+      "valid_votes": 19054,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 14860,
+      "registered_voters_female": 14694,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6544,
+      "ballot_interval": [
+        19339,
+        19341
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "仁武区",
+      "registered_voters": 85155,
+      "valid_votes": 53431,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 42278,
+      "registered_voters_female": 42877,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6353,
+      "ballot_interval": [
+        54095,
+        54103
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "鸟松区",
+      "registered_voters": 38458,
+      "valid_votes": 24015,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 19112,
+      "registered_voters_female": 19346,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6311,
+      "ballot_interval": [
+        24269,
+        24272
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "冈山区",
+      "registered_voters": 79071,
+      "valid_votes": 52708,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 38381,
+      "registered_voters_female": 40690,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6764,
+      "ballot_interval": [
+        53480,
+        53487
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "桥头区",
+      "registered_voters": 37554,
+      "valid_votes": 25288,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 18603,
+      "registered_voters_female": 18951,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6847,
+      "ballot_interval": [
+        25712,
+        25715
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "燕巢区",
+      "registered_voters": 24918,
+      "valid_votes": 16433,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 12976,
+      "registered_voters_female": 11942,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6717,
+      "ballot_interval": [
+        16737,
+        16738
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "田寮区",
+      "registered_voters": 5606,
+      "valid_votes": 3814,
+      "ballots_cast": 3900,
+      "invalid_votes": 86,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 3129,
+      "registered_voters_female": 2477,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 6957,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        3900,
+        3900
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "阿莲区",
+      "registered_voters": 22920,
+      "valid_votes": 14385,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 11414,
+      "registered_voters_female": 11506,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6389,
+      "ballot_interval": [
+        14643,
+        14644
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "路竹区",
+      "registered_voters": 40826,
+      "valid_votes": 27213,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 20514,
+      "registered_voters_female": 20312,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6796,
+      "ballot_interval": [
+        27744,
+        27747
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "湖内区",
+      "registered_voters": 25427,
+      "valid_votes": 16340,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 12887,
+      "registered_voters_female": 12540,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6554,
+      "ballot_interval": [
+        16664,
+        16666
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "茄萣区",
+      "registered_voters": 24940,
+      "valid_votes": 15737,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 12632,
+      "registered_voters_female": 12308,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6439,
+      "ballot_interval": [
+        16058,
+        16060
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "永安区",
+      "registered_voters": 11728,
+      "valid_votes": 7930,
+      "ballots_cast": 8075,
+      "invalid_votes": 145,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 5750,
+      "registered_voters_female": 5978,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 6885,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        8075,
+        8075
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "弥陀区",
+      "registered_voters": 15400,
+      "valid_votes": 11335,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 7820,
+      "registered_voters_female": 7580,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 7519,
+      "ballot_interval": [
+        11579,
+        11580
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "梓官区",
+      "registered_voters": 30301,
+      "valid_votes": 20902,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 15410,
+      "registered_voters_female": 14891,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 7021,
+      "ballot_interval": [
+        21273,
+        21275
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "旗山区",
+      "registered_voters": 28984,
+      "valid_votes": 18941,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 14804,
+      "registered_voters_female": 14180,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6640,
+      "ballot_interval": [
+        19244,
+        19246
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "美浓区",
+      "registered_voters": 32233,
+      "valid_votes": 21056,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "profile_status": "registered_and_valid_only",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 16947,
+      "registered_voters_female": 15286,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "reported_turnout_hundredths_percent": 6626,
+      "ballot_interval": [
+        21356,
+        21359
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "六龟区",
+      "registered_voters": 9976,
+      "valid_votes": 6127,
+      "ballots_cast": 6295,
+      "invalid_votes": 168,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 5388,
+      "registered_voters_female": 4588,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 6310,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        6295,
+        6295
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "甲仙区",
+      "registered_voters": 4719,
+      "valid_votes": 2858,
+      "ballots_cast": 2921,
+      "invalid_votes": 63,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 2484,
+      "registered_voters_female": 2235,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 6190,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        2921,
+        2921
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "杉林区",
+      "registered_voters": 9420,
+      "valid_votes": 5943,
+      "ballots_cast": 6073,
+      "invalid_votes": 130,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 5156,
+      "registered_voters_female": 4264,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 6447,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        6073,
+        6073
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "内门区",
+      "registered_voters": 11360,
+      "valid_votes": 8142,
+      "ballots_cast": 8337,
+      "invalid_votes": 195,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 6135,
+      "registered_voters_female": 5225,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 7339,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        8337,
+        8337
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "茂林区",
+      "registered_voters": 1583,
+      "valid_votes": 1380,
+      "ballots_cast": 1413,
+      "invalid_votes": 33,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 768,
+      "registered_voters_female": 815,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 8926,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        1413,
+        1413
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "桃源区",
+      "registered_voters": 3382,
+      "valid_votes": 2671,
+      "ballots_cast": 2731,
+      "invalid_votes": 60,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 1755,
+      "registered_voters_female": 1627,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 8075,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        2731,
+        2731
+      ]
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "town": "那玛夏区",
+      "registered_voters": 2387,
+      "valid_votes": 1918,
+      "ballots_cast": 1946,
+      "invalid_votes": 28,
+      "profile_status": "secondary_rounded_rate_unique_integer_pending_official_table",
+      "source_url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+      "source_date": "2026-11-24",
+      "retrieved_on": "2026-11-29",
+      "registered_voters_male": 1223,
+      "registered_voters_female": 1164,
+      "registered_voters_source": {
+        "kind": "official_pre_election_electorate_announcement",
+        "url": "https://web.cec.gov.tw/api/file/bb59dc6a-b693-4286-a39b-17eb702353fb.pdf",
+        "sourceDate": "2026-11-24",
+        "retrievedOn": "2026-11-29",
+        "page": 1
+      },
+      "pending_official_table": true,
+      "turnout_source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E9%AB%98%E9%9B%84%E5%B8%82",
+      "turnout_source_date": "2026-11-29",
+      "reported_turnout_hundredths_percent": 8152,
+      "turnout_method": "unique_integer_with_conservative_rounding_bounds_and_county_total",
+      "ballot_interval": [
+        1946,
+        1946
+      ]
+    }
+  ]
+}
