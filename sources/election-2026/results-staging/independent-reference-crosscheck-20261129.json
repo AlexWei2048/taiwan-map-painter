@@ -1,0 +1,2385 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "status": "verified_crosscheck_not_release_patch",
+  "baselineCommit": "8b2dea10b58562cabf899842dc70041573a55f11",
+  "baselinePath": "assets/results-2026-provisional.csv",
+  "mirror": {
+    "repository": "chichawang/2026_taiwan_vote_result",
+    "commit": "e4c5871f0630733832be193281285e5e57520d09",
+    "path": "docs/data/results/summary.js",
+    "metadata": {
+      "fetchedAt": "2026-11-29 01:14:16",
+      "cecUpdated": "最終計票結果 (100%)",
+      "dataHash": "cc5ba3fe1569d691",
+      "source": "https://vote.cec.gov.tw/2026-local/zh-TW/indexM.html",
+      "counts": {
+        "TV": 88
+      },
+      "errors": 0
+    }
+  },
+  "summary": {
+    "districts": 447,
+    "candidates": 2049,
+    "matchedVotes": 2049,
+    "voteMismatches": 0,
+    "completedDistricts": 447,
+    "electedMismatches": 1,
+    "unresolvedElectedMismatches": 0,
+    "nameVariants": 14,
+    "blankZeroVoteMirrorRows": 1,
+    "totalCandidateVotes": 28181094
+  },
+  "method": "Join by office, CEC district code and ballot number; require unique IDs, complete stations, equal named candidate counts and votes; exclude only extra unnamed zero-vote unelected mirror records. Names checked after NFKC and space/dot normalization. Mirror is a CEC republication, not independent official counting.",
+  "districts": [
+    {
+      "id": "mayor:63000",
+      "candidates": 6,
+      "validVotes": 1454408
+    },
+    {
+      "id": "mayor:65000",
+      "candidates": 3,
+      "validVotes": 2188018
+    },
+    {
+      "id": "mayor:68000",
+      "candidates": 2,
+      "validVotes": 1162951
+    },
+    {
+      "id": "mayor:66000",
+      "candidates": 3,
+      "validVotes": 1531654
+    },
+    {
+      "id": "mayor:67000",
+      "candidates": 4,
+      "validVotes": 993441
+    },
+    {
+      "id": "mayor:64000",
+      "candidates": 5,
+      "validVotes": 1464871
+    },
+    {
+      "id": "mayor:10017",
+      "candidates": 3,
+      "validVotes": 194905
+    },
+    {
+      "id": "mayor:10018",
+      "candidates": 3,
+      "validVotes": 224842
+    },
+    {
+      "id": "mayor:10004",
+      "candidates": 3,
+      "validVotes": 304057
+    },
+    {
+      "id": "mayor:10005",
+      "candidates": 2,
+      "validVotes": 284378
+    },
+    {
+      "id": "mayor:10007",
+      "candidates": 4,
+      "validVotes": 650833
+    },
+    {
+      "id": "mayor:10008",
+      "candidates": 2,
+      "validVotes": 271863
+    },
+    {
+      "id": "mayor:10009",
+      "candidates": 4,
+      "validVotes": 362473
+    },
+    {
+      "id": "mayor:10020",
+      "candidates": 5,
+      "validVotes": 131034
+    },
+    {
+      "id": "mayor:10010",
+      "candidates": 2,
+      "validVotes": 266783
+    },
+    {
+      "id": "mayor:10013",
+      "candidates": 2,
+      "validVotes": 440972
+    },
+    {
+      "id": "mayor:10016",
+      "candidates": 6,
+      "validVotes": 51688
+    },
+    {
+      "id": "mayor:10002",
+      "candidates": 5,
+      "validVotes": 245288
+    },
+    {
+      "id": "mayor:10015",
+      "candidates": 4,
+      "validVotes": 167302
+    },
+    {
+      "id": "mayor:10014",
+      "candidates": 4,
+      "validVotes": 112213
+    },
+    {
+      "id": "mayor:09020",
+      "candidates": 7,
+      "validVotes": 45277
+    },
+    {
+      "id": "mayor:09007",
+      "candidates": 2,
+      "validVotes": 7705
+    },
+    {
+      "id": "council:63000:01",
+      "candidates": 20,
+      "validVotes": 293650
+    },
+    {
+      "id": "council:63000:02",
+      "candidates": 13,
+      "validVotes": 224476
+    },
+    {
+      "id": "council:63000:03",
+      "candidates": 13,
+      "validVotes": 228782
+    },
+    {
+      "id": "council:63000:04",
+      "candidates": 14,
+      "validVotes": 193188
+    },
+    {
+      "id": "council:63000:05",
+      "candidates": 14,
+      "validVotes": 181074
+    },
+    {
+      "id": "council:63000:06",
+      "candidates": 18,
+      "validVotes": 307395
+    },
+    {
+      "id": "council:63000:07",
+      "candidates": 2,
+      "validVotes": 4945
+    },
+    {
+      "id": "council:63000:08",
+      "candidates": 3,
+      "validVotes": 3755
+    },
+    {
+      "id": "council:65000:01",
+      "candidates": 5,
+      "validVotes": 148488
+    },
+    {
+      "id": "council:65000:02",
+      "candidates": 7,
+      "validVotes": 154460
+    },
+    {
+      "id": "council:65000:03",
+      "candidates": 12,
+      "validVotes": 219403
+    },
+    {
+      "id": "council:65000:04",
+      "candidates": 17,
+      "validVotes": 308797
+    },
+    {
+      "id": "council:65000:05",
+      "candidates": 12,
+      "validVotes": 296663
+    },
+    {
+      "id": "council:65000:06",
+      "candidates": 9,
+      "validVotes": 226522
+    },
+    {
+      "id": "council:65000:07",
+      "candidates": 5,
+      "validVotes": 115016
+    },
+    {
+      "id": "council:65000:08",
+      "candidates": 12,
+      "validVotes": 319361
+    },
+    {
+      "id": "council:65000:09",
+      "candidates": 9,
+      "validVotes": 191459
+    },
+    {
+      "id": "council:65000:10",
+      "candidates": 1,
+      "validVotes": 26162
+    },
+    {
+      "id": "council:65000:11",
+      "candidates": 9,
+      "validVotes": 134055
+    },
+    {
+      "id": "council:65000:12",
+      "candidates": 7,
+      "validVotes": 14975
+    },
+    {
+      "id": "council:65000:13",
+      "candidates": 6,
+      "validVotes": 7977
+    },
+    {
+      "id": "council:68000:01",
+      "candidates": 19,
+      "validVotes": 231880
+    },
+    {
+      "id": "council:68000:02",
+      "candidates": 9,
+      "validVotes": 88204
+    },
+    {
+      "id": "council:68000:03",
+      "candidates": 8,
+      "validVotes": 101463
+    },
+    {
+      "id": "council:68000:04",
+      "candidates": 6,
+      "validVotes": 82458
+    },
+    {
+      "id": "council:68000:05",
+      "candidates": 3,
+      "validVotes": 41218
+    },
+    {
+      "id": "council:68000:06",
+      "candidates": 5,
+      "validVotes": 46840
+    },
+    {
+      "id": "council:68000:07",
+      "candidates": 17,
+      "validVotes": 209813
+    },
+    {
+      "id": "council:68000:08",
+      "candidates": 10,
+      "validVotes": 108883
+    },
+    {
+      "id": "council:68000:09",
+      "candidates": 7,
+      "validVotes": 86715
+    },
+    {
+      "id": "council:68000:10",
+      "candidates": 5,
+      "validVotes": 60287
+    },
+    {
+      "id": "council:68000:11",
+      "candidates": 2,
+      "validVotes": 27095
+    },
+    {
+      "id": "council:68000:12",
+      "candidates": 3,
+      "validVotes": 37278
+    },
+    {
+      "id": "council:68000:13",
+      "candidates": 6,
+      "validVotes": 15298
+    },
+    {
+      "id": "council:68000:14",
+      "candidates": 8,
+      "validVotes": 14657
+    },
+    {
+      "id": "council:66000:01",
+      "candidates": 4,
+      "validVotes": 66276
+    },
+    {
+      "id": "council:66000:02",
+      "candidates": 7,
+      "validVotes": 133745
+    },
+    {
+      "id": "council:66000:03",
+      "candidates": 5,
+      "validVotes": 112139
+    },
+    {
+      "id": "council:66000:04",
+      "candidates": 9,
+      "validVotes": 116834
+    },
+    {
+      "id": "council:66000:05",
+      "candidates": 10,
+      "validVotes": 139933
+    },
+    {
+      "id": "council:66000:06",
+      "candidates": 6,
+      "validVotes": 119689
+    },
+    {
+      "id": "council:66000:07",
+      "candidates": 5,
+      "validVotes": 95596
+    },
+    {
+      "id": "council:66000:08",
+      "candidates": 13,
+      "validVotes": 162779
+    },
+    {
+      "id": "council:66000:09",
+      "candidates": 4,
+      "validVotes": 74206
+    },
+    {
+      "id": "council:66000:10",
+      "candidates": 4,
+      "validVotes": 66179
+    },
+    {
+      "id": "council:66000:11",
+      "candidates": 8,
+      "validVotes": 110842
+    },
+    {
+      "id": "council:66000:12",
+      "candidates": 7,
+      "validVotes": 102845
+    },
+    {
+      "id": "council:66000:13",
+      "candidates": 9,
+      "validVotes": 146586
+    },
+    {
+      "id": "council:66000:14",
+      "candidates": 2,
+      "validVotes": 50015
+    },
+    {
+      "id": "council:66000:15",
+      "candidates": 2,
+      "validVotes": 5630
+    },
+    {
+      "id": "council:66000:16",
+      "candidates": 2,
+      "validVotes": 4645
+    },
+    {
+      "id": "council:66000:17",
+      "candidates": 4,
+      "validVotes": 4894
+    },
+    {
+      "id": "council:67000:01",
+      "candidates": 8,
+      "validVotes": 98857
+    },
+    {
+      "id": "council:67000:02",
+      "candidates": 6,
+      "validVotes": 84235
+    },
+    {
+      "id": "council:67000:03",
+      "candidates": 4,
+      "validVotes": 62730
+    },
+    {
+      "id": "council:67000:04",
+      "candidates": 2,
+      "validVotes": 19102
+    },
+    {
+      "id": "council:67000:05",
+      "candidates": 7,
+      "validVotes": 91344
+    },
+    {
+      "id": "council:67000:06",
+      "candidates": 9,
+      "validVotes": 107737
+    },
+    {
+      "id": "council:67000:07",
+      "candidates": 11,
+      "validVotes": 120706
+    },
+    {
+      "id": "council:67000:08",
+      "candidates": 11,
+      "validVotes": 102912
+    },
+    {
+      "id": "council:67000:09",
+      "candidates": 9,
+      "validVotes": 102708
+    },
+    {
+      "id": "council:67000:10",
+      "candidates": 7,
+      "validVotes": 92073
+    },
+    {
+      "id": "council:67000:11",
+      "candidates": 9,
+      "validVotes": 100782
+    },
+    {
+      "id": "council:67000:12",
+      "candidates": 2,
+      "validVotes": 1898
+    },
+    {
+      "id": "council:67000:13",
+      "candidates": 2,
+      "validVotes": 2192
+    },
+    {
+      "id": "council:64000:01",
+      "candidates": 5,
+      "validVotes": 62581
+    },
+    {
+      "id": "council:64000:02",
+      "candidates": 5,
+      "validVotes": 76885
+    },
+    {
+      "id": "council:64000:03",
+      "candidates": 8,
+      "validVotes": 133871
+    },
+    {
+      "id": "council:64000:04",
+      "candidates": 12,
+      "validVotes": 198043
+    },
+    {
+      "id": "council:64000:05",
+      "candidates": 7,
+      "validVotes": 117001
+    },
+    {
+      "id": "council:64000:06",
+      "candidates": 4,
+      "validVotes": 94449
+    },
+    {
+      "id": "council:64000:07",
+      "candidates": 12,
+      "validVotes": 173523
+    },
+    {
+      "id": "council:64000:08",
+      "candidates": 9,
+      "validVotes": 127169
+    },
+    {
+      "id": "council:64000:09",
+      "candidates": 10,
+      "validVotes": 183259
+    },
+    {
+      "id": "council:64000:10",
+      "candidates": 13,
+      "validVotes": 175128
+    },
+    {
+      "id": "council:64000:11",
+      "candidates": 6,
+      "validVotes": 96092
+    },
+    {
+      "id": "council:64000:12",
+      "candidates": 3,
+      "validVotes": 5916
+    },
+    {
+      "id": "council:64000:13",
+      "candidates": 2,
+      "validVotes": 3848
+    },
+    {
+      "id": "council:64000:14",
+      "candidates": 3,
+      "validVotes": 3484
+    },
+    {
+      "id": "council:64000:15",
+      "candidates": 2,
+      "validVotes": 4350
+    },
+    {
+      "id": "council:10017:01",
+      "candidates": 8,
+      "validVotes": 25446
+    },
+    {
+      "id": "council:10017:02",
+      "candidates": 9,
+      "validVotes": 28650
+    },
+    {
+      "id": "council:10017:03",
+      "candidates": 4,
+      "validVotes": 20530
+    },
+    {
+      "id": "council:10017:04",
+      "candidates": 9,
+      "validVotes": 24951
+    },
+    {
+      "id": "council:10017:05",
+      "candidates": 12,
+      "validVotes": 42283
+    },
+    {
+      "id": "council:10017:06",
+      "candidates": 5,
+      "validVotes": 20141
+    },
+    {
+      "id": "council:10017:07",
+      "candidates": 6,
+      "validVotes": 26983
+    },
+    {
+      "id": "council:10017:08",
+      "candidates": 2,
+      "validVotes": 3575
+    },
+    {
+      "id": "council:10017:09",
+      "candidates": 4,
+      "validVotes": 724
+    },
+    {
+      "id": "council:10018:01",
+      "candidates": 19,
+      "validVotes": 76796
+    },
+    {
+      "id": "council:10018:02",
+      "candidates": 6,
+      "validVotes": 25889
+    },
+    {
+      "id": "council:10018:03",
+      "candidates": 3,
+      "validVotes": 16625
+    },
+    {
+      "id": "council:10018:04",
+      "candidates": 13,
+      "validVotes": 60823
+    },
+    {
+      "id": "council:10018:05",
+      "candidates": 8,
+      "validVotes": 40420
+    },
+    {
+      "id": "council:10018:06",
+      "candidates": 2,
+      "validVotes": 840
+    },
+    {
+      "id": "council:10018:07",
+      "candidates": 5,
+      "validVotes": 1002
+    },
+    {
+      "id": "council:10004:01",
+      "candidates": 6,
+      "validVotes": 34132
+    },
+    {
+      "id": "council:10004:02",
+      "candidates": 14,
+      "validVotes": 70088
+    },
+    {
+      "id": "council:10004:03",
+      "candidates": 11,
+      "validVotes": 41405
+    },
+    {
+      "id": "council:10004:04",
+      "candidates": 6,
+      "validVotes": 29639
+    },
+    {
+      "id": "council:10004:05",
+      "candidates": 3,
+      "validVotes": 15494
+    },
+    {
+      "id": "council:10004:06",
+      "candidates": 3,
+      "validVotes": 19051
+    },
+    {
+      "id": "council:10004:07",
+      "candidates": 1,
+      "validVotes": 7315
+    },
+    {
+      "id": "council:10004:08",
+      "candidates": 1,
+      "validVotes": 9436
+    },
+    {
+      "id": "council:10004:09",
+      "candidates": 9,
+      "validVotes": 46493
+    },
+    {
+      "id": "council:10004:10",
+      "candidates": 2,
+      "validVotes": 7807
+    },
+    {
+      "id": "council:10004:11",
+      "candidates": 2,
+      "validVotes": 8187
+    },
+    {
+      "id": "council:10004:12",
+      "candidates": 2,
+      "validVotes": 1284
+    },
+    {
+      "id": "council:10004:13",
+      "candidates": 5,
+      "validVotes": 5619
+    },
+    {
+      "id": "council:10004:14",
+      "candidates": 3,
+      "validVotes": 3761
+    },
+    {
+      "id": "council:10005:01",
+      "candidates": 15,
+      "validVotes": 65573
+    },
+    {
+      "id": "council:10005:02",
+      "candidates": 3,
+      "validVotes": 21178
+    },
+    {
+      "id": "council:10005:03",
+      "candidates": 7,
+      "validVotes": 41938
+    },
+    {
+      "id": "council:10005:04",
+      "candidates": 12,
+      "validVotes": 68862
+    },
+    {
+      "id": "council:10005:05",
+      "candidates": 12,
+      "validVotes": 59500
+    },
+    {
+      "id": "council:10005:06",
+      "candidates": 3,
+      "validVotes": 19342
+    },
+    {
+      "id": "council:10005:07",
+      "candidates": 2,
+      "validVotes": 2095
+    },
+    {
+      "id": "council:10005:08",
+      "candidates": 2,
+      "validVotes": 3881
+    },
+    {
+      "id": "council:10007:01",
+      "candidates": 15,
+      "validVotes": 148803
+    },
+    {
+      "id": "council:10007:02",
+      "candidates": 9,
+      "validVotes": 87336
+    },
+    {
+      "id": "council:10007:03",
+      "candidates": 10,
+      "validVotes": 72190
+    },
+    {
+      "id": "council:10007:04",
+      "candidates": 13,
+      "validVotes": 105362
+    },
+    {
+      "id": "council:10007:05",
+      "candidates": 6,
+      "validVotes": 64205
+    },
+    {
+      "id": "council:10007:06",
+      "candidates": 6,
+      "validVotes": 51780
+    },
+    {
+      "id": "council:10007:07",
+      "candidates": 8,
+      "validVotes": 61535
+    },
+    {
+      "id": "council:10007:08",
+      "candidates": 9,
+      "validVotes": 57357
+    },
+    {
+      "id": "council:10007:09",
+      "candidates": 2,
+      "validVotes": 1273
+    },
+    {
+      "id": "council:10007:10",
+      "candidates": 8,
+      "validVotes": 1534
+    },
+    {
+      "id": "council:10008:01",
+      "candidates": 17,
+      "validVotes": 75219
+    },
+    {
+      "id": "council:10008:02",
+      "candidates": 13,
+      "validVotes": 62750
+    },
+    {
+      "id": "council:10008:03",
+      "candidates": 6,
+      "validVotes": 27849
+    },
+    {
+      "id": "council:10008:04",
+      "candidates": 9,
+      "validVotes": 38375
+    },
+    {
+      "id": "council:10008:05",
+      "candidates": 10,
+      "validVotes": 51377
+    },
+    {
+      "id": "council:10008:06",
+      "candidates": 2,
+      "validVotes": 958
+    },
+    {
+      "id": "council:10008:07",
+      "candidates": 3,
+      "validVotes": 5584
+    },
+    {
+      "id": "council:10008:08",
+      "candidates": 1,
+      "validVotes": 8212
+    },
+    {
+      "id": "council:10009:01",
+      "candidates": 18,
+      "validVotes": 84120
+    },
+    {
+      "id": "council:10009:02",
+      "candidates": 9,
+      "validVotes": 51377
+    },
+    {
+      "id": "council:10009:03",
+      "candidates": 11,
+      "validVotes": 73260
+    },
+    {
+      "id": "council:10009:04",
+      "candidates": 10,
+      "validVotes": 50698
+    },
+    {
+      "id": "council:10009:05",
+      "candidates": 10,
+      "validVotes": 54463
+    },
+    {
+      "id": "council:10009:06",
+      "candidates": 7,
+      "validVotes": 45987
+    },
+    {
+      "id": "council:10009:07",
+      "candidates": 3,
+      "validVotes": 679
+    },
+    {
+      "id": "council:10009:08",
+      "candidates": 4,
+      "validVotes": 703
+    },
+    {
+      "id": "council:10020:01",
+      "candidates": 16,
+      "validVotes": 58475
+    },
+    {
+      "id": "council:10020:02",
+      "candidates": 21,
+      "validVotes": 72301
+    },
+    {
+      "id": "council:10010:01",
+      "candidates": 9,
+      "validVotes": 54772
+    },
+    {
+      "id": "council:10010:02",
+      "candidates": 14,
+      "validVotes": 55210
+    },
+    {
+      "id": "council:10010:03",
+      "candidates": 7,
+      "validVotes": 34858
+    },
+    {
+      "id": "council:10010:04",
+      "candidates": 8,
+      "validVotes": 47565
+    },
+    {
+      "id": "council:10010:05",
+      "candidates": 4,
+      "validVotes": 23567
+    },
+    {
+      "id": "council:10010:06",
+      "candidates": 9,
+      "validVotes": 48919
+    },
+    {
+      "id": "council:10010:07",
+      "candidates": 1,
+      "validVotes": 2118
+    },
+    {
+      "id": "council:10013:01",
+      "candidates": 20,
+      "validVotes": 96311
+    },
+    {
+      "id": "council:10013:02",
+      "candidates": 11,
+      "validVotes": 77298
+    },
+    {
+      "id": "council:10013:03",
+      "candidates": 14,
+      "validVotes": 91799
+    },
+    {
+      "id": "council:10013:04",
+      "candidates": 10,
+      "validVotes": 73240
+    },
+    {
+      "id": "council:10013:05",
+      "candidates": 5,
+      "validVotes": 33727
+    },
+    {
+      "id": "council:10013:06",
+      "candidates": 4,
+      "validVotes": 24527
+    },
+    {
+      "id": "council:10013:07",
+      "candidates": 2,
+      "validVotes": 7307
+    },
+    {
+      "id": "council:10013:08",
+      "candidates": 1,
+      "validVotes": 2488
+    },
+    {
+      "id": "council:10013:09",
+      "candidates": 2,
+      "validVotes": 5233
+    },
+    {
+      "id": "council:10013:10",
+      "candidates": 2,
+      "validVotes": 7006
+    },
+    {
+      "id": "council:10013:11",
+      "candidates": 2,
+      "validVotes": 3994
+    },
+    {
+      "id": "council:10013:12",
+      "candidates": 3,
+      "validVotes": 5981
+    },
+    {
+      "id": "council:10013:13",
+      "candidates": 2,
+      "validVotes": 3212
+    },
+    {
+      "id": "council:10013:14",
+      "candidates": 3,
+      "validVotes": 3165
+    },
+    {
+      "id": "council:10013:15",
+      "candidates": 4,
+      "validVotes": 3509
+    },
+    {
+      "id": "council:10013:16",
+      "candidates": 2,
+      "validVotes": 2260
+    },
+    {
+      "id": "council:10016:01",
+      "candidates": 19,
+      "validVotes": 29191
+    },
+    {
+      "id": "council:10016:02",
+      "candidates": 5,
+      "validVotes": 8038
+    },
+    {
+      "id": "council:10016:03",
+      "candidates": 4,
+      "validVotes": 5388
+    },
+    {
+      "id": "council:10016:04",
+      "candidates": 3,
+      "validVotes": 4193
+    },
+    {
+      "id": "council:10016:05",
+      "candidates": 2,
+      "validVotes": 2405
+    },
+    {
+      "id": "council:10016:06",
+      "candidates": 3,
+      "validVotes": 2190
+    },
+    {
+      "id": "council:10002:01",
+      "candidates": 15,
+      "validVotes": 47926
+    },
+    {
+      "id": "council:10002:02",
+      "candidates": 3,
+      "validVotes": 16172
+    },
+    {
+      "id": "council:10002:03",
+      "candidates": 5,
+      "validVotes": 19966
+    },
+    {
+      "id": "council:10002:04",
+      "candidates": 3,
+      "validVotes": 17926
+    },
+    {
+      "id": "council:10002:05",
+      "candidates": 4,
+      "validVotes": 14430
+    },
+    {
+      "id": "council:10002:06",
+      "candidates": 8,
+      "validVotes": 33798
+    },
+    {
+      "id": "council:10002:07",
+      "candidates": 4,
+      "validVotes": 22103
+    },
+    {
+      "id": "council:10002:08",
+      "candidates": 4,
+      "validVotes": 27753
+    },
+    {
+      "id": "council:10002:09",
+      "candidates": 5,
+      "validVotes": 12729
+    },
+    {
+      "id": "council:10002:10",
+      "candidates": 3,
+      "validVotes": 19923
+    },
+    {
+      "id": "council:10002:11",
+      "candidates": 1,
+      "validVotes": 1239
+    },
+    {
+      "id": "council:10002:12",
+      "candidates": 2,
+      "validVotes": 4124
+    },
+    {
+      "id": "council:10002:13",
+      "candidates": 2,
+      "validVotes": 4223
+    },
+    {
+      "id": "council:10015:01",
+      "candidates": 15,
+      "validVotes": 43029
+    },
+    {
+      "id": "council:10015:02",
+      "candidates": 2,
+      "validVotes": 8649
+    },
+    {
+      "id": "council:10015:03",
+      "candidates": 14,
+      "validVotes": 51005
+    },
+    {
+      "id": "council:10015:04",
+      "candidates": 5,
+      "validVotes": 14951
+    },
+    {
+      "id": "council:10015:05",
+      "candidates": 5,
+      "validVotes": 12206
+    },
+    {
+      "id": "council:10015:06",
+      "candidates": 4,
+      "validVotes": 9502
+    },
+    {
+      "id": "council:10015:07",
+      "candidates": 3,
+      "validVotes": 5745
+    },
+    {
+      "id": "council:10015:08",
+      "candidates": 3,
+      "validVotes": 11901
+    },
+    {
+      "id": "council:10015:09",
+      "candidates": 2,
+      "validVotes": 3786
+    },
+    {
+      "id": "council:10015:10",
+      "candidates": 2,
+      "validVotes": 3405
+    },
+    {
+      "id": "council:10014:01",
+      "candidates": 17,
+      "validVotes": 43728
+    },
+    {
+      "id": "council:10014:02",
+      "candidates": 2,
+      "validVotes": 5852
+    },
+    {
+      "id": "council:10014:03",
+      "candidates": 3,
+      "validVotes": 6616
+    },
+    {
+      "id": "council:10014:04",
+      "candidates": 2,
+      "validVotes": 8128
+    },
+    {
+      "id": "council:10014:05",
+      "candidates": 2,
+      "validVotes": 4484
+    },
+    {
+      "id": "council:10014:06",
+      "candidates": 2,
+      "validVotes": 2363
+    },
+    {
+      "id": "council:10014:07",
+      "candidates": 7,
+      "validVotes": 9074
+    },
+    {
+      "id": "council:10014:08",
+      "candidates": 2,
+      "validVotes": 3200
+    },
+    {
+      "id": "council:10014:09",
+      "candidates": 2,
+      "validVotes": 4582
+    },
+    {
+      "id": "council:10014:10",
+      "candidates": 1,
+      "validVotes": 2703
+    },
+    {
+      "id": "council:10014:11",
+      "candidates": 3,
+      "validVotes": 7490
+    },
+    {
+      "id": "council:10014:12",
+      "candidates": 2,
+      "validVotes": 2327
+    },
+    {
+      "id": "council:10014:13",
+      "candidates": 4,
+      "validVotes": 2414
+    },
+    {
+      "id": "council:10014:14",
+      "candidates": 2,
+      "validVotes": 3568
+    },
+    {
+      "id": "council:10014:15",
+      "candidates": 2,
+      "validVotes": 2436
+    },
+    {
+      "id": "council:10014:16",
+      "candidates": 3,
+      "validVotes": 1787
+    },
+    {
+      "id": "council:09020:01",
+      "candidates": 19,
+      "validVotes": 24523
+    },
+    {
+      "id": "council:09020:02",
+      "candidates": 11,
+      "validVotes": 17007
+    },
+    {
+      "id": "council:09020:03",
+      "candidates": 4,
+      "validVotes": 4138
+    },
+    {
+      "id": "council:09007:01",
+      "candidates": 7,
+      "validVotes": 4217
+    },
+    {
+      "id": "council:09007:02",
+      "candidates": 3,
+      "validVotes": 1632
+    },
+    {
+      "id": "council:09007:03",
+      "candidates": 2,
+      "validVotes": 1059
+    },
+    {
+      "id": "council:09007:04",
+      "candidates": 2,
+      "validVotes": 883
+    },
+    {
+      "id": "township:65000:65000290",
+      "candidates": 3,
+      "validVotes": 3561
+    },
+    {
+      "id": "township:68000:68000130",
+      "candidates": 1,
+      "validVotes": 6571
+    },
+    {
+      "id": "township:66000:66000290",
+      "candidates": 5,
+      "validVotes": 6279
+    },
+    {
+      "id": "township:64000:64000360",
+      "candidates": 1,
+      "validVotes": 1272
+    },
+    {
+      "id": "township:64000:64000370",
+      "candidates": 4,
+      "validVotes": 2691
+    },
+    {
+      "id": "township:64000:64000380",
+      "candidates": 1,
+      "validVotes": 1778
+    },
+    {
+      "id": "township:10004:10004010",
+      "candidates": 3,
+      "validVotes": 105421
+    },
+    {
+      "id": "township:10004:10004020",
+      "candidates": 2,
+      "validVotes": 47393
+    },
+    {
+      "id": "township:10004:10004030",
+      "candidates": 2,
+      "validVotes": 19181
+    },
+    {
+      "id": "township:10004:10004040",
+      "candidates": 2,
+      "validVotes": 15794
+    },
+    {
+      "id": "township:10004:10004050",
+      "candidates": 2,
+      "validVotes": 41727
+    },
+    {
+      "id": "township:10004:10004060",
+      "candidates": 3,
+      "validVotes": 29894
+    },
+    {
+      "id": "township:10004:10004070",
+      "candidates": 1,
+      "validVotes": 9582
+    },
+    {
+      "id": "township:10004:10004080",
+      "candidates": 2,
+      "validVotes": 7275
+    },
+    {
+      "id": "township:10004:10004090",
+      "candidates": 4,
+      "validVotes": 5054
+    },
+    {
+      "id": "township:10004:10004100",
+      "candidates": 2,
+      "validVotes": 7730
+    },
+    {
+      "id": "township:10004:10004110",
+      "candidates": 4,
+      "validVotes": 3252
+    },
+    {
+      "id": "township:10004:10004120",
+      "candidates": 3,
+      "validVotes": 5311
+    },
+    {
+      "id": "township:10004:10004130",
+      "candidates": 1,
+      "validVotes": 2619
+    },
+    {
+      "id": "township:10005:10005010",
+      "candidates": 4,
+      "validVotes": 43449
+    },
+    {
+      "id": "township:10005:10005020",
+      "candidates": 3,
+      "validVotes": 24352
+    },
+    {
+      "id": "township:10005:10005030",
+      "candidates": 2,
+      "validVotes": 18009
+    },
+    {
+      "id": "township:10005:10005040",
+      "candidates": 2,
+      "validVotes": 43078
+    },
+    {
+      "id": "township:10005:10005050",
+      "candidates": 2,
+      "validVotes": 52323
+    },
+    {
+      "id": "township:10005:10005060",
+      "candidates": 1,
+      "validVotes": 17024
+    },
+    {
+      "id": "township:10005:10005070",
+      "candidates": 2,
+      "validVotes": 8802
+    },
+    {
+      "id": "township:10005:10005080",
+      "candidates": 2,
+      "validVotes": 7370
+    },
+    {
+      "id": "township:10005:10005090",
+      "candidates": 1,
+      "validVotes": 10938
+    },
+    {
+      "id": "township:10005:10005100",
+      "candidates": 4,
+      "validVotes": 9558
+    },
+    {
+      "id": "township:10005:10005110",
+      "candidates": 2,
+      "validVotes": 5052
+    },
+    {
+      "id": "township:10005:10005120",
+      "candidates": 2,
+      "validVotes": 6188
+    },
+    {
+      "id": "township:10005:10005130",
+      "candidates": 3,
+      "validVotes": 8348
+    },
+    {
+      "id": "township:10005:10005140",
+      "candidates": 2,
+      "validVotes": 3978
+    },
+    {
+      "id": "township:10005:10005150",
+      "candidates": 2,
+      "validVotes": 6873
+    },
+    {
+      "id": "township:10005:10005160",
+      "candidates": 2,
+      "validVotes": 3734
+    },
+    {
+      "id": "township:10005:10005170",
+      "candidates": 1,
+      "validVotes": 2414
+    },
+    {
+      "id": "township:10005:10005180",
+      "candidates": 2,
+      "validVotes": 3771
+    },
+    {
+      "id": "township:10007:10007010",
+      "candidates": 2,
+      "validVotes": 111478
+    },
+    {
+      "id": "township:10007:10007020",
+      "candidates": 2,
+      "validVotes": 43010
+    },
+    {
+      "id": "township:10007:10007030",
+      "candidates": 2,
+      "validVotes": 41841
+    },
+    {
+      "id": "township:10007:10007040",
+      "candidates": 4,
+      "validVotes": 9061
+    },
+    {
+      "id": "township:10007:10007050",
+      "candidates": 2,
+      "validVotes": 19337
+    },
+    {
+      "id": "township:10007:10007060",
+      "candidates": 3,
+      "validVotes": 24320
+    },
+    {
+      "id": "township:10007:10007070",
+      "candidates": 2,
+      "validVotes": 20342
+    },
+    {
+      "id": "township:10007:10007080",
+      "candidates": 2,
+      "validVotes": 24080
+    },
+    {
+      "id": "township:10007:10007090",
+      "candidates": 2,
+      "validVotes": 12461
+    },
+    {
+      "id": "township:10007:10007100",
+      "candidates": 3,
+      "validVotes": 63293
+    },
+    {
+      "id": "township:10007:10007110",
+      "candidates": 2,
+      "validVotes": 28170
+    },
+    {
+      "id": "township:10007:10007120",
+      "candidates": 2,
+      "validVotes": 20906
+    },
+    {
+      "id": "township:10007:10007130",
+      "candidates": 3,
+      "validVotes": 21457
+    },
+    {
+      "id": "township:10007:10007140",
+      "candidates": 1,
+      "validVotes": 15650
+    },
+    {
+      "id": "township:10007:10007150",
+      "candidates": 1,
+      "validVotes": 17467
+    },
+    {
+      "id": "township:10007:10007160",
+      "candidates": 2,
+      "validVotes": 19960
+    },
+    {
+      "id": "township:10007:10007170",
+      "candidates": 1,
+      "validVotes": 19876
+    },
+    {
+      "id": "township:10007:10007180",
+      "candidates": 2,
+      "validVotes": 8313
+    },
+    {
+      "id": "township:10007:10007190",
+      "candidates": 2,
+      "validVotes": 17116
+    },
+    {
+      "id": "township:10007:10007200",
+      "candidates": 3,
+      "validVotes": 24528
+    },
+    {
+      "id": "township:10007:10007210",
+      "candidates": 2,
+      "validVotes": 14168
+    },
+    {
+      "id": "township:10007:10007220",
+      "candidates": 3,
+      "validVotes": 15240
+    },
+    {
+      "id": "township:10007:10007230",
+      "candidates": 1,
+      "validVotes": 15314
+    },
+    {
+      "id": "township:10007:10007240",
+      "candidates": 2,
+      "validVotes": 8427
+    },
+    {
+      "id": "township:10007:10007250",
+      "candidates": 3,
+      "validVotes": 8065
+    },
+    {
+      "id": "township:10007:10007260",
+      "candidates": 2,
+      "validVotes": 15090
+    },
+    {
+      "id": "township:10008:10008010",
+      "candidates": 3,
+      "validVotes": 53700
+    },
+    {
+      "id": "township:10008:10008020",
+      "candidates": 2,
+      "validVotes": 41209
+    },
+    {
+      "id": "township:10008:10008030",
+      "candidates": 2,
+      "validVotes": 54420
+    },
+    {
+      "id": "township:10008:10008040",
+      "candidates": 3,
+      "validVotes": 28642
+    },
+    {
+      "id": "township:10008:10008050",
+      "candidates": 2,
+      "validVotes": 6378
+    },
+    {
+      "id": "township:10008:10008060",
+      "candidates": 2,
+      "validVotes": 21973
+    },
+    {
+      "id": "township:10008:10008070",
+      "candidates": 3,
+      "validVotes": 10065
+    },
+    {
+      "id": "township:10008:10008080",
+      "candidates": 2,
+      "validVotes": 8767
+    },
+    {
+      "id": "township:10008:10008090",
+      "candidates": 2,
+      "validVotes": 8120
+    },
+    {
+      "id": "township:10008:10008100",
+      "candidates": 2,
+      "validVotes": 9726
+    },
+    {
+      "id": "township:10008:10008110",
+      "candidates": 4,
+      "validVotes": 10027
+    },
+    {
+      "id": "township:10008:10008120",
+      "candidates": 3,
+      "validVotes": 8783
+    },
+    {
+      "id": "township:10008:10008130",
+      "candidates": 2,
+      "validVotes": 8636
+    },
+    {
+      "id": "township:10009:10009010",
+      "candidates": 3,
+      "validVotes": 58676
+    },
+    {
+      "id": "township:10009:10009020",
+      "candidates": 4,
+      "validVotes": 24597
+    },
+    {
+      "id": "township:10009:10009030",
+      "candidates": 1,
+      "validVotes": 31751
+    },
+    {
+      "id": "township:10009:10009040",
+      "candidates": 2,
+      "validVotes": 24131
+    },
+    {
+      "id": "township:10009:10009050",
+      "candidates": 1,
+      "validVotes": 13759
+    },
+    {
+      "id": "township:10009:10009060",
+      "candidates": 3,
+      "validVotes": 19633
+    },
+    {
+      "id": "township:10009:10009070",
+      "candidates": 2,
+      "validVotes": 16288
+    },
+    {
+      "id": "township:10009:10009080",
+      "candidates": 3,
+      "validVotes": 10614
+    },
+    {
+      "id": "township:10009:10009090",
+      "candidates": 2,
+      "validVotes": 16204
+    },
+    {
+      "id": "township:10009:10009100",
+      "candidates": 2,
+      "validVotes": 10015
+    },
+    {
+      "id": "township:10009:10009110",
+      "candidates": 3,
+      "validVotes": 14136
+    },
+    {
+      "id": "township:10009:10009120",
+      "candidates": 1,
+      "validVotes": 10371
+    },
+    {
+      "id": "township:10009:10009130",
+      "candidates": 3,
+      "validVotes": 22832
+    },
+    {
+      "id": "township:10009:10009140",
+      "candidates": 3,
+      "validVotes": 8075
+    },
+    {
+      "id": "township:10009:10009150",
+      "candidates": 3,
+      "validVotes": 7718
+    },
+    {
+      "id": "township:10009:10009160",
+      "candidates": 2,
+      "validVotes": 11837
+    },
+    {
+      "id": "township:10009:10009170",
+      "candidates": 2,
+      "validVotes": 12807
+    },
+    {
+      "id": "township:10009:10009180",
+      "candidates": 3,
+      "validVotes": 10696
+    },
+    {
+      "id": "township:10009:10009190",
+      "candidates": 3,
+      "validVotes": 14076
+    },
+    {
+      "id": "township:10009:10009200",
+      "candidates": 3,
+      "validVotes": 12226
+    },
+    {
+      "id": "township:10010:10010010",
+      "candidates": 2,
+      "validVotes": 21236
+    },
+    {
+      "id": "township:10010:10010020",
+      "candidates": 2,
+      "validVotes": 22747
+    },
+    {
+      "id": "township:10010:10010030",
+      "candidates": 2,
+      "validVotes": 13209
+    },
+    {
+      "id": "township:10010:10010040",
+      "candidates": 1,
+      "validVotes": 15257
+    },
+    {
+      "id": "township:10010:10010050",
+      "candidates": 2,
+      "validVotes": 37480
+    },
+    {
+      "id": "township:10010:10010060",
+      "candidates": 4,
+      "validVotes": 8135
+    },
+    {
+      "id": "township:10010:10010070",
+      "candidates": 2,
+      "validVotes": 16672
+    },
+    {
+      "id": "township:10010:10010080",
+      "candidates": 1,
+      "validVotes": 10619
+    },
+    {
+      "id": "township:10010:10010090",
+      "candidates": 1,
+      "validVotes": 11726
+    },
+    {
+      "id": "township:10010:10010100",
+      "candidates": 2,
+      "validVotes": 10324
+    },
+    {
+      "id": "township:10010:10010110",
+      "candidates": 2,
+      "validVotes": 7946
+    },
+    {
+      "id": "township:10010:10010120",
+      "candidates": 2,
+      "validVotes": 25263
+    },
+    {
+      "id": "township:10010:10010130",
+      "candidates": 2,
+      "validVotes": 20747
+    },
+    {
+      "id": "township:10010:10010140",
+      "candidates": 4,
+      "validVotes": 18262
+    },
+    {
+      "id": "township:10010:10010150",
+      "candidates": 2,
+      "validVotes": 10160
+    },
+    {
+      "id": "township:10010:10010160",
+      "candidates": 1,
+      "validVotes": 5843
+    },
+    {
+      "id": "township:10010:10010170",
+      "candidates": 1,
+      "validVotes": 1883
+    },
+    {
+      "id": "township:10010:10010180",
+      "candidates": 1,
+      "validVotes": 2561
+    },
+    {
+      "id": "township:10013:10013010",
+      "candidates": 2,
+      "validVotes": 98273
+    },
+    {
+      "id": "township:10013:10013020",
+      "candidates": 4,
+      "validVotes": 28416
+    },
+    {
+      "id": "township:10013:10013030",
+      "candidates": 3,
+      "validVotes": 25122
+    },
+    {
+      "id": "township:10013:10013040",
+      "candidates": 5,
+      "validVotes": 14556
+    },
+    {
+      "id": "township:10013:10013050",
+      "candidates": 4,
+      "validVotes": 28266
+    },
+    {
+      "id": "township:10013:10013060",
+      "candidates": 2,
+      "validVotes": 16504
+    },
+    {
+      "id": "township:10013:10013070",
+      "candidates": 3,
+      "validVotes": 6855
+    },
+    {
+      "id": "township:10013:10013080",
+      "candidates": 1,
+      "validVotes": 11820
+    },
+    {
+      "id": "township:10013:10013090",
+      "candidates": 2,
+      "validVotes": 14248
+    },
+    {
+      "id": "township:10013:10013100",
+      "candidates": 4,
+      "validVotes": 14621
+    },
+    {
+      "id": "township:10013:10013110",
+      "candidates": 2,
+      "validVotes": 12853
+    },
+    {
+      "id": "township:10013:10013120",
+      "candidates": 2,
+      "validVotes": 10420
+    },
+    {
+      "id": "township:10013:10013130",
+      "candidates": 4,
+      "validVotes": 27544
+    },
+    {
+      "id": "township:10013:10013140",
+      "candidates": 2,
+      "validVotes": 9225
+    },
+    {
+      "id": "township:10013:10013150",
+      "candidates": 2,
+      "validVotes": 5516
+    },
+    {
+      "id": "township:10013:10013160",
+      "candidates": 3,
+      "validVotes": 12948
+    },
+    {
+      "id": "township:10013:10013170",
+      "candidates": 2,
+      "validVotes": 19142
+    },
+    {
+      "id": "township:10013:10013180",
+      "candidates": 4,
+      "validVotes": 7857
+    },
+    {
+      "id": "township:10013:10013190",
+      "candidates": 2,
+      "validVotes": 9871
+    },
+    {
+      "id": "township:10013:10013200",
+      "candidates": 2,
+      "validVotes": 6179
+    },
+    {
+      "id": "township:10013:10013210",
+      "candidates": 1,
+      "validVotes": 9093
+    },
+    {
+      "id": "township:10013:10013220",
+      "candidates": 3,
+      "validVotes": 7458
+    },
+    {
+      "id": "township:10013:10013230",
+      "candidates": 2,
+      "validVotes": 4590
+    },
+    {
+      "id": "township:10013:10013240",
+      "candidates": 2,
+      "validVotes": 4325
+    },
+    {
+      "id": "township:10013:10013250",
+      "candidates": 2,
+      "validVotes": 3291
+    },
+    {
+      "id": "township:10013:10013260",
+      "candidates": 4,
+      "validVotes": 5246
+    },
+    {
+      "id": "township:10013:10013270",
+      "candidates": 1,
+      "validVotes": 2215
+    },
+    {
+      "id": "township:10013:10013280",
+      "candidates": 1,
+      "validVotes": 4146
+    },
+    {
+      "id": "township:10013:10013290",
+      "candidates": 2,
+      "validVotes": 3551
+    },
+    {
+      "id": "township:10013:10013300",
+      "candidates": 3,
+      "validVotes": 4946
+    },
+    {
+      "id": "township:10013:10013310",
+      "candidates": 2,
+      "validVotes": 2969
+    },
+    {
+      "id": "township:10013:10013320",
+      "candidates": 2,
+      "validVotes": 3230
+    },
+    {
+      "id": "township:10013:10013330",
+      "candidates": 3,
+      "validVotes": 3051
+    },
+    {
+      "id": "township:10016:10016010",
+      "candidates": 2,
+      "validVotes": 29037
+    },
+    {
+      "id": "township:10016:10016020",
+      "candidates": 3,
+      "validVotes": 7974
+    },
+    {
+      "id": "township:10016:10016030",
+      "candidates": 3,
+      "validVotes": 5347
+    },
+    {
+      "id": "township:10016:10016040",
+      "candidates": 1,
+      "validVotes": 3423
+    },
+    {
+      "id": "township:10016:10016050",
+      "candidates": 1,
+      "validVotes": 1957
+    },
+    {
+      "id": "township:10016:10016060",
+      "candidates": 3,
+      "validVotes": 2211
+    },
+    {
+      "id": "township:10002:10002010",
+      "candidates": 3,
+      "validVotes": 48744
+    },
+    {
+      "id": "township:10002:10002020",
+      "candidates": 2,
+      "validVotes": 34057
+    },
+    {
+      "id": "township:10002:10002030",
+      "candidates": 2,
+      "validVotes": 19662
+    },
+    {
+      "id": "township:10002:10002040",
+      "candidates": 2,
+      "validVotes": 16221
+    },
+    {
+      "id": "township:10002:10002050",
+      "candidates": 4,
+      "validVotes": 20199
+    },
+    {
+      "id": "township:10002:10002060",
+      "candidates": 4,
+      "validVotes": 14681
+    },
+    {
+      "id": "township:10002:10002070",
+      "candidates": 2,
+      "validVotes": 18124
+    },
+    {
+      "id": "township:10002:10002080",
+      "candidates": 3,
+      "validVotes": 28594
+    },
+    {
+      "id": "township:10002:10002090",
+      "candidates": 2,
+      "validVotes": 22263
+    },
+    {
+      "id": "township:10002:10002100",
+      "candidates": 2,
+      "validVotes": 12484
+    },
+    {
+      "id": "township:10002:10002110",
+      "candidates": 2,
+      "validVotes": 3870
+    },
+    {
+      "id": "township:10002:10002120",
+      "candidates": 3,
+      "validVotes": 3831
+    },
+    {
+      "id": "township:10015:10015010",
+      "candidates": 3,
+      "validVotes": 47641
+    },
+    {
+      "id": "township:10015:10015020",
+      "candidates": 2,
+      "validVotes": 5994
+    },
+    {
+      "id": "township:10015:10015030",
+      "candidates": 2,
+      "validVotes": 10447
+    },
+    {
+      "id": "township:10015:10015040",
+      "candidates": 2,
+      "validVotes": 10743
+    },
+    {
+      "id": "township:10015:10015050",
+      "candidates": 5,
+      "validVotes": 42760
+    },
+    {
+      "id": "township:10015:10015060",
+      "candidates": 2,
+      "validVotes": 9783
+    },
+    {
+      "id": "township:10015:10015070",
+      "candidates": 5,
+      "validVotes": 7125
+    },
+    {
+      "id": "township:10015:10015080",
+      "candidates": 4,
+      "validVotes": 2390
+    },
+    {
+      "id": "township:10015:10015090",
+      "candidates": 3,
+      "validVotes": 5775
+    },
+    {
+      "id": "township:10015:10015100",
+      "candidates": 1,
+      "validVotes": 4684
+    },
+    {
+      "id": "township:10015:10015110",
+      "candidates": 2,
+      "validVotes": 9561
+    },
+    {
+      "id": "township:10015:10015120",
+      "candidates": 2,
+      "validVotes": 3447
+    },
+    {
+      "id": "township:10015:10015130",
+      "candidates": 2,
+      "validVotes": 3181
+    },
+    {
+      "id": "township:10014:10014010",
+      "candidates": 2,
+      "validVotes": 53275
+    },
+    {
+      "id": "township:10014:10014020",
+      "candidates": 2,
+      "validVotes": 6649
+    },
+    {
+      "id": "township:10014:10014030",
+      "candidates": 1,
+      "validVotes": 3695
+    },
+    {
+      "id": "township:10014:10014040",
+      "candidates": 2,
+      "validVotes": 9204
+    },
+    {
+      "id": "township:10014:10014050",
+      "candidates": 1,
+      "validVotes": 3341
+    },
+    {
+      "id": "township:10014:10014060",
+      "candidates": 2,
+      "validVotes": 3956
+    },
+    {
+      "id": "township:10014:10014070",
+      "candidates": 2,
+      "validVotes": 4055
+    },
+    {
+      "id": "township:10014:10014080",
+      "candidates": 3,
+      "validVotes": 3357
+    },
+    {
+      "id": "township:10014:10014090",
+      "candidates": 1,
+      "validVotes": 5551
+    },
+    {
+      "id": "township:10014:10014100",
+      "candidates": 2,
+      "validVotes": 3075
+    },
+    {
+      "id": "township:10014:10014110",
+      "candidates": 2,
+      "validVotes": 2599
+    },
+    {
+      "id": "township:10014:10014120",
+      "candidates": 3,
+      "validVotes": 2325
+    },
+    {
+      "id": "township:10014:10014130",
+      "candidates": 5,
+      "validVotes": 2215
+    },
+    {
+      "id": "township:10014:10014140",
+      "candidates": 3,
+      "validVotes": 2385
+    },
+    {
+      "id": "township:10014:10014150",
+      "candidates": 3,
+      "validVotes": 2434
+    },
+    {
+      "id": "township:10014:10014160",
+      "candidates": 2,
+      "validVotes": 2220
+    },
+    {
+      "id": "township:09020:09020010",
+      "candidates": 2,
+      "validVotes": 12676
+    },
+    {
+      "id": "township:09020:09020020",
+      "candidates": 3,
+      "validVotes": 6729
+    },
+    {
+      "id": "township:09020:09020030",
+      "candidates": 2,
+      "validVotes": 9869
+    },
+    {
+      "id": "township:09020:09020040",
+      "candidates": 4,
+      "validVotes": 11239
+    },
+    {
+      "id": "township:09020:09020050",
+      "candidates": 2,
+      "validVotes": 4129
+    },
+    {
+      "id": "township:09020:09020060",
+      "candidates": 3,
+      "validVotes": 69
+    },
+    {
+      "id": "township:09007:09007010",
+      "candidates": 1,
+      "validVotes": 3750
+    },
+    {
+      "id": "township:09007:09007020",
+      "candidates": 1,
+      "validVotes": 1338
+    },
+    {
+      "id": "township:09007:09007030",
+      "candidates": 1,
+      "validVotes": 898
+    },
+    {
+      "id": "township:09007:09007040",
+      "candidates": 2,
+      "validVotes": 881
+    }
+  ],
+  "ignoredMirrorRows": [
+    {
+      "district": "township:09020:09020030",
+      "ballot": 2,
+      "votes": 0
+    }
+  ],
+  "electedReview": [
+    {
+      "id": "council:10009:01:007",
+      "name": "廖郁賢",
+      "no": 15,
+      "votes": 4513,
+      "published": true,
+      "mirror": false,
+      "resolution": "Preserve published elected status. CEC page marks women's reserved seat (●); mirror has false.",
+      "officialUrl": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10009010000000000.html"
+    }
+  ],
+  "nameReview": [
+    {
+      "id": "council:66000:12:001",
+      "published": "黃佳恬",
+      "mirror": "黄佳恬"
+    },
+    {
+      "id": "council:67000:07:005",
+      "published": "黃肇輝",
+      "mirror": "黄肇輝"
+    },
+    {
+      "id": "council:67000:13:001",
+      "published": "辛晴晴（Langui Tamapima）",
+      "mirror": "辛晴晴 Langui Tamapima"
+    },
+    {
+      "id": "council:67000:13:002",
+      "published": "施余興望（Tjakumay Tagaw）",
+      "mirror": "施余興望 Tjakumay Tagaw"
+    },
+    {
+      "id": "council:10004:13:001",
+      "published": "曾國大\nMasaw．Moto",
+      "mirror": "曾國大 Masaw･Moto"
+    },
+    {
+      "id": "council:10005:08:002",
+      "published": "黃茹君\nHaking Yumaʼ",
+      "mirror": "黃茹君 Haking Yuma’"
+    },
+    {
+      "id": "council:10007:10:006",
+      "published": "王昌智",
+      "mirror": "王昌智 Mac Lunai",
+      "officialReview": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/T3/10007100000000000.html",
+        "note": "Official result includes Mac Lunai; verify complete ballot name."
+      }
+    },
+    {
+      "id": "council:10009:07:002",
+      "published": "周志祥\nKacaw．Kaco",
+      "mirror": "周志祥 Kacaw Kaco"
+    },
+    {
+      "id": "council:10015:06:002",
+      "published": "蔡依靜\nLamenǸPanay",
+      "mirror": "蔡依靜 Lamen‧Panay",
+      "officialReview": {
+        "url": "https://web.cec.gov.tw/api/file/839b06dc-129a-42ac-9769-313458aa2a64.pdf",
+        "note": "Official number-drawing notice is a source lead; verify bulletin."
+      }
+    },
+    {
+      "id": "council:10014:07:007",
+      "published": "巫化•巴阿立佑司",
+      "mirror": "巫化‧巴阿立佑司"
+    },
+    {
+      "id": "council:10014:14:001",
+      "published": "章正輝\nLemal jiz•Kusaza",
+      "mirror": "章正輝 Lemaljiz‧Kusaza"
+    },
+    {
+      "id": "township:10004:10004120:002",
+      "published": "楊士龍",
+      "mirror": "楊仕龍",
+      "officialReview": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10004001200000000.html",
+        "note": "Official result spelling 楊仕龍; reconcile with registration/bulletin before release name change."
+      }
+    },
+    {
+      "id": "township:10013:10013260:004",
+      "published": "車牧勒薩以．拉勒格安\nCemelesai Ljaljegan",
+      "mirror": "車牧勒薩以‧拉勒格安 Cemelesai Ljaljegan"
+    },
+    {
+      "id": "township:10002:10002110:001",
+      "published": "胡文聰",
+      "mirror": "胡文聰 watan silan",
+      "officialReview": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html",
+        "notice": "https://www.suao.gov.tw/News_Content.aspx?n=9043&s=412913",
+        "note": "Official result and nomination announcement include watan silan."
+      }
+    }
+  ],
+  "limitations": [
+    "Does not fill missing turnout, electorate or town-level council candidate votes.",
+    "Name review is staging only; synchronize roster, CSV, history and release hash before release.",
+    "No independent official certification inferred."
+  ]
+}
