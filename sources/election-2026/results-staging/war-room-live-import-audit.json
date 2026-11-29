@@ -277,7 +277,17 @@
     "township:10002:10002120",
     "township:66000:66000290",
     "township:64000:64000370",
-    "council:66000:15"
+    "council:66000:15",
+    "council:10007:01",
+    "council:10007:02",
+    "council:10007:03",
+    "council:10007:04",
+    "council:10007:05",
+    "council:10007:06",
+    "council:10007:07",
+    "council:10007:08",
+    "council:10007:09",
+    "council:10007:10"
   ],
   "derived_district_electorates": [
     {
@@ -521,7 +531,7 @@
   "mayor_town_complete_turnout_count": 112,
   "mayor_town_registered_coverage": 224,
   "turnout_coverage": {
-    "registered_voters": 212,
+    "registered_voters": 222,
     "ballots_cast": 36,
     "valid_votes": 447,
     "invalid_votes": 36
@@ -537,5 +547,10 @@
     "source": "sources/election-2026/results-staging/single-town-council-derived-20261129.json",
     "districts": 59,
     "rows": 428
+  },
+  "derived_contained_town_council": {
+    "source": "sources/election-2026/results-staging/council-subtown-and-changhua-20261129.json",
+    "districts": 10,
+    "rows": 81
   }
 }
