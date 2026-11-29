@@ -4,7 +4,7 @@
   "office": "mayor",
   "retrieved_on": "2026-11-29",
   "status": "secondary_reconciled_pending_official_table",
-  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。",
+  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。",
   "groups": [
     {
       "county": "澎湖县",
@@ -197,6 +197,171 @@
             50,
             13,
             5
+          ]
+        }
+      ]
+    },
+    {
+      "county": "台北市",
+      "district_id": "mayor:63000",
+      "source_url": "https://zh.wikipedia.org/wiki/2026年臺北市市長選舉",
+      "candidate_groups": [
+        [
+          "mayor:63000:001"
+        ],
+        [
+          "mayor:63000:002"
+        ],
+        [
+          "mayor:63000:003",
+          "mayor:63000:004",
+          "mayor:63000:005",
+          "mayor:63000:006"
+        ]
+      ],
+      "rows": [
+        {
+          "town": "松山区",
+          "registered_voters": 152565,
+          "ballots_cast": 110928,
+          "valid_votes": 110184,
+          "invalid_votes": 744,
+          "group_votes": [
+            60489,
+            49134,
+            561
+          ]
+        },
+        {
+          "town": "信义区",
+          "registered_voters": 171728,
+          "ballots_cast": 123312,
+          "valid_votes": 122447,
+          "invalid_votes": 865,
+          "group_votes": [
+            68802,
+            52979,
+            666
+          ]
+        },
+        {
+          "town": "大安区",
+          "registered_voters": 227276,
+          "ballots_cast": 160562,
+          "valid_votes": 159408,
+          "invalid_votes": 1154,
+          "group_votes": [
+            88831,
+            69773,
+            804
+          ]
+        },
+        {
+          "town": "中山区",
+          "registered_voters": 179964,
+          "ballots_cast": 127603,
+          "valid_votes": 126643,
+          "invalid_votes": 960,
+          "group_votes": [
+            64649,
+            61011,
+            983
+          ]
+        },
+        {
+          "town": "中正区",
+          "registered_voters": 114704,
+          "ballots_cast": 82244,
+          "valid_votes": 81602,
+          "invalid_votes": 642,
+          "group_votes": [
+            44775,
+            36377,
+            450
+          ]
+        },
+        {
+          "town": "大同区",
+          "registered_voters": 97892,
+          "ballots_cast": 70753,
+          "valid_votes": 70218,
+          "invalid_votes": 535,
+          "group_votes": [
+            31847,
+            37959,
+            412
+          ]
+        },
+        {
+          "town": "万华区",
+          "registered_voters": 147258,
+          "ballots_cast": 103799,
+          "valid_votes": 102847,
+          "invalid_votes": 952,
+          "group_votes": [
+            54273,
+            47913,
+            661
+          ]
+        },
+        {
+          "town": "文山区",
+          "registered_voters": 211750,
+          "ballots_cast": 154756,
+          "valid_votes": 153551,
+          "invalid_votes": 1205,
+          "group_votes": [
+            92783,
+            59846,
+            922
+          ]
+        },
+        {
+          "town": "南港区",
+          "registered_voters": 94704,
+          "ballots_cast": 68852,
+          "valid_votes": 68341,
+          "invalid_votes": 511,
+          "group_votes": [
+            37487,
+            30418,
+            436
+          ]
+        },
+        {
+          "town": "内湖区",
+          "registered_voters": 219461,
+          "ballots_cast": 161344,
+          "valid_votes": 160202,
+          "invalid_votes": 1142,
+          "group_votes": [
+            88504,
+            70793,
+            905
+          ]
+        },
+        {
+          "town": "士林区",
+          "registered_voters": 217295,
+          "ballots_cast": 157624,
+          "valid_votes": 156329,
+          "invalid_votes": 1295,
+          "group_votes": [
+            76289,
+            79114,
+            926
+          ]
+        },
+        {
+          "town": "北投区",
+          "registered_voters": 196834,
+          "ballots_cast": 143721,
+          "valid_votes": 142636,
+          "invalid_votes": 1085,
+          "group_votes": [
+            72583,
+            69269,
+            784
           ]
         }
       ]
