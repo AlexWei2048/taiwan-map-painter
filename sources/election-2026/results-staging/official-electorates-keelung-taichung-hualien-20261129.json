@@ -1,0 +1,635 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "retrieved_on": "2026-11-29",
+  "limitations": "选前官方选举人数公告，不代表投票人数或无效票已经正式核实。基隆行政区及台中议员页截图缓存失败，使用原PDF文字及男女/县市合计核对；花莲两页原图可读。",
+  "groups": [
+    {
+      "county": "基隆市",
+      "code": "10017",
+      "source_url": "https://web.cec.gov.tw/api/file/a3072e4c-fa30-4808-820c-9ab5076d3e0f.pdf",
+      "source_date": "2026-11-23",
+      "district_page": 1,
+      "town_page": 3,
+      "verification": "议员页截图核验；行政区页文字提取，截图缓存失败",
+      "district_records": [
+        {
+          "district_id": "council:10017:01",
+          "registered_voters": 42279,
+          "male": 21060,
+          "female": 21219
+        },
+        {
+          "district_id": "council:10017:02",
+          "registered_voters": 44785,
+          "male": 21778,
+          "female": 23007
+        },
+        {
+          "district_id": "council:10017:03",
+          "registered_voters": 32518,
+          "male": 15768,
+          "female": 16750
+        },
+        {
+          "district_id": "council:10017:04",
+          "registered_voters": 39790,
+          "male": 19976,
+          "female": 19814
+        },
+        {
+          "district_id": "council:10017:05",
+          "registered_voters": 67386,
+          "male": 32714,
+          "female": 34672
+        },
+        {
+          "district_id": "council:10017:06",
+          "registered_voters": 32407,
+          "male": 16042,
+          "female": 16365
+        },
+        {
+          "district_id": "council:10017:07",
+          "registered_voters": 43380,
+          "male": 21544,
+          "female": 21836
+        },
+        {
+          "district_id": "council:10017:08",
+          "registered_voters": 6396,
+          "male": 3124,
+          "female": 3272
+        },
+        {
+          "district_id": "council:10017:09",
+          "registered_voters": 1306,
+          "male": 544,
+          "female": 762
+        }
+      ],
+      "town_records": [
+        {
+          "town": "中正区",
+          "registered_voters": 45492,
+          "male": 22672,
+          "female": 22820
+        },
+        {
+          "town": "七堵区",
+          "registered_voters": 44921,
+          "male": 22268,
+          "female": 22653
+        },
+        {
+          "town": "暖暖区",
+          "registered_voters": 33075,
+          "male": 16356,
+          "female": 16719
+        },
+        {
+          "town": "仁爱区",
+          "registered_voters": 32887,
+          "male": 15912,
+          "female": 16975
+        },
+        {
+          "town": "中山区",
+          "registered_voters": 40362,
+          "male": 20227,
+          "female": 20135
+        },
+        {
+          "town": "安乐区",
+          "registered_voters": 68473,
+          "male": 33199,
+          "female": 35274
+        },
+        {
+          "town": "信义区",
+          "registered_voters": 45741,
+          "male": 22215,
+          "female": 23526
+        }
+      ]
+    },
+    {
+      "county": "台中市",
+      "code": "66000",
+      "source_url": "https://web.cec.gov.tw/api/file/9f341d31-0a98-48e4-bb8a-02003dea156c.pdf",
+      "source_date": "2026-11-24",
+      "district_page": 1,
+      "town_page": 3,
+      "verification": "议员页文字提取，截图缓存失败；行政区页截图及文字核验",
+      "district_records": [
+        {
+          "district_id": "council:66000:01",
+          "registered_voters": 100423,
+          "male": 50607,
+          "female": 49816
+        },
+        {
+          "district_id": "council:66000:02",
+          "registered_voters": 209429,
+          "male": 104434,
+          "female": 104995
+        },
+        {
+          "district_id": "council:66000:03",
+          "registered_voters": 176777,
+          "male": 87781,
+          "female": 88996
+        },
+        {
+          "district_id": "council:66000:04",
+          "registered_voters": 174472,
+          "male": 85087,
+          "female": 89385
+        },
+        {
+          "district_id": "council:66000:05",
+          "registered_voters": 217398,
+          "male": 107219,
+          "female": 110179
+        },
+        {
+          "district_id": "council:66000:06",
+          "registered_voters": 192400,
+          "male": 89363,
+          "female": 103037
+        },
+        {
+          "district_id": "council:66000:07",
+          "registered_voters": 148404,
+          "male": 68564,
+          "female": 79840
+        },
+        {
+          "district_id": "council:66000:08",
+          "registered_voters": 257164,
+          "male": 119214,
+          "female": 137950
+        },
+        {
+          "district_id": "council:66000:09",
+          "registered_voters": 120916,
+          "male": 56263,
+          "female": 64653
+        },
+        {
+          "district_id": "council:66000:10",
+          "registered_voters": 105648,
+          "male": 48726,
+          "female": 56922
+        },
+        {
+          "district_id": "council:66000:11",
+          "registered_voters": 172684,
+          "male": 81607,
+          "female": 91077
+        },
+        {
+          "district_id": "council:66000:12",
+          "registered_voters": 163961,
+          "male": 79512,
+          "female": 84449
+        },
+        {
+          "district_id": "council:66000:13",
+          "registered_voters": 223593,
+          "male": 108692,
+          "female": 114901
+        },
+        {
+          "district_id": "council:66000:14",
+          "registered_voters": 76462,
+          "male": 39315,
+          "female": 37147
+        },
+        {
+          "district_id": "council:66000:15",
+          "registered_voters": 12195,
+          "male": 5601,
+          "female": 6594
+        },
+        {
+          "district_id": "council:66000:16",
+          "registered_voters": 7544,
+          "male": 3478,
+          "female": 4066
+        },
+        {
+          "district_id": "council:66000:17",
+          "registered_voters": 9369,
+          "male": 3865,
+          "female": 5504
+        }
+      ],
+      "town_records": [
+        {
+          "town": "中区",
+          "registered_voters": 14042,
+          "male": 6680,
+          "female": 7362
+        },
+        {
+          "town": "东区",
+          "registered_voters": 66110,
+          "male": 31853,
+          "female": 34257
+        },
+        {
+          "town": "南区",
+          "registered_voters": 108815,
+          "male": 50679,
+          "female": 58136
+        },
+        {
+          "town": "西区",
+          "registered_voters": 92675,
+          "male": 42458,
+          "female": 50217
+        },
+        {
+          "town": "北区",
+          "registered_voters": 122500,
+          "male": 56940,
+          "female": 65560
+        },
+        {
+          "town": "西屯区",
+          "registered_voters": 194810,
+          "male": 90365,
+          "female": 104445
+        },
+        {
+          "town": "南屯区",
+          "registered_voters": 150090,
+          "male": 69251,
+          "female": 80839
+        },
+        {
+          "town": "北屯区",
+          "registered_voters": 260921,
+          "male": 120768,
+          "female": 140153
+        },
+        {
+          "town": "丰原区",
+          "registered_voters": 132835,
+          "male": 64152,
+          "female": 68683
+        },
+        {
+          "town": "东势区",
+          "registered_voters": 40372,
+          "male": 20441,
+          "female": 19931
+        },
+        {
+          "town": "大甲区",
+          "registered_voters": 59566,
+          "male": 29455,
+          "female": 30111
+        },
+        {
+          "town": "清水区",
+          "registered_voters": 75578,
+          "male": 38254,
+          "female": 37324
+        },
+        {
+          "town": "沙鹿区",
+          "registered_voters": 81274,
+          "male": 40177,
+          "female": 41097
+        },
+        {
+          "town": "梧栖区",
+          "registered_voters": 55614,
+          "male": 27347,
+          "female": 28267
+        },
+        {
+          "town": "后里区",
+          "registered_voters": 43872,
+          "male": 21915,
+          "female": 21957
+        },
+        {
+          "town": "神冈区",
+          "registered_voters": 53191,
+          "male": 26948,
+          "female": 26243
+        },
+        {
+          "town": "潭子区",
+          "registered_voters": 91460,
+          "male": 44380,
+          "female": 47080
+        },
+        {
+          "town": "大雅区",
+          "registered_voters": 77123,
+          "male": 37910,
+          "female": 39213
+        },
+        {
+          "town": "新社区",
+          "registered_voters": 19669,
+          "male": 10130,
+          "female": 9539
+        },
+        {
+          "town": "石冈区",
+          "registered_voters": 11869,
+          "male": 6085,
+          "female": 5784
+        },
+        {
+          "town": "外埔区",
+          "registered_voters": 26285,
+          "male": 13363,
+          "female": 12922
+        },
+        {
+          "town": "大安区",
+          "registered_voters": 15219,
+          "male": 8031,
+          "female": 7188
+        },
+        {
+          "town": "乌日区",
+          "registered_voters": 67745,
+          "male": 33092,
+          "female": 34653
+        },
+        {
+          "town": "大肚区",
+          "registered_voters": 46449,
+          "male": 23380,
+          "female": 23069
+        },
+        {
+          "town": "龙井区",
+          "registered_voters": 65829,
+          "male": 32825,
+          "female": 33004
+        },
+        {
+          "town": "雾峰区",
+          "registered_voters": 53164,
+          "male": 26848,
+          "female": 26316
+        },
+        {
+          "town": "太平区",
+          "registered_voters": 167294,
+          "male": 81009,
+          "female": 86285
+        },
+        {
+          "town": "大里区",
+          "registered_voters": 173157,
+          "male": 83059,
+          "female": 90098
+        },
+        {
+          "town": "和平区",
+          "registered_voters": 8974,
+          "male": 4799,
+          "female": 4175
+        }
+      ]
+    },
+    {
+      "county": "花莲县",
+      "code": "10015",
+      "source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "source_date": "2026-11-24",
+      "district_page": 2,
+      "town_page": 3,
+      "verification": "盖章公告原始图像逐项转录",
+      "district_records": [
+        {
+          "district_id": "council:10015:01",
+          "registered_voters": 69527,
+          "male": 32787,
+          "female": 36740
+        },
+        {
+          "district_id": "council:10015:02",
+          "registered_voters": 13756,
+          "male": 7010,
+          "female": 6746
+        },
+        {
+          "district_id": "council:10015:03",
+          "registered_voters": 81005,
+          "male": 40822,
+          "female": 40183
+        },
+        {
+          "district_id": "council:10015:04",
+          "registered_voters": 24680,
+          "male": 13089,
+          "female": 11591
+        },
+        {
+          "district_id": "council:10015:05",
+          "registered_voters": 22118,
+          "male": 10366,
+          "female": 11752
+        },
+        {
+          "district_id": "council:10015:06",
+          "registered_voters": 14431,
+          "male": 7516,
+          "female": 6915
+        },
+        {
+          "district_id": "council:10015:07",
+          "registered_voters": 9992,
+          "male": 5324,
+          "female": 4668
+        },
+        {
+          "district_id": "council:10015:08",
+          "registered_voters": 17878,
+          "male": 8506,
+          "female": 9372
+        },
+        {
+          "district_id": "council:10015:09",
+          "registered_voters": 5541,
+          "male": 2848,
+          "female": 2693
+        },
+        {
+          "district_id": "council:10015:10",
+          "registered_voters": 5081,
+          "male": 2680,
+          "female": 2401
+        },
+        {
+          "district_id": "township:10015:10015010",
+          "registered_voters": 78977,
+          "male": 36889,
+          "female": 42088
+        },
+        {
+          "district_id": "township:10015:10015020",
+          "registered_voters": 8752,
+          "male": 4517,
+          "female": 4235
+        },
+        {
+          "district_id": "township:10015:10015030",
+          "registered_voters": 18245,
+          "male": 9553,
+          "female": 8692
+        },
+        {
+          "district_id": "township:10015:10015040",
+          "registered_voters": 17287,
+          "male": 8620,
+          "female": 8667
+        },
+        {
+          "district_id": "township:10015:10015050",
+          "registered_voters": 71322,
+          "male": 34954,
+          "female": 36368
+        },
+        {
+          "district_id": "township:10015:10015060",
+          "registered_voters": 14646,
+          "male": 7707,
+          "female": 6939
+        },
+        {
+          "district_id": "township:10015:10015070",
+          "registered_voters": 10310,
+          "male": 5386,
+          "female": 4924
+        },
+        {
+          "district_id": "township:10015:10015080",
+          "registered_voters": 3654,
+          "male": 2044,
+          "female": 1610
+        },
+        {
+          "district_id": "township:10015:10015090",
+          "registered_voters": 9098,
+          "male": 4872,
+          "female": 4226
+        },
+        {
+          "district_id": "township:10015:10015100",
+          "registered_voters": 8190,
+          "male": 4354,
+          "female": 3836
+        },
+        {
+          "district_id": "township:10015:10015110",
+          "registered_voters": 13560,
+          "male": 6798,
+          "female": 6762
+        },
+        {
+          "district_id": "township:10015:10015120",
+          "registered_voters": 4927,
+          "male": 2578,
+          "female": 2349
+        },
+        {
+          "district_id": "township:10015:10015130",
+          "registered_voters": 4613,
+          "male": 2499,
+          "female": 2114
+        }
+      ],
+      "town_records": [
+        {
+          "town": "花莲市",
+          "registered_voters": 79261,
+          "male": 37014,
+          "female": 42247
+        },
+        {
+          "town": "凤林镇",
+          "registered_voters": 8773,
+          "male": 4525,
+          "female": 4248
+        },
+        {
+          "town": "玉里镇",
+          "registered_voters": 18271,
+          "male": 9563,
+          "female": 8708
+        },
+        {
+          "town": "新城乡",
+          "registered_voters": 17362,
+          "male": 8652,
+          "female": 8710
+        },
+        {
+          "town": "吉安乡",
+          "registered_voters": 71647,
+          "male": 35082,
+          "female": 36565
+        },
+        {
+          "town": "寿丰乡",
+          "registered_voters": 14684,
+          "male": 7725,
+          "female": 6959
+        },
+        {
+          "town": "光复乡",
+          "registered_voters": 10327,
+          "male": 5393,
+          "female": 4934
+        },
+        {
+          "town": "丰滨乡",
+          "registered_voters": 3656,
+          "male": 2046,
+          "female": 1610
+        },
+        {
+          "town": "瑞穗乡",
+          "registered_voters": 9113,
+          "male": 4880,
+          "female": 4233
+        },
+        {
+          "town": "富里乡",
+          "registered_voters": 8195,
+          "male": 4355,
+          "female": 3840
+        },
+        {
+          "town": "秀林乡",
+          "registered_voters": 13621,
+          "male": 6821,
+          "female": 6800
+        },
+        {
+          "town": "万荣乡",
+          "registered_voters": 4943,
+          "male": 2583,
+          "female": 2360
+        },
+        {
+          "town": "卓溪乡",
+          "registered_voters": 4619,
+          "male": 2503,
+          "female": 2116
+        }
+      ]
+    }
+  ]
+}

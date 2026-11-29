@@ -9,6 +9,7 @@ from audit_2026_official import load_directory, trusted_source
 from build_2026_official_results import prepare, save, verify_publication, publication_day
 import hashlib
 from enrich_2026_turnout import apply_mayor_turnout
+from enrich_2026_three_county_electorates import apply_three_county_electorates
 from enrich_2026_council_turnout import apply_secondary_council_turnout
 from enrich_2026_district_electorates import apply_district_electorates
 from enrich_2026_mayor_town_electorates import apply_mayor_town_electorates
@@ -225,6 +226,7 @@ def main():
     report["additional_mayor_town_electorates"]=apply_mayor_town_electorates(snapshot,town_by,registered_by_id,registered)
     report["additional_secondary_mayor_town_turnout"]=apply_secondary_mayor_town_turnout(snapshot,town_by)
     report["additional_unique_rounded_mayor_town_turnout"]=apply_unique_rounded_mayor_town_turnout(snapshot,town_by)
+    report["three_county_official_electorates"]=apply_three_county_electorates(snapshot,turnout,town_by,registered)
     report["mayor_town_complete_turnout_count"]=sum(all(p.get(k) is not None for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")) for p in snapshot["townProfiles"])
     report["mayor_town_registered_coverage"]=sum(p.get("registered_voters") is not None for p in snapshot["townProfiles"])
     report["additional_secondary_council_turnout"]=apply_secondary_council_turnout(snapshot,turnout)
