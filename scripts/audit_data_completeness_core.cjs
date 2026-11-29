@@ -61,7 +61,7 @@ function extra(archive,kinmen,availability){
  add(1992,"legislative","","","partial","local_turnout_residual","assets/history-legislative-1992-local.json","山地地方与全区有效票已一致，选举人数差27、投票人数及无效票差15；平地统计差额仍待定位","national");
  for(const y of [1996,2000])add(y,"president","台南市","中区、西区","unverified","historical_boundary","history-presidential.js","采用合并后轮廓","town");
  add(1992,"legislative","","","unverified","historical_boundary","history-legislative.js","金门和马祖仍采用参考年份归属，其他选区采用政大当届乡镇归属及现行近似轮廓","map");
- add(2026,"local","","",availability.status==="awaiting_results"?"not_yet_available":"unscanned","official_results","assets/history-2026-availability.json","选举结果未发布或须另行扫描","year");
+ if(availability.status!=="published")add(2026,"local","","",availability.status==="awaiting_results"?"not_yet_available":"unscanned","official_results","assets/history-2026-availability.json","选举结果未发布或须另行扫描","year");
  return {issues,coverage:[]};
 }
 function render(reports,revision){

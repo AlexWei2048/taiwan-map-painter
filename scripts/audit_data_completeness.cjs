@@ -7,14 +7,31 @@ const read=p=>fs.readFile(path.join(root,p),'utf8'),json=async p=>JSON.parse(awa
 for(const y of [1993,1994,1997,1998,2001,2002,2005,2006,2009,2010,2014,2018,2022]){const source=y===2022?'assets/history-2022.json':'assets/history-local-'+y+'.json';await run(y,'local',source,async()=>{let s=y===2022?L.reconcile2022Council(await json(source),await json('assets/history-council-districts-2022.json'),norm):await L.load(y,fetcher);if(y===1994){const m=await L.loadCycle(y,'council',fetcher),eid='1994-council-counties',ds=m.contests.filter(d=>d.election_id===eid),ids=new Set(ds.map(d=>d.contest_id));s={...s,elections:[...s.elections,...m.elections.filter(e=>e.election_id===eid)],contests:[...s.contests,...ds],candidacies:[...s.candidacies,...m.candidacies.filter(c=>ids.has(c.contest_id))]}}return scan(s,y,'local',source,{norm})})}
 for(const y of [1996,2000,2004,2008,2012,2016,2020,2024]){const source='assets/history-president-'+y+'.json';await run(y,'president',source,async()=>scan(await P.load(y,fetcher),y,'president',source,{norm}))}
 for(const y of [1992,1995,1998,2001,2004,2008,2012,2016,2020,2024]){const source='assets/history-legislative-'+y+'.json';await run(y,'legislative',source,async()=>{const s=await G.load(y,fetcher);await T.load(y,fetcher);return scan(s,y,'legislative',source,{turnout:T,districtNumber:G.districtNumber,party})})}
-await run(2026,'roster','assets/election-2026.js',async()=>{const s=await read('assets/election-2026.js');return scanRoster(JSON.parse(s.slice(s.indexOf('=')+1,s.lastIndexOf(';'))),'assets/election-2026.js')});
-reports.push(extra(await json('sources/history-1994-township.json'),await json('sources/history-1994-kinmen-partial.json'),await json('assets/history-2026-availability.json')));
+const availability=await json('assets/history-2026-availability.json');
+const rosterText=await read('assets/election-2026.js');
+const roster=JSON.parse(rosterText.slice(rosterText.indexOf('=')+1,rosterText.lastIndexOf(';')));
+let published2026=null;
+await run(2026,'roster','assets/election-2026.js',async()=>{const r=scanRoster(roster,'assets/election-2026.js');if(availability.status==='published')r.coverage=[];return r});
+if(availability.status==='published')await run(2026,'local','assets/history-2026.json',async()=>{
+ const Core=require('../history-core.js'),{webcrypto}=require('node:crypto');
+ const bytes=await fs.readFile(path.join(root,availability.file));
+ published2026=await Core.decodeOfficial2026(bytes,availability,roster,webcrypto);
+ const r=scan(published2026,2026,'local',availability.file,{norm});
+ const townBreakdown=new Set(published2026.rows.filter(x=>x.type==='council'&&x.level==='town').map(x=>x.candidateId));
+ const byContest=new Map();
+ for(const c of published2026.candidacies){if(!byContest.has(c.contest_id))byContest.set(c.contest_id,[]);byContest.get(c.contest_id).push(c)}
+ for(const d of published2026.contests.filter(x=>x.election_id==='2026-council')){
+  if(!(byContest.get(d.contest_id)||[]).every(c=>townBreakdown.has(c.candidate_id)))r.issues.push({year:2026,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,name:'',status:'missing',fields:'council_town_returns',source:availability.file,note:'选区级票数已完整；乡镇候选人票数未全量收录'});
+ }
+ return r;
+});
+reports.push(extra(await json('sources/history-1994-township.json'),await json('sources/history-1994-kinmen-partial.json'),availability));
 const C=require('../history-coverage.js');
 const matrix={schemaVersion:1,offices:{}};
 for(const office of ['mayor','council','township','president','legislative']){
- const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:L.years(office,false),results=[];
+ const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:L.years(office,!!published2026),results=[];
  for(const year of years){try{
-  const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
+  const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
   results.push(C.analyze(snapshot,office,norm));
  }catch(e){results.push({error:String(e),year})}}
  const names=C.countyRows(results),counts={};

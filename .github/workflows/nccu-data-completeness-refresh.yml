@@ -61,7 +61,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md
+          git add reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json
           git diff --cached --stat
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh election completeness audit after quota and town backfill'
