@@ -264,6 +264,13 @@ def prepare(directory,raw,town_raw=(),turnout_raw=(),status="provisional",town_t
       "provenance":{"sourceLinks":[{"url":u,"sourceDate":day} for u,day in sorted(source_set)],
         "recordDigest":digest,"builtAt":datetime.now(timezone.utc).isoformat(),
         "officialWinnerMarksOnly":True,"forecastsUnaffected":True}}
+    incumbency_audit=directory.get("incumbencyAudit")
+    if isinstance(incumbency_audit,dict) and incumbency_audit.get("checkedAt"):
+        checked_at=incumbency_audit["checkedAt"]
+        snapshot["provenance"]["incumbencyAudit"]={**incumbency_audit,
+            "interpretation":f"按{checked_at}任职名册核查；非现任为明确的false，代理不计为正式现任；不代表投票日当天另行核查。"}
+        if checked_at=="2026-11-25":
+            snapshot["provenance"]["incumbencyAudit"]["sourceFile"]="sources/election-2026/incumbency-audit-20261125.json"
     report={"year":2026,"status":status,"readyToPublish":complete and baseline,"baselineMatches":baseline,
        "coveredCandidates":len(observed),"expectedCandidates":len(cs),"coveredDistricts":len(by_d),"expectedDistricts":len(ds),
        "missingCandidateIds":sorted(missing)[:100],"issues":issues,"warnings":warnings,"byOffice":counts,

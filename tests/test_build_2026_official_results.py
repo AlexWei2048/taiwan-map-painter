@@ -25,10 +25,13 @@ class ImportTests(unittest.TestCase):
  def test_incumbency_distinguishes_false_from_unknown(self):
   d=fixture()
   d["candidates"][0]["incumbent"]=False
+  d["incumbencyAudit"]={"checkedAt":"2026-11-25","counts":{"mayor":1}}
   raw=[source("a",15,"1"),source("b",10,"0")]
   snap,audit=prepare(d,raw)
   self.assertIs(snap["candidacies"][0]["incumbent_at_election"],False)
   self.assertIsNone(snap["candidacies"][1]["incumbent_at_election"])
+  self.assertEqual(snap["provenance"]["incumbencyAudit"]["checkedAt"],"2026-11-25")
+  self.assertIn("incumbency-audit-20261125.json",snap["provenance"]["incumbencyAudit"]["sourceFile"])
   d["candidates"][1]["incumbent"]=True
   self.assertIs(prepare(d,raw)[0]["candidacies"][1]["incumbent_at_election"],True)
  def test_missing_winner_does_not_infer_from_votes(self):
