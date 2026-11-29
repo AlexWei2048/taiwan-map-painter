@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "status": "provisional",
-  "readyToPublish": false,
+  "readyToPublish": true,
   "baselineMatches": true,
   "coveredCandidates": 2049,
   "expectedCandidates": 2049,
@@ -9,9 +9,7 @@
   "expectedDistricts": 447,
   "missingCandidateIds": [],
   "issues": [],
-  "warnings": [
-    "Winner marks are missing: do not infer from vote rank, including women's reserved seats"
-  ],
+  "warnings": [],
   "byOffice": {
     "mayor": [
       22,
@@ -26,10 +24,10 @@
       475
     ]
   },
-  "sourceCount": 615,
+  "sourceCount": 614,
   "verifiedMayorTownProfiles": 29,
-  "recordDigest": "8c11290f4f4c82172cd04b3cf7e2daa3558dabf71428326799efe346a3f5aca7",
-  "published": false,
+  "recordDigest": "918141d83519fd2df9c9b8ec31f52560024cc5c35dacd3ae29dd3182c8f95a17",
+  "published": true,
   "shared_quota_reviews": [
     {
       "county": "新竹县",
@@ -99,41 +97,10 @@
   "quota_review": [],
   "registered_voter_archive_count": 22,
   "registered_voter_source_date": "2026-11-24",
-  "war_room_server_time": "2026-11-29T01:51:24.153664+08:00",
+  "war_room_server_time": "2026-11-29T08:12:22.476399+08:00",
   "town_pages": 368,
   "county_town_reconciliation_failures": [],
-  "unresolved_mark_districts": [
-    "township:10016:10016010",
-    "township:10016:10016020",
-    "township:10016:10016030",
-    "township:10016:10016040",
-    "township:10016:10016050",
-    "township:10016:10016060",
-    "township:10014:10014030",
-    "township:10014:10014040",
-    "township:10014:10014050",
-    "township:10014:10014060",
-    "township:10014:10014070",
-    "township:10014:10014080",
-    "township:10014:10014090",
-    "township:10014:10014100",
-    "township:10014:10014110",
-    "township:10014:10014120",
-    "township:10014:10014130",
-    "township:10014:10014140",
-    "township:10014:10014150",
-    "township:10014:10014160",
-    "township:09020:09020010",
-    "township:09020:09020020",
-    "township:09020:09020030",
-    "township:09020:09020040",
-    "township:09020:09020050",
-    "township:09020:09020060",
-    "township:09007:09007010",
-    "township:09007:09007020",
-    "township:09007:09007030",
-    "township:09007:09007040"
-  ],
+  "unresolved_mark_districts": [],
   "changed_counts_since_archive": [],
   "source_api": "https://island-war-room-production.up.railway.app"
 }
