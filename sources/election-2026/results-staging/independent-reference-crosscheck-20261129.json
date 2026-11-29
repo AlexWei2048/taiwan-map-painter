@@ -2326,6 +2326,15 @@
       "officialReview": {
         "url": "https://vote.cec.gov.tw/2026-local/zh-TW/T3/10007100000000000.html",
         "note": "Official result includes Mac Lunai; verify complete ballot name."
+      },
+      "registrationReview": {
+        "registeredName": "王昌智 Mac Lunai",
+        "scope": "彰化縣第10選舉區",
+        "pdfFile": "4-1(115年縣市議員選舉候選人登記情形彙總表).pdf",
+        "pdfSha256": "65396dd49f20945af51419f63e3e28a860e605229178e5c47e7a1839c61236dc",
+        "page": 6,
+        "method": "local_uploaded_registration_pdf_text",
+        "note": "Registration confirms full Indigenous name."
       }
     },
     {
@@ -2340,6 +2349,15 @@
       "officialReview": {
         "url": "https://web.cec.gov.tw/api/file/839b06dc-129a-42ac-9769-313458aa2a64.pdf",
         "note": "Official number-drawing notice is a source lead; verify bulletin."
+      },
+      "registrationReview": {
+        "registeredName": "蔡依靜 Lamen‧Panay",
+        "scope": "花蓮縣第6選舉區",
+        "pdfFile": "4-1(115年縣市議員選舉候選人登記情形彙總表).pdf",
+        "pdfSha256": "65396dd49f20945af51419f63e3e28a860e605229178e5c47e7a1839c61236dc",
+        "page": 15,
+        "method": "local_uploaded_registration_pdf_text",
+        "note": "Registration confirms full name and middle dot."
       }
     },
     {
@@ -2359,6 +2377,15 @@
       "officialReview": {
         "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10004001200000000.html",
         "note": "Official result spelling 楊仕龍; reconcile with registration/bulletin before release name change."
+      },
+      "registrationReview": {
+        "registeredName": "楊士龍",
+        "scope": "新竹縣尖石鄉",
+        "pdfFile": "7-(115年鄉鎮市長選舉候選人登記彙總表).pdf",
+        "pdfSha256": "5794fd1200c8727cb63abd785f862874c743bf9455d8c908baa9ea29c456f8c6",
+        "page": 1,
+        "method": "local_uploaded_registration_pdf_text",
+        "note": "Registration agrees with published name; later result differs. Final bulletin needed."
       }
     },
     {
@@ -2374,12 +2401,22 @@
         "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html",
         "notice": "https://www.suao.gov.tw/News_Content.aspx?n=9043&s=412913",
         "note": "Official result and nomination announcement include watan silan."
+      },
+      "registrationReview": {
+        "registeredName": "胡文聰",
+        "scope": "宜蘭縣大同鄉",
+        "pdfFile": "7-(115年鄉鎮市長選舉候選人登記彙總表).pdf",
+        "pdfSha256": "5794fd1200c8727cb63abd785f862874c743bf9455d8c908baa9ea29c456f8c6",
+        "page": 9,
+        "method": "local_uploaded_registration_pdf_text",
+        "note": "Registration uses Chinese name only; result adds watan silan. District is Datong, not Nan'ao."
       }
     }
   ],
   "limitations": [
     "Does not fill missing turnout, electorate or town-level council candidate votes.",
     "Name review is staging only; synchronize roster, CSV, history and release hash before release.",
-    "No independent official certification inferred."
+    "No independent official certification inferred.",
+    "Uploaded registration summaries checked for four name variants; evidence is registration-stage, not final ballot name. No published candidate IDs or names changed."
   ]
 }
