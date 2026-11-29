@@ -1,6 +1,6 @@
 # 数据完整性审计
 
-数据基准：`3eff175bd2bd1d682a6c8246953e2e9cdbf4448b`。行数为任务记录数，非缺失候选人总数。
+数据基准：`1078ba41c2afceb0ce35989a4e5e4fd9cbb80d9b`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
@@ -15,7 +15,7 @@
 - ballots_cast: 397
 - invalid_votes: 397
 - council_town_returns: 139
-- gender: 136
+- gender: 135
 - registered_voters: 114
 - candidate_results: 14
 - ballot_number: 8
