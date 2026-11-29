@@ -3,7 +3,7 @@
   "year": 2026,
   "office": "mayor",
   "retrieved_on": "2026-11-29",
-  "limitations": "官方PDF分乡镇选举人数（不等同于乡镇市长选举人数）；原图截图接口缓存错误，文本提取数值与县市总数及男女合计交叉核对。只补选举人数和已核对有效票，不推算投票人数或无效票。 桃园市桃选二字第1150001830号公告，11月20日发文；各区及各选区人数与男女合计核对一致，原图截图缓存失败。 台南市南市选二字第11532500231号公告，11月24日发文；13区议员、37行政区市长选举总数及男女合计与中选会一致；按战情室行政区代码匹配，截图缓存失败。 台北市北市選二字第11532500261號公告（11月24日），12行政区及男女合计与全市官方选举人数一致；原图截图缓存失败。",
+  "limitations": "官方PDF分乡镇选举人数（不等同于乡镇市长选举人数）；原图截图接口缓存错误，文本提取数值与县市总数及男女合计交叉核对。只补选举人数和已核对有效票，不推算投票人数或无效票。 桃园市桃选二字第1150001830号公告，11月20日发文；各区及各选区人数与男女合计核对一致，原图截图缓存失败。 台南市南市选二字第11532500231号公告，11月24日发文；13区议员、37行政区市长选举总数及男女合计与中选会一致；按战情室行政区代码匹配，截图缓存失败。 台北市北市選二字第11532500261號公告（11月24日），12行政区及男女合计与全市官方选举人数一致；原图截图缓存失败。 苗栗县18乡镇市县长选举人数取附件八、11月15日填造；男女合计及全县统计一致，并以同表乡镇市长人数与仓库既有18区资料核对行政区代码；PDF截图缓存失败。",
   "groups": [
     {
       "county": "屏东县",
@@ -676,6 +676,124 @@
           "registered_voters": 196834,
           "male": 91639,
           "female": 105195
+        }
+      ]
+    },
+    {
+      "county": "苗栗县",
+      "code": "10005",
+      "source_url": "https://web.cec.gov.tw/api/file/f739436d-ec23-473f-aeaf-48375e77c175.pdf",
+      "source_date": "2026-11-15",
+      "source_date_type": "form_prepared_date",
+      "total": 446401,
+      "records": [
+        {
+          "town_code": "10005010",
+          "registered_voters": 71782,
+          "male": 35215,
+          "female": 36567
+        },
+        {
+          "town_code": "10005020",
+          "registered_voters": 36864,
+          "male": 19180,
+          "female": 17684
+        },
+        {
+          "town_code": "10005030",
+          "registered_voters": 26820,
+          "male": 14228,
+          "female": 12592
+        },
+        {
+          "town_code": "10005040",
+          "registered_voters": 73140,
+          "male": 36332,
+          "female": 36808
+        },
+        {
+          "town_code": "10005050",
+          "registered_voters": 87910,
+          "male": 44049,
+          "female": 43861
+        },
+        {
+          "town_code": "10005060",
+          "registered_voters": 28895,
+          "male": 15288,
+          "female": 13607
+        },
+        {
+          "town_code": "10005070",
+          "registered_voters": 12761,
+          "male": 6691,
+          "female": 6070
+        },
+        {
+          "town_code": "10005080",
+          "registered_voters": 10772,
+          "male": 5737,
+          "female": 5035
+        },
+        {
+          "town_code": "10005090",
+          "registered_voters": 26108,
+          "male": 13589,
+          "female": 12519
+        },
+        {
+          "town_code": "10005100",
+          "registered_voters": 14065,
+          "male": 7464,
+          "female": 6601
+        },
+        {
+          "town_code": "10005110",
+          "registered_voters": 7598,
+          "male": 4157,
+          "female": 3441
+        },
+        {
+          "town_code": "10005120",
+          "registered_voters": 8405,
+          "male": 4472,
+          "female": 3933
+        },
+        {
+          "town_code": "10005130",
+          "registered_voters": 12401,
+          "male": 6586,
+          "female": 5815
+        },
+        {
+          "town_code": "10005140",
+          "registered_voters": 5389,
+          "male": 3068,
+          "female": 2321
+        },
+        {
+          "town_code": "10005150",
+          "registered_voters": 10189,
+          "male": 5401,
+          "female": 4788
+        },
+        {
+          "town_code": "10005160",
+          "registered_voters": 5040,
+          "male": 2762,
+          "female": 2278
+        },
+        {
+          "town_code": "10005170",
+          "registered_voters": 3585,
+          "male": 1984,
+          "female": 1601
+        },
+        {
+          "town_code": "10005180",
+          "registered_voters": 4677,
+          "male": 2516,
+          "female": 2161
         }
       ]
     }
