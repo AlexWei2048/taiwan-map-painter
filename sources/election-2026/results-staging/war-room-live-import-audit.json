@@ -722,7 +722,7 @@
     "council:68000:14"
   ],
   "turnout_coverage": {
-    "registered_voters": 354,
+    "registered_voters": 391,
     "ballots_cast": 93,
     "valid_votes": 447,
     "invalid_votes": 93
@@ -958,6 +958,54 @@
         "confirmed": 4,
         "source": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
         "page": 3
+      }
+    ]
+  },
+  "yilan_chiayi_new_taipei_official": {
+    "path": "sources/election-2026/results-staging/yilan-chiayi-new-taipei-official-20261129.json",
+    "added": 37,
+    "confirmed": 13,
+    "official_turnout_confirmed": 14,
+    "groups": [
+      {
+        "county": "宜兰县",
+        "office": "council",
+        "total": 379128,
+        "added": 13,
+        "confirmed": 0,
+        "source": "https://web.cec.gov.tw/api/file/c7f00e2f-55cd-4cfa-8a8b-1d655f0f73d5.pdf",
+        "page": 1,
+        "method": "official_town_electorate_sum_by_district_scope"
+      },
+      {
+        "county": "宜兰县",
+        "office": "township",
+        "total": 378701,
+        "added": 5,
+        "confirmed": 7,
+        "source": "https://web.cec.gov.tw/api/file/c7f00e2f-55cd-4cfa-8a8b-1d655f0f73d5.pdf",
+        "page": 1,
+        "method": "direct_official_table"
+      },
+      {
+        "county": "嘉义县",
+        "office": "council",
+        "total": 412830,
+        "added": 7,
+        "confirmed": 0,
+        "source": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+        "page": 1,
+        "method": "direct_official_table"
+      },
+      {
+        "county": "嘉义县",
+        "office": "township",
+        "total": 412641,
+        "added": 12,
+        "confirmed": 6,
+        "source": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+        "page": 3,
+        "method": "direct_official_table"
       }
     ]
   }
