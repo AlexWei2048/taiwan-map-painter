@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "year": 2026,
+  "base_commit": "e5779e8f935428a76e9716d14a36fec98a2f056f",
+  "records": [
+    {
+      "district_id": "council:10014:12",
+      "county": "台东县",
+      "district": "台东县第12选举区",
+      "registered_voters": 3224,
+      "ballots_cast": 2406,
+      "valid_votes": 2327,
+      "invalid_votes": 79,
+      "candidate_votes_by_ballot_number": [
+        876,
+        1451
+      ],
+      "source": {
+        "kind": "secondary_search_index_reconciled_pending_official_table",
+        "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+        "retrievedOn": "2026-11-29",
+        "pendingOfficialTable": true,
+        "checkedCandidateCount": 2,
+        "registeredVotersSourceUrl": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+      }
+    },
+    {
+      "district_id": "council:10014:13",
+      "county": "台东县",
+      "district": "台东县第13选举区",
+      "registered_voters": 3576,
+      "ballots_cast": 2470,
+      "valid_votes": 2414,
+      "invalid_votes": 56,
+      "candidate_votes_by_ballot_number": [
+        908,
+        856,
+        188,
+        462
+      ],
+      "source": {
+        "kind": "secondary_search_index_reconciled_pending_official_table",
+        "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+        "retrievedOn": "2026-11-29",
+        "pendingOfficialTable": true,
+        "checkedCandidateCount": 4,
+        "registeredVotersSourceUrl": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+      }
+    },
+    {
+      "district_id": "council:10014:14",
+      "county": "台东县",
+      "district": "台东县第14选举区",
+      "registered_voters": 5109,
+      "ballots_cast": 3671,
+      "valid_votes": 3568,
+      "invalid_votes": 103,
+      "candidate_votes_by_ballot_number": [
+        1545,
+        2023
+      ],
+      "source": {
+        "kind": "secondary_search_index_reconciled_pending_official_table",
+        "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+        "retrievedOn": "2026-11-29",
+        "pendingOfficialTable": true,
+        "checkedCandidateCount": 2,
+        "registeredVotersSourceUrl": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+      }
+    },
+    {
+      "district_id": "council:10014:15",
+      "county": "台东县",
+      "district": "台东县第15选举区",
+      "registered_voters": 3039,
+      "ballots_cast": 2469,
+      "valid_votes": 2436,
+      "invalid_votes": 33,
+      "candidate_votes_by_ballot_number": [
+        974,
+        1462
+      ],
+      "source": {
+        "kind": "secondary_search_index_reconciled_pending_official_table",
+        "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+        "retrievedOn": "2026-11-29",
+        "pendingOfficialTable": true,
+        "checkedCandidateCount": 2,
+        "registeredVotersSourceUrl": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+      }
+    },
+    {
+      "district_id": "council:10014:16",
+      "county": "台东县",
+      "district": "台东县第16选举区",
+      "registered_voters": 3358,
+      "ballots_cast": 1886,
+      "valid_votes": 1787,
+      "invalid_votes": 99,
+      "candidate_votes_by_ballot_number": [
+        1078,
+        150,
+        559
+      ],
+      "source": {
+        "kind": "secondary_search_index_reconciled_pending_official_table",
+        "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+        "retrievedOn": "2026-11-29",
+        "pendingOfficialTable": true,
+        "checkedCandidateCount": 3,
+        "registeredVotersSourceUrl": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+      }
+    },
+    {
+      "district_id": "council:10010:01",
+      "county": "嘉义县",
+      "district": "嘉义县第1选举区",
+      "registered_voters": 86471,
+      "ballots_cast": 55970,
+      "valid_votes": 54772,
+      "invalid_votes": 1198,
+      "candidate_votes_by_ballot_number": [
+        4929,
+        5087,
+        9806,
+        6790,
+        4234,
+        6548,
+        5809,
+        4745,
+        6824
+      ],
+      "source": {
+        "kind": "secondary_county_aggregate_unique_residual_pending_official_table",
+        "url": "https://zh.wikipedia.org/wiki/2026年嘉義縣議會議員選舉",
+        "retrievedOn": "2026-11-29",
+        "pendingOfficialTable": true,
+        "countyValidVotes": 267009,
+        "countyInvalidVotes": 7973,
+        "countyBallotsCast": 274982,
+        "knownOtherDistrictInvalidVotes": 6775,
+        "method": "unique missing district residual"
+      }
+    }
+  ],
+  "coverage_before": {
+    "registered_voters": 421,
+    "ballots_cast": 258,
+    "valid_votes": 447,
+    "invalid_votes": 258
+  },
+  "coverage_after": {
+    "registered_voters": 421,
+    "ballots_cast": 264,
+    "valid_votes": 447,
+    "invalid_votes": 264
+  },
+  "limitations": "Secondary indexed result table and unique residual of secondary county aggregate; retain provisional status pending primary official overview. No candidate results changed."
+}
