@@ -211,6 +211,179 @@
           "candidates": 3
         }
       ]
+    },
+    "turnout_original_image_review": {
+      "date": "2026-11-29",
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "printed_at": "2026-11-28T22:20:22+08:00",
+      "tables": [
+        "縣表8-1",
+        "縣表8-2",
+        "縣表8-3"
+      ],
+      "method": "Visual reading of original PDF pages 1–3, exact four-field comparison with staging data and candidate vote sum, independent district total check.",
+      "contests_checked": 15,
+      "fields_checked": 60,
+      "mismatches": 0,
+      "council_total": {
+        "registered_voters": 3427830,
+        "ballots_cast": 2204467,
+        "valid_votes": 2163338,
+        "invalid_votes": 41129
+      },
+      "rows": [
+        {
+          "district_id": "mayor:65000",
+          "pdf_page": 1,
+          "turnout": {
+            "registered_voters": 3434625,
+            "ballots_cast": 2208656,
+            "valid_votes": 2188018,
+            "invalid_votes": 20638
+          }
+        },
+        {
+          "district_id": "council:65000:01",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 243396,
+            "ballots_cast": 150787,
+            "valid_votes": 148488,
+            "invalid_votes": 2299
+          }
+        },
+        {
+          "district_id": "council:65000:02",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 249593,
+            "ballots_cast": 156625,
+            "valid_votes": 154460,
+            "invalid_votes": 2165
+          }
+        },
+        {
+          "district_id": "council:65000:03",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 343509,
+            "ballots_cast": 222750,
+            "valid_votes": 219403,
+            "invalid_votes": 3347
+          }
+        },
+        {
+          "district_id": "council:65000:04",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 489114,
+            "ballots_cast": 314619,
+            "valid_votes": 308797,
+            "invalid_votes": 5822
+          }
+        },
+        {
+          "district_id": "council:65000:05",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 455639,
+            "ballots_cast": 301896,
+            "valid_votes": 296663,
+            "invalid_votes": 5233
+          }
+        },
+        {
+          "district_id": "council:65000:06",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 346684,
+            "ballots_cast": 230685,
+            "valid_votes": 226522,
+            "invalid_votes": 4163
+          }
+        },
+        {
+          "district_id": "council:65000:07",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 176502,
+            "ballots_cast": 117034,
+            "valid_votes": 115016,
+            "invalid_votes": 2018
+          }
+        },
+        {
+          "district_id": "council:65000:08",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 510557,
+            "ballots_cast": 324823,
+            "valid_votes": 319361,
+            "invalid_votes": 5462
+          }
+        },
+        {
+          "district_id": "council:65000:09",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 299881,
+            "ballots_cast": 194522,
+            "valid_votes": 191459,
+            "invalid_votes": 3063
+          }
+        },
+        {
+          "district_id": "council:65000:10",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 50235,
+            "ballots_cast": 30890,
+            "valid_votes": 26162,
+            "invalid_votes": 4728
+          }
+        },
+        {
+          "district_id": "council:65000:11",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 216086,
+            "ballots_cast": 136324,
+            "valid_votes": 134055,
+            "invalid_votes": 2269
+          }
+        },
+        {
+          "district_id": "council:65000:12",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 31623,
+            "ballots_cast": 15319,
+            "valid_votes": 14975,
+            "invalid_votes": 344
+          }
+        },
+        {
+          "district_id": "council:65000:13",
+          "pdf_page": 2,
+          "turnout": {
+            "registered_voters": 15011,
+            "ballots_cast": 8193,
+            "valid_votes": 7977,
+            "invalid_votes": 216
+          }
+        },
+        {
+          "district_id": "township:65000:65000290",
+          "pdf_page": 3,
+          "turnout": {
+            "registered_voters": 5016,
+            "ballots_cast": 3666,
+            "valid_votes": 3561,
+            "invalid_votes": 105
+          }
+        }
+      ],
+      "limitation": "Only turnout overview original images verified. Candidate name variants and town-detail original images remain separate pending checks; not certification or new vote data."
     }
   },
   "contests": [
