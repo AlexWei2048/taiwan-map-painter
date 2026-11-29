@@ -1,0 +1,67 @@
+{
+  "year": 2026,
+  "base_commit": "e7587b9becb80df2b5c4e97ab2c829e29f6e6d24",
+  "county": "台东县",
+  "election": "township",
+  "retrieved_on": "2026-11-29",
+  "status": "provisional_derived_pending_official_table",
+  "method": "TaiwanVotes 2026乡镇市长历届摘要两位小数投票率，使用既有选举人数验证唯一整数解；核对候选人票数合计及最高票，无效票=投票数−有效票。待官方原表复核。",
+  "records": [
+    {
+      "contest_id": "township:10014:10014080",
+      "town": "长滨乡",
+      "source_url": "https://www.taiwanvotes.tw/臺東縣/長濱鄉/",
+      "reported_turnout_percent": "59.54",
+      "registered_voters": 5803,
+      "valid_votes": 3357,
+      "ballots_cast": 3455,
+      "invalid_votes": 98,
+      "reported_top_candidate_votes": 1768,
+      "possible_integer_ballots_cast": [
+        3455
+      ]
+    },
+    {
+      "contest_id": "township:10014:10014120",
+      "town": "海端乡",
+      "source_url": "https://www.taiwanvotes.tw/臺東縣/海端鄉/",
+      "reported_turnout_percent": "69.96",
+      "registered_voters": 3369,
+      "valid_votes": 2325,
+      "ballots_cast": 2357,
+      "invalid_votes": 32,
+      "reported_top_candidate_votes": 1500,
+      "possible_integer_ballots_cast": [
+        2357
+      ]
+    },
+    {
+      "contest_id": "township:10014:10014140",
+      "town": "金峰乡",
+      "source_url": "https://www.taiwanvotes.tw/臺東縣/金峰鄉/",
+      "reported_turnout_percent": "80.92",
+      "registered_voters": 2988,
+      "valid_votes": 2385,
+      "ballots_cast": 2418,
+      "invalid_votes": 33,
+      "reported_top_candidate_votes": 1275,
+      "possible_integer_ballots_cast": [
+        2418
+      ]
+    },
+    {
+      "contest_id": "township:10014:10014090",
+      "town": "太麻里乡",
+      "source_url": "https://www.taiwanvotes.tw/臺東縣/太麻里鄉/",
+      "reported_turnout_percent": "69.06",
+      "registered_voters": 9177,
+      "valid_votes": 5551,
+      "ballots_cast": 6338,
+      "invalid_votes": 787,
+      "reported_top_candidate_votes": 5551,
+      "possible_integer_ballots_cast": [
+        6338
+      ]
+    }
+  ]
+}
