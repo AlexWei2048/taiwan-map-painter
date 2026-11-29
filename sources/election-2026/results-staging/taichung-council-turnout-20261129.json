@@ -1,0 +1,409 @@
+{
+  "path": "sources/election-2026/results-staging/taichung-council-turnout-20261129.json",
+  "status": "secondary_reconciled_pending_official_table",
+  "added": 16,
+  "citywideTotals": {
+    "registered_voters": 2368839,
+    "ballots_cast": 1541817,
+    "valid_votes": 1512833,
+    "invalid_votes": 28984
+  },
+  "sourceUrls": [
+    "https://zh.wikipedia.org/wiki/2026年臺中市議會議員選舉",
+    "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+    "https://hackcn.de/zh/2026年臺中市議會議員選舉"
+  ],
+  "limitations": "检索索引及二手转录，逐区选举人数、有效票、候选人票数与现有记录核对；第8、13区二手索引仅显示部分候选人，全部候选人合计另以已入库票数核对。第2区无效票2462与转录一致，投票数136207亦已找到；17区四项合计与公开市级汇总完全一致。第7区已存在，未覆盖。仍待官方原始选举概况表复核。",
+  "entries": [
+    {
+      "contest_id": "council:66000:01",
+      "registered_voters": 100423,
+      "ballots_cast": 67677,
+      "valid_votes": 66276,
+      "invalid_votes": 1401,
+      "turnout_rate": 67.39,
+      "observed_candidate_votes_by_ballot_number": [
+        15967,
+        16067,
+        15603,
+        18639
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        15967,
+        16067,
+        15603,
+        18639
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:02",
+      "registered_voters": 209429,
+      "ballots_cast": 136207,
+      "valid_votes": 133745,
+      "invalid_votes": 2462,
+      "turnout_rate": 65.04,
+      "observed_candidate_votes_by_ballot_number": [
+        30756,
+        22777,
+        22340,
+        25701,
+        6105,
+        14484,
+        11582
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        30756,
+        22777,
+        22340,
+        25701,
+        6105,
+        14484,
+        11582
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:03",
+      "registered_voters": 176777,
+      "ballots_cast": 115681,
+      "valid_votes": 112139,
+      "invalid_votes": 3542,
+      "turnout_rate": 65.44,
+      "observed_candidate_votes_by_ballot_number": [
+        26137,
+        26133,
+        11863,
+        17347,
+        30659
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        26137,
+        26133,
+        11863,
+        17347,
+        30659
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:04",
+      "registered_voters": 174472,
+      "ballots_cast": 118624,
+      "valid_votes": 116834,
+      "invalid_votes": 1790,
+      "turnout_rate": 67.99,
+      "observed_candidate_votes_by_ballot_number": [
+        5144,
+        9789,
+        22826,
+        18427,
+        215,
+        13352,
+        24643,
+        11070,
+        11368
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        5144,
+        9789,
+        22826,
+        18427,
+        215,
+        13352,
+        24643,
+        11070,
+        11368
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:05",
+      "registered_voters": 217398,
+      "ballots_cast": 142605,
+      "valid_votes": 139933,
+      "invalid_votes": 2672,
+      "turnout_rate": 65.6,
+      "observed_candidate_votes_by_ballot_number": [
+        8744,
+        763,
+        22995,
+        18244,
+        653,
+        16771,
+        16326,
+        16911,
+        18709,
+        19817
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        8744,
+        763,
+        22995,
+        18244,
+        653,
+        16771,
+        16326,
+        16911,
+        18709,
+        19817
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:06",
+      "registered_voters": 192400,
+      "ballots_cast": 121383,
+      "valid_votes": 119689,
+      "invalid_votes": 1694,
+      "turnout_rate": 63.09,
+      "observed_candidate_votes_by_ballot_number": [
+        28648,
+        20491,
+        23271,
+        14677,
+        16856,
+        15746
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        28648,
+        20491,
+        23271,
+        14677,
+        16856,
+        15746
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:08",
+      "registered_voters": 257164,
+      "ballots_cast": 165464,
+      "valid_votes": 162779,
+      "invalid_votes": 2685,
+      "turnout_rate": 64.34,
+      "observed_candidate_votes_by_ballot_number": [
+        372,
+        13393,
+        1728,
+        840,
+        23528,
+        22048,
+        19445
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        372,
+        13393,
+        1728,
+        840,
+        23528,
+        22048,
+        19445,
+        20679,
+        20480,
+        15283,
+        2829,
+        7409,
+        14745
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:09",
+      "registered_voters": 120916,
+      "ballots_cast": 75715,
+      "valid_votes": 74206,
+      "invalid_votes": 1509,
+      "turnout_rate": 62.62,
+      "observed_candidate_votes_by_ballot_number": [
+        19526,
+        18443,
+        12949,
+        23288
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        19526,
+        18443,
+        12949,
+        23288
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:10",
+      "registered_voters": 105648,
+      "ballots_cast": 67332,
+      "valid_votes": 66179,
+      "invalid_votes": 1153,
+      "turnout_rate": 63.73,
+      "observed_candidate_votes_by_ballot_number": [
+        18930,
+        1104,
+        25588,
+        20557
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        18930,
+        1104,
+        25588,
+        20557
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:11",
+      "registered_voters": 172684,
+      "ballots_cast": 112932,
+      "valid_votes": 110842,
+      "invalid_votes": 2090,
+      "turnout_rate": 65.4,
+      "observed_candidate_votes_by_ballot_number": [
+        6630,
+        11838,
+        18851,
+        20987,
+        15962,
+        16975,
+        19006,
+        593
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        6630,
+        11838,
+        18851,
+        20987,
+        15962,
+        16975,
+        19006,
+        593
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:12",
+      "registered_voters": 163961,
+      "ballots_cast": 104716,
+      "valid_votes": 102845,
+      "invalid_votes": 1871,
+      "turnout_rate": 63.87,
+      "observed_candidate_votes_by_ballot_number": [
+        21518,
+        7074,
+        9830,
+        21346,
+        20080,
+        15494,
+        7503
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        21518,
+        7074,
+        9830,
+        21346,
+        20080,
+        15494,
+        7503
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:13",
+      "registered_voters": 223593,
+      "ballots_cast": 149025,
+      "valid_votes": 146586,
+      "invalid_votes": 2439,
+      "turnout_rate": 66.65,
+      "observed_candidate_votes_by_ballot_number": [
+        18762,
+        5976,
+        9955,
+        20724,
+        17829
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        18762,
+        5976,
+        9955,
+        20724,
+        17829,
+        11553,
+        17631,
+        23699,
+        20457
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:14",
+      "registered_voters": 76462,
+      "ballots_cast": 51900,
+      "valid_votes": 50015,
+      "invalid_votes": 1885,
+      "turnout_rate": 67.88,
+      "observed_candidate_votes_by_ballot_number": [
+        29307,
+        20708
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        29307,
+        20708
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:15",
+      "registered_voters": 12195,
+      "ballots_cast": 5882,
+      "valid_votes": 5630,
+      "invalid_votes": 252,
+      "turnout_rate": 48.23,
+      "observed_candidate_votes_by_ballot_number": [
+        2203,
+        3427
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        2203,
+        3427
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:16",
+      "registered_voters": 7544,
+      "ballots_cast": 4767,
+      "valid_votes": 4645,
+      "invalid_votes": 122,
+      "turnout_rate": 63.19,
+      "observed_candidate_votes_by_ballot_number": [
+        3274,
+        1371
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        3274,
+        1371
+      ],
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:66000:17",
+      "registered_voters": 9369,
+      "ballots_cast": 5010,
+      "valid_votes": 4894,
+      "invalid_votes": 116,
+      "turnout_rate": 53.47,
+      "observed_candidate_votes_by_ballot_number": [
+        1511,
+        970,
+        2143,
+        270
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        1511,
+        970,
+        2143,
+        270
+      ],
+      "pendingOfficialTable": true
+    }
+  ]
+}

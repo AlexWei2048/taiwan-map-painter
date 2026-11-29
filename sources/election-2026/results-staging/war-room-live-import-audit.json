@@ -723,9 +723,9 @@
   ],
   "turnout_coverage": {
     "registered_voters": 420,
-    "ballots_cast": 134,
+    "ballots_cast": 150,
     "valid_votes": 447,
-    "invalid_votes": 134
+    "invalid_votes": 150
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -1197,5 +1197,22 @@
       "https://zh.wikipedia.org/wiki/2026年屏東縣議會議員選舉"
     ],
     "limitations": "检索索引中的二手转录；与已入库官方选举人数、有效票及可见候选人号次票数核对。屏东第1区索引仅显示前6位，全部候选人合计另以已入库票数核对；台中、台南投票数由公布的有效票与无效票相加。原始官方逐区统计表尚待复核。"
+  },
+  "taichung_council_turnout_completion_batch": {
+    "path": "sources/election-2026/results-staging/taichung-council-turnout-20261129.json",
+    "status": "secondary_reconciled_pending_official_table",
+    "added": 16,
+    "citywideTotals": {
+      "registered_voters": 2368839,
+      "ballots_cast": 1541817,
+      "valid_votes": 1512833,
+      "invalid_votes": 28984
+    },
+    "sourceUrls": [
+      "https://zh.wikipedia.org/wiki/2026年臺中市議會議員選舉",
+      "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "https://hackcn.de/zh/2026年臺中市議會議員選舉"
+    ],
+    "limitations": "检索索引及二手转录，逐区选举人数、有效票、候选人票数与现有记录核对；第8、13区二手索引仅显示部分候选人，全部候选人合计另以已入库票数核对。第2区无效票2462与转录一致，投票数136207亦已找到；17区四项合计与公开市级汇总完全一致。第7区已存在，未覆盖。仍待官方原始选举概况表复核。"
   }
 }
