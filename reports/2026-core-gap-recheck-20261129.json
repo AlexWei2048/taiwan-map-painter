@@ -1,0 +1,3188 @@
+{
+  "date": "2026-11-29",
+  "base_commit": "60c89d440fb110a967551fc6f7ee017df908e4d6",
+  "asset_blob": "85a58d262103c00ebe20b1fdc4f0a6c0d3bc63dc",
+  "mirror": {
+    "repo": "https://github.com/chichawang/2026_taiwan_vote_result",
+    "path": "docs/data/results/summary.js",
+    "blob": "f5bcb3bcb074d4fed4209c9deccb440cd7ba263f",
+    "meta": {
+      "fetchedAt": "2026-11-29 01:14:16",
+      "cecUpdated": "最終計票結果 (100%)",
+      "dataHash": "cc5ba3fe1569d691",
+      "source": "https://vote.cec.gov.tw/2026-local/zh-TW/indexM.html",
+      "counts": {
+        "TV": 88
+      },
+      "errors": 0
+    },
+    "limitations": "Third-party mirror of CEC counting pages, not independent certification. No precinct turnout or invalid ballot counts; council results are at electoral-district level, not township subdivisions."
+  },
+  "stats": {
+    "mayor": {
+      "contests": 22,
+      "matched": 22,
+      "candidates": 81,
+      "matchedVotes": 81,
+      "matchedElected": 81,
+      "completedReporting": 22
+    },
+    "council": {
+      "contests": 221,
+      "matched": 221,
+      "candidates": 1493,
+      "matchedVotes": 1493,
+      "matchedElected": 1492,
+      "completedReporting": 221
+    },
+    "township": {
+      "contests": 204,
+      "matched": 204,
+      "candidates": 475,
+      "matchedVotes": 475,
+      "matchedElected": 475,
+      "completedReporting": 204
+    }
+  },
+  "issues": [
+    {
+      "contest": "council:10009:01",
+      "ballot": "15",
+      "type": "elected",
+      "actual": true
+    },
+    {
+      "contest": "township:09020:09020030",
+      "type": "blank_mirror_row",
+      "rows": [
+        {
+          "no": 2,
+          "name": "",
+          "gender": "",
+          "votes": 0,
+          "pct": 0,
+          "party": "無黨籍"
+        }
+      ]
+    }
+  ],
+  "missing": {
+    "registered_voters": [
+      {
+        "contest_id": "township:10004:10004020",
+        "county": "新竹县",
+        "district": "竹东镇",
+        "registered_voters": null,
+        "valid_votes": 47393
+      },
+      {
+        "contest_id": "township:10004:10004040",
+        "county": "新竹县",
+        "district": "关西镇",
+        "registered_voters": null,
+        "valid_votes": 15794
+      },
+      {
+        "contest_id": "township:10004:10004050",
+        "county": "新竹县",
+        "district": "湖口乡",
+        "registered_voters": null,
+        "valid_votes": 41727
+      },
+      {
+        "contest_id": "township:10004:10004060",
+        "county": "新竹县",
+        "district": "新丰乡",
+        "registered_voters": null,
+        "valid_votes": 29894
+      },
+      {
+        "contest_id": "township:10004:10004080",
+        "county": "新竹县",
+        "district": "横山乡",
+        "registered_voters": null,
+        "valid_votes": 7275
+      },
+      {
+        "contest_id": "township:10004:10004090",
+        "county": "新竹县",
+        "district": "北埔乡",
+        "registered_voters": null,
+        "valid_votes": 5054
+      },
+      {
+        "contest_id": "township:10004:10004100",
+        "county": "新竹县",
+        "district": "宝山乡",
+        "registered_voters": null,
+        "valid_votes": 7730
+      },
+      {
+        "contest_id": "township:10004:10004110",
+        "county": "新竹县",
+        "district": "峨眉乡",
+        "registered_voters": null,
+        "valid_votes": 3252
+      },
+      {
+        "contest_id": "township:10004:10004120",
+        "county": "新竹县",
+        "district": "尖石乡",
+        "registered_voters": null,
+        "valid_votes": 5311
+      },
+      {
+        "contest_id": "township:10008:10008010",
+        "county": "南投县",
+        "district": "南投市",
+        "registered_voters": null,
+        "valid_votes": 53700
+      },
+      {
+        "contest_id": "township:10008:10008020",
+        "county": "南投县",
+        "district": "埔里镇",
+        "registered_voters": null,
+        "valid_votes": 41209
+      },
+      {
+        "contest_id": "township:10008:10008030",
+        "county": "南投县",
+        "district": "草屯镇",
+        "registered_voters": null,
+        "valid_votes": 54420
+      },
+      {
+        "contest_id": "township:10008:10008040",
+        "county": "南投县",
+        "district": "竹山镇",
+        "registered_voters": null,
+        "valid_votes": 28642
+      },
+      {
+        "contest_id": "township:10008:10008050",
+        "county": "南投县",
+        "district": "集集镇",
+        "registered_voters": null,
+        "valid_votes": 6378
+      },
+      {
+        "contest_id": "township:10008:10008060",
+        "county": "南投县",
+        "district": "名间乡",
+        "registered_voters": null,
+        "valid_votes": 21973
+      },
+      {
+        "contest_id": "township:10008:10008070",
+        "county": "南投县",
+        "district": "鹿谷乡",
+        "registered_voters": null,
+        "valid_votes": 10065
+      },
+      {
+        "contest_id": "township:10008:10008080",
+        "county": "南投县",
+        "district": "中寮乡",
+        "registered_voters": null,
+        "valid_votes": 8767
+      },
+      {
+        "contest_id": "township:10008:10008090",
+        "county": "南投县",
+        "district": "鱼池乡",
+        "registered_voters": null,
+        "valid_votes": 8120
+      },
+      {
+        "contest_id": "township:10008:10008100",
+        "county": "南投县",
+        "district": "国姓乡",
+        "registered_voters": null,
+        "valid_votes": 9726
+      },
+      {
+        "contest_id": "township:10008:10008110",
+        "county": "南投县",
+        "district": "水里乡",
+        "registered_voters": null,
+        "valid_votes": 10027
+      },
+      {
+        "contest_id": "township:10008:10008120",
+        "county": "南投县",
+        "district": "信义乡",
+        "registered_voters": null,
+        "valid_votes": 8783
+      },
+      {
+        "contest_id": "township:10008:10008130",
+        "county": "南投县",
+        "district": "仁爱乡",
+        "registered_voters": null,
+        "valid_votes": 8636
+      },
+      {
+        "contest_id": "township:10016:10016010",
+        "county": "澎湖县",
+        "district": "马公市",
+        "registered_voters": null,
+        "valid_votes": 29037
+      },
+      {
+        "contest_id": "township:10016:10016020",
+        "county": "澎湖县",
+        "district": "湖西乡",
+        "registered_voters": null,
+        "valid_votes": 7974
+      },
+      {
+        "contest_id": "township:10016:10016030",
+        "county": "澎湖县",
+        "district": "白沙乡",
+        "registered_voters": null,
+        "valid_votes": 5347
+      },
+      {
+        "contest_id": "township:10016:10016060",
+        "county": "澎湖县",
+        "district": "七美乡",
+        "registered_voters": null,
+        "valid_votes": 2211
+      }
+    ],
+    "ballots_or_invalid": [
+      {
+        "contest_id": "council:10016:04",
+        "county": "澎湖县",
+        "district": "澎湖县第4选举区",
+        "registered_voters": 7206,
+        "valid_votes": 4193
+      },
+      {
+        "contest_id": "council:10015:04",
+        "county": "花莲县",
+        "district": "花莲县第4选举区",
+        "registered_voters": 24680,
+        "valid_votes": 14951
+      },
+      {
+        "contest_id": "council:10015:09",
+        "county": "花莲县",
+        "district": "花莲县第9选举区",
+        "registered_voters": 5541,
+        "valid_votes": 3786
+      },
+      {
+        "contest_id": "council:10015:10",
+        "county": "花莲县",
+        "district": "花莲县第10选举区",
+        "registered_voters": 5081,
+        "valid_votes": 3405
+      },
+      {
+        "contest_id": "council:10014:06",
+        "county": "台东县",
+        "district": "台东县第6选举区",
+        "registered_voters": 3595,
+        "valid_votes": 2363
+      },
+      {
+        "contest_id": "council:09007:01",
+        "county": "连江县",
+        "district": "连江县第1选举区",
+        "registered_voters": 6359,
+        "valid_votes": 4217
+      },
+      {
+        "contest_id": "council:09007:02",
+        "county": "连江县",
+        "district": "连江县第2选举区",
+        "registered_voters": 2525,
+        "valid_votes": 1632
+      },
+      {
+        "contest_id": "council:09007:03",
+        "county": "连江县",
+        "district": "连江县第3选举区",
+        "registered_voters": 1466,
+        "valid_votes": 1059
+      },
+      {
+        "contest_id": "council:09007:04",
+        "county": "连江县",
+        "district": "连江县第4选举区",
+        "registered_voters": 1317,
+        "valid_votes": 883
+      },
+      {
+        "contest_id": "township:68000:68000130",
+        "county": "桃园市",
+        "district": "复兴区",
+        "registered_voters": 10505,
+        "valid_votes": 6571
+      },
+      {
+        "contest_id": "township:66000:66000290",
+        "county": "台中市",
+        "district": "和平区",
+        "registered_voters": 8955,
+        "valid_votes": 6279
+      },
+      {
+        "contest_id": "township:10004:10004020",
+        "county": "新竹县",
+        "district": "竹东镇",
+        "registered_voters": null,
+        "valid_votes": 47393
+      },
+      {
+        "contest_id": "township:10004:10004040",
+        "county": "新竹县",
+        "district": "关西镇",
+        "registered_voters": null,
+        "valid_votes": 15794
+      },
+      {
+        "contest_id": "township:10004:10004050",
+        "county": "新竹县",
+        "district": "湖口乡",
+        "registered_voters": null,
+        "valid_votes": 41727
+      },
+      {
+        "contest_id": "township:10004:10004060",
+        "county": "新竹县",
+        "district": "新丰乡",
+        "registered_voters": null,
+        "valid_votes": 29894
+      },
+      {
+        "contest_id": "township:10004:10004070",
+        "county": "新竹县",
+        "district": "芎林乡",
+        "registered_voters": 17819,
+        "valid_votes": 9582
+      },
+      {
+        "contest_id": "township:10004:10004080",
+        "county": "新竹县",
+        "district": "横山乡",
+        "registered_voters": null,
+        "valid_votes": 7275
+      },
+      {
+        "contest_id": "township:10004:10004090",
+        "county": "新竹县",
+        "district": "北埔乡",
+        "registered_voters": null,
+        "valid_votes": 5054
+      },
+      {
+        "contest_id": "township:10004:10004100",
+        "county": "新竹县",
+        "district": "宝山乡",
+        "registered_voters": null,
+        "valid_votes": 7730
+      },
+      {
+        "contest_id": "township:10004:10004110",
+        "county": "新竹县",
+        "district": "峨眉乡",
+        "registered_voters": null,
+        "valid_votes": 3252
+      },
+      {
+        "contest_id": "township:10004:10004120",
+        "county": "新竹县",
+        "district": "尖石乡",
+        "registered_voters": null,
+        "valid_votes": 5311
+      },
+      {
+        "contest_id": "township:10004:10004130",
+        "county": "新竹县",
+        "district": "五峰乡",
+        "registered_voters": 3694,
+        "valid_votes": 2619
+      },
+      {
+        "contest_id": "township:10005:10005010",
+        "county": "苗栗县",
+        "district": "苗栗市",
+        "registered_voters": 71677,
+        "valid_votes": 43449
+      },
+      {
+        "contest_id": "township:10005:10005020",
+        "county": "苗栗县",
+        "district": "苑里镇",
+        "registered_voters": 36842,
+        "valid_votes": 24352
+      },
+      {
+        "contest_id": "township:10005:10005030",
+        "county": "苗栗县",
+        "district": "通霄镇",
+        "registered_voters": 26787,
+        "valid_votes": 18009
+      },
+      {
+        "contest_id": "township:10005:10005040",
+        "county": "苗栗县",
+        "district": "竹南镇",
+        "registered_voters": 72962,
+        "valid_votes": 43078
+      },
+      {
+        "contest_id": "township:10005:10005050",
+        "county": "苗栗县",
+        "district": "头份市",
+        "registered_voters": 87703,
+        "valid_votes": 52323
+      },
+      {
+        "contest_id": "township:10005:10005060",
+        "county": "苗栗县",
+        "district": "后龙镇",
+        "registered_voters": 28848,
+        "valid_votes": 17024
+      },
+      {
+        "contest_id": "township:10005:10005070",
+        "county": "苗栗县",
+        "district": "卓兰镇",
+        "registered_voters": 12759,
+        "valid_votes": 8802
+      },
+      {
+        "contest_id": "township:10005:10005080",
+        "county": "苗栗县",
+        "district": "大湖乡",
+        "registered_voters": 10767,
+        "valid_votes": 7370
+      },
+      {
+        "contest_id": "township:10005:10005090",
+        "county": "苗栗县",
+        "district": "公馆乡",
+        "registered_voters": 26058,
+        "valid_votes": 10938
+      },
+      {
+        "contest_id": "township:10005:10005100",
+        "county": "苗栗县",
+        "district": "铜锣乡",
+        "registered_voters": 14021,
+        "valid_votes": 9558
+      },
+      {
+        "contest_id": "township:10005:10005110",
+        "county": "苗栗县",
+        "district": "南庄乡",
+        "registered_voters": 7591,
+        "valid_votes": 5052
+      },
+      {
+        "contest_id": "township:10005:10005120",
+        "county": "苗栗县",
+        "district": "头屋乡",
+        "registered_voters": 8392,
+        "valid_votes": 6188
+      },
+      {
+        "contest_id": "township:10005:10005130",
+        "county": "苗栗县",
+        "district": "三义乡",
+        "registered_voters": 12390,
+        "valid_votes": 8348
+      },
+      {
+        "contest_id": "township:10005:10005140",
+        "county": "苗栗县",
+        "district": "西湖乡",
+        "registered_voters": 5374,
+        "valid_votes": 3978
+      },
+      {
+        "contest_id": "township:10005:10005150",
+        "county": "苗栗县",
+        "district": "造桥乡",
+        "registered_voters": 10157,
+        "valid_votes": 6873
+      },
+      {
+        "contest_id": "township:10005:10005160",
+        "county": "苗栗县",
+        "district": "三湾乡",
+        "registered_voters": 5030,
+        "valid_votes": 3734
+      },
+      {
+        "contest_id": "township:10005:10005170",
+        "county": "苗栗县",
+        "district": "狮潭乡",
+        "registered_voters": 3583,
+        "valid_votes": 2414
+      },
+      {
+        "contest_id": "township:10005:10005180",
+        "county": "苗栗县",
+        "district": "泰安乡",
+        "registered_voters": 4675,
+        "valid_votes": 3771
+      },
+      {
+        "contest_id": "township:10008:10008010",
+        "county": "南投县",
+        "district": "南投市",
+        "registered_voters": null,
+        "valid_votes": 53700
+      },
+      {
+        "contest_id": "township:10008:10008020",
+        "county": "南投县",
+        "district": "埔里镇",
+        "registered_voters": null,
+        "valid_votes": 41209
+      },
+      {
+        "contest_id": "township:10008:10008030",
+        "county": "南投县",
+        "district": "草屯镇",
+        "registered_voters": null,
+        "valid_votes": 54420
+      },
+      {
+        "contest_id": "township:10008:10008040",
+        "county": "南投县",
+        "district": "竹山镇",
+        "registered_voters": null,
+        "valid_votes": 28642
+      },
+      {
+        "contest_id": "township:10008:10008050",
+        "county": "南投县",
+        "district": "集集镇",
+        "registered_voters": null,
+        "valid_votes": 6378
+      },
+      {
+        "contest_id": "township:10008:10008060",
+        "county": "南投县",
+        "district": "名间乡",
+        "registered_voters": null,
+        "valid_votes": 21973
+      },
+      {
+        "contest_id": "township:10008:10008070",
+        "county": "南投县",
+        "district": "鹿谷乡",
+        "registered_voters": null,
+        "valid_votes": 10065
+      },
+      {
+        "contest_id": "township:10008:10008080",
+        "county": "南投县",
+        "district": "中寮乡",
+        "registered_voters": null,
+        "valid_votes": 8767
+      },
+      {
+        "contest_id": "township:10008:10008090",
+        "county": "南投县",
+        "district": "鱼池乡",
+        "registered_voters": null,
+        "valid_votes": 8120
+      },
+      {
+        "contest_id": "township:10008:10008100",
+        "county": "南投县",
+        "district": "国姓乡",
+        "registered_voters": null,
+        "valid_votes": 9726
+      },
+      {
+        "contest_id": "township:10008:10008110",
+        "county": "南投县",
+        "district": "水里乡",
+        "registered_voters": null,
+        "valid_votes": 10027
+      },
+      {
+        "contest_id": "township:10008:10008120",
+        "county": "南投县",
+        "district": "信义乡",
+        "registered_voters": null,
+        "valid_votes": 8783
+      },
+      {
+        "contest_id": "township:10008:10008130",
+        "county": "南投县",
+        "district": "仁爱乡",
+        "registered_voters": null,
+        "valid_votes": 8636
+      },
+      {
+        "contest_id": "township:10009:10009020",
+        "county": "云林县",
+        "district": "斗南镇",
+        "registered_voters": 36795,
+        "valid_votes": 24597
+      },
+      {
+        "contest_id": "township:10009:10009030",
+        "county": "云林县",
+        "district": "虎尾镇",
+        "registered_voters": 58400,
+        "valid_votes": 31751
+      },
+      {
+        "contest_id": "township:10009:10009040",
+        "county": "云林县",
+        "district": "西螺镇",
+        "registered_voters": 36361,
+        "valid_votes": 24131
+      },
+      {
+        "contest_id": "township:10009:10009050",
+        "county": "云林县",
+        "district": "土库镇",
+        "registered_voters": 22921,
+        "valid_votes": 13759
+      },
+      {
+        "contest_id": "township:10009:10009060",
+        "county": "云林县",
+        "district": "北港镇",
+        "registered_voters": 31065,
+        "valid_votes": 19633
+      },
+      {
+        "contest_id": "township:10009:10009070",
+        "county": "云林县",
+        "district": "古坑乡",
+        "registered_voters": 25492,
+        "valid_votes": 16288
+      },
+      {
+        "contest_id": "township:10009:10009080",
+        "county": "云林县",
+        "district": "大埤乡",
+        "registered_voters": 15179,
+        "valid_votes": 10614
+      },
+      {
+        "contest_id": "township:10009:10009090",
+        "county": "云林县",
+        "district": "莿桐乡",
+        "registered_voters": 23180,
+        "valid_votes": 16204
+      },
+      {
+        "contest_id": "township:10009:10009100",
+        "county": "云林县",
+        "district": "林内乡",
+        "registered_voters": 14033,
+        "valid_votes": 10015
+      },
+      {
+        "contest_id": "township:10009:10009110",
+        "county": "云林县",
+        "district": "二仑乡",
+        "registered_voters": 20974,
+        "valid_votes": 14136
+      },
+      {
+        "contest_id": "township:10009:10009120",
+        "county": "云林县",
+        "district": "仑背乡",
+        "registered_voters": 19088,
+        "valid_votes": 10371
+      },
+      {
+        "contest_id": "township:10009:10009130",
+        "county": "云林县",
+        "district": "麦寮乡",
+        "registered_voters": 39344,
+        "valid_votes": 22832
+      },
+      {
+        "contest_id": "township:10009:10009140",
+        "county": "云林县",
+        "district": "东势乡",
+        "registered_voters": 11482,
+        "valid_votes": 8075
+      },
+      {
+        "contest_id": "township:10009:10009150",
+        "county": "云林县",
+        "district": "褒忠乡",
+        "registered_voters": 10076,
+        "valid_votes": 7718
+      },
+      {
+        "contest_id": "township:10009:10009160",
+        "county": "云林县",
+        "district": "台西乡",
+        "registered_voters": 18291,
+        "valid_votes": 11837
+      },
+      {
+        "contest_id": "township:10009:10009170",
+        "county": "云林县",
+        "district": "元长乡",
+        "registered_voters": 19893,
+        "valid_votes": 12807
+      },
+      {
+        "contest_id": "township:10009:10009180",
+        "county": "云林县",
+        "district": "四湖乡",
+        "registered_voters": 18066,
+        "valid_votes": 10696
+      },
+      {
+        "contest_id": "township:10009:10009190",
+        "county": "云林县",
+        "district": "口湖乡",
+        "registered_voters": 21187,
+        "valid_votes": 14076
+      },
+      {
+        "contest_id": "township:10009:10009200",
+        "county": "云林县",
+        "district": "水林乡",
+        "registered_voters": 19367,
+        "valid_votes": 12226
+      },
+      {
+        "contest_id": "township:10010:10010010",
+        "county": "嘉义县",
+        "district": "太保市",
+        "registered_voters": 33014,
+        "valid_votes": 21236
+      },
+      {
+        "contest_id": "township:10010:10010020",
+        "county": "嘉义县",
+        "district": "朴子市",
+        "registered_voters": 33615,
+        "valid_votes": 22747
+      },
+      {
+        "contest_id": "township:10010:10010030",
+        "county": "嘉义县",
+        "district": "布袋镇",
+        "registered_voters": 21036,
+        "valid_votes": 13209
+      },
+      {
+        "contest_id": "township:10010:10010040",
+        "county": "嘉义县",
+        "district": "大林镇",
+        "registered_voters": 25628,
+        "valid_votes": 15257
+      },
+      {
+        "contest_id": "township:10010:10010050",
+        "county": "嘉义县",
+        "district": "民雄乡",
+        "registered_voters": 59933,
+        "valid_votes": 37480
+      },
+      {
+        "contest_id": "township:10010:10010060",
+        "county": "嘉义县",
+        "district": "溪口乡",
+        "registered_voters": 11290,
+        "valid_votes": 8135
+      },
+      {
+        "contest_id": "township:10010:10010070",
+        "county": "嘉义县",
+        "district": "新港乡",
+        "registered_voters": 25212,
+        "valid_votes": 16672
+      },
+      {
+        "contest_id": "township:10010:10010080",
+        "county": "嘉义县",
+        "district": "六脚乡",
+        "registered_voters": 18079,
+        "valid_votes": 10619
+      },
+      {
+        "contest_id": "township:10010:10010090",
+        "county": "嘉义县",
+        "district": "东石乡",
+        "registered_voters": 19513,
+        "valid_votes": 11726
+      },
+      {
+        "contest_id": "township:10010:10010100",
+        "county": "嘉义县",
+        "district": "义竹乡",
+        "registered_voters": 14325,
+        "valid_votes": 10324
+      },
+      {
+        "contest_id": "township:10010:10010110",
+        "county": "嘉义县",
+        "district": "鹿草乡",
+        "registered_voters": 12100,
+        "valid_votes": 7946
+      },
+      {
+        "contest_id": "township:10010:10010120",
+        "county": "嘉义县",
+        "district": "水上乡",
+        "registered_voters": 41523,
+        "valid_votes": 25263
+      },
+      {
+        "contest_id": "township:10010:10010130",
+        "county": "嘉义县",
+        "district": "中埔乡",
+        "registered_voters": 36463,
+        "valid_votes": 20747
+      },
+      {
+        "contest_id": "township:10010:10010140",
+        "county": "嘉义县",
+        "district": "竹崎乡",
+        "registered_voters": 28277,
+        "valid_votes": 18262
+      },
+      {
+        "contest_id": "township:10010:10010150",
+        "county": "嘉义县",
+        "district": "梅山乡",
+        "registered_voters": 15134,
+        "valid_votes": 10160
+      },
+      {
+        "contest_id": "township:10010:10010160",
+        "county": "嘉义县",
+        "district": "番路乡",
+        "registered_voters": 9475,
+        "valid_votes": 5843
+      },
+      {
+        "contest_id": "township:10010:10010170",
+        "county": "嘉义县",
+        "district": "大埔乡",
+        "registered_voters": 3668,
+        "valid_votes": 1883
+      },
+      {
+        "contest_id": "township:10010:10010180",
+        "county": "嘉义县",
+        "district": "阿里山乡",
+        "registered_voters": 4356,
+        "valid_votes": 2561
+      },
+      {
+        "contest_id": "township:10013:10013010",
+        "county": "屏东县",
+        "district": "屏东市",
+        "registered_voters": 160369,
+        "valid_votes": 98273
+      },
+      {
+        "contest_id": "township:10013:10013020",
+        "county": "屏东县",
+        "district": "潮州镇",
+        "registered_voters": 45685,
+        "valid_votes": 28416
+      },
+      {
+        "contest_id": "township:10013:10013030",
+        "county": "屏东县",
+        "district": "东港镇",
+        "registered_voters": 37999,
+        "valid_votes": 25122
+      },
+      {
+        "contest_id": "township:10013:10013040",
+        "county": "屏东县",
+        "district": "恒春镇",
+        "registered_voters": 24014,
+        "valid_votes": 14556
+      },
+      {
+        "contest_id": "township:10013:10013050",
+        "county": "屏东县",
+        "district": "万丹乡",
+        "registered_voters": 41572,
+        "valid_votes": 28266
+      },
+      {
+        "contest_id": "township:10013:10013060",
+        "county": "屏东县",
+        "district": "长治乡",
+        "registered_voters": 25522,
+        "valid_votes": 16504
+      },
+      {
+        "contest_id": "township:10013:10013070",
+        "county": "屏东县",
+        "district": "麟洛乡",
+        "registered_voters": 9503,
+        "valid_votes": 6855
+      },
+      {
+        "contest_id": "township:10013:10013080",
+        "county": "屏东县",
+        "district": "九如乡",
+        "registered_voters": 18548,
+        "valid_votes": 11820
+      },
+      {
+        "contest_id": "township:10013:10013090",
+        "county": "屏东县",
+        "district": "里港乡",
+        "registered_voters": 20931,
+        "valid_votes": 14248
+      },
+      {
+        "contest_id": "township:10013:10013100",
+        "county": "屏东县",
+        "district": "盐埔乡",
+        "registered_voters": 20159,
+        "valid_votes": 14621
+      },
+      {
+        "contest_id": "township:10013:10013110",
+        "county": "屏东县",
+        "district": "高树乡",
+        "registered_voters": 19441,
+        "valid_votes": 12853
+      },
+      {
+        "contest_id": "township:10013:10013120",
+        "county": "屏东县",
+        "district": "万峦乡",
+        "registered_voters": 16133,
+        "valid_votes": 10420
+      },
+      {
+        "contest_id": "township:10013:10013130",
+        "county": "屏东县",
+        "district": "内埔乡",
+        "registered_voters": 45801,
+        "valid_votes": 27544
+      },
+      {
+        "contest_id": "township:10013:10013140",
+        "county": "屏东县",
+        "district": "竹田乡",
+        "registered_voters": 13774,
+        "valid_votes": 9225
+      },
+      {
+        "contest_id": "township:10013:10013150",
+        "county": "屏东县",
+        "district": "新埤乡",
+        "registered_voters": 8052,
+        "valid_votes": 5516
+      },
+      {
+        "contest_id": "township:10013:10013160",
+        "county": "屏东县",
+        "district": "枋寮乡",
+        "registered_voters": 19394,
+        "valid_votes": 12948
+      },
+      {
+        "contest_id": "township:10013:10013170",
+        "county": "屏东县",
+        "district": "新园乡",
+        "registered_voters": 28061,
+        "valid_votes": 19142
+      },
+      {
+        "contest_id": "township:10013:10013180",
+        "county": "屏东县",
+        "district": "崁顶乡",
+        "registered_voters": 11159,
+        "valid_votes": 7857
+      },
+      {
+        "contest_id": "township:10013:10013190",
+        "county": "屏东县",
+        "district": "林边乡",
+        "registered_voters": 13832,
+        "valid_votes": 9871
+      },
+      {
+        "contest_id": "township:10013:10013200",
+        "county": "屏东县",
+        "district": "南州乡",
+        "registered_voters": 8656,
+        "valid_votes": 6179
+      },
+      {
+        "contest_id": "township:10013:10013210",
+        "county": "屏东县",
+        "district": "佳冬乡",
+        "registered_voters": 15218,
+        "valid_votes": 9093
+      },
+      {
+        "contest_id": "township:10013:10013220",
+        "county": "屏东县",
+        "district": "琉球乡",
+        "registered_voters": 10664,
+        "valid_votes": 7458
+      },
+      {
+        "contest_id": "township:10013:10013230",
+        "county": "屏东县",
+        "district": "车城乡",
+        "registered_voters": 6806,
+        "valid_votes": 4590
+      },
+      {
+        "contest_id": "township:10013:10013240",
+        "county": "屏东县",
+        "district": "满州乡",
+        "registered_voters": 6224,
+        "valid_votes": 4325
+      },
+      {
+        "contest_id": "township:10013:10013250",
+        "county": "屏东县",
+        "district": "枋山乡",
+        "registered_voters": 4435,
+        "valid_votes": 3291
+      },
+      {
+        "contest_id": "township:10013:10013260",
+        "county": "屏东县",
+        "district": "三地门乡",
+        "registered_voters": 6363,
+        "valid_votes": 5246
+      },
+      {
+        "contest_id": "township:10013:10013270",
+        "county": "屏东县",
+        "district": "雾台乡",
+        "registered_voters": 2746,
+        "valid_votes": 2215
+      },
+      {
+        "contest_id": "township:10013:10013280",
+        "county": "屏东县",
+        "district": "玛家乡",
+        "registered_voters": 5550,
+        "valid_votes": 4146
+      },
+      {
+        "contest_id": "township:10013:10013290",
+        "county": "屏东县",
+        "district": "泰武乡",
+        "registered_voters": 4188,
+        "valid_votes": 3551
+      },
+      {
+        "contest_id": "township:10013:10013300",
+        "county": "屏东县",
+        "district": "来义乡",
+        "registered_voters": 6010,
+        "valid_votes": 4946
+      },
+      {
+        "contest_id": "township:10013:10013310",
+        "county": "屏东县",
+        "district": "春日乡",
+        "registered_voters": 3875,
+        "valid_votes": 2969
+      },
+      {
+        "contest_id": "township:10013:10013320",
+        "county": "屏东县",
+        "district": "狮子乡",
+        "registered_voters": 4166,
+        "valid_votes": 3230
+      },
+      {
+        "contest_id": "township:10013:10013330",
+        "county": "屏东县",
+        "district": "牡丹乡",
+        "registered_voters": 4009,
+        "valid_votes": 3051
+      },
+      {
+        "contest_id": "township:10016:10016010",
+        "county": "澎湖县",
+        "district": "马公市",
+        "registered_voters": null,
+        "valid_votes": 29037
+      },
+      {
+        "contest_id": "township:10016:10016020",
+        "county": "澎湖县",
+        "district": "湖西乡",
+        "registered_voters": null,
+        "valid_votes": 7974
+      },
+      {
+        "contest_id": "township:10016:10016030",
+        "county": "澎湖县",
+        "district": "白沙乡",
+        "registered_voters": null,
+        "valid_votes": 5347
+      },
+      {
+        "contest_id": "township:10016:10016040",
+        "county": "澎湖县",
+        "district": "西屿乡",
+        "registered_voters": 7206,
+        "valid_votes": 3423
+      },
+      {
+        "contest_id": "township:10016:10016050",
+        "county": "澎湖县",
+        "district": "望安乡",
+        "registered_voters": 4828,
+        "valid_votes": 1957
+      },
+      {
+        "contest_id": "township:10016:10016060",
+        "county": "澎湖县",
+        "district": "七美乡",
+        "registered_voters": null,
+        "valid_votes": 2211
+      },
+      {
+        "contest_id": "township:10002:10002010",
+        "county": "宜兰县",
+        "district": "宜兰市",
+        "registered_voters": 77213,
+        "valid_votes": 48744
+      },
+      {
+        "contest_id": "township:10002:10002020",
+        "county": "宜兰县",
+        "district": "罗东镇",
+        "registered_voters": 54527,
+        "valid_votes": 34057
+      },
+      {
+        "contest_id": "township:10002:10002030",
+        "county": "宜兰县",
+        "district": "苏澳镇",
+        "registered_voters": 31557,
+        "valid_votes": 19662
+      },
+      {
+        "contest_id": "township:10002:10002040",
+        "county": "宜兰县",
+        "district": "头城镇",
+        "registered_voters": 24151,
+        "valid_votes": 16221
+      },
+      {
+        "contest_id": "township:10002:10002050",
+        "county": "宜兰县",
+        "district": "礁溪乡",
+        "registered_voters": 31827,
+        "valid_votes": 20199
+      },
+      {
+        "contest_id": "township:10002:10002060",
+        "county": "宜兰县",
+        "district": "壮围乡",
+        "registered_voters": 21526,
+        "valid_votes": 14681
+      },
+      {
+        "contest_id": "township:10002:10002070",
+        "county": "宜兰县",
+        "district": "员山乡",
+        "registered_voters": 28134,
+        "valid_votes": 18124
+      },
+      {
+        "contest_id": "township:10002:10002080",
+        "county": "宜兰县",
+        "district": "冬山乡",
+        "registered_voters": 45017,
+        "valid_votes": 28594
+      },
+      {
+        "contest_id": "township:10002:10002090",
+        "county": "宜兰县",
+        "district": "五结乡",
+        "registered_voters": 36197,
+        "valid_votes": 22263
+      },
+      {
+        "contest_id": "township:10002:10002100",
+        "county": "宜兰县",
+        "district": "三星乡",
+        "registered_voters": 19015,
+        "valid_votes": 12484
+      },
+      {
+        "contest_id": "township:10002:10002120",
+        "county": "宜兰县",
+        "district": "南澳乡",
+        "registered_voters": 4741,
+        "valid_votes": 3831
+      },
+      {
+        "contest_id": "township:10015:10015010",
+        "county": "花莲县",
+        "district": "花莲市",
+        "registered_voters": 78977,
+        "valid_votes": 47641
+      },
+      {
+        "contest_id": "township:10015:10015020",
+        "county": "花莲县",
+        "district": "凤林镇",
+        "registered_voters": 8752,
+        "valid_votes": 5994
+      },
+      {
+        "contest_id": "township:10015:10015030",
+        "county": "花莲县",
+        "district": "玉里镇",
+        "registered_voters": 18245,
+        "valid_votes": 10447
+      },
+      {
+        "contest_id": "township:10015:10015040",
+        "county": "花莲县",
+        "district": "新城乡",
+        "registered_voters": 17287,
+        "valid_votes": 10743
+      },
+      {
+        "contest_id": "township:10015:10015050",
+        "county": "花莲县",
+        "district": "吉安乡",
+        "registered_voters": 71322,
+        "valid_votes": 42760
+      },
+      {
+        "contest_id": "township:10015:10015060",
+        "county": "花莲县",
+        "district": "寿丰乡",
+        "registered_voters": 14646,
+        "valid_votes": 9783
+      },
+      {
+        "contest_id": "township:10015:10015070",
+        "county": "花莲县",
+        "district": "光复乡",
+        "registered_voters": 10310,
+        "valid_votes": 7125
+      },
+      {
+        "contest_id": "township:10015:10015080",
+        "county": "花莲县",
+        "district": "丰滨乡",
+        "registered_voters": 3654,
+        "valid_votes": 2390
+      },
+      {
+        "contest_id": "township:10015:10015090",
+        "county": "花莲县",
+        "district": "瑞穗乡",
+        "registered_voters": 9098,
+        "valid_votes": 5775
+      },
+      {
+        "contest_id": "township:10015:10015100",
+        "county": "花莲县",
+        "district": "富里乡",
+        "registered_voters": 8190,
+        "valid_votes": 4684
+      },
+      {
+        "contest_id": "township:10015:10015110",
+        "county": "花莲县",
+        "district": "秀林乡",
+        "registered_voters": 13560,
+        "valid_votes": 9561
+      },
+      {
+        "contest_id": "township:10015:10015120",
+        "county": "花莲县",
+        "district": "万荣乡",
+        "registered_voters": 4927,
+        "valid_votes": 3447
+      },
+      {
+        "contest_id": "township:10015:10015130",
+        "county": "花莲县",
+        "district": "卓溪乡",
+        "registered_voters": 4613,
+        "valid_votes": 3181
+      },
+      {
+        "contest_id": "township:10014:10014010",
+        "county": "台东县",
+        "district": "台东市",
+        "registered_voters": 84641,
+        "valid_votes": 53275
+      },
+      {
+        "contest_id": "township:10014:10014020",
+        "county": "台东县",
+        "district": "成功镇",
+        "registered_voters": 11171,
+        "valid_votes": 6649
+      },
+      {
+        "contest_id": "township:10014:10014030",
+        "county": "台东县",
+        "district": "关山镇",
+        "registered_voters": 6593,
+        "valid_votes": 3695
+      },
+      {
+        "contest_id": "township:10014:10014040",
+        "county": "台东县",
+        "district": "卑南乡",
+        "registered_voters": 14228,
+        "valid_votes": 9204
+      },
+      {
+        "contest_id": "township:10014:10014050",
+        "county": "台东县",
+        "district": "鹿野乡",
+        "registered_voters": 6238,
+        "valid_votes": 3341
+      },
+      {
+        "contest_id": "township:10014:10014060",
+        "county": "台东县",
+        "district": "池上乡",
+        "registered_voters": 6520,
+        "valid_votes": 3956
+      },
+      {
+        "contest_id": "township:10014:10014070",
+        "county": "台东县",
+        "district": "东河乡",
+        "registered_voters": 6982,
+        "valid_votes": 4055
+      },
+      {
+        "contest_id": "township:10014:10014080",
+        "county": "台东县",
+        "district": "长滨乡",
+        "registered_voters": 5803,
+        "valid_votes": 3357
+      },
+      {
+        "contest_id": "township:10014:10014090",
+        "county": "台东县",
+        "district": "太麻里乡",
+        "registered_voters": 9177,
+        "valid_votes": 5551
+      },
+      {
+        "contest_id": "township:10014:10014100",
+        "county": "台东县",
+        "district": "大武乡",
+        "registered_voters": 4604,
+        "valid_votes": 3075
+      },
+      {
+        "contest_id": "township:10014:10014110",
+        "county": "台东县",
+        "district": "绿岛乡",
+        "registered_voters": 3808,
+        "valid_votes": 2599
+      },
+      {
+        "contest_id": "township:10014:10014120",
+        "county": "台东县",
+        "district": "海端乡",
+        "registered_voters": 3369,
+        "valid_votes": 2325
+      },
+      {
+        "contest_id": "township:10014:10014130",
+        "county": "台东县",
+        "district": "延平乡",
+        "registered_voters": 2886,
+        "valid_votes": 2215
+      },
+      {
+        "contest_id": "township:10014:10014140",
+        "county": "台东县",
+        "district": "金峰乡",
+        "registered_voters": 2988,
+        "valid_votes": 2385
+      },
+      {
+        "contest_id": "township:10014:10014150",
+        "county": "台东县",
+        "district": "达仁乡",
+        "registered_voters": 3013,
+        "valid_votes": 2434
+      },
+      {
+        "contest_id": "township:10014:10014160",
+        "county": "台东县",
+        "district": "兰屿乡",
+        "registered_voters": 4256,
+        "valid_votes": 2220
+      },
+      {
+        "contest_id": "township:09020:09020010",
+        "county": "金门县",
+        "district": "金城镇",
+        "registered_voters": 35199,
+        "valid_votes": 12676
+      },
+      {
+        "contest_id": "township:09020:09020020",
+        "county": "金门县",
+        "district": "金沙镇",
+        "registered_voters": 17786,
+        "valid_votes": 6729
+      },
+      {
+        "contest_id": "township:09020:09020030",
+        "county": "金门县",
+        "district": "金湖镇",
+        "registered_voters": 26277,
+        "valid_votes": 9869
+      },
+      {
+        "contest_id": "township:09020:09020040",
+        "county": "金门县",
+        "district": "金宁乡",
+        "registered_voters": 30232,
+        "valid_votes": 11239
+      },
+      {
+        "contest_id": "township:09020:09020050",
+        "county": "金门县",
+        "district": "烈屿乡",
+        "registered_voters": 10878,
+        "valid_votes": 4129
+      },
+      {
+        "contest_id": "township:09020:09020060",
+        "county": "金门县",
+        "district": "乌坵乡",
+        "registered_voters": 521,
+        "valid_votes": 69
+      },
+      {
+        "contest_id": "township:09007:09007010",
+        "county": "连江县",
+        "district": "南竿乡",
+        "registered_voters": 6359,
+        "valid_votes": 3750
+      },
+      {
+        "contest_id": "township:09007:09007020",
+        "county": "连江县",
+        "district": "北竿乡",
+        "registered_voters": 2521,
+        "valid_votes": 1338
+      },
+      {
+        "contest_id": "township:09007:09007030",
+        "county": "连江县",
+        "district": "莒光乡",
+        "registered_voters": 1465,
+        "valid_votes": 898
+      }
+    ],
+    "council_town_breakdown": [
+      {
+        "contest_id": "council:63000:01",
+        "county": "台北市",
+        "district": "台北市第1选举区",
+        "registered_voters": 410917,
+        "valid_votes": 293650,
+        "candidates": 20,
+        "missing_candidates": 20,
+        "scope_names": [
+          "北投区、士林区"
+        ]
+      },
+      {
+        "contest_id": "council:63000:02",
+        "county": "台北市",
+        "district": "台北市第2选举区",
+        "registered_voters": 310226,
+        "valid_votes": 224476,
+        "candidates": 13,
+        "missing_candidates": 13,
+        "scope_names": [
+          "内湖区、南港区"
+        ]
+      },
+      {
+        "contest_id": "council:63000:03",
+        "county": "台北市",
+        "district": "台北市第3选举区",
+        "registered_voters": 321620,
+        "valid_votes": 228782,
+        "candidates": 13,
+        "missing_candidates": 13,
+        "scope_names": [
+          "松山区、信义区"
+        ]
+      },
+      {
+        "contest_id": "council:63000:04",
+        "county": "台北市",
+        "district": "台北市第4选举区",
+        "registered_voters": 275309,
+        "valid_votes": 193188,
+        "candidates": 14,
+        "missing_candidates": 14,
+        "scope_names": [
+          "中山区、大同区"
+        ]
+      },
+      {
+        "contest_id": "council:63000:05",
+        "county": "台北市",
+        "district": "台北市第5选举区",
+        "registered_voters": 259701,
+        "valid_votes": 181074,
+        "candidates": 14,
+        "missing_candidates": 14,
+        "scope_names": [
+          "中正区、万华区 "
+        ]
+      },
+      {
+        "contest_id": "council:63000:06",
+        "county": "台北市",
+        "district": "台北市第6选举区",
+        "registered_voters": 435437,
+        "valid_votes": 307395,
+        "candidates": 18,
+        "missing_candidates": 18,
+        "scope_names": [
+          "大安区、文山区"
+        ]
+      },
+      {
+        "contest_id": "council:63000:07",
+        "county": "台北市",
+        "district": "台北市第7选举区",
+        "registered_voters": 7969,
+        "valid_votes": 4945,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "台北市之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:63000:08",
+        "county": "台北市",
+        "district": "台北市第8选举区",
+        "registered_voters": 5630,
+        "valid_votes": 3755,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "台北市之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:68000:06",
+        "county": "桃园市",
+        "district": "桃园市第6选举区",
+        "registered_voters": 76348,
+        "valid_votes": 46840,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "大溪区、复兴区"
+        ]
+      },
+      {
+        "contest_id": "council:68000:13",
+        "county": "桃园市",
+        "district": "桃园市第13选举区",
+        "registered_voters": 35436,
+        "valid_votes": 15298,
+        "candidates": 6,
+        "missing_candidates": 6,
+        "scope_names": [
+          "桃园市之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:68000:14",
+        "county": "桃园市",
+        "district": "桃园市第14选举区",
+        "registered_voters": 28214,
+        "valid_votes": 14657,
+        "candidates": 8,
+        "missing_candidates": 8,
+        "scope_names": [
+          "桃园市之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:66000:01",
+        "county": "台中市",
+        "district": "台中市第1选举区",
+        "registered_voters": 100423,
+        "valid_votes": 66276,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "大甲区、大安区、外埔区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:02",
+        "county": "台中市",
+        "district": "台中市第2选举区",
+        "registered_voters": 209429,
+        "valid_votes": 133745,
+        "candidates": 7,
+        "missing_candidates": 7,
+        "scope_names": [
+          "清水区、梧栖区、沙鹿区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:03",
+        "county": "台中市",
+        "district": "台中市第3选举区",
+        "registered_voters": 176777,
+        "valid_votes": 112139,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "龙井区、大肚区、乌日区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:04",
+        "county": "台中市",
+        "district": "台中市第4选举区",
+        "registered_voters": 174472,
+        "valid_votes": 116834,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "后里区、丰原区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:05",
+        "county": "台中市",
+        "district": "台中市第5选举区",
+        "registered_voters": 217398,
+        "valid_votes": 139933,
+        "candidates": 10,
+        "missing_candidates": 10,
+        "scope_names": [
+          "神冈区、大雅区、潭子区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:10",
+        "county": "台中市",
+        "district": "台中市第10选举区",
+        "registered_voters": 105648,
+        "valid_votes": 66179,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "中区、西区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:11",
+        "county": "台中市",
+        "district": "台中市第11选举区",
+        "registered_voters": 172684,
+        "valid_votes": 110842,
+        "candidates": 8,
+        "missing_candidates": 8,
+        "scope_names": [
+          "东区、南区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:13",
+        "county": "台中市",
+        "district": "台中市第13选举区",
+        "registered_voters": 223593,
+        "valid_votes": 146586,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "大里区、雾峰区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:14",
+        "county": "台中市",
+        "district": "台中市第14选举区",
+        "registered_voters": 76462,
+        "valid_votes": 50015,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "东势区、石冈区、新社区、和平区"
+        ]
+      },
+      {
+        "contest_id": "council:66000:15",
+        "county": "台中市",
+        "district": "台中市第15选举区",
+        "registered_voters": 12195,
+        "valid_votes": 5630,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "台中市之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:66000:16",
+        "county": "台中市",
+        "district": "台中市第16选举区",
+        "registered_voters": 7544,
+        "valid_votes": 4645,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "和平区及大甲区、大安区、外埔区、清水区、后里区、丰原区、神冈区、大雅区、潭子区、东势区、石冈区、新社区之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:66000:17",
+        "county": "台中市",
+        "district": "台中市第17选举区",
+        "registered_voters": 9369,
+        "valid_votes": 4894,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "梧栖区、沙鹿区、龙井区、大肚区、乌日区、西屯区、南屯区、北屯区、北区、中区、西区、东区、南区、太平区、大里区、雾峰区之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:67000:01",
+        "county": "台南市",
+        "district": "台南市第1选举区",
+        "registered_voters": 156726,
+        "valid_votes": 98857,
+        "candidates": 8,
+        "missing_candidates": 8,
+        "scope_names": [
+          "后壁区、白河区、东山区、盐水区、新营区、柳营区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:02",
+        "county": "台南市",
+        "district": "台南市第2选举区",
+        "registered_voters": 134026,
+        "valid_votes": 84235,
+        "candidates": 6,
+        "missing_candidates": 6,
+        "scope_names": [
+          "北门区、学甲区、将军区、七股区、佳里区、西港区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:03",
+        "county": "台南市",
+        "district": "台南市第3选举区",
+        "registered_voters": 98631,
+        "valid_votes": 62730,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "下营区、六甲区、麻豆区、官田区、大内区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:04",
+        "county": "台南市",
+        "district": "台南市第4选举区",
+        "registered_voters": 29113,
+        "valid_votes": 19102,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "楠西区、南化区、玉井区、左镇区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:05",
+        "county": "台南市",
+        "district": "台南市第5选举区",
+        "registered_voters": 141623,
+        "valid_votes": 91344,
+        "candidates": 7,
+        "missing_candidates": 7,
+        "scope_names": [
+          "善化区、安定区、新市区、山上区、新化区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:08",
+        "county": "台南市",
+        "district": "台南市第8选举区",
+        "registered_voters": 166588,
+        "valid_votes": 102912,
+        "candidates": 11,
+        "missing_candidates": 11,
+        "scope_names": [
+          "北区、中西区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:09",
+        "county": "台南市",
+        "district": "台南市第9选举区",
+        "registered_voters": 163568,
+        "valid_votes": 102708,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "安平区、南区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:11",
+        "county": "台南市",
+        "district": "台南市第11选举区",
+        "registered_voters": 156892,
+        "valid_votes": 100782,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "仁德区、归仁区、关庙区、龙崎区"
+        ]
+      },
+      {
+        "contest_id": "council:67000:12",
+        "county": "台南市",
+        "district": "台南市第12选举区",
+        "registered_voters": 3559,
+        "valid_votes": 1898,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "台南市之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:67000:13",
+        "county": "台南市",
+        "district": "台南市第13选举区",
+        "registered_voters": 4067,
+        "valid_votes": 2192,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "台南市之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:64000:01",
+        "county": "高雄市",
+        "district": "高雄市第1选举区",
+        "registered_voters": 95652,
+        "valid_votes": 62581,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "桃源区、那玛夏区、甲仙区、六龟区、杉林区、内门区、旗山区、美浓区、茂林区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:02",
+        "county": "高雄市",
+        "district": "高雄市第2选举区",
+        "registered_voters": 119063,
+        "valid_votes": 76885,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "茄萣区、湖内区、路竹区、阿莲区、田寮区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:03",
+        "county": "高雄市",
+        "district": "高雄市第3选举区",
+        "registered_voters": 196792,
+        "valid_votes": 133871,
+        "candidates": 8,
+        "missing_candidates": 8,
+        "scope_names": [
+          "永安区、冈山区、燕巢区、弥陀区、梓官区、桥头区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:04",
+        "county": "高雄市",
+        "district": "高雄市第4选举区",
+        "registered_voters": 320065,
+        "valid_votes": 198043,
+        "candidates": 12,
+        "missing_candidates": 12,
+        "scope_names": [
+          "楠梓区、左营区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:05",
+        "county": "高雄市",
+        "district": "高雄市第5选举区",
+        "registered_voters": 185479,
+        "valid_votes": 117001,
+        "candidates": 7,
+        "missing_candidates": 7,
+        "scope_names": [
+          "大社区、仁武区、鸟松区、大树区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:06",
+        "county": "高雄市",
+        "district": "高雄市第6选举区",
+        "registered_voters": 154359,
+        "valid_votes": 94449,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "鼓山区、盐埕区、旗津区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:08",
+        "county": "高雄市",
+        "district": "高雄市第8选举区",
+        "registered_voters": 203047,
+        "valid_votes": 127169,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "前金区、新兴区、苓雅区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:10",
+        "county": "高雄市",
+        "district": "高雄市第10选举区",
+        "registered_voters": 276756,
+        "valid_votes": 175128,
+        "candidates": 13,
+        "missing_candidates": 13,
+        "scope_names": [
+          "前镇区、小港区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:11",
+        "county": "高雄市",
+        "district": "高雄市第11选举区",
+        "registered_voters": 151296,
+        "valid_votes": 96092,
+        "candidates": 6,
+        "missing_candidates": 6,
+        "scope_names": [
+          "大寮区、林园区"
+        ]
+      },
+      {
+        "contest_id": "council:64000:12",
+        "county": "高雄市",
+        "district": "高雄市第12选举区",
+        "registered_voters": 11579,
+        "valid_votes": 5916,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "高雄市之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:64000:13",
+        "county": "高雄市",
+        "district": "高雄市第13选举区",
+        "registered_voters": 6229,
+        "valid_votes": 3848,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "那玛夏区及甲仙区、杉林区、内门区、旗山区、茄萣区、湖内区、路竹区、永安区、弥陀区、梓官区、楠梓区、左营区、三民区之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:64000:14",
+        "county": "高雄市",
+        "district": "高雄市第14选举区",
+        "registered_voters": 4966,
+        "valid_votes": 3484,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "桃源区及六龟区、美浓区、阿莲区、田寮区、冈山区、燕巢区、桥头区、鼓山区、盐埕区、前金区、新兴区之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:64000:15",
+        "county": "高雄市",
+        "district": "高雄市第15选举区",
+        "registered_voters": 7014,
+        "valid_votes": 4350,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "茂林区及大社区、大树区、仁武区、鸟松区、凤山区、大寮区、旗津区、苓雅区、前镇区、小港区、林园区之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10017:08",
+        "county": "基隆市",
+        "district": "基隆市第8选举区",
+        "registered_voters": 6396,
+        "valid_votes": 3575,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "基隆市之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10017:09",
+        "county": "基隆市",
+        "district": "基隆市第9选举区",
+        "registered_voters": 1306,
+        "valid_votes": 724,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "基隆市之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10018:06",
+        "county": "新竹市",
+        "district": "新竹市第6选举区",
+        "registered_voters": 1753,
+        "valid_votes": 840,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "新竹市之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10018:07",
+        "county": "新竹市",
+        "district": "新竹市第7选举区",
+        "registered_voters": 1838,
+        "valid_votes": 1002,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "新竹市之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10004:07",
+        "county": "新竹县",
+        "district": "新竹县第7选举区",
+        "registered_voters": 11274,
+        "valid_votes": 7315,
+        "candidates": 1,
+        "missing_candidates": 1,
+        "scope_names": [
+          "横山乡、尖石乡"
+        ]
+      },
+      {
+        "contest_id": "council:10004:09",
+        "county": "新竹县",
+        "district": "新竹县第9选举区",
+        "registered_voters": 77712,
+        "valid_votes": 46493,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "竹东镇、五峰乡"
+        ]
+      },
+      {
+        "contest_id": "council:10004:11",
+        "county": "新竹县",
+        "district": "新竹县第11选举区",
+        "registered_voters": 11673,
+        "valid_votes": 8187,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "北埔乡、峨眉乡"
+        ]
+      },
+      {
+        "contest_id": "council:10004:12",
+        "county": "新竹县",
+        "district": "新竹县第12选举区",
+        "registered_voters": 2512,
+        "valid_votes": 1284,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "新竹县之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10004:13",
+        "county": "新竹县",
+        "district": "新竹县第13选举区",
+        "registered_voters": 8213,
+        "valid_votes": 5619,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "尖石乡及竹北市、湖口乡、新丰乡、关西镇、新埔镇、横山乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10004:14",
+        "county": "新竹县",
+        "district": "新竹县第14选举区",
+        "registered_voters": 6037,
+        "valid_votes": 3761,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "五峰乡及芎林乡、竹东镇、宝山乡、北埔乡、峨眉乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10005:01",
+        "county": "苗栗县",
+        "district": "苗栗县第1选举区",
+        "registered_voters": 105388,
+        "valid_votes": 65573,
+        "candidates": 15,
+        "missing_candidates": 15,
+        "scope_names": [
+          "苗栗市、公馆乡、头屋乡"
+        ]
+      },
+      {
+        "contest_id": "council:10005:02",
+        "county": "苗栗县",
+        "district": "苗栗县第2选举区",
+        "registered_voters": 31534,
+        "valid_votes": 21178,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "铜锣乡、三义乡、西湖乡"
+        ]
+      },
+      {
+        "contest_id": "council:10005:03",
+        "county": "苗栗县",
+        "district": "苗栗县第3选举区",
+        "registered_voters": 63384,
+        "valid_votes": 41938,
+        "candidates": 7,
+        "missing_candidates": 7,
+        "scope_names": [
+          "通霄镇、苑里镇"
+        ]
+      },
+      {
+        "contest_id": "council:10005:04",
+        "county": "苗栗县",
+        "district": "苗栗县第4选举区",
+        "registered_voters": 110990,
+        "valid_votes": 68862,
+        "candidates": 12,
+        "missing_candidates": 12,
+        "scope_names": [
+          "后龙镇、造桥乡、竹南镇"
+        ]
+      },
+      {
+        "contest_id": "council:10005:05",
+        "county": "苗栗县",
+        "district": "苗栗县第5选举区",
+        "registered_voters": 97565,
+        "valid_votes": 59500,
+        "candidates": 12,
+        "missing_candidates": 12,
+        "scope_names": [
+          "头份市、三湾乡、南庄乡"
+        ]
+      },
+      {
+        "contest_id": "council:10005:06",
+        "county": "苗栗县",
+        "district": "苗栗县第6选举区",
+        "registered_voters": 27992,
+        "valid_votes": 19342,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "大湖乡、狮潭乡、卓兰镇、泰安乡"
+        ]
+      },
+      {
+        "contest_id": "council:10005:07",
+        "county": "苗栗县",
+        "district": "苗栗县第7选举区",
+        "registered_voters": 3711,
+        "valid_votes": 2095,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "苗栗县之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10005:08",
+        "county": "苗栗县",
+        "district": "苗栗县第8选举区",
+        "registered_voters": 5393,
+        "valid_votes": 3881,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "苗栗县之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10007:01",
+        "county": "彰化县",
+        "district": "彰化县第1选举区",
+        "registered_voters": 234985,
+        "valid_votes": 148803,
+        "candidates": 15,
+        "missing_candidates": 15,
+        "scope_names": [
+          "彰化市、花坛乡、芬园乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:02",
+        "county": "彰化县",
+        "district": "彰化县第2选举区",
+        "registered_voters": 134891,
+        "valid_votes": 87336,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "鹿港镇、福兴乡、秀水乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:03",
+        "county": "彰化县",
+        "district": "彰化县第3选举区",
+        "registered_voters": 116407,
+        "valid_votes": 72190,
+        "candidates": 10,
+        "missing_candidates": 10,
+        "scope_names": [
+          "和美镇、伸港乡、线西乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:04",
+        "county": "彰化县",
+        "district": "彰化县第4选举区",
+        "registered_voters": 160740,
+        "valid_votes": 105362,
+        "candidates": 13,
+        "missing_candidates": 13,
+        "scope_names": [
+          "员林市、大村乡、永靖乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:05",
+        "county": "彰化县",
+        "district": "彰化县第5选举区",
+        "registered_voters": 96808,
+        "valid_votes": 64205,
+        "candidates": 6,
+        "missing_candidates": 6,
+        "scope_names": [
+          "溪湖镇、埔盐乡、埔心乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:06",
+        "county": "彰化县",
+        "district": "彰化县第6选举区",
+        "registered_voters": 78512,
+        "valid_votes": 51780,
+        "candidates": 6,
+        "missing_candidates": 6,
+        "scope_names": [
+          "田中镇、社头乡、二水乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:07",
+        "county": "彰化县",
+        "district": "彰化县第7选举区",
+        "registered_voters": 95801,
+        "valid_votes": 61535,
+        "candidates": 8,
+        "missing_candidates": 8,
+        "scope_names": [
+          "北斗镇、田尾乡、埤头乡、溪州乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:08",
+        "county": "彰化县",
+        "district": "彰化县第8选举区",
+        "registered_voters": 89775,
+        "valid_votes": 57357,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "二林镇、大城乡、芳苑乡、竹塘乡"
+        ]
+      },
+      {
+        "contest_id": "council:10007:09",
+        "county": "彰化县",
+        "district": "彰化县第9选举区",
+        "registered_voters": 2515,
+        "valid_votes": 1273,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "彰化县之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10007:10",
+        "county": "彰化县",
+        "district": "彰化县第10选举区",
+        "registered_voters": 2513,
+        "valid_votes": 1534,
+        "candidates": 8,
+        "missing_candidates": 8,
+        "scope_names": [
+          "彰化县之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10008:01",
+        "county": "南投县",
+        "district": "南投县第1选举区",
+        "registered_voters": 109848,
+        "valid_votes": 75219,
+        "candidates": 17,
+        "missing_candidates": 17,
+        "scope_names": [
+          "南投市、名间乡"
+        ]
+      },
+      {
+        "contest_id": "council:10008:02",
+        "county": "南投县",
+        "district": "南投县第2选举区",
+        "registered_voters": 93528,
+        "valid_votes": 62750,
+        "candidates": 13,
+        "missing_candidates": 13,
+        "scope_names": [
+          "草屯镇、中寮乡"
+        ]
+      },
+      {
+        "contest_id": "council:10008:03",
+        "county": "南投县",
+        "district": "南投县第3选举区",
+        "registered_voters": 39221,
+        "valid_votes": 27849,
+        "candidates": 6,
+        "missing_candidates": 6,
+        "scope_names": [
+          "集集镇、水里乡、鱼池乡、信义乡"
+        ]
+      },
+      {
+        "contest_id": "council:10008:04",
+        "county": "南投县",
+        "district": "南投县第4选举区",
+        "registered_voters": 56621,
+        "valid_votes": 38375,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "竹山镇、鹿谷乡"
+        ]
+      },
+      {
+        "contest_id": "council:10008:05",
+        "county": "南投县",
+        "district": "南投县第5选举区",
+        "registered_voters": 78449,
+        "valid_votes": 51377,
+        "candidates": 10,
+        "missing_candidates": 10,
+        "scope_names": [
+          "埔里镇、国姓乡、仁爱乡"
+        ]
+      },
+      {
+        "contest_id": "council:10008:06",
+        "county": "南投县",
+        "district": "南投县第6选举区",
+        "registered_voters": 1529,
+        "valid_votes": 958,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "南投县之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10008:07",
+        "county": "南投县",
+        "district": "南投县第7选举区",
+        "registered_voters": 8048,
+        "valid_votes": 5584,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "信义乡及南投市、竹山镇、集集镇、名间乡、鹿谷乡、水里乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10008:08",
+        "county": "南投县",
+        "district": "南投县第8选举区",
+        "registered_voters": 12728,
+        "valid_votes": 8212,
+        "candidates": 1,
+        "missing_candidates": 1,
+        "scope_names": [
+          "仁爱乡及草屯镇、中寮乡、鱼池乡、国姓乡、埔里镇之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10009:01",
+        "county": "云林县",
+        "district": "云林县第1选举区",
+        "registered_voters": 126446,
+        "valid_votes": 84120,
+        "candidates": 18,
+        "missing_candidates": 18,
+        "scope_names": [
+          "斗六市、莿桐乡、林内乡"
+        ]
+      },
+      {
+        "contest_id": "council:10009:02",
+        "county": "云林县",
+        "district": "云林县第2选举区",
+        "registered_voters": 77252,
+        "valid_votes": 51377,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "斗南镇、古坑乡、大埤乡"
+        ]
+      },
+      {
+        "contest_id": "council:10009:03",
+        "county": "云林县",
+        "district": "云林县第3选举区",
+        "registered_voters": 110963,
+        "valid_votes": 73260,
+        "candidates": 11,
+        "missing_candidates": 11,
+        "scope_names": [
+          "虎尾镇、土库镇、褒忠乡、元长乡"
+        ]
+      },
+      {
+        "contest_id": "council:10009:04",
+        "county": "云林县",
+        "district": "云林县第4选举区",
+        "registered_voters": 76187,
+        "valid_votes": 50698,
+        "candidates": 10,
+        "missing_candidates": 10,
+        "scope_names": [
+          "西螺镇、二仑乡、仑背乡"
+        ]
+      },
+      {
+        "contest_id": "council:10009:05",
+        "county": "云林县",
+        "district": "云林县第5选举区",
+        "registered_voters": 86639,
+        "valid_votes": 54463,
+        "candidates": 10,
+        "missing_candidates": 10,
+        "scope_names": [
+          "台西乡、麦寮乡、东势乡、四湖乡"
+        ]
+      },
+      {
+        "contest_id": "council:10009:06",
+        "county": "云林县",
+        "district": "云林县第6选举区",
+        "registered_voters": 71441,
+        "valid_votes": 45987,
+        "candidates": 7,
+        "missing_candidates": 7,
+        "scope_names": [
+          "北港镇、口湖乡、水林乡"
+        ]
+      },
+      {
+        "contest_id": "council:10009:07",
+        "county": "云林县",
+        "district": "云林县第7选举区",
+        "registered_voters": 1266,
+        "valid_votes": 679,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "云林县之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10009:08",
+        "county": "云林县",
+        "district": "云林县第8选举区",
+        "registered_voters": 1183,
+        "valid_votes": 703,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "云林县之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10010:01",
+        "county": "嘉义县",
+        "district": "嘉义县第1选举区",
+        "registered_voters": 86471,
+        "valid_votes": 54772,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "鹿草乡、太保市、水上乡"
+        ]
+      },
+      {
+        "contest_id": "council:10010:02",
+        "county": "嘉义县",
+        "district": "嘉义县第2选举区",
+        "registered_voters": 84947,
+        "valid_votes": 55210,
+        "candidates": 14,
+        "missing_candidates": 14,
+        "scope_names": [
+          "民雄乡、新港乡"
+        ]
+      },
+      {
+        "contest_id": "council:10010:03",
+        "county": "嘉义县",
+        "district": "嘉义县第3选举区",
+        "registered_voters": 51983,
+        "valid_votes": 34858,
+        "candidates": 7,
+        "missing_candidates": 7,
+        "scope_names": [
+          "大林镇、溪口乡、梅山乡"
+        ]
+      },
+      {
+        "contest_id": "council:10010:04",
+        "county": "嘉义县",
+        "district": "嘉义县第4选举区",
+        "registered_voters": 71163,
+        "valid_votes": 47565,
+        "candidates": 8,
+        "missing_candidates": 8,
+        "scope_names": [
+          "朴子市、六脚乡、东石乡"
+        ]
+      },
+      {
+        "contest_id": "council:10010:05",
+        "county": "嘉义县",
+        "district": "嘉义县第5选举区",
+        "registered_voters": 35330,
+        "valid_votes": 23567,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "布袋镇、义竹乡"
+        ]
+      },
+      {
+        "contest_id": "council:10010:06",
+        "county": "嘉义县",
+        "district": "嘉义县第6选举区",
+        "registered_voters": 78879,
+        "valid_votes": 48919,
+        "candidates": 9,
+        "missing_candidates": 9,
+        "scope_names": [
+          "中埔乡、竹崎乡、番路乡、大埔乡、阿里山乡"
+        ]
+      },
+      {
+        "contest_id": "council:10010:07",
+        "county": "嘉义县",
+        "district": "嘉义县第7选举区",
+        "registered_voters": 4057,
+        "valid_votes": 2118,
+        "candidates": 1,
+        "missing_candidates": 1,
+        "scope_names": [
+          "嘉义县之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:02",
+        "county": "屏东县",
+        "district": "屏东县第2选举区",
+        "registered_voters": 113512,
+        "valid_votes": 77298,
+        "candidates": 11,
+        "missing_candidates": 11,
+        "scope_names": [
+          "长治乡、麟洛乡、九如乡、里港乡、盐埔乡、高树乡、三地门乡、雾台乡、玛家乡"
+        ]
+      },
+      {
+        "contest_id": "council:10013:03",
+        "county": "屏东县",
+        "district": "屏东县第3选举区",
+        "registered_voters": 144303,
+        "valid_votes": 91799,
+        "candidates": 14,
+        "missing_candidates": 14,
+        "scope_names": [
+          "潮州镇、万峦乡、内埔乡、竹田乡、新埤乡、枋寮乡、泰武乡、来义乡、春日乡"
+        ]
+      },
+      {
+        "contest_id": "council:10013:04",
+        "county": "屏东县",
+        "district": "屏东县第4选举区",
+        "registered_voters": 107095,
+        "valid_votes": 73240,
+        "candidates": 10,
+        "missing_candidates": 10,
+        "scope_names": [
+          "东港镇、新园乡、万丹乡"
+        ]
+      },
+      {
+        "contest_id": "council:10013:05",
+        "county": "屏东县",
+        "district": "屏东县第5选举区",
+        "registered_voters": 48511,
+        "valid_votes": 33727,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "崁顶乡、林边乡、南州乡、佳冬乡"
+        ]
+      },
+      {
+        "contest_id": "council:10013:06",
+        "county": "屏东县",
+        "district": "屏东县第6选举区",
+        "registered_voters": 38813,
+        "valid_votes": 24527,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "恒春镇、车城乡、满州乡、枋山乡、狮子乡、牡丹乡"
+        ]
+      },
+      {
+        "contest_id": "council:10013:08",
+        "county": "屏东县",
+        "district": "屏东县第8选举区",
+        "registered_voters": 4491,
+        "valid_votes": 2488,
+        "candidates": 1,
+        "missing_candidates": 1,
+        "scope_names": [
+          "屏东县之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:09",
+        "county": "屏东县",
+        "district": "屏东县第9选举区",
+        "registered_voters": 6447,
+        "valid_votes": 5233,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "三地门乡及九如乡、里港乡、盐埔乡、高树乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:10",
+        "county": "屏东县",
+        "district": "屏东县第10选举区",
+        "registered_voters": 10232,
+        "valid_votes": 7006,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "玛家乡及屏东市、长治乡、麟洛乡、内埔乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:11",
+        "county": "屏东县",
+        "district": "屏东县第11选举区",
+        "registered_voters": 4934,
+        "valid_votes": 3994,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "泰武乡及万丹乡、万峦乡、竹田乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:12",
+        "county": "屏东县",
+        "district": "屏东县第12选举区",
+        "registered_voters": 7823,
+        "valid_votes": 5981,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "来义乡及潮州镇、新埤乡、新园乡、崁顶乡、南州乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:13",
+        "county": "屏东县",
+        "district": "屏东县第13选举区",
+        "registered_voters": 4400,
+        "valid_votes": 3212,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "春日乡及东港镇、枋寮乡、林边乡、佳冬乡、琉球乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:14",
+        "county": "屏东县",
+        "district": "屏东县第14选举区",
+        "registered_voters": 4031,
+        "valid_votes": 3165,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "狮子乡及枋山乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10013:15",
+        "county": "屏东县",
+        "district": "屏东县第15选举区",
+        "registered_voters": 4785,
+        "valid_votes": 3509,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "牡丹乡及恒春镇、车城乡、满州乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10002:09",
+        "county": "宜兰县",
+        "district": "宜兰县第9选举区",
+        "registered_voters": 19464,
+        "valid_votes": 12729,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "三星乡、大同乡"
+        ]
+      },
+      {
+        "contest_id": "council:10002:10",
+        "county": "宜兰县",
+        "district": "宜兰县第10选举区",
+        "registered_voters": 31347,
+        "valid_votes": 19923,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "苏澳镇、南澳乡"
+        ]
+      },
+      {
+        "contest_id": "council:10002:11",
+        "county": "宜兰县",
+        "district": "宜兰县第11选举区",
+        "registered_voters": 2504,
+        "valid_votes": 1239,
+        "candidates": 1,
+        "missing_candidates": 1,
+        "scope_names": [
+          "宜兰县之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10002:12",
+        "county": "宜兰县",
+        "district": "宜兰县第12选举区",
+        "registered_voters": 5493,
+        "valid_votes": 4124,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "大同乡及宜兰市、头城镇、礁溪乡、员山乡、壮围乡、三星乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10002:13",
+        "county": "宜兰县",
+        "district": "宜兰县第13选举区",
+        "registered_voters": 5847,
+        "valid_votes": 4223,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "南澳乡及罗东镇、五结乡、冬山乡、苏澳镇之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10015:02",
+        "county": "花莲县",
+        "district": "花莲县第2选举区",
+        "registered_voters": 13756,
+        "valid_votes": 8649,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "新城乡、秀林乡"
+        ]
+      },
+      {
+        "contest_id": "council:10015:03",
+        "county": "花莲县",
+        "district": "花莲县第3选举区",
+        "registered_voters": 81005,
+        "valid_votes": 51005,
+        "candidates": 14,
+        "missing_candidates": 14,
+        "scope_names": [
+          "吉安乡、寿丰乡、凤林镇、光复乡、丰滨乡、万荣乡"
+        ]
+      },
+      {
+        "contest_id": "council:10015:04",
+        "county": "花莲县",
+        "district": "花莲县第4选举区",
+        "registered_voters": 24680,
+        "valid_votes": 14951,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "瑞穗乡、玉里镇、富里乡、卓溪乡"
+        ]
+      },
+      {
+        "contest_id": "council:10015:05",
+        "county": "花莲县",
+        "district": "花莲县第5选举区",
+        "registered_voters": 22118,
+        "valid_votes": 12206,
+        "candidates": 5,
+        "missing_candidates": 5,
+        "scope_names": [
+          "花莲市、新城乡、秀林乡、吉安乡之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10015:06",
+        "county": "花莲县",
+        "district": "花莲县第6选举区",
+        "registered_voters": 14431,
+        "valid_votes": 9502,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "寿丰乡、凤林镇、万荣乡、光复乡、丰滨乡之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10015:07",
+        "county": "花莲县",
+        "district": "花莲县第7选举区",
+        "registered_voters": 9992,
+        "valid_votes": 5745,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "瑞穗乡、玉里镇、富里乡、卓溪乡之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10015:08",
+        "county": "花莲县",
+        "district": "花莲县第8选举区",
+        "registered_voters": 17878,
+        "valid_votes": 11901,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "秀林乡及花莲市、新城乡、吉安乡、寿丰乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10015:09",
+        "county": "花莲县",
+        "district": "花莲县第9选举区",
+        "registered_voters": 5541,
+        "valid_votes": 3786,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "万荣乡及凤林镇、光复乡、丰滨乡、瑞穗乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10015:10",
+        "county": "花莲县",
+        "district": "花莲县第10选举区",
+        "registered_voters": 5081,
+        "valid_votes": 3405,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "卓溪乡及玉里镇、富里乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:01",
+        "county": "台东县",
+        "district": "台东县第1选举区",
+        "registered_voters": 68062,
+        "valid_votes": 43728,
+        "candidates": 17,
+        "missing_candidates": 17,
+        "scope_names": [
+          "台东市、兰屿乡"
+        ]
+      },
+      {
+        "contest_id": "council:10014:02",
+        "county": "台东县",
+        "district": "台东县第2选举区",
+        "registered_voters": 9123,
+        "valid_votes": 5852,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "卑南乡、延平乡"
+        ]
+      },
+      {
+        "contest_id": "council:10014:03",
+        "county": "台东县",
+        "district": "台东县第3选举区",
+        "registered_voters": 10738,
+        "valid_votes": 6616,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "东河乡、成功镇、长滨乡"
+        ]
+      },
+      {
+        "contest_id": "council:10014:04",
+        "county": "台东县",
+        "district": "台东县第4选举区",
+        "registered_voters": 14006,
+        "valid_votes": 8128,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "鹿野乡、关山镇、海端乡、池上乡"
+        ]
+      },
+      {
+        "contest_id": "council:10014:05",
+        "county": "台东县",
+        "district": "台东县第5选举区",
+        "registered_voters": 6759,
+        "valid_votes": 4484,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "太麻里乡、金峰乡、达仁乡、大武乡"
+        ]
+      },
+      {
+        "contest_id": "council:10014:08",
+        "county": "台东县",
+        "district": "台东县第8选举区",
+        "registered_voters": 5028,
+        "valid_votes": 3200,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "卑南乡、兰屿乡之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:09",
+        "county": "台东县",
+        "district": "台东县第9选举区",
+        "registered_voters": 6884,
+        "valid_votes": 4582,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "太麻里乡、金峰乡、达仁乡、大武乡之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:10",
+        "county": "台东县",
+        "district": "台东县第10选举区",
+        "registered_voters": 5319,
+        "valid_votes": 2703,
+        "candidates": 1,
+        "missing_candidates": 1,
+        "scope_names": [
+          "鹿野乡、延平乡、关山镇、海端乡、池上乡之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:11",
+        "county": "台东县",
+        "district": "台东县第11选举区",
+        "registered_voters": 13118,
+        "valid_votes": 7490,
+        "candidates": 3,
+        "missing_candidates": 3,
+        "scope_names": [
+          "东河乡、绿岛乡、成功镇、长滨乡之平地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:12",
+        "county": "台东县",
+        "district": "台东县第12选举区",
+        "registered_voters": 3224,
+        "valid_votes": 2327,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "延平乡及卑南乡、东河乡、成功镇、长滨乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:13",
+        "county": "台东县",
+        "district": "台东县第13选举区",
+        "registered_voters": 3576,
+        "valid_votes": 2414,
+        "candidates": 4,
+        "missing_candidates": 4,
+        "scope_names": [
+          "海端乡及鹿野乡、关山镇、池上乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:14",
+        "county": "台东县",
+        "district": "台东县第14选举区",
+        "registered_voters": 5109,
+        "valid_votes": 3568,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "金峰乡及太麻里乡、台东市、绿岛乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:10014:15",
+        "county": "台东县",
+        "district": "台东县第15选举区",
+        "registered_voters": 3039,
+        "valid_votes": 2436,
+        "candidates": 2,
+        "missing_candidates": 2,
+        "scope_names": [
+          "达仁乡及大武乡之山地原住民"
+        ]
+      },
+      {
+        "contest_id": "council:09020:01",
+        "county": "金门县",
+        "district": "金门县第1选举区",
+        "registered_voters": 66077,
+        "valid_votes": 24523,
+        "candidates": 19,
+        "missing_candidates": 19,
+        "scope_names": [
+          "金城镇、金宁乡、乌坵乡"
+        ]
+      },
+      {
+        "contest_id": "council:09020:02",
+        "county": "金门县",
+        "district": "金门县第2选举区",
+        "registered_voters": 44102,
+        "valid_votes": 17007,
+        "candidates": 11,
+        "missing_candidates": 11,
+        "scope_names": [
+          "金湖镇、金沙镇"
+        ]
+      }
+    ]
+  },
+  "source_leads": [
+    {
+      "url": "https://web.cec.gov.tw/tpcec/article/66416",
+      "description": "Taipei CEC results page search index lists Table 2 township candidate votes and Table 8 election overview; opening page timed out, attachments not retrieved."
+    },
+    {
+      "url": "https://web.cec.gov.tw/phec/article/list/4270?page=1",
+      "description": "Penghu CEC list contains 11/28 results table and 11/20 electorate notice; list exposes no attachment links."
+    },
+    {
+      "url": "https://www.cec.gov.tw/ntec/",
+      "description": "Nantou CEC homepage lists 11/23 electorate notice; no attachment link exposed."
+    }
+  ],
+  "new_numeric_fields": 0
+}
