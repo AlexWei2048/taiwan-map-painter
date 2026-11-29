@@ -9,6 +9,7 @@ from audit_2026_official import load_directory, trusted_source
 from build_2026_official_results import prepare, save, verify_publication, publication_day
 import hashlib
 from enrich_2026_turnout import apply_mayor_turnout
+from enrich_2026_district_electorates import apply_district_electorates
 
 ROOT=Path(__file__).resolve().parents[1]
 STAGING=ROOT/"sources/election-2026/results-staging"
@@ -158,6 +159,7 @@ def main():
     # Reconcile exact Taiwan Votes ballots_cast against the existing CEC baseline.
     report["secondary_mayor_turnout_districts"]=secondary
     report["derived_mayor_turnout"]=snapshot["provenance"].get("derivedMayorTurnout")
+    report["additional_official_district_electorates"]=apply_district_electorates(snapshot,turnout,registered,ds,cec)
     report["turnout_coverage"]={k:sum(d.get(k) is not None for d in snapshot["contests"]) for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")}
     report["mayor_complete_turnout_count"]=sum(all(d.get(k) is not None for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")) for d in snapshot["contests"] if d["election_id"]=="2026-mayor")
 
