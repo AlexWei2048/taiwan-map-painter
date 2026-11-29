@@ -691,7 +691,7 @@
       "台中市|和平区"
     ]
   },
-  "mayor_town_complete_turnout_count": 153,
+  "mayor_town_complete_turnout_count": 163,
   "mayor_town_registered_coverage": 237,
   "additional_secondary_council_turnout": [
     "council:63000:01",
@@ -733,5 +733,37 @@
   "county_town_reconciliation_failures": [],
   "unresolved_mark_districts": [],
   "changed_counts_since_archive": [],
-  "source_api": "https://island-war-room-production.up.railway.app"
+  "source_api": "https://island-war-room-production.up.railway.app",
+  "additional_turnout_reconciliation": {
+    "path": "sources/election-2026/results-staging/hualien-yilan-turnout-reconciliation-20261129.json",
+    "added": [
+      "花莲县|凤林镇",
+      "花莲县|寿丰乡",
+      "花莲县|光复乡",
+      "花莲县|丰滨乡",
+      "花莲县|瑞穗乡",
+      "花莲县|富里乡",
+      "花莲县|万荣乡",
+      "花莲县|卓溪乡",
+      "宜兰县|大同乡",
+      "宜兰县|南澳乡"
+    ],
+    "confirmed": [
+      "mayor:10004",
+      "council:65000:01",
+      "council:65000:02",
+      "council:65000:03",
+      "council:65000:04",
+      "council:65000:05",
+      "council:65000:06",
+      "council:65000:07",
+      "council:65000:08",
+      "council:65000:09",
+      "council:65000:10",
+      "council:65000:11",
+      "council:65000:12",
+      "council:65000:13",
+      "township:65000:65000290"
+    ]
+  }
 }

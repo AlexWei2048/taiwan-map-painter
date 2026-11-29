@@ -1,0 +1,325 @@
+{
+  "date": "2026-11-29",
+  "base_commit": "c6d6e557d491e952b76ddbc3666524a9352d77ed",
+  "method": "Only integer counts unique under inclusive rounding intervals for published 0.01 percentage-point turnout, verified against official registered voters and existing candidate valid votes. Not direct official ballot counts; pending official table.",
+  "groups": [
+    {
+      "county": "花莲县",
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "reported_stations": 344,
+      "total_stations": 344,
+      "county_totals": [
+        264472,
+        169944,
+        167302,
+        2642
+      ],
+      "known_towns": 13,
+      "expected_towns": 13,
+      "known_registered": 264472,
+      "known_valid": 167302,
+      "known_ballot_interval": [
+        169938,
+        169954
+      ],
+      "full_county_reconciliation": true
+    },
+    {
+      "county": "宜兰县",
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E5%AE%9C%E8%98%AD%E7%B8%A3",
+      "reported_stations": 436,
+      "total_stations": 436,
+      "county_totals": [
+        380310,
+        249762,
+        245288,
+        4474
+      ],
+      "known_towns": 7,
+      "expected_towns": 12,
+      "known_registered": 160264,
+      "known_valid": 105156,
+      "known_ballot_interval": [
+        107151,
+        107161
+      ],
+      "full_county_reconciliation": false
+    }
+  ],
+  "added": [
+    {
+      "county": "花莲县",
+      "town": "凤林镇",
+      "registered_voters": 8773,
+      "valid_votes": 6181,
+      "ballots_cast": 6284,
+      "invalid_votes": 103,
+      "reported_turnout_hundredths_percent": 7163,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "花莲县",
+      "town": "寿丰乡",
+      "registered_voters": 14684,
+      "valid_votes": 9915,
+      "ballots_cast": 10069,
+      "invalid_votes": 154,
+      "reported_turnout_hundredths_percent": 6857,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "花莲县",
+      "town": "光复乡",
+      "registered_voters": 10327,
+      "valid_votes": 7183,
+      "ballots_cast": 7306,
+      "invalid_votes": 123,
+      "reported_turnout_hundredths_percent": 7075,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "花莲县",
+      "town": "丰滨乡",
+      "registered_voters": 3656,
+      "valid_votes": 2398,
+      "ballots_cast": 2462,
+      "invalid_votes": 64,
+      "reported_turnout_hundredths_percent": 6734,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "花莲县",
+      "town": "瑞穗乡",
+      "registered_voters": 9113,
+      "valid_votes": 5819,
+      "ballots_cast": 5973,
+      "invalid_votes": 154,
+      "reported_turnout_hundredths_percent": 6554,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "花莲县",
+      "town": "富里乡",
+      "registered_voters": 8195,
+      "valid_votes": 4993,
+      "ballots_cast": 5103,
+      "invalid_votes": 110,
+      "reported_turnout_hundredths_percent": 6227,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "花莲县",
+      "town": "万荣乡",
+      "registered_voters": 4943,
+      "valid_votes": 3486,
+      "ballots_cast": 3546,
+      "invalid_votes": 60,
+      "reported_turnout_hundredths_percent": 7174,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "花莲县",
+      "town": "卓溪乡",
+      "registered_voters": 4619,
+      "valid_votes": 3202,
+      "ballots_cast": 3259,
+      "invalid_votes": 57,
+      "reported_turnout_hundredths_percent": 7056,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%8A%B1%E8%93%AE%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/caf7c010-dc2b-432e-98c2-fcfa1d49158c.pdf",
+      "county_complete": true
+    },
+    {
+      "county": "宜兰县",
+      "town": "大同乡",
+      "registered_voters": 4807,
+      "valid_votes": 3843,
+      "ballots_cast": 3938,
+      "invalid_votes": 95,
+      "reported_turnout_hundredths_percent": 8192,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E5%AE%9C%E8%98%AD%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/afd839fc-6d2f-492a-b69d-c88c20afbdf7.pdf",
+      "county_complete": false
+    },
+    {
+      "county": "宜兰县",
+      "town": "南澳乡",
+      "registered_voters": 4748,
+      "valid_votes": 3797,
+      "ballots_cast": 3894,
+      "invalid_votes": 97,
+      "reported_turnout_hundredths_percent": 8201,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E5%AE%9C%E8%98%AD%E7%B8%A3",
+      "electorate_source_url": "https://web.cec.gov.tw/api/file/afd839fc-6d2f-492a-b69d-c88c20afbdf7.pdf",
+      "county_complete": false
+    }
+  ],
+  "confirmed": [
+    {
+      "district": "mayor:10004",
+      "url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E6%96%B0%E7%AB%B9%E7%B8%A3",
+      "retrievedOn": "2026-11-29",
+      "reportedStations": 492,
+      "totalStations": 492,
+      "registered_voters": 479908,
+      "ballots_cast": 310435,
+      "valid_votes": 304057,
+      "invalid_votes": 6378,
+      "status": "residual confirmed by direct secondary CEC republication; official original still pending"
+    },
+    {
+      "district": "council:65000:01",
+      "registered_voters": 243396,
+      "ballots_cast": 150787,
+      "valid_votes": 148488,
+      "invalid_votes": 2299,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:02",
+      "registered_voters": 249593,
+      "ballots_cast": 156625,
+      "valid_votes": 154460,
+      "invalid_votes": 2165,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:03",
+      "registered_voters": 343509,
+      "ballots_cast": 222750,
+      "valid_votes": 219403,
+      "invalid_votes": 3347,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:04",
+      "registered_voters": 489114,
+      "ballots_cast": 314619,
+      "valid_votes": 308797,
+      "invalid_votes": 5822,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:05",
+      "registered_voters": 455639,
+      "ballots_cast": 301896,
+      "valid_votes": 296663,
+      "invalid_votes": 5233,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:06",
+      "registered_voters": 346684,
+      "ballots_cast": 230685,
+      "valid_votes": 226522,
+      "invalid_votes": 4163,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:07",
+      "registered_voters": 176502,
+      "ballots_cast": 117034,
+      "valid_votes": 115016,
+      "invalid_votes": 2018,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:08",
+      "registered_voters": 510557,
+      "ballots_cast": 324823,
+      "valid_votes": 319361,
+      "invalid_votes": 5462,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:09",
+      "registered_voters": 299881,
+      "ballots_cast": 194522,
+      "valid_votes": 191459,
+      "invalid_votes": 3063,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:10",
+      "registered_voters": 50235,
+      "ballots_cast": 30890,
+      "valid_votes": 26162,
+      "invalid_votes": 4728,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:11",
+      "registered_voters": 216086,
+      "ballots_cast": 136324,
+      "valid_votes": 134055,
+      "invalid_votes": 2269,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:12",
+      "registered_voters": 31623,
+      "ballots_cast": 15319,
+      "valid_votes": 14975,
+      "invalid_votes": 344,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "council:65000:13",
+      "registered_voters": 15011,
+      "ballots_cast": 8193,
+      "valid_votes": 7977,
+      "invalid_votes": 216,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 2,
+      "status": "official table verified"
+    },
+    {
+      "district": "township:65000:65000290",
+      "registered_voters": 5016,
+      "ballots_cast": 3666,
+      "valid_votes": 3561,
+      "invalid_votes": 105,
+      "source_url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "page": 3,
+      "status": "official table verified"
+    }
+  ]
+}
