@@ -722,7 +722,7 @@
     "council:68000:14"
   ],
   "turnout_coverage": {
-    "registered_voters": 307,
+    "registered_voters": 354,
     "ballots_cast": 93,
     "valid_votes": 447,
     "invalid_votes": 93
@@ -926,5 +926,39 @@
         87219
       ]
     }
+  },
+  "yunlin_changhua_official_district_electorates": {
+    "path": "sources/election-2026/results-staging/yunlin-changhua-official-electorates-20261129.json",
+    "added": 47,
+    "confirmed": 7,
+    "groups": [
+      {
+        "county": "云林县",
+        "office": "council",
+        "total": 551377,
+        "added": 8,
+        "confirmed": 0,
+        "source": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+        "page": 1
+      },
+      {
+        "county": "云林县",
+        "office": "township",
+        "total": 550966,
+        "added": 17,
+        "confirmed": 3,
+        "source": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+        "page": 3
+      },
+      {
+        "county": "彰化县",
+        "office": "township",
+        "total": 1012077,
+        "added": 22,
+        "confirmed": 4,
+        "source": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+        "page": 3
+      }
+    ]
   }
 }

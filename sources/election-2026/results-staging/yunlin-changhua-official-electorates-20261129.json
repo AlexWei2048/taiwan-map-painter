@@ -1,0 +1,538 @@
+{
+  "retrieved_on": "2026-11-29",
+  "source_pages": [
+    "https://web.cec.gov.tw/ylec/article/66227",
+    "https://web.cec.gov.tw/chec/article/66189"
+  ],
+  "county_total_crosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+  "method": "直接阅读官方PDF扫描原图；按选区号次及乡镇名逐行转录，核对县级总数、已有选举人数、候选人有效票及乡镇县市长选举人数（仅用于匹配检查，不用于推算）。不补未经核实的投票人数或无效票。",
+  "groups": [
+    {
+      "county": "云林县",
+      "office": "council",
+      "total": 551377,
+      "added": 8,
+      "confirmed": 0,
+      "source": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "page": 1
+    },
+    {
+      "county": "云林县",
+      "office": "township",
+      "total": 550966,
+      "added": 17,
+      "confirmed": 3,
+      "source": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "page": 3
+    },
+    {
+      "county": "彰化县",
+      "office": "township",
+      "total": 1012077,
+      "added": 22,
+      "confirmed": 4,
+      "source": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "page": 3
+    }
+  ],
+  "rows": [
+    {
+      "contest_id": "council:10009:01",
+      "district_name": "云林县第1选举区",
+      "registered_voters": 126446,
+      "valid_votes": 84120,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "council:10009:02",
+      "district_name": "云林县第2选举区",
+      "registered_voters": 77252,
+      "valid_votes": 51377,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "council:10009:03",
+      "district_name": "云林县第3选举区",
+      "registered_voters": 110963,
+      "valid_votes": 73260,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "council:10009:04",
+      "district_name": "云林县第4选举区",
+      "registered_voters": 76187,
+      "valid_votes": 50698,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "council:10009:05",
+      "district_name": "云林县第5选举区",
+      "registered_voters": 86639,
+      "valid_votes": 54463,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "council:10009:06",
+      "district_name": "云林县第6选举区",
+      "registered_voters": 71441,
+      "valid_votes": 45987,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "council:10009:07",
+      "district_name": "云林县第7选举区",
+      "registered_voters": 1266,
+      "valid_votes": 679,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "council:10009:08",
+      "district_name": "云林县第8选举区",
+      "registered_voters": 1183,
+      "valid_votes": 703,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 1,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009010",
+      "district_name": "斗六市",
+      "registered_voters": 89772,
+      "valid_votes": 58676,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009020",
+      "district_name": "斗南镇",
+      "registered_voters": 36795,
+      "valid_votes": 24597,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009030",
+      "district_name": "虎尾镇",
+      "registered_voters": 58400,
+      "valid_votes": 31751,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "confirmed"
+    },
+    {
+      "contest_id": "township:10009:10009040",
+      "district_name": "西螺镇",
+      "registered_voters": 36361,
+      "valid_votes": 24131,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009050",
+      "district_name": "土库镇",
+      "registered_voters": 22921,
+      "valid_votes": 13759,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "confirmed"
+    },
+    {
+      "contest_id": "township:10009:10009060",
+      "district_name": "北港镇",
+      "registered_voters": 31065,
+      "valid_votes": 19633,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009070",
+      "district_name": "古坑乡",
+      "registered_voters": 25492,
+      "valid_votes": 16288,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009080",
+      "district_name": "大埤乡",
+      "registered_voters": 15179,
+      "valid_votes": 10614,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009090",
+      "district_name": "莿桐乡",
+      "registered_voters": 23180,
+      "valid_votes": 16204,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009100",
+      "district_name": "林内乡",
+      "registered_voters": 14033,
+      "valid_votes": 10015,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009110",
+      "district_name": "二仑乡",
+      "registered_voters": 20974,
+      "valid_votes": 14136,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009120",
+      "district_name": "仑背乡",
+      "registered_voters": 19088,
+      "valid_votes": 10371,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "confirmed"
+    },
+    {
+      "contest_id": "township:10009:10009130",
+      "district_name": "麦寮乡",
+      "registered_voters": 39344,
+      "valid_votes": 22832,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009140",
+      "district_name": "东势乡",
+      "registered_voters": 11482,
+      "valid_votes": 8075,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009150",
+      "district_name": "褒忠乡",
+      "registered_voters": 10076,
+      "valid_votes": 7718,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009160",
+      "district_name": "台西乡",
+      "registered_voters": 18291,
+      "valid_votes": 11837,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009170",
+      "district_name": "元长乡",
+      "registered_voters": 19893,
+      "valid_votes": 12807,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009180",
+      "district_name": "四湖乡",
+      "registered_voters": 18066,
+      "valid_votes": 10696,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009190",
+      "district_name": "口湖乡",
+      "registered_voters": 21187,
+      "valid_votes": 14076,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10009:10009200",
+      "district_name": "水林乡",
+      "registered_voters": 19367,
+      "valid_votes": 12226,
+      "source_url": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007010",
+      "district_name": "彰化市",
+      "registered_voters": 180815,
+      "valid_votes": 111478,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007020",
+      "district_name": "鹿港镇",
+      "registered_voters": 67088,
+      "valid_votes": 43010,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007030",
+      "district_name": "和美镇",
+      "registered_voters": 72286,
+      "valid_votes": 41841,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007040",
+      "district_name": "线西乡",
+      "registered_voters": 13516,
+      "valid_votes": 9061,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007050",
+      "district_name": "伸港乡",
+      "registered_voters": 31164,
+      "valid_votes": 19337,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007060",
+      "district_name": "福兴乡",
+      "registered_voters": 37392,
+      "valid_votes": 24320,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007070",
+      "district_name": "秀水乡",
+      "registered_voters": 30972,
+      "valid_votes": 20342,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007080",
+      "district_name": "花坛乡",
+      "registered_voters": 36985,
+      "valid_votes": 24080,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007090",
+      "district_name": "芬园乡",
+      "registered_voters": 18612,
+      "valid_votes": 12461,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007100",
+      "district_name": "员林市",
+      "registered_voters": 99343,
+      "valid_votes": 63293,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007110",
+      "district_name": "溪湖镇",
+      "registered_voters": 42674,
+      "valid_votes": 28170,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007120",
+      "district_name": "田中镇",
+      "registered_voters": 32739,
+      "valid_votes": 20906,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007130",
+      "district_name": "大村乡",
+      "registered_voters": 32777,
+      "valid_votes": 21457,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007140",
+      "district_name": "埔盐乡",
+      "registered_voters": 25982,
+      "valid_votes": 15650,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "confirmed"
+    },
+    {
+      "contest_id": "township:10007:10007150",
+      "district_name": "埔心乡",
+      "registered_voters": 28437,
+      "valid_votes": 17467,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "confirmed"
+    },
+    {
+      "contest_id": "township:10007:10007160",
+      "district_name": "永靖乡",
+      "registered_voters": 29026,
+      "valid_votes": 19960,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007170",
+      "district_name": "社头乡",
+      "registered_voters": 34316,
+      "valid_votes": 19876,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "confirmed"
+    },
+    {
+      "contest_id": "township:10007:10007180",
+      "district_name": "二水乡",
+      "registered_voters": 11729,
+      "valid_votes": 8313,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007190",
+      "district_name": "北斗镇",
+      "registered_voters": 27197,
+      "valid_votes": 17116,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007200",
+      "district_name": "二林镇",
+      "registered_voters": 39945,
+      "valid_votes": 24528,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007210",
+      "district_name": "田尾乡",
+      "registered_voters": 21583,
+      "valid_votes": 14168,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007220",
+      "district_name": "埤头乡",
+      "registered_voters": 23861,
+      "valid_votes": 15240,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007230",
+      "district_name": "芳苑乡",
+      "registered_voters": 26036,
+      "valid_votes": 15314,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "confirmed"
+    },
+    {
+      "contest_id": "township:10007:10007240",
+      "district_name": "大城乡",
+      "registered_voters": 12613,
+      "valid_votes": 8427,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007250",
+      "district_name": "竹塘乡",
+      "registered_voters": 11515,
+      "valid_votes": 8065,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    },
+    {
+      "contest_id": "township:10007:10007260",
+      "district_name": "溪州乡",
+      "registered_voters": 23474,
+      "valid_votes": 15090,
+      "source_url": "https://web.cec.gov.tw/api/file/c9b62fee-8083-4b9b-aded-2c0695e90798.pdf",
+      "pdf_page": 3,
+      "action": "added"
+    }
+  ],
+  "coverage_before": {
+    "registered_voters": 307,
+    "ballots_cast": 93,
+    "valid_votes": 447,
+    "invalid_votes": 93
+  },
+  "coverage_after": {
+    "registered_voters": 354,
+    "ballots_cast": 93,
+    "valid_votes": 447,
+    "invalid_votes": 93
+  }
+}
