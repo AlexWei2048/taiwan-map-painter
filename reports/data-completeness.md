@@ -1,22 +1,23 @@
 # 数据完整性审计
 
-数据基准：`b8cf9a98be508cf8009afaa8ce1bf5b7d12adbf0`。行数为任务记录数，非缺失候选人总数。
+数据基准：`aa4c317e556aa8df5efc67eeb4e1f289f10d06e5`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1027
+- missing: 3223
 - not_applicable: 6
-- not_yet_available: 1
 
 ## 字段
 
-- incumbent_at_election: 850
+- incumbent_at_election: 2082
+- ballots_cast: 856
+- invalid_votes: 856
+- registered_voters: 803
+- valid_votes: 339
+- council_town_returns: 208
 - gender: 137
-- ballots_cast: 100
-- invalid_votes: 100
-- registered_voters: 87
 - candidate_results: 14
 - ballot_number: 8
 - district_scope: 4
@@ -170,9 +171,11 @@
 | 2024 | legislative | plains | — | — | {"national":1,"county":22,"district":1,"town":368} |
 | 2024 | legislative | mountain | — | — | {"national":1,"county":22,"district":1,"town":368} |
 | 2024 | legislative | party | — | — | {"national":1,"county":22,"town":368} |
-| 2026 | mayor | — | 22 | 81 | {} |
-| 2026 | council | — | 221 | 1493 | {} |
-| 2026 | township | — | 204 | 475 | {} |
+| 2026 | mayor | regional | 22 | 81 | {} |
+| 2026 | council | regional | 161 | 1315 | {} |
+| 2026 | council | plains | 23 | 66 | {} |
+| 2026 | council | mountain | 37 | 112 | {} |
+| 2026 | township | regional | 204 | 475 | {} |
 
 ## 扫描错误
 无。
