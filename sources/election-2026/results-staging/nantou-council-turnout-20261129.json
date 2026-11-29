@@ -1,0 +1,158 @@
+{
+  "path": "sources/election-2026/results-staging/nantou-council-turnout-20261129.json",
+  "status": "secondary_reconciled_pending_official_table",
+  "added": 8,
+  "county": "南投县",
+  "source": "https://zh.wikipedia.org/wiki/2026年南投縣議會議員選舉",
+  "officialCountyElectorateSource": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+  "countyTotals": {
+    "registered_voters": 399972,
+    "ballots_cast": 276675,
+    "valid_votes": 270324,
+    "invalid_votes": 6351
+  },
+  "limitations": "逐区二手转录；县级选举人数与官方公告相符，逐候选人得票与战情室归档相符，四项县级合计与转载统计相符；待官方逐区原表复核。",
+  "entries": [
+    {
+      "contest_id": "council:10008:01",
+      "registered_voters": 109848,
+      "ballots_cast": 76694,
+      "valid_votes": 75219,
+      "invalid_votes": 1475,
+      "candidate_votes_by_ballot_number": [
+        4999,
+        5834,
+        4015,
+        4530,
+        6686,
+        3645,
+        5693,
+        215,
+        5741,
+        7597,
+        1608,
+        3038,
+        3023,
+        10501,
+        1409,
+        2314,
+        4371
+      ],
+      "turnout_rate": 69.82
+    },
+    {
+      "contest_id": "council:10008:02",
+      "registered_voters": 93528,
+      "ballots_cast": 64079,
+      "valid_votes": 62750,
+      "invalid_votes": 1329,
+      "candidate_votes_by_ballot_number": [
+        3332,
+        5818,
+        4049,
+        3636,
+        3830,
+        6193,
+        8414,
+        3776,
+        7018,
+        3816,
+        2133,
+        4765,
+        5970
+      ],
+      "turnout_rate": 68.51
+    },
+    {
+      "contest_id": "council:10008:03",
+      "registered_voters": 39221,
+      "ballots_cast": 28405,
+      "valid_votes": 27849,
+      "invalid_votes": 556,
+      "candidate_votes_by_ballot_number": [
+        6275,
+        1273,
+        4838,
+        7367,
+        4396,
+        3700
+      ],
+      "turnout_rate": 72.42
+    },
+    {
+      "contest_id": "council:10008:04",
+      "registered_voters": 56621,
+      "ballots_cast": 39353,
+      "valid_votes": 38375,
+      "invalid_votes": 978,
+      "candidate_votes_by_ballot_number": [
+        4304,
+        1250,
+        3915,
+        6969,
+        6442,
+        4200,
+        4673,
+        3133,
+        3489
+      ],
+      "turnout_rate": 69.5
+    },
+    {
+      "contest_id": "council:10008:05",
+      "registered_voters": 78449,
+      "ballots_cast": 52518,
+      "valid_votes": 51377,
+      "invalid_votes": 1141,
+      "candidate_votes_by_ballot_number": [
+        5694,
+        8033,
+        5069,
+        4986,
+        4283,
+        4560,
+        5334,
+        886,
+        5839,
+        6693
+      ],
+      "turnout_rate": 66.95
+    },
+    {
+      "contest_id": "council:10008:06",
+      "registered_voters": 1529,
+      "ballots_cast": 1007,
+      "valid_votes": 958,
+      "invalid_votes": 49,
+      "candidate_votes_by_ballot_number": [
+        458,
+        500
+      ],
+      "turnout_rate": 65.86
+    },
+    {
+      "contest_id": "council:10008:07",
+      "registered_voters": 8048,
+      "ballots_cast": 5759,
+      "valid_votes": 5584,
+      "invalid_votes": 175,
+      "candidate_votes_by_ballot_number": [
+        2474,
+        2017,
+        1093
+      ],
+      "turnout_rate": 71.56
+    },
+    {
+      "contest_id": "council:10008:08",
+      "registered_voters": 12728,
+      "ballots_cast": 8860,
+      "valid_votes": 8212,
+      "invalid_votes": 648,
+      "candidate_votes_by_ballot_number": [
+        8212
+      ],
+      "turnout_rate": 69.61
+    }
+  ]
+}

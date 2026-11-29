@@ -722,10 +722,10 @@
     "council:68000:14"
   ],
   "turnout_coverage": {
-    "registered_voters": 412,
-    "ballots_cast": 120,
+    "registered_voters": 420,
+    "ballots_cast": 128,
     "valid_votes": 447,
-    "invalid_votes": 120
+    "invalid_votes": 128
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -1083,18 +1083,6 @@
   "remaining_county_electorate_totals": [
     {
       "county": "南投县",
-      "office": "council",
-      "registered_voters": 399972,
-      "male": 202041,
-      "female": 197931,
-      "known_district_sum": 0,
-      "missing_district_count": 8,
-      "remaining_aggregate": 399972,
-      "source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
-      "scope": "county_aggregate_only_not_allocated"
-    },
-    {
-      "county": "南投县",
       "office": "township",
       "registered_voters": 399779,
       "male": 201969,
@@ -1183,5 +1171,20 @@
       "https://zh.wikipedia.org/wiki/2026年彰化縣議會議員選舉"
     ],
     "note": "搜索索引统计快照；未将县级人数分摊至选区。"
+  },
+  "nantou_council_turnout_batch": {
+    "path": "sources/election-2026/results-staging/nantou-council-turnout-20261129.json",
+    "status": "secondary_reconciled_pending_official_table",
+    "added": 8,
+    "county": "南投县",
+    "source": "https://zh.wikipedia.org/wiki/2026年南投縣議會議員選舉",
+    "officialCountyElectorateSource": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+    "countyTotals": {
+      "registered_voters": 399972,
+      "ballots_cast": 276675,
+      "valid_votes": 270324,
+      "invalid_votes": 6351
+    },
+    "limitations": "逐区二手转录；县级选举人数与官方公告相符，逐候选人得票与战情室归档相符，四项县级合计与转载统计相符；待官方逐区原表复核。"
   }
 }
