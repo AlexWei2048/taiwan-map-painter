@@ -722,7 +722,7 @@
     "council:68000:14"
   ],
   "turnout_coverage": {
-    "registered_voters": 278,
+    "registered_voters": 307,
     "ballots_cast": 93,
     "valid_votes": 447,
     "invalid_votes": 93
@@ -909,5 +909,22 @@
     "path": "sources/election-2026/results-staging/kinmen-registered-electorates-20261129.json",
     "added": 9,
     "stations": 101
+  },
+  "taitung_official_district_electorates": {
+    "path": "sources/election-2026/results-staging/taitung-official-electorates-20261129.json",
+    "added": 29,
+    "confirmed": 3,
+    "totals": {
+      "council": [
+        176358,
+        89097,
+        87261
+      ],
+      "township": [
+        176277,
+        89058,
+        87219
+      ]
+    }
   }
 }
