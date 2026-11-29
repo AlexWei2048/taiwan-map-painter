@@ -1,19 +1,19 @@
 # 数据完整性审计
 
-数据基准：`4bb935e8c1cd7b99d72a399e9af3ca687b35ed02`。行数为任务记录数，非缺失候选人总数。
+数据基准：`e6439e68bd60299de47ea99e06787ad4c616666c`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1451
+- missing: 1443
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 850
-- ballots_cast: 385
-- invalid_votes: 385
+- ballots_cast: 377
+- invalid_votes: 377
 - council_town_returns: 139
 - gender: 135
 - registered_voters: 114
@@ -435,4 +435,11 @@
 
 - 中选会官方概况表13个选区全部与现有选举人数、有效票及候选人得票之和一致；12个选区新增投票数、无效票，移除12条缺失任务。其他缺项不变。增量核对，非全量重扫。
 - 来源：https://vote.cec.gov.tw/2026-local/zh-TW/ST/67000000000000000.html （资料时间 11/29 00:21）。
+- 2026仍为 provisional，尚待正式公告。
+
+
+## 2026-11-29 彰化县议员官方概况增量核对
+
+- 中选会官方概况表10个选区全部与现有选举人数、有效票及候选人得票之和一致；8个选区新增投票数、无效票，移除8条缺失任务。其他缺项不变。增量核对，非全量重扫。
+- 来源：https://vote.cec.gov.tw/2026-local/zh-TW/ST/10007000000000000.html （资料时间 11/29 00:21）。
 - 2026仍为 provisional，尚待正式公告。
