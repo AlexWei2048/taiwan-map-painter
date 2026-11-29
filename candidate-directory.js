@@ -45,22 +45,21 @@ function renderDirectoryElectorate(){
  panel.hidden=!profile?.[office];
  if(panel.hidden)return;
  const area=county||'全部地区',format=value=>value.toLocaleString('zh-CN');
- const [total,men,women]=profile[office];
+ const [total]=profile[office];
  $('directoryElectorateSummary').textContent=mainlandTerms(`${area} · ${directoryOfficeName[office]}选举人数 ${format(total)}`);
  const body=$('directoryElectorateBody');
- const summary=dirText('p',`男 ${format(men)} 人 · 女 ${format(women)} 人`);
  const source=dirText('a','中选会确定统计表');
  source.href=data.notice;source.target='_blank';source.rel='noopener noreferrer';
- body.replaceChildren(summary,source);
+ body.replaceChildren(source);
  if(office!=='mayor')return;
  const table=document.createElement('table'),caption=dirText('caption','县市长选举人数（按年龄）');
  const head=table.createTHead().insertRow();
- for(const label of ['年龄','合计','男','女'])head.append(dirText('th',label));
+ for(const label of ['年龄','合计'])head.append(dirText('th',label));
  const rows=table.createTBody();
  for(const [index,band] of data.ageBands.entries()){
   const row=rows.insertRow();
   row.append(dirText('th',band));
-  for(const count of profile.mayorAge[index])row.append(dirText('td',format(count)));
+  row.append(dirText('td',format(profile.mayorAge[index][0])));
  }
  table.prepend(caption);
  body.append(table);
