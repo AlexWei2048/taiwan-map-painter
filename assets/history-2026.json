@@ -204942,6 +204942,11 @@
     "kinmenElectorate20261130": {
       "path": "sources/election-2026/results-staging/kinmen-electorate-20261130.json",
       "method": "official district table and independently reconciled A3 town data; null fields only"
+    },
+    "councilCountyElectorateReconciled20261130": {
+      "path": "sources/election-2026/results-staging/council-county-electorate-reconciled-20261130.json",
+      "method": "新版官方县市汇总文字与既有选区总数核对；新北采用地方选委会区域、平地及山地议员全类别合计。云林新版增加120人。PDF截图未能取得；不推算缺失分区。",
+      "national_note": "新版全区总表19,486,352仍少计新北市两个少数民族选区46,634人；完整选区口径应为19,532,986。"
     }
   },
   "countyElectorateProfiles": [
@@ -205131,6 +205136,248 @@
       "contest_count": 4,
       "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
       "source_date": "2026-11-24"
+    },
+    {
+      "county": "台北市",
+      "office": "council",
+      "registered_voters": 2026809,
+      "male": 936780,
+      "female": 1090029,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-637ffc9577ab",
+      "contest_count": 8,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "新北市",
+      "office": "council",
+      "registered_voters": 3427830,
+      "male": 1642917,
+      "female": 1784913,
+      "source_url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202611200834350.pdf&flag=doc",
+      "county_id": "2026-county-d3e641fe9cfe",
+      "contest_count": 13,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "桃园市",
+      "office": "council",
+      "registered_voters": 1937935,
+      "male": 941621,
+      "female": 996314,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-877ee4ab280d",
+      "contest_count": 14,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "台中市",
+      "office": "council",
+      "registered_voters": 2368839,
+      "male": 1139328,
+      "female": 1229511,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-fd723da65441",
+      "contest_count": 17,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "台南市",
+      "office": "council",
+      "registered_voters": 1564523,
+      "male": 767836,
+      "female": 796687,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-2f6ffb1550b7",
+      "contest_count": 13,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "高雄市",
+      "office": "council",
+      "registered_voters": 2300909,
+      "male": 1112708,
+      "female": 1188201,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-a5368a53c1cf",
+      "contest_count": 15,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "新竹县",
+      "office": "council",
+      "registered_voters": 479090,
+      "male": 242571,
+      "female": 236519,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-522033d5cc3f",
+      "contest_count": 14,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "苗栗县",
+      "office": "council",
+      "registered_voters": 445957,
+      "male": 228524,
+      "female": 217433,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-52df15ede61c",
+      "contest_count": 8,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "彰化县",
+      "office": "council",
+      "registered_voters": 1012947,
+      "male": 510665,
+      "female": 502282,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-ccc24c71a39b",
+      "contest_count": 10,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "南投县",
+      "office": "council",
+      "registered_voters": 399972,
+      "male": 202041,
+      "female": 197931,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-2b3872d3e4af",
+      "contest_count": 8,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "云林县",
+      "office": "council",
+      "registered_voters": 551377,
+      "male": 282306,
+      "female": 269071,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-dfd00e5462a0",
+      "contest_count": 8,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "嘉义县",
+      "office": "council",
+      "registered_voters": 412830,
+      "male": 213142,
+      "female": 199688,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-49c927067447",
+      "contest_count": 7,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "屏东县",
+      "office": "council",
+      "registered_voters": 669392,
+      "male": 336154,
+      "female": 333238,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-187c6634e3d8",
+      "contest_count": 16,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "宜兰县",
+      "office": "council",
+      "registered_voters": 379128,
+      "male": 188704,
+      "female": 190424,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-e8bc9ceae494",
+      "contest_count": 13,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "花莲县",
+      "office": "council",
+      "registered_voters": 264009,
+      "male": 130948,
+      "female": 133061,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-5acf2aa8455b",
+      "contest_count": 10,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "台东县",
+      "office": "council",
+      "registered_voters": 176358,
+      "male": 89097,
+      "female": 87261,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-ec672e41e94a",
+      "contest_count": 16,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "澎湖县",
+      "office": "council",
+      "registered_voters": 92166,
+      "male": 46838,
+      "female": 45328,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-a66c8839d500",
+      "contest_count": 6,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "金门县",
+      "office": "council",
+      "registered_voters": 121059,
+      "male": 59663,
+      "female": 61396,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-dc2c402eb26d",
+      "contest_count": 3,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "连江县",
+      "office": "council",
+      "registered_voters": 11667,
+      "male": 6839,
+      "female": 4828,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-411d74ae01b3",
+      "contest_count": 4,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "基隆市",
+      "office": "council",
+      "registered_voters": 310247,
+      "male": 152550,
+      "female": 157697,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-833e0a7acb6a",
+      "contest_count": 9,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "新竹市",
+      "office": "council",
+      "registered_voters": 362679,
+      "male": 176398,
+      "female": 186281,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-53a91b6808aa",
+      "contest_count": 7,
+      "source_date": "2026-11-30"
+    },
+    {
+      "county": "嘉义市",
+      "office": "council",
+      "registered_voters": 217263,
+      "male": 101987,
+      "female": 115276,
+      "source_url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "county_id": "2026-county-71f17dcff2b3",
+      "contest_count": 2,
+      "source_date": "2026-11-30"
     }
   ]
 }
