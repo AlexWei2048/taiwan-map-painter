@@ -1,19 +1,19 @@
 # 数据完整性审计
 
-数据基准：`5773e10a3a852c6ed1547bc7b342974d6bb737d8`。行数为任务记录数，非缺失候选人总数。
+数据基准：`55c06bd55730c12de5871cac6d8e2a1842151ac4`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1422
+- missing: 1415
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 850
-- ballots_cast: 356
-- invalid_votes: 356
+- ballots_cast: 349
+- invalid_votes: 349
 - council_town_returns: 139
 - gender: 135
 - registered_voters: 114
@@ -449,3 +449,8 @@
 
 - 苗栗8区、宜兰13区：二手转录的投票数和无效票均与既有选举人数及候选人有效票合计通过算术核验；新增42个字段，移除21条缺失任务。宜兰第3区采用候选人票数合计19966（另一列表误录19968），宜兰全县四项合计一致。官方原始统计表仍待复核，来源及限制见 sources/election-2026/results-staging/miaoli-yilan-council-turnout-20261129.json。
 - 增量核对，非全量重扫。2026仍为 provisional。
+
+
+## 2026-11-29 金门及嘉义县议员概况增量核对
+
+- 7个选区补齐投票数、无效票。与既有选举人数、候选人有效票合计对账；官方原始统计表待复核。来源与细目见 sources/election-2026/results-staging/kinmen-chiayi-council-turnout-20261129.json。增量核对，非全量重扫。2026仍为 provisional。
