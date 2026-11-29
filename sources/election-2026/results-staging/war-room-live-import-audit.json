@@ -723,9 +723,9 @@
   ],
   "turnout_coverage": {
     "registered_voters": 411,
-    "ballots_cast": 93,
+    "ballots_cast": 99,
     "valid_votes": 447,
-    "invalid_votes": 93
+    "invalid_votes": 99
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -1057,8 +1057,79 @@
       "office": "council",
       "observed": 3427830,
       "official": 3381196,
-      "action": "existing_data_flagged_for_reconciliation_no_overwrite",
-      "difference": 46634
+      "difference": 46634,
+      "regional": 3381196,
+      "plains": 31623,
+      "mountain": 15011,
+      "action": "scope_difference_confirmed_local_pre_and_post_election_tables",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+        "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf"
+      ],
+      "note": "县级汇总所列人数与区域选区合计相同；地方选后表含区域、平地、山地三个口径，保留逐选区原数据。"
+    }
+  ],
+  "yunlin_council_turnout_batch": {
+    "path": "sources/election-2026/results-staging/yunlin-council-turnout-reconciliation-20261129.json",
+    "added": 6,
+    "withheld": [
+      "council:10009:07",
+      "council:10009:08"
+    ],
+    "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+    "officialElectoratesSource": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
+    "pendingOfficialTable": true,
+    "countyTotalsArchived": 4,
+    "newTaipeiReconciled": true
+  },
+  "remaining_county_electorate_totals": [
+    {
+      "county": "南投县",
+      "office": "council",
+      "registered_voters": 399972,
+      "male": 202041,
+      "female": 197931,
+      "known_district_sum": 0,
+      "missing_district_count": 8,
+      "remaining_aggregate": 399972,
+      "source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "scope": "county_aggregate_only_not_allocated"
+    },
+    {
+      "county": "南投县",
+      "office": "township",
+      "registered_voters": 399779,
+      "male": 201969,
+      "female": 197810,
+      "known_district_sum": 0,
+      "missing_district_count": 13,
+      "remaining_aggregate": 399779,
+      "source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "scope": "county_aggregate_only_not_allocated"
+    },
+    {
+      "county": "新竹县",
+      "office": "township",
+      "registered_voters": 478966,
+      "male": 242507,
+      "female": 236459,
+      "known_district_sum": 21513,
+      "missing_district_count": 11,
+      "remaining_aggregate": 457453,
+      "source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "scope": "county_aggregate_only_not_allocated"
+    },
+    {
+      "county": "澎湖县",
+      "office": "township",
+      "registered_voters": 92117,
+      "male": 46811,
+      "female": 45306,
+      "known_district_sum": 12034,
+      "missing_district_count": 4,
+      "remaining_aggregate": 80083,
+      "source": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "scope": "county_aggregate_only_not_allocated"
     }
   ]
 }
