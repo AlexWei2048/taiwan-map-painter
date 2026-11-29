@@ -247,7 +247,7 @@ def prepare(directory,raw,town_raw=(),turnout_raw=(),status="provisional",town_t
             candidacies.append({
                 "candidacy_id":cid,"candidate_id":cid,"contest_id":did,"ballot_number":str(r["number"]),
                 "candidate_name":nameCandidate,"candidate_name_official":c.get("nameOriginal") or c.get("name"),
-                "gender":c.get("gender") or "","incumbent_at_election":True if c.get("incumbent") in ("是",True) else None,
+                "gender":c.get("gender") or "","incumbent_at_election":c["incumbent"] if isinstance(c.get("incumbent"),bool) else True if c.get("incumbent")=="是" else None,
                 "party_id":None,"party_name":party,"party_name_official":party,"votes":r["votes"],
                 "vote_share":round(r["votes"]/votes*100,6) if votes else 0,
                 "elected_official":r["elected"] is True,"elected_mark":"*" if r["elected"] is True else ""})

@@ -22,6 +22,15 @@ class ImportTests(unittest.TestCase):
   self.assertEqual(snap["candidacies"][0]["vote_share"],60)
   self.assertEqual(sum(r["elected"] for r in snap["rows"]),1)
   self.assertFalse(audit["readyToPublish"],"Synthetic fixture must not be mistaken for complete 2049-person archive")
+ def test_incumbency_distinguishes_false_from_unknown(self):
+  d=fixture()
+  d["candidates"][0]["incumbent"]=False
+  raw=[source("a",15,"1"),source("b",10,"0")]
+  snap,audit=prepare(d,raw)
+  self.assertIs(snap["candidacies"][0]["incumbent_at_election"],False)
+  self.assertIsNone(snap["candidacies"][1]["incumbent_at_election"])
+  d["candidates"][1]["incumbent"]=True
+  self.assertIs(prepare(d,raw)[0]["candidacies"][1]["incumbent_at_election"],True)
  def test_missing_winner_does_not_infer_from_votes(self):
   snap,audit=prepare(fixture(),[source("a",15,""),source("b",10,"0")])
   self.assertFalse(audit["readyToPublish"])
