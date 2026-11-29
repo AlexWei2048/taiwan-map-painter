@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/2026-yilan-electorate.yml']
+    paths: ['.github/workflows/2026-yilan-electorate.yml', 'scripts/backfill_2026_yilan_electorate.py', 'sources/election-2026/results-staging/yilan-electorate-20261130.json']
 permissions:
   contents: write
 concurrency:
