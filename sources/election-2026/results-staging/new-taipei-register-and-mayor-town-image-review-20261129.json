@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "county": "新北市",
+  "date": "2026-11-29",
+  "status": "official_original_image_verification_not_release_patch",
+  "baselineCommit": "d0d5d841b6081b8f6d122601583f32ed5172e5c9",
+  "baselineStagingBlob": "6704d9759143aa577f52e1a3d832b131fb6b0036",
+  "method": "Read original PDF page images; independently transcribe ballot number, votes and explicit elected mark or town-level votes and turnout; compare with existing source staging by district and ballot number / town; require all totals reconcile. No new candidate result rows inserted.",
+  "register": {
+    "url": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf",
+    "printedAt": "2026-11-28T22:20:38+08:00",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tables": [
+      "縣表11-1",
+      "縣表11-2",
+      "縣表11-3"
+    ],
+    "contestsChecked": 15,
+    "candidatesChecked": 117,
+    "fieldsChecked": 351,
+    "mismatches": 0,
+    "recordsByOffice": {
+      "mayor": 3,
+      "council": 111,
+      "township": 3
+    },
+    "byContest": [
+      {
+        "district_id": "mayor:65000",
+        "pdf_pages": [
+          1
+        ],
+        "candidates": 3,
+        "votes": 2188018,
+        "elected": 1
+      },
+      {
+        "district_id": "council:65000:01",
+        "pdf_pages": [
+          2
+        ],
+        "candidates": 5,
+        "votes": 148488,
+        "elected": 4
+      },
+      {
+        "district_id": "council:65000:02",
+        "pdf_pages": [
+          2
+        ],
+        "candidates": 7,
+        "votes": 154460,
+        "elected": 5
+      },
+      {
+        "district_id": "council:65000:03",
+        "pdf_pages": [
+          2
+        ],
+        "candidates": 12,
+        "votes": 219403,
+        "elected": 7
+      },
+      {
+        "district_id": "council:65000:04",
+        "pdf_pages": [
+          3
+        ],
+        "candidates": 17,
+        "votes": 308797,
+        "elected": 9
+      },
+      {
+        "district_id": "council:65000:05",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "candidates": 12,
+        "votes": 296663,
+        "elected": 9
+      },
+      {
+        "district_id": "council:65000:06",
+        "pdf_pages": [
+          4
+        ],
+        "candidates": 9,
+        "votes": 226522,
+        "elected": 6
+      },
+      {
+        "district_id": "council:65000:07",
+        "pdf_pages": [
+          4
+        ],
+        "candidates": 5,
+        "votes": 115016,
+        "elected": 3
+      },
+      {
+        "district_id": "council:65000:08",
+        "pdf_pages": [
+          4,
+          5
+        ],
+        "candidates": 12,
+        "votes": 319361,
+        "elected": 9
+      },
+      {
+        "district_id": "council:65000:09",
+        "pdf_pages": [
+          5
+        ],
+        "candidates": 9,
+        "votes": 191459,
+        "elected": 5
+      },
+      {
+        "district_id": "council:65000:10",
+        "pdf_pages": [
+          5
+        ],
+        "candidates": 1,
+        "votes": 26162,
+        "elected": 1
+      },
+      {
+        "district_id": "council:65000:11",
+        "pdf_pages": [
+          5,
+          6
+        ],
+        "candidates": 9,
+        "votes": 134055,
+        "elected": 4
+      },
+      {
+        "district_id": "council:65000:12",
+        "pdf_pages": [
+          6
+        ],
+        "candidates": 7,
+        "votes": 14975,
+        "elected": 4
+      },
+      {
+        "district_id": "council:65000:13",
+        "pdf_pages": [
+          6
+        ],
+        "candidates": 6,
+        "votes": 7977,
+        "elected": 2
+      },
+      {
+        "district_id": "township:65000:65000290",
+        "pdf_pages": [
+          7
+        ],
+        "candidates": 3,
+        "votes": 3561,
+        "elected": 1
+      }
+    ],
+    "specificElectedMark": {
+      "district_id": "council:65000:08",
+      "number": 5,
+      "name": "黃永昌",
+      "votes": 24129,
+      "elected": true,
+      "pdf_page": 5,
+      "note": "Original register confirms elected mark; earlier table1 text extraction omitted it."
+    },
+    "nameReview": {
+      "status": "partial_visual_review_no_name_changes",
+      "confirmedExamples": [
+        {
+          "district_id": "mayor:65000",
+          "number": 2,
+          "name": "蘇輝湟",
+          "pdf_page": 1
+        },
+        {
+          "district_id": "council:65000:01",
+          "number": 1,
+          "name": "呂鈞鴻",
+          "pdf_page": 2
+        },
+        {
+          "district_id": "council:65000:03",
+          "number": 9,
+          "name": "陳岱吟",
+          "pdf_page": 2
+        },
+        {
+          "district_id": "council:65000:09",
+          "number": 2,
+          "name": "張柏詠",
+          "pdf_page": 5
+        },
+        {
+          "district_id": "council:65000:12",
+          "number": 5,
+          "name": "宋雨蓁Nikar‧Falong",
+          "pdf_page": 6
+        }
+      ],
+      "note": "Other uncommon glyphs and typographic variants require higher-resolution review; no changes to stable IDs or candidate names."
+    }
+  },
+  "mayorTown": {
+    "url": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf",
+    "printedAt": "2026-11-28T22:19:40+08:00",
+    "table": "縣表2-1",
+    "pages": [
+      1,
+      2
+    ],
+    "townsChecked": 29,
+    "candidateTownVotesChecked": 87,
+    "turnoutFieldsChecked": 116,
+    "mismatches": 0,
+    "countyTotals": {
+      "candidateVotesByNumber": {
+        "1": 1055630,
+        "2": 11833,
+        "3": 1120555
+      },
+      "valid_votes": 2188018,
+      "invalid_votes": 20638,
+      "ballots_cast": 2208656,
+      "registered_voters": 3434625
+    }
+  },
+  "limitations": [
+    "Previously published numbers were not re-entered. This adds original-document verification evidence only.",
+    "Council town-detail original images and remaining ambiguous name glyphs not yet verified in this batch.",
+    "No certified status, release JSON, manifest, prediction, or other historical data changes."
+  ]
+}
