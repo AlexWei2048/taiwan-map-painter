@@ -206,9 +206,12 @@
         "individualVotes": true,
         "candidateSum": true,
         "ballotSum": true,
-        "turnoutRate": false
+        "turnoutRate": false,
+        "turnoutRateUsingOfficialDenominator": true,
+        "secondaryDenominatorDiscrepancy": 60
       },
-      "imported": false
+      "imported": true,
+      "note": "二手表选举人数与官方相差60；保留官方人数，二手表投票率与官方分母一致，投票数及无效票暂录，待官方选后表复核。"
     },
     {
       "contest_id": "council:10009:08",
@@ -230,9 +233,12 @@
         "individualVotes": true,
         "candidateSum": true,
         "ballotSum": true,
-        "turnoutRate": false
+        "turnoutRate": false,
+        "turnoutRateUsingOfficialDenominator": true,
+        "secondaryDenominatorDiscrepancy": 60
       },
-      "imported": false
+      "imported": true,
+      "note": "二手表选举人数与官方相差60；保留官方人数，二手表投票率与官方分母一致，投票数及无效票暂录，待官方选后表复核。"
     }
   ],
   "newTaipei": {
@@ -303,8 +309,8 @@
   ],
   "coverage": {
     "registered_voters": 411,
-    "ballots_cast": 99,
+    "ballots_cast": 101,
     "valid_votes": 447,
-    "invalid_votes": 99
+    "invalid_votes": 101
   }
 }

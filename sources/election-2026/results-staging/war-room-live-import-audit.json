@@ -723,9 +723,9 @@
   ],
   "turnout_coverage": {
     "registered_voters": 411,
-    "ballots_cast": 99,
+    "ballots_cast": 101,
     "valid_votes": 447,
-    "invalid_votes": 99
+    "invalid_votes": 101
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -1071,16 +1071,14 @@
   ],
   "yunlin_council_turnout_batch": {
     "path": "sources/election-2026/results-staging/yunlin-council-turnout-reconciliation-20261129.json",
-    "added": 6,
-    "withheld": [
-      "council:10009:07",
-      "council:10009:08"
-    ],
+    "added": 8,
+    "withheld": [],
     "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
     "officialElectoratesSource": "https://web.cec.gov.tw/api/file/3bc2b46e-4306-4338-a01c-1407872608c0.pdf",
     "pendingOfficialTable": true,
     "countyTotalsArchived": 4,
-    "newTaipeiReconciled": true
+    "newTaipeiReconciled": true,
+    "correctedSecondaryElectorateTranscriptions": 2
   },
   "remaining_county_electorate_totals": [
     {
