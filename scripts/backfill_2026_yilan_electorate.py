@@ -7,7 +7,7 @@ from pathlib import Path
 from guard_2026_snapshot import require_non_regression
 
 ROOT=Path(__file__).resolve().parents[1]
-SOURCE=ROOT/"sources/election-2026/results-staging/hsinchu-city-miaoli-electorate-20261130.json"
+SOURCE=ROOT/"sources/election-2026/results-staging/yilan-electorate-20261130.json"
 ASSET=ROOT/"assets/history-2026.json"
 MANIFEST=ROOT/"assets/history-2026-availability.json"
 REPORT=ROOT/"reports/2026-yilan-electorate-audit-20261130.json"
