@@ -3,7 +3,7 @@
   "year": 2026,
   "status": "official_pre_election_electorate_text_transcription",
   "retrieved_on": "2026-11-29",
-  "limitations": "官方PDF可读取文本，截图接口返回缓存错误，尚未完成图像复核；全县选举人数、各选区有效票数及既有选举人数交叉验证。无日期的附件不推定发布日期。",
+  "limitations": "官方PDF可读取文本，截图接口返回缓存错误，尚未完成图像复核；全县选举人数、各选区有效票数及既有选举人数交叉验证。无日期的附件不推定发布日期。 高雄市取11月24日市政府發布之選委會確定統計新聞稿；苗栗兩表填造日為11月15日，非公告日，原圖截取失敗。",
   "groups": [
     {
       "county": "台北市",
@@ -295,6 +295,222 @@
           "registered_voters": 4009
         }
       ]
+    },
+    {
+      "county": "高雄市",
+      "code": "64000",
+      "office": "council",
+      "source_url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
+      "source_date": "2026-11-24",
+      "total": 2300909,
+      "records": [
+        {
+          "district_id": "council:64000:01",
+          "registered_voters": 95652
+        },
+        {
+          "district_id": "council:64000:02",
+          "registered_voters": 119063
+        },
+        {
+          "district_id": "council:64000:03",
+          "registered_voters": 196792
+        },
+        {
+          "district_id": "council:64000:04",
+          "registered_voters": 320065
+        },
+        {
+          "district_id": "council:64000:05",
+          "registered_voters": 185479
+        },
+        {
+          "district_id": "council:64000:06",
+          "registered_voters": 154359
+        },
+        {
+          "district_id": "council:64000:07",
+          "registered_voters": 276293
+        },
+        {
+          "district_id": "council:64000:08",
+          "registered_voters": 203047
+        },
+        {
+          "district_id": "council:64000:09",
+          "registered_voters": 292319
+        },
+        {
+          "district_id": "council:64000:10",
+          "registered_voters": 276756
+        },
+        {
+          "district_id": "council:64000:11",
+          "registered_voters": 151296
+        },
+        {
+          "district_id": "council:64000:12",
+          "registered_voters": 11579
+        },
+        {
+          "district_id": "council:64000:13",
+          "registered_voters": 6229
+        },
+        {
+          "district_id": "council:64000:14",
+          "registered_voters": 4966
+        },
+        {
+          "district_id": "council:64000:15",
+          "registered_voters": 7014
+        }
+      ],
+      "source_kind": "official_local_government_release",
+      "source_date_type": "publication_date"
+    },
+    {
+      "county": "苗栗县",
+      "code": "10005",
+      "office": "council",
+      "source_url": "https://web.cec.gov.tw/api/file/38bf82b5-8de9-4cbc-86ae-cc71417f3300.pdf",
+      "source_date": "2026-11-15",
+      "total": 445957,
+      "records": [
+        {
+          "district_id": "council:10005:01",
+          "registered_voters": 105388
+        },
+        {
+          "district_id": "council:10005:02",
+          "registered_voters": 31534
+        },
+        {
+          "district_id": "council:10005:03",
+          "registered_voters": 63384
+        },
+        {
+          "district_id": "council:10005:04",
+          "registered_voters": 110990
+        },
+        {
+          "district_id": "council:10005:05",
+          "registered_voters": 97565
+        },
+        {
+          "district_id": "council:10005:06",
+          "registered_voters": 27992
+        },
+        {
+          "district_id": "council:10005:07",
+          "registered_voters": 3711
+        },
+        {
+          "district_id": "council:10005:08",
+          "registered_voters": 5393
+        }
+      ],
+      "source_date_type": "form_prepared_date"
+    },
+    {
+      "county": "苗栗县",
+      "code": "10005",
+      "office": "township",
+      "source_url": "https://web.cec.gov.tw/api/file/f739436d-ec23-473f-aeaf-48375e77c175.pdf",
+      "source_date": "2026-11-15",
+      "total": 445616,
+      "records": [
+        {
+          "district_id": "township:10005:10005010",
+          "registered_voters": 71677,
+          "town_original": "苗栗市"
+        },
+        {
+          "district_id": "township:10005:10005020",
+          "registered_voters": 36842,
+          "town_original": "苑裡鎮"
+        },
+        {
+          "district_id": "township:10005:10005030",
+          "registered_voters": 26787,
+          "town_original": "通霄鎮"
+        },
+        {
+          "district_id": "township:10005:10005040",
+          "registered_voters": 72962,
+          "town_original": "竹南鎮"
+        },
+        {
+          "district_id": "township:10005:10005050",
+          "registered_voters": 87703,
+          "town_original": "頭份市"
+        },
+        {
+          "district_id": "township:10005:10005060",
+          "registered_voters": 28848,
+          "town_original": "後龍鎮"
+        },
+        {
+          "district_id": "township:10005:10005070",
+          "registered_voters": 12759,
+          "town_original": "卓蘭鎮"
+        },
+        {
+          "district_id": "township:10005:10005080",
+          "registered_voters": 10767,
+          "town_original": "大湖鄉"
+        },
+        {
+          "district_id": "township:10005:10005090",
+          "registered_voters": 26058,
+          "town_original": "公館鄉"
+        },
+        {
+          "district_id": "township:10005:10005100",
+          "registered_voters": 14021,
+          "town_original": "銅鑼鄉"
+        },
+        {
+          "district_id": "township:10005:10005110",
+          "registered_voters": 7591,
+          "town_original": "南庄鄉"
+        },
+        {
+          "district_id": "township:10005:10005120",
+          "registered_voters": 8392,
+          "town_original": "頭屋鄉"
+        },
+        {
+          "district_id": "township:10005:10005130",
+          "registered_voters": 12390,
+          "town_original": "三義鄉"
+        },
+        {
+          "district_id": "township:10005:10005140",
+          "registered_voters": 5374,
+          "town_original": "西湖鄉"
+        },
+        {
+          "district_id": "township:10005:10005150",
+          "registered_voters": 10157,
+          "town_original": "造橋鄉"
+        },
+        {
+          "district_id": "township:10005:10005160",
+          "registered_voters": 5030,
+          "town_original": "三灣鄉"
+        },
+        {
+          "district_id": "township:10005:10005170",
+          "registered_voters": 3583,
+          "town_original": "獅潭鄉"
+        },
+        {
+          "district_id": "township:10005:10005180",
+          "registered_voters": 4675,
+          "town_original": "泰安鄉"
+        }
+      ],
+      "source_date_type": "form_prepared_date"
     }
   ]
 }

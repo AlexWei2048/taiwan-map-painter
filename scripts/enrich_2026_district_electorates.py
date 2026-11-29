@@ -14,7 +14,7 @@ def apply_district_electorates(snapshot,turnout,registered,ds,cec):
     for g in data["groups"]:
         office=g["office"]; county=g["county"]
         url=urlsplit(g["source_url"])
-        if url.scheme!="https" or url.hostname!="web.cec.gov.tw":
+        if url.scheme!="https" or url.hostname not in ("web.cec.gov.tw","www.kcg.gov.tw"):
             raise ValueError("electorate source is not official")
         ids={r["district_id"] for r in g["records"]}
         expected={k for k,d in ds.items() if d["type"]==office and d["county"]==county}
@@ -34,7 +34,7 @@ def apply_district_electorates(snapshot,turnout,registered,ds,cec):
             if d.get("registered_voters") is None:
                 d["registered_voters"]=n; rows[did]["registered_voters"]=n
                 touched.append(did)
-            d["registered_voters_source"]={"kind":data["status"],"url":g["source_url"],"sourceDate":g["source_date"],"retrievedOn":data["retrieved_on"]}
+            d["registered_voters_source"]={"kind":g.get("source_kind",data["status"]),"url":g["source_url"],"sourceDate":g["source_date"],"sourceDateType":g.get("source_date_type"),"retrievedOn":data["retrieved_on"]}
             seen.add(did)
         groups.append({"county":county,"office":office,"districts":len(ids),"total":g["total"],"source":g["source_url"]})
     snapshot["provenance"]["districtElectorateSources"]={"path":str(SOURCE.relative_to(ROOT)),"groups":groups,"limitations":data["limitations"]}
