@@ -1,0 +1,94 @@
+{
+  "year": 2026,
+  "source": "視覺化速查選舉資料庫（taiwanvotes.tw）",
+  "source_index": "https://taiwanvotes.tw/download/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "original_license": "https://data.gov.tw/license",
+  "source_version": "2026-07-04+sha256:84740535b1f4",
+  "method": "Aggregate village counts to town, exact candidate identity and vote-total reconciliation; only add missing complete districts; derived secondary source pending official cross-check",
+  "downloads": [
+    {
+      "county": "苗栗县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv",
+      "sha256": "6abe247917a1044cd39f83a473dc355b66d1f421a42cc0d2ab2d12c8bd4617bd",
+      "rows_read": 36,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10005:08",
+          "towns": [
+            "三义乡",
+            "三湾乡",
+            "公馆乡",
+            "卓兰镇",
+            "南庄乡",
+            "后龙镇",
+            "大湖乡",
+            "头份市",
+            "头屋乡",
+            "泰安乡",
+            "狮潭乡",
+            "竹南镇",
+            "苑里镇",
+            "苗栗市",
+            "西湖乡",
+            "通霄镇",
+            "造桥乡",
+            "铜锣乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv",
+          "name_aliases": [
+            [
+              "council:10005:08:002",
+              "黃茹君 Haking Yuma’",
+              "黃茹君\nHaking Yumaʼ",
+              "normalized_exact"
+            ]
+          ]
+        }
+      ],
+      "rejected": []
+    }
+  ],
+  "added": [
+    {
+      "contest_id": "council:10005:08",
+      "towns": [
+        "三义乡",
+        "三湾乡",
+        "公馆乡",
+        "卓兰镇",
+        "南庄乡",
+        "后龙镇",
+        "大湖乡",
+        "头份市",
+        "头屋乡",
+        "泰安乡",
+        "狮潭乡",
+        "竹南镇",
+        "苑里镇",
+        "苗栗市",
+        "西湖乡",
+        "通霄镇",
+        "造桥乡",
+        "铜锣乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv",
+      "name_aliases": [
+        [
+          "council:10005:08:002",
+          "黃茹君 Haking Yuma’",
+          "黃茹君\nHaking Yumaʼ",
+          "normalized_exact"
+        ]
+      ]
+    }
+  ],
+  "missing_before": 1,
+  "missing_after": 0
+}
