@@ -14,7 +14,9 @@ def apply_district_electorates(snapshot,turnout,registered,ds,cec):
     for g in data["groups"]:
         office=g["office"]; county=g["county"]
         url=urlsplit(g["source_url"])
-        if url.scheme!="https" or url.hostname not in ("web.cec.gov.tw","www.kcg.gov.tw","w3fs.tainan.gov.tw"):
+        reported = g.get("source_kind") == "reported_election_commission_electorate_pending_original"
+        reported_urls = ("https://www.matsu-news.gov.tw/news/article/246433", "https://www.fclnews.com/240228/")
+        if url.scheme!="https" or (g["source_url"] not in reported_urls if reported else url.hostname not in ("web.cec.gov.tw","www.kcg.gov.tw","w3fs.tainan.gov.tw")):
             raise ValueError("electorate source is not official")
         ids={r["district_id"] for r in g["records"]}
         expected={k for k,d in ds.items() if d["type"]==office and d["county"]==county}
