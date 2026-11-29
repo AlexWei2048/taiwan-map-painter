@@ -1,0 +1,34 @@
+name: Verify actual 2026 history asset
+on:
+  push:
+    branches: [main]
+    paths: [assets/history-2026.json, assets/history-2026-availability.json, .github/workflows/verify-published-2026.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node <<'NODE'
+          const fs=require('node:fs'),assert=require('node:assert/strict'),{webcrypto}=require('node:crypto');
+          const Core=require('./history-core.js');
+          const raw=fs.readFileSync('assets/election-2026.js','utf8').trim();
+          const directory=JSON.parse(raw.slice('window.ELECTION_2026_DATA='.length,-1));
+          const manifest=JSON.parse(fs.readFileSync('assets/history-2026-availability.json','utf8'));
+          (async()=>{
+            const s=await Core.decodeOfficial2026(fs.readFileSync(manifest.file),manifest,directory,webcrypto);
+            assert.equal(s.candidacies.length,2049);assert.equal(s.contests.length,447);
+            const mayors=s.contests.filter(c=>c.election_id==='2026-mayor');
+            assert.equal(mayors.length,22);assert.equal(mayors.reduce((n,c)=>n+c.registered_voters,0),19576028);
+            const towns=new Set(s.rows.filter(r=>r.type==='mayor'&&r.level==='town').map(r=>r.county+'|'+r.town));
+            assert.equal(towns.size,368);
+            console.log(JSON.stringify({candidates:s.candidacies.length,districts:s.contests.length,mayorTowns:towns.size,byOffice:Object.fromEntries(['mayor','council','township'].map(o=>[o,{candidates:s.candidacies.filter(c=>s.contests.find(d=>d.contest_id===c.contest_id).election_id==='2026-'+o).length,winners:s.candidacies.filter(c=>c.elected_official&&s.contests.find(d=>d.contest_id===c.contest_id).election_id==='2026-'+o).length}]))}));
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
