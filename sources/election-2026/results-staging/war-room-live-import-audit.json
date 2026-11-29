@@ -723,9 +723,9 @@
   ],
   "turnout_coverage": {
     "registered_voters": 412,
-    "ballots_cast": 116,
+    "ballots_cast": 120,
     "valid_votes": 447,
-    "invalid_votes": 116
+    "invalid_votes": 120
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -1173,5 +1173,15 @@
       "https://huaweiai.ai/zh-hk/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表"
     ],
     "note": "基于二手统计转录及搜索索引快照；县级合计、已入库选举人数及有效票、逐区候选人票数加总与投票率校验通过。"
+  },
+  "changhua_penghu_council_turnout_batch": {
+    "added": 4,
+    "path": "sources/election-2026/results-staging/changhua-penghu-council-turnout-20261129.json",
+    "pendingOfficialTable": true,
+    "sourceUrls": [
+      "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "https://zh.wikipedia.org/wiki/2026年彰化縣議會議員選舉"
+    ],
+    "note": "搜索索引统计快照；未将县级人数分摊至选区。"
   }
 }

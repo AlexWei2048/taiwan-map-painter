@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-29",
+  "added": 4,
+  "path": "sources/election-2026/results-staging/changhua-penghu-council-turnout-20261129.json",
+  "pendingOfficialTable": true,
+  "sourceUrls": [
+    "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+    "https://zh.wikipedia.org/wiki/2026年彰化縣議會議員選舉"
+  ],
+  "note": "搜索索引统计快照；未将县级人数分摊至选区。",
+  "entries": [
+    {
+      "contest_id": "council:10007:01",
+      "registered_voters": 234985,
+      "ballots_cast": 151680,
+      "valid_votes": 148803,
+      "invalid_votes": 2877,
+      "turnout_rate": 64.55,
+      "source": "https://zh.wikipedia.org/wiki/2026年彰化縣議會議員選舉",
+      "checks": {
+        "registered": true,
+        "valid": true,
+        "missing": true,
+        "candidateSum": true,
+        "ballotSum": true,
+        "rate": true,
+        "visibleCandidateVotes": null
+      },
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:10007:08",
+      "registered_voters": 89775,
+      "ballots_cast": 59316,
+      "valid_votes": 57357,
+      "invalid_votes": 1959,
+      "turnout_rate": 66.07,
+      "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "checks": {
+        "registered": true,
+        "valid": true,
+        "missing": true,
+        "candidateSum": true,
+        "ballotSum": true,
+        "rate": true,
+        "visibleCandidateVotes": true
+      },
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:10016:01",
+      "registered_voters": 53378,
+      "ballots_cast": 29800,
+      "valid_votes": 29191,
+      "invalid_votes": 609,
+      "turnout_rate": 55.83,
+      "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "checks": {
+        "registered": true,
+        "valid": true,
+        "missing": true,
+        "candidateSum": true,
+        "ballotSum": true,
+        "rate": true,
+        "visibleCandidateVotes": true
+      },
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:10016:05",
+      "registered_voters": 4832,
+      "ballots_cast": 2574,
+      "valid_votes": 2405,
+      "invalid_votes": 169,
+      "turnout_rate": 53.27,
+      "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "checks": {
+        "registered": true,
+        "valid": true,
+        "missing": true,
+        "candidateSum": true,
+        "ballotSum": true,
+        "rate": true,
+        "visibleCandidateVotes": true
+      },
+      "pendingOfficialTable": true
+    }
+  ],
+  "rejected": [],
+  "coverage": {
+    "registered_voters": 412,
+    "ballots_cast": 120,
+    "valid_votes": 447,
+    "invalid_votes": 120
+  }
+}
