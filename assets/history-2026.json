@@ -124655,7 +124655,7 @@
       }
     ],
     "recordDigest": "918141d83519fd2df9c9b8ec31f52560024cc5c35dacd3ae29dd3182c8f95a17",
-    "builtAt": "2026-11-29T03:23:53.540249+00:00",
+    "builtAt": "2026-11-29T03:49:56.618976+00:00",
     "officialWinnerMarksOnly": true,
     "forecastsUnaffected": true,
     "incumbencyAudit": {
@@ -125183,41 +125183,6 @@
         }
       ]
     },
-    "secondaryCouncilTurnout": {
-      "status": "secondary_transcription_pending_official_table",
-      "source_url": "https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E9%81%B8%E8%88%89%E5%8D%80%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E5%88%97%E8%A1%A8",
-      "retrieved_on": "2026-11-29",
-      "limitations": "二手逐区统计，须待官方原表确认；只补既有官方选举人数、有效票及可见号次票数一致的选区，不改候选人或当选标记。台北第1、6选区仅核到部分候选人逐票，其他入录选区逐人票数完整相符。 桃园13个选区逐号次全部候选人得票、选举人数、有效票一致；第12区二手统计重复第11区，排除。",
-      "path": "sources/election-2026/results-staging/secondary-council-turnout-20261129.json",
-      "added": [
-        "council:63000:01",
-        "council:63000:02",
-        "council:63000:03",
-        "council:63000:04",
-        "council:63000:05",
-        "council:63000:06",
-        "council:63000:07",
-        "council:63000:08",
-        "council:10018:02",
-        "council:10018:03",
-        "council:10018:05",
-        "council:10018:06",
-        "council:10018:07",
-        "council:68000:01",
-        "council:68000:02",
-        "council:68000:03",
-        "council:68000:04",
-        "council:68000:05",
-        "council:68000:06",
-        "council:68000:07",
-        "council:68000:08",
-        "council:68000:09",
-        "council:68000:10",
-        "council:68000:11",
-        "council:68000:13",
-        "council:68000:14"
-      ]
-    },
     "threeCountyOfficialElectorates": {
       "path": "sources/election-2026/results-staging/official-electorates-keelung-taichung-hualien-20261129.json",
       "limitations": "选前官方选举人数公告，不代表投票人数或无效票已经正式核实。基隆行政区及台中议员页截图缓存失败，使用原PDF文字及男女/县市合计核对；花莲两页原图可读。",
@@ -125326,6 +125291,41 @@
         "台中市|太平区",
         "台中市|大里区",
         "台中市|和平区"
+      ]
+    },
+    "secondaryCouncilTurnout": {
+      "status": "secondary_transcription_pending_official_table",
+      "source_url": "https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%8A%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E9%81%B8%E8%88%89%E5%8D%80%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E5%88%97%E8%A1%A8",
+      "retrieved_on": "2026-11-29",
+      "limitations": "二手逐区统计，须待官方原表确认；只补既有官方选举人数、有效票及可见号次票数一致的选区，不改候选人或当选标记。台北第1、6选区仅核到部分候选人逐票，其他入录选区逐人票数完整相符。 桃园13个选区逐号次全部候选人得票、选举人数、有效票一致；第12区二手统计重复第11区，排除。",
+      "path": "sources/election-2026/results-staging/secondary-council-turnout-20261129.json",
+      "added": [
+        "council:63000:01",
+        "council:63000:02",
+        "council:63000:03",
+        "council:63000:04",
+        "council:63000:05",
+        "council:63000:06",
+        "council:63000:07",
+        "council:63000:08",
+        "council:10018:02",
+        "council:10018:03",
+        "council:10018:05",
+        "council:10018:06",
+        "council:10018:07",
+        "council:68000:01",
+        "council:68000:02",
+        "council:68000:03",
+        "council:68000:04",
+        "council:68000:05",
+        "council:68000:06",
+        "council:68000:07",
+        "council:68000:08",
+        "council:68000:09",
+        "council:68000:10",
+        "council:68000:11",
+        "council:68000:13",
+        "council:68000:14"
       ]
     }
   }
