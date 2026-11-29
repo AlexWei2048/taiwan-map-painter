@@ -133,7 +133,53 @@ def main():
                     matches=[live for _,live in town_by[did] if live["rows"]==expected]
                     if len(matches)!=1: raise ValueError("New Taipei town profile match "+t["town"])
                     profiles.append({"county":d["county"],"town":norm(matches[0]["name"]),**t["turnout"],"source_url":read(OVERLAY)["supplement"]["sources"]["town_returns"],"source_date":observed})
+    # Replay independently verified geographic identities on every import.
+    # They are exact district totals, never a distribution across towns.
+    council_overlay_audit={}
+    by_candidate={r["candidate_id"]:r for r in result}
+    detail_by_candidate=defaultdict(list)
+    for row in detail:
+        detail_by_candidate[row["candidate_id"]].append(row)
+    seen_derived=set()
+    for audit_key,filename in (
+        ("derived_single_town_council","single-town-council-derived-20261129.json"),
+        ("derived_contained_town_council","council-subtown-and-changhua-20261129.json"),
+    ):
+        evidence=read(STAGING/filename)
+        records=evidence["records"]
+        if evidence["year"]!=2026 or len(records)!=evidence["district_count"] or sum(x["candidate_count"] for x in records)!=evidence["candidate_town_rows"]:
+            raise ValueError("invalid council town evidence "+filename)
+        for entry in records:
+            did=entry["district_id"]; d=ds[did]; ids=set(entry["candidate_ids"])
+            if did in seen_derived or d["type"]!="council" or d["county"]!=entry["county"] or ids!=set(d["candidateIds"]) or len(ids)!=entry["candidate_count"]:
+                raise ValueError("council town roster mismatch "+did)
+            seen_derived.add(did)
+            if sum(by_candidate[cid]["votes"] for cid in ids)!=entry["valid_votes"]:
+                raise ValueError("council town total changed; review evidence "+did)
+            town=entry["town"]
+            mayor_id="mayor:"+did.split(":")[1]
+            if town not in {norm(t["name"]) for _,t in town_by[mayor_id]}:
+                raise ValueError("unknown council town "+did)
+            for cid in sorted(ids):
+                row=by_candidate[cid]
+                existing=detail_by_candidate[cid]
+                if existing:
+                    if len(existing)!=1 or existing[0]["town"]!=town or existing[0]["votes"]!=row["votes"]:
+                        raise ValueError("conflicting council town evidence "+cid)
+                    continue
+                item={"candidate_id":cid,"county":d["county"],"town":town,"votes":row["votes"],"source_url":row["source_url"],"source_date":row["source_date"]}
+                detail.append(item); detail_by_candidate[cid].append(item)
+        council_overlay_audit[audit_key]={"source":str((STAGING/filename).relative_to(ROOT)),"districts":len(records),"rows":evidence["candidate_town_rows"]}
+        if evidence.get("additional_electorate"):
+            extra=evidence["additional_electorate"]; did=extra["district_id"]
+            row=next(t for t in turnout if t["district_id"]==did)
+            n=extra["registered_voters"]
+            if did!="council:66000:15" or extra["source_url"]!="https://web.cec.gov.tw/tcec/article/66061" or not integer(n) or row["valid_votes"]!=extra["valid_votes"] or n<row["valid_votes"] or row["registered_voters"] not in (None,n) or (row["ballots_cast"] is not None and row["ballots_cast"]>n):
+                raise ValueError("Taichung electorate evidence mismatch")
+            row.update(registered_voters=n,source_url=extra["source_url"],source_date="2026-11-27")
     snapshot,report=prepare(directory,result,detail,turnout,"provisional",profiles)
+    report.update(council_overlay_audit)
+    snapshot["provenance"]["councilTownDerivations"]=council_overlay_audit
     for w in report["warnings"]:
         did=w.split(": review ")[0]
         if did in ds:
