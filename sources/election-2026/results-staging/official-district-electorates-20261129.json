@@ -3,7 +3,7 @@
   "year": 2026,
   "status": "official_pre_election_electorate_text_transcription",
   "retrieved_on": "2026-11-29",
-  "limitations": "官方PDF可读取文本，截图接口返回缓存错误，尚未完成图像复核；全县选举人数、各选区有效票数及既有选举人数交叉验证。无日期的附件不推定发布日期。 高雄市取11月24日市政府發布之選委會確定統計新聞稿；苗栗兩表填造日為11月15日，非公告日，原圖截取失敗。 新竹市表二各区男女分项、全市男女合计均一致；PDF原图截图缓存错误。 桃园市桃选二字第1150001830号公告，11月20日发文；各区及各选区人数与男女合计核对一致，原图截图缓存失败。",
+  "limitations": "官方PDF可读取文本，截图接口返回缓存错误，尚未完成图像复核；全县选举人数、各选区有效票数及既有选举人数交叉验证。无日期的附件不推定发布日期。 高雄市取11月24日市政府發布之選委會確定統計新聞稿；苗栗兩表填造日為11月15日，非公告日，原圖截取失敗。 新竹市表二各区男女分项、全市男女合计均一致；PDF原图截图缓存错误。 桃园市桃选二字第1150001830号公告，11月20日发文；各区及各选区人数与男女合计核对一致，原图截图缓存失败。 台南市南市选二字第11532500231号公告，11月24日发文；13区议员、37行政区市长选举总数及男女合计与中选会一致；按战情室行政区代码匹配，截图缓存失败。",
   "groups": [
     {
       "county": "台北市",
@@ -657,6 +657,95 @@
           "registered_voters": 28214,
           "male": 12723,
           "female": 15491
+        }
+      ]
+    },
+    {
+      "county": "台南市",
+      "code": "67000",
+      "source_url": "https://w3fs.tainan.gov.tw/Download.ashx?n=5YWs5ZGK6YG46IiJ5Lq65pW457Wx6KiILnBkZg%3D%3D&u=LzAwMi9GUzAxLzE4My9yZWxmaWxlLzE4Nzc0Lzg4NDgyMTMvNTU0NTZjMTItODkwOC00OTIwLTg3ZTktYjI4OTYxNzY4ZDBiLnBkZg%3D%3D",
+      "source_date": "2026-11-24",
+      "source_date_type": "official_notice_date",
+      "office": "council",
+      "total": 1564523,
+      "records": [
+        {
+          "district_id": "council:67000:01",
+          "registered_voters": 156726,
+          "male": 79392,
+          "female": 77334
+        },
+        {
+          "district_id": "council:67000:02",
+          "registered_voters": 134026,
+          "male": 67186,
+          "female": 66840
+        },
+        {
+          "district_id": "council:67000:03",
+          "registered_voters": 98631,
+          "male": 50523,
+          "female": 48108
+        },
+        {
+          "district_id": "council:67000:04",
+          "registered_voters": 29113,
+          "male": 15463,
+          "female": 13650
+        },
+        {
+          "district_id": "council:67000:05",
+          "registered_voters": 141623,
+          "male": 71319,
+          "female": 70304
+        },
+        {
+          "district_id": "council:67000:06",
+          "registered_voters": 167946,
+          "male": 83359,
+          "female": 84587
+        },
+        {
+          "district_id": "council:67000:07",
+          "registered_voters": 195210,
+          "male": 94231,
+          "female": 100979
+        },
+        {
+          "district_id": "council:67000:08",
+          "registered_voters": 166588,
+          "male": 78988,
+          "female": 87600
+        },
+        {
+          "district_id": "council:67000:09",
+          "registered_voters": 163568,
+          "male": 77743,
+          "female": 85825
+        },
+        {
+          "district_id": "council:67000:10",
+          "registered_voters": 146574,
+          "male": 68037,
+          "female": 78537
+        },
+        {
+          "district_id": "council:67000:11",
+          "registered_voters": 156892,
+          "male": 78503,
+          "female": 78389
+        },
+        {
+          "district_id": "council:67000:12",
+          "registered_voters": 3559,
+          "male": 1460,
+          "female": 2099
+        },
+        {
+          "district_id": "council:67000:13",
+          "registered_voters": 4067,
+          "male": 1632,
+          "female": 2435
         }
       ]
     }

@@ -323,7 +323,7 @@
    profiles.add(key);
    const values=[p.registered_voters,p.ballots_cast,p.valid_votes,p.invalid_votes];
    if(p.profile_status==='registered_and_valid_only'){
-    if(![p.registered_voters,p.valid_votes,p.registered_voters_male,p.registered_voters_female].every(v=>Number.isSafeInteger(v)&&v>=0)||p.valid_votes>p.registered_voters||p.registered_voters_male+p.registered_voters_female!==p.registered_voters||p.ballots_cast!==null||p.invalid_votes!==null||typeof p.source_url!=='string'||!p.source_url.startsWith('https://web.cec.gov.tw/'))fail('乡镇部分统计未对账');
+    if(![p.registered_voters,p.valid_votes,p.registered_voters_male,p.registered_voters_female].every(v=>Number.isSafeInteger(v)&&v>=0)||p.valid_votes>p.registered_voters||p.registered_voters_male+p.registered_voters_female!==p.registered_voters||p.ballots_cast!==null||p.invalid_votes!==null||typeof p.source_url!=='string'||!['https://web.cec.gov.tw/','https://w3fs.tainan.gov.tw/'].some(prefix=>p.source_url.startsWith(prefix)))fail('乡镇部分统计未对账');
    }else if(values.some(v=>!Number.isSafeInteger(v)||v<0)||p.ballots_cast>p.registered_voters||p.valid_votes+p.invalid_votes!==p.ballots_cast)fail('乡镇投票统计未对账');
    const votes=d.candidateIds.map(id=>towns.get(id)?.get(p.town));
    if(!votes.length||votes.some(v=>v===undefined)||votes.reduce((a,b)=>a+b,0)!==p.valid_votes)fail('乡镇有效票与候选人明细不一致');

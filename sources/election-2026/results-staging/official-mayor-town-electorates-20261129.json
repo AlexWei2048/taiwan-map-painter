@@ -3,7 +3,7 @@
   "year": 2026,
   "office": "mayor",
   "retrieved_on": "2026-11-29",
-  "limitations": "官方PDF分乡镇选举人数（不等同于乡镇市长选举人数）；原图截图接口缓存错误，文本提取数值与县市总数及男女合计交叉核对。只补选举人数和已核对有效票，不推算投票人数或无效票。 桃园市桃选二字第1150001830号公告，11月20日发文；各区及各选区人数与男女合计核对一致，原图截图缓存失败。",
+  "limitations": "官方PDF分乡镇选举人数（不等同于乡镇市长选举人数）；原图截图接口缓存错误，文本提取数值与县市总数及男女合计交叉核对。只补选举人数和已核对有效票，不推算投票人数或无效票。 桃园市桃选二字第1150001830号公告，11月20日发文；各区及各选区人数与男女合计核对一致，原图截图缓存失败。 台南市南市选二字第11532500231号公告，11月24日发文；13区议员、37行政区市长选举总数及男女合计与中选会一致；按战情室行政区代码匹配，截图缓存失败。",
   "groups": [
     {
       "county": "屏东县",
@@ -325,6 +325,275 @@
           "registered_voters": 10560,
           "male": 5450,
           "female": 5110
+        }
+      ]
+    },
+    {
+      "county": "台南市",
+      "code": "67000",
+      "source_url": "https://w3fs.tainan.gov.tw/Download.ashx?n=5YWs5ZGK6YG46IiJ5Lq65pW457Wx6KiILnBkZg%3D%3D&u=LzAwMi9GUzAxLzE4My9yZWxmaWxlLzE4Nzc0Lzg4NDgyMTMvNTU0NTZjMTItODkwOC00OTIwLTg3ZTktYjI4OTYxNzY4ZDBiLnBkZg%3D%3D",
+      "source_date": "2026-11-24",
+      "source_date_type": "official_notice_date",
+      "total": 1568248,
+      "records": [
+        {
+          "town_code": "67000010",
+          "town_name": "新营区",
+          "registered_voters": 62260,
+          "male": 30066,
+          "female": 32194
+        },
+        {
+          "town_code": "67000020",
+          "town_name": "盐水区",
+          "registered_voters": 20471,
+          "male": 10658,
+          "female": 9813
+        },
+        {
+          "town_code": "67000030",
+          "town_name": "白河区",
+          "registered_voters": 22168,
+          "male": 11482,
+          "female": 10686
+        },
+        {
+          "town_code": "67000040",
+          "town_name": "柳营区",
+          "registered_voters": 17460,
+          "male": 9064,
+          "female": 8396
+        },
+        {
+          "town_code": "67000050",
+          "town_name": "后壁区",
+          "registered_voters": 18605,
+          "male": 9628,
+          "female": 8977
+        },
+        {
+          "town_code": "67000060",
+          "town_name": "东山区",
+          "registered_voters": 16452,
+          "male": 8764,
+          "female": 7688
+        },
+        {
+          "town_code": "67000070",
+          "town_name": "麻豆区",
+          "registered_voters": 36614,
+          "male": 18445,
+          "female": 18169
+        },
+        {
+          "town_code": "67000080",
+          "town_name": "下营区",
+          "registered_voters": 18946,
+          "male": 9768,
+          "female": 9178
+        },
+        {
+          "town_code": "67000090",
+          "town_name": "六甲区",
+          "registered_voters": 18062,
+          "male": 9329,
+          "female": 8733
+        },
+        {
+          "town_code": "67000100",
+          "town_name": "官田区",
+          "registered_voters": 17978,
+          "male": 9100,
+          "female": 8878
+        },
+        {
+          "town_code": "67000110",
+          "town_name": "大内区",
+          "registered_voters": 7586,
+          "male": 4099,
+          "female": 3487
+        },
+        {
+          "town_code": "67000120",
+          "town_name": "佳里区",
+          "registered_voters": 49317,
+          "male": 24058,
+          "female": 25259
+        },
+        {
+          "town_code": "67000130",
+          "town_name": "学甲区",
+          "registered_voters": 21327,
+          "male": 10870,
+          "female": 10457
+        },
+        {
+          "town_code": "67000140",
+          "town_name": "西港区",
+          "registered_voters": 21364,
+          "male": 10713,
+          "female": 10651
+        },
+        {
+          "town_code": "67000150",
+          "town_name": "七股区",
+          "registered_voters": 18143,
+          "male": 9405,
+          "female": 8738
+        },
+        {
+          "town_code": "67000160",
+          "town_name": "将军区",
+          "registered_voters": 15862,
+          "male": 8054,
+          "female": 7808
+        },
+        {
+          "town_code": "67000170",
+          "town_name": "北门区",
+          "registered_voters": 8570,
+          "male": 4303,
+          "female": 4267
+        },
+        {
+          "town_code": "67000180",
+          "town_name": "新化区",
+          "registered_voters": 36082,
+          "male": 18059,
+          "female": 18023
+        },
+        {
+          "town_code": "67000190",
+          "town_name": "善化区",
+          "registered_voters": 43306,
+          "male": 21618,
+          "female": 21688
+        },
+        {
+          "town_code": "67000200",
+          "town_name": "新市区",
+          "registered_voters": 31610,
+          "male": 15762,
+          "female": 15848
+        },
+        {
+          "town_code": "67000210",
+          "town_name": "安定区",
+          "registered_voters": 25620,
+          "male": 13109,
+          "female": 12511
+        },
+        {
+          "town_code": "67000220",
+          "town_name": "山上区",
+          "registered_voters": 5961,
+          "male": 3140,
+          "female": 2821
+        },
+        {
+          "town_code": "67000230",
+          "town_name": "玉井区",
+          "registered_voters": 11232,
+          "male": 5779,
+          "female": 5453
+        },
+        {
+          "town_code": "67000240",
+          "town_name": "楠西区",
+          "registered_voters": 7528,
+          "male": 3954,
+          "female": 3574
+        },
+        {
+          "town_code": "67000250",
+          "town_name": "南化区",
+          "registered_voters": 6749,
+          "male": 3639,
+          "female": 3110
+        },
+        {
+          "town_code": "67000260",
+          "town_name": "左镇区",
+          "registered_voters": 3756,
+          "male": 2148,
+          "female": 1608
+        },
+        {
+          "town_code": "67000270",
+          "town_name": "仁德区",
+          "registered_voters": 66541,
+          "male": 33051,
+          "female": 33490
+        },
+        {
+          "town_code": "67000280",
+          "town_name": "归仁区",
+          "registered_voters": 59677,
+          "male": 29675,
+          "female": 30002
+        },
+        {
+          "town_code": "67000290",
+          "town_name": "关庙区",
+          "registered_voters": 28962,
+          "male": 14703,
+          "female": 14259
+        },
+        {
+          "town_code": "67000300",
+          "town_name": "龙崎区",
+          "registered_voters": 2990,
+          "male": 1648,
+          "female": 1342
+        },
+        {
+          "town_code": "67000310",
+          "town_name": "永康区",
+          "registered_voters": 197575,
+          "male": 95253,
+          "female": 102322
+        },
+        {
+          "town_code": "67000320",
+          "town_name": "东区",
+          "registered_voters": 147796,
+          "male": 68543,
+          "female": 79253
+        },
+        {
+          "town_code": "67000330",
+          "town_name": "南区",
+          "registered_voters": 103890,
+          "male": 50420,
+          "female": 53470
+        },
+        {
+          "town_code": "67000340",
+          "town_name": "北区",
+          "registered_voters": 106829,
+          "male": 50706,
+          "female": 56123
+        },
+        {
+          "town_code": "67000350",
+          "town_name": "安南区",
+          "registered_voters": 169034,
+          "male": 83829,
+          "female": 85205
+        },
+        {
+          "town_code": "67000360",
+          "town_name": "安平区",
+          "registered_voters": 60935,
+          "male": 27838,
+          "female": 33097
+        },
+        {
+          "town_code": "67000370",
+          "town_name": "中西区",
+          "registered_voters": 60990,
+          "male": 28741,
+          "female": 32249
         }
       ]
     }
