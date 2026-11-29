@@ -4,6 +4,7 @@
  */
 (function(root){
  'use strict';
+ const NOMINEE_GENDER = {}; // GENERATED_NOMINEE_GENDER
  const ERA_SEATS={1992:[30,6],1995:[30,6],1998:[41,8],2001:[41,8],2004:[41,8]};
  const WINNERS={
   1992:{
@@ -375,7 +376,7 @@
    return {...item,seats,atLarge:first,overseas:second,expected:expected[item.party]??0,
     checked:Object.prototype.hasOwnProperty.call(expected,item.party)?seats===expected[item.party]:!seats,
     quota:primary.detail?.get(item.party)||null,overseasQuota:overseas?.detail?.get(item.party)||null,
-    winners:nominees(year,item.party),overseasWinners:(OVERSEAS_WINNERS[year]?.[item.party]||'').split(/\s+/).filter(Boolean),
+    winners:nominees(year,item.party).map(n=>({...n,gender:NOMINEE_GENDER[year]?.[item.party]?.[n.rank]?.name===n.name?NOMINEE_GENDER[year][item.party][n.rank].gender:null})),overseasWinners:(OVERSEAS_WINNERS[year]?.[item.party]||'').split(/\s+/).filter(Boolean),
     overseasNominees:((EARLY_ORDERED_OVERSEAS[year]||(year===2001?OVERSEAS_SLATES_2001:year===2004?OVERSEAS_SLATES_2004:{}))[item.party]||'').split(/\s+/).filter(Boolean)};
   }).sort((a,b)=>b.seats-a.seats||b.votes-a.votes||a.party.localeCompare(b.party,'zh'));
   return {year,old,parts,total,eligibleTotal:primary.base,parties:result,
@@ -501,7 +502,7 @@
      const mark=element('span','history-list-result');
      if(n.elected){const img=element('img','history-list-winner-mark');img.src='assets/elected-mark.png';img.alt='当选';img.loading='lazy';mark.append(img)}
      if(n.disqualified)mark.textContent='登记撤销';
-     row.append(element('span','history-list-rank',n.rank?String(n.rank)+'.':n.originalRank?'原'+n.originalRank+'.':'·'),element('span','history-list-person',n.name),mark);
+     row.append(element('span','history-list-rank',n.rank?String(n.rank)+'.':n.originalRank?'原'+n.originalRank+'.':'·'),element('span','history-list-person',n.name+(n.gender?'（'+n.gender+'）':'')),mark);
      if(n.rank!==null&&n.rank>p.seats&&n.elected)row.title='按妇女保障规则优先当选，并非单纯前N名';
      grid.append(row);
     }
