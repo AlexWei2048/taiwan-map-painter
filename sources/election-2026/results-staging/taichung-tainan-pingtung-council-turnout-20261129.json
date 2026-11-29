@@ -1,0 +1,185 @@
+{
+  "path": "sources/election-2026/results-staging/taichung-tainan-pingtung-council-turnout-20261129.json",
+  "status": "secondary_reconciled_pending_official_table",
+  "added": 6,
+  "sourceUrls": [
+    "https://hackcn.de/zh/2026年臺中市議會議員選舉",
+    "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+    "https://zh.wikipedia.org/wiki/2026年屏東縣議會議員選舉"
+  ],
+  "limitations": "检索索引中的二手转录；与已入库官方选举人数、有效票及可见候选人号次票数核对。屏东第1区索引仅显示前6位，全部候选人合计另以已入库票数核对；台中、台南投票数由公布的有效票与无效票相加。原始官方逐区统计表尚待复核。",
+  "entries": [
+    {
+      "contest_id": "council:66000:07",
+      "registered_voters": 148404,
+      "ballots_cast": 96897,
+      "valid_votes": 95596,
+      "invalid_votes": 1301,
+      "turnout_rate": 65.29,
+      "observed_candidate_votes_by_ballot_number": [
+        16463,
+        23751,
+        17603,
+        21044,
+        16735
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        16463,
+        23751,
+        17603,
+        21044,
+        16735
+      ],
+      "source": "https://hackcn.de/zh/2026年臺中市議會議員選舉",
+      "sourceAccess": "indexed_secondary_transcription",
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:67000:02",
+      "registered_voters": 134026,
+      "ballots_cast": 85595,
+      "valid_votes": 84235,
+      "invalid_votes": 1360,
+      "turnout_rate": 63.86,
+      "observed_candidate_votes_by_ballot_number": [
+        9275,
+        11026,
+        15791,
+        14108,
+        18846,
+        15189
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        9275,
+        11026,
+        15791,
+        14108,
+        18846,
+        15189
+      ],
+      "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "sourceAccess": "indexed_secondary_transcription",
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:10013:01",
+      "registered_voters": 156745,
+      "ballots_cast": 98020,
+      "valid_votes": 96311,
+      "invalid_votes": 1709,
+      "turnout_rate": 62.53,
+      "observed_candidate_votes_by_ballot_number": [
+        7391,
+        4665,
+        5350,
+        73,
+        4267,
+        5696
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        7391,
+        4665,
+        5350,
+        73,
+        4267,
+        5696,
+        5694,
+        4622,
+        8408,
+        9804,
+        4183,
+        6066,
+        3924,
+        103,
+        4919,
+        6798,
+        4778,
+        598,
+        5888,
+        3084
+      ],
+      "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "sourceAccess": "indexed_secondary_transcription",
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:10013:03",
+      "registered_voters": 144303,
+      "ballots_cast": 94040,
+      "valid_votes": 91799,
+      "invalid_votes": 2241,
+      "turnout_rate": 65.17,
+      "observed_candidate_votes_by_ballot_number": [
+        7660,
+        7652,
+        4453,
+        5951,
+        8486,
+        5256,
+        8794,
+        9083,
+        9768,
+        6062,
+        5418,
+        487,
+        5810,
+        6919
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        7660,
+        7652,
+        4453,
+        5951,
+        8486,
+        5256,
+        8794,
+        9083,
+        9768,
+        6062,
+        5418,
+        487,
+        5810,
+        6919
+      ],
+      "source": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "sourceAccess": "indexed_secondary_transcription",
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:10013:07",
+      "registered_voters": 10614,
+      "ballots_cast": 7536,
+      "valid_votes": 7307,
+      "invalid_votes": 229,
+      "turnout_rate": 71,
+      "observed_candidate_votes_by_ballot_number": [
+        4644,
+        2663
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        4644,
+        2663
+      ],
+      "source": "https://zh.wikipedia.org/wiki/2026年屏東縣議會議員選舉",
+      "sourceAccess": "indexed_secondary_transcription",
+      "pendingOfficialTable": true
+    },
+    {
+      "contest_id": "council:10013:08",
+      "registered_voters": 4491,
+      "ballots_cast": 2773,
+      "valid_votes": 2488,
+      "invalid_votes": 285,
+      "turnout_rate": 61.75,
+      "observed_candidate_votes_by_ballot_number": [
+        2488
+      ],
+      "archived_candidate_votes_by_ballot_number": [
+        2488
+      ],
+      "source": "https://zh.wikipedia.org/wiki/2026年屏東縣議會議員選舉",
+      "sourceAccess": "indexed_secondary_transcription",
+      "pendingOfficialTable": true
+    }
+  ]
+}

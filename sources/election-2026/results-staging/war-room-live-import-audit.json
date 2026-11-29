@@ -723,9 +723,9 @@
   ],
   "turnout_coverage": {
     "registered_voters": 420,
-    "ballots_cast": 128,
+    "ballots_cast": 134,
     "valid_votes": 447,
-    "invalid_votes": 128
+    "invalid_votes": 134
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -1186,5 +1186,16 @@
       "invalid_votes": 6351
     },
     "limitations": "逐区二手转录；县级选举人数与官方公告相符，逐候选人得票与战情室归档相符，四项县级合计与转载统计相符；待官方逐区原表复核。"
+  },
+  "taichung_tainan_pingtung_council_turnout_batch": {
+    "path": "sources/election-2026/results-staging/taichung-tainan-pingtung-council-turnout-20261129.json",
+    "status": "secondary_reconciled_pending_official_table",
+    "added": 6,
+    "sourceUrls": [
+      "https://hackcn.de/zh/2026年臺中市議會議員選舉",
+      "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+      "https://zh.wikipedia.org/wiki/2026年屏東縣議會議員選舉"
+    ],
+    "limitations": "检索索引中的二手转录；与已入库官方选举人数、有效票及可见候选人号次票数核对。屏东第1区索引仅显示前6位，全部候选人合计另以已入库票数核对；台中、台南投票数由公布的有效票与无效票相加。原始官方逐区统计表尚待复核。"
   }
 }
