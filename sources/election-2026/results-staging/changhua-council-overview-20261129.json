@@ -1,0 +1,97 @@
+{
+  "source": {
+    "kind": "official_cec_election_overview",
+    "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10007000000000000.html",
+    "retrievedOn": "2026-11-29",
+    "dataTime": "11/29 00:21",
+    "verifiedAgainst": [
+      "registered_voters",
+      "valid_votes",
+      "candidate_votes_sum",
+      "ballot_sum"
+    ],
+    "pendingOfficialTable": false
+  },
+  "records": [
+    {
+      "contest_id": "council:10007:01",
+      "registered_voters": 234985,
+      "ballots_cast": 151680,
+      "valid_votes": 148803,
+      "invalid_votes": 2877
+    },
+    {
+      "contest_id": "council:10007:02",
+      "registered_voters": 134891,
+      "ballots_cast": 89466,
+      "valid_votes": 87336,
+      "invalid_votes": 2130
+    },
+    {
+      "contest_id": "council:10007:03",
+      "registered_voters": 116407,
+      "ballots_cast": 73928,
+      "valid_votes": 72190,
+      "invalid_votes": 1738
+    },
+    {
+      "contest_id": "council:10007:04",
+      "registered_voters": 160740,
+      "ballots_cast": 107481,
+      "valid_votes": 105362,
+      "invalid_votes": 2119
+    },
+    {
+      "contest_id": "council:10007:05",
+      "registered_voters": 96808,
+      "ballots_cast": 66190,
+      "valid_votes": 64205,
+      "invalid_votes": 1985
+    },
+    {
+      "contest_id": "council:10007:06",
+      "registered_voters": 78512,
+      "ballots_cast": 53206,
+      "valid_votes": 51780,
+      "invalid_votes": 1426
+    },
+    {
+      "contest_id": "council:10007:07",
+      "registered_voters": 95801,
+      "ballots_cast": 63631,
+      "valid_votes": 61535,
+      "invalid_votes": 2096
+    },
+    {
+      "contest_id": "council:10007:08",
+      "registered_voters": 89775,
+      "ballots_cast": 59316,
+      "valid_votes": 57357,
+      "invalid_votes": 1959
+    },
+    {
+      "contest_id": "council:10007:09",
+      "registered_voters": 2515,
+      "ballots_cast": 1332,
+      "valid_votes": 1273,
+      "invalid_votes": 59
+    },
+    {
+      "contest_id": "council:10007:10",
+      "registered_voters": 2513,
+      "ballots_cast": 1567,
+      "valid_votes": 1534,
+      "invalid_votes": 33
+    }
+  ],
+  "backfilledContestIds": [
+    "council:10007:02",
+    "council:10007:03",
+    "council:10007:04",
+    "council:10007:05",
+    "council:10007:06",
+    "council:10007:07",
+    "council:10007:09",
+    "council:10007:10"
+  ]
+}
