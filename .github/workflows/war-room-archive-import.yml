@@ -18,7 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python scripts/import_war_room_archive.py
+      - name: Refresh current archived count and validate
+        run: python scripts/import_war_room_archive.py
       - run: python -m unittest discover -s tests -p test_build_2026_official_results.py -v
       - run: python tests/test_official_2026_contract.py
       - name: Commit validated outputs
