@@ -1,0 +1,38 @@
+{
+  "year": 2026,
+  "base_commit": "45c9e6be8016582c4aa5774ad9153e1a161e89ee",
+  "records": [
+    {
+      "contest_id": "township:10005:10005050",
+      "registered_voters": 87703,
+      "ballots_cast": 53317,
+      "valid_votes": 52323,
+      "invalid_votes": 994,
+      "turnout_rate": 60.79,
+      "candidate_votes_by_ballot_number": [
+        26059,
+        26264
+      ],
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10005000500000000.html",
+      "secondary_url": "https://goutplay.com/2026/11/29/2026-toufen-mayor-election-tseng-wen-hsueh-result/",
+      "source_date": "2026-11-29",
+      "data_time": "11/29 00:21",
+      "reported_stations": 81,
+      "total_stations": 81
+    }
+  ],
+  "coverageBefore": {
+    "registered_voters": 421,
+    "ballots_cast": 269,
+    "valid_votes": 447,
+    "invalid_votes": 269,
+    "townshipComplete": 35
+  },
+  "coverageAfter": {
+    "registered_voters": 421,
+    "ballots_cast": 270,
+    "valid_votes": 447,
+    "invalid_votes": 270,
+    "townshipComplete": 36
+  }
+}
