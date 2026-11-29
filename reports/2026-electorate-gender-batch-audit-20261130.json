@@ -1,0 +1,892 @@
+{
+  "year": 2026,
+  "source": "sources/election-2026/results-staging/electorate-gender-batch-20261130.json",
+  "checked": 113,
+  "verified": [
+    "mayor:台北市",
+    "mayor:新北市",
+    "mayor:桃园市",
+    "mayor:台中市",
+    "mayor:台南市",
+    "mayor:高雄市",
+    "mayor:新竹县",
+    "mayor:苗栗县",
+    "mayor:彰化县",
+    "mayor:南投县",
+    "mayor:云林县",
+    "mayor:嘉义县",
+    "mayor:屏东县",
+    "mayor:宜兰县",
+    "mayor:花莲县",
+    "mayor:台东县",
+    "mayor:澎湖县",
+    "mayor:金门县",
+    "mayor:连江县",
+    "mayor:基隆市",
+    "mayor:新竹市",
+    "mayor:嘉义市",
+    "council:台东县:1",
+    "council:台东县:2",
+    "council:台东县:3",
+    "council:台东县:4",
+    "council:台东县:5",
+    "council:台东县:6",
+    "council:台东县:7",
+    "council:台东县:8",
+    "council:台东县:9",
+    "council:台东县:10",
+    "council:台东县:11",
+    "council:台东县:12",
+    "council:台东县:13",
+    "council:台东县:14",
+    "council:台东县:15",
+    "council:台东县:16",
+    "mayor_town:台东县:台东市",
+    "township:台东县:台东市",
+    "mayor_town:台东县:成功镇",
+    "township:台东县:成功镇",
+    "mayor_town:台东县:关山镇",
+    "township:台东县:关山镇",
+    "mayor_town:台东县:卑南乡",
+    "township:台东县:卑南乡",
+    "mayor_town:台东县:鹿野乡",
+    "township:台东县:鹿野乡",
+    "mayor_town:台东县:池上乡",
+    "township:台东县:池上乡",
+    "mayor_town:台东县:东河乡",
+    "township:台东县:东河乡",
+    "mayor_town:台东县:长滨乡",
+    "township:台东县:长滨乡",
+    "mayor_town:台东县:太麻里乡",
+    "township:台东县:太麻里乡",
+    "mayor_town:台东县:大武乡",
+    "township:台东县:大武乡",
+    "mayor_town:台东县:绿岛乡",
+    "township:台东县:绿岛乡",
+    "mayor_town:台东县:海端乡",
+    "township:台东县:海端乡",
+    "mayor_town:台东县:延平乡",
+    "township:台东县:延平乡",
+    "mayor_town:台东县:金峰乡",
+    "township:台东县:金峰乡",
+    "mayor_town:台东县:达仁乡",
+    "township:台东县:达仁乡",
+    "mayor_town:台东县:兰屿乡",
+    "township:台东县:兰屿乡",
+    "council:嘉义县:1",
+    "council:嘉义县:2",
+    "council:嘉义县:3",
+    "council:嘉义县:4",
+    "council:嘉义县:5",
+    "council:嘉义县:6",
+    "council:嘉义县:7",
+    "mayor_town:嘉义县:太保市",
+    "township:嘉义县:太保市",
+    "mayor_town:嘉义县:朴子市",
+    "township:嘉义县:朴子市",
+    "mayor_town:嘉义县:布袋镇",
+    "township:嘉义县:布袋镇",
+    "mayor_town:嘉义县:大林镇",
+    "township:嘉义县:大林镇",
+    "mayor_town:嘉义县:民雄乡",
+    "township:嘉义县:民雄乡",
+    "mayor_town:嘉义县:溪口乡",
+    "township:嘉义县:溪口乡",
+    "mayor_town:嘉义县:新港乡",
+    "township:嘉义县:新港乡",
+    "mayor_town:嘉义县:六脚乡",
+    "township:嘉义县:六脚乡",
+    "mayor_town:嘉义县:东石乡",
+    "township:嘉义县:东石乡",
+    "mayor_town:嘉义县:义竹乡",
+    "township:嘉义县:义竹乡",
+    "mayor_town:嘉义县:鹿草乡",
+    "township:嘉义县:鹿草乡",
+    "mayor_town:嘉义县:水上乡",
+    "township:嘉义县:水上乡",
+    "mayor_town:嘉义县:中埔乡",
+    "township:嘉义县:中埔乡",
+    "mayor_town:嘉义县:竹崎乡",
+    "township:嘉义县:竹崎乡",
+    "mayor_town:嘉义县:梅山乡",
+    "township:嘉义县:梅山乡",
+    "mayor_town:嘉义县:番路乡",
+    "township:嘉义县:番路乡",
+    "mayor_town:嘉义县:大埔乡",
+    "township:嘉义县:大埔乡",
+    "mayor_town:嘉义县:阿里山乡",
+    "township:嘉义县:阿里山乡"
+  ],
+  "unresolved": [],
+  "added": [
+    {
+      "record": "mayor:台北市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:桃园市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:台中市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:台南市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:高雄市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:新竹县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:苗栗县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:彰化县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:南投县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:云林县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:嘉义县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:屏东县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:宜兰县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:花莲县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:台东县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:澎湖县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:金门县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:连江县",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:基隆市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:新竹市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "mayor:嘉义市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://info.cec.gov.tw/vote2026/static/file/3cb3594fba5449fd80a96fce4b4fe1d3.pdf"
+    },
+    {
+      "record": "council:台东县:1",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:2",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:3",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:4",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:5",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:6",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:7",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:8",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:9",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:10",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:11",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:12",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:13",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:14",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:15",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:台东县:16",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:台东市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:成功镇",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:关山镇",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:卑南乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:鹿野乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:池上乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:东河乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:长滨乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:太麻里乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:大武乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:绿岛乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:海端乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:延平乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:金峰乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:达仁乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "township:台东县:兰屿乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/6f76e5b8-bb0c-4b6b-9e1e-2867ebf8865d.pdf"
+    },
+    {
+      "record": "council:嘉义县:1",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "council:嘉义县:2",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "council:嘉义县:3",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "council:嘉义县:4",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "council:嘉义县:5",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "council:嘉义县:6",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "council:嘉义县:7",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:太保市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:太保市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:朴子市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:朴子市",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:布袋镇",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:布袋镇",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:大林镇",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:大林镇",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:民雄乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:民雄乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:溪口乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:溪口乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:新港乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:新港乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:六脚乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:六脚乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:东石乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:东石乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:义竹乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:义竹乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:鹿草乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:鹿草乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:水上乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:水上乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:中埔乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:中埔乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:竹崎乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:竹崎乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:梅山乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:梅山乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:番路乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:番路乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:大埔乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:大埔乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "mayor_town:嘉义县:阿里山乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    },
+    {
+      "record": "township:嘉义县:阿里山乡",
+      "fields_added": [
+        "registered_voters_male",
+        "registered_voters_female"
+      ],
+      "source_url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf"
+    }
+  ],
+  "added_fields": 192
+}
