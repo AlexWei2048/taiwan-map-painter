@@ -1,19 +1,19 @@
 # 数据完整性审计
 
-数据基准：`e6439e68bd60299de47ea99e06787ad4c616666c`。行数为任务记录数，非缺失候选人总数。
+数据基准：`5773e10a3a852c6ed1547bc7b342974d6bb737d8`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1443
+- missing: 1422
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 850
-- ballots_cast: 377
-- invalid_votes: 377
+- ballots_cast: 356
+- invalid_votes: 356
 - council_town_returns: 139
 - gender: 135
 - registered_voters: 114
@@ -443,3 +443,9 @@
 - 中选会官方概况表10个选区全部与现有选举人数、有效票及候选人得票之和一致；8个选区新增投票数、无效票，移除8条缺失任务。其他缺项不变。增量核对，非全量重扫。
 - 来源：https://vote.cec.gov.tw/2026-local/zh-TW/ST/10007000000000000.html （资料时间 11/29 00:21）。
 - 2026仍为 provisional，尚待正式公告。
+
+
+## 2026-11-29 苗栗县及宜兰县议员概况增量核对
+
+- 苗栗8区、宜兰13区：二手转录的投票数和无效票均与既有选举人数及候选人有效票合计通过算术核验；新增42个字段，移除21条缺失任务。宜兰第3区采用候选人票数合计19966（另一列表误录19968），宜兰全县四项合计一致。官方原始统计表仍待复核，来源及限制见 sources/election-2026/results-staging/miaoli-yilan-council-turnout-20261129.json。
+- 增量核对，非全量重扫。2026仍为 provisional。
