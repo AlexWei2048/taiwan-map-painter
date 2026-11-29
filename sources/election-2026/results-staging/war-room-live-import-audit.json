@@ -723,9 +723,9 @@
   ],
   "turnout_coverage": {
     "registered_voters": 269,
-    "ballots_cast": 62,
+    "ballots_cast": 80,
     "valid_votes": 447,
-    "invalid_votes": 62
+    "invalid_votes": 80
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -764,6 +764,32 @@
       "council:65000:12",
       "council:65000:13",
       "township:65000:65000290"
+    ]
+  },
+  "official_kaohsiung_turnout": {
+    "path": "sources/election-2026/results-staging/official-kaohsiung-turnout-20261129.json",
+    "added": [
+      "council:64000:01",
+      "council:64000:02",
+      "council:64000:03",
+      "council:64000:04",
+      "council:64000:05",
+      "council:64000:06",
+      "council:64000:07",
+      "council:64000:08",
+      "council:64000:09",
+      "council:64000:10",
+      "council:64000:11",
+      "council:64000:12",
+      "council:64000:13",
+      "council:64000:14",
+      "council:64000:15",
+      "township:64000:64000360",
+      "township:64000:64000370",
+      "township:64000:64000380"
+    ],
+    "confirmed": [
+      "mayor:64000"
     ]
   }
 }

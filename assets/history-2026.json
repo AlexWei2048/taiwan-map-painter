@@ -234,15 +234,18 @@
         "kind": "official_pre_election_registered_voters"
       },
       "turnout_source": {
-        "kind": "secondary_cec_republication_cross_checked",
-        "url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87",
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
         "retrievedOn": "2026-11-29",
+        "page": 1,
+        "pendingOfficialTable": false,
         "verifiedAgainst": [
-          "official_registered_voters",
-          "war_room_complete_valid_votes"
-        ],
-        "pendingOfficialTable": true,
-        "invalidVotesMethod": "published_count"
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2690,15 +2693,29 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 95652,
-      "ballots_cast": null,
+      "ballots_cast": 63771,
       "valid_votes": 62581,
-      "invalid_votes": null,
+      "invalid_votes": 1190,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2717,15 +2734,29 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 119063,
-      "ballots_cast": null,
+      "ballots_cast": 78732,
       "valid_votes": 76885,
-      "invalid_votes": null,
+      "invalid_votes": 1847,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2744,15 +2775,29 @@
       "reserved_seats": 1,
       "electorate": "regional",
       "registered_voters": 196792,
-      "ballots_cast": null,
+      "ballots_cast": 135683,
       "valid_votes": 133871,
-      "invalid_votes": null,
+      "invalid_votes": 1812,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2771,15 +2816,29 @@
       "reserved_seats": 2,
       "electorate": "regional",
       "registered_voters": 320065,
-      "ballots_cast": null,
+      "ballots_cast": 200675,
       "valid_votes": 198043,
-      "invalid_votes": null,
+      "invalid_votes": 2632,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2798,15 +2857,29 @@
       "reserved_seats": 1,
       "electorate": "regional",
       "registered_voters": 185479,
-      "ballots_cast": null,
+      "ballots_cast": 118884,
       "valid_votes": 117001,
-      "invalid_votes": null,
+      "invalid_votes": 1883,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2825,15 +2898,29 @@
       "reserved_seats": 1,
       "electorate": "regional",
       "registered_voters": 154359,
-      "ballots_cast": null,
+      "ballots_cast": 97379,
       "valid_votes": 94449,
-      "invalid_votes": null,
+      "invalid_votes": 2930,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2852,15 +2939,29 @@
       "reserved_seats": 2,
       "electorate": "regional",
       "registered_voters": 276293,
-      "ballots_cast": null,
+      "ballots_cast": 176238,
       "valid_votes": 173523,
-      "invalid_votes": null,
+      "invalid_votes": 2715,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2879,15 +2980,29 @@
       "reserved_seats": 1,
       "electorate": "regional",
       "registered_voters": 203047,
-      "ballots_cast": null,
+      "ballots_cast": 129062,
       "valid_votes": 127169,
-      "invalid_votes": null,
+      "invalid_votes": 1893,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2906,15 +3021,29 @@
       "reserved_seats": 2,
       "electorate": "regional",
       "registered_voters": 292319,
-      "ballots_cast": null,
+      "ballots_cast": 185952,
       "valid_votes": 183259,
-      "invalid_votes": null,
+      "invalid_votes": 2693,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2933,15 +3062,29 @@
       "reserved_seats": 1,
       "electorate": "regional",
       "registered_voters": 276756,
-      "ballots_cast": null,
+      "ballots_cast": 178129,
       "valid_votes": 175128,
-      "invalid_votes": null,
+      "invalid_votes": 3001,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2960,15 +3103,29 @@
       "reserved_seats": 1,
       "electorate": "regional",
       "registered_voters": 151296,
-      "ballots_cast": null,
+      "ballots_cast": 97662,
       "valid_votes": 96092,
-      "invalid_votes": null,
+      "invalid_votes": 1570,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -2987,15 +3144,29 @@
       "reserved_seats": 0,
       "electorate": "plains",
       "registered_voters": 11579,
-      "ballots_cast": null,
+      "ballots_cast": 6077,
       "valid_votes": 5916,
-      "invalid_votes": null,
+      "invalid_votes": 161,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -3014,15 +3185,29 @@
       "reserved_seats": 0,
       "electorate": "mountain",
       "registered_voters": 6229,
-      "ballots_cast": null,
+      "ballots_cast": 3923,
       "valid_votes": 3848,
-      "invalid_votes": null,
+      "invalid_votes": 75,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -3041,15 +3226,29 @@
       "reserved_seats": 0,
       "electorate": "mountain",
       "registered_voters": 4966,
-      "ballots_cast": null,
+      "ballots_cast": 3571,
       "valid_votes": 3484,
-      "invalid_votes": null,
+      "invalid_votes": 87,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -3068,15 +3267,29 @@
       "reserved_seats": 0,
       "electorate": "mountain",
       "registered_voters": 7014,
-      "ballots_cast": null,
+      "ballots_cast": 4450,
       "valid_votes": 4350,
-      "invalid_votes": null,
+      "invalid_votes": 100,
       "registered_voters_source": {
         "kind": "official_local_government_release",
         "url": "https://www.kcg.gov.tw/CityNews_Detail1.aspx?n=3A379BB94CA5F12D&ss=E79776E5B2EF7882",
         "sourceDate": "2026-11-24",
         "sourceDateType": "publication_date",
         "retrievedOn": "2026-11-29"
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 2,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -7022,9 +7235,23 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 1582,
-      "ballots_cast": null,
+      "ballots_cast": 1411,
       "valid_votes": 1272,
-      "invalid_votes": null
+      "invalid_votes": 139,
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 3,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
+      }
     },
     {
       "contest_id": "township:64000:64000370",
@@ -7042,9 +7269,9 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 3377,
-      "ballots_cast": null,
+      "ballots_cast": 2726,
       "valid_votes": 2691,
-      "invalid_votes": null,
+      "invalid_votes": 35,
       "registered_voters_source": {
         "kind": "unique_residual",
         "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
@@ -7055,6 +7282,20 @@
           "township:64000:64000380": 2386
         },
         "pendingDirectTable": true
+      },
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 3,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
       }
     },
     {
@@ -7073,9 +7314,23 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 2386,
-      "ballots_cast": null,
+      "ballots_cast": 1945,
       "valid_votes": 1778,
-      "invalid_votes": null
+      "invalid_votes": 167,
+      "turnout_source": {
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "retrievedOn": "2026-11-29",
+        "page": 3,
+        "pendingOfficialTable": false,
+        "verifiedAgainst": [
+          "existing_registered_voters",
+          "candidate_valid_votes",
+          "candidate_count",
+          "elected_count"
+        ]
+      }
     },
     {
       "contest_id": "township:10004:10004010",
@@ -124724,6 +124979,10 @@
       {
         "url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E6%96%B0%E7%AB%B9%E7%B8%A3",
         "sourceDate": "2026-11-29"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-29"
       }
     ],
     "recordDigest": "918141d83519fd2df9c9b8ec31f52560024cc5c35dacd3ae29dd3182c8f95a17",
@@ -125442,6 +125701,33 @@
         "township:65000:65000290"
       ],
       "limitations": "Only integer counts unique under inclusive rounding intervals for published 0.01 percentage-point turnout, verified against official registered voters and existing candidate valid votes. Not direct official ballot counts; pending official table."
+    },
+    "officialKaohsiungTurnout": {
+      "path": "sources/election-2026/results-staging/official-kaohsiung-turnout-20261129.json",
+      "added": [
+        "council:64000:01",
+        "council:64000:02",
+        "council:64000:03",
+        "council:64000:04",
+        "council:64000:05",
+        "council:64000:06",
+        "council:64000:07",
+        "council:64000:08",
+        "council:64000:09",
+        "council:64000:10",
+        "council:64000:11",
+        "council:64000:12",
+        "council:64000:13",
+        "council:64000:14",
+        "council:64000:15",
+        "township:64000:64000360",
+        "township:64000:64000370",
+        "township:64000:64000380"
+      ],
+      "confirmed": [
+        "mayor:64000"
+      ],
+      "limitations": "Pages 1 and 2 visual PDF verified; page 3 screenshot unavailable (cache miss), text table verified against its total and all candidates. Provisional election results, not certified winners."
     }
   }
 }
