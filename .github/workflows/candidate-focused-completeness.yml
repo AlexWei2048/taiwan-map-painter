@@ -1,0 +1,61 @@
+name: Candidate-focused data completeness audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/candidate-focused-completeness.yml']
+permissions:
+  contents: write
+concurrency:
+  group: candidate-focused-completeness
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify electorate display uses totals only
+        run: |
+          node --check candidate-directory.js
+          node --check scripts/audit_data_completeness_core.cjs
+          node <<'NODE'
+          const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm');
+          const src=fs.readFileSync('candidate-directory.js','utf8');
+          const start=src.indexOf('function renderDirectoryElectorate(){'),end=src.indexOf('function renderCandidateDirectory()',start);
+          assert.ok(start>=0&&end>start);
+          class El{constructor(tag){this.tag=tag;this.children=[];this.textContent='';this.hidden=false;}append(...x){this.children.push(...x)}prepend(x){this.children.unshift(x)}replaceChildren(...x){this.children=x}createTHead(){const n=new El('thead');this.append(n);return n}createTBody(){const n=new El('tbody');this.append(n);return n}insertRow(){const n=new El('tr');this.append(n);return n}}
+          const elements=new Map(),$=id=>{if(!elements.has(id))elements.set(id,new El(id));return elements.get(id)};
+          const profile={mayor:[1000,480,520],council:[900,450,450],mayorAge:[[300,140,160],[700,340,360]]};
+          const context={window:{ELECTORATE_2026:{areas:{'':profile},notice:'https://web.cec.gov.tw/',ageBands:['20–29','30+']}},$,directoryOfficeName:{mayor:'县市长',council:'议员'},mainlandTerms:x=>x,dirText:(tag,text)=>{const n=new El(tag);n.textContent=text;return n},document:{createElement:tag=>new El(tag)}};
+          const texts=n=>[n.textContent,...n.children.flatMap(texts)].filter(Boolean);
+          $('directoryCounty').value='';$('directoryOffice').value='mayor';
+          vm.runInNewContext(src.slice(start,end)+';renderDirectoryElectorate();',context);
+          const out=texts($('directoryElectorateBody'));
+          assert.deepEqual(out,['中选会确定统计表','县市长选举人数（按年龄）','年龄','合计','20–29','300','30+','700']);
+          assert.match($('directoryElectorateSummary').textContent,/1,000/);
+          $('directoryOffice').value='council';
+          vm.runInNewContext('renderDirectoryElectorate();',context);
+          assert.deepEqual(texts($('directoryElectorateBody')),['中选会确定统计表']);
+          assert.match(src,/c\.gender/);
+          console.log('Electorate totals and age totals preserved; voter sex values hidden; candidate gender retained.');
+          NODE
+      - name: Run full current dataset audit
+        run: python scripts/audit_data_completeness.py
+      - name: Verify core 2026 snapshot remains unchanged
+        run: python -m unittest discover -s tests -p test_2026_no_regression.py -v
+      - name: Commit refreshed audit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh candidate-focused full election data completeness audit'
+            git push origin HEAD:main
+          fi
