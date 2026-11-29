@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "office": "mayor",
+  "retrieved_on": "2026-11-29",
+  "status": "secondary_reconciled_pending_official_table",
+  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。",
+  "groups": [
+    {
+      "county": "澎湖县",
+      "district_id": "mayor:10016",
+      "source_url": "https://zh.wikipedia.org/wiki/2026年澎湖縣縣長選舉",
+      "candidate_groups": [
+        [
+          "mayor:10016:002"
+        ],
+        [
+          "mayor:10016:001"
+        ],
+        [
+          "mayor:10016:006"
+        ],
+        [
+          "mayor:10016:003",
+          "mayor:10016:004",
+          "mayor:10016:005"
+        ]
+      ],
+      "rows": [
+        {
+          "town": "马公市",
+          "registered_voters": 53438,
+          "ballots_cast": 29816,
+          "valid_votes": 29365,
+          "invalid_votes": 451,
+          "group_votes": [
+            8696,
+            12614,
+            6271,
+            1784
+          ]
+        },
+        {
+          "town": "湖西乡",
+          "registered_voters": 14347,
+          "ballots_cast": 8253,
+          "valid_votes": 8106,
+          "invalid_votes": 147,
+          "group_votes": [
+            2614,
+            3516,
+            1516,
+            460
+          ]
+        },
+        {
+          "town": "白沙乡",
+          "registered_voters": 8946,
+          "ballots_cast": 5499,
+          "valid_votes": 5394,
+          "invalid_votes": 105,
+          "group_votes": [
+            1780,
+            2214,
+            1139,
+            261
+          ]
+        },
+        {
+          "town": "西屿乡",
+          "registered_voters": 7212,
+          "ballots_cast": 4286,
+          "valid_votes": 4171,
+          "invalid_votes": 115,
+          "group_votes": [
+            1216,
+            1581,
+            820,
+            554
+          ]
+        },
+        {
+          "town": "望安乡",
+          "registered_voters": 4842,
+          "ballots_cast": 2577,
+          "valid_votes": 2481,
+          "invalid_votes": 96,
+          "group_votes": [
+            1067,
+            955,
+            310,
+            149
+          ]
+        },
+        {
+          "town": "七美乡",
+          "registered_voters": 3525,
+          "ballots_cast": 2260,
+          "valid_votes": 2171,
+          "invalid_votes": 89,
+          "group_votes": [
+            825,
+            952,
+            257,
+            137
+          ]
+        }
+      ]
+    },
+    {
+      "county": "金门县",
+      "district_id": "mayor:09020",
+      "source_url": "https://zh.wikipedia.org/wiki/2026年金門縣縣長選舉",
+      "candidate_groups": [
+        [
+          "mayor:09020:001"
+        ],
+        [
+          "mayor:09020:003"
+        ],
+        [
+          "mayor:09020:002",
+          "mayor:09020:004",
+          "mayor:09020:005",
+          "mayor:09020:006",
+          "mayor:09020:007"
+        ]
+      ],
+      "rows": [
+        {
+          "town": "金城镇",
+          "registered_voters": 35271,
+          "ballots_cast": 13333,
+          "valid_votes": 12920,
+          "invalid_votes": 413,
+          "group_votes": [
+            8442,
+            3595,
+            883
+          ]
+        },
+        {
+          "town": "金沙镇",
+          "registered_voters": 17804,
+          "ballots_cast": 6976,
+          "valid_votes": 6765,
+          "invalid_votes": 211,
+          "group_votes": [
+            4348,
+            1840,
+            577
+          ]
+        },
+        {
+          "town": "金湖镇",
+          "registered_voters": 26336,
+          "ballots_cast": 10512,
+          "valid_votes": 10151,
+          "invalid_votes": 361,
+          "group_votes": [
+            6452,
+            2977,
+            722
+          ]
+        },
+        {
+          "town": "金宁乡",
+          "registered_voters": 30337,
+          "ballots_cast": 11654,
+          "valid_votes": 11276,
+          "invalid_votes": 378,
+          "group_votes": [
+            6943,
+            3524,
+            809
+          ]
+        },
+        {
+          "town": "烈屿乡",
+          "registered_voters": 10881,
+          "ballots_cast": 4215,
+          "valid_votes": 4097,
+          "invalid_votes": 118,
+          "group_votes": [
+            2515,
+            1304,
+            278
+          ]
+        },
+        {
+          "town": "乌坵乡",
+          "registered_voters": 521,
+          "ballots_cast": 71,
+          "valid_votes": 68,
+          "invalid_votes": 3,
+          "group_votes": [
+            50,
+            13,
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}
