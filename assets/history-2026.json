@@ -72,7 +72,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -132,7 +133,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -167,7 +169,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -202,7 +205,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -237,7 +241,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -272,7 +277,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -307,7 +313,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -367,7 +374,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -386,13 +394,24 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 1013875,
-      "ballots_cast": null,
+      "ballots_cast": 668039,
       "valid_votes": 650833,
-      "invalid_votes": null,
+      "invalid_votes": 17206,
       "registered_voters_source": {
         "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
         "sourceDate": "2026-11-24",
         "kind": "official_pre_election_registered_voters"
+      },
+      "turnout_source": {
+        "kind": "secondary_cec_republication_cross_checked",
+        "url": "https://taiwanvotes.tw/upcoming/?county=%E5%BD%B0%E5%8C%96%E7%B8%A3",
+        "retrievedOn": "2026-11-29",
+        "verifiedAgainst": [
+          "official_registered_voters",
+          "war_room_complete_valid_votes"
+        ],
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "ballots_cast_minus_verified_valid_votes"
       }
     },
     {
@@ -411,13 +430,24 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 400204,
-      "ballots_cast": null,
+      "ballots_cast": 276683,
       "valid_votes": 271863,
-      "invalid_votes": null,
+      "invalid_votes": 4820,
       "registered_voters_source": {
         "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
         "sourceDate": "2026-11-24",
         "kind": "official_pre_election_registered_voters"
+      },
+      "turnout_source": {
+        "kind": "secondary_cec_republication_cross_checked",
+        "url": "https://taiwanvotes.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/",
+        "retrievedOn": "2026-11-29",
+        "verifiedAgainst": [
+          "official_registered_voters",
+          "war_room_complete_valid_votes"
+        ],
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "ballots_cast_minus_verified_valid_votes"
       }
     },
     {
@@ -436,13 +466,24 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 551747,
-      "ballots_cast": null,
+      "ballots_cast": 371358,
       "valid_votes": 362473,
-      "invalid_votes": null,
+      "invalid_votes": 8885,
       "registered_voters_source": {
         "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
         "sourceDate": "2026-11-24",
         "kind": "official_pre_election_registered_voters"
+      },
+      "turnout_source": {
+        "kind": "secondary_cec_republication_cross_checked",
+        "url": "https://www.taiwanvotes.tw/%E9%9B%B2%E6%9E%97%E7%B8%A3/",
+        "retrievedOn": "2026-11-29",
+        "verifiedAgainst": [
+          "official_registered_voters",
+          "war_room_complete_valid_votes"
+        ],
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "ballots_cast_minus_verified_valid_votes"
       }
     },
     {
@@ -477,7 +518,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -496,13 +538,24 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 413028,
-      "ballots_cast": null,
+      "ballots_cast": 274977,
       "valid_votes": 266783,
-      "invalid_votes": null,
+      "invalid_votes": 8194,
       "registered_voters_source": {
         "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
         "sourceDate": "2026-11-24",
         "kind": "official_pre_election_registered_voters"
+      },
+      "turnout_source": {
+        "kind": "secondary_cec_republication_cross_checked",
+        "url": "https://taiwanvotes.tw/upcoming/?county=%E5%98%89%E7%BE%A9%E7%B8%A3",
+        "retrievedOn": "2026-11-29",
+        "verifiedAgainst": [
+          "official_registered_voters",
+          "war_room_complete_valid_votes"
+        ],
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "ballots_cast_minus_verified_valid_votes"
       }
     },
     {
@@ -537,7 +590,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -572,7 +626,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -607,7 +662,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -626,13 +682,24 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 264472,
-      "ballots_cast": null,
+      "ballots_cast": 169944,
       "valid_votes": 167302,
-      "invalid_votes": null,
+      "invalid_votes": 2642,
       "registered_voters_source": {
         "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
         "sourceDate": "2026-11-24",
         "kind": "official_pre_election_registered_voters"
+      },
+      "turnout_source": {
+        "kind": "secondary_cec_republication_cross_checked",
+        "url": "https://taiwanvotes.tw/%E8%8A%B1%E8%93%AE%E7%B8%A3/",
+        "retrievedOn": "2026-11-29",
+        "verifiedAgainst": [
+          "official_registered_voters",
+          "war_room_complete_valid_votes"
+        ],
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "ballots_cast_minus_verified_valid_votes"
       }
     },
     {
@@ -667,7 +734,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -702,7 +770,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -737,7 +806,8 @@
           "official_registered_voters",
           "war_room_complete_valid_votes"
         ],
-        "pendingOfficialTable": true
+        "pendingOfficialTable": true,
+        "invalidVotesMethod": "published_count"
       }
     },
     {
@@ -110755,7 +110825,7 @@
       }
     ],
     "recordDigest": "918141d83519fd2df9c9b8ec31f52560024cc5c35dacd3ae29dd3182c8f95a17",
-    "builtAt": "2026-11-29T00:18:37.825563+00:00",
+    "builtAt": "2026-11-29T00:21:55.210599+00:00",
     "officialWinnerMarksOnly": true,
     "forecastsUnaffected": true,
     "registeredVoterSource": {
@@ -110772,8 +110842,13 @@
         "mayor:09020",
         "mayor:10002",
         "mayor:10005",
+        "mayor:10007",
+        "mayor:10008",
+        "mayor:10009",
+        "mayor:10010",
         "mayor:10013",
         "mayor:10014",
+        "mayor:10015",
         "mayor:10016",
         "mayor:10017",
         "mayor:10018",
@@ -110784,7 +110859,7 @@
         "mayor:67000",
         "mayor:68000"
       ],
-      "limitations": "公开转录的中选会计票资料；选举人数与11月24日公告逐县核对，有效票与战情室完整开票归档逐县核对；投票人数和无效票仍待中选会原始统计表独立确认。不得用于替换已经核实的官方统计。台中市未在所取网页片段中直接显示该县市投开票所回报数，因此仅凭选举人数、有效票双重一致及战情室完整回报核验。"
+      "limitations": "公开转录的中选会计票资料；选举人数与11月24日公告逐县核对，有效票与战情室完整开票归档逐县核对；投票人数和无效票仍待中选会原始统计表独立确认。不得用于替换已经核实的官方统计。台中市未在所取网页片段中直接显示该县市投开票所回报数，因此仅凭选举人数、有效票双重一致及战情室完整回报核验。 本輪新增 Taiwan Votes 五縣之投票數，無效票由已核對有效票相減；未直接取得原始投票統計表。"
     }
   }
 }
