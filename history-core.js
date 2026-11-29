@@ -215,6 +215,20 @@
   // indigenous electorates. They are counts of registration/ballot records,
   // not distinct people; grouped charts retain the separate electorate totals.
   const combined=aggregateBallots(result.summaries);
+  // Use the official county roll only for a full county or all-area township selection.
+  // Missing local roll counts must never be assigned to individual townships.
+  const snapshot=result.index?.snapshot;
+  if(combined.registeredVoters===null&&snapshot?.year===2026&&result.selection?.office==='township'&&!result.selection.contestId&&Array.isArray(snapshot.countyElectorateProfiles)&&result.summaries.length){
+   const selected=new Set(result.summaries.map(s=>s.contest.contest_id));
+   const all=snapshot.contests.filter(c=>c.election_id==='2026-township'&&(!result.selection.countyId||c.county_id===result.selection.countyId));
+   const profiles=snapshot.countyElectorateProfiles.filter(p=>p.office==='township'&&(!result.selection.countyId||p.county_id===result.selection.countyId));
+   const ids=new Set(all.map(c=>c.county_id));
+   if(selected.size===all.length&&all.every(c=>selected.has(c.contest_id))&&profiles.length===ids.size&&profiles.every(p=>ids.has(p.county_id)&&Number.isSafeInteger(p.registered_voters)&&p.registered_voters>=0&&p.contest_count===all.filter(c=>c.county_id===p.county_id).length)){
+    combined.registeredVoters=profiles.reduce((sum,p)=>sum+p.registered_voters,0);
+    combined.turnout=combined.ballotsCast!==null&&combined.registeredVoters?combined.ballotsCast/combined.registeredVoters*100:null;
+    if(turnoutGroups.length===1){turnoutGroups[0].registeredVoters=combined.registeredVoters;turnoutGroups[0].turnout=combined.turnout;}
+   }
+  }
   const elected=result.candidacies.filter(item=>item.elected_official===true);
   const gender={};
   for(const item of result.candidacies)gender[item.gender||'未提供']=(gender[item.gender||'未提供']||0)+1;
@@ -295,6 +309,17 @@
    for(const value of [c.registered_voters,c.ballots_cast,c.invalid_votes])if(value!=null&&(!Number.isSafeInteger(value)||value<0))fail('投票统计无效');
    if(c.ballots_cast!=null&&(c.ballots_cast<total||c.registered_voters!=null&&c.ballots_cast>c.registered_voters||c.invalid_votes!=null&&c.ballots_cast!==total+c.invalid_votes))fail('投票统计未对账');
    if(c.registered_voters!=null&&total>c.registered_voters)fail('有效票超过选举人数');
+  }
+  if(shard.countyElectorateProfiles!==undefined){
+   if(!Array.isArray(shard.countyElectorateProfiles))fail('县市选举人数格式错误');
+   const seen=new Set();
+   for(const p of shard.countyElectorateProfiles){
+    const cs=shard.contests.filter(c=>c.election_id==='2026-township'&&c.county_id===p.county_id);
+    const known=cs.filter(c=>Number.isInteger(c.registered_voters)),sum=known.reduce((a,c)=>a+c.registered_voters,0);
+    if(p.office!=='township'||seen.has(p.county_id)||!cs.length||p.county!==cs[0].county_name||p.contest_count!==cs.length||![p.registered_voters,p.male,p.female].every(v=>Number.isSafeInteger(v)&&v>=0)||p.male+p.female!==p.registered_voters||sum>p.registered_voters||known.length===cs.length&&sum!==p.registered_voters)fail('县市选举人数未对账');
+    seen.add(p.county_id);
+   }
+   if(seen.size!==new Set(shard.contests.filter(c=>c.election_id==='2026-township').map(c=>c.county_id)).size)fail('县市选举人数覆盖不全');
   }
   const primary=new Set(),towns=new Map();
   for(const row of shard.rows){
