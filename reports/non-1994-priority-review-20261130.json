@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-30",
+  "baseRevision": "71f022e2ffbb73d9db09123b8981aa87e991c2c0",
+  "auditRevision": "dc11742e09c14ee5bdc9cae767553450563eb10a",
+  "scope": "Non-1994 only. Evidence and constraints, not newly verified election figures.",
+  "remainingIssueCount": 26,
+  "kaohsiung": [
+    {
+      "district": "高雄市第一选区",
+      "officialProfile": [
+        474898,
+        356560,
+        350102,
+        6458
+      ],
+      "verifiedTownValidSum": 350102,
+      "verifiedTownRegisteredSum": 474898,
+      "towns": [
+        {
+          "name": "盐埕区",
+          "registered": 24163,
+          "valid": 17443,
+          "candidateSum": 17443,
+          "invalidVoteBounds": [
+            0,
+            6458
+          ]
+        },
+        {
+          "name": "鼓山区",
+          "registered": 73840,
+          "valid": 53427,
+          "candidateSum": 53427,
+          "invalidVoteBounds": [
+            0,
+            6458
+          ]
+        },
+        {
+          "name": "左营区",
+          "registered": 75847,
+          "valid": 57506,
+          "candidateSum": 57506,
+          "invalidVoteBounds": [
+            0,
+            6458
+          ]
+        },
+        {
+          "name": "楠梓区",
+          "registered": 77272,
+          "valid": 60197,
+          "candidateSum": 60197,
+          "invalidVoteBounds": [
+            0,
+            6458
+          ]
+        },
+        {
+          "name": "三民区",
+          "registered": 201364,
+          "valid": 145268,
+          "candidateSum": 145268,
+          "invalidVoteBounds": [
+            0,
+            6458
+          ]
+        },
+        {
+          "name": "旗津区",
+          "registered": 22412,
+          "valid": 16261,
+          "candidateSum": 16261,
+          "invalidVoteBounds": [
+            0,
+            6151
+          ]
+        }
+      ],
+      "constraint": "sum(town invalid votes) = district invalid votes; insufficient to determine each town uniquely"
+    },
+    {
+      "district": "高雄市第二选区",
+      "officialProfile": [
+        414895,
+        312117,
+        306175,
+        5942
+      ],
+      "verifiedTownValidSum": 306175,
+      "verifiedTownRegisteredSum": 414895,
+      "towns": [
+        {
+          "name": "新兴区",
+          "registered": 45915,
+          "valid": 33018,
+          "candidateSum": 33018,
+          "invalidVoteBounds": [
+            0,
+            5942
+          ]
+        },
+        {
+          "name": "前金区",
+          "registered": 26131,
+          "valid": 18644,
+          "candidateSum": 18644,
+          "invalidVoteBounds": [
+            0,
+            5942
+          ]
+        },
+        {
+          "name": "苓雅区",
+          "registered": 139588,
+          "valid": 101817,
+          "candidateSum": 101817,
+          "invalidVoteBounds": [
+            0,
+            5942
+          ]
+        },
+        {
+          "name": "前镇区",
+          "registered": 128591,
+          "valid": 95389,
+          "candidateSum": 95389,
+          "invalidVoteBounds": [
+            0,
+            5942
+          ]
+        },
+        {
+          "name": "小港区",
+          "registered": 74670,
+          "valid": 57307,
+          "candidateSum": 57307,
+          "invalidVoteBounds": [
+            0,
+            5942
+          ]
+        }
+      ],
+      "constraint": "sum(town invalid votes) = district invalid votes; insufficient to determine each town uniquely"
+    }
+  ],
+  "matsu": {
+    "source": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=39",
+    "officialSource": "https://web.cec.gov.tw/api/file/e281396e-7e1c-401d-b841-282a2c780a68.pdf",
+    "conditionalAssumption": "Existing archive infers both mountain ballots were cast in Nangan; conditional on that inference and total three mountain registered voters, four distinct assignments remain. None selected.",
+    "possibleAssignments": [
+      {
+        "mountainRegistered": {
+          "南竿乡": 3,
+          "北竿乡": 0,
+          "莒光乡": 0,
+          "东引乡": 0
+        },
+        "regionalRegistered": {
+          "南竿乡": 2215,
+          "北竿乡": 743,
+          "莒光乡": 327,
+          "东引乡": 454
+        }
+      },
+      {
+        "mountainRegistered": {
+          "南竿乡": 2,
+          "北竿乡": 1,
+          "莒光乡": 0,
+          "东引乡": 0
+        },
+        "regionalRegistered": {
+          "南竿乡": 2216,
+          "北竿乡": 742,
+          "莒光乡": 327,
+          "东引乡": 454
+        }
+      },
+      {
+        "mountainRegistered": {
+          "南竿乡": 2,
+          "北竿乡": 0,
+          "莒光乡": 1,
+          "东引乡": 0
+        },
+        "regionalRegistered": {
+          "南竿乡": 2216,
+          "北竿乡": 743,
+          "莒光乡": 326,
+          "东引乡": 454
+        }
+      },
+      {
+        "mountainRegistered": {
+          "南竿乡": 2,
+          "北竿乡": 0,
+          "莒光乡": 0,
+          "东引乡": 1
+        },
+        "regionalRegistered": {
+          "南竿乡": 2216,
+          "北竿乡": 743,
+          "莒光乡": 327,
+          "东引乡": 453
+        }
+      }
+    ]
+  },
+  "residuals": {
+    "mountain": [
+      27,
+      15,
+      0,
+      15
+    ],
+    "plains": [
+      7,
+      33,
+      0,
+      33
+    ]
+  },
+  "sourceLeads": [
+    {
+      "scope": "1992 precinct and township returns",
+      "url": "https://tpgis2.nccu.edu.tw/",
+      "status": "public interface could not be retrieved; research reports document historical transcription but original tables not obtained"
+    },
+    {
+      "scope": "1992 Taipei election commission archive",
+      "url": "https://web.cec.gov.tw/tpcec/article/16256",
+      "status": "official results archive; no new target township values verified"
+    },
+    {
+      "scope": "1992–2008 township invalid ballots",
+      "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/廢票為何發生？兼論臺灣選舉無效票之空間效應，1992-2008.pdf",
+      "status": "research article confirms town-level analysis; underlying dataset not obtained"
+    },
+    {
+      "scope": "1998 Pingtung mountain council quota",
+      "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+      "status": "official precinct returns; reserved-seat announcement not verified"
+    },
+    {
+      "scope": "1996 and 2000 Tainan historical boundary",
+      "status": "retain combined display and separate original votes until pre-2004 polygon is verified"
+    }
+  ],
+  "newVerifiedNumericFields": 0,
+  "issuesClosed": 0,
+  "notes": "Do not allocate invalid ballots proportionally, choose among registration scenarios, infer the women quota from winners, or invent historical polygons."
+}
