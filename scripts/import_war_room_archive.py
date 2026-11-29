@@ -163,6 +163,7 @@ def main():
     report["additional_official_district_electorates"]=apply_district_electorates(snapshot,turnout,registered,ds,cec)
     # Include the final Kaohsiung release and Miaoli prepared tables.
     report["derived_district_electorates"]=snapshot["provenance"].get("derivedDistrictElectorates",[])
+    # Taoyuan official notice includes both council and mayor-town electorates.
     report["additional_mayor_town_electorates"]=apply_mayor_town_electorates(snapshot,town_by,registered_by_id,registered)
     report["mayor_town_registered_coverage"]=sum(p.get("registered_voters") is not None for p in snapshot["townProfiles"])
     report["turnout_coverage"]={k:sum(d.get(k) is not None for d in snapshot["contests"]) for k in ("registered_voters","ballots_cast","valid_votes","invalid_votes")}

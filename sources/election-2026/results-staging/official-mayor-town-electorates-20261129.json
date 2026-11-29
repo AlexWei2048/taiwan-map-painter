@@ -3,7 +3,7 @@
   "year": 2026,
   "office": "mayor",
   "retrieved_on": "2026-11-29",
-  "limitations": "官方PDF分乡镇选举人数（不等同于乡镇市长选举人数）；原图截图接口缓存错误，文本提取数值与县市总数及男女合计交叉核对。只补选举人数和已核对有效票，不推算投票人数或无效票。",
+  "limitations": "官方PDF分乡镇选举人数（不等同于乡镇市长选举人数）；原图截图接口缓存错误，文本提取数值与县市总数及男女合计交叉核对。只补选举人数和已核对有效票，不推算投票人数或无效票。 桃园市桃选二字第1150001830号公告，11月20日发文；各区及各选区人数与男女合计核对一致，原图截图缓存失败。",
   "groups": [
     {
       "county": "屏东县",
@@ -237,6 +237,94 @@
           "registered_voters": 67270,
           "male": 33746,
           "female": 33524
+        }
+      ]
+    },
+    {
+      "county": "桃园市",
+      "code": "68000",
+      "source_url": "https://web.cec.gov.tw/api/file/2004444e-fdaa-4a67-8b39-2d0ae9025058.pdf",
+      "source_date": "2026-11-20",
+      "source_date_type": "official_notice_date",
+      "total": 1943537,
+      "records": [
+        {
+          "town_code": "68000010",
+          "registered_voters": 391613,
+          "male": 184533,
+          "female": 207080
+        },
+        {
+          "town_code": "68000020",
+          "registered_voters": 360866,
+          "male": 173057,
+          "female": 187809
+        },
+        {
+          "town_code": "68000030",
+          "registered_voters": 78463,
+          "male": 39450,
+          "female": 39013
+        },
+        {
+          "town_code": "68000040",
+          "registered_voters": 150923,
+          "male": 74413,
+          "female": 76510
+        },
+        {
+          "town_code": "68000050",
+          "registered_voters": 139049,
+          "male": 67422,
+          "female": 71627
+        },
+        {
+          "town_code": "68000060",
+          "registered_voters": 75410,
+          "male": 37752,
+          "female": 37658
+        },
+        {
+          "town_code": "68000070",
+          "registered_voters": 158867,
+          "male": 76955,
+          "female": 81912
+        },
+        {
+          "town_code": "68000080",
+          "registered_voters": 178014,
+          "male": 86655,
+          "female": 91359
+        },
+        {
+          "town_code": "68000090",
+          "registered_voters": 105780,
+          "male": 51921,
+          "female": 53859
+        },
+        {
+          "town_code": "68000100",
+          "registered_voters": 186498,
+          "male": 90766,
+          "female": 95732
+        },
+        {
+          "town_code": "68000110",
+          "registered_voters": 42483,
+          "male": 22405,
+          "female": 20078
+        },
+        {
+          "town_code": "68000120",
+          "registered_voters": 65011,
+          "male": 33291,
+          "female": 31720
+        },
+        {
+          "town_code": "68000130",
+          "registered_voters": 10560,
+          "male": 5450,
+          "female": 5110
         }
       ]
     }
