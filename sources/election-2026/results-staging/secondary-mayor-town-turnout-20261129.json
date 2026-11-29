@@ -4,7 +4,7 @@
   "office": "mayor",
   "retrieved_on": "2026-11-29",
   "status": "secondary_reconciled_pending_official_table",
-  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。 新竹市三区与官方分区选举人数逐区核对，全市统计及三名候选人票数与归档合计一致；逐区票数由导入程序独立核对。",
+  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。 新竹市三区与官方分区选举人数逐区核对，全市统计及三名候选人票数与归档合计一致；逐区票数由导入程序独立核对。 台中市29区投票统计取维基百科分区表；外埔区江启臣票数经《城市学》及走趣玩核对更正为9402（原表9042），全市候选人票数以中央社与CEC归档一致的741231、776310、14113为准。原始官方分区投票统计表仍待取得。",
   "groups": [
     {
       "county": "澎湖县",
@@ -419,6 +419,379 @@
           ]
         }
       ]
+    },
+    {
+      "county": "台中市",
+      "district_id": "mayor:66000",
+      "source_url": "https://zh.wikipedia.org/wiki/2026年臺中市市長選舉",
+      "candidate_groups": [
+        [
+          "mayor:66000:001"
+        ],
+        [
+          "mayor:66000:002"
+        ],
+        [
+          "mayor:66000:003"
+        ]
+      ],
+      "rows": [
+        {
+          "town": "中区",
+          "registered_voters": 14042,
+          "ballots_cast": 8302,
+          "valid_votes": 8199,
+          "invalid_votes": 103,
+          "group_votes": [
+            3750,
+            4395,
+            54
+          ]
+        },
+        {
+          "town": "东区",
+          "registered_voters": 66110,
+          "ballots_cast": 43677,
+          "valid_votes": 43301,
+          "invalid_votes": 376,
+          "group_votes": [
+            19806,
+            23167,
+            328
+          ]
+        },
+        {
+          "town": "南区",
+          "registered_voters": 108815,
+          "ballots_cast": 70497,
+          "valid_votes": 69997,
+          "invalid_votes": 500,
+          "group_votes": [
+            33038,
+            36454,
+            505
+          ]
+        },
+        {
+          "town": "西区",
+          "registered_voters": 92675,
+          "ballots_cast": 59592,
+          "valid_votes": 59168,
+          "invalid_votes": 424,
+          "group_votes": [
+            27623,
+            31178,
+            367
+          ]
+        },
+        {
+          "town": "北区",
+          "registered_voters": 122500,
+          "ballots_cast": 76511,
+          "valid_votes": 75915,
+          "invalid_votes": 596,
+          "group_votes": [
+            37925,
+            37488,
+            502
+          ]
+        },
+        {
+          "town": "西屯区",
+          "registered_voters": 194810,
+          "ballots_cast": 122552,
+          "valid_votes": 121565,
+          "invalid_votes": 987,
+          "group_votes": [
+            60793,
+            59906,
+            866
+          ]
+        },
+        {
+          "town": "南屯区",
+          "registered_voters": 150090,
+          "ballots_cast": 97803,
+          "valid_votes": 97058,
+          "invalid_votes": 745,
+          "group_votes": [
+            46280,
+            50102,
+            676
+          ]
+        },
+        {
+          "town": "北屯区",
+          "registered_voters": 260921,
+          "ballots_cast": 167390,
+          "valid_votes": 166156,
+          "invalid_votes": 1234,
+          "group_votes": [
+            83280,
+            81761,
+            1115
+          ]
+        },
+        {
+          "town": "丰原区",
+          "registered_voters": 132835,
+          "ballots_cast": 90079,
+          "valid_votes": 89281,
+          "invalid_votes": 798,
+          "group_votes": [
+            44142,
+            44399,
+            740
+          ]
+        },
+        {
+          "town": "东势区",
+          "registered_voters": 40372,
+          "ballots_cast": 26916,
+          "valid_votes": 26618,
+          "invalid_votes": 298,
+          "group_votes": [
+            16320,
+            10046,
+            252
+          ]
+        },
+        {
+          "town": "大甲区",
+          "registered_voters": 59566,
+          "ballots_cast": 39729,
+          "valid_votes": 39240,
+          "invalid_votes": 489,
+          "group_votes": [
+            19127,
+            19664,
+            449
+          ]
+        },
+        {
+          "town": "清水区",
+          "registered_voters": 75578,
+          "ballots_cast": 49884,
+          "valid_votes": 49196,
+          "invalid_votes": 688,
+          "group_votes": [
+            22900,
+            25521,
+            775
+          ]
+        },
+        {
+          "town": "沙鹿区",
+          "registered_voters": 81274,
+          "ballots_cast": 53029,
+          "valid_votes": 52399,
+          "invalid_votes": 630,
+          "group_votes": [
+            26014,
+            25504,
+            881
+          ]
+        },
+        {
+          "town": "梧栖区",
+          "registered_voters": 55614,
+          "ballots_cast": 34731,
+          "valid_votes": 34296,
+          "invalid_votes": 435,
+          "group_votes": [
+            16047,
+            17709,
+            540
+          ]
+        },
+        {
+          "town": "后里区",
+          "registered_voters": 43872,
+          "ballots_cast": 29702,
+          "valid_votes": 29306,
+          "invalid_votes": 396,
+          "group_votes": [
+            15247,
+            13683,
+            376
+          ]
+        },
+        {
+          "town": "神冈区",
+          "registered_voters": 53191,
+          "ballots_cast": 35685,
+          "valid_votes": 35298,
+          "invalid_votes": 387,
+          "group_votes": [
+            16413,
+            18509,
+            376
+          ]
+        },
+        {
+          "town": "潭子区",
+          "registered_voters": 91460,
+          "ballots_cast": 59378,
+          "valid_votes": 58872,
+          "invalid_votes": 506,
+          "group_votes": [
+            28538,
+            29804,
+            530
+          ]
+        },
+        {
+          "town": "大雅区",
+          "registered_voters": 77123,
+          "ballots_cast": 49765,
+          "valid_votes": 49287,
+          "invalid_votes": 478,
+          "group_votes": [
+            24637,
+            24138,
+            512
+          ]
+        },
+        {
+          "town": "新社区",
+          "registered_voters": 19669,
+          "ballots_cast": 13572,
+          "valid_votes": 13368,
+          "invalid_votes": 204,
+          "group_votes": [
+            7661,
+            5553,
+            154
+          ]
+        },
+        {
+          "town": "石冈区",
+          "registered_voters": 11869,
+          "ballots_cast": 8112,
+          "valid_votes": 8041,
+          "invalid_votes": 71,
+          "group_votes": [
+            4730,
+            3234,
+            77
+          ]
+        },
+        {
+          "town": "外埔区",
+          "registered_voters": 26285,
+          "ballots_cast": 17659,
+          "valid_votes": 17460,
+          "invalid_votes": 199,
+          "group_votes": [
+            9402,
+            7836,
+            222
+          ]
+        },
+        {
+          "town": "大安区",
+          "registered_voters": 15219,
+          "ballots_cast": 10620,
+          "valid_votes": 10441,
+          "invalid_votes": 179,
+          "group_votes": [
+            5090,
+            5192,
+            159
+          ]
+        },
+        {
+          "town": "乌日区",
+          "registered_voters": 67745,
+          "ballots_cast": 45295,
+          "valid_votes": 44857,
+          "invalid_votes": 438,
+          "group_votes": [
+            21026,
+            23235,
+            596
+          ]
+        },
+        {
+          "town": "大肚区",
+          "registered_voters": 46449,
+          "ballots_cast": 30419,
+          "valid_votes": 30035,
+          "invalid_votes": 384,
+          "group_votes": [
+            15241,
+            14334,
+            460
+          ]
+        },
+        {
+          "town": "龙井区",
+          "registered_voters": 65829,
+          "ballots_cast": 41586,
+          "valid_votes": 41093,
+          "invalid_votes": 493,
+          "group_votes": [
+            20413,
+            20041,
+            639
+          ]
+        },
+        {
+          "town": "雾峰区",
+          "registered_voters": 53164,
+          "ballots_cast": 36379,
+          "valid_votes": 36014,
+          "invalid_votes": 365,
+          "group_votes": [
+            16721,
+            18993,
+            300
+          ]
+        },
+        {
+          "town": "太平区",
+          "registered_voters": 167294,
+          "ballots_cast": 106387,
+          "valid_votes": 105462,
+          "invalid_votes": 925,
+          "group_votes": [
+            47459,
+            57216,
+            787
+          ]
+        },
+        {
+          "town": "大里区",
+          "registered_voters": 173157,
+          "ballots_cast": 114227,
+          "valid_votes": 113369,
+          "invalid_votes": 858,
+          "group_votes": [
+            47088,
+            65485,
+            796
+          ]
+        },
+        {
+          "town": "和平区",
+          "registered_voters": 8974,
+          "ballots_cast": 6467,
+          "valid_votes": 6362,
+          "invalid_votes": 105,
+          "group_votes": [
+            4520,
+            1763,
+            79
+          ]
+        }
+      ],
+      "corroboration_urls": [
+        "https://goutplay.com/2026/11/29/2026-taichung-mayor-election-results-29-districts/",
+        "https://city.gvm.com.tw/article/134947",
+        "https://www.cna.com.tw/news/aipl/202611290013.aspx",
+        "https://www.opendata.vip/tool/election2026/投票率/臺中市"
+      ],
+      "source_correction": "外埔區江啟臣原表9,042誤植；兩個獨立來源均列9,402；更正後逐區三人票數與有效票、全市各候選人及投票統計完全對帳；導入另以官方開票快照逐區核對。"
     }
   ]
 }
