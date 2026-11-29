@@ -1,18 +1,18 @@
 # 数据完整性审计
 
-数据基准：`be3ac0dea00c5bdf1d828fb469fb4659be7c9873`。行数为任务记录数，非缺失候选人总数。
+数据基准：`ae71315096f065b63eccac80c2fe0e91e1e0fec5`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1546
+- missing: 1442
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 851
-- gender: 653
+- gender: 549
 - ballots_cast: 100
 - invalid_votes: 100
 - registered_voters: 87

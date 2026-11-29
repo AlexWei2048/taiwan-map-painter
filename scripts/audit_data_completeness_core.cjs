@@ -64,7 +64,7 @@ function scan(s,year,kind,source,ctx={}){
    for(const [name,n] of overseas){
     overseasTotal++;
     const base={office:"legislative",electorate:"overseas_nominee",level:"nominee",district:q.party,id:[year,q.party,"overseas",name].join(":"),name};
-    if(["男","女"].includes(n?.gender))overseasKnown++;else add(base,"missing","gender","侨选提名名单尚无逐人性别记录，不从姓名推断");
+    if(["男","女"].includes(q.overseasGender?.[name]||n?.gender))overseasKnown++;else add(base,"missing","gender","侨选提名名单尚无逐人性别记录，不从姓名推断");
    }
   }
   coverage.push({year,office:"legislative",electorate:"party_list_nominee",candidateRecords:total,knownGender:known,withdrawn,source:"history-legislative-party.js"});
