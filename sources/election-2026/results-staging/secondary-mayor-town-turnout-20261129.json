@@ -4,7 +4,7 @@
   "office": "mayor",
   "retrieved_on": "2026-11-29",
   "status": "secondary_reconciled_pending_official_table",
-  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。 新竹市三区与官方分区选举人数逐区核对，全市统计及三名候选人票数与归档合计一致；逐区票数由导入程序独立核对。 台中市29区投票统计取维基百科分区表；外埔区江启臣票数经《城市学》及走趣玩核对更正为9402（原表9042），全市候选人票数以中央社与CEC归档一致的741231、776310、14113为准。原始官方分区投票统计表仍待取得。",
+  "limitations": "维基百科分区统计表的候选人分组票数与战情室最终明细逐乡核对，四项统计全县合计亦一致。未独立取得原始官方分区投票统计表，保留二手来源标记。基隆仁爱区的两名候选人票数与归档对应相反，本轮未导入该市。 台北12区先与已收录官方选举人数逐区核对，并以中央社及联合报11月28日所载市选委会全市投票统计交叉核对；导入仍须通过逐区候选人票数验证。 新竹市三区与官方分区选举人数逐区核对，全市统计及三名候选人票数与归档合计一致；逐区票数由导入程序独立核对。 台中市29区投票统计取维基百科分区表；外埔区江启臣票数经《城市学》及走趣玩核对更正为9402（原表9042），全市候选人票数以中央社与CEC归档一致的741231、776310、14113为准。原始官方分区投票统计表仍待取得。 基隆市7区：仁爱区候选人归属按既有官方快照纠正，逐区21项候选人票数和全市四项统计对账一致。",
   "groups": [
     {
       "county": "澎湖县",
@@ -792,6 +792,113 @@
         "https://www.opendata.vip/tool/election2026/投票率/臺中市"
       ],
       "source_correction": "外埔區江啟臣原表9,042誤植；兩個獨立來源均列9,402；更正後逐區三人票數與有效票、全市各候選人及投票統計完全對帳；導入另以官方開票快照逐區核對。"
+    },
+    {
+      "county": "基隆市",
+      "district_id": "mayor:10017",
+      "source_url": "https://zh.wikipedia.org/wiki/2026年基隆市市長選舉",
+      "candidate_groups": [
+        [
+          "mayor:10017:001"
+        ],
+        [
+          "mayor:10017:002"
+        ],
+        [
+          "mayor:10017:003"
+        ]
+      ],
+      "rows": [
+        {
+          "town": "中正区",
+          "registered_voters": 45492,
+          "ballots_cast": 27743,
+          "valid_votes": 27439,
+          "invalid_votes": 304,
+          "group_votes": [
+            14265,
+            12811,
+            363
+          ]
+        },
+        {
+          "town": "七堵区",
+          "registered_voters": 44921,
+          "ballots_cast": 28195,
+          "valid_votes": 27896,
+          "invalid_votes": 299,
+          "group_votes": [
+            13923,
+            13666,
+            307
+          ]
+        },
+        {
+          "town": "暖暖区",
+          "registered_voters": 33075,
+          "ballots_cast": 20823,
+          "valid_votes": 20592,
+          "invalid_votes": 231,
+          "group_votes": [
+            10604,
+            9740,
+            248
+          ]
+        },
+        {
+          "town": "仁爱区",
+          "registered_voters": 32887,
+          "ballots_cast": 21222,
+          "valid_votes": 20994,
+          "invalid_votes": 228,
+          "group_votes": [
+            10053,
+            10726,
+            215
+          ]
+        },
+        {
+          "town": "中山区",
+          "registered_voters": 40362,
+          "ballots_cast": 25714,
+          "valid_votes": 25405,
+          "invalid_votes": 309,
+          "group_votes": [
+            12983,
+            12122,
+            300
+          ]
+        },
+        {
+          "town": "安乐区",
+          "registered_voters": 68473,
+          "ballots_cast": 43676,
+          "valid_votes": 43226,
+          "invalid_votes": 450,
+          "group_votes": [
+            22347,
+            20443,
+            436
+          ]
+        },
+        {
+          "town": "信义区",
+          "registered_voters": 45741,
+          "ballots_cast": 29696,
+          "valid_votes": 29353,
+          "invalid_votes": 343,
+          "group_votes": [
+            15740,
+            13282,
+            331
+          ]
+        }
+      ],
+      "corroboration_urls": [
+        "https://election2026.rti.org.tw/results.html?region=north",
+        "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000400000000.html"
+      ],
+      "source_correction": "仁愛區二手表兩名候選人票數對調；依既存官方開票明細CSV逐ID核實，謝國樑10053、童子瑋10726。其餘六區及全市各候選人票數均吻合；投票統計仍標為二手資料待官方原表。"
     }
   ]
 }
