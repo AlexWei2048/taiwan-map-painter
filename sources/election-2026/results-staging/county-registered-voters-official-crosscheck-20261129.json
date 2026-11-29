@@ -72,8 +72,14 @@
       "knownContestCount": 13,
       "knownContestSum": 3427830,
       "remainingOrDifference": -46634,
-      "status": "conflict",
-      "missingContestIds": []
+      "status": "retain_existing_local_primary_source",
+      "missingContestIds": [],
+      "preferredRegisteredVoters": 3427830,
+      "resolution": "Local post-election Table 8-2 and local pre-election release independently agree with current district sum; central aggregate discrepancy retained.",
+      "sourceUrls": [
+        "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+        "https://web.cec.gov.tw/tpcec/article/66254"
+      ]
     },
     {
       "county": "新北市",
@@ -393,8 +399,14 @@
       "knownContestCount": 8,
       "knownContestSum": 551377,
       "remainingOrDifference": -120,
-      "status": "conflict",
-      "missingContestIds": []
+      "status": "retain_existing_alternative_official_source",
+      "missingContestIds": [],
+      "preferredRegisteredVoters": 551377,
+      "resolution": "Alternative central gender table and local commission figure reported by UDN agree with district sum; earlier central aggregate discrepancy retained.",
+      "sourceUrls": [
+        "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+        "https://udn.com/news/story/125076/9906260"
+      ]
     },
     {
       "county": "云林县",
@@ -779,6 +791,26 @@
   "notes": [
     "County-level denominators are not district-level evidence. Do not allocate residuals among missing districts or overwrite conflicts without district-level primary source.",
     "Zero denotes no applicable election in that county, not missing data.",
-    "The live result snapshot is unchanged by this staging audit."
+    "The live result snapshot is unchanged by this staging audit.",
+    "Two published central tables disagree for Yunlin. New Taipei local post-election table is preferred to central aggregate; do not treat the central aggregate as a correction."
+  ],
+  "additionalSources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "kind": "official_alternative_county_gender_table",
+      "publishedCouncilTotal": 19486352
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "kind": "official_post_election_new_taipei_council_table_8_2"
+    },
+    {
+      "url": "https://web.cec.gov.tw/tpcec/article/66254",
+      "kind": "official_new_taipei_pre_election_release"
+    },
+    {
+      "url": "https://udn.com/news/story/125076/9906260",
+      "kind": "yunlin_local_commission_reported_total"
+    }
   ]
 }
