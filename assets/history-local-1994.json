@@ -26218,9 +26218,9 @@
       "election_date": "1994-01-29",
       "supplement_type": "historical_term_roster_winners_only",
       "source_url": "https://www.taichung.gov.tw/media/268294/472514495371.pdf",
-      "source_locator": "《外埔鄉誌》政事篇表6-7，第11、12屆姚應龍，第12屆明載83年1月29日當選；表引用臺中縣選委會原始結果清冊。文字表核對，截圖未取得；未列票數。",
+      "source_locator": "《外埔鄉誌》政事篇表6-7，第11、12屆姚應龍，第12屆明載83年1月29日當選；表引用臺中縣選委會原始結果清冊。文字表核對，截圖未取得；未列票數。；另印刷頁391第十二屆段落明載兩名候選人及勝負。",
       "evidence_tier": "official_local_gazetteer_explicit_election",
-      "validation_note": "非當屆完整開票表；現任按相鄰任期推定，未核逐日任免；票數、號次、當屆推薦政黨留空。",
+      "validation_note": "非當屆完整開票表；現任按相鄰任期推定，未核逐日任免；票數、號次、當屆推薦政黨留空。 候選人名單與勝負已補全；原文票數算術互相矛盾，暫不刊登票數。",
       "winners": [
         {
           "town": "外埔鄉",
@@ -26240,7 +26240,22 @@
           "gender_snapshot_blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
           "gender_snapshot_candidate_id": "1998-council:台中县:regional:第4选举区:11"
         }
-      ]
+      ],
+      "other_candidates": [
+        {
+          "town": "外埔鄉",
+          "name": "劉陳吻",
+          "votes": null,
+          "ballot_number": null,
+          "elected": false,
+          "party_recommendation": null,
+          "gender": null,
+          "source_url": "https://www.taichung.gov.tw/media/268294/472514495371.pdf"
+        }
+      ],
+      "candidate_roster_complete": true,
+      "individual_votes_complete": false,
+      "numeric_conflict_review": "reports/1994-waipu-source-reconciliation-20261130.json"
     },
     {
       "county": "臺中縣",
