@@ -5437,14 +5437,16 @@
           "name": "沈明德",
           "gender": null,
           "incumbent_at_election": true,
-          "incumbent_method": "historical_successive_term_roster_inference",
+          "incumbent_method": "academic_term_table_crosscheck",
           "previous_term_holder": "沈明德",
           "votes": null,
           "ballot_number": null,
           "party_recommendation": null,
           "source_url": "https://zh.wikipedia.org/wiki/仁愛鄉",
           "corroboration_url": "https://n.yam.com/Article/20120418391857",
-          "evidence_notes": "仁爱乡历任首长表第11、12届同为沈明德；2012新闻明确称第12届乡长沈明德"
+          "evidence_notes": "仁爱乡历任首长表第11、12届同为沈明德；2012新闻明确称第12届乡长沈明德",
+          "incumbent_source_url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/116001/1/900401.pdf",
+          "incumbent_source_locator": "政治大學學位論文表4-2-1，印刷頁152，第11、12屆分別1990-03-01及1994-03-01就職，參考仁愛鄉志；文字可讀，影像未取得。"
         }
       ]
     },
@@ -6536,7 +6538,7 @@
       "supplement_type": "historical_term_roster_winners_only",
       "source_url": "https://zh.wikipedia.org/wiki/古坑鄉",
       "source_locator": "第11屆黃燦昭、第12屆連任。",
-      "evidence_tier": "secondary_term_roster_only",
+      "evidence_tier": "historical_term_roster_and_academic_corroboration",
       "validation_note": "非當屆原始開票表；當選人按任期名錄推定，未核逐日任免；無明確證據之欄位保持空值。",
       "winners": [
         {
@@ -6549,7 +6551,9 @@
           "votes": null,
           "ballot_number": null,
           "party_recommendation": null,
-          "source_url": "https://zh.wikipedia.org/wiki/古坑鄉"
+          "source_url": "https://zh.wikipedia.org/wiki/古坑鄉",
+          "incumbent_source_url": "https://nhuir.nhu.edu.tw/retrieve/21767/099NHU05076008-001.pdf",
+          "incumbent_source_locator": "南華大學學位論文印刷頁19，列黃燦昭第11、12屆鄉長，註24注明參考地方史料及謝淑亞前鄉長資料。文字可讀，頁面影像未取得；非逐日任免或原始計票表。"
         }
       ]
     },
@@ -7938,7 +7942,11 @@
           "ballot_number": null,
           "party_recommendation": null,
           "source_url": "https://zh.wikipedia.org/wiki/竹崎鄉",
-          "corroboration_url": "https://tw.news.yahoo.com/從公所到縣政府共30多年行政歷練-人稱邱祕仔決定参選竹崎鄉長-144731140.html"
+          "corroboration_url": "https://tw.news.yahoo.com/從公所到縣政府共30多年行政歷練-人稱邱祕仔決定参選竹崎鄉長-144731140.html",
+          "officeholder_additional_source": {
+            "url": "https://www.gvm.com.tw/article/4419",
+            "locator": "1996年遠見雜誌報導，明稱竹崎鄉鄉長游吉森，為第12屆任期內同時代旁證。"
+          }
         }
       ],
       "corroboration_url": "https://tw.news.yahoo.com/從公所到縣政府共30多年行政歷練-人稱邱祕仔決定参選竹崎鄉長-144731140.html"
@@ -9944,7 +9952,12 @@
           "incumbent_at_election": true,
           "source_url": "https://www.kmdn.gov.tw/1117/1271/4189/172601/",
           "source_locator": "金門日報〈公務史金門人扎根台灣地方〉：1990年當選大甲鎮長，1994年1月競選連任敗給吳弘富。",
-          "evidence_tier": "local_newspaper_retrospective"
+          "evidence_tier": "local_newspaper_retrospective",
+          "birth_year": 1939,
+          "birth_year_source_url": "https://www.kmdn.gov.tw/1117/1271/4189/46325/",
+          "birth_year_source_locator": "金門日報2007年回顧，明載1939年出生、1990年當選大甲鎮長。",
+          "incumbent_source_url": "https://www.kmdn.gov.tw/1117/1271/1272/204998?cprint=pt",
+          "incumbent_source_locator": "金門日報訪談明載1990年3月至1994年3月任大甲鎮長，未連任。"
         }
       ],
       "status": "partial_candidate_returns"
