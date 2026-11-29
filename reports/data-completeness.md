@@ -1,19 +1,19 @@
 # 数据完整性审计
 
-数据基准：`ca5cd132c61f808f71577d8c154b573e55eb55ad`。行数为任务记录数，非缺失候选人总数。
+数据基准：`1963f64e8b7709957125b60155cc97ec4287333e`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1414
+- missing: 1409
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 850
-- ballots_cast: 348
-- invalid_votes: 348
+- ballots_cast: 343
+- invalid_votes: 343
 - council_town_returns: 139
 - gender: 135
 - registered_voters: 114
@@ -459,3 +459,8 @@
 ## 2026-11-29 东引乡长投票统计增量核对
 
 - 地方开票报道 https://matsu.idv.tw/topicdetail.php?f=1&t=347422 转录两位候选人票数443、438及无效票8；候选人票数与现存记录逐一一致。补录投票数889及无效票8，移除1条缺失任务。此为二手地方报道，尚待官方原件复核，不改变候选人票数或当选结果。2026仍为 provisional；非全量重扫。
+
+
+## 2026-11-29 五个议员选区投票统计增量核对
+
+- 桃园第12区、花莲第1至2区、台东第1区、嘉义县第2区共补5条投票数和无效票统计（10字段）。选举人数、候选人合计、有效票加无效票及公布投票率均通过校验。搜索索引转载非官方原表，且直接页面可能缺值；桃园汇总列表误复制新屋区，拒绝采用。原始快照转录及限制见 `sources/election-2026/results-staging/additional-five-council-turnout-20261129.json`。保留 provisional；非全量重扫。
