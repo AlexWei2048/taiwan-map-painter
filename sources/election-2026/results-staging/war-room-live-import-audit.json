@@ -723,9 +723,9 @@
   ],
   "turnout_coverage": {
     "registered_voters": 269,
-    "ballots_cast": 80,
+    "ballots_cast": 93,
     "valid_votes": 447,
-    "invalid_votes": 80
+    "invalid_votes": 93
   },
   "mayor_complete_turnout_count": 22,
   "war_room_server_time": "2026-11-29T11:49:55.508712+08:00",
@@ -880,5 +880,29 @@
       }
     ],
     "rejected": []
+  },
+  "additional_council_turnout_batch": {
+    "path": "sources/election-2026/results-staging/keelung-hsinchu-chiayi-council-turnout-20261129.json",
+    "added": 13,
+    "totals": {
+      "10017": {
+        "registered_voters": 310247,
+        "ballots_cast": 196838,
+        "valid_votes": 193283,
+        "invalid_votes": 3555
+      },
+      "10018": {
+        "registered_voters": 362679,
+        "ballots_cast": 226711,
+        "valid_votes": 222395,
+        "invalid_votes": 4316
+      },
+      "10020": {
+        "registered_voters": 217263,
+        "ballots_cast": 133461,
+        "valid_votes": 130776,
+        "invalid_votes": 2685
+      }
+    }
   }
 }
