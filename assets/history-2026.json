@@ -333,13 +333,22 @@
       "reserved_seats": 0,
       "electorate": "regional",
       "registered_voters": 479908,
-      "ballots_cast": null,
+      "ballots_cast": 310435,
       "valid_votes": 304057,
-      "invalid_votes": null,
+      "invalid_votes": 6378,
       "registered_voters_source": {
         "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
         "sourceDate": "2026-11-24",
         "kind": "official_pre_election_registered_voters"
+      },
+      "turnout_source": {
+        "kind": "derived_aggregate_residual_pending_direct_confirmation",
+        "url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%87%BA%E5%8D%97%E5%B8%82",
+        "rateCrosscheckUrl": "https://election2026.rti.org.tw/results.html?region=north",
+        "retrievedOn": "2026-11-29",
+        "aggregateBallotsCast": 12729590,
+        "other21BallotsCast": 12419155,
+        "pendingOfficialTable": true
       }
     },
     {
@@ -110825,7 +110834,7 @@
       }
     ],
     "recordDigest": "918141d83519fd2df9c9b8ec31f52560024cc5c35dacd3ae29dd3182c8f95a17",
-    "builtAt": "2026-11-29T00:21:55.210599+00:00",
+    "builtAt": "2026-11-29T00:22:57.082140+00:00",
     "officialWinnerMarksOnly": true,
     "forecastsUnaffected": true,
     "registeredVoterSource": {
@@ -110833,6 +110842,22 @@
       "sourceDate": "2026-11-24",
       "kind": "official_pre_election_registered_voters",
       "districtCount": 22
+    },
+    "derivedMayorTurnout": {
+      "district": "mayor:10004",
+      "ballots_cast": 310435,
+      "invalid_votes": 6378,
+      "status": "derived_residual_pending_direct_confirmation",
+      "target_district_id": "mayor:10004",
+      "aggregate_ballots_cast": 12729590,
+      "aggregate_registered_voters": 19576028,
+      "reported_stations": 18248,
+      "total_stations": 18248,
+      "source_url": "https://www.opendata.vip/tool/election2026/%E6%8A%95%E7%A5%A8%E7%8E%87/%E8%87%BA%E5%8D%97%E5%B8%82",
+      "reported_target_turnout_pct": 64.69,
+      "rate_crosscheck_url": "https://election2026.rti.org.tw/results.html?region=north",
+      "retrieved_on": "2026-11-29",
+      "note": "唯一缺项由全区完成回报后的精确投票总数扣除其余21县市精确投票数；与独立报道的两位小数投票率一致。原始新竹县投票统计表尚未获得，保留推算标记。"
     },
     "secondaryMayorTurnout": {
       "path": "sources/election-2026/results-staging/mayor-turnout-secondary-20261129.json",
