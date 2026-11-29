@@ -691,8 +691,8 @@
       "台中市|和平区"
     ]
   },
-  "mayor_town_complete_turnout_count": 172,
-  "mayor_town_registered_coverage": 275,
+  "mayor_town_complete_turnout_count": 368,
+  "mayor_town_registered_coverage": 368,
   "additional_secondary_council_turnout": [
     "council:63000:01",
     "council:63000:02",
@@ -796,5 +796,89 @@
     "path": "sources/election-2026/results-staging/kaohsiung-mayor-town-electorates-20261129.json",
     "added": 38,
     "unique_turnout": 9
+  },
+  "official_mayor_town_overview_batch": {
+    "path": "sources/election-2026/results-staging/official-mayor-town-profiles-source-20261129.json",
+    "accepted": [
+      {
+        "county": "彰化县",
+        "added": 26,
+        "filled": 26,
+        "verified": 0
+      },
+      {
+        "county": "南投县",
+        "added": 13,
+        "filled": 13,
+        "verified": 0
+      },
+      {
+        "county": "嘉义县",
+        "added": 18,
+        "filled": 18,
+        "verified": 0
+      },
+      {
+        "county": "台东县",
+        "added": 16,
+        "filled": 16,
+        "verified": 0
+      },
+      {
+        "county": "新竹县",
+        "added": 13,
+        "filled": 13,
+        "verified": 0
+      },
+      {
+        "county": "嘉义市",
+        "added": 2,
+        "filled": 2,
+        "verified": 0
+      },
+      {
+        "county": "宜兰县",
+        "added": 5,
+        "filled": 10,
+        "verified": 2
+      },
+      {
+        "county": "花莲县",
+        "added": 0,
+        "filled": 5,
+        "verified": 8
+      },
+      {
+        "county": "高雄市",
+        "added": 0,
+        "filled": 29,
+        "verified": 9
+      },
+      {
+        "county": "台南市",
+        "added": 0,
+        "filled": 28,
+        "verified": 9
+      },
+      {
+        "county": "屏东县",
+        "added": 0,
+        "filled": 15,
+        "verified": 18
+      },
+      {
+        "county": "苗栗县",
+        "added": 0,
+        "filled": 9,
+        "verified": 9
+      },
+      {
+        "county": "桃园市",
+        "added": 0,
+        "filled": 12,
+        "verified": 1
+      }
+    ],
+    "rejected": []
   }
 }
