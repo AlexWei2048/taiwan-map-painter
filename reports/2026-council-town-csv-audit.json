@@ -1,0 +1,4257 @@
+{
+  "year": 2026,
+  "source": "視覺化速查選舉資料庫（taiwanvotes.tw）",
+  "source_index": "https://taiwanvotes.tw/download/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "original_license": "https://data.gov.tw/license",
+  "source_version": "2026-07-04+sha256:84740535b1f4",
+  "method": "Aggregate village counts to town, exact candidate identity and vote-total reconciliation; only add missing complete districts; derived secondary source pending official cross-check",
+  "downloads": [
+    {
+      "county": "云林县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+      "sha256": "85562c9f23cc99ab1de2aed86e78455a6d05761f006efea2640aabc65b3bacad",
+      "rows_read": 80,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10009:08",
+          "towns": [
+            "东势乡",
+            "二仑乡",
+            "仑背乡",
+            "元长乡",
+            "北港镇",
+            "口湖乡",
+            "古坑乡",
+            "台西乡",
+            "四湖乡",
+            "土库镇",
+            "大埤乡",
+            "斗六市",
+            "斗南镇",
+            "林内乡",
+            "水林乡",
+            "莿桐乡",
+            "虎尾镇",
+            "褒忠乡",
+            "西螺镇",
+            "麦寮乡"
+          ],
+          "candidate_count": 4,
+          "added_rows": 80,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "云林县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+      "sha256": "ef2b086460597190c1e1f4ab73746c8e0a5faf495a0efaa33776e4e1e1902a62",
+      "rows_read": 60,
+      "error": null,
+      "accepted": [],
+      "rejected": [
+        {
+          "contest_id": "council:10009:07",
+          "reason": "name mismatch"
+        }
+      ]
+    },
+    {
+      "county": "云林县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+      "sha256": "76cdac34e874a9581cb9d74ade2b254728ff2bcd5cb4374ce3106dd165d8e231",
+      "rows_read": 216,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10009:01",
+          "towns": [
+            "斗六市",
+            "林内乡",
+            "莿桐乡"
+          ],
+          "candidate_count": 18,
+          "added_rows": 54,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10009:02",
+          "towns": [
+            "古坑乡",
+            "大埤乡",
+            "斗南镇"
+          ],
+          "candidate_count": 9,
+          "added_rows": 27,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10009:03",
+          "towns": [
+            "元长乡",
+            "土库镇",
+            "虎尾镇",
+            "褒忠乡"
+          ],
+          "candidate_count": 11,
+          "added_rows": 44,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10009:04",
+          "towns": [
+            "二仑乡",
+            "仑背乡",
+            "西螺镇"
+          ],
+          "candidate_count": 10,
+          "added_rows": 30,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10009:05",
+          "towns": [
+            "东势乡",
+            "台西乡",
+            "四湖乡",
+            "麦寮乡"
+          ],
+          "candidate_count": 10,
+          "added_rows": 40,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10009:06",
+          "towns": [
+            "北港镇",
+            "口湖乡",
+            "水林乡"
+          ],
+          "candidate_count": 7,
+          "added_rows": 21,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "南投县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv",
+      "sha256": "b228559dfa706ec8868dc0d9fbd44dbf145d92f0b145364b623f4fdf3e785e38",
+      "rows_read": 27,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10008:07",
+          "towns": [
+            "信义乡",
+            "南投市",
+            "名间乡",
+            "水里乡",
+            "竹山镇",
+            "集集镇",
+            "鹿谷乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 21,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10008:08",
+          "towns": [
+            "中寮乡",
+            "仁爱乡",
+            "国姓乡",
+            "埔里镇",
+            "草屯镇",
+            "鱼池乡"
+          ],
+          "candidate_count": 1,
+          "added_rows": 6,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "南投县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv",
+      "sha256": "2d814bb763a65cfeedd58c485d029ce6e81c8cc8024c0d51b939f94606053e1e",
+      "rows_read": 26,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10008:06",
+          "towns": [
+            "中寮乡",
+            "仁爱乡",
+            "信义乡",
+            "南投市",
+            "名间乡",
+            "国姓乡",
+            "埔里镇",
+            "水里乡",
+            "竹山镇",
+            "草屯镇",
+            "集集镇",
+            "鱼池乡",
+            "鹿谷乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 26,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "南投县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv",
+      "sha256": "623368b49e760391cb18e54fbc7ca641064f47523454864fa851db717d1541b1",
+      "rows_read": 132,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10008:01",
+          "towns": [
+            "南投市",
+            "名间乡"
+          ],
+          "candidate_count": 17,
+          "added_rows": 34,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10008:02",
+          "towns": [
+            "中寮乡",
+            "草屯镇"
+          ],
+          "candidate_count": 13,
+          "added_rows": 26,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10008:03",
+          "towns": [
+            "信义乡",
+            "水里乡",
+            "集集镇",
+            "鱼池乡"
+          ],
+          "candidate_count": 6,
+          "added_rows": 24,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10008:04",
+          "towns": [
+            "竹山镇",
+            "鹿谷乡"
+          ],
+          "candidate_count": 9,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10008:05",
+          "towns": [
+            "仁爱乡",
+            "国姓乡",
+            "埔里镇"
+          ],
+          "candidate_count": 10,
+          "added_rows": 30,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台东县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv",
+      "sha256": "64276df63b048203af7a5177fbca33297b328e06cacfbd2f561d4ac6ca555aae",
+      "rows_read": 41,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10014:12",
+          "towns": [
+            "东河乡",
+            "卑南乡",
+            "延平乡",
+            "成功镇",
+            "长滨乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 10,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:13",
+          "towns": [
+            "关山镇",
+            "池上乡",
+            "海端乡",
+            "鹿野乡"
+          ],
+          "candidate_count": 4,
+          "added_rows": 16,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:15",
+          "towns": [
+            "大武乡",
+            "达仁乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 4,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": [
+        {
+          "contest_id": "council:10014:14",
+          "reason": "name mismatch"
+        }
+      ]
+    },
+    {
+      "county": "台东县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv",
+      "sha256": "bc00b4dd96faa67fbc5d1f67cb02d98a4d91e800b8a02138933c16832783c514",
+      "rows_read": 36,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10014:08",
+          "towns": [
+            "兰屿乡",
+            "卑南乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 4,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:09",
+          "towns": [
+            "大武乡",
+            "太麻里乡",
+            "达仁乡",
+            "金峰乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:10",
+          "towns": [
+            "关山镇",
+            "延平乡",
+            "池上乡",
+            "海端乡",
+            "鹿野乡"
+          ],
+          "candidate_count": 1,
+          "added_rows": 5,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:11",
+          "towns": [
+            "东河乡",
+            "成功镇",
+            "绿岛乡",
+            "长滨乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台东县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv",
+      "sha256": "4eb484942c114da8b6aab87338aaa2e48a771e002a0c46d04c9855411abeae1e",
+      "rows_read": 65,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10014:01",
+          "towns": [
+            "兰屿乡",
+            "台东市"
+          ],
+          "candidate_count": 17,
+          "added_rows": 34,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:02",
+          "towns": [
+            "卑南乡",
+            "延平乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 4,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:03",
+          "towns": [
+            "东河乡",
+            "成功镇",
+            "长滨乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 9,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:04",
+          "towns": [
+            "关山镇",
+            "池上乡",
+            "海端乡",
+            "鹿野乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10014:05",
+          "towns": [
+            "大武乡",
+            "太麻里乡",
+            "达仁乡",
+            "金峰乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台中市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv",
+      "sha256": "dc70c4f3404037ccf13f92b72ce334406e9c5debde09967c94c8cbde698efa2e",
+      "rows_read": 90,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:66000:16",
+          "towns": [
+            "东势区",
+            "丰原区",
+            "后里区",
+            "和平区",
+            "外埔区",
+            "大安区",
+            "大甲区",
+            "大雅区",
+            "新社区",
+            "清水区",
+            "潭子区",
+            "石冈区",
+            "神冈区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 26,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:17",
+          "towns": [
+            "东区",
+            "中区",
+            "乌日区",
+            "北区",
+            "北屯区",
+            "南区",
+            "南屯区",
+            "大肚区",
+            "大里区",
+            "太平区",
+            "梧栖区",
+            "沙鹿区",
+            "西区",
+            "西屯区",
+            "雾峰区",
+            "龙井区"
+          ],
+          "candidate_count": 4,
+          "added_rows": 64,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台中市",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv",
+      "sha256": "8034f61c348a2caf49ea1b024ab4d234999f68d9f6f27931c738e91c13ac656a",
+      "rows_read": 58,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:66000:15",
+          "towns": [
+            "东势区",
+            "东区",
+            "中区",
+            "丰原区",
+            "乌日区",
+            "北区",
+            "北屯区",
+            "南区",
+            "南屯区",
+            "后里区",
+            "和平区",
+            "外埔区",
+            "大安区",
+            "大甲区",
+            "大肚区",
+            "大里区",
+            "大雅区",
+            "太平区",
+            "新社区",
+            "梧栖区",
+            "沙鹿区",
+            "清水区",
+            "潭子区",
+            "石冈区",
+            "神冈区",
+            "西区",
+            "西屯区",
+            "雾峰区",
+            "龙井区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 58,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台中市",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv",
+      "sha256": "1b3e9d39efc3ea6913d5c07561cde5a36ccc4ad4661583c59dfd00e48310d119",
+      "rows_read": 181,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:66000:01",
+          "towns": [
+            "外埔区",
+            "大安区",
+            "大甲区"
+          ],
+          "candidate_count": 4,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:02",
+          "towns": [
+            "梧栖区",
+            "沙鹿区",
+            "清水区"
+          ],
+          "candidate_count": 7,
+          "added_rows": 21,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:03",
+          "towns": [
+            "乌日区",
+            "大肚区",
+            "龙井区"
+          ],
+          "candidate_count": 5,
+          "added_rows": 15,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:04",
+          "towns": [
+            "丰原区",
+            "后里区"
+          ],
+          "candidate_count": 9,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:05",
+          "towns": [
+            "大雅区",
+            "潭子区",
+            "神冈区"
+          ],
+          "candidate_count": 10,
+          "added_rows": 30,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:10",
+          "towns": [
+            "中区",
+            "西区"
+          ],
+          "candidate_count": 4,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:11",
+          "towns": [
+            "东区",
+            "南区"
+          ],
+          "candidate_count": 8,
+          "added_rows": 16,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:13",
+          "towns": [
+            "大里区",
+            "雾峰区"
+          ],
+          "candidate_count": 9,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:66000:14",
+          "towns": [
+            "东势区",
+            "和平区",
+            "新社区",
+            "石冈区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台北市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv",
+      "sha256": "ef38c42c879c9787945609dba7d6c54c078b6dd8133ac64faf8d29182ceeae97",
+      "rows_read": 36,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:63000:08",
+          "towns": [
+            "万华区",
+            "中山区",
+            "中正区",
+            "信义区",
+            "内湖区",
+            "北投区",
+            "南港区",
+            "士林区",
+            "大同区",
+            "大安区",
+            "文山区",
+            "松山区"
+          ],
+          "candidate_count": 3,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台北市",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv",
+      "sha256": "1f1eb05e20907b9c0bd694e044a101e7722cd66df83693dc695eb407286e10f5",
+      "rows_read": 24,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:63000:07",
+          "towns": [
+            "万华区",
+            "中山区",
+            "中正区",
+            "信义区",
+            "内湖区",
+            "北投区",
+            "南港区",
+            "士林区",
+            "大同区",
+            "大安区",
+            "文山区",
+            "松山区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 24,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台北市",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv",
+      "sha256": "c4b1235934c5410d27414d9c7b468cac70db7a6a18dd25c6e8ba0a8314f5f7cd",
+      "rows_read": 184,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:63000:01",
+          "towns": [
+            "北投区",
+            "士林区"
+          ],
+          "candidate_count": 20,
+          "added_rows": 40,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:63000:02",
+          "towns": [
+            "内湖区",
+            "南港区"
+          ],
+          "candidate_count": 13,
+          "added_rows": 26,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:63000:03",
+          "towns": [
+            "信义区",
+            "松山区"
+          ],
+          "candidate_count": 13,
+          "added_rows": 26,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:63000:04",
+          "towns": [
+            "中山区",
+            "大同区"
+          ],
+          "candidate_count": 14,
+          "added_rows": 28,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:63000:05",
+          "towns": [
+            "万华区",
+            "中正区"
+          ],
+          "candidate_count": 14,
+          "added_rows": 28,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:63000:06",
+          "towns": [
+            "大安区",
+            "文山区"
+          ],
+          "candidate_count": 18,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台南市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv",
+      "sha256": "e537d619777dc018787605c76811f89b839e3c7ab5e93d12ccf5e30f74b15b87",
+      "rows_read": 74,
+      "error": null,
+      "accepted": [],
+      "rejected": [
+        {
+          "contest_id": "council:67000:13",
+          "reason": "name mismatch"
+        }
+      ]
+    },
+    {
+      "county": "台南市",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv",
+      "sha256": "19d2c0c706681a213f9de95f715fc9abe01c55bb99cbb0f8b197334b40532101",
+      "rows_read": 74,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:67000:12",
+          "towns": [
+            "七股区",
+            "下营区",
+            "东区",
+            "东山区",
+            "中西区",
+            "仁德区",
+            "佳里区",
+            "六甲区",
+            "关庙区",
+            "北区",
+            "北门区",
+            "南化区",
+            "南区",
+            "后壁区",
+            "善化区",
+            "大内区",
+            "学甲区",
+            "安南区",
+            "安定区",
+            "安平区",
+            "官田区",
+            "将军区",
+            "山上区",
+            "左镇区",
+            "归仁区",
+            "新化区",
+            "新市区",
+            "新营区",
+            "柳营区",
+            "楠西区",
+            "永康区",
+            "玉井区",
+            "白河区",
+            "盐水区",
+            "西港区",
+            "麻豆区",
+            "龙崎区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 74,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "台南市",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv",
+      "sha256": "1b3bfe8ede2ee6f91cf163d713031cc1cfe5c5ba75c0e308ff7e32704dd44646",
+      "rows_read": 250,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:67000:01",
+          "towns": [
+            "东山区",
+            "后壁区",
+            "新营区",
+            "柳营区",
+            "白河区",
+            "盐水区"
+          ],
+          "candidate_count": 8,
+          "added_rows": 48,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:67000:02",
+          "towns": [
+            "七股区",
+            "佳里区",
+            "北门区",
+            "学甲区",
+            "将军区",
+            "西港区"
+          ],
+          "candidate_count": 6,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:67000:03",
+          "towns": [
+            "下营区",
+            "六甲区",
+            "大内区",
+            "官田区",
+            "麻豆区"
+          ],
+          "candidate_count": 4,
+          "added_rows": 20,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:67000:04",
+          "towns": [
+            "南化区",
+            "左镇区",
+            "楠西区",
+            "玉井区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:67000:05",
+          "towns": [
+            "善化区",
+            "安定区",
+            "山上区",
+            "新化区",
+            "新市区"
+          ],
+          "candidate_count": 7,
+          "added_rows": 35,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:67000:08",
+          "towns": [
+            "中西区",
+            "北区"
+          ],
+          "candidate_count": 11,
+          "added_rows": 22,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:67000:09",
+          "towns": [
+            "南区",
+            "安平区"
+          ],
+          "candidate_count": 9,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:67000:11",
+          "towns": [
+            "仁德区",
+            "关庙区",
+            "归仁区",
+            "龙崎区"
+          ],
+          "candidate_count": 9,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "嘉义县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv",
+      "sha256": "2b6022f20eee4a7bd843fed9601c8dfd43f57c30efce1de528ecf15d76d221fe",
+      "rows_read": 18,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10010:07",
+          "towns": [
+            "东石乡",
+            "中埔乡",
+            "义竹乡",
+            "六脚乡",
+            "大埔乡",
+            "大林镇",
+            "太保市",
+            "布袋镇",
+            "新港乡",
+            "朴子市",
+            "梅山乡",
+            "民雄乡",
+            "水上乡",
+            "溪口乡",
+            "番路乡",
+            "竹崎乡",
+            "阿里山乡",
+            "鹿草乡"
+          ],
+          "candidate_count": 1,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "嘉义县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv",
+      "sha256": "f086691ec28d83efaf58f58862f8c222e4f219317c2a9eafde629ab8d6dd9728",
+      "rows_read": 153,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10010:01",
+          "towns": [
+            "太保市",
+            "水上乡",
+            "鹿草乡"
+          ],
+          "candidate_count": 9,
+          "added_rows": 27,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10010:02",
+          "towns": [
+            "新港乡",
+            "民雄乡"
+          ],
+          "candidate_count": 14,
+          "added_rows": 28,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10010:03",
+          "towns": [
+            "大林镇",
+            "梅山乡",
+            "溪口乡"
+          ],
+          "candidate_count": 7,
+          "added_rows": 21,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10010:04",
+          "towns": [
+            "东石乡",
+            "六脚乡",
+            "朴子市"
+          ],
+          "candidate_count": 8,
+          "added_rows": 24,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10010:05",
+          "towns": [
+            "义竹乡",
+            "布袋镇"
+          ],
+          "candidate_count": 4,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10010:06",
+          "towns": [
+            "中埔乡",
+            "大埔乡",
+            "番路乡",
+            "竹崎乡",
+            "阿里山乡"
+          ],
+          "candidate_count": 9,
+          "added_rows": 45,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "基隆市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%9F%BA%E9%9A%86%E5%B8%82.csv",
+      "sha256": "699d19f027422e78c3b1656473d979793129288534ed6321298f57175ce48066",
+      "rows_read": 28,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10017:09",
+          "towns": [
+            "七堵区",
+            "中山区",
+            "中正区",
+            "仁爱区",
+            "信义区",
+            "安乐区",
+            "暖暖区"
+          ],
+          "candidate_count": 4,
+          "added_rows": 28,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%9F%BA%E9%9A%86%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "基隆市",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%9F%BA%E9%9A%86%E5%B8%82.csv",
+      "sha256": "ce8236cf0e8c76dc13356d058a45e6a175d0ee3f609ce952977a15e2a7aebfd2",
+      "rows_read": 14,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10017:08",
+          "towns": [
+            "七堵区",
+            "中山区",
+            "中正区",
+            "仁爱区",
+            "信义区",
+            "安乐区",
+            "暖暖区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 14,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%9F%BA%E9%9A%86%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "宜兰县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv",
+      "sha256": "9a456559636dbe2fd8be2cbc1e420973e8d6ed01bc90269cdde06cfb01c04b91",
+      "rows_read": 24,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10002:12",
+          "towns": [
+            "三星乡",
+            "员山乡",
+            "壮围乡",
+            "大同乡",
+            "头城镇",
+            "宜兰市",
+            "礁溪乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 14,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10002:13",
+          "towns": [
+            "五结乡",
+            "冬山乡",
+            "南澳乡",
+            "罗东镇",
+            "苏澳镇"
+          ],
+          "candidate_count": 2,
+          "added_rows": 10,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "宜兰县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv",
+      "sha256": "59576dafb6d7f44796fe27092288143ad8e6e42bae887fb74a69609415ee5974",
+      "rows_read": 12,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10002:11",
+          "towns": [
+            "三星乡",
+            "五结乡",
+            "冬山乡",
+            "南澳乡",
+            "员山乡",
+            "壮围乡",
+            "大同乡",
+            "头城镇",
+            "宜兰市",
+            "礁溪乡",
+            "罗东镇",
+            "苏澳镇"
+          ],
+          "candidate_count": 1,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "宜兰县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv",
+      "sha256": "d4c8ac970f0abbc3a48da0967f8eb7c967c9a3f919f69eaa884e0e6dc2b4f43c",
+      "rows_read": 62,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10002:09",
+          "towns": [
+            "三星乡",
+            "大同乡"
+          ],
+          "candidate_count": 5,
+          "added_rows": 10,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10002:10",
+          "towns": [
+            "南澳乡",
+            "苏澳镇"
+          ],
+          "candidate_count": 3,
+          "added_rows": 6,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "屏东县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv",
+      "sha256": "fbea08c2df6febdf892b586d8b1c502f4009a35dd74ff555f72fa5ad2934e19d",
+      "rows_read": 82,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10013:09",
+          "towns": [
+            "三地门乡",
+            "九如乡",
+            "盐埔乡",
+            "里港乡",
+            "高树乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 10,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:10",
+          "towns": [
+            "内埔乡",
+            "屏东市",
+            "玛家乡",
+            "长治乡",
+            "麟洛乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 10,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:11",
+          "towns": [
+            "万丹乡",
+            "万峦乡",
+            "泰武乡",
+            "竹田乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 8,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:12",
+          "towns": [
+            "南州乡",
+            "崁顶乡",
+            "新园乡",
+            "新埤乡",
+            "来义乡",
+            "潮州镇"
+          ],
+          "candidate_count": 3,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:13",
+          "towns": [
+            "东港镇",
+            "佳冬乡",
+            "春日乡",
+            "枋寮乡",
+            "林边乡",
+            "琉球乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:14",
+          "towns": [
+            "枋山乡",
+            "狮子乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 6,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:15",
+          "towns": [
+            "恒春镇",
+            "满州乡",
+            "牡丹乡",
+            "车城乡"
+          ],
+          "candidate_count": 4,
+          "added_rows": 16,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "屏东县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv",
+      "sha256": "eafbaf20ecd78052a5c602a2a6954c5f9daf8e6e1534d94fff18d5877ea67419",
+      "rows_read": 33,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10013:08",
+          "towns": [
+            "万丹乡",
+            "万峦乡",
+            "三地门乡",
+            "东港镇",
+            "九如乡",
+            "佳冬乡",
+            "内埔乡",
+            "南州乡",
+            "屏东市",
+            "崁顶乡",
+            "恒春镇",
+            "新园乡",
+            "新埤乡",
+            "春日乡",
+            "来义乡",
+            "枋寮乡",
+            "枋山乡",
+            "林边乡",
+            "泰武乡",
+            "满州乡",
+            "潮州镇",
+            "牡丹乡",
+            "狮子乡",
+            "玛家乡",
+            "琉球乡",
+            "盐埔乡",
+            "竹田乡",
+            "车城乡",
+            "里港乡",
+            "长治乡",
+            "雾台乡",
+            "高树乡",
+            "麟洛乡"
+          ],
+          "candidate_count": 1,
+          "added_rows": 33,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "屏东县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv",
+      "sha256": "be2862e2a632b776d01dc63415a26529b37bcb3df7ef8d6d2e4fdec463c691a8",
+      "rows_read": 321,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10013:02",
+          "towns": [
+            "三地门乡",
+            "九如乡",
+            "玛家乡",
+            "盐埔乡",
+            "里港乡",
+            "长治乡",
+            "雾台乡",
+            "高树乡",
+            "麟洛乡"
+          ],
+          "candidate_count": 11,
+          "added_rows": 99,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:03",
+          "towns": [
+            "万峦乡",
+            "内埔乡",
+            "新埤乡",
+            "春日乡",
+            "来义乡",
+            "枋寮乡",
+            "泰武乡",
+            "潮州镇",
+            "竹田乡"
+          ],
+          "candidate_count": 14,
+          "added_rows": 126,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:04",
+          "towns": [
+            "万丹乡",
+            "东港镇",
+            "新园乡"
+          ],
+          "candidate_count": 10,
+          "added_rows": 30,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:05",
+          "towns": [
+            "佳冬乡",
+            "南州乡",
+            "崁顶乡",
+            "林边乡"
+          ],
+          "candidate_count": 5,
+          "added_rows": 20,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10013:06",
+          "towns": [
+            "恒春镇",
+            "枋山乡",
+            "满州乡",
+            "牡丹乡",
+            "狮子乡",
+            "车城乡"
+          ],
+          "candidate_count": 4,
+          "added_rows": 24,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "彰化县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv",
+      "sha256": "9d55413aee26ea5295ad2f2bfa96f32729d4461120892224d0c5767cc9fb0bb0",
+      "rows_read": 208,
+      "error": null,
+      "accepted": [],
+      "rejected": [
+        {
+          "contest_id": "council:10007:10",
+          "reason": "name mismatch"
+        }
+      ]
+    },
+    {
+      "county": "彰化县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv",
+      "sha256": "b365880e6eb1178508583a0cb805e73a394d830dfbe2ebb70b492eb1ddb05441",
+      "rows_read": 52,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10007:09",
+          "towns": [
+            "二林镇",
+            "二水乡",
+            "伸港乡",
+            "北斗镇",
+            "员林市",
+            "和美镇",
+            "埔心乡",
+            "埔盐乡",
+            "埤头乡",
+            "大城乡",
+            "大村乡",
+            "彰化市",
+            "永靖乡",
+            "溪州乡",
+            "溪湖镇",
+            "田中镇",
+            "田尾乡",
+            "社头乡",
+            "福兴乡",
+            "秀水乡",
+            "竹塘乡",
+            "线西乡",
+            "芬园乡",
+            "花坛乡",
+            "芳苑乡",
+            "鹿港镇"
+          ],
+          "candidate_count": 2,
+          "added_rows": 52,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "彰化县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv",
+      "sha256": "e7dd8b01974130dcaa342e3b59022cff2a093b57c46bb60acc4524c48c33f5d2",
+      "rows_read": 245,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10007:01",
+          "towns": [
+            "彰化市",
+            "芬园乡",
+            "花坛乡"
+          ],
+          "candidate_count": 15,
+          "added_rows": 45,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10007:02",
+          "towns": [
+            "福兴乡",
+            "秀水乡",
+            "鹿港镇"
+          ],
+          "candidate_count": 9,
+          "added_rows": 27,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10007:03",
+          "towns": [
+            "伸港乡",
+            "和美镇",
+            "线西乡"
+          ],
+          "candidate_count": 10,
+          "added_rows": 30,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10007:04",
+          "towns": [
+            "员林市",
+            "大村乡",
+            "永靖乡"
+          ],
+          "candidate_count": 13,
+          "added_rows": 39,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10007:05",
+          "towns": [
+            "埔心乡",
+            "埔盐乡",
+            "溪湖镇"
+          ],
+          "candidate_count": 6,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10007:06",
+          "towns": [
+            "二水乡",
+            "田中镇",
+            "社头乡"
+          ],
+          "candidate_count": 6,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10007:07",
+          "towns": [
+            "北斗镇",
+            "埤头乡",
+            "溪州乡",
+            "田尾乡"
+          ],
+          "candidate_count": 8,
+          "added_rows": 32,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10007:08",
+          "towns": [
+            "二林镇",
+            "大城乡",
+            "竹塘乡",
+            "芳苑乡"
+          ],
+          "candidate_count": 9,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "新竹县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv",
+      "sha256": "afa63a0bf5c4f7c113639c969baeb8189d2e8d26baf0c0b24db41ced35cd3d55",
+      "rows_read": 53,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10004:14",
+          "towns": [
+            "五峰乡",
+            "北埔乡",
+            "宝山乡",
+            "峨眉乡",
+            "竹东镇",
+            "芎林乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": [
+        {
+          "contest_id": "council:10004:13",
+          "reason": "name mismatch"
+        }
+      ]
+    },
+    {
+      "county": "新竹县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv",
+      "sha256": "b9d0f82d539581abd5d504283bdab5144ac6d6ae302b108d1342e59d0135527f",
+      "rows_read": 26,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10004:12",
+          "towns": [
+            "五峰乡",
+            "关西镇",
+            "北埔乡",
+            "宝山乡",
+            "尖石乡",
+            "峨眉乡",
+            "新丰乡",
+            "新埔镇",
+            "横山乡",
+            "湖口乡",
+            "竹东镇",
+            "竹北市",
+            "芎林乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 26,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "新竹县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv",
+      "sha256": "6e7049654bda25c68f7e448ceaeae4748871d25b649f82b42e3594d04f8e5b58",
+      "rows_read": 70,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10004:07",
+          "towns": [
+            "尖石乡",
+            "横山乡"
+          ],
+          "candidate_count": 1,
+          "added_rows": 2,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10004:09",
+          "towns": [
+            "五峰乡",
+            "竹东镇"
+          ],
+          "candidate_count": 9,
+          "added_rows": 18,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10004:11",
+          "towns": [
+            "北埔乡",
+            "峨眉乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 4,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "新竹市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E5%B8%82.csv",
+      "sha256": "8620dbfbaf70344e60e8d1147e9c384371f548ec3c773850dc2685e28c6ac103",
+      "rows_read": 15,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10018:07",
+          "towns": [
+            "东区",
+            "北区",
+            "香山区"
+          ],
+          "candidate_count": 5,
+          "added_rows": 15,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "新竹市",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E5%B8%82.csv",
+      "sha256": "5f73c5629d1228e4e1624d103b36ec6de6639abf219dd2a5b1e715e832022851",
+      "rows_read": 6,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10018:06",
+          "towns": [
+            "东区",
+            "北区",
+            "香山区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 6,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "桃园市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+      "sha256": "a8504f02219bef97231ed691b2accccef979a4a0c80f2f37196cf6fc7121e5e8",
+      "rows_read": 104,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:68000:14",
+          "towns": [
+            "中坜区",
+            "八德区",
+            "复兴区",
+            "大园区",
+            "大溪区",
+            "平镇区",
+            "新屋区",
+            "杨梅区",
+            "桃园区",
+            "芦竹区",
+            "观音区",
+            "龙潭区",
+            "龟山区"
+          ],
+          "candidate_count": 8,
+          "added_rows": 104,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "桃园市",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+      "sha256": "1e4d8fde4bddf382cf6502b5b756af712e9a2abbdcb01d12f7e9daa4c10660b7",
+      "rows_read": 78,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:68000:13",
+          "towns": [
+            "中坜区",
+            "八德区",
+            "复兴区",
+            "大园区",
+            "大溪区",
+            "平镇区",
+            "新屋区",
+            "杨梅区",
+            "桃园区",
+            "芦竹区",
+            "观音区",
+            "龙潭区",
+            "龟山区"
+          ],
+          "candidate_count": 6,
+          "added_rows": 78,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "桃园市",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+      "sha256": "f725fe1e992757e392a8c2d307c17e37ce3fab090901ec155799b696d563eb66",
+      "rows_read": 99,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:68000:06",
+          "towns": [
+            "复兴区",
+            "大溪区"
+          ],
+          "candidate_count": 5,
+          "added_rows": 10,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "花莲县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+      "sha256": "7b10ca64125a894b5710e54c18b0c3aa4c101251f746a035d484bfcc138ab8a6",
+      "rows_read": 31,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10015:08",
+          "towns": [
+            "吉安乡",
+            "寿丰乡",
+            "新城乡",
+            "秀林乡",
+            "花莲市"
+          ],
+          "candidate_count": 3,
+          "added_rows": 15,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10015:09",
+          "towns": [
+            "万荣乡",
+            "丰滨乡",
+            "光复乡",
+            "凤林镇",
+            "瑞穗乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 10,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10015:10",
+          "towns": [
+            "卓溪乡",
+            "富里乡",
+            "玉里镇"
+          ],
+          "candidate_count": 2,
+          "added_rows": 6,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "花莲县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+      "sha256": "2f79f0a58f9f5d25633dc0de36252e539911035823e456799fe276366d3a5842",
+      "rows_read": 52,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10015:05",
+          "towns": [
+            "吉安乡",
+            "新城乡",
+            "秀林乡",
+            "花莲市"
+          ],
+          "candidate_count": 5,
+          "added_rows": 20,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10015:07",
+          "towns": [
+            "卓溪乡",
+            "富里乡",
+            "玉里镇",
+            "瑞穗乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": [
+        {
+          "contest_id": "council:10015:06",
+          "reason": "name mismatch"
+        }
+      ]
+    },
+    {
+      "county": "花莲县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+      "sha256": "686e6a6c6afa8320687295eb46a67de766b91e9e04a80f5dd7fc693d1b4be464",
+      "rows_read": 123,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10015:02",
+          "towns": [
+            "新城乡",
+            "秀林乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 4,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10015:03",
+          "towns": [
+            "万荣乡",
+            "丰滨乡",
+            "光复乡",
+            "凤林镇",
+            "吉安乡",
+            "寿丰乡"
+          ],
+          "candidate_count": 14,
+          "added_rows": 84,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10015:04",
+          "towns": [
+            "卓溪乡",
+            "富里乡",
+            "玉里镇",
+            "瑞穗乡"
+          ],
+          "candidate_count": 5,
+          "added_rows": 20,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "苗栗县",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv",
+      "sha256": "6abe247917a1044cd39f83a473dc355b66d1f421a42cc0d2ab2d12c8bd4617bd",
+      "rows_read": 36,
+      "error": null,
+      "accepted": [],
+      "rejected": [
+        {
+          "contest_id": "council:10005:08",
+          "reason": "name mismatch"
+        }
+      ]
+    },
+    {
+      "county": "苗栗县",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv",
+      "sha256": "10c615306396ab782077831b7e580463ba92376e2e4e1356b69ac9bda6a4da55",
+      "rows_read": 36,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10005:07",
+          "towns": [
+            "三义乡",
+            "三湾乡",
+            "公馆乡",
+            "卓兰镇",
+            "南庄乡",
+            "后龙镇",
+            "大湖乡",
+            "头份市",
+            "头屋乡",
+            "泰安乡",
+            "狮潭乡",
+            "竹南镇",
+            "苑里镇",
+            "苗栗市",
+            "西湖乡",
+            "通霄镇",
+            "造桥乡",
+            "铜锣乡"
+          ],
+          "candidate_count": 2,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "苗栗县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv",
+      "sha256": "c3f27e9d6846d4ee8e4d5df8dba76b819e502eb1227196de20b3314d35ed3d74",
+      "rows_read": 152,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:10005:01",
+          "towns": [
+            "公馆乡",
+            "头屋乡",
+            "苗栗市"
+          ],
+          "candidate_count": 15,
+          "added_rows": 45,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10005:02",
+          "towns": [
+            "三义乡",
+            "西湖乡",
+            "铜锣乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 9,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10005:03",
+          "towns": [
+            "苑里镇",
+            "通霄镇"
+          ],
+          "candidate_count": 7,
+          "added_rows": 14,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10005:04",
+          "towns": [
+            "后龙镇",
+            "竹南镇",
+            "造桥乡"
+          ],
+          "candidate_count": 12,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10005:05",
+          "towns": [
+            "三湾乡",
+            "南庄乡",
+            "头份市"
+          ],
+          "candidate_count": 12,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:10005:06",
+          "towns": [
+            "卓兰镇",
+            "大湖乡",
+            "泰安乡",
+            "狮潭乡"
+          ],
+          "candidate_count": 3,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "金门县",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%87%91%E9%96%80%E7%B8%A3.csv",
+      "sha256": "37901b7d39439587f4372bbf868193e7200f605a0ca8631b5bc60ea4d4dd321b",
+      "rows_read": 83,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:09020:01",
+          "towns": [
+            "乌坵乡",
+            "金城镇",
+            "金宁乡"
+          ],
+          "candidate_count": 19,
+          "added_rows": 57,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%87%91%E9%96%80%E7%B8%A3.csv"
+        },
+        {
+          "contest_id": "council:09020:02",
+          "towns": [
+            "金沙镇",
+            "金湖镇"
+          ],
+          "candidate_count": 11,
+          "added_rows": 22,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%87%91%E9%96%80%E7%B8%A3.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "高雄市",
+      "kind": "山地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv",
+      "sha256": "56dee6ffdfd264f9c2336bb797fea127357b17755b1914099f226198677df07d",
+      "rows_read": 88,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:64000:13",
+          "towns": [
+            "三民区",
+            "内门区",
+            "左营区",
+            "弥陀区",
+            "旗山区",
+            "杉林区",
+            "梓官区",
+            "楠梓区",
+            "永安区",
+            "湖内区",
+            "甲仙区",
+            "茄萣区",
+            "路竹区",
+            "那玛夏区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 28,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:14",
+          "towns": [
+            "六龟区",
+            "冈山区",
+            "前金区",
+            "新兴区",
+            "桃源区",
+            "桥头区",
+            "燕巢区",
+            "田寮区",
+            "盐埕区",
+            "美浓区",
+            "阿莲区",
+            "鼓山区"
+          ],
+          "candidate_count": 3,
+          "added_rows": 36,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:15",
+          "towns": [
+            "仁武区",
+            "凤山区",
+            "前镇区",
+            "大寮区",
+            "大树区",
+            "大社区",
+            "小港区",
+            "旗津区",
+            "林园区",
+            "苓雅区",
+            "茂林区",
+            "鸟松区"
+          ],
+          "candidate_count": 2,
+          "added_rows": 24,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "高雄市",
+      "kind": "平地原住民議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv",
+      "sha256": "66839c0b0b81dd92660fa856758ffbd4037b612431238eec21867343dc9f5ba4",
+      "rows_read": 114,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:64000:12",
+          "towns": [
+            "三民区",
+            "仁武区",
+            "六龟区",
+            "内门区",
+            "冈山区",
+            "凤山区",
+            "前金区",
+            "前镇区",
+            "大寮区",
+            "大树区",
+            "大社区",
+            "小港区",
+            "左营区",
+            "弥陀区",
+            "新兴区",
+            "旗山区",
+            "旗津区",
+            "杉林区",
+            "林园区",
+            "桃源区",
+            "桥头区",
+            "梓官区",
+            "楠梓区",
+            "永安区",
+            "湖内区",
+            "燕巢区",
+            "田寮区",
+            "甲仙区",
+            "盐埕区",
+            "美浓区",
+            "苓雅区",
+            "茂林区",
+            "茄萣区",
+            "路竹区",
+            "那玛夏区",
+            "阿莲区",
+            "鸟松区",
+            "鼓山区"
+          ],
+          "candidate_count": 3,
+          "added_rows": 114,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "county": "高雄市",
+      "kind": "縣市議員",
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv",
+      "sha256": "65c7ec8daf2b6f1e0995a8af5210b458daa6797c7405fef043484dbd12fa45fd",
+      "rows_read": 269,
+      "error": null,
+      "accepted": [
+        {
+          "contest_id": "council:64000:01",
+          "towns": [
+            "六龟区",
+            "内门区",
+            "旗山区",
+            "杉林区",
+            "桃源区",
+            "甲仙区",
+            "美浓区",
+            "茂林区",
+            "那玛夏区"
+          ],
+          "candidate_count": 5,
+          "added_rows": 45,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:02",
+          "towns": [
+            "湖内区",
+            "田寮区",
+            "茄萣区",
+            "路竹区",
+            "阿莲区"
+          ],
+          "candidate_count": 5,
+          "added_rows": 25,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:03",
+          "towns": [
+            "冈山区",
+            "弥陀区",
+            "桥头区",
+            "梓官区",
+            "永安区",
+            "燕巢区"
+          ],
+          "candidate_count": 8,
+          "added_rows": 48,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:04",
+          "towns": [
+            "左营区",
+            "楠梓区"
+          ],
+          "candidate_count": 12,
+          "added_rows": 24,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:05",
+          "towns": [
+            "仁武区",
+            "大树区",
+            "大社区",
+            "鸟松区"
+          ],
+          "candidate_count": 7,
+          "added_rows": 28,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:06",
+          "towns": [
+            "旗津区",
+            "盐埕区",
+            "鼓山区"
+          ],
+          "candidate_count": 4,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:08",
+          "towns": [
+            "前金区",
+            "新兴区",
+            "苓雅区"
+          ],
+          "candidate_count": 9,
+          "added_rows": 27,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:10",
+          "towns": [
+            "前镇区",
+            "小港区"
+          ],
+          "candidate_count": 13,
+          "added_rows": 26,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        },
+        {
+          "contest_id": "council:64000:11",
+          "towns": [
+            "大寮区",
+            "林园区"
+          ],
+          "candidate_count": 6,
+          "added_rows": 12,
+          "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+        }
+      ],
+      "rejected": []
+    }
+  ],
+  "added": [
+    {
+      "contest_id": "council:10009:08",
+      "towns": [
+        "东势乡",
+        "二仑乡",
+        "仑背乡",
+        "元长乡",
+        "北港镇",
+        "口湖乡",
+        "古坑乡",
+        "台西乡",
+        "四湖乡",
+        "土库镇",
+        "大埤乡",
+        "斗六市",
+        "斗南镇",
+        "林内乡",
+        "水林乡",
+        "莿桐乡",
+        "虎尾镇",
+        "褒忠乡",
+        "西螺镇",
+        "麦寮乡"
+      ],
+      "candidate_count": 4,
+      "added_rows": 80,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10009:01",
+      "towns": [
+        "斗六市",
+        "林内乡",
+        "莿桐乡"
+      ],
+      "candidate_count": 18,
+      "added_rows": 54,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10009:02",
+      "towns": [
+        "古坑乡",
+        "大埤乡",
+        "斗南镇"
+      ],
+      "candidate_count": 9,
+      "added_rows": 27,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10009:03",
+      "towns": [
+        "元长乡",
+        "土库镇",
+        "虎尾镇",
+        "褒忠乡"
+      ],
+      "candidate_count": 11,
+      "added_rows": 44,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10009:04",
+      "towns": [
+        "二仑乡",
+        "仑背乡",
+        "西螺镇"
+      ],
+      "candidate_count": 10,
+      "added_rows": 30,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10009:05",
+      "towns": [
+        "东势乡",
+        "台西乡",
+        "四湖乡",
+        "麦寮乡"
+      ],
+      "candidate_count": 10,
+      "added_rows": 40,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10009:06",
+      "towns": [
+        "北港镇",
+        "口湖乡",
+        "水林乡"
+      ],
+      "candidate_count": 7,
+      "added_rows": 21,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:07",
+      "towns": [
+        "信义乡",
+        "南投市",
+        "名间乡",
+        "水里乡",
+        "竹山镇",
+        "集集镇",
+        "鹿谷乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 21,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:08",
+      "towns": [
+        "中寮乡",
+        "仁爱乡",
+        "国姓乡",
+        "埔里镇",
+        "草屯镇",
+        "鱼池乡"
+      ],
+      "candidate_count": 1,
+      "added_rows": 6,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:06",
+      "towns": [
+        "中寮乡",
+        "仁爱乡",
+        "信义乡",
+        "南投市",
+        "名间乡",
+        "国姓乡",
+        "埔里镇",
+        "水里乡",
+        "竹山镇",
+        "草屯镇",
+        "集集镇",
+        "鱼池乡",
+        "鹿谷乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 26,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:01",
+      "towns": [
+        "南投市",
+        "名间乡"
+      ],
+      "candidate_count": 17,
+      "added_rows": 34,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:02",
+      "towns": [
+        "中寮乡",
+        "草屯镇"
+      ],
+      "candidate_count": 13,
+      "added_rows": 26,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:03",
+      "towns": [
+        "信义乡",
+        "水里乡",
+        "集集镇",
+        "鱼池乡"
+      ],
+      "candidate_count": 6,
+      "added_rows": 24,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:04",
+      "towns": [
+        "竹山镇",
+        "鹿谷乡"
+      ],
+      "candidate_count": 9,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10008:05",
+      "towns": [
+        "仁爱乡",
+        "国姓乡",
+        "埔里镇"
+      ],
+      "candidate_count": 10,
+      "added_rows": 30,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%8D%97%E6%8A%95%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:12",
+      "towns": [
+        "东河乡",
+        "卑南乡",
+        "延平乡",
+        "成功镇",
+        "长滨乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 10,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:13",
+      "towns": [
+        "关山镇",
+        "池上乡",
+        "海端乡",
+        "鹿野乡"
+      ],
+      "candidate_count": 4,
+      "added_rows": 16,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:15",
+      "towns": [
+        "大武乡",
+        "达仁乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 4,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:08",
+      "towns": [
+        "兰屿乡",
+        "卑南乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 4,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:09",
+      "towns": [
+        "大武乡",
+        "太麻里乡",
+        "达仁乡",
+        "金峰乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:10",
+      "towns": [
+        "关山镇",
+        "延平乡",
+        "池上乡",
+        "海端乡",
+        "鹿野乡"
+      ],
+      "candidate_count": 1,
+      "added_rows": 5,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:11",
+      "towns": [
+        "东河乡",
+        "成功镇",
+        "绿岛乡",
+        "长滨乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:01",
+      "towns": [
+        "兰屿乡",
+        "台东市"
+      ],
+      "candidate_count": 17,
+      "added_rows": 34,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:02",
+      "towns": [
+        "卑南乡",
+        "延平乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 4,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:03",
+      "towns": [
+        "东河乡",
+        "成功镇",
+        "长滨乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 9,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:04",
+      "towns": [
+        "关山镇",
+        "池上乡",
+        "海端乡",
+        "鹿野乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10014:05",
+      "towns": [
+        "大武乡",
+        "太麻里乡",
+        "达仁乡",
+        "金峰乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:66000:16",
+      "towns": [
+        "东势区",
+        "丰原区",
+        "后里区",
+        "和平区",
+        "外埔区",
+        "大安区",
+        "大甲区",
+        "大雅区",
+        "新社区",
+        "清水区",
+        "潭子区",
+        "石冈区",
+        "神冈区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 26,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:17",
+      "towns": [
+        "东区",
+        "中区",
+        "乌日区",
+        "北区",
+        "北屯区",
+        "南区",
+        "南屯区",
+        "大肚区",
+        "大里区",
+        "太平区",
+        "梧栖区",
+        "沙鹿区",
+        "西区",
+        "西屯区",
+        "雾峰区",
+        "龙井区"
+      ],
+      "candidate_count": 4,
+      "added_rows": 64,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:15",
+      "towns": [
+        "东势区",
+        "东区",
+        "中区",
+        "丰原区",
+        "乌日区",
+        "北区",
+        "北屯区",
+        "南区",
+        "南屯区",
+        "后里区",
+        "和平区",
+        "外埔区",
+        "大安区",
+        "大甲区",
+        "大肚区",
+        "大里区",
+        "大雅区",
+        "太平区",
+        "新社区",
+        "梧栖区",
+        "沙鹿区",
+        "清水区",
+        "潭子区",
+        "石冈区",
+        "神冈区",
+        "西区",
+        "西屯区",
+        "雾峰区",
+        "龙井区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 58,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:01",
+      "towns": [
+        "外埔区",
+        "大安区",
+        "大甲区"
+      ],
+      "candidate_count": 4,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:02",
+      "towns": [
+        "梧栖区",
+        "沙鹿区",
+        "清水区"
+      ],
+      "candidate_count": 7,
+      "added_rows": 21,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:03",
+      "towns": [
+        "乌日区",
+        "大肚区",
+        "龙井区"
+      ],
+      "candidate_count": 5,
+      "added_rows": 15,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:04",
+      "towns": [
+        "丰原区",
+        "后里区"
+      ],
+      "candidate_count": 9,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:05",
+      "towns": [
+        "大雅区",
+        "潭子区",
+        "神冈区"
+      ],
+      "candidate_count": 10,
+      "added_rows": 30,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:10",
+      "towns": [
+        "中区",
+        "西区"
+      ],
+      "candidate_count": 4,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:11",
+      "towns": [
+        "东区",
+        "南区"
+      ],
+      "candidate_count": 8,
+      "added_rows": 16,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:13",
+      "towns": [
+        "大里区",
+        "雾峰区"
+      ],
+      "candidate_count": 9,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:66000:14",
+      "towns": [
+        "东势区",
+        "和平区",
+        "新社区",
+        "石冈区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:08",
+      "towns": [
+        "万华区",
+        "中山区",
+        "中正区",
+        "信义区",
+        "内湖区",
+        "北投区",
+        "南港区",
+        "士林区",
+        "大同区",
+        "大安区",
+        "文山区",
+        "松山区"
+      ],
+      "candidate_count": 3,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:07",
+      "towns": [
+        "万华区",
+        "中山区",
+        "中正区",
+        "信义区",
+        "内湖区",
+        "北投区",
+        "南港区",
+        "士林区",
+        "大同区",
+        "大安区",
+        "文山区",
+        "松山区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 24,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:01",
+      "towns": [
+        "北投区",
+        "士林区"
+      ],
+      "candidate_count": 20,
+      "added_rows": 40,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:02",
+      "towns": [
+        "内湖区",
+        "南港区"
+      ],
+      "candidate_count": 13,
+      "added_rows": 26,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:03",
+      "towns": [
+        "信义区",
+        "松山区"
+      ],
+      "candidate_count": 13,
+      "added_rows": 26,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:04",
+      "towns": [
+        "中山区",
+        "大同区"
+      ],
+      "candidate_count": 14,
+      "added_rows": 28,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:05",
+      "towns": [
+        "万华区",
+        "中正区"
+      ],
+      "candidate_count": 14,
+      "added_rows": 28,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:63000:06",
+      "towns": [
+        "大安区",
+        "文山区"
+      ],
+      "candidate_count": 18,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8C%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:12",
+      "towns": [
+        "七股区",
+        "下营区",
+        "东区",
+        "东山区",
+        "中西区",
+        "仁德区",
+        "佳里区",
+        "六甲区",
+        "关庙区",
+        "北区",
+        "北门区",
+        "南化区",
+        "南区",
+        "后壁区",
+        "善化区",
+        "大内区",
+        "学甲区",
+        "安南区",
+        "安定区",
+        "安平区",
+        "官田区",
+        "将军区",
+        "山上区",
+        "左镇区",
+        "归仁区",
+        "新化区",
+        "新市区",
+        "新营区",
+        "柳营区",
+        "楠西区",
+        "永康区",
+        "玉井区",
+        "白河区",
+        "盐水区",
+        "西港区",
+        "麻豆区",
+        "龙崎区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 74,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:01",
+      "towns": [
+        "东山区",
+        "后壁区",
+        "新营区",
+        "柳营区",
+        "白河区",
+        "盐水区"
+      ],
+      "candidate_count": 8,
+      "added_rows": 48,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:02",
+      "towns": [
+        "七股区",
+        "佳里区",
+        "北门区",
+        "学甲区",
+        "将军区",
+        "西港区"
+      ],
+      "candidate_count": 6,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:03",
+      "towns": [
+        "下营区",
+        "六甲区",
+        "大内区",
+        "官田区",
+        "麻豆区"
+      ],
+      "candidate_count": 4,
+      "added_rows": 20,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:04",
+      "towns": [
+        "南化区",
+        "左镇区",
+        "楠西区",
+        "玉井区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:05",
+      "towns": [
+        "善化区",
+        "安定区",
+        "山上区",
+        "新化区",
+        "新市区"
+      ],
+      "candidate_count": 7,
+      "added_rows": 35,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:08",
+      "towns": [
+        "中西区",
+        "北区"
+      ],
+      "candidate_count": 11,
+      "added_rows": 22,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:09",
+      "towns": [
+        "南区",
+        "安平区"
+      ],
+      "candidate_count": 9,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:67000:11",
+      "towns": [
+        "仁德区",
+        "关庙区",
+        "归仁区",
+        "龙崎区"
+      ],
+      "candidate_count": 9,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%87%BA%E5%8D%97%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:10010:07",
+      "towns": [
+        "东石乡",
+        "中埔乡",
+        "义竹乡",
+        "六脚乡",
+        "大埔乡",
+        "大林镇",
+        "太保市",
+        "布袋镇",
+        "新港乡",
+        "朴子市",
+        "梅山乡",
+        "民雄乡",
+        "水上乡",
+        "溪口乡",
+        "番路乡",
+        "竹崎乡",
+        "阿里山乡",
+        "鹿草乡"
+      ],
+      "candidate_count": 1,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10010:01",
+      "towns": [
+        "太保市",
+        "水上乡",
+        "鹿草乡"
+      ],
+      "candidate_count": 9,
+      "added_rows": 27,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10010:02",
+      "towns": [
+        "新港乡",
+        "民雄乡"
+      ],
+      "candidate_count": 14,
+      "added_rows": 28,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10010:03",
+      "towns": [
+        "大林镇",
+        "梅山乡",
+        "溪口乡"
+      ],
+      "candidate_count": 7,
+      "added_rows": 21,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10010:04",
+      "towns": [
+        "东石乡",
+        "六脚乡",
+        "朴子市"
+      ],
+      "candidate_count": 8,
+      "added_rows": 24,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10010:05",
+      "towns": [
+        "义竹乡",
+        "布袋镇"
+      ],
+      "candidate_count": 4,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10010:06",
+      "towns": [
+        "中埔乡",
+        "大埔乡",
+        "番路乡",
+        "竹崎乡",
+        "阿里山乡"
+      ],
+      "candidate_count": 9,
+      "added_rows": 45,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10017:09",
+      "towns": [
+        "七堵区",
+        "中山区",
+        "中正区",
+        "仁爱区",
+        "信义区",
+        "安乐区",
+        "暖暖区"
+      ],
+      "candidate_count": 4,
+      "added_rows": 28,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%9F%BA%E9%9A%86%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:10017:08",
+      "towns": [
+        "七堵区",
+        "中山区",
+        "中正区",
+        "仁爱区",
+        "信义区",
+        "安乐区",
+        "暖暖区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 14,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%9F%BA%E9%9A%86%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:10002:12",
+      "towns": [
+        "三星乡",
+        "员山乡",
+        "壮围乡",
+        "大同乡",
+        "头城镇",
+        "宜兰市",
+        "礁溪乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 14,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10002:13",
+      "towns": [
+        "五结乡",
+        "冬山乡",
+        "南澳乡",
+        "罗东镇",
+        "苏澳镇"
+      ],
+      "candidate_count": 2,
+      "added_rows": 10,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10002:11",
+      "towns": [
+        "三星乡",
+        "五结乡",
+        "冬山乡",
+        "南澳乡",
+        "员山乡",
+        "壮围乡",
+        "大同乡",
+        "头城镇",
+        "宜兰市",
+        "礁溪乡",
+        "罗东镇",
+        "苏澳镇"
+      ],
+      "candidate_count": 1,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10002:09",
+      "towns": [
+        "三星乡",
+        "大同乡"
+      ],
+      "candidate_count": 5,
+      "added_rows": 10,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10002:10",
+      "towns": [
+        "南澳乡",
+        "苏澳镇"
+      ],
+      "candidate_count": 3,
+      "added_rows": 6,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%AE%9C%E8%98%AD%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:09",
+      "towns": [
+        "三地门乡",
+        "九如乡",
+        "盐埔乡",
+        "里港乡",
+        "高树乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 10,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:10",
+      "towns": [
+        "内埔乡",
+        "屏东市",
+        "玛家乡",
+        "长治乡",
+        "麟洛乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 10,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:11",
+      "towns": [
+        "万丹乡",
+        "万峦乡",
+        "泰武乡",
+        "竹田乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 8,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:12",
+      "towns": [
+        "南州乡",
+        "崁顶乡",
+        "新园乡",
+        "新埤乡",
+        "来义乡",
+        "潮州镇"
+      ],
+      "candidate_count": 3,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:13",
+      "towns": [
+        "东港镇",
+        "佳冬乡",
+        "春日乡",
+        "枋寮乡",
+        "林边乡",
+        "琉球乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:14",
+      "towns": [
+        "枋山乡",
+        "狮子乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 6,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:15",
+      "towns": [
+        "恒春镇",
+        "满州乡",
+        "牡丹乡",
+        "车城乡"
+      ],
+      "candidate_count": 4,
+      "added_rows": 16,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:08",
+      "towns": [
+        "万丹乡",
+        "万峦乡",
+        "三地门乡",
+        "东港镇",
+        "九如乡",
+        "佳冬乡",
+        "内埔乡",
+        "南州乡",
+        "屏东市",
+        "崁顶乡",
+        "恒春镇",
+        "新园乡",
+        "新埤乡",
+        "春日乡",
+        "来义乡",
+        "枋寮乡",
+        "枋山乡",
+        "林边乡",
+        "泰武乡",
+        "满州乡",
+        "潮州镇",
+        "牡丹乡",
+        "狮子乡",
+        "玛家乡",
+        "琉球乡",
+        "盐埔乡",
+        "竹田乡",
+        "车城乡",
+        "里港乡",
+        "长治乡",
+        "雾台乡",
+        "高树乡",
+        "麟洛乡"
+      ],
+      "candidate_count": 1,
+      "added_rows": 33,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:02",
+      "towns": [
+        "三地门乡",
+        "九如乡",
+        "玛家乡",
+        "盐埔乡",
+        "里港乡",
+        "长治乡",
+        "雾台乡",
+        "高树乡",
+        "麟洛乡"
+      ],
+      "candidate_count": 11,
+      "added_rows": 99,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:03",
+      "towns": [
+        "万峦乡",
+        "内埔乡",
+        "新埤乡",
+        "春日乡",
+        "来义乡",
+        "枋寮乡",
+        "泰武乡",
+        "潮州镇",
+        "竹田乡"
+      ],
+      "candidate_count": 14,
+      "added_rows": 126,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:04",
+      "towns": [
+        "万丹乡",
+        "东港镇",
+        "新园乡"
+      ],
+      "candidate_count": 10,
+      "added_rows": 30,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:05",
+      "towns": [
+        "佳冬乡",
+        "南州乡",
+        "崁顶乡",
+        "林边乡"
+      ],
+      "candidate_count": 5,
+      "added_rows": 20,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10013:06",
+      "towns": [
+        "恒春镇",
+        "枋山乡",
+        "满州乡",
+        "牡丹乡",
+        "狮子乡",
+        "车城乡"
+      ],
+      "candidate_count": 4,
+      "added_rows": 24,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%B1%8F%E6%9D%B1%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:09",
+      "towns": [
+        "二林镇",
+        "二水乡",
+        "伸港乡",
+        "北斗镇",
+        "员林市",
+        "和美镇",
+        "埔心乡",
+        "埔盐乡",
+        "埤头乡",
+        "大城乡",
+        "大村乡",
+        "彰化市",
+        "永靖乡",
+        "溪州乡",
+        "溪湖镇",
+        "田中镇",
+        "田尾乡",
+        "社头乡",
+        "福兴乡",
+        "秀水乡",
+        "竹塘乡",
+        "线西乡",
+        "芬园乡",
+        "花坛乡",
+        "芳苑乡",
+        "鹿港镇"
+      ],
+      "candidate_count": 2,
+      "added_rows": 52,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:01",
+      "towns": [
+        "彰化市",
+        "芬园乡",
+        "花坛乡"
+      ],
+      "candidate_count": 15,
+      "added_rows": 45,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:02",
+      "towns": [
+        "福兴乡",
+        "秀水乡",
+        "鹿港镇"
+      ],
+      "candidate_count": 9,
+      "added_rows": 27,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:03",
+      "towns": [
+        "伸港乡",
+        "和美镇",
+        "线西乡"
+      ],
+      "candidate_count": 10,
+      "added_rows": 30,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:04",
+      "towns": [
+        "员林市",
+        "大村乡",
+        "永靖乡"
+      ],
+      "candidate_count": 13,
+      "added_rows": 39,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:05",
+      "towns": [
+        "埔心乡",
+        "埔盐乡",
+        "溪湖镇"
+      ],
+      "candidate_count": 6,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:06",
+      "towns": [
+        "二水乡",
+        "田中镇",
+        "社头乡"
+      ],
+      "candidate_count": 6,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:07",
+      "towns": [
+        "北斗镇",
+        "埤头乡",
+        "溪州乡",
+        "田尾乡"
+      ],
+      "candidate_count": 8,
+      "added_rows": 32,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10007:08",
+      "towns": [
+        "二林镇",
+        "大城乡",
+        "竹塘乡",
+        "芳苑乡"
+      ],
+      "candidate_count": 9,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%BD%B0%E5%8C%96%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10004:14",
+      "towns": [
+        "五峰乡",
+        "北埔乡",
+        "宝山乡",
+        "峨眉乡",
+        "竹东镇",
+        "芎林乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10004:12",
+      "towns": [
+        "五峰乡",
+        "关西镇",
+        "北埔乡",
+        "宝山乡",
+        "尖石乡",
+        "峨眉乡",
+        "新丰乡",
+        "新埔镇",
+        "横山乡",
+        "湖口乡",
+        "竹东镇",
+        "竹北市",
+        "芎林乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 26,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10004:07",
+      "towns": [
+        "尖石乡",
+        "横山乡"
+      ],
+      "candidate_count": 1,
+      "added_rows": 2,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10004:09",
+      "towns": [
+        "五峰乡",
+        "竹东镇"
+      ],
+      "candidate_count": 9,
+      "added_rows": 18,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10004:11",
+      "towns": [
+        "北埔乡",
+        "峨眉乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 4,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10018:07",
+      "towns": [
+        "东区",
+        "北区",
+        "香山区"
+      ],
+      "candidate_count": 5,
+      "added_rows": 15,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:10018:06",
+      "towns": [
+        "东区",
+        "北区",
+        "香山区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 6,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:68000:14",
+      "towns": [
+        "中坜区",
+        "八德区",
+        "复兴区",
+        "大园区",
+        "大溪区",
+        "平镇区",
+        "新屋区",
+        "杨梅区",
+        "桃园区",
+        "芦竹区",
+        "观音区",
+        "龙潭区",
+        "龟山区"
+      ],
+      "candidate_count": 8,
+      "added_rows": 104,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:68000:13",
+      "towns": [
+        "中坜区",
+        "八德区",
+        "复兴区",
+        "大园区",
+        "大溪区",
+        "平镇区",
+        "新屋区",
+        "杨梅区",
+        "桃园区",
+        "芦竹区",
+        "观音区",
+        "龙潭区",
+        "龟山区"
+      ],
+      "candidate_count": 6,
+      "added_rows": 78,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:68000:06",
+      "towns": [
+        "复兴区",
+        "大溪区"
+      ],
+      "candidate_count": 5,
+      "added_rows": 10,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:10015:08",
+      "towns": [
+        "吉安乡",
+        "寿丰乡",
+        "新城乡",
+        "秀林乡",
+        "花莲市"
+      ],
+      "candidate_count": 3,
+      "added_rows": 15,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10015:09",
+      "towns": [
+        "万荣乡",
+        "丰滨乡",
+        "光复乡",
+        "凤林镇",
+        "瑞穗乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 10,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10015:10",
+      "towns": [
+        "卓溪乡",
+        "富里乡",
+        "玉里镇"
+      ],
+      "candidate_count": 2,
+      "added_rows": 6,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10015:05",
+      "towns": [
+        "吉安乡",
+        "新城乡",
+        "秀林乡",
+        "花莲市"
+      ],
+      "candidate_count": 5,
+      "added_rows": 20,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10015:07",
+      "towns": [
+        "卓溪乡",
+        "富里乡",
+        "玉里镇",
+        "瑞穗乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10015:02",
+      "towns": [
+        "新城乡",
+        "秀林乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 4,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10015:03",
+      "towns": [
+        "万荣乡",
+        "丰滨乡",
+        "光复乡",
+        "凤林镇",
+        "吉安乡",
+        "寿丰乡"
+      ],
+      "candidate_count": 14,
+      "added_rows": 84,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10015:04",
+      "towns": [
+        "卓溪乡",
+        "富里乡",
+        "玉里镇",
+        "瑞穗乡"
+      ],
+      "candidate_count": 5,
+      "added_rows": 20,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10005:07",
+      "towns": [
+        "三义乡",
+        "三湾乡",
+        "公馆乡",
+        "卓兰镇",
+        "南庄乡",
+        "后龙镇",
+        "大湖乡",
+        "头份市",
+        "头屋乡",
+        "泰安乡",
+        "狮潭乡",
+        "竹南镇",
+        "苑里镇",
+        "苗栗市",
+        "西湖乡",
+        "通霄镇",
+        "造桥乡",
+        "铜锣乡"
+      ],
+      "candidate_count": 2,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10005:01",
+      "towns": [
+        "公馆乡",
+        "头屋乡",
+        "苗栗市"
+      ],
+      "candidate_count": 15,
+      "added_rows": 45,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10005:02",
+      "towns": [
+        "三义乡",
+        "西湖乡",
+        "铜锣乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 9,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10005:03",
+      "towns": [
+        "苑里镇",
+        "通霄镇"
+      ],
+      "candidate_count": 7,
+      "added_rows": 14,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10005:04",
+      "towns": [
+        "后龙镇",
+        "竹南镇",
+        "造桥乡"
+      ],
+      "candidate_count": 12,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10005:05",
+      "towns": [
+        "三湾乡",
+        "南庄乡",
+        "头份市"
+      ],
+      "candidate_count": 12,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:10005:06",
+      "towns": [
+        "卓兰镇",
+        "大湖乡",
+        "泰安乡",
+        "狮潭乡"
+      ],
+      "candidate_count": 3,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E8%8B%97%E6%A0%97%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:09020:01",
+      "towns": [
+        "乌坵乡",
+        "金城镇",
+        "金宁乡"
+      ],
+      "candidate_count": 19,
+      "added_rows": 57,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%87%91%E9%96%80%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:09020:02",
+      "towns": [
+        "金沙镇",
+        "金湖镇"
+      ],
+      "candidate_count": 11,
+      "added_rows": 22,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%87%91%E9%96%80%E7%B8%A3.csv"
+    },
+    {
+      "contest_id": "council:64000:13",
+      "towns": [
+        "三民区",
+        "内门区",
+        "左营区",
+        "弥陀区",
+        "旗山区",
+        "杉林区",
+        "梓官区",
+        "楠梓区",
+        "永安区",
+        "湖内区",
+        "甲仙区",
+        "茄萣区",
+        "路竹区",
+        "那玛夏区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 28,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:14",
+      "towns": [
+        "六龟区",
+        "冈山区",
+        "前金区",
+        "新兴区",
+        "桃源区",
+        "桥头区",
+        "燕巢区",
+        "田寮区",
+        "盐埕区",
+        "美浓区",
+        "阿莲区",
+        "鼓山区"
+      ],
+      "candidate_count": 3,
+      "added_rows": 36,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:15",
+      "towns": [
+        "仁武区",
+        "凤山区",
+        "前镇区",
+        "大寮区",
+        "大树区",
+        "大社区",
+        "小港区",
+        "旗津区",
+        "林园区",
+        "苓雅区",
+        "茂林区",
+        "鸟松区"
+      ],
+      "candidate_count": 2,
+      "added_rows": 24,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:12",
+      "towns": [
+        "三民区",
+        "仁武区",
+        "六龟区",
+        "内门区",
+        "冈山区",
+        "凤山区",
+        "前金区",
+        "前镇区",
+        "大寮区",
+        "大树区",
+        "大社区",
+        "小港区",
+        "左营区",
+        "弥陀区",
+        "新兴区",
+        "旗山区",
+        "旗津区",
+        "杉林区",
+        "林园区",
+        "桃源区",
+        "桥头区",
+        "梓官区",
+        "楠梓区",
+        "永安区",
+        "湖内区",
+        "燕巢区",
+        "田寮区",
+        "甲仙区",
+        "盐埕区",
+        "美浓区",
+        "苓雅区",
+        "茂林区",
+        "茄萣区",
+        "路竹区",
+        "那玛夏区",
+        "阿莲区",
+        "鸟松区",
+        "鼓山区"
+      ],
+      "candidate_count": 3,
+      "added_rows": 114,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:01",
+      "towns": [
+        "六龟区",
+        "内门区",
+        "旗山区",
+        "杉林区",
+        "桃源区",
+        "甲仙区",
+        "美浓区",
+        "茂林区",
+        "那玛夏区"
+      ],
+      "candidate_count": 5,
+      "added_rows": 45,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:02",
+      "towns": [
+        "湖内区",
+        "田寮区",
+        "茄萣区",
+        "路竹区",
+        "阿莲区"
+      ],
+      "candidate_count": 5,
+      "added_rows": 25,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:03",
+      "towns": [
+        "冈山区",
+        "弥陀区",
+        "桥头区",
+        "梓官区",
+        "永安区",
+        "燕巢区"
+      ],
+      "candidate_count": 8,
+      "added_rows": 48,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:04",
+      "towns": [
+        "左营区",
+        "楠梓区"
+      ],
+      "candidate_count": 12,
+      "added_rows": 24,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:05",
+      "towns": [
+        "仁武区",
+        "大树区",
+        "大社区",
+        "鸟松区"
+      ],
+      "candidate_count": 7,
+      "added_rows": 28,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:06",
+      "towns": [
+        "旗津区",
+        "盐埕区",
+        "鼓山区"
+      ],
+      "candidate_count": 4,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:08",
+      "towns": [
+        "前金区",
+        "新兴区",
+        "苓雅区"
+      ],
+      "candidate_count": 9,
+      "added_rows": 27,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:10",
+      "towns": [
+        "前镇区",
+        "小港区"
+      ],
+      "candidate_count": 13,
+      "added_rows": 26,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    },
+    {
+      "contest_id": "council:64000:11",
+      "towns": [
+        "大寮区",
+        "林园区"
+      ],
+      "candidate_count": 6,
+      "added_rows": 12,
+      "source_url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv"
+    }
+  ],
+  "missing_before": 139,
+  "missing_after": 7
+}

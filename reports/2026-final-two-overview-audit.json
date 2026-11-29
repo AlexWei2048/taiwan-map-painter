@@ -1,0 +1,73 @@
+{
+  "year": 2026,
+  "method": "Official final CEC overview; only fill nulls after candidate vote, turnout and county electorate reconciliation",
+  "requests": [
+    {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10015000000000000.html",
+      "requested": 2,
+      "records": [
+        {
+          "contest_id": "council:10015:09",
+          "registered_voters": 5541,
+          "ballots_cast": 3935,
+          "valid_votes": 3786,
+          "invalid_votes": 149,
+          "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10015000000000000.html",
+          "source_data_time": "2026-11-29 00:21 or final"
+        },
+        {
+          "contest_id": "council:10015:10",
+          "registered_voters": 5081,
+          "ballots_cast": 3500,
+          "valid_votes": 3405,
+          "invalid_votes": 95,
+          "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10015000000000000.html",
+          "source_data_time": "2026-11-29 00:21 or final"
+        }
+      ],
+      "unmatched": [],
+      "table_rows": [],
+      "sha256": "d9dffd211e1633fd9c83f3f11f131cc6c9b34018ddf9a2bb1b533a77eabfd73c"
+    }
+  ],
+  "records": [
+    {
+      "contest_id": "council:10015:09",
+      "registered_voters": 5541,
+      "ballots_cast": 3935,
+      "valid_votes": 3786,
+      "invalid_votes": 149,
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10015000000000000.html",
+      "source_data_time": "2026-11-29 00:21 or final",
+      "fields_added": [
+        "ballots_cast",
+        "invalid_votes"
+      ]
+    },
+    {
+      "contest_id": "council:10015:10",
+      "registered_voters": 5081,
+      "ballots_cast": 3500,
+      "valid_votes": 3405,
+      "invalid_votes": 95,
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10015000000000000.html",
+      "source_data_time": "2026-11-29 00:21 or final",
+      "fields_added": [
+        "ballots_cast",
+        "invalid_votes"
+      ]
+    }
+  ],
+  "before": {
+    "registered_voters": 447,
+    "ballots_cast": 445,
+    "valid_votes": 447,
+    "invalid_votes": 445
+  },
+  "after": {
+    "registered_voters": 447,
+    "ballots_cast": 447,
+    "valid_votes": 447,
+    "invalid_votes": 447
+  }
+}
