@@ -1147,6 +1147,13 @@
      item.textContent=facts.join(' · ');
      list.append(item);
     }
+    for(const candidate of record.other_candidates||[]){
+     const item=document.createElement('li');
+     const facts=[norm(candidate.town),normCandidate(candidate.name),'未当选'];
+     if(candidate.incumbent_at_election===true)facts.push('选举时现任');
+     if(Number.isFinite(candidate.votes))facts.push(candidate.votes.toLocaleString('zh-CN')+'票');
+     item.textContent=facts.join(' · ');list.append(item);
+    }
     details.append(intro,list);
    }else if(record.county_party_shares){
     intro.textContent=norm(record.county)+' · '+record.election_date+' 投票 · 全县乡市长选举政党得票率。逐候选人票数待核。';
@@ -1194,7 +1201,7 @@
     wrap.append(table);details.append(intro,wrap);
    }
    const citation=document.createElement('p');
-   for(const evidence of [record,record.county_summary,record.candidate_roster_source,record.profile_detail_source,...(record.winners||[])].filter(Boolean)){
+   for(const evidence of [record,record.county_summary,record.candidate_roster_source,record.profile_detail_source,...(record.winners||[]),...(record.other_candidates||[])].filter(Boolean)){
     const url=evidence.source_url||evidence.candidate_counts_source_url;
     const locator=evidence.source_locator||evidence.candidate_counts_source_locator;
     if(!url||!locator)continue;
