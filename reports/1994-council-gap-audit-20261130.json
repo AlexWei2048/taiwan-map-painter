@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "priority": "1994 council first",
+  "priority": "Historical results, candidate party/gender and electoral statistics first; 1994 incumbency last; no 2026 reprocessing",
   "scope": "1994-01-29 county/city council data, excluding Taipei and Kaohsiung December standard asset; partial Kinmen tracked separately",
   "source": "assets/history-local-1994-council.json",
   "source_blob_sha": "7ba6d66a995e9ec81ec7638f5b80d706f657c04a",
@@ -12382,7 +12382,34 @@
     ],
     "excludedInferences": [
       "1993年11月馬祖日報提名登記並非正式推薦名單；陳鳳儀黨齡不代表1994正式推薦政黨。",
-      "後屆政黨不回填1994年推薦政黨；後屆現任不回推1994年現任。"
+      "後屆政黨不回填1994年推薦政黨；後屆現任不回推1994年現任。",
+      "建國黨1996年成立，不能將二手網頁所列錢林慧君1994年建國黨籍作為當屆推薦政黨。"
+    ],
+    "priorityOrder": [
+      "missing complete candidate returns (including Kinmen and township elections)",
+      "party recommendation and gender",
+      "registered voters, ballots cast, valid and invalid ballots",
+      "incumbency evidence only after other historical gaps"
+    ],
+    "priorityCandidateParty": {
+      "臺南市": 67,
+      "連江縣": 6,
+      "高雄縣": 1
+    },
+    "additionalSourceChecks": [
+      {
+        "county": "雲林縣",
+        "town": "古坑鄉",
+        "url": "https://gukeng.yunlin.gov.tw/News_Content.aspx?n=8300&s=360858",
+        "locator": "古坑鄉志政事篇表6-1-6，839頁",
+        "status": "核對當選姓名；無逐人得票、政黨、性別與選民數。PDF頁面截圖未取得。"
+      },
+      {
+        "county": "雲林縣",
+        "town": "二崙鄉",
+        "url": "https://ws.yunlin.gov.tw/Download.ashx?n=MTEz5bm057Wx6KiI5bm05aCxKOWFqCkucGRm&u=LzAwMS9VcGxvYWQvNjA1L3JlbGZpbGUvMjE1NjIvNTA0NTcyLzk4NzkzNDZmLTE5NTktNDIzMy1iMDA1LWZhNzFjYjk5Zjc5Ny5wZGY%3D",
+        "status": "113年統計年報原檔約77MB，讀取超限；108、109年版本亦未成功讀取，不填入未核對數字。"
+      }
     ]
   }
 }
