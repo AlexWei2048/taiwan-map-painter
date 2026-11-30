@@ -22,6 +22,16 @@
 .sidebar .project-actions #reset{margin:0}
 #regionArchiveOpen[hidden]{display:none!important}
 @media(max-width:700px){#analysisViews:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}#analysisViews button{padding:5px 3px;min-height:44px}#analysisResultSection .observation-card{padding:10px}#historyControls select{min-height:44px}}
+</style><style>
+.trend-parliament-export{display:grid;gap:9px;padding:14px 16px;margin:16px 0 12px;border:1px solid #d5e4db;border-radius:10px;background:#f4f8f5}
+.trend-parliament-export strong{font-size:15px;color:#244c3d}
+.trend-parliament-export-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:end}
+.trend-parliament-export-controls label{display:grid;gap:5px;font-size:12px;color:#526b5e}
+.trend-parliament-export-controls select{min-height:38px;max-width:100%;border-radius:7px}
+.trend-parliament-export-controls button{min-height:38px;white-space:nowrap}
+.trend-parliament-export-controls button:last-child{background:#216b54;border-color:#216b54;color:#fff}
+.trend-parliament-export .data-help{margin:0}
+@media(max-width:600px){.trend-parliament-export{padding:12px}.trend-parliament-export-controls label{flex:1 1 135px;min-width:0}.trend-parliament-export-controls button{flex:1 1 120px;min-height:44px}.trend-parliament-export-controls select{font-size:16px;min-height:44px}}
 </style></head>
 <body>
 <header class="header"><a aria-label="台湾地图填色首页" class="brand" href="./"><img class="brand-logo" src="assets/island-palette-logo.webp?v=20261103" alt="" width="48" height="48" decoding="async"/><div>岛屿调色盘</div></a><div class="header-right"><button type="button" class="button quiet history-search-trigger" id="siteSearchOpen" aria-label="搜索历史选举资料及功能入口（Ctrl 或 Command 加 K）" aria-keyshortcuts="Control+K Meta+K" aria-haspopup="dialog" title="Ctrl+K">搜索</button><button type="button" class="button quiet" id="guestbookOpen" aria-haspopup="dialog" hidden>留言板</button><span class="save-status" id="saved" title="本机自动保存，建议定期下载备份方案">● 本机自动保存</span><button type="button" class="button quiet site-plan-trigger" id="managePlans" aria-haspopup="dialog">方案<span id="planCurrentName" class="site-plan-name">原有方案</span></button><details class="header-menu export-menu"><summary>导出</summary><div class="menu-popover"><div class="export-state-controls" hidden><label class="export-select" hidden="" id="councilExportScopeBox">议员地图导出范围<select id="councilExportScope"><option value="all">区域、平地、山地三个图</option><option value="regional">仅区域</option><option value="plains">仅平地少数民族</option><option value="mountain">仅山地少数民族</option></select></label><label class="export-check"><input checked="" id="exportWinnerTable" type="checkbox"/>添加候选人表格</label><label class="export-select" for="exportCandidateScope">候选人范围<select id="exportCandidateScope"><option value="winners">仅显示当选人</option><option value="all">显示全部候选人</option></select></label><label class="export-note">图片注释（可选）<textarea id="exportNote" maxlength="500" placeholder="例如：预测依据、情境说明或资料日期"></textarea></label><button class="button primary" id="exportPng">↗ 导出图片 PNG</button><button class="button quiet" id="exportSvg">导出矢量图 SVG</button></div><button id="headerExportPredictions" hidden style="display:none!important">预测表格 CSV</button></div></details></div></header>
@@ -85,7 +95,7 @@
 
 <script defer src="town-prediction-ui.js?v=20261127-usability22"></script>
 
-<script defer src="history-loader.js?v=20261130-majority-scale1"></script>
+<script defer src="history-loader.js?v=20261130-batch-seats1"></script>
 
 <script defer src="workspace-categories.js?v=20261130-canvas-parliament1"></script>
 
