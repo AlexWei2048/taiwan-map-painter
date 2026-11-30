@@ -430,19 +430,11 @@ function parliamentSvg(row,conf,totalLeg){
  const delta=p=>prior?p.elected-(priorSeats.get(partyKey(p.party))||0):null;
  const signed=n=>Number.isFinite(n)?n>0?'+'+n:n<0?'−'+Math.abs(n):'0':'—';
  const dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
-  const W=590,offset=14*(dateLines.length-1),tableY=315+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+62+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
+  const W=590,offset=14*(dateLines.length-1),tableY=378+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+62+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
   const g=svg('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':title,'font-family':'Arial, "Microsoft YaHei", sans-serif','font-size':'12',fill:'#31473e'});
   g.append(svg('rect',{x:0,y:0,width:W,height:H,fill:'#fff'}),svg('title',{},title),svg('text',{x:17,y:23,'font-weight':700,'font-size':17,'data-seat-year':row.label},row.label+(row.scopeLabel?' · '+row.scopeLabel:'')));
   dateLines.forEach((line,i)=>g.append(svg('text',{x:17,y:41+i*14,'font-size':12,fill:'#566c60','data-seat-date':line},(i===0?'投票日期：':'')+line)));
   const rowsN=Math.max(1,...points.map(p=>p.row+1)),dot=Math.min(12,Math.max(1.9,Math.min(r*.64/Math.max(1,rowsN-1),Math.PI*r/Math.max(1,points.filter(p=>p.row===rowsN-1).length))*.40));
-  const majority=T.majorityBoundary(points),angle=majority.angle,ux=Math.cos(angle),uy=-Math.sin(angle);
-  // Draw the threshold beneath dots and extend the rule outside the arc.
-  // The angle corresponds to the cumulative seat boundary, not a party bloc.
-  const marker=svg('g',{'data-majority-seats':majority.seats,'aria-label':'过半 '+majority.seats+'席'});
-  const inner=r*.29,outer=r+13;
-  marker.append(svg('line',{x1:cx+ux*inner,y1:cy+uy*inner,x2:cx+ux*outer,y2:cy+uy*outer,stroke:'#9a4938','stroke-width':1.5,'stroke-dasharray':'3 3'}));
-  const lx=Math.max(65,Math.min(W-65,cx+ux*outer)),ly=Math.max(42,cy+uy*outer-6);
-  marker.append(svg('text',{x:lx,y:ly,'text-anchor':'middle','font-size':12,'font-weight':700,fill:'#9a4938'},'过半 '+majority.seats+'席'));g.append(marker);
   let index=0;
   for(const [party,count] of parties){
    const group=svg('g',{'data-seat-party':party,'aria-label':party+' '+count+'席'});group.append(svg('title',{},party+' '+count+'席'));
@@ -452,6 +444,22 @@ function parliamentSvg(row,conf,totalLeg){
   }
   g.append(svg('text',{x:cx,y:cy-12,'text-anchor':'middle','font-size':25,'font-weight':700,'data-seat-total':total},total+'席'));
   if(conf.metric==='seats')g.append(svg('text',{x:cx,y:cy+5,'text-anchor':'middle','font-size':11},conf.party+' '+(row.parties?.[norm(conf.party)]||0)+'席'));
+  // Keep the majority marker outside the hemicycle, at the exact cumulative seat threshold.
+  const barX=91,barWidth=W-2*barX,barY=320+offset,barH=12,threshold=Math.floor(total/2)+1,thresholdX=barX+barWidth*threshold/total;
+  const marker=svg('g',{'data-majority-seats':threshold,'aria-label':'过半 '+threshold+'席','data-seat-scale':'linear'});
+  let cumulative=0;
+  for(const [party,count] of parties){
+   const fill=conf.metric==='seats'&&party!==norm(conf.party)?'#cbd4ce':(conf.office==='legislative'?seatColor:color)(party);
+   const segment=svg('rect',{x:barX+barWidth*cumulative/total,y:barY,width:barWidth*count/total,height:barH,fill,'data-seat-bar-party':party});
+   segment.append(svg('title',{},party+' '+count+'席'));marker.append(segment);cumulative+=count;
+  }
+  marker.append(svg('rect',{x:barX,y:barY,width:barWidth,height:barH,fill:'none',stroke:'#dce5df','stroke-width':0.6}));
+  marker.append(svg('line',{x1:thresholdX,y1:barY-6,x2:thresholdX,y2:barY+barH+6,stroke:'#9a4938','stroke-width':1.7}),
+   svg('path',{d:'M '+thresholdX+' '+(barY-5)+' l -5 -7 h 10 Z',fill:'#9a4938'}),
+   svg('text',{x:thresholdX,y:barY-16,'text-anchor':threshold===total?'end':'middle','font-size':12,'font-weight':700,fill:'#9a4938'},'过半 '+threshold+'席'),
+   svg('text',{x:barX,y:barY+barH+17,'text-anchor':'middle','font-size':11,fill:'#566c60'},'0'),
+   svg('text',{x:barX+barWidth,y:barY+barH+17,'text-anchor':'middle','font-size':11,fill:'#566c60'},String(total)));
+  g.append(marker);
   const number=v=>Number.isFinite(v)?v.toLocaleString('zh-CN'):'—';
   const right=(x,y,text,attrs={})=>svg('text',{x,y,'text-anchor':'end','font-size':13,...attrs},text);
   const headY=tableY;
@@ -475,7 +483,7 @@ function parliamentSvg(row,conf,totalLeg){
 }
 function renderParliaments(out,rows,conf,totalLeg){
  const section=node('section','trend-parliament-section');
- section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。标线为过半门槛。表格包含本届参选政党、无党籍及上届有席次的政党。席次变化为本届减上届，未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
+ section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。下方横向席次条按政党席次比例排列，标记为达到过半所需的最少席次（不表示政党结盟）。表格包含本届参选政党、无党籍及上届有席次的政党。席次变化为本届减上届，未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
  const grid=node('div','trend-parliament-grid');section.append(grid);
  const groups=new Map();for(const row of rows){if(!groups.has(row.year))groups.set(row.year,[]);groups.get(row.year).push(row)}
  if([...groups.values()].some(list=>list.length>1))grid.classList.add('trend-parliament-paired-grid');
