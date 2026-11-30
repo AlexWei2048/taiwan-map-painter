@@ -383,8 +383,10 @@
     if(!c||c.candidate_name_official!==p.name||c.votes!==p.votes)throw Error('1994单一乡镇候选人未能对账：'+d.contest_id);
     return {candidacy_id:c.candidacy_id,ballot_number:c.ballot_number,town:d.scope_names[0],town_official:a.town_official,votes:p.votes};
    });
+   const profile=a.town_profile,fs=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+   if(profile&&(profile.town_official!==a.town_official||!profile.source_url||fs.some(f=>!Number.isSafeInteger(profile[f])||profile[f]<0||profile[f]!==d[f])||profile.valid_votes+profile.invalid_votes!==profile.ballots_cast||profile.ballots_cast>profile.registered_voters))throw Error('1994单一乡镇投票统计未能对账：'+d.contest_id);
    contests.push({contest_id:d.contest_id,county:d.county_name,electorate:d.electorate,district:d.district_name,source_url:a.source_url,
-    geographic_method:'single_town_scope_identity_from_existing_returns',evidence_level:a.evidence_level,rows});
+    geographic_method:'single_town_scope_identity_from_existing_returns',evidence_level:a.evidence_level,rows,...(profile?{town_profiles:[{...profile,town:d.scope_names[0]}],town_profile_source_url:profile.source_url}:{})});
   }
   if(contests.reduce((n,c)=>n+c.rows.length,0)!==1058)throw Error('1994议员乡镇明细记录数量不符');
   return {schemaVersion:1,year:1994,partial:true,contests};
@@ -441,7 +443,7 @@
   const request=(async()=>{
    if(shard.year===1994){
     const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{
-     const response=await fetcher(path+'?v=20261130-2');
+     const response=await fetcher(path+'?v=20261130-3');
      if(!response.ok)throw Error('1994议员乡镇明细 HTTP '+response.status);
      return response.json();
     }));
