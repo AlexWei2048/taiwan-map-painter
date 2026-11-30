@@ -185,9 +185,37 @@ function trendEffectiveSelection(selection){
  return selection.office==='legislative'&&selection.electorate==='all'&&selection.county?
   {...selection,electorate:'regional'}:selection;
 }
+
+/* Township-chief regular election eligibility is determined by the legal
+   geography of the cycle, independently of archive completeness.
+   CEC meeting 388: 2009 elections cancelled in the four upgrading counties.
+   MOI 2014 Local Government Act revision: six mountain districts elect chiefs.
+   1994 archive absence is NOT evidence of no election. */
+const TOWNSHIP_NO_CITY=new Set(['台北市','基隆市','新竹市','嘉义市']);
+const TOWNSHIP_UPGRADE_2009=new Set(['台北县','台中县','台南县','高雄县']);
+const TOWNSHIP_MOUNTAIN_DISTRICTS={'新北市':['乌来区'],'桃园市':['复兴区'],'台中市':['和平区'],'高雄市':['茂林区','桃源区','那玛夏区']};
+function townshipElectionScopes(year,county){
+ year=Number(year);if(!county)return [''];
+ const family=historicalCountyFamily(county);
+ if(TOWNSHIP_NO_CITY.has(county))return [];
+ if(year<2014){
+  const historical=family.length>1?family[0]:county;
+  if(year>=2009&&TOWNSHIP_UPGRADE_2009.has(historical))return [];
+  return historical.endsWith('县')?[historical]:[];
+ }
+ const current=family.length>1?family[1]:county;
+ return current.endsWith('县')||Object.hasOwn(TOWNSHIP_MOUNTAIN_DISTRICTS,current)?[current]:[];
+}
+function townshipAreaApplicable(year,county,town){
+ if(!townshipElectionScopes(year,county).includes(county))return false;
+ if(Number(year)>=2014&&Object.hasOwn(TOWNSHIP_MOUNTAIN_DISTRICTS,county))return TOWNSHIP_MOUNTAIN_DISTRICTS[county].includes(town);
+ return true;
+}
+
 function historicalCountyScopes(snapshot,selection){
  const {county='',office,normalize=String}=selection;
  if(!county)return [''];
+ if(office==='township')return townshipElectionScopes(snapshot.year,county);
  const family=historicalCountyFamily(county);
  if(family.length===1)return [county];
  const norm=v=>normalize(String(v||''));
@@ -591,7 +619,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:2,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:2,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);
