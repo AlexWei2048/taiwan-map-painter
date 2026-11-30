@@ -51,14 +51,8 @@
  };
  const normalizeParty=name=>{let s=norm(name||'无党籍').replace(/^中国台湾少数民族党$/,'中国台湾原住民党');if(s.includes('无党籍及未经政党推荐')||s==='无党籍及未经政党推薦')s='无党籍';return s};
  const partyColor=p=>predictionParty(p).color;
- // Different presidential candidate tickets share the “连署” nomination
- // label in 1996/2000; use distinct visualization-only colors for them.
- const independentTicketColors={
-  1996:{'林洋港':'#815F9D','陈履安':'#577B91'},
-  2000:{'宋楚瑜':'#815F9D','许信良':'#B46A52'}
- };
- const ticketMapColor=(party,candidate='')=>presidentialMode&&party==='连署'?
-  independentTicketColors[presidentialYear]?.[candidate]||partyColor(party):partyColor(party);
+ // Independent tickets retain distinct candidate records, but share black.
+ const ticketMapColor=party=>isIndependentParty(party)?'#000000':partyColor(party);
  // Use the exact high-contrast nonlinear palette of the 2026 election view.
  const tone=(color,value,range)=>metric==='party'?color:ElectionCore.shade(color,value,range.min,range.max);
  const electionKey=r=>[r.type,r.electorate,r.level,r.county,r.town,r.village,r.district,r.number,r.name].join('|');
@@ -1249,7 +1243,7 @@
     (localYear===2018&&kind==='mayor'&&(!county||county==='台北市')?' 台北市全市及12区均采用法院重计后的得票及投票统计。':'');
   }
   else if(presidentialMode)el('historyBoundaryNote').textContent='县市和乡镇市区按当届归属显示，边界采用现行底图近似；'+
-   (presidentialYear<=2000?'不同“连署”候选人使用不同图示色，不代表政党。':'颜色表示各地区最高票候选人所属政党。');
+   '颜色表示各地区最高票候选人所属政党；无党籍及连署统一为黑色，候选人仍分别列示。';
  }
   renderPartialCouncilReturns();
   renderLegacyCouncilCountyProfile();

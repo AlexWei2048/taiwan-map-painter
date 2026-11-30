@@ -11,7 +11,7 @@ const norm=v=>simplify(String(v||'')).replaceAll('臺','台').replace(/^中国�
 const fmt=(v,pct=false)=>Number.isFinite(v)?pct?v.toFixed(2)+'%':v.toLocaleString('zh-CN',{maximumFractionDigits:2}):'—';
 const node=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
 const svg=(tag,attrs={},text)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;return n};
-const displayParty=p=>/^(?:无党籍|無黨籍|连署|連署)(?:[（(]\s*(?:连署|連署)\s*[）)])?$/.test(String(p))?'无党籍':p;
+const displayParty=p=>isIndependentParty(p)?'无党籍':p;
 const color=p=>displayParty(p)==='无党籍'?'#000000':p==='并列'?'#9ba69f':p==='其他政党'?'#aebbb2':predictionParty(p).color;
 // Distinct chart-only fallback colors, not historical official party colors.
 const listFallbackColors={'民主联盟':'#5366B7'};
@@ -64,13 +64,20 @@ function changeYears(values,notify=true){
 async function snapshot(office,year){return window.HistoryQuery.snapshot(office,year)}
 const range=conf=>yearsFor(conf.office).filter(y=>selectedYears.has(y));
 const listVoteChart=conf=>conf.office==='legislative'&&['all','party'].includes(conf.electorate);
-const trendDataKey=conf=>[conf.office,S.key(conf),range(conf).join(','),range(conf).includes(2026)?window.HISTORY_2026_RESULT_VERSION||'unpublished':'',conf.metric==='party'&&['mayor','president','township'].includes(conf.office)?'participation':'summary'].join('|');
+const trendDataKey=conf=>[conf.office,S.key(conf),range(conf).join(','),range(conf).includes(2026)?window.HISTORY_2026_RESULT_VERSION||'unpublished':'',conf.county||'',conf.electorate||'',conf.metric==='party'&&['mayor','president','township'].includes(conf.office)?'participation':'summary'].join('|');
 async function loadSummary(conf){
  const key=S.key(conf);if(!key)return null;
  return summaryCache.get(key,async()=>{
   const response=await fetch('assets/history-trend-summary-v1/'+key+'.json?v='+(['president','township'].includes(conf.office)?'20261126-v102':'20261126-v101'));if(!response.ok)throw Error('summary unavailable');
   const payload=await response.json();return S.compatible(payload,conf,HistoryLocal,T,HistoryPresidential)?payload:null;
  }).catch(()=>null);
+}
+function knownNoTownshipElection(item,conf){
+ if(conf.office!=='township'||!conf.county||!item.snapshot)return false;
+ const s=item.snapshot,es=(s.elections||[]).filter(e=>e.office==='township');
+ if(!es.length||s.year===1994||!es.every(e=>['complete','full'].includes(e.coverage)))return false;
+ const ids=new Set(es.map(e=>e.election_id)),family=new Set(T.historicalCountyFamily(conf.county).map(norm));
+ return !(s.contests||[]).some(c=>ids.has(c.election_id)&&family.has(norm(c.county_name)))&&!(s.rows||[]).some(r=>r.type==='township'&&family.has(norm(r.county)));
 }
 async function load(){
  if(!selection||panel.hidden)return;
@@ -96,7 +103,7 @@ async function load(){
    $('trendStatus').textContent='已载入 '+(++finished)+' / '+loadYears.length+' 届（含上届对比资料）…';
   }}
   await Promise.all(Array.from({length:Math.min(4,loadYears.length)},worker));
-  if(token!==request)return;baselineModels=new Map(result.map(item=>[item.year,item]));models=result.filter(item=>ys.includes(item.year));loading=false;render()
+  if(token!==request)return;baselineModels=new Map(result.map(item=>[item.year,item]));models=result.filter(item=>ys.includes(item.year)&&!knownNoTownshipElection(item,conf));loading=false;if(!models.length){$('trendStatus').textContent='所选届次及范围均未举行该类型选举。';$('trendCharts').append(node('p','data-help','没有适用的届次。'));return}render()
  }catch(e){if(token===request){loading=false;$('trendStatus').textContent='趋势载入失败：'+e.message}}
 }
 function fullLegislature(conf){return conf.office==='legislative'&&!conf.county&&!conf.focus&&(conf.metric==='seats'||conf.metric==='party'&&['regional','all'].includes(conf.electorate))}
@@ -586,6 +593,7 @@ function partySeries(rows,listMode=false,allLegislativeParties=false,retainDemoc
  if(rest.length)series.push({name:'其他政党',color:color('其他政党'),get:r=>T.partyTrendValue(r,'',rest),tooltip:r=>r.candidateDetails?rest.map(p=>T.candidateTrendTooltip(r,p)).filter(Boolean).join('\n'):'',parties:rest});
  return series;
 }
+function applicableTrendRows(rows){return rows.filter(r=>r.status!=='na')}
 function renderLegislativePart(conf,anchor,out,nested=false){
  const ballot=conf.electorate,national=!conf.county,isLeg=conf.office==='legislative';
  const seatBallot=!isLeg||national||ballot==='all'||ballot==='regional';
@@ -598,12 +606,14 @@ function renderLegislativePart(conf,anchor,out,nested=false){
   return T.councilBallotRows(item.snapshot,{...conf,electorate:ballot}).map(r=>({...r,parties:r.seats}));
  }):[];
  let voteRows=models.flatMap(item=>item.summary&&!isLeg?item.summary[ballot]:item.snapshot?isLeg?prepared.get(item).votes:T.councilBallotRows(item.snapshot,conf):[{year:item.year,label:String(item.year),complete:false,reason:item.error,status:'error',parties:{},votes:{},valid:null}]);
- if(nested&&ballot==='indigenous'){seatRows=seatRows.filter(r=>r.complete||r.status!=='na'&&r.year<=2006);voteRows=voteRows.filter(r=>r.complete||r.status!=='na'&&r.year<=2006);}
+ const omitted=new Set([...seatRows,...voteRows].filter(r=>r.status==='na').map(r=>r.year+'|'+(r.county||''))).size;
+ seatRows=applicableTrendRows(seatRows);voteRows=applicableTrendRows(voteRows);
+ if(!seatRows.length&&!voteRows.length){legislativeExport={seatRows:[],seatSeries:[],voteRows:[],voteSeries:[],ballot,seatBallot};lastRows=[];$('trendCsv').disabled=true;if(!nested){$('trendStatus').textContent='所选届次及范围均未设置该类型选举。';out.append(node('p','data-help','没有适用的届次；请选择其他选举类别或地区。'));}return false;}
  const allRows=[...seatRows,...voteRows],missing=allRows.filter(r=>!r.complete);
- $('trendStatus').textContent=models.length+' 届 · '+(allRows.length-missing.length)+' 条完整指标结果'+(missing.length?' · '+missing.map(r=>r.label+(r.scopeLabel?' '+r.scopeLabel:'')+'：'+r.reason).join('；'):'');
+ $('trendStatus').textContent=new Set(allRows.map(r=>r.year)).size+' 届适用 · '+(allRows.length-missing.length)+' 条完整指标结果'+(omitted?' · 已排除 '+omitted+' 条未设置该类型选举的地区/届次':'')+(missing.length?' · '+missing.map(r=>r.label+(r.scopeLabel?' '+r.scopeLabel:'')+'：'+r.reason).join('；'):'');
  if(T.historicalCountyFamily(conf.county).length>1)out.append(node('p','data-help','升格前的原县、原市分别统计；合并后显示新的直辖市，跨边界不连线。'));
  let seatSeries=[];
- if(seatBallot){
+ if(seatBallot&&seatRows.length){
   seatSeries=partySeries(seatRows,false,isLeg);
   const seatType=allSeats?'全部民代':ballot==='all'?(isLeg?'区域民代':'全部议员'):({regional:isLeg?'区域民代':'区域议员',plains:'平地少数民族',mountain:'山地少数民族',party:'不分区',indigenous:'少数民族（合设）'}[ballot]||ballot);
   const title=(isLeg?'立法机构':'县市议员')+' · '+seatType+' · 政党当选席次趋势';
@@ -616,7 +626,7 @@ function renderLegislativePart(conf,anchor,out,nested=false){
  const voteSubject=ballot==='all'?(isLeg?'不分区民代':'全部议员'):voteType+(isLeg?'民代':'议员');
  const voteTitle=voteSubject+' · '+(isLeg&&(ballot==='all'||ballot==='party')?'政党票／旧制席次计算票得票率趋势':'候选人票得票率趋势（按所属政党汇总）');
  const voteNote=isLeg&&(ballot==='all'||ballot==='party')?'2008年前为各党推荐的区域与少数民族候选人票汇总，用于分配名单席次；2008年起为独立政党票。两种票源分别绘制，不跨制度连线。2008年前以扣除无党籍后的政党得票总数为分母；2008年起按实际政党票计算。':!isLeg&&ballot==='all'?'区域和少数民族选票分别统计后汇总党派候选人票，分母为这些票数之和；选民可能投不同类别选票，不代表单一选民支持率。':'每个政党的候选人得票之和除以当前票种、当前范围的有效票；各党占比合计为100%。';
- appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,breakOld:isLeg&&(ballot==='all'||ballot==='party')},conf.county);
+ if(voteRows.length)appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,breakOld:isLeg&&(ballot==='all'||ballot==='party')},conf.county);
  const valuesTable=(rows,series,pct,title,displayedOnly=false)=>{
   const wrap=node('div','history-table-wrap'),table=node('table','history-candidate-table'),head=node('thead'),tr=node('tr');
   for(const heading of ['届次','当届地区','投票日期',...series.map(s=>s.name),displayedOnly?'显示合计':'合计'])tr.append(node('th','',heading));head.append(tr);table.append(head);
@@ -625,8 +635,8 @@ function renderLegislativePart(conf,anchor,out,nested=false){
    item.append(node('td','',r.complete?fmt(displayedOnly?series.reduce((n,s)=>n+(s.get(r)??0),0):Object.values(r.parties).reduce((n,v)=>n+v,0),pct):'—'));body.append(item)}
   table.append(body);wrap.append(node('h4','',title),table);out.append(wrap);
  };
- if(seatBallot)valuesTable(seatRows,seatSeries,false,'当选席次逐届明细');
- valuesTable(voteRows,listMode?partySeries(voteRows,true,false,true):voteSeries,true,'对应票种得票率逐届明细',listMode);
+ if(seatBallot&&seatRows.length)valuesTable(seatRows,seatSeries,false,'当选席次逐届明细');
+ if(voteRows.length)valuesTable(voteRows,listMode?partySeries(voteRows,true,false,true):voteSeries,true,'对应票种得票率逐届明细',listMode);
  if(!nested){const readout=node('div','trend-point-readout','点击图中的数据点查看对应届次。');readout.id='trendPointReadout';out.prepend(readout);}
  legislativeExport={seatRows,seatSeries,voteRows,voteSeries,ballot,seatBallot};
  lastRows=allRows;lastTitle='民代席次与得票率趋势';$('trendCsv').disabled=!allRows.length;
@@ -639,12 +649,11 @@ function renderLegislative(conf,anchor,out){
  for(const id of ids){
   if(id==='indigenous'&&!models.some(m=>{const s=m.snapshot;if(!s)return false;const offices=new Set(s.elections.filter(e=>e.office==='council').map(e=>e.election_id));return s.contests.some(c=>offices.has(c.election_id)&&C.identity(c.electorate)===id&&(!conf.county||T.historicalCountyFamily(conf.county).includes(norm(c.county_name))));}))continue;
   const section=node('section','trend-minority-section');section.append(node('h3','',({plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'})[id]));
-  renderLegislativePart({...conf,electorate:id},anchor,section,true);
-  if(conf.office==='council'&&id!=='indigenous'&&lastRows.length&&lastRows.every(r=>r.status==='na')&&models.every(m=>m.year<=2006))continue;
+  if(renderLegislativePart({...conf,electorate:id},anchor,section,true)===false)continue;
   groups.push(legislativeExport);rows.push(...lastRows);out.append(section);
  }
  const readout=node('div','trend-point-readout','点击图中的数据点查看对应届次。');readout.id='trendPointReadout';out.prepend(readout);
- legislativeExport=groups;lastRows=rows;lastTitle='少数民族席次与得票率趋势';$('trendStatus').textContent=models.length+' 届 · 平地、山地及少数民族（合设）选区分别显示';$('trendCsv').disabled=!rows.length;
+ legislativeExport=groups;lastRows=rows;lastTitle='少数民族席次与得票率趋势';$('trendStatus').textContent=rows.length?new Set(rows.map(r=>r.year)).size+' 届适用 · 仅展示当届设置的少数民族选区；缺档仍保留':'所选届次及范围均未设置该类型选举。';if(!rows.length)out.append(node('p','data-help','没有适用的届次；请选择其他选举类别或地区。'));$('trendCsv').disabled=!rows.length;
  renderedKey=JSON.stringify([conf.office,conf.year,conf.electorate,conf.county,conf.level,conf.focus,conf.metric,conf.party,conf.candidateScope,conf.candidate,range(conf).join(',')]);
 }
 
