@@ -31174,6 +31174,32 @@
         "expected_seats": 884
       },
       "limitation": "統計年鑑及104年內政統計年報均列883當選、1868候選；中選會歷次選舉摘要稱884當選。倉庫已知867加金門16等於883；候選人1807加金門62等於1869，與年鑑差1。尚無原始總清冊解釋差異，不更改expected_seats、不新增虛構候選人，不以四捨五入投票率反推投票人數。"
+    },
+    {
+      "county": "連江縣",
+      "district": 4,
+      "election_date": "1994-01-29",
+      "office": "council",
+      "status": "official_local_return_matches",
+      "source_url": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97267",
+      "source_locator": "東引鄉公所鄉志，第一屆縣議員選舉",
+      "verified": {
+        "seats": 1,
+        "candidates": [
+          {
+            "name": "陳鳳儀",
+            "votes": 104,
+            "elected": false
+          },
+          {
+            "name": "陳杭輝",
+            "votes": 192,
+            "elected": true
+          }
+        ],
+        "valid_votes": 296
+      },
+      "limitation": "核實兩名候選人得票、當選及席次；原文未列推薦政黨、性別、投票數、無效票，未作推測。"
     }
   ]
 }
