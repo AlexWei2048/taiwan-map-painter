@@ -561,12 +561,12 @@
       "confirmed_true": 17,
       "confirmed_false": 0,
       "ambiguous": [],
-      "unverified": 17,
+      "unverified": 16,
       "source_url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
       "secondary_source": null,
       "departure_names": [],
       "method": "Same county exact unique official name; missing from complete roster only; near-name and incomplete roster nonmatches remain unknown. Term roster is historical evidence, not a dated attendance list. One candidate inferred using later official bulletin; incomplete roster alone never establishes nonincumbency.",
-      "inferred_false": 1
+      "inferred_false": 2
     },
     {
       "county": "新竹縣",
@@ -29085,6 +29085,21 @@
         ]
       ],
       "incumbent_sources": {
+        "3": {
+          "value": false,
+          "source_url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82/%E5%98%89%E7%BE%A9%E5%B8%82%E7%AC%AC1%E9%81%B8%E8%89%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+          "secondary_source": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+          "corroboration_url": "https://blog.udn.com/article/article_print.jsp?f_ART_ID=189424996&f_CODE=1790846142707&uid=jack3747",
+          "source_locator": "2005年嘉義市第七屆議員選舉第一選區公報，第一頁20號，經歷列第1、2、4、5、6屆市議員；第三屆任期名錄未列此人；本人受訪明述第三屆未參選議員、改選市長。",
+          "image_verified": true,
+          "election_date": "1994-01-29",
+          "method": "official_bulletin_term_history_and_explicit_nonparticipation",
+          "confidence": "official_career_history_crosscheck",
+          "original_name": "張榮藏",
+          "ballot_number": 3,
+          "votes": 4769,
+          "limitation": "依履歷與第三屆名錄互證非現任，非逐日任免證明；不改動當選標記。"
+        },
         "7": {
           "value": true,
           "source_url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
