@@ -227,3 +227,26 @@
 .trend-line-controls .data-help{margin:0 0 0 4px}
 .trend-card svg [data-trend-series] path{pointer-events:stroke}
 .trend-card svg [data-trend-series] circle:hover,.trend-card svg [data-trend-series] circle:focus-visible{stroke:#31473e;stroke-width:1.5}
+
+/* Observation: grouped navigation and responsive year-linked map small multiples. */
+.observation-subviews{display:flex;flex-wrap:wrap;gap:.4rem;margin:.45rem 0 .15rem;align-items:center}
+.observation-subviews[hidden],.observation-subviews button[hidden]{display:none!important}
+.observation-subviews button{border:1px solid #d5e2d9;border-radius:7px;background:#f4f8f5;color:#24584a;padding:.4rem .75rem;font:inherit;font-size:.85rem;cursor:pointer}
+.observation-subviews button.active{background:#246b57;color:white;border-color:#246b57}
+.trend-result-maps{border:1px solid #dce7df;border-radius:12px;padding:12px;margin:0 0 14px;background:#fff;min-width:0}
+.trend-result-maps h4{margin:0 0 .4rem}
+.trend-map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px;margin-top:8px}
+.trend-map-card{border:1px solid #dce7df;border-radius:9px;padding:8px;min-width:0;background:#f9fbfa;text-align:center}
+.trend-map-card>strong{display:block;font-size:.96rem;line-height:1.4}
+.trend-map-publication{display:block;font-size:.72rem;color:#6a746f;font-weight:400}
+.trend-map-body{min-height:65px;display:flex;flex-direction:column;justify-content:center}
+.trend-map-body svg{display:block;width:100%;height:245px;margin:5px auto;overflow:visible}
+.trend-map-body path{cursor:pointer}
+.trend-map-body path.trend-map-hover{stroke:#152d24;stroke-width:2.2}
+.trend-map-footer{display:flex;gap:5px;flex-wrap:wrap;align-items:center;justify-content:center}
+.trend-map-footer .button{font-size:.72rem;padding:4px 7px}
+.trend-map-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0}
+.trend-map-legend-item{display:inline-flex;align-items:center;gap:5px;font-size:.8rem}
+.trend-map-legend-item i{width:11px;height:11px;border:1px solid #8d9d93;border-radius:2px}
+.trend-map-readout{min-height:2.5em;margin:6px 0}
+@media(max-width:520px){.trend-map-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.trend-map-body svg{height:180px}.trend-map-card{padding:5px}.trend-map-card>strong{font-size:.82rem}}
