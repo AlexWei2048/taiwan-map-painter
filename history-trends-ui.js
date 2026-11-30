@@ -365,7 +365,8 @@ function showYear(year,county,actualLabel,summary='',detail=''){
 // Exact contest-level inputs, never count geographic subtotal rows as candidates.
 function parliamentStats(row,conf,totalLeg){
  const snapshot=models.find(item=>item.year===row.year)?.snapshot;
- const ballot=conf.electorate, isLeg=conf.office==='legislative', listOnly=isLeg&&ballot==='party';
+ // Use precisely the ballot scope that produced the displayed seat counts.
+ const isLeg=conf.office==='legislative',ballot=conf.office==='council'&&conf.county&&conf.electorate==='all'?'regional':conf.electorate,listOnly=isLeg&&ballot==='party';
  const stats=new Map(), key=p=>displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍'));
  const add=p=>{const k=key(p);if(!stats.has(k))stats.set(k,{party:k,votes:null,candidates:null,elected:0,listVotes:null});return stats.get(k)};
  for(const [p,n] of Object.entries(row.parties||{}))add(p).elected+=n;
@@ -392,7 +393,9 @@ function parliamentStats(row,conf,totalLeg){
   const nominationTotal=HistoryLegislativeParty.nominationCount(row.year);
   const counts=model.parties.map(p=>p.winners.filter(c=>!c.disqualified).length+(model.old?p.overseasNominees.length:0));
   // A fallback winners-only roster is not a complete list of nominees.
-  const rostersComplete=Number.isInteger(nominationTotal)&&counts.reduce((a,b)=>a+b,0)===nominationTotal;
+  // The published roster total includes the disqualified 2004 nominee; the valid candidate count excludes that entry.
+  const rawRosterCount=model.parties.reduce((n,p)=>n+p.winners.length+(model.old?p.overseasNominees.length:0),0);
+  const rostersComplete=Number.isInteger(nominationTotal)&&rawRosterCount===nominationTotal;
   listValid=model.total>0?model.total:null;
   for(let i=0;i<model.parties.length;i++){
    const p=model.parties[i],s=add(p.party);s.listVotes=Number.isFinite(p.votes)?p.votes:null;
@@ -404,7 +407,7 @@ function parliamentStats(row,conf,totalLeg){
  const valid=listOnly?listValid:complete?votes:null;
  for(const p of stats.values())p.share=Number.isFinite(p.votes)&&valid>0?p.votes/valid*100:null;
  const rows=[...stats.values()].sort((a,b)=>b.elected-a.elected||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
- return {rows,valid,list,note:totalLeg?'候选人票含区域及少数民族；名单票另列。候选人数含名单提名（缺档为 —）。':listOnly?(row.year<2008?'旧制席次计算票；候选人数含不分区及侨选提名。':'独立政党票；候选人数为名单提名人数。'):'得票率按当届所选范围有效票计算；缺档为 —。'};
+ return {rows,valid,list,note:totalLeg?'候选人票含区域及少数民族；名单票另列。候选人数含名单提名（缺档为 —）。':listOnly?(row.year<2008?'旧制席次计算票；候选人数含不分区及侨选提名。':'独立政党票；候选人数为名单提名人数。'):(conf.office==='council'&&conf.county&&conf.electorate==='all'?'区域议员；与半圆席次范围一致。':'得票率按当届所选范围有效票计算；缺档为 —。')};
 }
 function parliamentSvg(row,conf,totalLeg){
   const parties=T.parliamentOrder(Object.entries(row.parties||{}).filter(([,n])=>Number.isSafeInteger(n)&&n>0));
