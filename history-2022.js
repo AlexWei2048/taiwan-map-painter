@@ -1019,6 +1019,7 @@
   if(scopeIndexSnapshot!==snapshotData){scopeIndexSnapshot=snapshotData;scopeIndex=HistoryCore.legislativeScopeIndex(snapshotData?.rows,norm)}
   const actual=HistoryCore.legislativeScope(scopeIndex,norm(f.county),f.number||f.name);
   if(actual)return actual+(actual.includes('部分里')?'；具体里别以当届选区公告为准':'');
+  if(f.verifiedScopeTowns?.length)return f.verifiedScopeTowns.join('、')+'（依据当届选举公报；乡镇得票明细仍待补齐）';
   // Offshore constituencies can still lack election-year town detail.
   if(f.historicalBoundarySourceTowns?.length&&f.historicalBoundarySourceYear!==legislativeYear){
    const names=f.historicalBoundarySourceTowns.map(n=>legislativeAreaGeometry?.towns.find(t=>t.county===f.county&&HistoryPresidential.baseTown(t.name)===n)?.name||n);
