@@ -31,7 +31,8 @@ function exportSVG(g,title,legend=[],notes=[]){
  const build=()=>root.HistoryExport.decorate(g,{title,legend,notes});
  const b=el('button','导出 SVG','button quiet');b.type='button';b.onclick=()=>{try{save(new XMLSerializer().serializeToString(build().out),root.HistoryExport.filename(title)+'.svg','image/svg+xml;charset=utf-8')}catch(e){toast(e.message||'导出失败')}};
  const png=el('button','导出 PNG','button quiet');png.type='button';png.onclick=async()=>{png.disabled=true;try{const {out,width,height}=build(),result=await root.HistoryExport.pngBlob(new XMLSerializer().serializeToString(out),width,height);const link=el('a'),file=URL.createObjectURL(result);link.href=file;link.download=root.HistoryExport.filename(title)+'.png';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(file),10000)}catch(e){toast(e.message||'导出失败')}finally{png.disabled=false}};
- actions.append(b,png);return actions
+ const pdf=el('button','导出 PDF','button quiet');pdf.type='button';pdf.onclick=async()=>{const buttons=[b,png,pdf];buttons.forEach(button=>button.disabled=true);try{const {out,width,height}=build(),result=await root.HistoryExport.pdfBlob(new XMLSerializer().serializeToString(out),width,height);const link=el('a'),file=URL.createObjectURL(result);link.href=file;link.download=root.HistoryExport.filename(title)+'.pdf';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(file),10000)}catch(e){toast(e.message||'PDF 导出失败')}finally{buttons.forEach(button=>button.disabled=false)}};
+ actions.append(b,png,pdf);return actions
 }
 function seatView(s,c){const m=model(s,c.office,c.electorate,c.county),title=snapshotLabel(s,c.office)+' '+C.offices[c.office]+' · '+(c.county||'全部地区');host.append(el('h3',title),el('p',m.reason||'按当前类别、票种与县市统计。','data-help'));
  const majority=(c.office==='legislative'&&!c.county&&c.electorate==='all')||(c.office==='council'&&!!c.county&&c.electorate==='all');
