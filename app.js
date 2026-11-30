@@ -97,7 +97,7 @@ const paletteById=id=>state.palette.find(p=>p.id===id);
 function allLayerItems(level=state.level){return [...(data[level]||[]),...(['council','legislative'].includes(level)?data[level+'Indigenous']||[]:[])]}
 function activeElectorate(){if(regionalLegislativeOnly())return 'regional';return state.electorate?.[state.level]||'regional'}
 const ELECTORATE_ORDER=['regional','plains','mountain'],LEGISLATIVE_FREE_ORDER=['regional','party','plains','mountain'];
-const electorateName=id=>({regional:'区域',party:'不分区政党',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'历史合并选区'})[id]||id;
+const electorateName=id=>({regional:'区域',party:'不分区政党',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族'})[id]||id;
 const featureElectorate=f=>f.electorate||'regional';
 let exportPanelFilter='';
 function regionalLegislativeOnly(){return state.workspaceMode==='free'&&state.level==='legislative'}
