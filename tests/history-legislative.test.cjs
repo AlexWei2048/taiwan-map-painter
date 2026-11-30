@@ -204,3 +204,20 @@ test('1992 mountain Beimen profile is a proven zero rather than missing data',()
  assert.ok(county.towns.every(t=>Array.isArray(t[2])&&t[2].length===4));
  assert.deepEqual([0,1,2,3].map(i=>county.towns.reduce((sum,t)=>sum+t[2][i],0)),county.profile);
 });
+
+test('1992 Kinmen official polling-station inventory establishes scope without creating votes',()=>{
+ const archive=require('../assets/history-legislative-1992-local.json');
+ const snapshot=require('../assets/history-legislative-1992.json');
+ const s=Legislative.apply1992Local(snapshot,archive);
+ const scope=s.verifiedRegionalScopes.find(x=>x.county==='金门县');
+ assert.equal(scope.towns.length,6);
+ assert.equal(s.rows.filter(r=>r.electorate==='regional'&&r.level==='town'&&r.county==='金门县').length,0);
+ const map={towns:[],counties:[{name:'金门县',d:'M完整县域',box:[0,0,2,2],center:[1,1]}]};
+ const reference={year:1995,rows:[{electorate:'regional',level:'town',county:'金门县',district:'金门县',town:'金城镇'}]};
+ const f=Legislative.districtGeometry(s,reference,map).find(x=>x.county==='金门县');
+ assert.equal(f.historicalBoundarySourceYear,1992);
+ assert.equal(f.historicalBoundaryQuality,'modern-outline');
+ assert.equal(f.d,'M完整县域');
+ assert.equal(f.verifiedScopeTowns.length,6);
+ assert.equal(f.boundaryApproximate,true);
+});
