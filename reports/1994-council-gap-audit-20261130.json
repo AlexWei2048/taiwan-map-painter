@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "priority": "Historical results, candidate party/gender and electoral statistics first; 1994 incumbency last; no 2026 reprocessing",
+  "priority": "1994 council first: candidate returns, party, district definitions and electoral statistics; gender and incumbency both deferred until last",
   "scope": "1994-01-29 county/city council data, excluding Taipei and Kaohsiung December standard asset; partial Kinmen tracked separately",
   "source": "assets/history-local-1994-council.json",
   "source_blob_sha": "0ef192e30278f3ec0f54a64a883e2f91fd498f31",
@@ -12386,10 +12386,10 @@
       "建國黨1996年成立，不能將二手網頁所列錢林慧君1994年建國黨籍作為當屆推薦政黨。"
     ],
     "priorityOrder": [
-      "missing complete candidate returns (including Kinmen and township elections)",
-      "party recommendation and gender",
-      "registered voters, ballots cast, valid and invalid ballots",
-      "incumbency evidence only after other historical gaps"
+      "missing complete candidate returns, candidate rosters, votes and elected status (1994 council first)",
+      "party recommendation, seats, reserved seats and constituency scope",
+      "registered voters, ballots cast, valid and invalid ballots, turnout and valid vote rate",
+      "gender and incumbency evidence only after other historical gaps"
     ],
     "priorityCandidateParty": {
       "臺南市": 67,
@@ -12447,6 +12447,11 @@
         "彰化許秀黛：同名鹿港教育工作者，未取得直接候選人身分連結",
         "基隆吳寶玉：跨縣市同名候選人資料仍需同一人證據"
       ]
-    }
+    },
+    "deferredFields": [
+      "gender",
+      "incumbent"
+    ],
+    "priorityChangedOn": "2026-11-30"
   }
 }
