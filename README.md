@@ -341,7 +341,7 @@ The official result importer supports an optional --town-turnout CSV for county-
 
 1994年补查：《金门日报》核实金门首届议员选举的8名未当选人，其中陈沧江在金宁乡获371票、李增城号次为1；党籍仅记录有当时证据的人员。原台南市南区曾俊仁的无党籍参选身份由国家文化记忆库核实，连江县陈兆镇、刘美官的性别由县议会简历核实。金门资料在1994年议员地图下方展开查看。
 
-1994年后续补查：依据[翁明志本人回忆](https://www.kmdn.gov.tw/1117/1271/1272/124938/?cprint=pt)补录金门首届议员选举第1选区；其得票仅有约数，精确得票留空。依据[北竿中山中学校史](https://client.matsu.idv.tw/gov/jshjh/history-events.html)和[县议会议事录](https://client.matsu.idv.tw/gov/council/meeting/01_08.pdf)补录陈鹏举性别，推荐政党仍留空。[金门日报](https://www.kmdn.gov.tw/1117/1271/1272/304384/h?cprint=pt)另核实黄积军于第1选区获得93票。金门已核实24名候选人，另38名尚待查证。
+1994年后续补查：依据[翁明志本人回忆](https://www.kmdn.gov.tw/1117/1271/1272/124938/?cprint=pt)补录金门首届议员选举第1选区；其得票仅有约数，精确得票留空。依据[北竿中山中学校史](https://client.matsu.idv.tw/gov/jshjh/history-events.html)和[县议会议事录](https://client.matsu.idv.tw/gov/council/meeting/01_08.pdf)补录陈鹏举性别，推荐政党仍留空。[金门日报](https://www.kmdn.gov.tw/1117/1271/1272/304384/h?cprint=pt)另核实黄积军于第1选区获得93票。截至2026年11月30日，金门已识别35名候选人（含16名当选人），另27名姓名尚待查证；已识别者亦非全部字段完整。
 
 ## 2026年11月24日正式候选人核验（P0，部分完成）
 
@@ -902,7 +902,7 @@ The official result importer supports an optional --town-turnout CSV for county-
 
 ### 历史数据补全优先级（2026-11-30）
 
-优先补齐1994年以外年份，1994年暂缓但保留在全量审计。选举人仅要求总人数，不再补录男女分项；既有性别统计作为来源档保留。候选人性别、现任、得票及当选信息仍需核验。规则见 `sources/backfill-priority.json`，当前优先待办见 `reports/data-backfill-priority.json`（以其中记录的审计版本为准）。全量审计仍保留全部年份。
+优先补齐1994年县市议员，其次处理1994年其他选举及其余年份。1994年不再暂缓。选举人仅要求总人数，不再补录男女分项；既有性别统计作为来源档保留。候选人性别、现任、得票及当选信息仍需核验。规则见 `sources/backfill-priority.json`，全量优先待办快照见 `reports/data-backfill-priority.json`（以其中记录的审计版本为准，旧快照尚待重建）。本次1994年1月县市议员逐人、逐选区专项缺口清单见 [`reports/1994-council-gap-audit-20261130.json`](reports/1994-council-gap-audit-20261130.json)。东引乡两位候选人票数、当选结果与乡公所历史资料独立核对一致。全量审计仍保留全部年份。
 
 
 ### 2026-11-30：画布与历史半圆图
