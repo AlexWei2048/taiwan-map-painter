@@ -3,7 +3,7 @@
   "priority": "1994 council first: candidate returns, party, district definitions and electoral statistics; gender and incumbency both deferred until last",
   "scope": "1994-01-29 county/city council data, excluding Taipei and Kaohsiung December standard asset; partial Kinmen tracked separately",
   "source": "assets/history-local-1994-council.json",
-  "source_blob_sha": "0ef192e30278f3ec0f54a64a883e2f91fd498f31",
+  "source_blob_sha": "1b9a6b82157ca130233d5f7e65b184b2dfb762a6",
   "totals": {
     "districts": 183,
     "candidates": 1807,
@@ -12234,7 +12234,11 @@
     "Taoyuan district 8 Fu Xinfu: secondary consecutive-term biography provisionally supports incumbency; independent primary 12th-term roster remains outstanding.",
     "Miaoli district 5 candidate Wu Chaobi: gender male provisionally supported by exact-name county council roster, Miaoli-origin business biography, historical company location corroboration and corporate annual-report gender table. Not a first-hand 1994 registration.",
     "Tainan district 1 Chen Xunming: official 2002 council news records three consecutive terms, corroborated by 2026 lifetime three-term biography and 1994/1998/2002 election returns; inferred non-incumbent at 1994 election, pending 1990 roster.",
-    "基隆市第6選區5號林渭川：1993年同區提名檔案及2006年基隆市選委會稱謂交叉支持男性，暫列推定同人，原始性別登記待核。"
+    "基隆市第6選區5號林渭川：1993年同區提名檔案及2006年基隆市選委會稱謂交叉支持男性，暫列推定同人，原始性別登記待核。",
+    "連江縣：official_reserved_seat_winner_and_roster_confirmed",
+    "嘉義市：official_all_elected_names_match",
+    "高雄縣：primary_result_register_page_verified",
+    "金門縣：partial_candidate_elected_status_completed"
   ],
   "unresolvedSourceConflicts": [
     {
@@ -12435,18 +12439,46 @@
         "title": "92年南投縣統計要覽",
         "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=45146",
         "status": "確認官方書刊下載頁，未成功取得附件內容"
+      },
+      {
+        "county": "高雄縣",
+        "url": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
+        "status": "原始清冊第1頁影像確認；其餘頁截圖未取得。張志錠1995年青年黨、1998年建國黨皆不可回填1994年。",
+        "secondary_url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28"
+      },
+      {
+        "county": "臺南市",
+        "title": "續修臺南市志卷七選舉志 市長市議員選舉篇（1996）",
+        "url": "https://thesis.lib.ncku.edu.tw/thesis/detail/d266e7e7cd6bf0fef45225d2c1ba055f/",
+        "status": "書目已定位，正文未取得；1990年在野政團黨籍及1994年後其他選舉推薦黨均不能直接回填1994年。",
+        "related_url": "https://tm.ncl.edu.tw/article?u=017_008_0000275667"
+      },
+      {
+        "county": "金門縣",
+        "url": "https://zh.wikipedia.org/wiki/1994年中華民國縣市議員選舉選舉區投票結果列表",
+        "status": "歐陽彥木標為未經政黨推薦（國民黨籍），與既有黨籍欄並不等同；未取得當屆正式推薦原件，暫不改寫。"
+      },
+      {
+        "county": "新竹縣",
+        "url": "https://hsinchu.dgbas.gov.tw/statweb/Page/BookCatalog_Detail.aspx?Lid=317&Mid=31",
+        "status": "表3-9目錄可查，下載逾時，未取得數字"
+      },
+      {
+        "county": "嘉義縣",
+        "url": "https://cyhg.dgbas.gov.tw/statweb/Page/BookCatalog_Main.aspx",
+        "status": "統計年報索引可查，未取得1994年逐區資料"
       }
     ],
     "latestRound": {
       "date": "2026-11-30",
-      "scope": "1994 council, non-incumbency gaps only",
-      "candidateFieldsAdded": 1,
+      "scope": "1994 council only; no gender or incumbency research",
+      "candidateFieldsAdded": 18,
       "districtFieldsAdded": 0,
-      "policy": "Explicit identity-match evidence, no name-based gender inference; incumbency untouched.",
-      "pending": [
-        "彰化許秀黛：同名鹿港教育工作者，未取得直接候選人身分連結",
-        "基隆吳寶玉：跨縣市同名候選人資料仍需同一人證據"
-      ]
+      "mainDatasetNewPartyOrVotes": 0,
+      "partialKinmenExplicitLosingStatuses": 18,
+      "verifiedExistingCandidateRows": 11,
+      "verifiedExistingElectedRosters": 27,
+      "policy": "No estimates or party back-projection; explicit losing status only for already identified candidates absent from complete winner list."
     },
     "deferredFields": [
       "gender",
