@@ -3,10 +3,10 @@
   "checked": "2026-11-30",
   "reference_status": "provisional_expected_districts_pending_original_1994_notice",
   "base_archive": "sources/history-1994-township.json",
-  "base_archive_blob": "3968200945905457a9f4bcbc64fc91fd896c605a",
+  "base_archive_blob": "53878455f9be1f8ce4a74b5bbc5358d732b00537",
   "expected": 319,
-  "with_candidate_returns": 90,
-  "missing_complete_candidate_returns": 229,
+  "with_candidate_returns": 96,
+  "missing_complete_candidate_returns": 223,
   "batches": [
     {
       "batch": 1,
@@ -29,7 +29,7 @@
     },
     {
       "batch": 3,
-      "count": 45,
+      "count": 39,
       "counties": [
         "彰化縣",
         "南投縣",
@@ -1526,31 +1526,6 @@
     },
     {
       "county": "彰化縣",
-      "town": "伸港鄉",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        182
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "彰化縣",
       "town": "福興鄉",
       "year": 1994,
       "office": "township",
@@ -1626,31 +1601,6 @@
     },
     {
       "county": "彰化縣",
-      "town": "芬園鄉",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        39
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "彰化縣",
       "town": "員林鎮",
       "year": 1994,
       "office": "township",
@@ -1701,31 +1651,6 @@
     },
     {
       "county": "彰化縣",
-      "town": "田中鎮",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        211
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "彰化縣",
       "town": "大村鄉",
       "year": 1994,
       "office": "township",
@@ -1751,56 +1676,6 @@
     },
     {
       "county": "彰化縣",
-      "town": "埔鹽鄉",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        29
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "彰化縣",
-      "town": "埔心鄉",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        208
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "彰化縣",
       "town": "永靖鄉",
       "year": 1994,
       "office": "township",
@@ -1810,31 +1685,6 @@
       ],
       "partial_archive_indices": [
         147
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "彰化縣",
-      "town": "社頭鄉",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        204
       ],
       "required": [
         "complete_candidate_roster",
@@ -5916,14 +5766,90 @@
       "priority": "full_candidate_returns"
     }
   ],
-  "base_archive_note": "Current partial archive indices and available evidence re-audited; missing counts refer to complete candidate returns, not winner-only records.",
+  "base_archive_note": "2026-11-30: rechecked actual source and deployed-input snapshot; six Changhua single-candidate full vote returns already present, moved out of full-return queue; party and original ballot-number evidence remain unresolved. Expected 319 remains provisional.",
   "evidence_coverage": {
-    "winner_record": 229,
+    "winner_record": 223,
     "winner_vote_record": 9,
     "profile_record": 23,
     "complete_turnout_profile": 23,
     "other_candidate_record": 5,
     "unverified_winner_lead": 1,
     "complete_candidate_roster": 3
-  }
+  },
+  "reconciled_existing_returns": [
+    {
+      "county": "彰化縣",
+      "town": "伸港鄉",
+      "contest_id": "1994-township:彰化县:regional:伸港乡",
+      "name": "蔡居男",
+      "votes": 13932,
+      "remaining_fields": [
+        "party"
+      ],
+      "ballot_number_evidence": "statutory_single_candidate_number_inference",
+      "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
+    },
+    {
+      "county": "彰化縣",
+      "town": "芬園鄉",
+      "contest_id": "1994-township:彰化县:regional:芬园乡",
+      "name": "洪慶章",
+      "votes": 12474,
+      "remaining_fields": [
+        "party"
+      ],
+      "ballot_number_evidence": "statutory_single_candidate_number_inference",
+      "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
+    },
+    {
+      "county": "彰化縣",
+      "town": "田中鎮",
+      "contest_id": "1994-township:彰化县:regional:田中镇",
+      "name": "謝友吉",
+      "votes": 19517,
+      "remaining_fields": [
+        "party"
+      ],
+      "ballot_number_evidence": "statutory_single_candidate_number_inference",
+      "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
+    },
+    {
+      "county": "彰化縣",
+      "town": "埔鹽鄉",
+      "contest_id": "1994-township:彰化县:regional:埔盐乡",
+      "name": "許金虎",
+      "votes": 18043,
+      "remaining_fields": [
+        "party"
+      ],
+      "ballot_number_evidence": "statutory_single_candidate_number_inference",
+      "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
+    },
+    {
+      "county": "彰化縣",
+      "town": "埔心鄉",
+      "contest_id": "1994-township:彰化县:regional:埔心乡",
+      "name": "張榮昌",
+      "votes": 15089,
+      "remaining_fields": [
+        "party"
+      ],
+      "ballot_number_evidence": "statutory_single_candidate_number_inference",
+      "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
+    },
+    {
+      "county": "彰化縣",
+      "town": "社頭鄉",
+      "contest_id": "1994-township:彰化县:regional:社头乡",
+      "name": "蕭景田",
+      "votes": 18481,
+      "remaining_fields": [
+        "party"
+      ],
+      "ballot_number_evidence": "statutory_single_candidate_number_inference",
+      "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
+    }
+  ],
+  "runtime_asset_blob": "6be319c3cd130530b1e8dfc433de686d2c49e8e7",
+  "reconciliation_note": "All six candidate sums equal valid ballots and valid + invalid equals ballots cast; one winner each. No new source vote data entered by this audit. Original source scan not independently re-read."
 }
