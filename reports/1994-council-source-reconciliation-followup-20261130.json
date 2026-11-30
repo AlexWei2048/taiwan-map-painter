@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-30",
+  "baseline": "618054c65e",
+  "scope": "1994 January council source reconciliation; no inferred values",
+  "sources": [
+    {
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "page": 366,
+      "table": "16-5",
+      "verified_from": "PDF image",
+      "election_date": "1994-01-29",
+      "registered_voters": 10874671,
+      "candidate_count": 1868,
+      "elected_count": 883,
+      "turnout_percent": 73.09,
+      "ballots_cast": null
+    },
+    {
+      "url": "https://web.cec.gov.tw/central/article/18789",
+      "election_date": "1994-01-29",
+      "elected_count": 884,
+      "plains_elected": 22,
+      "mountain_elected": 30
+    }
+  ],
+  "reconciliation": {
+    "complete_district_candidates": 1807,
+    "complete_district_winners": 867,
+    "kinmen_reported_candidate_count": 62,
+    "kinmen_known_winners": 16,
+    "combined_candidate_count": 1869,
+    "combined_winner_count": 883,
+    "conclusion": "Yearbook matches combined winners; CEC history differs by one. Yearbook candidate count differs by one from complete records plus reported Kinmen total. Do not insert/delete candidate or overwrite seat count until original registers resolve both differences."
+  },
+  "kaohsiung": {
+    "url": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
+    "pages": [
+      1,
+      2
+    ],
+    "verified_from": "PDF images; ballot-number vote entries, elected circles and district turnout fields compared with existing data",
+    "districts": 10,
+    "candidates": 126,
+    "winners": 54,
+    "registered_voters": 757687,
+    "ballots_cast": 598885,
+    "valid_votes": 588353,
+    "invalid_votes": 10532,
+    "profile_match_districts": 10,
+    "vote_match_candidates": 126,
+    "elected_status_match_candidates": 126,
+    "remaining_party_gap": {
+      "district": 4,
+      "ballot_number": 2,
+      "name": "張志錠",
+      "votes": 2430,
+      "reason": "This official vote statistics table does not state party affiliation."
+    }
+  },
+  "staging": [
+    {
+      "file": "sources/history-1994-municipal-council-town.json",
+      "commit": "6e467da33c7e0907093f828325b13dfd44d73a8a",
+      "districts": 12,
+      "rows": 488
+    },
+    {
+      "file": "sources/history-1994-single-town-council.json",
+      "commit": "0260a82f263395f1b43d8d304cbde6531f1d894f",
+      "districts": 57,
+      "rows": 570,
+      "method": "Single-town scope identity, not newly independently verified vote totals; 6 district government references, 51 secondary references"
+    }
+  ],
+  "blocked": [
+    {
+      "source": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+      "reason": "Text truncated before target pages; PDF screenshot cache miss."
+    },
+    {
+      "source": "https://ws.tycg.gov.tw/Download.ashx?n=M%2BWPg%2BihjOaUv%2Be1hOe5lOiIh%2BWcsOaWuemBuOiIiS5wZGY%3D&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMjY4NC8xMTc5NzI1LzPlj4PooYzmlL%2FntYTnuZToiIflnLDmlrnpgbjoiIkucGRm",
+      "reason": "Luzhu township statistics already covered in partial source archive; screenshot cache miss, no new data accepted."
+    }
+  ],
+  "publication": {
+    "source_staging_only": true,
+    "frontend_integration_verified": false,
+    "production_deployment_verified": false
+  }
+}
