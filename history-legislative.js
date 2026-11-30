@@ -149,11 +149,34 @@
     membership.get(key).add(norm(baseTown(row.town)));
    }
   }
+  // A verified whole-county constituency does not require township vote rows.
+  const officialScopes=new Map();
+  for(const scope of target.verifiedRegionalScopes||[]){
+   const key=norm(scope.county)+'|'+districtNumber(scope.district);
+   if(!scope.source||!scope.towns?.length||!scope.wholeCounty)continue;
+   officialScopes.set(key,scope);
+   membership.set(key,new Set(scope.towns.map(t=>norm(baseTown(t)))));
+   actualMembership.add(key);
+  }
   const seen=new Set(),features=[];
   for(const row of target?.rows||[]){
    if(row.electorate!=='regional'||row.level!=='district')continue;
    const key=norm(row.county)+'|'+districtNumber(row.district);if(seen.has(key))continue;seen.add(key);
    const townNames=membership.get(key)||new Set();
+   const officialScope=officialScopes.get(key);
+   const fullCounty=officialScope&&(map?.counties||[]).find(f=>norm(f.name||f.county)===norm(row.county));
+   if(fullCounty){
+    // Preserve the complete offshore outline (including Wuqiu). The election
+    // bulletin verifies membership, not the vintage of the geometric outline.
+    features.push({...fullCounty,id:'legislative-'+target.year+'-'+key,county:norm(row.county),name:norm(row.district),
+     number:districtNumber(row.district),electorate:'regional',sourceTownIds:[],
+     historicalBoundarySourceYear:target.year,historicalBoundaryQuality:'modern-outline',
+     historicalBoundaryMissingTowns:[],historicalBoundarySourceTowns:[...townNames],
+     verifiedScopeTowns:[...officialScope.towns],verifiedScopeSource:officialScope.source,
+     historicalBoundaryNote:'选区范围依据'+target.year+'年选举公报确认；轮廓使用现行县市图形近似展示，并非当届原始测绘界线',
+     boundaryApproximate:true});
+    continue;
+   }
    const splits=kaohsiungSplitFragment(target.year,norm(row.county),districtNumber(row.district),map?.towns||[],map?.villages||[])||[];
    const splitNames=new Set(splits.map(s=>s.town));
    const resolved=[...townNames].map(name=>({name,feature:findTown(row.county,name)}));
@@ -549,7 +572,20 @@
    if(!validProfile(summary.national,sums[2])||summary.national.some((v,i)=>v!==sums[i]))throw Error('1992年区域全区投票概况未能对账');
    profile.national=summary.national;
   }
-  return {...shard,contests:enriched,candidacies,rows,regionalTownCoverage:coverage,
+  const inventory=archive.kinmenPollingStationInventory;
+  const verifiedRegionalScopes=[];
+  if(inventory?.source&&inventory.stationCount===38&&inventory.polls?.length===38){
+   const towns=Object.keys(inventory.byTown||{});
+   const counts=Object.fromEntries(towns.map(town=>[town,inventory.polls.filter(p=>p.town===town).length]));
+   const matches=enriched.filter(c=>c.electorate==='regional'&&c.county_name==='金门县');
+   if(towns.length===6&&towns.every(t=>counts[t]===inventory.byTown[t]&&counts[t]>0)&&
+      new Set(inventory.polls.map(p=>p.number)).size===38&&
+      inventory.polls.every(p=>Number.isInteger(p.number)&&p.number>=1&&p.number<=38)&&
+      matches.length===1&&matches[0].district_name===inventory.district){
+    verifiedRegionalScopes.push({county:'金门县',district:inventory.district,towns,source:inventory.source,wholeCounty:true});
+   }
+  }
+  return {...shard,contests:enriched,candidacies,rows,regionalTownCoverage:coverage,verifiedRegionalScopes,
    geographicProfiles:{...shard.geographicProfiles,regional:profile}};
  }
  function apply1992Local(shard,archive){
@@ -608,7 +644,7 @@
    const [response,local]=await Promise.all([
 
     fetcher('assets/history-legislative-'+year+'.json?v=20261124-vote-reconciliation-v4',{cache:'default'}),
-    [1992,2001].includes(year)?fetcher('assets/history-legislative-'+year+'-local.json?v='+(year===1992?'7':'1')).then(response=>{
+    [1992,2001].includes(year)?fetcher('assets/history-legislative-'+year+'-local.json?v='+(year===1992?'8':'1')).then(response=>{
      if(!response.ok)throw Error(year+'年地方得票资料 HTTP '+response.status);
      return response.json();
     }):null,
