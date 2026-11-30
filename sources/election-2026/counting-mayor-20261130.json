@@ -1,0 +1,963 @@
+{
+  "schemaVersion": 1,
+  "election_date": "2026-11-28",
+  "office": "mayor",
+  "status": "complete_counting_snapshot_pending_formal_elected_notice",
+  "retrieved": "2026-11-30",
+  "counting_timestamp": "2026-11-29T00:21:00+08:00",
+  "sources": {
+    "primary_portal": "https://vote.cec.gov.tw/2026-local/zh-TW/index.html",
+    "transcription": "https://twtools.cc/elections/tw/2026-local/",
+    "comparison": "https://www.opendata.vip/zh-CN/tool/election2026",
+    "new_taipei_primary_pdf": "https://web.cec.gov.tw/api/file/37ded9ac-53a4-4f7d-8ccb-15dd2bd51d0e.pdf",
+    "new_taipei_pdf_page": 1,
+    "license": "https://data.gov.tw/license"
+  },
+  "limitations": [
+    "All 81 candidate vote totals transcribed from TWTools CEC-derived table; all 22 winner names and reported percentages cross-checked with Open Data VIP county summary; selected individual returns cross-checked including New Taipei official PDF page 1. Both aggregators derive from CEC, not independent raw evidence.",
+    "Official precinct ZIP returned HTTP 404 in retrieval environment; no raw archive hash verified. Formal elected list due 2026-12-04, not yet verified.",
+    "Source-reported percentage retained alongside recomputation; do not silently adjust returns.",
+    "No township-level or turnout statistics included; null is not zero. This is a staging source, not an integrated runtime snapshot."
+  ],
+  "audit": {
+    "county_count": 22,
+    "candidate_count": 81,
+    "marked_winners": 22,
+    "valid_votes": 12556956,
+    "seat_counts": {
+      "中國國民黨": 11,
+      "民主進步黨": 10,
+      "無黨籍及未經政黨推薦": 1
+    },
+    "reported_vs_computed_percentage_differences": []
+  },
+  "contests": [
+    {
+      "county": "臺北市",
+      "valid_votes": 1454408,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "郭璽",
+          "party": "台灣麻將最大黨",
+          "votes": 2547,
+          "reported_vote_share": 0.18,
+          "computed_vote_share": 0.18,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "林志成",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 1035,
+          "reported_vote_share": 0.07,
+          "computed_vote_share": 0.07,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "沈伯洋",
+          "party": "民主進步黨",
+          "votes": 664586,
+          "reported_vote_share": 45.69,
+          "computed_vote_share": 45.69,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "蕭文乾",
+          "party": "臺灣SoR無法黨",
+          "votes": 2017,
+          "reported_vote_share": 0.14,
+          "computed_vote_share": 0.14,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 5,
+          "name": "蔣萬安",
+          "party": "中國國民黨",
+          "votes": 781312,
+          "reported_vote_share": 53.72,
+          "computed_vote_share": 53.72,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 6,
+          "name": "唐新民",
+          "party": "三勢團結促進聯盟",
+          "votes": 2911,
+          "reported_vote_share": 0.2,
+          "computed_vote_share": 0.2,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "新北市",
+      "valid_votes": 2188018,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "蘇巧慧",
+          "party": "民主進步黨",
+          "votes": 1055630,
+          "reported_vote_share": 48.25,
+          "computed_vote_share": 48.25,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "蘇輝湟",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 11833,
+          "reported_vote_share": 0.54,
+          "computed_vote_share": 0.54,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "李四川",
+          "party": "中國國民黨",
+          "votes": 1120555,
+          "reported_vote_share": 51.21,
+          "computed_vote_share": 51.21,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "桃園市",
+      "valid_votes": 1162951,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "黃世杰",
+          "party": "民主進步黨",
+          "votes": 515453,
+          "reported_vote_share": 44.32,
+          "computed_vote_share": 44.32,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "張善政",
+          "party": "中國國民黨",
+          "votes": 647498,
+          "reported_vote_share": 55.68,
+          "computed_vote_share": 55.68,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "臺中市",
+      "valid_votes": 1531654,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "何欣純",
+          "party": "民主進步黨",
+          "votes": 776310,
+          "reported_vote_share": 50.68,
+          "computed_vote_share": 50.68,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 2,
+          "name": "洪麗華",
+          "party": "司法正義黨",
+          "votes": 14113,
+          "reported_vote_share": 0.92,
+          "computed_vote_share": 0.92,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "江啟臣",
+          "party": "中國國民黨",
+          "votes": 741231,
+          "reported_vote_share": 48.39,
+          "computed_vote_share": 48.39,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "valid_votes": 993441,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "蕭燐洪",
+          "party": "臺灣SoR無法黨",
+          "votes": 5260,
+          "reported_vote_share": 0.53,
+          "computed_vote_share": 0.53,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "謝龍介",
+          "party": "中國國民黨",
+          "votes": 444098,
+          "reported_vote_share": 44.7,
+          "computed_vote_share": 44.7,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳亭妃",
+          "party": "民主進步黨",
+          "votes": 521419,
+          "reported_vote_share": 52.49,
+          "computed_vote_share": 52.49,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 4,
+          "name": "葉人文",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 22664,
+          "reported_vote_share": 2.28,
+          "computed_vote_share": 2.28,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "高雄市",
+      "valid_votes": 1464871,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "張靜",
+          "party": "司法改革黨",
+          "votes": 7245,
+          "reported_vote_share": 0.49,
+          "computed_vote_share": 0.49,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "王肇民",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 5564,
+          "reported_vote_share": 0.38,
+          "computed_vote_share": 0.38,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "柯志恩",
+          "party": "中國國民黨",
+          "votes": 670728,
+          "reported_vote_share": 45.79,
+          "computed_vote_share": 45.79,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "洪方隆",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 6452,
+          "reported_vote_share": 0.44,
+          "computed_vote_share": 0.44,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 5,
+          "name": "賴瑞隆",
+          "party": "民主進步黨",
+          "votes": 774882,
+          "reported_vote_share": 52.9,
+          "computed_vote_share": 52.9,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "新竹縣",
+      "valid_votes": 304057,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "鄭朝方",
+          "party": "民主進步黨",
+          "votes": 174384,
+          "reported_vote_share": 57.35,
+          "computed_vote_share": 57.35,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 2,
+          "name": "徐欣瑩",
+          "party": "中國國民黨",
+          "votes": 122785,
+          "reported_vote_share": 40.38,
+          "computed_vote_share": 40.38,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "朱定瑀",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 6888,
+          "reported_vote_share": 2.27,
+          "computed_vote_share": 2.27,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "苗栗縣",
+      "valid_votes": 284378,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳品安",
+          "party": "民主進步黨",
+          "votes": 107461,
+          "reported_vote_share": 37.79,
+          "computed_vote_share": 37.79,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "鍾東錦",
+          "party": "中國國民黨",
+          "votes": 176917,
+          "reported_vote_share": 62.21,
+          "computed_vote_share": 62.21,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "彰化縣",
+      "valid_votes": 650833,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳素月",
+          "party": "民主進步黨",
+          "votes": 300929,
+          "reported_vote_share": 46.24,
+          "computed_vote_share": 46.24,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 2,
+          "name": "魏平政",
+          "party": "中國國民黨",
+          "votes": 265486,
+          "reported_vote_share": 40.79,
+          "computed_vote_share": 40.79,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "邱建富",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 75633,
+          "reported_vote_share": 11.62,
+          "computed_vote_share": 11.62,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳重嘉",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 8785,
+          "reported_vote_share": 1.35,
+          "computed_vote_share": 1.35,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "南投縣",
+      "valid_votes": 271863,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許淑華",
+          "party": "中國國民黨",
+          "votes": 169905,
+          "reported_vote_share": 62.5,
+          "computed_vote_share": 62.5,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 2,
+          "name": "温世政",
+          "party": "民主進步黨",
+          "votes": 101958,
+          "reported_vote_share": 37.5,
+          "computed_vote_share": 37.5,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "雲林縣",
+      "valid_votes": 362473,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "吳炳輝",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 3103,
+          "reported_vote_share": 0.86,
+          "computed_vote_share": 0.86,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "張嘉郡",
+          "party": "中國國民黨",
+          "votes": 178184,
+          "reported_vote_share": 49.16,
+          "computed_vote_share": 49.16,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "劉建國",
+          "party": "民主進步黨",
+          "votes": 178357,
+          "reported_vote_share": 49.21,
+          "computed_vote_share": 49.21,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 4,
+          "name": "林佳瑜",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 2829,
+          "reported_vote_share": 0.78,
+          "computed_vote_share": 0.78,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "嘉義縣",
+      "valid_votes": 266783,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "吳品叡",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 117743,
+          "reported_vote_share": 44.13,
+          "computed_vote_share": 44.13,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "蔡易餘",
+          "party": "民主進步黨",
+          "votes": 149040,
+          "reported_vote_share": 55.87,
+          "computed_vote_share": 55.87,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "屏東縣",
+      "valid_votes": 440972,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "蘇清泉",
+          "party": "中國國民黨",
+          "votes": 169953,
+          "reported_vote_share": 38.54,
+          "computed_vote_share": 38.54,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "周春米",
+          "party": "民主進步黨",
+          "votes": 271019,
+          "reported_vote_share": 61.46,
+          "computed_vote_share": 61.46,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "valid_votes": 245288,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "林國漳",
+          "party": "民主進步黨",
+          "votes": 131828,
+          "reported_vote_share": 53.74,
+          "computed_vote_share": 53.74,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳宏毅",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 1570,
+          "reported_vote_share": 0.64,
+          "computed_vote_share": 0.64,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "吳宗憲",
+          "party": "中國國民黨",
+          "votes": 108735,
+          "reported_vote_share": 44.33,
+          "computed_vote_share": 44.33,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "劉燦輝",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 877,
+          "reported_vote_share": 0.36,
+          "computed_vote_share": 0.36,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 5,
+          "name": "楊鉯婷",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 2278,
+          "reported_vote_share": 0.93,
+          "computed_vote_share": 0.93,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "花蓮縣",
+      "valid_votes": 167302,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "魏嘉賢",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 41013,
+          "reported_vote_share": 24.51,
+          "computed_vote_share": 24.51,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "張峻",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 62656,
+          "reported_vote_share": 37.45,
+          "computed_vote_share": 37.45,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "游淑貞",
+          "party": "中國國民黨",
+          "votes": 63013,
+          "reported_vote_share": 37.66,
+          "computed_vote_share": 37.66,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 4,
+          "name": "羅佩秦",
+          "party": "台灣工黨",
+          "votes": 620,
+          "reported_vote_share": 0.37,
+          "computed_vote_share": 0.37,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "臺東縣",
+      "valid_votes": 112213,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "李吳穎智",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 1374,
+          "reported_vote_share": 1.22,
+          "computed_vote_share": 1.22,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳瑩",
+          "party": "民主進步黨",
+          "votes": 40832,
+          "reported_vote_share": 36.39,
+          "computed_vote_share": 36.39,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "王志偉",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 1162,
+          "reported_vote_share": 1.04,
+          "computed_vote_share": 1.04,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "吳秀華",
+          "party": "中國國民黨",
+          "votes": 68845,
+          "reported_vote_share": 61.35,
+          "computed_vote_share": 61.35,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "valid_votes": 51688,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許智富",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 2106,
+          "reported_vote_share": 4.07,
+          "computed_vote_share": 4.07,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "周倪安",
+          "party": "台聯黨",
+          "votes": 790,
+          "reported_vote_share": 1.53,
+          "computed_vote_share": 1.53,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "葉竹林",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 10313,
+          "reported_vote_share": 19.95,
+          "computed_vote_share": 19.95,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "吳淑瑾",
+          "party": "民主進步黨",
+          "votes": 16198,
+          "reported_vote_share": 31.34,
+          "computed_vote_share": 31.34,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳振中",
+          "party": "中國國民黨",
+          "votes": 21832,
+          "reported_vote_share": 42.24,
+          "computed_vote_share": 42.24,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 6,
+          "name": "陳盡川",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 449,
+          "reported_vote_share": 0.87,
+          "computed_vote_share": 0.87,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "金門縣",
+      "valid_votes": 45277,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "張國威",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 1040,
+          "reported_vote_share": 2.3,
+          "computed_vote_share": 2.3,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "李文良",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 13253,
+          "reported_vote_share": 29.27,
+          "computed_vote_share": 29.27,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "洪和成",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 606,
+          "reported_vote_share": 1.34,
+          "computed_vote_share": 1.34,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "張火木",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 145,
+          "reported_vote_share": 0.32,
+          "computed_vote_share": 0.32,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳玉珍",
+          "party": "中國國民黨",
+          "votes": 28750,
+          "reported_vote_share": 63.5,
+          "computed_vote_share": 63.5,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 6,
+          "name": "梁文韜",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 763,
+          "reported_vote_share": 1.69,
+          "computed_vote_share": 1.69,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 7,
+          "name": "黃世團",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 720,
+          "reported_vote_share": 1.59,
+          "computed_vote_share": 1.59,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "valid_votes": 7705,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "王忠銘",
+          "party": "中國國民黨",
+          "votes": 4494,
+          "reported_vote_share": 58.33,
+          "computed_vote_share": 58.33,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 2,
+          "name": "曹爾元",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 3211,
+          "reported_vote_share": 41.67,
+          "computed_vote_share": 41.67,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "valid_votes": 194905,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "童子瑋",
+          "party": "民主進步黨",
+          "votes": 92790,
+          "reported_vote_share": 47.61,
+          "computed_vote_share": 47.61,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "魏造文",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 2200,
+          "reported_vote_share": 1.13,
+          "computed_vote_share": 1.13,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "謝國樑",
+          "party": "中國國民黨",
+          "votes": 99915,
+          "reported_vote_share": 51.26,
+          "computed_vote_share": 51.26,
+          "elected_counting_mark": true
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "valid_votes": 224842,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "高虹安",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 129159,
+          "reported_vote_share": 57.44,
+          "computed_vote_share": 57.44,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 2,
+          "name": "何志勇",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 6422,
+          "reported_vote_share": 2.86,
+          "computed_vote_share": 2.86,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "莊競程",
+          "party": "民主進步黨",
+          "votes": 89261,
+          "reported_vote_share": 39.7,
+          "computed_vote_share": 39.7,
+          "elected_counting_mark": false
+        }
+      ]
+    },
+    {
+      "county": "嘉義市",
+      "valid_votes": 131034,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "invalid_votes": null,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "王義成",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 440,
+          "reported_vote_share": 0.34,
+          "computed_vote_share": 0.34,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳愷璜",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 2240,
+          "reported_vote_share": 1.71,
+          "computed_vote_share": 1.71,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 3,
+          "name": "張啓楷",
+          "party": "台灣民眾黨",
+          "votes": 55364,
+          "reported_vote_share": 42.25,
+          "computed_vote_share": 42.25,
+          "elected_counting_mark": false
+        },
+        {
+          "ballot_number": 4,
+          "name": "王美惠",
+          "party": "民主進步黨",
+          "votes": 69815,
+          "reported_vote_share": 53.28,
+          "computed_vote_share": 53.28,
+          "elected_counting_mark": true
+        },
+        {
+          "ballot_number": 5,
+          "name": "黃宏成台灣阿成世界偉人財神總統",
+          "party": "無黨籍及未經政黨推薦",
+          "votes": 3175,
+          "reported_vote_share": 2.42,
+          "computed_vote_share": 2.42,
+          "elected_counting_mark": false
+        }
+      ]
+    }
+  ]
+}
