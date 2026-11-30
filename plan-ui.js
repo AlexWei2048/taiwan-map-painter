@@ -2,6 +2,7 @@
 /* Plan management UI; storage and project lifecycle remain owned by app.js. */
 function renderPlanComparison(bundle=planBundle||MapPlanStore.initial(state)){
  const host=$('planComparison');if(!host)return;host.replaceChildren();
+ if(host.closest('.plan-comparison-scroll')?.hidden)return;
  if(typeof candidateDatabase==='undefined'||!candidateDatabase||typeof PredictionCore==='undefined')return;
  const office=$('planComparisonOffice').value,metric=$('planCompletionMetric').value;
  const items=bundle.plans.map(p=>({p,summary:MapPlanStore.progress(candidateDatabase,p.id===bundle.activeId?state:p.project,office,PredictionCore)}));
@@ -111,8 +112,8 @@ if($('planShareLink'))$('planShareLink').onclick=async()=>{
 };
 window.PlanShareUI={async receive(hash){
  const p=await MapPlanShare.decode(hash),clean=cleanProject(p.project);
- if(!confirm('收到预测方案「'+p.name+'」。是否追加到本机方案列表？原有方案不变。'))return false;
- if(window.History2022View?.active())$('workspacePrediction').click();
+ if(!confirm('收到地图方案「'+p.name+'」。是否追加到本机方案列表？原有方案不变。'))return false;
+ if(window.History2022View?.active())$('workspaceFree').click();
  const id='shared-'+Date.now()+'-'+Math.random().toString(36).slice(2,8);
  importPlanBundle({version:1,activeId:id,plans:[{id,name:p.name,project:clean}]});return true
 }};
