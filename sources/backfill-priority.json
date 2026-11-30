@@ -29,5 +29,15 @@
   "deferredCandidateFields": [
     "gender",
     "incumbent"
+  ],
+  "coverageStandardVersion": 2,
+  "candidateIncumbencyRequired": true,
+  "candidateElectedStatusRequired": true,
+  "coverageRules": [
+    "完整收录：独立核验名录身份、全部适用候选人字段及投票统计、各要求地理层级和历史边界、来源核验均通过。",
+    "核心完整：独立名录与核心结果通过，身份、细分统计、来源或历史边界仍待补或核实。",
+    "未知应有名录不得当作100%完整；参考总数必须明示；来源冲突优先标记。",
+    "不分区政党票非个人记录；名单逐人性别、排序、当选必须核查；现任身份按名单类别不适用。",
+    "选举人男女分项和村里级明细不作必需字段。"
   ]
 }
