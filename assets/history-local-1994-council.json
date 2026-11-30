@@ -31179,22 +31179,41 @@
       "source_url": "https://web.cec.gov.tw/api/file/5405a8b6-a012-4cc9-8d73-6cd3efbad85d.pdf",
       "source_locator": "新竹市議會歷屆議員選舉概況統計表，第四屆，83.01.29；官方表列選舉人數、投票人數、投票率67.74%、當選26名。",
       "level": "county",
-      "method": "official_county_overview_crosscheck_with_five_constituencies",
+      "method": "official_county_overview_and_yearbook_crosscheck_with_five_constituencies",
       "official_fields": [
         "registered_voters",
         "ballots_cast",
-        "elected_count"
-      ],
-      "derived_fields": [
         "valid_votes",
         "invalid_votes",
         "candidate_count",
         "male_candidates",
         "female_candidates",
+        "elected_count",
         "male_elected",
         "female_elected"
       ],
-      "limitations": "其他欄位來自倉庫既有五選區的合計，非官方表獨立提供；官方表文字可讀、截圖未取得。不得將市級資料分攤至選區。"
+      "derived_fields": [],
+      "limitations": "十項市級統計與五選區加總完全相符；年報投票率記載與票數不一致，採票數計算且與中選會概況表相符。不得將市級資料分攤至選區。原始PDF文字可讀，截圖未取得。",
+      "yearbook_crosscheck": {
+        "source_url": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201909230907080.pdf&filedisplay=107%E5%B9%B4%E6%96%B0%E7%AB%B9%E5%B8%82%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&flag=doc",
+        "source_locator": "107年新竹市統計年報，表3-9，印刷頁162–163，第四屆83/1/29；資料來源新竹市選委會",
+        "verified_fields": {
+          "registered_voters": 215724,
+          "ballots_cast": 146139,
+          "valid_votes": 143247,
+          "invalid_votes": 2892,
+          "candidate_count": 49,
+          "male_candidates": 42,
+          "female_candidates": 7,
+          "elected_count": 26,
+          "male_elected": 23,
+          "female_elected": 3
+        },
+        "reported_turnout_pct": 67.34,
+        "calculated_turnout_pct": 67.74,
+        "turnout_note": "年報文字表列67.34%，與票數計算67.74%及中選會概況表67.74%不一致；保留差異，不採年報該比率。",
+        "source_limitation": "公開PDF文字表格可讀，頁面影像擷取失敗。"
+      }
     },
     {
       "county": "彰化縣",
