@@ -11,12 +11,10 @@ function partyTrendValue(row,party,group){
  if(group)return group.some(p=>Object.hasOwn(row.parties,p))?group.reduce((sum,p)=>sum+(row.parties[p]||0),0):null;
  return Object.hasOwn(row.parties,party)?row.parties[party]:null;
 }
-// Only documented name changes are unified in the party-list vote series.
+// The same verified identities are used for every historical election and ballot.
 function partyListTrendKey(name){
  const key=String(name||'').trim().replaceAll('臺','台').replaceAll('灣','湾').replaceAll('時','时').replaceAll('進','进').replaceAll('黨','党');
- if(['基进党','台湾基进','台湾基进党'].includes(key))return '台湾基进';
- if(['台联党','台聯党','台湾团结联盟','台湾團結聯盟','“台湾团结联盟”'].includes(key))return '台湾团结联盟';
- return key;
+ return Core.partyIdentity(key);
 }
 // Fixed presentation list for party-list votes only; older calculation votes exclude independents.
 const PARTY_LIST_TREND_ORDER=['中国国民党','民主进步党','亲民党','新党','台湾团结联盟','台湾民众党','时代力量','台湾基进','无党团结联盟'];
@@ -65,7 +63,7 @@ function candidateTrendTooltip(row,key){
 const knownBool=x=>typeof x==='boolean';
 const genderKnown=x=>['男','女','男性','女性'].includes(x);
 const female=x=>x==='女'||x==='女性';
-const keyParty=p=>String(p||'政党资料缺失').replaceAll('臺','台').replace(/^無黨籍.*$/,'无党籍').replace(/^无党籍.*$/,'无党籍');
+const keyParty=p=>Core.partyIdentity(String(p||'政党资料缺失').replaceAll('臺','台').replace(/^無黨籍.*$/,'无党籍').replace(/^无党籍.*$/,'无党籍'));
 const electionIds=(s,office)=>new Set((s.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
 function aggregate(snapshot,{office,electorate='regional',county='',town='',unified=true,normalize=String,partySeats=null,turnoutEnrich=null}={}){
  const s=snapshot,year=s.year,ids=electionIds(s,office),cn=n=>normalize(String(n||'')),area=n=>unified?modern(cn(n)):cn(n);
@@ -108,7 +106,7 @@ function aggregate(snapshot,{office,electorate='regional',county='',town='',unif
   if(complete&&seatAllowed&&partySeats?.matchesOfficial){
    seats=partySeats.totalAssigned;
    for(const p of Object.values(parties))p.seats=0;
-   for(const p of partySeats.parties){const k=keyParty(cn(p.party));if(parties[k])parties[k].seats=p.seats;else parties[k]={votes:0,seats:p.seats}}
+   for(const p of partySeats.parties){const k=keyParty(cn(p.party));if(parties[k])parties[k].seats+=p.seats;else parties[k]={votes:0,seats:p.seats}}
   }else for(const p of Object.values(parties))p.seats=null;
  }
  // National presidential candidate records repeat by county; count each ticket once.
@@ -593,7 +591,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:1,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:2,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);
