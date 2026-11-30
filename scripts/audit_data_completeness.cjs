@@ -28,16 +28,19 @@ if(availability.status==='published')await run(2026,'local','assets/history-2026
 });
 reports.push(extra(await json('sources/history-1994-township.json'),await json('sources/history-1994-kinmen-partial.json'),availability));
 const C=require('../history-coverage.js');
-const matrix={schemaVersion:1,offices:{}};
+const evidence=await json('reports/coverage-evidence-v2.json');
+const matrix={schemaVersion:2,offices:{},evidence:'reports/coverage-evidence-v2.json'};
 for(const office of ['mayor','council','township','president','legislative']){
  const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:L.years(office,!!published2026),results=[];
  for(const year of years){try{
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
-  results.push(C.analyze(snapshot,office,norm));
+  const turnout=office==='legislative'?await T.load(year,fetcher):null;
+  const options=await C.prepareOptions(snapshot,office,{turnout,evidence,local:L,party,fetcher});
+  results.push(C.analyze(snapshot,office,norm,options));
  }catch(e){results.push({error:String(e),year})}}
  const names=C.countyRows(results),counts={};
- const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;return{year,status:cell.status,reason:cell.reason||''}})}));
- matrix.offices[office]={years,counts,rows,errors:results.filter(r=>r.error)};
+ const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;return{year,status:cell.status,reason:cell.reason||'',rosterVerified:cell.rosterVerified??null,sourceState:cell.sourceState||null,metrics:cell.metrics||[],notes:cell.coverageNotes||[]}})}));
+ matrix.offices[office]={years,counts,rows,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
 }
 await fs.mkdir(path.join(root,'reports'),{recursive:true});
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');
