@@ -9561,11 +9561,11 @@
     {
       "county": "臺南縣",
       "election_date": "1994-01-29",
-      "supplement_type": "historical_term_roster_winners_only",
+      "supplement_type": "historical_term_roster_and_judgment_candidate_partial",
       "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B8%AF%E5%8D%80",
       "source_locator": "歷任鄉長表第11屆謝英雄、第12屆卓華民後解職，黃嘉淦補選；只收錄原始任期首任者。",
       "evidence_tier": "secondary_term_roster_only",
-      "validation_note": "非當屆完整開票表；現任按相鄰任期推定，未核逐日任免；票數、號次、當屆推薦政黨留空。",
+      "validation_note": "非當屆完整開票表；現任按相鄰任期推定，未核逐日任免；票數、號次、當屆推薦政黨留空。 新增曾丁財候選人身分，來源為裁判所引述之原審記載；未確認完整候選人數。",
       "winners": [
         {
           "town": "西港鄉",
@@ -9586,7 +9586,27 @@
           "gender_snapshot_blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
           "gender_snapshot_candidate_id": "1998-council:台南县:regional:第4选举区:8"
         }
-      ]
+      ],
+      "other_candidates": [
+        {
+          "town": "西港鄉",
+          "name": "曾丁財",
+          "elected": false,
+          "incumbent_at_election": false,
+          "incumbent_method": "historical_successive_term_roster_inference",
+          "previous_term_holder": "謝英雄",
+          "votes": null,
+          "ballot_number": null,
+          "party_recommendation": null,
+          "gender": null,
+          "source_url": "https://lawplayer.com/valuable-judgment/646b349ac3e2a9cc78b205ae",
+          "source_locator": "最高法院86年度台上字第2154號刑事判決，理由首段引述原審認定，明載民國83年1月第12屆西港鄉鄉長候選人曾丁財。原判決撤銷發回；此處僅引用候選人身分，不採用爭議行為認定。",
+          "elected_source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B8%AF%E5%8D%80",
+          "elected_source_note": "歷任鄉長名錄第12屆原始當選人卓華民；次級來源交叉比對，尚缺當屆正式開票表。"
+        }
+      ],
+      "candidate_roster_complete": false,
+      "individual_votes_complete": false
     },
     {
       "county": "臺南縣",
