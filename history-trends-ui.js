@@ -542,7 +542,7 @@ function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
  const bodyHeight=rows.length*tileHeight+(rows.length-1)*gap;
  const height=head+bodyHeight+(legendItems.length?ly+54:0)+padding;
  const out=svg('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':title,'font-family':'Arial, Microsoft YaHei, sans-serif',fill:'#31473e'});
- out.append(svg('rect',{width,height,fill:'#f5f7f5'}),svg('rect',{x:padding,y:14,width:width-2*padding,height:65,rx:8,fill:'#fff'}),svg('rect',{x:width/2-19,y:21,width:38,height:3,rx:1.5,fill:'#216b54'}),svg('text',{x:width/2,y:44,'text-anchor':'middle','font-size':25,'font-weight':700,fill:'#24483b'},title),svg('text',{x:width/2,y:65,'text-anchor':'middle','font-size':14,fill:'#63766b'},category+' · '+(withTables?'席次图与统计表':'半圆席次图')));
+ out.append(svg('rect',{width,height,fill:'#f5f7f5'}),svg('rect',{x:padding,y:14,width:width-2*padding,height:65,rx:8,fill:'#fff'}),svg('text',{x:width/2,y:44,'text-anchor':'middle','font-size':25,'font-weight':700,fill:'#24483b'},title),svg('text',{x:width/2,y:65,'text-anchor':'middle','font-size':14,fill:'#63766b'},category+' · '+(withTables?'席次图与统计表':'半圆席次图')));
  let y=head;
  function place(t,x,y,w,h){t.graph.setAttribute('x',x);t.graph.setAttribute('y',y);t.graph.setAttribute('width',w);t.graph.setAttribute('height',h);out.append(t.graph);}
  for(const row of rows){
