@@ -277,16 +277,51 @@ function legislativeVoteShares(snapshot,selection,anchor){
   return {...base,complete:true,reason:'',parties,votes,valid,rawValid,excludedVotes};
  });
 }
-// Historical ballot inventory: TaiwanVotes download index (CEC original data).
- // https://www.taiwanvotes.tw/download/ ; 1994 county returns are incomplete.
+// Ballot inventory transcribed separately from CEC source snapshots (1998–2018),
+ // 2022 official district metadata, and the 2026 published result archive.
+ // 2005/06 and 2009/10 use the combined election cycle. 1994 is incomplete.
  const COUNCIL_BALLOT_INVENTORY={
-  1998:{plains:'台北县 桃园县 台中县 高雄县 基隆市 苗栗县 屏东县 花莲县 台东县',mountain:'台北县 桃园县 台中县 高雄县 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
-  2002:{plains:'台北县 桃园县 台中市 台中县 高雄县 基隆市 苗栗县 彰化县 屏东县 花莲县 台东县',mountain:'台北县 桃园县 台中县 高雄县 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
-  2006:{plains:'台北县 桃园县 台中市 台中县 高雄县 基隆市 新竹县 苗栗县 彰化县 屏东县 花莲县 台东县',mountain:'台北县 桃园县 台中县 高雄县 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
-  2010:{plains:'台北市 新北市 桃园县 台中市 台南市 高雄市 基隆市 新竹县 苗栗县 彰化县 屏东县 宜兰县 花莲县 台东县',mountain:'台北市 新北市 桃园县 台中市 台南市 高雄市 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
-  2014:{plains:'台北市 新北市 桃园市 台中市 台南市 高雄市 基隆市 新竹市 新竹县 苗栗县 彰化县 南投县 屏东县 宜兰县 花莲县 台东县',mountain:'台北市 新北市 桃园市 台中市 台南市 高雄市 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'}
- };
- COUNCIL_BALLOT_INVENTORY[2018]=COUNCIL_BALLOT_INVENTORY[2022]=COUNCIL_BALLOT_INVENTORY[2014];
+  "1998": {
+    "plains": "台东县 台中县 台北县 基隆市 屏东县 桃园县 花莲县 苗栗县 高雄县",
+    "mountain": "南投县 台东县 台中县 台北县 嘉义县 宜兰县 屏东县 新竹县 桃园县 花莲县 苗栗县 高雄县",
+    "regional": "云林县 南投县 台东县 台中县 台中市 台北县 台北市 台南县 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新竹县 新竹市 桃园县 澎湖县 花莲县 苗栗县 连江县 金门县 高雄县 高雄市"
+  },
+  "2002": {
+    "plains": "台东县 台中县 台中市 台北县 基隆市 屏东县 彰化县 桃园县 花莲县 苗栗县 高雄县",
+    "mountain": "南投县 台东县 台中县 台北县 嘉义县 宜兰县 屏东县 新竹县 桃园县 花莲县 苗栗县 高雄县",
+    "regional": "云林县 南投县 台东县 台中县 台中市 台北县 台北市 台南县 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新竹县 新竹市 桃园县 澎湖县 花莲县 苗栗县 连江县 金门县 高雄县 高雄市"
+  },
+  "2006": {
+    "plains": "台东县 台中县 台中市 台北县 基隆市 屏东县 彰化县 新竹县 桃园县 花莲县 苗栗县 高雄县",
+    "mountain": "南投县 台东县 台中县 台北县 嘉义县 宜兰县 屏东县 新竹县 桃园县 花莲县 苗栗县 高雄县",
+    "regional": "云林县 南投县 台东县 台中县 台中市 台北县 台北市 台南县 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新竹县 新竹市 桃园县 澎湖县 花莲县 苗栗县 连江县 金门县 高雄县 高雄市"
+  },
+  "2010": {
+    "plains": "台东县 台中市 台北市 台南市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 桃园县 花莲县 苗栗县 高雄市",
+    "mountain": "南投县 台东县 台中市 台北市 台南市 嘉义县 宜兰县 屏东县 新北市 新竹县 桃园县 花莲县 苗栗县 高雄市",
+    "regional": "云林县 南投县 台东县 台中市 台北市 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园县 澎湖县 花莲县 苗栗县 连江县 金门县 高雄市"
+  },
+  "2014": {
+    "plains": "南投县 台东县 台中市 台北市 台南市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 花莲县 苗栗县 高雄市",
+    "mountain": "南投县 台东县 台中市 台北市 台南市 嘉义县 宜兰县 屏东县 新北市 新竹县 桃园市 花莲县 苗栗县 高雄市",
+    "regional": "云林县 南投县 台东县 台中市 台北市 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 澎湖县 花莲县 苗栗县 连江县 金门县 高雄市"
+  },
+  "2018": {
+    "plains": "南投县 台东县 台中市 台北市 台南市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 花莲县 苗栗县 高雄市",
+    "mountain": "南投县 台东县 台中市 台北市 台南市 嘉义县 宜兰县 屏东县 新北市 新竹县 桃园市 花莲县 苗栗县 高雄市",
+    "regional": "云林县 南投县 台东县 台中市 台北市 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 澎湖县 花莲县 苗栗县 连江县 金门县 高雄市"
+  },
+  "2022": {
+    "plains": "南投县 台东县 台中市 台北市 台南市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 花莲县 苗栗县 高雄市",
+    "mountain": "南投县 台东县 台中市 台北市 台南市 嘉义县 宜兰县 屏东县 新北市 新竹县 桃园市 花莲县 苗栗县 高雄市",
+    "regional": "云林县 南投县 台东县 台中市 台北市 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 澎湖县 花莲县 苗栗县 连江县 金门县 高雄市"
+  },
+  "2026": {
+    "plains": "云林县 南投县 台东县 台中市 台北市 台南市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 花莲县 苗栗县 高雄市",
+    "mountain": "云林县 基隆市 彰化县 新竹市 南投县 台东县 台中市 台北市 台南市 嘉义县 宜兰县 屏东县 新北市 新竹县 桃园市 花莲县 苗栗县 高雄市",
+    "regional": "云林县 南投县 台东县 台中市 台北市 台南市 嘉义县 嘉义市 基隆市 宜兰县 屏东县 彰化县 新北市 新竹县 新竹市 桃园市 澎湖县 花莲县 苗栗县 连江县 金门县 高雄市"
+  }
+};
  const ballotStatus=(status,reason)=>({status,reason});
  function councilBallotStatus(snapshot,county,electorate,normalize=String){
   const year=Number(snapshot.year),ids=electionIds(snapshot,'council'),norm=v=>normalize(String(v||''));
@@ -296,7 +331,7 @@ function legislativeVoteShares(snapshot,selection,anchor){
   const matches=local.filter(c=>electorate==='all'||Core.identity(c.electorate)===electorate);
   const oldPooled=year<=2006&&['台北市','高雄市'].includes(county);
   if(!matches.length&&oldPooled&&['plains','mountain'].includes(electorate))return ballotStatus('na','当届少数民族议员合并选举，未分设平地与山地选区');
-  if(!matches.length&&electorate==='indigenous'&&year>=2010&&year<=2022)return ballotStatus('na','当届已改用平地、山地分类选区，或未设置少数民族席次');
+  if(!matches.length&&electorate==='indigenous'&&year>=2010&&year<=2026)return ballotStatus('na','当届已改用平地、山地分类选区，或未设置少数民族席次');
   if(year===1994){
    if((!county||county==='金门县')&&['all','regional'].includes(electorate))return ballotStatus('missing','1994年县市议员原始得票尚不完整；金门16席候选人完整票表缺失');
    if(['mountain','regional'].includes(electorate)&&(!county||['桃园县','新竹县','苗栗县','高雄县'].includes(county)))return ballotStatus('unknown','1994年山地席次分类待原始选区公告核实（中选会统计30席，现有档案仅明确标注23席）');
@@ -307,13 +342,13 @@ function legislativeVoteShares(snapshot,selection,anchor){
   const inventory=COUNCIL_BALLOT_INVENTORY[year];
   if(inventory){
    const expected=b=>b==='indigenous'?(year<=2006?['台北市','高雄市']:[]):(inventory[b]||'').split(' ').filter(Boolean);
-   const checks=electorate==='all'?['plains','mountain','indigenous']:['plains','mountain','indigenous'].includes(electorate)?[electorate]:[];
+   const checks=electorate==='all'?['regional','plains','mountain','indigenous']:['regional','plains','mountain','indigenous'].includes(electorate)?[electorate]:[];
    for(const b of checks){
     const wanted=expected(b).filter(n=>!county||n===county);
     const absent=wanted.filter(n=>!has(all.filter(c=>norm(c.county_name)===n),b));
     if(absent.length)return ballotStatus('missing','当届有该类别选区，本站尚缺对应结果：'+absent.join('、'));
    }
-   if(!matches.length&&checks.length&&county&&local.length&&!expected(electorate).includes(county))return ballotStatus('na','当届未设置该类别议员选区（原始档案目录与现有选区记录一致）');
+   if(!matches.length&&checks.length&&county&&local.length&&!expected(electorate).includes(county))return ballotStatus('na','当届未设置该类别议员选区（按当届选区档案核对）');
   }
   if(!matches.length)return ballotStatus('unknown','当届选区设置或档案覆盖待核实');
   return null;
@@ -335,7 +370,7 @@ function councilBallotRows(snapshot,selection){
   if(selected.some(c=>{const arr=byContest.get(c.contest_id)||[];return !arr.length||arr.some(p=>typeof p.elected_official!=='boolean')||Number.isSafeInteger(c.seats)&&arr.filter(p=>p.elected_official===true).length!==c.seats}))return{...base,complete:false,status:'missing',reason:'正式当选人数与选区名额未能对账',seats:{},parties:{},valid:null};
   const seats=Object.fromEntries(Object.entries(result.parties).map(([party,p])=>[party,p.seats||0]));
   const parties=Object.fromEntries(Object.entries(result.parties).map(([party,p])=>[party,p.votes/result.valid*100]));
-  return{...base,complete:true,reason:'',seats,parties,valid:result.valid};
+  return{...base,complete:true,reason:'',electorate,seats,parties,valid:result.valid};
  });
 }
 // NCCU https://vote.nccu.edu.tw/cec/D2018635.PDF publishes the 2018 Taipei
