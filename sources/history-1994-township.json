@@ -8730,8 +8730,22 @@
           "ballot_number": null,
           "elected": false,
           "party_recommendation": null,
-          "gender": null,
-          "source_url": "https://www.taichung.gov.tw/media/268294/472514495371.pdf"
+          "gender": "女",
+          "source_url": "https://www.taichung.gov.tw/media/268294/472514495371.pdf",
+          "gender_source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "gender_source_locator": "2005年臺中縣外埔鄉鄉長候選人原始姓名、同鄉及職務唯一匹配；非1994年當屆公報。",
+          "gender_evidence": "cross_election_exact_name_office_county_town",
+          "gender_source_records": [
+            {
+              "year": 2005,
+              "blob_sha": "4c86be7e87201f5334503a177874580bc9040bc5",
+              "candidacy_id": "2005-township:台中县:regional:外埔乡:1",
+              "district": "外埔鄉",
+              "gender": "女",
+              "birth_year": 1946,
+              "source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            }
+          ]
         }
       ],
       "candidate_roster_complete": true,
