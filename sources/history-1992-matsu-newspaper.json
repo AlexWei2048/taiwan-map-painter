@@ -276,5 +276,90 @@
       ]
     ]
   ],
-  "registrationNote": "原报乡镇选举人数包括区域与山地；3名山地选举人各乡分布未列，不把混合数当作区域人数。"
+  "registrationNote": "原报乡镇选举人数包括区域与山地；3名山地选举人各乡分布未列，不把混合数当作区域人数。",
+  "originalImageReview": {
+    "date": "2026-11-30",
+    "method": "Manually reviewed high-resolution crops of the user-supplied original 62-page scan; SHA-256 identical to archived source.",
+    "source_sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+    "reviewed_pdf_pages": [
+      37,
+      39,
+      41
+    ],
+    "findings": [
+      {
+        "page": 39,
+        "date": "1992-12-20",
+        "article": "執政黨提名人曹爾忠當選馬祖地區立委",
+        "candidate_votes": [
+          {
+            "ballot": 1,
+            "name": "曹原彰",
+            "votes": 1159
+          },
+          {
+            "ballot": 2,
+            "name": "曹爾忠",
+            "votes": 1648
+          }
+        ],
+        "note": "同版頭條明載兩名區域候選人全縣票數；與正式縣級總數一致。"
+      },
+      {
+        "page": 39,
+        "date": "1992-12-20",
+        "article": "縣選委會公布各鄉村投開票情形",
+        "poll": "北竿鄉塘岐、后沃村",
+        "printed_votes": [
+          {
+            "ballot": 1,
+            "name": "曹原彰",
+            "votes": 171
+          },
+          {
+            "ballot": 2,
+            "name": "曹爾忠",
+            "votes": 138
+          }
+        ],
+        "county_all": [
+          3742,
+          2853
+        ],
+        "mountain": [
+          3,
+          2,
+          2,
+          0
+        ],
+        "mountain_candidate": "華加志",
+        "note": "原始印刷文字與既有轉錄一致；分村加總與頭條候選人總票各差33。原報不能獨立證明哪個投票所刊誤，保留推定標記。"
+      },
+      {
+        "page": 41,
+        "date": "1992-12-21",
+        "article": "選委會公布各鄉村投票率",
+        "town_mixed_turnout_pct": [
+          [
+            "南竿乡",
+            77.59
+          ],
+          [
+            "北竿乡",
+            71.87
+          ],
+          [
+            "莒光乡",
+            78.29
+          ],
+          [
+            "东引乡",
+            75.33
+          ]
+        ],
+        "note": "與第39頁混合區域及山地選舉人數、投票人數一致，未提供分票種選舉人數。"
+      }
+    ],
+    "conclusion": "Original print confirmed; no change to candidate votes or ballot-type-specific registered voters. Independent original precinct returns or official correction still needed."
+  }
 }
