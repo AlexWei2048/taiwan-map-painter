@@ -366,7 +366,7 @@ function showYear(year,county,actualLabel,summary='',detail=''){
 function parliamentStats(row,conf,totalLeg){
  const snapshot=models.find(item=>item.year===row.year)?.snapshot;
  const ballot=conf.electorate, isLeg=conf.office==='legislative', listOnly=isLeg&&ballot==='party';
- const stats=new Map(), key=p=>displayParty(norm(p||'政党资料缺失'));
+ const stats=new Map(), key=p=>displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍'));
  const add=p=>{const k=key(p);if(!stats.has(k))stats.set(k,{party:k,votes:null,candidates:null,elected:0,listVotes:null});return stats.get(k)};
  for(const [p,n] of Object.entries(row.parties||{}))add(p).elected+=n;
  if(!snapshot)return {rows:[...stats.values()],note:'候选人明细尚未载入；缺值以 — 表示。',list:null};
@@ -380,14 +380,15 @@ function parliamentStats(row,conf,totalLeg){
  const votes=records.reduce((s,c)=>s+(Number.isFinite(c.votes)?c.votes:0),0);
  const directSeats=records.filter(c=>c.elected_official===true).length;
  const totalSeats=Object.values(row.parties||{}).reduce((s,n)=>s+n,0);
- const complete=records.length>0&&records.every(c=>Number.isFinite(c.votes)&&c.votes>=0)&&(expected===null||expected===votes)&&(totalLeg||directSeats===totalSeats);
+ const listModel=totalLeg||listOnly?HistoryLegislativeParty.build(row.year,snapshot):null;
+ const complete=records.length>0&&records.every(c=>Number.isFinite(c.votes)&&c.votes>=0)&&(expected===null||expected===votes)&&(totalLeg?listModel?.matchesOfficial&&directSeats+listModel.totalAssigned===totalSeats:directSeats===totalSeats);
  if(!listOnly&&complete){
   for(const p of stats.values()){p.votes=0;p.candidates=0}
   for(const c of records){const p=add(c.party_name);p.votes=(p.votes??0)+c.votes;p.candidates=(p.candidates??0)+1}
  }
  let list=null,listValid=null;
  if(totalLeg||listOnly){
-  const model=HistoryLegislativeParty.build(row.year,snapshot);
+  const model=listModel;
   const nominationTotal=HistoryLegislativeParty.nominationCount(row.year);
   const counts=model.parties.map(p=>p.winners.filter(c=>!c.disqualified).length+(model.old?p.overseasNominees.length:0));
   // A fallback winners-only roster is not a complete list of nominees.
@@ -410,7 +411,7 @@ function parliamentSvg(row,conf,totalLeg){
   const total=parties.reduce((n,[,v])=>n+v,0),title=row.label+(row.scopeLabel?' · '+row.scopeLabel:'')+' · '+(totalLeg?'立法机构总席次':'席次分布');
   if(!row.complete||!total)return null;
   const detail=parliamentStats(row,conf,totalLeg),dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
-  const W=520,offset=14*(dateLines.length-1),tableY=315+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+62+tableRows*25+(detail.list?66+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
+  const W=520,offset=14*(dateLines.length-1),tableY=315+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+62+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
   const g=svg('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':title,'font-family':'Arial, "Microsoft YaHei", sans-serif','font-size':'12',fill:'#31473e'});
   g.append(svg('rect',{x:0,y:0,width:W,height:H,fill:'#fff'}),svg('title',{},title),svg('text',{x:17,y:23,'font-weight':700,'font-size':17,'data-seat-year':row.label},row.label+(row.scopeLabel?' · '+row.scopeLabel:'')));
   dateLines.forEach((line,i)=>g.append(svg('text',{x:17,y:41+i*14,'font-size':12,fill:'#566c60','data-seat-date':line},(i===0?'投票日期：':'')+line)));
@@ -439,7 +440,7 @@ function parliamentSvg(row,conf,totalLeg){
   const totals=(field)=>detail.rows.every(p=>Number.isFinite(p[field]))?detail.rows.reduce((s,p)=>s+p[field],0):null;
   const line=(y)=>g.append(svg('line',{x1:15,y1:y,x2:505,y2:y,stroke:'#dce5df'}));
   const header=(y,labels,positions)=>{g.append(svg('rect',{x:12,y:y-17,width:496,height:24,rx:3,fill:'#edf3ef'}),svg('text',{x:20,y,'font-size':13,'font-weight':700},'政党'));labels.forEach((label,i)=>g.append(right(positions[i],y,label,{'font-weight':700})))};
-  const partyLabel=(p,y)=>{const fill=(conf.office==='legislative'?seatColor:color)(p);g.append(svg('rect',{x:17,y:y-12,width:7,height:13,rx:2,fill}));const logo=logoFor(predictionParty(p));if(logo)appendCircularPartyLogo(g,logo,28,y-14,17,{'data-seat-logo':p});const t=svg('text',{x:51,y,'font-size':13},p);if([...p].length>16){t.setAttribute('textLength',210);t.setAttribute('lengthAdjust','spacingAndGlyphs')}g.append(t)};
+  const partyLabel=(p,y)=>{const fill=(conf.office==='legislative'?seatColor:color)(p);g.append(svg('rect',{x:17,y:y-12,width:7,height:13,rx:2,fill}));const logo=logoFor(predictionParty(p));if(logo)appendCircularPartyLogo(g,logo,28,y-14,17,{'data-seat-logo':p});const t=svg('text',{x:51,y,'font-size':13},p);if([...p].length>13){t.setAttribute('textLength',172);t.setAttribute('lengthAdjust','spacingAndGlyphs')}g.append(t)};
   header(headY,[totalLeg?'候选人票':'得票数','得票率','候选人数','当选人数'],col);
   detail.rows.forEach((p,i)=>{const y=headY+25*(i+1);if(i%2===0)g.append(svg('rect',{x:12,y:y-17,width:496,height:24,fill:'#f8faf9'}));partyLabel(p.party,y);[number(p.votes),fmt(p.share,true),number(p.candidates),number(p.elected)].forEach((v,j)=>g.append(right(col[j],y,v)));});
   const sumY=headY+25*(tableRows+1);line(sumY-17);g.append(svg('text',{x:20,y:sumY,'font-size':13,'font-weight':700},'合计'));[number(detail.valid),fmt(detail.valid>0?100:null,true),number(totals('candidates')),number(total)].forEach((v,j)=>g.append(right(col[j],sumY,v,{'font-weight':700})));
@@ -455,7 +456,7 @@ function parliamentSvg(row,conf,totalLeg){
 }
 function renderParliaments(out,rows,conf,totalLeg){
  const section=node('section','trend-parliament-section');
- section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。标线为过半门槛。合并前原县与原市上下分开展示，分别计算。'));
+ section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。标线为过半门槛。表格包含所有已收录参选政党及无党籍，零席次亦列示。合并前原县与原市分别计算。'));
  const grid=node('div','trend-parliament-grid');section.append(grid);
  const groups=new Map();for(const row of rows){if(!groups.has(row.year))groups.set(row.year,[]);groups.get(row.year).push(row)}
  if([...groups.values()].some(list=>list.length>1))grid.classList.add('trend-parliament-paired-grid');
