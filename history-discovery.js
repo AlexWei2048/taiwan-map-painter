@@ -37,9 +37,10 @@ function archiveCSV(records,county,town=''){
  }
  return rows
 }
-// Exact historical party labels, not inferred affiliations or successor parties.
+// Recognize documented name changes, not inferred affiliations or successor parties.
+const archiveIdentity=v=>(typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore)?.partyIdentity(v)||v;
 function partyArchiveRecord(model,name,n=String){
- const key=normalized(name,n),matches=(model?.parties||[]).filter(p=>normalized(publicParty(p.party),n)===key);
+ const key=normalized(archiveIdentity(publicParty(name)),n),matches=(model?.parties||[]).filter(p=>normalized(archiveIdentity(publicParty(p.party)),n)===key);
  const known=finite(model?.votes)&&model.votes>0,seatKnown=finite(model?.seats);
  const incomplete=!known&&!seatKnown||model?.parties?.some(p=>!p.party||/政党资料缺失|待核|未知/.test(p.party));
  if(incomplete)return {status:'未核实',votes:null,share:null,seats:null,seatShare:null};
@@ -138,7 +139,8 @@ async function partyChoices(){
  if(!partyNamesPromise)partyNamesPromise=(async()=>{
   const names=new Set(PARTY_PRESETS.filter(p=>!['gray','red'].includes(p.id)).map(p=>p.name));
   try{const res=await fetch('reports/coverage-audit.json',{cache:'no-cache'});if(!res.ok)throw Error('audit');const a=await res.json();for(const r of [...(a.top_archive_parties||[]),...(a.priority_party_inventory||[])])if(r.name&&!/^(无党籍|连署|其他政党|政党资料缺失)/.test(r.name))names.add(r.name)}catch(e){}
-  return [...names].sort((a,b)=>a.localeCompare(b,'zh-CN'))
+  await root.HistoryLoader.load();
+  return [...new Set([...names].map(p=>root.HistoryCore.partyElectionLabel(p,2026)))].sort((a,b)=>a.localeCompare(b,'zh-CN'))
  })();
  const names=await partyNamesPromise,options=$('partyArchiveNames');options.replaceChildren(...names.map(name=>new Option(name,name)));return names
 }
