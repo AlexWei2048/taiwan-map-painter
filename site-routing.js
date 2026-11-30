@@ -98,6 +98,8 @@
   clearTimeout(timer);timer=setTimeout(()=>write(false),80);
  }
  function applyFuture(r){
+  // Legacy forecast links now open the corresponding free-paint map.
+  if(r.mode==='prediction')r={mode:'free',level:r.office==='council'?'council':r.office==='township'||r.level==='town'?'town':'county',county:r.county};
   const county=data?.counties.some(f=>f.name===r.county)?r.county:'';
   if(r.mode==='free'){
    $('workspaceFree').click();
@@ -132,7 +134,7 @@
     const ok=await root.SiteWorkspaceCategories.openHistory(r,valid);
     if(valid()&&!ok)throw Error('所选历史资料暂时无法载入');
    }else if(r)applyFuture(r);
-   else if(!initial)applyFuture({mode:'prediction',office:'mayor'});
+   else if(!initial)applyFuture({mode:'free',level:'county'});
   }catch(error){
    if(valid()){toast(error.message||'无法恢复链接中的查询条件');if(r?.mode==='history')return}
   }finally{
