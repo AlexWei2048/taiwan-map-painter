@@ -1,0 +1,3673 @@
+{
+  "schemaVersion": 1,
+  "date": "1994-01-29",
+  "scope": "County and city council: explicit single-town contests only; staging, not full annual archive",
+  "baseSnapshot": "assets/history-local-1994-council.json",
+  "baseSnapshotBlobSha": "1b9a6b82157ca130233d5f7e65b184b2dfb762a6",
+  "method": "Exact scope identity, one township only, no allocation. Candidate records copied from existing contest returns and checked against valid votes. Geographic and return evidence is inherited, not independently reverified in this round. A minority electorate is not all town voters.",
+  "verifiedStructure": {
+    "districts": 57,
+    "rows": 570,
+    "officialSourceReferenceDistricts": 6,
+    "secondarySourceReferenceDistricts": 51,
+    "counts": {
+      "臺北縣": {
+        "districts": 3,
+        "rows": 45
+      },
+      "宜蘭縣": {
+        "districts": 6,
+        "rows": 42
+      },
+      "桃園縣": {
+        "districts": 9,
+        "rows": 117
+      },
+      "新竹縣": {
+        "districts": 3,
+        "rows": 17
+      },
+      "苗栗縣": {
+        "districts": 1,
+        "rows": 2
+      },
+      "高雄縣": {
+        "districts": 3,
+        "rows": 9
+      },
+      "屏東縣": {
+        "districts": 3,
+        "rows": 36
+      },
+      "臺東縣": {
+        "districts": 1,
+        "rows": 8
+      },
+      "花蓮縣": {
+        "districts": 1,
+        "rows": 24
+      },
+      "澎湖縣": {
+        "districts": 6,
+        "rows": 42
+      },
+      "基隆市": {
+        "districts": 7,
+        "rows": 69
+      },
+      "新竹市": {
+        "districts": 1,
+        "rows": 9
+      },
+      "臺中市": {
+        "districts": 2,
+        "rows": 31
+      },
+      "嘉義市": {
+        "districts": 2,
+        "rows": 35
+      },
+      "臺南市": {
+        "districts": 5,
+        "rows": 69
+      },
+      "連江縣": {
+        "districts": 4,
+        "rows": 15
+      }
+    }
+  },
+  "districts": [
+    {
+      "county": "臺北縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "板橋市",
+      "scope": "板橋市",
+      "source_url": "https://web.cec.gov.tw/tpcec/article/list/1271",
+      "evidence_level": "existing_official_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 196566,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "鄭永森",
+          "votes": 4821
+        },
+        {
+          "ballot_number": 2,
+          "name": "潘金宗",
+          "votes": 3169
+        },
+        {
+          "ballot_number": 3,
+          "name": "林士森",
+          "votes": 4677
+        },
+        {
+          "ballot_number": 4,
+          "name": "林嘉全",
+          "votes": 13572
+        },
+        {
+          "ballot_number": 5,
+          "name": "高蘇省",
+          "votes": 5858
+        },
+        {
+          "ballot_number": 6,
+          "name": "賴金波",
+          "votes": 11063
+        },
+        {
+          "ballot_number": 7,
+          "name": "許永河",
+          "votes": 9665
+        },
+        {
+          "ballot_number": 8,
+          "name": "林爽",
+          "votes": 1558
+        },
+        {
+          "ballot_number": 9,
+          "name": "江貴洋",
+          "votes": 2375
+        },
+        {
+          "ballot_number": 10,
+          "name": "廖裕德",
+          "votes": 10392
+        },
+        {
+          "ballot_number": 11,
+          "name": "王淑慧",
+          "votes": 8792
+        },
+        {
+          "ballot_number": 12,
+          "name": "陳獻楨",
+          "votes": 6829
+        },
+        {
+          "ballot_number": 13,
+          "name": "湯明達",
+          "votes": 14124
+        },
+        {
+          "ballot_number": 14,
+          "name": "鄭登文",
+          "votes": 3012
+        },
+        {
+          "ballot_number": 15,
+          "name": "蕭貫譽",
+          "votes": 10246
+        },
+        {
+          "ballot_number": 16,
+          "name": "曾文振",
+          "votes": 13314
+        },
+        {
+          "ballot_number": 17,
+          "name": "洪文芳",
+          "votes": 4149
+        },
+        {
+          "ballot_number": 18,
+          "name": "陳福壽",
+          "votes": 4934
+        },
+        {
+          "ballot_number": 19,
+          "name": "徐秀廷",
+          "votes": 14046
+        },
+        {
+          "ballot_number": 20,
+          "name": "江世明",
+          "votes": 6277
+        },
+        {
+          "ballot_number": 21,
+          "name": "林媽開",
+          "votes": 7953
+        },
+        {
+          "ballot_number": 22,
+          "name": "黃忠信",
+          "votes": 13866
+        },
+        {
+          "ballot_number": 23,
+          "name": "黃瑞璨",
+          "votes": 13578
+        },
+        {
+          "ballot_number": 24,
+          "name": "吳竹林",
+          "votes": 625
+        },
+        {
+          "ballot_number": 25,
+          "name": "周錫瑋",
+          "votes": 7671
+        }
+      ]
+    },
+    {
+      "county": "臺北縣",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "中和市",
+      "scope": "中和市",
+      "source_url": "https://web.cec.gov.tw/tpcec/article/list/1271",
+      "evidence_level": "existing_official_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 133403,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "呂芳煙",
+          "votes": 18121
+        },
+        {
+          "ballot_number": 2,
+          "name": "黃政瑞",
+          "votes": 10652
+        },
+        {
+          "ballot_number": 3,
+          "name": "張兩旺",
+          "votes": 903
+        },
+        {
+          "ballot_number": 4,
+          "name": "潘秋玉",
+          "votes": 8294
+        },
+        {
+          "ballot_number": 5,
+          "name": "蔡憲威",
+          "votes": 1377
+        },
+        {
+          "ballot_number": 6,
+          "name": "邱垂益",
+          "votes": 13855
+        },
+        {
+          "ballot_number": 7,
+          "name": "許宏恩",
+          "votes": 5991
+        },
+        {
+          "ballot_number": 8,
+          "name": "鍾小平",
+          "votes": 17622
+        },
+        {
+          "ballot_number": 9,
+          "name": "徐秉賢",
+          "votes": 8384
+        },
+        {
+          "ballot_number": 10,
+          "name": "游詩源",
+          "votes": 13971
+        },
+        {
+          "ballot_number": 11,
+          "name": "陳錦錠",
+          "votes": 20167
+        },
+        {
+          "ballot_number": 12,
+          "name": "游輝廷",
+          "votes": 14066
+        }
+      ]
+    },
+    {
+      "county": "臺北縣",
+      "district_number": 3,
+      "electorate": "regional",
+      "town_official": "永和市",
+      "scope": "永和市",
+      "source_url": "https://web.cec.gov.tw/tpcec/article/list/1271",
+      "evidence_level": "existing_official_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 85005,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "洪一平",
+          "votes": 13378
+        },
+        {
+          "ballot_number": 2,
+          "name": "林雪琴",
+          "votes": 12335
+        },
+        {
+          "ballot_number": 3,
+          "name": "劉逢雄",
+          "votes": 9052
+        },
+        {
+          "ballot_number": 4,
+          "name": "馮正午",
+          "votes": 608
+        },
+        {
+          "ballot_number": 5,
+          "name": "金介壽",
+          "votes": 15698
+        },
+        {
+          "ballot_number": 6,
+          "name": "石筑翎",
+          "votes": 7604
+        },
+        {
+          "ballot_number": 7,
+          "name": "蘇貴碧",
+          "votes": 13763
+        },
+        {
+          "ballot_number": 8,
+          "name": "李正權",
+          "votes": 12567
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "宜蘭市",
+      "scope": "宜蘭市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 40832,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "張建榮",
+          "votes": 3221
+        },
+        {
+          "ballot_number": 2,
+          "name": "李鑫城",
+          "votes": 3284
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳本川",
+          "votes": 2076
+        },
+        {
+          "ballot_number": 4,
+          "name": "吳福田",
+          "votes": 3322
+        },
+        {
+          "ballot_number": 5,
+          "name": "吳正欉",
+          "votes": 1026
+        },
+        {
+          "ballot_number": 6,
+          "name": "林海進",
+          "votes": 4109
+        },
+        {
+          "ballot_number": 7,
+          "name": "江碧華",
+          "votes": 4011
+        },
+        {
+          "ballot_number": 8,
+          "name": "林于月",
+          "votes": 2151
+        },
+        {
+          "ballot_number": 9,
+          "name": "尤正國",
+          "votes": 3109
+        },
+        {
+          "ballot_number": 10,
+          "name": "林振三",
+          "votes": 371
+        },
+        {
+          "ballot_number": 11,
+          "name": "游萬年",
+          "votes": 1532
+        },
+        {
+          "ballot_number": 12,
+          "name": "林榮星",
+          "votes": 3821
+        },
+        {
+          "ballot_number": 13,
+          "name": "謝阿溪",
+          "votes": 5672
+        },
+        {
+          "ballot_number": 14,
+          "name": "郝武平",
+          "votes": 3127
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "district_number": 3,
+      "electorate": "regional",
+      "town_official": "員山鄉",
+      "scope": "員山鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 15335,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "簡連發",
+          "votes": 5313
+        },
+        {
+          "ballot_number": 2,
+          "name": "林萬春",
+          "votes": 4724
+        },
+        {
+          "ballot_number": 3,
+          "name": "黃評譿",
+          "votes": 5298
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "district_number": 4,
+      "electorate": "regional",
+      "town_official": "壯圍鄉",
+      "scope": "壯圍鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 13904,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "歐耀北",
+          "votes": 3618
+        },
+        {
+          "ballot_number": 2,
+          "name": "林文賢",
+          "votes": 3511
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳榮宗",
+          "votes": 3657
+        },
+        {
+          "ballot_number": 4,
+          "name": "林水金",
+          "votes": 3118
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "district_number": 5,
+      "electorate": "regional",
+      "town_official": "羅東鎮",
+      "scope": "羅東鎮",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 27715,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "賴翰霆",
+          "votes": 3990
+        },
+        {
+          "ballot_number": 2,
+          "name": "林傳泉",
+          "votes": 4809
+        },
+        {
+          "ballot_number": 3,
+          "name": "謝榮洲",
+          "votes": 3615
+        },
+        {
+          "ballot_number": 4,
+          "name": "黃玲如",
+          "votes": 827
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳淑暖",
+          "votes": 2677
+        },
+        {
+          "ballot_number": 6,
+          "name": "石維雄",
+          "votes": 2246
+        },
+        {
+          "ballot_number": 7,
+          "name": "游德全",
+          "votes": 2134
+        },
+        {
+          "ballot_number": 8,
+          "name": "劉添梧",
+          "votes": 4876
+        },
+        {
+          "ballot_number": 9,
+          "name": "楊振聲",
+          "votes": 2541
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "district_number": 7,
+      "electorate": "regional",
+      "town_official": "三星鄉",
+      "scope": "三星鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 11976,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "李正廷",
+          "votes": 2527
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳文昌",
+          "votes": 3154
+        },
+        {
+          "ballot_number": 3,
+          "name": "江明勝",
+          "votes": 3239
+        },
+        {
+          "ballot_number": 4,
+          "name": "劉燉亮",
+          "votes": 3056
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "district_number": 8,
+      "electorate": "regional",
+      "town_official": "蘇澳鎮",
+      "scope": "蘇澳鎮",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 24894,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "邱博和",
+          "votes": 333
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳正男",
+          "votes": 4709
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳金麟",
+          "votes": 3942
+        },
+        {
+          "ballot_number": 4,
+          "name": "吳文發",
+          "votes": 4581
+        },
+        {
+          "ballot_number": 5,
+          "name": "李坤山",
+          "votes": 4110
+        },
+        {
+          "ballot_number": 6,
+          "name": "張添濤",
+          "votes": 2001
+        },
+        {
+          "ballot_number": 7,
+          "name": "邱照庚",
+          "votes": 1545
+        },
+        {
+          "ballot_number": 8,
+          "name": "林正標",
+          "votes": 3673
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "桃園市",
+      "scope": "桃園市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 105093,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "王黃秀雲",
+          "votes": 1357
+        },
+        {
+          "ballot_number": 2,
+          "name": "許睿致",
+          "votes": 2038
+        },
+        {
+          "ballot_number": 3,
+          "name": "黃智銘",
+          "votes": 7579
+        },
+        {
+          "ballot_number": 4,
+          "name": "郭健章",
+          "votes": 5118
+        },
+        {
+          "ballot_number": 5,
+          "name": "邱創勳",
+          "votes": 1261
+        },
+        {
+          "ballot_number": 6,
+          "name": "余惠南",
+          "votes": 1096
+        },
+        {
+          "ballot_number": 7,
+          "name": "林瑞明",
+          "votes": 1817
+        },
+        {
+          "ballot_number": 8,
+          "name": "段建台",
+          "votes": 236
+        },
+        {
+          "ballot_number": 9,
+          "name": "劉正順",
+          "votes": 3902
+        },
+        {
+          "ballot_number": 10,
+          "name": "王榮宏",
+          "votes": 242
+        },
+        {
+          "ballot_number": 11,
+          "name": "卓德樹",
+          "votes": 7272
+        },
+        {
+          "ballot_number": 12,
+          "name": "陳炎坤",
+          "votes": 6102
+        },
+        {
+          "ballot_number": 13,
+          "name": "楊添丁",
+          "votes": 5271
+        },
+        {
+          "ballot_number": 14,
+          "name": "鍾德財",
+          "votes": 2211
+        },
+        {
+          "ballot_number": 15,
+          "name": "李曉鐘",
+          "votes": 5666
+        },
+        {
+          "ballot_number": 16,
+          "name": "邱德順",
+          "votes": 6506
+        },
+        {
+          "ballot_number": 17,
+          "name": "黃婉如",
+          "votes": 5787
+        },
+        {
+          "ballot_number": 18,
+          "name": "呂榮華",
+          "votes": 4599
+        },
+        {
+          "ballot_number": 19,
+          "name": "吳達民",
+          "votes": 3072
+        },
+        {
+          "ballot_number": 20,
+          "name": "許振澐",
+          "votes": 7181
+        },
+        {
+          "ballot_number": 21,
+          "name": "江新田",
+          "votes": 727
+        },
+        {
+          "ballot_number": 22,
+          "name": "蕭豐湧",
+          "votes": 5829
+        },
+        {
+          "ballot_number": 23,
+          "name": "林山峰",
+          "votes": 7036
+        },
+        {
+          "ballot_number": 24,
+          "name": "郭雲輝",
+          "votes": 2644
+        },
+        {
+          "ballot_number": 25,
+          "name": "吳振寰",
+          "votes": 8093
+        },
+        {
+          "ballot_number": 26,
+          "name": "熊有成",
+          "votes": 2451
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "龜山鄉",
+      "scope": "龜山鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 38537,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "黃長材",
+          "votes": 3261
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳長明",
+          "votes": 3567
+        },
+        {
+          "ballot_number": 3,
+          "name": "簡煌賓",
+          "votes": 449
+        },
+        {
+          "ballot_number": 4,
+          "name": "李鎮楠",
+          "votes": 4951
+        },
+        {
+          "ballot_number": 5,
+          "name": "龍應達",
+          "votes": 4127
+        },
+        {
+          "ballot_number": 6,
+          "name": "呂傳輝",
+          "votes": 1142
+        },
+        {
+          "ballot_number": 7,
+          "name": "林正峰",
+          "votes": 7383
+        },
+        {
+          "ballot_number": 8,
+          "name": "李春融",
+          "votes": 5259
+        },
+        {
+          "ballot_number": 9,
+          "name": "牛廉",
+          "votes": 3077
+        },
+        {
+          "ballot_number": 10,
+          "name": "曾能芳",
+          "votes": 5321
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 3,
+      "electorate": "regional",
+      "town_official": "八德鄉",
+      "scope": "八德鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 58079,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "黃光月",
+          "votes": 4766
+        },
+        {
+          "ballot_number": 2,
+          "name": "鄭銀福",
+          "votes": 3148
+        },
+        {
+          "ballot_number": 3,
+          "name": "唐鴻鑑",
+          "votes": 628
+        },
+        {
+          "ballot_number": 4,
+          "name": "邱顯國",
+          "votes": 4793
+        },
+        {
+          "ballot_number": 5,
+          "name": "王惟任",
+          "votes": 7280
+        },
+        {
+          "ballot_number": 6,
+          "name": "陳銘綑",
+          "votes": 1376
+        },
+        {
+          "ballot_number": 7,
+          "name": "何政雄",
+          "votes": 5844
+        },
+        {
+          "ballot_number": 8,
+          "name": "呂芳義",
+          "votes": 7015
+        },
+        {
+          "ballot_number": 9,
+          "name": "張啟雄",
+          "votes": 1702
+        },
+        {
+          "ballot_number": 10,
+          "name": "蔡達謀",
+          "votes": 881
+        },
+        {
+          "ballot_number": 11,
+          "name": "呂邱葉",
+          "votes": 7007
+        },
+        {
+          "ballot_number": 12,
+          "name": "朱英濠",
+          "votes": 2599
+        },
+        {
+          "ballot_number": 13,
+          "name": "邱顯寶",
+          "votes": 2913
+        },
+        {
+          "ballot_number": 14,
+          "name": "王國棟",
+          "votes": 2314
+        },
+        {
+          "ballot_number": 15,
+          "name": "劉茂群",
+          "votes": 5813
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 5,
+      "electorate": "regional",
+      "town_official": "大溪鎮",
+      "scope": "大溪鎮",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 36400,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "曾榮鑑",
+          "votes": 9958
+        },
+        {
+          "ballot_number": 2,
+          "name": "呂芳鎮",
+          "votes": 7364
+        },
+        {
+          "ballot_number": 3,
+          "name": "張克安",
+          "votes": 5808
+        },
+        {
+          "ballot_number": 4,
+          "name": "周吉村",
+          "votes": 5583
+        },
+        {
+          "ballot_number": 5,
+          "name": "藍勝民",
+          "votes": 7687
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 6,
+      "electorate": "regional",
+      "town_official": "中壢市",
+      "scope": "中壢市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 126449,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳秀嬌",
+          "votes": 6631
+        },
+        {
+          "ballot_number": 2,
+          "name": "洪奕巔",
+          "votes": 6424
+        },
+        {
+          "ballot_number": 3,
+          "name": "鄧文昌",
+          "votes": 7213
+        },
+        {
+          "ballot_number": 4,
+          "name": "呂誠誼",
+          "votes": 6584
+        },
+        {
+          "ballot_number": 5,
+          "name": "劉邦根",
+          "votes": 3630
+        },
+        {
+          "ballot_number": 6,
+          "name": "王木喜",
+          "votes": 5959
+        },
+        {
+          "ballot_number": 7,
+          "name": "莊永晰",
+          "votes": 888
+        },
+        {
+          "ballot_number": 8,
+          "name": "陳智慧",
+          "votes": 306
+        },
+        {
+          "ballot_number": 9,
+          "name": "林玉賢",
+          "votes": 5386
+        },
+        {
+          "ballot_number": 10,
+          "name": "張兆路",
+          "votes": 7046
+        },
+        {
+          "ballot_number": 11,
+          "name": "吳振槖",
+          "votes": 995
+        },
+        {
+          "ballot_number": 12,
+          "name": "黎萬煥",
+          "votes": 4869
+        },
+        {
+          "ballot_number": 13,
+          "name": "徐新源",
+          "votes": 6197
+        },
+        {
+          "ballot_number": 14,
+          "name": "吳俊標",
+          "votes": 5490
+        },
+        {
+          "ballot_number": 15,
+          "name": "林啟榮",
+          "votes": 5316
+        },
+        {
+          "ballot_number": 16,
+          "name": "黃仁杼",
+          "votes": 6014
+        },
+        {
+          "ballot_number": 17,
+          "name": "李振國",
+          "votes": 1659
+        },
+        {
+          "ballot_number": 18,
+          "name": "徐建實",
+          "votes": 1549
+        },
+        {
+          "ballot_number": 19,
+          "name": "許學士",
+          "votes": 4874
+        },
+        {
+          "ballot_number": 20,
+          "name": "童永康",
+          "votes": 2293
+        },
+        {
+          "ballot_number": 21,
+          "name": "林傳國",
+          "votes": 5909
+        },
+        {
+          "ballot_number": 22,
+          "name": "鍾珮珍",
+          "votes": 3265
+        },
+        {
+          "ballot_number": 23,
+          "name": "高志宏",
+          "votes": 5329
+        },
+        {
+          "ballot_number": 24,
+          "name": "蔣中千",
+          "votes": 3443
+        },
+        {
+          "ballot_number": 25,
+          "name": "陳秋隆",
+          "votes": 4940
+        },
+        {
+          "ballot_number": 26,
+          "name": "張運炳",
+          "votes": 7611
+        },
+        {
+          "ballot_number": 27,
+          "name": "吳餘東",
+          "votes": 6629
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 7,
+      "electorate": "regional",
+      "town_official": "平鎮市",
+      "scope": "平鎮市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 65169,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "沈文生",
+          "votes": 6275
+        },
+        {
+          "ballot_number": 2,
+          "name": "劉興村",
+          "votes": 4905
+        },
+        {
+          "ballot_number": 3,
+          "name": "莊順興",
+          "votes": 6961
+        },
+        {
+          "ballot_number": 4,
+          "name": "葉步來",
+          "votes": 9010
+        },
+        {
+          "ballot_number": 5,
+          "name": "黎煥春",
+          "votes": 360
+        },
+        {
+          "ballot_number": 6,
+          "name": "黃美麗",
+          "votes": 2632
+        },
+        {
+          "ballot_number": 7,
+          "name": "周北海",
+          "votes": 448
+        },
+        {
+          "ballot_number": 8,
+          "name": "林長松",
+          "votes": 5736
+        },
+        {
+          "ballot_number": 9,
+          "name": "謝彩清",
+          "votes": 5406
+        },
+        {
+          "ballot_number": 10,
+          "name": "陳美玲",
+          "votes": 4781
+        },
+        {
+          "ballot_number": 11,
+          "name": "吳建德",
+          "votes": 4449
+        },
+        {
+          "ballot_number": 12,
+          "name": "謝彰文",
+          "votes": 6085
+        },
+        {
+          "ballot_number": 13,
+          "name": "江永豐",
+          "votes": 4238
+        },
+        {
+          "ballot_number": 14,
+          "name": "黃雲機",
+          "votes": 3125
+        },
+        {
+          "ballot_number": 15,
+          "name": "盧朝財",
+          "votes": 758
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 8,
+      "electorate": "regional",
+      "town_official": "楊梅鎮",
+      "scope": "楊梅鎮",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 44533,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "傅燈箕",
+          "votes": 5285
+        },
+        {
+          "ballot_number": 2,
+          "name": "段李瑞淵",
+          "votes": 3447
+        },
+        {
+          "ballot_number": 3,
+          "name": "盧立強",
+          "votes": 1749
+        },
+        {
+          "ballot_number": 4,
+          "name": "姜水浪",
+          "votes": 4564
+        },
+        {
+          "ballot_number": 5,
+          "name": "劉家聲",
+          "votes": 2513
+        },
+        {
+          "ballot_number": 6,
+          "name": "張火鑪",
+          "votes": 3522
+        },
+        {
+          "ballot_number": 7,
+          "name": "彭基原",
+          "votes": 7138
+        },
+        {
+          "ballot_number": 8,
+          "name": "張馨文",
+          "votes": 5013
+        },
+        {
+          "ballot_number": 9,
+          "name": "傅鑫福",
+          "votes": 5480
+        },
+        {
+          "ballot_number": 10,
+          "name": "林羅春",
+          "votes": 5822
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 9,
+      "electorate": "regional",
+      "town_official": "龍潭鄉",
+      "scope": "龍潭鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 37141,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "葉發海",
+          "votes": 9200
+        },
+        {
+          "ballot_number": 2,
+          "name": "黃仁杞",
+          "votes": 10230
+        },
+        {
+          "ballot_number": 3,
+          "name": "張肇良",
+          "votes": 5209
+        },
+        {
+          "ballot_number": 4,
+          "name": "徐文濱",
+          "votes": 5545
+        },
+        {
+          "ballot_number": 5,
+          "name": "李秋蓉",
+          "votes": 6957
+        }
+      ]
+    },
+    {
+      "county": "桃園縣",
+      "district_number": 12,
+      "electorate": "regional",
+      "town_official": "復興鄉",
+      "scope": "復興鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 4540,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳榮貴",
+          "votes": 1315
+        },
+        {
+          "ballot_number": 2,
+          "name": "高春生",
+          "votes": 1297
+        },
+        {
+          "ballot_number": 3,
+          "name": "林誠榮",
+          "votes": 1809
+        },
+        {
+          "ballot_number": 4,
+          "name": "黃文吉",
+          "votes": 119
+        }
+      ]
+    },
+    {
+      "county": "新竹縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "竹北市",
+      "scope": "竹北市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 32561,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "鄭美琴",
+          "votes": 3351
+        },
+        {
+          "ballot_number": 2,
+          "name": "黃齡慧",
+          "votes": 3588
+        },
+        {
+          "ballot_number": 3,
+          "name": "葉燦宗",
+          "votes": 3165
+        },
+        {
+          "ballot_number": 4,
+          "name": "郭淑惠",
+          "votes": 290
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳德福",
+          "votes": 4637
+        },
+        {
+          "ballot_number": 6,
+          "name": "張清福",
+          "votes": 3290
+        },
+        {
+          "ballot_number": 7,
+          "name": "林礽松",
+          "votes": 4285
+        },
+        {
+          "ballot_number": 8,
+          "name": "莊慶國",
+          "votes": 344
+        },
+        {
+          "ballot_number": 9,
+          "name": "郭國通",
+          "votes": 2828
+        },
+        {
+          "ballot_number": 10,
+          "name": "陳吉雄",
+          "votes": 67
+        },
+        {
+          "ballot_number": 11,
+          "name": "黃文治",
+          "votes": 778
+        },
+        {
+          "ballot_number": 12,
+          "name": "戴陳鳳鶯",
+          "votes": 884
+        },
+        {
+          "ballot_number": 13,
+          "name": "楊敬賜",
+          "votes": 5054
+        }
+      ]
+    },
+    {
+      "county": "新竹縣",
+      "district_number": 7,
+      "electorate": "regional",
+      "town_official": "尖石鄉",
+      "scope": "尖石鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 3202,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "曾安勝",
+          "votes": 1373
+        },
+        {
+          "ballot_number": 2,
+          "name": "雲天寶",
+          "votes": 1829
+        }
+      ]
+    },
+    {
+      "county": "新竹縣",
+      "district_number": 8,
+      "electorate": "regional",
+      "town_official": "五峰鄉",
+      "scope": "五峰鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 2808,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許錦送",
+          "votes": 1218
+        },
+        {
+          "ballot_number": 2,
+          "name": "高瑞馨",
+          "votes": 1590
+        }
+      ]
+    },
+    {
+      "county": "苗栗縣",
+      "district_number": 8,
+      "electorate": "regional",
+      "town_official": "泰安鄉",
+      "scope": "泰安鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 2428,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "吳光勝",
+          "votes": 1160
+        },
+        {
+          "ballot_number": 2,
+          "name": "黃月娥",
+          "votes": 1268
+        }
+      ]
+    },
+    {
+      "county": "高雄縣",
+      "district_number": 8,
+      "electorate": "regional",
+      "town_official": "茂林鄉",
+      "scope": "茂林鄉",
+      "source_url": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
+      "evidence_level": "existing_official_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 1156,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "姬文海",
+          "votes": 502
+        },
+        {
+          "ballot_number": 2,
+          "name": "張正信",
+          "votes": 654
+        }
+      ]
+    },
+    {
+      "county": "高雄縣",
+      "district_number": 9,
+      "electorate": "regional",
+      "town_official": "桃源鄉",
+      "scope": "桃源鄉",
+      "source_url": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
+      "evidence_level": "existing_official_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 2321,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "劉進和",
+          "votes": 535
+        },
+        {
+          "ballot_number": 2,
+          "name": "謝瑞民",
+          "votes": 749
+        },
+        {
+          "ballot_number": 3,
+          "name": "洪賢",
+          "votes": 340
+        },
+        {
+          "ballot_number": 4,
+          "name": "謝張梅子",
+          "votes": 697
+        }
+      ]
+    },
+    {
+      "county": "高雄縣",
+      "district_number": 10,
+      "electorate": "regional",
+      "town_official": "三民鄉",
+      "scope": "三民鄉",
+      "source_url": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
+      "evidence_level": "existing_official_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 1410,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "李玉章",
+          "votes": 544
+        },
+        {
+          "ballot_number": 2,
+          "name": "趙樹寰",
+          "votes": 472
+        },
+        {
+          "ballot_number": 3,
+          "name": "許金德",
+          "votes": 394
+        }
+      ]
+    },
+    {
+      "county": "屏東縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "屏東市",
+      "scope": "屏東市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 101179,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許金柱",
+          "votes": 2088
+        },
+        {
+          "ballot_number": 2,
+          "name": "蘇福山",
+          "votes": 4679
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳義雄",
+          "votes": 152
+        },
+        {
+          "ballot_number": 4,
+          "name": "黃昌源",
+          "votes": 6404
+        },
+        {
+          "ballot_number": 5,
+          "name": "吳昌幸",
+          "votes": 3185
+        },
+        {
+          "ballot_number": 6,
+          "name": "鄭太吉",
+          "votes": 6874
+        },
+        {
+          "ballot_number": 7,
+          "name": "施蘇貴美",
+          "votes": 3065
+        },
+        {
+          "ballot_number": 8,
+          "name": "黃榮二",
+          "votes": 538
+        },
+        {
+          "ballot_number": 9,
+          "name": "蘇義峰",
+          "votes": 5099
+        },
+        {
+          "ballot_number": 10,
+          "name": "許玉山",
+          "votes": 1541
+        },
+        {
+          "ballot_number": 11,
+          "name": "程清水",
+          "votes": 4490
+        },
+        {
+          "ballot_number": 12,
+          "name": "陳韋逞",
+          "votes": 2421
+        },
+        {
+          "ballot_number": 13,
+          "name": "許武林",
+          "votes": 1297
+        },
+        {
+          "ballot_number": 14,
+          "name": "林欽銘",
+          "votes": 1865
+        },
+        {
+          "ballot_number": 15,
+          "name": "陳明順",
+          "votes": 6546
+        },
+        {
+          "ballot_number": 16,
+          "name": "張燕雲",
+          "votes": 938
+        },
+        {
+          "ballot_number": 17,
+          "name": "楊子鵬",
+          "votes": 4223
+        },
+        {
+          "ballot_number": 18,
+          "name": "周輝煌",
+          "votes": 3785
+        },
+        {
+          "ballot_number": 19,
+          "name": "王東源",
+          "votes": 3891
+        },
+        {
+          "ballot_number": 20,
+          "name": "關志成",
+          "votes": 542
+        },
+        {
+          "ballot_number": 21,
+          "name": "王孔明",
+          "votes": 1129
+        },
+        {
+          "ballot_number": 22,
+          "name": "陳郭玉蘭",
+          "votes": 2851
+        },
+        {
+          "ballot_number": 23,
+          "name": "蔡幸爵",
+          "votes": 5595
+        },
+        {
+          "ballot_number": 24,
+          "name": "林明順",
+          "votes": 6090
+        },
+        {
+          "ballot_number": 25,
+          "name": "蔡炳煌",
+          "votes": 4370
+        },
+        {
+          "ballot_number": 26,
+          "name": "陳明豐",
+          "votes": 2965
+        },
+        {
+          "ballot_number": 27,
+          "name": "張簡能山",
+          "votes": 804
+        },
+        {
+          "ballot_number": 28,
+          "name": "吳燦坤",
+          "votes": 3688
+        },
+        {
+          "ballot_number": 29,
+          "name": "吳清才",
+          "votes": 3417
+        },
+        {
+          "ballot_number": 30,
+          "name": "周明哲",
+          "votes": 615
+        },
+        {
+          "ballot_number": 31,
+          "name": "李世忠",
+          "votes": 5435
+        },
+        {
+          "ballot_number": 32,
+          "name": "嚴德和",
+          "votes": 597
+        }
+      ]
+    },
+    {
+      "county": "屏東縣",
+      "district_number": 7,
+      "electorate": "regional",
+      "town_official": "琉球鄉",
+      "scope": "琉球鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 6679,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "林明義",
+          "votes": 2663
+        },
+        {
+          "ballot_number": 2,
+          "name": "王新展",
+          "votes": 4016
+        }
+      ]
+    },
+    {
+      "county": "屏東縣",
+      "district_number": 16,
+      "electorate": "mountain",
+      "town_official": "霧臺鄉",
+      "scope": "霧臺鄉之山地山胞",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 1741,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "杜靜男",
+          "votes": 877
+        },
+        {
+          "ballot_number": 2,
+          "name": "沙本賞",
+          "votes": 864
+        }
+      ]
+    },
+    {
+      "county": "臺東縣",
+      "district_number": 6,
+      "electorate": "plains",
+      "town_official": "臺東市",
+      "scope": "臺東市之平地山胞",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 5749,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "胡玉月",
+          "votes": 257
+        },
+        {
+          "ballot_number": 2,
+          "name": "羅福慶",
+          "votes": 998
+        },
+        {
+          "ballot_number": 3,
+          "name": "江登輝",
+          "votes": 948
+        },
+        {
+          "ballot_number": 4,
+          "name": "郭玉明",
+          "votes": 1141
+        },
+        {
+          "ballot_number": 5,
+          "name": "郭吟蘭",
+          "votes": 599
+        },
+        {
+          "ballot_number": 6,
+          "name": "陳安稔",
+          "votes": 1073
+        },
+        {
+          "ballot_number": 7,
+          "name": "高清峰",
+          "votes": 36
+        },
+        {
+          "ballot_number": 8,
+          "name": "洪玫璉",
+          "votes": 697
+        }
+      ]
+    },
+    {
+      "county": "花蓮縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "花蓮市",
+      "scope": "花蓮市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 44523,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "黃照平",
+          "votes": 2764
+        },
+        {
+          "ballot_number": 2,
+          "name": "林仁德",
+          "votes": 2145
+        },
+        {
+          "ballot_number": 3,
+          "name": "楊清風",
+          "votes": 1849
+        },
+        {
+          "ballot_number": 4,
+          "name": "葉蔚洲",
+          "votes": 308
+        },
+        {
+          "ballot_number": 5,
+          "name": "蔡文景",
+          "votes": 3866
+        },
+        {
+          "ballot_number": 6,
+          "name": "蘇美珠",
+          "votes": 1095
+        },
+        {
+          "ballot_number": 7,
+          "name": "栗國軫",
+          "votes": 1487
+        },
+        {
+          "ballot_number": 8,
+          "name": "林連明",
+          "votes": 2885
+        },
+        {
+          "ballot_number": 9,
+          "name": "許家琛",
+          "votes": 224
+        },
+        {
+          "ballot_number": 10,
+          "name": "羅明峯",
+          "votes": 728
+        },
+        {
+          "ballot_number": 11,
+          "name": "魏東河",
+          "votes": 4777
+        },
+        {
+          "ballot_number": 12,
+          "name": "曾劍琪",
+          "votes": 1512
+        },
+        {
+          "ballot_number": 13,
+          "name": "蔣順榮",
+          "votes": 2286
+        },
+        {
+          "ballot_number": 14,
+          "name": "俞傳旺",
+          "votes": 2107
+        },
+        {
+          "ballot_number": 15,
+          "name": "林若如",
+          "votes": 1278
+        },
+        {
+          "ballot_number": 16,
+          "name": "鍾逸文",
+          "votes": 1492
+        },
+        {
+          "ballot_number": 17,
+          "name": "黃耀輝",
+          "votes": 1153
+        },
+        {
+          "ballot_number": 18,
+          "name": "盧博基",
+          "votes": 3934
+        },
+        {
+          "ballot_number": 19,
+          "name": "熊尚武",
+          "votes": 252
+        },
+        {
+          "ballot_number": 20,
+          "name": "廖芳卿",
+          "votes": 850
+        },
+        {
+          "ballot_number": 21,
+          "name": "林鳳旋",
+          "votes": 3239
+        },
+        {
+          "ballot_number": 22,
+          "name": "林玉祝",
+          "votes": 59
+        },
+        {
+          "ballot_number": 23,
+          "name": "黃聰明",
+          "votes": 1509
+        },
+        {
+          "ballot_number": 24,
+          "name": "陳俊華",
+          "votes": 2724
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "馬公市",
+      "scope": "馬公市",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 25472,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許源聰",
+          "votes": 1035
+        },
+        {
+          "ballot_number": 2,
+          "name": "顏重慶",
+          "votes": 2190
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳海山",
+          "votes": 1922
+        },
+        {
+          "ballot_number": 4,
+          "name": "林素妹",
+          "votes": 1260
+        },
+        {
+          "ballot_number": 5,
+          "name": "高啟煌",
+          "votes": 467
+        },
+        {
+          "ballot_number": 6,
+          "name": "陳永和",
+          "votes": 1232
+        },
+        {
+          "ballot_number": 7,
+          "name": "林興傑",
+          "votes": 440
+        },
+        {
+          "ballot_number": 8,
+          "name": "呂清演",
+          "votes": 1089
+        },
+        {
+          "ballot_number": 9,
+          "name": "許麗音",
+          "votes": 1977
+        },
+        {
+          "ballot_number": 10,
+          "name": "詹廷龍",
+          "votes": 865
+        },
+        {
+          "ballot_number": 11,
+          "name": "高孔交",
+          "votes": 452
+        },
+        {
+          "ballot_number": 12,
+          "name": "吳耀湻",
+          "votes": 575
+        },
+        {
+          "ballot_number": 13,
+          "name": "陳百川",
+          "votes": 1653
+        },
+        {
+          "ballot_number": 14,
+          "name": "蘇崑雄",
+          "votes": 1637
+        },
+        {
+          "ballot_number": 15,
+          "name": "洪榮郎",
+          "votes": 1572
+        },
+        {
+          "ballot_number": 16,
+          "name": "張再扶",
+          "votes": 1820
+        },
+        {
+          "ballot_number": 17,
+          "name": "黃建築",
+          "votes": 2322
+        },
+        {
+          "ballot_number": 18,
+          "name": "吳順源",
+          "votes": 475
+        },
+        {
+          "ballot_number": 19,
+          "name": "李愛華",
+          "votes": 549
+        },
+        {
+          "ballot_number": 20,
+          "name": "李銘三",
+          "votes": 650
+        },
+        {
+          "ballot_number": 21,
+          "name": "陳記順",
+          "votes": 1290
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "湖西鄉",
+      "scope": "湖西鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 6859,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "劉陳昭玲",
+          "votes": 1930
+        },
+        {
+          "ballot_number": 2,
+          "name": "蕭文碩",
+          "votes": 783
+        },
+        {
+          "ballot_number": 3,
+          "name": "高成助",
+          "votes": 531
+        },
+        {
+          "ballot_number": 4,
+          "name": "李毓璋",
+          "votes": 1568
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳進兩",
+          "votes": 2047
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "district_number": 3,
+      "electorate": "regional",
+      "town_official": "白沙鄉",
+      "scope": "白沙鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 4931,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許榕楙",
+          "votes": 967
+        },
+        {
+          "ballot_number": 2,
+          "name": "莊極樂",
+          "votes": 1299
+        },
+        {
+          "ballot_number": 3,
+          "name": "方榮一",
+          "votes": 1328
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳富厚",
+          "votes": 1328
+        },
+        {
+          "ballot_number": 5,
+          "name": "黃宗妙",
+          "votes": 9
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "district_number": 4,
+      "electorate": "regional",
+      "town_official": "西嶼鄉",
+      "scope": "西嶼鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 4722,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "薛文敏",
+          "votes": 406
+        },
+        {
+          "ballot_number": 2,
+          "name": "莊双喜",
+          "votes": 1213
+        },
+        {
+          "ballot_number": 3,
+          "name": "許永春",
+          "votes": 1114
+        },
+        {
+          "ballot_number": 4,
+          "name": "歐中慨",
+          "votes": 1570
+        },
+        {
+          "ballot_number": 5,
+          "name": "薛博遠",
+          "votes": 419
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "district_number": 5,
+      "electorate": "regional",
+      "town_official": "望安鄉",
+      "scope": "望安鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 1973,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許長福",
+          "votes": 904
+        },
+        {
+          "ballot_number": 2,
+          "name": "葉明縣",
+          "votes": 881
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳香育",
+          "votes": 188
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "district_number": 6,
+      "electorate": "regional",
+      "town_official": "七美鄉",
+      "scope": "七美鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 1772,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "許高明",
+          "votes": 143
+        },
+        {
+          "ballot_number": 2,
+          "name": "張啟明",
+          "votes": 989
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳友志",
+          "votes": 640
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "中正區",
+      "scope": "中正區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 22545,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "郭民通",
+          "votes": 2909
+        },
+        {
+          "ballot_number": 2,
+          "name": "謝建政",
+          "votes": 2872
+        },
+        {
+          "ballot_number": 3,
+          "name": "許添祿",
+          "votes": 215
+        },
+        {
+          "ballot_number": 4,
+          "name": "張木川",
+          "votes": 266
+        },
+        {
+          "ballot_number": 5,
+          "name": "張通榮",
+          "votes": 3073
+        },
+        {
+          "ballot_number": 6,
+          "name": "侯永利",
+          "votes": 1043
+        },
+        {
+          "ballot_number": 7,
+          "name": "謝守男",
+          "votes": 3544
+        },
+        {
+          "ballot_number": 8,
+          "name": "游東龍",
+          "votes": 1106
+        },
+        {
+          "ballot_number": 9,
+          "name": "周明賢",
+          "votes": 260
+        },
+        {
+          "ballot_number": 10,
+          "name": "劉基勳",
+          "votes": 1323
+        },
+        {
+          "ballot_number": 11,
+          "name": "陳德南",
+          "votes": 2808
+        },
+        {
+          "ballot_number": 12,
+          "name": "詹春陽",
+          "votes": 3126
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "七堵區",
+      "scope": "七堵區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 23884,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "張阿月",
+          "votes": 5848
+        },
+        {
+          "ballot_number": 2,
+          "name": "柯金標",
+          "votes": 1096
+        },
+        {
+          "ballot_number": 3,
+          "name": "許財利",
+          "votes": 4156
+        },
+        {
+          "ballot_number": 4,
+          "name": "王翔鐘",
+          "votes": 3115
+        },
+        {
+          "ballot_number": 5,
+          "name": "蘇仁和",
+          "votes": 2916
+        },
+        {
+          "ballot_number": 6,
+          "name": "蔡世鈴",
+          "votes": 2021
+        },
+        {
+          "ballot_number": 7,
+          "name": "張金華",
+          "votes": 2713
+        },
+        {
+          "ballot_number": 8,
+          "name": "蔡逸君",
+          "votes": 2019
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "district_number": 3,
+      "electorate": "regional",
+      "town_official": "暖暖區",
+      "scope": "暖暖區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 12491,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "黃景泰",
+          "votes": 2850
+        },
+        {
+          "ballot_number": 2,
+          "name": "蔡燦銘",
+          "votes": 1330
+        },
+        {
+          "ballot_number": 3,
+          "name": "林金水",
+          "votes": 2668
+        },
+        {
+          "ballot_number": 4,
+          "name": "鄭怡信",
+          "votes": 2556
+        },
+        {
+          "ballot_number": 5,
+          "name": "許義隆",
+          "votes": 2126
+        },
+        {
+          "ballot_number": 6,
+          "name": "劉文德",
+          "votes": 961
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "district_number": 4,
+      "electorate": "regional",
+      "town_official": "仁愛區",
+      "scope": "仁愛區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 26427,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "張芳麗",
+          "votes": 3502
+        },
+        {
+          "ballot_number": 2,
+          "name": "吳寬曉",
+          "votes": 115
+        },
+        {
+          "ballot_number": 3,
+          "name": "莊榮欽",
+          "votes": 3918
+        },
+        {
+          "ballot_number": 4,
+          "name": "何雲標",
+          "votes": 78
+        },
+        {
+          "ballot_number": 5,
+          "name": "余則彬",
+          "votes": 941
+        },
+        {
+          "ballot_number": 6,
+          "name": "李碧霞",
+          "votes": 1132
+        },
+        {
+          "ballot_number": 7,
+          "name": "李信志",
+          "votes": 1937
+        },
+        {
+          "ballot_number": 8,
+          "name": "王東暉",
+          "votes": 2625
+        },
+        {
+          "ballot_number": 9,
+          "name": "林文祺",
+          "votes": 2634
+        },
+        {
+          "ballot_number": 10,
+          "name": "吳寶玉",
+          "votes": 1678
+        },
+        {
+          "ballot_number": 11,
+          "name": "曾水源",
+          "votes": 2436
+        },
+        {
+          "ballot_number": 12,
+          "name": "闕美玉",
+          "votes": 2140
+        },
+        {
+          "ballot_number": 13,
+          "name": "何聖隆",
+          "votes": 3291
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "district_number": 5,
+      "electorate": "regional",
+      "town_official": "中山區",
+      "scope": "中山區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 20011,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "馬重五",
+          "votes": 3736
+        },
+        {
+          "ballot_number": 2,
+          "name": "李樹森",
+          "votes": 321
+        },
+        {
+          "ballot_number": 3,
+          "name": "許箸宏",
+          "votes": 1411
+        },
+        {
+          "ballot_number": 4,
+          "name": "施世明",
+          "votes": 2051
+        },
+        {
+          "ballot_number": 5,
+          "name": "林家輝",
+          "votes": 3985
+        },
+        {
+          "ballot_number": 6,
+          "name": "許傳財",
+          "votes": 861
+        },
+        {
+          "ballot_number": 7,
+          "name": "陳德生",
+          "votes": 3664
+        },
+        {
+          "ballot_number": 8,
+          "name": "陳爾來",
+          "votes": 3982
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "district_number": 6,
+      "electorate": "regional",
+      "town_official": "安樂區",
+      "scope": "安樂區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 22097,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳建雄",
+          "votes": 1715
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳志成",
+          "votes": 3335
+        },
+        {
+          "ballot_number": 3,
+          "name": "張建華",
+          "votes": 1917
+        },
+        {
+          "ballot_number": 4,
+          "name": "張銘傑",
+          "votes": 1686
+        },
+        {
+          "ballot_number": 5,
+          "name": "林渭川",
+          "votes": 1016
+        },
+        {
+          "ballot_number": 6,
+          "name": "鄭林清良",
+          "votes": 3193
+        },
+        {
+          "ballot_number": 7,
+          "name": "杜却",
+          "votes": 3532
+        },
+        {
+          "ballot_number": 8,
+          "name": "李堃南",
+          "votes": 4984
+        },
+        {
+          "ballot_number": 9,
+          "name": "李賜福",
+          "votes": 719
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "district_number": 7,
+      "electorate": "regional",
+      "town_official": "信義區",
+      "scope": "信義區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 19268,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "張漢土",
+          "votes": 2618
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳茂松",
+          "votes": 851
+        },
+        {
+          "ballot_number": 3,
+          "name": "何忠輝",
+          "votes": 2347
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳隆鑌",
+          "votes": 77
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳東財",
+          "votes": 1870
+        },
+        {
+          "ballot_number": 6,
+          "name": "江鑒育",
+          "votes": 2533
+        },
+        {
+          "ballot_number": 7,
+          "name": "邱保忠",
+          "votes": 1188
+        },
+        {
+          "ballot_number": 8,
+          "name": "江隆昇",
+          "votes": 355
+        },
+        {
+          "ballot_number": 9,
+          "name": "賴翠霞",
+          "votes": 322
+        },
+        {
+          "ballot_number": 10,
+          "name": "劉俊祺",
+          "votes": 2249
+        },
+        {
+          "ballot_number": 11,
+          "name": "羅金城",
+          "votes": 891
+        },
+        {
+          "ballot_number": 12,
+          "name": "黃元良",
+          "votes": 1226
+        },
+        {
+          "ballot_number": 13,
+          "name": "楊永傳",
+          "votes": 2741
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "district_number": 5,
+      "electorate": "regional",
+      "town_official": "香山區",
+      "scope": "香山區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 24169,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "吳漢奇",
+          "votes": 2615
+        },
+        {
+          "ballot_number": 2,
+          "name": "張憲堂",
+          "votes": 2154
+        },
+        {
+          "ballot_number": 3,
+          "name": "何明輝",
+          "votes": 3419
+        },
+        {
+          "ballot_number": 4,
+          "name": "鄭成光",
+          "votes": 4189
+        },
+        {
+          "ballot_number": 5,
+          "name": "王明魁",
+          "votes": 4377
+        },
+        {
+          "ballot_number": 6,
+          "name": "林漢淇",
+          "votes": 3247
+        },
+        {
+          "ballot_number": 7,
+          "name": "柯秀蓮",
+          "votes": 2293
+        },
+        {
+          "ballot_number": 8,
+          "name": "陳文吉",
+          "votes": 180
+        },
+        {
+          "ballot_number": 9,
+          "name": "洪永享",
+          "votes": 1695
+        }
+      ]
+    },
+    {
+      "county": "臺中市",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "北區",
+      "scope": "北區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 56199,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "黃媛莉",
+          "votes": 505
+        },
+        {
+          "ballot_number": 2,
+          "name": "賴登銅",
+          "votes": 5147
+        },
+        {
+          "ballot_number": 3,
+          "name": "廖佩春",
+          "votes": 3631
+        },
+        {
+          "ballot_number": 4,
+          "name": "賴信雄",
+          "votes": 6240
+        },
+        {
+          "ballot_number": 5,
+          "name": "范榮欽",
+          "votes": 908
+        },
+        {
+          "ballot_number": 6,
+          "name": "陳進郎",
+          "votes": 2765
+        },
+        {
+          "ballot_number": 7,
+          "name": "廖述嘉",
+          "votes": 6515
+        },
+        {
+          "ballot_number": 8,
+          "name": "陳有江",
+          "votes": 5181
+        },
+        {
+          "ballot_number": 9,
+          "name": "涂明榮",
+          "votes": 5177
+        },
+        {
+          "ballot_number": 10,
+          "name": "郭晏生",
+          "votes": 5587
+        },
+        {
+          "ballot_number": 11,
+          "name": "陳天汶",
+          "votes": 6006
+        },
+        {
+          "ballot_number": 12,
+          "name": "黃坤錫",
+          "votes": 5358
+        },
+        {
+          "ballot_number": 13,
+          "name": "范玲玲",
+          "votes": 3179
+        }
+      ]
+    },
+    {
+      "county": "臺中市",
+      "district_number": 5,
+      "electorate": "regional",
+      "town_official": "北屯區",
+      "scope": "北屯區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 77114,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "林弘昇",
+          "votes": 5562
+        },
+        {
+          "ballot_number": 2,
+          "name": "劉春財",
+          "votes": 5248
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳武雄",
+          "votes": 5970
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳清景",
+          "votes": 7957
+        },
+        {
+          "ballot_number": 5,
+          "name": "葉偉濬",
+          "votes": 1395
+        },
+        {
+          "ballot_number": 6,
+          "name": "朱蕙蘭",
+          "votes": 4213
+        },
+        {
+          "ballot_number": 7,
+          "name": "賴榮園",
+          "votes": 4542
+        },
+        {
+          "ballot_number": 8,
+          "name": "詹朝郎",
+          "votes": 2884
+        },
+        {
+          "ballot_number": 9,
+          "name": "謝明源",
+          "votes": 8447
+        },
+        {
+          "ballot_number": 10,
+          "name": "賴注醒",
+          "votes": 2413
+        },
+        {
+          "ballot_number": 11,
+          "name": "陳薰珠",
+          "votes": 995
+        },
+        {
+          "ballot_number": 12,
+          "name": "賴俊銘",
+          "votes": 5590
+        },
+        {
+          "ballot_number": 13,
+          "name": "賴滄浪",
+          "votes": 5854
+        },
+        {
+          "ballot_number": 14,
+          "name": "賴天龍",
+          "votes": 4635
+        },
+        {
+          "ballot_number": 15,
+          "name": "林永能",
+          "votes": 6216
+        },
+        {
+          "ballot_number": 16,
+          "name": "林哲雄",
+          "votes": 3790
+        },
+        {
+          "ballot_number": 17,
+          "name": "詹德順",
+          "votes": 50
+        },
+        {
+          "ballot_number": 18,
+          "name": "連素敏",
+          "votes": 1353
+        }
+      ]
+    },
+    {
+      "county": "嘉義市",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "東區",
+      "scope": "東區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 56965,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "鍾明村",
+          "votes": 3417
+        },
+        {
+          "ballot_number": 2,
+          "name": "蔡雪貞",
+          "votes": 4603
+        },
+        {
+          "ballot_number": 3,
+          "name": "張榮藏",
+          "votes": 4769
+        },
+        {
+          "ballot_number": 4,
+          "name": "黃義助",
+          "votes": 2081
+        },
+        {
+          "ballot_number": 5,
+          "name": "馮日舒",
+          "votes": 1776
+        },
+        {
+          "ballot_number": 6,
+          "name": "游慶雲",
+          "votes": 1282
+        },
+        {
+          "ballot_number": 7,
+          "name": "郭美玲",
+          "votes": 3601
+        },
+        {
+          "ballot_number": 8,
+          "name": "邱昌偉",
+          "votes": 2772
+        },
+        {
+          "ballot_number": 9,
+          "name": "歐金城",
+          "votes": 4720
+        },
+        {
+          "ballot_number": 10,
+          "name": "廖麗珠",
+          "votes": 3635
+        },
+        {
+          "ballot_number": 11,
+          "name": "杜俊哲",
+          "votes": 2210
+        },
+        {
+          "ballot_number": 12,
+          "name": "林山生",
+          "votes": 4189
+        },
+        {
+          "ballot_number": 13,
+          "name": "閻麟英",
+          "votes": 670
+        },
+        {
+          "ballot_number": 14,
+          "name": "黃國村",
+          "votes": 4003
+        },
+        {
+          "ballot_number": 15,
+          "name": "蔡嘉文",
+          "votes": 3526
+        },
+        {
+          "ballot_number": 16,
+          "name": "戴建三",
+          "votes": 3273
+        },
+        {
+          "ballot_number": 17,
+          "name": "洪有仁",
+          "votes": 5986
+        },
+        {
+          "ballot_number": 18,
+          "name": "俞美𪃢",
+          "votes": 452
+        }
+      ]
+    },
+    {
+      "county": "嘉義市",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "西區",
+      "scope": "西區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 61029,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "吳上明",
+          "votes": 3229
+        },
+        {
+          "ballot_number": 2,
+          "name": "何伯權",
+          "votes": 185
+        },
+        {
+          "ballot_number": 3,
+          "name": "鄭秀英",
+          "votes": 3961
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳英華",
+          "votes": 585
+        },
+        {
+          "ballot_number": 5,
+          "name": "鄭俊亨",
+          "votes": 3345
+        },
+        {
+          "ballot_number": 6,
+          "name": "蕭登旺",
+          "votes": 5729
+        },
+        {
+          "ballot_number": 7,
+          "name": "陳春貴",
+          "votes": 6269
+        },
+        {
+          "ballot_number": 8,
+          "name": "李田郎",
+          "votes": 4087
+        },
+        {
+          "ballot_number": 9,
+          "name": "陳盛龍",
+          "votes": 4501
+        },
+        {
+          "ballot_number": 10,
+          "name": "童水灘",
+          "votes": 134
+        },
+        {
+          "ballot_number": 11,
+          "name": "張錦捷",
+          "votes": 4142
+        },
+        {
+          "ballot_number": 12,
+          "name": "張說",
+          "votes": 3681
+        },
+        {
+          "ballot_number": 13,
+          "name": "蔡佳河",
+          "votes": 1825
+        },
+        {
+          "ballot_number": 14,
+          "name": "張東坤",
+          "votes": 5321
+        },
+        {
+          "ballot_number": 15,
+          "name": "蔡榮豐",
+          "votes": 4095
+        },
+        {
+          "ballot_number": 16,
+          "name": "黃正男",
+          "votes": 4811
+        },
+        {
+          "ballot_number": 17,
+          "name": "吳榮安",
+          "votes": 5129
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "東區",
+      "scope": "東區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 71270,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "李金億",
+          "votes": 4344
+        },
+        {
+          "ballot_number": 2,
+          "name": "蔣明東",
+          "votes": 5929
+        },
+        {
+          "ballot_number": 3,
+          "name": "王淑美",
+          "votes": 2182
+        },
+        {
+          "ballot_number": 4,
+          "name": "黃文隆",
+          "votes": 192
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳坤料",
+          "votes": 337
+        },
+        {
+          "ballot_number": 6,
+          "name": "紀乃禎",
+          "votes": 338
+        },
+        {
+          "ballot_number": 7,
+          "name": "林易煌",
+          "votes": 5880
+        },
+        {
+          "ballot_number": 8,
+          "name": "吳明山",
+          "votes": 4890
+        },
+        {
+          "ballot_number": 9,
+          "name": "林月香",
+          "votes": 3412
+        },
+        {
+          "ballot_number": 10,
+          "name": "郭朝武",
+          "votes": 5155
+        },
+        {
+          "ballot_number": 11,
+          "name": "鄭面章",
+          "votes": 793
+        },
+        {
+          "ballot_number": 12,
+          "name": "高明山",
+          "votes": 803
+        },
+        {
+          "ballot_number": 13,
+          "name": "楊信雄",
+          "votes": 4563
+        },
+        {
+          "ballot_number": 14,
+          "name": "王家貞",
+          "votes": 3743
+        },
+        {
+          "ballot_number": 15,
+          "name": "陳崇南",
+          "votes": 6069
+        },
+        {
+          "ballot_number": 16,
+          "name": "陳勳明",
+          "votes": 8025
+        },
+        {
+          "ballot_number": 17,
+          "name": "姜榮慶",
+          "votes": 5063
+        },
+        {
+          "ballot_number": 18,
+          "name": "杜政良",
+          "votes": 5188
+        },
+        {
+          "ballot_number": 19,
+          "name": "陳惠美",
+          "votes": 112
+        },
+        {
+          "ballot_number": 20,
+          "name": "陳復輝",
+          "votes": 4252
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "南區",
+      "scope": "南區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 62954,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "郭榮豐",
+          "votes": 3486
+        },
+        {
+          "ballot_number": 2,
+          "name": "薛瑞源",
+          "votes": 4530
+        },
+        {
+          "ballot_number": 3,
+          "name": "蘇徐瓊枝",
+          "votes": 2048
+        },
+        {
+          "ballot_number": 4,
+          "name": "郭和元",
+          "votes": 4520
+        },
+        {
+          "ballot_number": 5,
+          "name": "蔡淑惠",
+          "votes": 2835
+        },
+        {
+          "ballot_number": 6,
+          "name": "陳進益",
+          "votes": 4423
+        },
+        {
+          "ballot_number": 7,
+          "name": "蕭永達",
+          "votes": 4392
+        },
+        {
+          "ballot_number": 8,
+          "name": "周明德",
+          "votes": 8391
+        },
+        {
+          "ballot_number": 9,
+          "name": "葉俊良",
+          "votes": 8622
+        },
+        {
+          "ballot_number": 10,
+          "name": "曾俊仁",
+          "votes": 1213
+        },
+        {
+          "ballot_number": 11,
+          "name": "莊金山",
+          "votes": 411
+        },
+        {
+          "ballot_number": 12,
+          "name": "陳海水",
+          "votes": 5349
+        },
+        {
+          "ballot_number": 13,
+          "name": "李雲溥",
+          "votes": 6088
+        },
+        {
+          "ballot_number": 14,
+          "name": "蘇囿戩",
+          "votes": 6646
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "district_number": 4,
+      "electorate": "regional",
+      "town_official": "北區",
+      "scope": "北區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 57573,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "黃鎗",
+          "votes": 3995
+        },
+        {
+          "ballot_number": 2,
+          "name": "江秋香",
+          "votes": 4014
+        },
+        {
+          "ballot_number": 3,
+          "name": "黃郁文",
+          "votes": 4754
+        },
+        {
+          "ballot_number": 4,
+          "name": "趙廣生",
+          "votes": 5792
+        },
+        {
+          "ballot_number": 5,
+          "name": "陳佳照",
+          "votes": 3141
+        },
+        {
+          "ballot_number": 6,
+          "name": "李錦泉",
+          "votes": 4179
+        },
+        {
+          "ballot_number": 7,
+          "name": "楊松飛",
+          "votes": 1482
+        },
+        {
+          "ballot_number": 8,
+          "name": "吳名芳",
+          "votes": 5351
+        },
+        {
+          "ballot_number": 9,
+          "name": "吳福順",
+          "votes": 2577
+        },
+        {
+          "ballot_number": 10,
+          "name": "胡漢書",
+          "votes": 129
+        },
+        {
+          "ballot_number": 11,
+          "name": "許至椿",
+          "votes": 6714
+        },
+        {
+          "ballot_number": 12,
+          "name": "黃丁川",
+          "votes": 4572
+        },
+        {
+          "ballot_number": 13,
+          "name": "翁榮一",
+          "votes": 4622
+        },
+        {
+          "ballot_number": 14,
+          "name": "鄭偉銘",
+          "votes": 433
+        },
+        {
+          "ballot_number": 15,
+          "name": "徐富美",
+          "votes": 4618
+        },
+        {
+          "ballot_number": 16,
+          "name": "陳寶湶",
+          "votes": 909
+        },
+        {
+          "ballot_number": 17,
+          "name": "吳峰昌",
+          "votes": 291
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "district_number": 5,
+      "electorate": "regional",
+      "town_official": "安南區",
+      "scope": "安南區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 67930,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "劉益昌",
+          "votes": 5898
+        },
+        {
+          "ballot_number": 2,
+          "name": "吳振福",
+          "votes": 6134
+        },
+        {
+          "ballot_number": 3,
+          "name": "方金海",
+          "votes": 8001
+        },
+        {
+          "ballot_number": 4,
+          "name": "謝艷德",
+          "votes": 7808
+        },
+        {
+          "ballot_number": 5,
+          "name": "王受祿",
+          "votes": 1248
+        },
+        {
+          "ballot_number": 6,
+          "name": "吳碧秋",
+          "votes": 4345
+        },
+        {
+          "ballot_number": 7,
+          "name": "高盈富",
+          "votes": 4710
+        },
+        {
+          "ballot_number": 8,
+          "name": "唐瑞明",
+          "votes": 5695
+        },
+        {
+          "ballot_number": 9,
+          "name": "蔡森南",
+          "votes": 3897
+        },
+        {
+          "ballot_number": 10,
+          "name": "黃玉雲",
+          "votes": 5419
+        },
+        {
+          "ballot_number": 11,
+          "name": "陳進義",
+          "votes": 7133
+        },
+        {
+          "ballot_number": 12,
+          "name": "吳清遊",
+          "votes": 7642
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "district_number": 6,
+      "electorate": "regional",
+      "town_official": "安平區",
+      "scope": "安平區",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 12457,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "張聯鄉",
+          "votes": 1495
+        },
+        {
+          "ballot_number": 2,
+          "name": "馬崇喜",
+          "votes": 2459
+        },
+        {
+          "ballot_number": 3,
+          "name": "翁朝正",
+          "votes": 3499
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳坤鐵",
+          "votes": 1706
+        },
+        {
+          "ballot_number": 5,
+          "name": "李文正",
+          "votes": 1887
+        },
+        {
+          "ballot_number": 6,
+          "name": "歐炳長",
+          "votes": 1411
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "district_number": 1,
+      "electorate": "regional",
+      "town_official": "南竿鄉",
+      "scope": "南竿鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 1595,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "李金梅",
+          "votes": 85
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳瑄健",
+          "votes": 109
+        },
+        {
+          "ballot_number": 3,
+          "name": "林貽祥",
+          "votes": 244
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳振清",
+          "votes": 258
+        },
+        {
+          "ballot_number": 5,
+          "name": "曹以雄",
+          "votes": 299
+        },
+        {
+          "ballot_number": 6,
+          "name": "陳書建",
+          "votes": 295
+        },
+        {
+          "ballot_number": 7,
+          "name": "葉世福",
+          "votes": 305
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "district_number": 2,
+      "electorate": "regional",
+      "town_official": "北竿鄉",
+      "scope": "北竿鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 579,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳鵬舉",
+          "votes": 108
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳貴忠",
+          "votes": 176
+        },
+        {
+          "ballot_number": 3,
+          "name": "陳兆鎮",
+          "votes": 99
+        },
+        {
+          "ballot_number": 4,
+          "name": "陳功漢",
+          "votes": 196
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "district_number": 3,
+      "electorate": "regional",
+      "town_official": "莒光鄉",
+      "scope": "莒光鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 352,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳寶官",
+          "votes": 183
+        },
+        {
+          "ballot_number": 2,
+          "name": "劉美官",
+          "votes": 169
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "district_number": 4,
+      "electorate": "regional",
+      "town_official": "東引鄉",
+      "scope": "東引鄉",
+      "source_url": "https://zh.wikipedia.org/w/index.php?title=1994年中華民國縣市議員選舉選舉區投票結果列表&oldid=95693813",
+      "evidence_level": "existing_secondary_source_reference",
+      "source_method": "single_town_scope_identity_from_existing_returns",
+      "valid_votes": 296,
+      "candidates": [
+        {
+          "ballot_number": 1,
+          "name": "陳鳳儀",
+          "votes": 104
+        },
+        {
+          "ballot_number": 2,
+          "name": "陳杭輝",
+          "votes": 192
+        }
+      ]
+    }
+  ]
+}
