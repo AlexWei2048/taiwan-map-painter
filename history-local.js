@@ -416,6 +416,14 @@
    const townSets=[...townsByCandidate.values()].map(t=>JSON.stringify([...t].sort()));
    if(votes.size!==cs.size||new Set(townSets).size!==1||[...cs].some(([id,c])=>votes.get(id)!==c.votes)||[...votes.values()].reduce((n,v)=>n+v,0)!==d.valid_votes)throw Error('议员乡镇明细未能对账：'+a.contest_id);
    if(partial&&JSON.stringify([...new Set(rows.map(r=>r.town))].sort())!==JSON.stringify([...new Set(d.scope_names||[])].sort()))throw Error('1994议员乡镇明细地理范围未能对账：'+a.contest_id);
+   if(partial&&a.geographic_method==='official_town_subtotals'){
+    const fs=['valid_votes','invalid_votes','ballots_cast','registered_voters'],towns=new Set(rows.map(r=>r.town)),profiles=a.town_profiles;
+    if(!Array.isArray(profiles)||profiles.length!==towns.size||new Set(profiles.map(p=>p.town)).size!==towns.size||!a.town_profile_source_url)throw Error('1994议员乡镇投票统计覆盖不符');
+    for(const p of profiles){
+     if(!towns.has(p.town)||fs.some(f=>!Number.isSafeInteger(p[f])||p[f]<0)||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters||p.valid_votes!==rows.filter(r=>r.town===p.town).reduce((n,r)=>n+r.votes,0))throw Error('1994议员乡镇投票统计未能对账：'+p.town);
+    }
+    if(fs.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))throw Error('1994议员乡镇投票统计与选区总数不符');
+   }
    byContest[a.contest_id]={...a,rows};
   }
   if(!partial&&seen.size!==contests.size)throw Error('议员乡镇明细覆盖不足');
@@ -433,7 +441,7 @@
   const request=(async()=>{
    if(shard.year===1994){
     const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{
-     const response=await fetcher(path+'?v=20261130-1');
+     const response=await fetcher(path+'?v=20261130-2');
      if(!response.ok)throw Error('1994议员乡镇明细 HTTP '+response.status);
      return response.json();
     }));

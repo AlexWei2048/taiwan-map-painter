@@ -35,3 +35,16 @@ for(const year of years)test('Council town detail validates all candidates and p
   assert.throws(()=>Local.assemble1994CouncilTownArchive(shard,municipal,renamed),/对账/);
   assert.deepEqual(await Local.loadCouncilTownArchive(shard,fetcher),by);
  });
+
+ test('1994 municipal regional council township turnout reconciles all 23 profiles and retains the erroneous Xinxing subtotal',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const shard=await Local.loadCycle(1994,'council',fetcher);
+ const municipal=read('sources/history-1994-municipal-council-town.json'),single=read('sources/history-1994-single-town-council.json');
+ const archive=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,archive);
+ const profiles=Object.values(by).flatMap(a=>a.town_profiles||[]);
+ assert.equal(profiles.length,23);assert.equal(profiles.reduce((n,p)=>n+p.station_count,0),901);
+ const x=profiles.find(p=>p.town==='新兴区');assert.deepEqual([x.registered_voters,x.ballots_cast,x.valid_votes,x.invalid_votes],[47784,38306,37360,946]);assert.equal(x.original_town_subtotal.valid_votes,111266);
+ const bad=structuredClone(archive);bad.contests[0].town_profiles[0].registered_voters++;
+ assert.throws(()=>Local.validateCouncilTownArchive(shard,bad),/投票统计/);
+ });

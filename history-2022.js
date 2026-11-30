@@ -1339,6 +1339,8 @@
     for(const r of item.rows){if(!towns.has(r.town))towns.set(r.town,[]);towns.get(r.town).push(r)}
     for(const [town,rows] of [...towns].sort((a,b)=>a[0].localeCompare(b[0],'zh-CN'))){
      const total=rows.reduce((n,r)=>n+r.votes,0),label=document.createElement('p');label.textContent=town+' · 有效票 '+total.toLocaleString('zh-CN');content.append(label);
+     const p=item.town_profiles?.find(p=>p.town===town);
+     if(p){const stats=document.createElement('p');stats.textContent='选举人数 '+p.registered_voters.toLocaleString('zh-CN')+' · 投票人数 '+p.ballots_cast.toLocaleString('zh-CN')+' · 无效票 '+p.invalid_votes.toLocaleString('zh-CN')+' · 投票率 '+(p.registered_voters?(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%':'—');if(p.original_town_subtotal)stats.append(' · 原汇总有误，已按投开票所核对修正');if(item.town_profile_source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.town_profile_source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 统计来源';stats.append(link)}content.append(stats)}
      const wrap=document.createElement('div'),table=document.createElement('table'),head=table.createTHead().insertRow(),body=table.createTBody();
      wrap.className='history-table-wrap';table.className='history-candidate-table';
      for(const h of ['号次','候选人','政党','得票数','得票率']){const th=document.createElement('th');th.scope='col';th.textContent=h;head.append(th)}
