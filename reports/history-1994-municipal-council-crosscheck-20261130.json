@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-30",
+  "election_date": "1994-12-03",
+  "scope": "Taipei and Kaohsiung regional council election, township-level candidate returns",
+  "archive": "sources/history-1994-municipal-council-town.json",
+  "archiveBlobSha": "25abc779d1e5aba597205a7796bef240c66d3feb",
+  "currentCandidateSnapshotBlobSha": "6be319c3cd130530b1e8dfc433de686d2c49e8e7",
+  "corroboration": {
+    "repository": "https://github.com/MISNUK/CECDataSet",
+    "source_family": "CEC-derived academic dataset, not an independent original election return",
+    "files": [
+      {
+        "path": "data/1994_83年區域直轄市議員選舉/VoteRecords.csv",
+        "blobSha": "698d179e090320ae84b6b7034d13c5bafec62848"
+      },
+      {
+        "path": "data/1994_83年區域直轄市議員選舉/VoteRegionProfile.csv",
+        "blobSha": "abe2544ce33722cfd9892c57a188302ce4ad95ae"
+      }
+    ]
+  },
+  "method": "Select township subtotal rows (nonempty township, empty village, station code 0). Match candidate ballot number, district number, county, official township name and exact original candidate name; compare votes. Compare the four turnout fields by county and township.",
+  "candidateTownRows": {
+    "archive": 488,
+    "secondary": 488,
+    "missing": 0,
+    "different": 0
+  },
+  "townProfiles": {
+    "archive": 23,
+    "secondary": 23,
+    "exact": 22,
+    "discrepancies": [
+      {
+        "county": "高雄市",
+        "town": "新興區",
+        "fieldOrder": [
+          "valid_votes",
+          "invalid_votes",
+          "ballots_cast",
+          "registered_voters"
+        ],
+        "secondaryPublishedSubtotal": [
+          111266,
+          2177,
+          113443,
+          141408
+        ],
+        "archiveCorrected": [
+          37360,
+          946,
+          38306,
+          47784
+        ],
+        "decision": "Preserve existing polling-unit reconciliation; this secondary CSV does not contain polling-unit profile rows and cannot independently verify the correction."
+      }
+    ]
+  },
+  "limitations": "No new candidate vote records; no extension to January 1994 elections or indigenous district returns."
+}
