@@ -3,6 +3,27 @@
  'use strict';
   // Apply publication wording at CSV serialization time only; archive data and IDs remain unchanged.
   const exportedWording=value=>{const text=String(value??'');return (typeof module!=='undefined'&&module.exports?require('./news-wording.js'):root.XinhuaWording)?.normalize(text)||text};
+ // Stable statistical identities; preserve election-time names in original archives.
+ // Official name changes: Green Party (2023-09-11), TSU (2025-05-06),
+ // Taiwan Statebuilding Party (2019-04-29). Never infer identity from logos.
+ // https://www.judicial.gov.tw/tw/cp-144-939841-54533-1.html
+ // https://www.judicial.gov.tw/tw/cp-144-1319305-dea9d-1.html
+ // https://www.cna.com.tw/news/aipl/201904300186.aspx
+ function partyIdentity(value){
+  const p=String(value??'').trim().replace(/^[“"「『]+|[”"」』]+$/g,'').trim();
+  const k=p.replaceAll('臺','台').replaceAll('灣','湾').replaceAll('綠','绿').replaceAll('黨','党').replaceAll('團','团').replaceAll('結','结').replaceAll('聯','联').replaceAll('進','进');
+  if(['绿党','台湾绿党','绿色本土清新党','綠色本土清新党'].includes(k))return '台湾绿党';
+  if(['台湾团结联盟','台联党','台联','台湾团结联盟（台联党）','台湾团结联盟(台联党)'].includes(k.replaceAll('盟','盟')))return '台湾团结联盟';
+  if(['基进党','台湾基进','台湾基进党'].includes(k))return '台湾基进';
+  return p;
+ }
+ function partyElectionLabel(value,year){
+  const p=partyIdentity(value);
+  if(p==='台湾团结联盟'&&Number(year)>=2025)return '台联党';
+  if(p==='台湾绿党'&&Number(year)<2023)return '绿党';
+  if(p==='台湾基进'&&Number(year)<2019)return '基进党';
+  return p;
+ }
  const identity=value=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[value]||value||'regional');
  function districtNumber(value){
   const direct=String(value??'').trim();
@@ -379,6 +400,6 @@
   if(hex!==manifest.sha256.toLowerCase())throw Error('2026正式结果文件校验值不一致，请重新载入');
   return validateOfficial2026(JSON.parse(new TextDecoder().decode(bytes)),manifest,directory);
  }
- const api={official2026Label,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={partyIdentity,partyElectionLabel,official2026Label,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
