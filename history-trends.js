@@ -65,10 +65,14 @@ const genderKnown=x=>['男','女','男性','女性'].includes(x);
 const female=x=>x==='女'||x==='女性';
 const keyParty=p=>Core.partyIdentity(String(p||'政党资料缺失').replaceAll('臺','台').replace(/^無黨籍.*$/,'无党籍').replace(/^无党籍.*$/,'无党籍'));
 const electionIds=(s,office)=>new Set((s.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
+// Township chiefs are a single user-facing office covering ordinary township
+// chiefs and elected mountain district chiefs. Historic mountain rows use a
+// separate ballot tag; excluding it loses all six districts after 2014.
+const acceptsElectorate=(office,requested,value)=>requested==='all'||Core.identity(value)===requested||(office==='township'&&requested==='regional'&&Core.identity(value)==='mountain');
 function aggregate(snapshot,{office,electorate='regional',county='',town='',unified=true,normalize=String,partySeats=null,turnoutEnrich=null}={}){
  const s=snapshot,year=s.year,ids=electionIds(s,office),cn=n=>normalize(String(n||'')),area=n=>unified?modern(cn(n)):cn(n);
  const identity=Core.identity;
- const accepts=e=>electorate==='all'||identity(e)===electorate;
+ const accepts=e=>acceptsElectorate(office,electorate,e);
  const sameCounty=n=>!county||area(n)===county;
  const isLeg=office==='legislative',isPres=office==='president',isList=isLeg&&electorate==='party';
  const geographicVotes=!!town||isLeg&&electorate!=='regional'&&!!county;
@@ -476,7 +480,7 @@ function mapTrend(snapshot,selection,anchor){
  const year=snapshot.year;
  const dates=(snapshot.elections||[]).filter(e=>e.office===office).map(e=>String(e.year||year));
  const ids=electionIds(snapshot,office);
- const localDates=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&norm(c.county_name)===county&&(identity(c.electorate)===electorate||electorate==='all')).map(c=>c.election_date?.slice(0,4)).filter(Boolean);
+ const localDates=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&norm(c.county_name)===county&&acceptsElectorate(office,electorate,c.electorate)).map(c=>c.election_date?.slice(0,4)).filter(Boolean);
  const displayYear=county&&localDates.length?[...new Set(localDates)].sort().join('/'):String(year);
  const empty=reason=>({year,label:displayYear,complete:false,reason,parties:{},participatingParties:[],values:{},valid:null,areas:0});
  if(isLeg&&electorate==='all')return empty('全部类型没有共同的县市席次口径，请分别选择票种');
@@ -492,7 +496,7 @@ function mapTrend(snapshot,selection,anchor){
   if(!a||!b||a!==b)return empty('选区历届范围不能确认一致');
  }
  const candidateCountyMatches=r=>!candidate?.county||office==='president'||norm(r.county)===norm(candidate.county)||RENAME_FAMILIES.some(g=>g.includes(norm(r.county))&&g.includes(norm(candidate.county)));
- let rows=(office==='mayor'&&grain==='town'?trendCandidateRows(snapshot,office,grain,county,focus,norm):snapshot.rows||[]).filter(r=>r.type===office&&r.level===grain&&(electorate==='all'||identity(r.electorate)===electorate)&&(!county||norm(r.county)===county)&&(!focus||(grain==='town'?norm(r.town)===focus:grain==='district'?Core.districtNumber(r.district)===Core.districtNumber(focus):true)));
+ let rows=(office==='mayor'&&grain==='town'?trendCandidateRows(snapshot,office,grain,county,focus,norm):snapshot.rows||[]).filter(r=>r.type===office&&r.level===grain&&acceptsElectorate(office,electorate,r.electorate)&&(!county||norm(r.county)===county)&&(!focus||(grain==='town'?norm(r.town)===focus:grain==='district'?Core.districtNumber(r.district)===Core.districtNumber(focus):true)));
  // 1992 has national-only indigenous returns. Use the actual national
  // electoral district only for an all-area selection, never invent local votes.
  if(!rows.length&&isLeg&&year===1992&&!county&&!focus&&['plains','mountain'].includes(electorate)&&grain==='county')
@@ -619,7 +623,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:2,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:3,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);

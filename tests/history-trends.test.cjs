@@ -418,3 +418,32 @@ test('Percentage axes always have strict ten-point headroom, including 100 perce
  const values=row.flatMap(r=>Object.values(r.parties));
  assert.ok(Math.max(...values)>60);assert.equal(T.percentAxisMax(values),70);
 });
+
+test('2014–2022 township trend includes the six elected mountain districts and reconciles national totals',()=>{
+ const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+ const expected={
+  2014:{'新北市':[1,3775],'桃园市':[1,6212],'台中市':[1,6849],'高雄市':[3,5878]},
+  2018:{'新北市':[1,3946],'桃园市':[1,6991],'台中市':[1,6942],'高雄市':[3,6287]},
+  2022:{'新北市':[1,3555],'桃园市':[1,7013],'台中市':[1,5638],'高雄市':[3,6122]}
+ };
+ for(const year of [2014,2018,2022]){
+  const s=year===2022?require('../assets/history-2022.json'):require('../assets/history-local-'+year+'.json');
+  for(const [county,[seats,votes]] of Object.entries(expected[year])){
+   const conf={office:'township',county,level:'town',metric:'party',normalize:norm};
+   const [r]=T.historicalScopeRows(s,conf);
+   assert.ok(r.complete,year+' '+county+' '+r.reason);
+   assert.equal(r.areas,seats,year+' '+county+' districts');
+   assert.equal(Object.values(r.parties).reduce((a,b)=>a+b,0),seats,year+' '+county+' elected seats');
+   assert.equal(r.valid,votes,year+' '+county+' votes');
+   const [share]=T.localPartyVoteShares(s,conf);
+   assert.equal(r.valid,share.valid);
+   const totals=T.aggregate(s,{office:'township',county,normalize:norm});
+   assert.equal(totals.valid,votes);
+  }
+  const national=T.mapTrend(s,{office:'township',metric:'party',normalize:norm});
+  assert.ok(national.complete);
+  assert.equal(national.areas,204);
+  assert.equal(Object.values(national.parties).reduce((a,b)=>a+b,0),204);
+  assert.equal(national.valid,T.localPartyVoteShares(s,{office:'township',normalize:norm})[0].valid);
+ }
+});
