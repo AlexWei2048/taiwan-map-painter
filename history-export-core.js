@@ -2,7 +2,7 @@
 (function(root){
 'use strict';
 const FONT='Microsoft YaHei, PingFang SC, Arial, sans-serif';
-const SOURCE='资料来源：岛屿调色盘历史档案（详见网站数据来源）';
+const SOURCE='数据来源：台湾地区选举事务主管机构和地方政府公开资料；   制图：岛屿调色盘；   测试和推广：星夜长街';
 const NS='http://www.w3.org/2000/svg';
 function pngScale(w,h){return Number.isFinite(w)&&Number.isFinite(h)&&w>0&&h>0?Math.max(0,Math.min(3,Math.floor(16000/Math.max(w,h)),Math.floor(Math.sqrt(55000000/(w*h))))):0}
 function filename(v){return String(v||'历史选举资料').replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').trim().slice(0,180)||'历史选举资料'}
