@@ -1,20 +1,22 @@
 # 数据完整性审计
 
-数据基准：`71f5bc3fca6c0b6317a79e8a22219f4a8132cefa`。行数为任务记录数，非缺失候选人总数。
+数据基准：`a8254201e7bd5da610b48983e7447cdaa812ffbe`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - partial: 16
-- missing: 1017
+- missing: 1189
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 849
 - gender: 133
+- council_town_returns: 128
 - ballots_cast: 100
 - invalid_votes: 100
+- party: 90
 - registered_voters: 87
 - candidate_results: 14
 - district_scope: 4
@@ -85,6 +87,7 @@
 | 2022 | township | mountain | 6 | 20 | {} |
 | 2022 | council | plains | 22 | 73 | {} |
 | 2022 | council | mountain | 33 | 80 | {} |
+| 1994 | council | town_breakdown | 69 | 1058 | {"expectedContests":197,"missingContests":128} |
 | 1996 | president | regional | 25 | 100 | {} |
 | 2000 | president | regional | 25 | 125 | {} |
 | 2004 | president | regional | 25 | 50 | {} |
@@ -199,6 +202,8 @@
 - 2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。
 - 候选记录按选区计数，重复参选组合不等于独立自然人数。
 - 未重新查阅所有官方原件；未扫描错误独立记录。
+- 1994议员乡镇拆分缺口属于扩展数据，单列，不等同候选人票表缺档；金门部分票表仍另列。
+- 1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。
 
 ## 复现
 `python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。
