@@ -1,0 +1,54 @@
+name: Inspect missing historical election source pages
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/inspect-non1994-originals.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          command -v pdftoppm || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          python -m pip install pillow
+      - name: Read original scanned pages
+        run: |
+          python - <<'PY'
+          import urllib.request, tempfile, subprocess, re, base64, pathlib, concurrent.futures, io
+          from PIL import Image
+          sources={
+            "1992-kaohsiung":"https://web.cec.gov.tw/api/file/76da0087-8fd9-4052-8924-aba139ae8b97.pdf",
+            "1998-list":"https://web.cec.gov.tw/api/file/b0c41421-3c3f-4999-ba7c-7c8f3684099f.pdf",
+            "2001-list":"https://web.cec.gov.tw/api/file/8f0b5f44-0d5f-458e-b2d8-678a6430808c.pdf"}
+          def fetch(item):
+            name,url=item
+            try:
+              req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+              with urllib.request.urlopen(req,timeout=25) as r: raw=r.read(60_000_001)
+              assert raw.startswith(b"%PDF") and len(raw)<=60_000_000
+              with tempfile.TemporaryDirectory() as d:
+                p=pathlib.Path(d)/"source.pdf";p.write_bytes(raw)
+                info=subprocess.check_output(["pdfinfo",str(p)],text=True)
+                pages=int(re.search(r"Pages:\s+(\d+)",info).group(1))
+                print("SOURCEINFO",name,len(raw),pages,flush=True)
+                txt=subprocess.check_output(["pdftotext","-layout",str(p),"-"]).decode("utf8","replace")
+                print("TEXT",name,repr(txt[:12000]),flush=True)
+                for n in range(1,min(pages,5)+1):
+                  prefix=str(pathlib.Path(d)/"page")
+                  subprocess.run(["pdftoppm","-f",str(n),"-l",str(n),"-singlefile","-scale-to","3000","-jpeg",str(p),prefix],check=True,timeout=30)
+                  im=Image.open(prefix+".jpg").convert("RGB")
+                  # Full view for manual page selection, plus high-resolution quadrants.
+                  thumb=im.copy();thumb.thumbnail((1500,1500));b=io.BytesIO();thumb.save(b,format="JPEG",quality=72)
+                  print("PAGEIMG "+name+" "+str(n)+" full "+base64.b64encode(b.getvalue()).decode(),flush=True)
+                  w,h=im.size
+                  for i,(x,y) in enumerate(((0,0),(1,0),(0,1),(1,1))):
+                    crop=im.crop((max(0,x*w//2-100),max(0,y*h//2-100),min(w,(x+1)*w//2+100),min(h,(y+1)*h//2+100)))
+                    b=io.BytesIO();crop.save(b,format="JPEG",quality=82)
+                    print("PAGEIMG "+name+" "+str(n)+" q"+str(i)+" "+base64.b64encode(b.getvalue()).decode(),flush=True)
+            except Exception as e: print("SOURCEERROR",name,repr(e),flush=True)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as p: list(p.map(fetch,sources.items()))
+          PY
