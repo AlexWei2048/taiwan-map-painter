@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-30",
+  "scope": "P0 audit and primary-source retrieval; do not count reconciled existing records as new election returns",
+  "baseline": "82880b6b96c5c079e1fd1af04cd1a7b64aaed52e",
+  "queue_commit": "9a45fcd28d468291731760729ffc6e346f104e9a",
+  "township": {
+    "expected_provisional": 319,
+    "existing_returns": 96,
+    "missing_returns": 223,
+    "batches": [
+      50,
+      52,
+      39,
+      82
+    ],
+    "note": "Six existing Changhua returns removed from full-return queue; candidate party and primary ballot number evidence remain open."
+  },
+  "council": {
+    "source_blob": "729562de63b55d5a6b58496212caa8bceef05ba1",
+    "runtime_blob": "6be319c3cd130530b1e8dfc433de686d2c49e8e7",
+    "hsinchu": {
+      "status": "verified_existing_totals_scope_still_missing",
+      "source_url": "https://web.cec.gov.tw/api/file/5405a8b6-a012-4cc9-8d73-6cd3efbad85d.pdf",
+      "registered": 215724,
+      "ballots_cast": 146139,
+      "turnout_pct": 67.74,
+      "elected": 26,
+      "source_method": "Official historical election summary image inspected; existing five district sums agree. No new vote figures.",
+      "boundary_lead": {
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=167276&indexCode=Culture_Object",
+        "title": "續修新竹市志中冊：新竹市第四屆市議員選舉",
+        "pages": "895–904",
+        "notice": "1993-11-29 八二省選一字第六一九號函",
+        "status": "catalogue located, attached table image inaccessible; do not assign old districts to current districts"
+      }
+    },
+    "tainan": {
+      "status": "primary_record_leads_only",
+      "missing_party_count": 67,
+      "sources": [
+        {
+          "title": "台灣省台南市辦理第十二屆市長第十三屆市議員選舉總務總報告",
+          "year": 1994,
+          "reference": "https://thesis.lib.ncku.edu.tw/thesis/detail/d266e7e7cd6bf0fef45225d2c1ba055f/"
+        },
+        {
+          "title": "續修台南市志卷七選舉志 市長市議員選舉篇",
+          "year": 1996,
+          "reference": "https://thesis.lib.ncku.edu.tw/thesis/detail/d266e7e7cd6bf0fef45225d2c1ba055f/"
+        }
+      ]
+    },
+    "province_wide_lead": {
+      "title": "八十二年、八十三年地方公職人員選舉台灣省選務實錄",
+      "year": 1994,
+      "reference": "https://ah.lib.nccu.edu.tw/item?item_id=37599",
+      "status": "bibliographic reference verified; original tables not retrieved"
+    },
+    "kaohsiung_combined_indigenous": {
+      "date": "1994-12-03",
+      "status": "unresolved_candidate_vote_and_party_conflict",
+      "current_votes": [
+        481,
+        286,
+        304,
+        262,
+        252,
+        120
+      ],
+      "current_winner": "高玉生",
+      "valid_votes": 1705,
+      "alternate_votes": [
+        249,
+        580,
+        51,
+        354,
+        725,
+        511
+      ],
+      "alternate_sum": 2470,
+      "alternate_winner": "吳福祥",
+      "alternate_repository": "https://github.com/MISNUK/CECDataSet",
+      "alternate_vote_blob": "99a30eb3505a853f251643de6ae61c41e2cab39d",
+      "alternate_profile_blob": "e48ee0152122f717a0ad794622057ad237d67aa2",
+      "alternate_profile_valid_votes": 1705,
+      "nccu_aggregate": "https://vote.nccu.edu.tw/cec/E1994645.PDF",
+      "nccu_kmt_votes": 1224,
+      "nccu_other_votes": 481,
+      "current_kmt_votes": 252,
+      "current_other_votes": 1453,
+      "bulletin_url": "https://bulletin.cec.gov.tw/01選舉公報/05直轄市議員/083年/02高雄市/高雄市原住民選舉區議員.pdf",
+      "decision": "Retain current records; alternate candidate votes fail their own valid-vote sum; do not infer individual recommendations from NCCU aggregate. Original bulletin screenshot unavailable. Both combined indigenous constituencies lack township-level candidate rows in alternate source."
+    }
+  },
+  "checks": {
+    "queue_readback": true,
+    "full_audit_rerun": false,
+    "production_browser_verification": false,
+    "new_election_vote_fields": 0
+  },
+  "next": [
+    "Obtain 1994 original election records and notices; prioritize Tainan party fields, Kinmen complete results and 56 district turnout gaps",
+    "Use Hsinchu historical notice attached table for exact boundaries",
+    "Resolve Kaohsiung party conflict before changing public data"
+  ]
+}
