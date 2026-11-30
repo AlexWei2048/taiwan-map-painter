@@ -191,7 +191,13 @@ test('The partial 1994 township archive reconciles all 90 contests across eight 
  assert.deepEqual([east.ballots_cast,east.valid_votes,east.invalid_votes],[311,281,30]);
  const [candidate]=contestants(shard,east);
  assert.equal(candidate.candidate_name,'林日福');
- assert.equal(candidate.ballot_number,'');
+ // The single-candidate number is rule-derived, not transcribed from a 1994 bulletin.
+ assert.equal(candidate.ballot_number,'1');
+ assert.equal(candidate.ballot_number_source?.value,1);
+ assert.equal(candidate.ballot_number_source?.method,'statutory_single_candidate_number_inference');
+ assert.ok(candidate.ballot_number_source?.source_url);
+ assert.ok(candidate.ballot_number_source?.contest_source_url);
+ assert.match(candidate.ballot_number_source?.source_locator || '', /未直接取得/);
  assert.equal(candidate.party_name,'政党资料缺失');
  for(const [county,town,name,profile] of [
   ['台东县','海端乡','余梦蝶',[2979,1471,1426,45]],
