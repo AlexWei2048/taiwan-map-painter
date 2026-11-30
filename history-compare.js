@@ -376,11 +376,11 @@ function render(){
  table.append(body);host.append(table);renderRanking();
  $('compareLegend').textContent=mode.value==='turnover'?'左图为左届当选政党；右图橙色为党籍易手、浅绿色为党籍未变、灰色不可比。无党籍归为同一类别，不代表同一候选人。':mode.value==='seats'?'左图为所选政党左届席次（0—'+seatBaseMax()+' 席）；右图为右届减左届席次（绿增、红减，最大绝对变化 '+seatChangeMax()+' 席；灰色不可比）。':['turnout','registered'].includes(mode.value)?'左图为原届已核实统计；右图为右届减左届（绿增、红减；灰色不可比或缺档）。不同身份选票分开计算。':mode.value==='votes'?'左图为原届得票数（0—'+voteBaseMax().toLocaleString('zh-CN')+'票）；右图为右届减左届票数（绿增、红减；灰色不可比）。':mode.value==='share'?'左图为原届得票率；右图为右届减左届的百分点变化（绿增、红减，绝对值≥30百分点同为最深色，灰色不可比）。':party.value?'同一政党得票率：0%—100%；未参选或缺档为灰色。':as.level==='town'&&as.office!=='township'||as.office==='president'||as.ballot==='party'?'颜色表示最高票政党；并列使用多色。':'颜色表示当选席次最多政党；并列使用多色。';
  if(as.level==='town')$('compareLegend').textContent+=(as.office==='township'?' 乡镇市区长仅比较2014年起同名直选地区及正式当选结果；普通直辖市市辖区不适用。':' 乡镇市区采用当届名称及现行近似轮廓；仅比较2014年起同名地区且逐候选人对账的资料，不分摊席次。');
- for(const id of ['compareExportSvg','compareExportCsv','compareExportPng'])$(id).disabled=exporting;
+ for(const id of ['compareExportSvg','compareExportCsv','compareExportPng','compareExportPdf'])$(id).disabled=exporting;
 }
 async function refresh(){
  syncLevel();const my=++token,o=office.value,b=ballot.value,y1=Number(left.value),y2=Number(right.value),grain=level.value;models=null;drawnModels=null;
- $('compareMapA').replaceChildren();$('compareMapB').replaceChildren();$('compareTable').replaceChildren();if(ranking){ranking.hidden=true;rankingLimit=30;}$('compareLegend').textContent='';for(const id of ['compareExportSvg','compareExportCsv','compareExportPng'])$(id).disabled=true;
+ $('compareMapA').replaceChildren();$('compareMapB').replaceChildren();$('compareTable').replaceChildren();if(ranking){ranking.hidden=true;rankingLimit=30;}$('compareLegend').textContent='';for(const id of ['compareExportSvg','compareExportCsv','compareExportPng','compareExportPdf'])$(id).disabled=true;
  if(y1===y2){status.textContent='请选择不同届次';return}
  status.textContent='正在载入两届正式历史资料…';
  try{
@@ -461,16 +461,16 @@ function saveFile(blob,name){const a=node('a'),url=URL.createObjectURL(blob);a.h
 let exporting=false;
 async function exportComparison(format){
  if(!models||exporting)return;
- const name=comparisonFilename(),buttons=['compareExportSvg','compareExportCsv','compareExportPng'];exporting=true;buttons.forEach(id=>$(id).disabled=true);
+ const name=comparisonFilename(),buttons=['compareExportSvg','compareExportCsv','compareExportPng','compareExportPdf'];exporting=true;buttons.forEach(id=>$(id).disabled=true);
  let url;
  try{
   if(format==='csv'){const [a,b]=models.map(m=>m.summary);const content=['turnout','registered'].includes(mode.value)?profileCSV(a,b):comparisonCSV(a,b);saveFile(new Blob([content],{type:'text/csv;charset=utf-8'}),name+'.csv');return}
   const graph=exportGraph(),blob=new Blob([graph.source],{type:'image/svg+xml;charset=utf-8'});
   if(format==='svg'){saveFile(blob,name+'.svg');return}
-  saveFile(await root.HistoryExport.pngBlob(graph.source,graph.width,graph.height),name+'.png');
+  const pdf=format==='pdf';saveFile(await (pdf?root.HistoryExport.pdfBlob(graph.source,graph.width,graph.height):root.HistoryExport.pngBlob(graph.source,graph.width,graph.height)),name+(pdf?'.pdf':'.png'));
  }catch(e){status.textContent=e.message||'导出失败'}finally{if(url)URL.revokeObjectURL(url);exporting=false;buttons.forEach(id=>$(id).disabled=!models)}
 }
-$('compareExportSvg').onclick=()=>exportComparison('svg');$('compareExportCsv').onclick=()=>exportComparison('csv');$('compareExportPng').onclick=()=>exportComparison('png');
+$('compareExportSvg').onclick=()=>exportComparison('svg');$('compareExportCsv').onclick=()=>exportComparison('csv');$('compareExportPng').onclick=()=>exportComparison('png');$('compareExportPdf').onclick=()=>exportComparison('pdf');
 dialog.addEventListener('close',()=>{savedCompare=true;token++;models=null;drawnModels=null;root.dispatchEvent(new Event('observationdialogchange'))});
 $('compareSwap')?.addEventListener('click',()=>{const a=left.value;left.value=right.value;right.value=a;refresh()});
 })(typeof window==='undefined'?globalThis:window);
