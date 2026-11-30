@@ -27,7 +27,7 @@
  };
  const rate=(valid,cast,invalid)=>Number.isFinite(valid)&&Number.isFinite(cast)&&cast>0?valid/cast*100:Number.isFinite(valid)&&Number.isFinite(invalid)&&valid+invalid>0?valid/(valid+invalid)*100:null;
  const levelOptions=(office,year=2024,electorate='regional')=>office==='legislative'?(root.HistoryLegislative?.levels(year,electorate)||[['district','选举区']]):office==='mayor'||office==='president'?[['county','县市'],['town','乡镇市区']]:office==='council'?[['district','选举区']]:[['town','乡镇市区']];
- const electorateOptions=(office,year=2024)=>office==='legislative'?(root.HistoryLegislative?.ballots(year)||[]).map(item=>[item.value,item.label]):office==='council'?[['all','全部类型（分别统计）'],['regional','区域议员'],['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[['regional','区域选举']];
+ const electorateOptions=(office,year=2024)=>office==='legislative'?(root.HistoryLegislative?.ballots(year)||[]).map(item=>[item.value,item.label]):office==='council'?[['all','全部类型'],['regional','区域议员'],['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[['regional','区域选举']];
  function normalizeSelection(input={},years=null){
   const office=OFFICES.has(input.office)?input.office:'mayor';
   const available=(years||yearsForOffice(office)).map(Number).filter(Number.isFinite);
@@ -37,7 +37,7 @@
   const allowedLevels=levelOptions(office,year,requestedElectorate).map(item=>item[0]);
   const defaultLevel=allowedLevels[0];
   const level=allowedLevels.includes(input.level)?input.level:defaultLevel;
-  const electorate=office==='legislative'?requestedElectorate:office==='council'&&ELECTORATES.has(input.electorate)?input.electorate:'regional';
+  const electorate=office==='legislative'?requestedElectorate:office==='council'?(ELECTORATES.has(input.electorate)?input.electorate:'all'):'regional';
   const requestedMetric=input.metric==='vote'?'share':input.metric;
   const metric=METRICS[office].has(requestedMetric)?requestedMetric:'party';
   const view=VIEWS.has(input.view)?input.view:'map';
