@@ -9,12 +9,19 @@
  // https://www.judicial.gov.tw/tw/cp-144-939841-54533-1.html
  // https://www.judicial.gov.tw/tw/cp-144-1319305-dea9d-1.html
  // https://www.cna.com.tw/news/aipl/201904300186.aspx
+ // Further registry-verified name changes:
+ // https://www.judicial.gov.tw/tw/cp-144-1610857-75a51-1.html
+ // https://party.moi.gov.tw/PartyMainContent.aspx?n=16100&s=193&sms=13073
+ // https://www.judicial.gov.tw/tw/cp-144-1189982-d91a2-1.html
  function partyIdentity(value){
   const p=String(value??'').trim().replace(/^[“"「『]+|[”"」』]+$/g,'').trim();
-  const k=p.replaceAll('臺','台').replaceAll('灣','湾').replaceAll('綠','绿').replaceAll('黨','党').replaceAll('團','团').replaceAll('結','结').replaceAll('聯','联').replaceAll('進','进');
+  const k=p.replaceAll('臺','台').replaceAll('灣','湾').replaceAll('綠','绿').replaceAll('黨','党').replaceAll('團','团').replaceAll('結','结').replaceAll('聯','联').replaceAll('進','进').replaceAll('雙','双').replaceAll('語','语').replaceAll('無','无').replaceAll('愛','爱').replaceAll('憲','宪').replaceAll('製','制').replaceAll('製','制').replaceAll('風','风');
   if(['绿党','台湾绿党','绿色本土清新党','綠色本土清新党'].includes(k))return '台湾绿党';
-  if(['台湾团结联盟','台联党','台联','台湾团结联盟（台联党）','台湾团结联盟(台联党)'].includes(k.replaceAll('盟','盟')))return '台湾团结联盟';
+  if(['台湾团结联盟','台联党','台联','台湾团结联盟（台联党）','台湾团结联盟(台联党)'].includes(k))return '台湾团结联盟';
   if(['基进党','台湾基进','台湾基进党'].includes(k))return '台湾基进';
+  if(['台湾双语无法党','台湾sor无法党'].includes(k.replace(/\s+/g,'').toLowerCase()))return '台湾SoR无法党';
+  if(['制宪联盟','大爱宪改联盟','大爱宪改'].includes(k))return '大爱宪改';
+  if(['台湾革命党','台湾照生党'].includes(k))return '台湾照生党';
   return p;
  }
  function partyElectionLabel(value,year){
@@ -22,6 +29,9 @@
   if(p==='台湾团结联盟'&&Number(year)>=2025)return '台联党';
   if(p==='台湾绿党'&&Number(year)<2023)return '绿党';
   if(p==='台湾基进'&&Number(year)<2019)return '基进党';
+  if(p==='台湾SoR无法党'&&Number(year)<2026)return '台湾双语无法党';
+  if(p==='台湾照生党'&&Number(year)<2025)return '台湾革命党';
+  if(p==='大爱宪改')return Number(year)<2015?'制宪联盟':'大爱宪改联盟';
   return p;
  }
  const identity=value=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[value]||value||'regional');
