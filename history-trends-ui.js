@@ -369,7 +369,7 @@ function parliamentStats(row,conf,totalLeg){
  const snapshot=models.find(item=>item.year===row.year)?.snapshot;
  // Use precisely the ballot scope that produced the displayed seat counts.
  const isLeg=conf.office==='legislative',ballot=!isLeg&&row.electorate?row.electorate:conf.electorate,listOnly=isLeg&&ballot==='party';
- const stats=new Map(), key=p=>displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍'));
+ const stats=new Map(), key=p=>C.partyIdentity(displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍')));
  const add=p=>{const k=key(p);if(!stats.has(k))stats.set(k,{party:k,votes:null,candidates:null,elected:0,listVotes:null});return stats.get(k)};
  for(const [p,n] of Object.entries(row.parties||{}))add(p).elected+=n;
  if(!snapshot)return {rows:[...stats.values()],note:'候选人明细尚未载入；缺值以 — 表示。',list:null};
@@ -400,15 +400,16 @@ function parliamentStats(row,conf,totalLeg){
   const rostersComplete=Number.isInteger(nominationTotal)&&rawRosterCount===nominationTotal;
   listValid=model.total>0?model.total:null;
   for(let i=0;i<model.parties.length;i++){
-   const p=model.parties[i],s=add(p.party);s.listVotes=Number.isFinite(p.votes)?p.votes:null;
-   if(listOnly){s.votes=s.listVotes;s.candidates=rostersComplete?counts[i]:null}
+   const p=model.parties[i],s=add(p.party);s.listVotes=Number.isFinite(p.votes)?(s.listVotes??0)+p.votes:null;
+   if(listOnly){s.votes=s.listVotes;s.candidates=rostersComplete?(s.candidates??0)+counts[i]:null}
    else{s.candidates=complete&&rostersComplete?(s.candidates??0)+counts[i]:null;if(complete&&s.votes===null)s.votes=0}
   }
   if(totalLeg)list={valid:listValid,old:model.old};
  }
  const valid=listOnly?listValid:complete?votes:null;
  for(const p of stats.values())p.share=Number.isFinite(p.votes)&&valid>0?p.votes/valid*100:null;
- const rows=[...stats.values()].sort((a,b)=>b.elected-a.elected||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
+ const currentParties=new Set(records.map(c=>key(c.party_name)));
+ const rows=[...stats.values()].filter(p=>p.candidates>0||p.elected>0||currentParties.has(p.party)||Number.isFinite(p.listVotes)&&p.listVotes>0).sort((a,b)=>b.elected-a.elected||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
  return {rows,valid,list,note:totalLeg?'候选人票含区域及少数民族；名单票另列。候选人数含名单提名（缺档为 —）。':listOnly?(row.year<2008?'旧制席次计算票；候选人数含不分区及侨选提名。':'独立政党票；候选人数为名单提名人数。'):(conf.office==='council'&&conf.electorate==='all'?'全部议员：区域及各类少数民族；得票为各票种合计。':'得票率按当届所选范围有效票计算；缺档为 —。')};
 }
 function priorParliament(row,conf){
@@ -422,11 +423,10 @@ function parliamentSvg(row,conf,totalLeg){
   const total=parties.reduce((n,[,v])=>n+v,0),title=row.label+(row.scopeLabel?' · '+row.scopeLabel:'')+' · '+(totalLeg?'立法机构总席次':'席次分布');
   if(!row.complete||!total)return null;
   const detail=parliamentStats(row,conf,totalLeg),prior=priorParliament(row,conf),priorSeats=new Map();
- const partyKey=p=>displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍'));
- if(prior){for(const [party,seats] of Object.entries(prior.parties||{})){const key=partyKey(party);priorSeats.set(key,(priorSeats.get(key)||0)+seats);}
-  const present=new Set(detail.rows.map(p=>partyKey(p.party)));
-  for(const [party,seats] of priorSeats)if(seats>0&&!present.has(party))detail.rows.push({party,votes:Number.isFinite(detail.valid)?0:null,share:detail.valid>0?0:null,candidates:detail.rows.every(p=>Number.isFinite(p.candidates))?0:null,elected:0,listVotes:null});
- }
+ const partyKey=p=>C.partyIdentity(displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍')));
+ if(prior){for(const [party,seats] of Object.entries(prior.parties||{})){const key=partyKey(party);priorSeats.set(key,(priorSeats.get(key)||0)+seats);}}
+ // Do not manufacture rows for parties absent in this election. The total delta
+ // still includes the seats of every party in the previous election.
  const delta=p=>prior?p.elected-(priorSeats.get(partyKey(p.party))||0):null;
  const signed=n=>Number.isFinite(n)?n>0?'+'+n:n<0?'−'+Math.abs(n):'0':'—';
  const dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
@@ -438,18 +438,18 @@ function parliamentSvg(row,conf,totalLeg){
   let index=0;
   for(const [party,count] of parties){
    const group=svg('g',{'data-seat-party':party,'aria-label':party+' '+count+'席'});group.append(svg('title',{},party+' '+count+'席'));
-   const fill=conf.metric==='seats'&&party!==norm(conf.party)?'#cbd4ce':(conf.office==='legislative'?seatColor:color)(party);
+   const fill=conf.metric==='seats'&&party!==C.partyIdentity(norm(conf.party))?'#cbd4ce':(conf.office==='legislative'?seatColor:color)(party);
    for(let i=0;i<count;i++){const p=points[index++];group.append(svg('circle',{cx:cx+p.x*r,cy:cy+p.y*r,r:dot,fill,'data-seat-dot':'1'}))}
    g.append(group);
   }
   g.append(svg('text',{x:cx,y:cy-12,'text-anchor':'middle','font-size':25,'font-weight':700,'data-seat-total':total},total+'席'));
-  if(conf.metric==='seats')g.append(svg('text',{x:cx,y:cy+5,'text-anchor':'middle','font-size':11},conf.party+' '+(row.parties?.[norm(conf.party)]||0)+'席'));
+  if(conf.metric==='seats')g.append(svg('text',{x:cx,y:cy+5,'text-anchor':'middle','font-size':11},conf.party+' '+(row.parties?.[C.partyIdentity(norm(conf.party))]||0)+'席'));
   // Keep the majority marker outside the hemicycle, at the exact cumulative seat threshold.
   const barX=91,barWidth=W-2*barX,barY=320+offset,barH=12,threshold=Math.floor(total/2)+1,thresholdX=barX+barWidth*threshold/total;
   const marker=svg('g',{'data-majority-seats':threshold,'aria-label':'过半 '+threshold+'席','data-seat-scale':'linear'});
   let cumulative=0;
   for(const [party,count] of parties){
-   const fill=conf.metric==='seats'&&party!==norm(conf.party)?'#cbd4ce':(conf.office==='legislative'?seatColor:color)(party);
+   const fill=conf.metric==='seats'&&party!==C.partyIdentity(norm(conf.party))?'#cbd4ce':(conf.office==='legislative'?seatColor:color)(party);
    const segment=svg('rect',{x:barX+barWidth*cumulative/total,y:barY,width:barWidth*count/total,height:barH,fill,'data-seat-bar-party':party});
    segment.append(svg('title',{},party+' '+count+'席'));marker.append(segment);cumulative+=count;
   }
@@ -467,7 +467,7 @@ function parliamentSvg(row,conf,totalLeg){
   const totals=(field)=>detail.rows.every(p=>Number.isFinite(p[field]))?detail.rows.reduce((s,p)=>s+p[field],0):null;
   const line=(y)=>g.append(svg('line',{x1:15,y1:y,x2:575,y2:y,stroke:'#dce5df'}));
   const header=(y,labels,positions)=>{g.append(svg('rect',{x:12,y:y-17,width:566,height:24,rx:3,fill:'#edf3ef'}),svg('text',{x:20,y,'font-size':13,'font-weight':700},'政党'));labels.forEach((label,i)=>g.append(right(positions[i],y,label,{'font-weight':700})))};
-  const partyLabel=(p,y)=>{const fill=(conf.office==='legislative'?seatColor:color)(p);g.append(svg('rect',{x:17,y:y-12,width:7,height:13,rx:2,fill}));const logo=logoFor(predictionParty(p));if(logo)appendCircularPartyLogo(g,logo,28,y-14,17,{'data-seat-logo':p});const t=svg('text',{x:51,y,'font-size':13},p);if([...p].length>13){t.setAttribute('textLength',172);t.setAttribute('lengthAdjust','spacingAndGlyphs')}g.append(t)};
+  const partyLabel=(p,y)=>{const fill=(conf.office==='legislative'?seatColor:color)(p);g.append(svg('rect',{x:17,y:y-12,width:7,height:13,rx:2,fill}));const logo=logoFor(predictionParty(p));if(logo)appendCircularPartyLogo(g,logo,28,y-14,17,{'data-seat-logo':p});const t=svg('text',{x:51,y,'font-size':13},C.partyElectionLabel(p,row.year));if([...C.partyElectionLabel(p,row.year)].length>13){t.setAttribute('textLength',172);t.setAttribute('lengthAdjust','spacingAndGlyphs')}g.append(t)};
   header(headY,[totalLeg?'候选人票':'得票数','得票率','候选人数','当选人数','席次变化'],col);
   detail.rows.forEach((p,i)=>{const y=headY+25*(i+1);if(i%2===0)g.append(svg('rect',{x:12,y:y-17,width:566,height:24,fill:'#f8faf9'}));partyLabel(p.party,y);[number(p.votes),fmt(p.share,true),number(p.candidates),number(p.elected),signed(delta(p))].forEach((v,j)=>g.append(right(col[j],y,v)));});
   const sumY=headY+25*(tableRows+1);line(sumY-17);g.append(svg('text',{x:20,y:sumY,'font-size':13,'font-weight':700},'合计'));[number(detail.valid),fmt(detail.valid>0?100:null,true),number(totals('candidates')),number(total),signed(prior?total-[...priorSeats.values()].reduce((a,b)=>a+b,0):null)].forEach((v,j)=>g.append(right(col[j],sumY,v,{'font-weight':700})));
@@ -483,7 +483,7 @@ function parliamentSvg(row,conf,totalLeg){
 }
 function renderParliaments(out,rows,conf,totalLeg){
  const section=node('section','trend-parliament-section');
- section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。下方横向席次条按政党席次比例排列，标记为达到过半所需的最少席次（不表示政党结盟）。表格包含本届参选政党、无党籍及上届有席次的政党。席次变化为本届减上届，未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
+ section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。下方横向席次条按政党席次比例排列，标记为达到过半所需的最少席次（不表示政党结盟）。表格仅列本届参选政党及无党籍；不分区另保留实际名单票记录。政党更名按同一政党统计。席次变化为本届减上届，合计含上届有席但本届未参选的政党，因此可能与可见行变化之和不同；未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
  const grid=node('div','trend-parliament-grid');section.append(grid);
  const groups=new Map();for(const row of rows){if(!groups.has(row.year))groups.set(row.year,[]);groups.get(row.year).push(row)}
  if([...groups.values()].some(list=>list.length>1))grid.classList.add('trend-parliament-paired-grid');
@@ -655,7 +655,7 @@ function render(){
  const rows=models.flatMap(item=>{
   if(!item.snapshot&&!item.summary)return{year:item.year,label:label(item.year,conf.office),complete:false,reason:item.error,status:'error',parties:{},values:{}};
   const result=item.summary?item.summary[conf.level][conf.metric]:totalLeg?[T.allLegislativeSeats(item.snapshot,HistoryLegislativeParty.build(item.year,item.snapshot),norm)]:T.historicalScopeRows(item.snapshot,effective,anchor);
-  return result.map(r=>{if(totalLeg){r.dates=T.electionDates(item.snapshot,conf.office,'',norm);if(conf.metric==='seats'&&r.complete)r.values.value=r.parties[norm(conf.party)]||0;}
+  return result.map(r=>{if(totalLeg){r.dates=T.electionDates(item.snapshot,conf.office,'',norm);if(conf.metric==='seats'&&r.complete)r.values.value=r.parties[C.partyIdentity(norm(conf.party))]||0;}
    if(!conf.county&&!r.dates?.length)r.label=label(r.year,conf.office);return conf.office==='president'&&conf.metric==='party'?T.mergePresidentialIndependents(r):r})
  });
  const out=$('trendCharts');out.replaceChildren();
