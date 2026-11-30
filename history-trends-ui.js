@@ -119,7 +119,7 @@ async function chartExport(graph,title,png,context={}){
   const decorated=window.HistoryExport.decorate(copy),width=decorated.width,height=decorated.height;
   const source=new XMLSerializer().serializeToString(decorated.out);
   if(!png){exportFile(source,name+'.svg','image/svg+xml;charset=utf-8');return}
-  const blob=await window.HistoryExport.pngBlob(source,width,height);const a=node('a');a.href=URL.createObjectURL(blob);a.download=name+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+  const pdf=png==='PDF',blob=await (pdf?window.HistoryExport.pdfBlob(source,width,height):window.HistoryExport.pngBlob(source,width,height));const a=node('a');a.href=URL.createObjectURL(blob);a.download=name+(pdf?'.pdf':'.png');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
  }catch(e){const status=context.status||$('trendStatus');if(status)status.textContent=e.message||'图表导出失败，请重试。';else if(typeof toast==='function')toast(e.message||'图表导出失败，请重试。')}finally{if(url)URL.revokeObjectURL(url)}
 }
 // An HTML readout avoids tiny SVG hit targets and hover-only interactions.
@@ -147,7 +147,7 @@ function trendPointInspector(graph){
 }
 function card(title,description,graph,exportTitle=title,context={}){
  const c=node('article','trend-card'),h=node('div','trend-card-heading'),buttons=node('div','trend-card-actions');h.append(node('h4','',title),buttons);
- if(graph)for(const ext of ['SVG','PNG']){const b=node('button','button quiet',ext);b.type='button';b.onclick=async()=>{for(const button of buttons.querySelectorAll('button'))button.disabled=true;try{await chartExport(graph,exportTitle,ext==='PNG',context)}finally{for(const button of buttons.querySelectorAll('button'))button.disabled=false}};buttons.append(b)}
+ if(graph)for(const ext of ['SVG','PNG','PDF']){const b=node('button','button quiet',ext);b.type='button';b.onclick=async()=>{for(const button of buttons.querySelectorAll('button'))button.disabled=true;try{await chartExport(graph,exportTitle,ext==='PDF'?'PDF':ext==='PNG',context)}finally{for(const button of buttons.querySelectorAll('button'))button.disabled=false}};buttons.append(b)}
  if(graph?.hasAttribute('data-trend-zoom')){for(const [caption,action,label] of [['复位','reset','恢复默认纵轴'],['－','out','缩小纵轴'],['＋','in','放大纵轴']]){const button=node('button','button quiet',caption);button.type='button';button.setAttribute('aria-label',label);button.dataset.trendZoomAction=action;button.title=label;button.onclick=()=>graph.dispatchEvent(new Event('trend-zoom-'+action));buttons.prepend(button)}}
  if(graph?.hasAttribute('data-trend-line-chart')){
   const filters=node('div','trend-line-controls');filters.append(node('span','', '政党／曲线'));
@@ -574,7 +574,7 @@ function addParliamentBatchExport(out,conf){
  for(const [value,text] of [['0','自动'],['1','1列'],['2','2列'],['3','3列'],['4','4列']])columns.append(new Option(text,value));columns.value='0';
  formatLabel.append(format);columnsLabel.append(columns);controls.append(formatLabel,columnsLabel);
  const status=node('p','data-help'),missing=cards.filter(c=>c.dataset.seatMissing).length,summary=new Set(cards.map(c=>c.dataset.seatYear)).size+' 届 · '+parliamentExportGroups(cards).length+' 个拼图单元（'+cards.length+' 张原图）'+(missing?'（含 '+missing+' 张缺档提示）':'');status.textContent=summary;status.setAttribute('role','status');
- for(const ext of ['SVG','PNG']){const b=node('button','button quiet','合并导出 '+ext);b.type='button';b.onclick=async()=>{const inputs=[...controls.querySelectorAll('button,select')];inputs.forEach(i=>i.disabled=true);status.textContent=summary;try{const graph=combinedParliamentGraph(cards,conf,format.value==='full',Number(columns.value));await chartExport(graph,(conf.county||'所有县市')+'-历届席次分布-'+(format.value==='full'?'附表格':'半圆图'),ext==='PNG',{status});}catch(e){status.textContent=e.message||'导出失败，请重试'}finally{inputs.forEach(i=>i.disabled=false)}};controls.append(b);}
+ for(const ext of ['SVG','PNG','PDF']){const b=node('button','button quiet','合并导出 '+ext);b.type='button';b.onclick=async()=>{const inputs=[...controls.querySelectorAll('button,select')];inputs.forEach(i=>i.disabled=true);status.textContent=summary;try{const graph=combinedParliamentGraph(cards,conf,format.value==='full',Number(columns.value));await chartExport(graph,(conf.county||'所有县市')+'-历届席次分布-'+(format.value==='full'?'附表格':'半圆图'),ext==='PDF'?'PDF':ext==='PNG',{status});}catch(e){status.textContent=e.message||'导出失败，请重试'}finally{inputs.forEach(i=>i.disabled=false)}};controls.append(b);}
  toolbar.append(title,controls,status);sections[0].before(toolbar);
 }
 function partySeries(rows,listMode=false,allLegislativeParties=false,retainDemocraticAlliance=false){
