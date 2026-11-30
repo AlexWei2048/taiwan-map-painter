@@ -3,14 +3,14 @@
   "priority": "1994 council first",
   "scope": "1994-01-29 county/city council data, excluding Taipei and Kaohsiung December standard asset; partial Kinmen tracked separately",
   "source": "assets/history-local-1994-council.json",
-  "source_blob_sha": "082cbf7a9d3ed94a7ce6a0f9ae89f3d2490ef51b",
+  "source_blob_sha": "7ba6d66a995e9ec81ec7638f5b80d706f657c04a",
   "totals": {
     "districts": 183,
     "candidates": 1807,
     "elected": 867,
     "missingGender": 134,
     "missingParty": 74,
-    "missingIncumbencyEvidence": 847,
+    "missingIncumbencyEvidence": 846,
     "missingRegistered": 52,
     "missingBallots": 64,
     "missingInvalid": 64
@@ -242,7 +242,7 @@
       "elected": 41,
       "missingGender": 21,
       "missingParty": 67,
-      "missingIncumbencyEvidence": 54,
+      "missingIncumbencyEvidence": 53,
       "missingRegistered": 6,
       "missingBallots": 6,
       "missingInvalid": 6
@@ -10629,8 +10629,7 @@
       "votes": 8025,
       "elected": true,
       "fields": [
-        "party",
-        "incumbent"
+        "party"
       ]
     },
     {
@@ -12234,7 +12233,8 @@
     "Dongyin official township history confirms 2 candidate returns, 296 valid votes, one winner; no unknown fields inferred.",
     "Lienchiang CEC first-term roster: all nine winners' vote totals, gender and party recommendation match; nine birth years recorded in source annex. Three losing candidates' birth years and existing gender/incumbency corroborated by council temporary-term biographies.",
     "Taoyuan district 8 Fu Xinfu: secondary consecutive-term biography provisionally supports incumbency; independent primary 12th-term roster remains outstanding.",
-    "Miaoli district 5 candidate Wu Chaobi: gender male provisionally supported by exact-name county council roster, Miaoli-origin business biography, historical company location corroboration and corporate annual-report gender table. Not a first-hand 1994 registration."
+    "Miaoli district 5 candidate Wu Chaobi: gender male provisionally supported by exact-name county council roster, Miaoli-origin business biography, historical company location corroboration and corporate annual-report gender table. Not a first-hand 1994 registration.",
+    "Tainan district 1 Chen Xunming: official 2002 council news records three consecutive terms, corroborated by 2026 lifetime three-term biography and 1994/1998/2002 election returns; inferred non-incumbent at 1994 election, pending 1990 roster."
   ],
   "unresolvedSourceConflicts": [
     {
