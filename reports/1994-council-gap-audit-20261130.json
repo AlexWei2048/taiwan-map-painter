@@ -3,12 +3,12 @@
   "priority": "1994 council first",
   "scope": "1994-01-29 county/city council data, excluding Taipei and Kaohsiung December standard asset; partial Kinmen tracked separately",
   "source": "assets/history-local-1994-council.json",
-  "source_blob_sha": "ad63288e9b5b7ece48792a5819c5cb90045887c6",
+  "source_blob_sha": "082cbf7a9d3ed94a7ce6a0f9ae89f3d2490ef51b",
   "totals": {
     "districts": 183,
     "candidates": 1807,
     "elected": 867,
-    "missingGender": 135,
+    "missingGender": 134,
     "missingParty": 74,
     "missingIncumbencyEvidence": 847,
     "missingRegistered": 52,
@@ -64,7 +64,7 @@
       "districts": 8,
       "candidates": 84,
       "elected": 38,
-      "missingGender": 15,
+      "missingGender": 14,
       "missingParty": 0,
       "missingIncumbencyEvidence": 0,
       "missingRegistered": 0,
@@ -2787,18 +2787,6 @@
       "ballot": 11,
       "name": "陳妙光",
       "votes": 516,
-      "elected": false,
-      "fields": [
-        "gender"
-      ]
-    },
-    {
-      "county": "苗栗縣",
-      "district": 5,
-      "electorate": "regional",
-      "ballot": 16,
-      "name": "吳朝筆",
-      "votes": 3615,
       "elected": false,
       "fields": [
         "gender"
@@ -12245,7 +12233,8 @@
   "newlyVerified": [
     "Dongyin official township history confirms 2 candidate returns, 296 valid votes, one winner; no unknown fields inferred.",
     "Lienchiang CEC first-term roster: all nine winners' vote totals, gender and party recommendation match; nine birth years recorded in source annex. Three losing candidates' birth years and existing gender/incumbency corroborated by council temporary-term biographies.",
-    "Taoyuan district 8 Fu Xinfu: secondary consecutive-term biography provisionally supports incumbency; independent primary 12th-term roster remains outstanding."
+    "Taoyuan district 8 Fu Xinfu: secondary consecutive-term biography provisionally supports incumbency; independent primary 12th-term roster remains outstanding.",
+    "Miaoli district 5 candidate Wu Chaobi: gender male provisionally supported by exact-name county council roster, Miaoli-origin business biography, historical company location corroboration and corporate annual-report gender table. Not a first-hand 1994 registration."
   ],
   "unresolvedSourceConflicts": [
     {
@@ -12338,5 +12327,62 @@
       "limitation": "黃仁杼與龍潭黃仁杞為兩筆不同候選人。官方黃仁杼履歷列第12、13屆，黃仁杞的第12屆身分仍無足夠獨立證據，保留原值。"
     }
   ],
-  "limitations": "Missing candidate fields count individually, may overlap. Incumbency evidence absence does not mean nonincumbent. County-level turnout not allocated to districts. One newly populated incumbency value (傅鑫福) is explicitly provisional secondary biographical evidence, not independently confirmed by a first-hand previous-term roster. Source-annex birth years are not yet rendered by the site."
+  "limitations": "Missing candidate fields count individually, may overlap. Incumbency evidence absence does not mean nonincumbent. County-level turnout not allocated to districts. One newly populated incumbency value (傅鑫福) is explicitly provisional secondary biographical evidence, not independently confirmed by a first-hand previous-term roster. Source-annex birth years are not yet rendered by the site. Wu Chaobi gender is a cross-source identity inference; 1994 original registration and annual-report screenshot are not available.",
+  "researchFollowup": {
+    "date": "2026-11-30",
+    "scope": "1994 January council",
+    "crossYearCheck": {
+      "years": [
+        1998,
+        2002,
+        2005,
+        2009,
+        2014,
+        2018
+      ],
+      "checkedMissingGenderRows": 135,
+      "additionalExactSameCountyOfficialNameMatches": 0,
+      "method": "Read repository Git blobs, match official candidate names and county names across all available contests; normalize 臺/台 only. No matching candidates among the 135 originally blank gender rows."
+    },
+    "archiveLeads": [
+      {
+        "county": "新竹縣",
+        "title": "續修新竹縣志",
+        "locator": "表3-3-12 頁239–241、表3-3-13 頁242",
+        "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+        "status": "目录定位，表格正文未成功读取"
+      },
+      {
+        "county": "臺南市",
+        "title": "台灣省台南市辦理第十二屆市長第十三屆市議員選舉總務總報告",
+        "year": 1994,
+        "url": "https://thesis.lib.ncku.edu.tw/thesis/detail/d266e7e7cd6bf0fef45225d2c1ba055f/",
+        "status": "学位论文书目可查，原件未取得"
+      },
+      {
+        "county": "南投縣",
+        "title": "南投文獻叢輯（四十）當屆選舉紀要",
+        "locator": "頁101–112",
+        "url": "https://twlld.nmth.gov.tw/literal-detail/234/17/1",
+        "status": "目录记录，原文未取得"
+      },
+      {
+        "county": "南投縣",
+        "title": "南投縣第十二屆縣議員暨第十一屆鄉鎮市長選舉紀要",
+        "locator": "南投文獻叢輯（三十六），頁316–327",
+        "url": "https://twlld.nmth.gov.tw/literal-detail/230/74/1",
+        "status": "前屆選舉名錄線索，原文未取得"
+      },
+      {
+        "county": "連江縣",
+        "title": "馬祖日報1994年1月合訂本",
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf",
+        "status": "遠端PDF約37MB，網頁讀取失敗；需取得原始檔後逐頁查證"
+      }
+    ],
+    "excludedInferences": [
+      "1993年11月馬祖日報提名登記並非正式推薦名單；陳鳳儀黨齡不代表1994正式推薦政黨。",
+      "後屆政黨不回填1994年推薦政黨；後屆現任不回推1994年現任。"
+    ]
+  }
 }
