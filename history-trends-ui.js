@@ -5,7 +5,7 @@ const T=window.HistoryTrends,C=window.HistoryCore,S=window.HistoryTrendSummary,$
 const offices={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'};
 const ns='http://www.w3.org/2000/svg';
 let zoomClipId=0;const hiddenTrendSeries=new Set();
-let panel=null,request=0,summaryCache=window.HistoryQueryCache.createCache(12),models=[],activeKey='',selection=null,renderedKey='',loading=false,closed=true,lastRows=[],lastSeries=[],lastTitle='',legislativeExport=null,voteShareExport=null,selectedYears=new Set(),knownYears=[];
+let panel=null,request=0,summaryCache=window.HistoryQueryCache.createCache(12),models=[],baselineModels=new Map(),activeKey='',selection=null,renderedKey='',loading=false,closed=true,lastRows=[],lastSeries=[],lastTitle='',legislativeExport=null,voteShareExport=null,selectedYears=new Set(),knownYears=[];
 const norm=v=>simplify(String(v||'')).replaceAll('臺','台').replace(/^中国台湾少数民族党$/,'中国台湾原住民党');
  const legislativeTrendCache=T.createLegislativeTrendCache({normalize:norm,buildList:(year,snapshot)=>HistoryLegislativeParty.build(year,snapshot)});
 const fmt=(v,pct=false)=>Number.isFinite(v)?pct?v.toFixed(2)+'%':v.toLocaleString('zh-CN',{maximumFractionDigits:2}):'—';
@@ -82,20 +82,21 @@ async function load(){
   // Seat cards require original candidate records; older summary files omit candidate counts.
   const needsParticipation=['council','legislative'].includes(conf.office)||conf.metric==='party'&&['mayor','president','township'].includes(conf.office);
   const summary=!needsParticipation&&S.summaryYears(conf.office,ys).length?await loadSummary(conf):null;if(token!==request)return;
-  const result=new Array(ys.length);let next=0,finished=0;
+  const allYears=yearsFor(conf.office),previous=y=>allYears[allYears.indexOf(y)-1],loadYears=['council','legislative'].includes(conf.office)?[...new Set([...ys,...ys.map(previous).filter(Number.isFinite)])].sort((a,b)=>a-b):ys;
+  const result=new Array(loadYears.length);let next=0,finished=0;
   // A bounded work queue avoids waiting for the slowest request in each old batch.
-  async function worker(){while(token===request&&next<ys.length){
-   const i=next++,year=ys[i];
+  async function worker(){while(token===request&&next<loadYears.length){
+   const i=next++,year=loadYears[i];
    try{
     const derived=!needsParticipation&&S.summaryYears(conf.office,[year]).length?summary?.years?.[year]:null;
     if(S.yearValid(derived,conf))result[i]={year,summary:derived};
     else result[i]={year,snapshot:await snapshot(conf.office,year)}
    }catch(e){result[i]={year,error:e.message}}
    if(token!==request)return;
-   $('trendStatus').textContent='已载入 '+(++finished)+' / '+ys.length+' 届…';
+   $('trendStatus').textContent='已载入 '+(++finished)+' / '+loadYears.length+' 届（含上届对比资料）…';
   }}
-  await Promise.all(Array.from({length:Math.min(4,ys.length)},worker));
-  if(token!==request)return;models=result;loading=false;render()
+  await Promise.all(Array.from({length:Math.min(4,loadYears.length)},worker));
+  if(token!==request)return;baselineModels=new Map(result.map(item=>[item.year,item]));models=result.filter(item=>ys.includes(item.year));loading=false;render()
  }catch(e){if(token===request){loading=false;$('trendStatus').textContent='趋势载入失败：'+e.message}}
 }
 function fullLegislature(conf){return conf.office==='legislative'&&!conf.county&&!conf.focus&&(conf.metric==='seats'||conf.metric==='party'&&['regional','all'].includes(conf.electorate))}
@@ -410,12 +411,26 @@ function parliamentStats(row,conf,totalLeg){
  const rows=[...stats.values()].sort((a,b)=>b.elected-a.elected||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
  return {rows,valid,list,note:totalLeg?'候选人票含区域及少数民族；名单票另列。候选人数含名单提名（缺档为 —）。':listOnly?(row.year<2008?'旧制席次计算票；候选人数含不分区及侨选提名。':'独立政党票；候选人数为名单提名人数。'):(conf.office==='council'&&conf.electorate==='all'?'全部议员：区域及各类少数民族；得票为各票种合计。':'得票率按当届所选范围有效票计算；缺档为 —。')};
 }
+function priorParliament(row,conf){
+ const years=yearsFor(conf.office),previous=years[years.indexOf(row.year)-1],snapshot=baselineModels.get(previous)?.snapshot;
+ if(!snapshot)return null;
+ const candidates=conf.office==='legislative'?legislativeTrendCache.read(snapshot,conf,History2022View.snapshot?.()).seats:T.councilBallotRows(snapshot,conf).map(r=>({...r,parties:r.seats}));
+ return candidates.find(r=>r.complete&&(r.county||'')===(row.county||'')&&(r.scopeSeries||'')===(row.scopeSeries||''))||null;
+}
 function parliamentSvg(row,conf,totalLeg){
   const parties=T.parliamentOrder(Object.entries(row.parties||{}).filter(([,n])=>Number.isSafeInteger(n)&&n>0));
   const total=parties.reduce((n,[,v])=>n+v,0),title=row.label+(row.scopeLabel?' · '+row.scopeLabel:'')+' · '+(totalLeg?'立法机构总席次':'席次分布');
   if(!row.complete||!total)return null;
-  const detail=parliamentStats(row,conf,totalLeg),dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
-  const W=520,offset=14*(dateLines.length-1),tableY=315+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+62+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
+  const detail=parliamentStats(row,conf,totalLeg),prior=priorParliament(row,conf),priorSeats=new Map();
+ const partyKey=p=>displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍'));
+ if(prior){for(const [party,seats] of Object.entries(prior.parties||{})){const key=partyKey(party);priorSeats.set(key,(priorSeats.get(key)||0)+seats);}
+  const present=new Set(detail.rows.map(p=>partyKey(p.party)));
+  for(const [party,seats] of priorSeats)if(seats>0&&!present.has(party))detail.rows.push({party,votes:Number.isFinite(detail.valid)?0:null,share:detail.valid>0?0:null,candidates:detail.rows.every(p=>Number.isFinite(p.candidates))?0:null,elected:0,listVotes:null});
+ }
+ const delta=p=>prior?p.elected-(priorSeats.get(partyKey(p.party))||0):null;
+ const signed=n=>Number.isFinite(n)?n>0?'+'+n:n<0?'−'+Math.abs(n):'0':'—';
+ const dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
+  const W=590,offset=14*(dateLines.length-1),tableY=315+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+62+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
   const g=svg('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':title,'font-family':'Arial, "Microsoft YaHei", sans-serif','font-size':'12',fill:'#31473e'});
   g.append(svg('rect',{x:0,y:0,width:W,height:H,fill:'#fff'}),svg('title',{},title),svg('text',{x:17,y:23,'font-weight':700,'font-size':17,'data-seat-year':row.label},row.label+(row.scopeLabel?' · '+row.scopeLabel:'')));
   dateLines.forEach((line,i)=>g.append(svg('text',{x:17,y:41+i*14,'font-size':12,fill:'#566c60','data-seat-date':line},(i===0?'投票日期：':'')+line)));
@@ -440,14 +455,14 @@ function parliamentSvg(row,conf,totalLeg){
   const number=v=>Number.isFinite(v)?v.toLocaleString('zh-CN'):'—';
   const right=(x,y,text,attrs={})=>svg('text',{x,y,'text-anchor':'end','font-size':13,...attrs},text);
   const headY=tableY;
-  const col=[294,371,440,505];
+  const col=[290,361,430,499,575];
   const totals=(field)=>detail.rows.every(p=>Number.isFinite(p[field]))?detail.rows.reduce((s,p)=>s+p[field],0):null;
-  const line=(y)=>g.append(svg('line',{x1:15,y1:y,x2:505,y2:y,stroke:'#dce5df'}));
-  const header=(y,labels,positions)=>{g.append(svg('rect',{x:12,y:y-17,width:496,height:24,rx:3,fill:'#edf3ef'}),svg('text',{x:20,y,'font-size':13,'font-weight':700},'政党'));labels.forEach((label,i)=>g.append(right(positions[i],y,label,{'font-weight':700})))};
+  const line=(y)=>g.append(svg('line',{x1:15,y1:y,x2:575,y2:y,stroke:'#dce5df'}));
+  const header=(y,labels,positions)=>{g.append(svg('rect',{x:12,y:y-17,width:566,height:24,rx:3,fill:'#edf3ef'}),svg('text',{x:20,y,'font-size':13,'font-weight':700},'政党'));labels.forEach((label,i)=>g.append(right(positions[i],y,label,{'font-weight':700})))};
   const partyLabel=(p,y)=>{const fill=(conf.office==='legislative'?seatColor:color)(p);g.append(svg('rect',{x:17,y:y-12,width:7,height:13,rx:2,fill}));const logo=logoFor(predictionParty(p));if(logo)appendCircularPartyLogo(g,logo,28,y-14,17,{'data-seat-logo':p});const t=svg('text',{x:51,y,'font-size':13},p);if([...p].length>13){t.setAttribute('textLength',172);t.setAttribute('lengthAdjust','spacingAndGlyphs')}g.append(t)};
-  header(headY,[totalLeg?'候选人票':'得票数','得票率','候选人数','当选人数'],col);
-  detail.rows.forEach((p,i)=>{const y=headY+25*(i+1);if(i%2===0)g.append(svg('rect',{x:12,y:y-17,width:496,height:24,fill:'#f8faf9'}));partyLabel(p.party,y);[number(p.votes),fmt(p.share,true),number(p.candidates),number(p.elected)].forEach((v,j)=>g.append(right(col[j],y,v)));});
-  const sumY=headY+25*(tableRows+1);line(sumY-17);g.append(svg('text',{x:20,y:sumY,'font-size':13,'font-weight':700},'合计'));[number(detail.valid),fmt(detail.valid>0?100:null,true),number(totals('candidates')),number(total)].forEach((v,j)=>g.append(right(col[j],sumY,v,{'font-weight':700})));
+  header(headY,[totalLeg?'候选人票':'得票数','得票率','候选人数','当选人数','席次变化'],col);
+  detail.rows.forEach((p,i)=>{const y=headY+25*(i+1);if(i%2===0)g.append(svg('rect',{x:12,y:y-17,width:566,height:24,fill:'#f8faf9'}));partyLabel(p.party,y);[number(p.votes),fmt(p.share,true),number(p.candidates),number(p.elected),signed(delta(p))].forEach((v,j)=>g.append(right(col[j],y,v)));});
+  const sumY=headY+25*(tableRows+1);line(sumY-17);g.append(svg('text',{x:20,y:sumY,'font-size':13,'font-weight':700},'合计'));[number(detail.valid),fmt(detail.valid>0?100:null,true),number(totals('candidates')),number(total),signed(prior?total-[...priorSeats.values()].reduce((a,b)=>a+b,0):null)].forEach((v,j)=>g.append(right(col[j],sumY,v,{'font-weight':700})));
   g.append(svg('text',{x:17,y:sumY+22,'font-size':11,fill:'#566c60'},detail.note));
   if(detail.list){
    const ly=sumY+48;g.append(svg('text',{x:17,y:ly,'font-size':14,'font-weight':700},detail.list.old?'旧制名单席次计算票（非独立选票）':'不分区政党票（独立选票）'));
@@ -460,7 +475,7 @@ function parliamentSvg(row,conf,totalLeg){
 }
 function renderParliaments(out,rows,conf,totalLeg){
  const section=node('section','trend-parliament-section');
- section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。标线为过半门槛。表格包含所有已收录参选政党及无党籍，零席次亦列示。合并前原县与原市分别计算。'));
+ section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。标线为过半门槛。表格包含本届参选政党、无党籍及上届有席次的政党。席次变化为本届减上届，未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
  const grid=node('div','trend-parliament-grid');section.append(grid);
  const groups=new Map();for(const row of rows){if(!groups.has(row.year))groups.set(row.year,[]);groups.get(row.year).push(row)}
  if([...groups.values()].some(list=>list.length>1))grid.classList.add('trend-parliament-paired-grid');
