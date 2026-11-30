@@ -1,0 +1,34 @@
+name: Refresh priority election data backlog
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/priority-election-backlog.yml'
+      - 'scripts/build_data_backfill_priority.cjs'
+      - 'sources/backfill-priority.json'
+      - 'reports/data-completeness.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: priority-election-backlog
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/data-backfill-priority.test.cjs
+      - run: node scripts/audit_data_completeness.cjs
+      - run: node scripts/build_data_backfill_priority.cjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f reports/data-backfill-priority.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh non-1994 data backfill priority queue from live snapshot'
+            git push origin HEAD:main
+          fi
