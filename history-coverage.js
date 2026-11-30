@@ -234,14 +234,14 @@
   if(office==='legislative'){
    const model=options.partyModel;
    if(model){
-    const nominations=[];
+    const nominations=[];let withdrawn=0;
     for(const p of model.parties||[]){
-     for(const n of p.winners||[]){if(n.disqualified)continue;nominations.push({name:n.name,gender:n.gender,rank:n.rank,elected:n.elected,party:p.party})}
-     for(const name of new Set([...(p.overseasNominees||[]),...(p.overseasWinners||[])]))nominations.push({name,gender:p.overseasGender?.[name],rank:p.overseasNominees?.indexOf(name)>=0?p.overseasNominees.indexOf(name)+1:null,elected:p.overseasWinners?.includes(name),party:p.party});
+     for(const n of p.winners||[]){if(n.disqualified){withdrawn++;continue}nominations.push({name:n.name,gender:n.gender,incumbent:n.incumbent,rank:n.rank,elected:n.elected,party:p.party})}
+     for(const name of new Set([...(p.overseasNominees||[]),...(p.overseasWinners||[])]))nominations.push({name,gender:p.overseasGender?.[name],incumbent:p.overseasIncumbent?.[name],rank:p.overseasNominees?.indexOf(name)>=0?p.overseasNominees.indexOf(name)+1:null,elected:p.overseasWinners?.includes(name),party:p.party});
     }
-    for(const n of nominations){add(all,'nominee_name','不分区／侨选提名姓名','core',nonblank(n.name));add(all,'nominee_rank','不分区／侨选名单排序','core',valid(n.rank)&&n.rank>0);add(all,'nominee_party','不分区／侨选推荐政党','core',nonblank(n.party));add(all,'nominee_gender','不分区／侨选候选人性别','identity',gender(n.gender));add(all,'nominee_elected','不分区／侨选当选标记','core',typeof n.elected==='boolean')}
+    for(const n of nominations){add(all,'nominee_name','不分区／侨选提名姓名','core',nonblank(n.name));add(all,'nominee_rank','不分区／侨选名单排序','core',valid(n.rank)&&n.rank>0);add(all,'nominee_party','不分区／侨选推荐政党','core',nonblank(n.party));add(all,'nominee_gender','不分区／侨选候选人性别','identity',gender(n.gender));add(all,'nominee_incumbent','不分区／侨选当届现任身份','identity',typeof n.incumbent==='boolean');add(all,'nominee_elected','不分区／侨选当选标记','core',typeof n.elected==='boolean')}
     add(all,'nominee_seats','不分区席次对账','core',model.matchesOfficial===true);
-    if(valid(options.nominationCount)){const n=options.nominationCount;count(all,'nominee_coverage','不分区／侨选提名覆盖','core',Math.min(n,nominations.length),n);if(nominations.length>n)duplicate(null)}
+    if(valid(options.nominationCount)){const n=options.nominationCount===nominations.length+withdrawn?nominations.length:options.nominationCount;count(all,'nominee_coverage','不分区／侨选提名覆盖','core',Math.min(n,nominations.length),n);if(nominations.length>n)duplicate(null)}
     if(model.matchesOfficial===false)duplicate(null);
    }else add(all,'nominee_roster','不分区名单核查','core',false);
   }
@@ -257,7 +257,7 @@
    // All matching IDs, not simply equal counts, are necessary for verified roster coverage.
    const exact=(ids,set)=>Array.isArray(ids)&&ids.length===set.size&&ids.every(id=>set.has(id))&&new Set(ids).size===ids.length;
    const verified=ev.rosterVerified===true&&exact(ev.contestIds,contestIds.get(b))&&exact(ev.candidateIds,candidateIds.get(b));
-   b.rosterVerified=verified;b.metrics=[...coverage,...m];b.sourceState=ev.sourceConflict?'conflict':ev.sourceVerified===true&&snapshot.publicationStatus!=='provisional'?'verified':snapshot.publicationStatus==='provisional'?'provisional':'unverified';
+   b.rosterVerified=verified;b.metrics=[...coverage,...m];b.sourceState=ev.sourceConflict||localConflicts.has(b)?'conflict':ev.sourceVerified===true&&snapshot.publicationStatus!=='provisional'?'verified':snapshot.publicationStatus==='provisional'?'provisional':'unverified';
    b.sourceReference=ev.source||null;b.coverageNotes=b.coverageNotes||[];
    for(const note of [ev.note,ev.knownGap,ev.conflictNote,options.archiveError&&office==='council'?'乡镇拆分档案无法读取或尚未提供：'+options.archiveError:null])if(note)b.coverageNotes.push(note);
    const has=actualContests>0||b.countyRows>0||b.townRows>0,knownMissing=coverage.some(x=>x.total!==null&&x.complete<x.total);
@@ -273,7 +273,7 @@
    if(b.sourceState==='provisional')b.coverageNotes.push('开票结果尚待正式公告，不认定为最终完整收录。');
    if(ev.boundaryVerified!==true&&has)b.coverageNotes.push('历史边界尚无完整核验凭据。');
   }
-  if(result.counties.some(b=>b.status==='conflict'))all.status='conflict';
+  if(result.counties.some(b=>b.status==='conflict')){all.status='conflict';all.sourceState='conflict'}
   else if(!['conflict','missing','na','error'].includes(all.status)&&result.counties.some(b=>['partial','missing'].includes(b.status)))all.status='partial';
   else if(all.status==='recorded'&&result.counties.some(b=>['unknown','core'].includes(b.status)))all.status='core';
   return result;
