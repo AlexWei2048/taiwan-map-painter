@@ -221,3 +221,19 @@ test('1992 Kinmen official polling-station inventory establishes scope without c
  assert.equal(f.verifiedScopeTowns.length,6);
  assert.equal(f.boundaryApproximate,true);
 });
+
+test('1992 Matsu combined turnout remains separate from ballot-specific profiles',()=>{
+ const archive=require('../assets/history-legislative-1992-local.json');
+ const snapshot=require('../assets/history-legislative-1992.json');
+ const s=Legislative.apply1992Local(snapshot,archive);
+ const m=s.mixedTownProfiles['连江县'];
+ assert.deepEqual(Object.keys(m),['南竿乡','北竿乡','莒光乡','东引乡']);
+ assert.equal(m['南竿乡'].registered,2218);
+ assert.equal(m['南竿乡'].cast,1721);
+ assert.equal(m['南竿乡'].valid,1695);
+ assert.equal(Object.values(m).reduce((n,p)=>n+p.registered,0),3742);
+ assert.equal(Object.values(m).reduce((n,p)=>n+p.cast,0),2853);
+ assert.equal(s.geographicProfiles.regional.town['连江县']['南竿乡'][0],null);
+ assert.equal(s.geographicProfiles.mountain.town['连江县']['南竿乡'][0],null);
+ assert.equal(s.geographicProfiles.regional.town['连江县']['南竿乡'][1],1719);
+});
