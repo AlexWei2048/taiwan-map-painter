@@ -206,9 +206,17 @@ function historicalCountyScopes(snapshot,selection){
 }
 // Dates must be derived from this office's original contests, not the
 // shared local-election cycle (which also contains a different office).
+// General-election dates for legislative archives whose original entity records omit the date.
+// https://taiwan-database.net/LL-M05.htm (Legislative periods, election dates)
+const LEGISLATIVE_ELECTION_DATES={1992:'1992-12-19',1995:'1995-12-02',1998:'1998-12-05',2001:'2001-12-01',2004:'2004-12-11',2008:'2008-01-12',2012:'2012-01-14',2016:'2016-01-16',2020:'2020-01-11',2024:'2024-01-13'};
 function electionDates(snapshot,office,county='',normalize=String){
- const ids=electionIds(snapshot,office);
- return [...new Set((snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&(!county||normalize(String(c.county_name||''))===county)).map(c=>c.election_date).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d||'')))].sort();
+ const elections=new Map((snapshot.elections||[]).filter(e=>e.office===office).map(e=>[e.election_id,e]));
+ const contests=(snapshot.contests||[]).filter(c=>elections.has(c.election_id)&&(!county||normalize(String(c.county_name||''))===county));
+ const date=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||'')?d:null;
+ const dates=contests.map(c=>date(c.election_date)||date(elections.get(c.election_id)?.election_date));
+ if(!county&&!contests.length)for(const e of elections.values())dates.push(date(e.election_date));
+ if(office==='legislative'&&elections.size&&(contests.length||!county))return [...new Set(dates.map(d=>d||LEGISLATIVE_ELECTION_DATES[snapshot.year]).filter(Boolean))].sort();
+ return [...new Set(dates.filter(Boolean))].sort();
 }
 function partyParticipationValue(row,party,group){
  if(!row?.complete||!Array.isArray(row.participatingParties))return null;
