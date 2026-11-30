@@ -3,8 +3,8 @@
 
 All candidate votes remain unchanged. Join by county AND township text, verify
 against existing candidate tallies, and reject conflicting/partial sources.
-The December 18 Chiayi City rerun is not in the original CEC archive: keep its
-two ward-level turnout records missing instead of borrowing November totals.
+The December 18 Chiayi City rerun is not in the original CEC archive.
+Preserve its separately sourced, reconciled two ward-level profiles.
 """
 from __future__ import annotations
 import argparse
@@ -23,6 +23,20 @@ from scripts.enrich_history_2022_cec import download, load_sources, norm, URL
 
 PATH=ROOT/'assets/history-2022.json'
 MAYOR_GROUPS=('C1/city','C1/prv')
+
+# Separately published December 18 results; never borrow November voter rolls.
+# Registered voters: taiwanelectionlab.com/township-chiayicity
+# Actual ballots: opendata.vip/tool/mayorElection/2022/嘉義市
+# Citywide control: web.cec.gov.tw/cyec/article/37711
+CHIAYI_RERUN_PROFILES = [
+    dict(office='mayor',county='嘉义市',town='东区',registered_voters=96706,ballots_cast=42798,valid_votes=42637,invalid_votes=161),
+    dict(office='mayor',county='嘉义市',town='西区',registered_voters=117424,ballots_cast=51390,valid_votes=51176,invalid_votes=214),
+]
+CHIAYI_RERUN_SOURCES = [
+    'https://taiwanelectionlab.com/township-chiayicity',
+    'https://www.opendata.vip/tool/mayorElection/2022/%E5%98%89%E7%BE%A9%E5%B8%82',
+    'https://web.cec.gov.tw/cyec/article/37711',
+]
 
 def official_profiles(tables):
     result={}
@@ -78,7 +92,7 @@ def verify(snapshot,entries,full=True):
             by_county[entry['county']][field]+=entry[field]
     missing=sorted(set(groups)-keys)
     chiayi=[('嘉义市','东区'),('嘉义市','西区')]
-    if missing!=chiayi:raise ValueError(f'Unmatched official mayoral town groups; expected only Chiayi rerun: {missing}')
+    if missing:raise ValueError(f'Unmatched mayoral town groups: {missing}')
     for county,counter in by_county.items():
         contest=county_contests.get(county)
         if not contest:raise ValueError(f'Officially unknown county: {county}')
@@ -88,7 +102,7 @@ def verify(snapshot,entries,full=True):
     chiayi_contest=county_contests['嘉义市']
     if sum(groups[k] for k in chiayi)!=chiayi_contest['valid_votes']:
         raise ValueError('Chiayi rerun ward votes do not add to official citywide total')
-    if full and len(entries)!=366:raise ValueError(f'Expected 366 CEC mayor town profiles, got {len(entries)}')
+    if full and len(entries)!=368:raise ValueError(f'Expected 368 mayor town profiles including Chiayi rerun, got {len(entries)}')
     return {'completeTownProfiles':len(entries),'chiayi2022RerunWardsWithoutTurnout':len(missing),
             'coveredMayoralCounties':len(by_county),'verifiedTownValidVoteGroups':len(entries),
             'unverifiedWards':[{'county':k[0],'town':k[1],'valid_votes':groups[k]} for k in missing]}
@@ -109,6 +123,10 @@ def main():
     saved=snapshot['provenance']['cecArchiveEnrichment']['sha256']
     if sha!=saved:raise ValueError(f'CEC archive changed: expected {saved}, got {sha}. Reaudit before publishing')
     entries=official_profiles(load_sources(zipfile.ZipFile(io.BytesIO(payload))))
+    for item in CHIAYI_RERUN_PROFILES:
+        key=(item['county'],item['town'])
+        if key in entries and entries[key]!=item:raise ValueError(f'Chiayi rerun source conflict: {key}')
+        entries[key]=dict(item)
     profiles=[entries[k] for k in sorted(entries)]
     stats=verify(snapshot,profiles)
     # Archive display rows preserve original traditional spelling, while
@@ -127,7 +145,9 @@ def main():
         for k,v in sorted(town_aliases.items())]
     snapshot['townProfiles']=profiles
     snapshot['provenance']['cecTownProfiles']={'source':URL,'sha256':sha,
-      'scope':'2022 mayor, township/ward level; excluding separate Chiayi City rerun',
+      'scope':'2022 mayor, township/ward level; 366 original archive profiles and 2 December 18 Chiayi rerun profiles',
+      'supplementarySources':CHIAYI_RERUN_SOURCES,
+      'supplementaryMethod':'Registered voters and actual ballots transcribed from separate published CEC-derived tables; invalid votes are ballots minus verified candidate vote sum; city totals reconciled.',
       'method':'CEC elbase town-code to canonical locality; official elprof precinct=0000, village=0000; exact verified candidate vote and county reconciliation',
       'statistics':stats}
     print('VERIFIED_MAYOR_TOWN_TURNOUT',json.dumps(stats,ensure_ascii=False),flush=True)
