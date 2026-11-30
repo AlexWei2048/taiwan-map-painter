@@ -1395,7 +1395,7 @@
    if(contest?.source_url)appendContestSource(contest);
   }
   renderDialogScope(f,district);
-  if(legislativeMode&&legislativeYear===1992&&scale==='town'&&['regional','minority','mountain','plains'].includes(legislativeBallot)){
+  if(legislativeMode&&legislativeYear===1992&&scale==='town'&&['regional','minority','mountain'].includes(legislativeBallot)){
    const p=snapshotData?.mixedTownProfiles?.[f.county]?.[f.name];
    if(p){
     const msg=el('historyDialogMessage');
