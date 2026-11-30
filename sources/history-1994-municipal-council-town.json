@@ -1,0 +1,3579 @@
+{
+  "schemaVersion": 1,
+  "year": 1994,
+  "scope": "1994-12-03 Taipei and Kaohsiung regional council only; staging, not complete annual council archive",
+  "baseSnapshotBlobSha": "f80aab2ded6cc35d79ad330a8fd55aa9f0362efa",
+  "sourceIndex": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+  "mirror": "https://github.com/kiang/db.cec.gov.tw",
+  "mirrorCommit": "e1ddf82858b64ab41572e7dece0119d528d0c858",
+  "sourceBlobShas": {
+    "snapshot": "f80aab2ded6cc35d79ad330a8fd55aa9f0362efa",
+    "elbase": "64e5028428b80bdceae83ca9e55a54bdda65734b",
+    "elcand": "dafcb43d733b20beaa657ca772f793b7565f21e1",
+    "elctks": "ac10043c9e7d94099a290bd2c504d6db41fd2d23"
+  },
+  "license": "https://data.gov.tw/license",
+  "verification": {
+    "contests": 12,
+    "candidates": 261,
+    "rows": 488,
+    "checks": [
+      "exact official candidate name and ballot number",
+      "exact township scope",
+      "unique row for each candidate and township",
+      "sum of township votes equals candidate official votes",
+      "sum of all rows equals contest valid votes"
+    ],
+    "excluded": "1994-01-29 county councils and two municipal indigenous contests; no town-level evidence"
+  },
+  "contests": [
+    {
+      "contest_id": "1994-council:台北市:regional:第1选举区",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": "第1选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:1",
+          "ballot_number": "1",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 3796
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:1",
+          "ballot_number": "1",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 12095
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:2",
+          "ballot_number": "2",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 1865
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:2",
+          "ballot_number": "2",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 2286
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:3",
+          "ballot_number": "3",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 3623
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:3",
+          "ballot_number": "3",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 5433
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:4",
+          "ballot_number": "4",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 17506
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:4",
+          "ballot_number": "4",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 4932
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:5",
+          "ballot_number": "5",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 1769
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:5",
+          "ballot_number": "5",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 2131
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:6",
+          "ballot_number": "6",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 1755
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:6",
+          "ballot_number": "6",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 5454
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:7",
+          "ballot_number": "7",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 1237
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:7",
+          "ballot_number": "7",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 725
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:8",
+          "ballot_number": "8",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 10848
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:8",
+          "ballot_number": "8",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 3094
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:9",
+          "ballot_number": "9",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 2053
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:9",
+          "ballot_number": "9",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 6587
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:10",
+          "ballot_number": "10",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 5552
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:10",
+          "ballot_number": "10",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 3872
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:11",
+          "ballot_number": "11",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 900
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:11",
+          "ballot_number": "11",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 366
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:12",
+          "ballot_number": "12",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 7427
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:12",
+          "ballot_number": "12",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 4807
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:13",
+          "ballot_number": "13",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 134
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:13",
+          "ballot_number": "13",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 48
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:14",
+          "ballot_number": "14",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 3030
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:14",
+          "ballot_number": "14",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 367
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:15",
+          "ballot_number": "15",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 1095
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:15",
+          "ballot_number": "15",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 2361
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:16",
+          "ballot_number": "16",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 3580
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:16",
+          "ballot_number": "16",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 3961
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:17",
+          "ballot_number": "17",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 56
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:17",
+          "ballot_number": "17",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 68
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:18",
+          "ballot_number": "18",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 9720
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:18",
+          "ballot_number": "18",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 15610
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:19",
+          "ballot_number": "19",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 23163
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:19",
+          "ballot_number": "19",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 20702
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:20",
+          "ballot_number": "20",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 11757
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:20",
+          "ballot_number": "20",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 3951
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:21",
+          "ballot_number": "21",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 843
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:21",
+          "ballot_number": "21",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 317
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:22",
+          "ballot_number": "22",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 13744
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:22",
+          "ballot_number": "22",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 11454
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:23",
+          "ballot_number": "23",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 8181
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:23",
+          "ballot_number": "23",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 6141
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:24",
+          "ballot_number": "24",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 12034
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:24",
+          "ballot_number": "24",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 9272
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:25",
+          "ballot_number": "25",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 13985
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:25",
+          "ballot_number": "25",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 3278
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:26",
+          "ballot_number": "26",
+          "town": "士林区",
+          "town_official": "士林區",
+          "votes": 1267
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第1选举区:26",
+          "ballot_number": "26",
+          "town": "北投区",
+          "town_official": "北投區",
+          "votes": 1575
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:台北市:regional:第2选举区",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": "第2选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:1",
+          "ballot_number": "1",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 558
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:1",
+          "ballot_number": "1",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 5910
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:2",
+          "ballot_number": "2",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 7091
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:2",
+          "ballot_number": "2",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 20720
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:3",
+          "ballot_number": "3",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 2400
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:3",
+          "ballot_number": "3",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 6178
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:4",
+          "ballot_number": "4",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 4432
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:4",
+          "ballot_number": "4",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 9883
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:5",
+          "ballot_number": "5",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 3464
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:5",
+          "ballot_number": "5",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 8532
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:6",
+          "ballot_number": "6",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 135
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:6",
+          "ballot_number": "6",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 319
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:7",
+          "ballot_number": "7",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 1535
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:7",
+          "ballot_number": "7",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 3328
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:8",
+          "ballot_number": "8",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 122
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:8",
+          "ballot_number": "8",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 418
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:9",
+          "ballot_number": "9",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 2066
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:9",
+          "ballot_number": "9",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 21725
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:10",
+          "ballot_number": "10",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 1102
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:10",
+          "ballot_number": "10",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 732
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:11",
+          "ballot_number": "11",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 11786
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:11",
+          "ballot_number": "11",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 4138
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:12",
+          "ballot_number": "12",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 3563
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:12",
+          "ballot_number": "12",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 7917
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:13",
+          "ballot_number": "13",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 256
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:13",
+          "ballot_number": "13",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 3841
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:14",
+          "ballot_number": "14",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 6280
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:14",
+          "ballot_number": "14",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 2040
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:15",
+          "ballot_number": "15",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 5106
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:15",
+          "ballot_number": "15",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 10940
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:16",
+          "ballot_number": "16",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 9511
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:16",
+          "ballot_number": "16",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 5225
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:17",
+          "ballot_number": "17",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 248
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:17",
+          "ballot_number": "17",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 227
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:18",
+          "ballot_number": "18",
+          "town": "南港区",
+          "town_official": "南港區",
+          "votes": 296
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第2选举区:18",
+          "ballot_number": "18",
+          "town": "内湖区",
+          "town_official": "內湖區",
+          "votes": 646
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:台北市:regional:第3选举区",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": "第3选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:1",
+          "ballot_number": "1",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 2587
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:1",
+          "ballot_number": "1",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 11575
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:2",
+          "ballot_number": "2",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 4386
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:2",
+          "ballot_number": "2",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 5487
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:3",
+          "ballot_number": "3",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 1205
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:3",
+          "ballot_number": "3",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 1269
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:4",
+          "ballot_number": "4",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 403
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:4",
+          "ballot_number": "4",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 387
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:5",
+          "ballot_number": "5",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 139
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:5",
+          "ballot_number": "5",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 263
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:6",
+          "ballot_number": "6",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 7505
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:6",
+          "ballot_number": "6",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 7276
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:7",
+          "ballot_number": "7",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 3340
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:7",
+          "ballot_number": "7",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 2881
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:8",
+          "ballot_number": "8",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 1313
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:8",
+          "ballot_number": "8",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 847
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:9",
+          "ballot_number": "9",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 4590
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:9",
+          "ballot_number": "9",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 6516
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:10",
+          "ballot_number": "10",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 4680
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:10",
+          "ballot_number": "10",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 11545
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:11",
+          "ballot_number": "11",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 10375
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:11",
+          "ballot_number": "11",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 10175
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:12",
+          "ballot_number": "12",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 12262
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:12",
+          "ballot_number": "12",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 13754
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:13",
+          "ballot_number": "13",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 6266
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:13",
+          "ballot_number": "13",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 13068
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:14",
+          "ballot_number": "14",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 14202
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:14",
+          "ballot_number": "14",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 11208
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:15",
+          "ballot_number": "15",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 8239
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:15",
+          "ballot_number": "15",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 6181
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:16",
+          "ballot_number": "16",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 362
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:16",
+          "ballot_number": "16",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 431
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:17",
+          "ballot_number": "17",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 4102
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:17",
+          "ballot_number": "17",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 3323
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:18",
+          "ballot_number": "18",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 1976
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:18",
+          "ballot_number": "18",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 5121
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:19",
+          "ballot_number": "19",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 5543
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:19",
+          "ballot_number": "19",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 8415
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:20",
+          "ballot_number": "20",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 12465
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:20",
+          "ballot_number": "20",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 10622
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:21",
+          "ballot_number": "21",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 1357
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:21",
+          "ballot_number": "21",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 3172
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:22",
+          "ballot_number": "22",
+          "town": "松山区",
+          "town_official": "松山區",
+          "votes": 1380
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第3选举区:22",
+          "ballot_number": "22",
+          "town": "信义区",
+          "town_official": "信義區",
+          "votes": 283
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:台北市:regional:第4选举区",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": "第4选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:1",
+          "ballot_number": "1",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 327
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:1",
+          "ballot_number": "1",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 359
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:2",
+          "ballot_number": "2",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 14877
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:2",
+          "ballot_number": "2",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 5036
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:3",
+          "ballot_number": "3",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 8849
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:3",
+          "ballot_number": "3",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 3395
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:4",
+          "ballot_number": "4",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 13604
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:4",
+          "ballot_number": "4",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 14471
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:5",
+          "ballot_number": "5",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 312
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:5",
+          "ballot_number": "5",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 617
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:6",
+          "ballot_number": "6",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 153
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:6",
+          "ballot_number": "6",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 128
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:7",
+          "ballot_number": "7",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 120
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:7",
+          "ballot_number": "7",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 58
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:8",
+          "ballot_number": "8",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 1644
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:8",
+          "ballot_number": "8",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 6600
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:9",
+          "ballot_number": "9",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 3250
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:9",
+          "ballot_number": "9",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 5115
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:10",
+          "ballot_number": "10",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 10354
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:10",
+          "ballot_number": "10",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 2643
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:11",
+          "ballot_number": "11",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 3554
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:11",
+          "ballot_number": "11",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 2223
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:12",
+          "ballot_number": "12",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 398
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:12",
+          "ballot_number": "12",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 2195
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:13",
+          "ballot_number": "13",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 14310
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:13",
+          "ballot_number": "13",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 7919
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:14",
+          "ballot_number": "14",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 5380
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:14",
+          "ballot_number": "14",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 2684
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:15",
+          "ballot_number": "15",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 7588
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:15",
+          "ballot_number": "15",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 5005
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:16",
+          "ballot_number": "16",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 1807
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:16",
+          "ballot_number": "16",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 980
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:17",
+          "ballot_number": "17",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 2359
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:17",
+          "ballot_number": "17",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 1866
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:18",
+          "ballot_number": "18",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 14369
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:18",
+          "ballot_number": "18",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 9652
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:19",
+          "ballot_number": "19",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 4922
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:19",
+          "ballot_number": "19",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 1038
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:20",
+          "ballot_number": "20",
+          "town": "中山区",
+          "town_official": "中山區",
+          "votes": 5681
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第4选举区:20",
+          "ballot_number": "20",
+          "town": "大同区",
+          "town_official": "大同區",
+          "votes": 2074
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:台北市:regional:第5选举区",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": "第5选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:1",
+          "ballot_number": "1",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 3271
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:1",
+          "ballot_number": "1",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 13615
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:2",
+          "ballot_number": "2",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 77
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:2",
+          "ballot_number": "2",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 95
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:3",
+          "ballot_number": "3",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 1511
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:3",
+          "ballot_number": "3",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 7140
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:4",
+          "ballot_number": "4",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 10054
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:4",
+          "ballot_number": "4",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 7752
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:5",
+          "ballot_number": "5",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 5416
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:5",
+          "ballot_number": "5",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 9414
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:6",
+          "ballot_number": "6",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 2432
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:6",
+          "ballot_number": "6",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 1855
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:7",
+          "ballot_number": "7",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 3839
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:7",
+          "ballot_number": "7",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 7377
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:8",
+          "ballot_number": "8",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 2114
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:8",
+          "ballot_number": "8",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 9876
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:9",
+          "ballot_number": "9",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 1737
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:9",
+          "ballot_number": "9",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 4709
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:10",
+          "ballot_number": "10",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 12820
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:10",
+          "ballot_number": "10",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 10970
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:11",
+          "ballot_number": "11",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 598
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:11",
+          "ballot_number": "11",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 617
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:12",
+          "ballot_number": "12",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 4203
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:12",
+          "ballot_number": "12",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 6232
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:13",
+          "ballot_number": "13",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 1149
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:13",
+          "ballot_number": "13",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 5840
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:14",
+          "ballot_number": "14",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 259
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:14",
+          "ballot_number": "14",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 246
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:15",
+          "ballot_number": "15",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 46
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:15",
+          "ballot_number": "15",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 89
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:16",
+          "ballot_number": "16",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 12151
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:16",
+          "ballot_number": "16",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 9522
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:17",
+          "ballot_number": "17",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 6349
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:17",
+          "ballot_number": "17",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 2694
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:18",
+          "ballot_number": "18",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 6090
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:18",
+          "ballot_number": "18",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 10386
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:19",
+          "ballot_number": "19",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 2020
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:19",
+          "ballot_number": "19",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 2660
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:20",
+          "ballot_number": "20",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 148
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:20",
+          "ballot_number": "20",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 68
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:21",
+          "ballot_number": "21",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 2033
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:21",
+          "ballot_number": "21",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 2732
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:22",
+          "ballot_number": "22",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 62
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:22",
+          "ballot_number": "22",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 36
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:23",
+          "ballot_number": "23",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 2377
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:23",
+          "ballot_number": "23",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 1657
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:24",
+          "ballot_number": "24",
+          "town": "中正区",
+          "town_official": "中正區",
+          "votes": 8038
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第5选举区:24",
+          "ballot_number": "24",
+          "town": "万华区",
+          "town_official": "萬華區",
+          "votes": 2864
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:台北市:regional:第6选举区",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": "第6选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:1",
+          "ballot_number": "1",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 1488
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:1",
+          "ballot_number": "1",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 13018
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:2",
+          "ballot_number": "2",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 7640
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:2",
+          "ballot_number": "2",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 9338
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:3",
+          "ballot_number": "3",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 20483
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:3",
+          "ballot_number": "3",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 15862
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:4",
+          "ballot_number": "4",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 1628
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:4",
+          "ballot_number": "4",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 1004
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:5",
+          "ballot_number": "5",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 2486
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:5",
+          "ballot_number": "5",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 874
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:6",
+          "ballot_number": "6",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 11501
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:6",
+          "ballot_number": "6",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 3022
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:7",
+          "ballot_number": "7",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 4656
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:7",
+          "ballot_number": "7",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 5929
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:8",
+          "ballot_number": "8",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 19192
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:8",
+          "ballot_number": "8",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 4598
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:9",
+          "ballot_number": "9",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 3070
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:9",
+          "ballot_number": "9",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 1412
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:10",
+          "ballot_number": "10",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 5297
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:10",
+          "ballot_number": "10",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 2560
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:11",
+          "ballot_number": "11",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 3897
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:11",
+          "ballot_number": "11",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 2515
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:12",
+          "ballot_number": "12",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 10705
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:12",
+          "ballot_number": "12",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 6520
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:13",
+          "ballot_number": "13",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 13776
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:13",
+          "ballot_number": "13",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 5416
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:14",
+          "ballot_number": "14",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 7660
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:14",
+          "ballot_number": "14",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 3551
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:15",
+          "ballot_number": "15",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 15915
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:15",
+          "ballot_number": "15",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 10294
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:16",
+          "ballot_number": "16",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 698
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:16",
+          "ballot_number": "16",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 378
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:17",
+          "ballot_number": "17",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 1731
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:17",
+          "ballot_number": "17",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 498
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:18",
+          "ballot_number": "18",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 1524
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:18",
+          "ballot_number": "18",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 1095
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:19",
+          "ballot_number": "19",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 2391
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:19",
+          "ballot_number": "19",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 2696
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:20",
+          "ballot_number": "20",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 789
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:20",
+          "ballot_number": "20",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 2573
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:21",
+          "ballot_number": "21",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 16665
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:21",
+          "ballot_number": "21",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 11560
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:22",
+          "ballot_number": "22",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 92
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:22",
+          "ballot_number": "22",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 280
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:23",
+          "ballot_number": "23",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 3261
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:23",
+          "ballot_number": "23",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 1143
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:24",
+          "ballot_number": "24",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 283
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:24",
+          "ballot_number": "24",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 181
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:25",
+          "ballot_number": "25",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 89
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:25",
+          "ballot_number": "25",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 2328
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:26",
+          "ballot_number": "26",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 1296
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:26",
+          "ballot_number": "26",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 6857
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:27",
+          "ballot_number": "27",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 41
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:27",
+          "ballot_number": "27",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 25
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:28",
+          "ballot_number": "28",
+          "town": "大安区",
+          "town_official": "大安區",
+          "votes": 12134
+        },
+        {
+          "candidacy_id": "1994-council:台北市:regional:第6选举区:28",
+          "ballot_number": "28",
+          "town": "文山区",
+          "town_official": "文山區",
+          "votes": 4418
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:高雄市:regional:第1选举区",
+      "county": "高雄市",
+      "electorate": "regional",
+      "district": "第1选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:1",
+          "ballot_number": "1",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 813
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:1",
+          "ballot_number": "1",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 5150
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:1",
+          "ballot_number": "1",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 211
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:2",
+          "ballot_number": "2",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 816
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:2",
+          "ballot_number": "2",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 1932
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:2",
+          "ballot_number": "2",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 11621
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:3",
+          "ballot_number": "3",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 1032
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:3",
+          "ballot_number": "3",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 8177
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:3",
+          "ballot_number": "3",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 790
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:4",
+          "ballot_number": "4",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 382
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:4",
+          "ballot_number": "4",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 3605
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:4",
+          "ballot_number": "4",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 90
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:5",
+          "ballot_number": "5",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 3698
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:5",
+          "ballot_number": "5",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 6130
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:5",
+          "ballot_number": "5",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 1410
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:6",
+          "ballot_number": "6",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 2125
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:6",
+          "ballot_number": "6",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 5753
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:6",
+          "ballot_number": "6",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 800
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:7",
+          "ballot_number": "7",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 1680
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:7",
+          "ballot_number": "7",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 3142
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:7",
+          "ballot_number": "7",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 279
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:8",
+          "ballot_number": "8",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 2018
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:8",
+          "ballot_number": "8",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 4934
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:8",
+          "ballot_number": "8",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 1359
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:9",
+          "ballot_number": "9",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 3233
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:9",
+          "ballot_number": "9",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 3311
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:9",
+          "ballot_number": "9",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 636
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:10",
+          "ballot_number": "10",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 1183
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:10",
+          "ballot_number": "10",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 3652
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:10",
+          "ballot_number": "10",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 302
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:11",
+          "ballot_number": "11",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 475
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:11",
+          "ballot_number": "11",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 6106
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:11",
+          "ballot_number": "11",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 183
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:12",
+          "ballot_number": "12",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 25
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:12",
+          "ballot_number": "12",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 80
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:12",
+          "ballot_number": "12",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 14
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:13",
+          "ballot_number": "13",
+          "town": "盐埕区",
+          "town_official": "鹽埕區",
+          "votes": 1170
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:13",
+          "ballot_number": "13",
+          "town": "鼓山区",
+          "town_official": "鼓山區",
+          "votes": 6380
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第1选举区:13",
+          "ballot_number": "13",
+          "town": "旗津区",
+          "town_official": "旗津區",
+          "votes": 415
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:高雄市:regional:第2选举区",
+      "county": "高雄市",
+      "electorate": "regional",
+      "district": "第2选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:1",
+          "ballot_number": "1",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 2705
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:1",
+          "ballot_number": "1",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 6073
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:2",
+          "ballot_number": "2",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 189
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:2",
+          "ballot_number": "2",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 379
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:3",
+          "ballot_number": "3",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 1888
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:3",
+          "ballot_number": "3",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 8363
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:4",
+          "ballot_number": "4",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 7248
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:4",
+          "ballot_number": "4",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 3105
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:5",
+          "ballot_number": "5",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 116
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:5",
+          "ballot_number": "5",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 740
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:6",
+          "ballot_number": "6",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 8431
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:6",
+          "ballot_number": "6",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 943
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:7",
+          "ballot_number": "7",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 3718
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:7",
+          "ballot_number": "7",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 7380
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:8",
+          "ballot_number": "8",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 3082
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:8",
+          "ballot_number": "8",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 3597
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:9",
+          "ballot_number": "9",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 330
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:9",
+          "ballot_number": "9",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 1933
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:10",
+          "ballot_number": "10",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 462
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:10",
+          "ballot_number": "10",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 103
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:11",
+          "ballot_number": "11",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 317
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:11",
+          "ballot_number": "11",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 136
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:12",
+          "ballot_number": "12",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 6134
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:12",
+          "ballot_number": "12",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 3567
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:13",
+          "ballot_number": "13",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 2528
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:13",
+          "ballot_number": "13",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 801
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:14",
+          "ballot_number": "14",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 103
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:14",
+          "ballot_number": "14",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 77
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:15",
+          "ballot_number": "15",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 86
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:15",
+          "ballot_number": "15",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 479
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:16",
+          "ballot_number": "16",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 358
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:16",
+          "ballot_number": "16",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 167
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:17",
+          "ballot_number": "17",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 5129
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:17",
+          "ballot_number": "17",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 2493
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:18",
+          "ballot_number": "18",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 3728
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:18",
+          "ballot_number": "18",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 523
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:19",
+          "ballot_number": "19",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 314
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:19",
+          "ballot_number": "19",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 56
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:20",
+          "ballot_number": "20",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 4298
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:20",
+          "ballot_number": "20",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 1857
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:21",
+          "ballot_number": "21",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 187
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:21",
+          "ballot_number": "21",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 370
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:22",
+          "ballot_number": "22",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 5572
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:22",
+          "ballot_number": "22",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 1729
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:23",
+          "ballot_number": "23",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 450
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:23",
+          "ballot_number": "23",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 347
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:24",
+          "ballot_number": "24",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 2291
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:24",
+          "ballot_number": "24",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 7975
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:25",
+          "ballot_number": "25",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 612
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:25",
+          "ballot_number": "25",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 6212
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:26",
+          "ballot_number": "26",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 1250
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:26",
+          "ballot_number": "26",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 3267
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:27",
+          "ballot_number": "27",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 150
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:27",
+          "ballot_number": "27",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 163
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:28",
+          "ballot_number": "28",
+          "town": "左营区",
+          "town_official": "左營區",
+          "votes": 1495
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第2选举区:28",
+          "ballot_number": "28",
+          "town": "楠梓区",
+          "town_official": "楠梓區",
+          "votes": 6393
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:高雄市:regional:第3选举区",
+      "county": "高雄市",
+      "electorate": "regional",
+      "district": "第3选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:1",
+          "ballot_number": "1",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 6735
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:2",
+          "ballot_number": "2",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 8250
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:3",
+          "ballot_number": "3",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 9671
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:4",
+          "ballot_number": "4",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 4741
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:5",
+          "ballot_number": "5",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 11529
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:6",
+          "ballot_number": "6",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 632
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:7",
+          "ballot_number": "7",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 14124
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:8",
+          "ballot_number": "8",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 761
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:9",
+          "ballot_number": "9",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 770
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:10",
+          "ballot_number": "10",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 6813
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:11",
+          "ballot_number": "11",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 10560
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:12",
+          "ballot_number": "12",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 9192
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:13",
+          "ballot_number": "13",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 13165
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:14",
+          "ballot_number": "14",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 407
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:15",
+          "ballot_number": "15",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 6635
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:16",
+          "ballot_number": "16",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 9031
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:17",
+          "ballot_number": "17",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 1937
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:18",
+          "ballot_number": "18",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 108
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:19",
+          "ballot_number": "19",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 1596
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:20",
+          "ballot_number": "20",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 2903
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:21",
+          "ballot_number": "21",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 474
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:22",
+          "ballot_number": "22",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 313
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:23",
+          "ballot_number": "23",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 5071
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:24",
+          "ballot_number": "24",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 3450
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:25",
+          "ballot_number": "25",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 4615
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:26",
+          "ballot_number": "26",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 3909
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:27",
+          "ballot_number": "27",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 8371
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:28",
+          "ballot_number": "28",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 9321
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第3选举区:29",
+          "ballot_number": "29",
+          "town": "三民区",
+          "town_official": "三民區",
+          "votes": 7957
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:高雄市:regional:第4选举区",
+      "county": "高雄市",
+      "electorate": "regional",
+      "district": "第4选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:1",
+          "ballot_number": "1",
+          "town": "新兴区",
+          "town_official": "新興區",
+          "votes": 2509
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:1",
+          "ballot_number": "1",
+          "town": "前金区",
+          "town_official": "前金區",
+          "votes": 5093
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:2",
+          "ballot_number": "2",
+          "town": "新兴区",
+          "town_official": "新興區",
+          "votes": 9197
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:2",
+          "ballot_number": "2",
+          "town": "前金区",
+          "town_official": "前金區",
+          "votes": 5065
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:3",
+          "ballot_number": "3",
+          "town": "新兴区",
+          "town_official": "新興區",
+          "votes": 532
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:3",
+          "ballot_number": "3",
+          "town": "前金区",
+          "town_official": "前金區",
+          "votes": 262
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:4",
+          "ballot_number": "4",
+          "town": "新兴区",
+          "town_official": "新興區",
+          "votes": 10398
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:4",
+          "ballot_number": "4",
+          "town": "前金区",
+          "town_official": "前金區",
+          "votes": 4053
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:5",
+          "ballot_number": "5",
+          "town": "新兴区",
+          "town_official": "新興區",
+          "votes": 924
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:5",
+          "ballot_number": "5",
+          "town": "前金区",
+          "town_official": "前金區",
+          "votes": 719
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:6",
+          "ballot_number": "6",
+          "town": "新兴区",
+          "town_official": "新興區",
+          "votes": 7587
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:6",
+          "ballot_number": "6",
+          "town": "前金区",
+          "town_official": "前金區",
+          "votes": 3491
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:7",
+          "ballot_number": "7",
+          "town": "新兴区",
+          "town_official": "新興區",
+          "votes": 6213
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第4选举区:7",
+          "ballot_number": "7",
+          "town": "前金区",
+          "town_official": "前金區",
+          "votes": 2428
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:高雄市:regional:第5选举区",
+      "county": "高雄市",
+      "electorate": "regional",
+      "district": "第5选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:1",
+          "ballot_number": "1",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 5003
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:2",
+          "ballot_number": "2",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 8789
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:3",
+          "ballot_number": "3",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 5467
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:4",
+          "ballot_number": "4",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 8656
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:5",
+          "ballot_number": "5",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 3737
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:6",
+          "ballot_number": "6",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 18128
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:7",
+          "ballot_number": "7",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 1760
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:8",
+          "ballot_number": "8",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 8301
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:9",
+          "ballot_number": "9",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 8882
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:10",
+          "ballot_number": "10",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 204
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:11",
+          "ballot_number": "11",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 9936
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:12",
+          "ballot_number": "12",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 2815
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:13",
+          "ballot_number": "13",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 1487
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:14",
+          "ballot_number": "14",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 534
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:15",
+          "ballot_number": "15",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 10615
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:16",
+          "ballot_number": "16",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 645
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:17",
+          "ballot_number": "17",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 5877
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第5选举区:18",
+          "ballot_number": "18",
+          "town": "苓雅区",
+          "town_official": "苓雅區",
+          "votes": 10430
+        }
+      ]
+    },
+    {
+      "contest_id": "1994-council:高雄市:regional:第6选举区",
+      "county": "高雄市",
+      "electorate": "regional",
+      "district": "第6选举区",
+      "source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "source_blob_sha": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+      "geographic_method": "official_town_subtotals",
+      "rows": [
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:1",
+          "ballot_number": "1",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 4987
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:1",
+          "ballot_number": "1",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 3087
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:2",
+          "ballot_number": "2",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 2834
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:2",
+          "ballot_number": "2",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 1417
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:3",
+          "ballot_number": "3",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 11281
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:3",
+          "ballot_number": "3",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 2083
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:4",
+          "ballot_number": "4",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 17581
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:4",
+          "ballot_number": "4",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 6495
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:5",
+          "ballot_number": "5",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 533
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:5",
+          "ballot_number": "5",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 5199
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:6",
+          "ballot_number": "6",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 3401
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:6",
+          "ballot_number": "6",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 5062
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:7",
+          "ballot_number": "7",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 6568
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:7",
+          "ballot_number": "7",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 1785
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:8",
+          "ballot_number": "8",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 1182
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:8",
+          "ballot_number": "8",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 381
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:9",
+          "ballot_number": "9",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 41
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:9",
+          "ballot_number": "9",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 78
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:10",
+          "ballot_number": "10",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 1395
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:10",
+          "ballot_number": "10",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 7323
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:11",
+          "ballot_number": "11",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 3667
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:11",
+          "ballot_number": "11",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 706
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:12",
+          "ballot_number": "12",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 3089
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:12",
+          "ballot_number": "12",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 2336
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:13",
+          "ballot_number": "13",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 3382
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:13",
+          "ballot_number": "13",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 1424
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:14",
+          "ballot_number": "14",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 652
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:14",
+          "ballot_number": "14",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 53
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:15",
+          "ballot_number": "15",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 2045
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:15",
+          "ballot_number": "15",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 524
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:16",
+          "ballot_number": "16",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 934
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:16",
+          "ballot_number": "16",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 254
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:17",
+          "ballot_number": "17",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 2001
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:17",
+          "ballot_number": "17",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 1131
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:18",
+          "ballot_number": "18",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 898
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:18",
+          "ballot_number": "18",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 3546
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:19",
+          "ballot_number": "19",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 405
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:19",
+          "ballot_number": "19",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 84
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:20",
+          "ballot_number": "20",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 3311
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:20",
+          "ballot_number": "20",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 2066
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:21",
+          "ballot_number": "21",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 6722
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:21",
+          "ballot_number": "21",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 2268
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:22",
+          "ballot_number": "22",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 7075
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:22",
+          "ballot_number": "22",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 4980
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:23",
+          "ballot_number": "23",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 232
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:23",
+          "ballot_number": "23",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 63
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:24",
+          "ballot_number": "24",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 313
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:24",
+          "ballot_number": "24",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 676
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:25",
+          "ballot_number": "25",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 2247
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:25",
+          "ballot_number": "25",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 236
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:26",
+          "ballot_number": "26",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 7549
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:26",
+          "ballot_number": "26",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 1293
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:27",
+          "ballot_number": "27",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 5304
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:27",
+          "ballot_number": "27",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 3252
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:28",
+          "ballot_number": "28",
+          "town": "前镇区",
+          "town_official": "前鎮區",
+          "votes": 3206
+        },
+        {
+          "candidacy_id": "1994-council:高雄市:regional:第6选举区:28",
+          "ballot_number": "28",
+          "town": "小港区",
+          "town_official": "小港區",
+          "votes": 7037
+        }
+      ]
+    }
+  ]
+}
