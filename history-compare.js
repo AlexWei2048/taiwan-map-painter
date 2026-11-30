@@ -4,7 +4,7 @@
 const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
 const number=v=>Number.isSafeInteger(v)&&v>=0;
 const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('無黨籍','无党籍');
-const groupParty=v=>{const p=norm(v);return /^无党籍|^连署$/.test(p)?'无党籍（连署）':p||'政党资料缺失'};
+const groupParty=v=>{const p=norm(v);return /^无党籍|^连署$/.test(p)?'无党籍（连署）':Core.partyIdentity(p)||'政党资料缺失'};
 const blank=reason=>({complete:false,reason,valid:null,parties:{},leader:null,seats:null});
 function verifiedProfile(checks,valid){
  if(!checks.length||!number(valid))return null;
