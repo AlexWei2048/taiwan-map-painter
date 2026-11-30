@@ -288,7 +288,7 @@
    else{
     legislativeGeometry=HistoryLegislative.periodSingleMemberGeometry(shard,regionalMap,legacyMap,norm,HistoryCore.mergePaths,HistoryPresidential.modernCounty,HistoryPresidential.baseTown);
    }
-   legislativeBallot=['all','regional','plains','mountain','party'].includes(electorate)?electorate:'all';electorate=legislativeBallot;
+   legislativeBallot=['all','regional','minority','party'].includes(mainBallot(electorate))?mainBallot(electorate):'all';electorate=legislativeBallot;
    const available=HistoryLegislative.levels(year,legislativeBallot).map(item=>item[0]);
    scale=available.includes(scale)?scale:available[0];
     // No nationwide map tier: all-area geography is controlled by map range.
@@ -341,11 +341,19 @@
    toast(year+' 年历史结果载入失败：'+error.message);
   }
  }
- const allLegislative=()=>legislativeMode&&legislativeBallot==='all';
- const allCouncil=()=>kind==='council'&&electorate==='all';
+ const allLegislative=()=>legislativeMode&&['all','minority'].includes(legislativeBallot);
+ const allCouncil=()=>kind==='council'&&['all','minority'].includes(electorate);
+ const minorityIds=['plains','mountain','indigenous'];
+ const councilAccept=id=>electorate==='all'||id===electorate||electorate==='minority'&&minorityIds.includes(id);
+ const mainBallot=id=>minorityIds.includes(id)?'minority':id;
  const combinedMap=()=>active&&(allLegislative()||allCouncil());
- const combinedIdentities=()=>allLegislative()?['regional','party','plains','mountain']:['regional',...(['plains','mountain'].some(id=>db.council.some(r=>r.electorate===id))?['plains','mountain']:db.council.some(r=>r.electorate==='indigenous')?[]:['plains','mountain']),...(db.council.some(r=>r.electorate==='indigenous')?['indigenous']:[])];
- const localLegislativeLevel=id=>id==='regional'?'district':county&&db.legislative.some(r=>r.electorate===id&&r.county===county&&r.level==='town')?'town':'county';
+ const combinedIdentities=()=>{
+  if(allLegislative())return legislativeBallot==='minority'?['plains','mountain']:['regional','party','plains','mountain'];
+  const selected=db.council.filter(r=>!county||r.county===county),present=minorityIds.filter(id=>selected.some(r=>r.electorate===id));
+  const ids=present.length?present:minorityIds.filter(id=>db.council.some(r=>r.electorate===id));
+  return [...(electorate==='minority'?[]:['regional']),...ids];
+ };
+ const localLegislativeLevel=id=>id==='regional'?'district':legislativeBallot==='minority'?(scale==='town'?'town':'county'):county&&db.legislative.some(r=>r.electorate===id&&r.county===county&&r.level==='town')?'town':'county';
  const combinedLegislativeRows=()=>{const levels=Object.fromEntries(combinedIdentities().map(id=>[id,localLegislativeLevel(id)]));return db.legislative.filter(r=>(!county||r.county===county)&&r.level===levels[r.electorate])};
  function legislativeNationalRows(){
   if(!legislativeMode)return [];
@@ -380,7 +388,7 @@
   }
   const all=db[kind].filter(r=>!county||r.county===county);
   const level=kind==='mayor'?(mayorTownView()?'town':'county'):kind==='council'?'district':'town';
-  const rows=all.filter(r=>r.level===level&&(kind!=='council'||electorate==='all'||r.electorate===electorate));
+  const rows=all.filter(r=>r.level===level&&(kind!=='council'||councilAccept(r.electorate)));
   if(!presidentialMode||presidentialYear>2000||level!=='town')return rows;
   const combined=new Map(),ordinary=[];
   for(const r of rows){
@@ -926,7 +934,7 @@
  function historyCouncilSeats(){return active&&kind==='council'&&!!county&&metric==='party'}
  function voteMetric(){return metric==='share'||metric==='votes'}
  const selectedPartyVoteLabel=()=>legislativeMode&&legislativeBallot==='party'&&candidateScope==='candidate'&&selectedCandidate?selectedCandidate.split('|').at(-1)+' · ':'';
- function metricLabel(){if(allLegislative())return '全部类型';return metric==='seats'?selectedParty+'当选席次':metric==='share'?selectedPartyVoteLabel()+'得票率':metric==='votes'?selectedPartyVoteLabel()+'得票数':kind==='council'||legislativeMode&&legislativeBallot==='regional'&&legislativeYear<2008&&!regionalLegislativeTownView()?'当选席次':presidentialMode?(scale==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):legislativeMode?(legislativeBallot==='party'?'各地区领先政党':'各地区最高票候选人'):mayorTownView()?'各乡镇市区最高票候选人':'当选结果'}
+ function metricLabel(){if(allLegislative())return legislativeBallot==='minority'?'少数民族':'全部类型';return metric==='seats'?selectedParty+'当选席次':metric==='share'?selectedPartyVoteLabel()+'得票率':metric==='votes'?selectedPartyVoteLabel()+'得票数':kind==='council'||legislativeMode&&legislativeBallot==='regional'&&legislativeYear<2008&&!regionalLegislativeTownView()?'当选席次':presidentialMode?(scale==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):legislativeMode?(legislativeBallot==='party'?'各地区领先政党':'各地区最高票候选人'):mayorTownView()?'各乡镇市区最高票候选人':'当选结果'}
  function seatRange(result){const counts=allCouncil()&&!county?[...result.panelSeats.values()]:county?[...result.regions.values()].map(r=>r.partyCounts):[...result.countySeats.values()];return{min:0,max:Math.max(1,...counts.map(c=>c.get(selectedParty)||0))}}
  function isOfficialWinner(r){
   if(presidentialMode)return r.elected===true;
@@ -985,12 +993,12 @@
   if(allCouncil()&&!county){const source=localGeometry?.counties||data.counties;return combinedIdentities().flatMap(id=>source.map(f=>({...f,id:id+':'+f.id,electorate:id,combinedLevel:'county'})))}
   if(localGeometry){
    if(historyOverview()&&kind==='council')return localGeometry.counties;
-   if(kind==='council')return historicalFeatures.filter(f=>f.county===county&&(electorate==='all'||f.electorate===electorate));
+   if(kind==='council')return historicalFeatures.filter(f=>f.county===county&&(councilAccept(f.electorate)));
    const items=kind==='mayor'&&!mayorTownView()?localGeometry.counties:localGeometry.towns;
    return items.filter(f=>!county||f.county===county);
   }
   if(historyOverview())return kind==='township'?data.towns:data.counties;
-  if(kind==='council'){ensureHistoryGeometry();return historicalFeatures.filter(f=>(!county||f.county===county)&&(electorate==='all'||f.electorate===electorate))}
+  if(kind==='council'){ensureHistoryGeometry();return historicalFeatures.filter(f=>(!county||f.county===county)&&(councilAccept(f.electorate)))}
   const items=kind==='mayor'&&!mayorTownView()?data.counties:data.towns;
   return items.filter(f=>!county||f.county===county);
  }
@@ -1270,13 +1278,13 @@
    syncHistoryOptions(el('historyScale'),scaleOptions.map(([value,label])=>[label,value]));
    el('historyScale').value=scale;el('historyScale').disabled=scaleOptions.length===1;
    if(kind==='council'){
-   const options=[['all','全部类型'],['regional','区域议员'],['plains','平地少数民族议员'],['mountain','山地少数民族议员'],['indigenous','历史合并选区（未分平地／山地）']];
-   const available=localGeometry?options.filter(([id])=>id==='all'||db.council.some(row=>row.electorate===id)):options.slice(0,4);
+   const options=[['all','全部类型'],['regional','区域议员'],['minority','少数民族']];
+   const available=options;electorate=mainBallot(electorate);
    if(!available.some(([id])=>id===electorate))electorate='all';
    syncHistoryOptions(el('historyElectorate'),available.map(([id,label])=>[label,id]));
   }}
   if(el('historyElectorateBox'))el('historyElectorateBox').hidden=kind!=='council'&&!legislativeMode;if(el('historyElectorate'))el('historyElectorate').value=electorate;
-  if(el('historyLegislativeNote')){el('historyLegislativeNote').hidden=legislativeMode?(allLegislative()&&legislativeYear>=2008):!(kind==='council'&&db.council.some(r=>r.electorate==='indigenous'));el('historyLegislativeNote').textContent=!legislativeMode?'少数民族议员分平地、山地两类。早期个别市议员原始档案仅记为合并选区，单列为历史资料，不推定其平地或山地身份。':allLegislative()?(legislativeYear<2008?'旧制不分区及侨选没有独立政党票：选民投区域或少数民族候选人一票，政党推荐候选人的票汇总用于分配各党名单席次。不分区小图显示各地区这一席次计算票的领先政党，并非当地另投的政党票；缺少可核实的地方明细则不着色。':'区域显示选区当选结果，其余三图显示各地区最高票政党或候选人。'):HistoryLegislative.note(legislativeYear,legislativeBallot)||(legislativeYear>=2008&&legislativeBallot==='party'?'可按县市及全台368个乡镇市区查看原始政党票得票。得票数字精准对应当届行政区；历史地图边界采用可匹配的现有轮廓。':'2008年起不分区采用独立政党票；区域选举为单一选区一席。')}
+  if(el('historyLegislativeNote')){el('historyLegislativeNote').hidden=legislativeMode?(allLegislative()&&legislativeYear>=2008):!(kind==='council'&&db.council.some(r=>r.electorate==='indigenous'));el('historyLegislativeNote').textContent=!legislativeMode?'少数民族议员按当届制度显示；早期未分平地、山地的选区统称少数民族，不推定其分类。':legislativeBallot==='minority'?'平地、山地少数民族分别显示；地方得票不等同于正式当选席次。':allLegislative()?(legislativeYear<2008?'旧制不分区及侨选没有独立政党票：选民投区域或少数民族候选人一票，政党推荐候选人的票汇总用于分配各党名单席次。不分区小图显示各地区这一席次计算票的领先政党，并非当地另投的政党票；缺少可核实的地方明细则不着色。':'区域显示选区当选结果，其余三图显示各地区最高票政党或候选人。'):HistoryLegislative.note(legislativeYear,legislativeBallot)||(legislativeYear>=2008&&legislativeBallot==='party'?'可按县市及全台368个乡镇市区查看原始政党票得票。得票数字精准对应当届行政区；历史地图边界采用可匹配的现有轮廓。':'2008年起不分区采用独立政党票；区域选举为单一选区一席。')}
   if(el('historyTownBoundaryBox')){el('historyTownBoundaryBox').hidden=!(legislativeMode&&(legislativeBallot==='regional'||allLegislative())&&!regionalLegislativeTownView()||kind==='council'||mayorTownView());el('historyTownBoundaries').checked=state.showTownBoundaries!==false;}
   const legislativeBadges=legislativeMode&&legislativeBallot==='regional'&&legislativeYear<2008&&!regionalLegislativeTownView();
   const metrics=[['party',allLegislative()?'各类型选举结果':kind==='council'||legislativeBadges?'当选席次':presidentialMode?(scale==='town'?'各乡镇市区最高票候选人所属政党':'各县市最高票候选人所属政党'):legislativeMode?(legislativeBallot==='party'?'各地区领先政党':'各地区最高票候选人所属政党'):mayorTownView()?'各乡镇市区最高票候选人':'当选结果']];
@@ -1305,7 +1313,7 @@
   lastOpenedFeature=f;routeDetail={area:f.name,detailCounty:f.county,identity:f.electorate||''};
   const key=featureKey(f),rows=currentResult?.rows.filter(r=>areaKey(r)===key)||[];
   const district=historicalDistrictFor(f),contest=localContest(f,district),actualYear=contestYear(contest);
-  el('historyDialogTitle').textContent=(f.county===f.name?f.name:f.county+' · '+f.name)+' · '+actualYear+'年 '+(presidentialMode?'台湾地区领导人':legislativeMode?(HistoryLegislative.ballots(legislativeYear).find(item=>item.value===(allLegislative()?f.electorate:legislativeBallot))?.label||'立法机构民代'):kind==='mayor'&&f.county.endsWith('市')?'市长':titles[kind])+'选举结果';
+  el('historyDialogTitle').textContent=(f.county===f.name?f.name:f.county+' · '+f.name)+' · '+actualYear+'年 '+(presidentialMode?'台湾地区领导人':legislativeMode?((allLegislative()?electorateName(f.electorate)+'民代':HistoryLegislative.ballots(legislativeYear).find(item=>item.value===legislativeBallot)?.label)||'立法机构民代'):kind==='mayor'&&f.county.endsWith('市')?'市长':titles[kind])+'选举结果';
   const body=el('historyDialogRows'),table=body.closest('table'),wrap=table.parentElement;
   const partyBallotDialog=legislativeMode&&(legislativeBallot==='party'||allLegislative()&&f.electorate==='party');
   const hiddenColumns=new Set(partyBallotDialog?[0,2,3,4,7,8]:[]);
@@ -1356,7 +1364,7 @@
     f.county===f.name?'查看本县市概况':'查看本乡镇市区概况';
    overviewButton.onclick=()=>{dialog.close();window.HistoryWorkspace?.openFeatureOverview?.(f)};
   }
-  const archiveButton=el('historyDialogArchive');if(archiveButton){archiveButton.hidden=!f.county;archiveButton.onclick=()=>{const r=routeSelection();dialog.close();window.HistoryDiscovery?.openRegion(f.county,{office:r.office,ballot:allLegislative()?f.electorate:r.electorate,town:(r.level==='town'||r.office==='township')&&f.name!==f.county?f.name:''})}};
+  const archiveButton=el('historyDialogArchive');if(archiveButton){archiveButton.hidden=!f.county;archiveButton.onclick=()=>{const r=routeSelection();dialog.close();window.HistoryDiscovery?.openRegion(f.county,{office:r.office,ballot:allLegislative()||allCouncil()?f.electorate:r.electorate,town:(r.level==='town'||r.office==='township')&&f.name!==f.county?f.name:''})}};
   hint.hidden=true;if(!dialog.open)dialog.showModal();window.dispatchEvent(new Event('site-route-change'));
   wrap.scrollLeft=0;wrap.scrollTop=0;
   hint.hidden=wrap.scrollWidth<=wrap.clientWidth;
@@ -1546,12 +1554,12 @@
   county=Array.from(el('historyCounty').options).some(o=>o.value===route.county)?route.county:'';
   if(legislativeMode){
    const ballots=HistoryLegislative.ballots(year).map(b=>b.value);
-   legislativeBallot=ballots.includes(route.electorate)?route.electorate:'all';electorate=legislativeBallot;
+   legislativeBallot=ballots.includes(mainBallot(route.electorate))?mainBallot(route.electorate):'all';electorate=legislativeBallot;
    const levels=HistoryLegislative.levels(year,legislativeBallot).map(x=>x[0]);
    scale=levels.includes(route.level)?route.level:levels[0];legislativeFocus=route.focus||'';
   }else{
    scale=kind==='mayor'&&route.level==='town'?'town':'district';
-   if(kind==='council')electorate=['all','regional','plains','mountain','indigenous'].includes(route.electorate)?route.electorate:'all';
+   if(kind==='council')electorate=['all','regional','minority'].includes(mainBallot(route.electorate))?mainBallot(route.electorate):'all';
   }
   metric=['party','seats','share','votes'].includes(route.metric)?route.metric:'party';
   candidateScope=route.candidateScope==='candidate'?'candidate':'top';selectedCandidate=route.candidate||'';selectedParty=route.party||'';
