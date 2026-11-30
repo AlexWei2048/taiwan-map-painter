@@ -496,11 +496,22 @@ function renderParliaments(out,rows,conf,totalLeg){
  }
  out.append(section);
 }
+// Keep the two predecessor jurisdictions in one chronological grid cell.
+function parliamentExportGroups(cards){
+ const groups=[],pairs=new Map();
+ for(const card of cards){
+  if(!card.classList.contains('trend-parliament-pair')){groups.push([card]);continue}
+  const key=card.dataset.seatYear+'|'+card.dataset.seatCategory;
+  if(!pairs.has(key)){const group=[];pairs.set(key,group);groups.push(group)}
+  pairs.get(key).push(card);
+ }
+ return groups;
+}
 // Assemble selected seat cards as one vector image, without rasterizing each card.
 function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
- const gap=18,padding=24,cardWidth=590,inset=10,tileWidth=cardWidth+2*inset,columns=Math.min(cards.length,requestedColumns|| (cards.length<=4?2:cards.length<=9?3:4));
+ const groups=parliamentExportGroups(cards),gap=18,padding=24,cardWidth=590,inset=10,tileWidth=cardWidth+2*inset,columns=Math.min(groups.length,requestedColumns|| (groups.length<=4?2:groups.length<=9?3:4));
  const width=padding*2+columns*tileWidth+(columns-1)*gap;
- const tiles=cards.map(card=>{
+ const tiles=groups.map(group=>group.map(card=>{
   const original=card.querySelector('svg[data-seat-only-height]'),category=card.dataset.seatCategory||'';
   let graph,height;
   if(original){
@@ -518,7 +529,7 @@ function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
    window.HistoryExport.wrap(card.dataset.seatMissing||'缺档',72).slice(0,3).forEach((line,i)=>graph.append(svg('text',{x:cardWidth/2,y:110+i*17,'text-anchor':'middle','font-size':12,fill:'#687b70'},line)));
   }
   return{graph,height};
- });
+ }));
  const rows=[];for(let i=0;i<tiles.length;i+=columns)rows.push(tiles.slice(i,i+columns));
  const title=offices[conf.office]+' · '+(conf.county||'所有县市')+' · 历届席次分布';
  const category=conf.electorate==='minority'?'少数民族'+(conf.office==='council'?'议员':'民代'):(cards[0].dataset.seatCategory||'');
@@ -527,13 +538,31 @@ function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
  const legend=new Map();if(!withTables)for(const card of cards)for(const rect of card.querySelectorAll('[data-seat-bar-party]')){const party=rect.getAttribute('data-seat-bar-party');if(!legend.has(party))legend.set(party,rect.getAttribute('fill'));}
  const legendItems=[];let lx=padding,ly=0;
  for(const [party,color] of legend){const itemWidth=26+Array.from(party).reduce((n,ch)=>n+(/[^\x00-\x7f]/.test(ch)?13:7),0);if(lx+itemWidth>width-padding){lx=padding;ly+=23}legendItems.push({party,color,x:lx,y:ly});lx+=itemWidth;}
- const tileHeight=Math.max(...tiles.map(t=>t.height))+2*inset;
+ const contentHeight=Math.max(...tiles.flat().map(t=>t.height)),tileHeight=contentHeight+2*inset;
  const bodyHeight=rows.length*tileHeight+(rows.length-1)*gap;
  const height=head+bodyHeight+(legendItems.length?ly+54:0)+padding;
  const out=svg('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':title,'font-family':'Arial, Microsoft YaHei, sans-serif',fill:'#31473e'});
  out.append(svg('rect',{width,height,fill:'#f5f7f5'}),svg('rect',{x:padding,y:14,width:width-2*padding,height:65,rx:8,fill:'#fff'}),svg('rect',{x:width/2-19,y:21,width:38,height:3,rx:1.5,fill:'#216b54'}),svg('text',{x:width/2,y:44,'text-anchor':'middle','font-size':25,'font-weight':700,fill:'#24483b'},title),svg('text',{x:width/2,y:65,'text-anchor':'middle','font-size':14,fill:'#63766b'},category+' · '+(withTables?'席次图与统计表':'半圆席次图')));
  let y=head;
- for(const row of rows){const startX=padding+(columns-row.length)*(tileWidth+gap)/2;row.forEach((t,i)=>{const x=startX+i*(tileWidth+gap);out.append(svg('rect',{x,y,width:tileWidth,height:tileHeight,rx:8,fill:'#fff',stroke:'#dce5df','stroke-width':1}));t.graph.setAttribute('x',x+inset);t.graph.setAttribute('y',y+inset);t.graph.setAttribute('width',cardWidth);t.graph.setAttribute('height',t.height);out.append(t.graph);});y+=tileHeight+gap;}
+ function place(t,x,y,w,h){t.graph.setAttribute('x',x);t.graph.setAttribute('y',y);t.graph.setAttribute('width',w);t.graph.setAttribute('height',h);out.append(t.graph);}
+ for(const row of rows){
+  const startX=padding+(columns-row.length)*(tileWidth+gap)/2;
+  row.forEach((group,i)=>{
+   const x=startX+i*(tileWidth+gap);
+   out.append(svg('rect',{x,y,width:tileWidth,height:tileHeight,rx:8,fill:'#fff',stroke:'#dce5df','stroke-width':1}));
+   if(group.length===1){place(group[0],x+inset,y+inset,cardWidth,group[0].height);return}
+   // Original county and city remain separate charts; scale both equally
+   // inside the same outer card, retaining titles, tables and aspect ratios.
+   const separation=12,slot=(contentHeight-separation*(group.length-1))/group.length;
+   const scale=Math.min(1,slot/Math.max(...group.map(t=>t.height)));
+   group.forEach((t,j)=>{
+    const slotY=y+inset+j*(slot+separation),w=cardWidth*scale,h=t.height*scale;
+    place(t,x+inset+(cardWidth-w)/2,slotY,w,h);
+    if(j<group.length-1)out.append(svg('line',{x1:x+inset+12,y1:slotY+slot+separation/2,x2:x+tileWidth-inset-12,y2:slotY+slot+separation/2,stroke:'#dce5df','stroke-width':1}));
+   });
+  });
+  y+=tileHeight+gap;
+ }
  for(const item of legendItems)out.append(svg('rect',{x:item.x,y:y+item.y+4,width:11,height:11,rx:2,fill:item.color}),svg('text',{x:item.x+16,y:y+item.y+14,'font-size':12},item.party));
  return out;
 }
@@ -544,7 +573,7 @@ function addParliamentBatchExport(out,conf){
  format.append(new Option('仅半圆图（含过半刻度）','chart'),new Option('半圆图＋统计表','full'));format.value='full';
  for(const [value,text] of [['0','自动'],['1','1列'],['2','2列'],['3','3列'],['4','4列']])columns.append(new Option(text,value));columns.value='0';
  formatLabel.append(format);columnsLabel.append(columns);controls.append(formatLabel,columnsLabel);
- const status=node('p','data-help'),missing=cards.filter(c=>c.dataset.seatMissing).length,summary=new Set(cards.map(c=>c.dataset.seatYear)).size+' 届 · '+cards.length+' 张图'+(missing?'（含 '+missing+' 张缺档提示）':'');status.textContent=summary;status.setAttribute('role','status');
+ const status=node('p','data-help'),missing=cards.filter(c=>c.dataset.seatMissing).length,summary=new Set(cards.map(c=>c.dataset.seatYear)).size+' 届 · '+parliamentExportGroups(cards).length+' 个拼图单元（'+cards.length+' 张原图）'+(missing?'（含 '+missing+' 张缺档提示）':'');status.textContent=summary;status.setAttribute('role','status');
  for(const ext of ['SVG','PNG']){const b=node('button','button quiet','合并导出 '+ext);b.type='button';b.onclick=async()=>{const inputs=[...controls.querySelectorAll('button,select')];inputs.forEach(i=>i.disabled=true);status.textContent=summary;try{const graph=combinedParliamentGraph(cards,conf,format.value==='full',Number(columns.value));await chartExport(graph,(conf.county||'所有县市')+'-历届席次分布-'+(format.value==='full'?'附表格':'半圆图'),ext==='PNG',{status});}catch(e){status.textContent=e.message||'导出失败，请重试'}finally{inputs.forEach(i=>i.disabled=false)}};controls.append(b);}
  toolbar.append(title,controls,status);sections[0].before(toolbar);
 }
