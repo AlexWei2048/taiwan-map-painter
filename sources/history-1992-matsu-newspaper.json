@@ -361,5 +361,272 @@
       }
     ],
     "conclusion": "Original print confirmed; no change to candidate votes or ballot-type-specific registered voters. Independent original precinct returns or official correction still needed."
+  },
+  "supplementalDecemberReview": {
+    "sourceSha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+    "reviewedPdfPages": [
+      33,
+      39,
+      41,
+      47,
+      49,
+      51
+    ],
+    "registrationAnnouncement": {
+      "date": "1992-12-17",
+      "pdfPage": 33,
+      "announcedPreviousDay": true,
+      "registeredAll": 3742,
+      "registeredByTown": {
+        "南竿乡": 2218,
+        "北竿乡": 743,
+        "莒光乡": 327,
+        "东引乡": 454
+      }
+    },
+    "commissionReview": {
+      "title": "辦理二屆立委選舉工作檢討報告",
+      "publisher": "連江縣選委會",
+      "pages": [
+        47,
+        49,
+        51
+      ],
+      "dates": [
+        "1992-12-24",
+        "1992-12-25",
+        "1992-12-26"
+      ],
+      "initialRegister": 3743,
+      "finalRegister": 3742,
+      "reportedTurnoutPercent": 76.24,
+      "mountainRegistered": 3,
+      "notes": "第47页名册更正前后人数；第49页全县投票率；第51页明确山地选举人数三人。未列三名选举人乡镇分布，未发现33票官方勘误。"
+    },
+    "stationTurnoutReconstruction": {
+      "sourcePages": [
+        39,
+        41
+      ],
+      "method": "按报载投票率的小数位数，以整数穷举全部可能投票人数和选举人数，满足每所区域有效票下限、各乡混合投票及选举人数总和；只记录唯一解，不把重建值标为原报直接刊载。介寿79.6按一位小数，其他按两位。南竿余数包含山地有效票及无效票，不能直接作为无效票。",
+      "status": "derived_not_original_precinct_return",
+      "towns": [
+        {
+          "town": "南竿乡",
+          "feasibleAssignments": 20,
+          "stations": [
+            {
+              "name": "介寿村",
+              "publishedMixedTurnoutPercent": "79.6",
+              "regionalValid": 650,
+              "mixedProfileUnique": null,
+              "possibleMixedProfileCount": 8
+            },
+            {
+              "name": "复兴村",
+              "publishedMixedTurnoutPercent": "76.55",
+              "regionalValid": 292,
+              "mixedProfileUnique": {
+                "registered": 388,
+                "cast": 297,
+                "nonRegionalValidRemainder": 5
+              },
+              "possibleMixedProfileCount": 1
+            },
+            {
+              "name": "经泽村",
+              "publishedMixedTurnoutPercent": "77.86",
+              "regionalValid": 202,
+              "mixedProfileUnique": null,
+              "possibleMixedProfileCount": 2
+            },
+            {
+              "name": "清水村",
+              "publishedMixedTurnoutPercent": "79.84",
+              "regionalValid": 93,
+              "mixedProfileUnique": null,
+              "possibleMixedProfileCount": 2
+            },
+            {
+              "name": "仁爱、津沙村",
+              "publishedMixedTurnoutPercent": "75.09",
+              "regionalValid": 206,
+              "mixedProfileUnique": null,
+              "possibleMixedProfileCount": 4
+            },
+            {
+              "name": "马祖、珠螺及四维村",
+              "publishedMixedTurnoutPercent": "74.93",
+              "regionalValid": 250,
+              "mixedProfileUnique": null,
+              "possibleMixedProfileCount": 4
+            }
+          ]
+        },
+        {
+          "town": "北竿乡",
+          "feasibleAssignments": 1,
+          "stations": [
+            {
+              "name": "塘岐、后沃村",
+              "publishedMixedTurnoutPercent": "74.82",
+              "regionalValid": 309,
+              "mixedProfileUnique": {
+                "registered": 421,
+                "cast": 315,
+                "nonRegionalValidRemainder": 6
+              },
+              "possibleMixedProfileCount": 1
+            },
+            {
+              "name": "桥仔村",
+              "publishedMixedTurnoutPercent": "66.67",
+              "regionalValid": 49,
+              "mixedProfileUnique": {
+                "registered": 75,
+                "cast": 50,
+                "nonRegionalValidRemainder": 1
+              },
+              "possibleMixedProfileCount": 1
+            },
+            {
+              "name": "芹壁村",
+              "publishedMixedTurnoutPercent": "77.22",
+              "regionalValid": 61,
+              "mixedProfileUnique": {
+                "registered": 79,
+                "cast": 61,
+                "nonRegionalValidRemainder": 0
+              },
+              "possibleMixedProfileCount": 1
+            },
+            {
+              "name": "坂里、白沙村",
+              "publishedMixedTurnoutPercent": "64.29",
+              "regionalValid": 108,
+              "mixedProfileUnique": {
+                "registered": 168,
+                "cast": 108,
+                "nonRegionalValidRemainder": 0
+              },
+              "possibleMixedProfileCount": 1
+            }
+          ]
+        },
+        {
+          "town": "莒光乡",
+          "feasibleAssignments": 1,
+          "stations": [
+            {
+              "name": "西莒",
+              "publishedMixedTurnoutPercent": "76.47",
+              "regionalValid": 142,
+              "mixedProfileUnique": {
+                "registered": 187,
+                "cast": 143,
+                "nonRegionalValidRemainder": 1
+              },
+              "possibleMixedProfileCount": 1
+            },
+            {
+              "name": "东莒",
+              "publishedMixedTurnoutPercent": "80.71",
+              "regionalValid": 113,
+              "mixedProfileUnique": {
+                "registered": 140,
+                "cast": 113,
+                "nonRegionalValidRemainder": 0
+              },
+              "possibleMixedProfileCount": 1
+            }
+          ]
+        },
+        {
+          "town": "东引乡",
+          "feasibleAssignments": 1,
+          "stations": [
+            {
+              "name": "东引",
+              "publishedMixedTurnoutPercent": "75.33",
+              "regionalValid": 332,
+              "mixedProfileUnique": {
+                "registered": 454,
+                "cast": 342,
+                "nonRegionalValidRemainder": 10
+              },
+              "possibleMixedProfileCount": 1
+            }
+          ]
+        }
+      ]
+    },
+    "townRegistrationConstraints": {
+      "townOrder": [
+        "南竿乡",
+        "北竿乡",
+        "莒光乡",
+        "东引乡"
+      ],
+      "method": "南竿已有2张山地有效票，3名山地选举人中剩下一人可能位于任一乡；在现有混合口径与山地投票归属成立的条件下恰有4种乡级登记人数分配。",
+      "scenarios": [
+        {
+          "mountain": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "regional": [
+            2215,
+            743,
+            327,
+            454
+          ]
+        },
+        {
+          "mountain": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "regional": [
+            2216,
+            742,
+            327,
+            454
+          ]
+        },
+        {
+          "mountain": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "regional": [
+            2216,
+            743,
+            326,
+            454
+          ]
+        },
+        {
+          "mountain": [
+            2,
+            0,
+            0,
+            1
+          ],
+          "regional": [
+            2216,
+            743,
+            327,
+            453
+          ]
+        }
+      ],
+      "keepBallotSpecificTownRegistrationNull": true
+    }
   }
 }
