@@ -4,7 +4,7 @@
  const YEAR_SET=new Set(YEARS),loads=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(4);let mapLoad=null;
  const LABELS={regional:'区域民代',plains:'平地少数民族民代',mountain:'山地少数民族民代'};
  function ballots(year){
-  const items=[{value:'all',label:'全部类型'},...Object.entries(LABELS).map(([value,label])=>({value,label}))];
+  const items=[{value:'all',label:'全部类型'},{value:'regional',label:LABELS.regional},{value:'minority',label:'少数民族'}];
   items.push({value:'party',label:'不分区民代'});
   return items;
  }
