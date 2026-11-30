@@ -192,7 +192,7 @@
     add(x,'valid_reconcile','候选人票数与有效票对账','core',valid(d.valid_votes)&&cs.length>0&&cs.every(c=>valid(c.votes))&&cs.reduce((a,c)=>a+c.votes,0)===d.valid_votes);
     if(!legacyParty){const p=legislativeProfile(d);const v=Object.fromEntries(Object.keys(fields).map((f,i)=>[f,p?p[i]:d[f]]));for(const [f,label] of Object.entries(fields))add(x,f,label,'statistics',valid(v[f]));add(x,'profile','完整投票概况','statistics',profileOK(v,d.valid_votes));if(Object.keys(fields).every(f=>valid(v[f]))&&!profileOK(v,d.valid_votes))duplicate(b)}
     if(office==='council'){const g=d.reserved_seats_group;add(x,'reserved','妇女保障名额','statistics',valid(d.reserved_seats)||!!(g&&valid(g.reserved)&&g.source&&g.verification_status!=='pending_original_notice'));add(x,'scope','议员选区范围','geography',!!(d.scope_names?.length||snapshot.councilDistrictGeometry?.[id]))}
-    if(office==='legislative'&&d.electorate==='regional')add(x,'scope','区域民代选区范围','geography',!!(d.scope_names?.length||d.district_name));
+    if(office==='legislative'&&d.electorate==='regional')add(x,'scope','区域民代选区范围','geography',!!(d.scope_names?.length||snapshot.legislativeDistrictGeometry?.[id]));
    }
    if(valid(d.valid_votes)&&cs.length&&cs.every(c=>valid(c.votes))&&cs.reduce((a,c)=>a+c.votes,0)!==d.valid_votes)duplicate(b);
    if(!party&&valid(d.seats)&&cs.length&&cs.every(c=>typeof c.elected_official==='boolean')&&cs.filter(c=>c.elected_official).length!==d.seats)duplicate(b);
@@ -207,7 +207,7 @@
     for(const c of cs){
      const key=party?norm(c.party_name):ident(c.ballot_number,c.candidate_name);
      let rr=(aggregateName(norm(d.county_name))?nationalIndex:rowIndex).get(rowKey(d.electorate||'regional',aggregateName(norm(d.county_name))?'*':norm(d.county_name),key))||[];
-     if(office==='council'||office==='legislative'&&d.electorate==='regional')rr=rr.filter(r=>r.candidateId===c.candidacy_id||r.candidateId===c.candidate_id||norm(r.district)===norm(d.district_name)||((groupByCounty.get(countyKey(norm(d.county_name),year))||[]).filter(k=>k.electorate===d.electorate).length===1));
+     if(office==='council'||office==='legislative'&&d.electorate==='regional')rr=rr.filter(r=>(r.candidateId!=null&&(r.candidateId===c.candidacy_id||r.candidateId===c.candidate_id))||norm(r.district)===norm(d.district_name)||((groupByCounty.get(countyKey(norm(d.county_name),year))||[]).filter(k=>k.electorate===d.electorate).length===1));
      if(!rr.length||rr.some(r=>!valid(r.votes))||rr.reduce((a,r)=>a+r.votes,0)!==c.votes)ok=false;
      picked.push(...rr);
     }
@@ -220,6 +220,16 @@
    }
    for(const x of targets){add(x,'town_split','乡镇市区得票完整选区','geography',split);if(splitProfiles!==null)add(x,'town_statistics','乡镇投票概况完整选区','geography',splitProfiles)}
   }
+  if(office==='legislative'){
+   const groups=group(rows.filter(r=>['county','town'].includes(r.level)&&r.county&&!(year<2008&&r.electorate==='party')),r=>[r.electorate||'regional',r.level,r.county,r.level==='town'?r.town:''].join('|'));
+   for(const [key,rr] of groups){
+    const [el,level,county,town]=key.split('|'),b=get(county),n=rr.reduce((v,r)=>v+(valid(r.votes)?r.votes:NaN),0);
+    const a=snapshot.geographicProfiles?.[el]?.[level]?.[county],t=options.turnout?.ballots?.[el]?.[level]?.[county];
+    const v=level==='town'?(a?.[town]??t?.[town]):(a??t);
+    const p=Array.isArray(v)?Object.fromEntries(Object.keys(fields).map((f,i)=>[f,v[i]])):null;
+    for(const x of [all,b].filter(Boolean))add(x,level==='town'?'legislative_town_profile':'legislative_county_profile',level==='town'?'乡镇分票种投票统计':'县市分票种投票统计','geography',profileOK(p,n));
+   }
+  }
   // National list seats: party ballots are not people; require person-level list data separately.
   if(office==='legislative'){
    const model=options.partyModel;
@@ -231,6 +241,7 @@
     }
     for(const n of nominations){add(all,'nominee_name','不分区／侨选提名姓名','core',nonblank(n.name));add(all,'nominee_rank','不分区／侨选名单排序','core',valid(n.rank)&&n.rank>0);add(all,'nominee_party','不分区／侨选推荐政党','core',nonblank(n.party));add(all,'nominee_gender','不分区／侨选候选人性别','identity',gender(n.gender));add(all,'nominee_elected','不分区／侨选当选标记','core',typeof n.elected==='boolean')}
     add(all,'nominee_seats','不分区席次对账','core',model.matchesOfficial===true);
+    if(valid(options.nominationCount)){const n=options.nominationCount;count(all,'nominee_coverage','不分区／侨选提名覆盖','core',Math.min(n,nominations.length),n);if(nominations.length>n)duplicate(null)}
     if(model.matchesOfficial===false)duplicate(null);
    }else add(all,'nominee_roster','不分区名单核查','core',false);
   }
@@ -270,7 +281,7 @@
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   if(office==='council'&&services.local?.loadCouncilTownArchive&&Number(snapshot.year)!==2026){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
-  if(office==='legislative'&&services.party){options.partyModel=services.party.build(snapshot.year,snapshot)}
+  if(office==='legislative'&&services.party){options.partyModel=services.party.build(snapshot.year,snapshot);options.nominationCount=services.party.nominationCount?.(snapshot.year)}
   return options;
  }
 
