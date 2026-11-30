@@ -39,7 +39,8 @@ function create(){
 }
 function readSelection(s){
  const filters=History2022View.trendFilters?.()||{};
- return {...s,...filters,normalize:norm};
+ const ballot=$('historyElectorate')?.value;
+ return {...s,...filters,...(s.office==='council'&&['all','regional','plains','mountain','indigenous'].includes(ballot)?{electorate:ballot}:{}),normalize:norm};
 }
 function setYears(conf,reset){
  const ys=yearsFor(conf.office);if(reset)selectedYears=new Set(ys);else for(const y of ys)if(!knownYears.includes(y))selectedYears.add(y);knownYears=[...ys];
@@ -366,7 +367,7 @@ function showYear(year,county,actualLabel,summary='',detail=''){
 function parliamentStats(row,conf,totalLeg){
  const snapshot=models.find(item=>item.year===row.year)?.snapshot;
  // Use precisely the ballot scope that produced the displayed seat counts.
- const isLeg=conf.office==='legislative',ballot=conf.electorate,listOnly=isLeg&&ballot==='party';
+ const isLeg=conf.office==='legislative',ballot=!isLeg&&row.electorate?row.electorate:conf.electorate,listOnly=isLeg&&ballot==='party';
  const stats=new Map(), key=p=>displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍'));
  const add=p=>{const k=key(p);if(!stats.has(k))stats.set(k,{party:k,votes:null,candidates:null,elected:0,listVotes:null});return stats.get(k)};
  for(const [p,n] of Object.entries(row.parties||{}))add(p).elected+=n;
@@ -590,7 +591,7 @@ function exportCsv(){
   const {seatRows,voteRows,ballot}=legislativeExport;
   for(const [rows,metric] of [[seatRows,'正式当选席次'],[voteRows,'得票率']])for(const r of rows){
    const entries=r.complete?Object.entries(r.parties).filter(([party])=>!(metric==='得票率'&&listVoteChart(conf)&&T.partyListTrendExcluded(party))):[['',null]];
-   for(const [party,value] of entries)out.push([offices[conf.office],metric==='正式当选席次'?(ballot==='all'&&!conf.county?'全部民代类型':ballot==='all'&&conf.county?(conf.office==='legislative'?'区域民代':'区域议员'):ballot):(conf.office==='legislative'&&(ballot==='all'||ballot==='party')?(r.year<2008?'旧制席次计算票':'不分区政党票'):ballot),r.county||'全部地区',metric==='正式当选席次'&&conf.county?'选举区（按县市汇总）':conf.level,r.label,r.dates?.join(' / ')||'',metric,displayParty(party),Number.isFinite(value)?Math.round(value*100)/100:'',r.complete?'完整结果':r.reason]);
+   for(const [party,value] of entries)out.push([offices[conf.office],metric==='正式当选席次'?(ballot==='all'?(conf.office==='council'?'全部议员':conf.county?'区域民代':'全部民代类型'):ballot):(conf.office==='legislative'&&(ballot==='all'||ballot==='party')?(r.year<2008?'旧制席次计算票':'不分区政党票'):ballot),r.county||'全部地区',metric==='正式当选席次'&&conf.county?'选举区（按县市汇总）':conf.level,r.label,r.dates?.join(' / ')||'',metric,displayParty(party),Number.isFinite(value)?Math.round(value*100)/100:'',r.complete?'完整结果':(({na:'不适用',unknown:'待核实',missing:'缺档',error:'读取失败'}[r.status]||'待核实')+'：'+(r.reason||''))]);
   }
   exportFile(C.csv(out),'历史趋势-'+offices[conf.office]+'-席次与得票率.csv','text/csv;charset=utf-8');return;
  }
