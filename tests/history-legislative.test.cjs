@@ -251,3 +251,20 @@ test('1992 list and overseas incumbent metadata agrees with original official ag
  assert.equal(overseas.length,9);
  assert.ok(overseas.every(v=>v===false));
 });
+
+test('1992 published list and overseas ages are complete without inferring birth years',()=>{
+ const Party=require('../history-legislative-party.js');
+ const snapshot=require('../assets/history-legislative-1992.json');
+ const m=Party.build(1992,snapshot);
+ const list=m.parties.flatMap(p=>p.winners.map(n=>n.publishedAge));
+ const overseas=m.parties.flatMap(p=>p.overseasNominees.map(n=>p.overseasProfiles[n]));
+ assert.equal(list.length,46);
+ assert.equal(overseas.length,9);
+ assert.ok([...list,...overseas.map(p=>p.publishedAge)].every(n=>Number.isInteger(n)&&n>=23));
+ const kmt=m.parties.find(p=>p.party==='中国国民党');
+ assert.equal(kmt.winners[0].publishedAge,53);
+ assert.equal(kmt.overseasProfiles['江伟平'].birthYear,1946);
+ assert.equal(kmt.overseasProfiles['郭石城'].birthYear,1936);
+ assert.equal(kmt.overseasProfiles['张建国'].birthYear,null);
+ assert.equal(Party.build(1995,snapshot).parties.flatMap(p=>p.winners).every(n=>n.publishedAge===null),true);
+});
