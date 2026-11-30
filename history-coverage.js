@@ -213,12 +213,15 @@
     }
     const towns=group(picked,r=>norm(r.county)+'|'+norm(r.town));
     // Every observed town must have one row per candidate, including recorded zeros.
-    const expectedScope=office==='council'&&d.scope_names?.length?new Set(d.scope_names.map(norm)):null;
-    split=ok&&towns.size>0&&[...towns.values()].every(a=>a.length===cs.length)&&(!expectedScope||[...expectedScope].every(t=>[...towns.keys()].some(k=>k.endsWith('|'+t))));
+    const scopeParts=(d.scope_names||[]).flatMap(t=>String(t).split(/[、，,；;]+/)).map(norm).filter(Boolean);
+    // Village-level scope descriptions and countywide minority eligibility are not town names.
+    // Candidate sums can still reconcile at town grain; exact historical scope remains independently gated.
+    const expectedScope=office==='council'&&scopeParts.length&&scopeParts.every(t=>/^[^\s（）()]+[乡镇市区]$/.test(t)&&!/(原住民|少数民族|全县|全市)/.test(t))?new Set(scopeParts):null;
+    split=ok&&towns.size>0&&[...towns.values()].every(a=>a.length===cs.length&&new Set(a.map(r=>r.candidateId|| (party?norm(r.party):ident(r.number,r.name||r.candidate)))).size===cs.length)&&(!expectedScope||[...expectedScope].every(t=>[...towns.keys()].some(k=>k.endsWith('|'+t))));
     if(split&&(office==='mayor'||office==='president'))splitProfiles=[...towns].every(([k,a])=>profileOK(townProfileIndex.get(k),a.reduce((n,r)=>n+r.votes,0)));
     if(split&&office==='legislative')splitProfiles=null; // checked independently in the ballot-level audit, not inferred from candidate returns
    }
-   for(const x of targets){add(x,'town_split','乡镇市区得票完整选区','geography',split);if(splitProfiles!==null)add(x,'town_statistics','乡镇投票概况完整选区','geography',splitProfiles)}
+   for(const x of targets){add(x,'town_split','乡镇市区得票对账选区','geography',split);if(splitProfiles!==null)add(x,'town_statistics','乡镇投票概况完整选区','geography',splitProfiles)}
   }
   if(office==='legislative'){
    const groups=group(rows.filter(r=>['county','town'].includes(r.level)&&r.county&&!(year<2008&&r.electorate==='party')),r=>[r.electorate||'regional',r.level,r.county,r.level==='town'?r.town:''].join('|'));
