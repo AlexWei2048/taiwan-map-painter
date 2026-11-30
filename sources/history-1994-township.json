@@ -3471,6 +3471,268 @@
           }
         }
       ]
+    },
+    {
+      "county": "彰化縣",
+      "results_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+      "profile_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+      "source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。",
+      "source_sha256": "ff887a5faa1ebf1d15c7362ee9c769eaf4e62067caedf7f42034567ab270620e",
+      "contest_count": 6,
+      "candidate_count": 6,
+      "profile_totals": [
+        139245,
+        110319,
+        97536,
+        12783
+      ],
+      "profile_discrepancy": "僅含六個同額競選鄉鎮，不是全縣合計；其餘20鄉鎮完整候選人票數仍缺。號次依既有法規交叉推定並標示證據，當屆推薦政黨保留缺值。",
+      "districts": [
+        {
+          "town": "伸港鄉",
+          "profile": [
+            19028,
+            15276,
+            13932,
+            1344
+          ],
+          "candidates": [
+            [
+              1,
+              "蔡居男",
+              null,
+              "男",
+              13932,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [
+            "蔡居男"
+          ],
+          "incumbency_at_election": {
+            "name": "蔡居男",
+            "source_url": "https://www.newton.com.tw/wiki/%E4%BC%B8%E6%B8%AF%E9%84%89/2785618",
+            "source_locator": "歷任鄉長表第12屆蔡居男；維基第11屆列蔡居男、第12屆姓名因跨列未顯示，次級來源同源可能。",
+            "method": "historical_successive_term_roster_inference",
+            "value": true,
+            "limitation": "歷任首長及相鄰任期比對，非逐日任免證明。"
+          },
+          "gender_url": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,34",
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+            "contest_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。；同額競選，僅一位候選人。"
+          },
+          "issued_not_cast": 0
+        },
+        {
+          "town": "芬園鄉",
+          "profile": [
+            17409,
+            14685,
+            12474,
+            2211
+          ],
+          "candidates": [
+            [
+              1,
+              "洪慶章",
+              null,
+              "男",
+              12474,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [],
+          "incumbency_at_election": {
+            "name": "李耀東",
+            "source_url": "https://zh.wikipedia.org/wiki/芬園鄉",
+            "source_locator": "歷任首長第10、11屆李耀東，第12屆洪慶章；官方公報載第12屆起任。",
+            "method": "secondary_term_roster_official_biography_crosscheck",
+            "value": false,
+            "limitation": "依相鄰任期、公開履歷或前次當選記錄核對，並非逐日任免證明；若有代理、停職或補選資料須再核。"
+          },
+          "gender_url": "https://web.cec.gov.tw/api/file/8fa41f91-c505-44b4-9c5b-2638fccc5726.pdf",
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+            "contest_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。；同額競選，僅一位候選人。"
+          },
+          "issued_not_cast": 0
+        },
+        {
+          "town": "田中鎮",
+          "profile": [
+            30853,
+            23437,
+            19517,
+            3920
+          ],
+          "candidates": [
+            [
+              1,
+              "謝友吉",
+              null,
+              "男",
+              19517,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [
+            "謝友吉"
+          ],
+          "incumbency_at_election": {
+            "name": "謝友吉",
+            "source_url": "https://zh.wikipedia.org/wiki/田中鎮",
+            "source_locator": "彰化縣議會第11屆議員名錄載田中鎮謝友吉為男性；歷任鎮長表第11、12屆姓名合併列。",
+            "method": "historical_successive_term_roster_inference",
+            "value": true,
+            "limitation": "歷任首長及相鄰任期比對，非逐日任免證明。"
+          },
+          "gender_url": "https://zh.wikipedia.org/wiki/田中鎮",
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+            "contest_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。；同額競選，僅一位候選人。"
+          },
+          "issued_not_cast": 2
+        },
+        {
+          "town": "埔鹽鄉",
+          "profile": [
+            22840,
+            18608,
+            18043,
+            565
+          ],
+          "candidates": [
+            [
+              1,
+              "許金虎",
+              null,
+              "男",
+              18043,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [
+            "許金虎"
+          ],
+          "incumbency_at_election": {
+            "name": "許金虎",
+            "source_url": "https://www.puyan.gov.tw/form/Details.aspx?Parser=2%2C5%2C83%2C39%2C%2C%2C38",
+            "source_locator": "埔鹽鄉公所歷屆鄉長，民選第十一、十二屆鄉長，83年3月1日就任",
+            "method": "successive_term_roster",
+            "value": true,
+            "limitation": "歷任首長及相鄰任期比對，非逐日任免證明。"
+          },
+          "gender_url": "https://www.puyan.gov.tw/form/Details.aspx?Parser=2%2C5%2C83%2C39%2C%2C%2C38",
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+            "contest_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。；同額競選，僅一位候選人。"
+          },
+          "issued_not_cast": 0
+        },
+        {
+          "town": "埔心鄉",
+          "profile": [
+            21558,
+            16475,
+            15089,
+            1386
+          ],
+          "candidates": [
+            [
+              1,
+              "張榮昌",
+              null,
+              "男",
+              15089,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [
+            "張榮昌"
+          ],
+          "incumbency_at_election": {
+            "name": "張榮昌",
+            "source_url": "https://zh.wikipedia.org/wiki/埔心鄉",
+            "source_locator": "民選鄉長表第11屆1990-03-01至1994-02-28及第12屆1994-03-01至1998-02-28均為張榮昌；名錄黨籍不等同當屆推薦政黨。",
+            "method": "historical_successive_term_roster_inference",
+            "value": true,
+            "limitation": "歷任首長及相鄰任期比對，非逐日任免證明。"
+          },
+          "gender_url": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2%2C4%2C34%2C%2C%2C%2C35",
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+            "contest_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。；同額競選，僅一位候選人。"
+          },
+          "issued_not_cast": 0
+        },
+        {
+          "town": "社頭鄉",
+          "profile": [
+            27557,
+            21838,
+            18481,
+            3357
+          ],
+          "candidates": [
+            [
+              1,
+              "蕭景田",
+              null,
+              "男",
+              18481,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [
+            "蕭景田"
+          ],
+          "incumbency_at_election": {
+            "name": "蕭景田",
+            "source_url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1659",
+            "source_locator": "民代官方履歷明載社頭鄉第11、12屆鄉長，地方新聞另有相同記載。",
+            "method": "historical_successive_term_roster_inference",
+            "value": true,
+            "limitation": "歷任首長及相鄰任期比對，非逐日任免證明。"
+          },
+          "gender_url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1659",
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
+            "contest_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。；同額競選，僅一位候選人。"
+          },
+          "issued_not_cast": 2
+        }
+      ]
     }
   ],
   "profile_columns": [
