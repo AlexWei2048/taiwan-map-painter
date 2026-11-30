@@ -55,6 +55,8 @@ function scan(s,year,kind,source,ctx={}){
     nominationKeys.add(key);total++;
     if(["男","女"].includes(n.gender))known++;else add(base,"missing","gender","不分区提名名单尚无逐人性别记录，不从名字或妇保规则推断");
     if(n.rank==null)add({...base,electorate:"party"},"unverified","nomination_rank");
+    if(typeof n.incumbent!=="boolean")add(base,"missing","incumbent_at_election","不分区提名候选人当届现任身份待核");
+    if(typeof n.elected!=="boolean")add(base,"missing","elected","不分区提名候选人当选标记待核");
    }
    const overseas=new Map();
    for(const n of [...(q.overseasNominees||[]),...(q.overseasWinners||[])]){
@@ -65,6 +67,8 @@ function scan(s,year,kind,source,ctx={}){
     overseasTotal++;
     const base={office:"legislative",electorate:"overseas_nominee",level:"nominee",district:q.party,id:[year,q.party,"overseas",name].join(":"),name};
     if(["男","女"].includes(q.overseasGender?.[name]||n?.gender))overseasKnown++;else add(base,"missing","gender","侨选提名名单尚无逐人性别记录，不从姓名推断");
+    if(typeof q.overseasIncumbent?.[name]!=="boolean")add(base,"missing","incumbent_at_election","侨选提名候选人当届现任身份待核");
+    if(!Array.isArray(q.overseasWinners))add(base,"missing","elected","侨选当选名单待核");
    }
   }
   coverage.push({year,office:"legislative",electorate:"party_list_nominee",candidateRecords:total,knownGender:known,withdrawn,source:"history-legislative-party.js"});
