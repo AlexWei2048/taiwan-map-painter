@@ -237,3 +237,17 @@ test('1992 Matsu combined turnout remains separate from ballot-specific profiles
  assert.equal(s.geographicProfiles.mountain.town['连江县']['南竿乡'][0],null);
  assert.equal(s.geographicProfiles.regional.town['连江县']['南竿乡'][1],1719);
 });
+
+test('1992 list and overseas incumbent metadata agrees with original official aggregate counts',()=>{
+ const Party=require('../history-legislative-party.js');
+ const snapshot=require('../assets/history-legislative-1992.json');
+ const model=Party.build(1992,snapshot);
+ const list=model.parties.flatMap(p=>p.winners);
+ const overseas=model.parties.flatMap(p=>p.overseasNominees.map(name=>p.overseasIncumbent[name]));
+ assert.equal(list.length,46);
+ assert.ok(list.every(n=>typeof n.incumbent==='boolean'));
+ assert.equal(list.filter(n=>n.incumbent).length,12);
+ assert.equal(list.filter(n=>n.elected&&n.incumbent).length,11);
+ assert.equal(overseas.length,9);
+ assert.ok(overseas.every(v=>v===false));
+});
