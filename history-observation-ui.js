@@ -89,12 +89,12 @@ function evolution(c,run){
  let frameToken=0,timer=null,playing=false,selectedCounty='',localYears=[],slider,yearText,play,prev,next,metricControl,ballotControl;
  function stop(){playing=false;if(timer!==null)clearTimeout(timer);timer=null;if(play)play.textContent='播放'}
  evolutionCleanup=()=>{stop();frameToken++};
- function ballots(){return st.office==='council'?[['regional','区域议员'],['plains','平地少数民族'],['mountain','山地少数民族']]:st.office==='legislative'?[['regional','区域民代'],['party','不分区政党票（2008年起）']]:[['all','全部类型']]}
+ function ballots(){return st.office==='council'?[['regional','区域议员'],['plains','平地少数民族'],['mountain','山地少数民族'],['indigenous','少数民族（合设）']]:st.office==='legislative'?[['regional','区域民代'],['party','不分区政党票（2008年起）']]:[['all','全部类型']]}
  function forceVotes(){return st.office==='president'||st.office==='legislative'&&st.ballot==='party'}
  function setOptions(){
   const bs=ballots();ballotControl.replaceChildren(...bs.map(([v,t])=>new Option(t,v)));if(!bs.some(([v])=>v===st.ballot))st.ballot=bs[0][0];ballotControl.value=st.ballot;ballotControl.parentElement.hidden=bs.length===1;
   if(forceVotes())st.metric='votes';metricControl.value=st.metric;metricControl.options[0].disabled=forceVotes();
-  localYears=[...years(st.office)].filter(y=>st.office!=='legislative'||st.ballot!=='party'||y>=2008).sort((a,b)=>a-b);
+  localYears=[...years(st.office)].filter(y=>(st.office!=='legislative'||st.ballot!=='party'||y>=2008)&&(st.office!=='council'||st.ballot!=='indigenous'||y<=2006)).sort((a,b)=>a-b);
   if(!localYears.includes(st.year))st.year=localYears.at(-1);slider.max=String(Math.max(0,localYears.length-1));slider.disabled=!localYears.length;
   update()
  }
