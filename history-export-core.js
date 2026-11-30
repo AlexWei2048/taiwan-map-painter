@@ -32,8 +32,8 @@ function decorate(graph,opts={}){
 }
 // Render the same decorated SVG for PNG and PDF; all Chinese text and logos
 // are rendered by the browser, without a third-party library or a print dialog.
-async function rasterBlob(source,w,h,mime){
- const scale=pngScale(w,h);if(!scale)throw Error('图片尺寸过大，请使用 SVG 导出');
+async function rasterBlob(source,w,h,mime,allowDownscale=false){
+ const scale=pngScale(w,h)||(allowDownscale&&w>0&&h>0?Math.min(1,15990/Math.max(w,h),Math.sqrt(54000000/(w*h))):0);if(!scale)throw Error('图片尺寸过大，请使用 SVG 导出');
  let url,img,canvas;
  try{
   url=URL.createObjectURL(new Blob([source],{type:'image/svg+xml'}));img=new Image();
@@ -46,7 +46,7 @@ async function rasterBlob(source,w,h,mime){
   return {blob,width:canvas.width,height:canvas.height};
  }finally{if(canvas){canvas.width=0;canvas.height=0}if(img){img.onload=null;img.onerror=null;img.removeAttribute('src')}if(url)URL.revokeObjectURL(url)}
 }
-async function pngBlob(source,w,h){return (await rasterBlob(source,w,h,'image/png')).blob}
+async function pngBlob(source,w,h,allowDownscale=false){return (await rasterBlob(source,w,h,'image/png',allowDownscale)).blob}
 // Minimal single-page PDF with an embedded high-resolution RGB JPEG.
 // Preserve the complete chart's aspect ratio instead of forcing it onto A4.
 function pdfFromJpeg(jpeg,pixelWidth,pixelHeight,chartWidth,chartHeight){
@@ -67,6 +67,15 @@ function pdfFromJpeg(jpeg,pixelWidth,pixelHeight,chartWidth,chartHeight){
  add('trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n');
  return new Blob(chunks,{type:'application/pdf'});
 }
-async function pdfBlob(source,w,h){const result=await rasterBlob(source,w,h,'image/jpeg');return pdfFromJpeg(new Uint8Array(await result.blob.arrayBuffer()),result.width,result.height,w,h);}
-const api={FONT,SOURCE,pngScale,filename,wrap,decorate,pngBlob,pdfBlob,pdfFromJpeg};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
+async function pdfBlob(source,w,h,allowDownscale=false){const result=await rasterBlob(source,w,h,'image/jpeg',allowDownscale);return pdfFromJpeg(new Uint8Array(await result.blob.arrayBuffer()),result.width,result.height,w,h);}
+function pdfFromJpegs(pages){
+ if(!pages.length)throw Error('没有可导出的 PDF 页面');const encoder=new TextEncoder(),chunks=[],offsets=[0];let length=0;
+ const add=value=>{const b=typeof value==='string'?encoder.encode(value):value;chunks.push(b);length+=b.byteLength};
+ const obj=(id,parts)=>{offsets[id]=length;add(id+' 0 obj\n');for(const part of parts)add(part);add('\nendobj\n')};
+ add('%PDF-1.4\n');add(new Uint8Array([37,226,227,207,211,10]));obj(1,['<< /Type /Catalog /Pages 2 0 R >>']);obj(2,['<< /Type /Pages /Kids ['+pages.map((_,i)=>(3+i*3)+' 0 R').join(' ')+'] /Count '+pages.length+' >>']);
+ pages.forEach((p,i)=>{const id=3+i*3,scale=Math.min(.75,14400/Math.max(p.width,p.height)),w=(p.width*scale).toFixed(4),h=(p.height*scale).toFixed(4),body='q\n'+w+' 0 0 '+h+' 0 0 cm\n/Im0 Do\nQ\n';obj(id,['<< /Type /Page /Parent 2 0 R /MediaBox [0 0 '+w+' '+h+'] /Resources << /XObject << /Im0 '+(id+1)+' 0 R >> >> /Contents '+(id+2)+' 0 R >>']);obj(id+1,['<< /Type /XObject /Subtype /Image /Width '+p.pixelWidth+' /Height '+p.pixelHeight+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+p.jpeg.byteLength+' >>\nstream\n',p.jpeg,'\nendstream']);obj(id+2,['<< /Length '+encoder.encode(body).byteLength+' >>\nstream\n',body,'endstream'])});
+ const xref=length;add('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');for(let i=1;i<offsets.length;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');add('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n');return new Blob(chunks,{type:'application/pdf'});
+}
+async function pdfPages(pages){const result=[];for(const p of pages){const r=await rasterBlob(p.source,p.width,p.height,'image/jpeg',true);result.push({width:p.width,height:p.height,pixelWidth:r.width,pixelHeight:r.height,jpeg:new Uint8Array(await r.blob.arrayBuffer())})}return pdfFromJpegs(result)}
+const api={FONT,SOURCE,pngScale,filename,wrap,decorate,pngBlob,pdfBlob,pdfFromJpeg,pdfPages,pdfFromJpegs};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
 })(typeof window==='undefined'?globalThis:window);
