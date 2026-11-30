@@ -711,7 +711,7 @@
   }
   renderOverviewCharts();
   const note=el('historyOverviewNote');
-  if(note)note.hidden=!(currentOverview.turnoutGroups?.length>1);
+  if(note){note.hidden=!(currentOverview.turnoutGroups?.length>1);note.textContent=state.electorate==='minority'?'平地、山地及历史未分类少数民族按实际票种统计；地方得票不等同于正式当选席次。':'各类别投票统计分别展示，不合并不同类别的选民。';}
  }
  let trendLoading=null;
  function syncTrends(){
