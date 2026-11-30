@@ -3,14 +3,14 @@
   "priority": "1994 council first",
   "scope": "1994-01-29 county/city council data, excluding Taipei and Kaohsiung December standard asset; partial Kinmen tracked separately",
   "source": "assets/history-local-1994-council.json",
-  "source_blob_sha": "725e730551eb6e3a4c838bb79afcb74b8f6e280d",
+  "source_blob_sha": "ad63288e9b5b7ece48792a5819c5cb90045887c6",
   "totals": {
     "districts": 183,
     "candidates": 1807,
     "elected": 867,
     "missingGender": 135,
     "missingParty": 74,
-    "missingIncumbencyEvidence": 848,
+    "missingIncumbencyEvidence": 847,
     "missingRegistered": 52,
     "missingBallots": 64,
     "missingInvalid": 64
@@ -44,7 +44,7 @@
       "elected": 60,
       "missingGender": 0,
       "missingParty": 0,
-      "missingIncumbencyEvidence": 116,
+      "missingIncumbencyEvidence": 115,
       "missingRegistered": 0,
       "missingBallots": 0,
       "missingInvalid": 0
@@ -2428,18 +2428,6 @@
       "name": "張馨文",
       "votes": 5013,
       "elected": false,
-      "fields": [
-        "incumbent"
-      ]
-    },
-    {
-      "county": "桃園縣",
-      "district": 8,
-      "electorate": "regional",
-      "ballot": 9,
-      "name": "傅鑫福",
-      "votes": 5480,
-      "elected": true,
       "fields": [
         "incumbent"
       ]
@@ -12255,7 +12243,9 @@
     "invalid": null
   },
   "newlyVerified": [
-    "Dongyin official township history confirms 2 candidate returns, 296 valid votes, one winner; no unknown fields inferred."
+    "Dongyin official township history confirms 2 candidate returns, 296 valid votes, one winner; no unknown fields inferred.",
+    "Lienchiang CEC first-term roster: all nine winners' vote totals, gender and party recommendation match; nine birth years recorded in source annex. Three losing candidates' birth years and existing gender/incumbency corroborated by council temporary-term biographies.",
+    "Taoyuan district 8 Fu Xinfu: secondary consecutive-term biography provisionally supports incumbency; independent primary 12th-term roster remains outstanding."
   ],
   "unresolvedSourceConflicts": [
     {
@@ -12336,7 +12326,17 @@
         "expected_seats": 884
       },
       "limitation": "統計年鑑及104年內政統計年報均列883當選、1868候選；中選會歷次選舉摘要稱884當選。倉庫已知867加金門16等於883；候選人1807加金門62等於1869，與年鑑差1。尚無原始總清冊解釋差異，不更改expected_seats、不新增虛構候選人，不以四捨五入投票率反推投票人數。"
+    },
+    {
+      "county": "桃園縣",
+      "election_date": "1994-01-29",
+      "office": "council",
+      "status": "unresolved_similar_name_in_academic_roster",
+      "source_url": "https://ntupoli.s3.amazonaws.com/wp-content/uploads/2015/07/finalP02322009.pdf",
+      "source_locator": "第十二、十三屆議員名錄中的黃仁杞／黃仁杓文字與同屆中壢候選人黃仁杼可能混淆",
+      "corroboration_url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1682",
+      "limitation": "黃仁杼與龍潭黃仁杞為兩筆不同候選人。官方黃仁杼履歷列第12、13屆，黃仁杞的第12屆身分仍無足夠獨立證據，保留原值。"
     }
   ],
-  "limitations": "Missing candidate fields count individually, may overlap. Incumbency evidence absence does not mean nonincumbent. County-level turnout not allocated to districts."
+  "limitations": "Missing candidate fields count individually, may overlap. Incumbency evidence absence does not mean nonincumbent. County-level turnout not allocated to districts. One newly populated incumbency value (傅鑫福) is explicitly provisional secondary biographical evidence, not independently confirmed by a first-hand previous-term roster. Source-annex birth years are not yet rendered by the site."
 }
