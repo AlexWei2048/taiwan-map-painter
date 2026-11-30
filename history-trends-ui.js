@@ -430,7 +430,7 @@ function parliamentSvg(row,conf,totalLeg){
  const delta=p=>prior?p.elected-(priorSeats.get(partyKey(p.party))||0):null;
  const signed=n=>Number.isFinite(n)?n>0?'+'+n:n<0?'−'+Math.abs(n):'0':'—';
  const dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
-  const W=590,offset=14*(dateLines.length-1),tableY=378+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+62+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
+  const W=590,offset=14*(dateLines.length-1),tableY=378+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+76+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
   const g=svg('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':title,'font-family':'Arial, "Microsoft YaHei", sans-serif','font-size':'12',fill:'#31473e'});
   g.append(svg('rect',{x:0,y:0,width:W,height:H,fill:'#fff'}),svg('title',{},title),svg('text',{x:17,y:23,'font-weight':700,'font-size':17,'data-seat-year':row.label},row.label+(row.scopeLabel?' · '+row.scopeLabel:'')));
   dateLines.forEach((line,i)=>g.append(svg('text',{x:17,y:41+i*14,'font-size':12,fill:'#566c60','data-seat-date':line},(i===0?'投票日期：':'')+line)));
@@ -472,8 +472,9 @@ function parliamentSvg(row,conf,totalLeg){
   detail.rows.forEach((p,i)=>{const y=headY+25*(i+1);if(i%2===0)g.append(svg('rect',{x:12,y:y-17,width:566,height:24,fill:'#f8faf9'}));partyLabel(p.party,y);[number(p.votes),fmt(p.share,true),number(p.candidates),number(p.elected),signed(delta(p))].forEach((v,j)=>g.append(right(col[j],y,v)));});
   const sumY=headY+25*(tableRows+1);line(sumY-17);g.append(svg('text',{x:20,y:sumY,'font-size':13,'font-weight':700},'合计'));[number(detail.valid),fmt(detail.valid>0?100:null,true),number(totals('candidates')),number(total),signed(prior?total-[...priorSeats.values()].reduce((a,b)=>a+b,0):null)].forEach((v,j)=>g.append(right(col[j],sumY,v,{'font-weight':700})));
   g.append(svg('text',{x:17,y:sumY+22,'font-size':11,fill:'#566c60'},detail.note));
+  if(prior&&[...priorSeats].some(([p,n])=>n>0&&!detail.rows.some(r=>partyKey(r.party)===p)))g.append(svg('text',{x:17,y:sumY+36,'font-size':10,fill:'#566c60'},'合计变化含上届有席但本届未参选政党。'));
   if(detail.list){
-   const ly=sumY+48;g.append(svg('text',{x:17,y:ly,'font-size':14,'font-weight':700},detail.list.old?'旧制名单席次计算票（非独立选票）':'不分区政党票（独立选票）'));
+   const ly=sumY+62;g.append(svg('text',{x:17,y:ly,'font-size':14,'font-weight':700},detail.list.old?'旧制名单席次计算票（非独立选票）':'不分区政党票（独立选票）'));
    header(ly+26,['得票数','得票率'],[371,505]);
    let i=0;for(const p of detail.rows.filter(p=>Number.isFinite(p.listVotes))){const y=ly+26+24*(++i);partyLabel(p.party,y);g.append(right(371,y,number(p.listVotes)),right(505,y,fmt(detail.list.valid>0?p.listVotes/detail.list.valid*100:null,true)))}
    const sy=ly+26+24*(i+1);line(sy-17);g.append(svg('text',{x:20,y:sy,'font-size':13,'font-weight':700},'合计'),right(371,sy,number(detail.list.valid),{'font-weight':700}),right(505,sy,fmt(detail.list.valid>0?100:null,true),{'font-weight':700}));
