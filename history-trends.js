@@ -90,7 +90,7 @@ function aggregate(snapshot,{office,electorate='regional',county='',town='',unif
   }
  }
  const localSeat=office==='township'&&!!town,seatAllowed=!isPres&&(!geographicVotes||localSeat)&&(!isList||!county);
- const partial=(office==='council'&&year===1994&&(!county||county==='金门县'))||
+ const partial=(office==='council'&&year===1994&&['all','regional'].includes(electorate)&&(!county||county==='金门县'))||
   (office==='mayor'&&year===2018&&town&&county==='台北市');
  const grainTotal=records.reduce((n,r)=>n+(Number(r.votes)||0),0);
  const expected=isPres&&!county&&!town?s.national?.valid_votes:!geographicVotes?sum(contests,'valid_votes'):null;
@@ -277,6 +277,47 @@ function legislativeVoteShares(snapshot,selection,anchor){
   return {...base,complete:true,reason:'',parties,votes,valid,rawValid,excludedVotes};
  });
 }
+// Historical ballot inventory: TaiwanVotes download index (CEC original data).
+ // https://www.taiwanvotes.tw/download/ ; 1994 county returns are incomplete.
+ const COUNCIL_BALLOT_INVENTORY={
+  1998:{plains:'台北县 桃园县 台中县 高雄县 基隆市 苗栗县 屏东县 花莲县 台东县',mountain:'台北县 桃园县 台中县 高雄县 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
+  2002:{plains:'台北县 桃园县 台中市 台中县 高雄县 基隆市 苗栗县 彰化县 屏东县 花莲县 台东县',mountain:'台北县 桃园县 台中县 高雄县 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
+  2006:{plains:'台北县 桃园县 台中市 台中县 高雄县 基隆市 新竹县 苗栗县 彰化县 屏东县 花莲县 台东县',mountain:'台北县 桃园县 台中县 高雄县 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
+  2010:{plains:'台北市 新北市 桃园县 台中市 台南市 高雄市 基隆市 新竹县 苗栗县 彰化县 屏东县 宜兰县 花莲县 台东县',mountain:'台北市 新北市 桃园县 台中市 台南市 高雄市 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'},
+  2014:{plains:'台北市 新北市 桃园市 台中市 台南市 高雄市 基隆市 新竹市 新竹县 苗栗县 彰化县 南投县 屏东县 宜兰县 花莲县 台东县',mountain:'台北市 新北市 桃园市 台中市 台南市 高雄市 新竹县 苗栗县 南投县 嘉义县 屏东县 宜兰县 花莲县 台东县'}
+ };
+ COUNCIL_BALLOT_INVENTORY[2018]=COUNCIL_BALLOT_INVENTORY[2022]=COUNCIL_BALLOT_INVENTORY[2014];
+ const ballotStatus=(status,reason)=>({status,reason});
+ function councilBallotStatus(snapshot,county,electorate,normalize=String){
+  const year=Number(snapshot.year),ids=electionIds(snapshot,'council'),norm=v=>normalize(String(v||''));
+  const all=(snapshot.contests||[]).filter(c=>ids.has(c.election_id));
+  const local=all.filter(c=>!county||norm(c.county_name)===county);
+  const has=(cs,b)=>cs.some(c=>Core.identity(c.electorate)===b);
+  const matches=local.filter(c=>electorate==='all'||Core.identity(c.electorate)===electorate);
+  const oldPooled=year<=2006&&['台北市','高雄市'].includes(county);
+  if(!matches.length&&oldPooled&&['plains','mountain'].includes(electorate))return ballotStatus('na','当届少数民族议员合并选举，未分设平地与山地选区');
+  if(!matches.length&&electorate==='indigenous'&&year>=2010&&year<=2022)return ballotStatus('na','当届已改用平地、山地分类选区，或未设置少数民族席次');
+  if(year===1994){
+   if((!county||county==='金门县')&&['all','regional'].includes(electorate))return ballotStatus('missing','1994年县市议员原始得票尚不完整；金门16席候选人完整票表缺失');
+   if(['mountain','regional'].includes(electorate)&&(!county||['桃园县','新竹县','苗栗县','高雄县'].includes(county)))return ballotStatus('unknown','1994年山地席次分类待原始选区公告核实（中选会统计30席，现有档案仅明确标注23席）');
+   if(!matches.length&&county==='金门县'&&['plains','mountain','indigenous'].includes(electorate))return ballotStatus('na','1994年金门仅设五个区域议员选区');
+   if(!matches.length)return ballotStatus('unknown','1994年当届选区设置或原始票表待核实');
+   return null;
+  }
+  const inventory=COUNCIL_BALLOT_INVENTORY[year];
+  if(inventory){
+   const expected=b=>b==='indigenous'?(year<=2006?['台北市','高雄市']:[]):(inventory[b]||'').split(' ').filter(Boolean);
+   const checks=electorate==='all'?['plains','mountain','indigenous']:['plains','mountain','indigenous'].includes(electorate)?[electorate]:[];
+   for(const b of checks){
+    const wanted=expected(b).filter(n=>!county||n===county);
+    const absent=wanted.filter(n=>!has(all.filter(c=>norm(c.county_name)===n),b));
+    if(absent.length)return ballotStatus('missing','当届有该类别选区，本站尚缺对应结果：'+absent.join('、'));
+   }
+   if(!matches.length&&checks.length&&county&&local.length&&!expected(electorate).includes(county))return ballotStatus('na','当届未设置该类别议员选区（原始档案目录与现有选区记录一致）');
+  }
+  if(!matches.length)return ballotStatus('unknown','当届选区设置或档案覆盖待核实');
+  return null;
+ }
 function councilBallotRows(snapshot,selection){
  const {county='',electorate='all',normalize=String}=selection;
  const family=historicalCountyFamily(county),merged=MERGE_FAMILIES.some(g=>g.includes(county));
@@ -285,7 +326,13 @@ function councilBallotRows(snapshot,selection){
   const oldPair=merged&&(family.length>1&&actualCounty===family[0]||snapshot.year<2010);
   const base={year:snapshot.year,label:years.join('/')||String(snapshot.year),dates,county:actualCounty,scopeLabel:family.length>1?actualCounty:'',scopeSeries:merged?(oldPair?'旧'+actualCounty:'合并后'+actualCounty):family[0]};
   const result=aggregate(snapshot,{office:'council',electorate,county:actualCounty,unified:false,normalize});
-  if(!result.complete||!result.valid)return{...base,complete:false,reason:result.reason||'该票种当前范围没有可核实的得票记录',seats:{},parties:{},valid:null};
+  const coverage=councilBallotStatus(snapshot,actualCounty,electorate,normalize);
+  if(coverage||!result.complete||!result.valid)return{...base,complete:false,status:coverage?.status||'missing',reason:coverage?.reason||result.reason||'该票种当前范围没有可核实的得票记录',seats:{},parties:{},valid:null};
+  const ids=electionIds(snapshot,'council');
+  const selected=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&(!actualCounty||normalize(String(c.county_name||''))===actualCounty)&&(electorate==='all'||Core.identity(c.electorate)===electorate));
+  const selectedIds=new Set(selected.map(c=>c.contest_id)),byContest=new Map();
+  for(const c of snapshot.candidacies||[])if(selectedIds.has(c.contest_id)){const arr=byContest.get(c.contest_id)||[];arr.push(c);byContest.set(c.contest_id,arr)}
+  if(selected.some(c=>{const arr=byContest.get(c.contest_id)||[];return !arr.length||arr.some(p=>typeof p.elected_official!=='boolean')||Number.isSafeInteger(c.seats)&&arr.filter(p=>p.elected_official===true).length!==c.seats}))return{...base,complete:false,status:'missing',reason:'正式当选人数与选区名额未能对账',seats:{},parties:{},valid:null};
   const seats=Object.fromEntries(Object.entries(result.parties).map(([party,p])=>[party,p.seats||0]));
   const parties=Object.fromEntries(Object.entries(result.parties).map(([party,p])=>[party,p.votes/result.valid*100]));
   return{...base,complete:true,reason:'',seats,parties,valid:result.valid};
@@ -511,7 +558,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:1,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:2,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);
