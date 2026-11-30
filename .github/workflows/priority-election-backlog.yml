@@ -7,6 +7,8 @@ on:
       - 'scripts/build_data_backfill_priority.cjs'
       - 'sources/backfill-priority.json'
       - 'reports/data-completeness.json'
+      - 'history-legislative-party.js'
+      - 'tests/non-1994-original-gazette.test.cjs'
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,7 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/data-backfill-priority.test.cjs
+      - run: node --test tests/data-backfill-priority.test.cjs tests/non-1994-original-gazette.test.cjs
       - run: node scripts/audit_data_completeness.cjs
       - run: node scripts/build_data_backfill_priority.cjs
       - run: |
