@@ -361,10 +361,39 @@
  }
  // Council town archives are supplementary vote details, not extra election
  // results. Keep them outside shard.rows so seats and turnout cannot be double counted.
- const councilTownYears=new Set([1998,2002,2005,2006,2009,2010,2014,2018,2022]);
+ const councilTownYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018,2022]);
+ // 1994 has two independently sourced partial archives, not a full annual
+ // township census. Resolve the January rows to the runtime's canonical IDs.
+ function assemble1994CouncilTownArchive(shard,municipal,single){
+  if(shard.year!==1994||municipal?.year!==1994||municipal.schemaVersion!==1||single?.date!=='1994-01-29'||single.schemaVersion!==1||
+     municipal.contests?.length!==12||single.districts?.length!==57)throw Error('1994议员乡镇补充档格式或覆盖错误');
+  const legacy=shard.contests.filter(c=>c.election_id==='1994-council-counties');
+  const convert=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
+  const norm=v=>convert(String(v||'')).replaceAll('臺','台');
+  const contests=municipal.contests.map(a=>({...a,geographic_method:'official_town_subtotals'}));
+  for(const a of single.districts){
+   const matches=legacy.filter(c=>c.county_name_official===a.county&&Number(c.district_number)===Number(a.district_number)&&c.electorate===a.electorate);
+   const d=matches[0];
+   if(matches.length!==1||d.scope_names?.length!==1||d.scope_names[0]!==norm(a.town_official)||d.valid_votes!==a.valid_votes||
+      !(a.scope===a.town_official||a.scope.startsWith(a.town_official+'之')))throw Error('1994单一乡镇选区范围未能对账：'+a.county+' '+a.district_number);
+   const cs=shard.candidacies.filter(c=>c.contest_id===d.contest_id);
+   if(!Array.isArray(a.candidates)||cs.length!==a.candidates.length)throw Error('1994单一乡镇候选人名册不符');
+   const rows=a.candidates.map(p=>{
+    const c=cs.find(c=>String(c.ballot_number)===String(p.ballot_number));
+    if(!c||c.candidate_name_official!==p.name||c.votes!==p.votes)throw Error('1994单一乡镇候选人未能对账：'+d.contest_id);
+    return {candidacy_id:c.candidacy_id,ballot_number:c.ballot_number,town:d.scope_names[0],town_official:a.town_official,votes:p.votes};
+   });
+   contests.push({contest_id:d.contest_id,county:d.county_name,electorate:d.electorate,district:d.district_name,source_url:a.source_url,
+    geographic_method:'single_town_scope_identity_from_existing_returns',evidence_level:a.evidence_level,rows});
+  }
+  if(contests.reduce((n,c)=>n+c.rows.length,0)!==1058)throw Error('1994议员乡镇明细记录数量不符');
+  return {schemaVersion:1,year:1994,partial:true,contests};
+ }
  function validateCouncilTownArchive(shard,archive){
   if(!councilTownYears.has(shard.year)||archive?.schemaVersion!==1||archive.year!==shard.year||!Array.isArray(archive.contests))throw Error('议员乡镇明细格式错误');
-  const contests=new Map(shard.contests.filter(c=>c.election_id===shard.year+'-council').map(c=>[c.contest_id,c]));
+  const partial=shard.year===1994;
+  if(partial&&(archive.partial!==true||archive.contests.length!==69)||!partial&&archive.partial===true)throw Error('议员乡镇明细覆盖标记不符');
+  const contests=new Map(shard.contests.filter(c=>c.election_id===shard.year+'-council'||partial&&c.election_id==='1994-council-counties').map(c=>[c.contest_id,c]));
   const members=new Map(),seen=new Set(),byContest={};
   for(const c of shard.candidacies){
    if(!contests.has(c.contest_id))continue;
@@ -386,9 +415,11 @@
    }
    const townSets=[...townsByCandidate.values()].map(t=>JSON.stringify([...t].sort()));
    if(votes.size!==cs.size||new Set(townSets).size!==1||[...cs].some(([id,c])=>votes.get(id)!==c.votes)||[...votes.values()].reduce((n,v)=>n+v,0)!==d.valid_votes)throw Error('议员乡镇明细未能对账：'+a.contest_id);
+   if(partial&&JSON.stringify([...new Set(rows.map(r=>r.town))].sort())!==JSON.stringify([...new Set(d.scope_names||[])].sort()))throw Error('1994议员乡镇明细地理范围未能对账：'+a.contest_id);
    byContest[a.contest_id]={...a,rows};
   }
-  if(seen.size!==contests.size)throw Error('议员乡镇明细覆盖不足');
+  if(!partial&&seen.size!==contests.size)throw Error('议员乡镇明细覆盖不足');
+  if(partial&&(seen.size!==69||Object.values(byContest).reduce((n,c)=>n+c.rows.length,0)!==1058))throw Error('1994议员乡镇明细覆盖不足');
   return byContest;
  }
  const councilTownCache=new Map();
@@ -400,13 +431,21 @@
   if(!cache){cache=new WeakMap();councilTownCache.set(fetcher,cache)}
   if(cache.has(shard))return cache.get(shard);
   const request=(async()=>{
+   if(shard.year===1994){
+    const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{
+     const response=await fetcher(path+'?v=20261130-1');
+     if(!response.ok)throw Error('1994议员乡镇明细 HTTP '+response.status);
+     return response.json();
+    }));
+    return validateCouncilTownArchive(shard,assemble1994CouncilTownArchive(shard,a,b));
+   }
    const response=await fetcher('assets/history-council-town-'+shard.year+'.json?v=20261130-1');
    if(!response.ok)throw Error('议员乡镇明细 HTTP '+response.status);
    return validateCouncilTownArchive(shard,await response.json());
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

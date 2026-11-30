@@ -15,3 +15,23 @@ for(const year of years)test('Council town detail validates all candidates and p
  const dup=structuredClone(a);dup.contests[0].rows.push(dup.contests[0].rows[0]);
  assert.throws(()=>Local.validateCouncilTownArchive(s,dup),/重复/);
 });
+
+ test('1994 partial council town archives reconcile 69 contests and 1058 rows without mutating primary data',async()=>{
+  const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+  const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+  const shard=await Local.loadCycle(1994,'council',fetcher);
+  const before=JSON.stringify(shard);
+  const municipal=read('sources/history-1994-municipal-council-town.json'),single=read('sources/history-1994-single-town-council.json');
+  const a=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,a);
+  assert.equal(Object.keys(by).length,69);
+  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1058);
+  assert.equal(JSON.stringify(shard),before);
+  const uncovered=shard.contests.find(c=>c.election_id==='1994-council-counties'&&!by[c.contest_id]);assert.ok(uncovered);
+  const bad=structuredClone(a);bad.contests[0].rows[0].votes++;
+  assert.throws(()=>Local.validateCouncilTownArchive(shard,bad),/对账/);
+  const dropped=structuredClone(a);dropped.contests.pop();
+  assert.throws(()=>Local.validateCouncilTownArchive(shard,dropped),/覆盖/);
+  const renamed=structuredClone(single);renamed.districts[0].candidates[0].name+='误';
+  assert.throws(()=>Local.assemble1994CouncilTownArchive(shard,municipal,renamed),/对账/);
+  assert.deepEqual(await Local.loadCouncilTownArchive(shard,fetcher),by);
+ });

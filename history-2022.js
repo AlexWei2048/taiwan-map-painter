@@ -1310,6 +1310,47 @@
   if(!choices.has(selectedCandidate))selectedCandidate=choices.keys().next().value||'';
   syncHistoryOptions(el('historyCandidate'),[...choices].map(([id,r])=>[isPartyVote?r.party:(presidentialMode?'':r.county+' · ')+displayedCandidateName(r)+' · '+r.party,id]));el('historyCandidate').value=selectedCandidate;
  }
+ function renderCouncilTownDetail(contest){
+  document.getElementById('historyCouncilTownDetail')?.remove();
+  if(legislativeMode||presidentialMode||kind!=='council'||!contest||!snapshotData||localYear===2026)return;
+  const year=Number(contest.election_date?.slice(0,4)||snapshotData.elections.find(e=>e.election_id===contest.election_id)?.year);
+  if(![1994,1998,2002,2005,2006,2009,2010,2014,2018,2022].includes(year))return;
+  const snap=snapshotData,details=document.createElement('details'),summary=document.createElement('summary'),content=document.createElement('div');
+  details.id='historyCouncilTownDetail';summary.textContent='分乡镇市区候选人得票';content.className='data-help';
+  details.append(summary,content);el('historyDialogRows').closest('table').parentElement.after(details);
+  let started=false;
+  details.addEventListener('toggle',async()=>{
+   if(!details.open||started)return;
+   started=true;content.textContent='正在读取并核对分区得票…';
+   try{
+    const source=year===1994||year===2022?snap:await HistoryLocal.load(year);
+    const by=await HistoryLocal.loadCouncilTownArchive(source);
+    if(!details.isConnected||snapshotData!==snap)return;
+    const item=by[contest.contest_id];
+    if(!item){content.textContent='本选区尚无可核实的乡镇市区拆分得票。缺档不等于零票。';return}
+    content.replaceChildren();
+    const note=document.createElement('p');
+    note.textContent=item.geographic_method==='single_town_scope_identity_from_existing_returns'?'该选区仅含一个乡镇市区，得票直接沿用已收录的选区结果；来源证据与原选区相同。':'乡镇明细已与各候选人的选区总票及选区有效票核对。';
+    if(year===1994)note.append(' 1994年仅部分选区有明细。');
+    note.append(' 得票率以同一选区、同一乡镇市区的有效候选人票为分母；当地得票不代表当选。');
+    if(item.source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 数据来源';note.append(link)}
+    content.append(note);
+    const towns=new Map();
+    for(const r of item.rows){if(!towns.has(r.town))towns.set(r.town,[]);towns.get(r.town).push(r)}
+    for(const [town,rows] of [...towns].sort((a,b)=>a[0].localeCompare(b[0],'zh-CN'))){
+     const total=rows.reduce((n,r)=>n+r.votes,0),label=document.createElement('p');label.textContent=town+' · 有效票 '+total.toLocaleString('zh-CN');content.append(label);
+     const wrap=document.createElement('div'),table=document.createElement('table'),head=table.createTHead().insertRow(),body=table.createTBody();
+     wrap.className='history-table-wrap';table.className='history-candidate-table';
+     for(const h of ['号次','候选人','政党','得票数','得票率']){const th=document.createElement('th');th.scope='col';th.textContent=h;head.append(th)}
+     for(const r of [...rows].sort((a,b)=>b.votes-a.votes||Number(a.ballot_number)-Number(b.ballot_number))){
+      const tr=body.insertRow();
+      for(const v of [r.ballot_number,r.name,r.party,r.votes.toLocaleString('zh-CN'),total?(r.votes/total*100).toFixed(2)+'%':'—'])tr.insertCell().textContent=v??'—';
+     }
+     wrap.append(table);content.append(wrap);
+    }
+   }catch(error){if(details.isConnected&&snapshotData===snap)content.textContent='分区得票读取失败：'+error.message+'。收起后可重试。';started=false}
+  });
+ }
  function openHistoryRegion(f){
   lastOpenedFeature=f;routeDetail={area:f.name,detailCounty:f.county,identity:f.electorate||''};
   const key=featureKey(f),rows=currentResult?.rows.filter(r=>areaKey(r)===key)||[];
@@ -1352,6 +1393,9 @@
    if(contest?.source_url)appendContestSource(contest);
   }
   renderDialogScope(f,district);
+  const townContest=contest||((kind==='council'&&!legislativeMode&&!presidentialMode&&district)?snapshotData?.contests.find(c=>c.contest_id===district.id||
+   c.county_name===f.county&&HistoryCore.identity(c.electorate)===HistoryCore.identity(f.electorate)&&HistoryCore.districtNumber(c.district_name)===HistoryCore.districtNumber(f.name)):null);
+  renderCouncilTownDetail(townContest);
   if(district?.womenReservedMethod==='statutory')el('historyDialogMessage').append(' · 妇保按当届规定计算');
   if(f.historicalBoundaryNote)el('historyDialogMessage').append(' · '+f.historicalBoundaryNote);
   if(rows.some(r=>r.tally_basis==='original_opening'))el('historyDialogMessage').append(' · 投票日原始开票；当选标记依据全市正式结果');
@@ -1388,6 +1432,7 @@
   const detailDistrict=kind==='council'?districtMetadata.find(d=>d.id===contestId||d.county===norm(contest.county_name)&&d.electorate===HistoryCore.identity(contest.electorate)&&String(d.number)===districtNumber(contest.district_name)):null;
   const detailFeature=legislativeMode?legislativeGeometry.find(f=>f.county===norm(contest.county_name)&&String(f.number)===String(HistoryLegislative.districtNumber(contest.district_name)))||{county:norm(contest.county_name),name:norm(contest.district_name)}:null;
   renderDialogScope(detailFeature,detailDistrict);
+  renderCouncilTownDetail(contest);
   if(contest.reserved_seats_method==='statutory')el('historyDialogMessage').append(' · 妇保按当届规定计算');
   if(contest.source_url)appendContestSource(contest);
   for(const r of [...rows].sort((a,b)=>b.votes-a.votes)){const tr=document.createElement('tr');if(r.elected_official)tr.className='history-elected-row';for(const [i,value] of [r.ballot_number||'—',r.candidate_name,r.gender||'—',r.incumbent_at_election===true?'现任':'',r.party_name,r.votes.toLocaleString('zh-CN'),Number(r.vote_share||0).toFixed(2)+'%',''].entries()){const td=document.createElement('td');if(i===7&&r.elected_official){const mark=document.createElement('img');mark.src='assets/elected-mark.png';mark.alt='当选';mark.width=18;mark.height=18;td.append(mark)}else if(i===4){const logo=logoFor(predictionParty(value));if(logo){const img=document.createElement('img');img.src=logo;img.alt='';const party=document.createElement('span');party.className='history-party-cell';party.append(img,value);td.append(party)}else td.textContent=value}else if(i===3)appendIncumbentTag(td,value);else td.textContent=value;if(i===3&&r.incumbent_at_election==null)td.title='现任资料缺失';tr.append(td)}
