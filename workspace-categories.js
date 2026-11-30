@@ -32,7 +32,7 @@
  function select(next){
   group=next;
   for(const [key,tab] of Object.entries(tabs))if(tab){tab.classList.toggle('active',key===group);tab.setAttribute('aria-selected',String(key===group));tab.tabIndex=key===group?0:-1}
-  futureModes.hidden=group!=='future';
+  futureModes.hidden=true;
   document.body.classList.toggle('analysis-mode',group==='analysis');
   if($c('analysisViews'))$c('analysisViews').hidden=group!=='analysis';
   if($c('analysisResultSection'))$c('analysisResultSection').hidden=group!=='analysis';
@@ -50,7 +50,9 @@
   selectFuture();
   // History already keeps a complete copy of the editable canvas state.
   // Restore it directly, without forcing prediction mode or creating undo entries.
-  if(wasHistory){window.HistoryWorkspace?.deactivate?.();notify()}
+  if(wasHistory)window.HistoryWorkspace?.deactivate?.();
+  if(state.workspaceMode!=='free'||state.fillMode==='prediction')$c('workspaceFree').click();
+  notify();
  });
  // Direct prediction/free buttons also need to capture the departing query before
  // the history module's capture-phase deactivation restores the canvas.
