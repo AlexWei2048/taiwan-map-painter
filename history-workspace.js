@@ -27,7 +27,7 @@
   return match?match[1]+'年立法机构民代选举 · '+legislativeBallotLabel(Number(match[1]),match[2]):raw;
  };
  const rate=(valid,cast,invalid)=>Number.isFinite(valid)&&Number.isFinite(cast)&&cast>0?valid/cast*100:Number.isFinite(valid)&&Number.isFinite(invalid)&&valid+invalid>0?valid/(valid+invalid)*100:null;
- const levelOptions=(office,year=2024,electorate='regional')=>office==='legislative'?(root.HistoryLegislative?.levels(year,electorate)||[['district','选举区']]):office==='mayor'||office==='president'?[['county','县市'],['town','乡镇市区']]:office==='council'?[['district','选举区']]:[['town','乡镇市区']];
+ const levelOptions=(office,year=2024,electorate='regional')=>office==='legislative'?(root.HistoryLegislative?.levels(year,electorate)||[['district','选举区']]):office==='mayor'||office==='president'?[['county','县市'],['town','乡镇市区']]:office==='council'?[['district','选举区'],['county','县市']]:[['town','乡镇市区'],['county','县市']];
  const electorateOptions=(office,year=2024)=>office==='legislative'?(root.HistoryLegislative?.ballots(year)||[]).map(item=>[item.value,item.label]):office==='council'?[['all','全部类型'],['regional','区域议员'],['minority','少数民族']]:[['regional','区域选举']];
  function normalizeSelection(input={},years=null){
   const office=OFFICES.has(input.office)?input.office:'mayor';
@@ -583,7 +583,7 @@
   return normalizeSelection({
    ...state,year:el('historyYear')?.value,office,
    electorate:el('historyElectorate')?.value,county:el('historyCounty')?.value,
-   level:office==='legislative'?(scale||'county'):office==='mayor'||office==='president'?(scale==='town'?'town':'county'):office==='council'?'district':'town',
+   level:office==='legislative'?(scale||'county'):office==='mayor'||office==='president'?(scale==='town'?'town':'county'):office==='council'?(scale==='county'?'county':'district'):(scale==='county'?'county':'town'),
    metric:el('historyMetric')?.value
   });
  }

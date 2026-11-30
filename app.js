@@ -123,7 +123,7 @@ function townshipCountyOverview(){
  return state.workspaceMode==='prediction'&&state.predictionOffice==='township'&&state.level==='towns'&&!state.county;
 }
 
-function activeLayerItems(){if(freeCountyOverview())return data.counties;if(freeNationwideCouncilMap())return(data.council||[]).filter(f=>featureElectorate(f)==='regional');if(regionalLegislativeOnly())return (data.legislative||[]).filter(f=>featureElectorate(f)==='regional');if(councilCountyOverview())return data.counties;if(mayorTownBoundaryOverlay())return data.counties;if(legislativeFourPanelsActive())return[...allLayerItems().filter(f=>featureElectorate(f)==='regional'),...LEGISLATIVE_FREE_ORDER.slice(1).flatMap(legislativeTownItems)];if(identityPanelsActive())return allLayerItems().filter(f=>state.level!=='council'||councilVisibleIdentity()==='all'||featureElectorate(f)===councilVisibleIdentity());return['council','legislative'].includes(state.level)?allLayerItems().filter(f=>featureElectorate(f)===activeElectorate()):data[state.level]}
+function activeLayerItems(){if(freeCountyOverview())return data.counties;if(freeNationwideCouncilMap())return(data.council||[]).filter(f=>featureElectorate(f)==='regional');if(regionalLegislativeOnly())return (data.legislative||[]).filter(f=>featureElectorate(f)==='regional');if(councilCountyOverview()||townshipCountyOverview())return data.counties;if(mayorTownBoundaryOverlay())return data.counties;if(legislativeFourPanelsActive())return[...allLayerItems().filter(f=>featureElectorate(f)==='regional'),...LEGISLATIVE_FREE_ORDER.slice(1).flatMap(legislativeTownItems)];if(identityPanelsActive())return allLayerItems().filter(f=>state.level!=='council'||councilVisibleIdentity()==='all'||featureElectorate(f)===councilVisibleIdentity());return['council','legislative'].includes(state.level)?allLayerItems().filter(f=>featureElectorate(f)===activeElectorate()):data[state.level]}
 const currentItems=()=>typeof History2022View!=='undefined'&&History2022View.active()?History2022View.items():councilCountyOverview()?data.counties:typeof localPredictionActive==='function'&&localPredictionActive()?localPredictionItems():activeLayerItems().flatMap(f=>f.statewide&&state.county?[f.byCounty[state.county]].filter(Boolean):(!state.county||f.county===state.county)?[f]:[]).filter(f=>state.level!=='villages'||!state.villageTown||f.townId===state.villageTown);
 function activeBorderKey(){return ['council','legislative'].includes(state.level)&&activeElectorate()!=='regional'?state.level+(activeElectorate()==='plains'?'Plains':'Mountain'):state.level}
 function borderKeyForElectorate(id){return state.level+(id==='regional'?'':id==='plains'?'Plains':'Mountain')}
@@ -162,7 +162,7 @@ function noTownshipElection(f){
  return !ids.has(f.county+'/'+f.id);
 }
 
-let fillColor=f=>{if(freeCountyOverview())return freeCountyColor(f.county);if(councilCountyOverview()&&state.fillMode==='prediction')return councilCountyFill(f.county);if(noTownshipElection(f))return NO_TOWNSHIP_ELECTION_COLOR;if(state.fillMode==='prediction'&&typeof predictionFill==='function')return predictionFill(f);if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.color||UNPAINTED_MAP_COLOR;const r=regionResult(f);if(r.status==='tie')return'#aebdb4';if(r.status!=='winner')return'#edf1e9';const p=paletteById(r.leader.partyId),d=gradientDomain();return p?ElectionCore.shade(p.color,r.value,d.min,d.max):'#edf1e9'};
+let fillColor=f=>{if(freeCountyOverview())return freeCountyColor(f.county);if(councilCountyOverview()&&state.fillMode==='prediction')return councilCountyFill(f.county);if(townshipCountyOverview()&&state.fillMode==='prediction')return townshipCountyFill(f.county||f.name);if(noTownshipElection(f))return NO_TOWNSHIP_ELECTION_COLOR;if(state.fillMode==='prediction'&&typeof predictionFill==='function')return predictionFill(f);if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.color||UNPAINTED_MAP_COLOR;const r=regionResult(f);if(r.status==='tie')return'#aebdb4';if(r.status!=='winner')return'#edf1e9';const p=paletteById(r.leader.partyId),d=gradientDomain();return p?ElectionCore.shade(p.color,r.value,d.min,d.max):'#edf1e9'};
 function counts(){if(freeCountyOverview())return freeOverviewCounts('');if(state.fillMode==='prediction'&&typeof predictionPartyCounts==='function')return predictionPartyCounts();const c={};currentItems().filter(f=>!noTownshipElection(f)).forEach(f=>{const r=state.fillMode==='gradient'?regionResult(f):null,id=r?.status==='winner'?r.leader.partyId:state.fillMode==='solid'?featureFillId(f):null;if(id)c[id]=(c[id]||0)+1});return c}
 function syncCountyChoices(){
  const el=$('county');if(!el||!data?.counties)return;
@@ -1899,13 +1899,14 @@ function render(){
    // its internal borders must be the SAME township mesh as the 2026 map.
    // The separate county-border layer remains above it for county outlines.
    const historicalCountySeats=typeof History2022View!=='undefined'&&History2022View.active()&&
-    History2022View.office()==='legislative'&&History2022View.year()<2008&&
+    History2022View.office()==='legislative'&&History2022View.legislativeScale()==='county'&&
     History2022View.legislativeBallot()==='regional'&&History2022View.legislativeNationwide();
-   if(!historicalCountySeats)
-    appendSharedBorders(districtGroup,mayorTownBoundaryOverlay()||councilCountyOverview()?'counties':state.level,'regional',state.level==='villages');
+   const historicalCountyMap=typeof History2022View!=='undefined'&&History2022View.active()&&state.level==='counties';
+   if(!historicalCountySeats&&!historicalCountyMap)
+    appendSharedBorders(districtGroup,mayorTownBoundaryOverlay()||councilCountyOverview()||townshipCountyOverview()?'counties':state.level,'regional',state.level==='villages');
   if(reuseRegions){for(let i=0;i<items.length;i++)refreshRegionPath(regionGroup.children[i],items[i])}
   else for(const f of items)regionGroup.append(regionPath(f));
-  if(historicalCountySeats){
+  if(historicalCountySeats||historicalCountyMap){
    // applyBorders removes region strokes: place the true historical outlines
    // above the fills instead of relying on per-feature strokes.
    const d=currentItems().map(f=>f.d).filter(Boolean).join(' ');
@@ -1913,7 +1914,7 @@ function render(){
     'data-shared-boundary':'counties','data-historical-county-outline':'true',
     'data-historical-plurality-outline':'true'}));
   }
-  if(!historicalCountySeats&&state.level!=='counties'&&!mayorTownBoundaryOverlay()&&!(state.level==='villages'&&state.villageTown))appendSharedBorders(borderGroup,'counties');
+  if(!historicalCountySeats&&!historicalCountyMap&&state.level!=='counties'&&!mayorTownBoundaryOverlay()&&!(state.level==='villages'&&state.villageTown))appendSharedBorders(borderGroup,'counties');
  }
  syncBoundaryTree(liveBorders,borderGroup);syncBoundaryTree(liveDistricts,districtGroup);syncBoundaryTree(liveTowns,townGroup);
  refreshMapView();renderPalette();renderLegend();renderList();updateProgress();updateHistory();applyBorders();renderMapFurniture();
@@ -2755,7 +2756,7 @@ const borderControls=[['boundaryColor','borderColor'],['boundaryHex','borderColo
 // Editing the primary control edits that same boundary tier, not an unrelated
 // hidden setting. County/town overlay controls share the corresponding setting.
 function primaryBoundaryTier(){
- if(state.level==='counties'||mayorTownBoundaryOverlay()||councilCountyOverview())return 'county';
+ if(state.level==='counties'||mayorTownBoundaryOverlay()||councilCountyOverview()||townshipCountyOverview())return 'county';
  if(state.level==='towns'||state.level==='villages')return 'town';
  return 'district';
 }
@@ -2833,7 +2834,7 @@ function gradientDomain(){const min=Number(state.gradient.min)||0,auto=state.gra
 function metricText(n){if(state.fillMode==='prediction')return predictionMarginMode()?String(Number(n.toFixed(2))):predictionIsVotes()?Math.round(n).toLocaleString('zh-CN')+' 票':Number(n.toFixed(2))+'%';return state.gradient.metric==='share'?Number(n.toFixed(2))+'%':Math.round(n).toLocaleString('zh-CN')+' 票'}
 function regionDetail(f){
  if(freeCountyOverview())return '点击进入'+f.name+'地图填色';
- if(councilCountyOverview())return councilCountyDetail(f.county);
+ if(councilCountyOverview())return councilCountyDetail(f.county);if(townshipCountyOverview())return townshipCountyDetail(f.county||f.name);
  if(noTownshipElection(f))return'本区域不举行乡镇市区长选举';
  if(state.fillMode==='prediction'&&typeof predictionRegionDetail==='function')return predictionRegionDetail(f);
  if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.name||'未填色';

@@ -65,7 +65,7 @@ const districtIsVotes=predictionIsVotes;predictionIsVotes=function(){return loca
 function predictionLegendCountUnit(){if(state.predictionOffice==='mayor')return mayorLegendUnit();if(localPredictionActive())return'乡镇市区';return predictionUsesVoteDisplay()?'区':'席'}
 const districtForMap=predictionDistrictFor;predictionDistrictFor=function(f){return localPredictionActive()?directoryDistrictById.get(f.parentDistrictId):districtForMap(f)};
 const districtMapFill=predictionFill;predictionFill=function(f){if(mayorTownBoundaryOverlay())return'#edf1e9';if(!localPredictionActive())return districtMapFill(f);const r=localMapResult(f);if(r.status==='tie')return'#aebdb4';if(r.status!=='winner')return'#edf1e9';const p=predictionParty(r.party);return predictionMarginMode()?ElectionCore.marginShade(p.color,r.marginShare??0):predictionUsesGradient()?ElectionCore.shade(p.color,r.value,predictionDomain().min,predictionDomain().max):p.color};
-const districtPartyCounts=predictionPartyCounts;predictionPartyCounts=function(){if(councilCountyOverview())return councilCountySeatCounts('');if(mayorTownBoundaryOverlay())return{};if(!localPredictionActive())return districtPartyCounts();const counts={};for(const f of localPredictionItems()){const r=localMapResult(f);if(r.status==='winner'){const p=predictionParty(r.party);counts[p.id]=(counts[p.id]||0)+1}}return counts};
+const districtPartyCounts=predictionPartyCounts;predictionPartyCounts=function(){if(councilCountyOverview())return councilCountySeatCounts('');if(townshipCountyOverview())return townshipCountySeatCounts('');if(mayorTownBoundaryOverlay())return{};if(!localPredictionActive())return districtPartyCounts();const counts={};for(const f of localPredictionItems()){const r=localMapResult(f);if(r.status==='winner'){const p=predictionParty(r.party);counts[p.id]=(counts[p.id]||0)+1}}return counts};
 const districtDomain=predictionDomain;predictionDomain=function(){
  if(!localPredictionActive())return districtDomain();
  if(predictionMarginMode())return{min:0,max:30};
@@ -149,8 +149,10 @@ $('returnTaiwanMap').onclick=()=>{
  const township=state.workspaceMode==='prediction'&&state.predictionOffice==='township'&&state.level==='towns';
  const mayor=state.workspaceMode==='prediction'&&state.fillMode==='prediction'&&state.predictionOffice==='mayor'&&state.predictionScale==='overlay'&&state.level==='towns';
  if(!(state.county&&(free||township||mayor||council)))return;
- pushHistory();state.county='';state.predictionRegion='';state.localTown='';
- if(mayor){state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
+ pushHistory();state.county='';state.predictionRegion='';state.localTown='';state.villageTown='';state.showTownBoundaries=false;
+ if(free)state.level='counties';
+ if(mayor){state.predictionScale='district';state.level='counties';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
+ if(council||township){state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
  $('tooltip').hidden=true;syncInputs();render();persist();
 };
 const districtSelectRegion=$('predictionRegion').onchange;$('predictionRegion').onchange=()=>{if(!localPredictionActive())return districtSelectRegion();const d=directoryDistrictById.get($('predictionRegion').value);if(!d)return;state.predictionRegion=d.id;if(state.county)state.county=d.county;if(d.type==='council')state.electorate.council=DistrictCore.identity(d);state.localTown='';syncInputs();render();persist()};
@@ -228,3 +230,7 @@ function councilCountyDetail(county){
  const counts=councilCountySeatCounts(county),entries=Object.entries(counts).sort((a,b)=>b[1]-a[1]);
  return (entries.length?entries.map(([id,n])=>(paletteById(id)?.name||id)+' '+n+'席').join('、'):'尚未预测')+' · 点击进入'+county+'议员预测';
 }
+
+function townshipCountySeatCounts(county){const counts={};for(const d of candidateDatabase?.districts||[]){if(d.type!=='township'||county&&d.county!==county)continue;const result=predictionSummary(d);if(!['complete','partial'].includes(result.status))continue;for(const row of result.parties){const p=predictionParty(row.name);counts[p.id]=(counts[p.id]||0)+row.seats}}return counts}
+function townshipCountyFill(county){const counts=townshipCountySeatCounts(county),max=Math.max(0,...Object.values(counts));if(!max)return '#edf1e9';return seatTiePatternFill(Object.keys(counts).filter(id=>counts[id]===max).map(id=>({id,color:paletteById(id)?.color||'#738772'})))}
+function townshipCountyDetail(county){const entries=Object.entries(townshipCountySeatCounts(county)).sort((a,b)=>b[1]-a[1]);return (entries.length?entries.map(([id,n])=>(paletteById(id)?.name||id)+' '+n+'席').join('、'):'尚未预测')+' · 点击进入'+county+'乡镇市区长预测'}
