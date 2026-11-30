@@ -1231,7 +1231,7 @@
   if(el('historyWorkspaceTitle'))el('historyWorkspaceTitle').textContent=yearLabel()+' '+officeTitle()+'选举结果';
   if(el('historyBoundaryNote')){
   el('historyBoundaryNote').hidden=!presidentialMode&&!legislativeMode&&localYear===2022;
-  if(legislativeMode)el('historyBoundaryNote').textContent=legislativePartyTownView()?'政党票票数均为当届乡镇市区的实际统计值，完整对账至县市与全区；2008及2012年的行政区名称遵循当届，轮廓采用对应现行乡镇市区图形，并不保证还原每一处历史边界。':legislativeYear===1992?(legislativeBallot==='regional'?'1992年区域选区主要按政大当届乡镇归属显示，轮廓采用现行底图近似。金门和马祖选区仍使用参考范围。':'1992年少数民族民代地方票数来自政大逐乡镇档案。行政区名称沿用资料库，部分名称为后来升格后的用法。'):legislativeYear<2008?'1995—2004年区域选区按当届选区归属重建，使用现行乡镇市区轮廓近似绘制；县市内部分界或旧村里界线可能不精确，点选选区可查看具体说明。':legislativeYear>=2008&&legislativeYear<2020?
+  if(legislativeMode)el('historyBoundaryNote').textContent=legislativePartyTownView()?'政党票票数均为当届乡镇市区的实际统计值，完整对账至县市与全区；2008及2012年的行政区名称遵循当届，轮廓采用对应现行乡镇市区图形，并不保证还原每一处历史边界。':legislativeYear===1992?(legislativeBallot==='regional'?'1992年区域选区主要按政大当届乡镇归属显示，轮廓采用现行底图近似。金门选区范围依据当届选举公报，马祖乡镇归属依据当年报纸，图形仍为近似边界。':'1992年少数民族民代地方票数来自政大逐乡镇档案。行政区名称沿用资料库，部分名称为后来升格后的用法。'):legislativeYear<2008?'1995—2004年区域选区按当届选区归属重建，使用现行乡镇市区轮廓近似绘制；县市内部分界或旧村里界线可能不精确，点选选区可查看具体说明。':legislativeYear>=2008&&legislativeYear<2020?
    '2008—2016年立法机构区域选区依当届归属显示；2020年调整的台中、台南、高雄、新竹县、屏东按当届乡镇市区选区资料重建。村里内部划分缺少可核历史界线时仅近似展示。':
    '历史选区按当届县市、乡镇市区归属重建；底图几何使用现行行政区近似，无法精确还原的旧里界不作推算。';
   else if(localYear===2026)el('historyBoundaryNote').textContent='2026年'+(snapshotData?.publicationStatus==='certified'?'正式公告结果':'官方开票结果（尚未正式公告）')+'；预测与官方结果分开保存。未核实的乡镇得票不推算。';
@@ -1395,6 +1395,17 @@
    if(contest?.source_url)appendContestSource(contest);
   }
   renderDialogScope(f,district);
+  if(legislativeMode&&legislativeYear===1992&&scale==='town'&&['regional','minority','mountain','plains'].includes(legislativeBallot)){
+   const p=snapshotData?.mixedTownProfiles?.[f.county]?.[f.name];
+   if(p){
+    const msg=el('historyDialogMessage');
+    const note=document.createElement('span');note.className='data-help';
+    const n=v=>v.toLocaleString('zh-CN');
+    note.textContent='；原报区域及山地少数民族合计（非本票种单独统计）：选举人数 '+n(p.registered)+'，投票人数 '+n(p.cast)+'，有效票 '+n(p.valid)+'，无效票 '+n(p.invalid)+'，投票率 '+(p.cast/p.registered*100).toFixed(2)+'%；分票种选举人数仍待核实。';
+    const a=document.createElement('a');a.href=p.source;a.target='_blank';a.rel='noopener';a.textContent='原报第39页';
+    msg.append(note,' ',a);
+   }
+  }
   const townContest=contest||((kind==='council'&&!legislativeMode&&!presidentialMode&&district)?snapshotData?.contests.find(c=>c.contest_id===district.id||
    c.county_name===f.county&&HistoryCore.identity(c.electorate)===HistoryCore.identity(f.electorate)&&HistoryCore.districtNumber(c.district_name)===HistoryCore.districtNumber(f.name)):null);
   renderCouncilTownDetail(townContest);
