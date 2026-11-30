@@ -151,7 +151,7 @@
   const contests=candidates.filter(item=>
    electionIds.has(item.election_id)&&
    (!selection.countyId||item.county_id===selection.countyId)&&
-   (selection.electorate==='all'||electorate==='all'||identity(item.electorate)===electorate)
+   (selection.electorate==='all'||electorate==='all'||identity(item.electorate)===electorate||electorate==='minority'&&['plains','mountain','indigenous'].includes(identity(item.electorate)))
   );
   const summaries=contests.map(contest=>{
    if(!queries)return contestSummary(contest,indexed.candidaciesByContest.get(contest.contest_id)||[]);
