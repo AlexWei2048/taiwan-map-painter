@@ -157,6 +157,7 @@ function noTownshipElection(f){
  if(typeof History2022View!=='undefined'&&History2022View.active())return History2022View.noElection(f);
  if(state.workspaceMode!=='prediction'||state.predictionOffice!=='township'||state.level!=='towns')return false;
  if(typeof candidateDatabase==='undefined'||!candidateDatabase?.districts)return false;
+ if(townshipCountyOverview())return !candidateDatabase.districts.some(d=>d.type==='township'&&d.county===(f.county||f.name));
  let ids=townshipElectionLookup.get(candidateDatabase);
  if(!ids){ids=new Set(candidateDatabase.districts.filter(d=>d.type==='township').map(d=>d.county+'/'+d.mapRegionId));townshipElectionLookup.set(candidateDatabase,ids)}
  return !ids.has(f.county+'/'+f.id);
