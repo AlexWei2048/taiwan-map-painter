@@ -585,7 +585,21 @@
     verifiedRegionalScopes.push({county:'金门县',district:inventory.district,towns,source:inventory.source,wholeCounty:true});
    }
   }
-  return {...shard,contests:enriched,candidacies,rows,regionalTownCoverage:coverage,verifiedRegionalScopes,
+  // The contemporaneous Matsu newspaper explicitly reports combined regional
+  // and mountain registration and turnout, not per-ballot registration.
+  // Keep these observations separate from geographicProfiles to avoid false
+  // turnout rates and double counting.
+  const mat=archive.matsuArchive;
+  const mixedTownProfiles={};
+  if(mat?.source&&mat.raw?.length===4){
+   const valid=mat.raw.every(t=>Number.isSafeInteger(t.registeredAll)&&Number.isSafeInteger(t.castAll)&&Number.isSafeInteger(t.invalid)&&t.registeredAll>=t.castAll&&t.castAll>=t.invalid&&t.invalid>=0);
+   const sum=k=>mat.raw.reduce((n,t)=>n+t[k],0);
+   const official=mat.countyRegionalOfficial, mountain=mat.mountainCountyProfile;
+   if(valid&&official&&mountain&&sum('registeredAll')===official.registered+mountain[0]&&sum('castAll')===official.cast+mountain[1]&&sum('invalid')===official.invalid+mountain[3]&&new Set(mat.raw.map(t=>t.town)).size===4){
+    mixedTownProfiles['连江县']=Object.fromEntries(mat.raw.map(t=>[t.town,{registered:t.registeredAll,cast:t.castAll,valid:t.castAll-t.invalid,invalid:t.invalid,source:mat.source,ballots:['regional','mountain']}]));
+   }
+  }
+  return {...shard,contests:enriched,candidacies,rows,regionalTownCoverage:coverage,verifiedRegionalScopes,mixedTownProfiles,
    geographicProfiles:{...shard.geographicProfiles,regional:profile}};
  }
  function apply1992Local(shard,archive){
@@ -644,7 +658,7 @@
    const [response,local]=await Promise.all([
 
     fetcher('assets/history-legislative-'+year+'.json?v=20261124-vote-reconciliation-v4',{cache:'default'}),
-    [1992,2001].includes(year)?fetcher('assets/history-legislative-'+year+'-local.json?v='+(year===1992?'8':'1')).then(response=>{
+    [1992,2001].includes(year)?fetcher('assets/history-legislative-'+year+'-local.json?v='+(year===1992?'9':'1')).then(response=>{
      if(!response.ok)throw Error(year+'年地方得票资料 HTTP '+response.status);
      return response.json();
     }):null,
