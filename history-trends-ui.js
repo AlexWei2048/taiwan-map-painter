@@ -498,8 +498,8 @@ function renderParliaments(out,rows,conf,totalLeg){
 }
 // Assemble selected seat cards as one vector image, without rasterizing each card.
 function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
- const gap=12,padding=16,cardWidth=590,columns=Math.min(cards.length,requestedColumns|| (cards.length<=4?2:cards.length<=9?3:4));
- const width=padding*2+columns*cardWidth+(columns-1)*gap;
+ const gap=18,padding=24,cardWidth=590,inset=10,tileWidth=cardWidth+2*inset,columns=Math.min(cards.length,requestedColumns|| (cards.length<=4?2:cards.length<=9?3:4));
+ const width=padding*2+columns*tileWidth+(columns-1)*gap;
  const tiles=cards.map(card=>{
   const original=card.querySelector('svg[data-seat-only-height]'),category=card.dataset.seatCategory||'';
   let graph,height;
@@ -522,17 +522,18 @@ function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
  const rows=[];for(let i=0;i<tiles.length;i+=columns)rows.push(tiles.slice(i,i+columns));
  const title=offices[conf.office]+' · '+(conf.county||'所有县市')+' · 历届席次分布';
  const category=conf.electorate==='minority'?'少数民族'+(conf.office==='council'?'议员':'民代'):(cards[0].dataset.seatCategory||'');
- const head=74;
+ const head=96;
  // A shared party-color key makes the graph-only version readable without tables.
  const legend=new Map();if(!withTables)for(const card of cards)for(const rect of card.querySelectorAll('[data-seat-bar-party]')){const party=rect.getAttribute('data-seat-bar-party');if(!legend.has(party))legend.set(party,rect.getAttribute('fill'));}
  const legendItems=[];let lx=padding,ly=0;
  for(const [party,color] of legend){const itemWidth=26+Array.from(party).reduce((n,ch)=>n+(/[^\x00-\x7f]/.test(ch)?13:7),0);if(lx+itemWidth>width-padding){lx=padding;ly+=23}legendItems.push({party,color,x:lx,y:ly});lx+=itemWidth;}
- const bodyHeight=rows.reduce((n,row)=>n+Math.max(...row.map(t=>t.height))+gap,0);
- const height=head+bodyHeight+(legendItems.length?ly+40:0)+padding;
+ const tileHeight=Math.max(...tiles.map(t=>t.height))+2*inset;
+ const bodyHeight=rows.length*tileHeight+(rows.length-1)*gap;
+ const height=head+bodyHeight+(legendItems.length?ly+54:0)+padding;
  const out=svg('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':title,'font-family':'Arial, Microsoft YaHei, sans-serif',fill:'#31473e'});
- out.append(svg('rect',{width,height,fill:'#f4f7f4'}),svg('text',{x:width/2,y:29,'text-anchor':'middle','font-size':22,'font-weight':700},title),svg('text',{x:width/2,y:51,'text-anchor':'middle','font-size':13,fill:'#566c60'},category+' · '+(withTables?'席次图与统计表':'半圆席次图')));
+ out.append(svg('rect',{width,height,fill:'#f5f7f5'}),svg('rect',{x:padding,y:14,width:width-2*padding,height:65,rx:8,fill:'#fff'}),svg('rect',{x:width/2-19,y:21,width:38,height:3,rx:1.5,fill:'#216b54'}),svg('text',{x:width/2,y:44,'text-anchor':'middle','font-size':25,'font-weight':700,fill:'#24483b'},title),svg('text',{x:width/2,y:65,'text-anchor':'middle','font-size':14,fill:'#63766b'},category+' · '+(withTables?'席次图与统计表':'半圆席次图')));
  let y=head;
- for(const row of rows){const rowHeight=Math.max(...row.map(t=>t.height));row.forEach((t,i)=>{const x=padding+i*(cardWidth+gap);t.graph.setAttribute('x',x);t.graph.setAttribute('y',y);t.graph.setAttribute('width',cardWidth);t.graph.setAttribute('height',t.height);out.append(t.graph,svg('rect',{x,y,width:cardWidth,height:t.height,rx:2,fill:'none',stroke:'#dce5df','stroke-width':.8}));});y+=rowHeight+gap;}
+ for(const row of rows){const startX=padding+(columns-row.length)*(tileWidth+gap)/2;row.forEach((t,i)=>{const x=startX+i*(tileWidth+gap);out.append(svg('rect',{x,y,width:tileWidth,height:tileHeight,rx:8,fill:'#fff',stroke:'#dce5df','stroke-width':1}));t.graph.setAttribute('x',x+inset);t.graph.setAttribute('y',y+inset);t.graph.setAttribute('width',cardWidth);t.graph.setAttribute('height',t.height);out.append(t.graph);});y+=tileHeight+gap;}
  for(const item of legendItems)out.append(svg('rect',{x:item.x,y:y+item.y+4,width:11,height:11,rx:2,fill:item.color}),svg('text',{x:item.x+16,y:y+item.y+14,'font-size':12},item.party));
  return out;
 }
