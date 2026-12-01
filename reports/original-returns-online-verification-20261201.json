@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-01",
+  "sourceCommit": "0472862556f568c8b59126ce36e188c3234f45dc",
+  "generatedDataCommit": "fb3463536ad966eba9906e3d66e122cd84eed13e",
+  "site": "https://alexwei2048.github.io/taiwan-map-painter/",
+  "verification": "HTTP200 and byte equality against generated repository data; the 1994 data asset was checked with actual runtime cache key v=69",
+  "onlineFiles": [
+    {
+      "path": "history-local.js",
+      "httpStatus": 200,
+      "bytes": 64553,
+      "matchesRepository": true,
+      "sha256": "82afccee2fac449616ab43762f5392caa330d3ec3630b156f9d09c5ba80ed666"
+    },
+    {
+      "path": "assets/history-local-1994-council.json",
+      "httpStatus": 200,
+      "bytes": 1082011,
+      "matchesRepository": true,
+      "sha256": "b84637fa80fa30b6b191ab29d61d2c1d850f7b2fbd1b85a44cf07a163a525580"
+    },
+    {
+      "path": "reports/coverage-evidence-v2.json",
+      "httpStatus": 200,
+      "bytes": 5143046,
+      "matchesRepository": true,
+      "sha256": "fed68329d15274d32dde8b8709d1ab4b2b81677f59e3323277665397fad99541"
+    },
+    {
+      "path": "reports/data-completeness.json",
+      "httpStatus": 200,
+      "bytes": 445461,
+      "matchesRepository": true,
+      "sha256": "36b273111c5e9d737cd192d1812b86850e0de04e2e55a60a51c16ceac0d25790",
+      "counts": {
+        "unverified": 5,
+        "conflict": 6,
+        "partial": 254,
+        "missing": 1169,
+        "not_applicable": 6
+      }
+    },
+    {
+      "path": "reports/data-completeness.matrix.json",
+      "httpStatus": 200,
+      "bytes": 10331234,
+      "matchesRepository": true,
+      "sha256": "3598d766a21fe2b2cb207b462606802269d0b93c1d95c683d7c06f1df7cb8c78"
+    },
+    {
+      "path": "reports/data-backfill-priority.json",
+      "httpStatus": 200,
+      "bytes": 475771,
+      "matchesRepository": true,
+      "sha256": "a81f331d8379fdb34aa2776f6de64d04119cf6f3748d11fe109ad30198a2f348"
+    }
+  ],
+  "actions": {
+    "completenessRefresh": {
+      "id": 46675573463,
+      "conclusion": "success"
+    },
+    "dataPagesDeployment": {
+      "id": 46675700808,
+      "conclusion": "success"
+    },
+    "historicalTownIntegration": {
+      "id": 46675573363,
+      "conclusion": "success"
+    },
+    "mapPerformance": {
+      "id": 46675573435,
+      "conclusion": "success"
+    },
+    "publishedMapLabels": {
+      "id": 46675573278,
+      "conclusion": "success"
+    },
+    "snapshot2022": {
+      "id": 46675573333,
+      "conclusion": "success"
+    }
+  },
+  "localTests": {
+    "targeted": {
+      "tests": 19,
+      "pass": 19,
+      "fail": 0
+    },
+    "fullNodeRegression": {
+      "tests": 525,
+      "pass": 513,
+      "fail": 12
+    },
+    "official2026Python": {
+      "tests": 6,
+      "pass": 5,
+      "errors": 1,
+      "error": "Existing release manifest includes non-official opendata.vip source; no source allowlist or 2026 results changed."
+    }
+  },
+  "remainingAuditIssues": {
+    "active": 1434,
+    "missing": 1169,
+    "partial": 254,
+    "conflict": 6,
+    "unverified": 5,
+    "notApplicableExcluded": 6,
+    "errors": 0
+  },
+  "limits": [
+    "Full browser/compatibility/release-ready gate has not passed; Pages deployment does not imply full regression acceptance.",
+    "Six historical source conflicts and five pending verification tasks remain open.",
+    "The original registers do not prove incumbent identities, township breakdowns or historical vector boundaries."
+  ]
+}
