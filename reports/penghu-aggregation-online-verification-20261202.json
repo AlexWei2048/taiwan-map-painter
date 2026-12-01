@@ -1,0 +1,143 @@
+{
+  "checkedAt": "2026-12-01T16:22:37.452881+00:00",
+  "repositoryHead": "8e38ddd9ea86556f300ac7f1da5ce9c4c6facd36",
+  "substantiveCommit": "e60b11c0fb7c565e4b23cd036480337cd43bd211",
+  "results": [
+    {
+      "path": "reports/coverage-evidence-v2.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/coverage-evidence-v2.json",
+      "status": 200,
+      "bytes": 5361356,
+      "sha256": "b69cd18927c3bdd2399677bf5e7502afaef82ddcfca2a4f3d193a20bd05fdd91",
+      "repositorySha256": "b69cd18927c3bdd2399677bf5e7502afaef82ddcfca2a4f3d193a20bd05fdd91",
+      "matches": true
+    },
+    {
+      "path": "reports/data-completeness.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/data-completeness.json",
+      "status": 200,
+      "bytes": 432612,
+      "sha256": "f5112b8d37b803a7ce5e82ea79c2fa547f4b1932562212fb684823affb7f0b4e",
+      "repositorySha256": "f5112b8d37b803a7ce5e82ea79c2fa547f4b1932562212fb684823affb7f0b4e",
+      "matches": true
+    },
+    {
+      "path": "reports/data-backfill-priority.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/data-backfill-priority.json",
+      "status": 200,
+      "bytes": 458019,
+      "sha256": "bde1a6d247b78032754604f84d97a29e14271c80d56b596ef19836ca2547587c",
+      "repositorySha256": "bde1a6d247b78032754604f84d97a29e14271c80d56b596ef19836ca2547587c",
+      "matches": true
+    },
+    {
+      "path": "reports/penghu-aggregation-diagnosis-20261202.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/penghu-aggregation-diagnosis-20261202.json",
+      "status": 200,
+      "bytes": 11487,
+      "sha256": "1f738357cbb7bd9f58a33578acd0e35b6625d73fd8d7c6d5505ad01aa9b80f06",
+      "repositorySha256": "1f738357cbb7bd9f58a33578acd0e35b6625d73fd8d7c6d5505ad01aa9b80f06",
+      "matches": true
+    },
+    {
+      "path": "reports/data-completeness.matrix.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/data-completeness.matrix.json",
+      "status": 200,
+      "bytes": 10903361,
+      "sha256": "6bfd5d40f8ec24f1b2fb24ebef8538dbd59f13652464100010de9f851b5b7e72",
+      "repositorySha256": "6bfd5d40f8ec24f1b2fb24ebef8538dbd59f13652464100010de9f851b5b7e72",
+      "matches": true
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/backfill-task-library.json",
+      "status": 200,
+      "bytes": 3464805,
+      "sha256": "ca1833cd487a39dc6a2b60282facb2eba655b0b52c23e942c8de500c5492c53a",
+      "repositorySha256": "ca1833cd487a39dc6a2b60282facb2eba655b0b52c23e942c8de500c5492c53a",
+      "matches": true
+    },
+    {
+      "path": "assets/history-local-1994-council.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-1994-council.json?v=70",
+      "status": 200,
+      "bytes": 1188151,
+      "sha256": "60f7e45200812b9c2d44ba8e59b98b93c76bceaefdb873af5150a937cbd04fb8",
+      "repositorySha256": "60f7e45200812b9c2d44ba8e59b98b93c76bceaefdb873af5150a937cbd04fb8",
+      "matches": true
+    }
+  ],
+  "allMatch": true,
+  "generatedDataCommit": "8e38ddd9ea86556f300ac7f1da5ce9c4c6facd36",
+  "audit": {
+    "before": {
+      "missing": 1124,
+      "partial": 249,
+      "conflict": 5,
+      "unverified": 5,
+      "active": 1383
+    },
+    "after": {
+      "missing": 1124,
+      "partial": 249,
+      "conflict": 4,
+      "unverified": 5,
+      "active": 1382
+    },
+    "errors": 0,
+    "fieldTaskCount": 5018
+  },
+  "workflowRuns": {
+    "completenessRefresh": {
+      "id": 46689737686,
+      "conclusion": "success"
+    },
+    "dataPages": {
+      "id": 46689892127,
+      "conclusion": "success"
+    },
+    "publishedLabels": {
+      "id": 46689737680,
+      "conclusion": "success"
+    },
+    "websiteRegression": {
+      "id": 46689737445,
+      "conclusion": "failure"
+    }
+  },
+  "localTests": {
+    "affected": {
+      "total": 11,
+      "passed": 11
+    },
+    "fullNode": {
+      "total": 534,
+      "passed": 522,
+      "failed": 12,
+      "newFailures": 0
+    }
+  },
+  "changes": {
+    "adjudicatedAggregationIssues": 1,
+    "newCandidateVerificationRecords": 0,
+    "changedAssetFiles": [],
+    "originalVotePartyWinnerAndIdentityFieldsChanged": 0
+  },
+  "diagnosticSupplement": {
+    "source": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf#page=17",
+    "paper1994DisplayedSum": 100.0,
+    "exactUnweightedIndependentlyRoundedSum1994": 100.01,
+    "dppRemainderFromOtherThreeDisplayedShares1994": 6.63,
+    "compatibleDppBalancingAdjustmentPoints": -0.01,
+    "footnote2002": {
+      "paperIndependentShare": 43.37,
+      "archiveIndependentShareRounded": 43.36,
+      "paperCombinedOtherShare": 44.85,
+      "archiveCombinedOtherShareRounded": 44.85,
+      "paperMinorPartyShare": 1.48,
+      "combinedMinusMinorDisplayedShares": 43.37
+    },
+    "limitation": "新增补差兼容性诊断：1994四个独立舍入值合计100.01，论文四项合计100；按其余三项补余可得民进党6.63。2002脚注无党43.37也等于合并其他44.85减小党1.48，尽管逐票独立四舍五入无党为43.36。这些是可复算数值关系，并非作者计算流程已被证明；原0.01显示精度差仍保留，不回推任何票数。"
+  },
+  "limitations": "Only aggregation comparability adjudicated. Original 1994 returns remain independently unverified. Existing verification was reused, not recounted. Four conflicts and five unverified data issues remain."
+}
