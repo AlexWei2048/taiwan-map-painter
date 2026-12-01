@@ -58,6 +58,12 @@ async function main(){
  const original=archived.pages.flatMap(p=>p.rows);
  if(archived.year!==1994||archived.office!=='township'||original.length!==81||new Set(original.map(r=>r[0])).size!==29||original.filter(r=>r[4]===1).length!==29||original.reduce((n,r)=>n+r[3],0)!==archived.totalValidVotes)throw Error('1994 Taipei township original transcription invariant');
  src.files.push({year:1994,office:'township',electorate:'regional',folder:'1994 Taipei County official township return, pages 1–6',records:original.map(r=>[archived.county,r[0],r[1],r[2],r[4]===1,r[4]===1?'是':'否',r[3]]),candidateSource:{url:archived.sourceUrl},baseSource:{url:archived.sourceUrl}});
+ const reviewedPath='sources/history-1994-township-reviewed-registers-20261202.json',reviewed=read(reviewedPath);
+ for(const a of reviewed.counties){
+  const rows=a.pages.flatMap(p=>p.rows);
+  if(rows.length!==a.totalCandidates||new Set(rows.map(r=>r[0])).size!==a.totalContests||rows.filter(r=>r[4]===1).length!==a.totalContests||rows.reduce((n,r)=>n+r[3],0)!==a.totalValidVotes)throw Error('Reviewed 1994 township transcription invariant '+a.county);
+  src.files.push({year:1994,office:'township',electorate:'regional',folder:'1994 original reviewed '+a.county,records:rows.map(r=>[a.county,r[0],r[1],r[2],r[4]===1,r[4]===1?'是':'否',r[3]]),candidateSource:{url:a.sourceUrl},baseSource:{url:a.sourceUrl},reviewed:a});
+ }
  const groups=new Map();
  for(const f of src.files){const k=[f.year,f.office].join('|');if(!groups.has(k))groups.set(k,[]);groups.get(k).push(f)}
  for(const [k,files] of groups){
@@ -84,7 +90,7 @@ async function main(){
    if(!eligible||previouslyVerified)continue;
    const selected=files.filter(f=>rows.some(row=>row.source===f.folder));
    const links=[...new Set([old.source,...selected.flatMap(f=>[f.candidateSource.url,f.baseSource.url]),...[...r.adjudications,...r.nameAdjudications].flatMap(x=>[x.proof.source,x.proof.tallySource?.url,...(x.proof.nccu||[]).map(n=>n.source)])].filter(Boolean))].join('；');
-   entries.set(key,{...old,year:y,office,county,expectedCandidates:r.expectedCandidates,expectedContests:r.expectedContests,candidateIds:r.candidateIds,contestIds:r.contestIds,rosterVerified:true,referenceOnly:false,source:links,rosterVerificationReport:reportPath,note:[old.note,'中选会原始候选人名录公开镜像逐选区、号次、姓名及当选标记核对；并非独立得票、党籍、身份、边界认证。'].filter(Boolean).join('；')});
+   entries.set(key,{...old,year:y,office,county,expectedCandidates:r.expectedCandidates,expectedContests:r.expectedContests,candidateIds:r.candidateIds,contestIds:r.contestIds,rosterVerified:true,referenceOnly:false,source:links,rosterVerificationReport:reportPath,note:[old.note,selected.some(f=>f.reviewed)?'原始清册／县志逐人核对选区、号次、姓名、得票及当选；原表党籍空白不视为核实无党籍。':'中选会原始候选人名录公开镜像逐选区、号次、姓名及当选标记核对；并非独立得票、党籍、身份、边界认证。'].filter(Boolean).join('；')});
   }
  }
  const summary={counties:results.filter(r=>r.county).length,matched:results.filter(r=>r.complete).length,newRosters:results.filter(r=>r.eligible&&!r.previouslyVerified).length,newCandidateRecords:results.filter(r=>r.eligible&&!r.previouslyVerified).reduce((n,r)=>n+r.expectedCandidates,0),skippedGroups:results.filter(r=>r.error).length};
