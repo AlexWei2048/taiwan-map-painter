@@ -83,3 +83,28 @@ test('Historical combined council cycles load both constituent-year vote archive
   assert.ok(Object.keys(by).some(id=>id.startsWith(end+'-council:')));
  }
 });
+
+test('2005 Hsinchu district-only town profiles use NCCU totals without duplicating whole town electorate',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const shard=read('assets/history-local-2005.json');
+ const before=JSON.stringify(shard);
+ const archive=read('assets/history-council-town-2005.json');
+ const base=Local.validateCouncilTownArchive(shard,archive);
+ const merged=Local.merge2005HsinchuCouncilTownProfiles(shard,base);
+ const expected=[[1,52581,1095,53676,89694],[2,20281,469,20750,38685],[3,13683,340,14023,24465],[4,46139,718,46857,74196]];
+ const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+ const loaded=await Local.loadCouncilTownArchive(shard,fetcher);
+ for(const [n,...values] of expected){
+  const id='2005-council:新竹市:regional:第'+n+'选举区';
+  assert.equal(merged[id].town_profiles.length,1);
+  assert.deepEqual(fields.map(f=>merged[id].town_profiles[0][f]),values);
+  assert.deepEqual(loaded[id].town_profiles,merged[id].town_profiles);
+  assert.equal(base[id].town_profiles?.length||0,0);
+ }
+ assert.equal(JSON.stringify(shard),before);
+ assert.equal(merged['2005-council:新竹市:regional:第1选举区'].town_profiles[0].registered_voters+merged['2005-council:新竹市:regional:第2选举区'].town_profiles[0].registered_voters,128379);
+ assert.equal(merged['2005-council:新竹市:regional:第3选举区'].town_profiles[0].registered_voters+merged['2005-council:新竹市:regional:第4选举区'].town_profiles[0].registered_voters,98661);
+ const invalid=structuredClone(shard),id='2005-council:新竹市:regional:第1选举区';invalid.contests.find(x=>x.contest_id===id).registered_voters++;
+ assert.ok(!Local.merge2005HsinchuCouncilTownProfiles(invalid,base)[id].town_profiles?.length);
+});

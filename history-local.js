@@ -482,6 +482,33 @@
   }
   return out;
  }
+ // NCCU election-district subtotals, not the full administrative-town totals.
+ // Two distinct 2005 Hsinchu council districts may lie in the same town.
+ function merge2005HsinchuCouncilTownProfiles(shard,byContest){
+  if(shard.year!==2005)return byContest;
+  const source='https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=O%3A88%3D8%3E%3A9%4088888';
+  const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+  const records=[
+   [1,'东区',52581,1095,53676,89694],
+   [2,'东区',20281,469,20750,38685],
+   [3,'北区',13683,340,14023,24465],
+   [4,'北区',46139,718,46857,74196]
+  ];
+  const out={...byContest};
+  for(const [number,town,...values] of records){
+   const id='2005-council:新竹市:regional:第'+number+'选举区';
+   const current=byContest[id],d=shard.contests.find(x=>x.contest_id===id);
+   if(!current||!d||current.town_profiles?.length||!Array.isArray(current.rows)||!current.rows.length)continue;
+   const norm=t=>String(t??'').replaceAll('東','东').replaceAll('區','区');
+   if(current.rows.some(r=>norm(r.town)!==town||!Number.isSafeInteger(r.votes)||r.votes<0))continue;
+   const actualTown=current.rows[0].town;
+   if(current.rows.some(r=>r.town!==actualTown))continue;
+   const profile={town:actualTown,...Object.fromEntries(fields.map((f,i)=>[f,values[i]])),source_url:source,source_method:'NCCU district subtotal for a district contained in one administrative town'};
+   if(fields.some(f=>profile[f]!==d[f])||profile.valid_votes!==current.rows.reduce((n,r)=>n+r.votes,0)||profile.valid_votes+profile.invalid_votes!==profile.ballots_cast||profile.ballots_cast>profile.registered_voters)continue;
+   out[id]={...current,town_profiles:[profile],town_profile_source_url:source,town_profile_evidence:'NCCU district totals and existing geographic candidate returns reconciled; district subset, not whole town'};
+  }
+  return out;
+ }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
   if(!councilTownYears.has(shard.year))return {};
@@ -505,6 +532,7 @@
    if(councilTownProfileYears.has(shard.year)){
     try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-4');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
    }
+   byContest=merge2005HsinchuCouncilTownProfiles(shard,byContest);
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
    const earlier=(shard.cycleYears||[]).filter(y=>y!==shard.year&&councilTownYears.has(y));
@@ -513,7 +541,7 @@
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
