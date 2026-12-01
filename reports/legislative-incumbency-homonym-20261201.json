@@ -30,6 +30,82 @@
         }
       ],
       "limitations": "原始PDF文字可读取，截图接口未成功；不改变候选人姓名、得票、当选等其他字段。"
+    },
+    {
+      "id": "2001:中国国民党:list:34",
+      "name": "格桑德钦巴顿",
+      "incumbent_at_election": false,
+      "sourceBasis": "当届正式提名与上一届完整任职名录（包含离任及递补）姓名、别名对账排除",
+      "sources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/516cdc62-a08b-4612-a818-7c3ad96511ce.pdf",
+          "printedPage": 87,
+          "detail": "第294次会议资格审查名册第34名；已查看原件截图。"
+        },
+        {
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=143",
+          "detail": "官方前届名录"
+        },
+        {
+          "url": "https://github.com/g0v/ruby_twly_crawler/blob/master/data/mly-4.json",
+          "blob": "1a2b365b08fd7f7461de7e52fd766ca3c8b35faf",
+          "detail": "国会图书馆任职资料结构化镜像"
+        }
+      ],
+      "roster": {
+        "count": 228,
+        "initial": 225,
+        "replacements": 3,
+        "electionDate": "2001-12-01",
+        "matched": 0,
+        "variants": [
+          "格桑德欽巴頓",
+          "格桑德钦巴顿",
+          "格桑",
+          "Paldan"
+        ]
+      }
+    },
+    {
+      "id": "2008:民主进步党:list:31",
+      "name": "丽依京·尤玛",
+      "incumbent_at_election": false,
+      "sourceBasis": "当届正式提名与上一届完整任职名录（包含离任及递补）姓名、别名对账排除",
+      "sources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/f596f3d8-74bc-45b8-82fc-42ebce92c681.pdf",
+          "page": 13,
+          "detail": "民进党名单第31名；是/否为当选栏，不用于现任判断；截图未取得。"
+        },
+        {
+          "url": "https://catalog.digitalarchives.tw/item/00/43/48/54.html",
+          "detail": "文化数字典藏资料索引记载汉名李璧伶及拼音Lyiking Yuma；正文访问503，另由学术文献引文 https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22095NPTT1576033%22.&searchmode=basic 交叉支持汉名。"
+        },
+        {
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=141",
+          "detail": "官方前届名录"
+        },
+        {
+          "url": "https://github.com/g0v/ruby_twly_crawler/blob/master/data/mly-6.json",
+          "blob": "eb64e9b7a45bb1d8c9814d1fa5cdecceb83dcfdc",
+          "detail": "国会图书馆任职资料结构化镜像"
+        }
+      ],
+      "roster": {
+        "count": 238,
+        "initial": 225,
+        "replacements": 13,
+        "electionDate": "2008-01-12",
+        "matched": 0,
+        "variants": [
+          "麗依京",
+          "丽依京",
+          "李璧伶",
+          "李碧伶",
+          "Lyiking",
+          "Yuma"
+        ]
+      }
     }
   ]
 }
