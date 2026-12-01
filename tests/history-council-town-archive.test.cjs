@@ -16,15 +16,24 @@ for(const year of years)test('Council town detail validates all candidates and p
  assert.throws(()=>Local.validateCouncilTownArchive(s,dup),/重复/);
 });
 
- test('1994 partial council town archives reconcile 69 contests and 1058 rows without mutating primary data',async()=>{
+ test('1994 partial council town archives reconcile 67 contests and 1046 rows without inventing split-town data',async()=>{
   const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
   const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
   const shard=await Local.loadCycle(1994,'council',fetcher);
   const before=JSON.stringify(shard);
   const municipal=read('sources/history-1994-municipal-council-town.json'),single=read('sources/history-1994-single-town-council.json');
   const a=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,a);
-  assert.equal(Object.keys(by).length,69);
-  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1058);
+  assert.equal(Object.keys(by).length,67);
+  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1046);
+  // Official Yilan register: districts 7 and 8 each include voters in a
+  // second township. Preserve district results, withhold invalid town totals.
+  for(const [n,scope,votes,count] of [[7,['三星乡','大同乡'],11976,4],[8,['苏澳镇','南澳乡'],24894,8]]){
+   const d=shard.contests.find(c=>c.election_id==='1994-council-counties'&&c.county_name==='宜兰县'&&c.district_number===n&&c.electorate==='regional');
+   assert.ok(d);assert.deepEqual(d.scope_names,scope);
+   assert.equal(d.valid_votes,votes);
+   assert.equal(shard.candidacies.filter(c=>c.contest_id===d.contest_id).length,count);
+   assert.equal(by[d.contest_id],undefined);
+  }
   assert.equal(JSON.stringify(shard),before);
   const uncovered=shard.contests.find(c=>c.election_id==='1994-council-counties'&&!by[c.contest_id]);assert.ok(uncovered);
   const bad=structuredClone(a);bad.contests[0].rows[0].votes++;
@@ -44,7 +53,7 @@ for(const year of years)test('Council town detail validates all candidates and p
  const archive=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,archive);
  const profiles=Object.values(by).filter(a=>a.geographic_method==='official_town_subtotals'&&a.electorate==='regional').flatMap(a=>a.town_profiles||[]);
  assert.equal(profiles.length,23);assert.equal(profiles.reduce((n,p)=>n+p.station_count,0),901);
- assert.equal(Object.values(by).flatMap(a=>a.town_profiles||[]).length,58);
+ assert.equal(Object.values(by).flatMap(a=>a.town_profiles||[]).length,56);
  const x=profiles.find(p=>p.town==='新兴区');assert.deepEqual([x.registered_voters,x.ballots_cast,x.valid_votes,x.invalid_votes],[47784,38306,37360,946]);assert.equal(x.original_town_subtotal.valid_votes,111266);
  const bad=structuredClone(archive);bad.contests[0].town_profiles[0].registered_voters++;
  assert.throws(()=>Local.validateCouncilTownArchive(shard,bad),/投票统计/);
