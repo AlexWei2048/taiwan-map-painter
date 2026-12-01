@@ -138,3 +138,16 @@ test('2026-12-01 incumbent batch matches nomination identities and protects name
  assert.deepEqual(e.records['2008:无党团结联盟:list:1'],['刘忆如',false]);
  assert.deepEqual(e.records['2008:民主进步党:list:2'],['蔡煌瑯',false]);
 });
+
+ test('early incumbent roster reconciliation preserves every identified nomination and the existing six facts',()=>{
+ const fs=require('node:fs'),e=require('./reports/legislative-early-incumbency-20261201.json');
+ for(const ys of Object.keys(e.stats)){
+  const y=Number(ys),s=JSON.parse(fs.readFileSync('assets/history-legislative-'+y+'.json','utf8')),m=Party.build(y,s);
+  for(const r of e.records.filter(x=>x.year===y)){
+   const p=m.parties.find(p=>p.party===r.party);assert.ok(p,r.id);
+   if(r.type==='list'){const n=p.winners.find(n=>String(n.rank)===r.id.split(':').at(-1));assert.equal(n?.name,r.name,r.id);assert.equal(n?.incumbent,r.incumbent,r.id)}
+   else{assert.ok(p.overseasNominees.includes(r.name),r.id);assert.equal(p.overseasIncumbent[r.name],r.incumbent,r.id)}
+  }
+  for(const r of e.pending.filter(x=>x.year===y)){const p=m.parties.find(p=>p.party===r.id.split(':')[1]);if(r.id.includes(':list:'))assert.equal(p.winners.find(n=>String(n.rank)===r.id.split(':').at(-1))?.incumbent,null,r.id);else assert.equal(p.overseasIncumbent[r.name],undefined,r.id)}
+ }
+});
