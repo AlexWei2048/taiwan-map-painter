@@ -58,7 +58,7 @@
     {
       "year": 1992,
       "county": "台北市",
-      "complete": false,
+      "complete": true,
       "expectedCandidates": 68,
       "actualCandidates": 68,
       "expectedContests": 2,
@@ -72,6 +72,7 @@
         "legislative:1992:regional:台北市:台北市第一选区:02:范巽绿",
         "legislative:1992:regional:台北市:台北市第一选区:03:许荣棋",
         "legislative:1992:regional:台北市:台北市第一选区:04:谢长廷",
+        "legislative:1992:regional:台北市:台北市第一选区:05:王建煊",
         "legislative:1992:regional:台北市:台北市第一选区:06:陈政忠",
         "legislative:1992:regional:台北市:台北市第一选区:07:陈锦河",
         "legislative:1992:regional:台北市:台北市第一选区:08:王秋土",
@@ -136,7 +137,10 @@
         "legislative:1992:regional:台北市:台北市第二选区:39:李庆华",
         "legislative:1992:regional:台北市:台北市第二选区:40:徐明德"
       ],
-      "unmatched": [
+      "unmatched": [],
+      "electedDifferences": [],
+      "voteDifferences": [],
+      "nameAliases": [
         {
           "source": [
             "臺北市",
@@ -146,27 +150,31 @@
             true,
             129019
           ],
-          "matches": 0
+          "actual": {
+            "id": "legislative:1992:regional:台北市:台北市第一选区:05:王建煊",
+            "contest": "legislative:1992:regional:台北市:台北市第一选区",
+            "district": 1,
+            "number": 5,
+            "name": "王建煊",
+            "elected": true,
+            "votes": 129019
+          },
+          "rule": {
+            "year": 1992,
+            "electorate": "regional",
+            "old_name": "王建火宣",
+            "name": "王建煊",
+            "votes": 129019,
+            "ballot_number": "05",
+            "evidence": "https://zh.wikipedia.org/wiki/1992年中華民國立法委員選舉投票結果列表"
+          }
         }
       ],
-      "electedDifferences": [],
-      "voteDifferences": [],
-      "nameAliases": [],
-      "extras": [
-        {
-          "id": "legislative:1992:regional:台北市:台北市第一选区:05:王建煊",
-          "contest": "legislative:1992:regional:台北市:台北市第一选区",
-          "district": 1,
-          "number": 5,
-          "name": "王建煊",
-          "elected": true,
-          "votes": 129019
-        }
-      ],
+      "extras": [],
       "incompatible": false,
       "sourceConflict": false,
       "conflictingIds": false,
-      "eligible": false
+      "eligible": true
     },
     {
       "year": 1992,
@@ -9269,9 +9277,9 @@
   ],
   "summary": {
     "counties": 238,
-    "matched": 236,
-    "eligible": 235,
+    "matched": 237,
+    "eligible": 236,
     "candidates": 3451,
-    "matchedCandidates": 3368
+    "matchedCandidates": 3436
   }
 }
