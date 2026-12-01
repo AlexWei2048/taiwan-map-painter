@@ -103,6 +103,28 @@ async function importChecks(){
   evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==chiayiFile);
   evidence.verifiedChecks.push(...checks);records+=checks.length;
  }
+ const taichungFile='sources/history-1994-taichung-council-winners-20261202.json';
+ if(fs.existsSync(path.join(root,taichungFile))){
+  const src=read(taichungFile),checks=[];
+  for(const row of src.counties){
+   const county=norm(row.county),ds=snapshot.contests.filter(d=>d.election_id==='1994-council-counties'&&d.county_name===county);
+   const cs=snapshot.candidacies.filter(c=>ds.some(d=>d.contest_id===c.contest_id));
+   const official=row.members.map(norm),wins=cs.filter(c=>c.elected_official===true);
+   assert.equal(ds.length,row.districts);assert.equal(cs.length,row.candidates);
+   assert.equal(new Set(official).size,row.seats);assert.equal(wins.length,row.seats);
+   assert.deepEqual(wins.map(c=>norm(c.candidate_name)).sort(),[...official].sort());
+   for(const name of official){
+    const matches=cs.filter(c=>norm(c.candidate_name)===name);assert.equal(matches.length,1);
+    const c=matches[0],d=ds.find(d=>d.contest_id===c.contest_id);
+    checks.push({year:1994,office:'council',county,kind:'candidate_elected:'+c.candidate_name,
+     electorate:d.electorate,expected:true,label:c.candidate_name+'：第十三届议会成员名录与当选标记一致',
+     source:row.sourceUrl,report:taichungFile,contest_id:d.contest_id,ballotNumber:Number(c.ballot_number),
+     note:'议会历届成员页与现档当选姓名一致；不是完整参选登记册，不独立确认票数、党籍或当届现任身份。'});
+   }
+  }
+  evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==taichungFile);
+  evidence.verifiedChecks.push(...checks);records+=checks.length;
+ }
  const result=C.analyze(snapshot,'council',norm,{evidence});
  for(const file of reports){
   const checks=result.all.verificationChecks.filter(c=>c.report===file);
@@ -116,6 +138,10 @@ async function importChecks(){
  if(fs.existsSync(path.join(root,chiayiFile))){
   const checks=result.all.verificationChecks.filter(c=>c.report===chiayiFile);
   assert.equal(checks.length,22);assert.ok(checks.every(c=>c.passed));
+ }
+ if(fs.existsSync(path.join(root,taichungFile))){
+  const checks=result.all.verificationChecks.filter(c=>c.report===taichungFile);
+  assert.equal(checks.length,102);assert.ok(checks.every(c=>c.passed),JSON.stringify(checks.filter(c=>!c.passed)));
  }
  evidence.verificationUpdated='2026-12-02';
  fs.writeFileSync(path.join(root,'reports/coverage-evidence-v2.json'),JSON.stringify(evidence,null,2)+'\n');
