@@ -4,9 +4,9 @@
   "scope": "Original CEC register mirrors; direct record matching only, not independent vote-source verification.",
   "summary": {
     "counties": 285,
-    "matched": 277,
+    "matched": 278,
     "newRosters": 15,
-    "newCandidateRecords": 1069,
+    "newCandidateRecords": 1020,
     "skippedGroups": 0
   },
   "results": [
@@ -3519,11 +3519,11 @@
       "year": 1998,
       "office": "council",
       "county": "金门县",
-      "eligible": false,
+      "eligible": true,
       "previouslyVerified": false,
       "incompatible": false,
       "conflict": false,
-      "complete": false,
+      "complete": true,
       "expectedContests": 1,
       "actualContests": 1,
       "expectedCandidates": 44,
@@ -3578,22 +3578,7 @@
         "1998-council:金门县:regional:第1选举区"
       ],
       "unmatched": [],
-      "differentWinners": [
-        {
-          "source": {
-            "electorate": "regional",
-            "district": 1,
-            "number": 26,
-            "name": "歐陽彥木",
-            "elected": true,
-            "rawMark": "*",
-            "votes": null,
-            "source": "1998縣市議員/區域"
-          },
-          "actual": false,
-          "id": "1998-council:金门县:regional:第1选举区:26"
-        }
-      ],
+      "differentWinners": [],
       "extra": [],
       "adjudications": [
         {
@@ -3741,6 +3726,52 @@
                 ],
                 "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA@8>9:@888888iii(("
               }
+            ]
+          }
+        },
+        {
+          "source": {
+            "electorate": "regional",
+            "district": 1,
+            "number": 26,
+            "name": "歐陽彥木",
+            "elected": true,
+            "rawMark": "*",
+            "votes": null,
+            "source": "1998縣市議員/區域"
+          },
+          "id": "1998-council:金门县:regional:第1选举区:26",
+          "proof": {
+            "year": 1998,
+            "office": "council",
+            "county": "金门县",
+            "electorate": "regional",
+            "district": 1,
+            "number": 26,
+            "name": "歐陽彥木",
+            "registerWinner": true,
+            "certifiedWinner": false,
+            "votes": 861,
+            "source": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=158",
+            "report": "sources/history-1998-kinmen-winner-reconciliation-20261202.json",
+            "method": "Full 44-person original register and exact 16-person county chronicle / tally winner match",
+            "countyWinnerBallots": [
+              2,
+              5,
+              6,
+              8,
+              11,
+              13,
+              15,
+              19,
+              21,
+              22,
+              24,
+              25,
+              33,
+              34,
+              37,
+              44
             ]
           }
         },
@@ -13809,7 +13840,7 @@
       "office": "council",
       "county": "屏东县",
       "eligible": true,
-      "previouslyVerified": false,
+      "previouslyVerified": true,
       "incompatible": false,
       "conflict": false,
       "complete": true,
