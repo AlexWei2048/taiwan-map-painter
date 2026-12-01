@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "b965c3360c2397a523c937d0ccef778ad3068d37",
+  "revision": "661e6c34ea8329afc62142cea5e8f1d8fdc69f0a",
   "taskCount": 5195,
   "byPriority": {
     "P0": 493,
@@ -42,9 +42,9 @@
   },
   "byAuditStatus": {
     "conflict": 7,
-    "missing": 1581,
+    "missing": 1548,
     "unverified": 3380,
-    "partial": 227
+    "partial": 260
   },
   "records": [
     {
@@ -2666,14 +2666,14 @@
       "recordId": "1994-council-counties:基隆市:regional:第4选举区",
       "name": "仁爱区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=26427 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -2780,14 +2780,14 @@
       "recordId": "1994-council-counties:台南市:regional:第5选举区",
       "name": "安南区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=67930 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -2850,14 +2850,14 @@
       "recordId": "1994-council-counties:台南市:regional:第4选举区",
       "name": "北区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=57573 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -2898,14 +2898,14 @@
       "recordId": "1994-council-counties:新竹县:regional:第7选举区",
       "name": "尖石乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=3202 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -3570,14 +3570,14 @@
       "recordId": "1994-council-counties:基隆市:regional:第5选举区",
       "name": "中山区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=20011 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -3988,14 +3988,14 @@
       "recordId": "1994-council-counties:基隆市:regional:第3选举区",
       "name": "暖暖区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=12491 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -4560,14 +4560,14 @@
       "recordId": "1994-council-counties:基隆市:regional:第6选举区",
       "name": "安乐区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=22097 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -5780,14 +5780,14 @@
       "recordId": "1994-council-counties:台南市:regional:第2选举区",
       "name": "南区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=62954 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -6932,14 +6932,14 @@
       "recordId": "1994-council-counties:新竹县:regional:第8选举区",
       "name": "五峰乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=2808 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -7232,14 +7232,14 @@
       "recordId": "1994-council-counties:嘉义市:regional:第2选举区",
       "name": "西区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=61029 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -7462,14 +7462,14 @@
       "recordId": "1994-council-counties:连江县:regional:第2选举区",
       "name": "北竿乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=579 (same_town_district_return)、registered_voters=711 (same_town_district_return)；待补字段：ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -8036,14 +8036,14 @@
       "recordId": "1994-council-counties:苗栗县:regional:第8选举区",
       "name": "泰安乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=2428 (same_town_district_return)、registered_voters=2914 (same_town_district_return)；待补字段：ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -8338,14 +8338,14 @@
       "recordId": "1994-council-counties:基隆市:regional:第1选举区",
       "name": "中正区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=22545 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -8978,14 +8978,14 @@
       "recordId": "1994-council-counties:连江县:regional:第3选举区",
       "name": "莒光乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=352 (same_town_district_return)、registered_voters=394 (same_town_district_return)；待补字段：ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -9488,14 +9488,14 @@
       "recordId": "1994-council-counties:台南市:regional:第1选举区",
       "name": "东区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=71270 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -9556,14 +9556,14 @@
       "recordId": "1994-council-counties:台南市:regional:第6选举区",
       "name": "安平区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=12457 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -10174,14 +10174,14 @@
       "recordId": "1994-council-counties:嘉义市:regional:第1选举区",
       "name": "东区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=56965 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -10408,14 +10408,14 @@
       "recordId": "1994-council-counties:基隆市:regional:第7选举区",
       "name": "信义区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=19268 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -10594,14 +10594,14 @@
       "recordId": "1994-council-counties:新竹县:regional:第1选举区",
       "name": "竹北市",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=32561 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -11024,14 +11024,14 @@
       "recordId": "1994-council-counties:连江县:regional:第4选举区",
       "name": "东引乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=296 (same_town_district_return)、registered_voters=423 (same_town_district_return)；待补字段：ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -11164,14 +11164,14 @@
       "recordId": "1994-council-counties:基隆市:regional:第2选举区",
       "name": "七堵区",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=23884 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -11188,14 +11188,14 @@
       "recordId": "1994-council-counties:连江县:regional:第1选举区",
       "name": "南竿乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "1994 independent council town archives"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=1595 (same_town_district_return)、registered_voters=2000 (same_town_district_return)；待补字段：ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -21412,14 +21412,14 @@
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "峨眉乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-1998.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=1 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21436,14 +21436,14 @@
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "五峰乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-1998.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=2359 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21460,14 +21460,14 @@
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "宝山乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-1998.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=5 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21484,14 +21484,14 @@
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "竹东镇",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-1998.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=430 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21508,14 +21508,14 @@
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "芎林乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-1998.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=21 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21532,14 +21532,14 @@
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "北埔乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-1998.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=11 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21556,14 +21556,14 @@
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "石碇乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-2002.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=4372 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21580,14 +21580,14 @@
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "坪林乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-2002.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=4279 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21604,14 +21604,14 @@
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "深坑乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-2002.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=6862 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21628,14 +21628,14 @@
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "乌来乡",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-2002.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=875 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,
@@ -21652,14 +21652,14 @@
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "新店市",
       "field": "council_town_statistics",
-      "auditStatus": "missing",
+      "auditStatus": "partial",
       "collectionState": "gap",
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-2002.json + validated turnout supplements"
       ],
       "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
+        "已有可对账字段：valid_votes=75275 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P2",
       "research": null,

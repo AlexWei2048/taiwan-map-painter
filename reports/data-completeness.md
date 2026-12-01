@@ -1,13 +1,13 @@
 # 数据完整性审计
 
-数据基准：`b965c3360c2397a523c937d0ccef778ad3068d37`。行数为任务记录数，非缺失候选人总数。
+数据基准：`661e6c34ea8329afc62142cea5e8f1d8fdc69f0a`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - conflict: 7
-- partial: 226
-- missing: 1295
+- partial: 259
+- missing: 1262
 - not_applicable: 6
 
 ## 字段
@@ -92,25 +92,25 @@
 | 2022 | council | plains | 22 | 73 | {} |
 | 2022 | council | mountain | 33 | 80 | {} |
 | 1994 | council | town_breakdown | 69 | 1058 | {"expectedContests":197,"missingContests":128} |
-| 1994 | council | town_statistics | 47 | — | {"expectedTownProfiles":80,"completeTownProfiles":58,"incompleteTownProfiles":22} |
+| 1994 | council | town_statistics | 47 | — | {"expectedTownProfiles":80,"completeTownProfiles":58,"incompleteTownProfiles":22,"partialTownProfiles":22,"knownTownFieldCounts":{"registered_voters":63,"ballots_cast":58,"valid_votes":80,"invalid_votes":58}} |
 | 1998 | council | town_breakdown | 207 | 6235 | {"expectedContests":207,"missingContests":0} |
-| 1998 | council | town_statistics | 206 | — | {"expectedTownProfiles":797,"completeTownProfiles":791,"incompleteTownProfiles":6} |
+| 1998 | council | town_statistics | 206 | — | {"expectedTownProfiles":797,"completeTownProfiles":791,"incompleteTownProfiles":6,"partialTownProfiles":6,"knownTownFieldCounts":{"registered_voters":791,"ballots_cast":791,"valid_votes":797,"invalid_votes":791}} |
 | 2002 | council | town_breakdown | 208 | 6738 | {"expectedContests":208,"missingContests":0} |
-| 2002 | council | town_statistics | 207 | — | {"expectedTownProfiles":831,"completeTownProfiles":826,"incompleteTownProfiles":5} |
+| 2002 | council | town_statistics | 207 | — | {"expectedTownProfiles":831,"completeTownProfiles":826,"incompleteTownProfiles":5,"partialTownProfiles":5,"knownTownFieldCounts":{"registered_voters":826,"ballots_cast":826,"valid_votes":831,"invalid_votes":826}} |
 | 2005 | council | town_breakdown | 196 | 5043 | {"expectedContests":196,"missingContests":0} |
-| 2005 | council | town_statistics | 196 | — | {"expectedTownProfiles":797,"completeTownProfiles":797,"incompleteTownProfiles":0} |
+| 2005 | council | town_statistics | 196 | — | {"expectedTownProfiles":797,"completeTownProfiles":797,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":797,"ballots_cast":797,"valid_votes":797,"invalid_votes":797}} |
 | 2006 | council | town_breakdown | 13 | 422 | {"expectedContests":13,"missingContests":0} |
-| 2006 | council | town_statistics | 13 | — | {"expectedTownProfiles":46,"completeTownProfiles":46,"incompleteTownProfiles":0} |
+| 2006 | council | town_statistics | 13 | — | {"expectedTownProfiles":46,"completeTownProfiles":46,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":46,"ballots_cast":46,"valid_votes":46,"invalid_votes":46}} |
 | 2009 | council | town_breakdown | 144 | 2720 | {"expectedContests":144,"missingContests":0} |
-| 2009 | council | town_statistics | 144 | — | {"expectedTownProfiles":525,"completeTownProfiles":525,"incompleteTownProfiles":0} |
+| 2009 | council | town_statistics | 144 | — | {"expectedTownProfiles":525,"completeTownProfiles":525,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":525,"ballots_cast":525,"valid_votes":525,"invalid_votes":525}} |
 | 2010 | council | town_breakdown | 69 | 2722 | {"expectedContests":69,"missingContests":0} |
-| 2010 | council | town_statistics | 69 | — | {"expectedTownProfiles":435,"completeTownProfiles":435,"incompleteTownProfiles":0} |
+| 2010 | council | town_statistics | 69 | — | {"expectedTownProfiles":435,"completeTownProfiles":435,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":435,"ballots_cast":435,"valid_votes":435,"invalid_votes":435}} |
 | 2014 | council | town_breakdown | 217 | 5077 | {"expectedContests":217,"missingContests":0} |
-| 2014 | council | town_statistics | 217 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
+| 2014 | council | town_statistics | 217 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":976,"ballots_cast":976,"valid_votes":976,"invalid_votes":976}} |
 | 2018 | council | town_breakdown | 214 | 5605 | {"expectedContests":214,"missingContests":0} |
-| 2018 | council | town_statistics | 214 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
+| 2018 | council | town_statistics | 214 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":976,"ballots_cast":976,"valid_votes":976,"invalid_votes":976}} |
 | 2022 | council | town_breakdown | 215 | 5349 | {"expectedContests":215,"missingContests":0} |
-| 2022 | council | town_statistics | 215 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
+| 2022 | council | town_statistics | 215 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":976,"ballots_cast":976,"valid_votes":976,"invalid_votes":976}} |
 | 1996 | president | regional | 25 | 100 | {} |
 | 2000 | president | regional | 25 | 125 | {} |
 | 2004 | president | regional | 25 | 50 | {} |
