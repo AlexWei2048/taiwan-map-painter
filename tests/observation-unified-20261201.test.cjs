@@ -26,3 +26,17 @@ test('party archive counts verified nomination records without inventing missing
  assert.equal(D.partyArchiveRecord(m,'不存在').candidates,undefined);
  assert.equal(C.model(sample(),'legislative','plains').parties[0].candidates,undefined);
 });
+
+test('party-list county totals require complete national reconciliation',()=>{
+ const s={year:2008,elections:[],contests:[],candidacies:[],rows:[{type:'legislative',electorate:'party',level:'national',party:'新党',votes:100},{type:'legislative',electorate:'party',level:'county',county:'台北市',party:'新党',votes:60},{type:'legislative',electorate:'party',level:'county',county:'高雄市',party:'新党',votes:40}]};
+ assert.equal(H.summarize(s,'legislative','party').all.complete,true);
+ s.rows[2].votes=39;assert.equal(H.summarize(s,'legislative','party').all.complete,false);
+ s.rows[2].votes=40;s.rows.shift();assert.equal(H.summarize(s,'legislative','party').all.complete,false);
+});
+test('minority town returns reconcile each candidate against county totals and do not use another ballot profile',()=>{
+ const s=sample();s.rows.push({type:'legislative',electorate:'plains',level:'town',county:'台北市',town:'甲区',name:'甲',number:1,party:'新党',votes:60},{type:'legislative',electorate:'plains',level:'town',county:'高雄市',town:'乙区',name:'甲',number:1,party:'新党',votes:40});
+ s.townProfiles=[{office:'legislative',electorate:'regional',county:'台北市',town:'甲区',registered_voters:100,ballots_cast:60,valid_votes:60,invalid_votes:0}];
+ const r=H.summarizeTowns(s,'legislative','plains').counties.get('台北市|甲区');
+ assert.equal(r.valid,60);assert.equal(r.seats,null);assert.equal(r.profile,null);
+ s.rows.at(-2).votes=59;assert.equal(H.summarizeTowns(s,'legislative','plains').counties.get('台北市|甲区').complete,false);
+});
