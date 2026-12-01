@@ -460,7 +460,7 @@
  // Supplementary township turnout may be used only when all four fields reconcile
  // against both candidate township returns and the currently loaded district totals.
  // A rejected supplement must never invalidate existing candidate vote data.
- const councilTownProfileYears=new Set([1998,2006,2009,2010,2014]);
+ const councilTownProfileYears=new Set([1998,2002,2005,2006,2009,2010,2014]);
  function mergeCouncilTownProfiles(shard,byContest,supplement){
   if(supplement?.schemaVersion!==1||supplement.year!==shard.year||!Array.isArray(supplement.contests)||!Array.isArray(supplement.sources))throw Error('议员乡镇投票统计补充档格式错误');
   const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'],safe=v=>Number.isSafeInteger(v)&&v>=0;
