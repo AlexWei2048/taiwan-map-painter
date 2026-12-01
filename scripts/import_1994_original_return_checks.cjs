@@ -48,13 +48,49 @@ async function importChecks(){
   evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==file);
   evidence.verifiedChecks.push(...checks);records+=checks.length;
  }
+ // This court record establishes the original proclamation and later recount
+ // versions, not a complete amended return. Do not silently replace one version.
+ const disputeFile='sources/history-1994-yunlin-district6-recount-20261202.json';
+ if(fs.existsSync(path.join(root,disputeFile))){
+  const src=read(disputeFile),county='云林县';
+  const ds=snapshot.contests.filter(d=>d.election_id==='1994-council-counties'&&d.county_name===county&&d.district_number===6);
+  assert.equal(ds.length,1);const d=ds[0],cs=snapshot.candidacies.filter(c=>c.contest_id===d.contest_id);
+  assert.equal(cs.length,src.original.candidateCount);assert.equal(d.seats,src.original.seats);
+  assert.equal(cs.filter(c=>c.elected_official).length,src.original.seats);
+  assert.equal(cs.reduce((n,c)=>n+c.votes,0),d.valid_votes);
+  const checks=[];
+  for(const row of src.original.candidates){
+   const matches=cs.filter(c=>Number(c.ballot_number)===row.number&&norm(c.candidate_name)===norm(row.name));
+   assert.equal(matches.length,1);const c=matches[0];
+   assert.equal(c.votes,row.votes);assert.equal(c.elected_official,row.elected);
+   assert.equal(snapshot.candidacies.filter(x=>norm(x.candidate_name)===norm(row.name)&&snapshot.contests.some(t=>t.contest_id===x.contest_id&&t.county_name===county&&t.election_id==='1994-council-counties')).length,1);
+   checks.push({year:1994,office:'council',county,kind:'candidate_votes:'+c.candidate_name,expected:row.votes,
+    electorate:'regional',label:'第6选区 '+row.number+'号 '+c.candidate_name+'：1994年初次公告得票（非最终重验值）',
+    source:src.sources[0].url,report:disputeFile,contest_id:d.contest_id,ballotNumber:row.number,
+    note:'法院判决引述初次公告。后续重验两人均为6448票，最终重行公告及完整修订票表待取得。'});
+  }
+  const key=e=>e.year===1994&&e.office==='council'&&C.countyKey(norm(e.county),1994)===county;
+  const prior=evidence.entries.find(key)||{};
+  const conflictNote='1994年云林县议员第6选区：现存4号许振明6448票未当选、10号徐忠彻6449票当选，为初次公告。1994年底法院确认许6450票、徐6449票；1995年4月21日重行公告许当选。1997年4月30日后案确定二人均6448票，许当选无效。中选会第231、233次会议要求依法重行审定并在末席同票时抽签。尚缺最终抽签及重行公告、全区修订票表；原始结果保留，不冒充最终结果。';
+  evidence.entries=evidence.entries.filter(e=>!key(e));
+  evidence.entries.push({...prior,year:1994,office:'council',county,sourceConflict:true,
+   source:[...new Set([prior.source,...src.sources.map(x=>x.url)].filter(Boolean))].join('；'),
+   conflictNote:[...new Set([prior.conflictNote,conflictNote].filter(Boolean))].join('；'),
+   recountEvidence:disputeFile,rosterVerified:prior.rosterVerified===true});
+  evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==disputeFile);
+  evidence.verifiedChecks.push(...checks);records+=checks.length;
+ }
  const result=C.analyze(snapshot,'council',norm,{evidence});
  for(const file of reports){
   const checks=result.all.verificationChecks.filter(c=>c.report===file);
   assert.equal(checks.length,read(file).totals.candidates);
   assert.ok(checks.every(c=>c.passed),JSON.stringify(checks.filter(c=>!c.passed)));
  }
- evidence.verificationUpdated='2026-12-01';
+ if(fs.existsSync(path.join(root,disputeFile))){
+  const checks=result.all.verificationChecks.filter(c=>c.report===disputeFile);
+  assert.equal(checks.length,2);assert.ok(checks.every(c=>c.passed));
+ }
+ evidence.verificationUpdated='2026-12-02';
  fs.writeFileSync(path.join(root,'reports/coverage-evidence-v2.json'),JSON.stringify(evidence,null,2)+'\n');
  console.log(JSON.stringify({sourceTables:reports.length,independentlyMatchedCandidates:records}));
 }
