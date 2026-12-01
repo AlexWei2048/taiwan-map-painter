@@ -7,7 +7,7 @@
  let presidentialMode=false,presidentialYear=2024,presidentialGeometry=null;
  let legislativeMode=false,legislativeYear=2024,legislativeBallot='regional',legislativeGeometry=[],legislativeAreaGeometry=null,legislativeFocus='';
  let history2022Snapshot=null,loadingPresidentialId=0,localGeometry=null;
- let localYear=2022,history2026Manifest=null,history2026Snapshot=null,history2026Pending=null,history2026AvailabilityPending=null,retry2026Office='',original2022DistrictMetadata=[];
+ let localYear=2022,history2026Manifest=null,history2026Snapshot=null,history2026Pending=null,history2026AvailabilityPending=null,original2022DistrictMetadata=[];
  const yearLabel=()=>presidentialMode?String(presidentialYear):legislativeMode?String(legislativeYear):HistoryLocal.yearLabel(localYear,kind);
  const publicationLabel=()=>HistoryCore.official2026Label(snapshotData);
  // Use the source contest's actual polling year for a local result, not its display cycle.
@@ -67,7 +67,7 @@
   if(loaded)return true;
   if(loading)return loading;
   loading=(async()=>{
-   if(el('historyLoadStatus')){el('historyLoadStatus').hidden=false;el('historyLoadStatus').textContent='正在载入 2022 年历史选举数据…'};if(el('historyRetry'))el('historyRetry').hidden=true;
+   if(el('historyLoadStatus')){el('historyLoadStatus').hidden=false;el('historyLoadStatus').textContent='正在载入 2022 年历史选举数据…'};
    try{
     const [resp,metaResp,geoResp]=await Promise.all([fetch('assets/history-2022.json?v=20261115-chiayi-rerun-v3',{cache:'default'}),fetch('assets/history-council-districts-2022.json?v=20261031-districts-v2',{cache:'default'}),fetch('assets/history-hsinchu-geography-2022.json?v=20261103-history-v103')]);
     if(!resp.ok)throw Error('历史投票数据 HTTP '+resp.status);if(!metaResp.ok)throw Error('2022议员选区资料 HTTP '+metaResp.status);
@@ -81,7 +81,7 @@
     loaded=true;
     if(el('historyLoadStatus')){el('historyLoadStatus').textContent='';el('historyLoadStatus').hidden=true}return true
    }catch(error){
-    if(el('historyLoadStatus')){el('historyLoadStatus').hidden=false;el('historyLoadStatus').textContent='历史数据暂时未能载入：'+error.message};if(el('historyRetry'))el('historyRetry').hidden=false;toast('2022 历史数据载入失败：'+error.message);return false
+    if(el('historyLoadStatus')){el('historyLoadStatus').hidden=false;el('historyLoadStatus').textContent='历史数据暂时未能载入：'+error.message};toast('2022 历史数据载入失败：'+error.message);return false
    }finally{loading=null}
   })();
   return loading
@@ -188,10 +188,9 @@
  async function activateLocalYear(year,office=el('historyOffice').value){
   if(!active)return;
   const token=++loadingPresidentialId,indicator=el('historyLoadStatus');
-  retry2026Office='';
   if(year!==2026){
    const label=HistoryLocal.yearLabel(year,office);
-   indicator.hidden=false;indicator.textContent='正在载入 '+label+' 年地方选举结果…';el('historyRetry').hidden=true;
+   indicator.hidden=false;indicator.textContent='正在载入 '+label+' 年地方选举结果…';
    try{
     if(year===2022){
      if(!await snapshot())throw Error('2022 年资料暂时不可用');
@@ -208,7 +207,7 @@
    }catch(error){
     if(token!==loadingPresidentialId)return;
     indicator.hidden=false;indicator.textContent=label+' 年地方选举结果载入失败：'+error.message;
-    el('historyRetry').hidden=false;
+    
    }
    return;
   }
@@ -218,7 +217,7 @@
    indicator.hidden=true;indicator.textContent='';el('historyYear').value=String(localYear);
    toast(history2026CheckStatus==='error'?'暂时无法核实2026年发布状态，请重新检查':'2026年正式得票尚未发布');return;
   }
-  indicator.hidden=false;indicator.textContent='正在核对2026年正式结果数据…';el('historyRetry').hidden=true;
+  indicator.hidden=false;indicator.textContent='正在核对2026年正式结果数据…';
   try{
    if(!await snapshot())throw Error('历史工作台暂时不可用');
    if(token!==loadingPresidentialId||!active)return;
@@ -229,23 +228,10 @@
   }catch(error){
    if(token!==loadingPresidentialId)return;
    indicator.hidden=false;indicator.textContent='2026年官方结果载入失败：'+error.message;
-   retry2026Office=office;el('historyRetry').hidden=false;el('historyYear').value=String(localYear);
+   el('historyYear').value=String(localYear);
   }
  }
  check2026Availability();
- const refresh2026Button=el('historyRefresh2026'),refresh2026Status=el('historyRefresh2026Status');
- if(refresh2026Button)refresh2026Button.onclick=async()=>{
-  if(refresh2026Button.disabled)return;
-  refresh2026Button.disabled=true;refresh2026Status.textContent='正在检查2026年结果发布状态…';
-  try{
-   await check2026Availability();
-   if(history2026CheckStatus==='error'){refresh2026Status.textContent='暂时无法核实发布状态，已保留原有资料；请重试。';return}
-   if(history2026CheckStatus==='awaiting'){refresh2026Status.textContent='2026年结果尚未发布，仍可查询历届资料。';return}
-   const stale=active&&!presidentialMode&&!legislativeMode&&localYear===2026&&snapshotData!==history2026Snapshot;
-   refresh2026Status.textContent=stale?'发现新版发布清单；请刷新页面，或切换年份后重新选择2026年。当前地图未自动切换。':'已发现2026年结果发布清单，可选择2026年；结果须通过文件校验后显示。';
-  }catch(error){refresh2026Status.textContent=error.message||'检查失败，请重试'}
-  finally{refresh2026Button.disabled=false}
- };
 
  function updateHistoricCounties(counties){
   const list=el('historyCounty'),previous=county;
@@ -259,7 +245,7 @@
  async function activateLegislative(year){
   year=Number(year);if(!HistoryLegislative.YEARS.includes(year))year=2024;
   const requestId=++loadingPresidentialId,indicator=el('historyLoadStatus');
-  indicator.hidden=false;indicator.textContent='正在载入 '+year+' 年立法机构民代选举结果…';el('historyRetry').hidden=true;
+  indicator.hidden=false;indicator.textContent='正在载入 '+year+' 年立法机构民代选举结果…';
   try{
    const [shard,ready,geometryReference,regionalMap,kaohsiungVillages]=await Promise.all([
     HistoryLegislative.load(year),snapshot(),
@@ -290,7 +276,7 @@
    el('historyYear').value=String(year);candidateScope='top';selectedCandidate='';resultPage=0;
    indicator.hidden=true;indicator.textContent='';window.dispatchEvent(new CustomEvent('historysnapshotready',{detail:{snapshot:shard}}));
    switchMode();render();
-  }catch(error){if(requestId!==loadingPresidentialId)return;indicator.hidden=false;indicator.textContent=year+' 年立法机构民代结果载入失败：'+error.message;el('historyRetry').hidden=false;toast(indicator.textContent)}
+  }catch(error){if(requestId!==loadingPresidentialId)return;indicator.hidden=false;indicator.textContent=year+' 年立法机构民代结果载入失败：'+error.message;toast(indicator.textContent)}
  }
  async function activatePresidential(year){
   year=Number(year);
@@ -298,7 +284,7 @@
   const requestId=++loadingPresidentialId;
   const indicator=el('historyLoadStatus');
   indicator.hidden=false;indicator.textContent='正在载入 '+year+' 年台湾地区领导人选举结果…';
-  el('historyRetry').hidden=true;
+  
   try{
    const [shard,ready]=await Promise.all([HistoryPresidential.load(year),snapshot()]);
    if(!ready)throw Error('2022历史工作台暂时不可用');
@@ -328,7 +314,7 @@
   }catch(error){
    if(requestId!==loadingPresidentialId)return;
    indicator.hidden=false;indicator.textContent=year+' 年历史结果载入失败：'+error.message;
-   el('historyRetry').hidden=false;
+   
    el('historyOffice').value=presidentialMode?'president':'mayor';
    updateYearOptions(presidentialMode?'president':'mayor');
    if(presidentialMode)el('historyYear').value=String(presidentialYear);
@@ -398,7 +384,7 @@
  function districtNumber(s){return /^(?:原住民|少数民族)选(?:举)?区$/.test(String(s))?'0':HistoryCore.districtNumber(s)}
  function analyze(){
   unmatchedDistricts=new Set();
-  ensureHistoryGeometry();
+  if(!legislativeMode&&!presidentialMode&&kind==='council')ensureHistoryGeometry();
   const rows=recordsInView(),groups=new Map(),partySeats=new Map(),regions=new Map();
   for(const r of rows){const key=areaKey(r);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r)}
   for(const [key,entries] of groups){
@@ -952,7 +938,9 @@
  let resultPage=0;
  function candidateKey(r){return presidentialMode?['president',presidentialYear,r.number,r.name].join('|'):legislativeMode?(r.electorate==='party'?['legislative',legislativeYear,'party',r.party].join('|'):['legislative',legislativeYear,r.electorate,r.county,r.district,r.number,r.name].join('|')):[r.county,r.electorate,r.district,kind==='township'?r.town:'',r.number,r.name].join('|')}
  function ensureHistoryGeometry(){
-  if(localGeometry&&!presidentialMode&&!legislativeMode)return;
+  // Council geometry belongs exclusively to the active local council view.
+  // A previous local-election selection may retain unrelated district metadata.
+  if(legislativeMode||presidentialMode||kind!=='council'||localGeometry)return;
   if(localYear===2026&&!presidentialMode&&!legislativeMode){
    if(historicalFeatures.length||!data?.council?.length||!data?.councilIndigenous?.length)return;
    const meta=new Map(districtMetadata.map(d=>[[norm(d.county),d.electorate,String(d.number)].join('|'),d]));
@@ -965,7 +953,8 @@
   if(historicalFeatures.length||!data?.towns?.length||!districtMetadata.length||!hsinchuGeometry)return;
   historicalFeatures=districtMetadata.map(h=>{
    const split=h.county==='新竹市'&&h.electorate==='regional'?hsinchuGeometry.features.find(f=>f.number===h.number):null;
-   const towns=data.towns.filter(t=>t.county===h.county&&h.scopeTowns.includes(t.name));
+   const scope=new Set((h.scopeTowns||[]).map(norm));
+   const towns=data.towns.filter(t=>norm(t.county)===norm(h.county)&&scope.has(norm(t.name)));
    if(!towns.length)throw Error('2022选区缺少地图范围：'+h.id);
    const box=split?.box||bounds(towns),center=split?.center||[(box[0]+box[2])/2,(box[1]+box[3])/2];
    return{id:'history-'+h.id,historyId:h.id,county:h.county,name:h.name,number:h.number,electorate:h.electorate,scope:h.scope,seats:h.seats,d:split?.d||HistoryCore.mergePaths(towns.map(t=>t.d)),box,center};
@@ -1594,7 +1583,7 @@
   // A previous dialog is not part of the requested view.
   if(el('historyResultDialog').open)el('historyResultDialog').close();routeDetail=null;
   if(!await snapshot()||!isCurrent())return false;
-  if(Number(route.year)===2026){await check2026Availability();if(!history2026Manifest){const message=history2026CheckStatus==='awaiting'?'2026年正式结果尚未发布；当前显示最近已有结果。':'暂时无法核实2026年发布状态；当前显示已有资料。';toast(message);const status=el('historyRefresh2026Status');if(status)status.textContent=message;}}
+  if(Number(route.year)===2026){await check2026Availability();if(!history2026Manifest){const message=history2026CheckStatus==='awaiting'?'2026年正式结果尚未发布；当前显示最近已有结果。':'暂时无法核实2026年发布状态；当前显示已有资料。';toast(message);}}
   if(!isCurrent())return false;
   const office=route.office;
   el('historyOffice').value=office;
@@ -1671,7 +1660,6 @@
  if(el('historyResultParty'))el('historyResultParty').onchange=()=>{resultPage=0;if(currentResult)showRows(currentResult)};
  el('historyPrev').onclick=()=>{if(!currentResult||resultPage<=0)return;resultPage--;showRows(currentResult)};
  el('historyNext').onclick=()=>{if(!currentResult||el('historyNext').disabled)return;resultPage++;showRows(currentResult)};
- if(el('historyRetry'))el('historyRetry').onclick=()=>{if(el('historyOffice').value==='president'){activatePresidential(Number(el('historyYear').value));return}if(el('historyOffice').value==='legislative'){activateLegislative(Number(el('historyYear').value));return}activateLocalYear(retry2026Office===el('historyOffice').value?2026:Number(el('historyYear').value))};
  el('historyScale').onchange=()=>{resultPage=0;scale=el('historyScale').value;if(legislativeMode){legislativeFocus='';el('historyCounty').value=county}switchMode();render()};
  if(el('historyFocus'))el('historyFocus').onchange=()=>{legislativeFocus=el('historyFocus').value;resultPage=0;switchMode();render()};
  el('historyCandidateScope').onchange=()=>{candidateScope=el('historyCandidateScope').value;render()};
