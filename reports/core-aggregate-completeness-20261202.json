@@ -1,0 +1,1408 @@
+{
+  "schemaVersion": 1,
+  "revision": "020248a4cf23cf619ab2c7ea244e5b977493c403",
+  "scope": "所有县市",
+  "before": {
+    "core": 19,
+    "conflict": 3,
+    "partial_verified": 13,
+    "partial": 10
+  },
+  "after": {
+    "core": 32,
+    "conflict": 3,
+    "partial": 10
+  },
+  "rows": [
+    {
+      "office": "mayor",
+      "year": 1994,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://vote.nccu.edu.tw/cec/F1993005.PDF",
+      "conflictNote": "1993/1994合并届次25县市名录核验；原台南市1400票汇总差额已由同期研究逐人票数交叉核对解释，历史边界及其他来源仍待核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 1998,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/MISNUK/CECDataSet/tree/master/data",
+      "conflictNote": "合并届次两场选举的25个县市逐人独立名录及县级票数已核对；历史边界未独立核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 2002,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/MISNUK/CECDataSet/tree/master/data",
+      "conflictNote": "合并届次两场选举的25个县市逐人独立名录及县级票数已核对；历史边界未独立核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 2006,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData",
+      "conflictNote": "合并届次两场选举的逐县市名录已独立核对；历史边界未独立核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 2010,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData",
+      "conflictNote": "合并届次两场选举的逐县市名录已独立核对；历史边界未独立核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 2014,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData/2014-103年地方公職人員選舉",
+      "conflictNote": "全区县市名录独立核对；历史边界未独立核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 2018,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData/2018-107年地方公職人員選舉",
+      "conflictNote": "全区县市名录独立核对；历史边界未独立核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 2022,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/data/2022",
+      "conflictNote": "全区县市名录核对；宜兰姓名编码已依据官方名录处理；嘉义市采用12月18日重行选举。历史边界尚未独立核实。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "mayor",
+      "year": 2026,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "assets/election-2026.js",
+      "conflictNote": "正式候选人公报名录；选举计票状态由当次载入的发布清单决定。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "council",
+      "year": 1994,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "1994年1月候选人数及883/884席总数存在来源冲突。",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 197,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 2081,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [
+        {
+          "key": "party",
+          "label": "推荐政党",
+          "group": "core",
+          "complete": 2008,
+          "total": 2081
+        }
+      ],
+      "otherGaps": [
+        {
+          "key": "registered_voters",
+          "label": "选举人数",
+          "group": "statistics",
+          "complete": 153,
+          "total": 197
+        },
+        {
+          "key": "ballots_cast",
+          "label": "投票人数",
+          "group": "statistics",
+          "complete": 141,
+          "total": 197
+        },
+        {
+          "key": "invalid_votes",
+          "label": "无效票",
+          "group": "statistics",
+          "complete": 141,
+          "total": 197
+        },
+        {
+          "key": "profile",
+          "label": "完整投票概况",
+          "group": "statistics",
+          "complete": 141,
+          "total": 197
+        },
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 184,
+          "total": 197
+        },
+        {
+          "key": "gender",
+          "label": "候选人性别",
+          "group": "identity",
+          "complete": 1948,
+          "total": 2081
+        },
+        {
+          "key": "incumbent",
+          "label": "当届现任身份",
+          "group": "identity",
+          "complete": 1315,
+          "total": 2081
+        },
+        {
+          "key": "town_split",
+          "label": "分乡镇市区候选人得票明细",
+          "group": "geography",
+          "complete": 69,
+          "total": 197
+        },
+        {
+          "key": "town_statistics",
+          "label": "分乡镇市区投票统计",
+          "group": "geography",
+          "complete": 47,
+          "total": 197
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "桃园市／桃园县",
+          "status": "partial"
+        },
+        {
+          "county": "原台中市",
+          "status": "partial"
+        },
+        {
+          "county": "原台中县",
+          "status": "partial"
+        },
+        {
+          "county": "原台南市",
+          "status": "partial"
+        },
+        {
+          "county": "原台南县",
+          "status": "partial"
+        },
+        {
+          "county": "苗栗县",
+          "status": "partial"
+        },
+        {
+          "county": "彰化县",
+          "status": "partial"
+        },
+        {
+          "county": "南投县",
+          "status": "partial"
+        },
+        {
+          "county": "云林县",
+          "status": "partial"
+        },
+        {
+          "county": "嘉义县",
+          "status": "partial"
+        },
+        {
+          "county": "屏东县",
+          "status": "partial"
+        },
+        {
+          "county": "宜兰县",
+          "status": "partial"
+        },
+        {
+          "county": "花莲县",
+          "status": "partial"
+        },
+        {
+          "county": "台东县",
+          "status": "partial"
+        },
+        {
+          "county": "澎湖县",
+          "status": "partial"
+        },
+        {
+          "county": "基隆市",
+          "status": "partial"
+        },
+        {
+          "county": "新竹市",
+          "status": "partial"
+        },
+        {
+          "county": "嘉义市",
+          "status": "partial"
+        },
+        {
+          "county": "金门县",
+          "status": "partial"
+        },
+        {
+          "county": "连江县",
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "year": 1998,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 207,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 2167,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "reserved",
+          "label": "妇女保障名额",
+          "group": "statistics",
+          "complete": 199,
+          "total": 207
+        },
+        {
+          "key": "town_statistics",
+          "label": "分乡镇市区投票统计",
+          "group": "geography",
+          "complete": 206,
+          "total": 207
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "新竹县",
+          "status": "conflict"
+        }
+      ]
+    },
+    {
+      "office": "council",
+      "year": 2002,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "council",
+      "year": 2006,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "council",
+      "year": 2010,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "council",
+      "year": 2014,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "council",
+      "year": 2018,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "council",
+      "year": 2022,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "council",
+      "year": 2026,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "assets/election-2026.js",
+      "conflictNote": "正式候选人公报名录；选举计票状态由当次载入的发布清单决定。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "town_statistics",
+          "label": "分乡镇市区投票统计",
+          "group": "geography",
+          "complete": 0,
+          "total": 221
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 1994,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": "reports/1994-township-backfill-queue.json",
+      "conflictNote": "319区为暂定参照总数，非原始名录。",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 96,
+          "total": 319,
+          "reference": true
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 215,
+          "total": null,
+          "reference": true
+        }
+      ],
+      "coreGaps": [
+        {
+          "key": "party",
+          "label": "推荐政党",
+          "group": "core",
+          "complete": 193,
+          "total": 215
+        }
+      ],
+      "otherGaps": [
+        {
+          "key": "registered_voters",
+          "label": "选举人数",
+          "group": "statistics",
+          "complete": 69,
+          "total": 96
+        },
+        {
+          "key": "ballots_cast",
+          "label": "投票人数",
+          "group": "statistics",
+          "complete": 71,
+          "total": 96
+        },
+        {
+          "key": "invalid_votes",
+          "label": "无效票",
+          "group": "statistics",
+          "complete": 71,
+          "total": 96
+        },
+        {
+          "key": "profile",
+          "label": "完整投票概况",
+          "group": "statistics",
+          "complete": 69,
+          "total": 96
+        },
+        {
+          "key": "incumbent",
+          "label": "当届现任身份",
+          "group": "identity",
+          "complete": 212,
+          "total": 215
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "桃园市／桃园县",
+          "status": "partial"
+        },
+        {
+          "county": "原台中县",
+          "status": "partial"
+        },
+        {
+          "county": "原台南县",
+          "status": "partial"
+        },
+        {
+          "county": "原高雄县",
+          "status": "unknown"
+        },
+        {
+          "county": "新竹县",
+          "status": "partial"
+        },
+        {
+          "county": "苗栗县",
+          "status": "partial"
+        },
+        {
+          "county": "彰化县",
+          "status": "partial"
+        },
+        {
+          "county": "南投县",
+          "status": "partial"
+        },
+        {
+          "county": "云林县",
+          "status": "partial"
+        },
+        {
+          "county": "嘉义县",
+          "status": "partial"
+        },
+        {
+          "county": "屏东县",
+          "status": "partial"
+        },
+        {
+          "county": "宜兰县",
+          "status": "partial"
+        },
+        {
+          "county": "花莲县",
+          "status": "partial"
+        },
+        {
+          "county": "台东县",
+          "status": "partial"
+        },
+        {
+          "county": "澎湖县",
+          "status": "partial"
+        },
+        {
+          "county": "金门县",
+          "status": "partial"
+        },
+        {
+          "county": "连江县",
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "office": "township",
+      "year": 1998,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 2002,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 2005,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 2009,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 2014,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 2018,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 2022,
+      "scope": "所有县市",
+      "before": "partial_verified",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": true,
+      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
+      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 2026,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "assets/election-2026.js",
+      "conflictNote": "正式候选人公报名录；选举计票状态由当次载入的发布清单决定。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 1996,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1996_第09任總統（副總統）選舉/RawData/elcand.csv",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 2000,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 2004,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 2008,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 2012,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 2016,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 2020,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "president",
+      "year": 2024,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
+      "conflictNote": "当届中选会地理名录与候选人号次姓名逐一匹配；县市候选组合得票已与政大原表独立核对。已存乡镇票与县市合计闭合；乡镇逐行外部来源、身份字段与历史边界仍待专项核验。",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 1992,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "少数民族地方投票统计与全区存在未定位差额。",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 30,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 363,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "town_split",
+          "label": "分乡镇市区候选人得票明细",
+          "group": "geography",
+          "complete": 28,
+          "total": 29
+        },
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 27
+        },
+        {
+          "key": "town_statistics",
+          "label": "分乡镇市区投票统计",
+          "group": "geography",
+          "complete": 0,
+          "total": 1
+        },
+        {
+          "key": "legislative_town_profile",
+          "label": "乡镇分票种投票统计",
+          "group": "geography",
+          "complete": 1066,
+          "total": 1085
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "金门县",
+          "status": "partial"
+        },
+        {
+          "county": "连江县",
+          "status": "conflict"
+        }
+      ]
+    },
+    {
+      "office": "legislative",
+      "year": 1995,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 30,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 339,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 27
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 1998,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 32,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 409,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 29
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 2001,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 32,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 468,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 29
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 2004,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 32,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 396,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 29
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 2008,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 76,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 307,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 73
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 2012,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 76,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 294,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 73
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 2016,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 76,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 395,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 73
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 2020,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 76,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 450,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 73
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "legislative",
+      "year": 2024,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 76,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 344,
+          "total": null,
+          "reference": false
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "key": "scope",
+          "label": "选区划分范围",
+          "group": "geography",
+          "complete": 0,
+          "total": 73
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    }
+  ]
+}
