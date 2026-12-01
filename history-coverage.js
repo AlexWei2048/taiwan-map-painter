@@ -39,6 +39,8 @@
   if((formerCounties.includes(name)||name.startsWith('原')&&mergedCities.includes(name.slice(1)))&&year>=2010)return {status:'na',reason:'当届已完成县市合并。'};
   if(mergedCities.includes(name)&&year<2010)return {status:'na',reason:'当届尚未合并，原县、市分别列示。'};
   if(office==='township'){
+   // The four merger counties did not hold the 2009 township chief election.
+   if(year===2009&&['新北市／台北县','原台中县','原台南县','原高雄县'].includes(name))return {status:'na',reason:'当届因县市改制未举行乡镇市长选举。'};
    const always=['台北市','基隆市','新竹市','嘉义市','原台中市','原台南市','原高雄市','台南市'];
    const restructured=['新北市／台北县','台中市','高雄市'];
    if(always.includes(name)||restructured.includes(name)&&year>=2010&&year<2014)return {status:'na',reason:'当届该地区未举行乡镇市区长选举。'};
@@ -157,6 +159,46 @@
   const a=(d?.scope_names||[]).flatMap(t=>String(t).split(/[、，,；;]+/)).map(t=>canonicalTown(norm(t))).filter(Boolean);
   return a.length&&a.every(t=>/^[^\s（）()]+[乡鄉镇鎮市区區]$/.test(t)&&!/(原住民|少数民族|全县|全市|全縣|全區|全区|部分|所辖|所轄|及|与|與)/.test(t))?new Set(a):null;
  }
+ function cycleEvidence(snapshot,office,norm,countyKey,contestById,evidence){
+ const year=Number(snapshot.year),key=e=>e.county==='全部地区'?e.county:countyKey(norm(e.county),year);
+ const entries=(evidence?.entries||[]).filter(e=>Number(e.year)===year&&e.office===office);
+ const checks=(evidence?.verifiedChecks||[]).filter(e=>Number(e.year)===year&&e.office===office);
+ if(!['mayor','council'].includes(office)||!Array.isArray(snapshot.cycleYears)||snapshot.cycleYears.length<2)return {entries,checks};
+ const earlier=new Set(snapshot.cycleYears.map(Number).filter(y=>y!==year));
+ const yearsByCounty=new Map();
+ const electionYears=new Map((snapshot.elections||[]).map(e=>[e.election_id,Number(e.year)]));
+ for(const d of contestById.values()){
+  const k=countyKey(norm(d.county_name),year),y=electionYears.get(d.election_id)||Number(String(d.election_date||d.election_id).slice(0,4));
+  if(!yearsByCounty.has(k))yearsByCounty.set(k,new Set());
+  yearsByCounty.get(k).add(y);
+ }
+ const applies=e=>e.office===office&&earlier.has(Number(e.year))&&key(e)!=='全部地区'&&yearsByCounty.get(key(e))?.size===1&&yearsByCounty.get(key(e)).has(Number(e.year));
+ const byCounty=new Map(entries.map(e=>[key(e),e]));
+ for(const e of (evidence?.entries||[]).filter(applies)){
+  const k=key(e),current=byCounty.get(k);
+  const useEarlier=!current||current.rosterVerified!==true&&e.rosterVerified===true&&!e.referenceOnly;
+  const selected=useEarlier?{...e,actualElectionYear:Number(e.year)}:{...current};
+  if(current?.sourceConflict||e.sourceConflict){
+   selected.sourceConflict=true;
+   selected.conflictNote=[...new Set([current?.conflictNote,e.conflictNote].filter(Boolean))].join('；');
+  }
+  byCounty.set(k,selected);
+ }
+ // Do not apply a previous calendar year's all-area aggregate to a combined cycle.
+ // Keep a declared historical aggregate conflict visible without borrowing its totals.
+ const earlierConflicts=(evidence?.entries||[]).filter(e=>e.office===office&&earlier.has(Number(e.year))&&key(e)==='全部地区'&&e.sourceConflict);
+ if(earlierConflicts.length){
+  const current=byCounty.get('全部地区')||{year,office,county:'全部地区'};
+  byCounty.set('全部地区',{...current,sourceConflict:true,conflictNote:[...new Set([current.conflictNote,...earlierConflicts.map(e=>e.conflictNote||e.note)].filter(Boolean))].join('；')});
+ }
+ const fingerprint=e=>JSON.stringify([key(e),e.kind,e.electorate??null,e.contest_id??null,e.expected]);
+ const seen=new Set(checks.map(fingerprint));
+ for(const e of (evidence?.verifiedChecks||[]).filter(applies)){
+  const k=fingerprint(e);
+  if(!seen.has(k)){checks.push({...e,actualElectionYear:Number(e.year)});seen.add(k)}
+ }
+ return {entries:[...byCounty.values()],checks};
+}
  function evaluateV2(snapshot,office,norm,options,result,contestById,members,legislativeProfile){
   const year=Number(snapshot.year),all=result.all,bs=new Map(result.counties.map(b=>[b.county,b]));
   const get=name=>bs.get(countyKey(norm(name),year));
@@ -266,7 +308,7 @@
     if(model.matchesOfficial===false)duplicate(null);
    }else add(all,'nominee_roster','不分区名单核查','core',false);
   }
-  const entries=(options.evidence?.entries||[]).filter(e=>e.year===year&&e.office===office);
+  const {entries,checks}=cycleEvidence(snapshot,office,norm,countyKey,contestById,options.evidence);
   const byEvidence=new Map(entries.map(e=>[e.county==='全部地区'?e.county:countyKey(norm(e.county),year),e]));
   // Evidence rows may identify a wholly missing county, not only records already present.
   for(const [key,e] of byEvidence)if(key!=='全部地区'&&!bs.has(key)&&valid(e.expectedContests)&&e.expectedContests>0){
@@ -275,7 +317,6 @@
 
   // Compare field-level evidence against the effective snapshot, not the raw archive.
   // An aggregate match never substitutes for exact roster or boundary verification.
-  const checks=(options.evidence?.verifiedChecks||[]).filter(e=>e.year===year&&e.office===office);
   const same=(a,b)=>Array.isArray(b)?Array.isArray(a)&&a.length===b.length&&a.every((v,i)=>same(v,b[i])):a===b;
   function checkValue(e){
    const [kind,arg]=e.kind.split(':');
@@ -429,7 +470,7 @@
   };
   return {...result,all:attach(result.all,true),counties:(result.counties||[]).map(e=>attach(e))};
  }
- const api={analyze,prepareOptions,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={analyze,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
