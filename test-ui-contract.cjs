@@ -1044,7 +1044,7 @@ test('Historical workspace offers 1992-2024 legislative election modes',()=>{
 test('Unified historical workspace keeps the map and has two toggleable result detail views',()=>{
  const ids=['historyYear','historyOffice','historyElectorate','historyCounty','historyScale','historyMetric',
   'historyCandidate','historyParty','historyViewCandidates','historyViewOverview',
-  'historyMapPanel','historyCandidatesPanel','historyOverviewPanel','historyLoadStatus','historyRetry','historyCoverage'];
+  'historyMapPanel','historyCandidatesPanel','historyOverviewPanel','historyLoadStatus','historyCoverage'];
  for(const id of ids)assert.equal(index.split('id="'+id+'"').length-1,1,id+' must be unique');
  for(const label of ['候选人结果','选举概况','县市议员','平地少数民族议员','山地少数民族议员'])assert.match(index,new RegExp(label));
  assert.doesNotMatch(index,/id="historyViewMap"|>结果地图<\/button>/);
@@ -1244,4 +1244,9 @@ test('historical results expose CSV exports without a redundant batch JSON downl
  assert.doesNotMatch(read('history-observation-ui.js'),/historyBatchDownload|历届历史数据\.json/);
  assert.match(read('history-observation-ui.js'),/导出 CSV/);
  assert.match(read('index.html'),/下载备份方案 JSON/);
+});
+
+test('History controls omit manual reload and update buttons in both entrances',()=>{
+ for(const html of [index,read('map-v60.html')])assert.doesNotMatch(html,/id="(?:historyRetry|historyRefresh2026|historyRefresh2026Status)"/);
+ assert.doesNotMatch(read('history-2022.js'),/historyRetry|historyRefresh2026/);
 });
