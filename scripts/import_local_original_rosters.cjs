@@ -14,25 +14,41 @@ function matchCounty(source,ds,cs,office,context={}){
  const key=(e,d,n)=>JSON.stringify([e,d,n]);
  const index=new Map();
  for(const c of cs){const d=contests.get(c.contest_id);if(!d)throw Error('missing contest');const k=key(d.electorate,district(d),Number(c.ballot_number));if(!index.has(k))index.set(k,[]);index.get(k).push(c)}
- const matched=[],unmatched=[],differentWinners=[],adjudications=[];
+ const matched=[],unmatched=[],differentWinners=[],adjudications=[],nameAdjudications=[];
  for(const r of source){
-  const candidates=(index.get(key(r.electorate,sourceDistrict(r),r.number))||[]).filter(c=>norm(r.name)!==''&&(norm(c.candidate_name)===norm(r.name)||norm(c.candidate_name_official)===norm(r.name)));
+  const scoped=index.get(key(r.electorate,sourceDistrict(r),r.number))||[];
+  let candidates=scoped.filter(c=>norm(r.name)!==''&&(norm(c.candidate_name)===norm(r.name)||norm(c.candidate_name_official)===norm(r.name)));
+  const followup=(c,kind)=>(context.followups||[]).filter(p=>p.kind===kind&&p.year===context.year&&p.office===office&&p.county===context.county&&countyKey(p.sourceCounty,p.year)===context.county&&p.id===c.candidacy_id&&p.row.electorate===r.electorate&&p.row.district===r.district&&p.row.number===r.number&&p.row.name===r.name&&p.row.source===r.source&&p.votes===c.votes);
+  const nccuAgrees=(p,c)=>p.nccu.some(n=>n.id===c.candidacy_id&&n.contest===c.contest_id&&n.expected[6]===c.votes&&n.expected[5]===c.elected_official&&Number(n.expected[1])===r.number&&(norm(n.expected[0])===norm(c.candidate_name)||norm(n.expected[0])===norm(c.candidate_name_official)));
+  if(!candidates.length&&/[\uE000-\uF8FF]/.test(r.name)){
+   candidates=scoped.filter(c=>followup(c,'name').some(p=>nccuAgrees(p,c)));
+   if(candidates.length===1)nameAdjudications.push({source:r,id:candidates[0].candidacy_id,proof:followup(candidates[0],'name').find(p=>nccuAgrees(p,candidates[0]))});
+  }
   if(candidates.length!==1){unmatched.push({...r,matches:candidates.length});continue}
   const c=candidates[0];matched.push(c);
   if(typeof r.elected!=='boolean'||c.elected_official!==r.elected){
    const proof=(context.proofs||[]).find(p=>p.year===context.year&&p.office===office&&p.county===context.county&&p.electorate===r.electorate&&p.district===r.district&&p.number===r.number&&norm(p.name)===norm(r.name)&&p.registerWinner===r.elected&&p.certifiedWinner===c.elected_official&&p.votes===c.votes);
-   if(proof)adjudications.push({source:r,id:c.candidacy_id,proof});else differentWinners.push({source:r,actual:c.elected_official,id:c.candidacy_id});
+   const corroborated=followup(c,'winner').find(p=>{
+    // A documented tally mark may settle an ambiguous register mark. Do not
+    // interpret '-' as false; when tally is also ambiguous require explicit NCCU.
+    const mark=p.tallyMark,known=['','*','!','＊','！'].includes(mark);
+    if(known)return (mark!=='')===c.elected_official;
+    return r.elected===null&&nccuAgrees(p,c);
+   });
+   if(proof||corroborated)adjudications.push({source:r,id:c.candidacy_id,proof:proof||corroborated});else differentWinners.push({source:r,actual:c.elected_official,id:c.candidacy_id});
   }
  }
  const ids=[...new Set(matched.map(c=>c.candidacy_id))].sort(),contestIds=[...new Set(matched.map(c=>c.contest_id))].sort();
  const expectedContests=new Set(source.map(r=>JSON.stringify([r.electorate,sourceDistrict(r)]))).size;
  const extra=cs.filter(c=>!ids.includes(c.candidacy_id)).map(c=>({id:c.candidacy_id,name:c.candidate_name,officialName:c.candidate_name_official,number:c.ballot_number,contest:c.contest_id,elected:c.elected_official}));
  const complete=source.length>0&&!unmatched.length&&!differentWinners.length&&!extra.length&&ids.length===source.length&&ids.length===cs.length&&contestIds.length===ds.length&&expectedContests===ds.length;
- return {complete,expectedContests,actualContests:ds.length,expectedCandidates:source.length,actualCandidates:cs.length,candidateIds:ids,contestIds,unmatched,differentWinners,extra,adjudications};
+ return {complete,expectedContests,actualContests:ds.length,expectedCandidates:source.length,actualCandidates:cs.length,candidateIds:ids,contestIds,unmatched,differentWinners,extra,adjudications,nameAdjudications};
 }
 async function main(){
  const src=read(sourcePath),evidence=read('reports/coverage-evidence-v2.json');
  const proof=read('sources/history-local-register-adjudications-20261202.json');
+ const followupPath='sources/history-local-register-followup-20261202.json';
+ const followups=fs.existsSync(path.join(root,followupPath))?read(followupPath).files.flatMap(f=>f.records||[]):[];
  const high=read('sources/history-1994-kaohsiung-indigenous-official-20261201.json');
  const proofs=[...proof.winners,...high.candidates.filter(c=>[1,5].includes(c.ballot_number)).map(c=>({year:1994,office:'council',county:'原高雄市',electorate:'indigenous',district:0,number:c.ballot_number,name:c.official_name,registerWinner:!c.elected,certifiedWinner:c.elected,votes:c.votes,source:high.source,method:'previously visually transcribed certified original return'}))];
  const entries=new Map(evidence.entries.map(e=>[[e.year,e.office,countyKey(e.county,e.year)].join('|'),e])),results=[];
@@ -49,7 +65,7 @@ async function main(){
   for(const f of files)for(const r of f.records){const county=countyKey(r[0],y);if(!counties.has(county))counties.set(county,[]);counties.get(county).push({electorate:f.electorate,district:r[1],number:r[2],name:r[3],elected:r[4],rawMark:r[5]??null,source:f.folder})}
   for(const [county,rows] of counties){
    const ds=all.filter(d=>countyKey(d.county_name,y)===county),dids=new Set(ds.map(d=>d.contest_id)),cs=snapshot.candidacies.filter(c=>dids.has(c.contest_id));
-   const r=matchCounty(rows,ds,cs,office,{year:y,county,proofs}),key=[y,office,county].join('|'),old=entries.get(key)||{};
+   const r=matchCounty(rows,ds,cs,office,{year:y,county,proofs,followups}),key=[y,office,county].join('|'),old=entries.get(key)||{};
    const incompatible=old.referenceOnly!==true&&((Number.isSafeInteger(old.expectedCandidates)&&old.expectedCandidates!==r.expectedCandidates)||(Number.isSafeInteger(old.expectedContests)&&old.expectedContests!==r.expectedContests));
    const conflict=old.sourceConflict===true;
    const previouslyVerified=old.rosterVerified===true;
@@ -57,7 +73,7 @@ async function main(){
    results.push({year:y,office,county,eligible,previouslyVerified,incompatible,conflict,...r});
    if(!eligible||previouslyVerified)continue;
    const selected=files.filter(f=>rows.some(row=>row.source===f.folder));
-   const links=[...new Set([old.source,...selected.flatMap(f=>[f.candidateSource.url,f.baseSource.url]),...r.adjudications.map(x=>x.proof.source)].filter(Boolean))].join('；');
+   const links=[...new Set([old.source,...selected.flatMap(f=>[f.candidateSource.url,f.baseSource.url]),...[...r.adjudications,...r.nameAdjudications].flatMap(x=>[x.proof.source,x.proof.tallySource?.url,...(x.proof.nccu||[]).map(n=>n.source)])].filter(Boolean))].join('；');
    entries.set(key,{...old,year:y,office,county,expectedCandidates:r.expectedCandidates,expectedContests:r.expectedContests,candidateIds:r.candidateIds,contestIds:r.contestIds,rosterVerified:true,referenceOnly:false,source:links,rosterVerificationReport:reportPath,note:[old.note,'中选会原始候选人名录公开镜像逐选区、号次、姓名及当选标记核对；并非独立得票、党籍、身份、边界认证。'].filter(Boolean).join('；')});
   }
  }
