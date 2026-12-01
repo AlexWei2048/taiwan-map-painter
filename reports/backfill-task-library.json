@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "1d4d01b877c8b599fb136bc09fd3139d039a2240",
-  "taskCount": 5292,
+  "revision": "6156cc4251130127dfcb784a2d5e147c33e702ef",
+  "taskCount": 5239,
   "byPriority": {
-    "P0": 491,
+    "P0": 493,
     "P1": 394,
-    "P2": 92,
-    "P3": 3258,
+    "P2": 44,
+    "P3": 3251,
     "P4": 1057
   },
   "byYear": {
@@ -14,13 +14,13 @@
     "1994": 1938,
     "1995": 165,
     "1996": 76,
-    "1998": 349,
+    "1998": 327,
     "2000": 76,
     "2001": 105,
-    "2002": 244,
-    "2004": 182,
-    "2005": 61,
-    "2006": 176,
+    "2002": 218,
+    "2004": 180,
+    "2005": 60,
+    "2006": 174,
     "2008": 183,
     "2009": 60,
     "2010": 152,
@@ -34,16 +34,16 @@
     "2026": 183
   },
   "byOffice": {
-    "legislative": 1107,
-    "council": 2142,
-    "township": 846,
-    "mayor": 631,
+    "legislative": 1105,
+    "council": 2094,
+    "township": 844,
+    "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 5,
-    "missing": 1629,
-    "unverified": 3431,
+    "conflict": 7,
+    "missing": 1581,
+    "unverified": 3424,
     "partial": 227
   },
   "records": [
@@ -11340,6 +11340,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "5404403b7f47ff179ee5a9a5",
+      "year": 1998,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "declared-source-conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA@8>:8<888888iii(("
+      ],
+      "notes": [
+        "1998年新竹县山地议员第11选区：政大原表宝山乡选举人数6、投票数7，投票率116.67%；六乡镇选区总数虽对账，原表内部矛盾未消除，暂不补入乡镇统计。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
       "taskId": "db01c39a7927ef6b8c06f310",
       "year": 1998,
       "office": "legislative",
@@ -11358,6 +11382,30 @@
       ],
       "notes": [
         "乡镇四字段合计 [16,1,1,0]；县级 [8,1,1,0]；候选人有效票覆盖对账 通过。不自动分摊差额。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "73c25727e0320535fb1723bb",
+      "year": 2002,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "declared-source-conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "2002年台北县议员第10选区：政大原表五乡镇选举人数合计227486，现存选区统计227304，差182；投票数、有效票、无效票均一致。选举人数尚待其他当届原件裁定，暂不补入乡镇统计。"
       ],
       "priority": "P0",
       "research": null,
@@ -21354,30 +21402,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "075bed011811af7087665fd4",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "前镇区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "1187d5c0fc696bee6396cf53",
       "year": 1998,
       "office": "council",
@@ -21387,246 +21411,6 @@
       "district": "第11选举区",
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "峨眉乡",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "11b513a9ce84402b4be19c12",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "旗津区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "22e1923bddf1934f2cc2bc38",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "前金区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "22ff2019f5ebdd611f5a7c38",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "大同区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "2c75ce5d0288f68810f0bc30",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "大安区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "376f1ca5d4b835cb18c26b48",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "三民区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3b5f3d5249023d529ae2128e",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "中正区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3d54ed8a30c26e8d04890f09",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "左营区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "459b04e07107ac91f8b59265",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "小港区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "48c0c248f7a61fecc0c1a3c1",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "内湖区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "57cf62a3df6a433f4826122b",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "中山区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -21666,30 +21450,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "6f8b7d8dbcba9c86ada367c3",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "楠梓区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "7953adec0ae98e28ecc1e904",
       "year": 1998,
       "office": "council",
@@ -21699,30 +21459,6 @@
       "district": "第11选举区",
       "recordId": "1998-council:新竹县:mountain:第11选举区",
       "name": "宝山乡",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "84404779eebadb77dc69b9a9",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "信义区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -21810,390 +21546,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "b2d498230b7a6b544e9a2257",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "苓雅区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "bf4312deeb65e16635a0dc7c",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "盐埕区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "c3736990053074498fbb456a",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "士林区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "ca507d29d7199d1f258d7a07",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "鼓山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "db1be71651c7a57bb79fe20d",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "万华区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "dc1de605cbd7f9f88f678a25",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "文山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "dd57f1c3f9785211552781fc",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "松山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "e2663faf218487c21c043242",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "1998-council:高雄市:indigenous:原住民选区",
-      "name": "新兴区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "ecb9817604ae78a907f9bb5f",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "南港区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "fbb0c6f5e0d8e01f16e47b67",
-      "year": 1998,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "1998-council:台北市:indigenous:原住民选区",
-      "name": "北投区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-1998.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "1cdd7844a1907d539b9483c5",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "大同区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "24efcf70d60272c40e997856",
-      "year": 2002,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "桃园县",
-      "district": "第6选举区",
-      "recordId": "2002-council:桃园县:regional:第6选举区",
-      "name": "复兴乡",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "25944c63b3d8ca2c10621230",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "新兴区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "268f4dcd288bb5e7665e1797",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "中山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3280ec9089f9895b7ce6a924",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "北投区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3c008d3a8b838242be4eba4b",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "内湖区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "5b8492da72e131006c2058f5",
       "year": 2002,
       "office": "council",
@@ -22203,78 +21555,6 @@
       "district": "第10选举区",
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "石碇乡",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "7dfe0fdd8cd79d99fb0cf0d3",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "小港区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "90b0fa8c5954349149924784",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "前镇区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "a20322c2b16f416bc8a742cb",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "中正区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -22314,150 +21594,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "a6105e99fa1892db21ff9e6d",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "信义区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "a9d0fbe6e9463a74bb486b37",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "南港区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "b606b856f4d1fb0c891a1e3b",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "万华区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "c02a200d5d74fd84805cde9b",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "前金区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "ccd465859a65dae7f979f0b7",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "苓雅区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "d306f0da2452d893f043d2c5",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "文山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "d4f2e4fc9f4dfbdb5f9013cb",
       "year": 2002,
       "office": "council",
@@ -22467,30 +21603,6 @@
       "district": "第10选举区",
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "深坑乡",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "d76b9ae1b3cdf2f1743e58e5",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "盐埕区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -22530,198 +21642,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "dc8748422c468b8c65a33a5e",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "士林区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "de7ab53d155c7248d67127fc",
-      "year": 2002,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "桃园县",
-      "district": "第6选举区",
-      "recordId": "2002-council:桃园县:regional:第6选举区",
-      "name": "大溪镇",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "e0d1a269667803c3d16df5f6",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "左营区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "e8e2a4f8e541a9f9044afe1e",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "三民区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "e94cea88598c00ccd09ec9ec",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "楠梓区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "eebed7a80cdc73bafc31c274",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "松山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "f1cb905d9386702a5e4ef87b",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "旗津区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "f8f73cb1f67aa8cb29ce5c56",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2002-council:高雄市:indigenous:原住民选区",
-      "name": "鼓山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "fec42e4a45e604a313e446a1",
       "year": 2002,
       "office": "council",
@@ -22731,30 +21651,6 @@
       "district": "第10选举区",
       "recordId": "2002-council:台北县:regional:第10选举区",
       "name": "新店市",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2002.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "ffc6eba9d276e1b0a73647ff",
-      "year": 2002,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "台北市",
-      "district": "原住民选区",
-      "recordId": "2002-council:台北市:indigenous:原住民选区",
-      "name": "大安区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -43698,30 +42594,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "23e31dc58d8d69015f3690fc",
-      "year": 2002,
-      "office": "council",
-      "electorate": "regional",
-      "level": "district",
-      "county": "连江县",
-      "district": "第3选举区",
-      "recordId": "2002|council|regional|district|连江县|第3选举区|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical council 2002 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 1998年 1106；2002年 647；2006年 1241；中间值/参考趋势 0.552。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "2cfbe3c11c25aeb8fcf5a0a3",
       "year": 2002,
       "office": "council",
@@ -48066,30 +46938,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "86eea2b9431b48d80c8e4949",
-      "year": 2002,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "连江县",
-      "district": "莒光乡",
-      "recordId": "2002|township|regional|town|连江县|莒光乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical township 2002 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 1998年 1103；2002年 645；2005年 1239；中间值/参考趋势 0.547。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "8edc2755e08940251f5032c9",
       "year": 2002,
       "office": "township",
@@ -49048,30 +47896,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3cc2d2047df3fce067a1d444",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "plains",
-      "level": "town",
-      "county": "台南县",
-      "district": "善化镇",
-      "recordId": "2004|legislative|plains|town|台南县|善化镇|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-legislative-turnout-2004.json"
-      ],
-      "notes": [
-        "同范围历届人数 2001年 47；2004年 30；2008年 70；中间值/参考趋势 0.538。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "3e792eeb88f35747fdba27aa",
@@ -50176,30 +49000,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bd4db00f83bc1ca9d5a4a5cd",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "plains",
-      "level": "town",
-      "county": "宜兰县",
-      "district": "大同乡",
-      "recordId": "2004|legislative|plains|town|宜兰县|大同乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-legislative-turnout-2004.json"
-      ],
-      "notes": [
-        "同范围历届人数 2001年 55；2004年 33；2008年 45；中间值/参考趋势 0.654。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "bef9d41088f441ab0ce398a1",
@@ -53466,30 +52266,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "6a1868a188b6173e8002027e",
-      "year": 2005,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "连江县",
-      "district": "莒光乡",
-      "recordId": "2005|township|regional|town|连江县|莒光乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical township 2005 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 2002年 645；2005年 1239；2009年 949；中间值/参考趋势 1.628。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "70f52bf276193aea1989b417",
       "year": 2005,
       "office": "township",
@@ -56130,30 +54906,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "c73b8db2debf703e37ee1ef2",
-      "year": 2006,
-      "office": "council",
-      "electorate": "regional",
-      "level": "district",
-      "county": "连江县",
-      "district": "第3选举区",
-      "recordId": "2006|council|regional|district|连江县|第3选举区|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical council 2006 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 2002年 647；2006年 1241；2010年 950；中间值/参考趋势 1.583。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "c99c9b311223c0d8e2f18caf",
       "year": 2006,
       "office": "council",
@@ -57688,30 +56440,6 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8204a4aa9fbdd983bdcaef3d",
-      "year": 2006,
-      "office": "mayor",
-      "electorate": "regional",
-      "level": "town",
-      "county": "连江县",
-      "district": "莒光乡",
-      "recordId": "2006|mayor|regional|town|连江县|莒光乡|geographic_electorate_temporal_anomaly",
-      "name": "",
-      "field": "geographic_electorate_temporal_anomaly",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "effective historical mayor 2006 snapshot"
-      ],
-      "notes": [
-        "同范围历届人数 2002年 638；2006年 1242；2010年 950；中间值/参考趋势 1.595。须查当届范围、人口与原始票表，不据趋势改值。"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "86b03883d4e5f85ac29230a3",
