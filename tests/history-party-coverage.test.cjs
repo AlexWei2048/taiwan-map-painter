@@ -51,3 +51,18 @@ test('Local council biographies resolve two Lienchiang gender fields without cha
 test('Additional 1994 archival evidence fills only verified fields',()=>{const k=archive.partial_returns[0],w=k.other_candidates.find(c=>c.name==='翁明志');assert.equal(w.district_number,1);assert.equal(w.votes,undefined);assert.match(k.other_candidate_sources.weng_district,/^https:/);assert.equal(k.candidate_count-k.elected_count-k.other_candidates.length,27);const d=archive.districts.find(d=>d.county==='連江縣'&&d.number===2);assert.deepEqual(d.candidates.find(c=>c[0]===1),[1,'陳鵬舉',108,'','男',false]);assert.match(d.gender_sources[1].source_url,/^https:/);});
 
 test('Additional Kinmen partial candidate has provenance and no invented vote count',()=>{const k=archive.partial_returns[0],r=k.other_candidates.find(c=>c.name==='石兆瑉');assert.ok(r);assert.equal(r.elected,false);assert.equal(r.votes,null);assert.equal(r.ballot_number,null);assert.match(r.source_url,/^https:/);});
+
+test('1994 Changhua roster correction preserves original vote records and documents name variant',()=>{
+ const ds=archive.districts.filter(d=>d.county==='彰化縣');
+ const proof=archive.independent_source_checks.find(x=>x.county==='彰化縣'&&x.status==='official_term_winner_roster_crosscheck');
+ assert.ok(proof);assert.equal(proof.verified.official_names.length,54);
+ const a=ds.find(d=>d.number===3),b=ds.find(d=>d.number===4);
+ assert.deepEqual(a.candidates.find(c=>c[0]===3),[3,'曾煥彰',8848,'中國國民黨','男',true]);
+ assert.equal(a.name_sources['3'].previous_name,'曾煥章');
+ assert.deepEqual(b.candidates.find(c=>c[0]===10),[10,'張良烟',7691,'中國國民黨','男',true]);
+ assert.equal(b.name_sources['10'].roster_variant,'張良烱');
+ const names=ds.flatMap(d=>d.candidates.filter(c=>c[5]===true).map(c=>c[1])).sort();
+ assert.deepEqual(names,proof.verified.official_names.map(n=>n==='張良烱'?'張良烟':n).sort());
+ assert.equal(ds.reduce((n,d)=>n+d.candidates.length,0),109);
+ for(const d of ds){assert.equal(d.candidates.reduce((n,c)=>n+c[2],0),d.valid_votes);assert.equal(d.candidates.filter(c=>c[5]).length,d.seats);}
+});
