@@ -416,6 +416,55 @@ function parliamentStats(row,conf,totalLeg){
  const rows=[...stats.values()].filter(p=>p.candidates>0||p.listCandidates>0||p.elected>0||currentParties.has(p.party)||Number.isFinite(p.listVotes)&&p.listVotes>0).sort((a,b)=>b.elected-a.elected||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
  return {rows,valid,list,note:totalLeg?'直选票、人数及当选仅含区域和少数民族；总席次含名单席次。':listOnly?(row.year<2008?'旧制席次计算票；候选人数含不分区及侨选提名。':'独立政党票；候选人数为名单提名人数。'):(conf.office==='council'&&conf.electorate==='all'?'全部议员：区域及各类少数民族；得票为各票种合计。':'得票率按当届所选范围有效票计算；缺档为 —。')};
 }
+// Four ballot types retain independent vote denominators and nomination counts.
+function legislativeParliamentSections(snapshot,year){
+ const key=p=>C.partyIdentity(displayParty(norm(p||'政党资料缺失').replace(/^(?:无党籍|無黨籍).*$/,'无党籍')));
+ const ids=new Set((snapshot.elections||[]).filter(e=>e.office==='legislative').map(e=>e.election_id));
+ const definitions=[['regional','区域民代'],['mountain','山地少数民族'],['plains','平地少数民族'],['party','不分区民代']];
+ return definitions.map(([ballot,baseTitle])=>{
+  let title=baseTitle;
+  const map=new Map(),add=p=>{const k=key(p);if(!map.has(k))map.set(k,{party:k,votes:0,candidates:0,elected:0});return map.get(k)};
+  let valid=null,complete=false,nominationsComplete=false,seatsComplete=false;
+  if(ballot==='party'){
+   const model=HistoryLegislativeParty.build(year,snapshot),nominationTotal=HistoryLegislativeParty.nominationCount(year);
+   const raw=model.parties.reduce((n,p)=>n+p.winners.length+(model.old?p.overseasNominees.length:0),0);
+   nominationsComplete=Number.isInteger(nominationTotal)&&raw===nominationTotal;
+   seatsComplete=Boolean(model.matchesOfficial);complete=model.total>0&&model.parties.every(p=>Number.isFinite(p.votes)&&p.votes>=0);
+   valid=complete?model.total:null;
+   for(const p of model.parties){const r=add(p.party);r.votes+=p.votes;r.candidates+=p.winners.filter(c=>!c.disqualified).length+(model.old?p.overseasNominees.length:0);r.elected+=p.seats}
+   if(model.old)title+='及侨选（旧制席次计算票）';else title+='（政党票）';
+  }else{
+   const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&C.identity(c.electorate)===ballot),contestIds=new Set(contests.map(c=>c.contest_id));
+   const seen=new Set(),records=[];
+   for(const c of snapshot.candidacies||[]){if(!contestIds.has(c.contest_id))continue;const k=c.candidacy_id||[c.contest_id,c.ballot_number,c.candidate_name].join('|');if(seen.has(k))continue;seen.add(k);records.push(c)}
+   const expected=contests.length&&contests.every(c=>Number.isFinite(c.valid_votes))?contests.reduce((n,c)=>n+c.valid_votes,0):null;
+   const votes=records.reduce((n,c)=>n+(Number.isFinite(c.votes)?c.votes:0),0);
+   complete=records.length>0&&contests.every(c=>records.some(r=>r.contest_id===c.contest_id))&&records.every(c=>Number.isFinite(c.votes)&&c.votes>=0)&&(expected===null||expected===votes);
+   seatsComplete=complete&&records.every(c=>typeof c.elected_official==='boolean');
+   nominationsComplete=complete;valid=complete?votes:null;
+   for(const c of records){const r=add(c.party_name);r.votes+=Number.isFinite(c.votes)?c.votes:0;r.candidates++;r.elected+=Number(c.elected_official===true)}
+  }
+  const rows=[...map.values()].map(p=>({...p,votes:complete?p.votes:null,share:complete&&valid>0?p.votes/valid*100:null,candidates:nominationsComplete?p.candidates:null,elected:seatsComplete?p.elected:null}));
+  return {ballot,title,rows,valid,complete,nominationsComplete,seatsComplete};
+ });
+}
+function legislativeParliamentBreakdown(snapshot,previous,year,priorYear,total,priorTotal){
+ const sections=legislativeParliamentSections(snapshot,year),old=previous?legislativeParliamentSections(previous,priorYear):null;
+ const sum=(rows,field)=>rows.length&&rows.every(p=>Number.isFinite(p[field]))?rows.reduce((n,p)=>n+p[field],0):null;
+ const seatCheck=sections.every(b=>b.seatsComplete)&&sections.reduce((n,b)=>n+(sum(b.rows,'elected')??0),0)===total;
+ const priorCheck=old&&old.every(b=>b.seatsComplete)&&old.reduce((n,b)=>n+(sum(b.rows,'elected')??0),0)===priorTotal;
+ const summary=new Map();
+ for(const b of sections){
+  const p=priorCheck?old.find(x=>x.ballot===b.ballot):null,priorMap=new Map((p?.rows||[]).map(x=>[x.party,x.elected]));
+  const current=new Map(b.rows.map(x=>[x.party,x]));
+  if(p)for(const x of p.rows)if(x.elected>0&&!current.has(x.party))current.set(x.party,{party:x.party,votes:null,share:null,candidates:b.nominationsComplete?0:null,elected:b.seatsComplete?0:null});
+  b.rows=[...current.values()].map(x=>({...x,change:p&&seatCheck&&Number.isFinite(x.elected)?x.elected-(priorMap.get(x.party)||0):null})).sort((a,b)=>(b.elected??-1)-(a.elected??-1)||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
+  b.total={candidates:sum(b.rows,'candidates'),elected:sum(b.rows,'elected'),change:p&&seatCheck?sum(b.rows,'elected')-sum(p.rows,'elected'):null};
+  for(const x of b.rows){if(!summary.has(x.party))summary.set(x.party,{party:x.party,candidates:0,elected:0,change:0});const r=summary.get(x.party);for(const field of ['candidates','elected','change'])r[field]=Number.isFinite(r[field])&&Number.isFinite(x[field])?r[field]+x[field]:null}
+ }
+ const rows=[...summary.values()].map(r=>({...r,candidates:sections.every(b=>b.nominationsComplete)?r.candidates:null,elected:seatCheck?r.elected:null,change:seatCheck&&priorCheck?r.change:null})).sort((a,b)=>(b.elected??-1)-(a.elected??-1)||(b.candidates??-1)-(a.candidates??-1)||a.party.localeCompare(b.party,'zh'));
+ return {sections,rows,total:{candidates:sum(rows,'candidates'),elected:seatCheck?total:null,change:seatCheck&&priorCheck?total-priorTotal:null}};
+}
 function priorParliament(row,conf){
  const years=yearsFor(conf.office),previous=years[years.indexOf(row.year)-1],snapshot=baselineModels.get(previous)?.snapshot;
  if(!snapshot)return null;
@@ -434,7 +483,9 @@ function parliamentSvg(row,conf,totalLeg){
  const delta=p=>prior?p.elected-(priorSeats.get(partyKey(p.party))||0):null;
  const signed=n=>Number.isFinite(n)?n>0?'+'+n:n<0?'−'+Math.abs(n):'0':'—';
  const dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
-  const W=590,offset=14*(dateLines.length-1),tableY=378+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=tableY+76+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
+  const previousYear=yearsFor(conf.office)[yearsFor(conf.office).indexOf(row.year)-1],currentSnapshot=models.find(m=>m.year===row.year)?.snapshot,previousSnapshot=prior?baselineModels.get(previousYear)?.snapshot:null;
+  const breakdown=totalLeg&&currentSnapshot?legislativeParliamentBreakdown(currentSnapshot,previousSnapshot,row.year,previousYear,total,prior?Object.values(prior.parties||{}).reduce((n,v)=>n+v,0):null):null;
+  const W=590,offset=14*(dateLines.length-1),tableY=378+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=breakdown?tableY+breakdown.sections.reduce((n,b)=>n+85+25*b.rows.length,0)+100+25*breakdown.rows.length:tableY+76+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
   const g=svg('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':title,'font-family':'Arial, "Microsoft YaHei", sans-serif','font-size':'12',fill:'#31473e'});
   g.append(svg('rect',{x:0,y:0,width:W,height:H,fill:'#fff'}),svg('title',{},title),svg('text',{x:17,y:23,'font-weight':700,'font-size':17,'data-seat-year':row.label},row.label+(row.scopeLabel?' · '+row.scopeLabel:'')));
   dateLines.forEach((line,i)=>g.append(svg('text',{x:17,y:41+i*14,'font-size':12,fill:'#566c60','data-seat-date':line},(i===0?'投票日期：':'')+line)));
@@ -472,6 +523,24 @@ function parliamentSvg(row,conf,totalLeg){
   const line=(y)=>g.append(svg('line',{x1:15,y1:y,x2:575,y2:y,stroke:'#dce5df'}));
   const header=(y,labels,positions)=>{g.append(svg('rect',{x:12,y:y-17,width:566,height:24,rx:3,fill:'#edf3ef'}),svg('text',{x:20,y,'font-size':13,'font-weight':700},'政党'));labels.forEach((label,i)=>g.append(right(positions[i],y,label,{'font-weight':700})))};
   const partyLabel=(p,y)=>{const fill=(conf.office==='legislative'?seatColor:color)(p);g.append(svg('rect',{x:17,y:y-12,width:7,height:13,rx:2,fill}));const logo=logoFor(predictionParty(p));if(logo)appendCircularPartyLogo(g,logo,28,y-14,17,{'data-seat-logo':p});const t=svg('text',{x:51,y,'font-size':13},C.partyElectionLabel(p,row.year));if([...C.partyElectionLabel(p,row.year)].length>(totalLeg?11:13)){t.setAttribute('textLength',totalLeg?145:172);t.setAttribute('lengthAdjust','spacingAndGlyphs')}g.append(t)};
+  if(breakdown){
+   let top=tableY;
+   const columns=[290,361,430,499,575],summaryColumns=[375,475,575],labels=['得票数','得票率','候选人数','当选人数','席次变化'];
+   const printRow=(p,y,positions,fields,bold=false)=>fields.forEach((v,i)=>g.append(right(positions[i],y,v,bold?{'font-weight':700}:{})));
+   const printTable=(b,summary=false)=>{
+    const positions=summary?summaryColumns:columns,head=top+28;
+    g.append(svg('text',{x:17,y:top,'font-size':15,'font-weight':700,'data-seat-ballot':b.ballot||'total'},b.title));
+    header(head,summary?labels.slice(2):labels,positions);
+    b.rows.forEach((p,i)=>{const y=head+25*(i+1);if(i%2===0)g.append(svg('rect',{x:12,y:y-17,width:566,height:24,fill:'#f8faf9'}));partyLabel(p.party,y);printRow(p,y,positions,[...(summary?[]:[number(p.votes),fmt(p.share,true)]),number(p.candidates),number(p.elected),signed(p.change)])});
+    const sy=head+25*(b.rows.length+1);line(sy-17);g.append(svg('text',{x:20,y:sy,'font-size':13,'font-weight':700},'合计'));
+    printRow(b.total,sy,positions,[...(summary?[]:[number(b.valid),fmt(b.valid>0?100:null,true)]),number(b.total.candidates),number(b.total.elected),signed(b.total.change)],true);
+    top+=85+25*b.rows.length;
+   };
+   breakdown.sections.forEach(b=>printTable(b));
+   printTable({...breakdown,title:'四类民代合计'},true);
+   g.append(svg('text',{x:17,y:top+2,'font-size':11,fill:'#566c60'},'各票种独立计算得票率；旧制名单票非独立选票。合计不叠加票数。'));
+   return g;
+  }
   header(headY,totalLeg?['候选人票','得票率','直选参选','直选当选','总席次','席次变化']:['得票数','得票率','候选人数','当选人数','席次变化'],col);
   detail.rows.forEach((p,i)=>{const y=headY+25*(i+1);if(i%2===0)g.append(svg('rect',{x:12,y:y-17,width:566,height:24,fill:'#f8faf9'}));partyLabel(p.party,y);[number(p.votes),fmt(p.share,true),number(p.candidates),...(totalLeg?[number(p.directElected)]:[]),number(p.elected),signed(delta(p))].forEach((v,j)=>g.append(right(col[j],y,v)));});
   const sumY=headY+25*(tableRows+1);line(sumY-17);g.append(svg('text',{x:20,y:sumY,'font-size':13,'font-weight':700},'合计'));[number(detail.valid),fmt(detail.valid>0?100:null,true),number(totals('candidates')),...(totalLeg?[number(totals('directElected'))]:[]),number(total),signed(prior?total-[...priorSeats.values()].reduce((a,b)=>a+b,0):null)].forEach((v,j)=>g.append(right(col[j],sumY,v,{'font-weight':700})));
@@ -488,7 +557,7 @@ function parliamentSvg(row,conf,totalLeg){
 }
 function renderParliaments(out,rows,conf,totalLeg){
  const section=node('section','trend-parliament-section');
- section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。下方横向席次条按政党席次比例排列，标记为达到过半所需的最少席次（不表示政党结盟）。表格仅列本届参选政党及无党籍；所有民代视图分别统计直选候选人票、直选参选及当选人数、名单票及名单人数，总席次包含两类席次。— 表示未参选相应票种或资料未核实。政党更名按同一政党统计。席次变化为本届减上届，合计含上届有席但本届未参选的政党，因此可能与可见行变化之和不同；未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
+ section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。下方横向席次条按政党席次比例排列，标记为达到过半所需的最少席次（不表示政党结盟）。表格仅列本届参选政党及无党籍；所有民代视图分区域、山地少数民族、平地少数民族及不分区（旧制含侨选）四表，分别统计票数、得票率、候选人数、当选人数及席次变化；底部按党汇总人数及席次变化。为完整显示变化，保留上届有席但本届未参选的政党；— 表示未参选相应票种或资料未核实。政党更名按同一政党统计。席次变化为本届减上届，合计含上届有席但本届未参选的政党，因此可能与可见行变化之和不同；未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
  const grid=node('div','trend-parliament-grid');section.append(grid);
  const groups=new Map();for(const row of rows){if(!groups.has(row.year))groups.set(row.year,[]);groups.get(row.year).push(row)}
  if([...groups.values()].some(list=>list.length>1))grid.classList.add('trend-parliament-paired-grid');
