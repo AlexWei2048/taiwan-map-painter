@@ -1182,6 +1182,11 @@
       "incumbent": 18,
       "nonIncumbent": 43
     },
+    "2012": {
+      "filled": 1,
+      "incumbent": 0,
+      "nonIncumbent": 1
+    },
     "2016": {
       "filled": 4,
       "incumbent": 0,
@@ -2093,6 +2098,18 @@
       "incumbent": false,
       "method": "same_election_party_rank_and_name_explicit_incumbency",
       "source": "https://votetw.com/data/election/20200101T4A2"
+    },
+    {
+      "year": 2012,
+      "id": "2012:亲民党:list:14",
+      "name": "李蕙蕙",
+      "previousName": "李慧慧",
+      "incumbent": false,
+      "method": "同届同党同顺位；登记审查名册及政党原公告解决异文，VoteTW明确现任栏为否",
+      "source": "https://votetw.com/data/election/20120101T4A2",
+      "registration": "https://web.cec.gov.tw/api/file/dcde7b84-7aab-4341-8cd6-e1affa5ed1e1.pdf#page=15",
+      "partySource": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=1367",
+      "note": "旧分配表异文为李慧慧；公报与登记文件文本支持李蕙蕙，截图未取得。"
     }
   ],
   "limitations": [
