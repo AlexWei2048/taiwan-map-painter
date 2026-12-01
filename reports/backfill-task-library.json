@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "d000e770d7af0fb5ecfdb3c9862ca630fcd0ef59",
-  "taskCount": 5111,
+  "revision": "cf7f55e1370b9e393013bc9860bf5a064432276f",
+  "taskCount": 5110,
   "byPriority": {
     "P0": 492,
     "P1": 394,
     "P2": 39,
     "P3": 3207,
-    "P4": 979
+    "P4": 978
   },
   "byYear": {
     "1992": 140,
-    "1994": 1936,
+    "1994": 1935,
     "1995": 104,
     "1996": 76,
     "1998": 321,
@@ -35,14 +35,14 @@
   },
   "byOffice": {
     "legislative": 1028,
-    "council": 2059,
+    "council": 2058,
     "township": 828,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 6,
-    "missing": 1470,
+    "missing": 1469,
     "unverified": 3380,
     "partial": 255
   },
@@ -110137,28 +110137,6 @@
       "district": "第1选举区",
       "recordId": "1994-council-counties:台东县:regional:第1选举区:18",
       "name": "陈明发",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "87e44a959d229d5e26d12da0",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "云林县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:云林县:regional:第4选举区:7",
-      "name": "李日贵",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
