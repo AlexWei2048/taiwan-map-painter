@@ -22,7 +22,7 @@
   if(regions.has(year))return regions.get(year);
   if(loading.has(year))return loading.get(year);
   const promise=(async()=>{
-   const response=await fetcher('assets/history-legislative-turnout-'+year+'.json?v='+(Number(year)===2004?'20261201-plains-geography2':'20261127-national-crosscheck-v14'),{cache:'default'});
+   const response=await fetcher('assets/history-legislative-turnout-'+year+'.json?v='+(Number(year)===1998?'20261201-lienchiang-plains-reconciled':Number(year)===2004?'20261201-plains-geography2':'20261127-national-crosscheck-v14'),{cache:'default'});
    if(!response.ok)throw Error('历史选举概况资料 HTTP '+response.status);
    const content=await response.json();
    if(content.schemaVersion!==1||content.year!==year||!content.ballots)
