@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": "cf52a54b933855b5915e3e55d7aac2784487a6f4",
-  "taskCount": 5679,
+  "revision": "5d0ca67d3cf4c7cab9804d0d7756412d9f31f69f",
+  "taskCount": 5675,
   "byPriority": {
     "P0": 491,
     "P1": 394,
-    "P2": 268,
+    "P2": 264,
     "P3": 3469,
     "P4": 1057
   },
@@ -19,7 +19,7 @@
     "2001": 105,
     "2002": 294,
     "2004": 193,
-    "2005": 223,
+    "2005": 219,
     "2006": 188,
     "2008": 183,
     "2009": 72,
@@ -35,14 +35,14 @@
   },
   "byOffice": {
     "legislative": 1118,
-    "council": 2422,
+    "council": 2418,
     "township": 942,
     "mayor": 631,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 5,
-    "missing": 1805,
+    "missing": 1801,
     "unverified": 3642,
     "partial": 227
   },
@@ -23898,30 +23898,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "30d61fedb97f8429962b4a29",
-      "year": 2005,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "新竹市",
-      "district": "第4选举区",
-      "recordId": "2005-council:新竹市:regional:第4选举区",
-      "name": "北区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2005.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "3117ffd7f780d210cdd925aa",
       "year": 2005,
       "office": "council",
@@ -24051,30 +24027,6 @@
       "district": "第12选举区",
       "recordId": "2005-council:台北县:mountain:第12选举区",
       "name": "永和市",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2005.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3b38b31d46ce85bab08a7db5",
-      "year": 2005,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "新竹市",
-      "district": "第1选举区",
-      "recordId": "2005-council:新竹市:regional:第1选举区",
-      "name": "东区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -24627,30 +24579,6 @@
       "district": "第8选举区",
       "recordId": "2005-council:苗栗县:mountain:第8选举区",
       "name": "三义乡",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2005.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "5e8a5a6d6b106511826a4cf9",
-      "year": 2005,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "新竹市",
-      "district": "第2选举区",
-      "recordId": "2005-council:新竹市:regional:第2选举区",
-      "name": "东区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -25899,30 +25827,6 @@
       "district": "第9选举区",
       "recordId": "2005-council:彰化县:plains:第9选举区",
       "name": "大村乡",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2005.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "be1572d36ac524bb575d3aef",
-      "year": 2005,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "新竹市",
-      "district": "第3选举区",
-      "recordId": "2005-council:新竹市:regional:第3选举区",
-      "name": "北区",
       "field": "council_town_statistics",
       "auditStatus": "missing",
       "collectionState": "gap",
