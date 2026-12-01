@@ -36,8 +36,8 @@
     }
   ],
   "expected_contests": 208,
-  "prevalidated_contests": 197,
-  "prevalidated_town_profiles": 786,
+  "prevalidated_contests": 198,
+  "prevalidated_town_profiles": 789,
   "contests": [
     {
       "contest_id": "2002-council:台北市:regional:第1选举区",
@@ -9669,6 +9669,46 @@
           "official_town": "小港區"
         }
       ]
+    },
+    {
+      "contest_id": "2002-council:云林县:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "斗南镇",
+          "official_town": "斗南鎮",
+          "official_county": "雲林縣",
+          "source_index": 0,
+          "line": 323,
+          "valid_votes": 22301,
+          "invalid_votes": 412,
+          "ballots_cast": 22713,
+          "registered_voters": 34445
+        },
+        {
+          "town": "古坑乡",
+          "official_town": "古坑鄉",
+          "official_county": "雲林縣",
+          "source_index": 0,
+          "line": 324,
+          "valid_votes": 16834,
+          "invalid_votes": 201,
+          "ballots_cast": 17035,
+          "registered_voters": 26335
+        },
+        {
+          "town": "大埤乡",
+          "official_town": "大埤鄉",
+          "official_county": "雲林縣",
+          "source_index": 0,
+          "line": 325,
+          "valid_votes": 12248,
+          "invalid_votes": 211,
+          "ballots_cast": 12459,
+          "registered_voters": 17017,
+          "source_original_town": "大碑鄉",
+          "source_method": "verified source spelling alias 大碑鄉→大埤鄉"
+        }
+      ]
     }
   ],
   "rejected": [
@@ -9741,18 +9781,6 @@
               16606
             ]
           ],
-          "reason": "missing or inconsistent statistics"
-        }
-      ]
-    },
-    {
-      "contest_id": "2002-council:云林县:regional:第2选举区",
-      "errors": [
-        {
-          "town": "大埤乡",
-          "official": "大埤鄉",
-          "valid": 12248,
-          "source": [],
           "reason": "missing or inconsistent statistics"
         }
       ]
@@ -10036,6 +10064,21 @@
           "reason": "missing or inconsistent statistics"
         }
       ]
+    }
+  ],
+  "resolved_rejections": [
+    {
+      "contest_id": "2002-council:云林县:regional:第2选举区",
+      "errors": [
+        {
+          "town": "大埤乡",
+          "official": "大埤鄉",
+          "valid": 12248,
+          "source": [],
+          "reason": "missing or inconsistent statistics"
+        }
+      ],
+      "resolution": "Original CSV line 325 spells 大埤鄉 as 大碑鄉; lines 323–325 exactly sum to district line 95; retain source spelling. Runtime candidate-town and district totals required."
     }
   ]
 }

@@ -145,3 +145,19 @@ test('2002 Nantou district 3 NCCU township overview resolves mirror row permutat
  const invalid=structuredClone(shard);invalid.contests.find(d=>d.contest_id===id).registered_voters++;
  assert.ok(!Local.merge2002NantouCouncilTownProfiles(invalid,base)[id].town_profiles?.length);
 });
+
+test('2002 Yunlin district 2 source spelling alias preserves three town and district totals',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const shard=read('assets/history-local-2002.json'),id='2002-council:云林县:regional:第2选举区';
+ const archive=read('assets/history-council-town-2002.json'),base=Local.validateCouncilTownArchive(shard,archive);
+ const supp=read('sources/history-council-town-profiles-2002.json'),merged=Local.mergeCouncilTownProfiles(shard,base,supp);
+ const p=merged[id].town_profiles,fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+ assert.deepEqual(p.map(x=>x.town),['斗南镇','古坑乡','大埤乡']);
+ assert.deepEqual(fields.map(f=>p.reduce((s,x)=>s+x[f],0)),[51383,824,52207,77797]);
+ assert.equal(p[2].source_original_town,'大碑鄉');
+ assert.deepEqual((await Local.loadCouncilTownArchive(shard,fetcher))[id].town_profiles,p);
+ assert.deepEqual(merged[id].rows,base[id].rows);
+ const invalid=structuredClone(supp);invalid.contests.find(x=>x.contest_id===id).town_profiles[2].registered_voters++;
+ assert.ok(!Local.mergeCouncilTownProfiles(shard,base,invalid)[id].town_profiles?.length);
+});
