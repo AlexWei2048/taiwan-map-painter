@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "dataCommit": "1f5f4713d7ebba299afb0f614419c04b2def8113",
+  "priorEvidence": "reports/chat-conflict-evidence-20261201.json",
+  "method": "逐乡镇候选人有效票总数对账，投票数=有效票+无效票，三字段合计与现存选区统计一致；仅接受可自洽字段，保留原表冲突和来源，不将同源镜像视为独立证据。",
+  "newFields": 27,
+  "closedTownIssues": 5,
+  "remainingTownIssues": 6,
+  "records": [
+    {
+      "year": 2002,
+      "county": "台北县",
+      "district": 10,
+      "town": "新店市",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "58c30998d981378ba1a2ccc47e15cbe06802e4bd",
+      "candidateArchiveBlob": "936c0c8a6622fec21b3564796fded34c33695be6",
+      "candidateVoteSum": 75275,
+      "raw": {
+        "registered_voters": 200011,
+        "ballots_cast": 76009,
+        "valid_votes": 75275,
+        "invalid_votes": 734
+      },
+      "accepted": {
+        "registered_voters": null,
+        "ballots_cast": 76009,
+        "valid_votes": 75275,
+        "invalid_votes": 734
+      },
+      "withheldReason": "乡镇选举人数合计比选区多182，不分摊差额",
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 2002,
+      "county": "台北县",
+      "district": 10,
+      "town": "深坑乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "58c30998d981378ba1a2ccc47e15cbe06802e4bd",
+      "candidateArchiveBlob": "936c0c8a6622fec21b3564796fded34c33695be6",
+      "candidateVoteSum": 6862,
+      "raw": {
+        "registered_voters": 14658,
+        "ballots_cast": 7017,
+        "valid_votes": 6862,
+        "invalid_votes": 155
+      },
+      "accepted": {
+        "registered_voters": null,
+        "ballots_cast": 7017,
+        "valid_votes": 6862,
+        "invalid_votes": 155
+      },
+      "withheldReason": "乡镇选举人数合计比选区多182，不分摊差额",
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 2002,
+      "county": "台北县",
+      "district": 10,
+      "town": "石碇乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "58c30998d981378ba1a2ccc47e15cbe06802e4bd",
+      "candidateArchiveBlob": "936c0c8a6622fec21b3564796fded34c33695be6",
+      "candidateVoteSum": 4372,
+      "raw": {
+        "registered_voters": 5923,
+        "ballots_cast": 4479,
+        "valid_votes": 4372,
+        "invalid_votes": 107
+      },
+      "accepted": {
+        "registered_voters": null,
+        "ballots_cast": 4479,
+        "valid_votes": 4372,
+        "invalid_votes": 107
+      },
+      "withheldReason": "乡镇选举人数合计比选区多182，不分摊差额",
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 2002,
+      "county": "台北县",
+      "district": 10,
+      "town": "坪林乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "58c30998d981378ba1a2ccc47e15cbe06802e4bd",
+      "candidateArchiveBlob": "936c0c8a6622fec21b3564796fded34c33695be6",
+      "candidateVoteSum": 4279,
+      "raw": {
+        "registered_voters": 4923,
+        "ballots_cast": 4390,
+        "valid_votes": 4279,
+        "invalid_votes": 111
+      },
+      "accepted": {
+        "registered_voters": null,
+        "ballots_cast": 4390,
+        "valid_votes": 4279,
+        "invalid_votes": 111
+      },
+      "withheldReason": "乡镇选举人数合计比选区多182，不分摊差额",
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 2002,
+      "county": "台北县",
+      "district": 10,
+      "town": "乌来乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "58c30998d981378ba1a2ccc47e15cbe06802e4bd",
+      "candidateArchiveBlob": "936c0c8a6622fec21b3564796fded34c33695be6",
+      "candidateVoteSum": 875,
+      "raw": {
+        "registered_voters": 1971,
+        "ballots_cast": 893,
+        "valid_votes": 875,
+        "invalid_votes": 18
+      },
+      "accepted": {
+        "registered_voters": null,
+        "ballots_cast": 893,
+        "valid_votes": 875,
+        "invalid_votes": 18
+      },
+      "withheldReason": "乡镇选举人数合计比选区多182，不分摊差额",
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 1998,
+      "county": "新竹县",
+      "district": 11,
+      "town": "竹东镇",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "c464db3f8776fa5877fd1c2edb561d88bba5a2cb",
+      "candidateArchiveBlob": "a3b21d276e2574204735859073d311f038b341d1",
+      "candidateVoteSum": 430,
+      "raw": {
+        "registered_voters": 951,
+        "ballots_cast": 438,
+        "valid_votes": 430,
+        "invalid_votes": 8
+      },
+      "accepted": {
+        "registered_voters": 951,
+        "ballots_cast": 438,
+        "valid_votes": 430,
+        "invalid_votes": 8
+      },
+      "withheldReason": null,
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 1998,
+      "county": "新竹县",
+      "district": 11,
+      "town": "芎林乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "c464db3f8776fa5877fd1c2edb561d88bba5a2cb",
+      "candidateArchiveBlob": "a3b21d276e2574204735859073d311f038b341d1",
+      "candidateVoteSum": 21,
+      "raw": {
+        "registered_voters": 54,
+        "ballots_cast": 23,
+        "valid_votes": 21,
+        "invalid_votes": 2
+      },
+      "accepted": {
+        "registered_voters": 54,
+        "ballots_cast": 23,
+        "valid_votes": 21,
+        "invalid_votes": 2
+      },
+      "withheldReason": null,
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 1998,
+      "county": "新竹县",
+      "district": 11,
+      "town": "北埔乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "c464db3f8776fa5877fd1c2edb561d88bba5a2cb",
+      "candidateArchiveBlob": "a3b21d276e2574204735859073d311f038b341d1",
+      "candidateVoteSum": 11,
+      "raw": {
+        "registered_voters": 15,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "accepted": {
+        "registered_voters": 15,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "withheldReason": null,
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 1998,
+      "county": "新竹县",
+      "district": 11,
+      "town": "宝山乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "c464db3f8776fa5877fd1c2edb561d88bba5a2cb",
+      "candidateArchiveBlob": "a3b21d276e2574204735859073d311f038b341d1",
+      "candidateVoteSum": 5,
+      "raw": {
+        "registered_voters": 6,
+        "ballots_cast": 7,
+        "valid_votes": 5,
+        "invalid_votes": 2
+      },
+      "accepted": {
+        "registered_voters": null,
+        "ballots_cast": 7,
+        "valid_votes": 5,
+        "invalid_votes": 2
+      },
+      "withheldReason": "原表投票数7大于选举人数6",
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 1998,
+      "county": "新竹县",
+      "district": 11,
+      "town": "峨眉乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "c464db3f8776fa5877fd1c2edb561d88bba5a2cb",
+      "candidateArchiveBlob": "a3b21d276e2574204735859073d311f038b341d1",
+      "candidateVoteSum": 1,
+      "raw": {
+        "registered_voters": 1,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "accepted": {
+        "registered_voters": 1,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "withheldReason": null,
+      "sourceConflictRetained": true
+    },
+    {
+      "year": 1998,
+      "county": "新竹县",
+      "district": 11,
+      "town": "五峰乡",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "c464db3f8776fa5877fd1c2edb561d88bba5a2cb",
+      "candidateArchiveBlob": "a3b21d276e2574204735859073d311f038b341d1",
+      "candidateVoteSum": 2359,
+      "raw": {
+        "registered_voters": 2991,
+        "ballots_cast": 2420,
+        "valid_votes": 2359,
+        "invalid_votes": 61
+      },
+      "accepted": {
+        "registered_voters": 2991,
+        "ballots_cast": 2420,
+        "valid_votes": 2359,
+        "invalid_votes": 61
+      },
+      "withheldReason": null,
+      "sourceConflictRetained": true
+    }
+  ]
+}
