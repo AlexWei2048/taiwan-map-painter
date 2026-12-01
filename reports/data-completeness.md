@@ -1,24 +1,28 @@
 # 数据完整性审计
 
-数据基准：`bc6cabfaa2dcc5e5e10fad93aff5ad3e1636b5a1`。行数为任务记录数，非缺失候选人总数。
+数据基准：`cabf1c62f059c761f2ae625f150627da9e9eeef2`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
-- partial: 16
-- missing: 1181
+- conflict: 13
+- partial: 226
+- missing: 2686
 - not_applicable: 6
 
 ## 字段
 
-- incumbent_at_election: 849
+- incumbent_at_election: 2079
+- council_town_statistics: 257
+- candidate_results: 224
+- council_town_returns: 140
 - gender: 133
-- council_town_returns: 128
+- party: 96
 - ballots_cast: 92
 - invalid_votes: 92
-- party: 90
 - registered_voters: 79
-- candidate_results: 14
+- source_conflict: 7
+- external_evidence: 6
 - district_scope: 4
 - historical_boundary: 3
 - regional_town_candidate_transposition: 1
@@ -35,7 +39,7 @@
 | 1994 | council | regional | 159 | 1945 | {} |
 | 1994 | council | indigenous | 2 | 13 | {} |
 | 1994 | mayor | regional | 2 | 9 | {} |
-| 1994 | township | regional | 90 | 209 | {} |
+| 1994 | township | regional | 96 | 215 | {} |
 | 1994 | council | plains | 13 | 66 | {} |
 | 1994 | council | mountain | 23 | 57 | {} |
 | 1997 | mayor | regional | 23 | 80 | {} |
@@ -88,6 +92,25 @@
 | 2022 | council | plains | 22 | 73 | {} |
 | 2022 | council | mountain | 33 | 80 | {} |
 | 1994 | council | town_breakdown | 69 | 1058 | {"expectedContests":197,"missingContests":128} |
+| 1994 | council | town_statistics | 47 | — | {"expectedTownProfiles":80,"completeTownProfiles":58,"incompleteTownProfiles":22} |
+| 1998 | council | town_breakdown | 207 | 6235 | {"expectedContests":207,"missingContests":0} |
+| 1998 | council | town_statistics | 204 | — | {"expectedTownProfiles":797,"completeTownProfiles":768,"incompleteTownProfiles":29} |
+| 2002 | council | town_breakdown | 208 | 6738 | {"expectedContests":208,"missingContests":0} |
+| 2002 | council | town_statistics | 197 | — | {"expectedTownProfiles":831,"completeTownProfiles":786,"incompleteTownProfiles":45} |
+| 2005 | council | town_breakdown | 196 | 5043 | {"expectedContests":196,"missingContests":0} |
+| 2005 | council | town_statistics | 185 | — | {"expectedTownProfiles":797,"completeTownProfiles":647,"incompleteTownProfiles":150} |
+| 2006 | council | town_breakdown | 13 | 422 | {"expectedContests":13,"missingContests":0} |
+| 2006 | council | town_statistics | 12 | — | {"expectedTownProfiles":46,"completeTownProfiles":35,"incompleteTownProfiles":11} |
+| 2009 | council | town_breakdown | 143 | 2720 | {"expectedContests":144,"missingContests":1} |
+| 2009 | council | town_statistics | 144 | — | {"expectedTownProfiles":525,"completeTownProfiles":525,"incompleteTownProfiles":0} |
+| 2010 | council | town_breakdown | 69 | 2722 | {"expectedContests":69,"missingContests":0} |
+| 2010 | council | town_statistics | 69 | — | {"expectedTownProfiles":435,"completeTownProfiles":435,"incompleteTownProfiles":0} |
+| 2014 | council | town_breakdown | 216 | 5077 | {"expectedContests":217,"missingContests":1} |
+| 2014 | council | town_statistics | 217 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
+| 2018 | council | town_breakdown | 213 | 5605 | {"expectedContests":214,"missingContests":1} |
+| 2018 | council | town_statistics | 214 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
+| 2022 | council | town_breakdown | 214 | 5349 | {"expectedContests":215,"missingContests":1} |
+| 2022 | council | town_statistics | 215 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
 | 1996 | president | regional | 25 | 100 | {} |
 | 2000 | president | regional | 25 | 125 | {} |
 | 2004 | president | regional | 25 | 50 | {} |
@@ -191,6 +214,7 @@
 | 2026 | council | plains | 23 | 66 | {} |
 | 2026 | council | mountain | 37 | 112 | {} |
 | 2026 | township | regional | 204 | 475 | {} |
+| 1994 | township | provisional_roster | 96 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":223} |
 
 ## 扫描错误
 无。
@@ -202,7 +226,7 @@
 - 2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。
 - 候选记录按选区计数，重复参选组合不等于独立自然人数。
 - 未重新查阅所有官方原件；未扫描错误独立记录。
-- 1994议员乡镇拆分缺口属于扩展数据，单列，不等同候选人票表缺档；金门部分票表仍另列。
+- 议员乡镇候选人得票及乡镇投票统计分开扫描，均不等同选区级候选人票表缺档；金门部分票表仍另列。
 - 1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。
 
 ## 复现
