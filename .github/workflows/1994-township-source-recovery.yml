@@ -1,0 +1,70 @@
+name: Recover archival 1994 township source pages
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/1994-township-source-recovery.yml']
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Retrieve official PDF source images and text without OCR
+        run: |
+          mkdir -p /tmp/archive reports/1994-township-source-recovery
+          python - <<'PY'
+          import urllib.request,hashlib,json,pathlib,concurrent.futures
+          sources={'kaohsiung':'https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf','hsinchu':'https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8'}
+          def get(kv):
+              k,u=kv
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=60) as r: data=r.read(50*1024*1024)
+                  if not data.startswith(b'%PDF'): raise ValueError('response is not PDF')
+                  pathlib.Path('/tmp/archive/'+k+'.pdf').write_bytes(data)
+                  return {'county':k,'source':u,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
+              except Exception as e: return {'county':k,'source':u,'error':str(e)}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex: a=list(ex.map(get,sources.items()))
+          pathlib.Path('reports/1994-township-source-recovery/downloads.json').write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
+          print(a)
+          PY
+          if [ -f /tmp/archive/kaohsiung.pdf ]; then
+            pdfinfo /tmp/archive/kaohsiung.pdf | grep Pages
+            pdftotext -layout /tmp/archive/kaohsiung.pdf reports/1994-township-source-recovery/kaohsiung.txt
+            pdftoppm -scale-to 1800 -jpeg -jpegopt quality=83 /tmp/archive/kaohsiung.pdf /tmp/archive/kaohsiung
+          fi
+          if [ -f /tmp/archive/hsinchu.pdf ]; then
+            pdfinfo /tmp/archive/hsinchu.pdf | grep Pages
+            pdftotext -layout /tmp/archive/hsinchu.pdf /tmp/archive/hsinchu.txt
+            python - <<'PY'
+          import pathlib,re
+          pages=pathlib.Path('/tmp/archive/hsinchu.txt').read_text().split('\f')
+          hits=[i+1 for i,p in enumerate(pages) if ('3-3-24' in p or '3-3-24' in p.replace(' ','')) and ('陳煙標' in p or '羅善光' in p)]
+          pages_to_extract=sorted({j for i in hits for j in (i,i+1) if j<=len(pages)})
+          pathlib.Path('/tmp/archive/hsinchu-pages').write_text('\n'.join(map(str,pages_to_extract))+'\n')
+          pathlib.Path('reports/1994-township-source-recovery/hsinchu.txt').write_text('\n'.join('PDF PAGE '+str(j)+'\n'+pages[j-1] for j in pages_to_extract))
+          print('Hsinchu original page hits',pages_to_extract)
+          PY
+            while read -r p; do
+              if [ -n "$p" ]; then pdftoppm -f "$p" -l "$p" -scale-to 1800 -jpeg -jpegopt quality=83 /tmp/archive/hsinchu.pdf /tmp/archive/hsinchu; fi
+            done < /tmp/archive/hsinchu-pages
+          fi
+          python - <<'PY'
+          import pathlib,base64,json
+          # Small connector-readable image previews; source PDF is not republished.
+          previews=[]
+          for p in pathlib.Path('/tmp/archive').glob('*.jpg'):
+              out=pathlib.Path('reports/1994-township-source-recovery')/(p.stem+'.b64')
+              out.write_text(base64.b64encode(p.read_bytes()).decode())
+              previews.append({'name':p.name,'bytes':p.stat().st_size})
+          print('PREVIEWS',json.dumps(previews))
+          PY
+      - name: Save source evidence for current review
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f reports/1994-township-source-recovery/
+          if ! git diff --cached --quiet; then git commit -m 'Recover official 1994 township archive evidence for page review'; git pull --rebase origin main; git push origin main; fi
