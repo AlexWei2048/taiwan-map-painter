@@ -3564,6 +3564,46 @@ test('Historical trend point opens the correct year and county on the map',async
 });
 
 
+
+test('Historical coverage floating window drags and resizes while keeping all election years',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.HistoryCoverage&&window.History2022View?.snapshot());
+ await page.locator('#historyCoverageOpen').click();
+ const dialog=page.locator('#historyCoverageDialog'),bar=dialog.locator('.floating-dialog-drag');
+ await bar.waitFor({state:'visible'});
+ assert.equal(await dialog.locator('[data-dialog-resize]').count(),4);
+ assert.equal(await dialog.locator('#coverageYearFilter').count(),0);
+ assert.equal(await bar.locator('#historyCoverageTitle').count(),1);
+ const start=await dialog.boundingBox(),head=await bar.boundingBox();
+ await page.mouse.move(head.x+head.width/2,head.y+head.height/2);
+ await page.mouse.down();await page.mouse.move(head.x+head.width/2+38,head.y+head.height/2+20,{steps:4});await page.mouse.up();
+ const moved=await dialog.boundingBox();
+ assert.ok(Math.abs(moved.x-start.x-38)<=3);assert.ok(Math.abs(moved.y-start.y-20)<=3);
+ const se=dialog.locator('[data-dialog-resize="se"]');
+ const dragCorner=async(dx,dy)=>{const box=await se.boundingBox(),x=box.x+box.width/2,y=box.y+box.height/2;await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x+dx,y+dy,{steps:4});await page.mouse.up();};
+ await dragCorner(55,35);
+ const enlarged=await dialog.boundingBox();
+ assert.ok(enlarged.width>=moved.width+50&&enlarged.height>=moved.height+30);
+ await dragCorner(-90,-60);
+ const reduced=await dialog.boundingBox();
+ assert.ok(reduced.width<=enlarged.width-85&&reduced.height<=enlarged.height-55);
+ await page.locator('#historyCoverageOffice').selectOption('president');
+ await page.waitForFunction(()=>{
+  const hs=[...document.querySelectorAll('#historyCoverageMatrix thead th')];
+  const ys=window.HistoryPresidential.YEARS;
+  return hs.length===ys.length+1&&ys.every((y,i)=>hs[i+1].textContent===HistoryLocal.yearLabel(y,'president'));
+ },{},{timeout:90000});
+ const years=await page.locator('#historyCoverageMatrix thead th').allTextContents();
+ assert.equal(years.length,9);
+ await page.locator('#coverageCountyFilter').fill('台北');
+ assert.deepEqual(await page.locator('#historyCoverageMatrix thead th').allTextContents(),years);
+ const cell=page.locator('#historyCoverageMatrix tbody button').first();
+ await cell.click();assert.ok(await page.locator('#historyCoverageDetail h4').isVisible());
+ await bar.getByRole('button',{name:'关闭',exact:true}).click();
+ assert.equal(await dialog.isVisible(),false);
+});
+
 test('Historical coverage matrix opens on demand and reveals known partial archives',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await page.locator('#categoryHistory').click();

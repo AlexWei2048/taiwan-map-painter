@@ -368,9 +368,9 @@
   finally{emblemLoading=false}
  }
  emblemDetails?.addEventListener('toggle',showEmblems);
- const yearFilter=$('coverageYearFilter'),statusFilter=$('coverageStatusFilter'),countyFilter=$('coverageCountyFilter');
+ const statusFilter=$('coverageStatusFilter'),countyFilter=$('coverageCountyFilter');
  const matchStatus=(s,v)=>!v||v==='gaps'?(!v||['core','partial','missing','conflict','unknown','partial_verified','error'].includes(s)):s===v;
- function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;const indexes=ys.map((y,i)=>i).filter(i=>!yearFilter.value||String(ys[i])===yearFilter.value);draw(office,indexes.map(i=>ys[i]),indexes.map(i=>results[i]));}
+ function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;draw(office,ys,results);}
  const years=office=>office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
  async function load(office,year){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
@@ -445,9 +445,9 @@
   let next=0,finished=0;
   async function worker(){while(token===request&&next<ys.length){const i=next++;try{results[i]=await load(office,ys[i])}catch(e){results[i]={error:e.message}}if(token!==request)return;status.textContent='已检查 '+(++finished)+' / '+ys.length+' 届'}}
   await Promise.all(Array.from({length:Math.min(2,ys.length)},worker));
-  if(token!==request)return;lastMatrix={office,ys,results};const prior=yearFilter.value;yearFilter.replaceChildren(new Option('全部年份',''),...ys.map(y=>new Option(root.HistoryLocal.yearLabel(y,office),String(y))));yearFilter.value=ys.some(y=>String(y)===prior)?prior:'';filteredDraw();status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
+  if(token!==request)return;lastMatrix={office,ys,results};filteredDraw();status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
  }
  button.onclick=()=>{select.value=root.History2022View?.office()||'mayor';dialog.showModal();refresh()};
- select.onchange=refresh;$('historyCoverageRetry').onclick=()=>{cache.clear();evidencePromise=null;refresh()};yearFilter.onchange=statusFilter.onchange=filteredDraw;countyFilter.oninput=filteredDraw;
+ select.onchange=refresh;$('historyCoverageRetry').onclick=()=>{cache.clear();evidencePromise=null;refresh()};statusFilter.onchange=filteredDraw;countyFilter.oninput=filteredDraw;
  dialog.addEventListener('close',()=>{request++});
 })(typeof window==='undefined'?globalThis:window);

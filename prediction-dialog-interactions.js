@@ -19,6 +19,11 @@
   move.innerHTML='<span class="floating-dialog-grip" aria-hidden="true">⠿</span>';
   const dragHint=document.createElement('span');dragHint.textContent='按住标题栏空白处移动窗口';
   bar.append(move,dragHint);
+  // Keep the coverage title and close form in the fixed drag bar.
+  if(id==='historyCoverageDialog'){
+   const heading=scroll.querySelector(':scope > .coverage-heading');
+   if(heading){dragHint.remove();bar.append(...heading.children);heading.remove()}
+  }
   // The close button belongs in the fixed header, never in the scrolling form.
   // Moving the existing DOM node retains its application close handler.
   const close=scroll.querySelector(':scope > .dialog-close');
@@ -128,10 +133,11 @@
    }
   },true);
   dialog.addEventListener('close',stop);
-  const titleIds={predictionDialog:'predictionDialogTitle',localDialog:'localDialogTitle',historyResultDialog:'historyDialogTitle'},title=document.getElementById(titleIds[id]);
+  const titleIds={predictionDialog:'predictionDialogTitle',localDialog:'localDialogTitle',historyResultDialog:'historyDialogTitle',historyCoverageDialog:'historyCoverageTitle'},title=document.getElementById(titleIds[id]);
   if(title){dialog.setAttribute('aria-labelledby',title.id);title.tabIndex=-1;title.setAttribute('autofocus','')}
  }
  init('predictionDialog',920);
  init('localDialog',850);
  init('historyResultDialog',960);
+ init('historyCoverageDialog',1120);
 })();

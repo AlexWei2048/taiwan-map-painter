@@ -1134,3 +1134,24 @@ body.history-mode .site-plan-trigger{display:none}
 @media(max-width:600px){.coverage-v2-gaps{columns:1}}
 
 .coverage-matrix [data-coverage-status=partial_verified]{background:#dceff0;color:#22646a}.history-coverage-dialog [data-verified=true]{color:#286143;font-weight:600}
+
+/* Coverage uses the shared four-corner floating-window controller. */
+dialog#historyCoverageDialog.floating-prediction-dialog{
+ position:fixed;inset:auto;margin:0;max-width:none;max-height:none;
+ box-sizing:border-box;overflow:hidden;padding:0;border-radius:14px;
+ border:1px solid #cbded1;box-shadow:0 22px 75px #153b2a43,0 4px 19px #173b291c;background:#fff;
+}
+#historyCoverageDialog>.floating-dialog-drag{gap:8px;padding-right:30px}
+#historyCoverageDialog>.floating-dialog-drag>h2{font-size:18px;margin:0;min-width:0;flex:1;line-height:1.25;outline:none}
+#historyCoverageDialog>.floating-dialog-drag>form{margin:0;flex:0 0 auto}
+#historyCoverageDialog>.floating-dialog-drag>form>button{margin:0;white-space:nowrap}
+#historyCoverageDialog .floating-dialog-scroll>.coverage-controls{margin-top:0;justify-content:flex-start}
+#historyCoverageDialog .floating-dialog-scroll>.coverage-scroll{
+ display:block;min-width:0;max-width:100%;margin-top:10px;
+ max-height:max(140px,calc(100% - 180px));overflow:auto;
+}
+@media(max-width:650px){
+ #historyCoverageDialog>.floating-dialog-drag{gap:4px;padding-right:27px}
+ #historyCoverageDialog>.floating-dialog-drag>h2{font-size:16px}
+ #historyCoverageDialog .floating-dialog-scroll>.coverage-scroll{max-height:max(140px,calc(100% - 225px))}
+}
