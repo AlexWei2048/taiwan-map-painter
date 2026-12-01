@@ -381,7 +381,28 @@
   return options;
  }
 
- const api={analyze,prepareOptions,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown};
+ // Geographic anomalies supplement field coverage; absence of a flag is not independent verification.
+ function applyGeographicReport(result,year,office,report){
+  if(!result||result.error)return result;
+  const columns=report?.columns||[],idx=Object.fromEntries(columns.map((k,i)=>[k,i]));
+  const readable=Array.isArray(report?.issues)&&['year','office','county','status','fields','district','note','source','electorate'].every(k=>Number.isInteger(idx[k]));
+  const findings=readable?report.issues.filter(r=>Number(r[idx.year])===Number(year)&&r[idx.office]===office&&String(r[idx.fields]).startsWith('geographic_')).map(r=>({county:r[idx.county],district:r[idx.district],electorate:r[idx.electorate],status:r[idx.status],field:r[idx.fields],note:r[idx.note],source:r[idx.source]})):[];
+  const scopes=(report?.geographicCorrespondence?.scannedScopes||[]).filter(s=>Number(s.year)===Number(year)&&s.office===office);
+  const key=c=>countyKey(defaultNorm(c),Number(year));
+  const attach=(entry,all=false)=>{
+   if(!entry)return entry;
+   const subset=findings.filter(f=>all||key(f.county)===key(entry.county)),scanned=scopes.some(s=>all||key(s.county)===key(entry.county));
+   const conflict=subset.some(f=>f.status==='conflict'),flag=conflict?'conflict':subset.length?'unverified':scanned?'screened':readable?'not_scanned':'unavailable';
+   const out={...entry,geographicCorrespondence:{status:flag,findings:subset,revision:report?.revision||null}};
+   if(!['na','error'].includes(entry.status)){
+    if(conflict){out.status='conflict';out.verificationStatus='conflict';if(subset.some(f=>['geographic_parent_child_totals','geographic_duplicate_profile','geographic_scope_mismatch'].includes(f.field)))out.dataStatus='conflict'}
+    else if(subset.length){if(entry.verificationStatus==='verified')out.verificationStatus='partial';if(entry.status==='recorded')out.status='partial_verified'}
+   }
+   return out;
+  };
+  return {...result,all:attach(result.all,true),counties:(result.counties||[]).map(e=>attach(e))};
+ }
+ const api={analyze,prepareOptions,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -444,6 +465,15 @@
    const panel=element('section',undefined,'coverage-v2-panel');panel.append(element('h5',label),element('strong',value||'待核实'));axes.append(panel);
   }
   detail.append(axes);
+  const geo=entry.geographicCorrespondence;
+  if(geo){
+   const panel=element('section',undefined,'coverage-v2-panel');
+   const states={conflict:'存在地理对应冲突',unverified:'存在疑似异常，待核实',screened:'已纳入初筛，未列异常',not_scanned:'尚无专项扫描范围记录',unavailable:'专项报告暂不可读'};
+   panel.append(element('h5','数据与实际地理位置对应关系'),element('strong',states[geo.status]||'待核实'),element('p','历届选举人数、行政区与选区范围、县乡汇总、外部候选人票数指纹。未列异常不等于已独立核验；不按人口趋势自动改值。','data-help'));
+   if(geo.revision)panel.append(element('p','专项报告数据版本：'+geo.revision.slice(0,7),'data-help'));
+   for(const f of geo.findings||[]){const line=element('p',[county==='全部地区'?f.county:'',f.district,f.electorate==='plains'?'平地少数民族':f.electorate==='mountain'?'山地少数民族':f.electorate==='party'?'不分区政党票':'',f.status==='conflict'?'冲突':'待核实'].filter(Boolean).join(' · ')+'：'+f.note);panel.append(line)}
+   const link=element('a','完整地理对应核查说明');link.href='docs/audits/geographic-correspondence-audit.md';link.target='_blank';link.rel='noopener noreferrer';panel.append(link);detail.append(panel);
+  }
   if(entry.verificationSummary?.total){const v=entry.verificationSummary;detail.append(element('p','专项证据：通过 '+v.passed+' 项；冲突 '+v.conflicts+' 项；无法核对 '+v.unread+' 项。不能将专项通过率等同全量核验率。','data-help'))}
   if(entry.rosterDifferences){const keys={missingContests:'缺少选区ID',extraContests:'额外选区ID',missingCandidates:'缺少候选人ID',extraCandidates:'额外候选人ID'};for(const [k,label] of Object.entries(keys)){const a=entry.rosterDifferences[k];if(a?.length){const d=element('details');d.append(element('summary',label+'：'+a.length+' 条'),element('p',a.join('、')));detail.append(d)}}}
   for(const g of entry.geographyGaps||[])detail.append(element('p',g.district+'：乡镇明细缺少 '+g.towns.join('、'),'data-help'));
@@ -497,8 +527,10 @@
   lastMatrix=null;host.replaceChildren();detail.replaceChildren();status.textContent='正在检查 '+officeNames[office]+' 历届档案…';
   let next=0,finished=0;
   async function worker(){while(token===request&&next<ys.length){const i=next++;try{results[i]=await load(office,ys[i])}catch(e){results[i]={error:e.message}}if(token!==request)return;status.textContent='已检查 '+(++finished)+' / '+ys.length+' 届'}}
+  const geoPromise=fetch('reports/data-completeness.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('地理审计报告读取失败');return r.json()}).catch(()=>null);
   await Promise.all(Array.from({length:Math.min(2,ys.length)},worker));
-  if(token!==request)return;lastMatrix={office,ys,results};filteredDraw();status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
+  const geoReport=await geoPromise;
+  if(token!==request)return;lastMatrix={office,ys,results:results.map((r,i)=>applyGeographicReport(r,ys[i],office,geoReport))};filteredDraw();status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
  }
  button.onclick=()=>{select.value=root.History2022View?.office()||'mayor';dialog.showModal();refresh()};
  select.onchange=refresh;$('historyCoverageRetry').onclick=()=>{cache.clear();evidencePromise=null;refresh()};statusFilter.onchange=filteredDraw;countyFilter.oninput=filteredDraw;
