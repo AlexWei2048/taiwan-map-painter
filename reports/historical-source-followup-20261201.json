@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-01",
+  "baseline": "73b170f87a215df27d51676c21dd2515aeb6c6e9",
+  "scope": "独立来源核验与档案覆盖边界；不自动提升综合核验状态",
+  "findings": [
+    {
+      "year": 1995,
+      "office": "legislative",
+      "ballot": "mountain",
+      "field": "candidate_vote_and_party_total",
+      "candidate": "钟思锦",
+      "stored": 1981,
+      "supported": 1982,
+      "sourceEvidence": [
+        {
+          "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/34594/10/59501210.pdf",
+          "pdfPage": 25,
+          "printedPage": 155,
+          "table": "3-2-2",
+          "method": "原PDF截图核读",
+          "candidateVotes": 1982
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/B1995005.PDF",
+          "pdfPage": 1,
+          "method": "原PDF截图与文本核读",
+          "partyTotals": {
+            "中国国民党": 62701,
+            "民主进步党": 1982,
+            "新党": 3505,
+            "中国台湾原住民党": 5707
+          },
+          "validVotes": 73895
+        },
+        {
+          "url": "https://votetw.com/data/candidate/%E9%8D%BE%E6%80%9D%E9%8C%A6",
+          "candidateVotes": 1982
+        },
+        {
+          "url": "https://taiwan-election-web.vercel.app/elections/56",
+          "candidateVotes": 1982,
+          "kmtCandidateVotes": [
+            13119,
+            11000,
+            10664,
+            9929,
+            9004,
+            8985
+          ],
+          "warning": "该站仅标记1名当选人，与当届3席不符；仅作票数线索，不作当选名录依据。"
+        }
+      ],
+      "decision": "多来源支持1982，国民党6人票数合计62701；当届官方逐乡镇原始票表未取得，不能定位另1票或对县乡数据任意调整，保留冲突。",
+      "status": "corroborated_unresolved"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "金门县",
+      "field": "roster_count_and_district_scope",
+      "sourceEvidence": [
+        {
+          "url": "https://www.kmcc.gov.tw/8844/8847/8850/11665/?cprint=true",
+          "candidates": 62,
+          "elected": 16,
+          "districts": [
+            "金城镇（含乌坵乡）",
+            "金湖镇",
+            "金沙镇",
+            "金宁乡",
+            "烈屿乡"
+          ]
+        },
+        {
+          "url": "https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=14869259CDDC92FF&sms=BF7D6D478B935644",
+          "confirms": "第一届五选区、第二届起改全县单一选区"
+        }
+      ],
+      "decision": "确认县级人数和五选区范围；不等于62人逐人名录已核实。",
+      "status": "aggregate_confirmed"
+    },
+    {
+      "year": 1994,
+      "office": "township",
+      "county": "金门县",
+      "field": "roster_count",
+      "sourceEvidence": [
+        {
+          "url": "https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=56S%2B5pyD5oyH5qiZLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzI3ODEzL%2Bekvuacg%2BaMh%2BaomS5wZGY%3D",
+          "table": "33",
+          "candidates": 12,
+          "elected": 6,
+          "turnoutPercent": 80.97,
+          "method": "网页解析文本；原页截图缓存缺失，未作最终原件核验"
+        }
+      ],
+      "decision": "县级12人、6席为待原件核对的名录总数线索；不视作逐乡镇结果。",
+      "status": "source_lead"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "高雄县",
+      "district": 4,
+      "candidate": "张志锭",
+      "field": "party",
+      "sourceEvidence": [
+        {
+          "url": "https://zh.wikipedia.org/wiki/1994%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E9%81%B8%E8%88%89%E5%8D%80%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E5%88%97%E8%A1%A8",
+          "claimedParty": "民主进步党",
+          "votes": 2430
+        },
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "year": 1998,
+          "party": "中国青年党",
+          "votes": 6197
+        }
+      ],
+      "decision": "两条为不同届次，不能使用1998年政党推断1994年推荐政党；维基仅线索，维持缺失。",
+      "status": "unresolved"
+    }
+  ],
+  "coverageSource": {
+    "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+    "finding": "政大公开目录的普通县市议员、乡镇市长均始于1998年；1994年直辖市议员另有目录。"
+  },
+  "changesToElectionData": false,
+  "changesToCoverageLabels": false
+}
