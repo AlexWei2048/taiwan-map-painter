@@ -537,7 +537,7 @@ function parliamentSvg(row,conf,totalLeg){
     top+=85+25*b.rows.length;
    };
    breakdown.sections.forEach(b=>printTable(b));
-   printTable({...breakdown,title:'四类民代合计'},true);
+   g.setAttribute('data-seat-summary-top',String(top));printTable({...breakdown,title:'四类民代合计'},true);
    g.append(svg('text',{x:17,y:top+2,'font-size':11,fill:'#566c60'},'各票种独立计算得票率；旧制名单票非独立选票。合计不叠加票数。'));
    return g;
   }
@@ -555,20 +555,47 @@ function parliamentSvg(row,conf,totalLeg){
 
  return g;
 }
+let parliamentDisplay='full';
+function parliamentDisplayGraph(original,mode){
+ const clone=original.cloneNode(true),height=Number(clone.dataset.seatOnlyHeight),marker=clone.querySelector('[data-seat-scale="linear"]');
+ if(!marker||!Number.isFinite(height))return clone;
+ if(mode==='full')return clone;
+ const box=clone.getAttribute('viewBox').split(/\s+/).map(Number),summary=clone.querySelector('[data-seat-ballot="total"]'),top=Number(clone.getAttribute('data-seat-summary-top'));
+ if(mode==='summary'&&summary&&Number.isFinite(top)){
+  while(marker.nextSibling&&marker.nextSibling!==summary)marker.nextSibling.remove();
+  const group=svg('g',{transform:'translate(0 '+(height+18-top)+')'});
+  while(marker.nextSibling)group.append(marker.nextSibling);
+  clone.append(group);box[3]=height+18+box[3]-top;
+ }else if(mode==='chart'){while(marker.nextSibling)marker.nextSibling.remove();box[3]=height;}
+ clone.setAttribute('viewBox',box.join(' '));clone.firstElementChild.setAttribute('height',box[3]);return clone;
+}
 function renderParliaments(out,rows,conf,totalLeg){
  const section=node('section','trend-parliament-section');
  section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。下方横向席次条按政党席次比例排列，标记为达到过半所需的最少席次（不表示政党结盟）。表格仅列本届参选政党及无党籍；所有民代视图分区域、山地少数民族、平地少数民族及不分区（旧制含侨选）四表，分别统计票数、得票率、候选人数、当选人数及席次变化；底部按党汇总人数及席次变化。为完整显示变化，保留上届有席但本届未参选的政党；— 表示未参选相应票种或资料未核实。政党更名按同一政党统计。席次变化为本届减上届，合计含上届有席但本届未参选的政党，因此可能与可见行变化之和不同；未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
+ const toolbar=node('div','trend-actions'),modeLabel=node('label','','显示内容：'),mode=node('select');mode.setAttribute('aria-label','席次图显示内容');
+ mode.append(new Option('仅席次图','chart'),...(totalLeg?[new Option('简洁统计（合计表）','summary')]:[]),new Option('完整统计','full'));mode.value=totalLeg||parliamentDisplay!=='summary'?parliamentDisplay:'full';
+ modeLabel.append(mode);toolbar.append(modeLabel,node('span','data-help','单图导出与当前显示一致；合并导出仍可独立选择完整表格。'));section.append(toolbar);
  const grid=node('div','trend-parliament-grid');section.append(grid);
+ const displays=[];function applyMode(){for(const update of displays)update(mode.value)}
+ mode.onchange=()=>{parliamentDisplay=mode.value;applyMode()};
  const groups=new Map();for(const row of rows){if(!groups.has(row.year))groups.set(row.year,[]);groups.get(row.year).push(row)}
  if([...groups.values()].some(list=>list.length>1))grid.classList.add('trend-parliament-paired-grid');
  for(const list of groups.values()){
   for(const row of list){
    const title=row.label+(row.scopeLabel?' · '+row.scopeLabel:'')+' · 席次分布',graph=parliamentSvg(row,conf,totalLeg);
-   const item=card(title,graph?'':(({na:'不适用',unknown:'待核实',missing:'缺档',error:'读取失败'}[row.status]||'待核实')+'：'+(row.reason||'无完整席次资料')),graph);
+   const item=card(title,graph?'':(({na:'不适用',unknown:'待核实',missing:'缺档',error:'读取失败'}[row.status]||'待核实')+'：'+(row.reason||'无完整席次资料')),graph?parliamentDisplayGraph(graph,'full'):null);
+   if(graph){
+    // Keep a detached source in a hidden holder for full batch exports. Single exports use the visible SVG.
+    const shown=item.querySelector('svg[data-seat-only-height]'),holder=node('div');holder.hidden=true;holder.append(graph);item.append(holder);
+    shown.removeAttribute('data-seat-only-height');
+    displays.push(value=>{
+     const next=parliamentDisplayGraph(graph,value);shown.replaceChildren(...next.childNodes);shown.setAttribute('viewBox',next.getAttribute('viewBox'));shown.setAttribute('aria-label',next.getAttribute('aria-label'));
+    });
+   }
    item.classList.add('trend-parliament-card');item.dataset.seatYear=String(row.year);item.dataset.seatTitle=row.label+(row.scopeLabel?' · '+row.scopeLabel:'');item.dataset.seatCategory=({all:conf.office==='council'?'所有议员':'所有民代',regional:conf.office==='council'?'区域议员':'区域民代',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',party:'不分区民代'})[conf.electorate]||'';item.dataset.seatMissing=graph?'':(row.reason||'无完整席次资料');if(list.length>1)item.classList.add('trend-parliament-pair');grid.append(item);
   }
  }
- out.append(section);
+ applyMode();out.append(section);
 }
 // Keep the two predecessor jurisdictions in one chronological grid cell.
 function parliamentExportGroups(cards){
