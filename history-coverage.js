@@ -191,8 +191,8 @@
     if(!party)add(x,'winner_count','当选人数与席次','core',valid(d.seats)&&d.seats>0&&cs.length>0&&cs.every(c=>typeof c.elected_official==='boolean')&&cs.filter(c=>c.elected_official).length===d.seats);
     add(x,'valid_reconcile','候选人票数与有效票对账','core',valid(d.valid_votes)&&cs.length>0&&cs.every(c=>valid(c.votes))&&cs.reduce((a,c)=>a+c.votes,0)===d.valid_votes);
     if(!legacyParty){const p=legislativeProfile(d);const v=Object.fromEntries(Object.keys(fields).map((f,i)=>[f,p?p[i]:d[f]]));for(const [f,label] of Object.entries(fields))add(x,f,label,'statistics',valid(v[f]));add(x,'profile','完整投票概况','statistics',profileOK(v,d.valid_votes));if(Object.keys(fields).every(f=>valid(v[f]))&&!profileOK(v,d.valid_votes))duplicate(b)}
-    if(office==='council'){const g=d.reserved_seats_group;add(x,'reserved','妇女保障名额','statistics',valid(d.reserved_seats)||!!(g&&valid(g.reserved)&&g.source&&g.verification_status!=='pending_original_notice'));add(x,'scope','议员选区范围','geography',!!(d.scope_names?.length||snapshot.councilDistrictGeometry?.[id]))}
-    if(office==='legislative'&&d.electorate==='regional')add(x,'scope','区域民代选区范围','geography',!!(d.scope_names?.length||snapshot.legislativeDistrictGeometry?.[id]));
+    if(office==='council'){const g=d.reserved_seats_group;add(x,'reserved','妇女保障名额','statistics',valid(d.reserved_seats)||!!(g&&valid(g.reserved)&&g.source&&g.verification_status!=='pending_original_notice'));add(x,'scope','选区划分范围','geography',!!(d.scope_names?.length||snapshot.councilDistrictGeometry?.[id]))}
+    if(office==='legislative'&&d.electorate==='regional')add(x,'scope','选区划分范围','geography',!!(d.scope_names?.length||snapshot.legislativeDistrictGeometry?.[id]));
    }
    if(valid(d.valid_votes)&&cs.length&&cs.every(c=>valid(c.votes))&&cs.reduce((a,c)=>a+c.votes,0)!==d.valid_votes)duplicate(b);
    if(!party&&valid(d.seats)&&cs.length&&cs.every(c=>typeof c.elected_official==='boolean')&&cs.filter(c=>c.elected_official).length!==d.seats)duplicate(b);
@@ -221,7 +221,7 @@
     if(split&&(office==='mayor'||office==='president'))splitProfiles=[...towns].every(([k,a])=>profileOK(townProfileIndex.get(k),a.reduce((n,r)=>n+r.votes,0)));
     if(split&&office==='legislative')splitProfiles=null; // checked independently in the ballot-level audit, not inferred from candidate returns
    }
-   for(const x of targets){add(x,'town_split','乡镇市区得票对账选区','geography',split);if(splitProfiles!==null)add(x,'town_statistics','乡镇投票概况完整选区','geography',splitProfiles)}
+   for(const x of targets){add(x,'town_split','分乡镇市区候选人得票明细','geography',split);if(splitProfiles!==null)add(x,'town_statistics','分乡镇市区投票统计','geography',splitProfiles)}
   }
   if(office==='legislative'){
    const groups=group(rows.filter(r=>['county','town'].includes(r.level)&&r.county&&!(year<2008&&r.electorate==='party')),r=>[r.electorate||'regional',r.level,r.county,r.level==='town'?r.town:''].join('|'));
@@ -409,11 +409,12 @@
     if(r.note)name.title=r.note;state.dataset.verified=String(r.passed);row.append(name,src,element('td',fmt(r.actual)),state);tbody.append(row)}
    const scroller=element('div',undefined,'discovery-table-wrap');scroller.append(table);panel.append(element('p','专项通过仅指所列数值或字段；未核实的候选人身份、逐党明细、名录和历史边界仍保留原状态。四项统计顺序：选举人数 / 投票人数 / 有效票 / 无效票。','data-help'),scroller);detail.append(panel);
   }
-  const groups={coverage:'选举覆盖',core:'核心选举结果',statistics:'投票统计',geography:'地理与乡镇明细',identity:'候选人身份资料'};
+  const groups={coverage:'选举覆盖',core:'核心选举结果',statistics:'投票统计',geography:'选区范围与乡镇市区数据',identity:'候选人身份资料'};
   const wrap=element('div',undefined,'coverage-v2-grid'),gaps=[];
   for(const [key,title] of Object.entries(groups)){
    const ms=(entry.metrics||[]).filter(m=>m.group===key);if(!ms.length)continue;
    const panel=element('section',undefined,'coverage-v2-panel');panel.append(element('h5',title));
+   if(key==='geography'&&office==='council')panel.append(element('p','以下三项按已收录选区计数：选区范围为文字或地图资料；候选人得票按乡镇市区拆分并与选区总票数核对；投票统计指选举人数、投票人数、有效票和无效票。范围已收录不等于历史边界已独立核实。','data-help'));
    for(const m of ms){const row=element('div',undefined,'coverage-v2-metric'),header=element('div',undefined,'coverage-v2-metric-heading');
     const known=Number.isInteger(m.total)&&m.total>0,percent=known?Math.round(m.complete/m.total*1000)/10:null,scope=m.reference?'（参照）':key==='coverage'?'':'（已存）';
     header.append(element('span',m.label),element('span',m.complete+'/'+(m.total??'待核')+scope+(percent===null?'':' · '+percent+'%')));
