@@ -11,31 +11,39 @@ const countyKey=(v,y)=>C.countyKey(norm(v),Number(y));
 const sourcePath='sources/history-legislative-original-registers-20261202.json';
 const reportPath='reports/legislative-original-register-verification-20261202.json';
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
-function matchCounty(source,contests,candidates){
+function matchCounty(source,contests,candidates,context={}){
  const sourceDistricts=new Set(source.map(r=>r[1]));
  const districtOf=d=>G.districtNumber(d.district_name)||(contests.length===1&&sourceDistricts.size===1&&sourceDistricts.has(1)?1:0);
  const ds=new Map(contests.map(d=>[d.contest_id,d]));
  const actual=candidates.map(c=>{
   const d=ds.get(c.contest_id);
-  return {id:c.candidacy_id,contest:c.contest_id,district:d?districtOf(d):0,number:Number(c.ballot_number),name:norm(c.candidate_name),elected:c.elected_official};
+  return {id:c.candidacy_id,contest:c.contest_id,district:d?districtOf(d):0,number:Number(c.ballot_number),name:norm(c.candidate_name),elected:c.elected_official,votes:c.votes};
  });
  const signature=(d,n,name)=>JSON.stringify([d,n,norm(name)]);
  const index=new Map();
  for(const a of actual){const k=signature(a.district,a.number,a.name);if(!index.has(k))index.set(k,[]);index.get(k).push(a)}
- const mapped=[],unmatched=[],electedDifferences=[];
+ const mapped=[],unmatched=[],electedDifferences=[],voteDifferences=[],nameAliases=[];
  for(const r of source){
-  const a=index.get(signature(r[1],r[2],r[3]))||[];
+  let a=index.get(signature(r[1],r[2],r[3]))||[];
+  // One documented historical orthographic correction; never fuzzy-match names.
+  if(!a.length&&context.year===2004&&context.county==='新北市／台北县'&&r[1]===2&&r[2]===2&&norm(r[3])==='刘ㄧ德'&&r[4]===false){
+   const rule=context.corrections?.find(x=>x.year===2004&&x.electorate==='regional'&&x.old_name==='刘ㄧ德'&&x.name==='刘一德'&&x.votes===27691&&Number(x.ballot_number)===2);
+   if(rule){a=(index.get(signature(2,2,rule.name))||[]).filter(x=>x.votes===rule.votes&&x.elected===false);if(a.length===1)nameAliases.push({source:r,actual:a[0],rule});}
+  }
   if(a.length!==1){unmatched.push({source:r,matches:a.length});continue}
-  mapped.push(a[0]);if(a[0].elected!==r[4])electedDifferences.push({source:r,actual:a[0]});
+  mapped.push(a[0]);if(Number.isSafeInteger(r[5])&&a[0].votes!==r[5])voteDifferences.push({source:r,actual:a[0]});if(a[0].elected!==r[4])electedDifferences.push({source:r,actual:a[0]});
  }
  const contestIds=[...new Set(mapped.map(r=>r.contest))].sort(),candidateIds=[...new Set(mapped.map(r=>r.id))].sort();
  const extras=actual.filter(a=>!candidateIds.includes(a.id));
- const complete=source.length>0&&!unmatched.length&&!electedDifferences.length&&!extras.length&&
+ const complete=source.length>0&&!unmatched.length&&!electedDifferences.length&&!voteDifferences.length&&!extras.length&&
    mapped.every(a=>a.id&&a.district>0)&&candidateIds.length===source.length&&candidateIds.length===actual.length&&contestIds.length===contests.length&&sourceDistricts.size===contests.length;
- return {complete,expectedCandidates:source.length,actualCandidates:actual.length,expectedContests:sourceDistricts.size,actualContests:contests.length,contestIds,candidateIds,unmatched,electedDifferences,extras};
+ return {complete,expectedCandidates:source.length,actualCandidates:actual.length,expectedContests:sourceDistricts.size,actualContests:contests.length,contestIds,candidateIds,unmatched,electedDifferences,voteDifferences,nameAliases,extras};
 }
 async function main(){
  const source=read(sourcePath),evidence=read('reports/coverage-evidence-v2.json');
+ const extra='sources/history-legislative-1992-nccu-original-register-20261202.json';
+ if(fs.existsSync(path.join(root,extra)))Object.assign(source.years,read(extra).years);
+ const corrections=read('sources/history-legislative-name-corrections.json');
  const entries=new Map(evidence.entries.map(e=>[[e.year,e.office,countyKey(e.county,e.year)].join('|'),e]));
  const results=[];
  const fetcher=async p=>({ok:true,json:()=>read(p.split('?')[0])});
@@ -47,7 +55,7 @@ async function main(){
   for(const [county,rows] of groups){
    const ds=regional.filter(d=>countyKey(d.county_name,y)===county),ids=new Set(ds.map(d=>d.contest_id));
    const cs=snapshot.candidacies.filter(c=>ids.has(c.contest_id));
-   const r=matchCounty(rows,ds,cs),key=[y,'legislative',county].join('|'),old=entries.get(key)||{};
+   const r=matchCounty(rows,ds,cs,{year:y,county,corrections:Array.isArray(corrections)?corrections:corrections.corrections}),key=[y,'legislative',county].join('|'),old=entries.get(key)||{};
    const incompatible=old.referenceOnly!==true&&((Number.isSafeInteger(old.expectedCandidates)&&old.expectedCandidates!==r.expectedCandidates)||(Number.isSafeInteger(old.expectedContests)&&old.expectedContests!==r.expectedContests));
    const sourceConflict=old.sourceConflict===true;
    const conflictingIds=old.rosterVerified===true&&(!Array.isArray(old.candidateIds)||!Array.isArray(old.contestIds)||JSON.stringify([...old.candidateIds].sort())!==JSON.stringify(r.candidateIds)||JSON.stringify([...old.contestIds].sort())!==JSON.stringify(r.contestIds));
@@ -55,10 +63,10 @@ async function main(){
    results.push({year:y,county,...r,incompatible,sourceConflict,conflictingIds,eligible});
    if(!eligible||old.rosterVerified===true)continue;
    const links=[...new Set([old.source,s.candidateSource,s.baseSource].filter(Boolean))].join('；');
-   entries.set(key,{...old,year:y,office:'legislative',county,expectedCandidates:r.expectedCandidates,expectedContests:r.expectedContests,candidateIds:r.candidateIds,contestIds:r.contestIds,rosterVerified:true,referenceOnly:false,source:links,rosterVerificationReport:reportPath,note:[old.note,'中选会原始区域候选人名录公开镜像按当届县市、选区、号次、姓名及当选标记逐人匹配；此项不等于逐人票数、党籍、身份或历史边界独立认证。'].filter(Boolean).join('；')});
+   entries.set(key,{...old,year:y,office:'legislative',county,expectedCandidates:r.expectedCandidates,expectedContests:r.expectedContests,candidateIds:r.candidateIds,contestIds:r.contestIds,rosterVerified:true,referenceOnly:false,source:links,rosterVerificationReport:reportPath,note:[old.note,y===1992?'政大原始区域民代逐人查询表按县市、选区、号次、姓名、票数及当选标记逐人核对；不等于独立底层来源或党籍、身份、历史边界认证。':'中选会原始区域候选人名录公开镜像按当届县市、选区、号次、姓名及当选标记逐人匹配；此项不等于逐人票数、党籍、身份或历史边界独立认证。'].filter(Boolean).join('；')});
   }
  }
- const report={schemaVersion:1,source:sourcePath,scope:source.scope,results,summary:{counties:results.length,matched:results.filter(r=>r.complete).length,eligible:results.filter(r=>r.eligible).length,candidates:results.reduce((n,r)=>n+r.expectedCandidates,0),matchedCandidates:results.filter(r=>r.eligible).reduce((n,r)=>n+r.expectedCandidates,0)}};
+ const report={schemaVersion:1,source:sourcePath,additionalSource:fs.existsSync(path.join(root,extra))?extra:null,scope:source.scope,results,summary:{counties:results.length,matched:results.filter(r=>r.complete).length,eligible:results.filter(r=>r.eligible).length,candidates:results.reduce((n,r)=>n+r.expectedCandidates,0),matchedCandidates:results.filter(r=>r.eligible).reduce((n,r)=>n+r.expectedCandidates,0)}};
  evidence.entries=[...entries.values()];
  fs.writeFileSync(path.join(root,'reports/coverage-evidence-v2.json'),JSON.stringify(evidence,null,2)+'\n');
  fs.writeFileSync(path.join(root,reportPath),JSON.stringify(report,null,2)+'\n');
