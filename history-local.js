@@ -17,7 +17,7 @@
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
  const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'64':year===2018?'7':year===2002?'6':year===2006?'6':'5');
- const legacyCouncilUrl='assets/history-local-1994-council.json?v=68',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
+ const legacyCouncilUrl='assets/history-local-1994-council.json?v=69',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
  const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(localUrl).concat([legacyCouncilUrl,legacyProfileUrl,supplementUrl]));
  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
  let supplementRequest;
@@ -105,7 +105,7 @@
     const incumbentSource=item.incumbent_sources?.[number],incumbent=typeof incumbentSource?.value==='boolean'?incumbentSource.value:null;
     candidacies.push({
      candidacy_id:id+':'+number,contest_id:id,ballot_number:number,candidate_name:name,candidate_name_official:originalName,
-     party_name:party,party_name_official:originalParty,gender,gender_source:item.gender_sources?.[number]||null,incumbent_at_election:incumbent,incumbent_source:incumbentSource||null,votes,
+     party_name:party,party_name_official:originalParty,party_source:item.party_sources?.[number]||null,gender,gender_source:item.gender_sources?.[number]||null,incumbent_at_election:incumbent,incumbent_source:incumbentSource||null,votes,
      vote_share:valid_votes?100*votes/valid_votes:0,elected_official:elected
     });
     rows.push({type:'council',level:'district',county,district,electorate,number,name,party,gender,votes,elected,incumbent,town:''});

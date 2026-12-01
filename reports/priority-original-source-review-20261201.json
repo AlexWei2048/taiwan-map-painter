@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-01",
+  "baselineCommit": "66630cd2523d3bd1699a7bc4361af32e25379f3a",
+  "changesToUnresolvedSourceConflicts": 0,
+  "penghu1994": {
+    "source": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf",
+    "sourceSha256": "e4ef9e5ee96ad8c7a829766d1306723c25a2585bf9551561b1691cb292587090",
+    "reviewedPdfPages": [
+      9,
+      17
+    ],
+    "printedPages": [
+      141,
+      149
+    ],
+    "table6PartyOrder": [
+      "中國國民黨",
+      "民主進步黨",
+      "新黨",
+      "無黨籍及其他"
+    ],
+    "table6CouncilPercent": [
+      65.44,
+      6.63,
+      0.81,
+      27.12
+    ],
+    "archivePartyVotes": [
+      21784,
+      2832,
+      1232,
+      19881
+    ],
+    "archiveValidVotes": 45729,
+    "archivePartyPercent": [
+      47.637166786940455,
+      6.193006625992259,
+      2.694132825996632,
+      43.47569376107066
+    ],
+    "table3Magong1994Seats": 11,
+    "archiveMagong1994Seats": 10,
+    "decision": "本輪取得此前未成功讀取的表6原圖，確定比例差異真實存在；表3同時有應選席次差異。論文以歷屆實錄為依據但非逐候選人原件，不能用比例分攤或倒推黨籍；保持衝突，繼續查1994選舉實錄。"
+  },
+  "matsu1994": {
+    "sources": [
+      {
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf",
+        "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+        "pdfPages": 52,
+        "selectedPagesReadAtFullResolution": [
+          39,
+          49,
+          51
+        ],
+        "lastSelectedIssueDate": "1994-01-28"
+      },
+      {
+        "url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf",
+        "sha256": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+        "pdfPages": 43,
+        "contactSheetPages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "decision": "下載成功；選舉日前已讀頁面為活動與競選報導，未取得可補分鄉統計或推薦政黨的原始結果表。未以人物照片推定性別，未關閉任何待辦。"
+  },
+  "remainingConflicts": [
+    {
+      "year": 1992,
+      "office": "legislative",
+      "county": "全部地區",
+      "issue": "平地[7,33,0,33]、山地[27,15,0,15]全區減地方統計差額未定位"
+    },
+    {
+      "year": 1992,
+      "office": "legislative",
+      "county": "連江縣",
+      "issue": "塘岐/后沃33票候選人換位仍缺獨立原始票表"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "全部地區",
+      "issue": "1868/1869候選人及883/884席來源差異"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "澎湖縣",
+      "issue": "當屆政黨比例及馬公席次來源差異"
+    },
+    {
+      "year": 1998,
+      "office": "council",
+      "county": "新竹縣",
+      "issue": "寶山鄉原表6名選舉人卻有7張票"
+    },
+    {
+      "year": 2002,
+      "office": "council",
+      "county": "臺北縣",
+      "issue": "第10選區五鄉鎮選舉人總數比選區多182"
+    }
+  ]
+}
