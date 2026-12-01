@@ -3,7 +3,9 @@ const audit=require('../sources/history-1994-party-audit.json'),archive=require(
 test('1994 party corrections preserve candidate names, votes and recorded evidence; unresolved records are explicit',()=>{
  const rows=archive.districts.flatMap(d=>d.candidates.map(c=>({county:d.county,district:d.number,electorate:d.electorate,number:c[0],name:c[1],votes:c[2],party:c[3],elected:c[5]})));
  for(const e of audit.updated){const r=rows.find(r=>r.county===e.county&&r.district===e.district&&r.number===e.number);assert.equal(r.name,e.name);assert.equal(r.votes,e.votes);assert.equal(r.party,e.party);assert.match(e.source,/^https:/)}
- assert.deepEqual(rows.filter(r=>!r.party).map(({party,...r})=>r),audit.unresolved);
+ const identity=({county,district,electorate,number,name,votes,elected})=>({county,district,electorate,number,name,votes,elected});
+ assert.deepEqual(rows.filter(r=>!r.party).map(identity),audit.unresolved.map(identity));
+ const unresolved=audit.unresolved.find(r=>r.name==='陳鳳儀');assert.ok(unresolved.resolution);assert.equal(unresolved.supplemental_evidence.length,2);assert.ok(unresolved.supplemental_evidence.every(e=>e.source.startsWith('https://')&&e.locator&&e.finding));
  for(const d of archive.districts){assert.equal(d.candidates.reduce((n,c)=>n+c[2],0),d.valid_votes);assert.equal(d.candidates.filter(c=>c[5]).length,d.seats)}
 });
 test('Inventory missing party values across all historical snapshot files',()=>{
@@ -25,8 +27,10 @@ test('Kinmen partial results preserve reported non-winner facts separately from 
  assert.ok(jinhu.every(c=>c.district_number===2&&c.source_locator&&!Object.hasOwn(c,'votes')&&!Object.hasOwn(c,'ballot_number')&&!Object.hasOwn(c,'membership')));
  assert.equal(jinhu.length+kinmen.districts.find(d=>d.number===2).winners.length,14);
  assert.ok(nonWinners.every(c=>kinmen.districts.every(d=>!d.winners.some(w=>w[0]===c.name))));
- assert.deepEqual(nonWinners.find(c=>c.name==='陳滄江'),{name:'陳滄江',district_number:4,votes:371,membership:'中國國民黨'});
- assert.deepEqual(nonWinners.find(c=>c.name==='黃積軍'),{name:'黃積軍',district_number:1,votes:93});
+ const chen=nonWinners.find(c=>c.name==='陳滄江'),huang=nonWinners.find(c=>c.name==='黃積軍');
+ assert.deepEqual([chen.name,chen.district_number,chen.votes,chen.membership],['陳滄江',4,371,'中國國民黨']);
+ assert.deepEqual([huang.name,huang.district_number,huang.votes],['黃積軍',1,93]);
+ for(const c of [chen,huang]){assert.equal(c.gender,'男');assert.equal(c.elected,false);assert.match(c.gender_source_url,/^https:/);assert.match(c.elected_source_url,/^https:/);assert.ok(c.gender_source_locator);assert.ok(c.elected_source_note);}
  assert.equal(nonWinners.filter(c=>Number.isFinite(c.votes)).length,2);
  assert.equal(nonWinners.find(c=>c.name==='李增城').ballot_number,1);
  assert.match(kinmen.other_candidate_sources.reported_returns,/^https:/);

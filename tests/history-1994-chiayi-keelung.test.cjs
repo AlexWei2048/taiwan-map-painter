@@ -70,7 +70,8 @@ test('1994 Changhua official county profile reconciles with eight published cons
  assert.equal(districts.reduce((n,d)=>n+d.candidates.filter(c=>c[5]).length,0),changhua.elected_count);
  assert.equal(changhua.ballots_cast,changhua.valid_votes+changhua.invalid_votes);
  assert.equal(changhua.candidate_count,changhua.male_candidates+changhua.female_candidates);
- assert.ok(districts.every(d=>d.registered_voters===null&&d.ballots_cast===null));
+ for(const d of districts){assert.ok(Number.isInteger(d.registered_voters)&&d.registered_voters>=d.ballots_cast);assert.equal(d.ballots_cast,d.valid_votes+d.invalid_votes);assert.match(d.profile_source_url,/^https:/);assert.ok(d.profile_source_sha256);}
+ for(const field of ['registered_voters','ballots_cast','valid_votes','invalid_votes'])assert.equal(districts.reduce((n,d)=>n+d[field],0),changhua[field]);
 });
 test('1994 local council snapshot exposes county-level summary without merging unverified district turnout',async()=>{
  const fetcher=async filename=>({
@@ -79,7 +80,9 @@ test('1994 local council snapshot exposes county-level summary without merging u
  });
  const data=await Local.loadCycle(1994,'council',fetcher);
  assert.equal(new Set(data.verifiedCouncilCountyProfiles.map(p=>p.county)).size,data.verifiedCouncilCountyProfiles.length);
- assert.deepEqual(data.verifiedCouncilCountyProfiles.find(p=>p.county===changhua.county),changhua);
+ const archived=council.verified_county_profiles.find(p=>p.county===changhua.county);
+ assert.deepEqual(data.verifiedCouncilCountyProfiles.find(p=>p.county===changhua.county),archived);
+ for(const field of ['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','elected_count'])assert.equal(archived[field],changhua[field]);
  const indexed=Core.index(data);
  const countyOverview=Workspace.overviewRegionData(indexed,{year:1994,office:'council',scope:'county',county:'彰化县'});
  assert.equal(countyOverview.overview.registeredVoters,changhua.registered_voters);
@@ -87,7 +90,8 @@ test('1994 local council snapshot exposes county-level summary without merging u
  assert.equal(countyOverview.overview.invalidVotes,changhua.invalid_votes);
  assert.equal(countyOverview.overview.validVotes,changhua.valid_votes);
  const districtOverview=Workspace.overviewRegionData(indexed,{year:1994,office:'council',scope:'district',county:'彰化县',area:countyOverview.result.contests[0].contest_id});
- assert.equal(districtOverview.overview.registeredVoters,null);
+ const first=data.contests.find(c=>c.contest_id===countyOverview.result.contests[0].contest_id);
+ assert.ok(Number.isInteger(first.registered_voters));assert.equal(districtOverview.overview.registeredVoters,first.registered_voters);
  assert.deepEqual(data.verifiedCouncilCountyProfiles.find(p=>p.county===keelung.county),keelung);
  const keels=data.contests.filter(c=>c.county_name==='基隆市'&&c.election_id==='1994-council-counties');
  assert.equal(keels.length,8);

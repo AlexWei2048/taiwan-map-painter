@@ -74,7 +74,10 @@
       changhua.ballots_cast!==changhua.valid_votes+changhua.invalid_votes){
     throw Error('1994彰化县议员县级统计与选区资料不符');
    }
-   archive.verified_county_profiles=[...(archive.verified_county_profiles||[]),changhua];
+   const profiles=archive.verified_county_profiles||[];
+   const existing=profiles.filter(p=>p.county===changhua.county);
+   if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
+   archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
    return enrichLegacyGender(archive,refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
