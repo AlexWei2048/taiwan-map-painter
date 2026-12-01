@@ -659,6 +659,24 @@
   }
   return out;
  }
+ function mergeConflictTownProfiles(shard,byContest){
+ const rules={
+  1998:{id:'1998-council:新竹县:mountain:第11选举区',source:'https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv',blob:'c464db3f8776fa5877fd1c2edb561d88bba5a2cb',district:[4018,2900,2827,73],rows:[['竹东镇',951,438,430,8],['芎林乡',54,23,21,2],['北埔乡',15,11,11,0],['宝山乡',6,7,5,2],['峨眉乡',1,1,1,0],['五峰乡',2991,2420,2359,61]],withheld:['宝山乡']},
+  2002:{id:'2002-council:台北县:regional:第10选举区',source:'https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv',blob:'58c30998d981378ba1a2ccc47e15cbe06802e4bd',district:[227304,92788,91663,1125],rows:[['新店市',200011,76009,75275,734],['深坑乡',14658,7017,6862,155],['石碇乡',5923,4479,4372,107],['坪林乡',4923,4390,4279,111],['乌来乡',1971,893,875,18]],withheld:['新店市','深坑乡','石碇乡','坪林乡','乌来乡']}
+ };
+ const rule=rules[shard.year];if(!rule)return byContest;
+ const d=shard.contests.find(c=>c.contest_id===rule.id),current=byContest[rule.id],fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],good=n=>Number.isSafeInteger(n)&&n>=0;
+ if(!d||!current||current.town_profiles?.length||!Array.isArray(current.rows)||!current.rows.length||fs.some((f,i)=>d[f]!==rule.district[i]))return byContest;
+ const totals=new Map();
+ for(const row of current.rows){if(!good(row.votes))return byContest;totals.set(row.town,(totals.get(row.town)||0)+row.votes);}
+ if(totals.size!==rule.rows.length||rule.rows.some(([town,registered,ballots,valid,invalid])=>!totals.has(town)||!([registered,ballots,valid,invalid].every(good))||totals.get(town)!==valid||ballots!==valid+invalid||(!rule.withheld.includes(town)&&ballots>registered)))return byContest;
+ // Only accept fields that reconcile to the currently accepted district results.
+ if([1,2,3].some(i=>rule.rows.reduce((n,row)=>n+row[i+1],0)!==rule.district[i]))return byContest;
+ if(shard.year===1998&&rule.rows.reduce((n,row)=>n+row[1],0)!==rule.district[0])return byContest;
+ if(shard.year===2002&&rule.rows.reduce((n,row)=>n+row[1],0)-rule.district[0]!==182)return byContest;
+ const profiles=rule.rows.map(([town,registered,ballots,valid,invalid])=>({town,registered_voters:rule.withheld.includes(town)?null:registered,ballots_cast:ballots,valid_votes:valid,invalid_votes:invalid,source_url:rule.source,source_blob_sha:rule.blob,source_conflict:true,source_reported_registered_voters:registered,source_method:'field-level reconciliation; disputed electorate counts withheld; district source conflict retained'}));
+ return {...byContest,[rule.id]:{...current,town_profiles:profiles,town_profile_source_url:rule.source,town_profile_evidence:'Field-level cross-check of candidate totals and accepted district vote totals; not a resolution of source conflicts'}};
+}
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
   if(!councilTownYears.has(shard.year))return {};
@@ -688,6 +706,7 @@
    byContest=merge2005HsinchuCouncilTownProfiles(shard,byContest);
    if([1998,2002].includes(shard.year)){try{const p=await fetcher('sources/history-council-nccu-town-verification-20261201.json?v=20261201-1');if(p.ok)byContest=mergeNccuCouncilTownVerification(shard,byContest,await p.json())}catch(e){/* retain original vote archive if evidence cannot be checked */}}
    if(shard.year===2005){try{const p=await fetcher('sources/history-2005-indigenous-town-code-reconciliation.json?v=20261201-1');if(p.ok)byContest=reconcile2005IndigenousTownCodes(shard,byContest,await p.json())}catch(e){/* retain original archive if evidence is unavailable */}}
+   byContest=mergeConflictTownProfiles(shard,byContest);
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
    const earlier=(shard.cycleYears||[]).filter(y=>y!==shard.year&&councilTownYears.has(y));
@@ -696,7 +715,7 @@
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
