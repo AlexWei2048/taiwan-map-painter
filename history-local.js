@@ -460,7 +460,7 @@
  // Supplementary township turnout may be used only when all four fields reconcile
  // against both candidate township returns and the currently loaded district totals.
  // A rejected supplement must never invalidate existing candidate vote data.
- const councilTownProfileYears=new Set([1998,2002,2005,2006,2009,2010,2014]);
+ const councilTownProfileYears=new Set([1998,2002,2005,2006,2009,2010,2014,2018,2022]);
  function mergeCouncilTownProfiles(shard,byContest,supplement){
   if(supplement?.schemaVersion!==1||supplement.year!==shard.year||!Array.isArray(supplement.contests)||!Array.isArray(supplement.sources))throw Error('议员乡镇投票统计补充档格式错误');
   const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'],safe=v=>Number.isSafeInteger(v)&&v>=0;
@@ -475,7 +475,7 @@
    const totals=new Map();
    for(const r of current.rows)totals.set(r.town,(totals.get(r.town)||0)+r.votes);
    if(profiles.length!==totals.size||new Set(profiles.map(p=>p.town)).size!==totals.size)continue;
-   if(profiles.some(p=>!totals.has(p.town)||!fields.every(f=>safe(p[f]))||p.valid_votes!==totals.get(p.town)||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters||!Number.isInteger(p.source_index)||p.source_index<0||!Number.isInteger(p.line)||p.line<2||usage.get(p.source_index+':'+p.line)!==1||!supplement.sources[p.source_index]?.url?.startsWith('https://github.com/MISNUK/CECDataSet/')))continue;
+   if(profiles.some(p=>!totals.has(p.town)||!fields.every(f=>safe(p[f]))||p.valid_votes!==totals.get(p.town)||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters||!Number.isInteger(p.source_index)||p.source_index<0||!Number.isInteger(p.line)||p.line<2||usage.get(p.source_index+':'+p.line)!==1||!['https://github.com/MISNUK/CECDataSet/','https://github.com/kiang/db.cec.gov.tw/'].some(prefix=>supplement.sources[p.source_index]?.url?.startsWith(prefix))))continue;
    if(fields.some(f=>!safe(d[f])||profiles.reduce((n,p)=>n+p[f],0)!==d[f]))continue;
    const enriched=profiles.map(p=>({...p,source_url:supplement.sources[p.source_index].url,source_blob_sha:supplement.sources[p.source_index].blob_sha}));
    out[a.contest_id]={...current,town_profiles:enriched,town_profile_source_url:enriched[0].source_url,town_profile_evidence:'CEC-derived archive; candidate totals and district four-field totals reconciled'};
@@ -503,7 +503,7 @@
    if(!response.ok)throw Error('议员乡镇明细 HTTP '+response.status);
    let byContest=validateCouncilTownArchive(shard,await response.json());
    if(councilTownProfileYears.has(shard.year)){
-    try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-2');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
+    try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-4');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
    }
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
