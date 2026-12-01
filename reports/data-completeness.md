@@ -1,29 +1,18 @@
 # 数据完整性审计
 
-## 2026-12-01 第三轮定向核验更新
-
-本次已写入 73 个实际缺失的当届现任身份字段（1995 年 61、2008 年 3、2012 年 1、2016 年 4、2020 年 2、2024 年 2；现任 18、非现任 55），并核对 2012 年亲民党第 14 名候选人姓名为李蕙蕙，保留旧表异文。基于下方原始审计及唯一键逐条核对，待处理任务由 1533 减至 1460，missing 由 1262 减至 1189，partial 259、conflict 7、unverified 5 均不变。此为定向对账，不是完整仓库重扫。
-
-- [逐条补全依据](legislative-incumbency-followup-20261201.json)
-- [更新后剩余任务清单（1460 条）](data-backfill-priority-targeted-20261201.json)
-- 数据提交 `f6837d74f738202bd8124cd80d88ccab16cacb90`；73 条记录的代码映射、党籍/名单顺序或侨选姓名、原审计唯一缺项及优先清单已逐项回读核对。新增回归测试 `be6db0f`，尚未在完整仓库运行。
-- 前届完整任期名录（含离任、递补）匹配与当届公报现任字段区分；1995 年采用国会图书馆结构化镜像，原始 API 未取得；2012 年 PDF 文本及党公告一致，但 PDF 截图未取得。原自动生成报告及矩阵保留基准，完整重扫和实际 Pages 上线待核验。
-
-## 原始自动审计基准（保留）
-
-数据基准：`661e6c34ea8329afc62142cea5e8f1d8fdc69f0a`。行数为任务记录数，非缺失候选人总数。
+数据基准：`b32b6c8df0baea98bca01f3d34ef93d001a6b1e8`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
-- conflict: 7
-- partial: 259
-- missing: 1262
+- conflict: 6
+- partial: 254
+- missing: 1186
 - not_applicable: 6
 
 ## 字段
 
-- incumbent_at_election: 924
+- incumbent_at_election: 848
 - candidate_results: 224
 - gender: 133
 - council_town_returns: 128
@@ -31,7 +20,7 @@
 - ballots_cast: 92
 - invalid_votes: 92
 - registered_voters: 79
-- council_town_statistics: 33
+- council_town_statistics: 28
 - source_conflict: 6
 - district_scope: 4
 - historical_boundary: 3
@@ -40,7 +29,6 @@
 - regional_town_returns: 1
 - turnout: 1
 - reserved_seats: 1
-- geographic_parent_child_totals: 1
 
 ## 年度覆盖
 
@@ -105,9 +93,9 @@
 | 1994 | council | town_breakdown | 69 | 1058 | {"expectedContests":197,"missingContests":128} |
 | 1994 | council | town_statistics | 47 | — | {"expectedTownProfiles":80,"completeTownProfiles":58,"incompleteTownProfiles":22,"partialTownProfiles":22,"knownTownFieldCounts":{"registered_voters":63,"ballots_cast":58,"valid_votes":80,"invalid_votes":58}} |
 | 1998 | council | town_breakdown | 207 | 6235 | {"expectedContests":207,"missingContests":0} |
-| 1998 | council | town_statistics | 206 | — | {"expectedTownProfiles":797,"completeTownProfiles":791,"incompleteTownProfiles":6,"partialTownProfiles":6,"knownTownFieldCounts":{"registered_voters":791,"ballots_cast":791,"valid_votes":797,"invalid_votes":791}} |
+| 1998 | council | town_statistics | 206 | — | {"expectedTownProfiles":797,"completeTownProfiles":796,"incompleteTownProfiles":1,"partialTownProfiles":1,"knownTownFieldCounts":{"registered_voters":796,"ballots_cast":797,"valid_votes":797,"invalid_votes":797}} |
 | 2002 | council | town_breakdown | 208 | 6738 | {"expectedContests":208,"missingContests":0} |
-| 2002 | council | town_statistics | 207 | — | {"expectedTownProfiles":831,"completeTownProfiles":826,"incompleteTownProfiles":5,"partialTownProfiles":5,"knownTownFieldCounts":{"registered_voters":826,"ballots_cast":826,"valid_votes":831,"invalid_votes":826}} |
+| 2002 | council | town_statistics | 207 | — | {"expectedTownProfiles":831,"completeTownProfiles":826,"incompleteTownProfiles":5,"partialTownProfiles":5,"knownTownFieldCounts":{"registered_voters":826,"ballots_cast":831,"valid_votes":831,"invalid_votes":831}} |
 | 2005 | council | town_breakdown | 196 | 5043 | {"expectedContests":196,"missingContests":0} |
 | 2005 | council | town_statistics | 196 | — | {"expectedTownProfiles":797,"completeTownProfiles":797,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":797,"ballots_cast":797,"valid_votes":797,"invalid_votes":797}} |
 | 2006 | council | town_breakdown | 13 | 422 | {"expectedContests":13,"missingContests":0} |
@@ -256,11 +244,3 @@
 ## 优先冲突及待核事项修正（2026-11-25）
 - 2018年台北市长12区共60条重计后候选人得票取自中选会原始CSV的GitHub镜像，并与1563个投开票所逐候选人加总、四项分区统计、VoteTW重计票表及法院核定全市总票一致。原投票日记录保留在源档，55条票数修正，地图、表格、导出和审计统一采用重计版本。
 - 2004年无党团结联盟5人不分区提名排序依据中选会第339次会议及当年报道核实，未改变当选或票数。
-
-## 2026-12-01 第四轮：分字段补齐冲突乡镇统计
-
-- 数据提交 `1f5f4713d7ebba299afb0f614419c04b2def8113`：1998新竹县山地议员第11选区6乡镇及2002台北县议员第10选区5乡镇，逐乡镇候选人票数与有效票一致，投票数和无效票与现存选区总数一致。补入11条投票数、11条无效票、5条选举人数，共27个字段。
-- 1998宝山乡原表6名选举人却投7票；2002五乡镇原表选举人数合计多182人。六个选举人数仍留空，原表数值随来源保留，两项来源冲突不解除。
-- 定向清单由1460减至1455（缺失1189、部分缺失254、冲突7、待核实5；另不适用6）。五个完整乡镇统计缺项解除，另六项仅剩选举人数待核。本计数不是全站重扫。
-- [逐字段核验证据](chat-field-level-turnout-reconciliation-20261201.json)、[剩余任务清单](data-backfill-priority-targeted-20261201.json)。实际数据文件已回读对账；9项合成断言通过，新增真实文件回归测试 `270701f` 尚未在完整仓库运行。大体积证据索引更新请求连接中断，需核对是否写入；旧索引仍可能显示未补入乡镇统计。完整自动审计、矩阵及Pages实际部署待验证。
-- 1994年已突破GitHub普通文件读取限制，通过blob读取183个议员选区；与后届已存档资料比对未取得可安全新增字段。1994仍1415项。优先寻找当届原始结果清册及1990–1994在任名录。新线索：openfunltd/cc.govapi.tw 提供地方议会资料API及 Hugging Face openfun/tw-cc-data 数据集；本轮未成功取得数据正文，不作为已核证据。
