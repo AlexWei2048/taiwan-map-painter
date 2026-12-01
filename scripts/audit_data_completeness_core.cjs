@@ -101,13 +101,14 @@ function townProfileEvidence(d,archive,town,rows){
  const pp=(archive.town_profiles||[]).filter(p=>p.town===town),p=pp[0],known={},basis={};
  let conflict=pp.length>1;
  const selected=rows.filter(r=>r.town===town),votes=selected.reduce((n,r)=>n+r.votes,0);
- if(selected.length&&selected.every(r=>good(r.votes))&&good(votes)){known.valid_votes=votes;basis.valid_votes='candidate_return_sum';}
+ if(selected.length&&selected.every(r=>good(r.votes))&&good(votes)){known.valid_votes=votes;basis.valid_votes='candidate_return_sum';}else conflict=true;
  const sameTown=archive.geographic_method==='single_town_scope_identity_from_existing_returns'&&d.scope_names?.length===1&&d.scope_names[0]===town&&rows.every(r=>r.town===town)&&good(d.valid_votes)&&d.valid_votes===known.valid_votes;
  const add=(f,v,source)=>{if(!good(v))return;if(f in known&&known[f]!==v){conflict=true;return}known[f]=v;basis[f]=source;};
  if(sameTown)for(const f of fields)add(f,d[f],'same_town_district_return');
  for(const f of fields)add(f,p?.[f],'town_profile');
  const k=known;
  if(good(k.ballots_cast)&&good(k.registered_voters)&&k.ballots_cast>k.registered_voters)conflict=true;
+ if(good(k.valid_votes)&&good(k.registered_voters)&&k.valid_votes>k.registered_voters)conflict=true;
  if(good(k.valid_votes)&&good(k.ballots_cast)&&k.valid_votes>k.ballots_cast)conflict=true;
  if(good(k.invalid_votes)&&good(k.ballots_cast)&&k.invalid_votes>k.ballots_cast)conflict=true;
  if(good(k.ballots_cast)&&good(k.valid_votes)&&good(k.invalid_votes)&&k.ballots_cast!==k.valid_votes+k.invalid_votes)conflict=true;
