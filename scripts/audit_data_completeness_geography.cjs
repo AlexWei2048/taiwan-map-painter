@@ -102,5 +102,15 @@ function externalEvidence(records,report){
  return {issues,matches};
 }
 
-function summarize(results,evidence){const records=results.flatMap(r=>r.records),t=temporal(records),e=externalEvidence(records,evidence),issues=[...results.flatMap(r=>r.issues),...t.issues,...e.issues];return {issues,coverage:[],summary:{records:records.length,series:t.series,comparableTriples:t.triples,scannedScopes:[...group(records,r=>[r.office,r.year,r.county].join('|'))].map(([k,v])=>{const [office,year,county]=k.split('|');return {office,year:Number(year),county,records:v.length}}),counts:Object.fromEntries([...group(issues,r=>r.fields)].map(([k,v])=>[k,v.length])),externalMatches:e.matches,limitations:["历史选区以完整乡镇范围匹配而非号次；部分乡镇及改界不自动连接。","时间阈值仅初筛，不等于确认错误；低人数可能漏报。","县乡汇总一致不证明地理归属正确。","外部证据目前只涵盖已登记案例，不代表全站原件逐行核验。","只报告问题，不写入或推算任何选举结果。"]}}}
+function verifiedTemporal(records,evidence){
+ const matches=[],key=r=>[r.year,r.office,r.electorate,r.level,r.county,r.district].join('|');
+ for(const p of evidence?.verifiedTemporalProfiles||[]){
+  if(!/^https:\/\/vote\.nccu\.edu\.tw\/cec\//.test(p.source||'')||!/^[a-f0-9]{64}$/.test(p.sha256||'')||!Array.isArray(p.profile)||p.profile.length!==4||!p.profile.every(good)||p.profile[0]<p.profile[1]||p.profile[1]!==p.profile[2]+p.profile[3])continue;
+  const found=records.filter(r=>key(r)===key(p));
+  if(found.length!==1||JSON.stringify(found[0].profile)!==JSON.stringify(p.profile)||p.level==='district'&&(!p.scope||p.scope!==found[0].scope))continue;
+  matches.push({...p,status:'matches_external_profile',field:'registered_voters'});
+ }
+ return {matches,keys:new Set(matches.map(key))};
+}
+function summarize(results,evidence){const records=results.flatMap(r=>r.records),t=temporal(records),e=externalEvidence(records,evidence),v=verifiedTemporal(records,evidence),issues=[...results.flatMap(r=>r.issues),...t.issues.filter(r=>r.fields!=='geographic_electorate_temporal_anomaly'||!v.keys.has([r.year,r.office,r.electorate,r.level,r.county,r.district].join('|'))),...e.issues];return {issues,coverage:[],summary:{records:records.length,series:t.series,comparableTriples:t.triples,scannedScopes:[...group(records,r=>[r.office,r.year,r.county].join('|'))].map(([k,v])=>{const [office,year,county]=k.split('|');return {office,year:Number(year),county,records:v.length}}),counts:Object.fromEntries([...group(issues,r=>r.fields)].map(([k,v])=>[k,v.length])),externalMatches:[...e.matches,...v.matches],limitations:["历史选区以完整乡镇范围匹配而非号次；部分乡镇及改界不自动连接。","时间阈值仅初筛；当届具名原表四字段及地理键完全匹配后，转为原表确认的历届变化；数据或范围改变须重新核验。","县乡汇总一致不证明地理归属正确。","外部证据目前只涵盖已登记案例，不代表全站原件逐行核验。","只报告问题，不写入或推算任何选举结果。"]}}}
 module.exports={collect,temporal,externalEvidence,summarize,seriesKey};

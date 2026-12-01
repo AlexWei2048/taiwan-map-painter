@@ -657,7 +657,7 @@
   return loads.get(year,async()=>{
    const [response,local]=await Promise.all([
 
-    fetcher('assets/history-legislative-'+year+'.json?v='+(Number(year)===2004?'20261201-taipei-plains1':'20261124-vote-reconciliation-v4'),{cache:'default'}),
+    fetcher('assets/history-legislative-'+year+'.json?v='+(Number(year)===2004?'20261201-plains-geography2':'20261124-vote-reconciliation-v4'),{cache:'default'}),
     [1992,2001].includes(year)?fetcher('assets/history-legislative-'+year+'-local.json?v='+(year===1992?'9':'1')).then(response=>{
      if(!response.ok)throw Error(year+'年地方得票资料 HTTP '+response.status);
      return response.json();

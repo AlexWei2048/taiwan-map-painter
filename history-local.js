@@ -627,6 +627,38 @@
   }
   return out;
  }
+ // Bind named NCCU profiles to exact candidate vectors. Changes of geography
+ // also require every independently labelled candidate detail table.
+ function mergeNccuCouncilTownVerification(shard,byContest,evidence){
+  if(![1998,2002].includes(shard.year)||evidence?.schemaVersion!==1||!Array.isArray(evidence.contests))return byContest;
+  const fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],safe=n=>Number.isSafeInteger(n)&&n>=0;
+  const source=s=>/^https:\/\/vote\.nccu\.edu\.tw\/cec\/vote(?:21|213|314)\.asp\?pass1=/.test(s?.url||'')&&/^[a-f0-9]{64}$/.test(s.sha256||'');
+  const vector=rr=>rr.map(r=>[Number(r.ballot_number),r.name,r.votes]).sort((a,b)=>a[0]-b[0]);
+  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),out={...byContest};
+  const records=evidence.contests.filter(a=>a.year===shard.year),counts=new Map();
+  for(const a of records)counts.set(a.contest_id,(counts.get(a.contest_id)||0)+1);
+  for(const a of records){
+   const cur=byContest[a.contest_id],d=shard.contests.find(d=>d.contest_id===a.contest_id),ms=a.mappings;
+   if(!cur||!d||cur.town_profiles?.length||counts.get(a.contest_id)!==1||!source(a.profile_source)||!Array.isArray(ms)||!ms.length)continue;
+   const towns=new Map(cur.rows.map(r=>[r.town,r.town_official])),old=new Map(ms.map(m=>[m.original_town,m]));
+   if(ms.length!==towns.size||old.size!==towns.size||new Set(ms.map(m=>m.town)).size!==towns.size)continue;
+   if(ms.some(m=>!towns.has(m.original_town)||towns.get(m.original_town)!==m.original_town_official||!towns.has(m.town)||towns.get(m.town)!==m.town_official||!same(vector(cur.rows.filter(r=>r.town===m.original_town)),m.candidate_rows)||!m.profile||m.profile.town!==m.town||m.profile.town_official!==m.town_official||!fs.every(f=>safe(m.profile[f]))||m.profile.ballots_cast>m.profile.registered_voters||m.profile.ballots_cast!==m.profile.valid_votes+m.profile.invalid_votes||m.candidate_rows.reduce((s,r)=>s+r[2],0)!==m.profile.valid_votes))continue;
+   if(fs.some(f=>!safe(d[f])||d[f]!==a.district_profile?.[f]||ms.reduce((s,m)=>s+m.profile[f],0)!==d[f]))continue;
+   const changed=ms.filter(m=>m.original_town!==m.town).length;
+   if(changed!==a.changed_towns)continue;
+   if(changed){
+    const numbers=[...new Set(cur.rows.map(r=>Number(r.ballot_number)))],ss=a.candidate_sources;
+    if(!Array.isArray(ss)||ss.length!==numbers.length||ss.some(s=>!source(s)||!Array.isArray(s.rows)||s.rows.length!==towns.size))continue;
+    const independentlyNamed=ss.flatMap(s=>s.rows),expected=ms.flatMap(m=>m.candidate_rows.map(([number,name,votes])=>[m.town,number,name,votes]));
+    const order=(a,b)=>a[0].localeCompare(b[0])||a[1]-b[1];
+    if(!same(independentlyNamed.map(r=>[r.town,r.number,r.name,r.votes]).sort(order),expected.sort(order)))continue;
+   }
+   const rows=cur.rows.map(r=>{const m=old.get(r.town);return {...r,town:m.town,town_official:m.town_official,...(changed?{source_original_town:r.town,source_original_town_official:r.town_official,geographic_reconciliation:'NCCU_complete_candidate_vectors'}:{})}});
+   const profiles=ms.map(m=>({...m.profile,source_url:a.profile_source.url,source_sha256:a.profile_source.sha256}));
+   out[a.contest_id]={...cur,rows,town_profiles:profiles,town_profile_source_url:a.profile_source.url,town_profile_evidence:'NCCU named township original, candidate vectors and four-field district totals reconciled',town_verification_report:'sources/history-council-nccu-town-verification-20261201.json'};
+  }
+  return out;
+ }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
   if(!councilTownYears.has(shard.year))return {};
@@ -654,6 +686,7 @@
    byContest=merge2002NantouCouncilTownProfiles(shard,byContest);
    byContest=merge2006KaohsiungCouncilTownProfiles(shard,byContest);
    byContest=merge2005HsinchuCouncilTownProfiles(shard,byContest);
+   if([1998,2002].includes(shard.year)){try{const p=await fetcher('sources/history-council-nccu-town-verification-20261201.json?v=20261201-1');if(p.ok)byContest=mergeNccuCouncilTownVerification(shard,byContest,await p.json())}catch(e){/* retain original vote archive if evidence cannot be checked */}}
    if(shard.year===2005){try{const p=await fetcher('sources/history-2005-indigenous-town-code-reconciliation.json?v=20261201-1');if(p.ok)byContest=reconcile2005IndigenousTownCodes(shard,byContest,await p.json())}catch(e){/* retain original archive if evidence is unavailable */}}
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
@@ -663,7 +696,7 @@
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

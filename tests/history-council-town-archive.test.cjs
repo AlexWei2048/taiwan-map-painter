@@ -70,7 +70,8 @@ test('Historical township profile supplements reconcile every accepted town and 
   }
   const invalid=structuredClone(supplement),target=accepted[0].contest_id;invalid.contests.find(a=>a.contest_id===target).town_profiles[0].registered_voters++;
   assert.ok(!Local.mergeCouncilTownProfiles(shard,base,invalid)[target].town_profiles?.length);
-  assert.deepEqual(await Local.loadCouncilTownArchive(shard,fetcher),merged);
+  const expectedLoaded=year===1998?Local.mergeNccuCouncilTownVerification(shard,merged,read('sources/history-council-nccu-town-verification-20261201.json')):merged;
+  assert.deepEqual(await Local.loadCouncilTownArchive(shard,fetcher),expectedLoaded);
   console.log('COUNCIL_TOWN_PROFILE_VERIFIED',JSON.stringify({year,contests:accepted.length,profiles:accepted.reduce((n,a)=>n+a.town_profiles.length,0),rejectedAtRuntime:missing}));
  }
 });

@@ -280,6 +280,17 @@
   function checkValue(e){
    const [kind,arg]=e.kind.split(':');
    const county=e.county==='全部地区'?null:countyKey(norm(e.county),year);
+   if(kind==='council_town_profiles'||kind==='council_town_candidate_votes'){
+    const d=contestById.get(e.contest_id),a=options.councilTown?.[e.contest_id];
+    if(office!=='council'||!d||!a||county!==null&&countyKey(norm(d.county_name),year)!==county)return null;
+    if(kind==='council_town_profiles')return a.town_profiles?.length?a.town_profiles.map(p=>[canonicalTown(norm(p.town)),...Object.keys(fields).map(f=>p[f])]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
+    return a.rows?.length?a.rows.map(r=>[canonicalTown(norm(r.town)),Number(r.ballot_number),norm(r.name),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
+   }
+   if(kind==='ballot_town_profiles'){
+    if(office!=='legislative'||county===null)return null;
+    const profiles=Object.entries(options.turnout?.ballots?.[e.electorate]?.town||{}).find(([name])=>countyKey(norm(name),year)===county)?.[1];
+    return profiles?Object.entries(profiles).map(([town,p])=>[canonicalTown(norm(town)),...p]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
+   }
    if(kind==='candidate_records'){
     const ds=[...contestById.values()].filter(d=>county===null||countyKey(norm(d.county_name),year)===county);
     // Match the source parser's typographic normalization, preserving all name
@@ -336,8 +347,9 @@
    b.geographyGaps=geographyGaps.get(b)||[];
    b.rosterVerified=verified;b.metrics=[...coverage,...m];b.sourceState=ev.sourceConflict||localConflicts.has(b)?'conflict':ev.sourceVerified===true&&snapshot.publicationStatus!=='provisional'?'verified':snapshot.publicationStatus==='provisional'?'provisional':'unverified';
    b.sourceReference=ev.source||null;b.coverageNotes=b.coverageNotes||[];
-   b.verificationReports=[ev.rosterVerificationReport,ev.voteVerificationReport].filter(Boolean);
+   b.verificationReports=[ev.rosterVerificationReport,ev.voteVerificationReport,ev.townVerificationReport].filter(Boolean);
    const fieldChecks=checked.filter(e=>b===all||countyKey(norm(e.county),year)===b.county);
+   b.verificationReports=[...new Set([...b.verificationReports,...fieldChecks.map(c=>c.report).filter(Boolean)])];
    b.verificationChecks=fieldChecks;
    const passed=fieldChecks.filter(e=>e.passed);
    const mismatched=fieldChecks.filter(e=>!e.passed&&e.actual!=null);
@@ -407,7 +419,8 @@
    if(!entry)return entry;
    const subset=findings.filter(f=>all||key(f.county)===key(entry.county)),scanned=scopes.some(s=>all||key(s.county)===key(entry.county));
    const conflict=subset.some(f=>f.status==='conflict'),flag=conflict?'conflict':subset.length?'unverified':scanned?'screened':readable?'not_scanned':'unavailable';
-   const out={...entry,geographicCorrespondence:{status:flag,findings:subset,revision:report?.revision||null}};
+   const confirmed=(report?.geographicCorrespondence?.externalMatches||[]).filter(m=>m.status==='matches_external_profile'&&Number(m.year)===Number(year)&&m.office===office&&(all||key(m.county)===key(entry.county)));
+   const out={...entry,geographicCorrespondence:{status:flag,findings:subset,confirmations:confirmed,revision:report?.revision||null}};
    if(!['na','error'].includes(entry.status)){
     if(conflict){out.status='conflict';out.verificationStatus='conflict';if(subset.some(f=>['geographic_parent_child_totals','geographic_duplicate_profile','geographic_scope_mismatch'].includes(f.field)))out.dataStatus='conflict'}
     else if(subset.length){if(entry.verificationStatus==='verified')out.verificationStatus='partial';if(entry.status==='recorded')out.status='partial_verified'}
@@ -486,13 +499,14 @@
    panel.append(element('h5','数据与实际地理位置对应关系'),element('strong',states[geo.status]||'待核实'),element('p','历届选举人数、行政区与选区范围、县乡汇总、外部候选人票数指纹。未列异常不等于已独立核验；不按人口趋势自动改值。','data-help'));
    if(geo.revision)panel.append(element('p','专项报告数据版本：'+geo.revision.slice(0,7),'data-help'));
    for(const f of geo.findings||[]){const line=element('p',[county==='全部地区'?f.county:'',f.district,f.electorate==='plains'?'平地少数民族':f.electorate==='mountain'?'山地少数民族':f.electorate==='party'?'不分区政党票':'',f.status==='conflict'?'冲突':'待核实'].filter(Boolean).join(' · ')+'：'+f.note);panel.append(line)}
+   for(const c of geo.confirmations||[]){const line=element('p',(county==='全部地区'?c.county+' · ':'')+c.district+'：选举人数 '+c.profile[0].toLocaleString('zh-CN')+'，已与当届原表四项统计核实。'+(c.actualElectionYear!==c.year?'实际投票年份 '+c.actualElectionYear+'。':''));if(/^https:\/\/vote\.nccu\.edu\.tw\/cec\//.test(c.source||'')){const a=element('a','查看原表');a.href=c.source;a.target='_blank';a.rel='noopener noreferrer';line.append(' ',a)}panel.append(line)}
    const link=element('a','完整地理对应核查说明');link.href='docs/audits/geographic-correspondence-audit.md';link.target='_blank';link.rel='noopener noreferrer';panel.append(link);detail.append(panel);
   }
   if(entry.verificationSummary?.total){const v=entry.verificationSummary;detail.append(element('p','专项证据：通过 '+v.passed+' 项；冲突 '+v.conflicts+' 项；无法核对 '+v.unread+' 项。不能将专项通过率等同全量核验率。','data-help'))}
   if(entry.rosterDifferences){const keys={missingContests:'缺少选区ID',extraContests:'额外选区ID',missingCandidates:'缺少候选人ID',extraCandidates:'额外候选人ID'};for(const [k,label] of Object.entries(keys)){const a=entry.rosterDifferences[k];if(a?.length){const d=element('details');d.append(element('summary',label+'：'+a.length+' 条'),element('p',a.join('、')));detail.append(d)}}}
   for(const g of entry.geographyGaps||[])detail.append(element('p',g.district+'：乡镇明细缺少 '+g.towns.join('、'),'data-help'));
   detail.append(element('p','来源核验：'+(sourceLabels[entry.sourceState]||'待核实')+' · 名录核验：'+(entry.rosterVerified?'已核验':entry.rosterCountVerified?'人数已核实，逐人待核':'待核实'),'data-help'));
-  for(const file of entry.verificationReports||[]){const p=element('p'),a=element('a','查看逐项核验记录与来源');a.href=file;a.target='_blank';a.rel='noopener noreferrer';p.append(a);detail.append(p)}
+  for(const file of entry.verificationReports||[]){const p=element('p'),label=file.includes('council-nccu-town')?'查看乡镇原表与逐候选人核验记录':file.includes('2004-tainan-plains')?'查看台南县地名修正及原表记录':'查看逐项核验记录与来源',a=element('a',label);a.href=file;a.target='_blank';a.rel='noopener noreferrer';p.append(a);detail.append(p)}
   detail.append(element('p','已存 '+(entry.contests||0)+' 个选区或票种、'+(entry.candidates||0)+' 条候选人／政党记录；乡镇得票明细 '+(entry.townRows||0)+' 条。'));
   if(entry.verificationChecks?.length){
    const records=entry.verificationChecks,passed=records.filter(r=>r.passed),panel=element('details',undefined,'region-trend-disclosure');
@@ -501,7 +515,7 @@
    const fmt=v=>v==null?'未读取':Array.isArray(v)?v.map(n=>typeof n==='boolean'?(n?'当选':'未当选'):n==null?'—':n.toLocaleString('zh-CN')).join(' / '):typeof v==='number'?v.toLocaleString('zh-CN'):String(v);
    const table=element('table',undefined,'history-candidate-table'),thead=element('thead'),tr=element('tr'),tbody=element('tbody');
    for(const title of ['核验事项','外部依据','当前数据','结论'])tr.append(element('th',title));thead.append(tr);table.append(thead,tbody);
-   const shown=(r,v)=>['candidate_records','town_candidate_votes'].includes(r.kind)&&Array.isArray(v)?v.length.toLocaleString('zh-CN')+' 条逐人记录':fmt(v);
+   const shown=(r,v)=>['candidate_records','town_candidate_votes','council_town_candidate_votes','council_town_profiles','ballot_town_profiles'].includes(r.kind)&&Array.isArray(v)?v.length.toLocaleString('zh-CN')+(['council_town_profiles','ballot_town_profiles'].includes(r.kind)?' 份乡镇统计':' 条逐人记录'):fmt(v);
    for(const r of records){const row=element('tr'),name=element('td',(county==='全部地区'&&r.county!=='全部地区'?r.county+' · ':'')+r.label),src=element('td',shown(r,r.expected)),state=element('td',r.passed?'已核实':r.actual==null?'待核实':'待对账');
     for(const url of String(r.source||'').split('；').filter(Boolean)){const a=element('a','依据');a.href=url;a.target='_blank';a.rel='noopener noreferrer';src.append(element('span',' '),a)}
     if(r.note)name.title=r.note;state.dataset.verified=String(r.passed);row.append(name,src,element('td',shown(r,r.actual)),state);tbody.append(row)}
