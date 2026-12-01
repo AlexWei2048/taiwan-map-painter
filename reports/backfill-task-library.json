@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": "742f17cce2050a8debb847cd8059de97afcae6c7",
-  "taskCount": 5664,
+  "revision": "19f3c7c390ab3eaf8e5a733a6f16d5c98242a793",
+  "taskCount": 5653,
   "byPriority": {
     "P0": 491,
     "P1": 394,
-    "P2": 253,
+    "P2": 242,
     "P3": 3469,
     "P4": 1057
   },
@@ -20,7 +20,7 @@
     "2002": 283,
     "2004": 193,
     "2005": 219,
-    "2006": 188,
+    "2006": 177,
     "2008": 183,
     "2009": 72,
     "2010": 154,
@@ -35,14 +35,14 @@
   },
   "byOffice": {
     "legislative": 1118,
-    "council": 2407,
+    "council": 2396,
     "township": 942,
     "mayor": 631,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 5,
-    "missing": 1790,
+    "missing": 1779,
     "unverified": 3642,
     "partial": 227
   },
@@ -26361,270 +26361,6 @@
       "verificationState": "pending",
       "sources": [
         "assets/history-council-town-2005.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "0cfdade9cc003ac9301ac2d6",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "旗津区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "13feffc5f62e181e31051675",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "盐埕区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3321f95232fcedcb18235df3",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "左营区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3b673637ed5f3ec7b4e8076f",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "鼓山区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "6f00e9a8d7fb9df26fbd7b58",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "新兴区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "85e65c10279b4810654814aa",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "苓雅区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "8c7988671befd1b43d006ae8",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "三民区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "a04b1853fb3f48958066099d",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "前镇区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "c54188b4e7437494a3302ca1",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "小港区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "e02661c7d86fe1ccdba0e6c9",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "楠梓区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
-      ],
-      "notes": [
-        "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "eb5202df276d968d8a5436ec",
-      "year": 2006,
-      "office": "council",
-      "electorate": "indigenous",
-      "level": "town",
-      "county": "高雄市",
-      "district": "原住民选区",
-      "recordId": "2006-council:高雄市:indigenous:原住民选区",
-      "name": "前金区",
-      "field": "council_town_statistics",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2006.json + validated turnout supplements"
       ],
       "notes": [
         "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
