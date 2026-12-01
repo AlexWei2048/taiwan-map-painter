@@ -13,12 +13,14 @@ test('1994 Nantou six additional term-roster winners preserve raw-vote uncertain
  for(const w of original){
   assert.equal(w.name,expect.get(w.town),w.town);
   assert.ok(w.source_url.startsWith('https://'));
-  for(const field of ['votes','ballot_number','gender','party_recommendation'])assert.equal(w[field],null,w.town+' '+field);
+  for(const field of ['votes','ballot_number','party_recommendation'])assert.equal(w[field],null,w.town+' '+field);
+  assert.equal(w.gender,w.town==='仁愛鄉'?null:'男',w.town+' gender');
+  if(w.gender){assert.match(w.gender_source_url,/^https:/);assert.ok(w.gender_source_locator);assert.ok(w.gender_method);}
   assert.ok([true,false,null].includes(w.incumbent_at_election));
  }
  assert.equal(new Set(original.map(w=>w.town)).size,expect.size);
  assert.equal(new Set(winners.map(w=>w.town)).size,winners.length);
- assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,89);
+ assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,96);
  assert.ok(source.partial_counties.some(x=>x.county==='南投縣'&&x.winners?.some(w=>w.town==='集集鎮'&&w.name==='林明溱')));
 });
 
@@ -29,7 +31,8 @@ test('1994 Taichung Longjing incumbent and Qingshui incumbent have original gaze
  assert.equal(longjing.name,'劉瑞龍');
  assert.equal(longjing.incumbent_at_election,true);
  assert.ok(source.partial_counties.some(x=>x.source_url?.includes('taichung.gov.tw/media/267771/')&&x.winners?.some(w=>w.town==='龍井鄉')));
- for(const k of ['gender','votes','ballot_number','party_recommendation'])assert.equal(longjing[k],null);
+ for(const k of ['votes','ballot_number','party_recommendation'])assert.equal(longjing[k],null);
+ assert.equal(longjing.gender,'男');assert.match(longjing.gender_source_url,/^https:/);assert.match(longjing.gender_corroboration_url,/^https:/);assert.ok(longjing.gender_source_locator);
  assert.equal(qingshui.name,'吳金生');
  assert.equal(qingshui.incumbent_at_election,true);
  assert.ok(qingshui.incumbent_source_url.includes('taichung.gov.tw'));
