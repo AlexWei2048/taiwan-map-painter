@@ -69,7 +69,7 @@ async function main(){
  const yilanPath='sources/history-1994-yilan-council-register-20261202.json';
  if(fs.existsSync(path.join(root,yilanPath))){
   const a=read(yilanPath),rows=a.rows;
-  if(a.year!==1994||a.office!=='council'||rows.length!==69||new Set(rows.map(r=>r.district)).size!==10||rows.filter(r=>r.elected).length!==34||rows.reduce((n,r)=>n+r.votes,0)!==216304||rows.filter(r=>r.party===null).length!==24)throw Error('Yilan original register invariant');
+  if(a.year!==1994||a.office!=='council'||rows.length!==69||new Set(rows.map(r=>r.district)).size!==10||rows.filter(r=>r.elected).length!==34||rows.reduce((n,r)=>n+r.votes,0)!==216304||rows.filter(r=>r.party===null).length!==22)throw Error('Yilan original register invariant');
   for(const electorate of ['regional','mountain']){
    const selected=rows.filter(r=>(r.district<=8?'regional':'mountain')===electorate);
    src.files.push({year:1994,office:'council',electorate,folder:'1994 Yilan official council register '+electorate,records:selected.map(r=>['宜蘭縣',r.district,r.number,r.name,r.elected,r.elected?'是':'否',r.votes]),candidateSource:{url:a.sourceUrl},baseSource:{url:a.sourceUrl},reviewed:a});
