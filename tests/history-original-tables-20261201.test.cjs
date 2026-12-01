@@ -20,7 +20,20 @@ test('48 named council profiles and all 136 candidate originals agree with the e
    }
    for(const f of ['registered_voters','ballots_cast','valid_votes','invalid_votes'])assert.equal(a.town_profiles.reduce((n,r)=>n+r[f],0),p.district_profile[f]);
   }
-  for(const p of proof.rejected.filter(p=>p.year===year))assert.equal(by[p.contest_id].town_profiles,undefined);
+  for(const p of proof.rejected.filter(p=>p.year===year)){
+   const a=by[p.contest_id],profiles=a.town_profiles;
+   // Rejected complete source profiles must remain rejected; later verified
+   // field-level evidence may supply only the three reconciled vote fields.
+   assert.ok(profiles.every(x=>x.source_conflict===true));
+   assert.equal(profiles.filter(x=>x.registered_voters===null).length,year===1998?1:5);
+   for(const x of profiles){
+    assert.equal(x.valid_votes,a.rows.filter(r=>r.town===x.town).reduce((n,r)=>n+r.votes,0));
+    assert.equal(x.ballots_cast,x.valid_votes+x.invalid_votes);
+    if(x.registered_voters!==null)assert.ok(x.ballots_cast<=x.registered_voters);
+   }
+   const district=s.contests.find(x=>x.contest_id===p.contest_id);
+   for(const f of ['ballots_cast','valid_votes','invalid_votes'])assert.equal(profiles.reduce((n,x)=>n+x[f],0),district[f]);
+  }
  }
  assert.equal(profiles,48);assert.equal(candidates,136);
 });
