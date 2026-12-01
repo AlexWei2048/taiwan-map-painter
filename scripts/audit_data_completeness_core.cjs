@@ -96,28 +96,46 @@ function scanCouncilTownCoverage(s,byContest,source){
  coverage.push({year:s.year,office:'council',electorate:'town_breakdown',contests:contests.length-issues.length,candidateRecords:Object.values(byContest).reduce((n,a)=>n+a.rows.length,0),source,geographyGroups:{expectedContests:contests.length,missingContests:issues.length}});
  return {issues,coverage};
 }
+function townProfileEvidence(d,archive,town,rows){
+ const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],good=n=>Number.isSafeInteger(n)&&n>=0;
+ const pp=(archive.town_profiles||[]).filter(p=>p.town===town),p=pp[0],known={},basis={};
+ let conflict=pp.length>1;
+ const selected=rows.filter(r=>r.town===town),votes=selected.reduce((n,r)=>n+r.votes,0);
+ if(selected.length&&selected.every(r=>good(r.votes))&&good(votes)){known.valid_votes=votes;basis.valid_votes='candidate_return_sum';}
+ const sameTown=archive.geographic_method==='single_town_scope_identity_from_existing_returns'&&d.scope_names?.length===1&&d.scope_names[0]===town&&rows.every(r=>r.town===town)&&good(d.valid_votes)&&d.valid_votes===known.valid_votes;
+ const add=(f,v,source)=>{if(!good(v))return;if(f in known&&known[f]!==v){conflict=true;return}known[f]=v;basis[f]=source;};
+ if(sameTown)for(const f of fields)add(f,d[f],'same_town_district_return');
+ for(const f of fields)add(f,p?.[f],'town_profile');
+ const k=known;
+ if(good(k.ballots_cast)&&good(k.registered_voters)&&k.ballots_cast>k.registered_voters)conflict=true;
+ if(good(k.valid_votes)&&good(k.ballots_cast)&&k.valid_votes>k.ballots_cast)conflict=true;
+ if(good(k.invalid_votes)&&good(k.ballots_cast)&&k.invalid_votes>k.ballots_cast)conflict=true;
+ if(good(k.ballots_cast)&&good(k.valid_votes)&&good(k.invalid_votes)&&k.ballots_cast!==k.valid_votes+k.invalid_votes)conflict=true;
+ return {known,basis,missing:fields.filter(f=>!(f in known)),conflict,fullProfile:!!p&&fields.every(f=>good(p[f]))&&!conflict};
+}
 function scanCouncilTownProfiles(s,byContest,source){
  const issues=[],coverage=[],ids=new Set(s.elections.filter(e=>e.office==='council').map(e=>e.election_id));
  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
  const good=n=>Number.isSafeInteger(n)&&n>=0;
- let expected=0,complete=0,completeContests=0;
+ let expected=0,complete=0,completeContests=0,partial=0;
+ const knownTownFieldCounts=Object.fromEntries(fields.map(f=>[f,0]));
  for(const d of s.contests.filter(c=>ids.has(c.election_id)&&String(c.election_date||s.year).slice(0,4)===String(s.year))){
   const archive=byContest[d.contest_id];if(!archive?.rows?.length)continue;
   const totals=new Map();for(const r of archive.rows)totals.set(r.town,(totals.get(r.town)||0)+r.votes);
   let ok=true;
   for(const [town,votes] of totals){
-   expected++;const pp=(archive.town_profiles||[]).filter(p=>p.town===town),p=pp[0];
-   const missing=fields.filter(k=>!good(p?.[k]));
-   const conflict=pp.length>1||(!missing.length&&(p.valid_votes!==votes||p.ballots_cast!==p.valid_votes+p.invalid_votes||p.registered_voters<p.ballots_cast));
-   if(!missing.length&&!conflict){complete++;continue}
-   ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'town',county:d.county_name,district:d.district_name,id:d.contest_id,name:town,status:conflict?'conflict':'missing',fields:conflict?'council_town_statistics_reconciliation':'council_town_statistics',source,note:conflict?'乡镇投票统计重复或票数不一致':'候选人乡镇得票已收录；缺投票统计：'+missing.join('、')});
+   expected++;const {known,basis,missing,conflict,fullProfile}=townProfileEvidence(d,archive,town,archive.rows);
+   if(!conflict)for(const f of Object.keys(known))knownTownFieldCounts[f]++;
+   if(fullProfile){complete++;continue}
+   if(!conflict&&Object.keys(known).length)partial++;
+   ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'town',county:d.county_name,district:d.district_name,id:d.contest_id,name:town,status:conflict?'conflict':Object.keys(known).length?'partial':'missing',fields:conflict?'council_town_statistics_reconciliation':'council_town_statistics',source,note:conflict?'乡镇投票统计重复或票数不一致':'已有可对账字段：'+Object.keys(known).map(f=>f+'='+known[f]+' ('+basis[f]+')').join('、')+'；待补字段：'+(missing.join('、')||'无')+'；仍需完整原始统计表核验'});
   }
   const pp=archive.town_profiles||[];
   if(pp.some(p=>!totals.has(p.town))){ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,status:'conflict',fields:'council_town_statistics_reconciliation',source,note:'存在未匹配候选人票表的乡镇投票统计'});}
   if(ok&&fields.every(k=>good(d[k]))&&fields.some(k=>pp.reduce((n,p)=>n+p[k],0)!==d[k])){ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,status:'conflict',fields:'council_town_statistics_reconciliation',source,note:'乡镇四字段合计与选区统计不符'});}
   if(ok)completeContests++;
  }
- coverage.push({year:s.year,office:'council',electorate:'town_statistics',contests:completeContests,source,geographyGroups:{expectedTownProfiles:expected,completeTownProfiles:complete,incompleteTownProfiles:expected-complete}});
+ coverage.push({year:s.year,office:'council',electorate:'town_statistics',contests:completeContests,source,geographyGroups:{expectedTownProfiles:expected,completeTownProfiles:complete,incompleteTownProfiles:expected-complete,partialTownProfiles:partial,knownTownFieldCounts}});
  return {issues,coverage};
 }
 function scan1994TownshipQueue(archive,queue){
@@ -170,4 +188,4 @@ function render(reports,revision){
  const md=["# 数据完整性审计","",`数据基准：\`${revision}\`。行数为任务记录数，非缺失候选人总数。`,"","## 状态","",...Object.entries(counts).map(([k,v])=>`- ${k}: ${v}`),"","## 字段","",...Object.entries(fieldCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`),"","## 年度覆盖","","| 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |","|---|---|---|---:|---:|---|",...coverage.map(c=>`| ${c.year} | ${c.office} | ${c.electorate||"—"} | ${c.contests??"—"} | ${c.candidateRecords??"—"} | ${JSON.stringify(c.geographyGroups||{})} |`),"","## 扫描错误",...errors.map(e=>`- ${e}`),...(errors.length?[]:["无。"]),"","## 限制",...j.limitations.map(s=>"- "+s),"","## 复现","`python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。",""].join("\n");
  return {json:JSON.stringify(j)+"\n",csv,md};
 }
-module.exports={scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,scanVerification,render};
+module.exports={townProfileEvidence,scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,scanVerification,render};
