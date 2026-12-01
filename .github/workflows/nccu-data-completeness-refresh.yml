@@ -8,6 +8,7 @@ on:
       - 'assets/election-2026.js'
       - 'sources/history-*'
       - 'reports/coverage-evidence-v2.json'
+      - 'reports/historical-electorate-source-reconciliation-20261201.json'
       - 'reports/1994-township-backfill-queue.json'
       - 'history-*.js'
       - 'tests/history-*.test.cjs'
@@ -77,7 +78,7 @@ jobs:
         run: node --test test-history-legislative-party.cjs tests/history-legislative-district-profiles.test.cjs tests/history-legislative-data.test.cjs tests/history-local.test.cjs
       - name: Generate prioritized and field-level task libraries from the same audit
         run: |
-          node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+          node --test tests/history-geographic-correspondence.test.cjs tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
           node scripts/build_data_backfill_priority.cjs
           node scripts/build_backfill_task_library.cjs
       - name: Rebuild and verify derived historical trend caches from the same source revision

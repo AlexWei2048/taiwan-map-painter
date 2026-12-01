@@ -39,6 +39,8 @@ if(availability.status==='published')await run(2026,'local','assets/history-2026
 });
 reports.push(extra(await json('sources/history-1994-township.json'),await json('sources/history-1994-kinmen-partial.json'),availability,await json('reports/1994-township-backfill-queue.json')));
 const C=require('../history-coverage.js');
+const Geo=require('./audit_data_completeness_geography.cjs'),geoParts=[];
+const geoEvidence=await json('reports/historical-electorate-source-reconciliation-20261201.json');
 const evidence=await json('reports/coverage-evidence-v2.json');
 const matrix={schemaVersion:3,revision:require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),offices:{},evidence:'reports/coverage-evidence-v2.json'};
 for(const office of ['mayor','council','township','president','legislative']){
@@ -48,6 +50,7 @@ for(const office of ['mayor','council','township','president','legislative']){
   const turnout=office==='legislative'?await T.load(year,fetcher):null;
   const options=await C.prepareOptions(snapshot,office,{turnout,evidence,local:L,party,fetcher});
   const result=C.analyze(snapshot,office,norm,options);
+  geoParts.push(Geo.collect(snapshot,office,{turnout,norm,explicitTownScope:C.explicitTownScope,councilTown:options.councilTown,source:office==='legislative'?'assets/history-legislative-turnout-'+year+'.json':'effective historical '+office+' '+year+' snapshot'}));
   reports.push(scanVerification(result,year,office,'reports/coverage-evidence-v2.json'));
   results.push(result);
  }catch(e){results.push({error:String(e),year});reports.push({issues:[{year,office,level:'file',status:'unscanned',fields:'coverage_runtime',source:'reports/coverage-evidence-v2.json',note:String(e)}],coverage:[],errors:[year+' '+office+' coverage: '+e]})}}
@@ -56,6 +59,12 @@ for(const office of ['mayor','council','township','president','legislative']){
  matrix.offices[office]={years,counts,dataCounts,verificationCounts,rows,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
 }
 await fs.mkdir(path.join(root,'reports'),{recursive:true});
+const geo=Geo.summarize(geoParts,geoEvidence);reports.push(geo);
+matrix.geographicCorrespondence={...geo.summary,evidence:'reports/historical-electorate-source-reconciliation-20261201.json',issues:geo.issues};
+for(const [office,table] of Object.entries(matrix.offices))for(const row of table.rows)for(const cell of row.years){
+ const findings=geo.issues.filter(i=>i.office===office&&i.year===cell.year&&C.countyKey(norm(i.county),i.year)===C.countyKey(norm(row.county),i.year));
+ if(findings.length)cell.geographicCorrespondence={status:findings.some(i=>i.status==='conflict')?'conflict':'unverified',findings:findings.map(i=>({district:i.district,electorate:i.electorate,field:i.fields,note:i.note,source:i.source}))};
+}
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');
 console.log('Administrative coverage matrix: '+JSON.stringify(Object.fromEntries(Object.entries(matrix.offices).map(([k,v])=>[k,v.counts]))));
 const revision=require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),out=render(reports,revision);
