@@ -34,6 +34,8 @@ for(const d of proof.districts){
 assert.equal(new Set(candidateIds).size,167);write(p,s,false);
 const townPath='assets/history-council-town-2002.json',town=read(townPath);town.baseSnapshotSha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');write(townPath,town,false);
 const entry=e.entries.find(x=>x.year===2002&&x.office==='council'&&x.county==='台北县');assert.ok(entry);
+assert.ok(!entry.resolvedSourceConflict||entry.resolvedSourceConflict.report===file,'a later source decision must not be replaced');
+assert.ok(!(entry.sourceConflict&&entry.resolvedSourceConflict?.report===file),'a new conflict after this adjudication requires review');
 if(entry.resolvedSourceConflict?.report!==file)entry.resolvedSourceConflict={previousNote:entry.conflictNote,previousSourceConflict:entry.sourceConflict,report:file,resolvedAt:'2026-12-01',method:'NCCU candidate and named-town detail priority; field-level source adjudication',limitation:proof.resolution};
 Object.assign(entry,{sourceConflict:false,sourceVerified:true,rosterVerified:true,referenceOnly:false,expectedContests:12,expectedCandidates:167,contestIds,candidateIds,source:proof.countySource.url,rosterVerificationReport:file,
  conflictNote:'来源已逐项裁定，差异仍保存在 '+file+'；前轮人数证据 reports/2002-taipei-district10-original-electorate-20261201.json。并非所有原始来源彼此一致。',
