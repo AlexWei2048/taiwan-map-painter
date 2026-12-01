@@ -127,10 +127,20 @@ test('2026-12-01 incumbent batch matches nomination identities and protects name
   const y=Number(ys),s=JSON.parse(fs.readFileSync('assets/history-legislative-'+y+'.json','utf8')),m=Party.build(y,s);
   const actual=m.parties.flatMap(p=>p.winners.map(n=>({id:[y,p.party,'list',n.rank].join(':'),name:n.name,incumbent:n.incumbent})));
   const filled=actual.filter(x=>typeof x.incumbent==='boolean');
-  assert.equal(filled.length,stat.filled,ys+' filled');
-  assert.equal(filled.filter(x=>x.incumbent).length,stat.incumbent,ys+' incumbents');
-  for(const x of filled)assert.deepEqual([x.name,x.incumbent],e.records[x.id],x.id);
-  for(const x of e.deferred.filter(x=>x.year===y))assert.equal(actual.find(a=>a.id===x.id)?.incumbent,null,x.id);
+  const later=Object.fromEntries([
+   ...require('./reports/legislative-incumbency-followup-20261201.json').records.map(r=>[r.id,[r.name,r.incumbent]]),
+   ...require('./reports/legislative-incumbency-homonym-20261201.json').records.map(r=>[r.id,[r.name,r.incumbent_at_election]])
+  ]);
+  const expected={...e.records,...later};
+  const expectedForYear=Object.entries(expected).filter(([id])=>id.startsWith(ys+':')&&id.includes(':list:'));
+  assert.equal(filled.length,expectedForYear.length,ys+' filled');
+  assert.equal(filled.filter(x=>x.incumbent).length,expectedForYear.filter(([,v])=>v[1]).length,ys+' incumbents');
+  for(const x of filled)assert.deepEqual([x.name,x.incumbent],expected[x.id],x.id);
+  for(const x of e.deferred.filter(x=>x.year===y)){
+   const a=actual.find(a=>a.id===x.id);assert.ok(a,x.id);
+   if(later[x.id])assert.deepEqual([a.name,a.incumbent],later[x.id],x.id);
+   else assert.equal(a.incumbent,null,x.id);
+  }
  }
  assert.deepEqual(e.records['2024:台湾民众党:list:25'],['林淑芬',false]);
  assert.deepEqual(e.records['2024:台湾民众党:list:2'],['黄国昌',false]);
@@ -148,6 +158,22 @@ test('2026-12-01 incumbent batch matches nomination identities and protects name
    if(r.type==='list'){const n=p.winners.find(n=>String(n.rank)===r.id.split(':').at(-1));assert.equal(n?.name,r.name,r.id);assert.equal(n?.incumbent,r.incumbent,r.id)}
    else{assert.ok(p.overseasNominees.includes(r.name),r.id);assert.equal(p.overseasIncumbent[r.name],r.incumbent,r.id)}
   }
-  for(const r of e.pending.filter(x=>x.year===y)){const p=m.parties.find(p=>p.party===r.id.split(':')[1]);if(r.id.includes(':list:'))assert.equal(p.winners.find(n=>String(n.rank)===r.id.split(':').at(-1))?.incumbent,null,r.id);else assert.equal(p.overseasIncumbent[r.name],undefined,r.id)}
+  const later=Object.fromEntries([
+   ...require('./reports/legislative-incumbency-followup-20261201.json').records.map(r=>[r.id,[r.name,r.incumbent]]),
+   ...require('./reports/legislative-incumbency-homonym-20261201.json').records.map(r=>[r.id,[r.name,r.incumbent_at_election]])
+  ]);
+  for(const r of e.pending.filter(x=>x.year===y)){
+   const p=m.parties.find(p=>p.party===r.id.split(':')[1]);assert.ok(p,r.id);
+   const resolved=later[r.id];
+   if(r.id.includes(':list:')){
+    const n=p.winners.find(n=>String(n.rank)===r.id.split(':').at(-1));assert.ok(n,r.id);
+    if(resolved)assert.deepEqual([n.name,n.incumbent],resolved,r.id);
+    else assert.equal(n.incumbent,null,r.id);
+   }else{
+    assert.ok(p.overseasNominees.includes(r.name),r.id);
+    if(resolved)assert.deepEqual([r.name,p.overseasIncumbent[r.name]],resolved,r.id);
+    else assert.equal(p.overseasIncumbent[r.name],undefined,r.id);
+   }
+  }
  }
 });
