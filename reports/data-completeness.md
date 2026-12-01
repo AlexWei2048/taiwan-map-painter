@@ -1,11 +1,11 @@
 # 数据完整性审计
 
-数据基准：`0e5a0828d8aec32bb5eab8f836d72083849b1fbc`。行数为任务记录数，非缺失候选人总数。
+数据基准：`792a169e81ea297fa487eb2b50809d7322ffcdb9`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
-- conflict: 13
+- conflict: 7
 - partial: 226
 - missing: 2682
 - not_applicable: 6
@@ -21,8 +21,7 @@
 - ballots_cast: 92
 - invalid_votes: 92
 - registered_voters: 79
-- source_conflict: 7
-- external_evidence: 6
+- source_conflict: 6
 - district_scope: 4
 - historical_boundary: 3
 - regional_town_candidate_transposition: 1
@@ -30,6 +29,7 @@
 - regional_town_returns: 1
 - turnout: 1
 - reserved_seats: 1
+- external_evidence: 1
 
 ## 年度覆盖
 

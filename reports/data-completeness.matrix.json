@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "0e5a0828d8aec32bb5eab8f836d72083849b1fbc",
+  "revision": "792a169e81ea297fa487eb2b50809d7322ffcdb9",
   "offices": {
     "mayor": {
       "years": [
@@ -153173,13 +153173,12 @@
           "partialArchives": 0,
           "townProfileGaps": 0,
           "coverageNotes": [
-            "全区候选人姓名、号次和得票与统计年鉴一致；县市名录排除省级汇总行后完整，尚待逐县市核验票数及历史边界。",
-            "源文件全区投票人数14,048,310、无效票100,804；统计年鉴与县市合计14,048,311、100,805。保留原数据，待政大或中选会原始全区表确认。",
+            "全区候选人姓名、号次和得票与统计年鉴一致；县市名录排除省级汇总行后完整，尚待逐县市核验票数及历史边界。 全区投票人数与无效票已按最终中选会统计修正，22县市与368乡镇四项合计完全一致；不代表全部逐人或边界证据均核验。",
             "历史边界尚无完整核验凭据。"
           ],
           "declared": false,
           "notApplicable": false,
-          "status": "conflict",
+          "status": "core",
           "rosterDifferences": {
             "missingContests": [],
             "extraContests": [],
@@ -153346,7 +153345,7 @@
               "total": 22
             }
           ],
-          "sourceState": "conflict",
+          "sourceState": "unverified",
           "sourceReference": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
           "verificationChecks": [],
           "verificationSummary": {
@@ -153361,11 +153360,11 @@
             "geography": false,
             "boundary": false
           },
-          "sourceConflictDeclared": true,
-          "sourceConflictNote": "源文件全区投票人数14,048,310、无效票100,804；统计年鉴与县市合计14,048,311、100,805。保留原数据，待政大或中选会原始全区表确认。",
+          "sourceConflictDeclared": false,
+          "sourceConflictNote": "全区候选人姓名、号次和得票与统计年鉴一致；县市名录排除省级汇总行后完整，尚待逐县市核验票数及历史边界。 全区投票人数与无效票已按最终中选会统计修正，22县市与368乡镇四项合计完全一致；不代表全部逐人或边界证据均核验。",
           "verifiedFieldCount": 0,
           "dataStatus": "complete",
-          "verificationStatus": "conflict"
+          "verificationStatus": "partial"
         }
       ],
       "errors": []
@@ -153384,8 +153383,8 @@
         2024
       ],
       "counts": {
-        "partial": 231,
-        "conflict": 7,
+        "partial": 236,
+        "conflict": 2,
         "na": 42
       },
       "dataCounts": {
@@ -153393,8 +153392,8 @@
         "na": 42
       },
       "verificationCounts": {
-        "partial": 231,
-        "conflict": 7,
+        "partial": 236,
+        "conflict": 2,
         "na": 42
       },
       "rows": [
@@ -154305,12 +154304,12 @@
             },
             {
               "year": 2004,
-              "status": "conflict",
+              "status": "partial",
               "reason": "",
               "rosterVerified": false,
-              "sourceState": "conflict",
+              "sourceState": "partial_verified",
               "dataStatus": "partial",
-              "verificationStatus": "conflict",
+              "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
                 "source": false,
@@ -154318,8 +154317,8 @@
                 "boundary": false
               },
               "verificationSummary": {
-                "passed": 2,
-                "conflicts": 1,
+                "passed": 3,
+                "conflicts": 0,
                 "unread": 0,
                 "total": 3
               },
@@ -154492,7 +154491,7 @@
                 "选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。",
                 "历史边界尚无完整核验凭据。"
               ],
-              "verifiedFieldCount": 2,
+              "verifiedFieldCount": 3,
               "verificationChecks": [
                 {
                   "year": 2004,
@@ -154512,11 +154511,13 @@
                   "county": "台北市",
                   "kind": "regional_elected",
                   "label": "区域民代当选人数",
-                  "expected": 21,
-                  "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-                  "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+                  "expected": 20,
+                  "source": "https://news.tvbs.com.tw/life/464287；https://web.cec.gov.tw/api/file/eaf5ae88-e2d8-4e87-be37-6ad517adbda5.pdf#page=2",
+                  "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+                  "previousExpected": 21,
+                  "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
                   "actual": 20,
-                  "passed": false
+                  "passed": true
                 },
                 {
                   "year": 2004,
@@ -161982,12 +161983,12 @@
             },
             {
               "year": 2004,
-              "status": "conflict",
+              "status": "partial",
               "reason": "",
               "rosterVerified": false,
-              "sourceState": "conflict",
+              "sourceState": "partial_verified",
               "dataStatus": "partial",
-              "verificationStatus": "conflict",
+              "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
                 "source": false,
@@ -161995,8 +161996,8 @@
                 "boundary": false
               },
               "verificationSummary": {
-                "passed": 2,
-                "conflicts": 1,
+                "passed": 3,
+                "conflicts": 0,
                 "unread": 0,
                 "total": 3
               },
@@ -162169,7 +162170,7 @@
                 "选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。",
                 "历史边界尚无完整核验凭据。"
               ],
-              "verifiedFieldCount": 2,
+              "verifiedFieldCount": 3,
               "verificationChecks": [
                 {
                   "year": 2004,
@@ -162189,11 +162190,13 @@
                   "county": "台中市",
                   "kind": "regional_elected",
                   "label": "区域民代当选人数",
-                  "expected": 7,
-                  "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-                  "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+                  "expected": 8,
+                  "source": "https://news.tvbs.com.tw/life/464287",
+                  "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+                  "previousExpected": 7,
+                  "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
                   "actual": 8,
-                  "passed": false
+                  "passed": true
                 },
                 {
                   "year": 2004,
@@ -165809,12 +165812,12 @@
             },
             {
               "year": 2004,
-              "status": "conflict",
+              "status": "partial",
               "reason": "",
               "rosterVerified": false,
-              "sourceState": "conflict",
+              "sourceState": "partial_verified",
               "dataStatus": "partial",
-              "verificationStatus": "conflict",
+              "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
                 "source": false,
@@ -165822,8 +165825,8 @@
                 "boundary": false
               },
               "verificationSummary": {
-                "passed": 2,
-                "conflicts": 1,
+                "passed": 3,
+                "conflicts": 0,
                 "unread": 0,
                 "total": 3
               },
@@ -165996,7 +165999,7 @@
                 "选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。",
                 "历史边界尚无完整核验凭据。"
               ],
-              "verifiedFieldCount": 2,
+              "verifiedFieldCount": 3,
               "verificationChecks": [
                 {
                   "year": 2004,
@@ -166016,11 +166019,13 @@
                   "county": "台南市",
                   "kind": "regional_elected",
                   "label": "区域民代当选人数",
-                  "expected": 7,
-                  "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-                  "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+                  "expected": 6,
+                  "source": "https://news.tvbs.com.tw/life/464287",
+                  "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+                  "previousExpected": 7,
+                  "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
                   "actual": 6,
-                  "passed": false
+                  "passed": true
                 },
                 {
                   "year": 2004,
@@ -169637,12 +169642,12 @@
             },
             {
               "year": 2004,
-              "status": "conflict",
+              "status": "partial",
               "reason": "",
               "rosterVerified": false,
-              "sourceState": "conflict",
+              "sourceState": "partial_verified",
               "dataStatus": "partial",
-              "verificationStatus": "conflict",
+              "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
                 "source": false,
@@ -169650,8 +169655,8 @@
                 "boundary": false
               },
               "verificationSummary": {
-                "passed": 2,
-                "conflicts": 1,
+                "passed": 3,
+                "conflicts": 0,
                 "unread": 0,
                 "total": 3
               },
@@ -169824,7 +169829,7 @@
                 "选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。",
                 "历史边界尚无完整核验凭据。"
               ],
-              "verifiedFieldCount": 2,
+              "verifiedFieldCount": 3,
               "verificationChecks": [
                 {
                   "year": 2004,
@@ -169844,11 +169849,13 @@
                   "county": "高雄市",
                   "kind": "regional_elected",
                   "label": "区域民代当选人数",
-                  "expected": 9,
-                  "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-                  "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+                  "expected": 11,
+                  "source": "https://news.tvbs.com.tw/life/464287；https://web.cec.gov.tw/api/file/eaf5ae88-e2d8-4e87-be37-6ad517adbda5.pdf#page=2",
+                  "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+                  "previousExpected": 9,
+                  "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
                   "actual": 11,
-                  "passed": false
+                  "passed": true
                 },
                 {
                   "year": 2004,
@@ -199284,12 +199291,12 @@
             },
             {
               "year": 2004,
-              "status": "conflict",
+              "status": "partial",
               "reason": "",
               "rosterVerified": false,
-              "sourceState": "conflict",
+              "sourceState": "partial_verified",
               "dataStatus": "partial",
-              "verificationStatus": "conflict",
+              "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
                 "source": false,
@@ -199297,8 +199304,8 @@
                 "boundary": false
               },
               "verificationSummary": {
-                "passed": 2,
-                "conflicts": 1,
+                "passed": 3,
+                "conflicts": 0,
                 "unread": 0,
                 "total": 3
               },
@@ -199471,7 +199478,7 @@
                 "选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。",
                 "历史边界尚无完整核验凭据。"
               ],
-              "verifiedFieldCount": 2,
+              "verifiedFieldCount": 3,
               "verificationChecks": [
                 {
                   "year": 2004,
@@ -199491,11 +199498,13 @@
                   "county": "新竹市",
                   "kind": "regional_elected",
                   "label": "区域民代当选人数",
-                  "expected": 4,
-                  "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-                  "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+                  "expected": 3,
+                  "source": "https://news.tvbs.com.tw/life/464287",
+                  "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+                  "previousExpected": 4,
+                  "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
                   "actual": 3,
-                  "passed": false
+                  "passed": true
                 },
                 {
                   "year": 2004,
@@ -212000,7 +212009,7 @@
           ],
           "declared": false,
           "notApplicable": false,
-          "status": "conflict",
+          "status": "partial",
           "rosterDifferences": {
             "missingContests": null,
             "extraContests": null,
@@ -212237,7 +212246,7 @@
               "total": 108
             }
           ],
-          "sourceState": "conflict",
+          "sourceState": "partial_verified",
           "sourceReference": null,
           "verificationChecks": [
             {
@@ -212870,11 +212879,13 @@
               "county": "新竹市",
               "kind": "regional_elected",
               "label": "区域民代当选人数",
-              "expected": 4,
-              "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-              "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+              "expected": 3,
+              "source": "https://news.tvbs.com.tw/life/464287",
+              "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+              "previousExpected": 4,
+              "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
               "actual": 3,
-              "passed": false
+              "passed": true
             },
             {
               "year": 2004,
@@ -212906,11 +212917,13 @@
               "county": "台中市",
               "kind": "regional_elected",
               "label": "区域民代当选人数",
-              "expected": 7,
-              "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-              "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+              "expected": 8,
+              "source": "https://news.tvbs.com.tw/life/464287",
+              "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+              "previousExpected": 7,
+              "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
               "actual": 8,
-              "passed": false
+              "passed": true
             },
             {
               "year": 2004,
@@ -212978,11 +212991,13 @@
               "county": "台南市",
               "kind": "regional_elected",
               "label": "区域民代当选人数",
-              "expected": 7,
-              "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-              "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+              "expected": 6,
+              "source": "https://news.tvbs.com.tw/life/464287",
+              "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+              "previousExpected": 7,
+              "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
               "actual": 6,
-              "passed": false
+              "passed": true
             },
             {
               "year": 2004,
@@ -213014,11 +213029,13 @@
               "county": "台北市",
               "kind": "regional_elected",
               "label": "区域民代当选人数",
-              "expected": 21,
-              "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-              "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+              "expected": 20,
+              "source": "https://news.tvbs.com.tw/life/464287；https://web.cec.gov.tw/api/file/eaf5ae88-e2d8-4e87-be37-6ad517adbda5.pdf#page=2",
+              "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+              "previousExpected": 21,
+              "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
               "actual": 20,
-              "passed": false
+              "passed": true
             },
             {
               "year": 2004,
@@ -213050,11 +213067,13 @@
               "county": "高雄市",
               "kind": "regional_elected",
               "label": "区域民代当选人数",
-              "expected": 9,
-              "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-              "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。",
+              "expected": 11,
+              "source": "https://news.tvbs.com.tw/life/464287；https://web.cec.gov.tw/api/file/eaf5ae88-e2d8-4e87-be37-6ad517adbda5.pdf#page=2",
+              "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+              "previousExpected": 9,
+              "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
               "actual": 11,
-              "passed": false
+              "passed": true
             },
             {
               "year": 2004,
@@ -213266,8 +213285,8 @@
             }
           ],
           "verificationSummary": {
-            "passed": 80,
-            "conflicts": 5,
+            "passed": 85,
+            "conflicts": 0,
             "unread": 0,
             "total": 85
           },
@@ -213279,9 +213298,9 @@
           },
           "sourceConflictDeclared": false,
           "sourceConflictNote": "",
-          "verifiedFieldCount": 80,
+          "verifiedFieldCount": 85,
           "dataStatus": "partial",
-          "verificationStatus": "conflict"
+          "verificationStatus": "partial"
         },
         {
           "year": 2008,
