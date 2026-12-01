@@ -129,3 +129,19 @@ test('2002 Lienchiang source column permutation reconciles four single-town coun
  const invalid=structuredClone(shard),id='2002-council:连江县:regional:第1选举区';invalid.contests.find(x=>x.contest_id===id).registered_voters++;
  assert.ok(!Local.merge2002LienchiangCouncilTownProfiles(invalid,base)[id].town_profiles?.length);
 });
+
+test('2002 Nantou district 3 NCCU township overview resolves mirror row permutation without changing candidate votes',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const shard=read('assets/history-local-2002.json'),before=JSON.stringify(shard),id='2002-council:南投县:regional:第3选举区';
+ const base=Local.validateCouncilTownArchive(shard,read('assets/history-council-town-2002.json'));
+ const merged=Local.merge2002NantouCouncilTownProfiles(shard,base);
+ const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ assert.deepEqual(merged[id].town_profiles.map(p=>[p.town,...fields.map(f=>p[f])]),[['集集镇',9131,5701,5636,65],['鱼池乡',13429,8402,8323,79],['水里乡',16606,10206,10110,96],['信义乡',6029,3741,3695,46]]);
+ assert.equal(base[id].town_profiles?.length||0,0);
+ assert.deepEqual(merged[id].rows,base[id].rows);
+ assert.deepEqual((await Local.loadCouncilTownArchive(shard,fetcher))[id].town_profiles,merged[id].town_profiles);
+ assert.equal(JSON.stringify(shard),before);
+ const invalid=structuredClone(shard);invalid.contests.find(d=>d.contest_id===id).registered_voters++;
+ assert.ok(!Local.merge2002NantouCouncilTownProfiles(invalid,base)[id].town_profiles?.length);
+});
