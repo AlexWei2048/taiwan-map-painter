@@ -41,7 +41,7 @@ function summarize(snapshot,office,ballot,normalize=norm){
    for(const r of source){const k=identity(r.name,r.number,r.party),unique=n(r.county)+'|'+k;if(seen.has(unique)||!expected.has(k)||!number(r.votes))ok=false;seen.add(unique);actual.set(k,(actual.get(k)||0)+r.votes)}
    if(!ok||actual.size!==expected.size||[...expected].some(([k,v])=>actual.get(k)!==v))return {year:snapshot.year,office,ballot,all:blank('少数民族县市票数尚未逐候选人对账'),counties:new Map()};
   }
-  for(const row of source)add(n(row.county),{votes:row.votes,party:row.party,elected:false});
+  for(const row of source)add(n(row.county),{votes:row.votes,party:row.party||(ballot==='party'?row.name:''),elected:false});
  }else{
   for(const c of contests){const county=n(c.county_name),cs=byContest.get(c.contest_id)||[];
    if(!county)continue;
@@ -142,7 +142,7 @@ function summarizeTowns(snapshot,office,ballot,normalize=norm){
  }
  if(!(['president','mayor'].includes(office)||partyList||minority))return result;
  const byCounty=new Map(),profiles=new Map(),identity=r=>partyList?n(r.party||r.name):[n(r.name),String(Number(r.number))].join('|');
- for(const p of snapshot.townProfiles||[])if(p.office===office)profiles.set(n(p.county)+'|'+n(p.town),p);
+ for(const p of snapshot.townProfiles||[])if(p.office===office&&(office!=='legislative'||p.electorate!=null&&Core.identity(p.electorate)===ballot))profiles.set(n(p.county)+'|'+n(p.town),p);
  for(const r of snapshot.rows||[]){
   if(r.type!==office||!(ballot==='all'||Core.identity(r.electorate)===ballot)||!['county','town'].includes(r.level)||!r.county||/全部地区|台闽地区|全台|全国/.test(r.county))continue;
   const county=n(r.county),b=byCounty.get(county)||{county:[],town:[]};byCounty.set(county,b);
