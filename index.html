@@ -212,7 +212,7 @@
  function sync(){
   const legislative=office.value==='legislative';
   if(!legislative&&office.value!=='council')return;
-  const labels={all:legislative?'所有民代':'所有议员',minority:legislative?'少数民族民代':'少数民族议员'};
+  const labels={all:legislative?'所有民代':'所有议员',regional:legislative?'区域民代':'区域议员',minority:legislative?'少数民族民代':'少数民族议员'};
   for(const option of select.options){const label=labels[option.value];if(label&&option.textContent!==label)option.textContent=label;}
  }
  office.addEventListener('change',sync);
