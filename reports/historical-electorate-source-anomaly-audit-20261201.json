@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-01",
+  "scope": "立法机构民代1992–2024投票统计主文件；历届乡镇选举人数及县乡汇总一致性初筛",
+  "baselineTree": "fe8fd7db96124efdd7b8d0ed3703777127278daa",
+  "method": {
+    "files": "assets/history-legislative-turnout-{year}.json",
+    "years": [
+      1992,
+      1995,
+      1998,
+      2001,
+      2004,
+      2008,
+      2012,
+      2016,
+      2020,
+      2024
+    ],
+    "rows": 11785,
+    "normalization": "台北县/新北市、桃园县/桃园市及乡镇市区后缀归一；未对其他合并县市强制拼接",
+    "temporalScreen": "仅相邻三届均有记录、三届人数均>=30、两端人数比<1.5；中间届人数与按年份加权几何插值比超过1.45或低于1/1.45列为线索。阈值为初筛，不是判错依据。",
+    "limitations": "1992主档无乡镇记录，另存补充档未扫描；低人数与边界变化可能漏报；算术检查仅针对四字段均为有限数字的记录。未逐行独立比对政大或原始档案。"
+  },
+  "summary": {
+    "temporalFlags": 10,
+    "arithmeticFlags": 0,
+    "countyTownElectorateMismatch": 1,
+    "changesToElectionData": 0
+  },
+  "temporalFlags": [
+    [
+      "平地",
+      "台北市",
+      "大同区",
+      2001,
+      106,
+      2004,
+      922,
+      2008,
+      156
+    ],
+    [
+      "平地",
+      "台北市",
+      "南港区",
+      2001,
+      589,
+      2004,
+      135,
+      2008,
+      739
+    ],
+    [
+      "山地",
+      "台北市",
+      "大同区",
+      2001,
+      78,
+      2004,
+      332,
+      2008,
+      116
+    ],
+    [
+      "平地",
+      "台北市",
+      "内湖区",
+      2001,
+      806,
+      2004,
+      336,
+      2008,
+      1072
+    ],
+    [
+      "山地",
+      "台北市",
+      "中正区",
+      2001,
+      82,
+      2004,
+      212,
+      2008,
+      117
+    ],
+    [
+      "平地",
+      "台南县",
+      "善化镇",
+      2001,
+      47,
+      2004,
+      30,
+      2008,
+      70
+    ],
+    [
+      "平地",
+      "台北市",
+      "中正区",
+      2001,
+      146,
+      2004,
+      285,
+      2008,
+      194
+    ],
+    [
+      "山地",
+      "台北市",
+      "中山区",
+      2001,
+      222,
+      2004,
+      153,
+      2008,
+      323
+    ],
+    [
+      "平地",
+      "宜兰县",
+      "大同乡",
+      2001,
+      55,
+      2004,
+      33,
+      2008,
+      45
+    ],
+    [
+      "山地",
+      "台北市",
+      "中山区",
+      1998,
+      143,
+      2001,
+      222,
+      2004,
+      153
+    ]
+  ],
+  "findings": [
+    {
+      "year": 2004,
+      "county": "台北市",
+      "status": "high-confidence suspected upstream geographic row misalignment; exact mapping unresolved",
+      "sourceMirror": "kiang/db.cec.gov.tw",
+      "rawBlobs": {
+        "elbase": "208d49d46d5682f39b6e5a8b91d2b2454f564852",
+        "plainsElprof": "a5c5b80976a00d4434ed8e3735fb96fad49b4c30",
+        "mountainElprof": "9a6fe18d7908a99469ecb2c1adae0375a4b0d1a2"
+      },
+      "rawCheck": "按五段行政区代码连接elbase与elprof，两票种台北市12区记录均与站内对应投票统计一致，非仅站内误配。镜像不等于独立来源。",
+      "populationSource": "https://dbas.gov.taipei/Epaper_Send.aspx?s=A30E5DBCC246CF77",
+      "populationAsOf": "2005-05-31",
+      "populationDadong": {
+        "plains": 227,
+        "mountain": 166
+      },
+      "siteElectorateDadong": {
+        "plains": 922,
+        "mountain": 332
+      },
+      "originalArchive": "https://web.cec.gov.tw/mect/article/61497",
+      "originalPDF": "https://web.cec.gov.tw/api/file/932b965a-1de9-49d7-9755-e5ac07321b17.pdf",
+      "blocker": "原始选举实录PDF超网页读取上限且截图缓存未命中，未取得准确对应关系；不得依据趋势调整票数或选举人数。",
+      "nccu": "https://vote.nccu.edu.tw/cec/B2004005.PDF",
+      "nccuLimitation": "该表只有全区少数民族票数，不含台北市各行政区选举人数。",
+      "decision": "优先定位六个可能受影响行政区（内湖、南港、中山、大同、中正、万华）原始公告及逐候选人票表；两票种同时复核，不作自动置换。"
+    },
+    {
+      "year": 1998,
+      "county": "连江县",
+      "ballot": "plains",
+      "status": "confirmed internal county/town total inconsistency; exact erroneous field unresolved",
+      "countyProfile": [
+        8,
+        1,
+        1,
+        0
+      ],
+      "townProfiles": {
+        "南竿乡": [
+          6,
+          1,
+          1,
+          0
+        ],
+        "北竿乡": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "莒光乡": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "东引乡": [
+          8,
+          0,
+          0,
+          0
+        ]
+      },
+      "townElectorateTotal": 16,
+      "countyElectorate": 8,
+      "decision": "若县级与其他三乡数值正确，东引应为0；县级总人数被误填入东引乡是待验证假设，不按差额直接覆写。"
+    },
+    {
+      "year": 1992,
+      "county": "彰化县",
+      "status": "existing source discrepancy rechecked in NCCU original web table",
+      "source": "https://vote.nccu.edu.tw/cec/vote421.asp?pass1=J9AA:I8888888888",
+      "nccu": [
+        799347,
+        618706,
+        605489,
+        13217
+      ],
+      "site": [
+        799347,
+        618760,
+        605489,
+        13271
+      ],
+      "difference": "投票人数和无效票各差54，候选人有效票和选举人数一致。",
+      "decision": "不能靠历届选举人数判断；对照当届原始开票总表。"
+    }
+  ],
+  "priorEvidence": {
+    "report": "reports/presidential-nccu-county-verification-20261201.json",
+    "examples": "2020政大PDF首页金门/连江互换；2008新竹县候选人票数数字颠倒，已据原始资料纠正。"
+  },
+  "publication": "仅核查报告，不改历史选举数据或前端；未宣称全站交叉核验完成。"
+}
