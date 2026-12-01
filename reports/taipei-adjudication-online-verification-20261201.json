@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-12-01T15:58:51.166736+00:00",
+  "repositoryHead": "c13c09ff1c08fba74879bbb60f15338ced6fed8e",
+  "substantiveCommit": "90d2a89093633a17ae43180667514fa8e1375279",
+  "results": [
+    {
+      "path": "history-loader.js",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-loader.js",
+      "status": 200,
+      "bytes": 5863,
+      "sha256": "e5586e5aa69c5668ca50369969c4919e8ea092ffe9a4880667ac0112ddcffefe",
+      "repositorySha256": "e5586e5aa69c5668ca50369969c4919e8ea092ffe9a4880667ac0112ddcffefe",
+      "matches": true
+    },
+    {
+      "path": "history-local.js",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-local.js?v=20261201-taipei-source-adjudication1",
+      "status": 200,
+      "bytes": 67499,
+      "sha256": "8842c6c1ea3464b6a57d5ebc4cd3bf33d4ade2ec50e1ea29c047058d4243b9d8",
+      "repositorySha256": "8842c6c1ea3464b6a57d5ebc4cd3bf33d4ade2ec50e1ea29c047058d4243b9d8",
+      "matches": true
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-2002.json?v=20261126-municipal-roster-v8",
+      "status": 200,
+      "bytes": 2430396,
+      "sha256": "c0cc59e0109d69bf57d6c3cfd0b2004d94945fba9815ad988324819304310fcf",
+      "repositorySha256": "c0cc59e0109d69bf57d6c3cfd0b2004d94945fba9815ad988324819304310fcf",
+      "matches": true
+    },
+    {
+      "path": "assets/history-council-town-2002.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-council-town-2002.json?v=20261201-adjudicated2",
+      "status": 200,
+      "bytes": 1085171,
+      "sha256": "f001e3fb77bee986edb772f7a9e50d844069b780f57bc0976189811872a1ab15",
+      "repositorySha256": "f001e3fb77bee986edb772f7a9e50d844069b780f57bc0976189811872a1ab15",
+      "matches": true
+    },
+    {
+      "path": "sources/history-2002-taipei-nccu-adjudication-20261201.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-2002-taipei-nccu-adjudication-20261201.json?v=1",
+      "status": 200,
+      "bytes": 70399,
+      "sha256": "d13580418532651459136269e3142a9af2a690ad575507d084f9a40368979c9d",
+      "repositorySha256": "d13580418532651459136269e3142a9af2a690ad575507d084f9a40368979c9d",
+      "matches": true
+    },
+    {
+      "path": "reports/1994-hsinchu-council-gazette-crosscheck-20261201.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/1994-hsinchu-council-gazette-crosscheck-20261201.json",
+      "status": 200,
+      "bytes": 11685,
+      "sha256": "91be8846d4efd57bccf46aa110114626a00b1ce29c86e625e1179ef0df5b55cc",
+      "repositorySha256": "91be8846d4efd57bccf46aa110114626a00b1ce29c86e625e1179ef0df5b55cc",
+      "matches": true
+    },
+    {
+      "path": "reports/coverage-evidence-v2.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/coverage-evidence-v2.json",
+      "status": 200,
+      "bytes": 5359928,
+      "sha256": "838326049b5d52a0c734279484445a3943abc703c9cd8c6930c57bf6c3743ab5",
+      "repositorySha256": "838326049b5d52a0c734279484445a3943abc703c9cd8c6930c57bf6c3743ab5",
+      "matches": true
+    },
+    {
+      "path": "reports/data-completeness.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/data-completeness.json",
+      "status": 200,
+      "bytes": 432816,
+      "sha256": "3ce0eccd422bad190b065e7526349911a8c46780cf260d9152f5004409c0f4f8",
+      "repositorySha256": "3ce0eccd422bad190b065e7526349911a8c46780cf260d9152f5004409c0f4f8",
+      "matches": true
+    },
+    {
+      "path": "reports/data-backfill-priority.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/data-backfill-priority.json",
+      "status": 200,
+      "bytes": 458317,
+      "sha256": "1053786f49f8abde54bbc735a20bf672f686845d42b4bd79298fd1961b006232",
+      "repositorySha256": "1053786f49f8abde54bbc735a20bf672f686845d42b4bd79298fd1961b006232",
+      "matches": true
+    }
+  ],
+  "allMatch": true,
+  "replayGuardCommit": "87d5e95f0d691aca2c7bae63b1a2ff9d5f6335b1",
+  "generatedDataCommit": "c13c09ff1c08fba74879bbb60f15338ced6fed8e",
+  "audit": {
+    "before": {
+      "missing": 1124,
+      "partial": 249,
+      "conflict": 6,
+      "unverified": 5,
+      "active": 1384
+    },
+    "after": {
+      "missing": 1124,
+      "partial": 249,
+      "conflict": 5,
+      "unverified": 5,
+      "active": 1383
+    },
+    "errors": 0,
+    "fieldTaskCount": 5019
+  },
+  "localTests": {
+    "affected": {
+      "total": 34,
+      "passed": 34
+    },
+    "fullNode": {
+      "total": 531,
+      "passed": 519,
+      "failed": 12,
+      "newFailures": 0
+    }
+  },
+  "workflowRuns": {
+    "completenessRefresh": {
+      "id": 46685254378,
+      "conclusion": "success"
+    },
+    "dataPages": {
+      "id": 46685402509,
+      "conclusion": "success"
+    },
+    "councilTownIntegration": {
+      "id": 46684982058,
+      "conclusion": "success"
+    },
+    "mapPerformance": {
+      "id": 46684981834,
+      "conclusion": "success"
+    },
+    "publishedLabels": {
+      "id": 46685253493,
+      "conclusion": "success"
+    },
+    "snapshot2022": {
+      "id": 46684981815,
+      "conclusion": "success"
+    },
+    "websiteRegression": {
+      "id": 46685253551,
+      "conclusion": "failure"
+    }
+  },
+  "changes": {
+    "newCandidateVerificationRecords": 228,
+    "sourceBoundCandidateFields": 912,
+    "correctedDistrictFields": 2,
+    "candidateAndTownVoteArraysPreserved": true,
+    "sourceDisagreementsRetainedAndAdjudicated": true
+  },
+  "limitations": "Adjudication follows confirmed NCCU detail priority; not proof that all sources agree. Original rejected values, including 948/949, remain stored. Twelve previous full-regression failures remain."
+}
