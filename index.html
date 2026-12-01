@@ -224,14 +224,16 @@
 <script>
 /* Display-only terminology normalization, including dynamically generated controls. */
 (()=>{
- const old='全部地区（含金门、马祖）', replacement='所有县市';
+ const old=/全部地区(?:（含金门、马祖）)?/g, replacement='所有县市';
+ const label=s=>s.replace(old,replacement);
  function normalize(node){
-  if(node.nodeType===3){if(node.data.includes(old))node.data=node.data.replaceAll(old,replacement);return;}
+  if(node.nodeType===3){const next=label(node.data);if(next!==node.data){const opt=node.parentElement?.closest('option');if(opt&&!opt.hasAttribute('value'))opt.value=opt.value;node.data=next;}return;}
   if(node.nodeType!==1||/^(SCRIPT|STYLE|TEXTAREA)$/.test(node.tagName))return;
   const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement?.closest('script,style,textarea')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
-  while(walker.nextNode()){const n=walker.currentNode;if(n.data.includes(old))n.data=n.data.replaceAll(old,replacement);}
+  while(walker.nextNode())normalize(walker.currentNode);
+  for(const e of [node,...node.querySelectorAll('[aria-label],[title],[placeholder]')])for(const a of ['aria-label','title','placeholder'])if(e.hasAttribute(a)){const v=e.getAttribute(a),next=label(v);if(v!==next)e.setAttribute(a,next);}
  }
  normalize(document.body);
- new MutationObserver(records=>{for(const record of records){if(record.type==='characterData')normalize(record.target);else for(const node of record.addedNodes)normalize(node);}}).observe(document.body,{subtree:true,childList:true,characterData:true});
+ new MutationObserver(records=>{for(const record of records){if(record.type==='characterData'||record.type==='attributes')normalize(record.target);else for(const node of record.addedNodes)normalize(node);}}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','placeholder']});
 })();
 </script></body></html>

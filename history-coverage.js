@@ -24,10 +24,11 @@
  };
  const countyKey=(name,year)=>mergedCities.includes(name)&&year<2010?'原'+name:rowKey(name);
  const countyLabel=(name,year)=>{
+  if(name==='全部地区'||name==='所有县市')return '所有县市';
   const pair=renamedPairs.find(p=>p[2]===name);
   return pair?(year<pair[3]?pair[0]:pair[1]):name;
  };
- const aggregateName=name=>/^(?:全部地区(?:（含金门、马祖）)?|全国|全台|台闽地区|台湾地区|台湾省|福建省|不分区|全国不分区)$/.test(name);
+ const aggregateName=name=>/^(?:(?:全部地区(?:（含金门、马祖）)?|所有县市)|全国|全台|台闽地区|台湾地区|台湾省|福建省|不分区|全国不分区)$/.test(name);
  function countyRows(results){
   const names=new Set(COUNTY_ORDER);
   for(const r of results)for(const c of r?.counties||[])if(c.county&&!aggregateName(c.county))names.add(c.county);
@@ -49,7 +50,7 @@
  }
  function matrixEntry(result,county,year,office){
   if(result?.error)return {status:'error'};
-  if(county==='全部地区')return result?.all||{status:'unknown'};
+  if(county==='全部地区'||county==='所有县市')return result?.all||{status:'unknown'};
   county=rowKey(county);
   const existing=result?.counties?.find(x=>x.county===county);
   if(existing&&existing.status!=='unknown')return existing;
@@ -199,6 +200,33 @@
  }
  return {entries:[...byCounty.values()],checks};
 }
+ const exactIds=(ids,set)=>Array.isArray(ids)&&ids.length===set.size&&ids.every(id=>set.has(id))&&new Set(ids).size===ids.length;
+ // Compose independently verified county rosters, not the observed candidate list.
+ // A missing county, conflicting source, repeated ID, or incompatible aggregate
+ // denominator blocks the union. National ballot/nominee scopes are not county unions.
+ function composeLocalRoster(office,year,result,byEvidence,contestIds,candidateIds){
+  if(!['mayor','council','township'].includes(office))return null;
+  const all=result.all,prior=byEvidence.get('全部地区')||{};
+  if(prior.sourceConflict||prior.rosterVerified===true||all.partialArchives)return null;
+  const buckets=new Map(result.counties.map(b=>[b.county,b]));
+  const expected=countyRows([result]).filter(name=>{
+   const b=buckets.get(name);
+   return !!b?.contests||(!applicability(name,year,office)&&b?.status!=='na');
+  });
+  if(!expected.length)return null;
+  const ds=[],cs=[],sources=[];
+  for(const name of expected){
+   const b=buckets.get(name),e=byEvidence.get(name);
+   if(!b||!b.contests||b.partialArchives||!e?.rosterVerified||e.referenceOnly||e.sourceConflict||!e.source||
+     !valid(e.expectedContests)||!valid(e.expectedCandidates)||e.expectedContests!==b.contests||e.expectedCandidates!==b.candidates||
+     !exactIds(e.contestIds,contestIds.get(b))||!exactIds(e.candidateIds,candidateIds.get(b)))return null;
+   ds.push(...e.contestIds);cs.push(...e.candidateIds);sources.push({county:name,year:e.actualElectionYear??e.year,source:e.source,report:e.rosterVerificationReport||null});
+  }
+  if(!exactIds(ds,contestIds.get(all))||!exactIds(cs,candidateIds.get(all))||ds.length!==all.contests||cs.length!==all.candidates)return null;
+  if((valid(prior.expectedContests)&&prior.expectedContests!==ds.length)||(valid(prior.expectedCandidates)&&prior.expectedCandidates!==cs.length)||
+     (Array.isArray(prior.contestIds)&&!exactIds(prior.contestIds,new Set(ds)))||(Array.isArray(prior.candidateIds)&&!exactIds(prior.candidateIds,new Set(cs))))return null;
+  return {...prior,year,office,county:'全部地区',expectedContests:ds.length,expectedCandidates:cs.length,contestIds:ds,candidateIds:cs,rosterVerified:true,referenceOnly:false,composedCountyRoster:true,composedCountySources:sources,source:prior.source||'各当届县市独立名录核验凭据的无重复并集（详见县市行）',note:[prior.note,'所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。'].filter(Boolean).join('；')};
+ }
  function evaluateV2(snapshot,office,norm,options,result,contestById,members,legislativeProfile){
   const year=Number(snapshot.year),all=result.all,bs=new Map(result.counties.map(b=>[b.county,b]));
   const get=name=>bs.get(countyKey(norm(name),year));
@@ -375,6 +403,8 @@
    if(field==='profile'){const f=Object.keys(fields);return ds.every(d=>f.every(k=>valid(d[k])))?f.map(k=>ds.reduce((n,d)=>n+d[k],0)):null}
    return null;
   }
+  const union=options.disableCountyRosterUnion?null:composeLocalRoster(office,year,result,byEvidence,contestIds,candidateIds);
+  if(union)byEvidence.set('全部地区',union);
   const checked=checks.map(e=>{const actual=checkValue(e);return {...e,actual,passed:same(actual,e.expected)}});
   for(const b of observed){
    const ev=byEvidence.get(b.county)||{},m=[...metrics.get(b).values()],actualContests=b.contests||0,actualCandidates=b.candidates||0;
@@ -386,7 +416,7 @@
    const extraIds=(ids,set)=>Array.isArray(ids)?[...set].filter(id=>!ids.includes(id)):null;
    b.rosterDifferences={missingContests:missingIds(ev.contestIds,contestIds.get(b)),extraContests:extraIds(ev.contestIds,contestIds.get(b)),missingCandidates:missingIds(ev.candidateIds,candidateIds.get(b)),extraCandidates:extraIds(ev.candidateIds,candidateIds.get(b))};
    b.geographyGaps=geographyGaps.get(b)||[];
-   b.rosterVerified=verified;b.metrics=[...coverage,...m];b.sourceState=ev.sourceConflict||localConflicts.has(b)?'conflict':ev.sourceVerified===true&&snapshot.publicationStatus!=='provisional'?'verified':snapshot.publicationStatus==='provisional'?'provisional':'unverified';
+   b.rosterVerified=verified;if(ev.composedCountyRoster){b.composedCountyRoster=true;b.composedCountySources=ev.composedCountySources;}b.metrics=[...coverage,...m];b.sourceState=ev.sourceConflict||localConflicts.has(b)?'conflict':ev.sourceVerified===true&&snapshot.publicationStatus!=='provisional'?'verified':snapshot.publicationStatus==='provisional'?'provisional':'unverified';
    b.sourceReference=ev.source||null;b.coverageNotes=b.coverageNotes||[];
    b.verificationReports=[ev.rosterVerificationReport,ev.voteVerificationReport,ev.townVerificationReport].filter(Boolean);
    const fieldChecks=checked.filter(e=>b===all||countyKey(norm(e.county),year)===b.county);
@@ -470,7 +500,7 @@
   };
   return {...result,all:attach(result.all,true),counties:(result.counties||[]).map(e=>attach(e))};
  }
- const api={analyze,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -582,12 +612,12 @@
  }
  function draw(office,ys,results){
   const q=defaultNorm(countyFilter.value).replaceAll('金门县','金门').replaceAll('连江县','马祖');
-  const names=['全部地区',...countyRows(results)].filter(county=>(!q||defaultNorm(county).replaceAll('金门县','金门').replaceAll('连江县','马祖').includes(q))&&ys.some((y,i)=>matchStatus(matrixEntry(results[i],county,y,office).status,statusFilter.value)));
+  const names=['全部地区',...countyRows(results)].filter(county=>(!q||defaultNorm(countyLabel(county,ys[0])).replaceAll('金门县','金门').replaceAll('连江县','马祖').includes(q))&&ys.some((y,i)=>matchStatus(matrixEntry(results[i],county,y,office).status,statusFilter.value)));
   const table=element('table',undefined,'coverage-matrix'),head=element('thead'),row=element('tr');row.append(element('th','当届县市'));
   for(const y of ys)row.append(element('th',root.HistoryLocal.yearLabel(y,office)));head.append(row);table.append(head);
   const body=element('tbody');
   for(const county of names){
-   const tr=element('tr');tr.append(element('th',county));
+   const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?'所有县市':county));
    ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待正式公告'}[cell.verificationStatus]||caption);b.dataset.coverageStatus=cell.status;b.setAttribute('aria-label',countyLabel(county,y)+' '+root.HistoryLocal.yearLabel(y,office)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }

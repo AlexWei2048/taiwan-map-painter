@@ -44,19 +44,20 @@ const geoEvidence=await json('reports/historical-electorate-source-reconciliatio
 const evidence=await json('reports/coverage-evidence-v2.json');
 const matrix={schemaVersion:3,revision:require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),offices:{},evidence:'reports/coverage-evidence-v2.json'};
 for(const office of ['mayor','council','township','president','legislative']){
- const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:L.years(office,!!published2026),results=[];
+ const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:L.years(office,!!published2026),results=[],baselineAll=[];
  for(const year of years){try{
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
   const turnout=office==='legislative'?await T.load(year,fetcher):null;
   const options=await C.prepareOptions(snapshot,office,{turnout,evidence,local:L,party,fetcher});
   const result=C.analyze(snapshot,office,norm,options);
+  baselineAll.push({year,...(result.all.composedCountyRoster?C.analyze(snapshot,office,norm,{...options,disableCountyRosterUnion:true}).all:result.all)});
   geoParts.push(Geo.collect(snapshot,office,{turnout,norm,explicitTownScope:C.explicitTownScope,councilTown:options.councilTown,source:office==='legislative'?'assets/history-legislative-turnout-'+year+'.json':'effective historical '+office+' '+year+' snapshot'}));
   reports.push(scanVerification(result,year,office,'reports/coverage-evidence-v2.json'));
   results.push(result);
- }catch(e){results.push({error:String(e),year});reports.push({issues:[{year,office,level:'file',status:'unscanned',fields:'coverage_runtime',source:'reports/coverage-evidence-v2.json',note:String(e)}],coverage:[],errors:[year+' '+office+' coverage: '+e]})}}
+ }catch(e){baselineAll.push({year,status:'error'});results.push({error:String(e),year});reports.push({issues:[{year,office,level:'file',status:'unscanned',fields:'coverage_runtime',source:'reports/coverage-evidence-v2.json',note:String(e)}],coverage:[],errors:[year+' '+office+' coverage: '+e]})}}
  const names=C.countyRows(results),counts={},dataCounts={},verificationCounts={};
  const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;const ds=cell.dataStatus||cell.status,vs=cell.verificationStatus||(['na','error'].includes(cell.status)?cell.status:'unverified');dataCounts[ds]=(dataCounts[ds]||0)+1;verificationCounts[vs]=(verificationCounts[vs]||0)+1;return{year,status:cell.status,reason:cell.reason||'',rosterVerified:cell.rosterVerified??null,sourceState:cell.sourceState||null,dataStatus:cell.dataStatus||cell.status,verificationStatus:cell.verificationStatus||null,evidenceDimensions:cell.evidenceDimensions||null,verificationSummary:cell.verificationSummary||null,rosterDifferences:cell.rosterDifferences||null,geographyGaps:cell.geographyGaps||[],metrics:cell.metrics||[],notes:cell.coverageNotes||[],verifiedFieldCount:cell.verifiedFieldCount||0,verificationChecks:cell.verificationChecks||[]}})}));
- matrix.offices[office]={years,counts,dataCounts,verificationCounts,rows,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
+ matrix.offices[office]={years,counts,dataCounts,verificationCounts,rows,baselineAll,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
 }
 await fs.mkdir(path.join(root,'reports'),{recursive:true});
 const geo=Geo.summarize(geoParts,geoEvidence);reports.push(geo);
@@ -68,6 +69,7 @@ for(const [office,table] of Object.entries(matrix.offices)){
  for(let i=0;i<table.years.length;i++){
   const checked=C.applyGeographicReport({all:table.all[i],counties:table.rows.map(row=>({...row.years[i],county:row.county}))},table.years[i],office,result);
   table.all[i]=checked.all;
+  table.baselineAll[i]=C.applyGeographicReport({all:table.baselineAll[i],counties:[]},table.years[i],office,result).all;
   checked.counties.forEach(({county,...cell},j)=>{table.rows[j].years[i]=cell});
  }
  table.counts={};table.dataCounts={};table.verificationCounts={};
@@ -75,6 +77,18 @@ for(const [office,table] of Object.entries(matrix.offices)){
   for(const [counts,status] of [[table.counts,cell.status],[table.dataCounts,cell.dataStatus||cell.status],[table.verificationCounts,cell.verificationStatus||(['na','error'].includes(cell.status)?cell.status:'unverified')]])counts[status]=(counts[status]||0)+1;
  }
 }
+// Keep the aggregate row audit separate from the county denominator.
+const aggregateRows=[],aggregateBefore={},aggregateAfter={};
+const good=s=>['core','recorded','na'].includes(s);
+for(const [office,table] of Object.entries(matrix.offices))for(let i=0;i<table.years.length;i++){
+ const c=table.all[i],prev=table.baselineAll[i],year=table.years[i];
+ aggregateBefore[prev.status]=(aggregateBefore[prev.status]||0)+1;aggregateAfter[c.status]=(aggregateAfter[c.status]||0)+1;
+ aggregateRows.push({office,year,scope:'所有县市',before:prev.status,status:c.status,rosterVerified:c.rosterVerified,composedCountyRoster:!!c.composedCountyRoster,source:c.sourceReference||null,conflictNote:c.sourceConflictNote||'',coverageGaps:(c.metrics||[]).filter(x=>x.group==='coverage'&&(!Number.isInteger(x.total)||x.complete<x.total)),coreGaps:(c.metrics||[]).filter(x=>x.group==='core'&&x.complete<x.total),otherGaps:(c.metrics||[]).filter(x=>x.group!=='core'&&x.group!=='coverage'&&x.complete<x.total),conflicts:(c.verificationChecks||[]).filter(x=>!x.passed&&x.actual!=null).map(x=>({county:x.county,kind:x.kind,expected:Array.isArray(x.expected)?x.expected.length+' records':x.expected,actual:Array.isArray(x.actual)?x.actual.length+' records':x.actual,source:x.source})),geographicConflicts:(c.geographicCorrespondence?.findings||[]).filter(x=>x.status==='conflict'),countyBlockers:table.rows.filter(r=>!good(r.years[i].status)).map(r=>({county:r.county,status:r.years[i].status}))});
+}
+for(const table of Object.values(matrix.offices))delete table.baselineAll;
+const agg={schemaVersion:1,revision:matrix.revision,scope:'所有县市',before:aggregateBefore,after:aggregateAfter,rows:aggregateRows};
+await fs.writeFile(path.join(root,'reports/core-aggregate-completeness-20261202.json'),JSON.stringify(agg,null,2)+'\n');
+console.log('AGGREGATE_COVERAGE '+JSON.stringify({before:aggregateBefore,after:aggregateAfter,remaining:aggregateRows.filter(r=>!good(r.status)).map(r=>({office:r.office,year:r.year,status:r.status,rosterVerified:r.rosterVerified,coreGaps:r.coreGaps.map(x=>[x.key,x.complete,x.total]),countyBlockers:r.countyBlockers.length,conflictNote:r.conflictNote}))}));
 // Full external record arrays live once in the evidence file. The generated
 // matrix records outcomes and differences rather than copying each roster four
 // times (expected/actual, county/all areas).
