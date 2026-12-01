@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "f7e8c14dba6d30a869046d5e2754fbdf43b0810e",
+  "revision": "76040565bf659549e96eba57956ccb4683e409e7",
   "offices": {
     "mayor": {
       "years": [
@@ -15,19 +15,17 @@
         2026
       ],
       "counts": {
-        "core": 209,
-        "na": 42,
-        "conflict": 1
+        "core": 210,
+        "na": 42
       },
       "dataCounts": {
         "complete": 210,
         "na": 42
       },
       "verificationCounts": {
-        "partial": 187,
+        "partial": 188,
         "provisional": 22,
-        "na": 42,
-        "conflict": 1
+        "na": 42
       },
       "rows": [
         {
@@ -8391,12 +8389,12 @@
           "years": [
             {
               "year": 1994,
-              "status": "conflict",
+              "status": "core",
               "reason": "",
               "rosterVerified": true,
-              "sourceState": "conflict",
+              "sourceState": "unverified",
               "dataStatus": "complete",
-              "verificationStatus": "conflict",
+              "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": true,
                 "source": false,
@@ -8561,8 +8559,7 @@
                 }
               ],
               "notes": [
-                "5名候选人名录、个人得票及当选人核实；陈源奇1250票属中国保民党，政大原表与同期报纸交叉支持；其他票栏仍与个人得票合计有1400票差异。",
-                "政大原表台南市无党籍及其他79678票，网站逐人合计81078票；原表各政党合计347618，比有效票349018少1400；保留逐人票数，继续待核实。",
+                "五名候选人实际得票经1994年同期研究表4独立核实；原政大汇总差额1400票已解释，保留原表及当届推荐政党证据。此项不代表所有统计及地理边界核验完成。",
                 "历史边界尚无完整核验凭据。"
               ],
               "verifiedFieldCount": 0,
@@ -38313,12 +38310,12 @@
           "partialArchives": 0,
           "townProfileGaps": 0,
           "coverageNotes": [
-            "1993/1994合并届次25县市名录核验；原台南市政党汇总仍有1400票来源差异，见县市记录。历史边界未独立核实。",
+            "1993/1994合并届次25县市名录核验；原台南市1400票汇总差额已由同期研究逐人票数交叉核对解释，历史边界及其他来源仍待核实。",
             "历史边界尚无完整核验凭据。"
           ],
           "declared": false,
           "notApplicable": false,
-          "status": "conflict",
+          "status": "core",
           "rosterDifferences": {
             "missingContests": [],
             "extraContests": [],
@@ -38471,7 +38468,7 @@
               "total": 25
             }
           ],
-          "sourceState": "conflict",
+          "sourceState": "unverified",
           "sourceReference": "https://vote.nccu.edu.tw/cec/F1993005.PDF",
           "verificationChecks": [],
           "verificationSummary": {
@@ -38486,11 +38483,11 @@
             "geography": false,
             "boundary": false
           },
-          "sourceConflictDeclared": true,
-          "sourceConflictNote": "1993/1994合并届次25县市名录核验；原台南市政党汇总仍有1400票来源差异，见县市记录。历史边界未独立核实。",
+          "sourceConflictDeclared": false,
+          "sourceConflictNote": "1993/1994合并届次25县市名录核验；原台南市1400票汇总差额已由同期研究逐人票数交叉核对解释，历史边界及其他来源仍待核实。",
           "verifiedFieldCount": 0,
           "dataStatus": "complete",
-          "verificationStatus": "conflict"
+          "verificationStatus": "partial"
         },
         {
           "year": 1998,

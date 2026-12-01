@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "f7e8c14dba6d30a869046d5e2754fbdf43b0810e",
-  "taskCount": 6825,
+  "revision": "76040565bf659549e96eba57956ccb4683e409e7",
+  "taskCount": 6823,
   "byPriority": {
-    "P0": 492,
+    "P0": 490,
     "P1": 394,
     "P2": 276,
     "P3": 3451,
@@ -11,7 +11,7 @@
   },
   "byYear": {
     "1992": 140,
-    "1994": 1940,
+    "1994": 1938,
     "1995": 170,
     "1996": 76,
     "1998": 482,
@@ -36,12 +36,12 @@
   "byOffice": {
     "legislative": 2259,
     "council": 2428,
-    "mayor": 632,
     "township": 940,
+    "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 6,
+    "conflict": 4,
     "missing": 2968,
     "unverified": 3624,
     "partial": 227
@@ -11338,54 +11338,6 @@
       "priority": "P0",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "60a588b0e17abaf54f115cc3",
-      "year": 1994,
-      "office": "mayor",
-      "electorate": "",
-      "level": "evidence",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "declared-source-conflict",
-      "name": "",
-      "field": "source_conflict",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://vote.nccu.edu.tw/cec/F1993005.PDF"
-      ],
-      "notes": [
-        "政大原表台南市无党籍及其他79678票，网站逐人合计81078票；原表各政党合计347618，比有效票349018少1400；保留逐人票数，继续待核实。"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
-    },
-    {
-      "taskId": "6846b08104a038bfa554bbb2",
-      "year": 1994,
-      "office": "mayor",
-      "electorate": "",
-      "level": "evidence",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "declared-source-conflict",
-      "name": "",
-      "field": "source_conflict",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://vote.nccu.edu.tw/cec/F1993005.PDF"
-      ],
-      "notes": [
-        "1993/1994合并届次25县市名录核验；原台南市政党汇总仍有1400票来源差异，见县市记录。历史边界未独立核实。"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "0026b7bda4aae685d934b927",
