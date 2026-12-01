@@ -161,3 +161,22 @@ test('2002 Yunlin district 2 source spelling alias preserves three town and dist
  const invalid=structuredClone(supp);invalid.contests.find(x=>x.contest_id===id).town_profiles[2].registered_voters++;
  assert.ok(!Local.mergeCouncilTownProfiles(shard,base,invalid)[id].town_profiles?.length);
 });
+
+test('2006 Kaohsiung official 25 polling station results reconcile 11 towns and correct electorate with provenance',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const raw=read('assets/history-local-2006.json'),before=JSON.stringify(raw),id='2006-council:高雄市:indigenous:原住民选区';
+ const shard=Local.reconcile2006KaohsiungIndigenous(raw),d=shard.contests.find(x=>x.contest_id===id);
+ assert.equal(d.registered_voters,6187);assert.equal(d.registered_voters_original,6189);
+ assert.equal(JSON.stringify(raw),before);assert.deepEqual(shard.candidacies,raw.candidacies);
+ const base=Local.validateCouncilTownArchive(shard,read('assets/history-council-town-2006.json'));
+ const merged=Local.merge2006KaohsiungCouncilTownProfiles(shard,base),p=merged[id].town_profiles;
+ assert.equal(p.length,11);assert.equal(p.reduce((n,x)=>n+x.stations.length,0),25);
+ assert.deepEqual(['valid_votes','invalid_votes','ballots_cast','registered_voters'].map(f=>p.reduce((n,x)=>n+x[f],0)),[3325,64,3389,6187]);
+ assert.deepEqual((await Local.loadCouncilTownArchive(shard,fetcher))[id].town_profiles,p);
+ const bad=structuredClone(base);bad[id].rows[0].votes++;
+ assert.ok(!Local.merge2006KaohsiungCouncilTownProfiles(shard,bad)[id].town_profiles?.length);
+ const loaded=await Local.loadCycle(2006,'council',fetcher);
+ assert.equal(loaded.contests.find(x=>x.contest_id===id).registered_voters,6187);
+ assert.deepEqual((await Local.loadCouncilTownArchive(loaded,fetcher))[id].town_profiles,p);
+});

@@ -16,7 +16,7 @@
   const splitYear=groupedOffice(office)&&CYCLES[year]&&!(office==='council'&&Number(year)<=2002);
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
- const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'63':year===2018?'7':year===2002?'6':'5');
+ const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'63':year===2018?'7':year===2002?'6':year===2006?'6':'5');
  const legacyCouncilUrl='assets/history-local-1994-council.json?v=59',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
  const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(localUrl).concat([legacyCouncilUrl,legacyProfileUrl,supplementUrl]));
  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
@@ -226,6 +226,39 @@
     return fix?{...r,party:fix.party_name,gender:fix.gender}:r;
    })};
  }
+ // Kaohsiung 2006 official polling station return, page 36. Preserve original shard.
+ const kaohsiung2006Source='https://web.cec.gov.tw/api/file/12577e11-58ce-4658-b67c-079f88272858.pdf#page=36';
+ const kaohsiung2006Id='2006-council:高雄市:indigenous:原住民选区';
+ // town, polling station, ballot 1..4, valid, invalid, cast, electorate
+ const kaohsiung2006Stations=[["盐埕区",10,19,0,4,9,32,0,32,56],["鼓山区",65,50,16,20,25,111,0,111,196],["鼓山区",75,25,9,6,12,52,3,55,125],["旗津区",93,21,3,1,10,35,0,35,77],["左营区",112,88,35,4,26,153,1,154,230],["左营区",117,75,29,5,30,139,3,142,214],["左营区",155,38,4,10,23,75,2,77,151],["左营区",185,88,6,16,32,142,5,147,276],["楠梓区",207,48,17,5,32,102,2,104,226],["楠梓区",242,65,7,8,41,121,1,122,213],["楠梓区",257,103,19,8,72,202,3,205,364],["三民区",283,56,4,6,25,91,1,92,189],["三民区",339,76,15,13,42,146,0,146,281],["三民区",438,28,11,7,12,58,3,61,125],["新兴区",490,15,5,5,11,36,1,37,80],["前金区",521,6,2,1,5,14,0,14,32],["苓雅区",563,77,6,13,70,166,2,168,334],["前镇区",649,68,0,2,165,235,1,236,417],["前镇区",650,46,0,2,55,103,2,105,192],["前镇区",682,119,3,17,119,258,7,265,457],["前镇区",713,48,8,7,27,90,6,96,198],["小港区",765,81,10,13,206,310,9,319,549],["小港区",790,108,13,34,120,275,5,280,532],["小港区",813,156,10,42,161,369,7,376,639],["小港区",833,2,1,1,6,10,0,10,34]];
+ function kaohsiung2006Profiles(){
+  const grouped=new Map(),stationIds=new Set();
+  for(const [town,station,...v] of kaohsiung2006Stations){
+   if(stationIds.has(station)||v.some(n=>!Number.isSafeInteger(n)||n<0)||v.slice(0,4).reduce((s,n)=>s+n,0)!==v[4]||v[4]+v[5]!==v[6]||v[6]>v[7])throw Error('2006高雄市合设少数民族原表投票所不符');
+   stationIds.add(station);const p=grouped.get(town)||{town,candidate_votes:[0,0,0,0],valid_votes:0,invalid_votes:0,ballots_cast:0,registered_voters:0,stations:[],source_url:kaohsiung2006Source};
+   p.candidate_votes=p.candidate_votes.map((n,i)=>n+v[i]);p.valid_votes+=v[4];p.invalid_votes+=v[5];p.ballots_cast+=v[6];p.registered_voters+=v[7];p.stations.push(station);grouped.set(town,p);
+  }
+  const profiles=[...grouped.values()],fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+  if(stationIds.size!==25||profiles.length!==11||fields.some((f,i)=>profiles.reduce((n,p)=>n+p[f],0)!==[3325,64,3389,6187][i]))throw Error('2006高雄市合设少数民族原表汇总不符');
+  return profiles;
+ }
+ function reconcile2006KaohsiungIndigenous(shard){
+  if(shard.year!==2006)return shard;
+  const d=shard.contests.find(x=>x.contest_id===kaohsiung2006Id);
+  if(!d||d.valid_votes!==3325||d.invalid_votes!==64||d.ballots_cast!==3389||d.registered_voters!==6189)return shard;
+  const cs=shard.candidacies.filter(x=>x.contest_id===kaohsiung2006Id),profiles=kaohsiung2006Profiles();
+  if(cs.length!==4||[1506,233,250,1336].some((v,i)=>cs.filter(x=>Number(x.ballot_number)===i+1&&x.votes===v).length!==1||profiles.reduce((n,p)=>n+p.candidate_votes[i],0)!==v))return shard;
+  return {...shard,contests:shard.contests.map(x=>x===d?{...x,registered_voters:6187,registered_voters_original:6189,registered_voters_source:{source_url:kaohsiung2006Source,method:'official polling station return total, 25 stations; original electronic total differs by 2'}}:x)};
+ }
+ function merge2006KaohsiungCouncilTownProfiles(shard,byContest){
+  if(shard.year!==2006)return byContest;
+  const d=shard.contests.find(x=>x.contest_id===kaohsiung2006Id),current=byContest[kaohsiung2006Id];
+  if(!d||!current||current.town_profiles?.length||d.registered_voters!==6187||!Array.isArray(current.rows))return byContest;
+  const profiles=kaohsiung2006Profiles(),fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+  const towns=new Set(current.rows.map(r=>r.town));
+  if(towns.size!==profiles.length||current.rows.length!==profiles.length*4||profiles.some(p=>!towns.has(p.town)||p.candidate_votes.some((v,i)=>current.rows.filter(r=>r.town===p.town&&Number(r.ballot_number)===i+1&&r.votes===v).length!==1))||fields.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))return byContest;
+  return {...byContest,[kaohsiung2006Id]:{...current,town_profiles:profiles,town_profile_source_url:kaohsiung2006Source,town_profile_evidence:'Original 25 polling station returns, each candidate-town and four district totals reconciled'}};
+ }
  async function load(year,fetcher=root.fetch){
   if(!Object.values(YEARS).some(list=>list.includes(year))||year===2022)throw Error('不支持的地方选举年份');
   return pending.get(year,async()=>{
@@ -237,7 +270,7 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   return reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))));
+   return reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))));
   });
  }
  function geometry(shard,map,reference,normalize,mergePaths,modernCounty,baseTown){
@@ -579,6 +612,7 @@
    }
    byContest=merge2002LienchiangCouncilTownProfiles(shard,byContest);
    byContest=merge2002NantouCouncilTownProfiles(shard,byContest);
+   byContest=merge2006KaohsiungCouncilTownProfiles(shard,byContest);
    byContest=merge2005HsinchuCouncilTownProfiles(shard,byContest);
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
@@ -588,7 +622,7 @@
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
