@@ -6,7 +6,8 @@
  const labels={recorded:'完整收录',core:'核心完整',partial:'部分缺失',missing:'缺档',conflict:'数据冲突',unknown:'待核实',partial_verified:'部分已核实',na:'不适用',error:'读取失败'};
  const valid=v=>Number.isSafeInteger(v)&&v>=0;
  // Exact aliases confirmed in the original council town archives. Never infer a missing vote.
- const canonicalTown=v=>String(v??'').trim().replace(/^[乌烏][丘坵][乡鄉]$/,'乌坵乡');
+ const townArchiveAliases=Object.freeze({"石門区":"石门区","新莊区":"新庄区","蘆洲区":"芦洲区","板橋区":"板桥区","樹林区":"树林区","鶯歌区":"莺歌区","三峽区":"三峡区","烏來区":"乌来区","雙溪区":"双溪区","貢寮区":"贡寮区","萬里区":"万里区"});
+ const canonicalTown=v=>{const t=String(v??'').trim().replace(/^[乌烏][丘坵][乡鄉]$/,'乌坵乡').replace(/[鄉鎮區]$/g,c=>({'鄉':'乡','鎮':'镇','區':'区'})[c]);return townArchiveAliases[t]||t;};
  const defaultNorm=v=>String(v||'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('蓮','莲').replaceAll('東','东').replaceAll('門','门').replaceAll('雲','云').replaceAll('連','连').replaceAll('園','园');
  // Administrative existence is not a vote result. Preserve each merger's old city/county.
  const mergedCities=['台中市','台南市','高雄市'];
