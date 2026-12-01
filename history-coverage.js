@@ -340,18 +340,19 @@
    const has=actualContests>0||b.countyRows>0||b.townRows>0,knownMissing=coverage.some(x=>x.total!==null&&x.complete<x.total);
    const excess=coverage.some(x=>x.total!==null&&!x.reference&&x.complete>x.total);
    const rosterMismatch=ev.rosterVerified===true&&!ev.referenceOnly&&Object.values(b.rosterDifferences).some(a=>a?.length);
+   if(rosterMismatch)b.sourceState='conflict';
    const knownDenominators=coverage.every(x=>x.total!==null&&!x.reference);
    const fieldGaps=m.some(x=>x.complete<x.total);
    const absent=b.status==='missing'||knownMissing&&!has;
    // Two independent axes: missing data is not the same as missing verification.
    b.dataStatus=b.status==='na'?'na':b.status==='error'?'error':localConflicts.has(b)||excess?'conflict':!has?(absent?'missing':'unknown'):knownMissing||fieldGaps||b.partialArchives||b.townProfileGaps||b.geographyGaps.length?'partial':knownDenominators&&verified?'complete':'unknown';
-   b.verificationStatus=b.status==='na'?'na':b.status==='error'?'error':ev.sourceConflict||localConflicts.has(b)||mismatched.length||rosterMismatch?'conflict':snapshot.publicationStatus==='provisional'?'provisional':verified&&ev.sourceVerified===true&&ev.geographyVerified===true&&ev.boundaryVerified===true&&!b.verificationSummary.unread?'verified':verified||passed.length||archiveCount?'partial':'unverified';
+   b.verificationStatus=b.status==='na'?'na':b.status==='error'?'error':ev.sourceConflict||localConflicts.has(b)||mismatched.length||rosterMismatch?'conflict':snapshot.publicationStatus==='provisional'?'provisional':verified&&ev.sourceVerified===true&&ev.geographyVerified===true&&ev.boundaryVerified===true&&!b.verificationSummary.unread&&b.dataStatus==='complete'?'verified':verified||passed.length||archiveCount?'partial':'unverified';
    const coreGap=m.some(x=>x.group==='core'&&x.complete<x.total);
    const otherGap=m.some(x=>x.group!=='core'&&x.complete<x.total)||!!ev.knownGap||!!b.townProfileGaps;
    const coreOK=verified&&!knownMissing&&!coreGap&&!b.partialArchives;
-   const fullOK=coreOK&&!otherGap&&b.sourceState==='verified'&&ev.geographyVerified===true&&ev.boundaryVerified===true;
+   const fullOK=coreOK&&!otherGap&&knownDenominators&&!b.verificationSummary.unread&&b.sourceState==='verified'&&ev.geographyVerified===true&&ev.boundaryVerified===true;
    if(b.status==='na'||b.status==='error')continue;
-   b.status=ev.sourceConflict||localConflicts.has(b)||excess||mismatched.length?'conflict':!has?(b.partialArchives?'partial':b.status==='missing'||knownMissing?'missing':'unknown'):coreGap||knownMissing||b.partialArchives?'partial':fullOK?'recorded':coreOK?'core':otherGap?'partial':'unknown';
+   b.status=ev.sourceConflict||localConflicts.has(b)||excess||mismatched.length||rosterMismatch&&!knownMissing?'conflict':!has?(b.partialArchives?'partial':b.status==='missing'||knownMissing?'missing':'unknown'):coreGap||knownMissing||b.partialArchives?'partial':fullOK?'recorded':coreOK?'core':otherGap?'partial':'unknown';
    if(b.status==='unknown'&&has&&(passed.length||archiveCount||b.sourceState==='verified'))b.status='partial_verified';
    if(b.status==='unknown'&&has)b.coverageNotes.push('已有记录；当届完整名录或来源核验不足，不能据现存字段认定100%收录。');
    if(!verified&&has)b.coverageNotes.push('选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。');

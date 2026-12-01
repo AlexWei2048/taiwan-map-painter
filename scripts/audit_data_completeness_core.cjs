@@ -155,7 +155,7 @@ function scanVerification(result,year,office,source){
  for(const v of all.verificationChecks||[])if(!v.passed)issues.push({year,office,electorate:v.electorate||'',level:'evidence',county:v.county||'',district:'',id:v.kind,name:v.label,status:v.actual==null?'unverified':'conflict',fields:'external_evidence',source:v.source||source,note:'外部依据 '+JSON.stringify(v.expected)+'；站内 '+JSON.stringify(v.actual??null)+'；'+(v.note||'')});
  for(const b of [all,...(result.counties||[])]){
   if(b.sourceConflictDeclared)issues.push({year,office,level:'evidence',county:b.county,id:'declared-source-conflict',status:'conflict',fields:'source_conflict',source:b.sourceReference||source,note:b.sourceConflictNote});
-  if(b.rosterDifferences)for(const [k,a] of Object.entries(b.rosterDifferences))if(a?.length)issues.push({year,office,level:'evidence',county:b.county,id:k,status:'unverified',fields:'roster_identity_difference',source:b.sourceReference||source,note:k+'：'+a.join('、')});
+  if(b.rosterDifferences)for(const [k,a] of Object.entries(b.rosterDifferences))if(a?.length)issues.push({year,office,level:'evidence',county:b.county,id:k,status:b.rosterVerified===false&&b.verificationStatus==='conflict'?'conflict':'unverified',fields:'roster_identity_difference',source:b.sourceReference||source,note:k+'：'+a.join('、')});
  }
  return {issues,coverage:[]};
 }

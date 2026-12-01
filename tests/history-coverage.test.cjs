@@ -63,7 +63,7 @@ test('v2 requires independent roster, all candidate fields and source/geometry v
  assert.equal(status({...s,candidacies:s.candidacies.map(c=>({...c,elected_official:null}))}),'partial');
  assert.equal(status({...s,candidacies:s.candidacies.map(c=>({...c,party_name:'政党资料缺失'}))}),'partial');
  assert.equal(status({...s,candidacies:s.candidacies.map(c=>({...c,votes:8}))}),'conflict');
- assert.equal(status(s,{evidence:{entries:[{...entry,candidateIds:['y']}]}}),'unknown');
+ assert.equal(status(s,{evidence:{entries:[{...entry,candidateIds:['y']}]}}),'conflict');
  assert.equal(status(s,{evidence:{entries:[{...entry,expectedContests:2,contestIds:['a','b']}]}}),'partial');
  assert.equal(status({...s,publicationStatus:'provisional'}),'core');
 });

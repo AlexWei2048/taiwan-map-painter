@@ -50,7 +50,7 @@ for(const office of ['mayor','council','township','president','legislative']){
   const result=C.analyze(snapshot,office,norm,options);
   reports.push(scanVerification(result,year,office,'reports/coverage-evidence-v2.json'));
   results.push(result);
- }catch(e){results.push({error:String(e),year})}}
+ }catch(e){results.push({error:String(e),year});reports.push({issues:[{year,office,level:'file',status:'unscanned',fields:'coverage_runtime',source:'reports/coverage-evidence-v2.json',note:String(e)}],coverage:[],errors:[year+' '+office+' coverage: '+e]})}}
  const names=C.countyRows(results),counts={},dataCounts={},verificationCounts={};
  const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;const ds=cell.dataStatus||cell.status,vs=cell.verificationStatus||(['na','error'].includes(cell.status)?cell.status:'unverified');dataCounts[ds]=(dataCounts[ds]||0)+1;verificationCounts[vs]=(verificationCounts[vs]||0)+1;return{year,status:cell.status,reason:cell.reason||'',rosterVerified:cell.rosterVerified??null,sourceState:cell.sourceState||null,dataStatus:cell.dataStatus||cell.status,verificationStatus:cell.verificationStatus||null,evidenceDimensions:cell.evidenceDimensions||null,verificationSummary:cell.verificationSummary||null,rosterDifferences:cell.rosterDifferences||null,geographyGaps:cell.geographyGaps||[],metrics:cell.metrics||[],notes:cell.coverageNotes||[],verifiedFieldCount:cell.verifiedFieldCount||0,verificationChecks:cell.verificationChecks||[]}})}));
  matrix.offices[office]={years,counts,dataCounts,verificationCounts,rows,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
