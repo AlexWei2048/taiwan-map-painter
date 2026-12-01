@@ -22,10 +22,14 @@ test('48 named council profiles and all 136 candidate originals agree with the e
   }
   for(const p of proof.rejected.filter(p=>p.year===year)){
    const a=by[p.contest_id],profiles=a.town_profiles;
-   // Rejected complete source profiles must remain rejected; later verified
-   // field-level evidence may supply only the three reconciled vote fields.
+   // Keep the source conflict even after a later independent original resolves
+   // district 10's electorate field. The other 2002 overview differences remain.
    assert.ok(profiles.every(x=>x.source_conflict===true));
-   assert.equal(profiles.filter(x=>x.registered_voters===null).length,year===1998?1:5);
+   assert.equal(profiles.filter(x=>x.registered_voters===null).length,year===1998?1:0);
+   if(year===2002){
+    const original=json('reports/2002-taipei-district10-original-electorate-20261201.json');
+    for(const x of profiles){assert.equal(x.registered_voters,original.towns.find(t=>t.town===x.town).registered_voters);assert.equal(x.registered_voters_corroboration_url,original.sourceUrl)}
+   }
    for(const x of profiles){
     assert.equal(x.valid_votes,a.rows.filter(r=>r.town===x.town).reduce((n,r)=>n+r.votes,0));
     assert.equal(x.ballots_cast,x.valid_votes+x.invalid_votes);

@@ -16,8 +16,8 @@
   const splitYear=groupedOffice(office)&&CYCLES[year]&&!(office==='council'&&Number(year)<=2002);
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
- const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'64':year===2018?'7':year===2002?'6':year===2006?'6':'5');
- const legacyCouncilUrl='assets/history-local-1994-council.json?v=69',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
+ const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'64':year===2018?'7':year===2002?'7':year===2006?'6':'5');
+ const legacyCouncilUrl='assets/history-local-1994-council.json?v=70',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
  const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(localUrl).concat([legacyCouncilUrl,legacyProfileUrl,supplementUrl]));
  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
  let supplementRequest;
@@ -665,7 +665,7 @@
  function mergeConflictTownProfiles(shard,byContest){
  const rules={
   1998:{id:'1998-council:新竹县:mountain:第11选举区',source:'https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv',blob:'c464db3f8776fa5877fd1c2edb561d88bba5a2cb',district:[4018,2900,2827,73],rows:[['竹东镇',951,438,430,8],['芎林乡',54,23,21,2],['北埔乡',15,11,11,0],['宝山乡',6,7,5,2],['峨眉乡',1,1,1,0],['五峰乡',2991,2420,2359,61]],withheld:['宝山乡']},
-  2002:{id:'2002-council:台北县:regional:第10选举区',source:'https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv',blob:'58c30998d981378ba1a2ccc47e15cbe06802e4bd',district:[227304,92788,91663,1125],rows:[['新店市',200011,76009,75275,734],['深坑乡',14658,7017,6862,155],['石碇乡',5923,4479,4372,107],['坪林乡',4923,4390,4279,111],['乌来乡',1971,893,875,18]],withheld:['新店市','深坑乡','石碇乡','坪林乡','乌来乡']}
+  2002:{id:'2002-council:台北县:regional:第10选举区',source:'https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv',blob:'58c30998d981378ba1a2ccc47e15cbe06802e4bd',district:[227486,92788,91663,1125],rows:[['新店市',200011,76009,75275,734],['深坑乡',14658,7017,6862,155],['石碇乡',5923,4479,4372,107],['坪林乡',4923,4390,4279,111],['乌来乡',1971,893,875,18]],withheld:[]}
  };
  const rule=rules[shard.year];if(!rule)return byContest;
  const d=shard.contests.find(c=>c.contest_id===rule.id),current=byContest[rule.id],fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],good=n=>Number.isSafeInteger(n)&&n>=0;
@@ -675,9 +675,8 @@
  if(totals.size!==rule.rows.length||rule.rows.some(([town,registered,ballots,valid,invalid])=>!totals.has(town)||!([registered,ballots,valid,invalid].every(good))||totals.get(town)!==valid||ballots!==valid+invalid||(!rule.withheld.includes(town)&&ballots>registered)))return byContest;
  // Only accept fields that reconcile to the currently accepted district results.
  if([1,2,3].some(i=>rule.rows.reduce((n,row)=>n+row[i+1],0)!==rule.district[i]))return byContest;
- if(shard.year===1998&&rule.rows.reduce((n,row)=>n+row[1],0)!==rule.district[0])return byContest;
- if(shard.year===2002&&rule.rows.reduce((n,row)=>n+row[1],0)-rule.district[0]!==182)return byContest;
- const profiles=rule.rows.map(([town,registered,ballots,valid,invalid])=>({town,registered_voters:rule.withheld.includes(town)?null:registered,ballots_cast:ballots,valid_votes:valid,invalid_votes:invalid,source_url:rule.source,source_blob_sha:rule.blob,source_conflict:true,source_reported_registered_voters:registered,source_method:'field-level reconciliation; disputed electorate counts withheld; district source conflict retained'}));
+ if(rule.rows.reduce((n,row)=>n+row[1],0)!==rule.district[0])return byContest;
+ const profiles=rule.rows.map(([town,registered,ballots,valid,invalid])=>({town,registered_voters:rule.withheld.includes(town)?null:registered,ballots_cast:ballots,valid_votes:valid,invalid_votes:invalid,source_url:rule.source,source_blob_sha:rule.blob,source_conflict:true,source_reported_registered_voters:registered,source_method:shard.year===2002?'Official original overview corroborates complete township electorate totals; other county source conflicts retained':'field-level reconciliation; disputed electorate counts withheld; district source conflict retained',...(shard.year===2002?{registered_voters_corroboration_url:'https://web.cec.gov.tw/api/file/1aa98edc-41f1-4705-8e8d-46716a79fa9c.pdf',registered_voters_report:'reports/2002-taipei-district10-original-electorate-20261201.json'}:{})}));
  return {...byContest,[rule.id]:{...current,town_profiles:profiles,town_profile_source_url:rule.source,town_profile_evidence:'Field-level cross-check of candidate totals and accepted district vote totals; not a resolution of source conflicts'}};
 }
  const councilTownCache=new Map();
@@ -697,7 +696,7 @@
     }));
     return validateCouncilTownArchive(shard,assemble1994CouncilTownArchive(shard,a,b));
    }
-   const response=await fetcher('assets/history-council-town-'+shard.year+'.json?v=20261130-1');
+   const response=await fetcher('assets/history-council-town-'+shard.year+'.json?v='+(shard.year===2002?'20261201-electorate1':'20261130-1'));
    if(!response.ok)throw Error('议员乡镇明细 HTTP '+response.status);
    let byContest=validateCouncilTownArchive(shard,await response.json());
    if(councilTownProfileYears.has(shard.year)){

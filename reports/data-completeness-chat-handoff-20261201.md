@@ -212,3 +212,16 @@
 - 已提交并上线：代码及原件转录 `0472862556f568c8b59126ce36e188c3234f45dc`，自动生成数据 `fb3463536ad966eba9906e3d66e122cd84eed13e`。完整性刷新46675573463、最终数据Pages46675700808、历史乡镇集成46675573363、地图性能46675573435、线上标签46675573278、2022快照46675573333均成功。线上6个关键文件HTTP200且与仓库逐字节一致（1994资产使用实际v=69缓存键）。完整记录见 `reports/original-returns-online-verification-20261201.json`。全站回归仍未通过，勿等同为全面验收。
 
 下一轮以标准自动报告 `reports/data-completeness.json`、`reports/data-backfill-priority.json` 和字段任务库为准；旧 targeted 清单只作研究历史，不再作为当前缺口数。不要重复271人原件转录、两项已修正政党、已上线缓存及核验索引。优先六项冲突的当届原始表与1994未全名册；金门完整结果仍缺，未取得的新姓名/票数/推荐政党继续为空。
+
+## 2026-12-01 Work 接续：第10选区原始人数裁定与62条保守身份补录
+
+- 接续基准 `68db0216b6ec16f9917369ee9cee2b8b491c2ba4`。新取得台北县选委会第15届议员《选举概况表》 https://web.cec.gov.tw/tpcec/article/16650 ，原始扫描 https://web.cec.gov.tw/api/file/1aa98edc-41f1-4705-8e8d-46716a79fa9c.pdf ，旋转90度人工读图。第10区四字段为 `[227486,92788,91663,1125]`；与政大已存五乡镇表和CEC乡镇资料合计一致，裁定现档227304为不受新证据支持的数值。纠正1个分区字段，恢复新店200011、深坑14658、石碇5923、坪林4923、乌来1971五个选举人数；未分摊182。报告 `reports/2002-taipei-district10-original-electorate-20261201.json`。
+- 仍保留台北县整项来源冲突：政大选区概况票数92727/91603/1124与原表92788/91663/1125不同；原扫描第5区投票169194/无效2554与现档169188/2548不同，第3/6区人数及少数民族区亦不同，候选人数栏内部有错。未整表覆盖，未关闭六处冲突。coverage原冲突措辞保存在previousConflictNotes，当前说明已改为已解决182、其他差异仍在。
+- 通过OpenFun CC-BY4.0议会名录镜像定位官方原站，直接读取南投第12届全部7个选区页面共37名、新竹市第3届完整25名，并校验原档33项既有身份全相容。仅将62个明确不匹配且无已识别异文的候选人补为非现任（南投43、新竹市19），标注官方完整前届名录推定及局限。25个同名者未排除提前离职，继续未知；陈彩凤/陈採凤、张淇𬈥/张淇淋彡两处异文保留未知。所有原始候选数组完全不变。可复查来源 `sources/history-1994-official-term-nonmatches-20261201.json` 存全部独立姓名、URL、SHA256、逐人身份键和27个保留项；不使用镜像“现况=在任”默认值判断。
+- 幂等脚本 `scripts/apply_reviewed_rosters_and_electorate.cjs` 拒绝覆盖不同的后续数据；现任已有来源不覆盖，只补62个空值；2002仅改1人数及来源，更新乡镇档绑定hash；完整性工作流自动重放、验证并生成大文件。原始271人清册导入继续执行。缓存1994 v69→70，2002 v6→7，2002乡镇档独立更新缓存。
+- 本地重新审计为1384项：missing1124 / partial249 / conflict6 / unverified5，不适用6另计、errors0。比1434少50项；本次63个直接字段变更及5个运行时恢复字段，任务数因粒度不同不等于字段数。95份趋势缓存生成并校验。专项首轮30项全通过；新增原表/趋势专项见本轮测试记录；完整Node528项516通过、12项既有失败，无新增失败。全站仍非验收通过。
+- 发布步骤尚待本节后续补记实际提交SHA、刷新工作流、Pages结果及线上字节比对；本地结果不冒充已上线。下一轮以生成报告实际revision为准。
+
+可复用的新来源路径，避免重复研究：
+- CEC Nuxt页面列表可读API：`https://web.cec.gov.tw/api/{site}/article/list?id={categoryId}&page=1&webRoute={site}`；详情 `https://web.cec.gov.tw/api/{site}/article/{articleId}`。返回fileList的fileId可直接组成 `/api/file/{fileId}.pdf`。台北县2002议员类别1273、原始清册16591（PDF bfa1038e-44fc-44ff-b023-ea32baa04210）、本轮概况16650。澎湖出版类别4297仅近年5本，台南类别1008第一页多近年资料；不要重复空SSR抓取。
+- OpenFun镜像 `https://huggingface.co/datasets/openfun/tw-cc-data/resolve/main/councilor/data.parquet`（13857条）、term/data.parquet（412条），候选人表1994主要是省议员与北高市，不能当县议员。API原站Anubis未绕过，直接读公开HF镜像及已定位官方原站。南投原站 `https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district={1,2,3,4,5,7,8}`，新竹市 `https://www.hsinchu-cc.gov.tw/tc/history.aspx?mid=103&c=3&key=`。台北县/桃园/屏东名录本轮503，台东502，未由镜像状态直接补录。

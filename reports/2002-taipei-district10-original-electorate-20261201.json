@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "contestId": "2002-council:台北县:regional:第10选举区",
+  "articleUrl": "https://web.cec.gov.tw/tpcec/article/16650",
+  "sourceUrl": "https://web.cec.gov.tw/api/file/1aa98edc-41f1-4705-8e8d-46716a79fa9c.pdf",
+  "sourceSha256": "16988e64583acc9c3f058964ff24a6b2d576612bea31275783a6647cc3f0375f",
+  "pdfPage": 1,
+  "method": "原始掃描概況表旋轉90度後逐欄人工讀取；第十選舉區與五鄉鎮已存原表及逐候選人票數對賬。",
+  "fields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "originalDistrictRow": [
+    227486,
+    92788,
+    91663,
+    1125
+  ],
+  "previousDistrictRow": [
+    227304,
+    92788,
+    91663,
+    1125
+  ],
+  "sourceTownReport": "reports/chat-field-level-turnout-reconciliation-20261201.json",
+  "towns": [
+    {
+      "town": "新店市",
+      "registered_voters": 200011,
+      "ballots_cast": 76009,
+      "valid_votes": 75275,
+      "invalid_votes": 734,
+      "candidateVoteSum": 75275
+    },
+    {
+      "town": "深坑乡",
+      "registered_voters": 14658,
+      "ballots_cast": 7017,
+      "valid_votes": 6862,
+      "invalid_votes": 155,
+      "candidateVoteSum": 6862
+    },
+    {
+      "town": "石碇乡",
+      "registered_voters": 5923,
+      "ballots_cast": 4479,
+      "valid_votes": 4372,
+      "invalid_votes": 107,
+      "candidateVoteSum": 4372
+    },
+    {
+      "town": "坪林乡",
+      "registered_voters": 4923,
+      "ballots_cast": 4390,
+      "valid_votes": 4279,
+      "invalid_votes": 111,
+      "candidateVoteSum": 4279
+    },
+    {
+      "town": "乌来乡",
+      "registered_voters": 1971,
+      "ballots_cast": 893,
+      "valid_votes": 875,
+      "invalid_votes": 18,
+      "candidateVoteSum": 875
+    }
+  ],
+  "otherDifferencesRetained": [
+    {
+      "district": 3,
+      "field": "registered_voters",
+      "scan": 166919,
+      "archive": 163865
+    },
+    {
+      "district": 6,
+      "field": "registered_voters",
+      "scan": 372905,
+      "archive": 372565
+    },
+    {
+      "district": 5,
+      "scan": [
+        382161,
+        169194,
+        166640,
+        2554
+      ],
+      "archive": [
+        382161,
+        169188,
+        166640,
+        2548
+      ]
+    },
+    {
+      "district": 11,
+      "scan": [
+        13719,
+        5702,
+        5580,
+        122
+      ],
+      "archive": [
+        13722,
+        5707,
+        5585,
+        122
+      ]
+    },
+    {
+      "district": 12,
+      "scan": [
+        4836,
+        2656,
+        2599,
+        57
+      ],
+      "archive": [
+        4835,
+        2655,
+        2599,
+        56
+      ]
+    }
+  ],
+  "decision": "第10選區選舉人數227486得到獨立官方掃描原表與既有政大鄉鎮表、CEC原始鄉鎮資料共同支持；修正現檔227304，恢復五鄉鎮選舉人數，不分攤差額。不整表替換：概況表第5區及少數民族區投票數、候選總數等另有不一致；政大第10區概況票數差異亦仍保留。台北縣整體來源衝突不關閉。",
+  "newTownFields": 5,
+  "correctedDistrictFields": 1
+}

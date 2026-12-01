@@ -1,0 +1,1202 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "electionDate": "1994-01-29",
+  "baselineCommit": "68db0216b6ec16f9917369ee9cee2b8b491c2ba4",
+  "method": "official_prior_term_roster_complete_nonmatch",
+  "confidence": "inferred_from_official_complete_prior_term_roster",
+  "limitation": "依官方完整前屆名錄推定非現任，沿用已接受的名錄交叉核對方法；不是當屆公報現任欄或逐日任免證明。不在名錄但疑有異體字者保留未知；名錄同名者尚未排除提前離職，亦保留未知。全部既有身份來源保持不變。",
+  "discovery": {
+    "dataset": "https://huggingface.co/datasets/openfun/tw-cc-data",
+    "license": "CC-BY-4.0",
+    "role": "僅用於定位官方名錄；已直接下載官方頁面，姓名獨立從官方HTML抽取，未用鏡像現況欄判斷現任。"
+  },
+  "counties": [
+    {
+      "county": "南投縣",
+      "term": 12,
+      "rosterCount": 37,
+      "officialRosterNames": [
+        "邱憲照",
+        "簡端端",
+        "莊文斌",
+        "林俊梧",
+        "曾芳春",
+        "賴英芳",
+        "張金娥",
+        "許孟晪",
+        "鄧永禧",
+        "張文霙",
+        "洪錦華",
+        "李合元",
+        "陳耀崇",
+        "賴忠政",
+        "李洲忠",
+        "吳瑞耀",
+        "陳舜岳",
+        "張王青",
+        "楊明山",
+        "賴錦坤",
+        "熊俊平",
+        "林國棟",
+        "許文欽",
+        "林漢梁",
+        "鄭印清",
+        "劉迺倉",
+        "陳採鳳",
+        "余武龍",
+        "黃金龍",
+        "粘國西",
+        "童誌誠",
+        "潘注林",
+        "莊顏金鶯",
+        "吳水來",
+        "蔡煌瑯",
+        "松秋明",
+        "孔文博"
+      ],
+      "pages": [
+        {
+          "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=1",
+          "sha256": "54e403c357138e93f83e2a755678ad11669c29d882bd07367f24db6d6f8fbd61",
+          "bytes": 40338,
+          "names": [
+            "邱憲照",
+            "簡端端",
+            "莊文斌",
+            "林俊梧",
+            "曾芳春",
+            "賴英芳",
+            "張金娥",
+            "許孟晪",
+            "鄧永禧"
+          ]
+        },
+        {
+          "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=2",
+          "sha256": "e1ba2a9d92a80765ac637998cbe32300e49fd6aae64d6a33250d435649f25f4c",
+          "bytes": 37239,
+          "names": [
+            "張文霙",
+            "洪錦華",
+            "李合元",
+            "陳耀崇",
+            "賴忠政",
+            "李洲忠",
+            "吳瑞耀"
+          ]
+        },
+        {
+          "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=3",
+          "sha256": "fd80db86f46f183d7c0762567f542a15b39a183427d95968daeaff83f97a346a",
+          "bytes": 34639,
+          "names": [
+            "陳舜岳",
+            "張王青",
+            "楊明山",
+            "賴錦坤",
+            "熊俊平"
+          ]
+        },
+        {
+          "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=4",
+          "sha256": "4fdc0d5a4ad9d37ef702787bf953c86cdfcb759903fe2b61ba5f2e79be2fea79",
+          "bytes": 35987,
+          "names": [
+            "林國棟",
+            "許文欽",
+            "林漢梁",
+            "鄭印清",
+            "劉迺倉",
+            "陳採鳳"
+          ]
+        },
+        {
+          "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=5",
+          "sha256": "e8aa8c03fdda1eb26a24643fe14ff164bde0d2148cedc9616cf17d8e6729a20f",
+          "bytes": 38898,
+          "names": [
+            "余武龍",
+            "黃金龍",
+            "粘國西",
+            "童誌誠",
+            "潘注林",
+            "莊顏金鶯",
+            "吳水來",
+            "蔡煌瑯"
+          ]
+        },
+        {
+          "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=7",
+          "sha256": "a91fc88ba6482616a316d1c0d9e8f3816011ae58693525afd09267f023b07d89",
+          "bytes": 28878,
+          "names": [
+            "松秋明"
+          ]
+        },
+        {
+          "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=8",
+          "sha256": "b6d8b62d00f583d7660c749bdf86d73af476f342a256fe9f39041a547b15fa53",
+          "bytes": 28913,
+          "names": [
+            "孔文博"
+          ]
+        }
+      ],
+      "existingIdentityCrosschecks": [
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 6,
+          "name": "曾芳春",
+          "votes": 5511,
+          "value": true
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 9,
+          "name": "莊文斌",
+          "votes": 6139,
+          "value": true
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 11,
+          "name": "李朝卿",
+          "votes": 5742,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 15,
+          "name": "吳正行",
+          "votes": 4253,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 19,
+          "name": "李添興",
+          "votes": 6156,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 3,
+          "name": "陳月英",
+          "votes": 5196,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 13,
+          "name": "洪敦仁",
+          "votes": 5832,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 6,
+          "name": "黃炎明",
+          "votes": 3273,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 2,
+          "name": "楊靜華",
+          "votes": 7793,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 4,
+          "name": "張明雄",
+          "votes": 4583,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 4,
+          "name": "馬文君",
+          "votes": 4689,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 9,
+          "name": "余武龍",
+          "votes": 5395,
+          "value": true
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 15,
+          "name": "蔡煌瑯",
+          "votes": 6132,
+          "value": true
+        }
+      ],
+      "newRecords": [
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 1,
+          "name": "陳聰鑑",
+          "votes": 1720,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 2,
+          "name": "簡慈慧",
+          "votes": 3358,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 3,
+          "name": "謝朝輝",
+          "votes": 5889,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 4,
+          "name": "陳志永",
+          "votes": 935,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 5,
+          "name": "簡朝日",
+          "votes": 1470,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 7,
+          "name": "蔡明源",
+          "votes": 4356,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 8,
+          "name": "蔡玉祥",
+          "votes": 634,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 10,
+          "name": "林建營",
+          "votes": 6260,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 12,
+          "name": "藍文俊",
+          "votes": 64,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 13,
+          "name": "賴光復",
+          "votes": 3453,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 14,
+          "name": "陳俊廷",
+          "votes": 2884,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 17,
+          "name": "李哲昕",
+          "votes": 422,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 20,
+          "name": "林憲廣",
+          "votes": 2329,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 21,
+          "name": "陳宗文",
+          "votes": 240,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 1,
+          "name": "林朝瀥",
+          "votes": 3799,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 2,
+          "name": "廖宜綠",
+          "votes": 636,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 6,
+          "name": "許國芳",
+          "votes": 1900,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 7,
+          "name": "林福彰",
+          "votes": 5422,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 8,
+          "name": "黃樹潭",
+          "votes": 1562,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 9,
+          "name": "邱昭煌",
+          "votes": 3271,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 10,
+          "name": "李連明",
+          "votes": 6300,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 11,
+          "name": "陳文堅",
+          "votes": 4613,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 12,
+          "name": "簡榮梁",
+          "votes": 5672,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 3,
+          "name": "湯火聖",
+          "votes": 2965,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 5,
+          "name": "賴衡垚",
+          "votes": 2302,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 8,
+          "name": "彭貴呈",
+          "votes": 3462,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 9,
+          "name": "陳元道",
+          "votes": 2849,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 1,
+          "name": "賴慶輝",
+          "votes": 256,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 5,
+          "name": "張大成",
+          "votes": 4759,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 6,
+          "name": "陳亮宏",
+          "votes": 5326,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 8,
+          "name": "許民衡",
+          "votes": 5456,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 3,
+          "name": "童木相",
+          "votes": 1181,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 5,
+          "name": "鄭光東",
+          "votes": 3745,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 6,
+          "name": "李增全",
+          "votes": 4437,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 7,
+          "name": "彭百崇",
+          "votes": 3174,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 8,
+          "name": "鄭文銅",
+          "votes": 5471,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 11,
+          "name": "蔡文華",
+          "votes": 1229,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 12,
+          "name": "黃志學",
+          "votes": 4504,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 13,
+          "name": "胡國龍",
+          "votes": 4668,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 14,
+          "name": "徐仁和",
+          "votes": 3298,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 6,
+          "ballot": 2,
+          "name": "田長華",
+          "votes": 1001,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 6,
+          "ballot": 3,
+          "name": "邵陽正華",
+          "votes": 1165,
+          "value": false
+        },
+        {
+          "county": "南投縣",
+          "district": 7,
+          "ballot": 1,
+          "name": "陳國雄",
+          "votes": 2799,
+          "value": false
+        }
+      ],
+      "heldRecords": [
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 16,
+          "name": "許孟晪",
+          "votes": 5110,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 1,
+          "ballot": 18,
+          "name": "張金娥",
+          "votes": 4431,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 4,
+          "name": "吳瑞耀",
+          "votes": 4128,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 5,
+          "name": "張文霙",
+          "votes": 4512,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 2,
+          "ballot": 14,
+          "name": "李合元",
+          "votes": 5415,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 1,
+          "name": "熊俊平",
+          "votes": 5102,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 2,
+          "name": "陳舜岳",
+          "votes": 4328,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 4,
+          "name": "張王青",
+          "votes": 4367,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 3,
+          "ballot": 7,
+          "name": "楊明山",
+          "votes": 3743,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 3,
+          "name": "劉迺倉",
+          "votes": 5507,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 7,
+          "name": "林漢梁",
+          "votes": 4056,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 4,
+          "ballot": 9,
+          "name": "陳彩鳳",
+          "votes": 5497,
+          "reason": "原檔與官方名錄有姓名異文（陳彩鳳／陳採鳳、張淇𬈥／張淇淋彡），未自動視為不同人。"
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 1,
+          "name": "童誌誠",
+          "votes": 2757,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 2,
+          "name": "吳水來",
+          "votes": 2525,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 5,
+          "ballot": 10,
+          "name": "莊顏金鶯",
+          "votes": 3350,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 6,
+          "ballot": 1,
+          "name": "松秋明",
+          "votes": 1570,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "南投縣",
+          "district": 7,
+          "ballot": 2,
+          "name": "孔文博",
+          "votes": 2687,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "term": 3,
+      "rosterCount": 25,
+      "officialRosterNames": [
+        "楊金木",
+        "何清田",
+        "鍾淑英",
+        "曾瑞興",
+        "張淇淋彡",
+        "余泉霖",
+        "江政弘",
+        "郭霖炭",
+        "王兩旺",
+        "鄭萬德",
+        "郁慶榮",
+        "陳憲聰",
+        "駱克銘",
+        "黃鴻銘",
+        "徐信芳",
+        "宋金海",
+        "許文河",
+        "謝嘉興",
+        "李黃錦燕",
+        "方應臣",
+        "彭昆耀",
+        "吳秋穀",
+        "何明輝",
+        "鄭成光",
+        "張憲堂"
+      ],
+      "pages": [
+        {
+          "url": "https://www.hsinchu-cc.gov.tw/tc/history.aspx?mid=103&c=3&key=",
+          "sha256": "ef93bab13c620c213b7b1e40b0eae82d1e8ce1b656b98171cd9295c62e93e5c6",
+          "bytes": 96414,
+          "names": [
+            "楊金木",
+            "何清田",
+            "鍾淑英",
+            "曾瑞興",
+            "張淇淋彡",
+            "余泉霖",
+            "江政弘",
+            "郭霖炭",
+            "王兩旺",
+            "鄭萬德",
+            "郁慶榮",
+            "陳憲聰",
+            "駱克銘",
+            "黃鴻銘",
+            "徐信芳",
+            "宋金海",
+            "許文河",
+            "謝嘉興",
+            "李黃錦燕",
+            "方應臣",
+            "彭昆耀",
+            "吳秋穀",
+            "何明輝",
+            "鄭成光",
+            "張憲堂"
+          ]
+        }
+      ],
+      "existingIdentityCrosschecks": [
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 1,
+          "name": "鄭貴元",
+          "votes": 3837,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 7,
+          "name": "謝治",
+          "votes": 2655,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 9,
+          "name": "謝希誠",
+          "votes": 1775,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 14,
+          "name": "羅文熾",
+          "votes": 6354,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 15,
+          "name": "鍾淑英",
+          "votes": 3132,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 17,
+          "name": "余泉霖",
+          "votes": 4448,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 2,
+          "ballot": 4,
+          "name": "徐信芳",
+          "votes": 3117,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 2,
+          "ballot": 6,
+          "name": "宋金海",
+          "votes": 3878,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 3,
+          "ballot": 2,
+          "name": "呂於台",
+          "votes": 2849,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 3,
+          "ballot": 5,
+          "name": "鄭正宗",
+          "votes": 2877,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 3,
+          "ballot": 6,
+          "name": "駱克銘",
+          "votes": 4929,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 1,
+          "name": "楊金木",
+          "votes": 4285,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 4,
+          "name": "蕭志潔",
+          "votes": 4644,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 5,
+          "name": "謝文進",
+          "votes": 3717,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 10,
+          "name": "李黃錦燕",
+          "votes": 4380,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 11,
+          "name": "彭昆耀",
+          "votes": 4723,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 2,
+          "name": "張憲堂",
+          "votes": 2154,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 4,
+          "name": "鄭成光",
+          "votes": 4189,
+          "value": true
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 5,
+          "name": "王明魁",
+          "votes": 4377,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 6,
+          "name": "林漢淇",
+          "votes": 3247,
+          "value": false
+        }
+      ],
+      "newRecords": [
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 4,
+          "name": "曾仁宗",
+          "votes": 2185,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 5,
+          "name": "陳國謀",
+          "votes": 332,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 6,
+          "name": "楊會芬",
+          "votes": 1431,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 8,
+          "name": "吳一鳴",
+          "votes": 245,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 11,
+          "name": "王琥華",
+          "votes": 2451,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 12,
+          "name": "王台生",
+          "votes": 484,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 13,
+          "name": "翁秀瓊",
+          "votes": 2617,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 2,
+          "ballot": 1,
+          "name": "曾義豐",
+          "votes": 5594,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 2,
+          "ballot": 2,
+          "name": "倪燦輝",
+          "votes": 1764,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 3,
+          "ballot": 1,
+          "name": "王立業",
+          "votes": 2231,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 3,
+          "ballot": 3,
+          "name": "林明其",
+          "votes": 149,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 6,
+          "name": "孟成龍",
+          "votes": 1296,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 7,
+          "name": "莊民宗",
+          "votes": 3654,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 8,
+          "name": "戴朝琴",
+          "votes": 55,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 9,
+          "name": "廖秀珍",
+          "votes": 1793,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 1,
+          "name": "吳漢奇",
+          "votes": 2615,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 7,
+          "name": "柯秀蓮",
+          "votes": 2293,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 8,
+          "name": "陳文吉",
+          "votes": 180,
+          "value": false
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 9,
+          "name": "洪永享",
+          "votes": 1695,
+          "value": false
+        }
+      ],
+      "heldRecords": [
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 2,
+          "name": "王兩旺",
+          "votes": 3477,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 3,
+          "name": "鄭萬德",
+          "votes": 4524,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 10,
+          "name": "張淇𬈥",
+          "votes": 3614,
+          "reason": "原檔與官方名錄有姓名異文（陳彩鳳／陳採鳳、張淇𬈥／張淇淋彡），未自動視為不同人。"
+        },
+        {
+          "county": "新竹市",
+          "district": 1,
+          "ballot": 16,
+          "name": "郭霖炭",
+          "votes": 3482,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 2,
+          "ballot": 3,
+          "name": "許文河",
+          "votes": 3260,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 2,
+          "ballot": 5,
+          "name": "黃鴻銘",
+          "votes": 2452,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 3,
+          "ballot": 4,
+          "name": "陳憲聰",
+          "votes": 3066,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 2,
+          "name": "方應臣",
+          "votes": 3390,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 4,
+          "ballot": 3,
+          "name": "謝嘉興",
+          "votes": 3932,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        },
+        {
+          "county": "新竹市",
+          "district": 5,
+          "ballot": 3,
+          "name": "何明輝",
+          "votes": 3419,
+          "reason": "前屆名錄同名；尚未獨立排除投票日前離職或遞補，暫不補現任。"
+        }
+      ]
+    }
+  ]
+}
