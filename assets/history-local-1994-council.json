@@ -19699,7 +19699,7 @@
           1,
           "戴添貴",
           6463,
-          "無黨籍",
+          "中國國民黨",
           "男",
           true
         ],
@@ -20061,6 +20061,19 @@
           "election_date": "1994-01-29",
           "roster_name": null
         }
+      },
+      "party_sources": {
+        "1": {
+          "value": "中國國民黨",
+          "source_url": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf#page=4",
+          "source_sha256": "67a111a7c1e0e627eefe519c4d9d30c5767987fc2be073884f28dcc0ec531218",
+          "source_field": "黨籍",
+          "original_value": "中國國民黨",
+          "previous_value": "無黨籍",
+          "method": "official_original_result_register",
+          "basis": "當屆原始清冊優先於二手轉錄；原件空白按無黨籍映射，並非推定政黨成員身分。",
+          "report": "reports/1994-kaohsiung-council-official-results-crosscheck-20261201.json"
+        }
       }
     },
     {
@@ -20301,7 +20314,7 @@
           2,
           "張志錠",
           2430,
-          "",
+          "無黨籍",
           "男",
           false
         ],
@@ -20392,6 +20405,19 @@
           "roster_term": "1990-03-01/1994-02-28",
           "election_date": "1994-01-29",
           "roster_name": null
+        }
+      },
+      "party_sources": {
+        "2": {
+          "value": "無黨籍",
+          "source_url": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf#page=4",
+          "source_sha256": "67a111a7c1e0e627eefe519c4d9d30c5767987fc2be073884f28dcc0ec531218",
+          "source_field": "黨籍",
+          "original_value": "",
+          "previous_value": "",
+          "method": "official_original_result_register",
+          "basis": "當屆原始清冊優先於二手轉錄；原件空白按無黨籍映射，並非推定政黨成員身分。",
+          "report": "reports/1994-kaohsiung-council-official-results-crosscheck-20261201.json"
         }
       }
     },

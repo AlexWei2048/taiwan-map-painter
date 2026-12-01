@@ -54,18 +54,33 @@
       "party": "無黨籍",
       "source": "https://tcmb.culture.tw/zh-tw/detail?id=615034&indexCode=Culture_Object",
       "basis": "國家文化記憶庫的1994年競選紀錄明載其以無黨籍參選原臺南市南區市議員。"
-    }
-  ],
-  "unresolved": [
+    },
+    {
+      "county": "高雄縣",
+      "district": 2,
+      "number": 1,
+      "name": "戴添貴",
+      "votes": 6463,
+      "party": "中國國民黨",
+      "previous_party": "無黨籍",
+      "source": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf#page=4",
+      "basis": "採用當屆選委會原始結果清冊第599頁，保留舊來源異文；非以後屆黨籍推定。",
+      "verification_report": "reports/1994-kaohsiung-council-official-results-crosscheck-20261201.json"
+    },
     {
       "county": "高雄縣",
       "district": 4,
-      "electorate": "regional",
       "number": 2,
       "name": "張志錠",
       "votes": 2430,
-      "elected": false
-    },
+      "party": "無黨籍",
+      "previous_party": "",
+      "source": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf#page=4",
+      "basis": "第601頁黨籍空白，按原件空白欄映射；維基民主進步黨及跨屆黨籍不作本屆依據。",
+      "verification_report": "reports/1994-kaohsiung-council-official-results-crosscheck-20261201.json"
+    }
+  ],
+  "unresolved": [
     {
       "county": "臺南市",
       "district": 1,
