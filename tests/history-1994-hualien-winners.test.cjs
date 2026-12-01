@@ -12,8 +12,9 @@ test('1994 Hualien three verified mayor winners remain partial returns with indi
  assert.deepEqual(live,partial);
  assert.ok(partial);
  assert.deepEqual(partial.winners.map(w=>[w.town,w.name,w.gender,w.incumbent_at_election]),[
-  ['花蓮市','陳清水','男',null],['吉安鄉','徐松海',null,false],['富里鄉','蘇孝信','男',null]]);
+  ['花蓮市','陳清水','男',false],['吉安鄉','徐松海','男',false],['富里鄉','蘇孝信','男',false]]);
  assert.ok(partial.winners.every(w=>w.source_url.startsWith('https://')&&w.source_locator&&w.method&&w.evidence_notes));
+ assert.ok(partial.winners[0].incumbent_source_url&&partial.winners[1].gender_source_url&&partial.winners[2].incumbent_source_url);
  assert.ok(partial.winners.every(w=>w.votes===null&&w.ballot_number===null&&w.party_recommendation===null));
  assert.equal(partial.profile_scope,'winners_only_not_complete_candidates');
  const c=source.partial_counties.find(x=>x.county==='花蓮縣'&&x.profiles?.length===13);

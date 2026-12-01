@@ -29,7 +29,12 @@ test('Miaoli 1994 previous-term council incumbency reconciles to 38 official ros
   assert.equal(hit.c[1],entry.name);
   assert.equal(hit.c[2],entry.votes);
   assert.equal(hit.c[3],entry.party);
-  assert.equal(hit.c[4],entry.gender);
+  const genderBackfills=new Map([['3:6','蘇永琳'],['4:3','林石金']]);
+  const key=entry.district_number+':'+entry.ballot_number;
+  if(genderBackfills.has(key)){
+   assert.equal(entry.name,genderBackfills.get(key));assert.equal(entry.gender,'');assert.equal(hit.c[4],'男');
+   const proof=hit.d.gender_sources[String(entry.ballot_number)];assert.equal(proof.confidence,'inferred_identity_match');assert.ok(proof.source_url&&proof.corroboration_url);
+  }else assert.equal(hit.c[4],entry.gender);
   assert.equal(hit.proof.method,entry.method);
   assert.equal(hit.proof.value,false);
  }

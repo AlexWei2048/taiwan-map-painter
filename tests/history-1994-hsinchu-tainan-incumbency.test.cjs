@@ -11,6 +11,10 @@ test('Hsinchu 1994 official municipal statistics reconcile with five constituenc
  assert.equal(p.ballots_cast,p.valid_votes+p.invalid_votes);
  assert.equal(ds.flatMap(d=>d.candidates).filter(c=>c[5]).length,26);
  assert.deepEqual(a.verified_county_profiles.find(d=>d.county===p.county),p);
+ assert.equal(p.official_fields.length,10);assert.deepEqual(p.derived_fields,[]);
+ for(const field of p.official_fields)assert.equal(p.yearbook_crosscheck.verified_fields[field],p[field]);
+ assert.equal(p.yearbook_crosscheck.reported_turnout_pct,67.34);assert.equal(p.yearbook_crosscheck.calculated_turnout_pct,67.74);
+ assert.equal(Math.round(p.ballots_cast/p.registered_voters*10000)/100,67.74);
 });
 test('1994 documented incumbent biographies match unique candidate identity and unchanged votes',()=>{
  for(const r of ev.records){
