@@ -1,18 +1,18 @@
 # 数据完整性审计
 
-数据基准：`0472862556f568c8b59126ce36e188c3234f45dc`。行数为任务记录数，非缺失候选人总数。
+数据基准：`4669343fb5b23c52909b027496552c3952446231`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - conflict: 6
-- partial: 254
-- missing: 1169
+- partial: 249
+- missing: 1124
 - not_applicable: 6
 
 ## 字段
 
-- incumbent_at_election: 831
+- incumbent_at_election: 769
 - candidate_results: 224
 - gender: 133
 - council_town_returns: 128
@@ -20,7 +20,7 @@
 - ballots_cast: 92
 - invalid_votes: 92
 - registered_voters: 79
-- council_town_statistics: 28
+- council_town_statistics: 23
 - source_conflict: 6
 - district_scope: 4
 - historical_boundary: 3
@@ -95,7 +95,7 @@
 | 1998 | council | town_breakdown | 207 | 6235 | {"expectedContests":207,"missingContests":0} |
 | 1998 | council | town_statistics | 206 | — | {"expectedTownProfiles":797,"completeTownProfiles":796,"incompleteTownProfiles":1,"partialTownProfiles":1,"knownTownFieldCounts":{"registered_voters":796,"ballots_cast":797,"valid_votes":797,"invalid_votes":797}} |
 | 2002 | council | town_breakdown | 208 | 6738 | {"expectedContests":208,"missingContests":0} |
-| 2002 | council | town_statistics | 207 | — | {"expectedTownProfiles":831,"completeTownProfiles":826,"incompleteTownProfiles":5,"partialTownProfiles":5,"knownTownFieldCounts":{"registered_voters":826,"ballots_cast":831,"valid_votes":831,"invalid_votes":831}} |
+| 2002 | council | town_statistics | 208 | — | {"expectedTownProfiles":831,"completeTownProfiles":831,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":831,"ballots_cast":831,"valid_votes":831,"invalid_votes":831}} |
 | 2005 | council | town_breakdown | 196 | 5043 | {"expectedContests":196,"missingContests":0} |
 | 2005 | council | town_statistics | 196 | — | {"expectedTownProfiles":797,"completeTownProfiles":797,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":797,"ballots_cast":797,"valid_votes":797,"invalid_votes":797}} |
 | 2006 | council | town_breakdown | 13 | 422 | {"expectedContests":13,"missingContests":0} |
