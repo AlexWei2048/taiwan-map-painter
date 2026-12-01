@@ -52,7 +52,13 @@ test('2002 Kaohsiung party correction leaves original data and election results 
 test('exported matrix reflects geographic conflicts and its totals match all cells',()=>{
  const m=json('reports/data-completeness.matrix.json');
  const cell=m.offices.legislative.rows.find(r=>r.county==='连江县').years.find(c=>c.year===1998);
- assert.equal(cell.status,'conflict');assert.equal(cell.dataStatus,'conflict');
+ // The independently corrected 1998 plains electorate must reconcile at both levels.
+ const t=json('assets/history-legislative-turnout-1998.json').ballots.plains;
+ assert.deepEqual(t.county['连江县'],[16,1,1,0]);
+ assert.deepEqual([0,1,2,3].map(i=>Object.values(t.town['连江县']).reduce((n,p)=>n+p[i],0)),t.county['连江县']);
+ assert.notEqual(cell.status,'conflict');assert.notEqual(cell.dataStatus,'conflict');
+ // Unresolved conflicts must remain visible, rather than being suppressed globally.
+ assert.equal(m.offices.legislative.rows.find(r=>r.county==='连江县').years.find(c=>c.year===1992).status,'conflict');
  for(const table of Object.values(m.offices)){
   const counts={};for(const row of table.rows)for(const c of row.years)counts[c.status]=(counts[c.status]||0)+1;
   assert.deepEqual(counts,table.counts);
