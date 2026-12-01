@@ -52,7 +52,7 @@ for(const year of years)test('Council town detail validates all candidates and p
 test('Historical township profile supplements reconcile every accepted town and all four district totals',async()=>{
  const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
  const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
- const expected={1998:204,2006:12,2009:142,2010:69,2014:217},fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+ const expected={1998:204,2006:12,2009:144,2010:69,2014:217},fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
  for(const year of Object.keys(expected).map(Number)){
   const shard=read('assets/history-local-'+year+'.json'),before=JSON.stringify(shard);
   const supplement=read('sources/history-council-town-profiles-'+year+'.json'),archive=read('assets/history-council-town-'+year+'.json');

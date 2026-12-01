@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "year": 2009,
   "source_family": "CEC-derived academic archive, same underlying CEC source family as TaiwanVotes",
-  "method": "Town subtotal and candidate vote match, four-field arithmetic and uniqueness checks; runtime requires agreement with current district totals.",
+  "method": "Town subtotal and candidate vote match, four-field arithmetic and uniqueness checks; runtime requires agreement with current district totals. Verified exact source alias 褔興鄉 → 福興鄉 by county, election category and candidate vote sum; no numeric values altered.",
   "sources": [
     {
       "path": "data/2009_98年區域縣市議員選舉/VoteRegionProfile.csv",
@@ -24,8 +24,8 @@
     }
   ],
   "expected_contests": 144,
-  "prevalidated_contests": 142,
-  "prevalidated_town_profiles": 496,
+  "prevalidated_contests": 144,
+  "prevalidated_town_profiles": 525,
   "contests": [
     {
       "contest_id": "2009-council:云林县:regional:第1选举区",
@@ -6192,30 +6192,338 @@
           "official_town": "金湖鎮"
         }
       ]
-    }
-  ],
-  "rejected": [
+    },
     {
       "contest_id": "2009-council:彰化县:plains:第9选举区",
-      "errors": [
+      "town_profiles": [
         {
-          "town": "福興鄉",
-          "valid": 19,
-          "source": [],
-          "reason": "missing town subtotal"
+          "town": "二林镇",
+          "valid_votes": 25,
+          "invalid_votes": 0,
+          "ballots_cast": 25,
+          "registered_voters": 34,
+          "source_index": 2,
+          "line": 7080,
+          "official_county": "彰化縣",
+          "official_town": "二林鎮"
+        },
+        {
+          "town": "二水乡",
+          "valid_votes": 12,
+          "invalid_votes": 1,
+          "ballots_cast": 13,
+          "registered_voters": 19,
+          "source_index": 2,
+          "line": 7075,
+          "official_county": "彰化縣",
+          "official_town": "二水鄉"
+        },
+        {
+          "town": "伸港乡",
+          "valid_votes": 9,
+          "invalid_votes": 1,
+          "ballots_cast": 10,
+          "registered_voters": 21,
+          "source_index": 2,
+          "line": 7065,
+          "official_county": "彰化縣",
+          "official_town": "伸港鄉"
+        },
+        {
+          "town": "北斗镇",
+          "valid_votes": 7,
+          "invalid_votes": 1,
+          "ballots_cast": 8,
+          "registered_voters": 14,
+          "source_index": 2,
+          "line": 7076,
+          "official_county": "彰化縣",
+          "official_town": "北斗鎮"
+        },
+        {
+          "town": "员林镇",
+          "valid_votes": 32,
+          "invalid_votes": 1,
+          "ballots_cast": 33,
+          "registered_voters": 74,
+          "source_index": 2,
+          "line": 7067,
+          "official_county": "彰化縣",
+          "official_town": "員林鎮"
+        },
+        {
+          "town": "和美镇",
+          "valid_votes": 59,
+          "invalid_votes": 4,
+          "ballots_cast": 63,
+          "registered_voters": 105,
+          "source_index": 2,
+          "line": 7064,
+          "official_county": "彰化縣",
+          "official_town": "和美鎮"
+        },
+        {
+          "town": "埔心乡",
+          "valid_votes": 16,
+          "invalid_votes": 0,
+          "ballots_cast": 16,
+          "registered_voters": 29,
+          "source_index": 2,
+          "line": 7072,
+          "official_county": "彰化縣",
+          "official_town": "埔心鄉"
+        },
+        {
+          "town": "埔盐乡",
+          "valid_votes": 33,
+          "invalid_votes": 0,
+          "ballots_cast": 33,
+          "registered_voters": 45,
+          "source_index": 2,
+          "line": 7071,
+          "official_county": "彰化縣",
+          "official_town": "埔鹽鄉"
+        },
+        {
+          "town": "埤头乡",
+          "valid_votes": 7,
+          "invalid_votes": 0,
+          "ballots_cast": 7,
+          "registered_voters": 10,
+          "source_index": 2,
+          "line": 7078,
+          "official_county": "彰化縣",
+          "official_town": "埤頭鄉"
+        },
+        {
+          "town": "大城乡",
+          "valid_votes": 6,
+          "invalid_votes": 0,
+          "ballots_cast": 6,
+          "registered_voters": 10,
+          "source_index": 2,
+          "line": 7081,
+          "official_county": "彰化縣",
+          "official_town": "大城鄉"
+        },
+        {
+          "town": "大村乡",
+          "valid_votes": 25,
+          "invalid_votes": 0,
+          "ballots_cast": 25,
+          "registered_voters": 40,
+          "source_index": 2,
+          "line": 7068,
+          "official_county": "彰化縣",
+          "official_town": "大村鄉"
+        },
+        {
+          "town": "彰化市",
+          "valid_votes": 169,
+          "invalid_votes": 11,
+          "ballots_cast": 180,
+          "registered_voters": 335,
+          "source_index": 2,
+          "line": 7058,
+          "official_county": "彰化縣",
+          "official_town": "彰化市"
+        },
+        {
+          "town": "永靖乡",
+          "valid_votes": 5,
+          "invalid_votes": 1,
+          "ballots_cast": 6,
+          "registered_voters": 15,
+          "source_index": 2,
+          "line": 7069,
+          "official_county": "彰化縣",
+          "official_town": "永靖鄉"
+        },
+        {
+          "town": "溪州乡",
+          "valid_votes": 2,
+          "invalid_votes": 0,
+          "ballots_cast": 2,
+          "registered_voters": 10,
+          "source_index": 2,
+          "line": 7079,
+          "official_county": "彰化縣",
+          "official_town": "溪州鄉"
+        },
+        {
+          "town": "溪湖镇",
+          "valid_votes": 22,
+          "invalid_votes": 0,
+          "ballots_cast": 22,
+          "registered_voters": 36,
+          "source_index": 2,
+          "line": 7070,
+          "official_county": "彰化縣",
+          "official_town": "溪湖鎮"
+        },
+        {
+          "town": "田中镇",
+          "valid_votes": 11,
+          "invalid_votes": 1,
+          "ballots_cast": 12,
+          "registered_voters": 40,
+          "source_index": 2,
+          "line": 7073,
+          "official_county": "彰化縣",
+          "official_town": "田中鎮"
+        },
+        {
+          "town": "田尾乡",
+          "valid_votes": 8,
+          "invalid_votes": 0,
+          "ballots_cast": 8,
+          "registered_voters": 8,
+          "source_index": 2,
+          "line": 7077,
+          "official_county": "彰化縣",
+          "official_town": "田尾鄉"
+        },
+        {
+          "town": "社头乡",
+          "valid_votes": 9,
+          "invalid_votes": 0,
+          "ballots_cast": 9,
+          "registered_voters": 20,
+          "source_index": 2,
+          "line": 7074,
+          "official_county": "彰化縣",
+          "official_town": "社頭鄉"
+        },
+        {
+          "town": "福兴乡",
+          "valid_votes": 19,
+          "invalid_votes": 1,
+          "ballots_cast": 20,
+          "registered_voters": 41,
+          "source_index": 2,
+          "line": 7062,
+          "official_county": "彰化縣",
+          "official_town": "褔興鄉",
+          "normalization_note": "原表作褔興鄉（异体字），按彰化县福兴乡匹配；有效票与候选人明细一致"
+        },
+        {
+          "town": "秀水乡",
+          "valid_votes": 28,
+          "invalid_votes": 1,
+          "ballots_cast": 29,
+          "registered_voters": 55,
+          "source_index": 2,
+          "line": 7063,
+          "official_county": "彰化縣",
+          "official_town": "秀水鄉"
+        },
+        {
+          "town": "竹塘乡",
+          "valid_votes": 6,
+          "invalid_votes": 1,
+          "ballots_cast": 7,
+          "registered_voters": 10,
+          "source_index": 2,
+          "line": 7083,
+          "official_county": "彰化縣",
+          "official_town": "竹塘鄉"
+        },
+        {
+          "town": "线西乡",
+          "valid_votes": 3,
+          "invalid_votes": 1,
+          "ballots_cast": 4,
+          "registered_voters": 12,
+          "source_index": 2,
+          "line": 7066,
+          "official_county": "彰化縣",
+          "official_town": "線西鄉"
+        },
+        {
+          "town": "芬园乡",
+          "valid_votes": 15,
+          "invalid_votes": 0,
+          "ballots_cast": 15,
+          "registered_voters": 22,
+          "source_index": 2,
+          "line": 7060,
+          "official_county": "彰化縣",
+          "official_town": "芬園鄉"
+        },
+        {
+          "town": "花坛乡",
+          "valid_votes": 139,
+          "invalid_votes": 2,
+          "ballots_cast": 141,
+          "registered_voters": 228,
+          "source_index": 2,
+          "line": 7059,
+          "official_county": "彰化縣",
+          "official_town": "花壇鄉"
+        },
+        {
+          "town": "芳苑乡",
+          "valid_votes": 39,
+          "invalid_votes": 1,
+          "ballots_cast": 40,
+          "registered_voters": 110,
+          "source_index": 2,
+          "line": 7082,
+          "official_county": "彰化縣",
+          "official_town": "芳苑鄉"
+        },
+        {
+          "town": "鹿港镇",
+          "valid_votes": 90,
+          "invalid_votes": 0,
+          "ballots_cast": 90,
+          "registered_voters": 182,
+          "source_index": 2,
+          "line": 7061,
+          "official_county": "彰化縣",
+          "official_town": "鹿港鎮"
         }
       ]
     },
     {
       "contest_id": "2009-council:彰化县:regional:第2选举区",
-      "errors": [
+      "town_profiles": [
         {
-          "town": "福興鄉",
-          "valid": 27867,
-          "source": [],
-          "reason": "missing town subtotal"
+          "town": "福兴乡",
+          "valid_votes": 27867,
+          "invalid_votes": 683,
+          "ballots_cast": 28550,
+          "registered_voters": 36799,
+          "source_index": 0,
+          "line": 3122,
+          "official_county": "彰化縣",
+          "official_town": "褔興鄉",
+          "normalization_note": "原表作褔興鄉（异体字），按彰化县福兴乡匹配；有效票与候选人明细一致"
+        },
+        {
+          "town": "秀水乡",
+          "valid_votes": 19253,
+          "invalid_votes": 423,
+          "ballots_cast": 19676,
+          "registered_voters": 28736,
+          "source_index": 0,
+          "line": 3123,
+          "official_county": "彰化縣",
+          "official_town": "秀水鄉"
+        },
+        {
+          "town": "鹿港镇",
+          "valid_votes": 40054,
+          "invalid_votes": 705,
+          "ballots_cast": 40759,
+          "registered_voters": 63205,
+          "source_index": 0,
+          "line": 3121,
+          "official_county": "彰化縣",
+          "official_town": "鹿港鎮"
         }
       ]
     }
-  ]
+  ],
+  "rejected": []
 }

@@ -503,7 +503,7 @@
    if(!response.ok)throw Error('议员乡镇明细 HTTP '+response.status);
    let byContest=validateCouncilTownArchive(shard,await response.json());
    if(councilTownProfileYears.has(shard.year)){
-    try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-1');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
+    try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-2');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
    }
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
