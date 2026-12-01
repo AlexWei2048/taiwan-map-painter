@@ -202,6 +202,30 @@
   });
   return {...shard,candidacies,rows};
  }
+
+ // Original 1994-12-03 Kaohsiung city council certified returns, printed p.570.
+ // Blank recommendation on ballot 1 means no party recommendation. Votes and winner unchanged.
+ const kaohsiung1994Official=[[1,"高玉生","高玉生",481,"无党籍","無黨籍","男",true],[2,"吴明生","吳明生",286,"中国国民党","中國國民黨","男",false],[3,"潘阿木","潘阿木",304,"中国国民党","中國國民黨","男",false],[4,"张金水","張金水",262,"中国国民党","中國國民黨","男",false],[5,"吴福祥","吳福祥",252,"中国国民党","中國國民黨","男",false],[6,"张美惠","張美惠",120,"中国国民党","中國國民黨","女",false]];
+ const kaohsiung1994Source="https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9";
+ function reconcile1994KaohsiungIndigenous(shard){
+  if(shard.year!==1994)return shard;
+  const ds=shard.contests.filter(d=>d.election_id==='1994-council'&&d.county_name==='高雄市'&&d.electorate==='indigenous');
+  if(ds.length!==1||ds[0].valid_votes!==1705||ds[0].seats!==1)throw Error('1994高雄市合设少数民族原表选区不符');
+  const id=ds[0].contest_id,cs=shard.candidacies.filter(c=>c.contest_id===id),byId=new Map(),byName=new Map();
+  if(cs.length!==kaohsiung1994Official.length)throw Error('1994高雄市合设少数民族名录不符');
+  for(const [number,name,officialName,votes,party,officialParty,gender,elected] of kaohsiung1994Official){
+   const matches=cs.filter(c=>Number(c.ballot_number)===number&&(c.candidate_name===name||c.candidate_name_official===officialName));
+   if(matches.length!==1||matches[0].votes!==votes||matches[0].elected_official!==elected)throw Error('1994高雄市合设少数民族原表票数／当选人不符：'+name);
+   const fix={party_name:party,party_name_official:officialParty,gender,party_source:{method:'official_certified_return',source_url:kaohsiung1994Source,printed_page:570},gender_source:{method:'official_certified_return',source_url:kaohsiung1994Source,printed_page:570}};
+   byId.set(matches[0].candidacy_id,fix);byName.set(name+'|'+number,fix);byName.set(officialName+'|'+number,fix);
+  }
+  return {...shard,candidacies:shard.candidacies.map(c=>byId.has(c.candidacy_id)?{...c,...byId.get(c.candidacy_id)}:c),
+   rows:shard.rows.map(r=>{
+    if(r.type!=='council'||r.county!=='高雄市'||r.electorate!=='indigenous')return r;
+    const fix=byName.get((r.name||r.candidate)+'|'+Number(r.number));
+    return fix?{...r,party:fix.party_name,gender:fix.gender}:r;
+   })};
+ }
  async function load(year,fetcher=root.fetch){
   if(!Object.values(YEARS).some(list=>list.includes(year))||year===2022)throw Error('不支持的地方选举年份');
   return pending.get(year,async()=>{
@@ -213,7 +237,7 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   return enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)));
+   return reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))));
   });
  }
  function geometry(shard,map,reference,normalize,mergePaths,modernCounty,baseTown){
@@ -455,7 +479,7 @@
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

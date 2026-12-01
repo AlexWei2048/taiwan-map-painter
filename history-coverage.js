@@ -262,6 +262,12 @@
   function checkValue(e){
    const [kind,arg]=e.kind.split(':');
    const county=e.county==='全部地区'?null:countyKey(norm(e.county),year);
+   if(kind==='candidate_party'||kind==='candidate_record'||kind==='candidate_votes'){
+    const ds=[...contestById.values()].filter(d=>(!e.electorate||d.electorate===e.electorate)&&(county===null||countyKey(norm(d.county_name),year)===county));
+    const cs=ds.flatMap(d=>members.get(d.contest_id)||[]).filter(r=>norm(r.candidate_name)===norm(arg));
+    if(cs.length!==1)return null;
+    const r=cs[0];return kind==='candidate_party'?norm(r.party_name):kind==='candidate_votes'?r.votes:[norm(r.party_name),r.gender,r.votes,r.elected_official];
+   }
    if(kind==='nominees'){
     const p=options.partyModel?.parties?.find(x=>norm(x.party)===norm(arg));
     return p?(p.winners||[]).filter(n=>!n.disqualified).length:null;
@@ -395,7 +401,7 @@
    const records=entry.verificationChecks,passed=records.filter(r=>r.passed),panel=element('details',undefined,'region-trend-disclosure');
    panel.open=records.length<=12;
    panel.append(element('summary','专项核验：'+passed.length+' / '+records.length+' 项通过'));
-   const fmt=v=>v==null?'未读取':Array.isArray(v)?v.map(n=>n.toLocaleString('zh-CN')).join(' / '):typeof v==='number'?v.toLocaleString('zh-CN'):String(v);
+   const fmt=v=>v==null?'未读取':Array.isArray(v)?v.map(n=>typeof n==='boolean'?(n?'当选':'未当选'):n==null?'—':n.toLocaleString('zh-CN')).join(' / '):typeof v==='number'?v.toLocaleString('zh-CN'):String(v);
    const table=element('table',undefined,'history-candidate-table'),thead=element('thead'),tr=element('tr'),tbody=element('tbody');
    for(const title of ['核验事项','外部依据','当前数据','结论'])tr.append(element('th',title));thead.append(tr);table.append(thead,tbody);
    for(const r of records){const row=element('tr'),name=element('td',(county==='全部地区'&&r.county!=='全部地区'?r.county+' · ':'')+r.label),src=element('td',fmt(r.expected)),state=element('td',r.passed?'已核实':r.actual==null?'待核实':'待对账');

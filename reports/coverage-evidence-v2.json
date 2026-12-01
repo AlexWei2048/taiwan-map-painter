@@ -6285,8 +6285,8 @@
       "year": 1994,
       "office": "council",
       "county": "高雄市",
-      "sourceConflict": true,
-      "conflictNote": "合设少数民族候选人票表和政党统计存在来源冲突。"
+      "source": "https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9",
+      "note": "1994年12月3日高雄市选举委员会原始清册第570页：合设少数民族6人身份、党籍、票数和当选结果核实。国民党1,224票、无党籍481票；原来源冲突已解决。其余选区名录和地理仍独立检查。"
     },
     {
       "year": 1994,
@@ -19288,9 +19288,9 @@
       "county": "台北县",
       "kind": "regional_candidates",
       "label": "区域民代候选人数",
-      "expected": 66,
-      "source": "https://vote.nccu.edu.tw/cec/B1998005.PDF；https://vote.nccu.edu.tw/cec/B1998006.PDF",
-      "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。"
+      "expected": 67,
+      "source": "https://votetw.com/data/candidate/周錫瑋；https://votetw.com/data/candidate/蔡家福；https://votetw.com/data/candidate/李慶華",
+      "note": "逐选区连续号次23+25+19=67，政大汇总66漏计；保留完整票表。"
     },
     {
       "year": 1998,
@@ -19918,9 +19918,9 @@
       "county": "台北市",
       "kind": "regional_candidates",
       "label": "区域民代候选人数",
-      "expected": 46,
-      "source": "https://vote.nccu.edu.tw/cec/B1998005.PDF；https://vote.nccu.edu.tw/cec/B1998006.PDF",
-      "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。"
+      "expected": 48,
+      "source": "https://votetw.com/data/candidate/秦慧珠；https://votetw.com/data/candidate/陳學聖",
+      "note": "逐选区连续号次18+30=48，政大汇总46漏计；保留完整票表。"
     },
     {
       "year": 1998,
@@ -25144,6 +25144,157 @@
       ],
       "source": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
       "note": "原始两页票表核验126名候选人票数、当选标记及10区投票统计；仍有1人推荐政党待查。"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "高雄市",
+      "electorate": "indigenous",
+      "kind": "candidate_record:高玉生",
+      "label": "合设少数民族·1号 高玉生（政党／性别／得票／当选）",
+      "expected": [
+        "无党籍",
+        "男",
+        481,
+        true
+      ],
+      "source": "https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9",
+      "note": "官方原始选举结果清册印刷页570"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "高雄市",
+      "electorate": "indigenous",
+      "kind": "candidate_record:吴明生",
+      "label": "合设少数民族·2号 吴明生（政党／性别／得票／当选）",
+      "expected": [
+        "中国国民党",
+        "男",
+        286,
+        false
+      ],
+      "source": "https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9",
+      "note": "官方原始选举结果清册印刷页570"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "高雄市",
+      "electorate": "indigenous",
+      "kind": "candidate_record:潘阿木",
+      "label": "合设少数民族·3号 潘阿木（政党／性别／得票／当选）",
+      "expected": [
+        "中国国民党",
+        "男",
+        304,
+        false
+      ],
+      "source": "https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9",
+      "note": "官方原始选举结果清册印刷页570"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "高雄市",
+      "electorate": "indigenous",
+      "kind": "candidate_record:张金水",
+      "label": "合设少数民族·4号 张金水（政党／性别／得票／当选）",
+      "expected": [
+        "中国国民党",
+        "男",
+        262,
+        false
+      ],
+      "source": "https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9",
+      "note": "官方原始选举结果清册印刷页570"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "高雄市",
+      "electorate": "indigenous",
+      "kind": "candidate_record:吴福祥",
+      "label": "合设少数民族·5号 吴福祥（政党／性别／得票／当选）",
+      "expected": [
+        "中国国民党",
+        "男",
+        252,
+        false
+      ],
+      "source": "https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9",
+      "note": "官方原始选举结果清册印刷页570"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "高雄市",
+      "electorate": "indigenous",
+      "kind": "candidate_record:张美惠",
+      "label": "合设少数民族·6号 张美惠（政党／性别／得票／当选）",
+      "expected": [
+        "中国国民党",
+        "女",
+        120,
+        false
+      ],
+      "source": "https://web.cec.gov.tw/api/file/6522ae3a-d8cb-48eb-9fc8-c82ddccf1d99.pdf#page=9",
+      "note": "官方原始选举结果清册印刷页570"
+    },
+    {
+      "year": 2004,
+      "office": "legislative",
+      "county": "全部地区",
+      "electorate": "plains",
+      "kind": "candidate_party:蔡中涵",
+      "label": "少数民族民代·蔡中涵推荐政党",
+      "expected": "亲民党",
+      "source": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf#page=19；https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=572",
+      "note": "正式候选人名册及同期政党提名；不将此核验外推到其他候选人。"
+    },
+    {
+      "year": 2004,
+      "office": "legislative",
+      "county": "全部地区",
+      "electorate": "plains",
+      "kind": "candidate_party:林正二",
+      "label": "少数民族民代·林正二推荐政党",
+      "expected": "亲民党",
+      "source": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf#page=19；https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=572",
+      "note": "正式候选人名册及同期政党提名；不将此核验外推到其他候选人。"
+    },
+    {
+      "year": 2004,
+      "office": "legislative",
+      "county": "全部地区",
+      "electorate": "mountain",
+      "kind": "candidate_party:林春德",
+      "label": "少数民族民代·林春德推荐政党",
+      "expected": "亲民党",
+      "source": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf#page=19；https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=572",
+      "note": "正式候选人名册及同期政党提名；不将此核验外推到其他候选人。"
+    },
+    {
+      "year": 2004,
+      "office": "legislative",
+      "county": "全部地区",
+      "electorate": "mountain",
+      "kind": "candidate_party:伍新国",
+      "label": "少数民族民代·伍新国推荐政党",
+      "expected": "无党籍",
+      "source": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf#page=19；https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=572",
+      "note": "正式候选人名册及同期政党提名；不将此核验外推到其他候选人。"
+    },
+    {
+      "year": 1995,
+      "office": "legislative",
+      "county": "高雄县",
+      "electorate": "regional",
+      "kind": "candidate_party:钱汉清",
+      "label": "钱汉清推荐政党",
+      "expected": "无党籍",
+      "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3DI8888888888iii%28%28",
+      "note": "政大逐人明细支持无党籍，汇总表公民党冲突保留在原审计；未取得当届原公告。"
     }
   ],
   "verificationUpdated": "2026-12-01"
