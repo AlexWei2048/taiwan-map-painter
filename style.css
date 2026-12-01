@@ -1132,3 +1132,5 @@ body.history-mode .site-plan-trigger{display:none}
 .coverage-v2-gaps{columns:2;column-gap:24px;font-size:13px;padding-left:22px}
 .coverage-v2-gaps li{break-inside:avoid;margin-bottom:4px}
 @media(max-width:600px){.coverage-v2-gaps{columns:1}}
+
+.coverage-matrix [data-coverage-status=partial_verified]{background:#dceff0;color:#22646a}.history-coverage-dialog [data-verified=true]{color:#286143;font-weight:600}

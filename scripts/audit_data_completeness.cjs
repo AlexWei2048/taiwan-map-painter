@@ -39,7 +39,7 @@ for(const office of ['mayor','council','township','president','legislative']){
   results.push(C.analyze(snapshot,office,norm,options));
  }catch(e){results.push({error:String(e),year})}}
  const names=C.countyRows(results),counts={};
- const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;return{year,status:cell.status,reason:cell.reason||'',rosterVerified:cell.rosterVerified??null,sourceState:cell.sourceState||null,metrics:cell.metrics||[],notes:cell.coverageNotes||[]}})}));
+ const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;return{year,status:cell.status,reason:cell.reason||'',rosterVerified:cell.rosterVerified??null,sourceState:cell.sourceState||null,metrics:cell.metrics||[],notes:cell.coverageNotes||[],verifiedFieldCount:cell.verifiedFieldCount||0,verificationChecks:cell.verificationChecks||[]}})}));
  matrix.offices[office]={years,counts,rows,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
 }
 await fs.mkdir(path.join(root,'reports'),{recursive:true});
