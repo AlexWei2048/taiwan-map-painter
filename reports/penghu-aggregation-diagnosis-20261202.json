@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "baselineCommit": "8707a7dc0231de55f4ec672263cf4fa82af8bdad",
+  "sourceUrl": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf#page=17",
+  "sourceSha256": "e4ef9e5ee96ad8c7a829766d1306723c25a2585bf9551561b1691cb292587090",
+  "sourceLocator": "蔡明惠2004，表6，印刷149／PDF17；前后正文印刷148、150已读图。",
+  "formulae": {
+    "weighted": "100 * sum(district party votes) / sum(district valid votes)",
+    "unweighted": "mean(100 * district party votes / district valid votes)"
+  },
+  "years": [
+    {
+      "year": 1994,
+      "parties": [
+        "中国国民党",
+        "民主进步党",
+        "新党或亲民党",
+        "无党籍及其他"
+      ],
+      "districts": [
+        {
+          "contestId": "1994-council-counties:澎湖县:regional:第1选举区",
+          "district": 1,
+          "candidates": 21,
+          "validVotes": 25472,
+          "partyVotes": [
+            8398,
+            915,
+            1232,
+            14927
+          ]
+        },
+        {
+          "contestId": "1994-council-counties:澎湖县:regional:第2选举区",
+          "district": 2,
+          "candidates": 5,
+          "validVotes": 6859,
+          "partyVotes": [
+            5545,
+            531,
+            0,
+            783
+          ]
+        },
+        {
+          "contestId": "1994-council-counties:澎湖县:regional:第3选举区",
+          "district": 3,
+          "candidates": 5,
+          "validVotes": 4931,
+          "partyVotes": [
+            2665,
+            967,
+            0,
+            1299
+          ]
+        },
+        {
+          "contestId": "1994-council-counties:澎湖县:regional:第4选举区",
+          "district": 4,
+          "candidates": 5,
+          "validVotes": 4722,
+          "partyVotes": [
+            1619,
+            419,
+            0,
+            2684
+          ]
+        },
+        {
+          "contestId": "1994-council-counties:澎湖县:regional:第5选举区",
+          "district": 5,
+          "candidates": 3,
+          "validVotes": 1973,
+          "partyVotes": [
+            1785,
+            0,
+            0,
+            188
+          ]
+        },
+        {
+          "contestId": "1994-council-counties:澎湖县:regional:第6选举区",
+          "district": 6,
+          "candidates": 3,
+          "validVotes": 1772,
+          "partyVotes": [
+            1772,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "candidates": 42,
+      "validVotes": 45729,
+      "partyVotes": [
+        21784,
+        2832,
+        1232,
+        19881
+      ],
+      "paperPercent": [
+        65.44,
+        6.63,
+        0.81,
+        27.12
+      ],
+      "weightedPercent": [
+        47.637166786940455,
+        6.1930066259922585,
+        2.694132825996632,
+        43.47569376107066
+      ],
+      "weightedRounded": [
+        47.64,
+        6.19,
+        2.69,
+        43.48
+      ],
+      "unweightedPercent": [
+        65.43595647749201,
+        6.636303057417432,
+        0.8061139028475712,
+        27.121626562242977
+      ],
+      "unweightedRounded": [
+        65.44,
+        6.64,
+        0.81,
+        27.12
+      ],
+      "roundedDistrictFirst": [
+        65.43666666666667,
+        6.635,
+        0.8066666666666666,
+        27.121666666666673
+      ],
+      "roundedDistrictFirstBinaryResult": [
+        65.44,
+        6.63,
+        0.81,
+        27.12
+      ],
+      "weightedResidual": [
+        17.802833213059543,
+        0.4369933740077414,
+        -1.8841328259966321,
+        -16.355693761070658
+      ],
+      "unweightedResidual": [
+        0.004043522507984676,
+        -0.006303057417432534,
+        0.0038860971524288246,
+        -0.0016265622429756377
+      ]
+    },
+    {
+      "year": 1998,
+      "parties": [
+        "中国国民党",
+        "民主进步党",
+        "新党或亲民党",
+        "无党籍及其他"
+      ],
+      "districts": [
+        {
+          "contestId": "1998-council:澎湖县:regional:第1选举区",
+          "district": 1,
+          "candidates": 26,
+          "validVotes": 25560,
+          "partyVotes": [
+            12016,
+            1485,
+            249,
+            11810
+          ]
+        },
+        {
+          "contestId": "1998-council:澎湖县:regional:第2选举区",
+          "district": 2,
+          "candidates": 4,
+          "validVotes": 7095,
+          "partyVotes": [
+            2391,
+            709,
+            0,
+            3995
+          ]
+        },
+        {
+          "contestId": "1998-council:澎湖县:regional:第3选举区",
+          "district": 3,
+          "candidates": 3,
+          "validVotes": 5355,
+          "partyVotes": [
+            5355,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "contestId": "1998-council:澎湖县:regional:第4选举区",
+          "district": 4,
+          "candidates": 4,
+          "validVotes": 4502,
+          "partyVotes": [
+            1594,
+            868,
+            0,
+            2040
+          ]
+        },
+        {
+          "contestId": "1998-council:澎湖县:regional:第5选举区",
+          "district": 5,
+          "candidates": 2,
+          "validVotes": 2890,
+          "partyVotes": [
+            2890,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "contestId": "1998-council:澎湖县:regional:第6选举区",
+          "district": 6,
+          "candidates": 2,
+          "validVotes": 1806,
+          "partyVotes": [
+            922,
+            0,
+            0,
+            884
+          ]
+        }
+      ],
+      "candidates": 41,
+      "validVotes": 47208,
+      "partyVotes": [
+        25168,
+        3062,
+        249,
+        18729
+      ],
+      "paperPercent": [
+        61.19,
+        5.85,
+        0.16,
+        32.8
+      ],
+      "weightedPercent": [
+        53.31299779698356,
+        6.486188781562447,
+        0.5274529740721912,
+        39.673360447381796
+      ],
+      "weightedRounded": [
+        53.31,
+        6.49,
+        0.53,
+        39.67
+      ],
+      "unweightedPercent": [
+        61.19487965546412,
+        5.847188632736832,
+        0.16236306729264474,
+        32.7955686445064
+      ],
+      "unweightedRounded": [
+        61.19,
+        5.85,
+        0.16,
+        32.8
+      ],
+      "roundedDistrictFirst": [
+        61.195,
+        5.846666666666667,
+        0.16166666666666665,
+        32.79666666666667
+      ],
+      "roundedDistrictFirstBinaryResult": [
+        61.2,
+        5.85,
+        0.16,
+        32.8
+      ],
+      "weightedResidual": [
+        7.877002203016438,
+        -0.6361887815624474,
+        -0.36745297407219113,
+        -6.873360447381799
+      ],
+      "unweightedResidual": [
+        -0.004879655464122834,
+        0.0028113672631677744,
+        -0.0023630672926447382,
+        0.004431355493593969
+      ]
+    },
+    {
+      "year": 2002,
+      "parties": [
+        "中国国民党",
+        "民主进步党",
+        "新党或亲民党",
+        "无党籍及其他"
+      ],
+      "districts": [
+        {
+          "contestId": "2002-council:澎湖县:regional:第1选举区",
+          "district": 1,
+          "candidates": 26,
+          "validVotes": 27013,
+          "partyVotes": [
+            11577,
+            2920,
+            420,
+            12096
+          ]
+        },
+        {
+          "contestId": "2002-council:澎湖县:regional:第2选举区",
+          "district": 2,
+          "candidates": 6,
+          "validVotes": 6742,
+          "partyVotes": [
+            2126,
+            992,
+            0,
+            3624
+          ]
+        },
+        {
+          "contestId": "2002-council:澎湖县:regional:第3选举区",
+          "district": 3,
+          "candidates": 3,
+          "validVotes": 4971,
+          "partyVotes": [
+            3980,
+            991,
+            0,
+            0
+          ]
+        },
+        {
+          "contestId": "2002-council:澎湖县:regional:第4选举区",
+          "district": 4,
+          "candidates": 5,
+          "validVotes": 4560,
+          "partyVotes": [
+            1000,
+            224,
+            0,
+            3336
+          ]
+        },
+        {
+          "contestId": "2002-council:澎湖县:regional:第5选举区",
+          "district": 5,
+          "candidates": 2,
+          "validVotes": 2744,
+          "partyVotes": [
+            1266,
+            0,
+            0,
+            1478
+          ]
+        },
+        {
+          "contestId": "2002-council:澎湖县:regional:第6选举区",
+          "district": 6,
+          "candidates": 2,
+          "validVotes": 1576,
+          "partyVotes": [
+            761,
+            0,
+            0,
+            815
+          ]
+        }
+      ],
+      "candidates": 44,
+      "validVotes": 47606,
+      "partyVotes": [
+        20710,
+        5127,
+        420,
+        21349
+      ],
+      "paperPercent": [
+        43.5,
+        10.77,
+        0.88,
+        44.85
+      ],
+      "weightedPercent": [
+        43.502919800025204,
+        10.76965088434231,
+        0.8822417342351805,
+        44.845187581397305
+      ],
+      "weightedRounded": [
+        43.5,
+        10.77,
+        0.88,
+        44.85
+      ],
+      "unweightedPercent": [
+        45.13480643130885,
+        8.395208720119664,
+        0.2591344908007256,
+        46.21085035777076
+      ],
+      "unweightedRounded": [
+        45.13,
+        8.4,
+        0.26,
+        46.21
+      ],
+      "roundedDistrictFirst": [
+        45.135,
+        8.395000000000001,
+        0.25833333333333336,
+        46.21
+      ],
+      "roundedDistrictFirstBinaryResult": [
+        45.13,
+        8.4,
+        0.26,
+        46.21
+      ],
+      "weightedResidual": [
+        -0.002919800025203756,
+        0.0003491156576895804,
+        -0.0022417342351804814,
+        0.004812418602696766
+      ],
+      "unweightedResidual": [
+        -1.6348064313088528,
+        2.374791279880336,
+        0.6208655091992744,
+        -1.360850357770758
+      ]
+    }
+  ],
+  "diagnosis": "1998四党比例全部可由六选区等权平均复现；1994三党同样一致，民进党精确平均6.636303取两位为6.64，论文6.63相差0.01。先将单区比例取两位再平均得到6.635，处于最终舍入边界；二进制toFixed可输出6.63，但不能据此证明作者使用了该算法。2002四类比例反而与全县加权一致。论文早年行不能视为统一口径的全县加权得票率。",
+  "decision": "网站统一采用全县逐候选人票数相加后除有效票总数的加权口径，保留1994票数、政党和席次。将此项作为统计口径/精度差异裁定，保留原论文值和0.01残差，不据比例分摊或倒推任何候选人党籍。",
+  "limitations": "此为基于可复算数值的口径诊断，不是作者明示公式或正式勘误。1994原始逐人选举实录仍未取得；不因此把42名候选人、现任或乡镇统计提升为独立核实。论文表3马公席次11与当届10的差异另有既存官方县志证据支持10；此处不重做该项。",
+  "reusedVerification": {
+    "year": 1998,
+    "county": "澎湖县",
+    "report": "reports/nccu-candidate-roster-verification-20261201.json",
+    "candidateCount": 41,
+    "newCandidateVerificationCount": 0,
+    "note": "本轮对照复用既有政大完整逐人核验；额外抓取确认与既存数据相符，不重复计为新增41人核验。"
+  }
+}
