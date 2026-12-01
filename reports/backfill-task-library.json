@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": "fdc0f0e011695dc3cbec0561cb1a8e1df0ca887b",
-  "taskCount": 6823,
+  "revision": "a89f9fdaae68757131d73f379db17605da28fa94",
+  "taskCount": 6815,
   "byPriority": {
     "P0": 490,
     "P1": 394,
-    "P2": 276,
+    "P2": 268,
     "P3": 3451,
     "P4": 2212
   },
@@ -31,18 +31,18 @@
     "2020": 374,
     "2022": 222,
     "2024": 335,
-    "2026": 191
+    "2026": 183
   },
   "byOffice": {
     "legislative": 2259,
-    "council": 2428,
+    "council": 2420,
     "township": 940,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 4,
-    "missing": 2968,
+    "missing": 2960,
     "unverified": 3624,
     "partial": 227
   },
@@ -26964,198 +26964,6 @@
       ],
       "notes": [
         "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "0c49e9585d95e55b273124f0",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第8选举区",
-      "recordId": "council:65000:08",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：树林区、莺歌区、三峡区"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "1f2952620cf235cc61fd1278",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第3选举区",
-      "recordId": "council:65000:03",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：新庄区"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "2208d64345ce2aafb6c3a6ec",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第10选举区",
-      "recordId": "council:65000:10",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：双溪区、贡寮区"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "2dd18f77a4a88f79af52f62f",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第9选举区",
-      "recordId": "council:65000:09",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：乌来区"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "5c3f6dbedf992770436daf4d",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第1选举区",
-      "recordId": "council:65000:01",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：石门区"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "7ee1505243c62947e7b259c5",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第5选举区",
-      "recordId": "council:65000:05",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：板桥区"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "ab4df3a338013593a4943bca",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第11选举区",
-      "recordId": "council:65000:11",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：万里区"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "fd52d9963363eb2104fe6362",
-      "year": 2026,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新北市",
-      "district": "新北市第4选举区",
-      "recordId": "council:65000:04",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-2026.json"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：芦洲区"
       ],
       "priority": "P2",
       "research": null,
