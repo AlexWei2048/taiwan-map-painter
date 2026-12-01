@@ -30,6 +30,41 @@
       "votes": 14523,
       "source": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
       "rawRow": "01,000,06,000,0000,0,6,14523,5.00 ,*"
+    },
+    {
+      "year": 2005,
+      "office": "council",
+      "county": "新北市／台北县",
+      "electorate": "regional",
+      "district": 6,
+      "number": 23,
+      "name": "葉正森",
+      "registerWinner": false,
+      "certifiedWinner": true,
+      "votes": 11525,
+      "source": "https://web.cec.gov.tw/api/file/1309a9e5-afda-4ad0-a69f-495166c1d872.pdf#page=2",
+      "locator": "縣表11-1，第2頁，臺北縣第16屆縣市議員當選人名單，列印94年12月5日；逐頁原圖確認第6選區（非文字提取錯誤的第7選區）葉正森11,525票。",
+      "method": "official certified winners list, visually checked page 2"
+    },
+    {
+      "year": 2005,
+      "office": "council",
+      "county": "屏东县",
+      "electorate": "mountain",
+      "district": 16,
+      "number": 1,
+      "name": "杜春生",
+      "registerWinner": false,
+      "certifiedWinner": true,
+      "votes": 1794,
+      "source": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elctks.csv",
+      "profileSource": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elprof.csv",
+      "baseSource": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elbase.csv",
+      "rawRow": "01,013,16,033,0000,0 ,1 ,1794,100.00 ,*",
+      "profileRow": "01,013,16,000,0000,0,1794,133,1927,2259,2705,1,1,1,0,1,0,83.51 ,85.30 ,100.00 ",
+      "baseRow": "01,013,16,033,0000,霧臺鄉",
+      "candidateRow": "01,013,16,000,0000,1,杜春生,1,1,037,99,  ,  ,Y, , ",
+      "method": "Exact sole candidate and sole township tally; explicit elected mark, district profile one candidate and one elected."
     }
   ]
 }
