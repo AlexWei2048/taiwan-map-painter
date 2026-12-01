@@ -70,7 +70,12 @@ async function main(){
   for(const f of files)for(const r of f.records){const county=countyKey(r[0],y);if(!counties.has(county))counties.set(county,[]);counties.get(county).push({electorate:f.electorate,district:r[1],number:r[2],name:r[3],elected:r[4],rawMark:r[5]??null,votes:r[6]??null,source:f.folder})}
   for(const [county,rows] of counties){
    const ds=all.filter(d=>countyKey(d.county_name,y)===county),dids=new Set(ds.map(d=>d.contest_id)),cs=snapshot.candidacies.filter(c=>dids.has(c.contest_id));
-   const r=matchCounty(rows,ds,cs,office,{year:y,county,proofs,followups}),key=[y,office,county].join('|'),old=entries.get(key)||{};
+   let scopedProofs=proofs;
+   if(y===1998&&office==='council'&&county==='金门县'){
+    const k=require('./apply_1998_kinmen_winner_reconciliation.cjs').verify(ds,cs);
+    if(k.valid)scopedProofs=[...proofs,{year:1998,office,county,electorate:'regional',district:1,number:26,name:'歐陽彥木',registerWinner:true,certifiedWinner:false,votes:861,source:'https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=158',report:'sources/history-1998-kinmen-winner-reconciliation-20261202.json',method:'Full 44-person original register and exact 16-person county chronicle / tally winner match',countyWinnerBallots:k.winners}];
+   }
+   const r=matchCounty(rows,ds,cs,office,{year:y,county,proofs:scopedProofs,followups}),key=[y,office,county].join('|'),old=entries.get(key)||{};
    const incompatible=old.referenceOnly!==true&&((Number.isSafeInteger(old.expectedCandidates)&&old.expectedCandidates!==r.expectedCandidates)||(Number.isSafeInteger(old.expectedContests)&&old.expectedContests!==r.expectedContests));
    const conflict=old.sourceConflict===true;
    const previouslyVerified=old.rosterVerified===true;

@@ -293,7 +293,7 @@
       true
     ]
   ],
-  "decision": "中选会候选人档及现行查询页、政大与官方历年统计表均列欧阳彦木861票当选。原始计票档号次26标记0，另有妇女优先标记与候选人档不一致，保留原始记录。只有在完整44人姓名、号次、票数及其余43人当选标记逐一吻合、16席原表明确、且仅欧阳彦木一人差异时才应用修正。",
+  "decision": "政府出版的县志列出16名当选人（含许玉昭、赖育茜，不含欧阳彦木、陈膺天），与旧计票档的16个明确*或!完全一致；同期议会报道佐证。保留网站现有当选结果；不得按候选人登记档的四处差异覆盖计票结果。源PDF截图失败，保留可读取的县志文字及独立同期报道；44人名录/票数和16名当选人全量对账后才允许补核验凭据。",
   "rawTallyRows": [
     "01,022,01,000,0000,0000,1,213,0.81 , ",
     "01,022,01,000,0000,0000,2,1731,6.58 ,*",
@@ -385,5 +385,56 @@
     "01,022,01,000,0000,42,陳應龍,99,1,042,99,  ,  ,N, ,",
     "01,022,01,000,0000,43,許勵宏,5,1,042,99,  ,  ,N, ,",
     "01,022,01,000,0000,44,陳水賜,99,1,043,99,  ,  ,N,*,"
-  ]
+  ],
+  "gazette": {
+    "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=158",
+    "title": "金門縣志，卷二，大事志",
+    "date": "1998-01-24",
+    "pdfPage": 158,
+    "printedPage": 366,
+    "method": "Read indexed PDF text, full 16-person elected list; original page screenshot unavailable. Cross-check with government-hosted contemporary council meeting list and CEC raw tally.",
+    "printedExtractedNames": [
+      "莊良時",
+      "李成義",
+      "林榮輝",
+      "蔡水游",
+      "張光海",
+      "陳水木",
+      "許建中",
+      "洪允典",
+      "陳恩賜",
+      "楊永立",
+      "洪成發",
+      "謝宜瑾",
+      "陳水賜",
+      "董東漢",
+      "許玉昭",
+      "賴育茜"
+    ],
+    "normalizedWinnerNames": [
+      "莊良時",
+      "李成義",
+      "林榮輝",
+      "蔡水游",
+      "張光海",
+      "陳水木",
+      "許建中",
+      "洪允典",
+      "陳恩賜",
+      "楊永立",
+      "洪成發",
+      "謝宜璋",
+      "陳水賜",
+      "董東漢",
+      "許玉昭",
+      "賴育茜"
+    ],
+    "nameNote": "县志文字提取的1月24日条目写作謝宜瑾；同卷3月17日条目及政府网站同期议会报道写謝宜璋，且原始号次15名录、票表为謝宜璋。只对这一个姓名做明确限定的转录异文匹配。",
+    "sources": [
+      "https://www.kmdn.gov.tw/1117/1271/1279/244306/h",
+      "https://kmfinance.kinmen.gov.tw/News.aspx?Create=1&PageSize=20&n=55FDE4EAE7CDA1E6&page=23079&sms=4FEFD09995C4BB81",
+      "https://www.kmdn.gov.tw/1117/1271/1272/163097?cprint=pt"
+    ]
+  },
+  "supersedes": "Previous provisional decision in commit 2ae912ac2da0ab40de3059ae0f193b11e9b5f00a; strict full-register guard refused any data mutation."
 }
