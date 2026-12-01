@@ -1,0 +1,10 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict');
+const {matchCounty}=require('../scripts/import_legislative_original_rosters.cjs');
+const ds=[{contest_id:'a',district_name:'第1选举区'},{contest_id:'b',district_name:'第2选举区'}];
+const cs=[{contest_id:'a',candidacy_id:'a1',candidate_name:'王明',ballot_number:1,elected_official:true},{contest_id:'b',candidacy_id:'b1',candidate_name:'李明',ballot_number:1,elected_official:false}];
+const src=[['台北市',1,1,'王明',true],['台北市',2,1,'李明',false]];
+test('exact original roster and winners match',()=>assert.equal(matchCounty(src,ds,cs).complete,true));
+test('same count but different name, district or elected flag never passes',()=>{for(const s of [[['台北市',1,1,'王华',true],src[1]],[['台北市',2,1,'王明',true],src[1]],[['台北市',1,1,'王明',false],src[1]]])assert.equal(matchCounty(s,ds,cs).complete,false)});
+test('missing or additional candidate cannot pass',()=>{assert.equal(matchCounty(src.slice(0,1),ds,cs).complete,false);assert.equal(matchCounty(src,ds,cs.slice(0,1)).complete,false)});
+test('single district with county-only label can match source district 1',()=>assert.equal(matchCounty([src[0]],[{contest_id:'a',district_name:'台北市'}],[cs[0]]).complete,true));

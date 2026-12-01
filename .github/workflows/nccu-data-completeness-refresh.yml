@@ -55,6 +55,8 @@ jobs:
           node scripts/apply_1994_original_party_returns.cjs
           node scripts/import_1994_original_return_checks.cjs
           node scripts/adjudicate_penghu_aggregation.cjs
+          node --test tests/history-legislative-original-registers.test.cjs
+          node scripts/import_legislative_original_rosters.cjs
           node --test tests/history-penghu-aggregation-adjudication.test.cjs
           node --test tests/history-1994-original-returns-integration.test.cjs tests/history-party-coverage.test.cjs tests/history-taipei-adjudication-hsinchu-source.test.cjs
       - name: Preserve prior manual research and refresh generated completeness audit
@@ -133,7 +135,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f assets/history-local-2002.json assets/history-council-town-2002.json assets/history-local-1994-council.json sources/history-1994-party-audit.json reports/coverage-evidence-v2.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git add -f reports/legislative-original-register-verification-20261202.json assets/history-local-2002.json assets/history-council-town-2002.json assets/history-local-1994-council.json sources/history-1994-party-audit.json reports/coverage-evidence-v2.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           git diff --cached --stat
           git fetch origin main
           test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" # never publish a stale audit
