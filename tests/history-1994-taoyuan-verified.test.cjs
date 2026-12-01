@@ -31,7 +31,12 @@ test('1994 township source and live snapshot preserve two independently sourced 
   ['龍潭鄉','林忠正',null],['復興鄉','游金紱',false],
   ['新屋鄉','陳江順',false]
  ]);
- assert.ok(sourcePart.winners.every(x=>x.source_url.startsWith('https://')&&x.votes===null&&x.party_recommendation===null&&x.ballot_number===null));
+ assert.ok(sourcePart.winners.every(x=>x.source_url.startsWith('https://')&&x.party_recommendation===null&&x.ballot_number===null));
+ const withVotes=sourcePart.winners.filter(x=>x.votes!==null);
+ assert.deepEqual(withVotes.map(x=>[x.town,x.name,x.votes]),[['中壢市','方力脩',49096]]);
+ assert.equal(withVotes[0].votes_evidence_tier,'secondary_citation_to_official_election_record');
+ assert.match(withVotes[0].votes_source_url,/^https:/);assert.ok(withVotes[0].votes_source_locator);
+ assert.ok(sourcePart.winners.every(x=>x.gender==='男'&&x.gender_source_url&&x.gender_source_locator));
  assert.equal(sourceSummary.county_summary.candidate_count,29);
  assert.deepEqual(runtimeSummary,sourceSummary);
  assert.equal(sourceSummary.winners,undefined);
