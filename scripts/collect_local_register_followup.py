@@ -59,6 +59,21 @@ def fetch(item):
         return {"folder":folder,"records":result}
     except Exception as e: return {"folder":folder,"error":str(e),"records":result}
 with ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(fetch,jobs.items()))
+# Keep earlier source proofs even after their target cells become complete.
+# The roster importer must remain reproducible on every later run.
+if OUT.exists():
+    previous=json.loads(OUT.read_text(encoding="utf8"))
+    by_folder={x["folder"]:x for x in previous.get("files",[])}
+    for fresh in results:
+        key=fresh["folder"]
+        if key not in by_folder:
+            by_folder[key]=fresh
+            continue
+        prior=by_folder[key]
+        old={json.dumps(r,ensure_ascii=False,sort_keys=True):r for r in prior.get("records",[])}
+        for r in fresh.get("records",[]): old.setdefault(json.dumps(r,ensure_ascii=False,sort_keys=True),r)
+        by_folder[key]={**prior,**fresh,"records":list(old.values())}
+    results=list(by_folder.values())
 doc={"schemaVersion":1,"method":"Scoped original district tally plus separately retrieved NCCU candidate record when available. Unknown markers are never inferred.","files":results}
 OUT.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
 print("LOCAL_FOLLOWUP_SOURCE "+json.dumps({"folders":len(results),"rows":sum(len(r["records"]) for r in results),"errors":[[r["folder"],r["error"]] for r in results if r.get("error")]},ensure_ascii=False))

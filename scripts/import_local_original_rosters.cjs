@@ -24,6 +24,7 @@ function matchCounty(source,ds,cs,office,context={}){
    candidates=scoped.filter(c=>followup(c,'name').some(p=>nccuAgrees(p,c)));
    if(candidates.length===1)nameAdjudications.push({source:r,id:candidates[0].candidacy_id,proof:followup(candidates[0],'name').find(p=>nccuAgrees(p,candidates[0]))});
   }
+  if(Number.isSafeInteger(r.votes))candidates=candidates.filter(c=>c.votes===r.votes);
   if(candidates.length!==1){unmatched.push({...r,matches:candidates.length});continue}
   const c=candidates[0];matched.push(c);
   if(typeof r.elected!=='boolean'||c.elected_official!==r.elected){
@@ -53,6 +54,10 @@ async function main(){
  const proofs=[...proof.winners,...high.candidates.filter(c=>[1,5].includes(c.ballot_number)).map(c=>({year:1994,office:'council',county:'原高雄市',electorate:'indigenous',district:0,number:c.ballot_number,name:c.official_name,registerWinner:!c.elected,certifiedWinner:c.elected,votes:c.votes,source:high.source,method:'previously visually transcribed certified original return'}))];
  const entries=new Map(evidence.entries.map(e=>[[e.year,e.office,countyKey(e.county,e.year)].join('|'),e])),results=[];
  const fetcher=async p=>({ok:true,json:()=>read(p.split('?')[0])});
+ const archived=read('sources/history-1994-taipei-township-original-register-20261202.json');
+ const original=archived.pages.flatMap(p=>p.rows);
+ if(archived.year!==1994||archived.office!=='township'||original.length!==81||new Set(original.map(r=>r[0])).size!==29||original.filter(r=>r[4]===1).length!==29||original.reduce((n,r)=>n+r[3],0)!==archived.totalValidVotes)throw Error('1994 Taipei township original transcription invariant');
+ src.files.push({year:1994,office:'township',electorate:'regional',folder:'1994 Taipei County official township return, pages 1–6',records:original.map(r=>[archived.county,r[0],r[1],r[2],r[4]===1,r[4]===1?'是':'否',r[3]]),candidateSource:{url:archived.sourceUrl},baseSource:{url:archived.sourceUrl}});
  const groups=new Map();
  for(const f of src.files){const k=[f.year,f.office].join('|');if(!groups.has(k))groups.set(k,[]);groups.get(k).push(f)}
  for(const [k,files] of groups){
@@ -62,7 +67,7 @@ async function main(){
   const electionIds=new Set(snapshot.elections.filter(e=>e.office===office&&Number(e.year)===y).map(e=>e.election_id));
   const all=snapshot.contests.filter(d=>electionIds.has(d.election_id));
   const counties=new Map();
-  for(const f of files)for(const r of f.records){const county=countyKey(r[0],y);if(!counties.has(county))counties.set(county,[]);counties.get(county).push({electorate:f.electorate,district:r[1],number:r[2],name:r[3],elected:r[4],rawMark:r[5]??null,source:f.folder})}
+  for(const f of files)for(const r of f.records){const county=countyKey(r[0],y);if(!counties.has(county))counties.set(county,[]);counties.get(county).push({electorate:f.electorate,district:r[1],number:r[2],name:r[3],elected:r[4],rawMark:r[5]??null,votes:r[6]??null,source:f.folder})}
   for(const [county,rows] of counties){
    const ds=all.filter(d=>countyKey(d.county_name,y)===county),dids=new Set(ds.map(d=>d.contest_id)),cs=snapshot.candidacies.filter(c=>dids.has(c.contest_id));
    const r=matchCounty(rows,ds,cs,office,{year:y,county,proofs,followups}),key=[y,office,county].join('|'),old=entries.get(key)||{};
