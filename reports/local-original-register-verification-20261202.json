@@ -4,9 +4,9 @@
   "scope": "Original CEC register mirrors; direct record matching only, not independent vote-source verification.",
   "summary": {
     "counties": 285,
-    "matched": 275,
-    "newRosters": 13,
-    "newCandidateRecords": 833,
+    "matched": 277,
+    "newRosters": 15,
+    "newCandidateRecords": 1069,
     "skippedGroups": 0
   },
   "results": [
@@ -10148,11 +10148,11 @@
       "year": 2005,
       "office": "council",
       "county": "新北市／台北县",
-      "eligible": false,
+      "eligible": true,
       "previouslyVerified": false,
       "incompatible": false,
       "conflict": false,
-      "complete": false,
+      "complete": true,
       "expectedContests": 12,
       "actualContests": 12,
       "expectedCandidates": 143,
@@ -10317,7 +10317,9 @@
         "2005-council:台北县:regional:第9选举区"
       ],
       "unmatched": [],
-      "differentWinners": [
+      "differentWinners": [],
+      "extra": [],
+      "adjudications": [
         {
           "source": {
             "electorate": "regional",
@@ -10329,12 +10331,23 @@
             "votes": null,
             "source": "2005縣市議員/區域"
           },
-          "actual": true,
-          "id": "2005-council:台北县:regional:第6选举区:23"
-        }
-      ],
-      "extra": [],
-      "adjudications": [
+          "id": "2005-council:台北县:regional:第6选举区:23",
+          "proof": {
+            "year": 2005,
+            "office": "council",
+            "county": "新北市／台北县",
+            "electorate": "regional",
+            "district": 6,
+            "number": 23,
+            "name": "葉正森",
+            "registerWinner": false,
+            "certifiedWinner": true,
+            "votes": 11525,
+            "source": "https://web.cec.gov.tw/api/file/1309a9e5-afda-4ad0-a69f-495166c1d872.pdf#page=2",
+            "locator": "縣表11-1，第2頁，臺北縣第16屆縣市議員當選人名單，列印94年12月5日；逐頁原圖確認第6選區（非文字提取錯誤的第7選區）葉正森11,525票。",
+            "method": "official certified winners list, visually checked page 2"
+          }
+        },
         {
           "source": {
             "electorate": "regional",
@@ -13795,11 +13808,11 @@
       "year": 2005,
       "office": "council",
       "county": "屏东县",
-      "eligible": false,
+      "eligible": true,
       "previouslyVerified": false,
       "incompatible": false,
       "conflict": false,
-      "complete": false,
+      "complete": true,
       "expectedContests": 16,
       "actualContests": 16,
       "expectedCandidates": 93,
@@ -13918,22 +13931,7 @@
         "2005-council:屏东县:regional:第7选举区"
       ],
       "unmatched": [],
-      "differentWinners": [
-        {
-          "source": {
-            "electorate": "mountain",
-            "district": 16,
-            "number": 1,
-            "name": "杜春生",
-            "elected": false,
-            "rawMark": null,
-            "votes": null,
-            "source": "2005縣市議員/山原"
-          },
-          "actual": true,
-          "id": "2005-council:屏东县:mountain:第16选举区:1"
-        }
-      ],
+      "differentWinners": [],
       "extra": [],
       "adjudications": [
         {
@@ -14378,6 +14376,39 @@
                 "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O:88=8>:9;888888iii(("
               }
             ]
+          }
+        },
+        {
+          "source": {
+            "electorate": "mountain",
+            "district": 16,
+            "number": 1,
+            "name": "杜春生",
+            "elected": false,
+            "rawMark": null,
+            "votes": null,
+            "source": "2005縣市議員/山原"
+          },
+          "id": "2005-council:屏东县:mountain:第16选举区:1",
+          "proof": {
+            "year": 2005,
+            "office": "council",
+            "county": "屏东县",
+            "electorate": "mountain",
+            "district": 16,
+            "number": 1,
+            "name": "杜春生",
+            "registerWinner": false,
+            "certifiedWinner": true,
+            "votes": 1794,
+            "source": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elctks.csv",
+            "profileSource": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elprof.csv",
+            "baseSource": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elbase.csv",
+            "rawRow": "01,013,16,033,0000,0 ,1 ,1794,100.00 ,*",
+            "profileRow": "01,013,16,000,0000,0,1794,133,1927,2259,2705,1,1,1,0,1,0,83.51 ,85.30 ,100.00 ",
+            "baseRow": "01,013,16,033,0000,霧臺鄉",
+            "candidateRow": "01,013,16,000,0000,1,杜春生,1,1,037,99,  ,  ,Y, , ",
+            "method": "Exact sole candidate and sole township tally; explicit elected mark, district profile one candidate and one elected."
           }
         }
       ],
