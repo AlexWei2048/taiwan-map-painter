@@ -1,0 +1,4955 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "baseline": "7edfc2437d73d30b67135ffa3a86dd5c6e08da1b",
+  "year": 2005,
+  "office": "council",
+  "status": "unresolved_source_geographic_conflict",
+  "field_order": [
+    "valid_votes",
+    "invalid_votes",
+    "ballots_cast",
+    "registered_voters"
+  ],
+  "source_repo": "https://github.com/kiang/db.cec.gov.tw",
+  "source_commit": "e1ddf82858b64ab41572e7dece0119d528d0c858",
+  "method": "Join elbase, elprof and elctks on exact five-field original administrative code, restrict town subtotal with village 0000 and polling station 0; sum all candidate rows. No inferred permutation is applied.",
+  "coverage": {
+    "contests": 7,
+    "town_profiles": 146,
+    "mismatched_valid_votes": 116,
+    "matching_valid_votes": 30,
+    "accepted_new_profiles": 0
+  },
+  "external_checks": [
+    {
+      "source": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O%3A88%3DJ%3E%3A9A8%3F8888",
+      "note": "NCCU 2005 Taichung city district 7 named town overview agrees with elprof. Candidate-town NCCU page could not be retrieved. This does not establish which underlying source is misassigned."
+    },
+    {
+      "source": "https://web.cec.gov.tw/api/file/30304219-58d6-43db-b64c-d8951f578294.pdf#page=1",
+      "note": "Taipei county official district overview text confirms districts 11 and 12 aggregate totals; PDF screenshot retrieval failed, not an independent town-level verification."
+    }
+  ],
+  "results": [
+    {
+      "contest_id": "2005-council:台北县:mountain:第12选举区",
+      "source_blobs": {
+        "elbase": "38aef16945690462f4c88a3da9913c2e2dd0e7ad",
+        "elprof": "c97d419c048a4786ca0c14d490d6f522876245c7",
+        "elctks": "c3dfd6c3f97eec6ec60e0a164f1a2220f392eb63"
+      },
+      "district_profile": [
+        3803,
+        113,
+        3916,
+        6409
+      ],
+      "profileSums": [
+        3803,
+        113,
+        3916,
+        6409
+      ],
+      "candidateSum": 3803,
+      "same_valid_multiset": true,
+      "rows": [
+        {
+          "key": "01,001,12,001,0000",
+          "town": "板橋市",
+          "elbase_line": 44,
+          "elprof_line": 44,
+          "profile": [
+            211,
+            13,
+            224,
+            435
+          ],
+          "candidate_rows": [
+            {
+              "line": 66,
+              "number": 1,
+              "votes": 55
+            },
+            {
+              "line": 67,
+              "number": 2,
+              "votes": 94
+            },
+            {
+              "line": 68,
+              "number": 3,
+              "votes": 62
+            }
+          ],
+          "candidate_valid": 211,
+          "mismatch": false
+        },
+        {
+          "key": "01,001,12,002,0000",
+          "town": "三重市",
+          "elbase_line": 45,
+          "elprof_line": 45,
+          "profile": [
+            129,
+            7,
+            136,
+            255
+          ],
+          "candidate_rows": [
+            {
+              "line": 69,
+              "number": 1,
+              "votes": 50
+            },
+            {
+              "line": 70,
+              "number": 2,
+              "votes": 83
+            },
+            {
+              "line": 71,
+              "number": 3,
+              "votes": 61
+            }
+          ],
+          "candidate_valid": 194,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,003,0000",
+          "town": "中和市",
+          "elbase_line": 46,
+          "elprof_line": 46,
+          "profile": [
+            194,
+            7,
+            201,
+            377
+          ],
+          "candidate_rows": [
+            {
+              "line": 72,
+              "number": 1,
+              "votes": 24
+            },
+            {
+              "line": 73,
+              "number": 2,
+              "votes": 37
+            },
+            {
+              "line": 74,
+              "number": 3,
+              "votes": 28
+            }
+          ],
+          "candidate_valid": 89,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,004,0000",
+          "town": "永和市",
+          "elbase_line": 47,
+          "elprof_line": 47,
+          "profile": [
+            89,
+            7,
+            96,
+            164
+          ],
+          "candidate_rows": [
+            {
+              "line": 75,
+              "number": 1,
+              "votes": 65
+            },
+            {
+              "line": 76,
+              "number": 2,
+              "votes": 72
+            },
+            {
+              "line": 77,
+              "number": 3,
+              "votes": 73
+            }
+          ],
+          "candidate_valid": 210,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,005,0000",
+          "town": "新莊市",
+          "elbase_line": 48,
+          "elprof_line": 48,
+          "profile": [
+            236,
+            4,
+            240,
+            530
+          ],
+          "candidate_rows": [
+            {
+              "line": 78,
+              "number": 1,
+              "votes": 71
+            },
+            {
+              "line": 79,
+              "number": 2,
+              "votes": 77
+            },
+            {
+              "line": 80,
+              "number": 3,
+              "votes": 80
+            }
+          ],
+          "candidate_valid": 228,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,006,0000",
+          "town": "新店市",
+          "elbase_line": 49,
+          "elprof_line": 49,
+          "profile": [
+            294,
+            10,
+            304,
+            521
+          ],
+          "candidate_rows": [
+            {
+              "line": 81,
+              "number": 1,
+              "votes": 50
+            },
+            {
+              "line": 82,
+              "number": 2,
+              "votes": 69
+            },
+            {
+              "line": 83,
+              "number": 3,
+              "votes": 38
+            }
+          ],
+          "candidate_valid": 157,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,007,0000",
+          "town": "土城市",
+          "elbase_line": 50,
+          "elprof_line": 50,
+          "profile": [
+            210,
+            10,
+            220,
+            370
+          ],
+          "candidate_rows": [
+            {
+              "line": 84,
+              "number": 1,
+              "votes": 13
+            },
+            {
+              "line": 85,
+              "number": 2,
+              "votes": 47
+            },
+            {
+              "line": 86,
+              "number": 3,
+              "votes": 34
+            }
+          ],
+          "candidate_valid": 94,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,008,0000",
+          "town": "蘆洲市",
+          "elbase_line": 51,
+          "elprof_line": 51,
+          "profile": [
+            93,
+            4,
+            97,
+            204
+          ],
+          "candidate_rows": [
+            {
+              "line": 87,
+              "number": 1,
+              "votes": 29
+            },
+            {
+              "line": 88,
+              "number": 2,
+              "votes": 49
+            },
+            {
+              "line": 89,
+              "number": 3,
+              "votes": 51
+            }
+          ],
+          "candidate_valid": 129,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,009,0000",
+          "town": "汐止市",
+          "elbase_line": 52,
+          "elprof_line": 52,
+          "profile": [
+            117,
+            5,
+            122,
+            243
+          ],
+          "candidate_rows": [
+            {
+              "line": 90,
+              "number": 1,
+              "votes": 42
+            },
+            {
+              "line": 91,
+              "number": 2,
+              "votes": 22
+            },
+            {
+              "line": 92,
+              "number": 3,
+              "votes": 29
+            }
+          ],
+          "candidate_valid": 93,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,010,0000",
+          "town": "樹林市",
+          "elbase_line": 53,
+          "elprof_line": 53,
+          "profile": [
+            228,
+            8,
+            236,
+            441
+          ],
+          "candidate_rows": [
+            {
+              "line": 93,
+              "number": 1,
+              "votes": 88
+            },
+            {
+              "line": 94,
+              "number": 2,
+              "votes": 97
+            },
+            {
+              "line": 95,
+              "number": 3,
+              "votes": 51
+            }
+          ],
+          "candidate_valid": 236,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,011,0000",
+          "town": "鶯歌鎮",
+          "elbase_line": 54,
+          "elprof_line": 54,
+          "profile": [
+            157,
+            7,
+            164,
+            304
+          ],
+          "candidate_rows": [
+            {
+              "line": 96,
+              "number": 1,
+              "votes": 25
+            },
+            {
+              "line": 97,
+              "number": 2,
+              "votes": 32
+            },
+            {
+              "line": 98,
+              "number": 3,
+              "votes": 35
+            }
+          ],
+          "candidate_valid": 92,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,012,0000",
+          "town": "三峽鎮",
+          "elbase_line": 55,
+          "elprof_line": 55,
+          "profile": [
+            94,
+            3,
+            97,
+            179
+          ],
+          "candidate_rows": [
+            {
+              "line": 99,
+              "number": 1,
+              "votes": 51
+            },
+            {
+              "line": 100,
+              "number": 2,
+              "votes": 47
+            },
+            {
+              "line": 101,
+              "number": 3,
+              "votes": 24
+            }
+          ],
+          "candidate_valid": 122,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,013,0000",
+          "town": "淡水鎮",
+          "elbase_line": 56,
+          "elprof_line": 56,
+          "profile": [
+            119,
+            2,
+            121,
+            225
+          ],
+          "candidate_rows": [
+            {
+              "line": 102,
+              "number": 1,
+              "votes": 14
+            },
+            {
+              "line": 103,
+              "number": 2,
+              "votes": 20
+            },
+            {
+              "line": 104,
+              "number": 3,
+              "votes": 17
+            }
+          ],
+          "candidate_valid": 51,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,014,0000",
+          "town": "瑞芳鎮",
+          "elbase_line": 57,
+          "elprof_line": 57,
+          "profile": [
+            14,
+            0,
+            14,
+            35
+          ],
+          "candidate_rows": [
+            {
+              "line": 105,
+              "number": 1,
+              "votes": 55
+            },
+            {
+              "line": 106,
+              "number": 2,
+              "votes": 46
+            },
+            {
+              "line": 107,
+              "number": 3,
+              "votes": 18
+            }
+          ],
+          "candidate_valid": 119,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,015,0000",
+          "town": "五股鄉",
+          "elbase_line": 58,
+          "elprof_line": 58,
+          "profile": [
+            122,
+            6,
+            128,
+            202
+          ],
+          "candidate_rows": [
+            {
+              "line": 108,
+              "number": 1,
+              "votes": 12
+            },
+            {
+              "line": 109,
+              "number": 2,
+              "votes": 21
+            },
+            {
+              "line": 110,
+              "number": 3,
+              "votes": 10
+            }
+          ],
+          "candidate_valid": 43,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,016,0000",
+          "town": "泰山鄉",
+          "elbase_line": 59,
+          "elprof_line": 59,
+          "profile": [
+            92,
+            1,
+            93,
+            161
+          ],
+          "candidate_rows": [
+            {
+              "line": 111,
+              "number": 1,
+              "votes": 8
+            },
+            {
+              "line": 112,
+              "number": 2,
+              "votes": 11
+            },
+            {
+              "line": 113,
+              "number": 3,
+              "votes": 3
+            }
+          ],
+          "candidate_valid": 22,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,017,0000",
+          "town": "林口鄉",
+          "elbase_line": 60,
+          "elprof_line": 60,
+          "profile": [
+            51,
+            1,
+            52,
+            116
+          ],
+          "candidate_rows": [
+            {
+              "line": 114,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 115,
+              "number": 2,
+              "votes": 6
+            },
+            {
+              "line": 116,
+              "number": 3,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 8,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,018,0000",
+          "town": "深坑鄉",
+          "elbase_line": 61,
+          "elprof_line": 61,
+          "profile": [
+            19,
+            1,
+            20,
+            30
+          ],
+          "candidate_rows": [
+            {
+              "line": 117,
+              "number": 1,
+              "votes": 28
+            },
+            {
+              "line": 118,
+              "number": 2,
+              "votes": 59
+            },
+            {
+              "line": 119,
+              "number": 3,
+              "votes": 30
+            }
+          ],
+          "candidate_valid": 117,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,019,0000",
+          "town": "石碇鄉",
+          "elbase_line": 62,
+          "elprof_line": 62,
+          "profile": [
+            2,
+            0,
+            2,
+            4
+          ],
+          "candidate_rows": [
+            {
+              "line": 120,
+              "number": 1,
+              "votes": 5
+            },
+            {
+              "line": 121,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 122,
+              "number": 3,
+              "votes": 4
+            }
+          ],
+          "candidate_valid": 10,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,020,0000",
+          "town": "坪林鄉",
+          "elbase_line": 63,
+          "elprof_line": 63,
+          "profile": [
+            3,
+            0,
+            3,
+            4
+          ],
+          "candidate_rows": [
+            {
+              "line": 123,
+              "number": 1,
+              "votes": 5
+            },
+            {
+              "line": 124,
+              "number": 2,
+              "votes": 7
+            },
+            {
+              "line": 125,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 12,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,021,0000",
+          "town": "三芝鄉",
+          "elbase_line": 64,
+          "elprof_line": 64,
+          "profile": [
+            22,
+            0,
+            22,
+            40
+          ],
+          "candidate_rows": [
+            {
+              "line": 126,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 127,
+              "number": 2,
+              "votes": 5
+            },
+            {
+              "line": 128,
+              "number": 3,
+              "votes": 7
+            }
+          ],
+          "candidate_valid": 14,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,022,0000",
+          "town": "石門鄉",
+          "elbase_line": 65,
+          "elprof_line": 65,
+          "profile": [
+            8,
+            0,
+            8,
+            12
+          ],
+          "candidate_rows": [
+            {
+              "line": 129,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 130,
+              "number": 2,
+              "votes": 0
+            },
+            {
+              "line": 131,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 1,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,023,0000",
+          "town": "八里鄉",
+          "elbase_line": 66,
+          "elprof_line": 66,
+          "profile": [
+            43,
+            2,
+            45,
+            81
+          ],
+          "candidate_rows": [
+            {
+              "line": 132,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 133,
+              "number": 2,
+              "votes": 5
+            },
+            {
+              "line": 134,
+              "number": 3,
+              "votes": 3
+            }
+          ],
+          "candidate_valid": 11,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,024,0000",
+          "town": "平溪鄉",
+          "elbase_line": 67,
+          "elprof_line": 67,
+          "profile": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "candidate_rows": [
+            {
+              "line": 135,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 136,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 137,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 1,
+          "mismatch": false
+        },
+        {
+          "key": "01,001,12,025,0000",
+          "town": "雙溪鄉",
+          "elbase_line": 68,
+          "elprof_line": 68,
+          "profile": [
+            1,
+            0,
+            1,
+            3
+          ],
+          "candidate_rows": [
+            {
+              "line": 138,
+              "number": 1,
+              "votes": 84
+            },
+            {
+              "line": 139,
+              "number": 2,
+              "votes": 149
+            },
+            {
+              "line": 140,
+              "number": 3,
+              "votes": 61
+            }
+          ],
+          "candidate_valid": 294,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,026,0000",
+          "town": "貢寮鄉",
+          "elbase_line": 69,
+          "elprof_line": 69,
+          "profile": [
+            11,
+            0,
+            11,
+            13
+          ],
+          "candidate_rows": [
+            {
+              "line": 141,
+              "number": 1,
+              "votes": 5
+            },
+            {
+              "line": 142,
+              "number": 2,
+              "votes": 8
+            },
+            {
+              "line": 143,
+              "number": 3,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 19,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,027,0000",
+          "town": "金山鄉",
+          "elbase_line": 70,
+          "elprof_line": 70,
+          "profile": [
+            10,
+            4,
+            14,
+            17
+          ],
+          "candidate_rows": [
+            {
+              "line": 144,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 145,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 146,
+              "number": 3,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 2,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,028,0000",
+          "town": "萬里鄉",
+          "elbase_line": 71,
+          "elprof_line": 71,
+          "profile": [
+            12,
+            2,
+            14,
+            22
+          ],
+          "candidate_rows": [
+            {
+              "line": 147,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 148,
+              "number": 2,
+              "votes": 0
+            },
+            {
+              "line": 149,
+              "number": 3,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 3,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,12,029,0000",
+          "town": "烏來鄉",
+          "elbase_line": 72,
+          "elprof_line": 72,
+          "profile": [
+            1221,
+            9,
+            1230,
+            1420
+          ],
+          "candidate_rows": [
+            {
+              "line": 150,
+              "number": 1,
+              "votes": 378
+            },
+            {
+              "line": 151,
+              "number": 2,
+              "votes": 546
+            },
+            {
+              "line": 152,
+              "number": 3,
+              "votes": 297
+            }
+          ],
+          "candidate_valid": 1221,
+          "mismatch": false
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:苗栗县:mountain:第8选举区",
+      "source_blobs": {
+        "elbase": "38aef16945690462f4c88a3da9913c2e2dd0e7ad",
+        "elprof": "c97d419c048a4786ca0c14d490d6f522876245c7",
+        "elctks": "c3dfd6c3f97eec6ec60e0a164f1a2220f392eb63"
+      },
+      "district_profile": [
+        2855,
+        63,
+        2918,
+        3692
+      ],
+      "profileSums": [
+        2855,
+        63,
+        2918,
+        3692
+      ],
+      "candidateSum": 2855,
+      "same_valid_multiset": true,
+      "rows": [
+        {
+          "key": "01,005,08,001,0000",
+          "town": "苗栗市",
+          "elbase_line": 111,
+          "elprof_line": 111,
+          "profile": [
+            117,
+            0,
+            117,
+            209
+          ],
+          "candidate_rows": [
+            {
+              "line": 245,
+              "number": 1,
+              "votes": 63
+            },
+            {
+              "line": 246,
+              "number": 2,
+              "votes": 54
+            }
+          ],
+          "candidate_valid": 117,
+          "mismatch": false
+        },
+        {
+          "key": "01,005,08,002,0000",
+          "town": "苑裡鎮",
+          "elbase_line": 112,
+          "elprof_line": 112,
+          "profile": [
+            6,
+            0,
+            6,
+            13
+          ],
+          "candidate_rows": [
+            {
+              "line": 247,
+              "number": 1,
+              "votes": 12
+            },
+            {
+              "line": 248,
+              "number": 2,
+              "votes": 10
+            }
+          ],
+          "candidate_valid": 22,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,003,0000",
+          "town": "通霄鎮",
+          "elbase_line": 113,
+          "elprof_line": 113,
+          "profile": [
+            11,
+            0,
+            11,
+            27
+          ],
+          "candidate_rows": [
+            {
+              "line": 249,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 250,
+              "number": 2,
+              "votes": 5
+            }
+          ],
+          "candidate_valid": 7,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,004,0000",
+          "town": "竹南鎮",
+          "elbase_line": 114,
+          "elprof_line": 114,
+          "profile": [
+            29,
+            0,
+            29,
+            75
+          ],
+          "candidate_rows": [
+            {
+              "line": 251,
+              "number": 1,
+              "votes": 23
+            },
+            {
+              "line": 252,
+              "number": 2,
+              "votes": 8
+            }
+          ],
+          "candidate_valid": 31,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,005,0000",
+          "town": "頭份鎮",
+          "elbase_line": 115,
+          "elprof_line": 115,
+          "profile": [
+            79,
+            2,
+            81,
+            157
+          ],
+          "candidate_rows": [
+            {
+              "line": 253,
+              "number": 1,
+              "votes": 13
+            },
+            {
+              "line": 254,
+              "number": 2,
+              "votes": 9
+            }
+          ],
+          "candidate_valid": 22,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,006,0000",
+          "town": "後龍鎮",
+          "elbase_line": 116,
+          "elprof_line": 116,
+          "profile": [
+            19,
+            1,
+            20,
+            41
+          ],
+          "candidate_rows": [
+            {
+              "line": 255,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 256,
+              "number": 2,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 4,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,007,0000",
+          "town": "卓蘭鎮",
+          "elbase_line": 117,
+          "elprof_line": 117,
+          "profile": [
+            22,
+            2,
+            24,
+            41
+          ],
+          "candidate_rows": [
+            {
+              "line": 257,
+              "number": 1,
+              "votes": 4
+            },
+            {
+              "line": 258,
+              "number": 2,
+              "votes": 7
+            }
+          ],
+          "candidate_valid": 11,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,008,0000",
+          "town": "大湖鄉",
+          "elbase_line": 118,
+          "elprof_line": 118,
+          "profile": [
+            63,
+            1,
+            64,
+            89
+          ],
+          "candidate_rows": [
+            {
+              "line": 259,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 260,
+              "number": 2,
+              "votes": 3
+            }
+          ],
+          "candidate_valid": 6,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,009,0000",
+          "town": "公館鄉",
+          "elbase_line": 119,
+          "elprof_line": 119,
+          "profile": [
+            22,
+            3,
+            25,
+            41
+          ],
+          "candidate_rows": [
+            {
+              "line": 261,
+              "number": 1,
+              "votes": 13
+            },
+            {
+              "line": 262,
+              "number": 2,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 19,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,010,0000",
+          "town": "銅鑼鄉",
+          "elbase_line": 120,
+          "elprof_line": 120,
+          "profile": [
+            31,
+            0,
+            31,
+            45
+          ],
+          "candidate_rows": [
+            {
+              "line": 263,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 264,
+              "number": 2,
+              "votes": 5
+            }
+          ],
+          "candidate_valid": 7,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,011,0000",
+          "town": "南庄鄉",
+          "elbase_line": 121,
+          "elprof_line": 121,
+          "profile": [
+            56,
+            0,
+            56,
+            82
+          ],
+          "candidate_rows": [
+            {
+              "line": 265,
+              "number": 1,
+              "votes": 18
+            },
+            {
+              "line": 266,
+              "number": 2,
+              "votes": 11
+            }
+          ],
+          "candidate_valid": 29,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,012,0000",
+          "town": "頭屋鄉",
+          "elbase_line": 122,
+          "elprof_line": 122,
+          "profile": [
+            7,
+            0,
+            7,
+            7
+          ],
+          "candidate_rows": [
+            {
+              "line": 267,
+              "number": 1,
+              "votes": 39
+            },
+            {
+              "line": 268,
+              "number": 2,
+              "votes": 40
+            }
+          ],
+          "candidate_valid": 79,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,013,0000",
+          "town": "三義鄉",
+          "elbase_line": 123,
+          "elprof_line": 123,
+          "profile": [
+            22,
+            0,
+            22,
+            35
+          ],
+          "candidate_rows": [
+            {
+              "line": 269,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 270,
+              "number": 2,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 4,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,014,0000",
+          "town": "西湖鄉",
+          "elbase_line": 124,
+          "elprof_line": 124,
+          "profile": [
+            4,
+            0,
+            4,
+            6
+          ],
+          "candidate_rows": [
+            {
+              "line": 271,
+              "number": 1,
+              "votes": 21
+            },
+            {
+              "line": 272,
+              "number": 2,
+              "votes": 35
+            }
+          ],
+          "candidate_valid": 56,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,015,0000",
+          "town": "造橋鄉",
+          "elbase_line": 125,
+          "elprof_line": 125,
+          "profile": [
+            7,
+            1,
+            8,
+            17
+          ],
+          "candidate_rows": [
+            {
+              "line": 273,
+              "number": 1,
+              "votes": 29
+            },
+            {
+              "line": 274,
+              "number": 2,
+              "votes": 34
+            }
+          ],
+          "candidate_valid": 63,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,016,0000",
+          "town": "三灣鄉",
+          "elbase_line": 126,
+          "elprof_line": 126,
+          "profile": [
+            4,
+            0,
+            4,
+            4
+          ],
+          "candidate_rows": [
+            {
+              "line": 275,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 276,
+              "number": 2,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 2,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,017,0000",
+          "town": "獅潭鄉",
+          "elbase_line": 127,
+          "elprof_line": 127,
+          "profile": [
+            2,
+            0,
+            2,
+            4
+          ],
+          "candidate_rows": [
+            {
+              "line": 277,
+              "number": 1,
+              "votes": 11
+            },
+            {
+              "line": 278,
+              "number": 2,
+              "votes": 11
+            }
+          ],
+          "candidate_valid": 22,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,08,018,0000",
+          "town": "泰安鄉",
+          "elbase_line": 128,
+          "elprof_line": 128,
+          "profile": [
+            2354,
+            53,
+            2407,
+            2799
+          ],
+          "candidate_rows": [
+            {
+              "line": 279,
+              "number": 1,
+              "votes": 1158
+            },
+            {
+              "line": 280,
+              "number": 2,
+              "votes": 1196
+            }
+          ],
+          "candidate_valid": 2354,
+          "mismatch": false
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:嘉义县:mountain:第7选举区",
+      "source_blobs": {
+        "elbase": "38aef16945690462f4c88a3da9913c2e2dd0e7ad",
+        "elprof": "c97d419c048a4786ca0c14d490d6f522876245c7",
+        "elctks": "c3dfd6c3f97eec6ec60e0a164f1a2220f392eb63"
+      },
+      "district_profile": [
+        2095,
+        36,
+        2131,
+        3175
+      ],
+      "profileSums": [
+        2095,
+        36,
+        2131,
+        3175
+      ],
+      "candidateSum": 2095,
+      "same_valid_multiset": true,
+      "rows": [
+        {
+          "key": "01,010,07,001,0000",
+          "town": "太保市",
+          "elbase_line": 163,
+          "elprof_line": 163,
+          "profile": [
+            8,
+            0,
+            8,
+            15
+          ],
+          "candidate_rows": [
+            {
+              "line": 369,
+              "number": 1,
+              "votes": 5
+            },
+            {
+              "line": 370,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 371,
+              "number": 3,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 8,
+          "mismatch": false
+        },
+        {
+          "key": "01,010,07,002,0000",
+          "town": "朴子市",
+          "elbase_line": 164,
+          "elprof_line": 164,
+          "profile": [
+            13,
+            0,
+            13,
+            17
+          ],
+          "candidate_rows": [
+            {
+              "line": 372,
+              "number": 1,
+              "votes": 4
+            },
+            {
+              "line": 373,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 374,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 5,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,003,0000",
+          "town": "布袋鎮",
+          "elbase_line": 165,
+          "elprof_line": 165,
+          "profile": [
+            7,
+            2,
+            9,
+            13
+          ],
+          "candidate_rows": [
+            {
+              "line": 375,
+              "number": 1,
+              "votes": 13
+            },
+            {
+              "line": 376,
+              "number": 2,
+              "votes": 15
+            },
+            {
+              "line": 377,
+              "number": 3,
+              "votes": 5
+            }
+          ],
+          "candidate_valid": 33,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,004,0000",
+          "town": "大林鎮",
+          "elbase_line": 166,
+          "elprof_line": 166,
+          "profile": [
+            15,
+            0,
+            15,
+            23
+          ],
+          "candidate_rows": [
+            {
+              "line": 378,
+              "number": 1,
+              "votes": 26
+            },
+            {
+              "line": 379,
+              "number": 2,
+              "votes": 8
+            },
+            {
+              "line": 380,
+              "number": 3,
+              "votes": 7
+            }
+          ],
+          "candidate_valid": 41,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,005,0000",
+          "town": "民雄鄉",
+          "elbase_line": 167,
+          "elprof_line": 167,
+          "profile": [
+            41,
+            0,
+            41,
+            73
+          ],
+          "candidate_rows": [
+            {
+              "line": 381,
+              "number": 1,
+              "votes": 8
+            },
+            {
+              "line": 382,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 383,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 9,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,006,0000",
+          "town": "溪口鄉",
+          "elbase_line": 168,
+          "elprof_line": 168,
+          "profile": [
+            4,
+            2,
+            6,
+            11
+          ],
+          "candidate_rows": [
+            {
+              "line": 384,
+              "number": 1,
+              "votes": 10
+            },
+            {
+              "line": 385,
+              "number": 2,
+              "votes": 3
+            },
+            {
+              "line": 386,
+              "number": 3,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 15,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,007,0000",
+          "town": "新港鄉",
+          "elbase_line": 169,
+          "elprof_line": 169,
+          "profile": [
+            9,
+            1,
+            10,
+            18
+          ],
+          "candidate_rows": [
+            {
+              "line": 387,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 388,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 389,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 4,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,008,0000",
+          "town": "六腳鄉",
+          "elbase_line": 170,
+          "elprof_line": 170,
+          "profile": [
+            6,
+            0,
+            6,
+            11
+          ],
+          "candidate_rows": [
+            {
+              "line": 390,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 391,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 392,
+              "number": 3,
+              "votes": 4
+            }
+          ],
+          "candidate_valid": 9,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,009,0000",
+          "town": "東石鄉",
+          "elbase_line": 171,
+          "elprof_line": 171,
+          "profile": [
+            4,
+            1,
+            5,
+            9
+          ],
+          "candidate_rows": [
+            {
+              "line": 393,
+              "number": 1,
+              "votes": 8
+            },
+            {
+              "line": 394,
+              "number": 2,
+              "votes": 3
+            },
+            {
+              "line": 395,
+              "number": 3,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 13,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,010,0000",
+          "town": "義竹鄉",
+          "elbase_line": 172,
+          "elprof_line": 172,
+          "profile": [
+            3,
+            1,
+            4,
+            5
+          ],
+          "candidate_rows": [
+            {
+              "line": 396,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 397,
+              "number": 2,
+              "votes": 3
+            },
+            {
+              "line": 398,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 6,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,011,0000",
+          "town": "鹿草鄉",
+          "elbase_line": 173,
+          "elprof_line": 173,
+          "profile": [
+            5,
+            0,
+            5,
+            5
+          ],
+          "candidate_rows": [
+            {
+              "line": 399,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 400,
+              "number": 2,
+              "votes": 3
+            },
+            {
+              "line": 401,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 4,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,012,0000",
+          "town": "水上鄉",
+          "elbase_line": 174,
+          "elprof_line": 174,
+          "profile": [
+            33,
+            0,
+            33,
+            63
+          ],
+          "candidate_rows": [
+            {
+              "line": 402,
+              "number": 1,
+              "votes": 4
+            },
+            {
+              "line": 403,
+              "number": 2,
+              "votes": 3
+            },
+            {
+              "line": 404,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 7,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,013,0000",
+          "town": "中埔鄉",
+          "elbase_line": 175,
+          "elprof_line": 175,
+          "profile": [
+            35,
+            5,
+            40,
+            92
+          ],
+          "candidate_rows": [
+            {
+              "line": 405,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 406,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 407,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 3,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,014,0000",
+          "town": "竹崎鄉",
+          "elbase_line": 176,
+          "elprof_line": 176,
+          "profile": [
+            6,
+            0,
+            6,
+            18
+          ],
+          "candidate_rows": [
+            {
+              "line": 408,
+              "number": 1,
+              "votes": 9
+            },
+            {
+              "line": 409,
+              "number": 2,
+              "votes": 20
+            },
+            {
+              "line": 410,
+              "number": 3,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 35,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,015,0000",
+          "town": "梅山鄉",
+          "elbase_line": 177,
+          "elprof_line": 177,
+          "profile": [
+            9,
+            0,
+            9,
+            17
+          ],
+          "candidate_rows": [
+            {
+              "line": 411,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 412,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 413,
+              "number": 3,
+              "votes": 3
+            }
+          ],
+          "candidate_valid": 6,
+          "mismatch": true
+        },
+        {
+          "key": "01,010,07,016,0000",
+          "town": "番路鄉",
+          "elbase_line": 178,
+          "elprof_line": 178,
+          "profile": [
+            8,
+            0,
+            8,
+            11
+          ],
+          "candidate_rows": [
+            {
+              "line": 414,
+              "number": 1,
+              "votes": 7
+            },
+            {
+              "line": 415,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 416,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 8,
+          "mismatch": false
+        },
+        {
+          "key": "01,010,07,017,0000",
+          "town": "大埔鄉",
+          "elbase_line": 179,
+          "elprof_line": 179,
+          "profile": [
+            12,
+            1,
+            13,
+            16
+          ],
+          "candidate_rows": [
+            {
+              "line": 417,
+              "number": 1,
+              "votes": 5
+            },
+            {
+              "line": 418,
+              "number": 2,
+              "votes": 0
+            },
+            {
+              "line": 419,
+              "number": 3,
+              "votes": 7
+            }
+          ],
+          "candidate_valid": 12,
+          "mismatch": false
+        },
+        {
+          "key": "01,010,07,018,0000",
+          "town": "阿里山鄉",
+          "elbase_line": 180,
+          "elprof_line": 180,
+          "profile": [
+            1877,
+            23,
+            1900,
+            2758
+          ],
+          "candidate_rows": [
+            {
+              "line": 420,
+              "number": 1,
+              "votes": 696
+            },
+            {
+              "line": 421,
+              "number": 2,
+              "votes": 805
+            },
+            {
+              "line": 422,
+              "number": 3,
+              "votes": 376
+            }
+          ],
+          "candidate_valid": 1877,
+          "mismatch": false
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:台北县:plains:第11选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "district_profile": [
+        8799,
+        239,
+        9038,
+        17187
+      ],
+      "profileSums": [
+        8799,
+        239,
+        9038,
+        17187
+      ],
+      "candidateSum": 8799,
+      "same_valid_multiset": true,
+      "rows": [
+        {
+          "key": "01,001,11,001,0000",
+          "town": "板橋市",
+          "elbase_line": 31,
+          "elprof_line": 31,
+          "profile": [
+            621,
+            23,
+            644,
+            1266
+          ],
+          "candidate_rows": [
+            {
+              "line": 66,
+              "number": 1,
+              "votes": 66
+            },
+            {
+              "line": 67,
+              "number": 2,
+              "votes": 161
+            },
+            {
+              "line": 68,
+              "number": 3,
+              "votes": 170
+            },
+            {
+              "line": 69,
+              "number": 4,
+              "votes": 224
+            }
+          ],
+          "candidate_valid": 621,
+          "mismatch": false
+        },
+        {
+          "key": "01,001,11,002,0000",
+          "town": "三重市",
+          "elbase_line": 32,
+          "elprof_line": 32,
+          "profile": [
+            247,
+            8,
+            255,
+            542
+          ],
+          "candidate_rows": [
+            {
+              "line": 70,
+              "number": 1,
+              "votes": 31
+            },
+            {
+              "line": 71,
+              "number": 2,
+              "votes": 97
+            },
+            {
+              "line": 72,
+              "number": 3,
+              "votes": 78
+            },
+            {
+              "line": 73,
+              "number": 4,
+              "votes": 245
+            }
+          ],
+          "candidate_valid": 451,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,003,0000",
+          "town": "中和市",
+          "elbase_line": 33,
+          "elprof_line": 33,
+          "profile": [
+            451,
+            5,
+            456,
+            856
+          ],
+          "candidate_rows": [
+            {
+              "line": 74,
+              "number": 1,
+              "votes": 20
+            },
+            {
+              "line": 75,
+              "number": 2,
+              "votes": 32
+            },
+            {
+              "line": 76,
+              "number": 3,
+              "votes": 15
+            },
+            {
+              "line": 77,
+              "number": 4,
+              "votes": 37
+            }
+          ],
+          "candidate_valid": 104,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,004,0000",
+          "town": "永和市",
+          "elbase_line": 34,
+          "elprof_line": 34,
+          "profile": [
+            104,
+            7,
+            111,
+            219
+          ],
+          "candidate_rows": [
+            {
+              "line": 78,
+              "number": 1,
+              "votes": 101
+            },
+            {
+              "line": 79,
+              "number": 2,
+              "votes": 170
+            },
+            {
+              "line": 80,
+              "number": 3,
+              "votes": 232
+            },
+            {
+              "line": 81,
+              "number": 4,
+              "votes": 498
+            }
+          ],
+          "candidate_valid": 1001,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,005,0000",
+          "town": "新莊市",
+          "elbase_line": 35,
+          "elprof_line": 35,
+          "profile": [
+            770,
+            35,
+            805,
+            1558
+          ],
+          "candidate_rows": [
+            {
+              "line": 82,
+              "number": 1,
+              "votes": 260
+            },
+            {
+              "line": 83,
+              "number": 2,
+              "votes": 201
+            },
+            {
+              "line": 84,
+              "number": 3,
+              "votes": 469
+            },
+            {
+              "line": 85,
+              "number": 4,
+              "votes": 400
+            }
+          ],
+          "candidate_valid": 1330,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,006,0000",
+          "town": "新店市",
+          "elbase_line": 36,
+          "elprof_line": 36,
+          "profile": [
+            589,
+            22,
+            611,
+            1100
+          ],
+          "candidate_rows": [
+            {
+              "line": 86,
+              "number": 1,
+              "votes": 34
+            },
+            {
+              "line": 87,
+              "number": 2,
+              "votes": 77
+            },
+            {
+              "line": 88,
+              "number": 3,
+              "votes": 81
+            },
+            {
+              "line": 89,
+              "number": 4,
+              "votes": 157
+            }
+          ],
+          "candidate_valid": 349,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,007,0000",
+          "town": "土城市",
+          "elbase_line": 37,
+          "elprof_line": 37,
+          "profile": [
+            1001,
+            24,
+            1025,
+            1992
+          ],
+          "candidate_rows": [
+            {
+              "line": 90,
+              "number": 1,
+              "votes": 38
+            },
+            {
+              "line": 91,
+              "number": 2,
+              "votes": 66
+            },
+            {
+              "line": 92,
+              "number": 3,
+              "votes": 119
+            },
+            {
+              "line": 93,
+              "number": 4,
+              "votes": 114
+            }
+          ],
+          "candidate_valid": 337,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,008,0000",
+          "town": "蘆洲市",
+          "elbase_line": 38,
+          "elprof_line": 38,
+          "profile": [
+            360,
+            9,
+            369,
+            734
+          ],
+          "candidate_rows": [
+            {
+              "line": 94,
+              "number": 1,
+              "votes": 38
+            },
+            {
+              "line": 95,
+              "number": 2,
+              "votes": 52
+            },
+            {
+              "line": 96,
+              "number": 3,
+              "votes": 73
+            },
+            {
+              "line": 97,
+              "number": 4,
+              "votes": 84
+            }
+          ],
+          "candidate_valid": 247,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,009,0000",
+          "town": "汐止市",
+          "elbase_line": 39,
+          "elprof_line": 39,
+          "profile": [
+            1082,
+            17,
+            1099,
+            2025
+          ],
+          "candidate_rows": [
+            {
+              "line": 98,
+              "number": 1,
+              "votes": 57
+            },
+            {
+              "line": 99,
+              "number": 2,
+              "votes": 55
+            },
+            {
+              "line": 100,
+              "number": 3,
+              "votes": 120
+            },
+            {
+              "line": 101,
+              "number": 4,
+              "votes": 128
+            }
+          ],
+          "candidate_valid": 360,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,010,0000",
+          "town": "樹林市",
+          "elbase_line": 40,
+          "elprof_line": 40,
+          "profile": [
+            1330,
+            28,
+            1358,
+            2374
+          ],
+          "candidate_rows": [
+            {
+              "line": 102,
+              "number": 1,
+              "votes": 63
+            },
+            {
+              "line": 103,
+              "number": 2,
+              "votes": 115
+            },
+            {
+              "line": 104,
+              "number": 3,
+              "votes": 293
+            },
+            {
+              "line": 105,
+              "number": 4,
+              "votes": 299
+            }
+          ],
+          "candidate_valid": 770,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,011,0000",
+          "town": "鶯歌鎮",
+          "elbase_line": 41,
+          "elprof_line": 41,
+          "profile": [
+            349,
+            5,
+            354,
+            792
+          ],
+          "candidate_rows": [
+            {
+              "line": 106,
+              "number": 1,
+              "votes": 14
+            },
+            {
+              "line": 107,
+              "number": 2,
+              "votes": 22
+            },
+            {
+              "line": 108,
+              "number": 3,
+              "votes": 97
+            },
+            {
+              "line": 109,
+              "number": 4,
+              "votes": 64
+            }
+          ],
+          "candidate_valid": 197,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,012,0000",
+          "town": "三峽鎮",
+          "elbase_line": 42,
+          "elprof_line": 42,
+          "profile": [
+            337,
+            12,
+            349,
+            659
+          ],
+          "candidate_rows": [
+            {
+              "line": 110,
+              "number": 1,
+              "votes": 18
+            },
+            {
+              "line": 111,
+              "number": 2,
+              "votes": 34
+            },
+            {
+              "line": 112,
+              "number": 3,
+              "votes": 96
+            },
+            {
+              "line": 113,
+              "number": 4,
+              "votes": 70
+            }
+          ],
+          "candidate_valid": 218,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,013,0000",
+          "town": "淡水鎮",
+          "elbase_line": 43,
+          "elprof_line": 43,
+          "profile": [
+            187,
+            6,
+            193,
+            398
+          ],
+          "candidate_rows": [
+            {
+              "line": 114,
+              "number": 1,
+              "votes": 8
+            },
+            {
+              "line": 115,
+              "number": 2,
+              "votes": 37
+            },
+            {
+              "line": 116,
+              "number": 3,
+              "votes": 42
+            },
+            {
+              "line": 117,
+              "number": 4,
+              "votes": 118
+            }
+          ],
+          "candidate_valid": 205,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,014,0000",
+          "town": "瑞芳鎮",
+          "elbase_line": 44,
+          "elprof_line": 44,
+          "profile": [
+            356,
+            11,
+            367,
+            769
+          ],
+          "candidate_rows": [
+            {
+              "line": 118,
+              "number": 1,
+              "votes": 10
+            },
+            {
+              "line": 119,
+              "number": 2,
+              "votes": 36
+            },
+            {
+              "line": 120,
+              "number": 3,
+              "votes": 38
+            },
+            {
+              "line": 121,
+              "number": 4,
+              "votes": 103
+            }
+          ],
+          "candidate_valid": 187,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,015,0000",
+          "town": "五股鄉",
+          "elbase_line": 45,
+          "elprof_line": 45,
+          "profile": [
+            218,
+            9,
+            227,
+            461
+          ],
+          "candidate_rows": [
+            {
+              "line": 122,
+              "number": 1,
+              "votes": 4
+            },
+            {
+              "line": 123,
+              "number": 2,
+              "votes": 60
+            },
+            {
+              "line": 124,
+              "number": 3,
+              "votes": 22
+            },
+            {
+              "line": 125,
+              "number": 4,
+              "votes": 17
+            }
+          ],
+          "candidate_valid": 103,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,016,0000",
+          "town": "泰山鄉",
+          "elbase_line": 46,
+          "elprof_line": 46,
+          "profile": [
+            197,
+            2,
+            199,
+            347
+          ],
+          "candidate_rows": [
+            {
+              "line": 126,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 127,
+              "number": 2,
+              "votes": 26
+            },
+            {
+              "line": 128,
+              "number": 3,
+              "votes": 11
+            },
+            {
+              "line": 129,
+              "number": 4,
+              "votes": 24
+            }
+          ],
+          "candidate_valid": 63,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,017,0000",
+          "town": "林口鄉",
+          "elbase_line": 47,
+          "elprof_line": 47,
+          "profile": [
+            205,
+            5,
+            210,
+            431
+          ],
+          "candidate_rows": [
+            {
+              "line": 130,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 131,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 132,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 133,
+              "number": 4,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 9,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,018,0000",
+          "town": "深坑鄉",
+          "elbase_line": 48,
+          "elprof_line": 48,
+          "profile": [
+            54,
+            0,
+            54,
+            78
+          ],
+          "candidate_rows": [
+            {
+              "line": 134,
+              "number": 1,
+              "votes": 104
+            },
+            {
+              "line": 135,
+              "number": 2,
+              "votes": 216
+            },
+            {
+              "line": 136,
+              "number": 3,
+              "votes": 251
+            },
+            {
+              "line": 137,
+              "number": 4,
+              "votes": 511
+            }
+          ],
+          "candidate_valid": 1082,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,019,0000",
+          "town": "石碇鄉",
+          "elbase_line": 49,
+          "elprof_line": 49,
+          "profile": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "candidate_rows": [
+            {
+              "line": 138,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 139,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 140,
+              "number": 3,
+              "votes": 5
+            },
+            {
+              "line": 141,
+              "number": 4,
+              "votes": 5
+            }
+          ],
+          "candidate_valid": 12,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,020,0000",
+          "town": "坪林鄉",
+          "elbase_line": 50,
+          "elprof_line": 50,
+          "profile": [
+            3,
+            0,
+            3,
+            5
+          ],
+          "candidate_rows": [
+            {
+              "line": 142,
+              "number": 1,
+              "votes": 4
+            },
+            {
+              "line": 143,
+              "number": 2,
+              "votes": 12
+            },
+            {
+              "line": 144,
+              "number": 3,
+              "votes": 25
+            },
+            {
+              "line": 145,
+              "number": 4,
+              "votes": 25
+            }
+          ],
+          "candidate_valid": 66,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,021,0000",
+          "town": "三芝鄉",
+          "elbase_line": 51,
+          "elprof_line": 51,
+          "profile": [
+            63,
+            4,
+            67,
+            97
+          ],
+          "candidate_rows": [
+            {
+              "line": 146,
+              "number": 1,
+              "votes": 22
+            },
+            {
+              "line": 147,
+              "number": 2,
+              "votes": 120
+            },
+            {
+              "line": 148,
+              "number": 3,
+              "votes": 53
+            },
+            {
+              "line": 149,
+              "number": 4,
+              "votes": 161
+            }
+          ],
+          "candidate_valid": 356,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,022,0000",
+          "town": "石門鄉",
+          "elbase_line": 52,
+          "elprof_line": 52,
+          "profile": [
+            9,
+            0,
+            9,
+            16
+          ],
+          "candidate_rows": [
+            {
+              "line": 150,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 151,
+              "number": 2,
+              "votes": 0
+            },
+            {
+              "line": 152,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 153,
+              "number": 4,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 3,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,023,0000",
+          "town": "八里鄉",
+          "elbase_line": 53,
+          "elprof_line": 53,
+          "profile": [
+            103,
+            3,
+            106,
+            200
+          ],
+          "candidate_rows": [
+            {
+              "line": 154,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 155,
+              "number": 2,
+              "votes": 4
+            },
+            {
+              "line": 156,
+              "number": 3,
+              "votes": 5
+            },
+            {
+              "line": 157,
+              "number": 4,
+              "votes": 3
+            }
+          ],
+          "candidate_valid": 15,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,024,0000",
+          "town": "平溪鄉",
+          "elbase_line": 54,
+          "elprof_line": 54,
+          "profile": [
+            11,
+            1,
+            12,
+            17
+          ],
+          "candidate_rows": [
+            {
+              "line": 158,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 159,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 160,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 161,
+              "number": 4,
+              "votes": 9
+            }
+          ],
+          "candidate_valid": 11,
+          "mismatch": false
+        },
+        {
+          "key": "01,001,11,025,0000",
+          "town": "雙溪鄉",
+          "elbase_line": 55,
+          "elprof_line": 55,
+          "profile": [
+            3,
+            0,
+            3,
+            7
+          ],
+          "candidate_rows": [
+            {
+              "line": 162,
+              "number": 1,
+              "votes": 44
+            },
+            {
+              "line": 163,
+              "number": 2,
+              "votes": 152
+            },
+            {
+              "line": 164,
+              "number": 3,
+              "votes": 108
+            },
+            {
+              "line": 165,
+              "number": 4,
+              "votes": 285
+            }
+          ],
+          "candidate_valid": 589,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,026,0000",
+          "town": "貢寮鄉",
+          "elbase_line": 56,
+          "elprof_line": 56,
+          "profile": [
+            15,
+            1,
+            16,
+            26
+          ],
+          "candidate_rows": [
+            {
+              "line": 166,
+              "number": 1,
+              "votes": 7
+            },
+            {
+              "line": 167,
+              "number": 2,
+              "votes": 15
+            },
+            {
+              "line": 168,
+              "number": 3,
+              "votes": 12
+            },
+            {
+              "line": 169,
+              "number": 4,
+              "votes": 20
+            }
+          ],
+          "candidate_valid": 54,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,027,0000",
+          "town": "金山鄉",
+          "elbase_line": 57,
+          "elprof_line": 57,
+          "profile": [
+            12,
+            1,
+            13,
+            25
+          ],
+          "candidate_rows": [
+            {
+              "line": 170,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 171,
+              "number": 2,
+              "votes": 0
+            },
+            {
+              "line": 172,
+              "number": 3,
+              "votes": 0
+            },
+            {
+              "line": 173,
+              "number": 4,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 0,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,028,0000",
+          "town": "萬里鄉",
+          "elbase_line": 58,
+          "elprof_line": 58,
+          "profile": [
+            66,
+            1,
+            67,
+            113
+          ],
+          "candidate_rows": [
+            {
+              "line": 174,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 175,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 176,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 177,
+              "number": 4,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 3,
+          "mismatch": true
+        },
+        {
+          "key": "01,001,11,029,0000",
+          "town": "烏來鄉",
+          "elbase_line": 59,
+          "elprof_line": 59,
+          "profile": [
+            56,
+            0,
+            56,
+            79
+          ],
+          "candidate_rows": [
+            {
+              "line": 178,
+              "number": 1,
+              "votes": 4
+            },
+            {
+              "line": 179,
+              "number": 2,
+              "votes": 25
+            },
+            {
+              "line": 180,
+              "number": 3,
+              "votes": 5
+            },
+            {
+              "line": 181,
+              "number": 4,
+              "votes": 22
+            }
+          ],
+          "candidate_valid": 56,
+          "mismatch": false
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:苗栗县:plains:第7选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "district_profile": [
+        1507,
+        25,
+        1532,
+        2476
+      ],
+      "profileSums": [
+        1507,
+        25,
+        1532,
+        2476
+      ],
+      "candidateSum": 1507,
+      "same_valid_multiset": true,
+      "rows": [
+        {
+          "key": "01,005,07,001,0000",
+          "town": "苗栗市",
+          "elbase_line": 86,
+          "elprof_line": 86,
+          "profile": [
+            35,
+            2,
+            37,
+            78
+          ],
+          "candidate_rows": [
+            {
+              "line": 221,
+              "number": 1,
+              "votes": 13
+            },
+            {
+              "line": 222,
+              "number": 2,
+              "votes": 22
+            }
+          ],
+          "candidate_valid": 35,
+          "mismatch": false
+        },
+        {
+          "key": "01,005,07,002,0000",
+          "town": "苑裡鎮",
+          "elbase_line": 87,
+          "elprof_line": 87,
+          "profile": [
+            9,
+            3,
+            12,
+            24
+          ],
+          "candidate_rows": [
+            {
+              "line": 223,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 224,
+              "number": 2,
+              "votes": 17
+            }
+          ],
+          "candidate_valid": 17,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,003,0000",
+          "town": "通霄鎮",
+          "elbase_line": 88,
+          "elprof_line": 88,
+          "profile": [
+            18,
+            1,
+            19,
+            33
+          ],
+          "candidate_rows": [
+            {
+              "line": 225,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 226,
+              "number": 2,
+              "votes": 7
+            }
+          ],
+          "candidate_valid": 9,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,004,0000",
+          "town": "竹南鎮",
+          "elbase_line": 89,
+          "elprof_line": 89,
+          "profile": [
+            43,
+            2,
+            45,
+            116
+          ],
+          "candidate_rows": [
+            {
+              "line": 227,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 228,
+              "number": 2,
+              "votes": 16
+            }
+          ],
+          "candidate_valid": 16,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,005,0000",
+          "town": "頭份鎮",
+          "elbase_line": 90,
+          "elprof_line": 90,
+          "profile": [
+            184,
+            3,
+            187,
+            368
+          ],
+          "candidate_rows": [
+            {
+              "line": 229,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 230,
+              "number": 2,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 7,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,006,0000",
+          "town": "後龍鎮",
+          "elbase_line": 91,
+          "elprof_line": 91,
+          "profile": [
+            19,
+            1,
+            20,
+            34
+          ],
+          "candidate_rows": [
+            {
+              "line": 231,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 232,
+              "number": 2,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 2,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,007,0000",
+          "town": "卓蘭鎮",
+          "elbase_line": 92,
+          "elprof_line": 92,
+          "profile": [
+            13,
+            0,
+            13,
+            18
+          ],
+          "candidate_rows": [
+            {
+              "line": 233,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 234,
+              "number": 2,
+              "votes": 16
+            }
+          ],
+          "candidate_valid": 18,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,008,0000",
+          "town": "大湖鄉",
+          "elbase_line": 93,
+          "elprof_line": 93,
+          "profile": [
+            3,
+            0,
+            3,
+            8
+          ],
+          "candidate_rows": [
+            {
+              "line": 235,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 236,
+              "number": 2,
+              "votes": 9
+            }
+          ],
+          "candidate_valid": 9,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,009,0000",
+          "town": "公館鄉",
+          "elbase_line": 94,
+          "elprof_line": 94,
+          "profile": [
+            17,
+            1,
+            18,
+            28
+          ],
+          "candidate_rows": [
+            {
+              "line": 237,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 238,
+              "number": 2,
+              "votes": 16
+            }
+          ],
+          "candidate_valid": 19,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,010,0000",
+          "town": "銅鑼鄉",
+          "elbase_line": 95,
+          "elprof_line": 95,
+          "profile": [
+            16,
+            1,
+            17,
+            34
+          ],
+          "candidate_rows": [
+            {
+              "line": 239,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 240,
+              "number": 2,
+              "votes": 15
+            }
+          ],
+          "candidate_valid": 15,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,011,0000",
+          "town": "南庄鄉",
+          "elbase_line": 96,
+          "elprof_line": 96,
+          "profile": [
+            999,
+            10,
+            1009,
+            1518
+          ],
+          "candidate_rows": [
+            {
+              "line": 241,
+              "number": 1,
+              "votes": 6
+            },
+            {
+              "line": 242,
+              "number": 2,
+              "votes": 37
+            }
+          ],
+          "candidate_valid": 43,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,012,0000",
+          "town": "頭屋鄉",
+          "elbase_line": 97,
+          "elprof_line": 97,
+          "profile": [
+            9,
+            0,
+            9,
+            9
+          ],
+          "candidate_rows": [
+            {
+              "line": 243,
+              "number": 1,
+              "votes": 51
+            },
+            {
+              "line": 244,
+              "number": 2,
+              "votes": 133
+            }
+          ],
+          "candidate_valid": 184,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,013,0000",
+          "town": "三義鄉",
+          "elbase_line": 98,
+          "elprof_line": 98,
+          "profile": [
+            7,
+            0,
+            7,
+            18
+          ],
+          "candidate_rows": [
+            {
+              "line": 245,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 246,
+              "number": 2,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 7,
+          "mismatch": false
+        },
+        {
+          "key": "01,005,07,014,0000",
+          "town": "西湖鄉",
+          "elbase_line": 99,
+          "elprof_line": 99,
+          "profile": [
+            2,
+            0,
+            2,
+            5
+          ],
+          "candidate_rows": [
+            {
+              "line": 247,
+              "number": 1,
+              "votes": 338
+            },
+            {
+              "line": 248,
+              "number": 2,
+              "votes": 661
+            }
+          ],
+          "candidate_valid": 999,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,015,0000",
+          "town": "造橋鄉",
+          "elbase_line": 100,
+          "elprof_line": 100,
+          "profile": [
+            15,
+            0,
+            15,
+            23
+          ],
+          "candidate_rows": [
+            {
+              "line": 249,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 250,
+              "number": 2,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 3,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,016,0000",
+          "town": "三灣鄉",
+          "elbase_line": 101,
+          "elprof_line": 101,
+          "profile": [
+            7,
+            0,
+            7,
+            15
+          ],
+          "candidate_rows": [
+            {
+              "line": 251,
+              "number": 1,
+              "votes": 33
+            },
+            {
+              "line": 252,
+              "number": 2,
+              "votes": 53
+            }
+          ],
+          "candidate_valid": 86,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,017,0000",
+          "town": "獅潭鄉",
+          "elbase_line": 102,
+          "elprof_line": 102,
+          "profile": [
+            86,
+            0,
+            86,
+            115
+          ],
+          "candidate_rows": [
+            {
+              "line": 253,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 254,
+              "number": 2,
+              "votes": 11
+            }
+          ],
+          "candidate_valid": 13,
+          "mismatch": true
+        },
+        {
+          "key": "01,005,07,018,0000",
+          "town": "泰安鄉",
+          "elbase_line": 103,
+          "elprof_line": 103,
+          "profile": [
+            25,
+            1,
+            26,
+            32
+          ],
+          "candidate_rows": [
+            {
+              "line": 255,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 256,
+              "number": 2,
+              "votes": 25
+            }
+          ],
+          "candidate_valid": 25,
+          "mismatch": false
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:彰化县:plains:第9选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "district_profile": [
+        894,
+        16,
+        910,
+        1261
+      ],
+      "profileSums": [
+        894,
+        16,
+        910,
+        1261
+      ],
+      "candidateSum": 894,
+      "same_valid_multiset": true,
+      "rows": [
+        {
+          "key": "01,007,09,001,0000",
+          "town": "彰化市",
+          "elbase_line": 125,
+          "elprof_line": 125,
+          "profile": [
+            199,
+            5,
+            204,
+            271
+          ],
+          "candidate_rows": [
+            {
+              "line": 299,
+              "number": 1,
+              "votes": 6
+            },
+            {
+              "line": 300,
+              "number": 2,
+              "votes": 127
+            },
+            {
+              "line": 301,
+              "number": 3,
+              "votes": 23
+            },
+            {
+              "line": 302,
+              "number": 4,
+              "votes": 16
+            },
+            {
+              "line": 303,
+              "number": 5,
+              "votes": 27
+            }
+          ],
+          "candidate_valid": 199,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,002,0000",
+          "town": "花壇鄉",
+          "elbase_line": 126,
+          "elprof_line": 126,
+          "profile": [
+            162,
+            1,
+            163,
+            193
+          ],
+          "candidate_rows": [
+            {
+              "line": 304,
+              "number": 1,
+              "votes": 23
+            },
+            {
+              "line": 305,
+              "number": 2,
+              "votes": 31
+            },
+            {
+              "line": 306,
+              "number": 3,
+              "votes": 29
+            },
+            {
+              "line": 307,
+              "number": 4,
+              "votes": 4
+            },
+            {
+              "line": 308,
+              "number": 5,
+              "votes": 75
+            }
+          ],
+          "candidate_valid": 162,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,003,0000",
+          "town": "芬園鄉",
+          "elbase_line": 127,
+          "elprof_line": 127,
+          "profile": [
+            13,
+            0,
+            13,
+            17
+          ],
+          "candidate_rows": [
+            {
+              "line": 309,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 310,
+              "number": 2,
+              "votes": 6
+            },
+            {
+              "line": 311,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 312,
+              "number": 4,
+              "votes": 1
+            },
+            {
+              "line": 313,
+              "number": 5,
+              "votes": 5
+            }
+          ],
+          "candidate_valid": 13,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,004,0000",
+          "town": "鹿港鎮",
+          "elbase_line": 128,
+          "elprof_line": 128,
+          "profile": [
+            117,
+            3,
+            120,
+            153
+          ],
+          "candidate_rows": [
+            {
+              "line": 314,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 315,
+              "number": 2,
+              "votes": 41
+            },
+            {
+              "line": 316,
+              "number": 3,
+              "votes": 24
+            },
+            {
+              "line": 317,
+              "number": 4,
+              "votes": 1
+            },
+            {
+              "line": 318,
+              "number": 5,
+              "votes": 48
+            }
+          ],
+          "candidate_valid": 117,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,005,0000",
+          "town": "福興鄉",
+          "elbase_line": 129,
+          "elprof_line": 129,
+          "profile": [
+            16,
+            0,
+            16,
+            37
+          ],
+          "candidate_rows": [
+            {
+              "line": 319,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 320,
+              "number": 2,
+              "votes": 5
+            },
+            {
+              "line": 321,
+              "number": 3,
+              "votes": 10
+            },
+            {
+              "line": 322,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 323,
+              "number": 5,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 16,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,006,0000",
+          "town": "秀水鄉",
+          "elbase_line": 130,
+          "elprof_line": 130,
+          "profile": [
+            22,
+            0,
+            22,
+            35
+          ],
+          "candidate_rows": [
+            {
+              "line": 324,
+              "number": 1,
+              "votes": 3
+            },
+            {
+              "line": 325,
+              "number": 2,
+              "votes": 8
+            },
+            {
+              "line": 326,
+              "number": 3,
+              "votes": 8
+            },
+            {
+              "line": 327,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 328,
+              "number": 5,
+              "votes": 3
+            }
+          ],
+          "candidate_valid": 22,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,007,0000",
+          "town": "和美鎮",
+          "elbase_line": 131,
+          "elprof_line": 131,
+          "profile": [
+            76,
+            1,
+            77,
+            95
+          ],
+          "candidate_rows": [
+            {
+              "line": 329,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 330,
+              "number": 2,
+              "votes": 56
+            },
+            {
+              "line": 331,
+              "number": 3,
+              "votes": 20
+            },
+            {
+              "line": 332,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 333,
+              "number": 5,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 76,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,008,0000",
+          "town": "線西鄉",
+          "elbase_line": 132,
+          "elprof_line": 132,
+          "profile": [
+            3,
+            0,
+            3,
+            3
+          ],
+          "candidate_rows": [
+            {
+              "line": 334,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 335,
+              "number": 2,
+              "votes": 0
+            },
+            {
+              "line": 336,
+              "number": 3,
+              "votes": 3
+            },
+            {
+              "line": 337,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 338,
+              "number": 5,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 3,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,009,0000",
+          "town": "伸港鄉",
+          "elbase_line": 133,
+          "elprof_line": 133,
+          "profile": [
+            6,
+            0,
+            6,
+            12
+          ],
+          "candidate_rows": [
+            {
+              "line": 339,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 340,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 341,
+              "number": 3,
+              "votes": 4
+            },
+            {
+              "line": 342,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 343,
+              "number": 5,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 6,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,010,0000",
+          "town": "員林鎮",
+          "elbase_line": 134,
+          "elprof_line": 134,
+          "profile": [
+            35,
+            0,
+            35,
+            64
+          ],
+          "candidate_rows": [
+            {
+              "line": 344,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 345,
+              "number": 2,
+              "votes": 5
+            },
+            {
+              "line": 346,
+              "number": 3,
+              "votes": 23
+            },
+            {
+              "line": 347,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 348,
+              "number": 5,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 35,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,011,0000",
+          "town": "大村鄉",
+          "elbase_line": 135,
+          "elprof_line": 135,
+          "profile": [
+            22,
+            0,
+            22,
+            30
+          ],
+          "candidate_rows": [
+            {
+              "line": 349,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 350,
+              "number": 2,
+              "votes": 10
+            },
+            {
+              "line": 351,
+              "number": 3,
+              "votes": 0
+            },
+            {
+              "line": 352,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 353,
+              "number": 5,
+              "votes": 12
+            }
+          ],
+          "candidate_valid": 22,
+          "mismatch": false
+        },
+        {
+          "key": "01,007,09,012,0000",
+          "town": "溪湖鎮",
+          "elbase_line": 136,
+          "elprof_line": 136,
+          "profile": [
+            17,
+            0,
+            17,
+            20
+          ],
+          "candidate_rows": [
+            {
+              "line": 354,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 355,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 356,
+              "number": 3,
+              "votes": 3
+            },
+            {
+              "line": 357,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 358,
+              "number": 5,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 5,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,013,0000",
+          "town": "埔鹽鄉",
+          "elbase_line": 137,
+          "elprof_line": 137,
+          "profile": [
+            27,
+            0,
+            27,
+            35
+          ],
+          "candidate_rows": [
+            {
+              "line": 359,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 360,
+              "number": 2,
+              "votes": 13
+            },
+            {
+              "line": 361,
+              "number": 3,
+              "votes": 4
+            },
+            {
+              "line": 362,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 363,
+              "number": 5,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 17,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,014,0000",
+          "town": "埔心鄉",
+          "elbase_line": 138,
+          "elprof_line": 138,
+          "profile": [
+            9,
+            1,
+            10,
+            13
+          ],
+          "candidate_rows": [
+            {
+              "line": 364,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 365,
+              "number": 2,
+              "votes": 24
+            },
+            {
+              "line": 366,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 367,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 368,
+              "number": 5,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 27,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,015,0000",
+          "town": "田中鎮",
+          "elbase_line": 139,
+          "elprof_line": 139,
+          "profile": [
+            21,
+            1,
+            22,
+            34
+          ],
+          "candidate_rows": [
+            {
+              "line": 369,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 370,
+              "number": 2,
+              "votes": 4
+            },
+            {
+              "line": 371,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 372,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 373,
+              "number": 5,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 9,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,016,0000",
+          "town": "社頭鄉",
+          "elbase_line": 140,
+          "elprof_line": 140,
+          "profile": [
+            8,
+            0,
+            8,
+            14
+          ],
+          "candidate_rows": [
+            {
+              "line": 374,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 375,
+              "number": 2,
+              "votes": 12
+            },
+            {
+              "line": 376,
+              "number": 3,
+              "votes": 7
+            },
+            {
+              "line": 377,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 378,
+              "number": 5,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 21,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,017,0000",
+          "town": "二水鄉",
+          "elbase_line": 141,
+          "elprof_line": 141,
+          "profile": [
+            10,
+            0,
+            10,
+            14
+          ],
+          "candidate_rows": [
+            {
+              "line": 379,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 380,
+              "number": 2,
+              "votes": 0
+            },
+            {
+              "line": 381,
+              "number": 3,
+              "votes": 4
+            },
+            {
+              "line": 382,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 383,
+              "number": 5,
+              "votes": 4
+            }
+          ],
+          "candidate_valid": 8,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,018,0000",
+          "town": "北斗鎮",
+          "elbase_line": 142,
+          "elprof_line": 142,
+          "profile": [
+            11,
+            0,
+            11,
+            13
+          ],
+          "candidate_rows": [
+            {
+              "line": 384,
+              "number": 1,
+              "votes": 2
+            },
+            {
+              "line": 385,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 386,
+              "number": 3,
+              "votes": 5
+            },
+            {
+              "line": 387,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 388,
+              "number": 5,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 10,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,019,0000",
+          "town": "溪州鄉",
+          "elbase_line": 143,
+          "elprof_line": 143,
+          "profile": [
+            2,
+            0,
+            2,
+            7
+          ],
+          "candidate_rows": [
+            {
+              "line": 389,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 390,
+              "number": 2,
+              "votes": 7
+            },
+            {
+              "line": 391,
+              "number": 3,
+              "votes": 3
+            },
+            {
+              "line": 392,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 393,
+              "number": 5,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 11,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,020,0000",
+          "town": "田尾鄉",
+          "elbase_line": 144,
+          "elprof_line": 144,
+          "profile": [
+            8,
+            0,
+            8,
+            9
+          ],
+          "candidate_rows": [
+            {
+              "line": 394,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 395,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 396,
+              "number": 3,
+              "votes": 0
+            },
+            {
+              "line": 397,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 398,
+              "number": 5,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 2,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,021,0000",
+          "town": "埤頭鄉",
+          "elbase_line": 145,
+          "elprof_line": 145,
+          "profile": [
+            5,
+            0,
+            5,
+            8
+          ],
+          "candidate_rows": [
+            {
+              "line": 399,
+              "number": 1,
+              "votes": 1
+            },
+            {
+              "line": 400,
+              "number": 2,
+              "votes": 3
+            },
+            {
+              "line": 401,
+              "number": 3,
+              "votes": 3
+            },
+            {
+              "line": 402,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 403,
+              "number": 5,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 8,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,022,0000",
+          "town": "二林鎮",
+          "elbase_line": 146,
+          "elprof_line": 146,
+          "profile": [
+            11,
+            1,
+            12,
+            21
+          ],
+          "candidate_rows": [
+            {
+              "line": 404,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 405,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 406,
+              "number": 3,
+              "votes": 3
+            },
+            {
+              "line": 407,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 408,
+              "number": 5,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 5,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,023,0000",
+          "town": "芳苑鄉",
+          "elbase_line": 147,
+          "elprof_line": 147,
+          "profile": [
+            84,
+            3,
+            87,
+            137
+          ],
+          "candidate_rows": [
+            {
+              "line": 409,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 410,
+              "number": 2,
+              "votes": 8
+            },
+            {
+              "line": 411,
+              "number": 3,
+              "votes": 3
+            },
+            {
+              "line": 412,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 413,
+              "number": 5,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 11,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,024,0000",
+          "town": "大城鄉",
+          "elbase_line": 148,
+          "elprof_line": 148,
+          "profile": [
+            3,
+            0,
+            3,
+            8
+          ],
+          "candidate_rows": [
+            {
+              "line": 414,
+              "number": 1,
+              "votes": 6
+            },
+            {
+              "line": 415,
+              "number": 2,
+              "votes": 47
+            },
+            {
+              "line": 416,
+              "number": 3,
+              "votes": 15
+            },
+            {
+              "line": 417,
+              "number": 4,
+              "votes": 5
+            },
+            {
+              "line": 418,
+              "number": 5,
+              "votes": 11
+            }
+          ],
+          "candidate_valid": 84,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,025,0000",
+          "town": "竹塘鄉",
+          "elbase_line": 149,
+          "elprof_line": 149,
+          "profile": [
+            2,
+            0,
+            2,
+            6
+          ],
+          "candidate_rows": [
+            {
+              "line": 419,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 420,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 421,
+              "number": 3,
+              "votes": 0
+            },
+            {
+              "line": 422,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 423,
+              "number": 5,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 3,
+          "mismatch": true
+        },
+        {
+          "key": "01,007,09,026,0000",
+          "town": "永靖鄉",
+          "elbase_line": 150,
+          "elprof_line": 150,
+          "profile": [
+            5,
+            0,
+            5,
+            12
+          ],
+          "candidate_rows": [
+            {
+              "line": 424,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 425,
+              "number": 2,
+              "votes": 1
+            },
+            {
+              "line": 426,
+              "number": 3,
+              "votes": 1
+            },
+            {
+              "line": 427,
+              "number": 4,
+              "votes": 0
+            },
+            {
+              "line": 428,
+              "number": 5,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 2,
+          "mismatch": true
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:台中市:plains:第7选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "district_profile": [
+        851,
+        31,
+        882,
+        1558
+      ],
+      "profileSums": [
+        851,
+        31,
+        882,
+        1558
+      ],
+      "candidateSum": 851,
+      "same_valid_multiset": true,
+      "rows": [
+        {
+          "key": "01,019,07,001,0000",
+          "town": "中區",
+          "elbase_line": 247,
+          "elprof_line": 247,
+          "profile": [
+            2,
+            0,
+            2,
+            15
+          ],
+          "candidate_rows": [
+            {
+              "line": 772,
+              "number": 1,
+              "votes": 0
+            },
+            {
+              "line": 773,
+              "number": 2,
+              "votes": 2
+            },
+            {
+              "line": 774,
+              "number": 3,
+              "votes": 0
+            }
+          ],
+          "candidate_valid": 2,
+          "mismatch": false
+        },
+        {
+          "key": "01,019,07,002,0000",
+          "town": "東區",
+          "elbase_line": 248,
+          "elprof_line": 248,
+          "profile": [
+            36,
+            1,
+            37,
+            75
+          ],
+          "candidate_rows": [
+            {
+              "line": 775,
+              "number": 1,
+              "votes": 17
+            },
+            {
+              "line": 776,
+              "number": 2,
+              "votes": 23
+            },
+            {
+              "line": 777,
+              "number": 3,
+              "votes": 1
+            }
+          ],
+          "candidate_valid": 41,
+          "mismatch": true
+        },
+        {
+          "key": "01,019,07,003,0000",
+          "town": "西區",
+          "elbase_line": 249,
+          "elprof_line": 249,
+          "profile": [
+            41,
+            2,
+            43,
+            90
+          ],
+          "candidate_rows": [
+            {
+              "line": 778,
+              "number": 1,
+              "votes": 31
+            },
+            {
+              "line": 779,
+              "number": 2,
+              "votes": 45
+            },
+            {
+              "line": 780,
+              "number": 3,
+              "votes": 13
+            }
+          ],
+          "candidate_valid": 89,
+          "mismatch": true
+        },
+        {
+          "key": "01,019,07,004,0000",
+          "town": "南區",
+          "elbase_line": 250,
+          "elprof_line": 250,
+          "profile": [
+            74,
+            2,
+            76,
+            143
+          ],
+          "candidate_rows": [
+            {
+              "line": 781,
+              "number": 1,
+              "votes": 12
+            },
+            {
+              "line": 782,
+              "number": 2,
+              "votes": 22
+            },
+            {
+              "line": 783,
+              "number": 3,
+              "votes": 2
+            }
+          ],
+          "candidate_valid": 36,
+          "mismatch": true
+        },
+        {
+          "key": "01,019,07,005,0000",
+          "town": "北區",
+          "elbase_line": 251,
+          "elprof_line": 251,
+          "profile": [
+            89,
+            5,
+            94,
+            198
+          ],
+          "candidate_rows": [
+            {
+              "line": 784,
+              "number": 1,
+              "votes": 28
+            },
+            {
+              "line": 785,
+              "number": 2,
+              "votes": 40
+            },
+            {
+              "line": 786,
+              "number": 3,
+              "votes": 6
+            }
+          ],
+          "candidate_valid": 74,
+          "mismatch": true
+        },
+        {
+          "key": "01,019,07,006,0000",
+          "town": "西屯區",
+          "elbase_line": 252,
+          "elprof_line": 252,
+          "profile": [
+            225,
+            9,
+            234,
+            378
+          ],
+          "candidate_rows": [
+            {
+              "line": 787,
+              "number": 1,
+              "votes": 74
+            },
+            {
+              "line": 788,
+              "number": 2,
+              "votes": 127
+            },
+            {
+              "line": 789,
+              "number": 3,
+              "votes": 24
+            }
+          ],
+          "candidate_valid": 225,
+          "mismatch": false
+        },
+        {
+          "key": "01,019,07,007,0000",
+          "town": "南屯區",
+          "elbase_line": 253,
+          "elprof_line": 253,
+          "profile": [
+            163,
+            3,
+            166,
+            252
+          ],
+          "candidate_rows": [
+            {
+              "line": 790,
+              "number": 1,
+              "votes": 28
+            },
+            {
+              "line": 791,
+              "number": 2,
+              "votes": 84
+            },
+            {
+              "line": 792,
+              "number": 3,
+              "votes": 51
+            }
+          ],
+          "candidate_valid": 163,
+          "mismatch": false
+        },
+        {
+          "key": "01,019,07,008,0000",
+          "town": "北屯區",
+          "elbase_line": 254,
+          "elprof_line": 254,
+          "profile": [
+            221,
+            9,
+            230,
+            407
+          ],
+          "candidate_rows": [
+            {
+              "line": 793,
+              "number": 1,
+              "votes": 114
+            },
+            {
+              "line": 794,
+              "number": 2,
+              "votes": 65
+            },
+            {
+              "line": 795,
+              "number": 3,
+              "votes": 42
+            }
+          ],
+          "candidate_valid": 221,
+          "mismatch": false
+        }
+      ]
+    }
+  ]
+}
