@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "a89f9fdaae68757131d73f379db17605da28fa94",
+  "revision": "b0f23173052d32ba6cf43997e2402b47fb533c70",
   "offices": {
     "mayor": {
       "years": [
@@ -37389,7 +37389,19 @@
                 "历史边界尚无完整核验凭据。"
               ],
               "verifiedFieldCount": 0,
-              "verificationChecks": []
+              "verificationChecks": [],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "莒光乡",
+                    "electorate": "regional",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2002年 638；2006年 1242；2010年 950；中间值/参考趋势 1.595。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "effective historical mayor 2006 snapshot"
+                  }
+                ]
+              }
             },
             {
               "year": 2010,
@@ -81261,7 +81273,19 @@
                 "历史边界尚无完整核验凭据。"
               ],
               "verifiedFieldCount": 0,
-              "verificationChecks": []
+              "verificationChecks": [],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "第3选举区",
+                    "electorate": "regional",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 1998年 1106；2002年 647；2006年 1241；中间值/参考趋势 0.552。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "effective historical council 2002 snapshot"
+                  }
+                ]
+              }
             },
             {
               "year": 2006,
@@ -81454,7 +81478,19 @@
                 "历史边界尚无完整核验凭据。"
               ],
               "verifiedFieldCount": 0,
-              "verificationChecks": []
+              "verificationChecks": [],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "第3选举区",
+                    "electorate": "regional",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2002年 647；2006年 1241；2010年 950；中间值/参考趋势 1.583。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "effective historical council 2006 snapshot"
+                  }
+                ]
+              }
             },
             {
               "year": 2010,
@@ -112042,7 +112078,19 @@
                 "历史边界尚无完整核验凭据。"
               ],
               "verifiedFieldCount": 0,
-              "verificationChecks": []
+              "verificationChecks": [],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "莒光乡",
+                    "electorate": "regional",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 1998年 1103；2002年 645；2005年 1239；中间值/参考趋势 0.547。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "effective historical township 2002 snapshot"
+                  }
+                ]
+              }
             },
             {
               "year": 2005,
@@ -112207,7 +112255,19 @@
                 "历史边界尚无完整核验凭据。"
               ],
               "verifiedFieldCount": 0,
-              "verificationChecks": []
+              "verificationChecks": [],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "莒光乡",
+                    "electorate": "regional",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2002年 645；2005年 1239；2009年 949；中间值/参考趋势 1.628。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "effective historical township 2005 snapshot"
+                  }
+                ]
+              }
             },
             {
               "year": 2009,
@@ -154309,7 +154369,19 @@
                   "actual": 1221302,
                   "passed": true
                 }
-              ]
+              ],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "中山区",
+                    "electorate": "mountain",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 1998年 143；2001年 222；2004年 153；中间值/参考趋势 1.501。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2001.json"
+                  }
+                ]
+              }
             },
             {
               "year": 2004,
@@ -154552,7 +154624,159 @@
                   "actual": 1197619,
                   "passed": true
                 }
-              ]
+              ],
+              "geographicCorrespondence": {
+                "status": "conflict",
+                "findings": [
+                  {
+                    "district": "中正区",
+                    "electorate": "plains",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 146；2004年 285；2008年 194；中间值/参考趋势 1.728。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  },
+                  {
+                    "district": "内湖区",
+                    "electorate": "plains",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 806；2004年 336；2008年 1072；中间值/参考趋势 0.369。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  },
+                  {
+                    "district": "南港区",
+                    "electorate": "plains",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 589；2004年 135；2008年 739；中间值/参考趋势 0.208。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  },
+                  {
+                    "district": "大同区",
+                    "electorate": "plains",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 106；2004年 922；2008年 156；中间值/参考趋势 7.371。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  },
+                  {
+                    "district": "中山区",
+                    "electorate": "mountain",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 222；2004年 153；2008年 323；中间值/参考趋势 0.587。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  },
+                  {
+                    "district": "中正区",
+                    "electorate": "mountain",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 82；2004年 212；2008年 117；中间值/参考趋势 2.220。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  },
+                  {
+                    "district": "大同区",
+                    "electorate": "mountain",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 78；2004年 332；2008年 116；中间值/参考趋势 3.591。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  },
+                  {
+                    "district": "内湖区",
+                    "electorate": "mountain",
+                    "field": "geographic_external_vote_fingerprint",
+                    "note": "政大逐候选人票数和得票率匹配至 内湖区 的有效票为 151；现值 99；原错位标签 大同区。完整投票统计与候选人明细须同步核验。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "内湖区",
+                    "electorate": "plains",
+                    "field": "geographic_possible_source_row_permutation",
+                    "note": "山地错位规律提示平地 内湖区 可能对应 大同区；候选人原始明细尚待独立验证，不自动重排。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "南港区",
+                    "electorate": "mountain",
+                    "field": "geographic_external_vote_fingerprint",
+                    "note": "政大逐候选人票数和得票率匹配至 南港区 的有效票为 69；现值 36；原错位标签 中山区。完整投票统计与候选人明细须同步核验。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "南港区",
+                    "electorate": "plains",
+                    "field": "geographic_possible_source_row_permutation",
+                    "note": "山地错位规律提示平地 南港区 可能对应 中山区；候选人原始明细尚待独立验证，不自动重排。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "中山区",
+                    "electorate": "mountain",
+                    "field": "geographic_external_vote_fingerprint",
+                    "note": "政大逐候选人票数和得票率匹配至 中山区 的有效票为 99；现值 69；原错位标签 内湖区。完整投票统计与候选人明细须同步核验。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "中山区",
+                    "electorate": "plains",
+                    "field": "geographic_possible_source_row_permutation",
+                    "note": "山地错位规律提示平地 中山区 可能对应 内湖区；候选人原始明细尚待独立验证，不自动重排。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "大同区",
+                    "electorate": "mountain",
+                    "field": "geographic_external_vote_fingerprint",
+                    "note": "政大逐候选人票数和得票率匹配至 大同区 的有效票为 36；现值 151；原错位标签 南港区。完整投票统计与候选人明细须同步核验。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "大同区",
+                    "electorate": "plains",
+                    "field": "geographic_possible_source_row_permutation",
+                    "note": "山地错位规律提示平地 大同区 可能对应 南港区；候选人原始明细尚待独立验证，不自动重排。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "中正区",
+                    "electorate": "mountain",
+                    "field": "geographic_external_vote_fingerprint",
+                    "note": "政大逐候选人票数和得票率匹配至 中正区 的有效票为 49；现值 87；原错位标签 万华区。完整投票统计与候选人明细须同步核验。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "中正区",
+                    "electorate": "plains",
+                    "field": "geographic_possible_source_row_permutation",
+                    "note": "山地错位规律提示平地 中正区 可能对应 万华区；候选人原始明细尚待独立验证，不自动重排。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "万华区",
+                    "electorate": "mountain",
+                    "field": "geographic_external_vote_fingerprint",
+                    "note": "政大逐候选人票数和得票率匹配至 万华区 的有效票为 84；现值 49；原错位标签 大安区。完整投票统计与候选人明细须同步核验。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "万华区",
+                    "electorate": "plains",
+                    "field": "geographic_possible_source_row_permutation",
+                    "note": "山地错位规律提示平地 万华区 可能对应 大安区；候选人原始明细尚待独立验证，不自动重排。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "大安区",
+                    "electorate": "mountain",
+                    "field": "geographic_external_vote_fingerprint",
+                    "note": "政大逐候选人票数和得票率匹配至 大安区 的有效票为 87；现值 84；原错位标签 中正区。完整投票统计与候选人明细须同步核验。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  },
+                  {
+                    "district": "大安区",
+                    "electorate": "plains",
+                    "field": "geographic_possible_source_row_permutation",
+                    "note": "山地错位规律提示平地 大安区 可能对应 中正区；候选人原始明细尚待独立验证，不自动重排。",
+                    "source": "reports/historical-electorate-source-reconciliation-20261201.json"
+                  }
+                ]
+              }
             },
             {
               "year": 2008,
@@ -167625,7 +167849,19 @@
                   "actual": 508166,
                   "passed": true
                 }
-              ]
+              ],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "善化镇",
+                    "electorate": "plains",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 47；2004年 30；2008年 70；中间值/参考趋势 0.538。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  }
+                ]
+              }
             },
             {
               "year": 2008,
@@ -188758,7 +188994,19 @@
                   "actual": 184661,
                   "passed": true
                 }
-              ]
+              ],
+              "geographicCorrespondence": {
+                "status": "unverified",
+                "findings": [
+                  {
+                    "district": "大同乡",
+                    "electorate": "plains",
+                    "field": "geographic_electorate_temporal_anomaly",
+                    "note": "同范围历届人数 2001年 55；2004年 33；2008年 45；中间值/参考趋势 0.654。须查当届范围、人口与原始票表，不据趋势改值。",
+                    "source": "assets/history-legislative-turnout-2004.json"
+                  }
+                ]
+              }
             },
             {
               "year": 2008,
@@ -206328,7 +206576,19 @@
                   "actual": 2443,
                   "passed": true
                 }
-              ]
+              ],
+              "geographicCorrespondence": {
+                "status": "conflict",
+                "findings": [
+                  {
+                    "district": "",
+                    "electorate": "plains",
+                    "field": "geographic_parent_child_totals",
+                    "note": "乡镇四字段合计 [16,1,1,0]；县级 [8,1,1,0]；候选人有效票覆盖对账 通过。不自动分摊差额。",
+                    "source": "assets/history-legislative-turnout-1998.json"
+                  }
+                ]
+              }
             },
             {
               "year": 2001,
@@ -219762,5 +220022,447 @@
       "errors": []
     }
   },
-  "evidence": "reports/coverage-evidence-v2.json"
+  "evidence": "reports/coverage-evidence-v2.json",
+  "geographicCorrespondence": {
+    "records": 23866,
+    "series": 3863,
+    "comparableTriples": 12432,
+    "counts": {
+      "geographic_parent_child_totals": 1,
+      "geographic_electorate_temporal_anomaly": 15,
+      "geographic_external_vote_fingerprint": 7,
+      "geographic_possible_source_row_permutation": 7
+    },
+    "externalMatches": [],
+    "limitations": [
+      "历史选区以完整乡镇范围匹配而非号次；部分乡镇及改界不自动连接。",
+      "时间阈值仅初筛，不等于确认错误；低人数可能漏报。",
+      "县乡汇总一致不证明地理归属正确。",
+      "外部证据目前只涵盖已登记案例，不代表全站原件逐行核验。",
+      "只报告问题，不写入或推算任何选举结果。"
+    ],
+    "evidence": "reports/historical-electorate-source-reconciliation-20261201.json",
+    "issues": [
+      {
+        "year": 1998,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "county",
+        "county": "连江县",
+        "district": "",
+        "id": "1998|legislative|plains|county|连江县||geographic_parent_child_totals",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_parent_child_totals",
+        "source": "assets/history-legislative-turnout-1998.json",
+        "note": "乡镇四字段合计 [16,1,1,0]；县级 [8,1,1,0]；候选人有效票覆盖对账 通过。不自动分摊差额。"
+      },
+      {
+        "year": 2006,
+        "office": "mayor",
+        "electorate": "regional",
+        "level": "town",
+        "county": "连江县",
+        "district": "莒光乡",
+        "id": "2006|mayor|regional|town|连江县|莒光乡|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "effective historical mayor 2006 snapshot",
+        "note": "同范围历届人数 2002年 638；2006年 1242；2010年 950；中间值/参考趋势 1.595。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2002,
+        "office": "council",
+        "electorate": "regional",
+        "level": "district",
+        "county": "连江县",
+        "district": "第3选举区",
+        "id": "2002|council|regional|district|连江县|第3选举区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "effective historical council 2002 snapshot",
+        "note": "同范围历届人数 1998年 1106；2002年 647；2006年 1241；中间值/参考趋势 0.552。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2006,
+        "office": "council",
+        "electorate": "regional",
+        "level": "district",
+        "county": "连江县",
+        "district": "第3选举区",
+        "id": "2006|council|regional|district|连江县|第3选举区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "effective historical council 2006 snapshot",
+        "note": "同范围历届人数 2002年 647；2006年 1241；2010年 950；中间值/参考趋势 1.583。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2002,
+        "office": "township",
+        "electorate": "regional",
+        "level": "town",
+        "county": "连江县",
+        "district": "莒光乡",
+        "id": "2002|township|regional|town|连江县|莒光乡|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "effective historical township 2002 snapshot",
+        "note": "同范围历届人数 1998年 1103；2002年 645；2005年 1239；中间值/参考趋势 0.547。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2005,
+        "office": "township",
+        "electorate": "regional",
+        "level": "town",
+        "county": "连江县",
+        "district": "莒光乡",
+        "id": "2005|township|regional|town|连江县|莒光乡|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "effective historical township 2005 snapshot",
+        "note": "同范围历届人数 2002年 645；2005年 1239；2009年 949；中间值/参考趋势 1.628。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "中正区",
+        "id": "2004|legislative|plains|town|台北市|中正区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 146；2004年 285；2008年 194；中间值/参考趋势 1.728。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "内湖区",
+        "id": "2004|legislative|plains|town|台北市|内湖区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 806；2004年 336；2008年 1072；中间值/参考趋势 0.369。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "南港区",
+        "id": "2004|legislative|plains|town|台北市|南港区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 589；2004年 135；2008年 739；中间值/参考趋势 0.208。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "大同区",
+        "id": "2004|legislative|plains|town|台北市|大同区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 106；2004年 922；2008年 156；中间值/参考趋势 7.371。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "宜兰县",
+        "district": "大同乡",
+        "id": "2004|legislative|plains|town|宜兰县|大同乡|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 55；2004年 33；2008年 45；中间值/参考趋势 0.654。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台南县",
+        "district": "善化镇",
+        "id": "2004|legislative|plains|town|台南县|善化镇|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 47；2004年 30；2008年 70；中间值/参考趋势 0.538。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2001,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "中山区",
+        "id": "2001|legislative|mountain|town|台北市|中山区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2001.json",
+        "note": "同范围历届人数 1998年 143；2001年 222；2004年 153；中间值/参考趋势 1.501。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "中山区",
+        "id": "2004|legislative|mountain|town|台北市|中山区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 222；2004年 153；2008年 323；中间值/参考趋势 0.587。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "中正区",
+        "id": "2004|legislative|mountain|town|台北市|中正区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 82；2004年 212；2008年 117；中间值/参考趋势 2.220。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "大同区",
+        "id": "2004|legislative|mountain|town|台北市|大同区|geographic_electorate_temporal_anomaly",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_electorate_temporal_anomaly",
+        "source": "assets/history-legislative-turnout-2004.json",
+        "note": "同范围历届人数 2001年 78；2004年 332；2008年 116；中间值/参考趋势 3.591。须查当届范围、人口与原始票表，不据趋势改值。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "内湖区",
+        "id": "2004|legislative|mountain|town|台北市|内湖区|geographic_external_vote_fingerprint",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_external_vote_fingerprint",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "政大逐候选人票数和得票率匹配至 内湖区 的有效票为 151；现值 99；原错位标签 大同区。完整投票统计与候选人明细须同步核验。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "内湖区",
+        "id": "2004|legislative|plains|town|台北市|内湖区|geographic_possible_source_row_permutation",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_possible_source_row_permutation",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "山地错位规律提示平地 内湖区 可能对应 大同区；候选人原始明细尚待独立验证，不自动重排。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "南港区",
+        "id": "2004|legislative|mountain|town|台北市|南港区|geographic_external_vote_fingerprint",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_external_vote_fingerprint",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "政大逐候选人票数和得票率匹配至 南港区 的有效票为 69；现值 36；原错位标签 中山区。完整投票统计与候选人明细须同步核验。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "南港区",
+        "id": "2004|legislative|plains|town|台北市|南港区|geographic_possible_source_row_permutation",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_possible_source_row_permutation",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "山地错位规律提示平地 南港区 可能对应 中山区；候选人原始明细尚待独立验证，不自动重排。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "中山区",
+        "id": "2004|legislative|mountain|town|台北市|中山区|geographic_external_vote_fingerprint",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_external_vote_fingerprint",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "政大逐候选人票数和得票率匹配至 中山区 的有效票为 99；现值 69；原错位标签 内湖区。完整投票统计与候选人明细须同步核验。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "中山区",
+        "id": "2004|legislative|plains|town|台北市|中山区|geographic_possible_source_row_permutation",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_possible_source_row_permutation",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "山地错位规律提示平地 中山区 可能对应 内湖区；候选人原始明细尚待独立验证，不自动重排。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "大同区",
+        "id": "2004|legislative|mountain|town|台北市|大同区|geographic_external_vote_fingerprint",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_external_vote_fingerprint",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "政大逐候选人票数和得票率匹配至 大同区 的有效票为 36；现值 151；原错位标签 南港区。完整投票统计与候选人明细须同步核验。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "大同区",
+        "id": "2004|legislative|plains|town|台北市|大同区|geographic_possible_source_row_permutation",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_possible_source_row_permutation",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "山地错位规律提示平地 大同区 可能对应 南港区；候选人原始明细尚待独立验证，不自动重排。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "中正区",
+        "id": "2004|legislative|mountain|town|台北市|中正区|geographic_external_vote_fingerprint",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_external_vote_fingerprint",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "政大逐候选人票数和得票率匹配至 中正区 的有效票为 49；现值 87；原错位标签 万华区。完整投票统计与候选人明细须同步核验。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "中正区",
+        "id": "2004|legislative|plains|town|台北市|中正区|geographic_possible_source_row_permutation",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_possible_source_row_permutation",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "山地错位规律提示平地 中正区 可能对应 万华区；候选人原始明细尚待独立验证，不自动重排。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "万华区",
+        "id": "2004|legislative|mountain|town|台北市|万华区|geographic_external_vote_fingerprint",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_external_vote_fingerprint",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "政大逐候选人票数和得票率匹配至 万华区 的有效票为 84；现值 49；原错位标签 大安区。完整投票统计与候选人明细须同步核验。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "万华区",
+        "id": "2004|legislative|plains|town|台北市|万华区|geographic_possible_source_row_permutation",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_possible_source_row_permutation",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "山地错位规律提示平地 万华区 可能对应 大安区；候选人原始明细尚待独立验证，不自动重排。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "mountain",
+        "level": "town",
+        "county": "台北市",
+        "district": "大安区",
+        "id": "2004|legislative|mountain|town|台北市|大安区|geographic_external_vote_fingerprint",
+        "name": "",
+        "status": "conflict",
+        "fields": "geographic_external_vote_fingerprint",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "政大逐候选人票数和得票率匹配至 大安区 的有效票为 87；现值 84；原错位标签 中正区。完整投票统计与候选人明细须同步核验。"
+      },
+      {
+        "year": 2004,
+        "office": "legislative",
+        "electorate": "plains",
+        "level": "town",
+        "county": "台北市",
+        "district": "大安区",
+        "id": "2004|legislative|plains|town|台北市|大安区|geographic_possible_source_row_permutation",
+        "name": "",
+        "status": "unverified",
+        "fields": "geographic_possible_source_row_permutation",
+        "source": "reports/historical-electorate-source-reconciliation-20261201.json",
+        "note": "山地错位规律提示平地 大安区 可能对应 中正区；候选人原始明细尚待独立验证，不自动重排。"
+      }
+    ]
+  }
 }
