@@ -42,8 +42,9 @@ for(const year of years)test('Council town detail validates all candidates and p
  const shard=await Local.loadCycle(1994,'council',fetcher);
  const municipal=read('sources/history-1994-municipal-council-town.json'),single=read('sources/history-1994-single-town-council.json');
  const archive=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,archive);
- const profiles=Object.values(by).flatMap(a=>a.town_profiles||[]);
+ const profiles=Object.values(by).filter(a=>a.geographic_method==='official_town_subtotals'&&a.electorate==='regional').flatMap(a=>a.town_profiles||[]);
  assert.equal(profiles.length,23);assert.equal(profiles.reduce((n,p)=>n+p.station_count,0),901);
+ assert.equal(Object.values(by).flatMap(a=>a.town_profiles||[]).length,58);
  const x=profiles.find(p=>p.town==='新兴区');assert.deepEqual([x.registered_voters,x.ballots_cast,x.valid_votes,x.invalid_votes],[47784,38306,37360,946]);assert.equal(x.original_town_subtotal.valid_votes,111266);
  const bad=structuredClone(archive);bad.contests[0].town_profiles[0].registered_voters++;
  assert.throws(()=>Local.validateCouncilTownArchive(shard,bad),/投票统计/);
@@ -107,4 +108,24 @@ test('2005 Hsinchu district-only town profiles use NCCU totals without duplicati
  assert.equal(merged['2005-council:新竹市:regional:第3选举区'].town_profiles[0].registered_voters+merged['2005-council:新竹市:regional:第4选举区'].town_profiles[0].registered_voters,98661);
  const invalid=structuredClone(shard),id='2005-council:新竹市:regional:第1选举区';invalid.contests.find(x=>x.contest_id===id).registered_voters++;
  assert.ok(!Local.merge2005HsinchuCouncilTownProfiles(invalid,base)[id].town_profiles?.length);
+});
+
+test('2002 Lienchiang source column permutation reconciles four single-town council districts',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const shard=read('assets/history-local-2002.json'),before=JSON.stringify(shard);
+ const base=Local.validateCouncilTownArchive(shard,read('assets/history-council-town-2002.json'));
+ const merged=Local.merge2002LienchiangCouncilTownProfiles(shard,base);
+ const loaded=await Local.loadCouncilTownArchive(shard,fetcher),fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+ const supplement=read('sources/history-council-town-profiles-2002.json');
+ for(const [n,...values] of [[1,2752,49,2801,3923],[2,476,48,524,1426],[3,411,4,415,647],[4,459,8,467,592]]){
+  const id='2002-council:连江县:regional:第'+n+'选举区',p=merged[id].town_profiles[0];
+  assert.deepEqual(fields.map(f=>p[f]),values);
+  assert.deepEqual(p.source_original_values,supplement.rejected.find(a=>a.contest_id===id).errors[0].source[0]);
+  assert.deepEqual(loaded[id].town_profiles,merged[id].town_profiles);
+  assert.equal(base[id].town_profiles?.length||0,0);
+ }
+ assert.equal(JSON.stringify(shard),before);
+ const invalid=structuredClone(shard),id='2002-council:连江县:regional:第1选举区';invalid.contests.find(x=>x.contest_id===id).registered_voters++;
+ assert.ok(!Local.merge2002LienchiangCouncilTownProfiles(invalid,base)[id].town_profiles?.length);
 });

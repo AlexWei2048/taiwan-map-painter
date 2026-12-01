@@ -509,6 +509,25 @@
   }
   return out;
  }
+ // The 2002 CEC-derived Lienchiang town rows use a different column order.
+ // Preserve the source rejection; accept only exact single-town district identity and four-field reconciliation.
+ function merge2002LienchiangCouncilTownProfiles(shard,byContest){
+  if(shard.year!==2002)return byContest;
+  const source='https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv';
+  const sourceBlob='58c30998d981378ba1a2ccc47e15cbe06802e4bd';
+  const raw=[[1,'南竿乡',2801,3923,49,2752],[2,'北竿乡',524,1426,48,476],[3,'莒光乡',415,647,4,411],[4,'东引乡',467,592,8,459]];
+  const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'],out={...byContest};
+  const norm=t=>String(t??'').replaceAll('東','东').replaceAll('鄉','乡');
+  for(const [n,town,ballots,registered,invalid,valid] of raw){
+   const id='2002-council:连江县:regional:第'+n+'选举区',d=shard.contests.find(x=>x.contest_id===id),current=byContest[id];
+   if(!d||!current||current.town_profiles?.length||!Array.isArray(current.rows)||!current.rows.length)continue;
+   if(current.rows.some(r=>norm(r.town)!==town||r.town!==current.rows[0].town||!Number.isSafeInteger(r.votes)||r.votes<0))continue;
+   const p={town:current.rows[0].town,valid_votes:valid,invalid_votes:invalid,ballots_cast:ballots,registered_voters:registered,source_url:source,source_blob_sha:sourceBlob,source_original_values:[ballots,registered,invalid,valid],source_method:'source column permutation, single-town district totals and candidate votes reconciled'};
+   if(fields.some(f=>p[f]!==d[f])||p.valid_votes!==current.rows.reduce((s,r)=>s+r.votes,0)||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters)continue;
+   out[id]={...current,town_profiles:[p],town_profile_source_url:source,town_profile_evidence:'CEC-derived mirror original column permutation; same-town district four-field and candidate total reconciliation'};
+  }
+  return out;
+ }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
   if(!councilTownYears.has(shard.year))return {};
@@ -532,6 +551,7 @@
    if(councilTownProfileYears.has(shard.year)){
     try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-4');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
    }
+   byContest=merge2002LienchiangCouncilTownProfiles(shard,byContest);
    byContest=merge2005HsinchuCouncilTownProfiles(shard,byContest);
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
@@ -541,7 +561,7 @@
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
