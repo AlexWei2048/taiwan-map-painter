@@ -1,25 +1,25 @@
 # 数据完整性审计
 
-数据基准：`19f3c7c390ab3eaf8e5a733a6f16d5c98242a793`。行数为任务记录数，非缺失候选人总数。
+数据基准：`606a5c0f48cab180b45621818f1fc28cbab08d9b`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 23
 - conflict: 5
 - partial: 226
-- missing: 1493
+- missing: 1347
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 924
-- council_town_statistics: 231
 - candidate_results: 224
 - gender: 133
 - council_town_returns: 128
 - party: 96
 - ballots_cast: 92
 - invalid_votes: 92
+- council_town_statistics: 85
 - registered_voters: 79
 - geographic_electorate_temporal_anomaly: 11
 - geographic_possible_source_row_permutation: 7
@@ -100,7 +100,7 @@
 | 2002 | council | town_breakdown | 208 | 6738 | {"expectedContests":208,"missingContests":0} |
 | 2002 | council | town_statistics | 203 | — | {"expectedTownProfiles":831,"completeTownProfiles":797,"incompleteTownProfiles":34} |
 | 2005 | council | town_breakdown | 196 | 5043 | {"expectedContests":196,"missingContests":0} |
-| 2005 | council | town_statistics | 189 | — | {"expectedTownProfiles":797,"completeTownProfiles":651,"incompleteTownProfiles":146} |
+| 2005 | council | town_statistics | 196 | — | {"expectedTownProfiles":797,"completeTownProfiles":797,"incompleteTownProfiles":0} |
 | 2006 | council | town_breakdown | 13 | 422 | {"expectedContests":13,"missingContests":0} |
 | 2006 | council | town_statistics | 13 | — | {"expectedTownProfiles":46,"completeTownProfiles":46,"incompleteTownProfiles":0} |
 | 2009 | council | town_breakdown | 144 | 2720 | {"expectedContests":144,"missingContests":0} |
