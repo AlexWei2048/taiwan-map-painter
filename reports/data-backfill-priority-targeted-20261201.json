@@ -85,16 +85,16 @@
   "counts": {
     "unverified": 5,
     "conflict": 7,
-    "partial": 259,
+    "partial": 254,
     "missing": 1189,
     "not_applicable": 6
   },
-  "activeCount": 1460,
+  "activeCount": 1455,
   "byYear": {
     "1992": 25,
     "1994": 1415,
     "1996": 1,
-    "1998": 9,
+    "1998": 4,
     "2000": 1,
     "2001": 1,
     "2002": 6,
@@ -20302,7 +20302,7 @@
       "conflict",
       "source_conflict",
       "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA@8>:8<888888iii((",
-      "1998年新竹县山地议员第11选区：政大原表宝山乡选举人数6、投票数7，投票率116.67%；六乡镇选区总数虽对账，原表内部矛盾未消除，暂不补入乡镇统计。"
+      "1998年新竹县山地议员第11选区：政大原表宝山乡选举人数6、投票数7，投票率116.67%；六乡镇选区总数虽对账，原表内部矛盾未消除，已按字段补入可对账统计，争议选举人数留空；原来源冲突继续保留。"
     ],
     [
       1998,
@@ -20326,81 +20326,11 @@
       "新竹县",
       "第11选举区",
       "1998-council:新竹县:mountain:第11选举区",
-      "竹东镇",
-      "partial",
-      "council_town_statistics",
-      "assets/history-council-town-1998.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=430 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
-    ],
-    [
-      1998,
-      "council",
-      "mountain",
-      "town",
-      "新竹县",
-      "第11选举区",
-      "1998-council:新竹县:mountain:第11选举区",
-      "芎林乡",
-      "partial",
-      "council_town_statistics",
-      "assets/history-council-town-1998.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=21 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
-    ],
-    [
-      1998,
-      "council",
-      "mountain",
-      "town",
-      "新竹县",
-      "第11选举区",
-      "1998-council:新竹县:mountain:第11选举区",
-      "北埔乡",
-      "partial",
-      "council_town_statistics",
-      "assets/history-council-town-1998.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=11 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
-    ],
-    [
-      1998,
-      "council",
-      "mountain",
-      "town",
-      "新竹县",
-      "第11选举区",
-      "1998-council:新竹县:mountain:第11选举区",
       "宝山乡",
       "partial",
       "council_town_statistics",
-      "assets/history-council-town-1998.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=5 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
-    ],
-    [
-      1998,
-      "council",
-      "mountain",
-      "town",
-      "新竹县",
-      "第11选举区",
-      "1998-council:新竹县:mountain:第11选举区",
-      "峨眉乡",
-      "partial",
-      "council_town_statistics",
-      "assets/history-council-town-1998.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=1 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
-    ],
-    [
-      1998,
-      "council",
-      "mountain",
-      "town",
-      "新竹县",
-      "第11选举区",
-      "1998-council:新竹县:mountain:第11选举区",
-      "五峰乡",
-      "partial",
-      "council_town_statistics",
-      "assets/history-council-town-1998.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=2359 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
+      "reports/chat-field-level-turnout-reconciliation-20261201.json",
+      "已对账投票数7、有效票5、无效票2；仅待核实选举人数（原表6）；原表投票数7大于选举人数6。"
     ],
     [
       1998,
@@ -20456,7 +20386,7 @@
       "conflict",
       "source_conflict",
       "reports/coverage-evidence-v2.json",
-      "2002年台北县议员第10选区：政大乡镇表选举人数合计227486，现存选区统计227304，差182；该乡镇表投票数92788、有效票91663、无效票1125与现存选区数一致。但政大选区概况另记投票数92727、有效票91603、无效票1124，与同站乡镇表分别差61、60、1。原表之间尚不能裁定，保留现存结果及来源差异，暂不补入该组乡镇统计。"
+      "2002年台北县议员第10选区：政大乡镇表选举人数合计227486，现存选区统计227304，差182；该乡镇表投票数92788、有效票91663、无效票1125与现存选区数一致。但政大选区概况另记投票数92727、有效票91603、无效票1124，与同站乡镇表分别差61、60、1。原表之间尚不能裁定，保留现存结果及来源差异，已按字段补入可对账统计，争议选举人数留空；原来源冲突继续保留。"
     ],
     [
       2002,
@@ -20469,8 +20399,8 @@
       "新店市",
       "partial",
       "council_town_statistics",
-      "assets/history-council-town-2002.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=75275 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
+      "reports/chat-field-level-turnout-reconciliation-20261201.json",
+      "已对账投票数76009、有效票75275、无效票734；仅待核实选举人数（原表200011）；乡镇选举人数合计比选区多182，不分摊差额。"
     ],
     [
       2002,
@@ -20483,8 +20413,8 @@
       "深坑乡",
       "partial",
       "council_town_statistics",
-      "assets/history-council-town-2002.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=6862 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
+      "reports/chat-field-level-turnout-reconciliation-20261201.json",
+      "已对账投票数7017、有效票6862、无效票155；仅待核实选举人数（原表14658）；乡镇选举人数合计比选区多182，不分摊差额。"
     ],
     [
       2002,
@@ -20497,8 +20427,8 @@
       "石碇乡",
       "partial",
       "council_town_statistics",
-      "assets/history-council-town-2002.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=4372 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
+      "reports/chat-field-level-turnout-reconciliation-20261201.json",
+      "已对账投票数4479、有效票4372、无效票107；仅待核实选举人数（原表5923）；乡镇选举人数合计比选区多182，不分摊差额。"
     ],
     [
       2002,
@@ -20511,8 +20441,8 @@
       "坪林乡",
       "partial",
       "council_town_statistics",
-      "assets/history-council-town-2002.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=4279 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
+      "reports/chat-field-level-turnout-reconciliation-20261201.json",
+      "已对账投票数4390、有效票4279、无效票111；仅待核实选举人数（原表4923）；乡镇选举人数合计比选区多182，不分摊差额。"
     ],
     [
       2002,
@@ -20525,8 +20455,8 @@
       "乌来乡",
       "partial",
       "council_town_statistics",
-      "assets/history-council-town-2002.json + validated turnout supplements",
-      "已有可对账字段：valid_votes=875 (candidate_return_sum)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
+      "reports/chat-field-level-turnout-reconciliation-20261201.json",
+      "已对账投票数893、有效票875、无效票18；仅待核实选举人数（原表1971）；乡镇选举人数合计比选区多182，不分摊差额。"
     ],
     [
       2004,
@@ -20559,6 +20489,72 @@
   ],
   "limitations": [
     "原自动生成报告、矩阵保留；本清单仅对基准中唯一匹配、且已回读验证名册及代码字段的缺项做定向扣除，未重新执行全仓库审计。",
-    "现任身份部分来自前届完整任职名录排除或任期对账，不等同当届候选人公报现任栏。"
-  ]
+    "现任身份部分来自前届完整任职名录排除或任期对账，不等同当届候选人公报现任栏。",
+    "本次追加定向对账，5条乡镇统计缺项解除，6条仅剩选举人数待核；非全站重扫。"
+  ],
+  "additionalClosedIssueKeys": [
+    [
+      1998,
+      "council",
+      "mountain",
+      "town",
+      "新竹县",
+      "第11选举区",
+      "1998-council:新竹县:mountain:第11选举区",
+      "竹东镇",
+      "council_town_statistics"
+    ],
+    [
+      1998,
+      "council",
+      "mountain",
+      "town",
+      "新竹县",
+      "第11选举区",
+      "1998-council:新竹县:mountain:第11选举区",
+      "芎林乡",
+      "council_town_statistics"
+    ],
+    [
+      1998,
+      "council",
+      "mountain",
+      "town",
+      "新竹县",
+      "第11选举区",
+      "1998-council:新竹县:mountain:第11选举区",
+      "北埔乡",
+      "council_town_statistics"
+    ],
+    [
+      1998,
+      "council",
+      "mountain",
+      "town",
+      "新竹县",
+      "第11选举区",
+      "1998-council:新竹县:mountain:第11选举区",
+      "峨眉乡",
+      "council_town_statistics"
+    ],
+    [
+      1998,
+      "council",
+      "mountain",
+      "town",
+      "新竹县",
+      "第11选举区",
+      "1998-council:新竹县:mountain:第11选举区",
+      "五峰乡",
+      "council_town_statistics"
+    ]
+  ],
+  "cumulativeClosedIssueCount": 78,
+  "townReconciliation": {
+    "codeCommit": "1f5f4713d7ebba299afb0f614419c04b2def8113",
+    "evidence": "reports/chat-field-level-turnout-reconciliation-20261201.json",
+    "newFields": 27,
+    "closedTownIssues": 5,
+    "remainingTownIssues": 6
+  }
 }
