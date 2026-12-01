@@ -1,0 +1,5333 @@
+{
+  "schemaVersion": 1,
+  "year": 2005,
+  "method": "candidate township code uses regional-election order; name crosswalk from original regional elbase, not inferred from vote totals",
+  "source_commit": "e1ddf82858b64ab41572e7dece0119d528d0c858",
+  "regional_elbase_blob": "97b7e847a9a7dc3e9fc7b1a9d40126b4bd4e4137",
+  "regional_elbase_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/區域/elbase.csv",
+  "baseline": "2db6594f9e84ee0847ce425779e20276d0da37d9",
+  "coverage": {
+    "contests": 7,
+    "town_profiles": 146,
+    "candidate_rows": 483,
+    "relocated_towns": 117,
+    "relocated_candidate_rows": 375
+  },
+  "contests": [
+    {
+      "contest_id": "2005-council:台北县:mountain:第12选举区",
+      "source_blobs": {
+        "elbase": "38aef16945690462f4c88a3da9913c2e2dd0e7ad",
+        "elprof": "c97d419c048a4786ca0c14d490d6f522876245c7",
+        "elctks": "c3dfd6c3f97eec6ec60e0a164f1a2220f392eb63"
+      },
+      "profile_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elprof.csv",
+      "candidate_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elctks.csv",
+      "district_profile": [
+        3803,
+        113,
+        3916,
+        6409
+      ],
+      "mappings": [
+        {
+          "original_town": "板桥市",
+          "original_town_official": "板橋市",
+          "town": "板桥市",
+          "town_official": "板橋市",
+          "candidate_code": "01,001,12,001,0000",
+          "regional_code": "01,001,01,001,0000",
+          "regional_elbase_line": 174,
+          "profile_code": "01,001,12,001,0000",
+          "profile_elprof_line": 44,
+          "candidate_rows": [
+            {
+              "line": 66,
+              "ballot_number": 1,
+              "votes": 55
+            },
+            {
+              "line": 67,
+              "ballot_number": 2,
+              "votes": 94
+            },
+            {
+              "line": 68,
+              "ballot_number": 3,
+              "votes": 62
+            }
+          ],
+          "profile": {
+            "valid_votes": 211,
+            "invalid_votes": 13,
+            "ballots_cast": 224,
+            "registered_voters": 435
+          }
+        },
+        {
+          "original_town": "三重市",
+          "original_town_official": "三重市",
+          "town": "中和市",
+          "town_official": "中和市",
+          "candidate_code": "01,001,12,002,0000",
+          "regional_code": "01,001,02,002,0000",
+          "regional_elbase_line": 175,
+          "profile_code": "01,001,12,003,0000",
+          "profile_elprof_line": 46,
+          "candidate_rows": [
+            {
+              "line": 69,
+              "ballot_number": 1,
+              "votes": 50
+            },
+            {
+              "line": 70,
+              "ballot_number": 2,
+              "votes": 83
+            },
+            {
+              "line": 71,
+              "ballot_number": 3,
+              "votes": 61
+            }
+          ],
+          "profile": {
+            "valid_votes": 194,
+            "invalid_votes": 7,
+            "ballots_cast": 201,
+            "registered_voters": 377
+          }
+        },
+        {
+          "original_town": "中和市",
+          "original_town_official": "中和市",
+          "town": "永和市",
+          "town_official": "永和市",
+          "candidate_code": "01,001,12,003,0000",
+          "regional_code": "01,001,03,003,0000",
+          "regional_elbase_line": 176,
+          "profile_code": "01,001,12,004,0000",
+          "profile_elprof_line": 47,
+          "candidate_rows": [
+            {
+              "line": 72,
+              "ballot_number": 1,
+              "votes": 24
+            },
+            {
+              "line": 73,
+              "ballot_number": 2,
+              "votes": 37
+            },
+            {
+              "line": 74,
+              "ballot_number": 3,
+              "votes": 28
+            }
+          ],
+          "profile": {
+            "valid_votes": 89,
+            "invalid_votes": 7,
+            "ballots_cast": 96,
+            "registered_voters": 164
+          }
+        },
+        {
+          "original_town": "永和市",
+          "original_town_official": "永和市",
+          "town": "土城市",
+          "town_official": "土城市",
+          "candidate_code": "01,001,12,004,0000",
+          "regional_code": "01,001,04,004,0000",
+          "regional_elbase_line": 177,
+          "profile_code": "01,001,12,007,0000",
+          "profile_elprof_line": 50,
+          "candidate_rows": [
+            {
+              "line": 75,
+              "ballot_number": 1,
+              "votes": 65
+            },
+            {
+              "line": 76,
+              "ballot_number": 2,
+              "votes": 72
+            },
+            {
+              "line": 77,
+              "ballot_number": 3,
+              "votes": 73
+            }
+          ],
+          "profile": {
+            "valid_votes": 210,
+            "invalid_votes": 10,
+            "ballots_cast": 220,
+            "registered_voters": 370
+          }
+        },
+        {
+          "original_town": "新庄市",
+          "original_town_official": "新莊市",
+          "town": "树林市",
+          "town_official": "樹林市",
+          "candidate_code": "01,001,12,005,0000",
+          "regional_code": "01,001,04,005,0000",
+          "regional_elbase_line": 178,
+          "profile_code": "01,001,12,010,0000",
+          "profile_elprof_line": 53,
+          "candidate_rows": [
+            {
+              "line": 78,
+              "ballot_number": 1,
+              "votes": 71
+            },
+            {
+              "line": 79,
+              "ballot_number": 2,
+              "votes": 77
+            },
+            {
+              "line": 80,
+              "ballot_number": 3,
+              "votes": 80
+            }
+          ],
+          "profile": {
+            "valid_votes": 228,
+            "invalid_votes": 8,
+            "ballots_cast": 236,
+            "registered_voters": 441
+          }
+        },
+        {
+          "original_town": "新店市",
+          "original_town_official": "新店市",
+          "town": "莺歌镇",
+          "town_official": "鶯歌鎮",
+          "candidate_code": "01,001,12,006,0000",
+          "regional_code": "01,001,04,006,0000",
+          "regional_elbase_line": 179,
+          "profile_code": "01,001,12,011,0000",
+          "profile_elprof_line": 54,
+          "candidate_rows": [
+            {
+              "line": 81,
+              "ballot_number": 1,
+              "votes": 50
+            },
+            {
+              "line": 82,
+              "ballot_number": 2,
+              "votes": 69
+            },
+            {
+              "line": 83,
+              "ballot_number": 3,
+              "votes": 38
+            }
+          ],
+          "profile": {
+            "valid_votes": 157,
+            "invalid_votes": 7,
+            "ballots_cast": 164,
+            "registered_voters": 304
+          }
+        },
+        {
+          "original_town": "土城市",
+          "original_town_official": "土城市",
+          "town": "三峡镇",
+          "town_official": "三峽鎮",
+          "candidate_code": "01,001,12,007,0000",
+          "regional_code": "01,001,04,007,0000",
+          "regional_elbase_line": 180,
+          "profile_code": "01,001,12,012,0000",
+          "profile_elprof_line": 55,
+          "candidate_rows": [
+            {
+              "line": 84,
+              "ballot_number": 1,
+              "votes": 13
+            },
+            {
+              "line": 85,
+              "ballot_number": 2,
+              "votes": 47
+            },
+            {
+              "line": 86,
+              "ballot_number": 3,
+              "votes": 34
+            }
+          ],
+          "profile": {
+            "valid_votes": 94,
+            "invalid_votes": 3,
+            "ballots_cast": 97,
+            "registered_voters": 179
+          }
+        },
+        {
+          "original_town": "芦洲市",
+          "original_town_official": "蘆洲市",
+          "town": "三重市",
+          "town_official": "三重市",
+          "candidate_code": "01,001,12,008,0000",
+          "regional_code": "01,001,05,008,0000",
+          "regional_elbase_line": 181,
+          "profile_code": "01,001,12,002,0000",
+          "profile_elprof_line": 45,
+          "candidate_rows": [
+            {
+              "line": 87,
+              "ballot_number": 1,
+              "votes": 29
+            },
+            {
+              "line": 88,
+              "ballot_number": 2,
+              "votes": 49
+            },
+            {
+              "line": 89,
+              "ballot_number": 3,
+              "votes": 51
+            }
+          ],
+          "profile": {
+            "valid_votes": 129,
+            "invalid_votes": 7,
+            "ballots_cast": 136,
+            "registered_voters": 255
+          }
+        },
+        {
+          "original_town": "汐止市",
+          "original_town_official": "汐止市",
+          "town": "芦洲市",
+          "town_official": "蘆洲市",
+          "candidate_code": "01,001,12,009,0000",
+          "regional_code": "01,001,05,009,0000",
+          "regional_elbase_line": 182,
+          "profile_code": "01,001,12,008,0000",
+          "profile_elprof_line": 51,
+          "candidate_rows": [
+            {
+              "line": 90,
+              "ballot_number": 1,
+              "votes": 42
+            },
+            {
+              "line": 91,
+              "ballot_number": 2,
+              "votes": 22
+            },
+            {
+              "line": 92,
+              "ballot_number": 3,
+              "votes": 29
+            }
+          ],
+          "profile": {
+            "valid_votes": 93,
+            "invalid_votes": 4,
+            "ballots_cast": 97,
+            "registered_voters": 204
+          }
+        },
+        {
+          "original_town": "树林市",
+          "original_town_official": "樹林市",
+          "town": "新庄市",
+          "town_official": "新莊市",
+          "candidate_code": "01,001,12,010,0000",
+          "regional_code": "01,001,06,010,0000",
+          "regional_elbase_line": 183,
+          "profile_code": "01,001,12,005,0000",
+          "profile_elprof_line": 48,
+          "candidate_rows": [
+            {
+              "line": 93,
+              "ballot_number": 1,
+              "votes": 88
+            },
+            {
+              "line": 94,
+              "ballot_number": 2,
+              "votes": 97
+            },
+            {
+              "line": 95,
+              "ballot_number": 3,
+              "votes": 51
+            }
+          ],
+          "profile": {
+            "valid_votes": 236,
+            "invalid_votes": 4,
+            "ballots_cast": 240,
+            "registered_voters": 530
+          }
+        },
+        {
+          "original_town": "莺歌镇",
+          "original_town_official": "鶯歌鎮",
+          "town": "泰山乡",
+          "town_official": "泰山鄉",
+          "candidate_code": "01,001,12,011,0000",
+          "regional_code": "01,001,06,011,0000",
+          "regional_elbase_line": 184,
+          "profile_code": "01,001,12,016,0000",
+          "profile_elprof_line": 59,
+          "candidate_rows": [
+            {
+              "line": 96,
+              "ballot_number": 1,
+              "votes": 25
+            },
+            {
+              "line": 97,
+              "ballot_number": 2,
+              "votes": 32
+            },
+            {
+              "line": 98,
+              "ballot_number": 3,
+              "votes": 35
+            }
+          ],
+          "profile": {
+            "valid_votes": 92,
+            "invalid_votes": 1,
+            "ballots_cast": 93,
+            "registered_voters": 161
+          }
+        },
+        {
+          "original_town": "三峡镇",
+          "original_town_official": "三峽鎮",
+          "town": "五股乡",
+          "town_official": "五股鄉",
+          "candidate_code": "01,001,12,012,0000",
+          "regional_code": "01,001,06,012,0000",
+          "regional_elbase_line": 185,
+          "profile_code": "01,001,12,015,0000",
+          "profile_elprof_line": 58,
+          "candidate_rows": [
+            {
+              "line": 99,
+              "ballot_number": 1,
+              "votes": 51
+            },
+            {
+              "line": 100,
+              "ballot_number": 2,
+              "votes": 47
+            },
+            {
+              "line": 101,
+              "ballot_number": 3,
+              "votes": 24
+            }
+          ],
+          "profile": {
+            "valid_votes": 122,
+            "invalid_votes": 6,
+            "ballots_cast": 128,
+            "registered_voters": 202
+          }
+        },
+        {
+          "original_town": "淡水镇",
+          "original_town_official": "淡水鎮",
+          "town": "林口乡",
+          "town_official": "林口鄉",
+          "candidate_code": "01,001,12,013,0000",
+          "regional_code": "01,001,06,013,0000",
+          "regional_elbase_line": 186,
+          "profile_code": "01,001,12,017,0000",
+          "profile_elprof_line": 60,
+          "candidate_rows": [
+            {
+              "line": 102,
+              "ballot_number": 1,
+              "votes": 14
+            },
+            {
+              "line": 103,
+              "ballot_number": 2,
+              "votes": 20
+            },
+            {
+              "line": 104,
+              "ballot_number": 3,
+              "votes": 17
+            }
+          ],
+          "profile": {
+            "valid_votes": 51,
+            "invalid_votes": 1,
+            "ballots_cast": 52,
+            "registered_voters": 116
+          }
+        },
+        {
+          "original_town": "瑞芳镇",
+          "original_town_official": "瑞芳鎮",
+          "town": "淡水镇",
+          "town_official": "淡水鎮",
+          "candidate_code": "01,001,12,014,0000",
+          "regional_code": "01,001,07,014,0000",
+          "regional_elbase_line": 187,
+          "profile_code": "01,001,12,013,0000",
+          "profile_elprof_line": 56,
+          "candidate_rows": [
+            {
+              "line": 105,
+              "ballot_number": 1,
+              "votes": 55
+            },
+            {
+              "line": 106,
+              "ballot_number": 2,
+              "votes": 46
+            },
+            {
+              "line": 107,
+              "ballot_number": 3,
+              "votes": 18
+            }
+          ],
+          "profile": {
+            "valid_votes": 119,
+            "invalid_votes": 2,
+            "ballots_cast": 121,
+            "registered_voters": 225
+          }
+        },
+        {
+          "original_town": "五股乡",
+          "original_town_official": "五股鄉",
+          "town": "八里乡",
+          "town_official": "八里鄉",
+          "candidate_code": "01,001,12,015,0000",
+          "regional_code": "01,001,07,015,0000",
+          "regional_elbase_line": 188,
+          "profile_code": "01,001,12,023,0000",
+          "profile_elprof_line": 66,
+          "candidate_rows": [
+            {
+              "line": 108,
+              "ballot_number": 1,
+              "votes": 12
+            },
+            {
+              "line": 109,
+              "ballot_number": 2,
+              "votes": 21
+            },
+            {
+              "line": 110,
+              "ballot_number": 3,
+              "votes": 10
+            }
+          ],
+          "profile": {
+            "valid_votes": 43,
+            "invalid_votes": 2,
+            "ballots_cast": 45,
+            "registered_voters": 81
+          }
+        },
+        {
+          "original_town": "泰山乡",
+          "original_town_official": "泰山鄉",
+          "town": "三芝乡",
+          "town_official": "三芝鄉",
+          "candidate_code": "01,001,12,016,0000",
+          "regional_code": "01,001,07,016,0000",
+          "regional_elbase_line": 189,
+          "profile_code": "01,001,12,021,0000",
+          "profile_elprof_line": 64,
+          "candidate_rows": [
+            {
+              "line": 111,
+              "ballot_number": 1,
+              "votes": 8
+            },
+            {
+              "line": 112,
+              "ballot_number": 2,
+              "votes": 11
+            },
+            {
+              "line": 113,
+              "ballot_number": 3,
+              "votes": 3
+            }
+          ],
+          "profile": {
+            "valid_votes": 22,
+            "invalid_votes": 0,
+            "ballots_cast": 22,
+            "registered_voters": 40
+          }
+        },
+        {
+          "original_town": "林口乡",
+          "original_town_official": "林口鄉",
+          "town": "石门乡",
+          "town_official": "石門鄉",
+          "candidate_code": "01,001,12,017,0000",
+          "regional_code": "01,001,07,017,0000",
+          "regional_elbase_line": 190,
+          "profile_code": "01,001,12,022,0000",
+          "profile_elprof_line": 65,
+          "candidate_rows": [
+            {
+              "line": 114,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 115,
+              "ballot_number": 2,
+              "votes": 6
+            },
+            {
+              "line": 116,
+              "ballot_number": 3,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 12
+          }
+        },
+        {
+          "original_town": "深坑乡",
+          "original_town_official": "深坑鄉",
+          "town": "汐止市",
+          "town_official": "汐止市",
+          "candidate_code": "01,001,12,018,0000",
+          "regional_code": "01,001,08,018,0000",
+          "regional_elbase_line": 191,
+          "profile_code": "01,001,12,009,0000",
+          "profile_elprof_line": 52,
+          "candidate_rows": [
+            {
+              "line": 117,
+              "ballot_number": 1,
+              "votes": 28
+            },
+            {
+              "line": 118,
+              "ballot_number": 2,
+              "votes": 59
+            },
+            {
+              "line": 119,
+              "ballot_number": 3,
+              "votes": 30
+            }
+          ],
+          "profile": {
+            "valid_votes": 117,
+            "invalid_votes": 5,
+            "ballots_cast": 122,
+            "registered_voters": 243
+          }
+        },
+        {
+          "original_town": "石碇乡",
+          "original_town_official": "石碇鄉",
+          "town": "金山乡",
+          "town_official": "金山鄉",
+          "candidate_code": "01,001,12,019,0000",
+          "regional_code": "01,001,08,019,0000",
+          "regional_elbase_line": 192,
+          "profile_code": "01,001,12,027,0000",
+          "profile_elprof_line": 70,
+          "candidate_rows": [
+            {
+              "line": 120,
+              "ballot_number": 1,
+              "votes": 5
+            },
+            {
+              "line": 121,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 122,
+              "ballot_number": 3,
+              "votes": 4
+            }
+          ],
+          "profile": {
+            "valid_votes": 10,
+            "invalid_votes": 4,
+            "ballots_cast": 14,
+            "registered_voters": 17
+          }
+        },
+        {
+          "original_town": "坪林乡",
+          "original_town_official": "坪林鄉",
+          "town": "万里乡",
+          "town_official": "萬里鄉",
+          "candidate_code": "01,001,12,020,0000",
+          "regional_code": "01,001,08,020,0000",
+          "regional_elbase_line": 193,
+          "profile_code": "01,001,12,028,0000",
+          "profile_elprof_line": 71,
+          "candidate_rows": [
+            {
+              "line": 123,
+              "ballot_number": 1,
+              "votes": 5
+            },
+            {
+              "line": 124,
+              "ballot_number": 2,
+              "votes": 7
+            },
+            {
+              "line": 125,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 12,
+            "invalid_votes": 2,
+            "ballots_cast": 14,
+            "registered_voters": 22
+          }
+        },
+        {
+          "original_town": "三芝乡",
+          "original_town_official": "三芝鄉",
+          "town": "瑞芳镇",
+          "town_official": "瑞芳鎮",
+          "candidate_code": "01,001,12,021,0000",
+          "regional_code": "01,001,09,021,0000",
+          "regional_elbase_line": 194,
+          "profile_code": "01,001,12,014,0000",
+          "profile_elprof_line": 57,
+          "candidate_rows": [
+            {
+              "line": 126,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 127,
+              "ballot_number": 2,
+              "votes": 5
+            },
+            {
+              "line": 128,
+              "ballot_number": 3,
+              "votes": 7
+            }
+          ],
+          "profile": {
+            "valid_votes": 14,
+            "invalid_votes": 0,
+            "ballots_cast": 14,
+            "registered_voters": 35
+          }
+        },
+        {
+          "original_town": "石门乡",
+          "original_town_official": "石門鄉",
+          "town": "双溪乡",
+          "town_official": "雙溪鄉",
+          "candidate_code": "01,001,12,022,0000",
+          "regional_code": "01,001,09,022,0000",
+          "regional_elbase_line": 195,
+          "profile_code": "01,001,12,025,0000",
+          "profile_elprof_line": 68,
+          "candidate_rows": [
+            {
+              "line": 129,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 130,
+              "ballot_number": 2,
+              "votes": 0
+            },
+            {
+              "line": 131,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 3
+          }
+        },
+        {
+          "original_town": "八里乡",
+          "original_town_official": "八里鄉",
+          "town": "贡寮乡",
+          "town_official": "貢寮鄉",
+          "candidate_code": "01,001,12,023,0000",
+          "regional_code": "01,001,09,023,0000",
+          "regional_elbase_line": 196,
+          "profile_code": "01,001,12,026,0000",
+          "profile_elprof_line": 69,
+          "candidate_rows": [
+            {
+              "line": 132,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 133,
+              "ballot_number": 2,
+              "votes": 5
+            },
+            {
+              "line": 134,
+              "ballot_number": 3,
+              "votes": 3
+            }
+          ],
+          "profile": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 13
+          }
+        },
+        {
+          "original_town": "平溪乡",
+          "original_town_official": "平溪鄉",
+          "town": "平溪乡",
+          "town_official": "平溪鄉",
+          "candidate_code": "01,001,12,024,0000",
+          "regional_code": "01,001,09,024,0000",
+          "regional_elbase_line": 197,
+          "profile_code": "01,001,12,024,0000",
+          "profile_elprof_line": 67,
+          "candidate_rows": [
+            {
+              "line": 135,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 136,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 137,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "ballots_cast": 1,
+            "registered_voters": 1
+          }
+        },
+        {
+          "original_town": "双溪乡",
+          "original_town_official": "雙溪鄉",
+          "town": "新店市",
+          "town_official": "新店市",
+          "candidate_code": "01,001,12,025,0000",
+          "regional_code": "01,001,10,025,0000",
+          "regional_elbase_line": 198,
+          "profile_code": "01,001,12,006,0000",
+          "profile_elprof_line": 49,
+          "candidate_rows": [
+            {
+              "line": 138,
+              "ballot_number": 1,
+              "votes": 84
+            },
+            {
+              "line": 139,
+              "ballot_number": 2,
+              "votes": 149
+            },
+            {
+              "line": 140,
+              "ballot_number": 3,
+              "votes": 61
+            }
+          ],
+          "profile": {
+            "valid_votes": 294,
+            "invalid_votes": 10,
+            "ballots_cast": 304,
+            "registered_voters": 521
+          }
+        },
+        {
+          "original_town": "贡寮乡",
+          "original_town_official": "貢寮鄉",
+          "town": "深坑乡",
+          "town_official": "深坑鄉",
+          "candidate_code": "01,001,12,026,0000",
+          "regional_code": "01,001,10,026,0000",
+          "regional_elbase_line": 199,
+          "profile_code": "01,001,12,018,0000",
+          "profile_elprof_line": 61,
+          "candidate_rows": [
+            {
+              "line": 141,
+              "ballot_number": 1,
+              "votes": 5
+            },
+            {
+              "line": 142,
+              "ballot_number": 2,
+              "votes": 8
+            },
+            {
+              "line": 143,
+              "ballot_number": 3,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 19,
+            "invalid_votes": 1,
+            "ballots_cast": 20,
+            "registered_voters": 30
+          }
+        },
+        {
+          "original_town": "金山乡",
+          "original_town_official": "金山鄉",
+          "town": "石碇乡",
+          "town_official": "石碇鄉",
+          "candidate_code": "01,001,12,027,0000",
+          "regional_code": "01,001,10,027,0000",
+          "regional_elbase_line": 200,
+          "profile_code": "01,001,12,019,0000",
+          "profile_elprof_line": 62,
+          "candidate_rows": [
+            {
+              "line": 144,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 145,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 146,
+              "ballot_number": 3,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          }
+        },
+        {
+          "original_town": "万里乡",
+          "original_town_official": "萬里鄉",
+          "town": "坪林乡",
+          "town_official": "坪林鄉",
+          "candidate_code": "01,001,12,028,0000",
+          "regional_code": "01,001,10,028,0000",
+          "regional_elbase_line": 201,
+          "profile_code": "01,001,12,020,0000",
+          "profile_elprof_line": 63,
+          "candidate_rows": [
+            {
+              "line": 147,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 148,
+              "ballot_number": 2,
+              "votes": 0
+            },
+            {
+              "line": 149,
+              "ballot_number": 3,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 4
+          }
+        },
+        {
+          "original_town": "乌来乡",
+          "original_town_official": "烏來鄉",
+          "town": "乌来乡",
+          "town_official": "烏來鄉",
+          "candidate_code": "01,001,12,029,0000",
+          "regional_code": "01,001,10,029,0000",
+          "regional_elbase_line": 202,
+          "profile_code": "01,001,12,029,0000",
+          "profile_elprof_line": 72,
+          "candidate_rows": [
+            {
+              "line": 150,
+              "ballot_number": 1,
+              "votes": 378
+            },
+            {
+              "line": 151,
+              "ballot_number": 2,
+              "votes": 546
+            },
+            {
+              "line": 152,
+              "ballot_number": 3,
+              "votes": 297
+            }
+          ],
+          "profile": {
+            "valid_votes": 1221,
+            "invalid_votes": 9,
+            "ballots_cast": 1230,
+            "registered_voters": 1420
+          }
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:苗栗县:mountain:第8选举区",
+      "source_blobs": {
+        "elbase": "38aef16945690462f4c88a3da9913c2e2dd0e7ad",
+        "elprof": "c97d419c048a4786ca0c14d490d6f522876245c7",
+        "elctks": "c3dfd6c3f97eec6ec60e0a164f1a2220f392eb63"
+      },
+      "profile_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elprof.csv",
+      "candidate_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elctks.csv",
+      "district_profile": [
+        2855,
+        63,
+        2918,
+        3692
+      ],
+      "mappings": [
+        {
+          "original_town": "苗栗市",
+          "original_town_official": "苗栗市",
+          "town": "苗栗市",
+          "town_official": "苗栗市",
+          "candidate_code": "01,005,08,001,0000",
+          "regional_code": "01,005,01,001,0000",
+          "regional_elbase_line": 241,
+          "profile_code": "01,005,08,001,0000",
+          "profile_elprof_line": 111,
+          "candidate_rows": [
+            {
+              "line": 245,
+              "ballot_number": 1,
+              "votes": 63
+            },
+            {
+              "line": 246,
+              "ballot_number": 2,
+              "votes": 54
+            }
+          ],
+          "profile": {
+            "valid_votes": 117,
+            "invalid_votes": 0,
+            "ballots_cast": 117,
+            "registered_voters": 209
+          }
+        },
+        {
+          "original_town": "苑里镇",
+          "original_town_official": "苑裡鎮",
+          "town": "公馆乡",
+          "town_official": "公館鄉",
+          "candidate_code": "01,005,08,002,0000",
+          "regional_code": "01,005,01,002,0000",
+          "regional_elbase_line": 242,
+          "profile_code": "01,005,08,009,0000",
+          "profile_elprof_line": 119,
+          "candidate_rows": [
+            {
+              "line": 247,
+              "ballot_number": 1,
+              "votes": 12
+            },
+            {
+              "line": 248,
+              "ballot_number": 2,
+              "votes": 10
+            }
+          ],
+          "profile": {
+            "valid_votes": 22,
+            "invalid_votes": 3,
+            "ballots_cast": 25,
+            "registered_voters": 41
+          }
+        },
+        {
+          "original_town": "通霄镇",
+          "original_town_official": "通霄鎮",
+          "town": "头屋乡",
+          "town_official": "頭屋鄉",
+          "candidate_code": "01,005,08,003,0000",
+          "regional_code": "01,005,01,003,0000",
+          "regional_elbase_line": 243,
+          "profile_code": "01,005,08,012,0000",
+          "profile_elprof_line": 122,
+          "candidate_rows": [
+            {
+              "line": 249,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 250,
+              "ballot_number": 2,
+              "votes": 5
+            }
+          ],
+          "profile": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 7
+          }
+        },
+        {
+          "original_town": "竹南镇",
+          "original_town_official": "竹南鎮",
+          "town": "铜锣乡",
+          "town_official": "銅鑼鄉",
+          "candidate_code": "01,005,08,004,0000",
+          "regional_code": "01,005,02,004,0000",
+          "regional_elbase_line": 244,
+          "profile_code": "01,005,08,010,0000",
+          "profile_elprof_line": 120,
+          "candidate_rows": [
+            {
+              "line": 251,
+              "ballot_number": 1,
+              "votes": 23
+            },
+            {
+              "line": 252,
+              "ballot_number": 2,
+              "votes": 8
+            }
+          ],
+          "profile": {
+            "valid_votes": 31,
+            "invalid_votes": 0,
+            "ballots_cast": 31,
+            "registered_voters": 45
+          }
+        },
+        {
+          "original_town": "头份镇",
+          "original_town_official": "頭份鎮",
+          "town": "三义乡",
+          "town_official": "三義鄉",
+          "candidate_code": "01,005,08,005,0000",
+          "regional_code": "01,005,02,005,0000",
+          "regional_elbase_line": 245,
+          "profile_code": "01,005,08,013,0000",
+          "profile_elprof_line": 123,
+          "candidate_rows": [
+            {
+              "line": 253,
+              "ballot_number": 1,
+              "votes": 13
+            },
+            {
+              "line": 254,
+              "ballot_number": 2,
+              "votes": 9
+            }
+          ],
+          "profile": {
+            "valid_votes": 22,
+            "invalid_votes": 0,
+            "ballots_cast": 22,
+            "registered_voters": 35
+          }
+        },
+        {
+          "original_town": "后龙镇",
+          "original_town_official": "後龍鎮",
+          "town": "西湖乡",
+          "town_official": "西湖鄉",
+          "candidate_code": "01,005,08,006,0000",
+          "regional_code": "01,005,02,006,0000",
+          "regional_elbase_line": 246,
+          "profile_code": "01,005,08,014,0000",
+          "profile_elprof_line": 124,
+          "candidate_rows": [
+            {
+              "line": 255,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 256,
+              "ballot_number": 2,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 6
+          }
+        },
+        {
+          "original_town": "卓兰镇",
+          "original_town_official": "卓蘭鎮",
+          "town": "通霄镇",
+          "town_official": "通霄鎮",
+          "candidate_code": "01,005,08,007,0000",
+          "regional_code": "01,005,03,007,0000",
+          "regional_elbase_line": 247,
+          "profile_code": "01,005,08,003,0000",
+          "profile_elprof_line": 113,
+          "candidate_rows": [
+            {
+              "line": 257,
+              "ballot_number": 1,
+              "votes": 4
+            },
+            {
+              "line": 258,
+              "ballot_number": 2,
+              "votes": 7
+            }
+          ],
+          "profile": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 27
+          }
+        },
+        {
+          "original_town": "大湖乡",
+          "original_town_official": "大湖鄉",
+          "town": "苑里镇",
+          "town_official": "苑裡鎮",
+          "candidate_code": "01,005,08,008,0000",
+          "regional_code": "01,005,03,008,0000",
+          "regional_elbase_line": 248,
+          "profile_code": "01,005,08,002,0000",
+          "profile_elprof_line": 112,
+          "candidate_rows": [
+            {
+              "line": 259,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 260,
+              "ballot_number": 2,
+              "votes": 3
+            }
+          ],
+          "profile": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 13
+          }
+        },
+        {
+          "original_town": "公馆乡",
+          "original_town_official": "公館鄉",
+          "town": "后龙镇",
+          "town_official": "後龍鎮",
+          "candidate_code": "01,005,08,009,0000",
+          "regional_code": "01,005,04,009,0000",
+          "regional_elbase_line": 249,
+          "profile_code": "01,005,08,006,0000",
+          "profile_elprof_line": 116,
+          "candidate_rows": [
+            {
+              "line": 261,
+              "ballot_number": 1,
+              "votes": 13
+            },
+            {
+              "line": 262,
+              "ballot_number": 2,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 19,
+            "invalid_votes": 1,
+            "ballots_cast": 20,
+            "registered_voters": 41
+          }
+        },
+        {
+          "original_town": "铜锣乡",
+          "original_town_official": "銅鑼鄉",
+          "town": "造桥乡",
+          "town_official": "造橋鄉",
+          "candidate_code": "01,005,08,010,0000",
+          "regional_code": "01,005,04,010,0000",
+          "regional_elbase_line": 250,
+          "profile_code": "01,005,08,015,0000",
+          "profile_elprof_line": 125,
+          "candidate_rows": [
+            {
+              "line": 263,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 264,
+              "ballot_number": 2,
+              "votes": 5
+            }
+          ],
+          "profile": {
+            "valid_votes": 7,
+            "invalid_votes": 1,
+            "ballots_cast": 8,
+            "registered_voters": 17
+          }
+        },
+        {
+          "original_town": "南庄乡",
+          "original_town_official": "南庄鄉",
+          "town": "竹南镇",
+          "town_official": "竹南鎮",
+          "candidate_code": "01,005,08,011,0000",
+          "regional_code": "01,005,04,011,0000",
+          "regional_elbase_line": 251,
+          "profile_code": "01,005,08,004,0000",
+          "profile_elprof_line": 114,
+          "candidate_rows": [
+            {
+              "line": 265,
+              "ballot_number": 1,
+              "votes": 18
+            },
+            {
+              "line": 266,
+              "ballot_number": 2,
+              "votes": 11
+            }
+          ],
+          "profile": {
+            "valid_votes": 29,
+            "invalid_votes": 0,
+            "ballots_cast": 29,
+            "registered_voters": 75
+          }
+        },
+        {
+          "original_town": "头屋乡",
+          "original_town_official": "頭屋鄉",
+          "town": "头份镇",
+          "town_official": "頭份鎮",
+          "candidate_code": "01,005,08,012,0000",
+          "regional_code": "01,005,05,012,0000",
+          "regional_elbase_line": 252,
+          "profile_code": "01,005,08,005,0000",
+          "profile_elprof_line": 115,
+          "candidate_rows": [
+            {
+              "line": 267,
+              "ballot_number": 1,
+              "votes": 39
+            },
+            {
+              "line": 268,
+              "ballot_number": 2,
+              "votes": 40
+            }
+          ],
+          "profile": {
+            "valid_votes": 79,
+            "invalid_votes": 2,
+            "ballots_cast": 81,
+            "registered_voters": 157
+          }
+        },
+        {
+          "original_town": "三义乡",
+          "original_town_official": "三義鄉",
+          "town": "三湾乡",
+          "town_official": "三灣鄉",
+          "candidate_code": "01,005,08,013,0000",
+          "regional_code": "01,005,05,013,0000",
+          "regional_elbase_line": 253,
+          "profile_code": "01,005,08,016,0000",
+          "profile_elprof_line": 126,
+          "candidate_rows": [
+            {
+              "line": 269,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 270,
+              "ballot_number": 2,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 4
+          }
+        },
+        {
+          "original_town": "西湖乡",
+          "original_town_official": "西湖鄉",
+          "town": "南庄乡",
+          "town_official": "南庄鄉",
+          "candidate_code": "01,005,08,014,0000",
+          "regional_code": "01,005,05,014,0000",
+          "regional_elbase_line": 254,
+          "profile_code": "01,005,08,011,0000",
+          "profile_elprof_line": 121,
+          "candidate_rows": [
+            {
+              "line": 271,
+              "ballot_number": 1,
+              "votes": 21
+            },
+            {
+              "line": 272,
+              "ballot_number": 2,
+              "votes": 35
+            }
+          ],
+          "profile": {
+            "valid_votes": 56,
+            "invalid_votes": 0,
+            "ballots_cast": 56,
+            "registered_voters": 82
+          }
+        },
+        {
+          "original_town": "造桥乡",
+          "original_town_official": "造橋鄉",
+          "town": "大湖乡",
+          "town_official": "大湖鄉",
+          "candidate_code": "01,005,08,015,0000",
+          "regional_code": "01,005,06,015,0000",
+          "regional_elbase_line": 255,
+          "profile_code": "01,005,08,008,0000",
+          "profile_elprof_line": 118,
+          "candidate_rows": [
+            {
+              "line": 273,
+              "ballot_number": 1,
+              "votes": 29
+            },
+            {
+              "line": 274,
+              "ballot_number": 2,
+              "votes": 34
+            }
+          ],
+          "profile": {
+            "valid_votes": 63,
+            "invalid_votes": 1,
+            "ballots_cast": 64,
+            "registered_voters": 89
+          }
+        },
+        {
+          "original_town": "三湾乡",
+          "original_town_official": "三灣鄉",
+          "town": "狮潭乡",
+          "town_official": "獅潭鄉",
+          "candidate_code": "01,005,08,016,0000",
+          "regional_code": "01,005,06,016,0000",
+          "regional_elbase_line": 256,
+          "profile_code": "01,005,08,017,0000",
+          "profile_elprof_line": 127,
+          "candidate_rows": [
+            {
+              "line": 275,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 276,
+              "ballot_number": 2,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 4
+          }
+        },
+        {
+          "original_town": "狮潭乡",
+          "original_town_official": "獅潭鄉",
+          "town": "卓兰镇",
+          "town_official": "卓蘭鎮",
+          "candidate_code": "01,005,08,017,0000",
+          "regional_code": "01,005,06,017,0000",
+          "regional_elbase_line": 257,
+          "profile_code": "01,005,08,007,0000",
+          "profile_elprof_line": 117,
+          "candidate_rows": [
+            {
+              "line": 277,
+              "ballot_number": 1,
+              "votes": 11
+            },
+            {
+              "line": 278,
+              "ballot_number": 2,
+              "votes": 11
+            }
+          ],
+          "profile": {
+            "valid_votes": 22,
+            "invalid_votes": 2,
+            "ballots_cast": 24,
+            "registered_voters": 41
+          }
+        },
+        {
+          "original_town": "泰安乡",
+          "original_town_official": "泰安鄉",
+          "town": "泰安乡",
+          "town_official": "泰安鄉",
+          "candidate_code": "01,005,08,018,0000",
+          "regional_code": "01,005,06,018,0000",
+          "regional_elbase_line": 258,
+          "profile_code": "01,005,08,018,0000",
+          "profile_elprof_line": 128,
+          "candidate_rows": [
+            {
+              "line": 279,
+              "ballot_number": 1,
+              "votes": 1158
+            },
+            {
+              "line": 280,
+              "ballot_number": 2,
+              "votes": 1196
+            }
+          ],
+          "profile": {
+            "valid_votes": 2354,
+            "invalid_votes": 53,
+            "ballots_cast": 2407,
+            "registered_voters": 2799
+          }
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:嘉义县:mountain:第7选举区",
+      "source_blobs": {
+        "elbase": "38aef16945690462f4c88a3da9913c2e2dd0e7ad",
+        "elprof": "c97d419c048a4786ca0c14d490d6f522876245c7",
+        "elctks": "c3dfd6c3f97eec6ec60e0a164f1a2220f392eb63"
+      },
+      "profile_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elprof.csv",
+      "candidate_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/山原/elctks.csv",
+      "district_profile": [
+        2095,
+        36,
+        2131,
+        3175
+      ],
+      "mappings": [
+        {
+          "original_town": "太保市",
+          "original_town_official": "太保市",
+          "town": "太保市",
+          "town_official": "太保市",
+          "candidate_code": "01,010,07,001,0000",
+          "regional_code": "01,010,01,001,0000",
+          "regional_elbase_line": 339,
+          "profile_code": "01,010,07,001,0000",
+          "profile_elprof_line": 163,
+          "candidate_rows": [
+            {
+              "line": 369,
+              "ballot_number": 1,
+              "votes": 5
+            },
+            {
+              "line": 370,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 371,
+              "ballot_number": 3,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 15
+          }
+        },
+        {
+          "original_town": "朴子市",
+          "original_town_official": "朴子市",
+          "town": "鹿草乡",
+          "town_official": "鹿草鄉",
+          "candidate_code": "01,010,07,002,0000",
+          "regional_code": "01,010,01,002,0000",
+          "regional_elbase_line": 340,
+          "profile_code": "01,010,07,011,0000",
+          "profile_elprof_line": 173,
+          "candidate_rows": [
+            {
+              "line": 372,
+              "ballot_number": 1,
+              "votes": 4
+            },
+            {
+              "line": 373,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 374,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 5
+          }
+        },
+        {
+          "original_town": "布袋镇",
+          "original_town_official": "布袋鎮",
+          "town": "水上乡",
+          "town_official": "水上鄉",
+          "candidate_code": "01,010,07,003,0000",
+          "regional_code": "01,010,01,003,0000",
+          "regional_elbase_line": 341,
+          "profile_code": "01,010,07,012,0000",
+          "profile_elprof_line": 174,
+          "candidate_rows": [
+            {
+              "line": 375,
+              "ballot_number": 1,
+              "votes": 13
+            },
+            {
+              "line": 376,
+              "ballot_number": 2,
+              "votes": 15
+            },
+            {
+              "line": 377,
+              "ballot_number": 3,
+              "votes": 5
+            }
+          ],
+          "profile": {
+            "valid_votes": 33,
+            "invalid_votes": 0,
+            "ballots_cast": 33,
+            "registered_voters": 63
+          }
+        },
+        {
+          "original_town": "大林镇",
+          "original_town_official": "大林鎮",
+          "town": "民雄乡",
+          "town_official": "民雄鄉",
+          "candidate_code": "01,010,07,004,0000",
+          "regional_code": "01,010,02,004,0000",
+          "regional_elbase_line": 342,
+          "profile_code": "01,010,07,005,0000",
+          "profile_elprof_line": 167,
+          "candidate_rows": [
+            {
+              "line": 378,
+              "ballot_number": 1,
+              "votes": 26
+            },
+            {
+              "line": 379,
+              "ballot_number": 2,
+              "votes": 8
+            },
+            {
+              "line": 380,
+              "ballot_number": 3,
+              "votes": 7
+            }
+          ],
+          "profile": {
+            "valid_votes": 41,
+            "invalid_votes": 0,
+            "ballots_cast": 41,
+            "registered_voters": 73
+          }
+        },
+        {
+          "original_town": "民雄乡",
+          "original_town_official": "民雄鄉",
+          "town": "新港乡",
+          "town_official": "新港鄉",
+          "candidate_code": "01,010,07,005,0000",
+          "regional_code": "01,010,02,005,0000",
+          "regional_elbase_line": 343,
+          "profile_code": "01,010,07,007,0000",
+          "profile_elprof_line": 169,
+          "candidate_rows": [
+            {
+              "line": 381,
+              "ballot_number": 1,
+              "votes": 8
+            },
+            {
+              "line": 382,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 383,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 9,
+            "invalid_votes": 1,
+            "ballots_cast": 10,
+            "registered_voters": 18
+          }
+        },
+        {
+          "original_town": "溪口乡",
+          "original_town_official": "溪口鄉",
+          "town": "大林镇",
+          "town_official": "大林鎮",
+          "candidate_code": "01,010,07,006,0000",
+          "regional_code": "01,010,03,006,0000",
+          "regional_elbase_line": 344,
+          "profile_code": "01,010,07,004,0000",
+          "profile_elprof_line": 166,
+          "candidate_rows": [
+            {
+              "line": 384,
+              "ballot_number": 1,
+              "votes": 10
+            },
+            {
+              "line": 385,
+              "ballot_number": 2,
+              "votes": 3
+            },
+            {
+              "line": 386,
+              "ballot_number": 3,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 15,
+            "invalid_votes": 0,
+            "ballots_cast": 15,
+            "registered_voters": 23
+          }
+        },
+        {
+          "original_town": "新港乡",
+          "original_town_official": "新港鄉",
+          "town": "溪口乡",
+          "town_official": "溪口鄉",
+          "candidate_code": "01,010,07,007,0000",
+          "regional_code": "01,010,03,007,0000",
+          "regional_elbase_line": 345,
+          "profile_code": "01,010,07,006,0000",
+          "profile_elprof_line": 168,
+          "candidate_rows": [
+            {
+              "line": 387,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 388,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 389,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 4,
+            "invalid_votes": 2,
+            "ballots_cast": 6,
+            "registered_voters": 11
+          }
+        },
+        {
+          "original_town": "六脚乡",
+          "original_town_official": "六腳鄉",
+          "town": "梅山乡",
+          "town_official": "梅山鄉",
+          "candidate_code": "01,010,07,008,0000",
+          "regional_code": "01,010,03,008,0000",
+          "regional_elbase_line": 346,
+          "profile_code": "01,010,07,015,0000",
+          "profile_elprof_line": 177,
+          "candidate_rows": [
+            {
+              "line": 390,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 391,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 392,
+              "ballot_number": 3,
+              "votes": 4
+            }
+          ],
+          "profile": {
+            "valid_votes": 9,
+            "invalid_votes": 0,
+            "ballots_cast": 9,
+            "registered_voters": 17
+          }
+        },
+        {
+          "original_town": "东石乡",
+          "original_town_official": "東石鄉",
+          "town": "朴子市",
+          "town_official": "朴子市",
+          "candidate_code": "01,010,07,009,0000",
+          "regional_code": "01,010,04,009,0000",
+          "regional_elbase_line": 347,
+          "profile_code": "01,010,07,002,0000",
+          "profile_elprof_line": 164,
+          "candidate_rows": [
+            {
+              "line": 393,
+              "ballot_number": 1,
+              "votes": 8
+            },
+            {
+              "line": 394,
+              "ballot_number": 2,
+              "votes": 3
+            },
+            {
+              "line": 395,
+              "ballot_number": 3,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 13,
+            "invalid_votes": 0,
+            "ballots_cast": 13,
+            "registered_voters": 17
+          }
+        },
+        {
+          "original_town": "义竹乡",
+          "original_town_official": "義竹鄉",
+          "town": "六脚乡",
+          "town_official": "六腳鄉",
+          "candidate_code": "01,010,07,010,0000",
+          "regional_code": "01,010,04,010,0000",
+          "regional_elbase_line": 348,
+          "profile_code": "01,010,07,008,0000",
+          "profile_elprof_line": 170,
+          "candidate_rows": [
+            {
+              "line": 396,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 397,
+              "ballot_number": 2,
+              "votes": 3
+            },
+            {
+              "line": 398,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 11
+          }
+        },
+        {
+          "original_town": "鹿草乡",
+          "original_town_official": "鹿草鄉",
+          "town": "东石乡",
+          "town_official": "東石鄉",
+          "candidate_code": "01,010,07,011,0000",
+          "regional_code": "01,010,04,011,0000",
+          "regional_elbase_line": 349,
+          "profile_code": "01,010,07,009,0000",
+          "profile_elprof_line": 171,
+          "candidate_rows": [
+            {
+              "line": 399,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 400,
+              "ballot_number": 2,
+              "votes": 3
+            },
+            {
+              "line": 401,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 4,
+            "invalid_votes": 1,
+            "ballots_cast": 5,
+            "registered_voters": 9
+          }
+        },
+        {
+          "original_town": "水上乡",
+          "original_town_official": "水上鄉",
+          "town": "布袋镇",
+          "town_official": "布袋鎮",
+          "candidate_code": "01,010,07,012,0000",
+          "regional_code": "01,010,05,012,0000",
+          "regional_elbase_line": 350,
+          "profile_code": "01,010,07,003,0000",
+          "profile_elprof_line": 165,
+          "candidate_rows": [
+            {
+              "line": 402,
+              "ballot_number": 1,
+              "votes": 4
+            },
+            {
+              "line": 403,
+              "ballot_number": 2,
+              "votes": 3
+            },
+            {
+              "line": 404,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 7,
+            "invalid_votes": 2,
+            "ballots_cast": 9,
+            "registered_voters": 13
+          }
+        },
+        {
+          "original_town": "中埔乡",
+          "original_town_official": "中埔鄉",
+          "town": "义竹乡",
+          "town_official": "義竹鄉",
+          "candidate_code": "01,010,07,013,0000",
+          "regional_code": "01,010,05,013,0000",
+          "regional_elbase_line": 351,
+          "profile_code": "01,010,07,010,0000",
+          "profile_elprof_line": 172,
+          "candidate_rows": [
+            {
+              "line": 405,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 406,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 407,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 3,
+            "invalid_votes": 1,
+            "ballots_cast": 4,
+            "registered_voters": 5
+          }
+        },
+        {
+          "original_town": "竹崎乡",
+          "original_town_official": "竹崎鄉",
+          "town": "中埔乡",
+          "town_official": "中埔鄉",
+          "candidate_code": "01,010,07,014,0000",
+          "regional_code": "01,010,06,014,0000",
+          "regional_elbase_line": 352,
+          "profile_code": "01,010,07,013,0000",
+          "profile_elprof_line": 175,
+          "candidate_rows": [
+            {
+              "line": 408,
+              "ballot_number": 1,
+              "votes": 9
+            },
+            {
+              "line": 409,
+              "ballot_number": 2,
+              "votes": 20
+            },
+            {
+              "line": 410,
+              "ballot_number": 3,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 35,
+            "invalid_votes": 5,
+            "ballots_cast": 40,
+            "registered_voters": 92
+          }
+        },
+        {
+          "original_town": "梅山乡",
+          "original_town_official": "梅山鄉",
+          "town": "竹崎乡",
+          "town_official": "竹崎鄉",
+          "candidate_code": "01,010,07,015,0000",
+          "regional_code": "01,010,06,015,0000",
+          "regional_elbase_line": 353,
+          "profile_code": "01,010,07,014,0000",
+          "profile_elprof_line": 176,
+          "candidate_rows": [
+            {
+              "line": 411,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 412,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 413,
+              "ballot_number": 3,
+              "votes": 3
+            }
+          ],
+          "profile": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 18
+          }
+        },
+        {
+          "original_town": "番路乡",
+          "original_town_official": "番路鄉",
+          "town": "番路乡",
+          "town_official": "番路鄉",
+          "candidate_code": "01,010,07,016,0000",
+          "regional_code": "01,010,06,016,0000",
+          "regional_elbase_line": 354,
+          "profile_code": "01,010,07,016,0000",
+          "profile_elprof_line": 178,
+          "candidate_rows": [
+            {
+              "line": 414,
+              "ballot_number": 1,
+              "votes": 7
+            },
+            {
+              "line": 415,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 416,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 11
+          }
+        },
+        {
+          "original_town": "大埔乡",
+          "original_town_official": "大埔鄉",
+          "town": "大埔乡",
+          "town_official": "大埔鄉",
+          "candidate_code": "01,010,07,017,0000",
+          "regional_code": "01,010,06,017,0000",
+          "regional_elbase_line": 355,
+          "profile_code": "01,010,07,017,0000",
+          "profile_elprof_line": 179,
+          "candidate_rows": [
+            {
+              "line": 417,
+              "ballot_number": 1,
+              "votes": 5
+            },
+            {
+              "line": 418,
+              "ballot_number": 2,
+              "votes": 0
+            },
+            {
+              "line": 419,
+              "ballot_number": 3,
+              "votes": 7
+            }
+          ],
+          "profile": {
+            "valid_votes": 12,
+            "invalid_votes": 1,
+            "ballots_cast": 13,
+            "registered_voters": 16
+          }
+        },
+        {
+          "original_town": "阿里山乡",
+          "original_town_official": "阿里山鄉",
+          "town": "阿里山乡",
+          "town_official": "阿里山鄉",
+          "candidate_code": "01,010,07,018,0000",
+          "regional_code": "01,010,06,018,0000",
+          "regional_elbase_line": 356,
+          "profile_code": "01,010,07,018,0000",
+          "profile_elprof_line": 180,
+          "candidate_rows": [
+            {
+              "line": 420,
+              "ballot_number": 1,
+              "votes": 696
+            },
+            {
+              "line": 421,
+              "ballot_number": 2,
+              "votes": 805
+            },
+            {
+              "line": 422,
+              "ballot_number": 3,
+              "votes": 376
+            }
+          ],
+          "profile": {
+            "valid_votes": 1877,
+            "invalid_votes": 23,
+            "ballots_cast": 1900,
+            "registered_voters": 2758
+          }
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:台北县:plains:第11选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "profile_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elprof.csv",
+      "candidate_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elctks.csv",
+      "district_profile": [
+        8799,
+        239,
+        9038,
+        17187
+      ],
+      "mappings": [
+        {
+          "original_town": "板桥市",
+          "original_town_official": "板橋市",
+          "town": "板桥市",
+          "town_official": "板橋市",
+          "candidate_code": "01,001,11,001,0000",
+          "regional_code": "01,001,01,001,0000",
+          "regional_elbase_line": 174,
+          "profile_code": "01,001,11,001,0000",
+          "profile_elprof_line": 31,
+          "candidate_rows": [
+            {
+              "line": 66,
+              "ballot_number": 1,
+              "votes": 66
+            },
+            {
+              "line": 67,
+              "ballot_number": 2,
+              "votes": 161
+            },
+            {
+              "line": 68,
+              "ballot_number": 3,
+              "votes": 170
+            },
+            {
+              "line": 69,
+              "ballot_number": 4,
+              "votes": 224
+            }
+          ],
+          "profile": {
+            "valid_votes": 621,
+            "invalid_votes": 23,
+            "ballots_cast": 644,
+            "registered_voters": 1266
+          }
+        },
+        {
+          "original_town": "三重市",
+          "original_town_official": "三重市",
+          "town": "中和市",
+          "town_official": "中和市",
+          "candidate_code": "01,001,11,002,0000",
+          "regional_code": "01,001,02,002,0000",
+          "regional_elbase_line": 175,
+          "profile_code": "01,001,11,003,0000",
+          "profile_elprof_line": 33,
+          "candidate_rows": [
+            {
+              "line": 70,
+              "ballot_number": 1,
+              "votes": 31
+            },
+            {
+              "line": 71,
+              "ballot_number": 2,
+              "votes": 97
+            },
+            {
+              "line": 72,
+              "ballot_number": 3,
+              "votes": 78
+            },
+            {
+              "line": 73,
+              "ballot_number": 4,
+              "votes": 245
+            }
+          ],
+          "profile": {
+            "valid_votes": 451,
+            "invalid_votes": 5,
+            "ballots_cast": 456,
+            "registered_voters": 856
+          }
+        },
+        {
+          "original_town": "中和市",
+          "original_town_official": "中和市",
+          "town": "永和市",
+          "town_official": "永和市",
+          "candidate_code": "01,001,11,003,0000",
+          "regional_code": "01,001,03,003,0000",
+          "regional_elbase_line": 176,
+          "profile_code": "01,001,11,004,0000",
+          "profile_elprof_line": 34,
+          "candidate_rows": [
+            {
+              "line": 74,
+              "ballot_number": 1,
+              "votes": 20
+            },
+            {
+              "line": 75,
+              "ballot_number": 2,
+              "votes": 32
+            },
+            {
+              "line": 76,
+              "ballot_number": 3,
+              "votes": 15
+            },
+            {
+              "line": 77,
+              "ballot_number": 4,
+              "votes": 37
+            }
+          ],
+          "profile": {
+            "valid_votes": 104,
+            "invalid_votes": 7,
+            "ballots_cast": 111,
+            "registered_voters": 219
+          }
+        },
+        {
+          "original_town": "永和市",
+          "original_town_official": "永和市",
+          "town": "土城市",
+          "town_official": "土城市",
+          "candidate_code": "01,001,11,004,0000",
+          "regional_code": "01,001,04,004,0000",
+          "regional_elbase_line": 177,
+          "profile_code": "01,001,11,007,0000",
+          "profile_elprof_line": 37,
+          "candidate_rows": [
+            {
+              "line": 78,
+              "ballot_number": 1,
+              "votes": 101
+            },
+            {
+              "line": 79,
+              "ballot_number": 2,
+              "votes": 170
+            },
+            {
+              "line": 80,
+              "ballot_number": 3,
+              "votes": 232
+            },
+            {
+              "line": 81,
+              "ballot_number": 4,
+              "votes": 498
+            }
+          ],
+          "profile": {
+            "valid_votes": 1001,
+            "invalid_votes": 24,
+            "ballots_cast": 1025,
+            "registered_voters": 1992
+          }
+        },
+        {
+          "original_town": "新庄市",
+          "original_town_official": "新莊市",
+          "town": "树林市",
+          "town_official": "樹林市",
+          "candidate_code": "01,001,11,005,0000",
+          "regional_code": "01,001,04,005,0000",
+          "regional_elbase_line": 178,
+          "profile_code": "01,001,11,010,0000",
+          "profile_elprof_line": 40,
+          "candidate_rows": [
+            {
+              "line": 82,
+              "ballot_number": 1,
+              "votes": 260
+            },
+            {
+              "line": 83,
+              "ballot_number": 2,
+              "votes": 201
+            },
+            {
+              "line": 84,
+              "ballot_number": 3,
+              "votes": 469
+            },
+            {
+              "line": 85,
+              "ballot_number": 4,
+              "votes": 400
+            }
+          ],
+          "profile": {
+            "valid_votes": 1330,
+            "invalid_votes": 28,
+            "ballots_cast": 1358,
+            "registered_voters": 2374
+          }
+        },
+        {
+          "original_town": "新店市",
+          "original_town_official": "新店市",
+          "town": "莺歌镇",
+          "town_official": "鶯歌鎮",
+          "candidate_code": "01,001,11,006,0000",
+          "regional_code": "01,001,04,006,0000",
+          "regional_elbase_line": 179,
+          "profile_code": "01,001,11,011,0000",
+          "profile_elprof_line": 41,
+          "candidate_rows": [
+            {
+              "line": 86,
+              "ballot_number": 1,
+              "votes": 34
+            },
+            {
+              "line": 87,
+              "ballot_number": 2,
+              "votes": 77
+            },
+            {
+              "line": 88,
+              "ballot_number": 3,
+              "votes": 81
+            },
+            {
+              "line": 89,
+              "ballot_number": 4,
+              "votes": 157
+            }
+          ],
+          "profile": {
+            "valid_votes": 349,
+            "invalid_votes": 5,
+            "ballots_cast": 354,
+            "registered_voters": 792
+          }
+        },
+        {
+          "original_town": "土城市",
+          "original_town_official": "土城市",
+          "town": "三峡镇",
+          "town_official": "三峽鎮",
+          "candidate_code": "01,001,11,007,0000",
+          "regional_code": "01,001,04,007,0000",
+          "regional_elbase_line": 180,
+          "profile_code": "01,001,11,012,0000",
+          "profile_elprof_line": 42,
+          "candidate_rows": [
+            {
+              "line": 90,
+              "ballot_number": 1,
+              "votes": 38
+            },
+            {
+              "line": 91,
+              "ballot_number": 2,
+              "votes": 66
+            },
+            {
+              "line": 92,
+              "ballot_number": 3,
+              "votes": 119
+            },
+            {
+              "line": 93,
+              "ballot_number": 4,
+              "votes": 114
+            }
+          ],
+          "profile": {
+            "valid_votes": 337,
+            "invalid_votes": 12,
+            "ballots_cast": 349,
+            "registered_voters": 659
+          }
+        },
+        {
+          "original_town": "芦洲市",
+          "original_town_official": "蘆洲市",
+          "town": "三重市",
+          "town_official": "三重市",
+          "candidate_code": "01,001,11,008,0000",
+          "regional_code": "01,001,05,008,0000",
+          "regional_elbase_line": 181,
+          "profile_code": "01,001,11,002,0000",
+          "profile_elprof_line": 32,
+          "candidate_rows": [
+            {
+              "line": 94,
+              "ballot_number": 1,
+              "votes": 38
+            },
+            {
+              "line": 95,
+              "ballot_number": 2,
+              "votes": 52
+            },
+            {
+              "line": 96,
+              "ballot_number": 3,
+              "votes": 73
+            },
+            {
+              "line": 97,
+              "ballot_number": 4,
+              "votes": 84
+            }
+          ],
+          "profile": {
+            "valid_votes": 247,
+            "invalid_votes": 8,
+            "ballots_cast": 255,
+            "registered_voters": 542
+          }
+        },
+        {
+          "original_town": "汐止市",
+          "original_town_official": "汐止市",
+          "town": "芦洲市",
+          "town_official": "蘆洲市",
+          "candidate_code": "01,001,11,009,0000",
+          "regional_code": "01,001,05,009,0000",
+          "regional_elbase_line": 182,
+          "profile_code": "01,001,11,008,0000",
+          "profile_elprof_line": 38,
+          "candidate_rows": [
+            {
+              "line": 98,
+              "ballot_number": 1,
+              "votes": 57
+            },
+            {
+              "line": 99,
+              "ballot_number": 2,
+              "votes": 55
+            },
+            {
+              "line": 100,
+              "ballot_number": 3,
+              "votes": 120
+            },
+            {
+              "line": 101,
+              "ballot_number": 4,
+              "votes": 128
+            }
+          ],
+          "profile": {
+            "valid_votes": 360,
+            "invalid_votes": 9,
+            "ballots_cast": 369,
+            "registered_voters": 734
+          }
+        },
+        {
+          "original_town": "树林市",
+          "original_town_official": "樹林市",
+          "town": "新庄市",
+          "town_official": "新莊市",
+          "candidate_code": "01,001,11,010,0000",
+          "regional_code": "01,001,06,010,0000",
+          "regional_elbase_line": 183,
+          "profile_code": "01,001,11,005,0000",
+          "profile_elprof_line": 35,
+          "candidate_rows": [
+            {
+              "line": 102,
+              "ballot_number": 1,
+              "votes": 63
+            },
+            {
+              "line": 103,
+              "ballot_number": 2,
+              "votes": 115
+            },
+            {
+              "line": 104,
+              "ballot_number": 3,
+              "votes": 293
+            },
+            {
+              "line": 105,
+              "ballot_number": 4,
+              "votes": 299
+            }
+          ],
+          "profile": {
+            "valid_votes": 770,
+            "invalid_votes": 35,
+            "ballots_cast": 805,
+            "registered_voters": 1558
+          }
+        },
+        {
+          "original_town": "莺歌镇",
+          "original_town_official": "鶯歌鎮",
+          "town": "泰山乡",
+          "town_official": "泰山鄉",
+          "candidate_code": "01,001,11,011,0000",
+          "regional_code": "01,001,06,011,0000",
+          "regional_elbase_line": 184,
+          "profile_code": "01,001,11,016,0000",
+          "profile_elprof_line": 46,
+          "candidate_rows": [
+            {
+              "line": 106,
+              "ballot_number": 1,
+              "votes": 14
+            },
+            {
+              "line": 107,
+              "ballot_number": 2,
+              "votes": 22
+            },
+            {
+              "line": 108,
+              "ballot_number": 3,
+              "votes": 97
+            },
+            {
+              "line": 109,
+              "ballot_number": 4,
+              "votes": 64
+            }
+          ],
+          "profile": {
+            "valid_votes": 197,
+            "invalid_votes": 2,
+            "ballots_cast": 199,
+            "registered_voters": 347
+          }
+        },
+        {
+          "original_town": "三峡镇",
+          "original_town_official": "三峽鎮",
+          "town": "五股乡",
+          "town_official": "五股鄉",
+          "candidate_code": "01,001,11,012,0000",
+          "regional_code": "01,001,06,012,0000",
+          "regional_elbase_line": 185,
+          "profile_code": "01,001,11,015,0000",
+          "profile_elprof_line": 45,
+          "candidate_rows": [
+            {
+              "line": 110,
+              "ballot_number": 1,
+              "votes": 18
+            },
+            {
+              "line": 111,
+              "ballot_number": 2,
+              "votes": 34
+            },
+            {
+              "line": 112,
+              "ballot_number": 3,
+              "votes": 96
+            },
+            {
+              "line": 113,
+              "ballot_number": 4,
+              "votes": 70
+            }
+          ],
+          "profile": {
+            "valid_votes": 218,
+            "invalid_votes": 9,
+            "ballots_cast": 227,
+            "registered_voters": 461
+          }
+        },
+        {
+          "original_town": "淡水镇",
+          "original_town_official": "淡水鎮",
+          "town": "林口乡",
+          "town_official": "林口鄉",
+          "candidate_code": "01,001,11,013,0000",
+          "regional_code": "01,001,06,013,0000",
+          "regional_elbase_line": 186,
+          "profile_code": "01,001,11,017,0000",
+          "profile_elprof_line": 47,
+          "candidate_rows": [
+            {
+              "line": 114,
+              "ballot_number": 1,
+              "votes": 8
+            },
+            {
+              "line": 115,
+              "ballot_number": 2,
+              "votes": 37
+            },
+            {
+              "line": 116,
+              "ballot_number": 3,
+              "votes": 42
+            },
+            {
+              "line": 117,
+              "ballot_number": 4,
+              "votes": 118
+            }
+          ],
+          "profile": {
+            "valid_votes": 205,
+            "invalid_votes": 5,
+            "ballots_cast": 210,
+            "registered_voters": 431
+          }
+        },
+        {
+          "original_town": "瑞芳镇",
+          "original_town_official": "瑞芳鎮",
+          "town": "淡水镇",
+          "town_official": "淡水鎮",
+          "candidate_code": "01,001,11,014,0000",
+          "regional_code": "01,001,07,014,0000",
+          "regional_elbase_line": 187,
+          "profile_code": "01,001,11,013,0000",
+          "profile_elprof_line": 43,
+          "candidate_rows": [
+            {
+              "line": 118,
+              "ballot_number": 1,
+              "votes": 10
+            },
+            {
+              "line": 119,
+              "ballot_number": 2,
+              "votes": 36
+            },
+            {
+              "line": 120,
+              "ballot_number": 3,
+              "votes": 38
+            },
+            {
+              "line": 121,
+              "ballot_number": 4,
+              "votes": 103
+            }
+          ],
+          "profile": {
+            "valid_votes": 187,
+            "invalid_votes": 6,
+            "ballots_cast": 193,
+            "registered_voters": 398
+          }
+        },
+        {
+          "original_town": "五股乡",
+          "original_town_official": "五股鄉",
+          "town": "八里乡",
+          "town_official": "八里鄉",
+          "candidate_code": "01,001,11,015,0000",
+          "regional_code": "01,001,07,015,0000",
+          "regional_elbase_line": 188,
+          "profile_code": "01,001,11,023,0000",
+          "profile_elprof_line": 53,
+          "candidate_rows": [
+            {
+              "line": 122,
+              "ballot_number": 1,
+              "votes": 4
+            },
+            {
+              "line": 123,
+              "ballot_number": 2,
+              "votes": 60
+            },
+            {
+              "line": 124,
+              "ballot_number": 3,
+              "votes": 22
+            },
+            {
+              "line": 125,
+              "ballot_number": 4,
+              "votes": 17
+            }
+          ],
+          "profile": {
+            "valid_votes": 103,
+            "invalid_votes": 3,
+            "ballots_cast": 106,
+            "registered_voters": 200
+          }
+        },
+        {
+          "original_town": "泰山乡",
+          "original_town_official": "泰山鄉",
+          "town": "三芝乡",
+          "town_official": "三芝鄉",
+          "candidate_code": "01,001,11,016,0000",
+          "regional_code": "01,001,07,016,0000",
+          "regional_elbase_line": 189,
+          "profile_code": "01,001,11,021,0000",
+          "profile_elprof_line": 51,
+          "candidate_rows": [
+            {
+              "line": 126,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 127,
+              "ballot_number": 2,
+              "votes": 26
+            },
+            {
+              "line": 128,
+              "ballot_number": 3,
+              "votes": 11
+            },
+            {
+              "line": 129,
+              "ballot_number": 4,
+              "votes": 24
+            }
+          ],
+          "profile": {
+            "valid_votes": 63,
+            "invalid_votes": 4,
+            "ballots_cast": 67,
+            "registered_voters": 97
+          }
+        },
+        {
+          "original_town": "林口乡",
+          "original_town_official": "林口鄉",
+          "town": "石门乡",
+          "town_official": "石門鄉",
+          "candidate_code": "01,001,11,017,0000",
+          "regional_code": "01,001,07,017,0000",
+          "regional_elbase_line": 190,
+          "profile_code": "01,001,11,022,0000",
+          "profile_elprof_line": 52,
+          "candidate_rows": [
+            {
+              "line": 130,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 131,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 132,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 133,
+              "ballot_number": 4,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 9,
+            "invalid_votes": 0,
+            "ballots_cast": 9,
+            "registered_voters": 16
+          }
+        },
+        {
+          "original_town": "深坑乡",
+          "original_town_official": "深坑鄉",
+          "town": "汐止市",
+          "town_official": "汐止市",
+          "candidate_code": "01,001,11,018,0000",
+          "regional_code": "01,001,08,018,0000",
+          "regional_elbase_line": 191,
+          "profile_code": "01,001,11,009,0000",
+          "profile_elprof_line": 39,
+          "candidate_rows": [
+            {
+              "line": 134,
+              "ballot_number": 1,
+              "votes": 104
+            },
+            {
+              "line": 135,
+              "ballot_number": 2,
+              "votes": 216
+            },
+            {
+              "line": 136,
+              "ballot_number": 3,
+              "votes": 251
+            },
+            {
+              "line": 137,
+              "ballot_number": 4,
+              "votes": 511
+            }
+          ],
+          "profile": {
+            "valid_votes": 1082,
+            "invalid_votes": 17,
+            "ballots_cast": 1099,
+            "registered_voters": 2025
+          }
+        },
+        {
+          "original_town": "石碇乡",
+          "original_town_official": "石碇鄉",
+          "town": "金山乡",
+          "town_official": "金山鄉",
+          "candidate_code": "01,001,11,019,0000",
+          "regional_code": "01,001,08,019,0000",
+          "regional_elbase_line": 192,
+          "profile_code": "01,001,11,027,0000",
+          "profile_elprof_line": 57,
+          "candidate_rows": [
+            {
+              "line": 138,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 139,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 140,
+              "ballot_number": 3,
+              "votes": 5
+            },
+            {
+              "line": 141,
+              "ballot_number": 4,
+              "votes": 5
+            }
+          ],
+          "profile": {
+            "valid_votes": 12,
+            "invalid_votes": 1,
+            "ballots_cast": 13,
+            "registered_voters": 25
+          }
+        },
+        {
+          "original_town": "坪林乡",
+          "original_town_official": "坪林鄉",
+          "town": "万里乡",
+          "town_official": "萬里鄉",
+          "candidate_code": "01,001,11,020,0000",
+          "regional_code": "01,001,08,020,0000",
+          "regional_elbase_line": 193,
+          "profile_code": "01,001,11,028,0000",
+          "profile_elprof_line": 58,
+          "candidate_rows": [
+            {
+              "line": 142,
+              "ballot_number": 1,
+              "votes": 4
+            },
+            {
+              "line": 143,
+              "ballot_number": 2,
+              "votes": 12
+            },
+            {
+              "line": 144,
+              "ballot_number": 3,
+              "votes": 25
+            },
+            {
+              "line": 145,
+              "ballot_number": 4,
+              "votes": 25
+            }
+          ],
+          "profile": {
+            "valid_votes": 66,
+            "invalid_votes": 1,
+            "ballots_cast": 67,
+            "registered_voters": 113
+          }
+        },
+        {
+          "original_town": "三芝乡",
+          "original_town_official": "三芝鄉",
+          "town": "瑞芳镇",
+          "town_official": "瑞芳鎮",
+          "candidate_code": "01,001,11,021,0000",
+          "regional_code": "01,001,09,021,0000",
+          "regional_elbase_line": 194,
+          "profile_code": "01,001,11,014,0000",
+          "profile_elprof_line": 44,
+          "candidate_rows": [
+            {
+              "line": 146,
+              "ballot_number": 1,
+              "votes": 22
+            },
+            {
+              "line": 147,
+              "ballot_number": 2,
+              "votes": 120
+            },
+            {
+              "line": 148,
+              "ballot_number": 3,
+              "votes": 53
+            },
+            {
+              "line": 149,
+              "ballot_number": 4,
+              "votes": 161
+            }
+          ],
+          "profile": {
+            "valid_votes": 356,
+            "invalid_votes": 11,
+            "ballots_cast": 367,
+            "registered_voters": 769
+          }
+        },
+        {
+          "original_town": "石门乡",
+          "original_town_official": "石門鄉",
+          "town": "双溪乡",
+          "town_official": "雙溪鄉",
+          "candidate_code": "01,001,11,022,0000",
+          "regional_code": "01,001,09,022,0000",
+          "regional_elbase_line": 195,
+          "profile_code": "01,001,11,025,0000",
+          "profile_elprof_line": 55,
+          "candidate_rows": [
+            {
+              "line": 150,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 151,
+              "ballot_number": 2,
+              "votes": 0
+            },
+            {
+              "line": 152,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 153,
+              "ballot_number": 4,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 7
+          }
+        },
+        {
+          "original_town": "八里乡",
+          "original_town_official": "八里鄉",
+          "town": "贡寮乡",
+          "town_official": "貢寮鄉",
+          "candidate_code": "01,001,11,023,0000",
+          "regional_code": "01,001,09,023,0000",
+          "regional_elbase_line": 196,
+          "profile_code": "01,001,11,026,0000",
+          "profile_elprof_line": 56,
+          "candidate_rows": [
+            {
+              "line": 154,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 155,
+              "ballot_number": 2,
+              "votes": 4
+            },
+            {
+              "line": 156,
+              "ballot_number": 3,
+              "votes": 5
+            },
+            {
+              "line": 157,
+              "ballot_number": 4,
+              "votes": 3
+            }
+          ],
+          "profile": {
+            "valid_votes": 15,
+            "invalid_votes": 1,
+            "ballots_cast": 16,
+            "registered_voters": 26
+          }
+        },
+        {
+          "original_town": "平溪乡",
+          "original_town_official": "平溪鄉",
+          "town": "平溪乡",
+          "town_official": "平溪鄉",
+          "candidate_code": "01,001,11,024,0000",
+          "regional_code": "01,001,09,024,0000",
+          "regional_elbase_line": 197,
+          "profile_code": "01,001,11,024,0000",
+          "profile_elprof_line": 54,
+          "candidate_rows": [
+            {
+              "line": 158,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 159,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 160,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 161,
+              "ballot_number": 4,
+              "votes": 9
+            }
+          ],
+          "profile": {
+            "valid_votes": 11,
+            "invalid_votes": 1,
+            "ballots_cast": 12,
+            "registered_voters": 17
+          }
+        },
+        {
+          "original_town": "双溪乡",
+          "original_town_official": "雙溪鄉",
+          "town": "新店市",
+          "town_official": "新店市",
+          "candidate_code": "01,001,11,025,0000",
+          "regional_code": "01,001,10,025,0000",
+          "regional_elbase_line": 198,
+          "profile_code": "01,001,11,006,0000",
+          "profile_elprof_line": 36,
+          "candidate_rows": [
+            {
+              "line": 162,
+              "ballot_number": 1,
+              "votes": 44
+            },
+            {
+              "line": 163,
+              "ballot_number": 2,
+              "votes": 152
+            },
+            {
+              "line": 164,
+              "ballot_number": 3,
+              "votes": 108
+            },
+            {
+              "line": 165,
+              "ballot_number": 4,
+              "votes": 285
+            }
+          ],
+          "profile": {
+            "valid_votes": 589,
+            "invalid_votes": 22,
+            "ballots_cast": 611,
+            "registered_voters": 1100
+          }
+        },
+        {
+          "original_town": "贡寮乡",
+          "original_town_official": "貢寮鄉",
+          "town": "深坑乡",
+          "town_official": "深坑鄉",
+          "candidate_code": "01,001,11,026,0000",
+          "regional_code": "01,001,10,026,0000",
+          "regional_elbase_line": 199,
+          "profile_code": "01,001,11,018,0000",
+          "profile_elprof_line": 48,
+          "candidate_rows": [
+            {
+              "line": 166,
+              "ballot_number": 1,
+              "votes": 7
+            },
+            {
+              "line": 167,
+              "ballot_number": 2,
+              "votes": 15
+            },
+            {
+              "line": 168,
+              "ballot_number": 3,
+              "votes": 12
+            },
+            {
+              "line": 169,
+              "ballot_number": 4,
+              "votes": 20
+            }
+          ],
+          "profile": {
+            "valid_votes": 54,
+            "invalid_votes": 0,
+            "ballots_cast": 54,
+            "registered_voters": 78
+          }
+        },
+        {
+          "original_town": "金山乡",
+          "original_town_official": "金山鄉",
+          "town": "石碇乡",
+          "town_official": "石碇鄉",
+          "candidate_code": "01,001,11,027,0000",
+          "regional_code": "01,001,10,027,0000",
+          "regional_elbase_line": 200,
+          "profile_code": "01,001,11,019,0000",
+          "profile_elprof_line": 49,
+          "candidate_rows": [
+            {
+              "line": 170,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 171,
+              "ballot_number": 2,
+              "votes": 0
+            },
+            {
+              "line": 172,
+              "ballot_number": 3,
+              "votes": 0
+            },
+            {
+              "line": 173,
+              "ballot_number": 4,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "ballots_cast": 0,
+            "registered_voters": 1
+          }
+        },
+        {
+          "original_town": "万里乡",
+          "original_town_official": "萬里鄉",
+          "town": "坪林乡",
+          "town_official": "坪林鄉",
+          "candidate_code": "01,001,11,028,0000",
+          "regional_code": "01,001,10,028,0000",
+          "regional_elbase_line": 201,
+          "profile_code": "01,001,11,020,0000",
+          "profile_elprof_line": 50,
+          "candidate_rows": [
+            {
+              "line": 174,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 175,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 176,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 177,
+              "ballot_number": 4,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 5
+          }
+        },
+        {
+          "original_town": "乌来乡",
+          "original_town_official": "烏來鄉",
+          "town": "乌来乡",
+          "town_official": "烏來鄉",
+          "candidate_code": "01,001,11,029,0000",
+          "regional_code": "01,001,10,029,0000",
+          "regional_elbase_line": 202,
+          "profile_code": "01,001,11,029,0000",
+          "profile_elprof_line": 59,
+          "candidate_rows": [
+            {
+              "line": 178,
+              "ballot_number": 1,
+              "votes": 4
+            },
+            {
+              "line": 179,
+              "ballot_number": 2,
+              "votes": 25
+            },
+            {
+              "line": 180,
+              "ballot_number": 3,
+              "votes": 5
+            },
+            {
+              "line": 181,
+              "ballot_number": 4,
+              "votes": 22
+            }
+          ],
+          "profile": {
+            "valid_votes": 56,
+            "invalid_votes": 0,
+            "ballots_cast": 56,
+            "registered_voters": 79
+          }
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:苗栗县:plains:第7选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "profile_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elprof.csv",
+      "candidate_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elctks.csv",
+      "district_profile": [
+        1507,
+        25,
+        1532,
+        2476
+      ],
+      "mappings": [
+        {
+          "original_town": "苗栗市",
+          "original_town_official": "苗栗市",
+          "town": "苗栗市",
+          "town_official": "苗栗市",
+          "candidate_code": "01,005,07,001,0000",
+          "regional_code": "01,005,01,001,0000",
+          "regional_elbase_line": 241,
+          "profile_code": "01,005,07,001,0000",
+          "profile_elprof_line": 86,
+          "candidate_rows": [
+            {
+              "line": 221,
+              "ballot_number": 1,
+              "votes": 13
+            },
+            {
+              "line": 222,
+              "ballot_number": 2,
+              "votes": 22
+            }
+          ],
+          "profile": {
+            "valid_votes": 35,
+            "invalid_votes": 2,
+            "ballots_cast": 37,
+            "registered_voters": 78
+          }
+        },
+        {
+          "original_town": "苑里镇",
+          "original_town_official": "苑裡鎮",
+          "town": "公馆乡",
+          "town_official": "公館鄉",
+          "candidate_code": "01,005,07,002,0000",
+          "regional_code": "01,005,01,002,0000",
+          "regional_elbase_line": 242,
+          "profile_code": "01,005,07,009,0000",
+          "profile_elprof_line": 94,
+          "candidate_rows": [
+            {
+              "line": 223,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 224,
+              "ballot_number": 2,
+              "votes": 17
+            }
+          ],
+          "profile": {
+            "valid_votes": 17,
+            "invalid_votes": 1,
+            "ballots_cast": 18,
+            "registered_voters": 28
+          }
+        },
+        {
+          "original_town": "通霄镇",
+          "original_town_official": "通霄鎮",
+          "town": "头屋乡",
+          "town_official": "頭屋鄉",
+          "candidate_code": "01,005,07,003,0000",
+          "regional_code": "01,005,01,003,0000",
+          "regional_elbase_line": 243,
+          "profile_code": "01,005,07,012,0000",
+          "profile_elprof_line": 97,
+          "candidate_rows": [
+            {
+              "line": 225,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 226,
+              "ballot_number": 2,
+              "votes": 7
+            }
+          ],
+          "profile": {
+            "valid_votes": 9,
+            "invalid_votes": 0,
+            "ballots_cast": 9,
+            "registered_voters": 9
+          }
+        },
+        {
+          "original_town": "竹南镇",
+          "original_town_official": "竹南鎮",
+          "town": "铜锣乡",
+          "town_official": "銅鑼鄉",
+          "candidate_code": "01,005,07,004,0000",
+          "regional_code": "01,005,02,004,0000",
+          "regional_elbase_line": 244,
+          "profile_code": "01,005,07,010,0000",
+          "profile_elprof_line": 95,
+          "candidate_rows": [
+            {
+              "line": 227,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 228,
+              "ballot_number": 2,
+              "votes": 16
+            }
+          ],
+          "profile": {
+            "valid_votes": 16,
+            "invalid_votes": 1,
+            "ballots_cast": 17,
+            "registered_voters": 34
+          }
+        },
+        {
+          "original_town": "头份镇",
+          "original_town_official": "頭份鎮",
+          "town": "三义乡",
+          "town_official": "三義鄉",
+          "candidate_code": "01,005,07,005,0000",
+          "regional_code": "01,005,02,005,0000",
+          "regional_elbase_line": 245,
+          "profile_code": "01,005,07,013,0000",
+          "profile_elprof_line": 98,
+          "candidate_rows": [
+            {
+              "line": 229,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 230,
+              "ballot_number": 2,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 18
+          }
+        },
+        {
+          "original_town": "后龙镇",
+          "original_town_official": "後龍鎮",
+          "town": "西湖乡",
+          "town_official": "西湖鄉",
+          "candidate_code": "01,005,07,006,0000",
+          "regional_code": "01,005,02,006,0000",
+          "regional_elbase_line": 246,
+          "profile_code": "01,005,07,014,0000",
+          "profile_elprof_line": 99,
+          "candidate_rows": [
+            {
+              "line": 231,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 232,
+              "ballot_number": 2,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 5
+          }
+        },
+        {
+          "original_town": "卓兰镇",
+          "original_town_official": "卓蘭鎮",
+          "town": "通霄镇",
+          "town_official": "通霄鎮",
+          "candidate_code": "01,005,07,007,0000",
+          "regional_code": "01,005,03,007,0000",
+          "regional_elbase_line": 247,
+          "profile_code": "01,005,07,003,0000",
+          "profile_elprof_line": 88,
+          "candidate_rows": [
+            {
+              "line": 233,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 234,
+              "ballot_number": 2,
+              "votes": 16
+            }
+          ],
+          "profile": {
+            "valid_votes": 18,
+            "invalid_votes": 1,
+            "ballots_cast": 19,
+            "registered_voters": 33
+          }
+        },
+        {
+          "original_town": "大湖乡",
+          "original_town_official": "大湖鄉",
+          "town": "苑里镇",
+          "town_official": "苑裡鎮",
+          "candidate_code": "01,005,07,008,0000",
+          "regional_code": "01,005,03,008,0000",
+          "regional_elbase_line": 248,
+          "profile_code": "01,005,07,002,0000",
+          "profile_elprof_line": 87,
+          "candidate_rows": [
+            {
+              "line": 235,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 236,
+              "ballot_number": 2,
+              "votes": 9
+            }
+          ],
+          "profile": {
+            "valid_votes": 9,
+            "invalid_votes": 3,
+            "ballots_cast": 12,
+            "registered_voters": 24
+          }
+        },
+        {
+          "original_town": "公馆乡",
+          "original_town_official": "公館鄉",
+          "town": "后龙镇",
+          "town_official": "後龍鎮",
+          "candidate_code": "01,005,07,009,0000",
+          "regional_code": "01,005,04,009,0000",
+          "regional_elbase_line": 249,
+          "profile_code": "01,005,07,006,0000",
+          "profile_elprof_line": 91,
+          "candidate_rows": [
+            {
+              "line": 237,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 238,
+              "ballot_number": 2,
+              "votes": 16
+            }
+          ],
+          "profile": {
+            "valid_votes": 19,
+            "invalid_votes": 1,
+            "ballots_cast": 20,
+            "registered_voters": 34
+          }
+        },
+        {
+          "original_town": "铜锣乡",
+          "original_town_official": "銅鑼鄉",
+          "town": "造桥乡",
+          "town_official": "造橋鄉",
+          "candidate_code": "01,005,07,010,0000",
+          "regional_code": "01,005,04,010,0000",
+          "regional_elbase_line": 250,
+          "profile_code": "01,005,07,015,0000",
+          "profile_elprof_line": 100,
+          "candidate_rows": [
+            {
+              "line": 239,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 240,
+              "ballot_number": 2,
+              "votes": 15
+            }
+          ],
+          "profile": {
+            "valid_votes": 15,
+            "invalid_votes": 0,
+            "ballots_cast": 15,
+            "registered_voters": 23
+          }
+        },
+        {
+          "original_town": "南庄乡",
+          "original_town_official": "南庄鄉",
+          "town": "竹南镇",
+          "town_official": "竹南鎮",
+          "candidate_code": "01,005,07,011,0000",
+          "regional_code": "01,005,04,011,0000",
+          "regional_elbase_line": 251,
+          "profile_code": "01,005,07,004,0000",
+          "profile_elprof_line": 89,
+          "candidate_rows": [
+            {
+              "line": 241,
+              "ballot_number": 1,
+              "votes": 6
+            },
+            {
+              "line": 242,
+              "ballot_number": 2,
+              "votes": 37
+            }
+          ],
+          "profile": {
+            "valid_votes": 43,
+            "invalid_votes": 2,
+            "ballots_cast": 45,
+            "registered_voters": 116
+          }
+        },
+        {
+          "original_town": "头屋乡",
+          "original_town_official": "頭屋鄉",
+          "town": "头份镇",
+          "town_official": "頭份鎮",
+          "candidate_code": "01,005,07,012,0000",
+          "regional_code": "01,005,05,012,0000",
+          "regional_elbase_line": 252,
+          "profile_code": "01,005,07,005,0000",
+          "profile_elprof_line": 90,
+          "candidate_rows": [
+            {
+              "line": 243,
+              "ballot_number": 1,
+              "votes": 51
+            },
+            {
+              "line": 244,
+              "ballot_number": 2,
+              "votes": 133
+            }
+          ],
+          "profile": {
+            "valid_votes": 184,
+            "invalid_votes": 3,
+            "ballots_cast": 187,
+            "registered_voters": 368
+          }
+        },
+        {
+          "original_town": "三义乡",
+          "original_town_official": "三義鄉",
+          "town": "三湾乡",
+          "town_official": "三灣鄉",
+          "candidate_code": "01,005,07,013,0000",
+          "regional_code": "01,005,05,013,0000",
+          "regional_elbase_line": 253,
+          "profile_code": "01,005,07,016,0000",
+          "profile_elprof_line": 101,
+          "candidate_rows": [
+            {
+              "line": 245,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 246,
+              "ballot_number": 2,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "ballots_cast": 7,
+            "registered_voters": 15
+          }
+        },
+        {
+          "original_town": "西湖乡",
+          "original_town_official": "西湖鄉",
+          "town": "南庄乡",
+          "town_official": "南庄鄉",
+          "candidate_code": "01,005,07,014,0000",
+          "regional_code": "01,005,05,014,0000",
+          "regional_elbase_line": 254,
+          "profile_code": "01,005,07,011,0000",
+          "profile_elprof_line": 96,
+          "candidate_rows": [
+            {
+              "line": 247,
+              "ballot_number": 1,
+              "votes": 338
+            },
+            {
+              "line": 248,
+              "ballot_number": 2,
+              "votes": 661
+            }
+          ],
+          "profile": {
+            "valid_votes": 999,
+            "invalid_votes": 10,
+            "ballots_cast": 1009,
+            "registered_voters": 1518
+          }
+        },
+        {
+          "original_town": "造桥乡",
+          "original_town_official": "造橋鄉",
+          "town": "大湖乡",
+          "town_official": "大湖鄉",
+          "candidate_code": "01,005,07,015,0000",
+          "regional_code": "01,005,06,015,0000",
+          "regional_elbase_line": 255,
+          "profile_code": "01,005,07,008,0000",
+          "profile_elprof_line": 93,
+          "candidate_rows": [
+            {
+              "line": 249,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 250,
+              "ballot_number": 2,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 8
+          }
+        },
+        {
+          "original_town": "三湾乡",
+          "original_town_official": "三灣鄉",
+          "town": "狮潭乡",
+          "town_official": "獅潭鄉",
+          "candidate_code": "01,005,07,016,0000",
+          "regional_code": "01,005,06,016,0000",
+          "regional_elbase_line": 256,
+          "profile_code": "01,005,07,017,0000",
+          "profile_elprof_line": 102,
+          "candidate_rows": [
+            {
+              "line": 251,
+              "ballot_number": 1,
+              "votes": 33
+            },
+            {
+              "line": 252,
+              "ballot_number": 2,
+              "votes": 53
+            }
+          ],
+          "profile": {
+            "valid_votes": 86,
+            "invalid_votes": 0,
+            "ballots_cast": 86,
+            "registered_voters": 115
+          }
+        },
+        {
+          "original_town": "狮潭乡",
+          "original_town_official": "獅潭鄉",
+          "town": "卓兰镇",
+          "town_official": "卓蘭鎮",
+          "candidate_code": "01,005,07,017,0000",
+          "regional_code": "01,005,06,017,0000",
+          "regional_elbase_line": 257,
+          "profile_code": "01,005,07,007,0000",
+          "profile_elprof_line": 92,
+          "candidate_rows": [
+            {
+              "line": 253,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 254,
+              "ballot_number": 2,
+              "votes": 11
+            }
+          ],
+          "profile": {
+            "valid_votes": 13,
+            "invalid_votes": 0,
+            "ballots_cast": 13,
+            "registered_voters": 18
+          }
+        },
+        {
+          "original_town": "泰安乡",
+          "original_town_official": "泰安鄉",
+          "town": "泰安乡",
+          "town_official": "泰安鄉",
+          "candidate_code": "01,005,07,018,0000",
+          "regional_code": "01,005,06,018,0000",
+          "regional_elbase_line": 258,
+          "profile_code": "01,005,07,018,0000",
+          "profile_elprof_line": 103,
+          "candidate_rows": [
+            {
+              "line": 255,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 256,
+              "ballot_number": 2,
+              "votes": 25
+            }
+          ],
+          "profile": {
+            "valid_votes": 25,
+            "invalid_votes": 1,
+            "ballots_cast": 26,
+            "registered_voters": 32
+          }
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:彰化县:plains:第9选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "profile_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elprof.csv",
+      "candidate_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elctks.csv",
+      "district_profile": [
+        894,
+        16,
+        910,
+        1261
+      ],
+      "mappings": [
+        {
+          "original_town": "彰化市",
+          "original_town_official": "彰化市",
+          "town": "彰化市",
+          "town_official": "彰化市",
+          "candidate_code": "01,007,09,001,0000",
+          "regional_code": "01,007,01,001,0000",
+          "regional_elbase_line": 280,
+          "profile_code": "01,007,09,001,0000",
+          "profile_elprof_line": 125,
+          "candidate_rows": [
+            {
+              "line": 299,
+              "ballot_number": 1,
+              "votes": 6
+            },
+            {
+              "line": 300,
+              "ballot_number": 2,
+              "votes": 127
+            },
+            {
+              "line": 301,
+              "ballot_number": 3,
+              "votes": 23
+            },
+            {
+              "line": 302,
+              "ballot_number": 4,
+              "votes": 16
+            },
+            {
+              "line": 303,
+              "ballot_number": 5,
+              "votes": 27
+            }
+          ],
+          "profile": {
+            "valid_votes": 199,
+            "invalid_votes": 5,
+            "ballots_cast": 204,
+            "registered_voters": 271
+          }
+        },
+        {
+          "original_town": "花坛乡",
+          "original_town_official": "花壇鄉",
+          "town": "花坛乡",
+          "town_official": "花壇鄉",
+          "candidate_code": "01,007,09,002,0000",
+          "regional_code": "01,007,01,002,0000",
+          "regional_elbase_line": 281,
+          "profile_code": "01,007,09,002,0000",
+          "profile_elprof_line": 126,
+          "candidate_rows": [
+            {
+              "line": 304,
+              "ballot_number": 1,
+              "votes": 23
+            },
+            {
+              "line": 305,
+              "ballot_number": 2,
+              "votes": 31
+            },
+            {
+              "line": 306,
+              "ballot_number": 3,
+              "votes": 29
+            },
+            {
+              "line": 307,
+              "ballot_number": 4,
+              "votes": 4
+            },
+            {
+              "line": 308,
+              "ballot_number": 5,
+              "votes": 75
+            }
+          ],
+          "profile": {
+            "valid_votes": 162,
+            "invalid_votes": 1,
+            "ballots_cast": 163,
+            "registered_voters": 193
+          }
+        },
+        {
+          "original_town": "芬园乡",
+          "original_town_official": "芬園鄉",
+          "town": "芬园乡",
+          "town_official": "芬園鄉",
+          "candidate_code": "01,007,09,003,0000",
+          "regional_code": "01,007,01,003,0000",
+          "regional_elbase_line": 282,
+          "profile_code": "01,007,09,003,0000",
+          "profile_elprof_line": 127,
+          "candidate_rows": [
+            {
+              "line": 309,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 310,
+              "ballot_number": 2,
+              "votes": 6
+            },
+            {
+              "line": 311,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 312,
+              "ballot_number": 4,
+              "votes": 1
+            },
+            {
+              "line": 313,
+              "ballot_number": 5,
+              "votes": 5
+            }
+          ],
+          "profile": {
+            "valid_votes": 13,
+            "invalid_votes": 0,
+            "ballots_cast": 13,
+            "registered_voters": 17
+          }
+        },
+        {
+          "original_town": "鹿港镇",
+          "original_town_official": "鹿港鎮",
+          "town": "鹿港镇",
+          "town_official": "鹿港鎮",
+          "candidate_code": "01,007,09,004,0000",
+          "regional_code": "01,007,02,004,0000",
+          "regional_elbase_line": 283,
+          "profile_code": "01,007,09,004,0000",
+          "profile_elprof_line": 128,
+          "candidate_rows": [
+            {
+              "line": 314,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 315,
+              "ballot_number": 2,
+              "votes": 41
+            },
+            {
+              "line": 316,
+              "ballot_number": 3,
+              "votes": 24
+            },
+            {
+              "line": 317,
+              "ballot_number": 4,
+              "votes": 1
+            },
+            {
+              "line": 318,
+              "ballot_number": 5,
+              "votes": 48
+            }
+          ],
+          "profile": {
+            "valid_votes": 117,
+            "invalid_votes": 3,
+            "ballots_cast": 120,
+            "registered_voters": 153
+          }
+        },
+        {
+          "original_town": "福兴乡",
+          "original_town_official": "福興鄉",
+          "town": "福兴乡",
+          "town_official": "福興鄉",
+          "candidate_code": "01,007,09,005,0000",
+          "regional_code": "01,007,02,005,0000",
+          "regional_elbase_line": 284,
+          "profile_code": "01,007,09,005,0000",
+          "profile_elprof_line": 129,
+          "candidate_rows": [
+            {
+              "line": 319,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 320,
+              "ballot_number": 2,
+              "votes": 5
+            },
+            {
+              "line": 321,
+              "ballot_number": 3,
+              "votes": 10
+            },
+            {
+              "line": 322,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 323,
+              "ballot_number": 5,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 16,
+            "invalid_votes": 0,
+            "ballots_cast": 16,
+            "registered_voters": 37
+          }
+        },
+        {
+          "original_town": "秀水乡",
+          "original_town_official": "秀水鄉",
+          "town": "秀水乡",
+          "town_official": "秀水鄉",
+          "candidate_code": "01,007,09,006,0000",
+          "regional_code": "01,007,02,006,0000",
+          "regional_elbase_line": 285,
+          "profile_code": "01,007,09,006,0000",
+          "profile_elprof_line": 130,
+          "candidate_rows": [
+            {
+              "line": 324,
+              "ballot_number": 1,
+              "votes": 3
+            },
+            {
+              "line": 325,
+              "ballot_number": 2,
+              "votes": 8
+            },
+            {
+              "line": 326,
+              "ballot_number": 3,
+              "votes": 8
+            },
+            {
+              "line": 327,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 328,
+              "ballot_number": 5,
+              "votes": 3
+            }
+          ],
+          "profile": {
+            "valid_votes": 22,
+            "invalid_votes": 0,
+            "ballots_cast": 22,
+            "registered_voters": 35
+          }
+        },
+        {
+          "original_town": "和美镇",
+          "original_town_official": "和美鎮",
+          "town": "和美镇",
+          "town_official": "和美鎮",
+          "candidate_code": "01,007,09,007,0000",
+          "regional_code": "01,007,03,007,0000",
+          "regional_elbase_line": 286,
+          "profile_code": "01,007,09,007,0000",
+          "profile_elprof_line": 131,
+          "candidate_rows": [
+            {
+              "line": 329,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 330,
+              "ballot_number": 2,
+              "votes": 56
+            },
+            {
+              "line": 331,
+              "ballot_number": 3,
+              "votes": 20
+            },
+            {
+              "line": 332,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 333,
+              "ballot_number": 5,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 76,
+            "invalid_votes": 1,
+            "ballots_cast": 77,
+            "registered_voters": 95
+          }
+        },
+        {
+          "original_town": "线西乡",
+          "original_town_official": "線西鄉",
+          "town": "线西乡",
+          "town_official": "線西鄉",
+          "candidate_code": "01,007,09,008,0000",
+          "regional_code": "01,007,03,008,0000",
+          "regional_elbase_line": 287,
+          "profile_code": "01,007,09,008,0000",
+          "profile_elprof_line": 132,
+          "candidate_rows": [
+            {
+              "line": 334,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 335,
+              "ballot_number": 2,
+              "votes": 0
+            },
+            {
+              "line": 336,
+              "ballot_number": 3,
+              "votes": 3
+            },
+            {
+              "line": 337,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 338,
+              "ballot_number": 5,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 3
+          }
+        },
+        {
+          "original_town": "伸港乡",
+          "original_town_official": "伸港鄉",
+          "town": "伸港乡",
+          "town_official": "伸港鄉",
+          "candidate_code": "01,007,09,009,0000",
+          "regional_code": "01,007,03,009,0000",
+          "regional_elbase_line": 288,
+          "profile_code": "01,007,09,009,0000",
+          "profile_elprof_line": 133,
+          "candidate_rows": [
+            {
+              "line": 339,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 340,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 341,
+              "ballot_number": 3,
+              "votes": 4
+            },
+            {
+              "line": 342,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 343,
+              "ballot_number": 5,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "ballots_cast": 6,
+            "registered_voters": 12
+          }
+        },
+        {
+          "original_town": "员林镇",
+          "original_town_official": "員林鎮",
+          "town": "员林镇",
+          "town_official": "員林鎮",
+          "candidate_code": "01,007,09,010,0000",
+          "regional_code": "01,007,04,010,0000",
+          "regional_elbase_line": 289,
+          "profile_code": "01,007,09,010,0000",
+          "profile_elprof_line": 134,
+          "candidate_rows": [
+            {
+              "line": 344,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 345,
+              "ballot_number": 2,
+              "votes": 5
+            },
+            {
+              "line": 346,
+              "ballot_number": 3,
+              "votes": 23
+            },
+            {
+              "line": 347,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 348,
+              "ballot_number": 5,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 35,
+            "invalid_votes": 0,
+            "ballots_cast": 35,
+            "registered_voters": 64
+          }
+        },
+        {
+          "original_town": "大村乡",
+          "original_town_official": "大村鄉",
+          "town": "大村乡",
+          "town_official": "大村鄉",
+          "candidate_code": "01,007,09,011,0000",
+          "regional_code": "01,007,04,011,0000",
+          "regional_elbase_line": 290,
+          "profile_code": "01,007,09,011,0000",
+          "profile_elprof_line": 135,
+          "candidate_rows": [
+            {
+              "line": 349,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 350,
+              "ballot_number": 2,
+              "votes": 10
+            },
+            {
+              "line": 351,
+              "ballot_number": 3,
+              "votes": 0
+            },
+            {
+              "line": 352,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 353,
+              "ballot_number": 5,
+              "votes": 12
+            }
+          ],
+          "profile": {
+            "valid_votes": 22,
+            "invalid_votes": 0,
+            "ballots_cast": 22,
+            "registered_voters": 30
+          }
+        },
+        {
+          "original_town": "溪湖镇",
+          "original_town_official": "溪湖鎮",
+          "town": "永靖乡",
+          "town_official": "永靖鄉",
+          "candidate_code": "01,007,09,012,0000",
+          "regional_code": "01,007,04,012,0000",
+          "regional_elbase_line": 291,
+          "profile_code": "01,007,09,026,0000",
+          "profile_elprof_line": 150,
+          "candidate_rows": [
+            {
+              "line": 354,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 355,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 356,
+              "ballot_number": 3,
+              "votes": 3
+            },
+            {
+              "line": 357,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 358,
+              "ballot_number": 5,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 12
+          }
+        },
+        {
+          "original_town": "埔盐乡",
+          "original_town_official": "埔鹽鄉",
+          "town": "溪湖镇",
+          "town_official": "溪湖鎮",
+          "candidate_code": "01,007,09,013,0000",
+          "regional_code": "01,007,05,013,0000",
+          "regional_elbase_line": 292,
+          "profile_code": "01,007,09,012,0000",
+          "profile_elprof_line": 136,
+          "candidate_rows": [
+            {
+              "line": 359,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 360,
+              "ballot_number": 2,
+              "votes": 13
+            },
+            {
+              "line": 361,
+              "ballot_number": 3,
+              "votes": 4
+            },
+            {
+              "line": 362,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 363,
+              "ballot_number": 5,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 17,
+            "invalid_votes": 0,
+            "ballots_cast": 17,
+            "registered_voters": 20
+          }
+        },
+        {
+          "original_town": "埔心乡",
+          "original_town_official": "埔心鄉",
+          "town": "埔盐乡",
+          "town_official": "埔鹽鄉",
+          "candidate_code": "01,007,09,014,0000",
+          "regional_code": "01,007,05,014,0000",
+          "regional_elbase_line": 293,
+          "profile_code": "01,007,09,013,0000",
+          "profile_elprof_line": 137,
+          "candidate_rows": [
+            {
+              "line": 364,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 365,
+              "ballot_number": 2,
+              "votes": 24
+            },
+            {
+              "line": 366,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 367,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 368,
+              "ballot_number": 5,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 27,
+            "invalid_votes": 0,
+            "ballots_cast": 27,
+            "registered_voters": 35
+          }
+        },
+        {
+          "original_town": "田中镇",
+          "original_town_official": "田中鎮",
+          "town": "埔心乡",
+          "town_official": "埔心鄉",
+          "candidate_code": "01,007,09,015,0000",
+          "regional_code": "01,007,05,015,0000",
+          "regional_elbase_line": 294,
+          "profile_code": "01,007,09,014,0000",
+          "profile_elprof_line": 138,
+          "candidate_rows": [
+            {
+              "line": 369,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 370,
+              "ballot_number": 2,
+              "votes": 4
+            },
+            {
+              "line": 371,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 372,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 373,
+              "ballot_number": 5,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 9,
+            "invalid_votes": 1,
+            "ballots_cast": 10,
+            "registered_voters": 13
+          }
+        },
+        {
+          "original_town": "社头乡",
+          "original_town_official": "社頭鄉",
+          "town": "田中镇",
+          "town_official": "田中鎮",
+          "candidate_code": "01,007,09,016,0000",
+          "regional_code": "01,007,06,016,0000",
+          "regional_elbase_line": 295,
+          "profile_code": "01,007,09,015,0000",
+          "profile_elprof_line": 139,
+          "candidate_rows": [
+            {
+              "line": 374,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 375,
+              "ballot_number": 2,
+              "votes": 12
+            },
+            {
+              "line": 376,
+              "ballot_number": 3,
+              "votes": 7
+            },
+            {
+              "line": 377,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 378,
+              "ballot_number": 5,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 21,
+            "invalid_votes": 1,
+            "ballots_cast": 22,
+            "registered_voters": 34
+          }
+        },
+        {
+          "original_town": "二水乡",
+          "original_town_official": "二水鄉",
+          "town": "社头乡",
+          "town_official": "社頭鄉",
+          "candidate_code": "01,007,09,017,0000",
+          "regional_code": "01,007,06,017,0000",
+          "regional_elbase_line": 296,
+          "profile_code": "01,007,09,016,0000",
+          "profile_elprof_line": 140,
+          "candidate_rows": [
+            {
+              "line": 379,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 380,
+              "ballot_number": 2,
+              "votes": 0
+            },
+            {
+              "line": 381,
+              "ballot_number": 3,
+              "votes": 4
+            },
+            {
+              "line": 382,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 383,
+              "ballot_number": 5,
+              "votes": 4
+            }
+          ],
+          "profile": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 14
+          }
+        },
+        {
+          "original_town": "北斗镇",
+          "original_town_official": "北斗鎮",
+          "town": "二水乡",
+          "town_official": "二水鄉",
+          "candidate_code": "01,007,09,018,0000",
+          "regional_code": "01,007,06,018,0000",
+          "regional_elbase_line": 297,
+          "profile_code": "01,007,09,017,0000",
+          "profile_elprof_line": 141,
+          "candidate_rows": [
+            {
+              "line": 384,
+              "ballot_number": 1,
+              "votes": 2
+            },
+            {
+              "line": 385,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 386,
+              "ballot_number": 3,
+              "votes": 5
+            },
+            {
+              "line": 387,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 388,
+              "ballot_number": 5,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 10,
+            "invalid_votes": 0,
+            "ballots_cast": 10,
+            "registered_voters": 14
+          }
+        },
+        {
+          "original_town": "溪州乡",
+          "original_town_official": "溪州鄉",
+          "town": "北斗镇",
+          "town_official": "北斗鎮",
+          "candidate_code": "01,007,09,019,0000",
+          "regional_code": "01,007,07,019,0000",
+          "regional_elbase_line": 298,
+          "profile_code": "01,007,09,018,0000",
+          "profile_elprof_line": 142,
+          "candidate_rows": [
+            {
+              "line": 389,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 390,
+              "ballot_number": 2,
+              "votes": 7
+            },
+            {
+              "line": 391,
+              "ballot_number": 3,
+              "votes": 3
+            },
+            {
+              "line": 392,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 393,
+              "ballot_number": 5,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "ballots_cast": 11,
+            "registered_voters": 13
+          }
+        },
+        {
+          "original_town": "田尾乡",
+          "original_town_official": "田尾鄉",
+          "town": "溪州乡",
+          "town_official": "溪州鄉",
+          "candidate_code": "01,007,09,020,0000",
+          "regional_code": "01,007,07,020,0000",
+          "regional_elbase_line": 299,
+          "profile_code": "01,007,09,019,0000",
+          "profile_elprof_line": 143,
+          "candidate_rows": [
+            {
+              "line": 394,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 395,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 396,
+              "ballot_number": 3,
+              "votes": 0
+            },
+            {
+              "line": 397,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 398,
+              "ballot_number": 5,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 7
+          }
+        },
+        {
+          "original_town": "埤头乡",
+          "original_town_official": "埤頭鄉",
+          "town": "田尾乡",
+          "town_official": "田尾鄉",
+          "candidate_code": "01,007,09,021,0000",
+          "regional_code": "01,007,07,021,0000",
+          "regional_elbase_line": 300,
+          "profile_code": "01,007,09,020,0000",
+          "profile_elprof_line": 144,
+          "candidate_rows": [
+            {
+              "line": 399,
+              "ballot_number": 1,
+              "votes": 1
+            },
+            {
+              "line": 400,
+              "ballot_number": 2,
+              "votes": 3
+            },
+            {
+              "line": 401,
+              "ballot_number": 3,
+              "votes": 3
+            },
+            {
+              "line": 402,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 403,
+              "ballot_number": 5,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 8,
+            "invalid_votes": 0,
+            "ballots_cast": 8,
+            "registered_voters": 9
+          }
+        },
+        {
+          "original_town": "二林镇",
+          "original_town_official": "二林鎮",
+          "town": "埤头乡",
+          "town_official": "埤頭鄉",
+          "candidate_code": "01,007,09,022,0000",
+          "regional_code": "01,007,07,022,0000",
+          "regional_elbase_line": 301,
+          "profile_code": "01,007,09,021,0000",
+          "profile_elprof_line": 145,
+          "candidate_rows": [
+            {
+              "line": 404,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 405,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 406,
+              "ballot_number": 3,
+              "votes": 3
+            },
+            {
+              "line": 407,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 408,
+              "ballot_number": 5,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 5,
+            "invalid_votes": 0,
+            "ballots_cast": 5,
+            "registered_voters": 8
+          }
+        },
+        {
+          "original_town": "芳苑乡",
+          "original_town_official": "芳苑鄉",
+          "town": "二林镇",
+          "town_official": "二林鎮",
+          "candidate_code": "01,007,09,023,0000",
+          "regional_code": "01,007,08,023,0000",
+          "regional_elbase_line": 302,
+          "profile_code": "01,007,09,022,0000",
+          "profile_elprof_line": 146,
+          "candidate_rows": [
+            {
+              "line": 409,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 410,
+              "ballot_number": 2,
+              "votes": 8
+            },
+            {
+              "line": 411,
+              "ballot_number": 3,
+              "votes": 3
+            },
+            {
+              "line": 412,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 413,
+              "ballot_number": 5,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 11,
+            "invalid_votes": 1,
+            "ballots_cast": 12,
+            "registered_voters": 21
+          }
+        },
+        {
+          "original_town": "大城乡",
+          "original_town_official": "大城鄉",
+          "town": "芳苑乡",
+          "town_official": "芳苑鄉",
+          "candidate_code": "01,007,09,024,0000",
+          "regional_code": "01,007,08,024,0000",
+          "regional_elbase_line": 303,
+          "profile_code": "01,007,09,023,0000",
+          "profile_elprof_line": 147,
+          "candidate_rows": [
+            {
+              "line": 414,
+              "ballot_number": 1,
+              "votes": 6
+            },
+            {
+              "line": 415,
+              "ballot_number": 2,
+              "votes": 47
+            },
+            {
+              "line": 416,
+              "ballot_number": 3,
+              "votes": 15
+            },
+            {
+              "line": 417,
+              "ballot_number": 4,
+              "votes": 5
+            },
+            {
+              "line": 418,
+              "ballot_number": 5,
+              "votes": 11
+            }
+          ],
+          "profile": {
+            "valid_votes": 84,
+            "invalid_votes": 3,
+            "ballots_cast": 87,
+            "registered_voters": 137
+          }
+        },
+        {
+          "original_town": "竹塘乡",
+          "original_town_official": "竹塘鄉",
+          "town": "大城乡",
+          "town_official": "大城鄉",
+          "candidate_code": "01,007,09,025,0000",
+          "regional_code": "01,007,08,025,0000",
+          "regional_elbase_line": 304,
+          "profile_code": "01,007,09,024,0000",
+          "profile_elprof_line": 148,
+          "candidate_rows": [
+            {
+              "line": 419,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 420,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 421,
+              "ballot_number": 3,
+              "votes": 0
+            },
+            {
+              "line": 422,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 423,
+              "ballot_number": 5,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "ballots_cast": 3,
+            "registered_voters": 8
+          }
+        },
+        {
+          "original_town": "永靖乡",
+          "original_town_official": "永靖鄉",
+          "town": "竹塘乡",
+          "town_official": "竹塘鄉",
+          "candidate_code": "01,007,09,026,0000",
+          "regional_code": "01,007,08,026,0000",
+          "regional_elbase_line": 305,
+          "profile_code": "01,007,09,025,0000",
+          "profile_elprof_line": 149,
+          "candidate_rows": [
+            {
+              "line": 424,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 425,
+              "ballot_number": 2,
+              "votes": 1
+            },
+            {
+              "line": 426,
+              "ballot_number": 3,
+              "votes": 1
+            },
+            {
+              "line": 427,
+              "ballot_number": 4,
+              "votes": 0
+            },
+            {
+              "line": 428,
+              "ballot_number": 5,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 6
+          }
+        }
+      ]
+    },
+    {
+      "contest_id": "2005-council:台中市:plains:第7选举区",
+      "source_blobs": {
+        "elbase": "fe01970c7d362803e917b84d613cc60bacb500ca",
+        "elprof": "16071607bd502fee746fe286deb23f2e3a212952",
+        "elctks": "70e58ad848014e30e0ad9664e7b890cae4e30ac3"
+      },
+      "profile_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elprof.csv",
+      "candidate_source_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2005縣市議員/平原/elctks.csv",
+      "district_profile": [
+        851,
+        31,
+        882,
+        1558
+      ],
+      "mappings": [
+        {
+          "original_town": "中区",
+          "original_town_official": "中區",
+          "town": "中区",
+          "town_official": "中區",
+          "candidate_code": "01,019,07,001,0000",
+          "regional_code": "01,019,01,001,0000",
+          "regional_elbase_line": 493,
+          "profile_code": "01,019,07,001,0000",
+          "profile_elprof_line": 247,
+          "candidate_rows": [
+            {
+              "line": 772,
+              "ballot_number": 1,
+              "votes": 0
+            },
+            {
+              "line": 773,
+              "ballot_number": 2,
+              "votes": 2
+            },
+            {
+              "line": 774,
+              "ballot_number": 3,
+              "votes": 0
+            }
+          ],
+          "profile": {
+            "valid_votes": 2,
+            "invalid_votes": 0,
+            "ballots_cast": 2,
+            "registered_voters": 15
+          }
+        },
+        {
+          "original_town": "东区",
+          "original_town_official": "東區",
+          "town": "西区",
+          "town_official": "西區",
+          "candidate_code": "01,019,07,002,0000",
+          "regional_code": "01,019,01,002,0000",
+          "regional_elbase_line": 494,
+          "profile_code": "01,019,07,003,0000",
+          "profile_elprof_line": 249,
+          "candidate_rows": [
+            {
+              "line": 775,
+              "ballot_number": 1,
+              "votes": 17
+            },
+            {
+              "line": 776,
+              "ballot_number": 2,
+              "votes": 23
+            },
+            {
+              "line": 777,
+              "ballot_number": 3,
+              "votes": 1
+            }
+          ],
+          "profile": {
+            "valid_votes": 41,
+            "invalid_votes": 2,
+            "ballots_cast": 43,
+            "registered_voters": 90
+          }
+        },
+        {
+          "original_town": "西区",
+          "original_town_official": "西區",
+          "town": "北区",
+          "town_official": "北區",
+          "candidate_code": "01,019,07,003,0000",
+          "regional_code": "01,019,02,003,0000",
+          "regional_elbase_line": 495,
+          "profile_code": "01,019,07,005,0000",
+          "profile_elprof_line": 251,
+          "candidate_rows": [
+            {
+              "line": 778,
+              "ballot_number": 1,
+              "votes": 31
+            },
+            {
+              "line": 779,
+              "ballot_number": 2,
+              "votes": 45
+            },
+            {
+              "line": 780,
+              "ballot_number": 3,
+              "votes": 13
+            }
+          ],
+          "profile": {
+            "valid_votes": 89,
+            "invalid_votes": 5,
+            "ballots_cast": 94,
+            "registered_voters": 198
+          }
+        },
+        {
+          "original_town": "南区",
+          "original_town_official": "南區",
+          "town": "东区",
+          "town_official": "東區",
+          "candidate_code": "01,019,07,004,0000",
+          "regional_code": "01,019,03,004,0000",
+          "regional_elbase_line": 496,
+          "profile_code": "01,019,07,002,0000",
+          "profile_elprof_line": 248,
+          "candidate_rows": [
+            {
+              "line": 781,
+              "ballot_number": 1,
+              "votes": 12
+            },
+            {
+              "line": 782,
+              "ballot_number": 2,
+              "votes": 22
+            },
+            {
+              "line": 783,
+              "ballot_number": 3,
+              "votes": 2
+            }
+          ],
+          "profile": {
+            "valid_votes": 36,
+            "invalid_votes": 1,
+            "ballots_cast": 37,
+            "registered_voters": 75
+          }
+        },
+        {
+          "original_town": "北区",
+          "original_town_official": "北區",
+          "town": "南区",
+          "town_official": "南區",
+          "candidate_code": "01,019,07,005,0000",
+          "regional_code": "01,019,03,005,0000",
+          "regional_elbase_line": 497,
+          "profile_code": "01,019,07,004,0000",
+          "profile_elprof_line": 250,
+          "candidate_rows": [
+            {
+              "line": 784,
+              "ballot_number": 1,
+              "votes": 28
+            },
+            {
+              "line": 785,
+              "ballot_number": 2,
+              "votes": 40
+            },
+            {
+              "line": 786,
+              "ballot_number": 3,
+              "votes": 6
+            }
+          ],
+          "profile": {
+            "valid_votes": 74,
+            "invalid_votes": 2,
+            "ballots_cast": 76,
+            "registered_voters": 143
+          }
+        },
+        {
+          "original_town": "西屯区",
+          "original_town_official": "西屯區",
+          "town": "西屯区",
+          "town_official": "西屯區",
+          "candidate_code": "01,019,07,006,0000",
+          "regional_code": "01,019,04,006,0000",
+          "regional_elbase_line": 498,
+          "profile_code": "01,019,07,006,0000",
+          "profile_elprof_line": 252,
+          "candidate_rows": [
+            {
+              "line": 787,
+              "ballot_number": 1,
+              "votes": 74
+            },
+            {
+              "line": 788,
+              "ballot_number": 2,
+              "votes": 127
+            },
+            {
+              "line": 789,
+              "ballot_number": 3,
+              "votes": 24
+            }
+          ],
+          "profile": {
+            "valid_votes": 225,
+            "invalid_votes": 9,
+            "ballots_cast": 234,
+            "registered_voters": 378
+          }
+        },
+        {
+          "original_town": "南屯区",
+          "original_town_official": "南屯區",
+          "town": "南屯区",
+          "town_official": "南屯區",
+          "candidate_code": "01,019,07,007,0000",
+          "regional_code": "01,019,05,007,0000",
+          "regional_elbase_line": 499,
+          "profile_code": "01,019,07,007,0000",
+          "profile_elprof_line": 253,
+          "candidate_rows": [
+            {
+              "line": 790,
+              "ballot_number": 1,
+              "votes": 28
+            },
+            {
+              "line": 791,
+              "ballot_number": 2,
+              "votes": 84
+            },
+            {
+              "line": 792,
+              "ballot_number": 3,
+              "votes": 51
+            }
+          ],
+          "profile": {
+            "valid_votes": 163,
+            "invalid_votes": 3,
+            "ballots_cast": 166,
+            "registered_voters": 252
+          }
+        },
+        {
+          "original_town": "北屯区",
+          "original_town_official": "北屯區",
+          "town": "北屯区",
+          "town_official": "北屯區",
+          "candidate_code": "01,019,07,008,0000",
+          "regional_code": "01,019,06,008,0000",
+          "regional_elbase_line": 500,
+          "profile_code": "01,019,07,008,0000",
+          "profile_elprof_line": 254,
+          "candidate_rows": [
+            {
+              "line": 793,
+              "ballot_number": 1,
+              "votes": 114
+            },
+            {
+              "line": 794,
+              "ballot_number": 2,
+              "votes": 65
+            },
+            {
+              "line": 795,
+              "ballot_number": 3,
+              "votes": 42
+            }
+          ],
+          "profile": {
+            "valid_votes": 221,
+            "invalid_votes": 9,
+            "ballots_cast": 230,
+            "registered_voters": 407
+          }
+        }
+      ]
+    }
+  ]
+}

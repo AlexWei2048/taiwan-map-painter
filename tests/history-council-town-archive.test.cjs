@@ -180,3 +180,28 @@ test('2006 Kaohsiung official 25 polling station results reconcile 11 towns and 
  assert.equal(loaded.contests.find(x=>x.contest_id===id).registered_voters,6187);
  assert.deepEqual((await Local.loadCouncilTownArchive(loaded,fetcher))[id].town_profiles,p);
 });
+
+test('2005 seven indigenous districts: regional original code crosswalk restores every town without changing votes',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const shard=read('assets/history-local-2005.json'),before=JSON.stringify(shard),base=Local.validateCouncilTownArchive(shard,read('assets/history-council-town-2005.json')),evidence=read('sources/history-2005-indigenous-town-code-reconciliation.json');
+ const corrected=Local.reconcile2005IndigenousTownCodes(shard,base,evidence),loaded=await Local.loadCouncilTownArchive(shard,fetcher),fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+ assert.equal(evidence.contests.length,7);let n=0,candidates=0,moved=0;
+ for(const a of evidence.contests){
+  const id=a.contest_id,old=base[id],x=corrected[id],d=shard.contests.find(c=>c.contest_id===id);
+  assert.equal(x.town_profiles.length,a.mappings.length);n+=x.town_profiles.length;candidates+=x.rows.length;
+  assert.deepEqual(loaded[id],x);assert.equal(x.rows.length,old.rows.length);
+  assert.deepEqual(x.rows.map(r=>[r.candidacy_id,r.votes]),old.rows.map(r=>[r.candidacy_id,r.votes]));
+  for(const r of x.rows){assert.equal(r.source_original_town,old.rows[x.rows.indexOf(r)].town);if(r.town!==r.source_original_town)moved++}
+  for(const f of fields)assert.equal(x.town_profiles.reduce((s,p)=>s+p[f],0),d[f]);
+  for(const p of x.town_profiles){assert.equal(x.rows.filter(r=>r.town===p.town).reduce((s,r)=>s+r.votes,0),p.valid_votes);assert.equal(p.valid_votes+p.invalid_votes,p.ballots_cast);assert.ok(p.ballots_cast<=p.registered_voters)}
+ }
+ assert.equal(n,146);assert.equal(candidates,483);assert.equal(moved,evidence.coverage.relocated_candidate_rows);
+ assert.equal(Object.values(loaded).reduce((s,a)=>s+(a.town_profiles?.length||0),0),797);
+ assert.equal(JSON.stringify(shard),before);
+ const broken=structuredClone(evidence);broken.contests[0].mappings[0].candidate_rows[0].votes++;
+ assert.equal(Local.reconcile2005IndigenousTownCodes(shard,base,broken)[broken.contests[0].contest_id],base[broken.contests[0].contest_id]);
+ const invalid=structuredClone(evidence);invalid.contests[0].mappings[0].profile.registered_voters++;
+ assert.equal(Local.reconcile2005IndigenousTownCodes(shard,base,invalid)[invalid.contests[0].contest_id],base[invalid.contests[0].contest_id]);
+ const combined=await Local.loadCycle(2006,'council',fetcher),both=await Local.loadCouncilTownArchive(combined,fetcher);
+ for(const a of evidence.contests)assert.deepEqual(both[a.contest_id].town_profiles,loaded[a.contest_id].town_profiles);
+});
