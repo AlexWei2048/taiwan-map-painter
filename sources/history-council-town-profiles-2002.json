@@ -33,11 +33,17 @@
       "blob_sha": "53b21de59ad425ac030f091fe654c3403eb4f2d8",
       "url": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年原住民直轄市議員選舉/VoteRegionProfile.csv",
       "town_subtotal_rows": 0
+    },
+    {
+      "path": "voteData/2002縣市議員/區域/elprof.csv",
+      "blob_sha": "1010ce2aa25a077a35463af4ec0ba12372b9d62b",
+      "url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2002縣市議員/區域/elprof.csv",
+      "town_subtotal_rows": 4
     }
   ],
   "expected_contests": 208,
-  "prevalidated_contests": 198,
-  "prevalidated_town_profiles": 789,
+  "prevalidated_contests": 199,
+  "prevalidated_town_profiles": 793,
   "contests": [
     {
       "contest_id": "2002-council:台北市:regional:第1选举区",
@@ -9709,6 +9715,71 @@
           "source_method": "verified source spelling alias 大碑鄉→大埤鄉"
         }
       ]
+    },
+    {
+      "contest_id": "2002-council:花莲县:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "瑞穗乡",
+          "official_town": "瑞穗鄉",
+          "official_county": "花蓮縣",
+          "valid_votes": 3843,
+          "invalid_votes": 80,
+          "ballots_cast": 3923,
+          "registered_voters": 7256,
+          "source_index": 5,
+          "line": 473,
+          "source_admin_code": "01,015,04,010,0000",
+          "source_elbase_line": 473,
+          "source_elbase_blob": "73901782d7d69db5af3ab22f0c9eb18933983803",
+          "source_elbase_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2002縣市議員/區域/elbase.csv"
+        },
+        {
+          "town": "玉里镇",
+          "official_town": "玉里鎮",
+          "official_county": "花蓮縣",
+          "valid_votes": 9811,
+          "invalid_votes": 235,
+          "ballots_cast": 10046,
+          "registered_voters": 17709,
+          "source_index": 5,
+          "line": 475,
+          "source_admin_code": "01,015,04,011,0000",
+          "source_elbase_line": 474,
+          "source_elbase_blob": "73901782d7d69db5af3ab22f0c9eb18933983803",
+          "source_elbase_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2002縣市議員/區域/elbase.csv"
+        },
+        {
+          "town": "富里乡",
+          "official_town": "富里鄉",
+          "official_county": "花蓮縣",
+          "valid_votes": 5164,
+          "invalid_votes": 87,
+          "ballots_cast": 5251,
+          "registered_voters": 9064,
+          "source_index": 5,
+          "line": 474,
+          "source_admin_code": "01,015,04,012,0000",
+          "source_elbase_line": 475,
+          "source_elbase_blob": "73901782d7d69db5af3ab22f0c9eb18933983803",
+          "source_elbase_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2002縣市議員/區域/elbase.csv"
+        },
+        {
+          "town": "卓溪乡",
+          "official_town": "卓溪鄉",
+          "official_county": "花蓮縣",
+          "valid_votes": 162,
+          "invalid_votes": 10,
+          "ballots_cast": 172,
+          "registered_voters": 327,
+          "source_index": 5,
+          "line": 476,
+          "source_admin_code": "01,015,04,013,0000",
+          "source_elbase_line": 476,
+          "source_elbase_blob": "73901782d7d69db5af3ab22f0c9eb18933983803",
+          "source_elbase_url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2002縣市議員/區域/elbase.csv"
+        }
+      ]
     }
   ],
   "rejected": [
@@ -9779,39 +9850,6 @@
               96,
               10206,
               16606
-            ]
-          ],
-          "reason": "missing or inconsistent statistics"
-        }
-      ]
-    },
-    {
-      "contest_id": "2002-council:花莲县:regional:第4选举区",
-      "errors": [
-        {
-          "town": "玉里镇",
-          "official": "玉里鎮",
-          "valid": 9811,
-          "source": [
-            [
-              5164,
-              87,
-              5251,
-              9064
-            ]
-          ],
-          "reason": "missing or inconsistent statistics"
-        },
-        {
-          "town": "富里乡",
-          "official": "富里鄉",
-          "valid": 5164,
-          "source": [
-            [
-              9811,
-              235,
-              10046,
-              17709
             ]
           ],
           "reason": "missing or inconsistent statistics"
@@ -10079,6 +10117,40 @@
         }
       ],
       "resolution": "Original CSV line 325 spells 大埤鄉 as 大碑鄉; lines 323–325 exactly sum to district line 95; retain source spelling. Runtime candidate-town and district totals required."
+    },
+    {
+      "contest_id": "2002-council:花莲县:regional:第4选举区",
+      "errors": [
+        {
+          "town": "玉里镇",
+          "official": "玉里鎮",
+          "valid": 9811,
+          "source": [
+            [
+              5164,
+              87,
+              5251,
+              9064
+            ]
+          ],
+          "reason": "missing or inconsistent statistics"
+        },
+        {
+          "town": "富里乡",
+          "official": "富里鄉",
+          "valid": 5164,
+          "source": [
+            [
+              9811,
+              235,
+              10046,
+              17709
+            ]
+          ],
+          "reason": "missing or inconsistent statistics"
+        }
+      ],
+      "resolution": "Original elprof rows 474–475 are ordered 012 then 011, whereas elbase rows 474–475 are 011 then 012. Exact five-field administrative code join restores correct names; preserve old rejected source."
     }
   ]
 }

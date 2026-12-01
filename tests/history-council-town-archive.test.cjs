@@ -205,3 +205,13 @@ test('2005 seven indigenous districts: regional original code crosswalk restores
  const combined=await Local.loadCycle(2006,'council',fetcher),both=await Local.loadCouncilTownArchive(combined,fetcher);
  for(const a of evidence.contests)assert.deepEqual(both[a.contest_id].town_profiles,loaded[a.contest_id].town_profiles);
 });
+
+test('2002 Hualien district 4 exact original administrative code join resolves reversed township rows',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const shard=read('assets/history-local-2002.json'),id='2002-council:花莲县:regional:第4选举区',base=Local.validateCouncilTownArchive(shard,read('assets/history-council-town-2002.json')),supp=read('sources/history-council-town-profiles-2002.json');
+ const merged=Local.mergeCouncilTownProfiles(shard,base,supp),p=merged[id].town_profiles;
+ assert.equal(p.length,4);assert.deepEqual(p.map(x=>[x.town,x.valid_votes,x.invalid_votes,x.ballots_cast,x.registered_voters,x.line,x.source_elbase_line]),[['瑞穗乡',3843,80,3923,7256,473,473],['玉里镇',9811,235,10046,17709,475,474],['富里乡',5164,87,5251,9064,474,475],['卓溪乡',162,10,172,327,476,476]]);
+ assert.deepEqual(merged[id].rows,base[id].rows);assert.deepEqual((await Local.loadCouncilTownArchive(shard,fetcher))[id].town_profiles,p);
+ const invalid=structuredClone(supp);invalid.contests.find(c=>c.contest_id===id).town_profiles[1].registered_voters++;
+ assert.ok(!Local.mergeCouncilTownProfiles(shard,base,invalid)[id].town_profiles?.length);
+});

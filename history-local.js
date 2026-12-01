@@ -638,7 +638,7 @@
    if(!response.ok)throw Error('议员乡镇明细 HTTP '+response.status);
    let byContest=validateCouncilTownArchive(shard,await response.json());
    if(councilTownProfileYears.has(shard.year)){
-    try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-4');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
+    try{const p=await fetcher('sources/history-council-town-profiles-'+shard.year+'.json?v=20261201-5');if(p.ok)byContest=mergeCouncilTownProfiles(shard,byContest,await p.json())}catch(e){/* retain validated vote rows when supplemental statistics cannot be read */}
    }
    byContest=merge2002LienchiangCouncilTownProfiles(shard,byContest);
    byContest=merge2002NantouCouncilTownProfiles(shard,byContest);
