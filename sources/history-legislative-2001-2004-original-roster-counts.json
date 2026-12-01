@@ -1,0 +1,1521 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-01",
+  "scope": "中选会原始候选人名录公开镜像；仅县市及选区候选人数、当选人数核对，不等于独立逐人身份、得票或边界核验。",
+  "years": {
+    "2001": {
+      "candidateSource": "https://github.com/kiang/db.cec.gov.tw/blob/master/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv",
+      "candidateBlob": "9c07f11d534e54738c66bdc23f1a3f1ba2bcbcd0",
+      "baseSource": "https://github.com/kiang/db.cec.gov.tw/blob/master/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
+      "baseBlob": "2c12f091d536db58cd3c215486a7086a4ea05487",
+      "countyCount": 25,
+      "districtCount": 29,
+      "totals": {
+        "candidates": 434,
+        "elected": 168
+      },
+      "county": {
+        "台北市": {
+          "candidates": 69,
+          "elected": 20
+        },
+        "高雄市": {
+          "candidates": 36,
+          "elected": 11
+        },
+        "台北县": {
+          "candidates": 69,
+          "elected": 27
+        },
+        "宜兰县": {
+          "candidates": 10,
+          "elected": 4
+        },
+        "桃园县": {
+          "candidates": 26,
+          "elected": 13
+        },
+        "新竹县": {
+          "candidates": 6,
+          "elected": 3
+        },
+        "苗栗县": {
+          "candidates": 11,
+          "elected": 4
+        },
+        "台中县": {
+          "candidates": 21,
+          "elected": 11
+        },
+        "彰化县": {
+          "candidates": 19,
+          "elected": 10
+        },
+        "南投县": {
+          "candidates": 11,
+          "elected": 4
+        },
+        "云林县": {
+          "candidates": 12,
+          "elected": 6
+        },
+        "嘉义县": {
+          "candidates": 10,
+          "elected": 4
+        },
+        "台南县": {
+          "candidates": 20,
+          "elected": 8
+        },
+        "高雄县": {
+          "candidates": 19,
+          "elected": 9
+        },
+        "屏东县": {
+          "candidates": 15,
+          "elected": 7
+        },
+        "台东县": {
+          "candidates": 5,
+          "elected": 1
+        },
+        "花莲县": {
+          "candidates": 6,
+          "elected": 2
+        },
+        "澎湖县": {
+          "candidates": 5,
+          "elected": 1
+        },
+        "基隆市": {
+          "candidates": 7,
+          "elected": 3
+        },
+        "新竹市": {
+          "candidates": 11,
+          "elected": 3
+        },
+        "台中市": {
+          "candidates": 20,
+          "elected": 7
+        },
+        "嘉义市": {
+          "candidates": 6,
+          "elected": 2
+        },
+        "台南市": {
+          "candidates": 13,
+          "elected": 6
+        },
+        "金门县": {
+          "candidates": 5,
+          "elected": 1
+        },
+        "连江县": {
+          "candidates": 2,
+          "elected": 1
+        }
+      },
+      "districts": {
+        "01,000,01": {
+          "county": "台北市",
+          "district": 1,
+          "candidates": 32,
+          "elected": 10,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        "01,000,02": {
+          "county": "台北市",
+          "district": 2,
+          "candidates": 37,
+          "elected": 10,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        "02,000,01": {
+          "county": "高雄市",
+          "district": 1,
+          "candidates": 17,
+          "elected": 6,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        "02,000,02": {
+          "county": "高雄市",
+          "district": 2,
+          "candidates": 19,
+          "elected": 5,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "03,001,01": {
+          "county": "台北县",
+          "district": 1,
+          "candidates": 23,
+          "elected": 8,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        "03,001,02": {
+          "county": "台北县",
+          "district": 2,
+          "candidates": 19,
+          "elected": 10,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "03,001,03": {
+          "county": "台北县",
+          "district": 3,
+          "candidates": 27,
+          "elected": 9,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        },
+        "03,002,01": {
+          "county": "宜兰县",
+          "district": 1,
+          "candidates": 10,
+          "elected": 4,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "03,003,01": {
+          "county": "桃园县",
+          "district": 1,
+          "candidates": 26,
+          "elected": 13,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        "03,004,01": {
+          "county": "新竹县",
+          "district": 1,
+          "candidates": 6,
+          "elected": 3,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "03,005,01": {
+          "county": "苗栗县",
+          "district": 1,
+          "candidates": 11,
+          "elected": 4,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "03,006,01": {
+          "county": "台中县",
+          "district": 1,
+          "candidates": 21,
+          "elected": 11,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        "03,007,01": {
+          "county": "彰化县",
+          "district": 1,
+          "candidates": 19,
+          "elected": 10,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "03,008,01": {
+          "county": "南投县",
+          "district": 1,
+          "candidates": 11,
+          "elected": 4,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "03,009,01": {
+          "county": "云林县",
+          "district": 1,
+          "candidates": 12,
+          "elected": 6,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "03,010,01": {
+          "county": "嘉义县",
+          "district": 1,
+          "candidates": 10,
+          "elected": 4,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "03,011,01": {
+          "county": "台南县",
+          "district": 1,
+          "candidates": 20,
+          "elected": 8,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "03,012,01": {
+          "county": "高雄县",
+          "district": 1,
+          "candidates": 19,
+          "elected": 9,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "03,013,01": {
+          "county": "屏东县",
+          "district": 1,
+          "candidates": 15,
+          "elected": 7,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        "03,014,01": {
+          "county": "台东县",
+          "district": 1,
+          "candidates": 5,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "03,015,01": {
+          "county": "花莲县",
+          "district": 1,
+          "candidates": 6,
+          "elected": 2,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "03,016,01": {
+          "county": "澎湖县",
+          "district": 1,
+          "candidates": 5,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "03,017,01": {
+          "county": "基隆市",
+          "district": 1,
+          "candidates": 7,
+          "elected": 3,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "03,018,01": {
+          "county": "新竹市",
+          "district": 1,
+          "candidates": 11,
+          "elected": 3,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "03,019,01": {
+          "county": "台中市",
+          "district": 1,
+          "candidates": 20,
+          "elected": 7,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "03,020,01": {
+          "county": "嘉义市",
+          "district": 1,
+          "candidates": 6,
+          "elected": 2,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "03,021,01": {
+          "county": "台南市",
+          "district": 1,
+          "candidates": 13,
+          "elected": 6,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        "04,001,01": {
+          "county": "金门县",
+          "district": 1,
+          "candidates": 5,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "04,002,01": {
+          "county": "连江县",
+          "district": 1,
+          "candidates": 2,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2
+          ]
+        }
+      },
+      "namedCandidate": {
+        "name": "葉憲修",
+        "ballotNumber": 18,
+        "partyCode": "11",
+        "elected": false
+      },
+      "previousDiscrepancies": [
+        {
+          "county": "台北县",
+          "kind": "regional_candidates",
+          "old": 68,
+          "new": 69
+        }
+      ]
+    },
+    "2004": {
+      "candidateSource": "https://github.com/kiang/db.cec.gov.tw/blob/master/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elcand.csv",
+      "candidateBlob": "f7f5011bc52ed1d4c3b5bacc7cfff88fe2dc13a0",
+      "baseSource": "https://github.com/kiang/db.cec.gov.tw/blob/master/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elbase.csv",
+      "baseBlob": "cb807d87695a8d5a7082554dd5377ad96ba4b38e",
+      "countyCount": 25,
+      "districtCount": 29,
+      "totals": {
+        "candidates": 368,
+        "elected": 168
+      },
+      "county": {
+        "台北市": {
+          "candidates": 52,
+          "elected": 20
+        },
+        "高雄市": {
+          "candidates": 25,
+          "elected": 11
+        },
+        "台北县": {
+          "candidates": 53,
+          "elected": 28
+        },
+        "宜兰县": {
+          "candidates": 4,
+          "elected": 3
+        },
+        "桃园县": {
+          "candidates": 28,
+          "elected": 13
+        },
+        "新竹县": {
+          "candidates": 5,
+          "elected": 3
+        },
+        "苗栗县": {
+          "candidates": 10,
+          "elected": 4
+        },
+        "台中县": {
+          "candidates": 22,
+          "elected": 11
+        },
+        "彰化县": {
+          "candidates": 19,
+          "elected": 10
+        },
+        "南投县": {
+          "candidates": 11,
+          "elected": 4
+        },
+        "云林县": {
+          "candidates": 18,
+          "elected": 6
+        },
+        "嘉义县": {
+          "candidates": 11,
+          "elected": 4
+        },
+        "台南县": {
+          "candidates": 16,
+          "elected": 8
+        },
+        "高雄县": {
+          "candidates": 16,
+          "elected": 9
+        },
+        "屏东县": {
+          "candidates": 11,
+          "elected": 6
+        },
+        "台东县": {
+          "candidates": 3,
+          "elected": 1
+        },
+        "花莲县": {
+          "candidates": 6,
+          "elected": 2
+        },
+        "澎湖县": {
+          "candidates": 3,
+          "elected": 1
+        },
+        "基隆市": {
+          "candidates": 5,
+          "elected": 3
+        },
+        "新竹市": {
+          "candidates": 9,
+          "elected": 3
+        },
+        "台中市": {
+          "candidates": 18,
+          "elected": 8
+        },
+        "嘉义市": {
+          "candidates": 4,
+          "elected": 2
+        },
+        "台南市": {
+          "candidates": 12,
+          "elected": 6
+        },
+        "金门县": {
+          "candidates": 4,
+          "elected": 1
+        },
+        "连江县": {
+          "candidates": 3,
+          "elected": 1
+        }
+      },
+      "districts": {
+        "01,000,01": {
+          "county": "台北市",
+          "district": 1,
+          "candidates": 22,
+          "elected": 10,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        "01,000,02": {
+          "county": "台北市",
+          "district": 2,
+          "candidates": 30,
+          "elected": 10,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30
+          ]
+        },
+        "02,000,01": {
+          "county": "高雄市",
+          "district": 1,
+          "candidates": 14,
+          "elected": 6,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        "02,000,02": {
+          "county": "高雄市",
+          "district": 2,
+          "candidates": 11,
+          "elected": 5,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "03,001,01": {
+          "county": "台北县",
+          "district": 1,
+          "candidates": 14,
+          "elected": 8,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        "03,001,02": {
+          "county": "台北县",
+          "district": 2,
+          "candidates": 19,
+          "elected": 11,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "03,001,03": {
+          "county": "台北县",
+          "district": 3,
+          "candidates": 20,
+          "elected": 9,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "03,002,01": {
+          "county": "宜兰县",
+          "district": 1,
+          "candidates": 4,
+          "elected": 3,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "03,003,01": {
+          "county": "桃园县",
+          "district": 1,
+          "candidates": 28,
+          "elected": 13,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28
+          ]
+        },
+        "03,004,01": {
+          "county": "新竹县",
+          "district": 1,
+          "candidates": 5,
+          "elected": 3,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "03,005,01": {
+          "county": "苗栗县",
+          "district": 1,
+          "candidates": 10,
+          "elected": 4,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        "03,006,01": {
+          "county": "台中县",
+          "district": 1,
+          "candidates": 22,
+          "elected": 11,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        "03,007,01": {
+          "county": "彰化县",
+          "district": 1,
+          "candidates": 19,
+          "elected": 10,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        "03,008,01": {
+          "county": "南投县",
+          "district": 1,
+          "candidates": 11,
+          "elected": 4,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "03,009,01": {
+          "county": "云林县",
+          "district": 1,
+          "candidates": 18,
+          "elected": 6,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        "03,010,01": {
+          "county": "嘉义县",
+          "district": 1,
+          "candidates": 11,
+          "elected": 4,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "03,011,01": {
+          "county": "台南县",
+          "district": 1,
+          "candidates": 16,
+          "elected": 8,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        "03,012,01": {
+          "county": "高雄县",
+          "district": 1,
+          "candidates": 16,
+          "elected": 9,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        "03,013,01": {
+          "county": "屏东县",
+          "district": 1,
+          "candidates": 11,
+          "elected": 6,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "03,014,01": {
+          "county": "台东县",
+          "district": 1,
+          "candidates": 3,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2,
+            3
+          ]
+        },
+        "03,015,01": {
+          "county": "花莲县",
+          "district": 1,
+          "candidates": 6,
+          "elected": 2,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "03,016,01": {
+          "county": "澎湖县",
+          "district": 1,
+          "candidates": 3,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2,
+            3
+          ]
+        },
+        "03,017,01": {
+          "county": "基隆市",
+          "district": 1,
+          "candidates": 5,
+          "elected": 3,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "03,018,01": {
+          "county": "新竹市",
+          "district": 1,
+          "candidates": 9,
+          "elected": 3,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "03,019,01": {
+          "county": "台中市",
+          "district": 1,
+          "candidates": 18,
+          "elected": 8,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        "03,020,01": {
+          "county": "嘉义市",
+          "district": 1,
+          "candidates": 4,
+          "elected": 2,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "03,021,01": {
+          "county": "台南市",
+          "district": 1,
+          "candidates": 12,
+          "elected": 6,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "04,001,01": {
+          "county": "金门县",
+          "district": 1,
+          "candidates": 4,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "04,002,01": {
+          "county": "连江县",
+          "district": 1,
+          "candidates": 3,
+          "elected": 1,
+          "ballotNumbers": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "namedCandidate": null,
+      "previousDiscrepancies": []
+    }
+  }
+}

@@ -424,5 +424,30 @@
       "note": "网站208658、政大表208657；两方县级有效票总数661669一致。政大分党票合计比总数少1，保留站内数据。"
     }
   ],
-  "changesToElectionData": false
+  "changesToElectionData": false,
+  "originalRosterFollowup20261201": {
+    "countyCount": 25,
+    "districtCount": 29,
+    "totals": {
+      "candidates": 434,
+      "elected": 168
+    },
+    "source": "https://github.com/kiang/db.cec.gov.tw/blob/master/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv",
+    "sourceBlob": "9c07f11d534e54738c66bdc23f1a3f1ba2bcbcd0",
+    "baseSource": "https://github.com/kiang/db.cec.gov.tw/blob/master/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
+    "baseBlob": "2c12f091d536db58cd3c215486a7086a4ea05487",
+    "discrepanciesWithExistingAggregate": [],
+    "previousExpectedCorrections": [
+      {
+        "county": "台北县",
+        "kind": "regional_candidates",
+        "old": 68,
+        "new": 69
+      }
+    ]
+  },
+  "runtimeVoteCorrectionFollowup": {
+    "source": "sources/history-legislative-2001-vote-reconciliation.json",
+    "note": "既有运行时修正已补齐原始乡镇档案差额；2026-12-01最新全站审计中两项regional_votes专项检查已通过。旧原始汇总数据保留，不能当成现行运行时缺口。"
+  }
 }
