@@ -83,6 +83,14 @@
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
+ // 1994 Yilan official return, PDF p.3: districts 7/8 include non-mountain
+ // electors in Datong/Nanao respectively. Keep original archive and district
+ // totals; do not treat those totals as single-town subtotals.
+ const yilan1994MixedScope={
+  7:{towns:['三星鄉','大同鄉'],label:'三星乡及大同乡非山地少数民族',count:4,valid:11976},
+  8:{towns:['蘇澳鎮','南澳鄉'],label:'苏澳镇及南澳乡非山地少数民族',count:8,valid:24894}
+ };
+ const yilan1994ScopeSource='https://web.cec.gov.tw/api/file/8c0c7bea-1128-43b9-aec7-47e7f5c1bfd9.pdf#page=3';
  function addLegacyCouncil(shard,archive){
   const convert=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
   const normalize=value=>convert(String(value||'')).replaceAll('臺','台');
@@ -92,11 +100,13 @@
    const county=normalize(item.county),district='第'+item.number+'选举区';
    const id=electionId+':'+county+':'+item.electorate+':'+district;
    const {seats,reserved_seats,registered_voters,ballots_cast,valid_votes,invalid_votes,electorate,source_url}=item;
-   const scope_names=item.scope_names.map(normalize);
+   const mixed=item.county==='宜蘭縣'&&item.electorate==='regional'?yilan1994MixedScope[item.number]:null;
+   if(mixed&&(item.candidates.length!==mixed.count||valid_votes!==mixed.valid||item.scope_names.length!==1||normalize(item.scope_names[0])!==normalize(mixed.towns[0])))throw Error('1994宜兰混合范围源档不符');
+   const scope_names=(mixed?mixed.towns:item.scope_names).map(normalize);
    contests.push({
     contest_id:id,election_id:electionId,county_id:county,county_name:county,county_name_official:item.county,
     district_id:id,district_name:district,district_name_official:'第'+item.number+'選舉區',
-    district_number:item.number,election_date:'1994-01-29',source_url,scope_names,scope_label:normalize(item.scope).replaceAll('山胞','少数民族'),
+    district_number:item.number,election_date:'1994-01-29',source_url,scope_names,scope_label:mixed?mixed.label:normalize(item.scope).replaceAll('山胞','少数民族'),...(mixed?{scope_source:yilan1994ScopeSource,scope_geometry_note:'按乡镇范围示意；山地少数民族选民另属专门选区，不代表所有选民均属区域选区。'}:{}),
     electorate,seats,reserved_seats,registered_voters,ballots_cast,valid_votes,invalid_votes
    });
    for(const [ballot,originalName,votes,originalParty,gender,elected] of item.candidates){
@@ -382,13 +392,13 @@
    const complete=Boolean(split?.d)||towns.length>0&&(mergedTainan||towns.length===scopeTowns.length&&(!shared||contest.electorate!=='regional'));
    const district={
     id:contest.contest_id,county,name:contest.district_name,number,electorate:contest.electorate,
-    scope:contest.scope_label||scopeTowns.join('、'),scopeTowns,scopeVillages:split?.villages||[],scopeSource:split?.source,seats:contest.seats,
+    scope:contest.scope_label||scopeTowns.join('、'),scopeTowns,scopeVillages:split?.villages||[],scopeSource:split?.source||contest.scope_source,seats:contest.seats,
     womenReserved:contest.reserved_seats,womenReservedGroup:contest.reserved_seats_group,womenReservedMethod:contest.reserved_seats_method,mapAvailable:complete
    };
    districts.push(district);
    if(!complete)continue;
    const shape=split?.d?{d:split.d,box:split.box,center:split.center,historicalBoundaryNote:split.boundaryNote||'按当届里别归属，以现行或沿革对应的里界近似绘制'}:
-    {...areaShape(towns,mergePaths),...(mergedTainan?{historicalBoundaryNote:'旧中区、西区同属这个选区，以合并后的中西区轮廓近似绘制'}:{})};
+    {...areaShape(towns,mergePaths),...(mergedTainan?{historicalBoundaryNote:'旧中区、西区同属这个选区，以合并后的中西区轮廓近似绘制'}:contest.scope_geometry_note?{historicalBoundaryNote:contest.scope_geometry_note}:{})};
    features.push({...shape,...district,id:'history-'+district.id,historyId:district.id});
   }
   return {features,districts};
@@ -441,7 +451,15 @@
   const convert=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
   const norm=v=>convert(String(v||'')).replaceAll('臺','台');
   const contests=municipal.contests.map(a=>({...a,geographic_method:'official_town_subtotals'}));
+  const withheld=new Set();
   for(const a of single.districts){
+   const mixed=a.county==='宜蘭縣'&&a.electorate==='regional'?yilan1994MixedScope[a.district_number]:null;
+   if(mixed){
+    const d=legacy.filter(c=>c.county_name_official===a.county&&c.district_number===Number(a.district_number)&&c.electorate===a.electorate);
+    if(withheld.has(a.district_number)||d.length!==1||d[0].scope_source!==yilan1994ScopeSource||d[0].valid_votes!==mixed.valid||a.valid_votes!==mixed.valid||a.town_official!==mixed.towns[0]||a.candidates?.length!==mixed.count)throw Error('1994宜兰待撤回乡镇推定记录不符');
+    withheld.add(a.district_number);
+    continue;
+   }
    const matches=legacy.filter(c=>c.county_name_official===a.county&&Number(c.district_number)===Number(a.district_number)&&c.electorate===a.electorate);
    const d=matches[0];
    if(matches.length!==1||d.scope_names?.length!==1||d.scope_names[0]!==norm(a.town_official)||d.valid_votes!==a.valid_votes||
@@ -458,13 +476,13 @@
    contests.push({contest_id:d.contest_id,county:d.county_name,electorate:d.electorate,district:d.district_name,source_url:a.source_url,
     geographic_method:'single_town_scope_identity_from_existing_returns',evidence_level:a.evidence_level,rows,...(profile?{town_profiles:[{...profile,town:d.scope_names[0]}],town_profile_source_url:profile.source_url}:{})});
   }
-  if(contests.reduce((n,c)=>n+c.rows.length,0)!==1058)throw Error('1994议员乡镇明细记录数量不符');
+  if(withheld.size!==2||contests.length!==67||contests.reduce((n,c)=>n+c.rows.length,0)!==1046)throw Error('1994议员乡镇明细记录数量不符');
   return {schemaVersion:1,year:1994,partial:true,contests};
  }
  function validateCouncilTownArchive(shard,archive){
   if(!councilTownYears.has(shard.year)||archive?.schemaVersion!==1||archive.year!==shard.year||!Array.isArray(archive.contests))throw Error('议员乡镇明细格式错误');
   const partial=shard.year===1994;
-  if(partial&&(archive.partial!==true||archive.contests.length!==69)||!partial&&archive.partial===true)throw Error('议员乡镇明细覆盖标记不符');
+  if(partial&&(archive.partial!==true||archive.contests.length!==67)||!partial&&archive.partial===true)throw Error('议员乡镇明细覆盖标记不符');
   const contests=new Map(shard.contests.filter(c=>c.election_id===shard.year+'-council'||partial&&c.election_id==='1994-council-counties').map(c=>[c.contest_id,c]));
   const members=new Map(),seen=new Set(),byContest={};
   for(const c of shard.candidacies){
@@ -499,7 +517,7 @@
    byContest[a.contest_id]={...a,rows};
   }
   if(!partial&&seen.size!==contests.size)throw Error('议员乡镇明细覆盖不足');
-  if(partial&&(seen.size!==69||Object.values(byContest).reduce((n,c)=>n+c.rows.length,0)!==1058))throw Error('1994议员乡镇明细覆盖不足');
+  if(partial&&(seen.size!==67||Object.values(byContest).reduce((n,c)=>n+c.rows.length,0)!==1046))throw Error('1994议员乡镇明细覆盖不足');
   return byContest;
  }
 
