@@ -16,7 +16,7 @@
   const splitYear=groupedOffice(office)&&CYCLES[year]&&!(office==='council'&&Number(year)<=2002);
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
- const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'64':year===2018?'7':year===2002?'7':year===2006?'6':'5');
+ const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'64':year===2018?'7':year===2002?'8':year===2006?'6':'5');
  const legacyCouncilUrl='assets/history-local-1994-council.json?v=70',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
  const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(localUrl).concat([legacyCouncilUrl,legacyProfileUrl,supplementUrl]));
  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
@@ -676,9 +676,28 @@
  // Only accept fields that reconcile to the currently accepted district results.
  if([1,2,3].some(i=>rule.rows.reduce((n,row)=>n+row[i+1],0)!==rule.district[i]))return byContest;
  if(rule.rows.reduce((n,row)=>n+row[1],0)!==rule.district[0])return byContest;
- const profiles=rule.rows.map(([town,registered,ballots,valid,invalid])=>({town,registered_voters:rule.withheld.includes(town)?null:registered,ballots_cast:ballots,valid_votes:valid,invalid_votes:invalid,source_url:rule.source,source_blob_sha:rule.blob,source_conflict:true,source_reported_registered_voters:registered,source_method:shard.year===2002?'Official original overview corroborates complete township electorate totals; other county source conflicts retained':'field-level reconciliation; disputed electorate counts withheld; district source conflict retained',...(shard.year===2002?{registered_voters_corroboration_url:'https://web.cec.gov.tw/api/file/1aa98edc-41f1-4705-8e8d-46716a79fa9c.pdf',registered_voters_report:'reports/2002-taipei-district10-original-electorate-20261201.json'}:{})}));
+ const profiles=rule.rows.map(([town,registered,ballots,valid,invalid])=>({town,registered_voters:rule.withheld.includes(town)?null:registered,ballots_cast:ballots,valid_votes:valid,invalid_votes:invalid,source_url:rule.source,source_blob_sha:rule.blob,source_conflict:shard.year===1998,source_reported_registered_voters:registered,source_method:shard.year===2002?'Official original overview corroborates complete township electorate totals; other county source conflicts retained':'field-level reconciliation; disputed electorate counts withheld; district source conflict retained',...(shard.year===2002?{registered_voters_corroboration_url:'https://web.cec.gov.tw/api/file/1aa98edc-41f1-4705-8e8d-46716a79fa9c.pdf',registered_voters_report:'reports/2002-taipei-district10-original-electorate-20261201.json'}:{})}));
  return {...byContest,[rule.id]:{...current,town_profiles:profiles,town_profile_source_url:rule.source,town_profile_evidence:'Field-level cross-check of candidate totals and accepted district vote totals; not a resolution of source conflicts'}};
 }
+ function merge2002TaipeiAdjudicatedProfiles(shard,byContest,proof){
+  if(shard.year!==2002||proof?.county!=='台北县'||proof?.countyCandidateCount!==167)return byContest;
+  const source=proof.districts?.find(d=>d.district===3),d=shard.contests.find(d=>d.contest_id===source?.contestId),a=byContest[source?.contestId];
+  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(!source||!d||!a||!Array.isArray(a.rows)||a.town_profiles?.length||JSON.stringify(source.acceptedProfile)!==JSON.stringify([163865,62260,61511,749])||fields.some((f,i)=>d[f]!==source.acceptedProfile[i]))return byContest;
+  const norm=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
+  const prefix=source.sourceCandidates?.[0]?.[0],url=source.profileSource?.url;
+  if(!prefix||!url?.startsWith('https://vote.nccu.edu.tw/cec/vote21.asp?')||!/^[0-9a-f]{64}$/.test(source.profileSource.sha256||''))return byContest;
+  const totals=new Map();for(const r of a.rows){if(!Number.isSafeInteger(r.votes)||r.votes<0)return byContest;totals.set(r.town,(totals.get(r.town)||0)+r.votes)}
+  const profiles=[];
+  for(const row of source.profileSource.rows){
+   if(row.length!==6||!row[0].startsWith(prefix)||row.slice(1,5).some(v=>!/^\d+$/.test(v)))return byContest;
+   const town=norm(row[0].slice(prefix.length)),values=row.slice(1,5).map(Number);
+   if(!totals.has(town)||totals.get(town)!==values[2]||values[1]!==values[2]+values[3]||values[1]>values[0])return byContest;
+   profiles.push({town,...Object.fromEntries(fields.map((f,i)=>[f,values[i]])),source_url:url,source_sha256:source.profileSource.sha256,source_report:'sources/history-2002-taipei-nccu-adjudication-20261201.json',source_method:'NCCU named township and district overview agree; detailed records take priority over conflicting paper overview',source_conflict:false});
+  }
+  if(new Set(profiles.map(p=>p.town)).size!==totals.size||profiles.length!==totals.size||fields.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))return byContest;
+  return {...byContest,[source.contestId]:{...a,town_profiles:profiles,town_profile_source_url:url,town_profile_evidence:'NCCU named township and district overview independently parsed and reconciled to candidate totals; rejected paper values retained in adjudication report'}};
+ }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
   if(!councilTownYears.has(shard.year))return {};
@@ -696,7 +715,7 @@
     }));
     return validateCouncilTownArchive(shard,assemble1994CouncilTownArchive(shard,a,b));
    }
-   const response=await fetcher('assets/history-council-town-'+shard.year+'.json?v='+(shard.year===2002?'20261201-electorate1':'20261130-1'));
+   const response=await fetcher('assets/history-council-town-'+shard.year+'.json?v='+(shard.year===2002?'20261201-adjudicated2':'20261130-1'));
    if(!response.ok)throw Error('议员乡镇明细 HTTP '+response.status);
    let byContest=validateCouncilTownArchive(shard,await response.json());
    if(councilTownProfileYears.has(shard.year)){
@@ -709,6 +728,7 @@
    if([1998,2002].includes(shard.year)){try{const p=await fetcher('sources/history-council-nccu-town-verification-20261201.json?v=20261201-1');if(p.ok)byContest=mergeNccuCouncilTownVerification(shard,byContest,await p.json())}catch(e){/* retain original vote archive if evidence cannot be checked */}}
    if(shard.year===2005){try{const p=await fetcher('sources/history-2005-indigenous-town-code-reconciliation.json?v=20261201-1');if(p.ok)byContest=reconcile2005IndigenousTownCodes(shard,byContest,await p.json())}catch(e){/* retain original archive if evidence is unavailable */}}
    byContest=mergeConflictTownProfiles(shard,byContest);
+   if(shard.year===2002){try{const p=await fetcher('sources/history-2002-taipei-nccu-adjudication-20261201.json?v=1');if(p.ok)byContest=merge2002TaipeiAdjudicatedProfiles(shard,byContest,await p.json())}catch(e){/* conflicting earlier profile remains absent if adjudication evidence is unavailable */}}
    // The 2005/2006 and 2009/2010 combined cycles contain two actual elections.
    // Validate each archive with its own election year before joining the IDs.
    const earlier=(shard.cycleYears||[]).filter(y=>y!==shard.year&&councilTownYears.has(y));
@@ -717,7 +737,7 @@
   })().catch(e=>{cache.delete(shard);throw e});
   cache.set(shard,request);return request;
  }
- const api={mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

@@ -24,7 +24,7 @@ test('48 named council profiles and all 136 candidate originals agree with the e
    const a=by[p.contest_id],profiles=a.town_profiles;
    // Keep the source conflict even after a later independent original resolves
    // district 10's electorate field. The other 2002 overview differences remain.
-   assert.ok(profiles.every(x=>x.source_conflict===true));
+   assert.ok(profiles.every(x=>x.source_conflict===(year===1998)));
    assert.equal(profiles.filter(x=>x.registered_voters===null).length,year===1998?1:0);
    if(year===2002){
     const original=json('reports/2002-taipei-district10-original-electorate-20261201.json');
@@ -82,11 +82,12 @@ test('original-table confirmation removes only the matching temporal warning and
  assert.equal(run(records.map(r=>r.year===2002?{...r,scope:'另一乡'}:r)).summary.externalMatches.filter(r=>r.status==='matches_external_profile').length,0);
 });
 
-test('new source contradictions remain explicit and never receive fabricated profiles',async()=>{
+test('unresolved source contradictions remain explicit and adjudicated sources retain their rejected values',async()=>{
  const e=json('reports/coverage-evidence-v2.json');
  for(const [year,county] of [[1998,'新竹县'],[2002,'台北县']]){
   const s=await L.load(year,fetcher),by=await L.loadCouncilTownArchive(s,fetcher),r=C.analyze(s,'council',norm,{evidence:e,councilTown:by});
   const c=r.counties.find(c=>c.county===C.countyKey(county,year));
-  assert.equal(c.status,'conflict');assert.equal(c.sourceConflictDeclared,true);assert.ok(c.sourceConflictNote.includes(year===1998?'116.67%':'182'));
+  if(year===1998){assert.equal(c.status,'conflict');assert.equal(c.sourceConflictDeclared,true);assert.ok(c.sourceConflictNote.includes('116.67%'))}
+  else {assert.notEqual(c.status,'conflict');assert.equal(c.sourceConflictDeclared,false);const entry=e.entries.find(x=>x.year===2002&&x.office==='council'&&x.county==='台北县');assert.equal(entry.resolvedSourceConflict.report,'sources/history-2002-taipei-nccu-adjudication-20261201.json');assert.ok(entry.resolvedSourceConflict.previousNote.includes('182'))}
  }
 });

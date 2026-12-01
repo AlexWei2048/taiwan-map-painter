@@ -36,7 +36,7 @@ assert.deepEqual(shard,before);write(shardPath,shard,false);
 const townPath='assets/history-council-town-2002.json',town=read(townPath);
 town.baseSnapshotSha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,shardPath))).digest('hex');write(townPath,town,false);
 const evidencePath='reports/coverage-evidence-v2.json',evidence=read(evidencePath),entry=evidence.entries.find(e=>e.year===2002&&e.office==='council'&&e.county==='台北县');
-assert.ok(entry?.sourceConflict);
+assert.ok(entry&&(entry.sourceConflict||entry.resolvedSourceConflict?.report==='sources/history-2002-taipei-nccu-adjudication-20261201.json'));
 const old=entry.conflictNote;
 if(!old.includes(fieldFile)){
  assert.ok(old.includes('227304')&&old.includes('182'));
@@ -45,4 +45,4 @@ if(!old.includes(fieldFile)){
  entry.electorateResolutionReport=fieldFile;
 }
 write(evidencePath,evidence);
-console.log(JSON.stringify({newNonincumbentFields:added,reviewedNonincumbentFields:62,correctedDistrictFields:1,restoredTownFields:5,countyConflictRetained:true}));
+console.log(JSON.stringify({newNonincumbentFields:added,reviewedNonincumbentFields:62,correctedDistrictFields:1,restoredTownFields:5,countyConflictRetained:entry.sourceConflict}));

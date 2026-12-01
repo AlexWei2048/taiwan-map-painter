@@ -17,6 +17,8 @@ on:
       - 'scripts/build_data_backfill_priority.cjs'
       - 'scripts/build_backfill_task_library.cjs'
       - 'scripts/build_history_trend_summaries.cjs'
+      - 'scripts/apply_2002_taipei_adjudication.cjs'
+      - 'reports/1994-hsinchu-council-gazette-crosscheck-20261201.json'
       - 'scripts/apply_reviewed_rosters_and_electorate.cjs'
       - 'reports/2002-taipei-district10-original-electorate-20261201.json'
       - 'scripts/apply_1994_original_party_returns.cjs'
@@ -46,10 +48,11 @@ jobs:
       - name: Apply reviewed original-register evidence without replacing later backfills
         run: |
           node scripts/apply_reviewed_rosters_and_electorate.cjs
+          node scripts/apply_2002_taipei_adjudication.cjs
           node --test tests/history-reviewed-rosters-electorate.test.cjs tests/history-local-conflict-town-profiles.test.cjs
           node scripts/apply_1994_original_party_returns.cjs
           node scripts/import_1994_original_return_checks.cjs
-          node --test tests/history-1994-original-returns-integration.test.cjs tests/history-party-coverage.test.cjs
+          node --test tests/history-1994-original-returns-integration.test.cjs tests/history-party-coverage.test.cjs tests/history-taipei-adjudication-hsinchu-source.test.cjs
       - name: Preserve prior manual research and refresh generated completeness audit
         shell: bash
         run: |

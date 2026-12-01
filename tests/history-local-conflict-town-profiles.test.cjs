@@ -19,7 +19,7 @@ for(const year of [1998,2002]){
    const profile=merged[id].town_profiles.find(p=>p.town===row.town);
    assert.ok(profile);
    for(const [field,value] of Object.entries(row.accepted))assert.equal(profile[field],year===2002&&field==='registered_voters'?superseding.towns.find(t=>t.town===row.town)[field]:value);
-   assert.equal(profile.source_conflict,true);
+   assert.equal(profile.source_conflict,year===1998);
    assert.equal(profile.source_reported_registered_voters,row.raw.registered_voters);
   }
   assert.equal(local.mergeConflictTownProfiles(shard,merged),merged);

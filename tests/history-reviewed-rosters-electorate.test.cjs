@@ -32,12 +32,12 @@ test('2002 district electorate correction preserves every candidate and all othe
  const fetched=await L.loadCouncilTownArchive(shard,async url=>({ok:true,json:async()=>read(url.split('?')[0])}));
  const ps=fetched[proof.contestId].town_profiles;
  assert.equal(ps.length,5);
- for(const t of proof.towns){const p=ps.find(p=>p.town===t.town);assert.ok(p);for(const f of proof.fields)assert.equal(p[f],t[f]);assert.equal(p.registered_voters_corroboration_url,proof.sourceUrl);assert.equal(p.source_conflict,true)}
+ for(const t of proof.towns){const p=ps.find(p=>p.town===t.town);assert.ok(p);for(const f of proof.fields)assert.equal(p[f],t[f]);assert.equal(p.registered_voters_corroboration_url,proof.sourceUrl);assert.equal(p.source_conflict,false)}
  assert.deepEqual(proof.fields.map(f=>ps.reduce((n,p)=>n+p[f],0)),proof.originalDistrictRow);
  const altered=structuredClone(shard);altered.contests.find(c=>c.contest_id===proof.contestId).registered_voters++;
  const base=L.validateCouncilTownArchive(altered,towns);assert.equal(L.mergeConflictTownProfiles(altered,base),base);
  const evidence=read('reports/coverage-evidence-v2.json').entries.find(e=>e.year===2002&&e.office==='council'&&e.county==='台北县');
- assert.equal(evidence.sourceConflict,true);assert.equal(evidence.electorateResolutionReport,'reports/2002-taipei-district10-original-electorate-20261201.json');
+ assert.equal(evidence.sourceConflict,false);assert.equal(evidence.electorateResolutionReport,'reports/2002-taipei-district10-original-electorate-20261201.json');
 });
 test('62 conservative identities reach the public historical loader with inference provenance',async()=>{
  const shard=await L.loadCycle(1994,'council',async url=>({ok:true,json:async()=>read(url.split('?')[0])}));
