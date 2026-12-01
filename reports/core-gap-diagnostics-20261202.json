@@ -777,45 +777,6 @@
     },
     {
       "office": "council",
-      "county": "宜兰县",
-      "year": 1994,
-      "status": "partial",
-      "coreGaps": [],
-      "rosterVerified": false,
-      "direct": [],
-      "evidence": [],
-      "rosterDifferences": {
-        "missingContests": null,
-        "extraContests": null,
-        "missingCandidates": null,
-        "extraCandidates": null
-      },
-      "verificationSummary": {
-        "passed": 0,
-        "conflicts": 0,
-        "unread": 0,
-        "total": 0
-      },
-      "metrics": [
-        {
-          "key": "town_split",
-          "label": "分乡镇市区候选人得票明细",
-          "group": "geography",
-          "complete": 6,
-          "total": 10
-        },
-        {
-          "key": "town_statistics",
-          "label": "分乡镇市区投票统计",
-          "group": "geography",
-          "complete": 6,
-          "total": 10
-        }
-      ],
-      "verificationConflicts": []
-    },
-    {
-      "office": "council",
       "county": "花莲县",
       "year": 1994,
       "status": "partial",
@@ -1627,7 +1588,7 @@
           "eligible": true,
           "incompatible": false,
           "conflict": false,
-          "previouslyVerified": false,
+          "previouslyVerified": true,
           "expectedCandidates": 25,
           "actualCandidates": 25,
           "expectedContests": 12,
