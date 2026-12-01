@@ -86,10 +86,10 @@
     "unverified": 5,
     "conflict": 7,
     "partial": 254,
-    "missing": 1189,
+    "missing": 1188,
     "not_applicable": 6
   },
-  "activeCount": 1455,
+  "activeCount": 1454,
   "byYear": {
     "1992": 25,
     "1994": 1415,
@@ -98,7 +98,6 @@
     "2000": 1,
     "2001": 1,
     "2002": 6,
-    "2004": 1,
     "2008": 1
   },
   "columns": [
@@ -20459,20 +20458,6 @@
       "已对账投票数893、有效票875、无效票18；仅待核实选举人数（原表1971）；乡镇选举人数合计比选区多182，不分摊差额。"
     ],
     [
-      2004,
-      "legislative",
-      "party_list_nominee",
-      "nominee",
-      "",
-      "民主进步党",
-      "2004:民主进步党:list:27",
-      "夷将·拔路儿",
-      "missing",
-      "incumbent_at_election",
-      "assets/history-legislative-2004.json",
-      "不分区提名候选人当届现任身份待核"
-    ],
-    [
       2008,
       "legislative",
       "party_list_nominee",
@@ -20490,7 +20475,8 @@
   "limitations": [
     "原自动生成报告、矩阵保留；本清单仅对基准中唯一匹配、且已回读验证名册及代码字段的缺项做定向扣除，未重新执行全仓库审计。",
     "现任身份部分来自前届完整任职名录排除或任期对账，不等同当届候选人公报现任栏。",
-    "本次追加定向对账，5条乡镇统计缺项解除，6条仅剩选举人数待核；非全站重扫。"
+    "本次追加定向对账，5条乡镇统计缺项解除，6条仅剩选举人数待核；非全站重扫。",
+    "2004年同名候选人现任身份经正式公报及本人正式会议记录交叉核实，关闭唯一缺项；非全站重扫。"
   ],
   "additionalClosedIssueKeys": [
     [
@@ -20547,14 +20533,32 @@
       "1998-council:新竹县:mountain:第11选举区",
       "五峰乡",
       "council_town_statistics"
+    ],
+    [
+      2004,
+      "legislative",
+      "party_list_nominee",
+      "nominee",
+      "",
+      "民主进步党",
+      "2004:民主进步党:list:27",
+      "夷将·拔路儿",
+      "incumbent_at_election"
     ]
   ],
-  "cumulativeClosedIssueCount": 78,
+  "cumulativeClosedIssueCount": 79,
   "townReconciliation": {
     "codeCommit": "1f5f4713d7ebba299afb0f614419c04b2def8113",
     "evidence": "reports/chat-field-level-turnout-reconciliation-20261201.json",
     "newFields": 27,
     "closedTownIssues": 5,
     "remainingTownIssues": 6
+  },
+  "homonymReconciliation": {
+    "codeCommit": "77b57561c8dd37354bef75cec0d580a3cd5bd2a4",
+    "codeBlob": "3701ea4703d8ab95c55942e7364e2e65caac5ff2",
+    "evidence": "reports/legislative-incumbency-homonym-20261201.json",
+    "closedId": "2004:民主进步党:list:27",
+    "incumbent": false
   }
 }
