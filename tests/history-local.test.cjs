@@ -21,10 +21,18 @@ test('Local history follows actual election years and balances candidate votes f
     const candidates=contestants(s,contest);
     assert.equal(candidates.reduce((sum,c)=>sum+c.votes,0),contest.valid_votes,contest.contest_id);
     assert.equal(new Set(candidates.map(c=>c.ballot_number)).size,candidates.length);
-    if(contest.registered_voters!==null){
-     assert.equal(contest.valid_votes+contest.invalid_votes,contest.ballots_cast);
-     assert.ok(contest.registered_voters>=contest.ballots_cast);
+    // Independently sourced partial statistics must remain valid without
+    // inventing ballots_cast or invalid_votes. Never coerce null to zero.
+    for(const field of ['registered_voters','ballots_cast','invalid_votes']){
+     assert.ok(contest[field]===null||Number.isSafeInteger(contest[field])&&contest[field]>=0,contest.contest_id+' '+field);
     }
+    if(contest.registered_voters!==null)assert.ok(contest.registered_voters>=contest.valid_votes,contest.contest_id);
+    if(contest.ballots_cast!==null){
+     assert.ok(contest.ballots_cast>=contest.valid_votes,contest.contest_id);
+     if(contest.registered_voters!==null)assert.ok(contest.registered_voters>=contest.ballots_cast,contest.contest_id);
+     if(contest.invalid_votes!==null)assert.equal(contest.valid_votes+contest.invalid_votes,contest.ballots_cast,contest.contest_id);
+    }
+    if(contest.registered_voters!==null&&contest.invalid_votes!==null)assert.ok(contest.registered_voters>=contest.valid_votes+contest.invalid_votes,contest.contest_id);
    }
   }
  }
@@ -233,7 +241,7 @@ test('The partial 1994 township archive reconciles all 96 contests across nine c
  assert.match(jiaoxi.profile_source,/nccur\.lib\.nccu\.edu\.tw/);
  assert.ok(contestants(shard,jiaoxi).every(c=>c.incumbent_at_election===false&&c.incumbent_source.name==='陳德治'));
  const north=shard.contests.find(c=>c.election_id===election.election_id&&c.district_name==='北竿乡');
- assert.deepEqual([north.registered_voters,north.ballots_cast,north.valid_votes,north.invalid_votes],[null,584,478,106]);
+ assert.deepEqual([north.registered_voters,north.ballots_cast,north.valid_votes,north.invalid_votes],[711,584,478,106]);
  const [northCandidate]=contestants(shard,north);
  assert.deepEqual([northCandidate.candidate_name,northCandidate.gender,northCandidate.incumbent_at_election],['王诗乾','男',true]);
  assert.equal(candidate.incumbent_at_election,false);
