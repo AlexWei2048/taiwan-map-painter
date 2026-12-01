@@ -74,10 +74,33 @@ async function importChecks(){
   const conflictNote='1994年云林县议员第6选区：现存4号许振明6448票未当选、10号徐忠彻6449票当选，为初次公告。1994年底法院确认许6450票、徐6449票；1995年4月21日重行公告许当选。1997年4月30日后案确定二人均6448票，许当选无效。中选会第231、233次会议要求依法重行审定并在末席同票时抽签。尚缺最终抽签及重行公告、全区修订票表；原始结果保留，不冒充最终结果。';
   evidence.entries=evidence.entries.filter(e=>!key(e));
   evidence.entries.push({...prior,year:1994,office:'council',county,sourceConflict:true,
-   source:[...new Set([prior.source,...src.sources.map(x=>x.url)].filter(Boolean))].join('；'),
-   conflictNote:[...new Set([prior.conflictNote,conflictNote].filter(Boolean))].join('；'),
+   source:[...new Set([...(prior.source||'').split('；'),...src.sources.map(x=>x.url)].filter(Boolean))].join('；'),
+   conflictNote:(prior.conflictNote||'').includes(conflictNote)?prior.conflictNote:[prior.conflictNote,conflictNote].filter(Boolean).join('；'),
    recountEvidence:disputeFile,rosterVerified:prior.rosterVerified===true});
   evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==disputeFile);
+  evidence.verifiedChecks.push(...checks);records+=checks.length;
+ }
+ // The city council term roster lists the chair and deputy separately from
+ // the other members. This verifies the winning names, not the entire
+ // candidate register or each member's vote, party, or date of incumbency.
+ const chiayiFile='sources/history-1994-chiayi-city-council-winners-20261202.json';
+ if(fs.existsSync(path.join(root,chiayiFile))){
+  const src=read(chiayiFile),county='嘉义市';
+  const ds=snapshot.contests.filter(d=>d.election_id==='1994-council-counties'&&d.county_name===county);
+  const cs=snapshot.candidacies.filter(c=>ds.some(d=>d.contest_id===c.contest_id));
+  const official=[src.chair,src.deputy,...src.members].map(norm),wins=cs.filter(c=>c.elected_official===true);
+  assert.equal(ds.length,2);assert.equal(cs.length,35);
+  assert.equal(new Set(official).size,src.seats);assert.equal(wins.length,src.seats);
+  assert.deepEqual(wins.map(c=>norm(c.candidate_name)).sort(),[...official].sort());
+  assert.equal(wins.filter(c=>c.gender==='女').length,src.femaleMembers);
+  const checks=official.map(name=>{
+   const matches=cs.filter(c=>norm(c.candidate_name)===name);assert.equal(matches.length,1);
+   const c=matches[0];return {year:1994,office:'council',county,kind:'candidate_elected:'+c.candidate_name,
+    electorate:'regional',expected:true,label:c.candidate_name+'：第四届议会成员名录与当选标记一致',
+    source:src.sourceUrl,report:chiayiFile,contest_id:c.contest_id,ballotNumber:Number(c.ballot_number),
+    note:'议会历届成员页（含单列正副议长）与现档全部22个当选姓名一致；不是完整参选登记册，不单独确认票数或党籍。'};
+  });
+  evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==chiayiFile);
   evidence.verifiedChecks.push(...checks);records+=checks.length;
  }
  const result=C.analyze(snapshot,'council',norm,{evidence});
@@ -89,6 +112,10 @@ async function importChecks(){
  if(fs.existsSync(path.join(root,disputeFile))){
   const checks=result.all.verificationChecks.filter(c=>c.report===disputeFile);
   assert.equal(checks.length,2);assert.ok(checks.every(c=>c.passed));
+ }
+ if(fs.existsSync(path.join(root,chiayiFile))){
+  const checks=result.all.verificationChecks.filter(c=>c.report===chiayiFile);
+  assert.equal(checks.length,22);assert.ok(checks.every(c=>c.passed));
  }
  evidence.verificationUpdated='2026-12-02';
  fs.writeFileSync(path.join(root,'reports/coverage-evidence-v2.json'),JSON.stringify(evidence,null,2)+'\n');
