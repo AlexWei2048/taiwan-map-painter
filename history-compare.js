@@ -28,7 +28,13 @@ function summarize(snapshot,office,ballot,normalize=norm){
  const entries=new Map(),add=(county,record)=>{if(!county)return;if(!entries.has(county))entries.set(county,[]);entries.get(county).push(record)};
  if(geographic){
   const source=(snapshot.rows||[]).filter(row=>row.type===office&&row.level==='county'&&accepts(row.electorate)&&row.county&&!/全部地区|台闽地区|全台|全国/.test(row.county));
-  if(ballot!=='party'){
+  if(ballot==='party'){
+   const national=(snapshot.rows||[]).filter(r=>r.type===office&&Core.identity(r.electorate)===ballot&&r.level==='national'),expected=new Map(),actual=new Map(),seen=new Set();
+   let ok=national.length>0&&source.length>0;
+   for(const r of national){const k=groupParty(n(r.party||r.name));if(expected.has(k)||!number(r.votes)||k==='政党资料缺失')ok=false;expected.set(k,r.votes)}
+   for(const r of source){const k=groupParty(n(r.party||r.name)),unique=n(r.county)+'|'+k;if(seen.has(unique)||!expected.has(k)||!number(r.votes))ok=false;seen.add(unique);actual.set(k,(actual.get(k)||0)+r.votes)}
+   if(!ok||expected.size!==actual.size||[...expected].some(([k,v])=>actual.get(k)!==v))return {year:snapshot.year,office,ballot,all:blank('不分区县市政党票尚未与全区票数对账'),counties:new Map()};
+  }else{
    const expected=new Map(),actual=new Map(),seen=new Set(),identity=(name,num,party)=>JSON.stringify([n(name),String(num??''),groupParty(n(party))]);
    let ok=contests.length>0&&source.length>0;
    for(const c of contests){const cs=byContest.get(c.contest_id)||[];if(!cs.length||!number(c.valid_votes)||cs.reduce((a,r)=>a+r.votes,0)!==c.valid_votes)ok=false;for(const r of cs){const k=identity(r.candidate_name,r.ballot_number,r.party_name);if(expected.has(k)||!number(r.votes)||!r.party_name||/缺失|待核|未知/.test(r.party_name))ok=false;expected.set(k,r.votes)}}
@@ -116,7 +122,7 @@ function metricState(entry,party,metric='votes'){
 function summarizeTowns(snapshot,office,ballot,normalize=norm){
  const n=v=>normalize(norm(v)),base=summarize(snapshot,office,ballot,normalize),counties=new Map(),all=office==='township'?base.all:{...base.all,seats:null,leader:null};
  const result={year:snapshot.year,office,ballot,level:'town',all,counties};
- const partyList=office==='legislative'&&ballot==='party';
+ const partyList=office==='legislative'&&ballot==='party',minority=office==='legislative'&&['plains','mountain'].includes(ballot);
  // Older shards are accepted only when the same per-contest or per-candidate reconciliation below succeeds.
  if(office==='legislative'&&ballot==='regional'){for(const [k,v] of regionalTownResults(snapshot,normalize))counties.set(k,v);return result}
  if(office==='township'){
@@ -134,7 +140,7 @@ function summarizeTowns(snapshot,office,ballot,normalize=norm){
   }
   return result;
  }
- if(!(['president','mayor'].includes(office)||partyList))return result;
+ if(!(['president','mayor'].includes(office)||partyList||minority))return result;
  const byCounty=new Map(),profiles=new Map(),identity=r=>partyList?n(r.party||r.name):[n(r.name),String(Number(r.number))].join('|');
  for(const p of snapshot.townProfiles||[])if(p.office===office)profiles.set(n(p.county)+'|'+n(p.town),p);
  for(const r of snapshot.rows||[]){
@@ -251,7 +257,7 @@ const mode=$('compareMode'),level=$('compareLevel');
 const ranking=$('compareRanking'),rankOrder=$('compareRankOrder'),rankMissing=$('compareRankMissing'),rankSearch=$('compareRankSearch');let rankingLimit=30;
 const shapeKey=f=>level.value==='town'?normalize(f.county)+'|'+normalize(f.name||f.town):normalize(f.name||f.county);
 const areaLabel=k=>String(k).replace('|',' · ');
-function syncLevel(){const enabled=(['mayor','president','township'].includes(office.value)||office.value==='legislative'&&['party','regional'].includes(ballot.value))&&Number(left.value)>=2014&&Number(right.value)>=2014;level.options[1].disabled=!enabled;if(!enabled)level.value='county';}
+function syncLevel(){const enabled=(['mayor','president','township'].includes(office.value)||office.value==='legislative'&&['party','regional','plains','mountain'].includes(ballot.value))&&Number(left.value)>=2014&&Number(right.value)>=2014;level.options[1].disabled=!enabled;if(!enabled)level.value='county';}
 const seatAllowed=summary=>(summary.level!=='town'||summary.office==='township')&&summary.office!=='president'&&!(summary.office==='legislative'&&['party','plains','mountain'].includes(summary.ballot));
 const turnoverAllowed=s=>s.office==='mayor'&&s.level!=='town'||s.office==='township'&&s.level==='town';
 const label=(year,o)=>root.HistoryLocal.yearLabel(year,o);
