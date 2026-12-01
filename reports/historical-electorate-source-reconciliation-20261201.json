@@ -15,7 +15,7 @@
     "taiwanVotesProvenance": "https://www.taiwanvotes.tw/download/"
   },
   "taipei": {
-    "status": "mountain geographic mapping strongly supported by NCCU candidate detail and CEC raw row signature; plains mapping hypothesis requires independent verification",
+    "status": "Mountain and plains geographic row mapping verified against NCCU candidate detail. Four-field profiles follow uniquely matched complete original rows; electorate counts not independently certified.",
     "method": "Match candidate number 5 and 6 (votes and rounded percent) against CEC raw elctks rows. Nangang matches candidate 6 and candidate 2 (3 votes / 4.35%). Each destination has unique matching profile row; all seven source rows form a permutation. Values in arrays: registered, cast, valid, invalid. Do not alter county or national totals.",
     "records": [
       [
@@ -224,7 +224,23 @@
       "NCCU candidate5 votes/share and candidate6 votes/share"
     ],
     "populationCorroboration": "Taipei DBAS issue 316, May 2005: Dadong plains 227, mountain 166 total residents; old electorates 922 and 332. Also other districts support the proposed rearrangement. Different dates and resident counts vs electorates, not direct proof of exact electorates.",
-    "limitations": "NCCU candidate detail confirms geography and valid vote totals, not independently each electorate count. Complete candidate vectors and turnout records need coordinated correction; archive PDF unavailable; plains candidate details not obtained. No frontend data changes."
+    "limitations": "NCCU candidate detail confirms geography and valid vote totals, not independently each electorate count. Complete candidate vectors and turnout records need coordinated correction; archive PDF unavailable; plains candidate details not obtained. No frontend data changes.",
+    "plainsVerification": {
+      "report": "reports/2004-taipei-plains-source-verification-20261201.json",
+      "candidateRowsChecked": 108,
+      "changedTowns": 7,
+      "sources": [
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA8888898888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888:8888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888;8888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888<8888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888=8888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888>8888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888?8888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888@8888",
+        "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J:88<JAA88888A8888"
+      ]
+    }
   },
   "lienchiang": {
     "year": 1998,

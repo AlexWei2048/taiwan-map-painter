@@ -61,13 +61,33 @@ for(const office of ['mayor','council','township','president','legislative']){
 await fs.mkdir(path.join(root,'reports'),{recursive:true});
 const geo=Geo.summarize(geoParts,geoEvidence);reports.push(geo);
 matrix.geographicCorrespondence={...geo.summary,evidence:'reports/historical-electorate-source-reconciliation-20261201.json',issues:geo.issues};
-for(const [office,table] of Object.entries(matrix.offices))for(const row of table.rows)for(const cell of row.years){
- const findings=geo.issues.filter(i=>i.office===office&&i.year===cell.year&&C.countyKey(norm(i.county),i.year)===C.countyKey(norm(row.county),i.year));
- if(findings.length)cell.geographicCorrespondence={status:findings.some(i=>i.status==='conflict')?'conflict':'unverified',findings:findings.map(i=>({district:i.district,electorate:i.electorate,field:i.fields,note:i.note,source:i.source}))};
+const revision=require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),out=render(reports,revision),result=JSON.parse(out.json);
+// Apply the same geographic evidence rules used by the live dialog before
+// counting/exporting statuses. Previously the JSON matrix retained old badges.
+for(const [office,table] of Object.entries(matrix.offices)){
+ for(let i=0;i<table.years.length;i++){
+  const checked=C.applyGeographicReport({all:table.all[i],counties:table.rows.map(row=>({...row.years[i],county:row.county}))},table.years[i],office,result);
+  table.all[i]=checked.all;
+  checked.counties.forEach(({county,...cell},j)=>{table.rows[j].years[i]=cell});
+ }
+ table.counts={};table.dataCounts={};table.verificationCounts={};
+ for(const row of table.rows)for(const cell of row.years){
+  for(const [counts,status] of [[table.counts,cell.status],[table.dataCounts,cell.dataStatus||cell.status],[table.verificationCounts,cell.verificationStatus||(['na','error'].includes(cell.status)?cell.status:'unverified')]])counts[status]=(counts[status]||0)+1;
+ }
+}
+// Full external record arrays live once in the evidence file. The generated
+// matrix records outcomes and differences rather than copying each roster four
+// times (expected/actual, county/all areas).
+for(const table of Object.values(matrix.offices))for(const cell of [...table.all,...table.rows.flatMap(row=>row.years)]){
+ cell.verificationChecks=(cell.verificationChecks||[]).map(c=>{
+  if(c.kind!=='candidate_records'||!Array.isArray(c.expected))return c;
+  const short={...c,expectedRecords:c.expected.length,actualRecords:Array.isArray(c.actual)?c.actual.length:null,expected:c.expected.length+' 条逐人记录',actual:Array.isArray(c.actual)?c.actual.length+' 条逐人记录':null};
+  if(!c.passed&&Array.isArray(c.actual)){const actual=new Map(c.actual.map(row=>[row[0],row]));short.recordDifferences=c.expected.filter(row=>JSON.stringify(row)!==JSON.stringify(actual.get(row[0]))).map(row=>({expected:row,actual:actual.get(row[0])||null}));short.extraRecords=c.actual.filter(row=>!c.expected.some(e=>e[0]===row[0]));}
+  return short;
+ });
 }
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');
 console.log('Administrative coverage matrix: '+JSON.stringify(Object.fromEntries(Object.entries(matrix.offices).map(([k,v])=>[k,v.counts]))));
-const revision=require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),out=render(reports,revision);
 await fs.mkdir(path.join(root,'reports'),{recursive:true});for(const [ext,data] of Object.entries(out))await fs.writeFile(path.join(root,'reports/data-completeness.'+ext),data);
-const result=JSON.parse(out.json);console.log(JSON.stringify({counts:result.counts,errors:result.errors},null,2));if(result.errors.length)process.exitCode=2;
+console.log(JSON.stringify({counts:result.counts,errors:result.errors},null,2));if(result.errors.length)process.exitCode=2;
 })().catch(e=>{console.error(e);process.exitCode=1});

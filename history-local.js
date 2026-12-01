@@ -259,6 +259,16 @@
   if(towns.size!==profiles.length||current.rows.length!==profiles.length*4||profiles.some(p=>!towns.has(p.town)||p.candidate_votes.some((v,i)=>current.rows.filter(r=>r.town===p.town&&Number(r.ballot_number)===i+1&&r.votes===v).length!==1))||fields.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))return byContest;
   return {...byContest,[kaohsiung2006Id]:{...current,town_profiles:profiles,town_profile_source_url:kaohsiung2006Source,town_profile_evidence:'Original 25 polling station returns, each candidate-town and four district totals reconciled'}};
  }
+ // NCCU's 2002 candidate row and a contemporary 2002-11-22 election report
+ // both identify Taiwan Solidarity Union. Preserve the mistaken raw bulk row.
+ function reconcile2002KaohsiungParty(shard){
+  if(shard.year!==2002)return shard;
+  const id='2002-council:高雄市:indigenous:原住民选区:5';
+  const cs=shard.candidacies.filter(c=>c.candidacy_id===id);
+  if(cs.length!==1||cs[0].candidate_name!=='洪林雨萍'||cs[0].votes!==240||cs[0].elected_official!==false||!['无党团结联盟','台湾团结联盟'].includes(cs[0].party_name))throw Error('2002高雄市候选人政党更正依据不符');
+  const party_source={method:'nccu_candidate_and_contemporary_election_report',source_url:'https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M:88:J><88888888iii((',corroboration:'https://www.nsysu.edu.tw/p/404-1000-51741.php?Lang=zh-tw',source_date:'2002-11-22'};
+  return {...shard,candidacies:shard.candidacies.map(c=>c.candidacy_id===id?{...c,party_name:'台湾团结联盟',party_name_official:'台灣團結聯盟',party_source}:c),rows:shard.rows.map(r=>r.type==='council'&&r.county==='高雄市'&&r.electorate==='indigenous'&&Number(r.number)===5&&(r.name||r.candidate)==='洪林雨萍'?{...r,party:'台湾团结联盟'}:r)};
+ }
  async function load(year,fetcher=root.fetch){
   if(!Object.values(YEARS).some(list=>list.includes(year))||year===2022)throw Error('不支持的地方选举年份');
   return pending.get(year,async()=>{
@@ -270,7 +280,7 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   return reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))));
+   return reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))))));
   });
  }
  function geometry(shard,map,reference,normalize,mergePaths,modernCounty,baseTown){
