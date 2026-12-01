@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "4669343fb5b23c52909b027496552c3952446231",
+  "revision": "90d2a89093633a17ae43180667514fa8e1375279",
   "auditErrors": [],
   "policy": {
     "schemaVersion": 1,
@@ -48,15 +48,14 @@
       "选举人男女分项和村里级明细不作必需字段。"
     ]
   },
-  "activeCount": 1384,
+  "activeCount": 1383,
   "deferredCount": 0,
   "byYear": {
     "1992": 25,
     "1994": 1353,
     "1996": 1,
     "1998": 3,
-    "2000": 1,
-    "2002": 1
+    "2000": 1
   },
   "columns": [
     "year",
@@ -19434,20 +19433,6 @@
       "historical_boundary",
       "history-presidential.js",
       "采用合并后轮廓"
-    ],
-    [
-      2002,
-      "council",
-      "",
-      "evidence",
-      "新北市／台北县",
-      "",
-      "declared-source-conflict",
-      "",
-      "conflict",
-      "source_conflict",
-      "reports/coverage-evidence-v2.json",
-      "2002年台北县第10选区选举人数已据官方原始概况表及政大五乡镇合计，从227304修正为227486；五乡镇选举人数已恢复。原差182问题已有原件支持，不再留空。政大选区概况另记投票数92727、有效票91603、无效票1124，与原始概况表92788、91663、1125不一致；原件第5区及少数民族区统计亦有差异，保留全县来源冲突，未整表替换。证据：reports/2002-taipei-district10-original-electorate-20261201.json"
     ]
   ]
 }
