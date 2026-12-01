@@ -84,17 +84,17 @@
   ],
   "counts": {
     "unverified": 5,
-    "conflict": 7,
+    "conflict": 6,
     "partial": 254,
     "missing": 1186,
     "not_applicable": 6
   },
-  "activeCount": 1452,
+  "activeCount": 1451,
   "byYear": {
     "1992": 25,
     "1994": 1415,
     "1996": 1,
-    "1998": 4,
+    "1998": 3,
     "2000": 1,
     "2002": 6
   },
@@ -20330,20 +20330,6 @@
       "已对账投票数7、有效票5、无效票2；仅待核实选举人数（原表6）；原表投票数7大于选举人数6。"
     ],
     [
-      1998,
-      "legislative",
-      "plains",
-      "county",
-      "连江县",
-      "",
-      "1998|legislative|plains|county|连江县||geographic_parent_child_totals",
-      "",
-      "conflict",
-      "geographic_parent_child_totals",
-      "assets/history-legislative-turnout-1998.json",
-      "乡镇四字段合计 [16,1,1,0]；县级 [8,1,1,0]；候选人有效票覆盖对账 通过。不自动分摊差额。"
-    ],
-    [
       2000,
       "president",
       "",
@@ -20447,7 +20433,8 @@
     "现任身份部分来自前届完整任职名录排除或任期对账，不等同当届候选人公报现任栏。",
     "本次追加定向对账，5条乡镇统计缺项解除，6条仅剩选举人数待核；非全站重扫。",
     "2004年同名候选人现任身份经正式公报及本人正式会议记录交叉核实，关闭唯一缺项；非全站重扫。",
-    "2001、2008年余下两条不分区现任身份经当届正式名单和前届任职名录及别名排除核实；非全站重扫。"
+    "2001、2008年余下两条不分区现任身份经当届正式名单和前届任职名录及别名排除核实；非全站重扫。",
+    "1998年连江县平地少数民族民代选举人数由8修为16，四乡、各县及全区全字段回读对账通过；TaiwanVotes显示6.25%，同源非独立原件。定向关闭一项算术冲突。"
   ],
   "additionalClosedIssueKeys": [
     [
@@ -20537,9 +20524,20 @@
       "2008:民主进步党:list:31",
       "丽依京·尤玛",
       "incumbent_at_election"
+    ],
+    [
+      1998,
+      "legislative",
+      "plains",
+      "county",
+      "连江县",
+      "",
+      "1998|legislative|plains|county|连江县||geographic_parent_child_totals",
+      "",
+      "geographic_parent_child_totals"
     ]
   ],
-  "cumulativeClosedIssueCount": 81,
+  "cumulativeClosedIssueCount": 82,
   "townReconciliation": {
     "codeCommit": "1f5f4713d7ebba299afb0f614419c04b2def8113",
     "evidence": "reports/chat-field-level-turnout-reconciliation-20261201.json",
@@ -20557,5 +20555,12 @@
       "2008:民主进步党:list:31"
     ],
     "incumbent": false
+  },
+  "legislativeTurnoutReconciliation": {
+    "codeCommit": "5f685c2a2e609eb2bc53ce2b70271677c8507b7b",
+    "dataBlob": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f",
+    "evidence": "assets/history-legislative-turnout-1998.json#audit.plains.reconciliations",
+    "closedIssue": "1998|legislative|plains|county|连江县||geographic_parent_child_totals",
+    "method": "unique_hierarchical_reconciliation"
   }
 }
