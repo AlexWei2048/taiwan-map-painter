@@ -113,6 +113,12 @@ def run(args):
             result['rejection'] = '原表投票数大于选举人数，或乡镇合计与选区统计不符；保留原值和缺口，不推算缺失统计。'
             result['invalid_profiles'] = invalid
             result['district_differences'] = differences
+            if year == 2002 and county == '台北县':
+                meta, table = source('vote4211.asp?pass1=O:88:8>:899:8888')
+                row = next(c for c in table if len(c) == 15 and c[0] == '臺北縣第十選區')
+                result['additional_district_source'] = {**meta, 'sourceRow': row,
+                    'profile': dict(zip(FIELDS, [int(row[i]) for i in [2, 9, 10, 11]])),
+                    'note': 'NCCU district overview itself differs from its named township overview; neither table is silently substituted.'}
             rejected.append(result)
         else:
             contests.append(result)
