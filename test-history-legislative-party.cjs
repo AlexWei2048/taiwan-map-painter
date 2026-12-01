@@ -118,3 +118,23 @@ test('Legislative party district dialogue keeps full party names and resets shar
  assert.match(ui,/else if\(i===3\)appendIncumbentTag\(td,value\)/);
  assert.match(ui,/if\(i===3&&r\.incumbent==null\)td\.title='现任资料缺失'/);
 });
+
+
+test('2026-12-01 incumbent batch matches nomination identities and protects namesakes',()=>{
+ const fs=require('node:fs');
+ const e=require('./reports/legislative-nominee-incumbency-batch-20261201.json');
+ for(const [ys,stat] of Object.entries(e.stats)){
+  const y=Number(ys),s=JSON.parse(fs.readFileSync('assets/history-legislative-'+y+'.json','utf8')),m=Party.build(y,s);
+  const actual=m.parties.flatMap(p=>p.winners.map(n=>({id:[y,p.party,'list',n.rank].join(':'),name:n.name,incumbent:n.incumbent})));
+  const filled=actual.filter(x=>typeof x.incumbent==='boolean');
+  assert.equal(filled.length,stat.filled,ys+' filled');
+  assert.equal(filled.filter(x=>x.incumbent).length,stat.incumbent,ys+' incumbents');
+  for(const x of filled)assert.deepEqual([x.name,x.incumbent],e.records[x.id],x.id);
+  for(const x of e.deferred.filter(x=>x.year===y))assert.equal(actual.find(a=>a.id===x.id)?.incumbent,null,x.id);
+ }
+ assert.deepEqual(e.records['2024:台湾民众党:list:25'],['林淑芬',false]);
+ assert.deepEqual(e.records['2024:台湾民众党:list:2'],['黄国昌',false]);
+ assert.deepEqual(e.records['2020:时代力量:list:4'],['黄国昌',true]);
+ assert.deepEqual(e.records['2008:无党团结联盟:list:1'],['刘忆如',false]);
+ assert.deepEqual(e.records['2008:民主进步党:list:2'],['蔡煌瑯',false]);
+});
