@@ -373,11 +373,11 @@
     const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&(office==='legislative'?!!r.electorate:r.type===office)&&(!e.electorate||r.electorate===e.electorate)&&(county===null||countyKey(norm(r.county),year)===county));
     return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),norm(r.name||r.candidate),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
    }
-   if(kind==='candidate_party'||kind==='candidate_record'||kind==='candidate_votes'){
+   if(kind==='candidate_party'||kind==='candidate_record'||kind==='candidate_votes'||kind==='candidate_elected'){
     const ds=[...contestById.values()].filter(d=>(!e.electorate||d.electorate===e.electorate)&&(county===null||countyKey(norm(d.county_name),year)===county));
     const cs=ds.flatMap(d=>members.get(d.contest_id)||[]).filter(r=>norm(r.candidate_name)===norm(arg));
     if(cs.length!==1)return null;
-    const r=cs[0];return kind==='candidate_party'?norm(r.party_name):kind==='candidate_votes'?r.votes:[norm(r.party_name),r.gender,r.votes,r.elected_official];
+    const r=cs[0];return kind==='candidate_party'?norm(r.party_name):kind==='candidate_votes'?r.votes:kind==='candidate_elected'?(typeof r.elected_official==='boolean'?r.elected_official:null):[norm(r.party_name),r.gender,r.votes,r.elected_official];
    }
    if(kind==='nominees'){
     const p=options.partyModel?.parties?.find(x=>norm(x.party)===norm(arg));
