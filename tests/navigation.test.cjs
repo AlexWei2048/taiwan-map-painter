@@ -6,10 +6,10 @@ function harness(level){
  const frames=new Map(),timers=new Map();let serial=0,writes=0,layouts=0;
  const state={level,labels:true};
  const source=app.slice(app.indexOf('let viewFrame=0'),app.indexOf('\nfunction geometryLayout'));
- const api=new Function('state','$','requestAnimationFrame','cancelAnimationFrame','setTimeout','clearTimeout','renderLabels','fittedView',
+ const api=new Function('state','$','requestAnimationFrame','cancelAnimationFrame','setTimeout','clearTimeout','renderLabels','fittedView','activeElectorate','identityPanelsActive','panelIdentities','exportPanelFilter',
   'let view={x:0,y:0,w:1200,h:900},baseView={...view};'+source+';return {applyView,fit,flushView,scheduleNavigationLabels}')(
   state,()=>({setAttribute:()=>writes++}),fn=>{frames.set(++serial,fn);return serial},id=>frames.delete(id),
-  fn=>{timers.set(++serial,fn);return serial},id=>timers.delete(id),()=>layouts++,()=>({x:0,y:0,w:1200,h:900}));
+  fn=>{timers.set(++serial,fn);return serial},id=>timers.delete(id),()=>layouts++,()=>({x:0,y:0,w:1200,h:900}),()=> 'regional',()=>false,()=>[], '');
  return {api,frames,timers,get writes(){return writes},get layouts(){return layouts},
   frame(){const queue=[...frames.values()];frames.clear();queue.forEach(fn=>fn())},
   settle(){const queue=[...timers.values()];timers.clear();queue.forEach(fn=>fn())}};

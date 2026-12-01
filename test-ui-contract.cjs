@@ -46,7 +46,7 @@ test('Coastlines are excluded while all actual shared administrative borders rem
  assert.match(app,/const historicalRegional=level==='legislative'/);
  assert.match(app,/includeCoast\?'complete':'internal'/);
  assert.equal(calculate([{...polygons[0]}, {...polygons[1],id:'a'}]).all,'');
- assert.match(app,/appendSharedBorders\(districtGroup,mayorTownBoundaryOverlay\(\)\|\|councilCountyOverview\(\)\?'counties':state.level/);
+ assert.match(app,/appendSharedBorders\(districtGroup,mayorTownBoundaryOverlay\(\)\|\|councilCountyOverview\(\)\|\|townshipCountyOverview\(\)\?'counties':state.level/);
  assert.match(app,/appendSharedBorders\(borderGroup,'counties'\)/);
  assert.match(app,/appendSharedBorders\(group,'towns','regional',state.level==='villages'\)/);
  assert.match(app,/\['#regions path','none',0\]/);
@@ -914,7 +914,7 @@ test('Lazy geometry and council township script retry without clearing saved pre
  assert.match(read('style.css'),/#loadError\{position:absolute;left:50%;top:50%/);
 });
 function isolatedExportGuard(env){
- const start=app.indexOf('async function ensureExportMapReady(){');
+ const start=app.indexOf('function exportContextKey(){');
  const end=app.indexOf('let mapPromise,mapLoadSequence=0;',start);
  assert.ok(start>=0&&end>start);
  const code=app.slice(start,end)+';return ensureExportMapReady;';

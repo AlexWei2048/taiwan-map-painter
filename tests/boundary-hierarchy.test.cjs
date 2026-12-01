@@ -12,11 +12,11 @@ const styleFns=new Function('source',app.slice(presetStart,presetEnd)+
 const tierStart=app.indexOf('function primaryBoundaryTier(){');
 const tierEnd=app.indexOf('\nfunction syncBorderControls(){',tierStart);
 assert.ok(tierStart>=0&&tierEnd>tierStart);
-const tierFns=new Function('state','councilCountyOverview','mayorTownBoundaryOverlay',
+const tierFns=new Function('state','councilCountyOverview','mayorTownBoundaryOverlay','townshipCountyOverview',
  app.slice(tierStart,tierEnd)+';return {tier:primaryBoundaryTier(),keys:primaryBoundaryKeys(),key:borderControlKey}');
-const readTier=(level,overview=false)=>{
+const readTier=(level,overview=false,townshipOverview=false)=>{
  const state={level};
- return tierFns(state,()=>overview,()=>false);
+ return tierFns(state,()=>overview,()=>false,()=>townshipOverview);
 };
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 
@@ -79,6 +79,7 @@ test('primary boundary UI controls and SVG tier follow the selected map layer',(
   assert.equal(ui.key('countyBoundaryWidth','countyBorderWidth'),'countyBorderWidth');
  }
  assert.equal(readTier('council',true).tier,'county','county overview uses county rather than electorate style');
+ assert.equal(readTier('towns',false,true).tier,'county','nationwide township overview uses county boundaries');
  assert.ok(app.includes("['#districtBorders path',state[primary.color],state[primary.width]]"));
  assert.ok(app.includes("['#borders path',state.countyBorderColor,state.countyBorderWidth]"));
  assert.ok(app.includes("['#townBorders path',state.townBorderColor,state.townBorderWidth]"));

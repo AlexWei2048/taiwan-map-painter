@@ -16,7 +16,7 @@ test('the latest history click wins after navigating away during loading',async(
  const loading=new Promise(resolve=>{release=resolve});
  const window={HistoryLoader:{load:()=>loading},addEventListener(){},dispatchEvent(){}};
  vm.runInNewContext(fs.readFileSync('workspace-categories.js','utf8'),{
-  window,Event:class Event{},toast(message){throw Error(message)},document:{getElementById:id=>buttons.get(id),querySelector:()=>null,body:{classList:{contains:()=>false,toggle(){}}}}
+  window,state:{workspaceMode:'free',fillMode:'manual'},Event:class Event{},toast(message){throw Error(message)},document:{getElementById:id=>buttons.get(id),querySelector:()=>null,body:{classList:{contains:()=>false,toggle(){}}}}
  });
  const history=buttons.get('categoryHistory');
  const first=history.click();
