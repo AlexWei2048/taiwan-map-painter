@@ -225,3 +225,11 @@
 可复用的新来源路径，避免重复研究：
 - CEC Nuxt页面列表可读API：`https://web.cec.gov.tw/api/{site}/article/list?id={categoryId}&page=1&webRoute={site}`；详情 `https://web.cec.gov.tw/api/{site}/article/{articleId}`。返回fileList的fileId可直接组成 `/api/file/{fileId}.pdf`。台北县2002议员类别1273、原始清册16591（PDF bfa1038e-44fc-44ff-b023-ea32baa04210）、本轮概况16650。澎湖出版类别4297仅近年5本，台南类别1008第一页多近年资料；不要重复空SSR抓取。
 - OpenFun镜像 `https://huggingface.co/datasets/openfun/tw-cc-data/resolve/main/councilor/data.parquet`（13857条）、term/data.parquet（412条），候选人表1994主要是省议员与北高市，不能当县议员。API原站Anubis未绕过，直接读公开HF镜像及已定位官方原站。南投原站 `https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district={1,2,3,4,5,7,8}`，新竹市 `https://www.hsinchu-cc.gov.tw/tc/history.aspx?mid=103&c=3&key=`。台北县/桃园/屏东名录本轮503，台东502，未由镜像状态直接补录。
+
+
+### 本轮发布核验结果（已完成，覆盖上文“尚待发布”状态）
+
+- 代码/证据提交 `4669343fb5b23c52909b027496552c3952446231`；自动生成正式数据提交 `ac3374125604d66d7d959b810d7b2275f8224b49`。刷新46680399312、最终数据Pages46680552051均成功；历史乡镇集成46680399152、地图性能46680399190、标签46680398383、2022快照46680399271成功。回归46680398539仍失败，未称全站通过。
+- 线上8个实际缓存版本文件均HTTP200且与ac337412逐字节一致：loader/local脚本、1994候选资产v70、2002主资产v7、2002乡镇档、独立名录证据、正式完整度报告、优先待办。证据 `reports/roster-electorate-online-verification-20261201.json`。
+- 正式审计revision4669343f为1384项，missing1124 / partial249 / conflict6 / unverified5；不适用6、错误0，字段任务5024。分年1992:25、1994:1353、1996:1、1998:3、2000:1、2002:1。完整专项30/30及最后原表/趋势专项14/14通过；全量528项516通过、12项既有失败，已排除本轮新增失败。
+- 当前主分支数据及线上一致，工作区已同步生成版本。下一轮继续六处剩余冲突；2002现在仅来源差异，不再列五乡镇选举人数缺失。25个前届同名者及两处姓名异文仍未知；不要再用完整名录批量确认其现任，应先排除提前离任。南投/新竹其余62个非现任已补，勿重做。新完整度/任务清单为准，旧182差额说明仅保留在历史证据中。

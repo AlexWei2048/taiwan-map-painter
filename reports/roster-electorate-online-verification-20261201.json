@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-01T15:34:40.844669+00:00",
+  "repositoryHead": "ac3374125604d66d7d959b810d7b2275f8224b49",
+  "substantiveCommit": "4669343fb5b23c52909b027496552c3952446231",
+  "results": [
+    {
+      "path": "history-loader.js",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-loader.js",
+      "status": 200,
+      "bytes": 5864,
+      "sha256": "bd414c9b7f604ee7ea4e4575f525dbd92b4ba15d7e05caa65fb0b8ef2a4fae63",
+      "repositorySha256": "bd414c9b7f604ee7ea4e4575f525dbd92b4ba15d7e05caa65fb0b8ef2a4fae63",
+      "matches": true
+    },
+    {
+      "path": "history-local.js",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/history-local.js?v=20261201-reviewed-electorate-rosters1",
+      "status": 200,
+      "bytes": 64786,
+      "sha256": "0cd1c039ffd6bb9ed3b3e5e52e2fd5a926582a6e5f5e11ac8867d0a066d9c40e",
+      "repositorySha256": "0cd1c039ffd6bb9ed3b3e5e52e2fd5a926582a6e5f5e11ac8867d0a066d9c40e",
+      "matches": true
+    },
+    {
+      "path": "assets/history-local-1994-council.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-1994-council.json?v=70",
+      "status": 200,
+      "bytes": 1188151,
+      "sha256": "60f7e45200812b9c2d44ba8e59b98b93c76bceaefdb873af5150a937cbd04fb8",
+      "repositorySha256": "60f7e45200812b9c2d44ba8e59b98b93c76bceaefdb873af5150a937cbd04fb8",
+      "matches": true
+    },
+    {
+      "path": "assets/history-local-2002.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-2002.json?v=20261126-municipal-roster-v7",
+      "status": 200,
+      "bytes": 2430396,
+      "sha256": "6c4c2ca409fb5e417ab366237aa9cedf5f4f66d0ad0065c379f3b9e478e6bb79",
+      "repositorySha256": "6c4c2ca409fb5e417ab366237aa9cedf5f4f66d0ad0065c379f3b9e478e6bb79",
+      "matches": true
+    },
+    {
+      "path": "assets/history-council-town-2002.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-council-town-2002.json?v=20261201-electorate1",
+      "status": 200,
+      "bytes": 1085171,
+      "sha256": "2919becfc8e8a7d7d743e4ebfab59292dfbee90c9a8e65af8170d63ffa206ed5",
+      "repositorySha256": "2919becfc8e8a7d7d743e4ebfab59292dfbee90c9a8e65af8170d63ffa206ed5",
+      "matches": true
+    },
+    {
+      "path": "sources/history-1994-official-term-nonmatches-20261201.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-1994-official-term-nonmatches-20261201.json",
+      "status": 200,
+      "bytes": 30933,
+      "sha256": "9272761e640ff88528aa015960f146e3d3ce439004dccc440f486735a71b027e",
+      "repositorySha256": "9272761e640ff88528aa015960f146e3d3ce439004dccc440f486735a71b027e",
+      "matches": true
+    },
+    {
+      "path": "reports/data-completeness.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/data-completeness.json",
+      "status": 200,
+      "bytes": 433470,
+      "sha256": "1f71d8f3f1affc80fbca693a05b91cd11e2897013066863c9c7c05288f58cfa7",
+      "repositorySha256": "1f71d8f3f1affc80fbca693a05b91cd11e2897013066863c9c7c05288f58cfa7",
+      "matches": true
+    },
+    {
+      "path": "reports/data-backfill-priority.json",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/reports/data-backfill-priority.json",
+      "status": 200,
+      "bytes": 459080,
+      "sha256": "039f5317a933b736f944b595dc58ef750d5b1820e5b84851449ee5d7ef789138",
+      "repositorySha256": "039f5317a933b736f944b595dc58ef750d5b1820e5b84851449ee5d7ef789138",
+      "matches": true
+    }
+  ],
+  "allMatch": true,
+  "generatedDataCommit": "ac3374125604d66d7d959b810d7b2275f8224b49",
+  "workflowRuns": {
+    "completenessRefresh": {
+      "id": 46680399312,
+      "conclusion": "success"
+    },
+    "dataPages": {
+      "id": 46680552051,
+      "conclusion": "success"
+    },
+    "councilTownIntegration": {
+      "id": 46680399152,
+      "conclusion": "success"
+    },
+    "mapPerformance": {
+      "id": 46680399190,
+      "conclusion": "success"
+    },
+    "publishedLabels": {
+      "id": 46680398383,
+      "conclusion": "success"
+    },
+    "snapshot2022": {
+      "id": 46680399271,
+      "conclusion": "success"
+    },
+    "websiteRegression": {
+      "id": 46680398539,
+      "conclusion": "failure"
+    }
+  },
+  "localTests": {
+    "initialAffected": {
+      "total": 30,
+      "passed": 30
+    },
+    "finalSourceAndTrend": {
+      "total": 14,
+      "passed": 14
+    },
+    "fullNode": {
+      "total": 528,
+      "passed": 516,
+      "failed": 12,
+      "newFailures": 0,
+      "limitation": "12 prior UI/party-trend contract failures remain; not a full site acceptance."
+    }
+  },
+  "changes": {
+    "newNonincumbencyFields": 62,
+    "correctedDistrictElectorateFields": 1,
+    "restoredTownElectorateFields": 5,
+    "allOriginalCandidateArraysPreserved": true
+  },
+  "audit": {
+    "before": {
+      "missing": 1169,
+      "partial": 254,
+      "conflict": 6,
+      "unverified": 5,
+      "active": 1434
+    },
+    "after": {
+      "missing": 1124,
+      "partial": 249,
+      "conflict": 6,
+      "unverified": 5,
+      "active": 1384
+    },
+    "errors": 0,
+    "fieldTaskCount": 5024
+  }
+}
