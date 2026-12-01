@@ -90,6 +90,35 @@ function scanCouncilTownCoverage(s,byContest,source){
  coverage.push({year:s.year,office:'council',electorate:'town_breakdown',contests:contests.length-issues.length,candidateRecords:Object.values(byContest).reduce((n,a)=>n+a.rows.length,0),source,geographyGroups:{expectedContests:contests.length,missingContests:issues.length}});
  return {issues,coverage};
 }
+function scanCouncilTownProfiles(s,byContest,source){
+ const issues=[],coverage=[],ids=new Set(s.elections.filter(e=>e.office==='council').map(e=>e.election_id));
+ const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ const good=n=>Number.isSafeInteger(n)&&n>=0;
+ let expected=0,complete=0,completeContests=0;
+ for(const d of s.contests.filter(c=>ids.has(c.election_id)&&String(c.election_date||s.year).slice(0,4)===String(s.year))){
+  const archive=byContest[d.contest_id];if(!archive?.rows?.length)continue;
+  const totals=new Map();for(const r of archive.rows)totals.set(r.town,(totals.get(r.town)||0)+r.votes);
+  let ok=true;
+  for(const [town,votes] of totals){
+   expected++;const pp=(archive.town_profiles||[]).filter(p=>p.town===town),p=pp[0];
+   const missing=fields.filter(k=>!good(p?.[k]));
+   const conflict=pp.length>1||(!missing.length&&(p.valid_votes!==votes||p.ballots_cast!==p.valid_votes+p.invalid_votes||p.registered_voters<p.ballots_cast));
+   if(!missing.length&&!conflict){complete++;continue}
+   ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'town',county:d.county_name,district:d.district_name,id:d.contest_id,name:town,status:conflict?'conflict':'missing',fields:conflict?'council_town_statistics_reconciliation':'council_town_statistics',source,note:conflict?'乡镇投票统计重复或票数不一致':'候选人乡镇得票已收录；缺投票统计：'+missing.join('、')});
+  }
+  if(ok)completeContests++;
+ }
+ coverage.push({year:s.year,office:'council',electorate:'town_statistics',contests:completeContests,source,geographyGroups:{expectedTownProfiles:expected,completeTownProfiles:complete,incompleteTownProfiles:expected-complete}});
+ return {issues,coverage};
+}
+function scan1994TownshipQueue(archive,queue){
+ const count=archive.counties.reduce((n,c)=>n+c.districts.length,0);
+ const key=(county,town)=>county+'|'+town;
+ const existing=new Set(archive.counties.flatMap(c=>c.districts.map(d=>key(c.county,d.town))));
+ const keys=queue.tasks.map(t=>key(t.county,t.town));
+ if(existing.size!==count||count!==queue.with_candidate_returns||queue.expected!==count+keys.length||queue.missing_complete_candidate_returns!==keys.length||new Set(keys).size!==keys.length||keys.some(k=>existing.has(k)))throw Error('1994乡镇逐区待补清单与原始档案不一致，请先更新参照名录');
+ return {issues:queue.tasks.map(t=>({year:1994,office:'township',electorate:'regional',level:'town',county:t.county,district:t.town,id:key(t.county,t.town),name:'',status:'partial',fields:'candidate_results',source:'reports/1994-township-backfill-queue.json',note:'参照名录待当届公告核定；已有证据：'+t.known.join('、')+'；待补完整票表，不能视为整个选区毫无资料。'})),coverage:[{year:1994,office:'township',electorate:'provisional_roster',contests:count,source:'reports/1994-township-backfill-queue.json',geographyGroups:{provisionalExpectedContests:queue.expected,missingCompleteReturns:keys.length}}]};
+}
 function scanRoster(s,source){
  const issues=[],coverage=[],add=(c,status,fields,note="")=>issues.push({year:2026,office:"local",electorate:"",level:"",county:"",district:"",id:"",name:"",...c,status,fields,source,note}),ids=new Set(),ds=new Map(s.districts.map(d=>[d.id,d])),byD=new Map();
  for(const x of s.candidates){const c={office:x.type,level:"candidate",county:x.county,district:x.district,id:x.id,name:x.name};if(ids.has(x.id))add(c,"conflict","duplicate_candidate_id");ids.add(x.id);if(!ds.has(x.districtId))add(c,"conflict","orphan_contest");const a=byD.get(x.districtId)||[];a.push(x);byD.set(x.districtId,a);const f=["name","number","party"].filter(k=>x[k]==null||x[k]==="");if(!["男","女"].includes(x.gender))f.push("gender");if(f.length)add(c,"missing",f.join(";"));if(!x.officialFinalRoster?.sourceUrl)add(c,"unverified","official_roster_evidence");if(x.numberVerification!=="official")add(c,"unverified","official_ballot_evidence")}
@@ -97,27 +126,28 @@ function scanRoster(s,source){
  for(const [office,n] of Object.entries({mayor:[22,81],council:[221,1493],township:[204,475]})){const d=s.districts.filter(x=>x.type===office).length,c=s.candidates.filter(x=>x.type===office).length;coverage.push({year:2026,office,contests:d,candidateRecords:c,source});if(d!==n[0]||c!==n[1])add({office,level:"year"},"conflict","roster_totals",`expected ${n}; actual ${d},${c}`)}
  return {issues,coverage};
 }
-function extra(archive,kinmen,availability){
+function extra(archive,kinmen,availability,queue){
  const issues=[],add=(year,office,county,district,status,fields,source,note="",level="county")=>issues.push({year,office,electorate:"",level,county,district,id:"",name:"",status,fields,source,note});
  const full=new Set(["臺北縣","高雄縣","新竹縣","連江縣","宜蘭縣"]);
- for(const county of ["臺北縣","宜蘭縣","桃園縣","新竹縣","苗栗縣","臺中縣","彰化縣","南投縣","雲林縣","嘉義縣","臺南縣","高雄縣","屏東縣","臺東縣","花蓮縣","澎湖縣","金門縣","連江縣"])if(!full.has(county))add(1994,"township",county,"","partial","candidate_results","sources/history-1994-township.json",`${archive.counties.filter(c=>c.county===county).reduce((a,c)=>a+c.contest_count,0)}区已有结果；待查当届完整行政区名录`);
+ if(!queue)for(const county of ["臺北縣","宜蘭縣","桃園縣","新竹縣","苗栗縣","臺中縣","彰化縣","南投縣","雲林縣","嘉義縣","臺南縣","高雄縣","屏東縣","臺東縣","花蓮縣","澎湖縣","金門縣","連江縣"])if(!full.has(county))add(1994,"township",county,"","partial","candidate_results","sources/history-1994-township.json",`${archive.counties.filter(c=>c.county===county).reduce((a,c)=>a+c.contest_count,0)}区已有结果；待查当届完整行政区名录`);
  add(1994,"council","金門縣","","partial",["candidate_results","turnout",...(Number.isInteger(kinmen.reserved_seats)?[]:["reserved_seats"])].join(";"),"sources/history-1994-kinmen-partial.json",`${kinmen.candidate_count}参选；${kinmen.elected_count}当选；其他候选人部分资料${kinmen.other_candidates.length}人`);
  add(1992,"legislative","连江县","","unverified","regional_town_candidate_transposition","assets/history-legislative-1992-local.json","原报塘岐、后沃两名候选人票数对调为唯一单组对账修复，待原始票表复核","county");
  add(1992,"legislative","","","partial","local_turnout_residual","assets/history-legislative-1992-local.json","山地地方与全区有效票已一致，选举人数差27、投票人数及无效票差15；平地统计差额仍待定位","national");
  for(const y of [1996,2000])add(y,"president","台南市","中区、西区","unverified","historical_boundary","history-presidential.js","采用合并后轮廓","town");
  add(1992,"legislative","","","unverified","historical_boundary","history-legislative.js","金门和马祖仍采用参考年份归属，其他选区采用政大当届乡镇归属及现行近似轮廓","map");
  if(availability.status!=="published")add(2026,"local","","",availability.status==="awaiting_results"?"not_yet_available":"unscanned","official_results","assets/history-2026-availability.json","选举结果未发布或须另行扫描","year");
- return {issues,coverage:[]};
+ const precise=queue?scan1994TownshipQueue(archive,queue):{issues:[],coverage:[]};
+ return {issues:[...issues,...precise.issues],coverage:precise.coverage};
 }
 function render(reports,revision){
  const issues=reports.flatMap(r=>r.issues),coverage=reports.flatMap(r=>r.coverage),errors=reports.flatMap(r=>r.errors||[]);
  issues.sort((a,b)=>a.year-b.year||[a.office,a.electorate,a.level,a.county,a.district,a.id,a.status,a.fields].join("|").localeCompare([b.office,b.electorate,b.level,b.county,b.district,b.id,b.status,b.fields].join("|")));
  const counts={},fieldCounts={};for(const x of issues){counts[x.status]=(counts[x.status]||0)+1;if(["missing","partial","unverified","conflict"].includes(x.status))for(const f of x.fields.split(";"))fieldCounts[f]=(fieldCounts[f]||0)+1}
  const columns=["year","office","electorate","level","county","district","id","name","status","fields","source","note"],rows=issues.map(x=>columns.map(k=>x[k]??""));
- const j={schemaVersion:1,revision,counts,fieldCounts,coverage,errors,columns,issues:rows,limitations:["选举人男女分项不属于产品必需数据；仅审计候选人（含副职、不分区、侨选）的逐人性别，后台已核实选举人性别资料保留但不计缺口。","扫描现有记录，不等于外部原始名册全量核对。","地图边界仅列已知问题及范围缺项，未运行所有浏览器地图。","2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。","候选记录按选区计数，重复参选组合不等于独立自然人数。","未重新查阅所有官方原件；未扫描错误独立记录。","1994议员乡镇拆分缺口属于扩展数据，单列，不等同候选人票表缺档；金门部分票表仍另列。","1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。"]};
+ const j={schemaVersion:1,revision,counts,fieldCounts,coverage,errors,columns,issues:rows,limitations:["选举人男女分项不属于产品必需数据；仅审计候选人（含副职、不分区、侨选）的逐人性别，后台已核实选举人性别资料保留但不计缺口。","扫描现有记录，不等于外部原始名册全量核对。","地图边界仅列已知问题及范围缺项，未运行所有浏览器地图。","2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。","候选记录按选区计数，重复参选组合不等于独立自然人数。","未重新查阅所有官方原件；未扫描错误独立记录。","议员乡镇候选人得票及乡镇投票统计分开扫描，均不等同选区级候选人票表缺档；金门部分票表仍另列。","1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。"]};
  const q=x=>'"'+String(x??"").replaceAll('"','""')+'"';
  const csv="\ufeff"+columns.map(q).join(",")+"\n"+rows.map(a=>a.map(q).join(",")).join("\n")+"\n";
  const md=["# 数据完整性审计","",`数据基准：\`${revision}\`。行数为任务记录数，非缺失候选人总数。`,"","## 状态","",...Object.entries(counts).map(([k,v])=>`- ${k}: ${v}`),"","## 字段","",...Object.entries(fieldCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`),"","## 年度覆盖","","| 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |","|---|---|---|---:|---:|---|",...coverage.map(c=>`| ${c.year} | ${c.office} | ${c.electorate||"—"} | ${c.contests??"—"} | ${c.candidateRecords??"—"} | ${JSON.stringify(c.geographyGroups||{})} |`),"","## 扫描错误",...errors.map(e=>`- ${e}`),...(errors.length?[]:["无。"]),"","## 限制",...j.limitations.map(s=>"- "+s),"","## 复现","`python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。",""].join("\n");
  return {json:JSON.stringify(j)+"\n",csv,md};
 }
-module.exports={scan,scanRoster,scanCouncilTownCoverage,extra,render};
+module.exports={scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,render};
