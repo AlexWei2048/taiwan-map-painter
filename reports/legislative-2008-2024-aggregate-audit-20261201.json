@@ -1,0 +1,1689 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "03d8bc215427ee038c4ec81e006c3811a51146fa",
+  "scope": "区域民代县市有效票合计、不分区全区逐党票数、2008/2012/2016不分区县市有效票合计。区域人数与席次仅为站内计数；不等于独立逐人名录、少数民族、投票统计、乡镇票数或地理边界核验。",
+  "results": [
+    {
+      "year": 2008,
+      "sourceBlob": "f91e24681d596d758ecb3f26fd102375bd6f793c",
+      "sourceUrls": [
+        "https://vote.nccu.edu.tw/cec/B2008005.PDF"
+      ],
+      "note": "",
+      "counts": {
+        "regional": 283,
+        "regionalSeats": 73,
+        "regionalCountyMatches": 25,
+        "regionalCountyTotal": 25,
+        "partyMatches": 12,
+        "partyTotal": 12,
+        "partyCountyMatches": 25,
+        "partyCountyTotal": 25,
+        "regionalVotes": 9740896,
+        "partyVotes": 9780573
+      },
+      "regionalCounty": [
+        {
+          "area": "台北市",
+          "expected": 1237345,
+          "actual": 1237345,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 684907,
+          "actual": 684907,
+          "difference": 0
+        },
+        {
+          "area": "台北县",
+          "expected": 1641134,
+          "actual": 1641134,
+          "difference": 0
+        },
+        {
+          "area": "宜兰县",
+          "expected": 178744,
+          "actual": 178744,
+          "difference": 0
+        },
+        {
+          "area": "桃园县",
+          "expected": 765880,
+          "actual": 765880,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 192253,
+          "actual": 192253,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 238581,
+          "actual": 238581,
+          "difference": 0
+        },
+        {
+          "area": "台中县",
+          "expected": 619665,
+          "actual": 619665,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 578100,
+          "actual": 578100,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 203398,
+          "actual": 203398,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 315050,
+          "actual": 315050,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 245612,
+          "actual": 245612,
+          "difference": 0
+        },
+        {
+          "area": "台南县",
+          "expected": 475573,
+          "actual": 475573,
+          "difference": 0
+        },
+        {
+          "area": "高雄县",
+          "expected": 559356,
+          "actual": 559356,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 373490,
+          "actual": 373490,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 56952,
+          "actual": 56952,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 94201,
+          "actual": 94201,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 38613,
+          "actual": 38613,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 145930,
+          "actual": 145930,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 163517,
+          "actual": 163517,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 444879,
+          "actual": 444879,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 113003,
+          "actual": 113003,
+          "difference": 0
+        },
+        {
+          "area": "台南市",
+          "expected": 343761,
+          "actual": 343761,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 26564,
+          "actual": 26564,
+          "difference": 0
+        },
+        {
+          "area": "连江县",
+          "expected": 4388,
+          "actual": 4388,
+          "difference": 0
+        }
+      ],
+      "partyNational": [
+        {
+          "party": "公民党",
+          "expected": 48192,
+          "actual": 48192,
+          "match": true
+        },
+        {
+          "party": "制宪联盟",
+          "expected": 30315,
+          "actual": 30315,
+          "match": true
+        },
+        {
+          "party": "台湾团结联盟",
+          "expected": 344887,
+          "actual": 344887,
+          "match": true
+        },
+        {
+          "party": "第三社会党",
+          "expected": 45594,
+          "actual": 45594,
+          "match": true
+        },
+        {
+          "party": "民主进步党",
+          "expected": 3610106,
+          "actual": 3610106,
+          "match": true
+        },
+        {
+          "party": "新党",
+          "expected": 386660,
+          "actual": 386660,
+          "match": true
+        },
+        {
+          "party": "绿党",
+          "expected": 58473,
+          "actual": 58473,
+          "match": true
+        },
+        {
+          "party": "台湾农民党",
+          "expected": 57144,
+          "actual": 57144,
+          "match": true
+        },
+        {
+          "party": "无党团结联盟",
+          "expected": 68527,
+          "actual": 68527,
+          "match": true
+        },
+        {
+          "party": "中国国民党",
+          "expected": 5010801,
+          "actual": 5010801,
+          "match": true
+        },
+        {
+          "party": "红党",
+          "expected": 77870,
+          "actual": 77870,
+          "match": true
+        },
+        {
+          "party": "客家党",
+          "expected": 42004,
+          "actual": 42004,
+          "match": true
+        }
+      ],
+      "partyCounty": [
+        {
+          "area": "台北市",
+          "expected": 1241682,
+          "actual": 1241682,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 686743,
+          "actual": 686743,
+          "difference": 0
+        },
+        {
+          "area": "台北县",
+          "expected": 1648836,
+          "actual": 1648836,
+          "difference": 0
+        },
+        {
+          "area": "宜兰县",
+          "expected": 178872,
+          "actual": 178872,
+          "difference": 0
+        },
+        {
+          "area": "桃园县",
+          "expected": 771850,
+          "actual": 771850,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 195144,
+          "actual": 195144,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 236260,
+          "actual": 236260,
+          "difference": 0
+        },
+        {
+          "area": "台中县",
+          "expected": 618851,
+          "actual": 618851,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 564959,
+          "actual": 564959,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 208186,
+          "actual": 208186,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 305439,
+          "actual": 305439,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 238892,
+          "actual": 238892,
+          "difference": 0
+        },
+        {
+          "area": "台南县",
+          "expected": 467742,
+          "actual": 467742,
+          "difference": 0
+        },
+        {
+          "area": "高雄县",
+          "expected": 557140,
+          "actual": 557140,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 386762,
+          "actual": 386762,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 78880,
+          "actual": 78880,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 119669,
+          "actual": 119669,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 36867,
+          "actual": 36867,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 147613,
+          "actual": 147613,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 162818,
+          "actual": 162818,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 445011,
+          "actual": 445011,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 111827,
+          "actual": 111827,
+          "difference": 0
+        },
+        {
+          "area": "台南市",
+          "expected": 340230,
+          "actual": 340230,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 25979,
+          "actual": 25979,
+          "difference": 0
+        },
+        {
+          "area": "连江县",
+          "expected": 4321,
+          "actual": 4321,
+          "difference": 0
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "sourceBlob": "cb174aa97c09941ddc76951d6bd3f59e404978b2",
+      "sourceUrls": [
+        "https://vote.nccu.edu.tw/cec/B2012005.PDF",
+        "https://votetw.com/data/election/20120101T4A2",
+        "https://electionsarchive.com/tw/2012-01-14-legislative/party-list"
+      ],
+      "note": "政大第5页政党票为13162373，国民党+100、民进党+102、台联党+99，台中市合计+301，且金门与连江县标签互换。最终统计13162072，按最终逐党总数对账；县市比较保留政大原标签及差异。",
+      "counts": {
+        "regional": 267,
+        "regionalSeats": 73,
+        "regionalCountyMatches": 22,
+        "regionalCountyTotal": 22,
+        "partyMatches": 11,
+        "partyTotal": 11,
+        "partyCountyMatches": 19,
+        "partyCountyTotal": 22,
+        "regionalVotes": 12943139,
+        "partyVotes": 13162072
+      },
+      "regionalCounty": [
+        {
+          "area": "宜兰县",
+          "expected": 246274,
+          "actual": 246274,
+          "difference": 0
+        },
+        {
+          "area": "桃园县",
+          "expected": 1075132,
+          "actual": 1075132,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 277903,
+          "actual": 277903,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 311786,
+          "actual": 311786,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 716877,
+          "actual": 716877,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 275014,
+          "actual": 275014,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 379041,
+          "actual": 379041,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 303372,
+          "actual": 303372,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 459664,
+          "actual": 459664,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 76170,
+          "actual": 76170,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 128731,
+          "actual": 128731,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 44579,
+          "actual": 44579,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 210321,
+          "actual": 210321,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 228717,
+          "actual": 228717,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 148171,
+          "actual": 148171,
+          "difference": 0
+        },
+        {
+          "area": "台北市",
+          "expected": 1571749,
+          "actual": 1571749,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 1624606,
+          "actual": 1624606,
+          "difference": 0
+        },
+        {
+          "area": "新北市",
+          "expected": 2258720,
+          "actual": 2258720,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 1486124,
+          "actual": 1486124,
+          "difference": 0
+        },
+        {
+          "area": "台南市",
+          "expected": 1077402,
+          "actual": 1077402,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 37729,
+          "actual": 37729,
+          "difference": 0
+        },
+        {
+          "area": "连江县",
+          "expected": 5057,
+          "actual": 5057,
+          "difference": 0
+        }
+      ],
+      "partyNational": [
+        {
+          "party": "台湾国民会议",
+          "expected": 118632,
+          "actual": 118632,
+          "match": true
+        },
+        {
+          "party": "人民最大党",
+          "expected": 84818,
+          "actual": 84818,
+          "match": true
+        },
+        {
+          "party": "民主进步党",
+          "expected": 4556424,
+          "actual": 4556424,
+          "match": true
+        },
+        {
+          "party": "台湾团结联盟",
+          "expected": 1178797,
+          "actual": 1178797,
+          "match": true
+        },
+        {
+          "party": "中国国民党",
+          "expected": 5863279,
+          "actual": 5863279,
+          "match": true
+        },
+        {
+          "party": "新党",
+          "expected": 195960,
+          "actual": 195960,
+          "match": true
+        },
+        {
+          "party": "健保免费连线",
+          "expected": 163344,
+          "actual": 163344,
+          "match": true
+        },
+        {
+          "party": "绿党",
+          "expected": 229566,
+          "actual": 229566,
+          "match": true
+        },
+        {
+          "party": "亲民党",
+          "expected": 722089,
+          "actual": 722089,
+          "match": true
+        },
+        {
+          "party": "中华民国台湾基本法连线",
+          "expected": 19274,
+          "actual": 19274,
+          "match": true
+        },
+        {
+          "party": "台湾主义党",
+          "expected": 29889,
+          "actual": 29889,
+          "match": true
+        }
+      ],
+      "partyCounty": [
+        {
+          "area": "宜兰县",
+          "expected": 253080,
+          "actual": 253080,
+          "difference": 0
+        },
+        {
+          "area": "桃园县",
+          "expected": 1103428,
+          "actual": 1103428,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 284585,
+          "actual": 284585,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 317445,
+          "actual": 317445,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 714879,
+          "actual": 714879,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 283491,
+          "actual": 283491,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 374685,
+          "actual": 374685,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 302468,
+          "actual": 302468,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 484250,
+          "actual": 484250,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 106141,
+          "actual": 106141,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 164694,
+          "actual": 164694,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 44029,
+          "actual": 44029,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 213882,
+          "actual": 213882,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 231297,
+          "actual": 231297,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 148663,
+          "actual": 148663,
+          "difference": 0
+        },
+        {
+          "area": "台北市",
+          "expected": 1589804,
+          "actual": 1589804,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 1633481,
+          "actual": 1633481,
+          "difference": 0
+        },
+        {
+          "area": "新北市",
+          "expected": 2292187,
+          "actual": 2292187,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 1498384,
+          "actual": 1498083,
+          "difference": -301
+        },
+        {
+          "area": "台南市",
+          "expected": 1078534,
+          "actual": 1078534,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 5054,
+          "actual": 37912,
+          "difference": 32858
+        },
+        {
+          "area": "连江县",
+          "expected": 37912,
+          "actual": 5054,
+          "difference": -32858
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "sourceBlob": "4d0b536faa4f048f1aaa70691c53372adfaf4215",
+      "sourceUrls": [
+        "https://vote.nccu.edu.tw/cec/B2016005.PDF"
+      ],
+      "note": "",
+      "counts": {
+        "regional": 354,
+        "regionalSeats": 73,
+        "regionalCountyMatches": 22,
+        "regionalCountyTotal": 22,
+        "partyMatches": 18,
+        "partyTotal": 18,
+        "partyCountyMatches": 22,
+        "partyCountyTotal": 22,
+        "regionalVotes": 11941149,
+        "partyVotes": 12190139
+      },
+      "regionalCounty": [
+        {
+          "area": "宜兰县",
+          "expected": 224281,
+          "actual": 224281,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 254427,
+          "actual": 254427,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 280155,
+          "actual": 280155,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 663317,
+          "actual": 663317,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 245843,
+          "actual": 245843,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 340297,
+          "actual": 340297,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 272664,
+          "actual": 272664,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 416252,
+          "actual": 416252,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 65933,
+          "actual": 65933,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 117594,
+          "actual": 117594,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 41709,
+          "actual": 41709,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 189869,
+          "actual": 189869,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 219311,
+          "actual": 219311,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 137097,
+          "actual": 137097,
+          "difference": 0
+        },
+        {
+          "area": "台北市",
+          "expected": 1438308,
+          "actual": 1438308,
+          "difference": 0
+        },
+        {
+          "area": "新北市",
+          "expected": 2075212,
+          "actual": 2075212,
+          "difference": 0
+        },
+        {
+          "area": "桃园市",
+          "expected": 1037190,
+          "actual": 1037190,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 1421077,
+          "actual": 1421077,
+          "difference": 0
+        },
+        {
+          "area": "台南市",
+          "expected": 977972,
+          "actual": 977972,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 1482074,
+          "actual": 1482074,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 36267,
+          "actual": 36267,
+          "difference": 0
+        },
+        {
+          "area": "连江县",
+          "expected": 4300,
+          "actual": 4300,
+          "difference": 0
+        }
+      ],
+      "partyNational": [
+        {
+          "party": "民主进步党",
+          "expected": 5370953,
+          "actual": 5370953,
+          "match": true
+        },
+        {
+          "party": "中国国民党",
+          "expected": 3280949,
+          "actual": 3280949,
+          "match": true
+        },
+        {
+          "party": "亲民党",
+          "expected": 794838,
+          "actual": 794838,
+          "match": true
+        },
+        {
+          "party": "时代力量",
+          "expected": 744315,
+          "actual": 744315,
+          "match": true
+        },
+        {
+          "party": "新党",
+          "expected": 510074,
+          "actual": 510074,
+          "match": true
+        },
+        {
+          "party": "绿党社会民主党联盟",
+          "expected": 308106,
+          "actual": 308106,
+          "match": true
+        },
+        {
+          "party": "台湾团结联盟",
+          "expected": 305675,
+          "actual": 305675,
+          "match": true
+        },
+        {
+          "party": "信心希望联盟",
+          "expected": 206629,
+          "actual": 206629,
+          "match": true
+        },
+        {
+          "party": "民国党",
+          "expected": 197627,
+          "actual": 197627,
+          "match": true
+        },
+        {
+          "party": "军公教联盟党",
+          "expected": 87213,
+          "actual": 87213,
+          "match": true
+        },
+        {
+          "party": "无党团结联盟",
+          "expected": 77672,
+          "actual": 77672,
+          "match": true
+        },
+        {
+          "party": "树党",
+          "expected": 77174,
+          "actual": 77174,
+          "match": true
+        },
+        {
+          "party": "中华统一促进党",
+          "expected": 56347,
+          "actual": 56347,
+          "match": true
+        },
+        {
+          "party": "健保免费连线",
+          "expected": 51024,
+          "actual": 51024,
+          "match": true
+        },
+        {
+          "party": "自由台湾党",
+          "expected": 47988,
+          "actual": 47988,
+          "match": true
+        },
+        {
+          "party": "和平鸽联盟党",
+          "expected": 30617,
+          "actual": 30617,
+          "match": true
+        },
+        {
+          "party": "台湾独立党",
+          "expected": 27496,
+          "actual": 27496,
+          "match": true
+        },
+        {
+          "party": "大爱宪改联盟",
+          "expected": 15442,
+          "actual": 15442,
+          "match": true
+        }
+      ],
+      "partyCounty": [
+        {
+          "area": "宜兰县",
+          "expected": 230426,
+          "actual": 230426,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 264703,
+          "actual": 264703,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 282680,
+          "actual": 282680,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 659197,
+          "actual": 659197,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 255263,
+          "actual": 255263,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 339745,
+          "actual": 339745,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 274392,
+          "actual": 274392,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 443309,
+          "actual": 443309,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 95309,
+          "actual": 95309,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 152350,
+          "actual": 152350,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 41882,
+          "actual": 41882,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 192341,
+          "actual": 192341,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 220583,
+          "actual": 220583,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 138245,
+          "actual": 138245,
+          "difference": 0
+        },
+        {
+          "area": "台北市",
+          "expected": 1457549,
+          "actual": 1457549,
+          "difference": 0
+        },
+        {
+          "area": "新北市",
+          "expected": 2118363,
+          "actual": 2118363,
+          "difference": 0
+        },
+        {
+          "area": "桃园市",
+          "expected": 1065693,
+          "actual": 1065693,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 1430693,
+          "actual": 1430693,
+          "difference": 0
+        },
+        {
+          "area": "台南市",
+          "expected": 987734,
+          "actual": 987734,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 1499073,
+          "actual": 1499073,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 36179,
+          "actual": 36179,
+          "difference": 0
+        },
+        {
+          "area": "连江县",
+          "expected": 4430,
+          "actual": 4430,
+          "difference": 0
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "sourceBlob": "0f737266ee80bf05a5d072120c71cb12811aa2f6",
+      "sourceUrls": [
+        "https://vote.nccu.edu.tw/cec/B2020005.PDF#page=3",
+        "https://www.votetw.com/data/election/20200101T1A2",
+        "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=N&dataType=tickets&deptCode=000&legisId=L4&liCode=0000&prvCode=00&subjectId=L0&themeId=e002307160cbb898376da0c9cbb9ba16&typeId=ELC"
+      ],
+      "note": "政大PDF整份超限；搜索索引第3页显示高雄、新北、桃园三市标签错位。区域县市按VoteTW统计复核，不按错误标签改票。",
+      "counts": {
+        "regional": 410,
+        "regionalSeats": 73,
+        "regionalCountyMatches": 22,
+        "regionalCountyTotal": 22,
+        "partyMatches": 19,
+        "partyTotal": 19,
+        "partyCountyMatches": 0,
+        "partyCountyTotal": 0,
+        "regionalVotes": 13885428,
+        "partyVotes": 14160138
+      },
+      "regionalCounty": [
+        {
+          "area": "连江县",
+          "expected": 6000,
+          "actual": 6000,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 46903,
+          "actual": 46903,
+          "difference": 0
+        },
+        {
+          "area": "宜兰县",
+          "expected": 262850,
+          "actual": 262850,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 310499,
+          "actual": 310499,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 317464,
+          "actual": 317464,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 753498,
+          "actual": 753498,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 283203,
+          "actual": 283203,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 395787,
+          "actual": 395787,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 297139,
+          "actual": 297139,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 471719,
+          "actual": 471719,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 78161,
+          "actual": 78161,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 139354,
+          "actual": 139354,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 49722,
+          "actual": 49722,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 220087,
+          "actual": 220087,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 257790,
+          "actual": 257790,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 160019,
+          "actual": 160019,
+          "difference": 0
+        },
+        {
+          "area": "台北市",
+          "expected": 1610380,
+          "actual": 1610380,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 1731386,
+          "actual": 1731386,
+          "difference": 0
+        },
+        {
+          "area": "新北市",
+          "expected": 2409927,
+          "actual": 2409927,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 1668780,
+          "actual": 1668780,
+          "difference": 0
+        },
+        {
+          "area": "台南市",
+          "expected": 1150580,
+          "actual": 1150580,
+          "difference": 0
+        },
+        {
+          "area": "桃园市",
+          "expected": 1264180,
+          "actual": 1264180,
+          "difference": 0
+        }
+      ],
+      "partyNational": [
+        {
+          "party": "合一行动联盟",
+          "expected": 17515,
+          "actual": 17515,
+          "match": true
+        },
+        {
+          "party": "中华统一促进党",
+          "expected": 32966,
+          "actual": 32966,
+          "match": true
+        },
+        {
+          "party": "亲民党",
+          "expected": 518921,
+          "actual": 518921,
+          "match": true
+        },
+        {
+          "party": "安定力量",
+          "expected": 94563,
+          "actual": 94563,
+          "match": true
+        },
+        {
+          "party": "台湾基进",
+          "expected": 447286,
+          "actual": 447286,
+          "match": true
+        },
+        {
+          "party": "时代力量",
+          "expected": 1098100,
+          "actual": 1098100,
+          "match": true
+        },
+        {
+          "party": "新党",
+          "expected": 147373,
+          "actual": 147373,
+          "match": true
+        },
+        {
+          "party": "喜乐岛联盟",
+          "expected": 29324,
+          "actual": 29324,
+          "match": true
+        },
+        {
+          "party": "中国国民党",
+          "expected": 4723504,
+          "actual": 4723504,
+          "match": true
+        },
+        {
+          "party": "一边一国行动党",
+          "expected": 143617,
+          "actual": 143617,
+          "match": true
+        },
+        {
+          "party": "劳动党",
+          "expected": 19941,
+          "actual": 19941,
+          "match": true
+        },
+        {
+          "party": "绿党",
+          "expected": 341465,
+          "actual": 341465,
+          "match": true
+        },
+        {
+          "party": "宗教联盟",
+          "expected": 31117,
+          "actual": 31117,
+          "match": true
+        },
+        {
+          "party": "民主进步党",
+          "expected": 4811241,
+          "actual": 4811241,
+          "match": true
+        },
+        {
+          "party": "台湾民众党",
+          "expected": 1588806,
+          "actual": 1588806,
+          "match": true
+        },
+        {
+          "party": "台湾维新",
+          "expected": 11952,
+          "actual": 11952,
+          "match": true
+        },
+        {
+          "party": "台澎党",
+          "expected": 11681,
+          "actual": 11681,
+          "match": true
+        },
+        {
+          "party": "国会政党联盟",
+          "expected": 40331,
+          "actual": 40331,
+          "match": true
+        },
+        {
+          "party": "台湾团结联盟",
+          "expected": 50435,
+          "actual": 50435,
+          "match": true
+        }
+      ],
+      "partyCounty": []
+    },
+    {
+      "year": 2024,
+      "sourceBlob": "8738b5206752b19e2b2be201b06d9584c8560afa",
+      "sourceUrls": [
+        "https://votetw.com/data/election/20240101T1A2",
+        "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=N&dataType=tickets&deptCode=000&legisId=L4&liCode=0000&prvCode=00&subjectId=L0&themeId=e753a8e7a7bcc09fa51d1aea0024a843&typeId=ELC"
+      ],
+      "note": "政大PDF超限；区域县市采用VoteTW，不分区采用中选会最终统计。",
+      "counts": {
+        "regional": 309,
+        "regionalSeats": 73,
+        "regionalCountyMatches": 22,
+        "regionalCountyTotal": 22,
+        "partyMatches": 16,
+        "partyTotal": 16,
+        "partyCountyMatches": 0,
+        "partyCountyTotal": 0,
+        "regionalVotes": 13363780,
+        "partyVotes": 13776736
+      },
+      "regionalCounty": [
+        {
+          "area": "连江县",
+          "expected": 5874,
+          "actual": 5874,
+          "difference": 0
+        },
+        {
+          "area": "金门县",
+          "expected": 44191,
+          "actual": 44191,
+          "difference": 0
+        },
+        {
+          "area": "宜兰县",
+          "expected": 255529,
+          "actual": 255529,
+          "difference": 0
+        },
+        {
+          "area": "新竹县",
+          "expected": 322875,
+          "actual": 322875,
+          "difference": 0
+        },
+        {
+          "area": "苗栗县",
+          "expected": 301739,
+          "actual": 301739,
+          "difference": 0
+        },
+        {
+          "area": "彰化县",
+          "expected": 721886,
+          "actual": 721886,
+          "difference": 0
+        },
+        {
+          "area": "南投县",
+          "expected": 270347,
+          "actual": 270347,
+          "difference": 0
+        },
+        {
+          "area": "云林县",
+          "expected": 371367,
+          "actual": 371367,
+          "difference": 0
+        },
+        {
+          "area": "嘉义县",
+          "expected": 281337,
+          "actual": 281337,
+          "difference": 0
+        },
+        {
+          "area": "屏东县",
+          "expected": 428683,
+          "actual": 428683,
+          "difference": 0
+        },
+        {
+          "area": "台东县",
+          "expected": 74103,
+          "actual": 74103,
+          "difference": 0
+        },
+        {
+          "area": "花莲县",
+          "expected": 127890,
+          "actual": 127890,
+          "difference": 0
+        },
+        {
+          "area": "澎湖县",
+          "expected": 48420,
+          "actual": 48420,
+          "difference": 0
+        },
+        {
+          "area": "基隆市",
+          "expected": 210871,
+          "actual": 210871,
+          "difference": 0
+        },
+        {
+          "area": "新竹市",
+          "expected": 261218,
+          "actual": 261218,
+          "difference": 0
+        },
+        {
+          "area": "嘉义市",
+          "expected": 154171,
+          "actual": 154171,
+          "difference": 0
+        },
+        {
+          "area": "台北市",
+          "expected": 1504080,
+          "actual": 1504080,
+          "difference": 0
+        },
+        {
+          "area": "高雄市",
+          "expected": 1592936,
+          "actual": 1592936,
+          "difference": 0
+        },
+        {
+          "area": "新北市",
+          "expected": 2367674,
+          "actual": 2367674,
+          "difference": 0
+        },
+        {
+          "area": "台中市",
+          "expected": 1661893,
+          "actual": 1661893,
+          "difference": 0
+        },
+        {
+          "area": "台南市",
+          "expected": 1064818,
+          "actual": 1064818,
+          "difference": 0
+        },
+        {
+          "area": "桃园市",
+          "expected": 1291878,
+          "actual": 1291878,
+          "difference": 0
+        }
+      ],
+      "partyNational": [
+        {
+          "party": "小民参政欧巴桑联盟",
+          "expected": 128613,
+          "actual": 128613,
+          "match": true
+        },
+        {
+          "party": "台湾绿党",
+          "expected": 117298,
+          "actual": 117298,
+          "match": true
+        },
+        {
+          "party": "台湾双语无法党",
+          "expected": 44852,
+          "actual": 44852,
+          "match": true
+        },
+        {
+          "party": "台湾基进",
+          "expected": 95078,
+          "actual": 95078,
+          "match": true
+        },
+        {
+          "party": "中华统一促进党",
+          "expected": 17423,
+          "actual": 17423,
+          "match": true
+        },
+        {
+          "party": "民主进步党",
+          "expected": 4982062,
+          "actual": 4982062,
+          "match": true
+        },
+        {
+          "party": "制度救世岛",
+          "expected": 19665,
+          "actual": 19665,
+          "match": true
+        },
+        {
+          "party": "时代力量",
+          "expected": 353412,
+          "actual": 353412,
+          "match": true
+        },
+        {
+          "party": "中国国民党",
+          "expected": 4764576,
+          "actual": 4764576,
+          "match": true
+        },
+        {
+          "party": "司法改革党",
+          "expected": 37615,
+          "actual": 37615,
+          "match": true
+        },
+        {
+          "party": "新党",
+          "expected": 40288,
+          "actual": 40288,
+          "match": true
+        },
+        {
+          "party": "台湾民众党",
+          "expected": 3040615,
+          "actual": 3040615,
+          "match": true
+        },
+        {
+          "party": "台湾维新",
+          "expected": 10300,
+          "actual": 10300,
+          "match": true
+        },
+        {
+          "party": "亲民党",
+          "expected": 69818,
+          "actual": 69818,
+          "match": true
+        },
+        {
+          "party": "人民最大党",
+          "expected": 11746,
+          "actual": 11746,
+          "match": true
+        },
+        {
+          "party": "台湾团结联盟",
+          "expected": 43375,
+          "actual": 43375,
+          "match": true
+        }
+      ],
+      "partyCounty": []
+    }
+  ],
+  "changesToElectionData": false
+}
