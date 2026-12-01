@@ -40,6 +40,29 @@ jobs:
       - name: Preserve prior manual research and refresh generated completeness audit
         shell: bash
         run: |
+          # Reconcile stale conflict wording against the already committed field-level evidence.
+          # Exact old text only; leave later reviewed notes untouched.
+          python - <<'PY'
+          import pathlib, json
+          p = pathlib.Path('reports/coverage-evidence-v2.json')
+          old = p.read_text('utf8')
+          evidence = json.loads(pathlib.Path('reports/chat-field-level-turnout-reconciliation-20261201.json').read_text('utf8'))
+          rows = evidence['records']
+          assert len(rows) == 11 and evidence['newFields'] == 27
+          assert all(r['candidateVoteSum'] == r['accepted']['valid_votes'] and r['accepted']['ballots_cast'] == r['accepted']['valid_votes'] + r['accepted']['invalid_votes'] for r in rows)
+          assert sum(r['accepted']['registered_voters'] is None for r in rows) == 6
+          replacements = [
+              ('六乡镇选区总数虽对账，原表内部矛盾未消除，暂不补入乡镇统计。', '六乡镇候选人票数、投票数、有效票、无效票已对账并补入；其余五乡镇选举人数亦已补入。仅宝山乡选举人数留空，保留原表6及冲突，待原件核实。'),
+              ('原表之间尚不能裁定，保留现存结果及来源差异，暂不补入该组乡镇统计。', '五乡镇投票数、有效票、无效票已按候选票及现存选区总数对账补入；五乡镇选举人数因合计差182仍留空。保留原表数值、现存选区结果及来源差异，待独立原件核实。'),
+          ]
+          updated = old
+          for a, b in replacements:
+              assert updated.count(a) <= 1
+              updated = updated.replace(a, b)
+          if updated != old:
+              assert len(json.loads(old)['entries']) == len(json.loads(updated)['entries'])
+              p.write_text(updated, 'utf8')
+          PY
           cp reports/data-completeness.md /tmp/old-data-completeness.md
           node scripts/audit_data_completeness.cjs
           python - <<'PY'
@@ -90,7 +113,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git add -f reports/coverage-evidence-v2.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           git diff --cached --stat
           git fetch origin main
           test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" # never publish a stale audit
