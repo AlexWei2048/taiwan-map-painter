@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "020248a4cf23cf619ab2c7ea244e5b977493c403",
+  "revision": "3841fa76e1f3d8c8eccfe853764e99bf876de3d1",
   "scope": "所有县市",
   "before": {
-    "core": 19,
+    "core": 28,
     "conflict": 3,
     "partial_verified": 13,
-    "partial": 10
+    "partial": 1
   },
   "after": {
-    "core": 32,
+    "core": 41,
     "conflict": 3,
-    "partial": 10
+    "partial": 1
   },
   "rows": [
     {
@@ -1030,30 +1030,13 @@
       "office": "legislative",
       "year": 1995,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 30,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 339,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；旧制政党计算票由原始推荐政党名录与候选人得票逐项复算，不是独立政党票。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1072,30 +1055,13 @@
       "office": "legislative",
       "year": 1998,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 32,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 409,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；旧制政党计算票由原始推荐政党名录与候选人得票逐项复算，不是独立政党票。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1114,30 +1080,13 @@
       "office": "legislative",
       "year": 2001,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 32,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 468,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；旧制政党计算票由原始推荐政党名录与候选人得票逐项复算，不是独立政党票。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1156,30 +1105,13 @@
       "office": "legislative",
       "year": 2004,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 32,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 396,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elbase.csv",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；旧制政党计算票由原始推荐政党名录与候选人得票逐项复算，不是独立政党票。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1198,30 +1130,13 @@
       "office": "legislative",
       "year": 2008,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 76,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 307,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2008005.PDF",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；政党票按原始政党名录与政大全区逐党票数核验。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1240,30 +1155,13 @@
       "office": "legislative",
       "year": 2012,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 76,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 294,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2012005.PDF；https://votetw.com/data/election/20120101T4A2；https://electionsarchive.com/tw/2012-01-14-legislative/party-list",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；政党票按原始政党名录与政大全区逐党票数核验。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1282,30 +1180,13 @@
       "office": "legislative",
       "year": 2016,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 76,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 395,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand_T2.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand_T3.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand_T4.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2016005.PDF",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；政党票按原始政党名录与政大全区逐党票数核验。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1324,30 +1205,13 @@
       "office": "legislative",
       "year": 2020,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 76,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 450,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2020005.PDF#page=3；https://www.votetw.com/data/election/20200101T1A2；https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=N&dataType=tickets&deptCode=000&legisId=L4&liCode=0000&prvCode=00&subjectId=L0&themeId=e002307160cbb898376da0c9cbb9ba16&typeId=ELC",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；政党票按原始政党名录与政大全区逐党票数核验。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
@@ -1366,30 +1230,13 @@
       "office": "legislative",
       "year": 2024,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
-      "rosterVerified": false,
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
       "composedCountyRoster": false,
-      "source": null,
-      "conflictNote": "",
-      "coverageGaps": [
-        {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
-          "complete": 76,
-          "total": null,
-          "reference": false
-        },
-        {
-          "key": "candidate_coverage",
-          "label": "候选人／政党记录覆盖",
-          "group": "coverage",
-          "complete": 344,
-          "total": null,
-          "reference": false
-        }
-      ],
+      "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://votetw.com/data/election/20240101T1A2；https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=N&dataType=tickets&deptCode=000&legisId=L4&liCode=0000&prvCode=00&subjectId=L0&themeId=e753a8e7a7bcc09fa51d1aea0024a843&typeId=ELC",
+      "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；政党票按原始政党名录与政大全区逐党票数核验。不替代历史边界、身份及乡镇统计核验。",
+      "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
         {
