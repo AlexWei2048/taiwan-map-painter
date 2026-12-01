@@ -17,12 +17,13 @@ function model(s,o,ballot='all',county='',n=norm){
  const vOK=!partial&&blocks.length>0&&blocks.every(({contest:c,rows})=>rows.length&&rows.every(r=>valid(r.votes)&&completeParty(r))&&(!valid(c.valid_votes)||rows.reduce((a,r)=>a+r.votes,0)===c.valid_votes));
  const sOK=!partial&&o!=='president'&&blocks.length>0&&blocks.every(({contest:c,rows})=>valid(c.seats)&&rows.length&&rows.every(r=>typeof r.elected_official==='boolean'&&completeParty(r))&&rows.filter(r=>r.elected_official).length===c.seats);
  const votes=vOK?blocks.reduce((a,b)=>a+b.rows.reduce((n,r)=>n+r.votes,0),0):null,seats=sOK?blocks.reduce((a,b)=>a+b.contest.seats,0):null;
- for(const {rows} of blocks)for(const r of rows){const name=party(n(r.party_name));if(!p.has(name))p.set(name,{party:name,votes:vOK?0:null,seats:sOK?0:null});const x=p.get(name);if(vOK)x.votes+=r.votes;if(sOK&&r.elected_official)x.seats++}
+ for(const {rows} of blocks)for(const r of rows){const name=party(n(r.party_name));if(!p.has(name))p.set(name,{party:name,votes:vOK?0:null,seats:sOK?0:null,candidates:vOK&&o!=='president'?0:null});const x=p.get(name);if(vOK)x.votes+=r.votes;if(x.candidates!==null)x.candidates++;if(sOK&&r.elected_official)x.seats++}
  return {votes,seats,parties:[...p.values()].map(x=>({...x,voteShare:votes>0?x.votes/votes*100:null,seatShare:seats>0?x.seats/seats*100:null})).sort((a,b)=>(b.seats??0)-(a.seats??0)||(b.votes??0)-(a.votes??0)),reason:partial?'当届档案存在已知缺口，不能计算完整总体比例。':!blocks.length?'当前范围无可核实选区。':!vOK||!sOK?'部分指标不适用或未核实，保留空值。':''};
 }
-function listModel(m){
+function listModel(m,expectedNominationCount=null){
  if(!m?.matchesOfficial||!valid(m.total)||!m.total||!valid(m.totalAssigned)||!m.totalAssigned)return {votes:null,seats:null,parties:[],reason:'不分区席次未通过官方核对。'};
- const grouped=new Map();for(const p of m.parties){const key=party(p.party),r=grouped.get(key)||{party:key,votes:0,seats:0};r.votes+=p.votes;r.seats+=p.seats;grouped.set(key,r)}
+ const rosterComplete=Number.isInteger(expectedNominationCount)&&m.parties.reduce((n,p)=>n+(p.winners||[]).length+(m.old?(p.overseasNominees||[]).length:0),0)===expectedNominationCount;
+ const grouped=new Map();for(const p of m.parties){const key=party(p.party),r=grouped.get(key)||{party:key,votes:0,seats:0,candidates:rosterComplete?0:null};r.votes+=p.votes;r.seats+=p.seats;if(rosterComplete)r.candidates+=(p.winners||[]).filter(x=>!x.disqualified).length+(m.old?(p.overseasNominees||[]).length:0);grouped.set(key,r)}
  return {votes:m.total,seats:m.totalAssigned,parties:[...grouped.values()].map(p=>({...p,voteShare:p.votes/m.total*100,seatShare:p.seats/m.totalAssigned*100})),reason:m.old?'旧制席次计算票，并非独立政党票。':''}
 }
 function combine(ms){if(!ms.length||ms.some(m=>!valid(m.seats)))return {votes:null,seats:null,parties:[],reason:'至少一个票种的正式席次不完整。'};const seats=ms.reduce((a,m)=>a+m.seats,0),p=new Map();for(const m of ms)for(const x of m.parties)p.set(x.party,(p.get(x.party)||0)+x.seats);return{votes:null,seats,parties:[...p].map(([party,s])=>({party,votes:null,seats:s,voteShare:null,seatShare:seats?s/seats*100:null})).sort((a,b)=>b.seats-a.seats),reason:'全部票种只汇总正式席次；不同票种得票率不能合并。'}}
