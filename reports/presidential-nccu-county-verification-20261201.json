@@ -32,6 +32,16 @@
           1226
         ]
       }
+    },
+    {
+      "year": 2008,
+      "county": "新竹县",
+      "candidate": "谢长廷",
+      "source": "https://vote.nccu.edu.tw/cec/A2008005.PDF",
+      "printedVotes": 73718,
+      "correctVotes": 73178,
+      "officialSource": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "description": "政大候选票数数字颠倒；与该行有效票、全台总票及中选会原表不符，官方原表及现存数据一致。"
     }
   ],
   "years": [
@@ -52,8 +62,8 @@
         {
           "candidate": "陈履安",
           "sum": 1074044,
-          "printed": 1070444,
-          "match": false
+          "printed": 1074044,
+          "match": true
         },
         {
           "candidate": "李登辉",
@@ -77,7 +87,7 @@
       "national": [
         {
           "name": "陈履安",
-          "expected": 1070444,
+          "expected": 1074044,
           "actual": 1074044
         },
         {
@@ -729,9 +739,9 @@
         "countyPass": 25,
         "candidateVotes": 100,
         "candidateVotesPass": 100,
-        "nationalPass": 3,
+        "nationalPass": 4,
         "countyRosterPass": 25,
-        "sourceSumPass": false,
+        "sourceSumPass": true,
         "townToCountyMismatches": 0
       }
     },
@@ -2047,7 +2057,9 @@
     {
       "year": 2008,
       "source": "https://vote.nccu.edu.tw/cec/A2008005.PDF",
-      "additionalSources": [],
+      "additionalSources": [
+        "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf"
+      ],
       "archiveBlob": "7ee8dc54cc81b3666e74e7a8dd3865b0503f9dc4",
       "names": [
         "谢长廷",
@@ -2056,9 +2068,9 @@
       "sourceReconciliation": [
         {
           "candidate": "谢长廷",
-          "sum": 5445489,
+          "sum": 5444949,
           "printed": 5444949,
-          "match": false
+          "match": true
         },
         {
           "candidate": "马英九",
@@ -2140,7 +2152,7 @@
         {
           "county": "新竹县",
           "expected": [
-            73718,
+            73178,
             208445
           ],
           "actual": [
@@ -2148,13 +2160,14 @@
             208445
           ],
           "matches": [
-            false,
+            true,
             true
           ],
-          "validExpected": 282163,
+          "validExpected": 281623,
           "validActual": 281623,
           "rosterMatches": true,
-          "sourcePage": 1
+          "sourcePage": 1,
+          "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf"
         },
         {
           "county": "苗栗县",
@@ -2559,14 +2572,542 @@
       "townMismatches": [],
       "summary": {
         "counties": 25,
-        "countyPass": 24,
+        "countyPass": 25,
         "candidateVotes": 50,
-        "candidateVotesPass": 49,
+        "candidateVotesPass": 50,
         "nationalPass": 2,
         "countyRosterPass": 25,
-        "sourceSumPass": false,
-        "townToCountyMismatches": 0
-      }
+        "sourceSumPass": true,
+        "townToCountyMismatches": 0,
+        "officialProfilePass": 25
+      },
+      "officialProfiles": [
+        {
+          "county": "台北市",
+          "expected": [
+            2042805,
+            1617609,
+            1604802,
+            12807
+          ],
+          "actual": [
+            2042805,
+            1617609,
+            1604802,
+            12807
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "高雄市",
+          "expected": [
+            1163546,
+            916731,
+            909619,
+            7112
+          ],
+          "actual": [
+            1163546,
+            916731,
+            909619,
+            7112
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "台北县",
+          "expected": [
+            2878477,
+            2247503,
+            2226334,
+            21169
+          ],
+          "actual": [
+            2878477,
+            2247503,
+            2226334,
+            21169
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "宜兰县",
+          "expected": [
+            346921,
+            256642,
+            254651,
+            1991
+          ],
+          "actual": [
+            346921,
+            256642,
+            254651,
+            1991
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "桃园县",
+          "expected": [
+            1396390,
+            1083348,
+            1073018,
+            10330
+          ],
+          "actual": [
+            1396390,
+            1083348,
+            1073018,
+            10330
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "新竹县",
+          "expected": [
+            358433,
+            284346,
+            281623,
+            2723
+          ],
+          "actual": [
+            358433,
+            284346,
+            281623,
+            2723
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "苗栗县",
+          "expected": [
+            420176,
+            322838,
+            319864,
+            2974
+          ],
+          "actual": [
+            420176,
+            322838,
+            319864,
+            2974
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "台中县",
+          "expected": [
+            1135237,
+            868165,
+            859404,
+            8761
+          ],
+          "actual": [
+            1135237,
+            868165,
+            859404,
+            8761
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "彰化县",
+          "expected": [
+            981262,
+            736392,
+            728834,
+            7558
+          ],
+          "actual": [
+            981262,
+            736392,
+            728834,
+            7558
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "南投县",
+          "expected": [
+            404968,
+            292052,
+            289585,
+            2467
+          ],
+          "actual": [
+            404968,
+            292052,
+            289585,
+            2467
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "云林县",
+          "expected": [
+            557704,
+            390714,
+            387263,
+            3451
+          ],
+          "actual": [
+            557704,
+            390714,
+            387263,
+            3451
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "嘉义县",
+          "expected": [
+            427808,
+            309372,
+            306436,
+            2936
+          ],
+          "actual": [
+            427808,
+            309372,
+            306436,
+            2936
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "台南县",
+          "expected": [
+            854240,
+            636774,
+            631160,
+            5614
+          ],
+          "actual": [
+            854240,
+            636774,
+            631160,
+            5614
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "高雄县",
+          "expected": [
+            953610,
+            733092,
+            727233,
+            5859
+          ],
+          "actual": [
+            953610,
+            733092,
+            727233,
+            5859
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "屏东县",
+          "expected": [
+            679205,
+            500923,
+            497100,
+            3823
+          ],
+          "actual": [
+            679205,
+            500923,
+            497100,
+            3823
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "台东县",
+          "expected": [
+            177843,
+            112359,
+            111382,
+            977
+          ],
+          "actual": [
+            177843,
+            112359,
+            111382,
+            977
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "花莲县",
+          "expected": [
+            260820,
+            179577,
+            177607,
+            1970
+          ],
+          "actual": [
+            260820,
+            179577,
+            177607,
+            1970
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "澎湖县",
+          "expected": [
+            72170,
+            43581,
+            43218,
+            363
+          ],
+          "actual": [
+            72170,
+            43581,
+            43218,
+            363
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "基隆市",
+          "expected": [
+            297794,
+            226590,
+            224889,
+            1701
+          ],
+          "actual": [
+            297794,
+            226590,
+            224889,
+            1701
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "新竹市",
+          "expected": [
+            289862,
+            227600,
+            225564,
+            2036
+          ],
+          "actual": [
+            289862,
+            227600,
+            225564,
+            2036
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "台中市",
+          "expected": [
+            769926,
+            598566,
+            592730,
+            5836
+          ],
+          "actual": [
+            769926,
+            598566,
+            592730,
+            5836
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "嘉义市",
+          "expected": [
+            200834,
+            153309,
+            152155,
+            1154
+          ],
+          "actual": [
+            200834,
+            153309,
+            152155,
+            1154
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "台南市",
+          "expected": [
+            578159,
+            443692,
+            439849,
+            3843
+          ],
+          "actual": [
+            578159,
+            443692,
+            439849,
+            3843
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "金门县",
+          "expected": [
+            65572,
+            35266,
+            35094,
+            172
+          ],
+          "actual": [
+            65572,
+            35266,
+            35094,
+            172
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "county": "连江县",
+          "expected": [
+            7860,
+            4568,
+            4549,
+            19
+          ],
+          "actual": [
+            7860,
+            4568,
+            4549,
+            19
+          ],
+          "matches": [
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      ]
     },
     {
       "year": 2012,
@@ -9411,8 +9952,8 @@
       "kind": "candidate_votes:谢长廷",
       "electorate": "regional",
       "label": "谢长廷县市得票",
-      "expected": 73718,
-      "source": "https://vote.nccu.edu.tw/cec/A2008005.PDF",
+      "expected": 73178,
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
       "sourcePage": 1
     },
     {
@@ -9423,7 +9964,7 @@
       "electorate": "regional",
       "label": "马英九县市得票",
       "expected": 208445,
-      "source": "https://vote.nccu.edu.tw/cec/A2008005.PDF",
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
       "sourcePage": 1
     },
     {
@@ -9433,7 +9974,7 @@
       "kind": "regional_candidates",
       "label": "县市候选组合数量",
       "expected": 2,
-      "source": "https://vote.nccu.edu.tw/cec/A2008005.PDF",
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
       "sourcePage": 1
     },
     {
@@ -9442,8 +9983,8 @@
       "county": "新竹县",
       "kind": "regional_votes",
       "label": "县市有效票（候选组合求和）",
-      "expected": 282163,
-      "source": "https://vote.nccu.edu.tw/cec/A2008005.PDF",
+      "expected": 281623,
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
       "sourcePage": 1
     },
     {
@@ -14991,11 +15532,397 @@
       "expected": 6159,
       "source": "https://vote.nccu.edu.tw/cec/A2024005.PDF",
       "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "台北市",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        2042805,
+        1617609,
+        1604802,
+        12807
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "高雄市",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        1163546,
+        916731,
+        909619,
+        7112
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "台北县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        2878477,
+        2247503,
+        2226334,
+        21169
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "宜兰县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        346921,
+        256642,
+        254651,
+        1991
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "桃园县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        1396390,
+        1083348,
+        1073018,
+        10330
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "新竹县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        358433,
+        284346,
+        281623,
+        2723
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "苗栗县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        420176,
+        322838,
+        319864,
+        2974
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "台中县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        1135237,
+        868165,
+        859404,
+        8761
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "彰化县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        981262,
+        736392,
+        728834,
+        7558
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "南投县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        404968,
+        292052,
+        289585,
+        2467
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "云林县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        557704,
+        390714,
+        387263,
+        3451
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "嘉义县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        427808,
+        309372,
+        306436,
+        2936
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "台南县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        854240,
+        636774,
+        631160,
+        5614
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "高雄县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        953610,
+        733092,
+        727233,
+        5859
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "屏东县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        679205,
+        500923,
+        497100,
+        3823
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "台东县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        177843,
+        112359,
+        111382,
+        977
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "花莲县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        260820,
+        179577,
+        177607,
+        1970
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "澎湖县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        72170,
+        43581,
+        43218,
+        363
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "基隆市",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        297794,
+        226590,
+        224889,
+        1701
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "新竹市",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        289862,
+        227600,
+        225564,
+        2036
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "台中市",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        769926,
+        598566,
+        592730,
+        5836
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "嘉义市",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        200834,
+        153309,
+        152155,
+        1154
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "台南市",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        578159,
+        443692,
+        439849,
+        3843
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "金门县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        65572,
+        35266,
+        35094,
+        172
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
+    },
+    {
+      "year": 2008,
+      "office": "president",
+      "county": "连江县",
+      "kind": "regional_profile",
+      "label": "县市投票统计四字段",
+      "expected": [
+        7860,
+        4568,
+        4549,
+        19
+      ],
+      "source": "https://web.cec.gov.tw/api/file/74da3d81-9ed5-4523-9afb-cd1200edf5cd.pdf",
+      "sourcePage": 1
     }
   ],
   "limitations": [
     "候选组合票数核验不等于候选人性别、现任身份、副职资料、历史边界、乡镇完整名录或原始投票统计全部核实。",
     "2020首页原表标签错误保留为来源注释，不误报网站数据冲突。"
   ],
-  "changesToElectionData": false
+  "changesToElectionData": false,
+  "summary": {
+    "years": 8,
+    "counties": 188,
+    "countyPass": 188,
+    "candidateVotes": 589,
+    "candidateVotesPass": 589,
+    "nationalPass": 25,
+    "townToCountyMismatches": 0,
+    "officialProfilePass": 25,
+    "checkRows": 990
+  }
 }
