@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "deferredYears": [],
   "requiredElectorateFields": [
     "registered_voters",
@@ -24,13 +24,16 @@
     "选举人男女分项非产品必需，不再检索、补录或计入补全任务；已经核实的数据不删除。",
     "候选人性别、当届现任、号次、推荐政党、真实票数及当选标记仍需核验；不按姓名、后续党籍、地理分摊推测。",
     "县市与乡镇级统计总人数、投票人数、有效票、无效票必须对账，历史地图边界与结果证据分别管理。",
-    "候选人性别及是否现任统一放在最后核查；优先补录选举、选区、候选人、推荐政党、得票、当选及投票统计。现有已核实字段保留。"
+    "候选人性别及是否现任统一放在最后核查；优先补录选举、选区、候选人、推荐政党、得票、当选及投票统计。现有已核实字段保留。",
+    "任务按字段拆分并使用稳定ID；明确来源冲突与数据缺失分离；不因审计未读取而关闭历史任务。"
   ],
   "deferredCandidateFields": [
     "gender",
-    "incumbent"
+    "incumbent",
+    "incumbent_at_election",
+    "deputy_gender"
   ],
-  "coverageStandardVersion": 2,
+  "coverageStandardVersion": 3,
   "candidateIncumbencyRequired": true,
   "candidateElectedStatusRequired": true,
   "coverageRules": [

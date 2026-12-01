@@ -13,6 +13,10 @@ on:
       - 'tests/history-*.test.cjs'
       - 'test-history-legislative-party.cjs'
       - 'scripts/audit_data_completeness*'
+      - 'scripts/build_data_backfill_priority.cjs'
+      - 'scripts/build_backfill_task_library.cjs'
+      - 'sources/backfill-priority.json'
+      - 'sources/backfill-research-ledger.json'
   workflow_dispatch:
 permissions:
   contents: write
@@ -70,12 +74,19 @@ jobs:
           PY
       - name: Validate candidate and turnout records
         run: node --test test-history-legislative-party.cjs tests/history-legislative-district-profiles.test.cjs tests/history-legislative-data.test.cjs tests/history-local.test.cjs
+      - name: Generate prioritized and field-level task libraries from the same audit
+        run: |
+          node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
       - name: Commit updated audit without losing historical research
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json
+          git add -f reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           git diff --cached --stat
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" # never publish a stale audit
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh election completeness audit after quota and town backfill'
             git push origin HEAD:main

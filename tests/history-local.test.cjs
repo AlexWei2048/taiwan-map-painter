@@ -149,16 +149,21 @@ test('1998 council legal women quotas use the pre-1999 five-seat threshold, with
  assert.equal(contests[0].reserved_seats,null,'original snapshots remain immutable');
 });
 
-test('The partial 1994 township archive reconciles all 90 contests across eight counties',()=>{
+test('The partial 1994 township archive reconciles all 96 contests across nine counties',()=>{
  const shard=data(1994);
  const election=shard.elections.find(e=>e.office==='township');
  assert.equal(election.coverage,'partial');
- assert.deepEqual(election.counties,['台北县','高雄县','新竹县','连江县','台东县','云林县','宜兰县','花莲县']);
+ assert.deepEqual(election.counties,['台北县','高雄县','新竹县','连江县','台东县','云林县','宜兰县','花莲县','彰化县']);
  const townshipContests=shard.contests.filter(c=>c.election_id===election.election_id);
- assert.equal(townshipContests.length,90);
- assert.equal(new Set(townshipContests.map(c=>c.contest_id)).size,90);
- assert.equal(townshipContests.flatMap(c=>contestants(shard,c)).length,209);
- assert.deepEqual(Object.fromEntries(election.counties.map(county=>[county,townshipContests.filter(c=>c.county_name===county).length])),{'台北县':29,'高雄县':27,'新竹县':13,'连江县':4,'台东县':2,'云林县':2,'宜兰县':12,'花莲县':1});
+ assert.equal(townshipContests.length,96);
+ assert.equal(new Set(townshipContests.map(c=>c.contest_id)).size,96);
+ assert.equal(townshipContests.flatMap(c=>contestants(shard,c)).length,215);
+ assert.deepEqual(Object.fromEntries(election.counties.map(county=>[county,townshipContests.filter(c=>c.county_name===county).length])),{'台北县':29,'高雄县':27,'新竹县':13,'连江县':4,'台东县':2,'云林县':2,'宜兰县':12,'花莲县':1,'彰化县':6});
+ const changhua=townshipContests.filter(c=>c.county_name==='彰化县');
+ const expectedChanghua={'伸港乡':13932,'芬园乡':12474,'田中镇':19517,'埔盐乡':18043,'埔心乡':15089,'社头乡':18481};
+ assert.deepEqual(Object.fromEntries(changhua.map(c=>[c.district_name,c.valid_votes])),expectedChanghua);
+ for(const d of changhua){const a=contestants(shard,d);assert.equal(a.length,1);assert.equal(a[0].votes,d.valid_votes);assert.equal(a[0].elected_official,true);assert.equal(a[0].party_name_official,null);assert.equal(d.valid_votes+d.invalid_votes,d.ballots_cast);}
+ assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>changhua.reduce((n,d)=>n+d[k],0)),[139245,110319,97536,12783]);
  const geometry=Local.geometry(shard,map,reference,String,Core.mergePaths,Presidential.modernCounty,Presidential.baseTown);
  for(const [county,count,candidates,totals] of [
   ['台北县',29,81,[1989086,1239640,1200839,38801]],
