@@ -70,8 +70,18 @@ test('Historical township profile supplements reconcile every accepted town and 
   }
   const invalid=structuredClone(supplement),target=accepted[0].contest_id;invalid.contests.find(a=>a.contest_id===target).town_profiles[0].registered_voters++;
   assert.ok(!Local.mergeCouncilTownProfiles(shard,base,invalid)[target].town_profiles?.length);
-  const expectedLoaded=year===1998?Local.mergeNccuCouncilTownVerification(shard,merged,read('sources/history-council-nccu-town-verification-20261201.json')):merged;
-  assert.deepEqual(await Local.loadCouncilTownArchive(shard,fetcher),expectedLoaded);
+  let expectedLoaded=year===1998?Local.mergeNccuCouncilTownVerification(shard,merged,read('sources/history-council-nccu-town-verification-20261201.json')):merged;
+  expectedLoaded=Local.merge2006KaohsiungCouncilTownProfiles(shard,expectedLoaded);
+  expectedLoaded=Local.mergeConflictTownProfiles(shard,expectedLoaded);
+  const loaded=await Local.loadCouncilTownArchive(shard,fetcher);
+  assert.deepEqual(loaded,expectedLoaded);
+  if(year===1998){
+   const id='1998-council:新竹县:mountain:第11选举区',p=loaded[id].town_profiles;
+   assert.deepEqual(p.map(x=>[x.town,x.registered_voters,x.ballots_cast,x.valid_votes,x.invalid_votes]),[['竹东镇',951,438,430,8],['芎林乡',54,23,21,2],['北埔乡',15,11,11,0],['宝山乡',null,7,5,2],['峨眉乡',1,1,1,0],['五峰乡',2991,2420,2359,61]]);
+   assert.equal(p.find(x=>x.town==='宝山乡').source_reported_registered_voters,6);
+   assert.ok(p.every(x=>x.source_conflict===true));
+   assert.deepEqual(loaded[id].rows,base[id].rows);
+  }
   console.log('COUNCIL_TOWN_PROFILE_VERIFIED',JSON.stringify({year,contests:accepted.length,profiles:accepted.reduce((n,a)=>n+a.town_profiles.length,0),rejectedAtRuntime:missing}));
  }
 });
