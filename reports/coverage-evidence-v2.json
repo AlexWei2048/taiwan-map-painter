@@ -18346,8 +18346,8 @@
       "sourceVerified": false,
       "geographyVerified": false,
       "boundaryVerified": false,
-      "sourceConflict": true,
-      "note": "5名候选人名录、个人得票及当选人核实；陈源奇1250票属中国保民党，政大原表与同期报纸交叉支持；其他票栏仍与个人得票合计有1400票差异。",
+      "sourceConflict": false,
+      "note": "五名候选人实际得票经1994年同期研究表4独立核实；原政大汇总差额1400票已解释，保留原表及当届推荐政党证据。此项不代表所有统计及地理边界核验完成。",
       "resolvedDiscrepancy": {
         "field": "party",
         "name": "陳源奇",
@@ -18355,7 +18355,24 @@
         "corrected": "中國保民黨",
         "corroboration": "https://369printing.udngroup.com/udn-1993/assets/udn19931128-1.pdf"
       },
-      "conflictNote": "政大原表台南市无党籍及其他79678票，网站逐人合计81078票；原表各政党合计347618，比有效票349018少1400；保留逐人票数，继续待核实。"
+      "resolvedSourceConflict": {
+        "previousNote": "政大原表台南市无党籍及其他79678票，网站逐人合计81078票；原表各政党合计347618，比有效票349018少1400；保留逐人票数，继续待核实。",
+        "source": "https://vote.nccu.edu.tw/cec/F1993005.PDF",
+        "independentSource": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E6%B4%AA%E6%B0%B8%E6%B3%B0%E3%80%88%E9%81%B8%E8%88%89%E9%A0%90%E6%B8%AC%EF%BC%9A%E4%B8%80%E5%80%8B%E4%BB%A5%E6%95%B4%E9%AB%94%E8%B3%87%E6%96%99%E7%82%BA%E8%BC%94%E5%8A%A9%E5%B7%A5%E5%85%B7%E7%9A%84%E6%A8%A1%E5%9E%8B%E3%80%89.pdf#page=10",
+        "locator": "洪永泰，1994年《选举研究》，表4，印刷页102，PDF第10页；实际值栏（非预测值）",
+        "decision": "五人逐人票数与站内一致；无党籍两人合计81078，原政大汇总79678不能闭合有效票，保留站内逐人票数。同期论文出于模型分析目的将郭倍宏并入民进党，并非当届正式推荐政党，不能据此改党籍。",
+        "resolvedAt": "2026-12-01",
+        "votes": {
+          "施治明": 161017,
+          "蔡介雄": 105673,
+          "林南生": 55153,
+          "郭倍宏": 25925,
+          "陈源奇": 1250
+        },
+        "validVotes": 349018,
+        "originalIndependentVotes": 79678,
+        "verifiedIndependentVotes": 81078
+      }
     },
     {
       "year": 1994,
@@ -18483,8 +18500,26 @@
       "sourceVerified": false,
       "geographyVerified": false,
       "boundaryVerified": false,
-      "sourceConflict": true,
-      "note": "1993/1994合并届次25县市名录核验；原台南市政党汇总仍有1400票来源差异，见县市记录。历史边界未独立核实。"
+      "sourceConflict": false,
+      "note": "1993/1994合并届次25县市名录核验；原台南市1400票汇总差额已由同期研究逐人票数交叉核对解释，历史边界及其他来源仍待核实。",
+      "resolvedSourceConflict": {
+        "previousNote": "1993/1994合并届次25县市名录核验；原台南市政党汇总仍有1400票来源差异，见县市记录。历史边界未独立核实。",
+        "source": "https://vote.nccu.edu.tw/cec/F1993005.PDF",
+        "independentSource": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E6%B4%AA%E6%B0%B8%E6%B3%B0%E3%80%88%E9%81%B8%E8%88%89%E9%A0%90%E6%B8%AC%EF%BC%9A%E4%B8%80%E5%80%8B%E4%BB%A5%E6%95%B4%E9%AB%94%E8%B3%87%E6%96%99%E7%82%BA%E8%BC%94%E5%8A%A9%E5%B7%A5%E5%85%B7%E7%9A%84%E6%A8%A1%E5%9E%8B%E3%80%89.pdf#page=10",
+        "locator": "洪永泰，1994年《选举研究》，表4，印刷页102，PDF第10页；实际值栏（非预测值）",
+        "decision": "五人逐人票数与站内一致；无党籍两人合计81078，原政大汇总79678不能闭合有效票，保留站内逐人票数。同期论文出于模型分析目的将郭倍宏并入民进党，并非当届正式推荐政党，不能据此改党籍。",
+        "resolvedAt": "2026-12-01",
+        "votes": {
+          "施治明": 161017,
+          "蔡介雄": 105673,
+          "林南生": 55153,
+          "郭倍宏": 25925,
+          "陈源奇": 1250
+        },
+        "validVotes": 349018,
+        "originalIndependentVotes": 79678,
+        "verifiedIndependentVotes": 81078
+      }
     }
   ],
   "verifiedChecks": [

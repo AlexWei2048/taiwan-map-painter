@@ -18,3 +18,13 @@ test('presidential and township summaries match source loaders and aggregation',
  assert.deepEqual(Summary.summaryYears('president',[2020,2024]),[2020,2024]);
  assert.deepEqual(Summary.summaryYears('township',[2018,2022,2026]),[2018]);
 });
+
+test('non-applicable township years are omitted, not converted to zero or a build failure',async()=>{
+ const row={year:1994,complete:false,parties:{}};
+ const fake={townshipElectionScopes:(_y,c)=>c==='台北市'?[]:['甲县'],historicalScopeRows:(_s,c)=>c.county==='台北市'?[]:[row],localPartyVoteShares:(_s,c)=>c.county==='台北市'?[]:[row],summaryAlgorithmVersion:1};
+ const config={Local:{years:()=>[1994],trendSummarySourceVersion:()=> 'test',loadCycle:async()=>({year:1994})},Trends:fake,Summary:{...Summary,counties:['台北市','甲县']},OpenCC,read:async()=>({content:'{}',sha:'fixture'}),offices:['township']};
+ const result=await build(config);
+ assert.deepEqual(JSON.parse(result.get('assets/history-trend-summary-v1/township-0.json')).years,{});
+ assert.equal(JSON.parse(result.get('assets/history-trend-summary-v1/township-1.json')).years[1994].county.party[0].complete,false);
+ await assert.rejects(build({...config,Trends:{...fake,historicalScopeRows:()=>[]}}),/Invalid summary township 甲县 1994/);
+});

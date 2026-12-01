@@ -23,7 +23,14 @@ async function build({Local,Trends,Summary,OpenCC,read,Presidential,Presidential
       result[level].voteRows=Trends.localPartyVoteShares(snapshot,selection);
      }
     }
-    if(!Summary.yearValid(result,{office}))throw Error('Invalid summary '+office+' '+payload.county+' '+year);
+    if(!Summary.yearValid(result,{office})){
+     // Some cities have no township-head election in this year. Preserve
+     // non-applicability as an omitted cache year, never zero seats or votes.
+     const noElection=office==='township'&&typeof Trends.townshipElectionScopes==='function'&&Trends.townshipElectionScopes(year,payload.county).length===0;
+     const empty=noElection&&['county','town'].every(level=>['party','share','votes','voteRows'].every(metric=>Array.isArray(result[level]?.[metric])&&result[level][metric].length===0));
+     if(empty)continue;
+     throw Error('Invalid summary '+office+' '+payload.county+' '+year);
+    }
     payload.years[year]=result;
    }
   }
