@@ -13,6 +13,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Install PDF renderer
+        run: python -m pip install --disable-pip-version-check pymupdf
       - name: Retrieve official PDF source images and text without OCR
         run: |
           mkdir -p /tmp/archive reports/1994-township-source-recovery
@@ -31,35 +33,28 @@ jobs:
           pathlib.Path('reports/1994-township-source-recovery/downloads.json').write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
           print(a)
           PY
-          if [ -f /tmp/archive/kaohsiung.pdf ]; then
-            pdfinfo /tmp/archive/kaohsiung.pdf | grep Pages
-            pdftotext -layout /tmp/archive/kaohsiung.pdf reports/1994-township-source-recovery/kaohsiung.txt
-            pdftoppm -scale-to 1800 -jpeg -jpegopt quality=83 /tmp/archive/kaohsiung.pdf /tmp/archive/kaohsiung
-          fi
-          if [ -f /tmp/archive/hsinchu.pdf ]; then
-            pdfinfo /tmp/archive/hsinchu.pdf | grep Pages
-            pdftotext -layout /tmp/archive/hsinchu.pdf /tmp/archive/hsinchu.txt
-            python - <<'PY'
-          import pathlib,re
-          pages=pathlib.Path('/tmp/archive/hsinchu.txt').read_text().split('\f')
-          hits=[i+1 for i,p in enumerate(pages) if ('3-3-24' in p or '3-3-24' in p.replace(' ','')) and ('陳煙標' in p or '羅善光' in p)]
-          pages_to_extract=sorted({j for i in hits for j in (i,i+1) if j<=len(pages)})
-          pathlib.Path('/tmp/archive/hsinchu-pages').write_text('\n'.join(map(str,pages_to_extract))+'\n')
-          pathlib.Path('reports/1994-township-source-recovery/hsinchu.txt').write_text('\n'.join('PDF PAGE '+str(j)+'\n'+pages[j-1] for j in pages_to_extract))
-          print('Hsinchu original page hits',pages_to_extract)
-          PY
-            while read -r p; do
-              if [ -n "$p" ]; then pdftoppm -f "$p" -l "$p" -scale-to 1800 -jpeg -jpegopt quality=83 /tmp/archive/hsinchu.pdf /tmp/archive/hsinchu; fi
-            done < /tmp/archive/hsinchu-pages
-          fi
           python - <<'PY'
-          import pathlib,base64,json
-          # Small connector-readable image previews; source PDF is not republished.
+          import pathlib,json,base64,fitz
           previews=[]
-          for p in pathlib.Path('/tmp/archive').glob('*.jpg'):
-              out=pathlib.Path('reports/1994-township-source-recovery')/(p.stem+'.b64')
-              out.write_text(base64.b64encode(p.read_bytes()).decode())
-              previews.append({'name':p.name,'bytes':p.stat().st_size})
+          for k in ('kaohsiung','hsinchu'):
+              src=pathlib.Path('/tmp/archive/'+k+'.pdf')
+              if not src.exists(): continue
+              doc=fitz.open(src)
+              print(k,'pages',len(doc))
+              if k=='kaohsiung': pages=list(range(len(doc)))
+              else:
+                  hits=[i for i,p in enumerate(doc) if ('3-3-24' in p.get_text().replace(' ','')) and ('陳煙標' in p.get_text() or '羅善光' in p.get_text())]
+                  pages=sorted({j for i in hits for j in (i,i+1) if j<len(doc)})
+              print('Page hits',k,[i+1 for i in pages])
+              pathlib.Path('reports/1994-township-source-recovery/'+k+'.txt').write_text('\n'.join('PDF PAGE '+str(i+1)+'\n'+doc[i].get_text(sort=True) for i in pages),encoding='utf8')
+              for i in pages:
+                  p=doc[i]
+                  scale=1800/max(p.rect.width,p.rect.height)
+                  pix=p.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False)
+                  data=pix.tobytes('jpeg',jpg_quality=84)
+                  name=k+'-'+str(i+1)+'.b64'
+                  pathlib.Path('reports/1994-township-source-recovery/'+name).write_text(base64.b64encode(data).decode())
+                  previews.append({'name':name,'bytes':len(data)})
           print('PREVIEWS',json.dumps(previews))
           PY
       - name: Save source evidence for current review
