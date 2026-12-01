@@ -1250,3 +1250,12 @@ test('History controls omit manual reload and update buttons in both entrances',
  for(const html of [index,read('map-v60.html')])assert.doesNotMatch(html,/id="(?:historyRetry|historyRefresh2026|historyRefresh2026Status)"/);
  assert.doesNotMatch(read('history-2022.js'),/historyRetry|historyRefresh2026/);
 });
+
+test('Parliament ballot comparisons survive an incomplete different ballot and detect missing whole districts',()=>{
+ const source=read('history-trends-ui.js'),part=source.slice(source.indexOf('function legislativeParliamentSections('),source.indexOf('function priorParliament('));
+ const calc=new Function('C','displayParty','norm','HistoryLegislativeParty',part+';return legislativeParliamentBreakdown;')({partyIdentity:String,identity:String},String,String,{nominationCount:()=>1,build:()=>({old:false,total:100,matchesOfficial:true,parties:[{party:'甲党',votes:100,seats:34,winners:[{name:'甲',elected:true}],overseasNominees:[]}]})});
+ const sample=bad=>{const contests=[['regional',73],['mountain',3],['plains',3]].flatMap(([b,n])=>Array.from({length:b==='regional'?n:1},(_,i)=>({contest_id:b+i,election_id:'e',electorate:b,seats:b==='regional'?1:n,valid_votes:100*(b==='regional'?1:n)})));return {year:2024,elections:[{office:'legislative',election_id:'e'}],contests,candidacies:contests.flatMap(c=>Array.from({length:c.seats},(_,i)=>({contest_id:c.contest_id,candidacy_id:c.contest_id+'-'+i,candidate_name:'甲'+i,party_name:'甲党',ballot_number:i+1,votes:100,elected_official:bad&&c.electorate==='plains'?null:true})))}};
+ const r=calc(sample(false),sample(true),2024,2020,113,null);assert.equal(r.sections[0].total.change,0);assert.equal(r.sections[1].total.change,0);assert.equal(r.sections[2].total.change,null);assert.equal(r.total.change,null);
+ const broken=sample(false);broken.candidacies[0].votes=null;const v=calc(broken,sample(false),2024,2020,113,113);assert.equal(v.sections[0].valid,null);assert.equal(v.sections[0].total.elected,73);
+ const missing=sample(false);missing.contests.shift();const m=calc(missing,sample(false),2024,2020,112,113);assert.equal(m.sections[0].complete,false);assert.equal(m.sections[0].seatsComplete,false);assert.equal(m.total.elected,null);
+});
