@@ -6292,8 +6292,25 @@
       "year": 1994,
       "office": "council",
       "county": "澎湖縣",
-      "sourceConflict": true,
-      "conflictNote": "原始逐人转录与学术论文政党比例存在差异。"
+      "sourceConflict": false,
+      "conflictNote": "统计口径已裁定：全县采用总票加权；论文早年行近似六选区等权平均，1994民进党0.01个百分点精度差仍存于原报告，未反推票数。证据：reports/penghu-aggregation-diagnosis-20261202.json",
+      "resolvedSourceConflict": {
+        "report": "reports/penghu-aggregation-diagnosis-20261202.json",
+        "resolvedAt": "2026-12-02",
+        "previousNote": "原始逐人转录与学术论文政党比例存在差异。",
+        "scope": "aggregation-comparability-only",
+        "method": "county vote-weighted aggregation retained; paper early rows diagnosed against district-unweighted averages",
+        "precisionResidualRetained": {
+          "year": 1994,
+          "party": "民主进步党",
+          "paperPercent": 6.63,
+          "exactUnweightedPercent": 6.636303057417432,
+          "roundedUnweightedPercent": 6.64
+        },
+        "limitation": "此为基于可复算数值的口径诊断，不是作者明示公式或正式勘误。1994原始逐人选举实录仍未取得；不因此把42名候选人、现任或乡镇统计提升为独立核实。论文表3马公席次11与当届10的差异另有既存官方县志证据支持10；此处不重做该项。"
+      },
+      "aggregationResolutionReport": "reports/penghu-aggregation-diagnosis-20261202.json",
+      "note": "统计口径裁定见 reports/penghu-aggregation-diagnosis-20261202.json；本次未改原始记录，也不等于1994逐人原件已独立核验。"
     },
     {
       "year": 1994,

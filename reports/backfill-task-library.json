@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "87d5e95f0d691aca2c7bae63b1a2ff9d5f6335b1",
-  "taskCount": 5019,
+  "revision": "e60b11c0fb7c565e4b23cd036480337cd43bd211",
+  "taskCount": 5018,
   "byPriority": {
-    "P0": 484,
+    "P0": 483,
     "P1": 394,
     "P2": 34,
     "P3": 3205,
@@ -11,7 +11,7 @@
   },
   "byYear": {
     "1992": 140,
-    "1994": 1852,
+    "1994": 1851,
     "1995": 104,
     "1996": 76,
     "1998": 321,
@@ -35,13 +35,13 @@
   },
   "byOffice": {
     "legislative": 1028,
-    "council": 1967,
+    "council": 1966,
     "township": 828,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 5,
+    "conflict": 4,
     "missing": 1392,
     "unverified": 3372,
     "partial": 250
@@ -4184,30 +4184,6 @@
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "5e6b3d36acc871e155adfde1",
-      "year": 1994,
-      "office": "council",
-      "electorate": "",
-      "level": "evidence",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "declared-source-conflict",
-      "name": "",
-      "field": "source_conflict",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "原始逐人转录与学术论文政党比例存在差异。"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "5ee659309d047c918ca6671c",
