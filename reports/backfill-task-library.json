@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "e03e85bd855ac9461e05b0969bc8210deeebb6d3",
-  "taskCount": 4712,
+  "revision": "c8a785cfb5796425d9b7fb9c6a3190a6dafd31e1",
+  "taskCount": 4714,
   "byPriority": {
-    "P0": 480,
+    "P0": 482,
     "P1": 390,
     "P2": 34,
     "P3": 2906,
@@ -11,7 +11,7 @@
   },
   "byYear": {
     "1992": 116,
-    "1994": 1844,
+    "1994": 1846,
     "1995": 78,
     "1996": 76,
     "1998": 285,
@@ -35,14 +35,14 @@
   },
   "byOffice": {
     "legislative": 782,
-    "council": 1933,
+    "council": 1935,
     "township": 801,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 4,
-    "missing": 1392,
+    "missing": 1394,
     "unverified": 3066,
     "partial": 250
   },
@@ -529,6 +529,30 @@
         "assets/history-local-1994.json"
       ],
       "notes": [],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "0dcdca0010d62ca7f0689242",
+      "year": 1994,
+      "office": "council",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "宜兰县",
+      "district": "第7选举区",
+      "recordId": "1994-council-counties:宜兰县:regional:第7选举区",
+      "name": "",
+      "field": "council_town_returns",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "1994 independent council town archives"
+      ],
+      "notes": [
+        "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
+      ],
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -9900,6 +9924,30 @@
       "priority": "P0",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e131589b3c41d7b9bcc0676f",
+      "year": 1994,
+      "office": "council",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "宜兰县",
+      "district": "第8选举区",
+      "recordId": "1994-council-counties:宜兰县:regional:第8选举区",
+      "name": "",
+      "field": "council_town_returns",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "1994 independent council town archives"
+      ],
+      "notes": [
+        "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "e142fc4b217b9eb4521bf41f",
