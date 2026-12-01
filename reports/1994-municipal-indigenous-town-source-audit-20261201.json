@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "scope": "1994-12-03 台北市、高雄市议员少数民族（合设）选区乡镇市区级票数及投票统计",
+  "status": "source_examined_no_new_subdivision_returns",
+  "repository": "kiang/db.cec.gov.tw",
+  "ref": "e1ddf82858b64ab41572e7dece0119d528d0c858",
+  "files": [
+    {
+      "path": "voteData/1994直轄市議員/原住民/elbase.csv",
+      "blob_sha": "55e8eb4e90f1408e8e7b6d842dd7044a792b2927",
+      "url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/原住民/elbase.csv"
+    },
+    {
+      "path": "voteData/1994直轄市議員/原住民/elcand.csv",
+      "blob_sha": "5435d26efeb30e6f69867a88f87b3c8d413ee282",
+      "url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/原住民/elcand.csv"
+    },
+    {
+      "path": "voteData/1994直轄市議員/原住民/elctks.csv",
+      "blob_sha": "0cfcec153b0a0d82e5659cd1641a8825edd8a36c",
+      "url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/原住民/elctks.csv"
+    },
+    {
+      "path": "voteData/1994直轄市議員/原住民/elprof.csv",
+      "blob_sha": "8bc95113653134561a5441ce5bc3cbaf0044cc76",
+      "url": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/原住民/elprof.csv"
+    }
+  ],
+  "findings": [
+    "elbase 列出当年台北市12区、高雄市11区的行政区代码；行政区代码存在不表示有该层级票数。",
+    "elctks 仅13条候选人计票记录，乡镇市区代码均为000，村里代码均为0000；台北市有效票合计2237，高雄市合计1705。",
+    "elprof 仅包含总计及两市的统计记录，没有分区投票概况。",
+    "高雄市候选人级资料与官方原始清册的历史冲突已在现有资料处理，本次不覆盖。"
+  ],
+  "decision": "不得将全市得票复制或分配至各区；保留真实缺口，继续以当届选举原始档案为准。此镜像仅为本次已排查来源，不表示其他原始档案不存在。",
+  "new_candidate_return_records": 0,
+  "new_turnout_records": 0,
+  "related_repository_audit": {
+    "ref": "a3f1584d3d733c62cd2e863fc7660fa047851862",
+    "path": "reports/data-backfill-priority.json",
+    "active_tasks": 2909,
+    "year_2026_active_tasks": 0
+  },
+  "other_source_search": {
+    "nantou_yearbooks": "https://www.nantou.gov.tw/big5/bureau/download.php?cid=1375&dptid=376480000au230000&page=2",
+    "result": "公开下载目录最早列91年，未取得83年选举原表。"
+  }
+}
