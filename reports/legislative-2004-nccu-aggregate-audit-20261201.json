@@ -501,5 +501,40 @@
       "resolution": "同期当选名单确认高金素梅当选；候选人数仍须正式名册核实。"
     }
   ],
-  "changesToElectionData": false
+  "changesToElectionData": false,
+  "followup20261201": {
+    "scope": "仅解决五市区域当选总数的独立核验依据冲突；原政大汇总行和其余党别差异保留。",
+    "sources": [
+      "https://news.tvbs.com.tw/life/464287",
+      "https://web.cec.gov.tw/api/file/eaf5ae88-e2d8-4e87-be37-6ad517adbda5.pdf#page=2"
+    ],
+    "checks": [
+      {
+        "county": "新竹市",
+        "nccu": 4,
+        "verified": 3
+      },
+      {
+        "county": "台中市",
+        "nccu": 7,
+        "verified": 8
+      },
+      {
+        "county": "台南市",
+        "nccu": 7,
+        "verified": 6
+      },
+      {
+        "county": "台北市",
+        "nccu": 21,
+        "verified": 20
+      },
+      {
+        "county": "高雄市",
+        "nccu": 9,
+        "verified": 11
+      }
+    ],
+    "changesToElectionData": false
+  }
 }

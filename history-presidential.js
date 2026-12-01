@@ -7,7 +7,7 @@
  'use strict';
  const YEARS=[1996,2000,2004,2008,2012,2016,2020,2024];
  const YEAR_SET=new Set(YEARS);
- const dataUrl=year=>'assets/history-president-'+year+'.json?v=20261115-cec-all-towns-v3';
+ const dataUrl=year=>'assets/history-president-'+year+'.json?v='+(Number(year)===2024?'20261201-final-national-turnout1':'20261115-cec-all-towns-v3');
  const trendSummarySourceVersion=()=>JSON.stringify(YEARS.map(dataUrl));
  // Verified running mates for every officially recorded presidential ticket.
  // Indexed by election year and presidential candidate, not party: independent

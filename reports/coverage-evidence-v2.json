@@ -11803,9 +11803,25 @@
         "president:2024:高雄市:3:侯友宜",
         "president:2024:高雄市:1:柯文哲"
       ],
-      "note": "全区候选人姓名、号次和得票与统计年鉴一致；县市名录排除省级汇总行后完整，尚待逐县市核验票数及历史边界。",
-      "sourceConflict": true,
-      "conflictNote": "源文件全区投票人数14,048,310、无效票100,804；统计年鉴与县市合计14,048,311、100,805。保留原数据，待政大或中选会原始全区表确认。"
+      "note": "全区候选人姓名、号次和得票与统计年鉴一致；县市名录排除省级汇总行后完整，尚待逐县市核验票数及历史边界。 全区投票人数与无效票已按最终中选会统计修正，22县市与368乡镇四项合计完全一致；不代表全部逐人或边界证据均核验。",
+      "sourceConflict": false,
+      "resolvedConflict": {
+        "previousNote": "源文件全区投票人数14,048,310、无效票100,804；统计年鉴与县市合计14,048,311、100,805。保留原数据，待政大或中选会原始全区表确认。",
+        "date": "2026-12-01",
+        "sources": [
+          "https://web.cec.gov.tw/english/article/41410",
+          "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf#page=2",
+          "https://taiwanvotes.tw/%E5%85%A8%E5%9C%8B/"
+        ],
+        "verified": [
+          19548531,
+          14048311,
+          13947506,
+          100805
+        ],
+        "countyCount": 22,
+        "townCount": 368
+      }
     },
     {
       "year": 1998,
@@ -21408,9 +21424,11 @@
       "county": "新竹市",
       "kind": "regional_elected",
       "label": "区域民代当选人数",
-      "expected": 4,
-      "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-      "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。"
+      "expected": 3,
+      "source": "https://news.tvbs.com.tw/life/464287",
+      "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+      "previousExpected": 4,
+      "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html"
     },
     {
       "year": 2004,
@@ -21438,9 +21456,11 @@
       "county": "台中市",
       "kind": "regional_elected",
       "label": "区域民代当选人数",
-      "expected": 7,
-      "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-      "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。"
+      "expected": 8,
+      "source": "https://news.tvbs.com.tw/life/464287",
+      "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+      "previousExpected": 7,
+      "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html"
     },
     {
       "year": 2004,
@@ -21498,9 +21518,11 @@
       "county": "台南市",
       "kind": "regional_elected",
       "label": "区域民代当选人数",
-      "expected": 7,
-      "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-      "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。"
+      "expected": 6,
+      "source": "https://news.tvbs.com.tw/life/464287",
+      "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+      "previousExpected": 7,
+      "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html"
     },
     {
       "year": 2004,
@@ -21528,9 +21550,11 @@
       "county": "台北市",
       "kind": "regional_elected",
       "label": "区域民代当选人数",
-      "expected": 21,
-      "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-      "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。"
+      "expected": 20,
+      "source": "https://news.tvbs.com.tw/life/464287；https://web.cec.gov.tw/api/file/eaf5ae88-e2d8-4e87-be37-6ad517adbda5.pdf#page=2",
+      "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+      "previousExpected": 21,
+      "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html"
     },
     {
       "year": 2004,
@@ -21558,9 +21582,11 @@
       "county": "高雄市",
       "kind": "regional_elected",
       "label": "区域民代当选人数",
-      "expected": 9,
-      "source": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html",
-      "note": "政大汇总表独立对账；不等于逐人名录或各党得票核验。"
+      "expected": 11,
+      "source": "https://news.tvbs.com.tw/life/464287；https://web.cec.gov.tw/api/file/eaf5ae88-e2d8-4e87-be37-6ad517adbda5.pdf#page=2",
+      "note": "2004-12-11同期据中选会开票结果公布的逐人当选名单计数；台北、高雄另有中选会性别统计总数支持。政大原汇总差异保留，未更改站内当选数据；不等于全量逐人及各党得票核验。",
+      "previousExpected": 9,
+      "previousSource": "https://vote.nccu.edu.tw/cec/B2004005.PDF；https://vote.nccu.edu.tw/cec/B2004006.PDF；https://news.sina.com.cn/c/2004-12-12/15585197980.shtml；https://hakka.ncu.edu.tw/Hakka_ePaper/paper/paper108/05_06.html"
     },
     {
       "year": 2004,
