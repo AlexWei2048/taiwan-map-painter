@@ -18,8 +18,9 @@ test('town turnout statistics are distinct from candidate vote coverage',()=>{
  const s={year:2002,elections:[{office:'council',election_id:'e'}],contests:[{election_id:'e',contest_id:'d',county_name:'甲县',district_name:'第1区'}]};
  const a={d:{rows:[{town:'甲乡',votes:30},{town:'甲乡',votes:20},{town:'乙乡',votes:40},{town:'丙乡',votes:12}],town_profiles:[{town:'甲乡',valid_votes:50,invalid_votes:1,ballots_cast:51,registered_voters:60},{town:'丙乡',valid_votes:13,invalid_votes:1,ballots_cast:14,registered_voters:15}]}};
  const r=scanCouncilTownProfiles(s,a,'fixture');
- assert.deepEqual(r.issues.map(x=>[x.name,x.status]),[['乙乡','missing'],['丙乡','conflict']]);
- assert.deepEqual(r.coverage[0].geographyGroups,{expectedTownProfiles:3,completeTownProfiles:1,incompleteTownProfiles:2});
+ assert.deepEqual(r.issues.map(x=>[x.name,x.status]),[['乙乡','partial'],['丙乡','conflict']]);
+ assert.match(r.issues[0].note,/valid_votes=40/);
+ assert.deepEqual(r.coverage[0].geographyGroups,{expectedTownProfiles:3,completeTownProfiles:1,incompleteTownProfiles:2,partialTownProfiles:1,knownTownFieldCounts:{registered_voters:1,ballots_cast:1,valid_votes:2,invalid_votes:1}});
 });
 test('1994 pending roster counts actual towns once and rejects stale queue',()=>{
  const a={counties:[{county:'甲县',districts:[{town:'甲乡'}]}]};
