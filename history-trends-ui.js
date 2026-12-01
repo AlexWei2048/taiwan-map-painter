@@ -439,8 +439,9 @@ function legislativeParliamentSections(snapshot,year){
    for(const c of snapshot.candidacies||[]){if(!contestIds.has(c.contest_id))continue;const k=c.candidacy_id||[c.contest_id,c.ballot_number,c.candidate_name].join('|');if(seen.has(k))continue;seen.add(k);records.push(c)}
    const expected=contests.length&&contests.every(c=>Number.isFinite(c.valid_votes))?contests.reduce((n,c)=>n+c.valid_votes,0):null;
    const votes=records.reduce((n,c)=>n+(Number.isFinite(c.votes)?c.votes:0),0);
-   complete=records.length>0&&contests.every(c=>records.some(r=>r.contest_id===c.contest_id))&&records.every(c=>Number.isFinite(c.votes)&&c.votes>=0)&&(expected===null||expected===votes);
-   seatsComplete=complete&&records.every(c=>typeof c.elected_official==='boolean');
+   complete=records.length>0&&contests.every(c=>{const rs=records.filter(r=>r.contest_id===c.contest_id);return rs.length>0&&rs.every(r=>Number.isSafeInteger(r.votes)&&r.votes>=0&&String(r.party_name??'').trim()&&!/缺失|待核|未知/.test(r.party_name))&&(!Number.isSafeInteger(c.valid_votes)||rs.reduce((n,r)=>n+r.votes,0)===c.valid_votes)})&&(expected===null||expected===votes);
+   // Seats are independently verifiable even if a candidate vote is missing.
+   seatsComplete=contests.length>0&&contests.every(c=>{const rs=records.filter(r=>r.contest_id===c.contest_id);return Number.isSafeInteger(c.seats)&&c.seats>0&&rs.length>0&&rs.every(r=>typeof r.elected_official==='boolean'&&String(r.party_name??'').trim()&&!/缺失|待核|未知/.test(r.party_name))&&rs.filter(r=>r.elected_official).length===c.seats});
    nominationsComplete=complete;valid=complete?votes:null;
    for(const c of records){const r=add(c.party_name);r.votes+=Number.isFinite(c.votes)?c.votes:0;r.candidates++;r.elected+=Number(c.elected_official===true)}
   }
@@ -455,11 +456,11 @@ function legislativeParliamentBreakdown(snapshot,previous,year,priorYear,total,p
  const priorCheck=old&&old.every(b=>b.seatsComplete)&&old.reduce((n,b)=>n+(sum(b.rows,'elected')??0),0)===priorTotal;
  const summary=new Map();
  for(const b of sections){
-  const p=priorCheck?old.find(x=>x.ballot===b.ballot):null,priorMap=new Map((p?.rows||[]).map(x=>[x.party,x.elected]));
+  const p=old?.find(x=>x.ballot===b.ballot&&x.seatsComplete)||null,comparable=!!p&&b.seatsComplete,priorMap=new Map((p?.rows||[]).map(x=>[x.party,x.elected]));
   const current=new Map(b.rows.map(x=>[x.party,x]));
-  if(p)for(const x of p.rows)if(x.elected>0&&!current.has(x.party))current.set(x.party,{party:x.party,votes:null,share:null,candidates:b.nominationsComplete?0:null,elected:b.seatsComplete?0:null});
-  b.rows=[...current.values()].map(x=>({...x,change:p&&seatCheck&&Number.isFinite(x.elected)?x.elected-(priorMap.get(x.party)||0):null})).sort((a,b)=>(b.elected??-1)-(a.elected??-1)||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
-  b.total={candidates:sum(b.rows,'candidates'),elected:sum(b.rows,'elected'),change:p&&seatCheck?sum(b.rows,'elected')-sum(p.rows,'elected'):null};
+  if(comparable)for(const x of p.rows)if(x.elected>0&&!current.has(x.party))current.set(x.party,{party:x.party,votes:null,share:null,candidates:b.nominationsComplete?0:null,elected:b.seatsComplete?0:null});
+  b.rows=[...current.values()].map(x=>({...x,change:comparable&&Number.isFinite(x.elected)?x.elected-(priorMap.get(x.party)||0):null})).sort((a,b)=>(b.elected??-1)-(a.elected??-1)||(b.votes??-1)-(a.votes??-1)||a.party.localeCompare(b.party,'zh'));
+  b.total={candidates:sum(b.rows,'candidates'),elected:sum(b.rows,'elected'),change:comparable?sum(b.rows,'elected')-sum(p.rows,'elected'):null};
   for(const x of b.rows){if(!summary.has(x.party))summary.set(x.party,{party:x.party,candidates:0,elected:0,change:0});const r=summary.get(x.party);for(const field of ['candidates','elected','change'])r[field]=Number.isFinite(r[field])&&Number.isFinite(x[field])?r[field]+x[field]:null}
  }
  const rows=[...summary.values()].map(r=>({...r,candidates:sections.every(b=>b.nominationsComplete)?r.candidates:null,elected:seatCheck?r.elected:null,change:seatCheck&&priorCheck?r.change:null})).sort((a,b)=>(b.elected??-1)-(a.elected??-1)||(b.candidates??-1)-(a.candidates??-1)||a.party.localeCompare(b.party,'zh'));
@@ -483,7 +484,7 @@ function parliamentSvg(row,conf,totalLeg){
  const delta=p=>prior?p.elected-(priorSeats.get(partyKey(p.party))||0):null;
  const signed=n=>Number.isFinite(n)?n>0?'+'+n:n<0?'−'+Math.abs(n):'0':'—';
  const dateLines=(row.dates||[]).length?Array.from({length:Math.ceil(row.dates.length/3)},(_,i)=>row.dates.slice(i*3,i*3+3).join(' / ')):['日期缺档'];
-  const previousYear=yearsFor(conf.office)[yearsFor(conf.office).indexOf(row.year)-1],currentSnapshot=models.find(m=>m.year===row.year)?.snapshot,previousSnapshot=prior?baselineModels.get(previousYear)?.snapshot:null;
+  const previousYear=yearsFor(conf.office)[yearsFor(conf.office).indexOf(row.year)-1],currentSnapshot=models.find(m=>m.year===row.year)?.snapshot,previousSnapshot=baselineModels.get(previousYear)?.snapshot;
   const breakdown=totalLeg&&currentSnapshot?legislativeParliamentBreakdown(currentSnapshot,previousSnapshot,row.year,previousYear,total,prior?Object.values(prior.parties||{}).reduce((n,v)=>n+v,0):null):null;
   const W=590,offset=14*(dateLines.length-1),tableY=378+offset,tableRows=detail.rows.length,extraRows=detail.list?detail.rows.filter(p=>Number.isFinite(p.listVotes)).length:0,H=breakdown?tableY+breakdown.sections.reduce((n,b)=>n+85+25*b.rows.length,0)+100+25*breakdown.rows.length:tableY+76+tableRows*25+(detail.list?83+extraRows*24:0),points=T.parliamentPoints(total),r=204,cx=W/2,cy=278+offset;
   const g=svg('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':title,'font-family':'Arial, "Microsoft YaHei", sans-serif','font-size':'12',fill:'#31473e'});
