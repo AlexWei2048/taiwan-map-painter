@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "year": 1994,
+  "office": "council",
+  "county": "雲林縣",
+  "districtNumber": 6,
+  "electionDate": "1994-01-29",
+  "sourceMethod": "Court judgment reproduces first proclamation; CEC later meeting minutes record the subsequent recounts and disposition. Only original votes used for checks; later stages stored separately.",
+  "original": {
+    "proclaimed": "1994-02-05",
+    "proclamation": "83省選一字第248號",
+    "candidateCount": 10,
+    "seats": 7,
+    "candidates": [
+      {
+        "number": 4,
+        "name": "許振明",
+        "votes": 6448,
+        "elected": false
+      },
+      {
+        "number": 10,
+        "name": "徐忠徹",
+        "votes": 6449,
+        "elected": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "date": "1994-12-30",
+      "type": "final_judgment_first_litigation",
+      "case": "83年度選上字第1號",
+      "votes": [
+        6450,
+        6449
+      ],
+      "outcome": "徐忠徹當選無效確定；選舉無效之訴駁回",
+      "sourceIndex": 0
+    },
+    {
+      "date": "1995-04-21",
+      "type": "new_proclamation",
+      "outcome": "許振明重行公告當選",
+      "sourceIndex": 2
+    },
+    {
+      "date": "1997-04-30",
+      "type": "final_judgment_second_litigation",
+      "votes": [
+        6448,
+        6448
+      ],
+      "outcome": "許振明當選無效確定並解除職務",
+      "sourceIndex": 1
+    },
+    {
+      "date": "1997-09-03",
+      "type": "cec_meeting_231",
+      "outcome": "重行審定，末席同票抽籤後重行公告",
+      "sourceIndex": 2
+    },
+    {
+      "date": "1997-11",
+      "type": "cec_meeting_233",
+      "outcome": "維持第231次決議所發函辦理",
+      "sourceIndex": 3
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.president.gov.tw/Page/294/33930",
+      "locator": "釋字442號公布公報附件二，83年度選上字第1號判決理由四、六、八"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/b33f1b06-4b9f-4116-ae33-b66189ebccb4.pdf#page=14",
+      "locator": "第229次會議，印刷62–63頁；PDF文字，截圖失敗"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/bf63867b-58d1-42fc-b2f3-d07b74b3db2f.pdf#page=5",
+      "locator": "第231次會議，說明二、三；PDF文字，截圖失敗"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/50fc1045-b9f0-422c-98e3-3f8799a81add.pdf#page=6",
+      "locator": "第233次會議第五案，印刷108–114頁，PDF6頁已讀圖，其餘文字"
+    }
+  ],
+  "currentArchive": {
+    "blob": "27ca81e0435bda7018ad1856dc78e2ad23f0bebc",
+    "candidateCount": 10,
+    "seats": 7,
+    "validVotes": 60935,
+    "candidateVoteSum": 60935,
+    "match": true
+  },
+  "limitations": "Final drawing/re-proclamation and complete amended district return not obtained. Original vote/election status retained and flagged as unresolved version conflict. Do not infer final winner or district valid/invalid/turnout totals from just the two candidates. Not a complete independent candidate roster.",
+  "pending": [
+    "1997年最終抽籤紀錄與重行公告",
+    "第6選區完整修訂候選人及投票統計",
+    "其餘8位候選人獨立原件核驗"
+  ]
+}
