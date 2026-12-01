@@ -1,0 +1,51 @@
+name: Verify and repair historical geographic correspondence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/historical-geography-repair-20261201.yml'
+permissions:
+  contents: write
+concurrency:
+  group: historical-geography-repair-20261201
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate raw row vectors and independently reported results
+        run: python scripts/repair_2004_taipei_mountain_20261201.py
+      - name: Reconcile full audit and verify map data
+        run: |
+          node --test tests/history-geographic-correspondence.test.cjs tests/history-legislative-data.test.cjs tests/history-legislative-district-profiles.test.cjs
+          node scripts/audit_data_completeness.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node scripts/build_history_trend_summaries.cjs
+          node scripts/build_history_trend_summaries.cjs --check
+          node - <<'NODE'
+          const a=require('./reports/data-completeness.json');
+          if(a.errors.length)throw Error(JSON.stringify(a.errors));
+          if(a.issues.some(r=>r[9]==='geographic_external_vote_fingerprint'&&r[0]===2004&&r[4]==='台北市'))throw Error('2004 Taipei fingerprint conflict remains');
+          console.log('Geographic audit:',a.geographicCorrespondence.counts);
+          NODE
+      - name: Publish only after successful verification
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f assets/history-legislative-2004.json assets/history-legislative-turnout-2004.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          if ! git diff --cached --quiet; then
+            git commit -m 'Reconcile 2004 Taipei mountain ballots and regenerate complete audits'
+            git push origin HEAD:main
+          fi

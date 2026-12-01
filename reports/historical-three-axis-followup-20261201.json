@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-01",
+  "baseline": "acdc8c9611645852db4c7c12e565ef2afd73782e",
+  "scope": "收录完整性、数值准确性、地理对应准确性续核",
+  "completeness": {
+    "auditRevision": "abbc2b37223eff20f4e3d4b90a3a2ce4717cc2ae",
+    "counts": {
+      "missing": 2674,
+      "partial": 226,
+      "unverified": 27,
+      "conflict": 12
+    },
+    "township1994": {
+      "expectedReference": 319,
+      "complete": 96,
+      "incomplete": 223,
+      "referenceNotCertified": true,
+      "source": "reports/1994-township-backfill-queue.json"
+    }
+  },
+  "taipei2004": {
+    "status": "candidate-vote geographic mapping independently corroborated; four turnout fields follow matched original row; not independently certified electorate counts",
+    "ballot": "mountain",
+    "rawCandidateBlob": "7138250ccb668e40456caf32d6841a6f2728ed76",
+    "originalArchive": "https://web.cec.gov.tw/mect/article/61497",
+    "originalArchiveRead": "14.8MB PDF exceeds web retrieval limit, container network unavailable",
+    "nccuSources": [
+      "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J%3A88%3CKAA88888%3D8888",
+      "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J%3A88%3CKAA88888%3E8888",
+      "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J%3A88%3CKAA88888%3A8888",
+      "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=J%3A88%3CKAA88888A8888"
+    ],
+    "nccuRechecked": [
+      "candidate 05: Taipei Dadong 7/19.44%, Neihu 33/21.85%, Zhongshan 17/17.17%",
+      "candidate 06: Taipei Dadong 6/16.67%, Neihu 14/9.27%, Zhongshan 5/5.05%, Zhongzheng 5/10.2%, Wanhua 5/5.95%, Daan 8/9.2%"
+    ],
+    "profileCounty": [
+      2486,
+      1089,
+      1076,
+      13
+    ],
+    "oldVectors": {
+      "北投区": [
+        3,
+        6,
+        2,
+        1,
+        15,
+        9,
+        34,
+        5,
+        20
+      ],
+      "士林区": [
+        3,
+        9,
+        1,
+        3,
+        18,
+        5,
+        46,
+        1,
+        7
+      ],
+      "内湖区": [
+        13,
+        4,
+        0,
+        1,
+        17,
+        5,
+        42,
+        5,
+        12
+      ],
+      "南港区": [
+        1,
+        9,
+        0,
+        0,
+        7,
+        6,
+        8,
+        0,
+        5
+      ],
+      "松山区": [
+        1,
+        4,
+        0,
+        0,
+        15,
+        2,
+        38,
+        8,
+        6
+      ],
+      "信义区": [
+        1,
+        5,
+        0,
+        1,
+        19,
+        3,
+        41,
+        0,
+        12
+      ],
+      "中山区": [
+        3,
+        3,
+        1,
+        1,
+        10,
+        8,
+        29,
+        0,
+        14
+      ],
+      "大同区": [
+        11,
+        10,
+        0,
+        0,
+        33,
+        14,
+        61,
+        2,
+        20
+      ],
+      "中正区": [
+        4,
+        3,
+        2,
+        0,
+        12,
+        8,
+        45,
+        4,
+        9
+      ],
+      "万华区": [
+        2,
+        2,
+        0,
+        2,
+        8,
+        5,
+        18,
+        2,
+        10
+      ],
+      "大安区": [
+        2,
+        2,
+        0,
+        0,
+        20,
+        5,
+        45,
+        0,
+        10
+      ],
+      "文山区": [
+        6,
+        2,
+        1,
+        3,
+        37,
+        2,
+        78,
+        1,
+        27
+      ]
+    },
+    "mappings": [
+      {
+        "dest": "内湖区",
+        "source": "大同区",
+        "old": [
+          284,
+          103,
+          99,
+          4
+        ],
+        "proposed": [
+          332,
+          151,
+          151,
+          0
+        ],
+        "oldVotes": [
+          13,
+          4,
+          0,
+          1,
+          17,
+          5,
+          42,
+          5,
+          12
+        ],
+        "newVotes": [
+          11,
+          10,
+          0,
+          0,
+          33,
+          14,
+          61,
+          2,
+          20
+        ],
+        "nccu": [
+          33,
+          21.85,
+          14,
+          9.27
+        ]
+      },
+      {
+        "dest": "南港区",
+        "source": "中山区",
+        "old": [
+          92,
+          37,
+          36,
+          1
+        ],
+        "proposed": [
+          153,
+          69,
+          69,
+          0
+        ],
+        "oldVotes": [
+          1,
+          9,
+          0,
+          0,
+          7,
+          6,
+          8,
+          0,
+          5
+        ],
+        "newVotes": [
+          3,
+          3,
+          1,
+          1,
+          10,
+          8,
+          29,
+          0,
+          14
+        ],
+        "nccu": [
+          null,
+          null,
+          8,
+          11.59
+        ]
+      },
+      {
+        "dest": "中山区",
+        "source": "内湖区",
+        "old": [
+          153,
+          69,
+          69,
+          0
+        ],
+        "proposed": [
+          284,
+          103,
+          99,
+          4
+        ],
+        "oldVotes": [
+          3,
+          3,
+          1,
+          1,
+          10,
+          8,
+          29,
+          0,
+          14
+        ],
+        "newVotes": [
+          13,
+          4,
+          0,
+          1,
+          17,
+          5,
+          42,
+          5,
+          12
+        ],
+        "nccu": [
+          17,
+          17.17,
+          5,
+          5.05
+        ]
+      },
+      {
+        "dest": "大同区",
+        "source": "南港区",
+        "old": [
+          332,
+          151,
+          151,
+          0
+        ],
+        "proposed": [
+          92,
+          37,
+          36,
+          1
+        ],
+        "oldVotes": [
+          11,
+          10,
+          0,
+          0,
+          33,
+          14,
+          61,
+          2,
+          20
+        ],
+        "newVotes": [
+          1,
+          9,
+          0,
+          0,
+          7,
+          6,
+          8,
+          0,
+          5
+        ],
+        "nccu": [
+          7,
+          19.44,
+          6,
+          16.67
+        ]
+      },
+      {
+        "dest": "中正区",
+        "source": "万华区",
+        "old": [
+          212,
+          89,
+          87,
+          2
+        ],
+        "proposed": [
+          104,
+          49,
+          49,
+          0
+        ],
+        "oldVotes": [
+          4,
+          3,
+          2,
+          0,
+          12,
+          8,
+          45,
+          4,
+          9
+        ],
+        "newVotes": [
+          2,
+          2,
+          0,
+          2,
+          8,
+          5,
+          18,
+          2,
+          10
+        ],
+        "nccu": [
+          8,
+          16.33,
+          5,
+          10.2
+        ]
+      },
+      {
+        "dest": "万华区",
+        "source": "大安区",
+        "old": [
+          104,
+          49,
+          49,
+          0
+        ],
+        "proposed": [
+          196,
+          84,
+          84,
+          0
+        ],
+        "oldVotes": [
+          2,
+          2,
+          0,
+          2,
+          8,
+          5,
+          18,
+          2,
+          10
+        ],
+        "newVotes": [
+          2,
+          2,
+          0,
+          0,
+          20,
+          5,
+          45,
+          0,
+          10
+        ],
+        "nccu": [
+          20,
+          23.81,
+          5,
+          5.95
+        ]
+      },
+      {
+        "dest": "大安区",
+        "source": "中正区",
+        "old": [
+          196,
+          84,
+          84,
+          0
+        ],
+        "proposed": [
+          212,
+          89,
+          87,
+          2
+        ],
+        "oldVotes": [
+          2,
+          2,
+          0,
+          0,
+          20,
+          5,
+          45,
+          0,
+          10
+        ],
+        "newVotes": [
+          4,
+          3,
+          2,
+          0,
+          12,
+          8,
+          45,
+          4,
+          9
+        ],
+        "nccu": [
+          12,
+          13.79,
+          8,
+          9.2
+        ]
+      }
+    ],
+    "plainStatus": "not verified; leave unchanged"
+  },
+  "juguang": {
+    "status": "plausible real historical change; exact anomalous historical records not independently confirmed",
+    "sources": [
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/50974",
+        "period": "2001-05",
+        "population": 786
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/40981",
+        "period": "2004",
+        "population": 1047
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/86545",
+        "period": "2008-06",
+        "population": 1190
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/38404",
+        "period": "2005-05",
+        "population": 1265
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/37100",
+        "period": "2005-11-23",
+        "electorateApprox": "1200+"
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/37024",
+        "period": "2005-12-07",
+        "townshipDepositThreshold": 124,
+        "councilThreshold": 125,
+        "countyElectorate": 8170
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/36379",
+        "period": "2006-02",
+        "population": 1305,
+        "departures": 180
+      },
+      {
+        "url": "https://www.ljc.moj.gov.tw/291807/291864/291866/605853/",
+        "period": "2006",
+        "note": "报道户籍查察催迁、莒光迁出人数较多"
+      },
+      {
+        "url": "https://www.matsu-news.gov.tw/news/article/31455",
+        "period": "2008-01-09",
+        "regionalElectorate": 961
+      }
+    ],
+    "decision": "retain existing values; no blanket temporal exception without exact record evidence"
+  },
+  "matsu2008": {
+    "sourceElectorate": "https://www.matsu-news.gov.tw/news/article/31455",
+    "sourceVotes": "https://www.matsu-news.gov.tw/news/article/31428",
+    "county": [
+      7665,
+      4461,
+      4388,
+      73
+    ],
+    "towns": {
+      "南竿乡": {
+        "electorate": 4559,
+        "votes": [
+          80,
+          1076,
+          1529
+        ]
+      },
+      "北竿乡": {
+        "electorate": 1417,
+        "votes": [
+          23,
+          464,
+          299
+        ]
+      },
+      "莒光乡": {
+        "electorate": 961,
+        "votes": [
+          11,
+          300,
+          149
+        ]
+      },
+      "东引乡": {
+        "electorate": 728,
+        "votes": [
+          28,
+          224,
+          205
+        ]
+      }
+    },
+    "countyVotes": [
+      142,
+      2064,
+      2182
+    ],
+    "note": "当年地方媒体转述选委会，独立于当前下载文件的传播渠道，不声称独立计票"
+  },
+  "matsu2026": {
+    "source": "https://www.matsu-news.gov.tw/news/article/246433",
+    "note": "先前已录入的公告转述重新核对，非新增资料",
+    "mayor": [
+      6363,
+      2526,
+      1471,
+      1319
+    ],
+    "council": [
+      6359,
+      2525,
+      1466,
+      1317
+    ],
+    "township": [
+      6359,
+      2521,
+      1465,
+      1317
+    ],
+    "totals": [
+      11679,
+      11667,
+      11662
+    ]
+  },
+  "blocked": [
+    "1998东引平地选举人数0只是差额推定，仍无当届独立原表",
+    "1992彰化54票冲突仍保留",
+    "1994未取得完整新增票表；金门地方大事记的5名乡镇长当选人已知但不构成完整票表"
+  ]
+}
