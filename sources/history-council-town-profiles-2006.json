@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "year": 2006,
+  "source_family": "CEC-derived academic archive, same underlying CEC source family as TaiwanVotes",
+  "method": "Town subtotal and candidate vote match plus four-field arithmetic, district-level total reconciliation, and uniqueness checks.",
+  "sources": [
+    {
+      "path": "data/2006_95年區域直轄市議員選舉/VoteRegionProfile.csv",
+      "blob_sha": "289f100a0509180bedd600aa2fc2ee123098410a",
+      "url": "https://github.com/MISNUK/CECDataSet/blob/master/data/2006_95年區域直轄市議員選舉/VoteRegionProfile.csv",
+      "town_subtotal_rows": 23
+    },
+    {
+      "path": "data/2006_95年原住民直轄市議員選舉/VoteRegionProfile.csv",
+      "blob_sha": "bc96efdfce4857ce9e8f60ba62f4c3690644fe19",
+      "url": "https://github.com/MISNUK/CECDataSet/blob/master/data/2006_95年原住民直轄市議員選舉/VoteRegionProfile.csv",
+      "town_subtotal_rows": 23
+    }
+  ],
+  "expected_contests": 13,
+  "prevalidated_contests": 12,
+  "prevalidated_town_profiles": 35,
+  "contests": [
+    {
+      "contest_id": "2006-council:台北市:regional:第1选举区",
+      "town_profiles": [
+        {
+          "town": "北投区",
+          "valid_votes": 122368,
+          "invalid_votes": 1483,
+          "ballots_cast": 123851,
+          "registered_voters": 188850,
+          "source_index": 0,
+          "line": 16,
+          "official_county": "臺北市",
+          "official_town": "北投區"
+        },
+        {
+          "town": "士林区",
+          "valid_votes": 144075,
+          "invalid_votes": 1873,
+          "ballots_cast": 145948,
+          "registered_voters": 221000,
+          "source_index": 0,
+          "line": 17,
+          "official_county": "臺北市",
+          "official_town": "士林區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:台北市:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "内湖区",
+          "valid_votes": 122532,
+          "invalid_votes": 1957,
+          "ballots_cast": 124489,
+          "registered_voters": 191165,
+          "source_index": 0,
+          "line": 18,
+          "official_county": "臺北市",
+          "official_town": "內湖區"
+        },
+        {
+          "town": "南港区",
+          "valid_votes": 54179,
+          "invalid_votes": 921,
+          "ballots_cast": 55100,
+          "registered_voters": 84797,
+          "source_index": 0,
+          "line": 19,
+          "official_county": "臺北市",
+          "official_town": "南港區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:台北市:regional:第3选举区",
+      "town_profiles": [
+        {
+          "town": "信义区",
+          "valid_votes": 113027,
+          "invalid_votes": 2209,
+          "ballots_cast": 115236,
+          "registered_voters": 179173,
+          "source_index": 0,
+          "line": 21,
+          "official_county": "臺北市",
+          "official_town": "信義區"
+        },
+        {
+          "town": "松山区",
+          "valid_votes": 98885,
+          "invalid_votes": 2111,
+          "ballots_cast": 100996,
+          "registered_voters": 156627,
+          "source_index": 0,
+          "line": 20,
+          "official_county": "臺北市",
+          "official_town": "松山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:台北市:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "中山区",
+          "valid_votes": 105268,
+          "invalid_votes": 2038,
+          "ballots_cast": 107306,
+          "registered_voters": 171025,
+          "source_index": 0,
+          "line": 22,
+          "official_county": "臺北市",
+          "official_town": "中山區"
+        },
+        {
+          "town": "大同区",
+          "valid_votes": 62525,
+          "invalid_votes": 1179,
+          "ballots_cast": 63704,
+          "registered_voters": 98337,
+          "source_index": 0,
+          "line": 23,
+          "official_county": "臺北市",
+          "official_town": "大同區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:台北市:regional:第5选举区",
+      "town_profiles": [
+        {
+          "town": "万华区",
+          "valid_votes": 98652,
+          "invalid_votes": 1557,
+          "ballots_cast": 100209,
+          "registered_voters": 154106,
+          "source_index": 0,
+          "line": 25,
+          "official_county": "臺北市",
+          "official_town": "萬華區"
+        },
+        {
+          "town": "中正区",
+          "valid_votes": 73598,
+          "invalid_votes": 1463,
+          "ballots_cast": 75061,
+          "registered_voters": 118156,
+          "source_index": 0,
+          "line": 24,
+          "official_county": "臺北市",
+          "official_town": "中正區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:台北市:regional:第6选举区",
+      "town_profiles": [
+        {
+          "town": "大安区",
+          "valid_votes": 148713,
+          "invalid_votes": 2207,
+          "ballots_cast": 150920,
+          "registered_voters": 239391,
+          "source_index": 0,
+          "line": 26,
+          "official_county": "臺北市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "文山区",
+          "valid_votes": 125351,
+          "invalid_votes": 1603,
+          "ballots_cast": 126954,
+          "registered_voters": 194008,
+          "source_index": 0,
+          "line": 27,
+          "official_county": "臺北市",
+          "official_town": "文山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:高雄市:regional:第1选举区",
+      "town_profiles": [
+        {
+          "town": "旗津区",
+          "valid_votes": 16282,
+          "invalid_votes": 203,
+          "ballots_cast": 16485,
+          "registered_voters": 23337,
+          "source_index": 0,
+          "line": 30,
+          "official_county": "高雄市",
+          "official_town": "旗津區"
+        },
+        {
+          "town": "盐埕区",
+          "valid_votes": 16363,
+          "invalid_votes": 250,
+          "ballots_cast": 16613,
+          "registered_voters": 23099,
+          "source_index": 0,
+          "line": 28,
+          "official_county": "高雄市",
+          "official_town": "鹽埕區"
+        },
+        {
+          "town": "鼓山区",
+          "valid_votes": 61717,
+          "invalid_votes": 1075,
+          "ballots_cast": 62792,
+          "registered_voters": 89722,
+          "source_index": 0,
+          "line": 29,
+          "official_county": "高雄市",
+          "official_town": "鼓山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:高雄市:regional:第3选举区",
+      "town_profiles": [
+        {
+          "town": "三民区",
+          "valid_votes": 175582,
+          "invalid_votes": 3295,
+          "ballots_cast": 178877,
+          "registered_voters": 267096,
+          "source_index": 0,
+          "line": 33,
+          "official_county": "高雄市",
+          "official_town": "三民區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:高雄市:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "前金区",
+          "valid_votes": 16137,
+          "invalid_votes": 292,
+          "ballots_cast": 16429,
+          "registered_voters": 24718,
+          "source_index": 0,
+          "line": 35,
+          "official_county": "高雄市",
+          "official_town": "前金區"
+        },
+        {
+          "town": "新兴区",
+          "valid_votes": 30241,
+          "invalid_votes": 553,
+          "ballots_cast": 30794,
+          "registered_voters": 45928,
+          "source_index": 0,
+          "line": 34,
+          "official_county": "高雄市",
+          "official_town": "新興區"
+        },
+        {
+          "town": "苓雅区",
+          "valid_votes": 98404,
+          "invalid_votes": 1816,
+          "ballots_cast": 100220,
+          "registered_voters": 147476,
+          "source_index": 0,
+          "line": 36,
+          "official_county": "高雄市",
+          "official_town": "苓雅區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:高雄市:regional:第5选举区",
+      "town_profiles": [
+        {
+          "town": "前镇区",
+          "valid_votes": 100311,
+          "invalid_votes": 2344,
+          "ballots_cast": 102655,
+          "registered_voters": 150844,
+          "source_index": 0,
+          "line": 37,
+          "official_county": "高雄市",
+          "official_town": "前鎮區"
+        },
+        {
+          "town": "小港区",
+          "valid_votes": 72422,
+          "invalid_votes": 1334,
+          "ballots_cast": 73756,
+          "registered_voters": 108527,
+          "source_index": 0,
+          "line": 38,
+          "official_county": "高雄市",
+          "official_town": "小港區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:高雄市:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "左营区",
+          "valid_votes": 88172,
+          "invalid_votes": 1757,
+          "ballots_cast": 89929,
+          "registered_voters": 131930,
+          "source_index": 0,
+          "line": 31,
+          "official_county": "高雄市",
+          "official_town": "左營區"
+        },
+        {
+          "town": "楠梓区",
+          "valid_votes": 79955,
+          "invalid_votes": 1146,
+          "ballots_cast": 81101,
+          "registered_voters": 118481,
+          "source_index": 0,
+          "line": 32,
+          "official_county": "高雄市",
+          "official_town": "楠梓區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2006-council:台北市:indigenous:原住民选区",
+      "town_profiles": [
+        {
+          "town": "北投区",
+          "valid_votes": 346,
+          "invalid_votes": 17,
+          "ballots_cast": 363,
+          "registered_voters": 710,
+          "source_index": 1,
+          "line": 5,
+          "official_county": "臺北市",
+          "official_town": "北投區"
+        },
+        {
+          "town": "士林区",
+          "valid_votes": 310,
+          "invalid_votes": 9,
+          "ballots_cast": 319,
+          "registered_voters": 639,
+          "source_index": 1,
+          "line": 6,
+          "official_county": "臺北市",
+          "official_town": "士林區"
+        },
+        {
+          "town": "内湖区",
+          "valid_votes": 675,
+          "invalid_votes": 24,
+          "ballots_cast": 699,
+          "registered_voters": 1304,
+          "source_index": 1,
+          "line": 7,
+          "official_county": "臺北市",
+          "official_town": "內湖區"
+        },
+        {
+          "town": "南港区",
+          "valid_votes": 407,
+          "invalid_votes": 16,
+          "ballots_cast": 423,
+          "registered_voters": 866,
+          "source_index": 1,
+          "line": 8,
+          "official_county": "臺北市",
+          "official_town": "南港區"
+        },
+        {
+          "town": "松山区",
+          "valid_votes": 180,
+          "invalid_votes": 11,
+          "ballots_cast": 191,
+          "registered_voters": 378,
+          "source_index": 1,
+          "line": 9,
+          "official_county": "臺北市",
+          "official_town": "松山區"
+        },
+        {
+          "town": "信义区",
+          "valid_votes": 244,
+          "invalid_votes": 5,
+          "ballots_cast": 249,
+          "registered_voters": 487,
+          "source_index": 1,
+          "line": 10,
+          "official_county": "臺北市",
+          "official_town": "信義區"
+        },
+        {
+          "town": "中山区",
+          "valid_votes": 300,
+          "invalid_votes": 10,
+          "ballots_cast": 310,
+          "registered_voters": 673,
+          "source_index": 1,
+          "line": 11,
+          "official_county": "臺北市",
+          "official_town": "中山區"
+        },
+        {
+          "town": "大同区",
+          "valid_votes": 116,
+          "invalid_votes": 4,
+          "ballots_cast": 120,
+          "registered_voters": 260,
+          "source_index": 1,
+          "line": 12,
+          "official_county": "臺北市",
+          "official_town": "大同區"
+        },
+        {
+          "town": "中正区",
+          "valid_votes": 133,
+          "invalid_votes": 2,
+          "ballots_cast": 135,
+          "registered_voters": 281,
+          "source_index": 1,
+          "line": 13,
+          "official_county": "臺北市",
+          "official_town": "中正區"
+        },
+        {
+          "town": "万华区",
+          "valid_votes": 248,
+          "invalid_votes": 15,
+          "ballots_cast": 263,
+          "registered_voters": 524,
+          "source_index": 1,
+          "line": 14,
+          "official_county": "臺北市",
+          "official_town": "萬華區"
+        },
+        {
+          "town": "大安区",
+          "valid_votes": 268,
+          "invalid_votes": 10,
+          "ballots_cast": 278,
+          "registered_voters": 531,
+          "source_index": 1,
+          "line": 15,
+          "official_county": "臺北市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "文山区",
+          "valid_votes": 457,
+          "invalid_votes": 14,
+          "ballots_cast": 471,
+          "registered_voters": 916,
+          "source_index": 1,
+          "line": 16,
+          "official_county": "臺北市",
+          "official_town": "文山區"
+        }
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "contest_id": "2006-council:高雄市:indigenous:原住民选区",
+      "errors": [
+        {
+          "reason": "district profile mismatch",
+          "source": [
+            3325,
+            64,
+            3389,
+            6187
+          ],
+          "site": [
+            3325,
+            64,
+            3389,
+            6189
+          ]
+        }
+      ]
+    }
+  ]
+}

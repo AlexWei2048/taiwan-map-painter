@@ -48,3 +48,38 @@ for(const year of years)test('Council town detail validates all candidates and p
  const bad=structuredClone(archive);bad.contests[0].town_profiles[0].registered_voters++;
  assert.throws(()=>Local.validateCouncilTownArchive(shard,bad),/投票统计/);
  });
+
+test('Historical township profile supplements reconcile every accepted town and all four district totals',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ const expected={1998:204,2006:12,2009:142,2010:69,2014:217},fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+ for(const year of Object.keys(expected).map(Number)){
+  const shard=read('assets/history-local-'+year+'.json'),before=JSON.stringify(shard);
+  const supplement=read('sources/history-council-town-profiles-'+year+'.json'),archive=read('assets/history-council-town-'+year+'.json');
+  assert.equal(supplement.contests.length,expected[year]);
+  const base=Local.validateCouncilTownArchive(shard,archive),merged=Local.mergeCouncilTownProfiles(shard,base,supplement);
+  const accepted=Object.values(merged).filter(x=>x.town_profiles?.length);
+  const missing=supplement.contests.filter(a=>!merged[a.contest_id]?.town_profiles?.length).map(a=>a.contest_id);
+  assert.ok(accepted.length>0&&accepted.length<=expected[year]);
+  if(year===2006)assert.equal(accepted.length,12);
+  assert.equal(Object.keys(merged).length,Object.keys(base).length);assert.equal(JSON.stringify(shard),before);
+  for(const a of accepted){const d=shard.contests.find(x=>x.contest_id===a.contest_id);
+   for(const f of fields)assert.equal(a.town_profiles.reduce((n,p)=>n+p[f],0),d[f]);
+   for(const p of a.town_profiles){assert.equal(p.valid_votes,a.rows.filter(r=>r.town===p.town).reduce((n,r)=>n+r.votes,0));assert.equal(p.valid_votes+p.invalid_votes,p.ballots_cast);assert.ok(p.ballots_cast<=p.registered_voters)}
+  }
+  const invalid=structuredClone(supplement),target=accepted[0].contest_id;invalid.contests.find(a=>a.contest_id===target).town_profiles[0].registered_voters++;
+  assert.ok(!Local.mergeCouncilTownProfiles(shard,base,invalid)[target].town_profiles?.length);
+  assert.deepEqual(await Local.loadCouncilTownArchive(shard,fetcher),merged);
+  console.log('COUNCIL_TOWN_PROFILE_VERIFIED',JSON.stringify({year,contests:accepted.length,profiles:accepted.reduce((n,a)=>n+a.town_profiles.length,0),rejectedAtRuntime:missing}));
+ }
+});
+test('Historical combined council cycles load both constituent-year vote archives',async()=>{
+ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+ for(const [end,first,expected] of [[2006,2005,209],[2010,2009,213]]){
+  const shard=await Local.loadCycle(end,'council',fetcher),by=await Local.loadCouncilTownArchive(shard,fetcher);
+  assert.equal(Object.keys(by).length,expected);
+  assert.ok(Object.keys(by).some(id=>id.startsWith(first+'-council:')));
+  assert.ok(Object.keys(by).some(id=>id.startsWith(end+'-council:')));
+ }
+});

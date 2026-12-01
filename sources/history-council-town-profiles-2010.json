@@ -1,0 +1,5162 @@
+{
+  "schemaVersion": 1,
+  "year": 2010,
+  "source_family": "CEC-derived academic archive, same underlying CEC source family as TaiwanVotes",
+  "method": "Town subtotal and candidate vote match, four-field arithmetic and uniqueness checks; runtime requires agreement with current district totals.",
+  "sources": [
+    {
+      "path": "data/2010_99年區域直轄市議員選舉/VoteRegionProfile.csv",
+      "blob_sha": "cd91d48546c7502dbef4ca19a6e8ac22a4e55876",
+      "url": "https://github.com/MISNUK/CECDataSet/blob/master/data/2010_99年區域直轄市議員選舉/VoteRegionProfile.csv",
+      "town_subtotal_rows": 145
+    },
+    {
+      "path": "data/2010_99年山地原住民直轄市議員選舉/VoteRegionProfile.csv",
+      "blob_sha": "b0d2db9b999c26089d6b1b77e3b69ddeeb27719a",
+      "url": "https://github.com/MISNUK/CECDataSet/blob/master/data/2010_99年山地原住民直轄市議員選舉/VoteRegionProfile.csv",
+      "town_subtotal_rows": 145
+    },
+    {
+      "path": "data/2010_99年平地原住民直轄市議員選舉/VoteRegionProfile.csv",
+      "blob_sha": "2d161cfdc66e7f7f52ee5548ef9dae2543cba8c4",
+      "url": "https://github.com/MISNUK/CECDataSet/blob/master/data/2010_99年平地原住民直轄市議員選舉/VoteRegionProfile.csv",
+      "town_subtotal_rows": 145
+    }
+  ],
+  "expected_contests": 69,
+  "prevalidated_contests": 69,
+  "prevalidated_town_profiles": 435,
+  "contests": [
+    {
+      "contest_id": "2010-council:台中市:mountain:第16选举区",
+      "town_profiles": [
+        {
+          "town": "东势区",
+          "valid_votes": 176,
+          "invalid_votes": 3,
+          "ballots_cast": 179,
+          "registered_voters": 246,
+          "source_index": 1,
+          "line": 12181,
+          "official_county": "臺中市",
+          "official_town": "東勢區"
+        },
+        {
+          "town": "东区",
+          "valid_votes": 111,
+          "invalid_votes": 7,
+          "ballots_cast": 118,
+          "registered_voters": 182,
+          "source_index": 1,
+          "line": 12176,
+          "official_county": "臺中市",
+          "official_town": "東區"
+        },
+        {
+          "town": "中区",
+          "valid_votes": 17,
+          "invalid_votes": 1,
+          "ballots_cast": 18,
+          "registered_voters": 32,
+          "source_index": 1,
+          "line": 12174,
+          "official_county": "臺中市",
+          "official_town": "中區"
+        },
+        {
+          "town": "丰原区",
+          "valid_votes": 259,
+          "invalid_votes": 4,
+          "ballots_cast": 263,
+          "registered_voters": 408,
+          "source_index": 1,
+          "line": 12166,
+          "official_county": "臺中市",
+          "official_town": "豐原區"
+        },
+        {
+          "town": "乌日区",
+          "valid_votes": 117,
+          "invalid_votes": 4,
+          "ballots_cast": 121,
+          "registered_voters": 197,
+          "source_index": 1,
+          "line": 12164,
+          "official_county": "臺中市",
+          "official_town": "烏日區"
+        },
+        {
+          "town": "北区",
+          "valid_votes": 185,
+          "invalid_votes": 2,
+          "ballots_cast": 187,
+          "registered_voters": 311,
+          "source_index": 1,
+          "line": 12173,
+          "official_county": "臺中市",
+          "official_town": "北區"
+        },
+        {
+          "town": "北屯区",
+          "valid_votes": 448,
+          "invalid_votes": 21,
+          "ballots_cast": 469,
+          "registered_voters": 733,
+          "source_index": 1,
+          "line": 12172,
+          "official_county": "臺中市",
+          "official_town": "北屯區"
+        },
+        {
+          "town": "南区",
+          "valid_votes": 144,
+          "invalid_votes": 11,
+          "ballots_cast": 155,
+          "registered_voters": 277,
+          "source_index": 1,
+          "line": 12177,
+          "official_county": "臺中市",
+          "official_town": "南區"
+        },
+        {
+          "town": "南屯区",
+          "valid_votes": 148,
+          "invalid_votes": 9,
+          "ballots_cast": 157,
+          "registered_voters": 236,
+          "source_index": 1,
+          "line": 12171,
+          "official_county": "臺中市",
+          "official_town": "南屯區"
+        },
+        {
+          "town": "后里区",
+          "valid_votes": 98,
+          "invalid_votes": 0,
+          "ballots_cast": 98,
+          "registered_voters": 151,
+          "source_index": 1,
+          "line": 12165,
+          "official_county": "臺中市",
+          "official_town": "后里區"
+        },
+        {
+          "town": "和平区",
+          "valid_votes": 2368,
+          "invalid_votes": 15,
+          "ballots_cast": 2383,
+          "registered_voters": 2765,
+          "source_index": 1,
+          "line": 12184,
+          "official_county": "臺中市",
+          "official_town": "和平區"
+        },
+        {
+          "town": "外埔区",
+          "valid_votes": 36,
+          "invalid_votes": 0,
+          "ballots_cast": 36,
+          "registered_voters": 59,
+          "source_index": 1,
+          "line": 12158,
+          "official_county": "臺中市",
+          "official_town": "外埔區"
+        },
+        {
+          "town": "大安区",
+          "valid_votes": 5,
+          "invalid_votes": 0,
+          "ballots_cast": 5,
+          "registered_voters": 9,
+          "source_index": 1,
+          "line": 12157,
+          "official_county": "臺中市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "大甲区",
+          "valid_votes": 43,
+          "invalid_votes": 1,
+          "ballots_cast": 44,
+          "registered_voters": 66,
+          "source_index": 1,
+          "line": 12156,
+          "official_county": "臺中市",
+          "official_town": "大甲區"
+        },
+        {
+          "town": "大肚区",
+          "valid_votes": 159,
+          "invalid_votes": 5,
+          "ballots_cast": 164,
+          "registered_voters": 262,
+          "source_index": 1,
+          "line": 12163,
+          "official_county": "臺中市",
+          "official_town": "大肚區"
+        },
+        {
+          "town": "大里区",
+          "valid_votes": 256,
+          "invalid_votes": 10,
+          "ballots_cast": 266,
+          "registered_voters": 465,
+          "source_index": 1,
+          "line": 12179,
+          "official_county": "臺中市",
+          "official_town": "大里區"
+        },
+        {
+          "town": "大雅区",
+          "valid_votes": 313,
+          "invalid_votes": 11,
+          "ballots_cast": 324,
+          "registered_voters": 514,
+          "source_index": 1,
+          "line": 12168,
+          "official_county": "臺中市",
+          "official_town": "大雅區"
+        },
+        {
+          "town": "太平区",
+          "valid_votes": 396,
+          "invalid_votes": 9,
+          "ballots_cast": 405,
+          "registered_voters": 646,
+          "source_index": 1,
+          "line": 12178,
+          "official_county": "臺中市",
+          "official_town": "太平區"
+        },
+        {
+          "town": "新社区",
+          "valid_votes": 64,
+          "invalid_votes": 2,
+          "ballots_cast": 66,
+          "registered_voters": 94,
+          "source_index": 1,
+          "line": 12183,
+          "official_county": "臺中市",
+          "official_town": "新社區"
+        },
+        {
+          "town": "梧栖区",
+          "valid_votes": 72,
+          "invalid_votes": 5,
+          "ballots_cast": 77,
+          "registered_voters": 126,
+          "source_index": 1,
+          "line": 12160,
+          "official_county": "臺中市",
+          "official_town": "梧棲區"
+        },
+        {
+          "town": "沙鹿区",
+          "valid_votes": 126,
+          "invalid_votes": 3,
+          "ballots_cast": 129,
+          "registered_voters": 190,
+          "source_index": 1,
+          "line": 12161,
+          "official_county": "臺中市",
+          "official_town": "沙鹿區"
+        },
+        {
+          "town": "清水区",
+          "valid_votes": 63,
+          "invalid_votes": 8,
+          "ballots_cast": 71,
+          "registered_voters": 97,
+          "source_index": 1,
+          "line": 12159,
+          "official_county": "臺中市",
+          "official_town": "清水區"
+        },
+        {
+          "town": "潭子区",
+          "valid_votes": 287,
+          "invalid_votes": 4,
+          "ballots_cast": 291,
+          "registered_voters": 450,
+          "source_index": 1,
+          "line": 12169,
+          "official_county": "臺中市",
+          "official_town": "潭子區"
+        },
+        {
+          "town": "石冈区",
+          "valid_votes": 23,
+          "invalid_votes": 0,
+          "ballots_cast": 23,
+          "registered_voters": 34,
+          "source_index": 1,
+          "line": 12182,
+          "official_county": "臺中市",
+          "official_town": "石岡區"
+        },
+        {
+          "town": "神冈区",
+          "valid_votes": 163,
+          "invalid_votes": 4,
+          "ballots_cast": 167,
+          "registered_voters": 249,
+          "source_index": 1,
+          "line": 12167,
+          "official_county": "臺中市",
+          "official_town": "神岡區"
+        },
+        {
+          "town": "西区",
+          "valid_votes": 73,
+          "invalid_votes": 6,
+          "ballots_cast": 79,
+          "registered_voters": 134,
+          "source_index": 1,
+          "line": 12175,
+          "official_county": "臺中市",
+          "official_town": "西區"
+        },
+        {
+          "town": "西屯区",
+          "valid_votes": 264,
+          "invalid_votes": 9,
+          "ballots_cast": 273,
+          "registered_voters": 442,
+          "source_index": 1,
+          "line": 12170,
+          "official_county": "臺中市",
+          "official_town": "西屯區"
+        },
+        {
+          "town": "雾峰区",
+          "valid_votes": 65,
+          "invalid_votes": 2,
+          "ballots_cast": 67,
+          "registered_voters": 106,
+          "source_index": 1,
+          "line": 12180,
+          "official_county": "臺中市",
+          "official_town": "霧峰區"
+        },
+        {
+          "town": "龙井区",
+          "valid_votes": 118,
+          "invalid_votes": 4,
+          "ballots_cast": 122,
+          "registered_voters": 182,
+          "source_index": 1,
+          "line": 12162,
+          "official_county": "臺中市",
+          "official_town": "龍井區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:plains:第15选举区",
+      "town_profiles": [
+        {
+          "town": "东势区",
+          "valid_votes": 39,
+          "invalid_votes": 0,
+          "ballots_cast": 39,
+          "registered_voters": 62,
+          "source_index": 2,
+          "line": 12181,
+          "official_county": "臺中市",
+          "official_town": "東勢區"
+        },
+        {
+          "town": "东区",
+          "valid_votes": 51,
+          "invalid_votes": 2,
+          "ballots_cast": 53,
+          "registered_voters": 100,
+          "source_index": 2,
+          "line": 12176,
+          "official_county": "臺中市",
+          "official_town": "東區"
+        },
+        {
+          "town": "中区",
+          "valid_votes": 7,
+          "invalid_votes": 0,
+          "ballots_cast": 7,
+          "registered_voters": 13,
+          "source_index": 2,
+          "line": 12174,
+          "official_county": "臺中市",
+          "official_town": "中區"
+        },
+        {
+          "town": "丰原区",
+          "valid_votes": 141,
+          "invalid_votes": 7,
+          "ballots_cast": 148,
+          "registered_voters": 252,
+          "source_index": 2,
+          "line": 12166,
+          "official_county": "臺中市",
+          "official_town": "豐原區"
+        },
+        {
+          "town": "乌日区",
+          "valid_votes": 88,
+          "invalid_votes": 3,
+          "ballots_cast": 91,
+          "registered_voters": 155,
+          "source_index": 2,
+          "line": 12164,
+          "official_county": "臺中市",
+          "official_town": "烏日區"
+        },
+        {
+          "town": "北区",
+          "valid_votes": 119,
+          "invalid_votes": 4,
+          "ballots_cast": 123,
+          "registered_voters": 237,
+          "source_index": 2,
+          "line": 12173,
+          "official_county": "臺中市",
+          "official_town": "北區"
+        },
+        {
+          "town": "北屯区",
+          "valid_votes": 297,
+          "invalid_votes": 11,
+          "ballots_cast": 308,
+          "registered_voters": 513,
+          "source_index": 2,
+          "line": 12172,
+          "official_county": "臺中市",
+          "official_town": "北屯區"
+        },
+        {
+          "town": "南区",
+          "valid_votes": 100,
+          "invalid_votes": 2,
+          "ballots_cast": 102,
+          "registered_voters": 178,
+          "source_index": 2,
+          "line": 12177,
+          "official_county": "臺中市",
+          "official_town": "南區"
+        },
+        {
+          "town": "南屯区",
+          "valid_votes": 200,
+          "invalid_votes": 8,
+          "ballots_cast": 208,
+          "registered_voters": 323,
+          "source_index": 2,
+          "line": 12171,
+          "official_county": "臺中市",
+          "official_town": "南屯區"
+        },
+        {
+          "town": "后里区",
+          "valid_votes": 78,
+          "invalid_votes": 3,
+          "ballots_cast": 81,
+          "registered_voters": 123,
+          "source_index": 2,
+          "line": 12165,
+          "official_county": "臺中市",
+          "official_town": "后里區"
+        },
+        {
+          "town": "和平区",
+          "valid_votes": 94,
+          "invalid_votes": 6,
+          "ballots_cast": 100,
+          "registered_voters": 158,
+          "source_index": 2,
+          "line": 12184,
+          "official_county": "臺中市",
+          "official_town": "和平區"
+        },
+        {
+          "town": "外埔区",
+          "valid_votes": 44,
+          "invalid_votes": 0,
+          "ballots_cast": 44,
+          "registered_voters": 61,
+          "source_index": 2,
+          "line": 12158,
+          "official_county": "臺中市",
+          "official_town": "外埔區"
+        },
+        {
+          "town": "大安区",
+          "valid_votes": 8,
+          "invalid_votes": 0,
+          "ballots_cast": 8,
+          "registered_voters": 12,
+          "source_index": 2,
+          "line": 12157,
+          "official_county": "臺中市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "大甲区",
+          "valid_votes": 45,
+          "invalid_votes": 4,
+          "ballots_cast": 49,
+          "registered_voters": 67,
+          "source_index": 2,
+          "line": 12156,
+          "official_county": "臺中市",
+          "official_town": "大甲區"
+        },
+        {
+          "town": "大肚区",
+          "valid_votes": 273,
+          "invalid_votes": 8,
+          "ballots_cast": 281,
+          "registered_voters": 416,
+          "source_index": 2,
+          "line": 12163,
+          "official_county": "臺中市",
+          "official_town": "大肚區"
+        },
+        {
+          "town": "大里区",
+          "valid_votes": 239,
+          "invalid_votes": 10,
+          "ballots_cast": 249,
+          "registered_voters": 415,
+          "source_index": 2,
+          "line": 12179,
+          "official_county": "臺中市",
+          "official_town": "大里區"
+        },
+        {
+          "town": "大雅区",
+          "valid_votes": 367,
+          "invalid_votes": 3,
+          "ballots_cast": 370,
+          "registered_voters": 559,
+          "source_index": 2,
+          "line": 12168,
+          "official_county": "臺中市",
+          "official_town": "大雅區"
+        },
+        {
+          "town": "太平区",
+          "valid_votes": 496,
+          "invalid_votes": 20,
+          "ballots_cast": 516,
+          "registered_voters": 752,
+          "source_index": 2,
+          "line": 12178,
+          "official_county": "臺中市",
+          "official_town": "太平區"
+        },
+        {
+          "town": "新社区",
+          "valid_votes": 16,
+          "invalid_votes": 0,
+          "ballots_cast": 16,
+          "registered_voters": 26,
+          "source_index": 2,
+          "line": 12183,
+          "official_county": "臺中市",
+          "official_town": "新社區"
+        },
+        {
+          "town": "梧栖区",
+          "valid_votes": 224,
+          "invalid_votes": 9,
+          "ballots_cast": 233,
+          "registered_voters": 326,
+          "source_index": 2,
+          "line": 12160,
+          "official_county": "臺中市",
+          "official_town": "梧棲區"
+        },
+        {
+          "town": "沙鹿区",
+          "valid_votes": 98,
+          "invalid_votes": 4,
+          "ballots_cast": 102,
+          "registered_voters": 173,
+          "source_index": 2,
+          "line": 12161,
+          "official_county": "臺中市",
+          "official_town": "沙鹿區"
+        },
+        {
+          "town": "清水区",
+          "valid_votes": 65,
+          "invalid_votes": 6,
+          "ballots_cast": 71,
+          "registered_voters": 102,
+          "source_index": 2,
+          "line": 12159,
+          "official_county": "臺中市",
+          "official_town": "清水區"
+        },
+        {
+          "town": "潭子区",
+          "valid_votes": 185,
+          "invalid_votes": 3,
+          "ballots_cast": 188,
+          "registered_voters": 309,
+          "source_index": 2,
+          "line": 12169,
+          "official_county": "臺中市",
+          "official_town": "潭子區"
+        },
+        {
+          "town": "石冈区",
+          "valid_votes": 6,
+          "invalid_votes": 0,
+          "ballots_cast": 6,
+          "registered_voters": 7,
+          "source_index": 2,
+          "line": 12182,
+          "official_county": "臺中市",
+          "official_town": "石岡區"
+        },
+        {
+          "town": "神冈区",
+          "valid_votes": 138,
+          "invalid_votes": 1,
+          "ballots_cast": 139,
+          "registered_voters": 201,
+          "source_index": 2,
+          "line": 12167,
+          "official_county": "臺中市",
+          "official_town": "神岡區"
+        },
+        {
+          "town": "西区",
+          "valid_votes": 65,
+          "invalid_votes": 1,
+          "ballots_cast": 66,
+          "registered_voters": 118,
+          "source_index": 2,
+          "line": 12175,
+          "official_county": "臺中市",
+          "official_town": "西區"
+        },
+        {
+          "town": "西屯区",
+          "valid_votes": 266,
+          "invalid_votes": 9,
+          "ballots_cast": 275,
+          "registered_voters": 481,
+          "source_index": 2,
+          "line": 12170,
+          "official_county": "臺中市",
+          "official_town": "西屯區"
+        },
+        {
+          "town": "雾峰区",
+          "valid_votes": 121,
+          "invalid_votes": 1,
+          "ballots_cast": 122,
+          "registered_voters": 169,
+          "source_index": 2,
+          "line": 12180,
+          "official_county": "臺中市",
+          "official_town": "霧峰區"
+        },
+        {
+          "town": "龙井区",
+          "valid_votes": 186,
+          "invalid_votes": 5,
+          "ballots_cast": 191,
+          "registered_voters": 306,
+          "source_index": 2,
+          "line": 12162,
+          "official_county": "臺中市",
+          "official_town": "龍井區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第1选举区",
+      "town_profiles": [
+        {
+          "town": "外埔区",
+          "valid_votes": 19015,
+          "invalid_votes": 539,
+          "ballots_cast": 19554,
+          "registered_voters": 24486,
+          "source_index": 0,
+          "line": 12158,
+          "official_county": "臺中市",
+          "official_town": "外埔區"
+        },
+        {
+          "town": "大安区",
+          "valid_votes": 13022,
+          "invalid_votes": 303,
+          "ballots_cast": 13325,
+          "registered_voters": 15780,
+          "source_index": 0,
+          "line": 12157,
+          "official_county": "臺中市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "大甲区",
+          "valid_votes": 44325,
+          "invalid_votes": 1022,
+          "ballots_cast": 45347,
+          "registered_voters": 57889,
+          "source_index": 0,
+          "line": 12156,
+          "official_county": "臺中市",
+          "official_town": "大甲區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "梧栖区",
+          "valid_votes": 30534,
+          "invalid_votes": 558,
+          "ballots_cast": 31092,
+          "registered_voters": 40279,
+          "source_index": 0,
+          "line": 12160,
+          "official_county": "臺中市",
+          "official_town": "梧棲區"
+        },
+        {
+          "town": "沙鹿区",
+          "valid_votes": 45257,
+          "invalid_votes": 1043,
+          "ballots_cast": 46300,
+          "registered_voters": 59581,
+          "source_index": 0,
+          "line": 12161,
+          "official_county": "臺中市",
+          "official_town": "沙鹿區"
+        },
+        {
+          "town": "清水区",
+          "valid_votes": 50013,
+          "invalid_votes": 1044,
+          "ballots_cast": 51057,
+          "registered_voters": 64490,
+          "source_index": 0,
+          "line": 12159,
+          "official_county": "臺中市",
+          "official_town": "清水區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第3选举区",
+      "town_profiles": [
+        {
+          "town": "乌日区",
+          "valid_votes": 38378,
+          "invalid_votes": 719,
+          "ballots_cast": 39097,
+          "registered_voters": 50997,
+          "source_index": 0,
+          "line": 12164,
+          "official_county": "臺中市",
+          "official_town": "烏日區"
+        },
+        {
+          "town": "大肚区",
+          "valid_votes": 31944,
+          "invalid_votes": 614,
+          "ballots_cast": 32558,
+          "registered_voters": 41507,
+          "source_index": 0,
+          "line": 12163,
+          "official_county": "臺中市",
+          "official_town": "大肚區"
+        },
+        {
+          "town": "龙井区",
+          "valid_votes": 40569,
+          "invalid_votes": 880,
+          "ballots_cast": 41449,
+          "registered_voters": 53991,
+          "source_index": 0,
+          "line": 12162,
+          "official_county": "臺中市",
+          "official_town": "龍井區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "丰原区",
+          "valid_votes": 89534,
+          "invalid_votes": 1500,
+          "ballots_cast": 91034,
+          "registered_voters": 122462,
+          "source_index": 0,
+          "line": 12166,
+          "official_county": "臺中市",
+          "official_town": "豐原區"
+        },
+        {
+          "town": "后里区",
+          "valid_votes": 31129,
+          "invalid_votes": 502,
+          "ballots_cast": 31631,
+          "registered_voters": 40707,
+          "source_index": 0,
+          "line": 12165,
+          "official_county": "臺中市",
+          "official_town": "后里區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第5选举区",
+      "town_profiles": [
+        {
+          "town": "大雅区",
+          "valid_votes": 45707,
+          "invalid_votes": 1094,
+          "ballots_cast": 46801,
+          "registered_voters": 63705,
+          "source_index": 0,
+          "line": 12168,
+          "official_county": "臺中市",
+          "official_town": "大雅區"
+        },
+        {
+          "town": "潭子区",
+          "valid_votes": 52991,
+          "invalid_votes": 1160,
+          "ballots_cast": 54151,
+          "registered_voters": 73704,
+          "source_index": 0,
+          "line": 12169,
+          "official_county": "臺中市",
+          "official_town": "潭子區"
+        },
+        {
+          "town": "神冈区",
+          "valid_votes": 35538,
+          "invalid_votes": 706,
+          "ballots_cast": 36244,
+          "registered_voters": 47849,
+          "source_index": 0,
+          "line": 12167,
+          "official_county": "臺中市",
+          "official_town": "神岡區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第6选举区",
+      "town_profiles": [
+        {
+          "town": "西屯区",
+          "valid_votes": 101525,
+          "invalid_votes": 2383,
+          "ballots_cast": 103908,
+          "registered_voters": 148128,
+          "source_index": 0,
+          "line": 12170,
+          "official_county": "臺中市",
+          "official_town": "西屯區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第7选举区",
+      "town_profiles": [
+        {
+          "town": "南屯区",
+          "valid_votes": 74696,
+          "invalid_votes": 1648,
+          "ballots_cast": 76344,
+          "registered_voters": 107221,
+          "source_index": 0,
+          "line": 12171,
+          "official_county": "臺中市",
+          "official_town": "南屯區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第8选举区",
+      "town_profiles": [
+        {
+          "town": "北屯区",
+          "valid_votes": 125066,
+          "invalid_votes": 2783,
+          "ballots_cast": 127849,
+          "registered_voters": 181816,
+          "source_index": 0,
+          "line": 12172,
+          "official_county": "臺中市",
+          "official_town": "北屯區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第9选举区",
+      "town_profiles": [
+        {
+          "town": "北区",
+          "valid_votes": 74761,
+          "invalid_votes": 2170,
+          "ballots_cast": 76931,
+          "registered_voters": 113043,
+          "source_index": 0,
+          "line": 12173,
+          "official_county": "臺中市",
+          "official_town": "北區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第10选举区",
+      "town_profiles": [
+        {
+          "town": "中区",
+          "valid_votes": 9953,
+          "invalid_votes": 253,
+          "ballots_cast": 10206,
+          "registered_voters": 15397,
+          "source_index": 0,
+          "line": 12174,
+          "official_county": "臺中市",
+          "official_town": "中區"
+        },
+        {
+          "town": "西区",
+          "valid_votes": 58459,
+          "invalid_votes": 1383,
+          "ballots_cast": 59842,
+          "registered_voters": 87243,
+          "source_index": 0,
+          "line": 12175,
+          "official_county": "臺中市",
+          "official_town": "西區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第11选举区",
+      "town_profiles": [
+        {
+          "town": "东区",
+          "valid_votes": 40399,
+          "invalid_votes": 920,
+          "ballots_cast": 41319,
+          "registered_voters": 57548,
+          "source_index": 0,
+          "line": 12176,
+          "official_county": "臺中市",
+          "official_town": "東區"
+        },
+        {
+          "town": "南区",
+          "valid_votes": 57907,
+          "invalid_votes": 1380,
+          "ballots_cast": 59287,
+          "registered_voters": 84940,
+          "source_index": 0,
+          "line": 12177,
+          "official_county": "臺中市",
+          "official_town": "南區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第12选举区",
+      "town_profiles": [
+        {
+          "town": "太平区",
+          "valid_votes": 90497,
+          "invalid_votes": 1452,
+          "ballots_cast": 91949,
+          "registered_voters": 128580,
+          "source_index": 0,
+          "line": 12178,
+          "official_county": "臺中市",
+          "official_town": "太平區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第13选举区",
+      "town_profiles": [
+        {
+          "town": "大里区",
+          "valid_votes": 102351,
+          "invalid_votes": 2034,
+          "ballots_cast": 104385,
+          "registered_voters": 143741,
+          "source_index": 0,
+          "line": 12179,
+          "official_county": "臺中市",
+          "official_town": "大里區"
+        },
+        {
+          "town": "雾峰区",
+          "valid_votes": 37671,
+          "invalid_votes": 787,
+          "ballots_cast": 38458,
+          "registered_voters": 49178,
+          "source_index": 0,
+          "line": 12180,
+          "official_county": "臺中市",
+          "official_town": "霧峰區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台中市:regional:第14选举区",
+      "town_profiles": [
+        {
+          "town": "东势区",
+          "valid_votes": 31202,
+          "invalid_votes": 705,
+          "ballots_cast": 31907,
+          "registered_voters": 41646,
+          "source_index": 0,
+          "line": 12181,
+          "official_county": "臺中市",
+          "official_town": "東勢區"
+        },
+        {
+          "town": "和平区",
+          "valid_votes": 3817,
+          "invalid_votes": 106,
+          "ballots_cast": 3923,
+          "registered_voters": 5671,
+          "source_index": 0,
+          "line": 12184,
+          "official_county": "臺中市",
+          "official_town": "和平區"
+        },
+        {
+          "town": "新社区",
+          "valid_votes": 15284,
+          "invalid_votes": 449,
+          "ballots_cast": 15733,
+          "registered_voters": 19833,
+          "source_index": 0,
+          "line": 12183,
+          "official_county": "臺中市",
+          "official_town": "新社區"
+        },
+        {
+          "town": "石冈区",
+          "valid_votes": 9373,
+          "invalid_votes": 240,
+          "ballots_cast": 9613,
+          "registered_voters": 12330,
+          "source_index": 0,
+          "line": 12182,
+          "official_county": "臺中市",
+          "official_town": "石岡區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:mountain:第8选举区",
+      "town_profiles": [
+        {
+          "town": "万华区",
+          "valid_votes": 188,
+          "invalid_votes": 7,
+          "ballots_cast": 195,
+          "registered_voters": 291,
+          "source_index": 1,
+          "line": 12124,
+          "official_county": "臺北市",
+          "official_town": "萬華區"
+        },
+        {
+          "town": "中山区",
+          "valid_votes": 228,
+          "invalid_votes": 5,
+          "ballots_cast": 233,
+          "registered_voters": 336,
+          "source_index": 1,
+          "line": 12121,
+          "official_county": "臺北市",
+          "official_town": "中山區"
+        },
+        {
+          "town": "中正区",
+          "valid_votes": 91,
+          "invalid_votes": 0,
+          "ballots_cast": 91,
+          "registered_voters": 127,
+          "source_index": 1,
+          "line": 12123,
+          "official_county": "臺北市",
+          "official_town": "中正區"
+        },
+        {
+          "town": "信义区",
+          "valid_votes": 149,
+          "invalid_votes": 6,
+          "ballots_cast": 155,
+          "registered_voters": 208,
+          "source_index": 1,
+          "line": 12120,
+          "official_county": "臺北市",
+          "official_town": "信義區"
+        },
+        {
+          "town": "内湖区",
+          "valid_votes": 293,
+          "invalid_votes": 5,
+          "ballots_cast": 298,
+          "registered_voters": 420,
+          "source_index": 1,
+          "line": 12117,
+          "official_county": "臺北市",
+          "official_town": "內湖區"
+        },
+        {
+          "town": "北投区",
+          "valid_votes": 218,
+          "invalid_votes": 5,
+          "ballots_cast": 223,
+          "registered_voters": 329,
+          "source_index": 1,
+          "line": 12115,
+          "official_county": "臺北市",
+          "official_town": "北投區"
+        },
+        {
+          "town": "南港区",
+          "valid_votes": 136,
+          "invalid_votes": 1,
+          "ballots_cast": 137,
+          "registered_voters": 199,
+          "source_index": 1,
+          "line": 12118,
+          "official_county": "臺北市",
+          "official_town": "南港區"
+        },
+        {
+          "town": "士林区",
+          "valid_votes": 212,
+          "invalid_votes": 2,
+          "ballots_cast": 214,
+          "registered_voters": 310,
+          "source_index": 1,
+          "line": 12116,
+          "official_county": "臺北市",
+          "official_town": "士林區"
+        },
+        {
+          "town": "大同区",
+          "valid_votes": 76,
+          "invalid_votes": 3,
+          "ballots_cast": 79,
+          "registered_voters": 120,
+          "source_index": 1,
+          "line": 12122,
+          "official_county": "臺北市",
+          "official_town": "大同區"
+        },
+        {
+          "town": "大安区",
+          "valid_votes": 204,
+          "invalid_votes": 5,
+          "ballots_cast": 209,
+          "registered_voters": 285,
+          "source_index": 1,
+          "line": 12125,
+          "official_county": "臺北市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "文山区",
+          "valid_votes": 279,
+          "invalid_votes": 4,
+          "ballots_cast": 283,
+          "registered_voters": 416,
+          "source_index": 1,
+          "line": 12126,
+          "official_county": "臺北市",
+          "official_town": "文山區"
+        },
+        {
+          "town": "松山区",
+          "valid_votes": 123,
+          "invalid_votes": 6,
+          "ballots_cast": 129,
+          "registered_voters": 185,
+          "source_index": 1,
+          "line": 12119,
+          "official_county": "臺北市",
+          "official_town": "松山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:plains:第7选举区",
+      "town_profiles": [
+        {
+          "town": "万华区",
+          "valid_votes": 181,
+          "invalid_votes": 5,
+          "ballots_cast": 186,
+          "registered_voters": 342,
+          "source_index": 2,
+          "line": 12124,
+          "official_county": "臺北市",
+          "official_town": "萬華區"
+        },
+        {
+          "town": "中山区",
+          "valid_votes": 214,
+          "invalid_votes": 10,
+          "ballots_cast": 224,
+          "registered_voters": 413,
+          "source_index": 2,
+          "line": 12121,
+          "official_county": "臺北市",
+          "official_town": "中山區"
+        },
+        {
+          "town": "中正区",
+          "valid_votes": 122,
+          "invalid_votes": 6,
+          "ballots_cast": 128,
+          "registered_voters": 220,
+          "source_index": 2,
+          "line": 12123,
+          "official_county": "臺北市",
+          "official_town": "中正區"
+        },
+        {
+          "town": "信义区",
+          "valid_votes": 180,
+          "invalid_votes": 7,
+          "ballots_cast": 187,
+          "registered_voters": 339,
+          "source_index": 2,
+          "line": 12120,
+          "official_county": "臺北市",
+          "official_town": "信義區"
+        },
+        {
+          "town": "内湖区",
+          "valid_votes": 656,
+          "invalid_votes": 16,
+          "ballots_cast": 672,
+          "registered_voters": 1109,
+          "source_index": 2,
+          "line": 12117,
+          "official_county": "臺北市",
+          "official_town": "內湖區"
+        },
+        {
+          "town": "北投区",
+          "valid_votes": 303,
+          "invalid_votes": 17,
+          "ballots_cast": 320,
+          "registered_voters": 509,
+          "source_index": 2,
+          "line": 12115,
+          "official_county": "臺北市",
+          "official_town": "北投區"
+        },
+        {
+          "town": "南港区",
+          "valid_votes": 384,
+          "invalid_votes": 13,
+          "ballots_cast": 397,
+          "registered_voters": 716,
+          "source_index": 2,
+          "line": 12118,
+          "official_county": "臺北市",
+          "official_town": "南港區"
+        },
+        {
+          "town": "士林区",
+          "valid_votes": 250,
+          "invalid_votes": 16,
+          "ballots_cast": 266,
+          "registered_voters": 466,
+          "source_index": 2,
+          "line": 12116,
+          "official_county": "臺北市",
+          "official_town": "士林區"
+        },
+        {
+          "town": "大同区",
+          "valid_votes": 91,
+          "invalid_votes": 2,
+          "ballots_cast": 93,
+          "registered_voters": 180,
+          "source_index": 2,
+          "line": 12122,
+          "official_county": "臺北市",
+          "official_town": "大同區"
+        },
+        {
+          "town": "大安区",
+          "valid_votes": 198,
+          "invalid_votes": 11,
+          "ballots_cast": 209,
+          "registered_voters": 346,
+          "source_index": 2,
+          "line": 12125,
+          "official_county": "臺北市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "文山区",
+          "valid_votes": 360,
+          "invalid_votes": 7,
+          "ballots_cast": 367,
+          "registered_voters": 592,
+          "source_index": 2,
+          "line": 12126,
+          "official_county": "臺北市",
+          "official_town": "文山區"
+        },
+        {
+          "town": "松山区",
+          "valid_votes": 127,
+          "invalid_votes": 3,
+          "ballots_cast": 130,
+          "registered_voters": 246,
+          "source_index": 2,
+          "line": 12119,
+          "official_county": "臺北市",
+          "official_town": "松山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:regional:第1选举区",
+      "town_profiles": [
+        {
+          "town": "北投区",
+          "valid_votes": 137707,
+          "invalid_votes": 1727,
+          "ballots_cast": 139434,
+          "registered_voters": 193001,
+          "source_index": 0,
+          "line": 12115,
+          "official_county": "臺北市",
+          "official_town": "北投區"
+        },
+        {
+          "town": "士林区",
+          "valid_votes": 160126,
+          "invalid_votes": 2037,
+          "ballots_cast": 162163,
+          "registered_voters": 223712,
+          "source_index": 0,
+          "line": 12116,
+          "official_county": "臺北市",
+          "official_town": "士林區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "内湖区",
+          "valid_votes": 141819,
+          "invalid_votes": 2246,
+          "ballots_cast": 144065,
+          "registered_voters": 201841,
+          "source_index": 0,
+          "line": 12117,
+          "official_county": "臺北市",
+          "official_town": "內湖區"
+        },
+        {
+          "town": "南港区",
+          "valid_votes": 62539,
+          "invalid_votes": 1194,
+          "ballots_cast": 63733,
+          "registered_voters": 87918,
+          "source_index": 0,
+          "line": 12118,
+          "official_county": "臺北市",
+          "official_town": "南港區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:regional:第3选举区",
+      "town_profiles": [
+        {
+          "town": "信义区",
+          "valid_votes": 123757,
+          "invalid_votes": 2214,
+          "ballots_cast": 125971,
+          "registered_voters": 178809,
+          "source_index": 0,
+          "line": 12120,
+          "official_county": "臺北市",
+          "official_town": "信義區"
+        },
+        {
+          "town": "松山区",
+          "valid_votes": 109265,
+          "invalid_votes": 1820,
+          "ballots_cast": 111085,
+          "registered_voters": 159500,
+          "source_index": 0,
+          "line": 12119,
+          "official_county": "臺北市",
+          "official_town": "松山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "中山区",
+          "valid_votes": 118422,
+          "invalid_votes": 2047,
+          "ballots_cast": 120469,
+          "registered_voters": 175037,
+          "source_index": 0,
+          "line": 12121,
+          "official_county": "臺北市",
+          "official_town": "中山區"
+        },
+        {
+          "town": "大同区",
+          "valid_votes": 69415,
+          "invalid_votes": 1136,
+          "ballots_cast": 70551,
+          "registered_voters": 98143,
+          "source_index": 0,
+          "line": 12122,
+          "official_county": "臺北市",
+          "official_town": "大同區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:regional:第5选举区",
+      "town_profiles": [
+        {
+          "town": "万华区",
+          "valid_votes": 107980,
+          "invalid_votes": 1711,
+          "ballots_cast": 109691,
+          "registered_voters": 152952,
+          "source_index": 0,
+          "line": 12124,
+          "official_county": "臺北市",
+          "official_town": "萬華區"
+        },
+        {
+          "town": "中正区",
+          "valid_votes": 81725,
+          "invalid_votes": 1434,
+          "ballots_cast": 83159,
+          "registered_voters": 120047,
+          "source_index": 0,
+          "line": 12123,
+          "official_county": "臺北市",
+          "official_town": "中正區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台北市:regional:第6选举区",
+      "town_profiles": [
+        {
+          "town": "大安区",
+          "valid_votes": 159977,
+          "invalid_votes": 2815,
+          "ballots_cast": 162792,
+          "registered_voters": 240271,
+          "source_index": 0,
+          "line": 12125,
+          "official_county": "臺北市",
+          "official_town": "大安區"
+        },
+        {
+          "town": "文山区",
+          "valid_votes": 140340,
+          "invalid_votes": 2128,
+          "ballots_cast": 142468,
+          "registered_voters": 199592,
+          "source_index": 0,
+          "line": 12126,
+          "official_county": "臺北市",
+          "official_town": "文山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:mountain:第18选举区",
+      "town_profiles": [
+        {
+          "town": "七股区",
+          "valid_votes": 12,
+          "invalid_votes": 0,
+          "ballots_cast": 12,
+          "registered_voters": 15,
+          "source_index": 1,
+          "line": 12198,
+          "official_county": "臺南市",
+          "official_town": "七股區"
+        },
+        {
+          "town": "下营区",
+          "valid_votes": 18,
+          "invalid_votes": 0,
+          "ballots_cast": 18,
+          "registered_voters": 21,
+          "source_index": 1,
+          "line": 12194,
+          "official_county": "臺南市",
+          "official_town": "下營區"
+        },
+        {
+          "town": "东区",
+          "valid_votes": 136,
+          "invalid_votes": 4,
+          "ballots_cast": 140,
+          "registered_voters": 206,
+          "source_index": 1,
+          "line": 12216,
+          "official_county": "臺南市",
+          "official_town": "東區"
+        },
+        {
+          "town": "东山区",
+          "valid_votes": 9,
+          "invalid_votes": 1,
+          "ballots_cast": 10,
+          "registered_voters": 15,
+          "source_index": 1,
+          "line": 12187,
+          "official_county": "臺南市",
+          "official_town": "東山區"
+        },
+        {
+          "town": "中西区",
+          "valid_votes": 19,
+          "invalid_votes": 0,
+          "ballots_cast": 19,
+          "registered_voters": 34,
+          "source_index": 1,
+          "line": 12214,
+          "official_county": "臺南市",
+          "official_town": "中西區"
+        },
+        {
+          "town": "仁德区",
+          "valid_votes": 67,
+          "invalid_votes": 0,
+          "ballots_cast": 67,
+          "registered_voters": 98,
+          "source_index": 1,
+          "line": 12218,
+          "official_county": "臺南市",
+          "official_town": "仁德區"
+        },
+        {
+          "town": "佳里区",
+          "valid_votes": 28,
+          "invalid_votes": 0,
+          "ballots_cast": 28,
+          "registered_voters": 40,
+          "source_index": 1,
+          "line": 12199,
+          "official_county": "臺南市",
+          "official_town": "佳里區"
+        },
+        {
+          "town": "六甲区",
+          "valid_votes": 7,
+          "invalid_votes": 0,
+          "ballots_cast": 7,
+          "registered_voters": 10,
+          "source_index": 1,
+          "line": 12195,
+          "official_county": "臺南市",
+          "official_town": "六甲區"
+        },
+        {
+          "town": "关庙区",
+          "valid_votes": 13,
+          "invalid_votes": 2,
+          "ballots_cast": 15,
+          "registered_voters": 16,
+          "source_index": 1,
+          "line": 12220,
+          "official_county": "臺南市",
+          "official_town": "關廟區"
+        },
+        {
+          "town": "北区",
+          "valid_votes": 75,
+          "invalid_votes": 0,
+          "ballots_cast": 75,
+          "registered_voters": 120,
+          "source_index": 1,
+          "line": 12213,
+          "official_county": "臺南市",
+          "official_town": "北區"
+        },
+        {
+          "town": "北门区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 3,
+          "source_index": 1,
+          "line": 12191,
+          "official_county": "臺南市",
+          "official_town": "北門區"
+        },
+        {
+          "town": "南化区",
+          "valid_votes": 8,
+          "invalid_votes": 0,
+          "ballots_cast": 8,
+          "registered_voters": 11,
+          "source_index": 1,
+          "line": 12207,
+          "official_county": "臺南市",
+          "official_town": "南化區"
+        },
+        {
+          "town": "南区",
+          "valid_votes": 65,
+          "invalid_votes": 0,
+          "ballots_cast": 65,
+          "registered_voters": 104,
+          "source_index": 1,
+          "line": 12217,
+          "official_county": "臺南市",
+          "official_town": "南區"
+        },
+        {
+          "town": "后壁区",
+          "valid_votes": 6,
+          "invalid_votes": 0,
+          "ballots_cast": 6,
+          "registered_voters": 10,
+          "source_index": 1,
+          "line": 12185,
+          "official_county": "臺南市",
+          "official_town": "後壁區"
+        },
+        {
+          "town": "善化区",
+          "valid_votes": 19,
+          "invalid_votes": 0,
+          "ballots_cast": 19,
+          "registered_voters": 38,
+          "source_index": 1,
+          "line": 12201,
+          "official_county": "臺南市",
+          "official_town": "善化區"
+        },
+        {
+          "town": "大内区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 4,
+          "source_index": 1,
+          "line": 12203,
+          "official_county": "臺南市",
+          "official_town": "大內區"
+        },
+        {
+          "town": "学甲区",
+          "valid_votes": 13,
+          "invalid_votes": 1,
+          "ballots_cast": 14,
+          "registered_voters": 16,
+          "source_index": 1,
+          "line": 12192,
+          "official_county": "臺南市",
+          "official_town": "學甲區"
+        },
+        {
+          "town": "安南区",
+          "valid_votes": 78,
+          "invalid_votes": 1,
+          "ballots_cast": 79,
+          "registered_voters": 120,
+          "source_index": 1,
+          "line": 12212,
+          "official_county": "臺南市",
+          "official_town": "安南區"
+        },
+        {
+          "town": "安定区",
+          "valid_votes": 16,
+          "invalid_votes": 0,
+          "ballots_cast": 16,
+          "registered_voters": 24,
+          "source_index": 1,
+          "line": 12202,
+          "official_county": "臺南市",
+          "official_town": "安定區"
+        },
+        {
+          "town": "安平区",
+          "valid_votes": 45,
+          "invalid_votes": 0,
+          "ballots_cast": 45,
+          "registered_voters": 62,
+          "source_index": 1,
+          "line": 12215,
+          "official_county": "臺南市",
+          "official_town": "安平區"
+        },
+        {
+          "town": "官田区",
+          "valid_votes": 27,
+          "invalid_votes": 1,
+          "ballots_cast": 28,
+          "registered_voters": 32,
+          "source_index": 1,
+          "line": 12197,
+          "official_county": "臺南市",
+          "official_town": "官田區"
+        },
+        {
+          "town": "将军区",
+          "valid_votes": 4,
+          "invalid_votes": 0,
+          "ballots_cast": 4,
+          "registered_voters": 7,
+          "source_index": 1,
+          "line": 12193,
+          "official_county": "臺南市",
+          "official_town": "將軍區"
+        },
+        {
+          "town": "山上区",
+          "valid_votes": 0,
+          "invalid_votes": 0,
+          "ballots_cast": 0,
+          "registered_voters": 1,
+          "source_index": 1,
+          "line": 12204,
+          "official_county": "臺南市",
+          "official_town": "山上區"
+        },
+        {
+          "town": "左镇区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 6,
+          "source_index": 1,
+          "line": 12209,
+          "official_county": "臺南市",
+          "official_town": "左鎮區"
+        },
+        {
+          "town": "归仁区",
+          "valid_votes": 49,
+          "invalid_votes": 1,
+          "ballots_cast": 50,
+          "registered_voters": 77,
+          "source_index": 1,
+          "line": 12219,
+          "official_county": "臺南市",
+          "official_town": "歸仁區"
+        },
+        {
+          "town": "新化区",
+          "valid_votes": 16,
+          "invalid_votes": 1,
+          "ballots_cast": 17,
+          "registered_voters": 32,
+          "source_index": 1,
+          "line": 12205,
+          "official_county": "臺南市",
+          "official_town": "新化區"
+        },
+        {
+          "town": "新市区",
+          "valid_votes": 10,
+          "invalid_votes": 0,
+          "ballots_cast": 10,
+          "registered_voters": 10,
+          "source_index": 1,
+          "line": 12210,
+          "official_county": "臺南市",
+          "official_town": "新市區"
+        },
+        {
+          "town": "新营区",
+          "valid_votes": 25,
+          "invalid_votes": 0,
+          "ballots_cast": 25,
+          "registered_voters": 48,
+          "source_index": 1,
+          "line": 12189,
+          "official_county": "臺南市",
+          "official_town": "新營區"
+        },
+        {
+          "town": "柳营区",
+          "valid_votes": 6,
+          "invalid_votes": 0,
+          "ballots_cast": 6,
+          "registered_voters": 13,
+          "source_index": 1,
+          "line": 12190,
+          "official_county": "臺南市",
+          "official_town": "柳營區"
+        },
+        {
+          "town": "楠西区",
+          "valid_votes": 2,
+          "invalid_votes": 0,
+          "ballots_cast": 2,
+          "registered_voters": 2,
+          "source_index": 1,
+          "line": 12206,
+          "official_county": "臺南市",
+          "official_town": "楠西區"
+        },
+        {
+          "town": "永康区",
+          "valid_votes": 379,
+          "invalid_votes": 10,
+          "ballots_cast": 389,
+          "registered_voters": 522,
+          "source_index": 1,
+          "line": 12211,
+          "official_county": "臺南市",
+          "official_town": "永康區"
+        },
+        {
+          "town": "玉井区",
+          "valid_votes": 14,
+          "invalid_votes": 0,
+          "ballots_cast": 14,
+          "registered_voters": 19,
+          "source_index": 1,
+          "line": 12208,
+          "official_county": "臺南市",
+          "official_town": "玉井區"
+        },
+        {
+          "town": "白河区",
+          "valid_votes": 16,
+          "invalid_votes": 0,
+          "ballots_cast": 16,
+          "registered_voters": 25,
+          "source_index": 1,
+          "line": 12186,
+          "official_county": "臺南市",
+          "official_town": "白河區"
+        },
+        {
+          "town": "盐水区",
+          "valid_votes": 11,
+          "invalid_votes": 1,
+          "ballots_cast": 12,
+          "registered_voters": 17,
+          "source_index": 1,
+          "line": 12188,
+          "official_county": "臺南市",
+          "official_town": "鹽水區"
+        },
+        {
+          "town": "西港区",
+          "valid_votes": 8,
+          "invalid_votes": 0,
+          "ballots_cast": 8,
+          "registered_voters": 13,
+          "source_index": 1,
+          "line": 12200,
+          "official_county": "臺南市",
+          "official_town": "西港區"
+        },
+        {
+          "town": "麻豆区",
+          "valid_votes": 25,
+          "invalid_votes": 0,
+          "ballots_cast": 25,
+          "registered_voters": 32,
+          "source_index": 1,
+          "line": 12196,
+          "official_county": "臺南市",
+          "official_town": "麻豆區"
+        },
+        {
+          "town": "龙崎区",
+          "valid_votes": 1,
+          "invalid_votes": 0,
+          "ballots_cast": 1,
+          "registered_voters": 2,
+          "source_index": 1,
+          "line": 12221,
+          "official_county": "臺南市",
+          "official_town": "龍崎區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:plains:第17选举区",
+      "town_profiles": [
+        {
+          "town": "七股区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 6,
+          "source_index": 2,
+          "line": 12198,
+          "official_county": "臺南市",
+          "official_town": "七股區"
+        },
+        {
+          "town": "下营区",
+          "valid_votes": 6,
+          "invalid_votes": 1,
+          "ballots_cast": 7,
+          "registered_voters": 11,
+          "source_index": 2,
+          "line": 12194,
+          "official_county": "臺南市",
+          "official_town": "下營區"
+        },
+        {
+          "town": "东区",
+          "valid_votes": 115,
+          "invalid_votes": 5,
+          "ballots_cast": 120,
+          "registered_voters": 186,
+          "source_index": 2,
+          "line": 12216,
+          "official_county": "臺南市",
+          "official_town": "東區"
+        },
+        {
+          "town": "东山区",
+          "valid_votes": 7,
+          "invalid_votes": 0,
+          "ballots_cast": 7,
+          "registered_voters": 12,
+          "source_index": 2,
+          "line": 12187,
+          "official_county": "臺南市",
+          "official_town": "東山區"
+        },
+        {
+          "town": "中西区",
+          "valid_votes": 23,
+          "invalid_votes": 0,
+          "ballots_cast": 23,
+          "registered_voters": 52,
+          "source_index": 2,
+          "line": 12214,
+          "official_county": "臺南市",
+          "official_town": "中西區"
+        },
+        {
+          "town": "仁德区",
+          "valid_votes": 45,
+          "invalid_votes": 2,
+          "ballots_cast": 47,
+          "registered_voters": 75,
+          "source_index": 2,
+          "line": 12218,
+          "official_county": "臺南市",
+          "official_town": "仁德區"
+        },
+        {
+          "town": "佳里区",
+          "valid_votes": 28,
+          "invalid_votes": 1,
+          "ballots_cast": 29,
+          "registered_voters": 45,
+          "source_index": 2,
+          "line": 12199,
+          "official_county": "臺南市",
+          "official_town": "佳里區"
+        },
+        {
+          "town": "六甲区",
+          "valid_votes": 12,
+          "invalid_votes": 1,
+          "ballots_cast": 13,
+          "registered_voters": 15,
+          "source_index": 2,
+          "line": 12195,
+          "official_county": "臺南市",
+          "official_town": "六甲區"
+        },
+        {
+          "town": "关庙区",
+          "valid_votes": 13,
+          "invalid_votes": 0,
+          "ballots_cast": 13,
+          "registered_voters": 16,
+          "source_index": 2,
+          "line": 12220,
+          "official_county": "臺南市",
+          "official_town": "關廟區"
+        },
+        {
+          "town": "北区",
+          "valid_votes": 76,
+          "invalid_votes": 2,
+          "ballots_cast": 78,
+          "registered_voters": 124,
+          "source_index": 2,
+          "line": 12213,
+          "official_county": "臺南市",
+          "official_town": "北區"
+        },
+        {
+          "town": "北门区",
+          "valid_votes": 6,
+          "invalid_votes": 0,
+          "ballots_cast": 6,
+          "registered_voters": 7,
+          "source_index": 2,
+          "line": 12191,
+          "official_county": "臺南市",
+          "official_town": "北門區"
+        },
+        {
+          "town": "南化区",
+          "valid_votes": 1,
+          "invalid_votes": 0,
+          "ballots_cast": 1,
+          "registered_voters": 2,
+          "source_index": 2,
+          "line": 12207,
+          "official_county": "臺南市",
+          "official_town": "南化區"
+        },
+        {
+          "town": "南区",
+          "valid_votes": 55,
+          "invalid_votes": 1,
+          "ballots_cast": 56,
+          "registered_voters": 92,
+          "source_index": 2,
+          "line": 12217,
+          "official_county": "臺南市",
+          "official_town": "南區"
+        },
+        {
+          "town": "后壁区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 6,
+          "source_index": 2,
+          "line": 12185,
+          "official_county": "臺南市",
+          "official_town": "後壁區"
+        },
+        {
+          "town": "善化区",
+          "valid_votes": 36,
+          "invalid_votes": 4,
+          "ballots_cast": 40,
+          "registered_voters": 66,
+          "source_index": 2,
+          "line": 12201,
+          "official_county": "臺南市",
+          "official_town": "善化區"
+        },
+        {
+          "town": "大内区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 4,
+          "source_index": 2,
+          "line": 12203,
+          "official_county": "臺南市",
+          "official_town": "大內區"
+        },
+        {
+          "town": "学甲区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 7,
+          "source_index": 2,
+          "line": 12192,
+          "official_county": "臺南市",
+          "official_town": "學甲區"
+        },
+        {
+          "town": "安南区",
+          "valid_votes": 79,
+          "invalid_votes": 0,
+          "ballots_cast": 79,
+          "registered_voters": 115,
+          "source_index": 2,
+          "line": 12212,
+          "official_county": "臺南市",
+          "official_town": "安南區"
+        },
+        {
+          "town": "安定区",
+          "valid_votes": 17,
+          "invalid_votes": 0,
+          "ballots_cast": 17,
+          "registered_voters": 21,
+          "source_index": 2,
+          "line": 12202,
+          "official_county": "臺南市",
+          "official_town": "安定區"
+        },
+        {
+          "town": "安平区",
+          "valid_votes": 42,
+          "invalid_votes": 0,
+          "ballots_cast": 42,
+          "registered_voters": 78,
+          "source_index": 2,
+          "line": 12215,
+          "official_county": "臺南市",
+          "official_town": "安平區"
+        },
+        {
+          "town": "官田区",
+          "valid_votes": 25,
+          "invalid_votes": 0,
+          "ballots_cast": 25,
+          "registered_voters": 36,
+          "source_index": 2,
+          "line": 12197,
+          "official_county": "臺南市",
+          "official_town": "官田區"
+        },
+        {
+          "town": "将军区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 11,
+          "source_index": 2,
+          "line": 12193,
+          "official_county": "臺南市",
+          "official_town": "將軍區"
+        },
+        {
+          "town": "山上区",
+          "valid_votes": 3,
+          "invalid_votes": 1,
+          "ballots_cast": 4,
+          "registered_voters": 7,
+          "source_index": 2,
+          "line": 12204,
+          "official_county": "臺南市",
+          "official_town": "山上區"
+        },
+        {
+          "town": "左镇区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 4,
+          "source_index": 2,
+          "line": 12209,
+          "official_county": "臺南市",
+          "official_town": "左鎮區"
+        },
+        {
+          "town": "归仁区",
+          "valid_votes": 26,
+          "invalid_votes": 3,
+          "ballots_cast": 29,
+          "registered_voters": 58,
+          "source_index": 2,
+          "line": 12219,
+          "official_county": "臺南市",
+          "official_town": "歸仁區"
+        },
+        {
+          "town": "新化区",
+          "valid_votes": 22,
+          "invalid_votes": 0,
+          "ballots_cast": 22,
+          "registered_voters": 39,
+          "source_index": 2,
+          "line": 12205,
+          "official_county": "臺南市",
+          "official_town": "新化區"
+        },
+        {
+          "town": "新市区",
+          "valid_votes": 15,
+          "invalid_votes": 0,
+          "ballots_cast": 15,
+          "registered_voters": 27,
+          "source_index": 2,
+          "line": 12210,
+          "official_county": "臺南市",
+          "official_town": "新市區"
+        },
+        {
+          "town": "新营区",
+          "valid_votes": 52,
+          "invalid_votes": 1,
+          "ballots_cast": 53,
+          "registered_voters": 84,
+          "source_index": 2,
+          "line": 12189,
+          "official_county": "臺南市",
+          "official_town": "新營區"
+        },
+        {
+          "town": "柳营区",
+          "valid_votes": 13,
+          "invalid_votes": 1,
+          "ballots_cast": 14,
+          "registered_voters": 16,
+          "source_index": 2,
+          "line": 12190,
+          "official_county": "臺南市",
+          "official_town": "柳營區"
+        },
+        {
+          "town": "楠西区",
+          "valid_votes": 5,
+          "invalid_votes": 1,
+          "ballots_cast": 6,
+          "registered_voters": 6,
+          "source_index": 2,
+          "line": 12206,
+          "official_county": "臺南市",
+          "official_town": "楠西區"
+        },
+        {
+          "town": "永康区",
+          "valid_votes": 258,
+          "invalid_votes": 5,
+          "ballots_cast": 263,
+          "registered_voters": 405,
+          "source_index": 2,
+          "line": 12211,
+          "official_county": "臺南市",
+          "official_town": "永康區"
+        },
+        {
+          "town": "玉井区",
+          "valid_votes": 4,
+          "invalid_votes": 0,
+          "ballots_cast": 4,
+          "registered_voters": 8,
+          "source_index": 2,
+          "line": 12208,
+          "official_county": "臺南市",
+          "official_town": "玉井區"
+        },
+        {
+          "town": "白河区",
+          "valid_votes": 5,
+          "invalid_votes": 1,
+          "ballots_cast": 6,
+          "registered_voters": 10,
+          "source_index": 2,
+          "line": 12186,
+          "official_county": "臺南市",
+          "official_town": "白河區"
+        },
+        {
+          "town": "盐水区",
+          "valid_votes": 13,
+          "invalid_votes": 0,
+          "ballots_cast": 13,
+          "registered_voters": 19,
+          "source_index": 2,
+          "line": 12188,
+          "official_county": "臺南市",
+          "official_town": "鹽水區"
+        },
+        {
+          "town": "西港区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 3,
+          "source_index": 2,
+          "line": 12200,
+          "official_county": "臺南市",
+          "official_town": "西港區"
+        },
+        {
+          "town": "麻豆区",
+          "valid_votes": 14,
+          "invalid_votes": 0,
+          "ballots_cast": 14,
+          "registered_voters": 24,
+          "source_index": 2,
+          "line": 12196,
+          "official_county": "臺南市",
+          "official_town": "麻豆區"
+        },
+        {
+          "town": "龙崎区",
+          "valid_votes": 1,
+          "invalid_votes": 0,
+          "ballots_cast": 1,
+          "registered_voters": 2,
+          "source_index": 2,
+          "line": 12221,
+          "official_county": "臺南市",
+          "official_town": "龍崎區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第1选举区",
+      "town_profiles": [
+        {
+          "town": "东山区",
+          "valid_votes": 12957,
+          "invalid_votes": 242,
+          "ballots_cast": 13199,
+          "registered_voters": 19033,
+          "source_index": 0,
+          "line": 12187,
+          "official_county": "臺南市",
+          "official_town": "東山區"
+        },
+        {
+          "town": "后壁区",
+          "valid_votes": 15033,
+          "invalid_votes": 333,
+          "ballots_cast": 15366,
+          "registered_voters": 21416,
+          "source_index": 0,
+          "line": 12185,
+          "official_county": "臺南市",
+          "official_town": "後壁區"
+        },
+        {
+          "town": "白河区",
+          "valid_votes": 17153,
+          "invalid_votes": 340,
+          "ballots_cast": 17493,
+          "registered_voters": 25655,
+          "source_index": 0,
+          "line": 12186,
+          "official_county": "臺南市",
+          "official_town": "白河區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "新营区",
+          "valid_votes": 41002,
+          "invalid_votes": 624,
+          "ballots_cast": 41626,
+          "registered_voters": 59866,
+          "source_index": 0,
+          "line": 12189,
+          "official_county": "臺南市",
+          "official_town": "新營區"
+        },
+        {
+          "town": "柳营区",
+          "valid_votes": 13798,
+          "invalid_votes": 259,
+          "ballots_cast": 14057,
+          "registered_voters": 18323,
+          "source_index": 0,
+          "line": 12190,
+          "official_county": "臺南市",
+          "official_town": "柳營區"
+        },
+        {
+          "town": "盐水区",
+          "valid_votes": 16198,
+          "invalid_votes": 243,
+          "ballots_cast": 16441,
+          "registered_voters": 21821,
+          "source_index": 0,
+          "line": 12188,
+          "official_county": "臺南市",
+          "official_town": "鹽水區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第3选举区",
+      "town_profiles": [
+        {
+          "town": "北门区",
+          "valid_votes": 7636,
+          "invalid_votes": 151,
+          "ballots_cast": 7787,
+          "registered_voters": 10446,
+          "source_index": 0,
+          "line": 12191,
+          "official_county": "臺南市",
+          "official_town": "北門區"
+        },
+        {
+          "town": "学甲区",
+          "valid_votes": 16036,
+          "invalid_votes": 209,
+          "ballots_cast": 16245,
+          "registered_voters": 22542,
+          "source_index": 0,
+          "line": 12192,
+          "official_county": "臺南市",
+          "official_town": "學甲區"
+        },
+        {
+          "town": "将军区",
+          "valid_votes": 12902,
+          "invalid_votes": 189,
+          "ballots_cast": 13091,
+          "registered_voters": 18230,
+          "source_index": 0,
+          "line": 12193,
+          "official_county": "臺南市",
+          "official_town": "將軍區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "下营区",
+          "valid_votes": 15196,
+          "invalid_votes": 243,
+          "ballots_cast": 15439,
+          "registered_voters": 21181,
+          "source_index": 0,
+          "line": 12194,
+          "official_county": "臺南市",
+          "official_town": "下營區"
+        },
+        {
+          "town": "六甲区",
+          "valid_votes": 13487,
+          "invalid_votes": 207,
+          "ballots_cast": 13694,
+          "registered_voters": 18649,
+          "source_index": 0,
+          "line": 12195,
+          "official_county": "臺南市",
+          "official_town": "六甲區"
+        },
+        {
+          "town": "官田区",
+          "valid_votes": 13096,
+          "invalid_votes": 214,
+          "ballots_cast": 13310,
+          "registered_voters": 17865,
+          "source_index": 0,
+          "line": 12197,
+          "official_county": "臺南市",
+          "official_town": "官田區"
+        },
+        {
+          "town": "麻豆区",
+          "valid_votes": 25692,
+          "invalid_votes": 442,
+          "ballots_cast": 26134,
+          "registered_voters": 36501,
+          "source_index": 0,
+          "line": 12196,
+          "official_county": "臺南市",
+          "official_town": "麻豆區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第5选举区",
+      "town_profiles": [
+        {
+          "town": "七股区",
+          "valid_votes": 15271,
+          "invalid_votes": 266,
+          "ballots_cast": 15537,
+          "registered_voters": 19999,
+          "source_index": 0,
+          "line": 12198,
+          "official_county": "臺南市",
+          "official_town": "七股區"
+        },
+        {
+          "town": "佳里区",
+          "valid_votes": 32903,
+          "invalid_votes": 536,
+          "ballots_cast": 33439,
+          "registered_voters": 46594,
+          "source_index": 0,
+          "line": 12199,
+          "official_county": "臺南市",
+          "official_town": "佳里區"
+        },
+        {
+          "town": "西港区",
+          "valid_votes": 14967,
+          "invalid_votes": 245,
+          "ballots_cast": 15212,
+          "registered_voters": 20071,
+          "source_index": 0,
+          "line": 12200,
+          "official_county": "臺南市",
+          "official_town": "西港區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第6选举区",
+      "town_profiles": [
+        {
+          "town": "善化区",
+          "valid_votes": 24049,
+          "invalid_votes": 692,
+          "ballots_cast": 24741,
+          "registered_voters": 33670,
+          "source_index": 0,
+          "line": 12201,
+          "official_county": "臺南市",
+          "official_town": "善化區"
+        },
+        {
+          "town": "安定区",
+          "valid_votes": 17323,
+          "invalid_votes": 589,
+          "ballots_cast": 17912,
+          "registered_voters": 23745,
+          "source_index": 0,
+          "line": 12202,
+          "official_county": "臺南市",
+          "official_town": "安定區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第7选举区",
+      "town_profiles": [
+        {
+          "town": "大内区",
+          "valid_votes": 7177,
+          "invalid_votes": 182,
+          "ballots_cast": 7359,
+          "registered_voters": 9068,
+          "source_index": 0,
+          "line": 12203,
+          "official_county": "臺南市",
+          "official_town": "大內區"
+        },
+        {
+          "town": "山上区",
+          "valid_votes": 4727,
+          "invalid_votes": 120,
+          "ballots_cast": 4847,
+          "registered_voters": 6407,
+          "source_index": 0,
+          "line": 12204,
+          "official_county": "臺南市",
+          "official_town": "山上區"
+        },
+        {
+          "town": "新化区",
+          "valid_votes": 24493,
+          "invalid_votes": 499,
+          "ballots_cast": 24992,
+          "registered_voters": 34666,
+          "source_index": 0,
+          "line": 12205,
+          "official_county": "臺南市",
+          "official_town": "新化區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第8选举区",
+      "town_profiles": [
+        {
+          "town": "南化区",
+          "valid_votes": 6048,
+          "invalid_votes": 134,
+          "ballots_cast": 6182,
+          "registered_voters": 7399,
+          "source_index": 0,
+          "line": 12207,
+          "official_county": "臺南市",
+          "official_town": "南化區"
+        },
+        {
+          "town": "左镇区",
+          "valid_votes": 3347,
+          "invalid_votes": 105,
+          "ballots_cast": 3452,
+          "registered_voters": 4756,
+          "source_index": 0,
+          "line": 12209,
+          "official_county": "臺南市",
+          "official_town": "左鎮區"
+        },
+        {
+          "town": "楠西区",
+          "valid_votes": 6454,
+          "invalid_votes": 132,
+          "ballots_cast": 6586,
+          "registered_voters": 8825,
+          "source_index": 0,
+          "line": 12206,
+          "official_county": "臺南市",
+          "official_town": "楠西區"
+        },
+        {
+          "town": "玉井区",
+          "valid_votes": 9016,
+          "invalid_votes": 210,
+          "ballots_cast": 9226,
+          "registered_voters": 12540,
+          "source_index": 0,
+          "line": 12208,
+          "official_county": "臺南市",
+          "official_town": "玉井區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第9选举区",
+      "town_profiles": [
+        {
+          "town": "新市区",
+          "valid_votes": 19570,
+          "invalid_votes": 246,
+          "ballots_cast": 19816,
+          "registered_voters": 26419,
+          "source_index": 0,
+          "line": 12210,
+          "official_county": "臺南市",
+          "official_town": "新市區"
+        },
+        {
+          "town": "永康区",
+          "valid_votes": 109222,
+          "invalid_votes": 1851,
+          "ballots_cast": 111073,
+          "registered_voters": 163526,
+          "source_index": 0,
+          "line": 12211,
+          "official_county": "臺南市",
+          "official_town": "永康區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第10选举区",
+      "town_profiles": [
+        {
+          "town": "安南区",
+          "valid_votes": 96928,
+          "invalid_votes": 1579,
+          "ballots_cast": 98507,
+          "registered_voters": 135259,
+          "source_index": 0,
+          "line": 12212,
+          "official_county": "臺南市",
+          "official_town": "安南區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第11选举区",
+      "town_profiles": [
+        {
+          "town": "北区",
+          "valid_votes": 69747,
+          "invalid_votes": 1236,
+          "ballots_cast": 70983,
+          "registered_voters": 102894,
+          "source_index": 0,
+          "line": 12213,
+          "official_county": "臺南市",
+          "official_town": "北區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第12选举区",
+      "town_profiles": [
+        {
+          "town": "中西区",
+          "valid_votes": 41996,
+          "invalid_votes": 718,
+          "ballots_cast": 42714,
+          "registered_voters": 63072,
+          "source_index": 0,
+          "line": 12214,
+          "official_county": "臺南市",
+          "official_town": "中西區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第13选举区",
+      "town_profiles": [
+        {
+          "town": "安平区",
+          "valid_votes": 29389,
+          "invalid_votes": 520,
+          "ballots_cast": 29909,
+          "registered_voters": 45821,
+          "source_index": 0,
+          "line": 12215,
+          "official_county": "臺南市",
+          "official_town": "安平區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第14选举区",
+      "town_profiles": [
+        {
+          "town": "东区",
+          "valid_votes": 93633,
+          "invalid_votes": 1447,
+          "ballots_cast": 95080,
+          "registered_voters": 142533,
+          "source_index": 0,
+          "line": 12216,
+          "official_county": "臺南市",
+          "official_town": "東區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第15选举区",
+      "town_profiles": [
+        {
+          "town": "南区",
+          "valid_votes": 70484,
+          "invalid_votes": 1205,
+          "ballots_cast": 71689,
+          "registered_voters": 101723,
+          "source_index": 0,
+          "line": 12217,
+          "official_county": "臺南市",
+          "official_town": "南區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:台南市:regional:第16选举区",
+      "town_profiles": [
+        {
+          "town": "仁德区",
+          "valid_votes": 39844,
+          "invalid_votes": 874,
+          "ballots_cast": 40718,
+          "registered_voters": 55630,
+          "source_index": 0,
+          "line": 12218,
+          "official_county": "臺南市",
+          "official_town": "仁德區"
+        },
+        {
+          "town": "关庙区",
+          "valid_votes": 22725,
+          "invalid_votes": 342,
+          "ballots_cast": 23067,
+          "registered_voters": 28965,
+          "source_index": 0,
+          "line": 12220,
+          "official_county": "臺南市",
+          "official_town": "關廟區"
+        },
+        {
+          "town": "归仁区",
+          "valid_votes": 36869,
+          "invalid_votes": 649,
+          "ballots_cast": 37518,
+          "registered_voters": 50338,
+          "source_index": 0,
+          "line": 12219,
+          "official_county": "臺南市",
+          "official_town": "歸仁區"
+        },
+        {
+          "town": "龙崎区",
+          "valid_votes": 3081,
+          "invalid_votes": 39,
+          "ballots_cast": 3120,
+          "registered_voters": 3872,
+          "source_index": 0,
+          "line": 12221,
+          "official_county": "臺南市",
+          "official_town": "龍崎區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:mountain:第12选举区",
+      "town_profiles": [
+        {
+          "town": "万里区",
+          "valid_votes": 19,
+          "invalid_votes": 2,
+          "ballots_cast": 21,
+          "registered_voters": 26,
+          "source_index": 1,
+          "line": 12154,
+          "official_county": "新北市",
+          "official_town": "萬里區"
+        },
+        {
+          "town": "三峡区",
+          "valid_votes": 171,
+          "invalid_votes": 7,
+          "ballots_cast": 178,
+          "registered_voters": 291,
+          "source_index": 1,
+          "line": 12143,
+          "official_county": "新北市",
+          "official_town": "三峽區"
+        },
+        {
+          "town": "三芝区",
+          "valid_votes": 29,
+          "invalid_votes": 0,
+          "ballots_cast": 29,
+          "registered_voters": 54,
+          "source_index": 1,
+          "line": 12128,
+          "official_county": "新北市",
+          "official_town": "三芝區"
+        },
+        {
+          "town": "三重区",
+          "valid_votes": 187,
+          "invalid_votes": 22,
+          "ballots_cast": 209,
+          "registered_voters": 369,
+          "source_index": 1,
+          "line": 12136,
+          "official_county": "新北市",
+          "official_town": "三重區"
+        },
+        {
+          "town": "中和区",
+          "valid_votes": 299,
+          "invalid_votes": 22,
+          "ballots_cast": 321,
+          "registered_voters": 564,
+          "source_index": 1,
+          "line": 12138,
+          "official_county": "新北市",
+          "official_town": "中和區"
+        },
+        {
+          "town": "乌来区",
+          "valid_votes": 1392,
+          "invalid_votes": 23,
+          "ballots_cast": 1415,
+          "registered_voters": 1648,
+          "source_index": 1,
+          "line": 12148,
+          "official_county": "新北市",
+          "official_town": "烏來區"
+        },
+        {
+          "town": "五股区",
+          "valid_votes": 168,
+          "invalid_votes": 4,
+          "ballots_cast": 172,
+          "registered_voters": 270,
+          "source_index": 1,
+          "line": 12132,
+          "official_county": "新北市",
+          "official_town": "五股區"
+        },
+        {
+          "town": "八里区",
+          "valid_votes": 58,
+          "invalid_votes": 4,
+          "ballots_cast": 62,
+          "registered_voters": 111,
+          "source_index": 1,
+          "line": 12130,
+          "official_county": "新北市",
+          "official_town": "八里區"
+        },
+        {
+          "town": "双溪区",
+          "valid_votes": 1,
+          "invalid_votes": 0,
+          "ballots_cast": 1,
+          "registered_voters": 8,
+          "source_index": 1,
+          "line": 12151,
+          "official_county": "新北市",
+          "official_town": "雙溪區"
+        },
+        {
+          "town": "土城区",
+          "valid_votes": 287,
+          "invalid_votes": 10,
+          "ballots_cast": 297,
+          "registered_voters": 473,
+          "source_index": 1,
+          "line": 12142,
+          "official_county": "新北市",
+          "official_town": "土城區"
+        },
+        {
+          "town": "坪林区",
+          "valid_votes": 2,
+          "invalid_votes": 1,
+          "ballots_cast": 3,
+          "registered_voters": 3,
+          "source_index": 1,
+          "line": 12147,
+          "official_county": "新北市",
+          "official_town": "坪林區"
+        },
+        {
+          "town": "平溪区",
+          "valid_votes": 1,
+          "invalid_votes": 0,
+          "ballots_cast": 1,
+          "registered_voters": 2,
+          "source_index": 1,
+          "line": 12149,
+          "official_county": "新北市",
+          "official_town": "平溪區"
+        },
+        {
+          "town": "新庄区",
+          "valid_votes": 354,
+          "invalid_votes": 20,
+          "ballots_cast": 374,
+          "registered_voters": 698,
+          "source_index": 1,
+          "line": 12134,
+          "official_county": "新北市",
+          "official_town": "新莊區"
+        },
+        {
+          "town": "新店区",
+          "valid_votes": 392,
+          "invalid_votes": 20,
+          "ballots_cast": 412,
+          "registered_voters": 668,
+          "source_index": 1,
+          "line": 12144,
+          "official_county": "新北市",
+          "official_town": "新店區"
+        },
+        {
+          "town": "板桥区",
+          "valid_votes": 327,
+          "invalid_votes": 19,
+          "ballots_cast": 346,
+          "registered_voters": 597,
+          "source_index": 1,
+          "line": 12137,
+          "official_county": "新北市",
+          "official_town": "板橋區"
+        },
+        {
+          "town": "林口区",
+          "valid_votes": 93,
+          "invalid_votes": 3,
+          "ballots_cast": 96,
+          "registered_voters": 191,
+          "source_index": 1,
+          "line": 12131,
+          "official_county": "新北市",
+          "official_town": "林口區"
+        },
+        {
+          "town": "树林区",
+          "valid_votes": 320,
+          "invalid_votes": 12,
+          "ballots_cast": 332,
+          "registered_voters": 600,
+          "source_index": 1,
+          "line": 12140,
+          "official_county": "新北市",
+          "official_town": "樹林區"
+        },
+        {
+          "town": "永和区",
+          "valid_votes": 130,
+          "invalid_votes": 8,
+          "ballots_cast": 138,
+          "registered_voters": 215,
+          "source_index": 1,
+          "line": 12139,
+          "official_county": "新北市",
+          "official_town": "永和區"
+        },
+        {
+          "town": "汐止区",
+          "valid_votes": 193,
+          "invalid_votes": 8,
+          "ballots_cast": 201,
+          "registered_voters": 333,
+          "source_index": 1,
+          "line": 12155,
+          "official_county": "新北市",
+          "official_town": "汐止區"
+        },
+        {
+          "town": "泰山区",
+          "valid_votes": 107,
+          "invalid_votes": 5,
+          "ballots_cast": 112,
+          "registered_voters": 210,
+          "source_index": 1,
+          "line": 12133,
+          "official_county": "新北市",
+          "official_town": "泰山區"
+        },
+        {
+          "town": "淡水区",
+          "valid_votes": 175,
+          "invalid_votes": 7,
+          "ballots_cast": 182,
+          "registered_voters": 307,
+          "source_index": 1,
+          "line": 12129,
+          "official_county": "新北市",
+          "official_town": "淡水區"
+        },
+        {
+          "town": "深坑区",
+          "valid_votes": 26,
+          "invalid_votes": 1,
+          "ballots_cast": 27,
+          "registered_voters": 40,
+          "source_index": 1,
+          "line": 12145,
+          "official_county": "新北市",
+          "official_town": "深坑區"
+        },
+        {
+          "town": "瑞芳区",
+          "valid_votes": 15,
+          "invalid_votes": 2,
+          "ballots_cast": 17,
+          "registered_voters": 35,
+          "source_index": 1,
+          "line": 12150,
+          "official_county": "新北市",
+          "official_town": "瑞芳區"
+        },
+        {
+          "town": "石碇区",
+          "valid_votes": 4,
+          "invalid_votes": 0,
+          "ballots_cast": 4,
+          "registered_voters": 6,
+          "source_index": 1,
+          "line": 12146,
+          "official_county": "新北市",
+          "official_town": "石碇區"
+        },
+        {
+          "town": "石门区",
+          "valid_votes": 11,
+          "invalid_votes": 0,
+          "ballots_cast": 11,
+          "registered_voters": 14,
+          "source_index": 1,
+          "line": 12127,
+          "official_county": "新北市",
+          "official_town": "石門區"
+        },
+        {
+          "town": "芦洲区",
+          "valid_votes": 140,
+          "invalid_votes": 7,
+          "ballots_cast": 147,
+          "registered_voters": 256,
+          "source_index": 1,
+          "line": 12135,
+          "official_county": "新北市",
+          "official_town": "蘆洲區"
+        },
+        {
+          "town": "莺歌区",
+          "valid_votes": 221,
+          "invalid_votes": 5,
+          "ballots_cast": 226,
+          "registered_voters": 413,
+          "source_index": 1,
+          "line": 12141,
+          "official_county": "新北市",
+          "official_town": "鶯歌區"
+        },
+        {
+          "town": "贡寮区",
+          "valid_votes": 9,
+          "invalid_votes": 0,
+          "ballots_cast": 9,
+          "registered_voters": 15,
+          "source_index": 1,
+          "line": 12152,
+          "official_county": "新北市",
+          "official_town": "貢寮區"
+        },
+        {
+          "town": "金山区",
+          "valid_votes": 14,
+          "invalid_votes": 2,
+          "ballots_cast": 16,
+          "registered_voters": 28,
+          "source_index": 1,
+          "line": 12153,
+          "official_county": "新北市",
+          "official_town": "金山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:plains:第11选举区",
+      "town_profiles": [
+        {
+          "town": "万里区",
+          "valid_votes": 92,
+          "invalid_votes": 3,
+          "ballots_cast": 95,
+          "registered_voters": 158,
+          "source_index": 2,
+          "line": 12154,
+          "official_county": "新北市",
+          "official_town": "萬里區"
+        },
+        {
+          "town": "三峡区",
+          "valid_votes": 578,
+          "invalid_votes": 15,
+          "ballots_cast": 593,
+          "registered_voters": 1116,
+          "source_index": 2,
+          "line": 12143,
+          "official_county": "新北市",
+          "official_town": "三峽區"
+        },
+        {
+          "town": "三芝区",
+          "valid_votes": 83,
+          "invalid_votes": 2,
+          "ballots_cast": 85,
+          "registered_voters": 141,
+          "source_index": 2,
+          "line": 12128,
+          "official_county": "新北市",
+          "official_town": "三芝區"
+        },
+        {
+          "town": "三重区",
+          "valid_votes": 396,
+          "invalid_votes": 8,
+          "ballots_cast": 404,
+          "registered_voters": 757,
+          "source_index": 2,
+          "line": 12136,
+          "official_county": "新北市",
+          "official_town": "三重區"
+        },
+        {
+          "town": "中和区",
+          "valid_votes": 620,
+          "invalid_votes": 31,
+          "ballots_cast": 651,
+          "registered_voters": 1092,
+          "source_index": 2,
+          "line": 12138,
+          "official_county": "新北市",
+          "official_town": "中和區"
+        },
+        {
+          "town": "乌来区",
+          "valid_votes": 64,
+          "invalid_votes": 4,
+          "ballots_cast": 68,
+          "registered_voters": 99,
+          "source_index": 2,
+          "line": 12148,
+          "official_county": "新北市",
+          "official_town": "烏來區"
+        },
+        {
+          "town": "五股区",
+          "valid_votes": 312,
+          "invalid_votes": 20,
+          "ballots_cast": 332,
+          "registered_voters": 593,
+          "source_index": 2,
+          "line": 12132,
+          "official_county": "新北市",
+          "official_town": "五股區"
+        },
+        {
+          "town": "八里区",
+          "valid_votes": 162,
+          "invalid_votes": 2,
+          "ballots_cast": 164,
+          "registered_voters": 306,
+          "source_index": 2,
+          "line": 12130,
+          "official_county": "新北市",
+          "official_town": "八里區"
+        },
+        {
+          "town": "双溪区",
+          "valid_votes": 5,
+          "invalid_votes": 0,
+          "ballots_cast": 5,
+          "registered_voters": 13,
+          "source_index": 2,
+          "line": 12151,
+          "official_county": "新北市",
+          "official_town": "雙溪區"
+        },
+        {
+          "town": "土城区",
+          "valid_votes": 1203,
+          "invalid_votes": 21,
+          "ballots_cast": 1224,
+          "registered_voters": 2218,
+          "source_index": 2,
+          "line": 12142,
+          "official_county": "新北市",
+          "official_town": "土城區"
+        },
+        {
+          "town": "坪林区",
+          "valid_votes": 2,
+          "invalid_votes": 0,
+          "ballots_cast": 2,
+          "registered_voters": 2,
+          "source_index": 2,
+          "line": 12147,
+          "official_county": "新北市",
+          "official_town": "坪林區"
+        },
+        {
+          "town": "平溪区",
+          "valid_votes": 11,
+          "invalid_votes": 0,
+          "ballots_cast": 11,
+          "registered_voters": 14,
+          "source_index": 2,
+          "line": 12149,
+          "official_county": "新北市",
+          "official_town": "平溪區"
+        },
+        {
+          "town": "新庄区",
+          "valid_votes": 1201,
+          "invalid_votes": 34,
+          "ballots_cast": 1235,
+          "registered_voters": 2067,
+          "source_index": 2,
+          "line": 12134,
+          "official_county": "新北市",
+          "official_town": "新莊區"
+        },
+        {
+          "town": "新店区",
+          "valid_votes": 771,
+          "invalid_votes": 22,
+          "ballots_cast": 793,
+          "registered_voters": 1313,
+          "source_index": 2,
+          "line": 12144,
+          "official_county": "新北市",
+          "official_town": "新店區"
+        },
+        {
+          "town": "板桥区",
+          "valid_votes": 960,
+          "invalid_votes": 33,
+          "ballots_cast": 993,
+          "registered_voters": 1709,
+          "source_index": 2,
+          "line": 12137,
+          "official_county": "新北市",
+          "official_town": "板橋區"
+        },
+        {
+          "town": "林口区",
+          "valid_votes": 360,
+          "invalid_votes": 6,
+          "ballots_cast": 366,
+          "registered_voters": 631,
+          "source_index": 2,
+          "line": 12131,
+          "official_county": "新北市",
+          "official_town": "林口區"
+        },
+        {
+          "town": "树林区",
+          "valid_votes": 1754,
+          "invalid_votes": 35,
+          "ballots_cast": 1789,
+          "registered_voters": 2979,
+          "source_index": 2,
+          "line": 12140,
+          "official_county": "新北市",
+          "official_town": "樹林區"
+        },
+        {
+          "town": "永和区",
+          "valid_votes": 156,
+          "invalid_votes": 5,
+          "ballots_cast": 161,
+          "registered_voters": 296,
+          "source_index": 2,
+          "line": 12139,
+          "official_county": "新北市",
+          "official_town": "永和區"
+        },
+        {
+          "town": "汐止区",
+          "valid_votes": 1500,
+          "invalid_votes": 25,
+          "ballots_cast": 1525,
+          "registered_voters": 2386,
+          "source_index": 2,
+          "line": 12155,
+          "official_county": "新北市",
+          "official_town": "汐止區"
+        },
+        {
+          "town": "泰山区",
+          "valid_votes": 257,
+          "invalid_votes": 6,
+          "ballots_cast": 263,
+          "registered_voters": 435,
+          "source_index": 2,
+          "line": 12133,
+          "official_county": "新北市",
+          "official_town": "泰山區"
+        },
+        {
+          "town": "淡水区",
+          "valid_votes": 291,
+          "invalid_votes": 12,
+          "ballots_cast": 303,
+          "registered_voters": 550,
+          "source_index": 2,
+          "line": 12129,
+          "official_county": "新北市",
+          "official_town": "淡水區"
+        },
+        {
+          "town": "深坑区",
+          "valid_votes": 57,
+          "invalid_votes": 2,
+          "ballots_cast": 59,
+          "registered_voters": 104,
+          "source_index": 2,
+          "line": 12145,
+          "official_county": "新北市",
+          "official_town": "深坑區"
+        },
+        {
+          "town": "瑞芳区",
+          "valid_votes": 438,
+          "invalid_votes": 16,
+          "ballots_cast": 454,
+          "registered_voters": 800,
+          "source_index": 2,
+          "line": 12150,
+          "official_county": "新北市",
+          "official_town": "瑞芳區"
+        },
+        {
+          "town": "石碇区",
+          "valid_votes": 7,
+          "invalid_votes": 0,
+          "ballots_cast": 7,
+          "registered_voters": 10,
+          "source_index": 2,
+          "line": 12146,
+          "official_county": "新北市",
+          "official_town": "石碇區"
+        },
+        {
+          "town": "石门区",
+          "valid_votes": 12,
+          "invalid_votes": 1,
+          "ballots_cast": 13,
+          "registered_voters": 15,
+          "source_index": 2,
+          "line": 12127,
+          "official_county": "新北市",
+          "official_town": "石門區"
+        },
+        {
+          "town": "芦洲区",
+          "valid_votes": 504,
+          "invalid_votes": 8,
+          "ballots_cast": 512,
+          "registered_voters": 939,
+          "source_index": 2,
+          "line": 12135,
+          "official_county": "新北市",
+          "official_town": "蘆洲區"
+        },
+        {
+          "town": "莺歌区",
+          "valid_votes": 523,
+          "invalid_votes": 19,
+          "ballots_cast": 542,
+          "registered_voters": 997,
+          "source_index": 2,
+          "line": 12141,
+          "official_county": "新北市",
+          "official_town": "鶯歌區"
+        },
+        {
+          "town": "贡寮区",
+          "valid_votes": 16,
+          "invalid_votes": 0,
+          "ballots_cast": 16,
+          "registered_voters": 24,
+          "source_index": 2,
+          "line": 12152,
+          "official_county": "新北市",
+          "official_town": "貢寮區"
+        },
+        {
+          "town": "金山区",
+          "valid_votes": 18,
+          "invalid_votes": 1,
+          "ballots_cast": 19,
+          "registered_voters": 32,
+          "source_index": 2,
+          "line": 12153,
+          "official_county": "新北市",
+          "official_town": "金山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第1选举区",
+      "town_profiles": [
+        {
+          "town": "三芝区",
+          "valid_votes": 12007,
+          "invalid_votes": 314,
+          "ballots_cast": 12321,
+          "registered_voters": 17875,
+          "source_index": 0,
+          "line": 12128,
+          "official_county": "新北市",
+          "official_town": "三芝區"
+        },
+        {
+          "town": "八里区",
+          "valid_votes": 17924,
+          "invalid_votes": 392,
+          "ballots_cast": 18316,
+          "registered_voters": 25848,
+          "source_index": 0,
+          "line": 12130,
+          "official_county": "新北市",
+          "official_town": "八里區"
+        },
+        {
+          "town": "淡水区",
+          "valid_votes": 73883,
+          "invalid_votes": 1947,
+          "ballots_cast": 75830,
+          "registered_voters": 110156,
+          "source_index": 0,
+          "line": 12129,
+          "official_county": "新北市",
+          "official_town": "淡水區"
+        },
+        {
+          "town": "石门区",
+          "valid_votes": 7190,
+          "invalid_votes": 216,
+          "ballots_cast": 7406,
+          "registered_voters": 9661,
+          "source_index": 0,
+          "line": 12127,
+          "official_county": "新北市",
+          "official_town": "石門區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "五股区",
+          "valid_votes": 40870,
+          "invalid_votes": 979,
+          "ballots_cast": 41849,
+          "registered_voters": 58466,
+          "source_index": 0,
+          "line": 12132,
+          "official_county": "新北市",
+          "official_town": "五股區"
+        },
+        {
+          "town": "新庄区",
+          "valid_votes": 209543,
+          "invalid_votes": 4332,
+          "ballots_cast": 213875,
+          "registered_voters": 298229,
+          "source_index": 0,
+          "line": 12134,
+          "official_county": "新北市",
+          "official_town": "新莊區"
+        },
+        {
+          "town": "林口区",
+          "valid_votes": 39717,
+          "invalid_votes": 631,
+          "ballots_cast": 40348,
+          "registered_voters": 57654,
+          "source_index": 0,
+          "line": 12131,
+          "official_county": "新北市",
+          "official_town": "林口區"
+        },
+        {
+          "town": "泰山区",
+          "valid_votes": 40206,
+          "invalid_votes": 645,
+          "ballots_cast": 40851,
+          "registered_voters": 56533,
+          "source_index": 0,
+          "line": 12133,
+          "official_county": "新北市",
+          "official_town": "泰山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第3选举区",
+      "town_profiles": [
+        {
+          "town": "三重区",
+          "valid_votes": 218724,
+          "invalid_votes": 5298,
+          "ballots_cast": 224022,
+          "registered_voters": 304094,
+          "source_index": 0,
+          "line": 12136,
+          "official_county": "新北市",
+          "official_town": "三重區"
+        },
+        {
+          "town": "芦洲区",
+          "valid_votes": 101296,
+          "invalid_votes": 1608,
+          "ballots_cast": 102904,
+          "registered_voters": 145026,
+          "source_index": 0,
+          "line": 12135,
+          "official_county": "新北市",
+          "official_town": "蘆洲區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "板桥区",
+          "valid_votes": 306231,
+          "invalid_votes": 6459,
+          "ballots_cast": 312690,
+          "registered_voters": 426932,
+          "source_index": 0,
+          "line": 12137,
+          "official_county": "新北市",
+          "official_town": "板橋區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第5选举区",
+      "town_profiles": [
+        {
+          "town": "中和区",
+          "valid_votes": 230877,
+          "invalid_votes": 5972,
+          "ballots_cast": 236849,
+          "registered_voters": 330737,
+          "source_index": 0,
+          "line": 12138,
+          "official_county": "新北市",
+          "official_town": "中和區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第6选举区",
+      "town_profiles": [
+        {
+          "town": "永和区",
+          "valid_votes": 125271,
+          "invalid_votes": 2390,
+          "ballots_cast": 127661,
+          "registered_voters": 182080,
+          "source_index": 0,
+          "line": 12139,
+          "official_county": "新北市",
+          "official_town": "永和區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第7选举区",
+      "town_profiles": [
+        {
+          "town": "三峡区",
+          "valid_votes": 50062,
+          "invalid_votes": 1090,
+          "ballots_cast": 51152,
+          "registered_voters": 73540,
+          "source_index": 0,
+          "line": 12143,
+          "official_county": "新北市",
+          "official_town": "三峽區"
+        },
+        {
+          "town": "土城区",
+          "valid_votes": 122314,
+          "invalid_votes": 3003,
+          "ballots_cast": 125317,
+          "registered_voters": 178197,
+          "source_index": 0,
+          "line": 12142,
+          "official_county": "新北市",
+          "official_town": "土城區"
+        },
+        {
+          "town": "树林区",
+          "valid_votes": 87414,
+          "invalid_votes": 1734,
+          "ballots_cast": 89148,
+          "registered_voters": 126536,
+          "source_index": 0,
+          "line": 12140,
+          "official_county": "新北市",
+          "official_town": "樹林區"
+        },
+        {
+          "town": "莺歌区",
+          "valid_votes": 44410,
+          "invalid_votes": 831,
+          "ballots_cast": 45241,
+          "registered_voters": 62770,
+          "source_index": 0,
+          "line": 12141,
+          "official_county": "新北市",
+          "official_town": "鶯歌區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第8选举区",
+      "town_profiles": [
+        {
+          "town": "乌来区",
+          "valid_votes": 1970,
+          "invalid_votes": 48,
+          "ballots_cast": 2018,
+          "registered_voters": 2647,
+          "source_index": 0,
+          "line": 12148,
+          "official_county": "新北市",
+          "official_town": "烏來區"
+        },
+        {
+          "town": "坪林区",
+          "valid_votes": 4544,
+          "invalid_votes": 104,
+          "ballots_cast": 4648,
+          "registered_voters": 5513,
+          "source_index": 0,
+          "line": 12147,
+          "official_county": "新北市",
+          "official_town": "坪林區"
+        },
+        {
+          "town": "新店区",
+          "valid_votes": 159858,
+          "invalid_votes": 3062,
+          "ballots_cast": 162920,
+          "registered_voters": 234056,
+          "source_index": 0,
+          "line": 12144,
+          "official_county": "新北市",
+          "official_town": "新店區"
+        },
+        {
+          "town": "深坑区",
+          "valid_votes": 12318,
+          "invalid_votes": 347,
+          "ballots_cast": 12665,
+          "registered_voters": 17783,
+          "source_index": 0,
+          "line": 12145,
+          "official_county": "新北市",
+          "official_town": "深坑區"
+        },
+        {
+          "town": "石碇区",
+          "valid_votes": 5131,
+          "invalid_votes": 142,
+          "ballots_cast": 5273,
+          "registered_voters": 6498,
+          "source_index": 0,
+          "line": 12146,
+          "official_county": "新北市",
+          "official_town": "石碇區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第9选举区",
+      "town_profiles": [
+        {
+          "town": "双溪区",
+          "valid_votes": 5919,
+          "invalid_votes": 203,
+          "ballots_cast": 6122,
+          "registered_voters": 8225,
+          "source_index": 0,
+          "line": 12151,
+          "official_county": "新北市",
+          "official_town": "雙溪區"
+        },
+        {
+          "town": "平溪区",
+          "valid_votes": 3475,
+          "invalid_votes": 146,
+          "ballots_cast": 3621,
+          "registered_voters": 4725,
+          "source_index": 0,
+          "line": 12149,
+          "official_county": "新北市",
+          "official_town": "平溪區"
+        },
+        {
+          "town": "瑞芳区",
+          "valid_votes": 22309,
+          "invalid_votes": 976,
+          "ballots_cast": 23285,
+          "registered_voters": 33380,
+          "source_index": 0,
+          "line": 12150,
+          "official_county": "新北市",
+          "official_town": "瑞芳區"
+        },
+        {
+          "town": "贡寮区",
+          "valid_votes": 8234,
+          "invalid_votes": 238,
+          "ballots_cast": 8472,
+          "registered_voters": 11390,
+          "source_index": 0,
+          "line": 12152,
+          "official_county": "新北市",
+          "official_town": "貢寮區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:新北市:regional:第10选举区",
+      "town_profiles": [
+        {
+          "town": "万里区",
+          "valid_votes": 12152,
+          "invalid_votes": 228,
+          "ballots_cast": 12380,
+          "registered_voters": 17201,
+          "source_index": 0,
+          "line": 12154,
+          "official_county": "新北市",
+          "official_town": "萬里區"
+        },
+        {
+          "town": "汐止区",
+          "valid_votes": 98516,
+          "invalid_votes": 1609,
+          "ballots_cast": 100125,
+          "registered_voters": 145850,
+          "source_index": 0,
+          "line": 12155,
+          "official_county": "新北市",
+          "official_town": "汐止區"
+        },
+        {
+          "town": "金山区",
+          "valid_votes": 12574,
+          "invalid_votes": 165,
+          "ballots_cast": 12739,
+          "registered_voters": 17320,
+          "source_index": 0,
+          "line": 12153,
+          "official_county": "新北市",
+          "official_town": "金山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:mountain:第13选举区",
+      "town_profiles": [
+        {
+          "town": "三民区",
+          "valid_votes": 180,
+          "invalid_votes": 9,
+          "ballots_cast": 189,
+          "registered_voters": 346,
+          "source_index": 1,
+          "line": 12235,
+          "official_county": "高雄市",
+          "official_town": "三民區"
+        },
+        {
+          "town": "内门区",
+          "valid_votes": 11,
+          "invalid_votes": 0,
+          "ballots_cast": 11,
+          "registered_voters": 15,
+          "source_index": 1,
+          "line": 12225,
+          "official_county": "高雄市",
+          "official_town": "內門區"
+        },
+        {
+          "town": "左营区",
+          "valid_votes": 389,
+          "invalid_votes": 11,
+          "ballots_cast": 400,
+          "registered_voters": 604,
+          "source_index": 1,
+          "line": 12234,
+          "official_county": "高雄市",
+          "official_town": "左營區"
+        },
+        {
+          "town": "弥陀区",
+          "valid_votes": 10,
+          "invalid_votes": 1,
+          "ballots_cast": 11,
+          "registered_voters": 16,
+          "source_index": 1,
+          "line": 12231,
+          "official_county": "高雄市",
+          "official_town": "彌陀區"
+        },
+        {
+          "town": "旗山区",
+          "valid_votes": 30,
+          "invalid_votes": 0,
+          "ballots_cast": 30,
+          "registered_voters": 44,
+          "source_index": 1,
+          "line": 12226,
+          "official_county": "高雄市",
+          "official_town": "旗山區"
+        },
+        {
+          "town": "杉林区",
+          "valid_votes": 44,
+          "invalid_votes": 4,
+          "ballots_cast": 48,
+          "registered_voters": 90,
+          "source_index": 1,
+          "line": 12224,
+          "official_county": "高雄市",
+          "official_town": "杉林區"
+        },
+        {
+          "town": "梓官区",
+          "valid_votes": 50,
+          "invalid_votes": 1,
+          "ballots_cast": 51,
+          "registered_voters": 65,
+          "source_index": 1,
+          "line": 12232,
+          "official_county": "高雄市",
+          "official_town": "梓官區"
+        },
+        {
+          "town": "楠梓区",
+          "valid_votes": 363,
+          "invalid_votes": 9,
+          "ballots_cast": 372,
+          "registered_voters": 560,
+          "source_index": 1,
+          "line": 12233,
+          "official_county": "高雄市",
+          "official_town": "楠梓區"
+        },
+        {
+          "town": "永安区",
+          "valid_votes": 12,
+          "invalid_votes": 0,
+          "ballots_cast": 12,
+          "registered_voters": 19,
+          "source_index": 1,
+          "line": 12230,
+          "official_county": "高雄市",
+          "official_town": "永安區"
+        },
+        {
+          "town": "湖内区",
+          "valid_votes": 27,
+          "invalid_votes": 1,
+          "ballots_cast": 28,
+          "registered_voters": 41,
+          "source_index": 1,
+          "line": 12228,
+          "official_county": "高雄市",
+          "official_town": "湖內區"
+        },
+        {
+          "town": "甲仙区",
+          "valid_votes": 23,
+          "invalid_votes": 2,
+          "ballots_cast": 25,
+          "registered_voters": 41,
+          "source_index": 1,
+          "line": 12223,
+          "official_county": "高雄市",
+          "official_town": "甲仙區"
+        },
+        {
+          "town": "茄萣区",
+          "valid_votes": 9,
+          "invalid_votes": 1,
+          "ballots_cast": 10,
+          "registered_voters": 16,
+          "source_index": 1,
+          "line": 12227,
+          "official_county": "高雄市",
+          "official_town": "茄萣區"
+        },
+        {
+          "town": "路竹区",
+          "valid_votes": 23,
+          "invalid_votes": 0,
+          "ballots_cast": 23,
+          "registered_voters": 38,
+          "source_index": 1,
+          "line": 12229,
+          "official_county": "高雄市",
+          "official_town": "路竹區"
+        },
+        {
+          "town": "那玛夏区",
+          "valid_votes": 1580,
+          "invalid_votes": 24,
+          "ballots_cast": 1604,
+          "registered_voters": 2036,
+          "source_index": 1,
+          "line": 12222,
+          "official_county": "高雄市",
+          "official_town": "那瑪夏區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:mountain:第14选举区",
+      "town_profiles": [
+        {
+          "town": "六龟区",
+          "valid_votes": 173,
+          "invalid_votes": 6,
+          "ballots_cast": 179,
+          "registered_voters": 294,
+          "source_index": 1,
+          "line": 12237,
+          "official_county": "高雄市",
+          "official_town": "六龜區"
+        },
+        {
+          "town": "冈山区",
+          "valid_votes": 194,
+          "invalid_votes": 8,
+          "ballots_cast": 202,
+          "registered_voters": 310,
+          "source_index": 1,
+          "line": 12241,
+          "official_county": "高雄市",
+          "official_town": "岡山區"
+        },
+        {
+          "town": "前金区",
+          "valid_votes": 11,
+          "invalid_votes": 0,
+          "ballots_cast": 11,
+          "registered_voters": 21,
+          "source_index": 1,
+          "line": 12246,
+          "official_county": "高雄市",
+          "official_town": "前金區"
+        },
+        {
+          "town": "新兴区",
+          "valid_votes": 21,
+          "invalid_votes": 0,
+          "ballots_cast": 21,
+          "registered_voters": 38,
+          "source_index": 1,
+          "line": 12247,
+          "official_county": "高雄市",
+          "official_town": "新興區"
+        },
+        {
+          "town": "桃源区",
+          "valid_votes": 2569,
+          "invalid_votes": 65,
+          "ballots_cast": 2634,
+          "registered_voters": 3166,
+          "source_index": 1,
+          "line": 12236,
+          "official_county": "高雄市",
+          "official_town": "桃源區"
+        },
+        {
+          "town": "桥头区",
+          "valid_votes": 17,
+          "invalid_votes": 1,
+          "ballots_cast": 18,
+          "registered_voters": 27,
+          "source_index": 1,
+          "line": 12243,
+          "official_county": "高雄市",
+          "official_town": "橋頭區"
+        },
+        {
+          "town": "燕巢区",
+          "valid_votes": 29,
+          "invalid_votes": 0,
+          "ballots_cast": 29,
+          "registered_voters": 58,
+          "source_index": 1,
+          "line": 12242,
+          "official_county": "高雄市",
+          "official_town": "燕巢區"
+        },
+        {
+          "town": "田寮区",
+          "valid_votes": 3,
+          "invalid_votes": 0,
+          "ballots_cast": 3,
+          "registered_voters": 5,
+          "source_index": 1,
+          "line": 12240,
+          "official_county": "高雄市",
+          "official_town": "田寮區"
+        },
+        {
+          "town": "盐埕区",
+          "valid_votes": 18,
+          "invalid_votes": 0,
+          "ballots_cast": 18,
+          "registered_voters": 31,
+          "source_index": 1,
+          "line": 12245,
+          "official_county": "高雄市",
+          "official_town": "鹽埕區"
+        },
+        {
+          "town": "美浓区",
+          "valid_votes": 32,
+          "invalid_votes": 0,
+          "ballots_cast": 32,
+          "registered_voters": 49,
+          "source_index": 1,
+          "line": 12238,
+          "official_county": "高雄市",
+          "official_town": "美濃區"
+        },
+        {
+          "town": "阿莲区",
+          "valid_votes": 24,
+          "invalid_votes": 2,
+          "ballots_cast": 26,
+          "registered_voters": 37,
+          "source_index": 1,
+          "line": 12239,
+          "official_county": "高雄市",
+          "official_town": "阿蓮區"
+        },
+        {
+          "town": "鼓山区",
+          "valid_votes": 102,
+          "invalid_votes": 4,
+          "ballots_cast": 106,
+          "registered_voters": 199,
+          "source_index": 1,
+          "line": 12244,
+          "official_county": "高雄市",
+          "official_town": "鼓山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:mountain:第15选举区",
+      "town_profiles": [
+        {
+          "town": "仁武区",
+          "valid_votes": 84,
+          "invalid_votes": 4,
+          "ballots_cast": 88,
+          "registered_voters": 149,
+          "source_index": 1,
+          "line": 12250,
+          "official_county": "高雄市",
+          "official_town": "仁武區"
+        },
+        {
+          "town": "凤山区",
+          "valid_votes": 460,
+          "invalid_votes": 11,
+          "ballots_cast": 471,
+          "registered_voters": 705,
+          "source_index": 1,
+          "line": 12255,
+          "official_county": "高雄市",
+          "official_town": "鳳山區"
+        },
+        {
+          "town": "前镇区",
+          "valid_votes": 185,
+          "invalid_votes": 6,
+          "ballots_cast": 191,
+          "registered_voters": 294,
+          "source_index": 1,
+          "line": 12256,
+          "official_county": "高雄市",
+          "official_town": "前鎮區"
+        },
+        {
+          "town": "大寮区",
+          "valid_votes": 342,
+          "invalid_votes": 7,
+          "ballots_cast": 349,
+          "registered_voters": 480,
+          "source_index": 1,
+          "line": 12258,
+          "official_county": "高雄市",
+          "official_town": "大寮區"
+        },
+        {
+          "town": "大树区",
+          "valid_votes": 136,
+          "invalid_votes": 5,
+          "ballots_cast": 141,
+          "registered_voters": 199,
+          "source_index": 1,
+          "line": 12252,
+          "official_county": "高雄市",
+          "official_town": "大樹區"
+        },
+        {
+          "town": "大社区",
+          "valid_votes": 16,
+          "invalid_votes": 1,
+          "ballots_cast": 17,
+          "registered_voters": 36,
+          "source_index": 1,
+          "line": 12249,
+          "official_county": "高雄市",
+          "official_town": "大社區"
+        },
+        {
+          "town": "小港区",
+          "valid_votes": 326,
+          "invalid_votes": 9,
+          "ballots_cast": 335,
+          "registered_voters": 496,
+          "source_index": 1,
+          "line": 12257,
+          "official_county": "高雄市",
+          "official_town": "小港區"
+        },
+        {
+          "town": "旗津区",
+          "valid_votes": 38,
+          "invalid_votes": 4,
+          "ballots_cast": 42,
+          "registered_voters": 63,
+          "source_index": 1,
+          "line": 12253,
+          "official_county": "高雄市",
+          "official_town": "旗津區"
+        },
+        {
+          "town": "林园区",
+          "valid_votes": 155,
+          "invalid_votes": 2,
+          "ballots_cast": 157,
+          "registered_voters": 213,
+          "source_index": 1,
+          "line": 12259,
+          "official_county": "高雄市",
+          "official_town": "林園區"
+        },
+        {
+          "town": "苓雅区",
+          "valid_votes": 84,
+          "invalid_votes": 2,
+          "ballots_cast": 86,
+          "registered_voters": 140,
+          "source_index": 1,
+          "line": 12254,
+          "official_county": "高雄市",
+          "official_town": "苓雅區"
+        },
+        {
+          "town": "茂林区",
+          "valid_votes": 1101,
+          "invalid_votes": 11,
+          "ballots_cast": 1112,
+          "registered_voters": 1220,
+          "source_index": 1,
+          "line": 12248,
+          "official_county": "高雄市",
+          "official_town": "茂林區"
+        },
+        {
+          "town": "鸟松区",
+          "valid_votes": 28,
+          "invalid_votes": 0,
+          "ballots_cast": 28,
+          "registered_voters": 46,
+          "source_index": 1,
+          "line": 12251,
+          "official_county": "高雄市",
+          "official_town": "鳥松區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:plains:第12选举区",
+      "town_profiles": [
+        {
+          "town": "三民区",
+          "valid_votes": 187,
+          "invalid_votes": 9,
+          "ballots_cast": 196,
+          "registered_voters": 392,
+          "source_index": 2,
+          "line": 12251,
+          "official_county": "高雄市",
+          "official_town": "三民區"
+        },
+        {
+          "town": "仁武区",
+          "valid_votes": 189,
+          "invalid_votes": 3,
+          "ballots_cast": 192,
+          "registered_voters": 295,
+          "source_index": 2,
+          "line": 12245,
+          "official_county": "高雄市",
+          "official_town": "仁武區"
+        },
+        {
+          "town": "六龟区",
+          "valid_votes": 9,
+          "invalid_votes": 0,
+          "ballots_cast": 9,
+          "registered_voters": 22,
+          "source_index": 2,
+          "line": 12225,
+          "official_county": "高雄市",
+          "official_town": "六龜區"
+        },
+        {
+          "town": "内门区",
+          "valid_votes": 4,
+          "invalid_votes": 0,
+          "ballots_cast": 4,
+          "registered_voters": 7,
+          "source_index": 2,
+          "line": 12227,
+          "official_county": "高雄市",
+          "official_town": "內門區"
+        },
+        {
+          "town": "冈山区",
+          "valid_votes": 90,
+          "invalid_votes": 5,
+          "ballots_cast": 95,
+          "registered_voters": 172,
+          "source_index": 2,
+          "line": 12237,
+          "official_county": "高雄市",
+          "official_town": "岡山區"
+        },
+        {
+          "town": "凤山区",
+          "valid_votes": 370,
+          "invalid_votes": 17,
+          "ballots_cast": 387,
+          "registered_voters": 676,
+          "source_index": 2,
+          "line": 12255,
+          "official_county": "高雄市",
+          "official_town": "鳳山區"
+        },
+        {
+          "town": "前金区",
+          "valid_votes": 16,
+          "invalid_votes": 1,
+          "ballots_cast": 17,
+          "registered_voters": 27,
+          "source_index": 2,
+          "line": 12252,
+          "official_county": "高雄市",
+          "official_town": "前金區"
+        },
+        {
+          "town": "前镇区",
+          "valid_votes": 621,
+          "invalid_votes": 14,
+          "ballots_cast": 635,
+          "registered_voters": 1019,
+          "source_index": 2,
+          "line": 12256,
+          "official_county": "高雄市",
+          "official_town": "前鎮區"
+        },
+        {
+          "town": "大寮区",
+          "valid_votes": 212,
+          "invalid_votes": 6,
+          "ballots_cast": 218,
+          "registered_voters": 363,
+          "source_index": 2,
+          "line": 12258,
+          "official_county": "高雄市",
+          "official_town": "大寮區"
+        },
+        {
+          "town": "大树区",
+          "valid_votes": 28,
+          "invalid_votes": 1,
+          "ballots_cast": 29,
+          "registered_voters": 49,
+          "source_index": 2,
+          "line": 12247,
+          "official_county": "高雄市",
+          "official_town": "大樹區"
+        },
+        {
+          "town": "大社区",
+          "valid_votes": 33,
+          "invalid_votes": 3,
+          "ballots_cast": 36,
+          "registered_voters": 68,
+          "source_index": 2,
+          "line": 12244,
+          "official_county": "高雄市",
+          "official_town": "大社區"
+        },
+        {
+          "town": "小港区",
+          "valid_votes": 978,
+          "invalid_votes": 13,
+          "ballots_cast": 991,
+          "registered_voters": 1574,
+          "source_index": 2,
+          "line": 12257,
+          "official_county": "高雄市",
+          "official_town": "小港區"
+        },
+        {
+          "town": "左营区",
+          "valid_votes": 276,
+          "invalid_votes": 5,
+          "ballots_cast": 281,
+          "registered_voters": 485,
+          "source_index": 2,
+          "line": 12243,
+          "official_county": "高雄市",
+          "official_town": "左營區"
+        },
+        {
+          "town": "弥陀区",
+          "valid_votes": 11,
+          "invalid_votes": 1,
+          "ballots_cast": 12,
+          "registered_voters": 19,
+          "source_index": 2,
+          "line": 12239,
+          "official_county": "高雄市",
+          "official_town": "彌陀區"
+        },
+        {
+          "town": "新兴区",
+          "valid_votes": 29,
+          "invalid_votes": 0,
+          "ballots_cast": 29,
+          "registered_voters": 55,
+          "source_index": 2,
+          "line": 12253,
+          "official_county": "高雄市",
+          "official_town": "新興區"
+        },
+        {
+          "town": "旗山区",
+          "valid_votes": 14,
+          "invalid_votes": 0,
+          "ballots_cast": 14,
+          "registered_voters": 22,
+          "source_index": 2,
+          "line": 12228,
+          "official_county": "高雄市",
+          "official_town": "旗山區"
+        },
+        {
+          "town": "旗津区",
+          "valid_votes": 7,
+          "invalid_votes": 0,
+          "ballots_cast": 7,
+          "registered_voters": 17,
+          "source_index": 2,
+          "line": 12250,
+          "official_county": "高雄市",
+          "official_town": "旗津區"
+        },
+        {
+          "town": "杉林区",
+          "valid_votes": 8,
+          "invalid_votes": 1,
+          "ballots_cast": 9,
+          "registered_voters": 15,
+          "source_index": 2,
+          "line": 12226,
+          "official_county": "高雄市",
+          "official_town": "杉林區"
+        },
+        {
+          "town": "林园区",
+          "valid_votes": 136,
+          "invalid_votes": 2,
+          "ballots_cast": 138,
+          "registered_voters": 206,
+          "source_index": 2,
+          "line": 12259,
+          "official_county": "高雄市",
+          "official_town": "林園區"
+        },
+        {
+          "town": "桃源区",
+          "valid_votes": 17,
+          "invalid_votes": 1,
+          "ballots_cast": 18,
+          "registered_voters": 23,
+          "source_index": 2,
+          "line": 12222,
+          "official_county": "高雄市",
+          "official_town": "桃源區"
+        },
+        {
+          "town": "桥头区",
+          "valid_votes": 23,
+          "invalid_votes": 0,
+          "ballots_cast": 23,
+          "registered_voters": 50,
+          "source_index": 2,
+          "line": 12241,
+          "official_county": "高雄市",
+          "official_town": "橋頭區"
+        },
+        {
+          "town": "梓官区",
+          "valid_votes": 42,
+          "invalid_votes": 1,
+          "ballots_cast": 43,
+          "registered_voters": 60,
+          "source_index": 2,
+          "line": 12240,
+          "official_county": "高雄市",
+          "official_town": "梓官區"
+        },
+        {
+          "town": "楠梓区",
+          "valid_votes": 282,
+          "invalid_votes": 9,
+          "ballots_cast": 291,
+          "registered_voters": 507,
+          "source_index": 2,
+          "line": 12242,
+          "official_county": "高雄市",
+          "official_town": "楠梓區"
+        },
+        {
+          "town": "永安区",
+          "valid_votes": 7,
+          "invalid_votes": 0,
+          "ballots_cast": 7,
+          "registered_voters": 12,
+          "source_index": 2,
+          "line": 12236,
+          "official_county": "高雄市",
+          "official_town": "永安區"
+        },
+        {
+          "town": "湖内区",
+          "valid_votes": 37,
+          "invalid_votes": 0,
+          "ballots_cast": 37,
+          "registered_voters": 69,
+          "source_index": 2,
+          "line": 12232,
+          "official_county": "高雄市",
+          "official_town": "湖內區"
+        },
+        {
+          "town": "燕巢区",
+          "valid_votes": 17,
+          "invalid_votes": 2,
+          "ballots_cast": 19,
+          "registered_voters": 31,
+          "source_index": 2,
+          "line": 12238,
+          "official_county": "高雄市",
+          "official_town": "燕巢區"
+        },
+        {
+          "town": "田寮区",
+          "valid_votes": 0,
+          "invalid_votes": 0,
+          "ballots_cast": 0,
+          "registered_voters": 1,
+          "source_index": 2,
+          "line": 12235,
+          "official_county": "高雄市",
+          "official_town": "田寮區"
+        },
+        {
+          "town": "甲仙区",
+          "valid_votes": 8,
+          "invalid_votes": 1,
+          "ballots_cast": 9,
+          "registered_voters": 23,
+          "source_index": 2,
+          "line": 12224,
+          "official_county": "高雄市",
+          "official_town": "甲仙區"
+        },
+        {
+          "town": "盐埕区",
+          "valid_votes": 16,
+          "invalid_votes": 0,
+          "ballots_cast": 16,
+          "registered_voters": 29,
+          "source_index": 2,
+          "line": 12249,
+          "official_county": "高雄市",
+          "official_town": "鹽埕區"
+        },
+        {
+          "town": "美浓区",
+          "valid_votes": 17,
+          "invalid_votes": 0,
+          "ballots_cast": 17,
+          "registered_voters": 29,
+          "source_index": 2,
+          "line": 12229,
+          "official_county": "高雄市",
+          "official_town": "美濃區"
+        },
+        {
+          "town": "苓雅区",
+          "valid_votes": 118,
+          "invalid_votes": 3,
+          "ballots_cast": 121,
+          "registered_voters": 215,
+          "source_index": 2,
+          "line": 12254,
+          "official_county": "高雄市",
+          "official_town": "苓雅區"
+        },
+        {
+          "town": "茂林区",
+          "valid_votes": 21,
+          "invalid_votes": 1,
+          "ballots_cast": 22,
+          "registered_voters": 25,
+          "source_index": 2,
+          "line": 12230,
+          "official_county": "高雄市",
+          "official_town": "茂林區"
+        },
+        {
+          "town": "茄萣区",
+          "valid_votes": 1,
+          "invalid_votes": 1,
+          "ballots_cast": 2,
+          "registered_voters": 10,
+          "source_index": 2,
+          "line": 12231,
+          "official_county": "高雄市",
+          "official_town": "茄萣區"
+        },
+        {
+          "town": "路竹区",
+          "valid_votes": 18,
+          "invalid_votes": 0,
+          "ballots_cast": 18,
+          "registered_voters": 30,
+          "source_index": 2,
+          "line": 12233,
+          "official_county": "高雄市",
+          "official_town": "路竹區"
+        },
+        {
+          "town": "那玛夏区",
+          "valid_votes": 13,
+          "invalid_votes": 0,
+          "ballots_cast": 13,
+          "registered_voters": 19,
+          "source_index": 2,
+          "line": 12223,
+          "official_county": "高雄市",
+          "official_town": "那瑪夏區"
+        },
+        {
+          "town": "阿莲区",
+          "valid_votes": 5,
+          "invalid_votes": 1,
+          "ballots_cast": 6,
+          "registered_voters": 12,
+          "source_index": 2,
+          "line": 12234,
+          "official_county": "高雄市",
+          "official_town": "阿蓮區"
+        },
+        {
+          "town": "鸟松区",
+          "valid_votes": 28,
+          "invalid_votes": 0,
+          "ballots_cast": 28,
+          "registered_voters": 57,
+          "source_index": 2,
+          "line": 12246,
+          "official_county": "高雄市",
+          "official_town": "鳥松區"
+        },
+        {
+          "town": "鼓山区",
+          "valid_votes": 87,
+          "invalid_votes": 6,
+          "ballots_cast": 93,
+          "registered_voters": 205,
+          "source_index": 2,
+          "line": 12248,
+          "official_county": "高雄市",
+          "official_town": "鼓山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第1选举区",
+      "town_profiles": [
+        {
+          "town": "六龟区",
+          "valid_votes": 8447,
+          "invalid_votes": 209,
+          "ballots_cast": 8656,
+          "registered_voters": 11785,
+          "source_index": 0,
+          "line": 12225,
+          "official_county": "高雄市",
+          "official_town": "六龜區"
+        },
+        {
+          "town": "内门区",
+          "valid_votes": 10501,
+          "invalid_votes": 169,
+          "ballots_cast": 10670,
+          "registered_voters": 13181,
+          "source_index": 0,
+          "line": 12227,
+          "official_county": "高雄市",
+          "official_town": "內門區"
+        },
+        {
+          "town": "旗山区",
+          "valid_votes": 23100,
+          "invalid_votes": 388,
+          "ballots_cast": 23488,
+          "registered_voters": 31943,
+          "source_index": 0,
+          "line": 12228,
+          "official_county": "高雄市",
+          "official_town": "旗山區"
+        },
+        {
+          "town": "杉林区",
+          "valid_votes": 7182,
+          "invalid_votes": 145,
+          "ballots_cast": 7327,
+          "registered_voters": 9851,
+          "source_index": 0,
+          "line": 12226,
+          "official_county": "高雄市",
+          "official_town": "杉林區"
+        },
+        {
+          "town": "桃源区",
+          "valid_votes": 227,
+          "invalid_votes": 13,
+          "ballots_cast": 240,
+          "registered_voters": 309,
+          "source_index": 0,
+          "line": 12222,
+          "official_county": "高雄市",
+          "official_town": "桃源區"
+        },
+        {
+          "town": "甲仙区",
+          "valid_votes": 4215,
+          "invalid_votes": 93,
+          "ballots_cast": 4308,
+          "registered_voters": 5901,
+          "source_index": 0,
+          "line": 12224,
+          "official_county": "高雄市",
+          "official_town": "甲仙區"
+        },
+        {
+          "town": "美浓区",
+          "valid_votes": 24732,
+          "invalid_votes": 394,
+          "ballots_cast": 25126,
+          "registered_voters": 35060,
+          "source_index": 0,
+          "line": 12229,
+          "official_county": "高雄市",
+          "official_town": "美濃區"
+        },
+        {
+          "town": "茂林区",
+          "valid_votes": 73,
+          "invalid_votes": 3,
+          "ballots_cast": 76,
+          "registered_voters": 107,
+          "source_index": 0,
+          "line": 12230,
+          "official_county": "高雄市",
+          "official_town": "茂林區"
+        },
+        {
+          "town": "那玛夏区",
+          "valid_votes": 258,
+          "invalid_votes": 6,
+          "ballots_cast": 264,
+          "registered_voters": 370,
+          "source_index": 0,
+          "line": 12223,
+          "official_county": "高雄市",
+          "official_town": "那瑪夏區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第2选举区",
+      "town_profiles": [
+        {
+          "town": "湖内区",
+          "valid_votes": 16991,
+          "invalid_votes": 334,
+          "ballots_cast": 17325,
+          "registered_voters": 22956,
+          "source_index": 0,
+          "line": 12232,
+          "official_county": "高雄市",
+          "official_town": "湖內區"
+        },
+        {
+          "town": "田寮区",
+          "valid_votes": 5755,
+          "invalid_votes": 87,
+          "ballots_cast": 5842,
+          "registered_voters": 7191,
+          "source_index": 0,
+          "line": 12235,
+          "official_county": "高雄市",
+          "official_town": "田寮區"
+        },
+        {
+          "town": "茄萣区",
+          "valid_votes": 18929,
+          "invalid_votes": 300,
+          "ballots_cast": 19229,
+          "registered_voters": 25013,
+          "source_index": 0,
+          "line": 12231,
+          "official_county": "高雄市",
+          "official_town": "茄萣區"
+        },
+        {
+          "town": "路竹区",
+          "valid_votes": 31394,
+          "invalid_votes": 584,
+          "ballots_cast": 31978,
+          "registered_voters": 41072,
+          "source_index": 0,
+          "line": 12233,
+          "official_county": "高雄市",
+          "official_town": "路竹區"
+        },
+        {
+          "town": "阿莲区",
+          "valid_votes": 17433,
+          "invalid_votes": 231,
+          "ballots_cast": 17664,
+          "registered_voters": 23192,
+          "source_index": 0,
+          "line": 12234,
+          "official_county": "高雄市",
+          "official_town": "阿蓮區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第3选举区",
+      "town_profiles": [
+        {
+          "town": "冈山区",
+          "valid_votes": 54599,
+          "invalid_votes": 1106,
+          "ballots_cast": 55705,
+          "registered_voters": 73344,
+          "source_index": 0,
+          "line": 12237,
+          "official_county": "高雄市",
+          "official_town": "岡山區"
+        },
+        {
+          "town": "弥陀区",
+          "valid_votes": 13203,
+          "invalid_votes": 201,
+          "ballots_cast": 13404,
+          "registered_voters": 15886,
+          "source_index": 0,
+          "line": 12239,
+          "official_county": "高雄市",
+          "official_town": "彌陀區"
+        },
+        {
+          "town": "桥头区",
+          "valid_votes": 22802,
+          "invalid_votes": 466,
+          "ballots_cast": 23268,
+          "registered_voters": 28911,
+          "source_index": 0,
+          "line": 12241,
+          "official_county": "高雄市",
+          "official_town": "橋頭區"
+        },
+        {
+          "town": "梓官区",
+          "valid_votes": 22638,
+          "invalid_votes": 376,
+          "ballots_cast": 23014,
+          "registered_voters": 29173,
+          "source_index": 0,
+          "line": 12240,
+          "official_county": "高雄市",
+          "official_town": "梓官區"
+        },
+        {
+          "town": "永安区",
+          "valid_votes": 8702,
+          "invalid_votes": 167,
+          "ballots_cast": 8869,
+          "registered_voters": 11129,
+          "source_index": 0,
+          "line": 12236,
+          "official_county": "高雄市",
+          "official_town": "永安區"
+        },
+        {
+          "town": "燕巢区",
+          "valid_votes": 18559,
+          "invalid_votes": 373,
+          "ballots_cast": 18932,
+          "registered_voters": 24481,
+          "source_index": 0,
+          "line": 12238,
+          "official_county": "高雄市",
+          "official_town": "燕巢區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第4选举区",
+      "town_profiles": [
+        {
+          "town": "左营区",
+          "valid_votes": 94822,
+          "invalid_votes": 1623,
+          "ballots_cast": 96445,
+          "registered_voters": 140342,
+          "source_index": 0,
+          "line": 12243,
+          "official_county": "高雄市",
+          "official_town": "左營區"
+        },
+        {
+          "town": "楠梓区",
+          "valid_votes": 90520,
+          "invalid_votes": 1421,
+          "ballots_cast": 91941,
+          "registered_voters": 128587,
+          "source_index": 0,
+          "line": 12242,
+          "official_county": "高雄市",
+          "official_town": "楠梓區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第5选举区",
+      "town_profiles": [
+        {
+          "town": "仁武区",
+          "valid_votes": 39330,
+          "invalid_votes": 972,
+          "ballots_cast": 40302,
+          "registered_voters": 54908,
+          "source_index": 0,
+          "line": 12245,
+          "official_county": "高雄市",
+          "official_town": "仁武區"
+        },
+        {
+          "town": "大树区",
+          "valid_votes": 25988,
+          "invalid_votes": 490,
+          "ballots_cast": 26478,
+          "registered_voters": 34316,
+          "source_index": 0,
+          "line": 12247,
+          "official_county": "高雄市",
+          "official_town": "大樹區"
+        },
+        {
+          "town": "大社区",
+          "valid_votes": 19636,
+          "invalid_votes": 363,
+          "ballots_cast": 19999,
+          "registered_voters": 25893,
+          "source_index": 0,
+          "line": 12244,
+          "official_county": "高雄市",
+          "official_town": "大社區"
+        },
+        {
+          "town": "鸟松区",
+          "valid_votes": 23748,
+          "invalid_votes": 718,
+          "ballots_cast": 24466,
+          "registered_voters": 34249,
+          "source_index": 0,
+          "line": 12246,
+          "official_county": "高雄市",
+          "official_town": "鳥松區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第6选举区",
+      "town_profiles": [
+        {
+          "town": "旗津区",
+          "valid_votes": 17495,
+          "invalid_votes": 265,
+          "ballots_cast": 17760,
+          "registered_voters": 23757,
+          "source_index": 0,
+          "line": 12250,
+          "official_county": "高雄市",
+          "official_town": "旗津區"
+        },
+        {
+          "town": "盐埕区",
+          "valid_votes": 15968,
+          "invalid_votes": 279,
+          "ballots_cast": 16247,
+          "registered_voters": 22559,
+          "source_index": 0,
+          "line": 12249,
+          "official_county": "高雄市",
+          "official_town": "鹽埕區"
+        },
+        {
+          "town": "鼓山区",
+          "valid_votes": 70004,
+          "invalid_votes": 1234,
+          "ballots_cast": 71238,
+          "registered_voters": 101531,
+          "source_index": 0,
+          "line": 12248,
+          "official_county": "高雄市",
+          "official_town": "鼓山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第7选举区",
+      "town_profiles": [
+        {
+          "town": "三民区",
+          "valid_votes": 189196,
+          "invalid_votes": 3417,
+          "ballots_cast": 192613,
+          "registered_voters": 274442,
+          "source_index": 0,
+          "line": 12251,
+          "official_county": "高雄市",
+          "official_town": "三民區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第8选举区",
+      "town_profiles": [
+        {
+          "town": "前金区",
+          "valid_votes": 16236,
+          "invalid_votes": 303,
+          "ballots_cast": 16539,
+          "registered_voters": 24286,
+          "source_index": 0,
+          "line": 12252,
+          "official_county": "高雄市",
+          "official_town": "前金區"
+        },
+        {
+          "town": "新兴区",
+          "valid_votes": 30605,
+          "invalid_votes": 604,
+          "ballots_cast": 31209,
+          "registered_voters": 45059,
+          "source_index": 0,
+          "line": 12253,
+          "official_county": "高雄市",
+          "official_town": "新興區"
+        },
+        {
+          "town": "苓雅区",
+          "valid_votes": 102627,
+          "invalid_votes": 1894,
+          "ballots_cast": 104521,
+          "registered_voters": 147452,
+          "source_index": 0,
+          "line": 12254,
+          "official_county": "高雄市",
+          "official_town": "苓雅區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第9选举区",
+      "town_profiles": [
+        {
+          "town": "凤山区",
+          "valid_votes": 182868,
+          "invalid_votes": 4009,
+          "ballots_cast": 186877,
+          "registered_voters": 261346,
+          "source_index": 0,
+          "line": 12255,
+          "official_county": "高雄市",
+          "official_town": "鳳山區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第10选举区",
+      "town_profiles": [
+        {
+          "town": "前镇区",
+          "valid_votes": 110320,
+          "invalid_votes": 2119,
+          "ballots_cast": 112439,
+          "registered_voters": 155318,
+          "source_index": 0,
+          "line": 12256,
+          "official_county": "高雄市",
+          "official_town": "前鎮區"
+        },
+        {
+          "town": "小港区",
+          "valid_votes": 85380,
+          "invalid_votes": 1412,
+          "ballots_cast": 86792,
+          "registered_voters": 116078,
+          "source_index": 0,
+          "line": 12257,
+          "official_county": "高雄市",
+          "official_town": "小港區"
+        }
+      ]
+    },
+    {
+      "contest_id": "2010-council:高雄市:regional:第11选举区",
+      "town_profiles": [
+        {
+          "town": "大寮区",
+          "valid_votes": 60859,
+          "invalid_votes": 1092,
+          "ballots_cast": 61951,
+          "registered_voters": 84606,
+          "source_index": 0,
+          "line": 12258,
+          "official_county": "高雄市",
+          "official_town": "大寮區"
+        },
+        {
+          "town": "林园区",
+          "valid_votes": 39673,
+          "invalid_votes": 634,
+          "ballots_cast": 40307,
+          "registered_voters": 53326,
+          "source_index": 0,
+          "line": 12259,
+          "official_county": "高雄市",
+          "official_town": "林園區"
+        }
+      ]
+    }
+  ],
+  "rejected": []
+}
