@@ -2,10 +2,23 @@ name: Refresh historical data completeness after verified backfills
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/nccu-data-completeness-refresh.yml', 'assets/history-local-2018.json', 'history-legislative-party.js', 'assets/history-local-1994-council.json', 'assets/history-local-1994.json', 'sources/history-1994-township.json', 'tests/history-*.test.cjs', 'test-history-legislative-party.cjs', 'scripts/audit_data_completeness*.cjs']
+    paths:
+      - '.github/workflows/nccu-data-completeness-refresh.yml'
+      - 'assets/history-*'
+      - 'assets/election-2026.js'
+      - 'sources/history-*'
+      - 'reports/coverage-evidence-v2.json'
+      - 'reports/1994-township-backfill-queue.json'
+      - 'history-*.js'
+      - 'tests/history-*.test.cjs'
+      - 'test-history-legislative-party.cjs'
+      - 'scripts/audit_data_completeness*'
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest

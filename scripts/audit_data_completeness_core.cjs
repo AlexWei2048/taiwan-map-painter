@@ -12,7 +12,7 @@ function scan(s,year,kind,source,ctx={}){
  const v=cs.length&&cs.every(x=>num(x.votes))?sum(cs.map(x=>x.votes)):null;
  if(kind!=="legislative")profile(c,d,v);else if(num(d.valid_votes)&&num(v)&&v!==d.valid_votes)add(c,"conflict","valid_votes",`统计 ${d.valid_votes}; 候选人合计 ${v}`);
  const ns=new Set();for(const x of cs){const cc={...c,level:party?"party":"candidate",id:x.candidacy_id,name:x.candidate_name};if(cids.has(x.candidacy_id))add(cc,"conflict","duplicate_candidate_id");cids.add(x.candidacy_id);
- const f=[];if(blank(x.candidate_name))f.push("name");if(blank(x.party_name)||['政党资料缺失','政黨資料缺失'].includes(String(x.party_name).trim()))f.push("party");if(!num(x.votes))f.push("votes");if(!party){if(blank(x.ballot_number))f.push("ballot_number");if(!["男","女"].includes(x.gender))f.push("gender");if(x.incumbent_at_election==null)f.push("incumbent_at_election");if(typeof x.elected_official!=="boolean")f.push("elected");if(kind==="president"){if(blank(x.deputy_name))f.push("deputy_name");if(!["男","女"].includes(x.deputy_gender))f.push("deputy_gender")}}if(year===2002&&x.candidacy_id==="2002-council:云林县:regional:第6选举区:1"&&f.length===1&&f[0]==="name"&&x.votes===0&&x.elected_official===false)add(cc,"not_applicable","name","中选会2014年10月2日答复（院台专字第1030057555号）：候选人登记已撤销，原号次保留；姓名留空非缺漏。https://query.ey.gov.tw/legisweb/html/8_6_22_31.htm");else if(f.length)add(cc,"missing",f);
+ const f=[];if(blank(x.candidate_name))f.push("name");if(blank(x.party_name)||/缺失|未知|待核/.test(String(x.party_name).trim()))f.push("party");if(!num(x.votes))f.push("votes");if(!party){if(blank(x.ballot_number))f.push("ballot_number");if(!["男","女"].includes(x.gender))f.push("gender");if(typeof x.incumbent_at_election!=="boolean")f.push("incumbent_at_election");if(typeof x.elected_official!=="boolean")f.push("elected");if(kind==="president"){if(blank(x.deputy_name))f.push("deputy_name");if(!["男","女"].includes(x.deputy_gender))f.push("deputy_gender")}}if(year===2002&&x.candidacy_id==="2002-council:云林县:regional:第6选举区:1"&&f.length===1&&f[0]==="name"&&x.votes===0&&x.elected_official===false)add(cc,"not_applicable","name","中选会2014年10月2日答复（院台专字第1030057555号）：候选人登记已撤销，原号次保留；姓名留空非缺漏。https://query.ey.gov.tw/legisweb/html/8_6_22_31.htm");else if(f.length)add(cc,"missing",f);
  if(!party&&!blank(x.ballot_number)){const n=String(Number(x.ballot_number));if(ns.has(n))add(cc,"conflict","duplicate_ballot_number");ns.add(n)}}
  }
  for(const x of s.candidacies)if(!dm.has(x.contest_id))add({level:"candidate",id:x.candidacy_id,name:x.candidate_name},"conflict","orphan_contest");
@@ -84,9 +84,15 @@ function scan(s,year,kind,source,ctx={}){
 function scanCouncilTownCoverage(s,byContest,source){
  const issues=[],coverage=[],ids=new Set(s.elections.filter(e=>e.office==='council').map(e=>e.election_id));
  const contests=s.contests.filter(c=>ids.has(c.election_id)&&String(c.election_date||s.year).slice(0,4)===String(s.year));
- for(const d of contests)if(!Object.hasOwn(byContest,d.contest_id))issues.push({
+ const {explicitTownScope}=require('../history-coverage.js');
+ const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('鄉','乡').replaceAll('鎮','镇').replaceAll('區','区');
+ for(const d of contests){
+  const a=byContest[d.contest_id],expected=explicitTownScope(d,norm),actual=new Set((a?.rows||[]).map(r=>norm(r.town)));
+  const missing=expected?[...expected].filter(t=>!actual.has(t)):[];
+  if(a?.rows?.length&&missing.length)issues.push({year:s.year,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,status:'missing',fields:'council_town_returns',source,note:'已知选区范围缺少乡镇明细：'+missing.join('、')});
+  else if(!a?.rows?.length)issues.push({
   year:s.year,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,name:'',status:'missing',fields:'council_town_returns',source,note:'选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）'
- });
+ });}
  coverage.push({year:s.year,office:'council',electorate:'town_breakdown',contests:contests.length-issues.length,candidateRecords:Object.values(byContest).reduce((n,a)=>n+a.rows.length,0),source,geographyGroups:{expectedContests:contests.length,missingContests:issues.length}});
  return {issues,coverage};
 }
@@ -106,6 +112,9 @@ function scanCouncilTownProfiles(s,byContest,source){
    if(!missing.length&&!conflict){complete++;continue}
    ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'town',county:d.county_name,district:d.district_name,id:d.contest_id,name:town,status:conflict?'conflict':'missing',fields:conflict?'council_town_statistics_reconciliation':'council_town_statistics',source,note:conflict?'乡镇投票统计重复或票数不一致':'候选人乡镇得票已收录；缺投票统计：'+missing.join('、')});
   }
+  const pp=archive.town_profiles||[];
+  if(pp.some(p=>!totals.has(p.town))){ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,status:'conflict',fields:'council_town_statistics_reconciliation',source,note:'存在未匹配候选人票表的乡镇投票统计'});}
+  if(ok&&fields.every(k=>good(d[k]))&&fields.some(k=>pp.reduce((n,p)=>n+p[k],0)!==d[k])){ok=false;issues.push({year:s.year,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,status:'conflict',fields:'council_town_statistics_reconciliation',source,note:'乡镇四字段合计与选区统计不符'});}
   if(ok)completeContests++;
  }
  coverage.push({year:s.year,office:'council',electorate:'town_statistics',contests:completeContests,source,geographyGroups:{expectedTownProfiles:expected,completeTownProfiles:complete,incompleteTownProfiles:expected-complete}});
@@ -139,6 +148,17 @@ function extra(archive,kinmen,availability,queue){
  const precise=queue?scan1994TownshipQueue(archive,queue):{issues:[],coverage:[]};
  return {issues:[...issues,...precise.issues],coverage:precise.coverage};
 }
+// Export evidence findings separately from actual missing fields. The all-area
+// checks already include county checks, so do not emit them a second time.
+function scanVerification(result,year,office,source){
+ const issues=[],all=result.all||{};
+ for(const v of all.verificationChecks||[])if(!v.passed)issues.push({year,office,electorate:v.electorate||'',level:'evidence',county:v.county||'',district:'',id:v.kind,name:v.label,status:v.actual==null?'unverified':'conflict',fields:'external_evidence',source:v.source||source,note:'外部依据 '+JSON.stringify(v.expected)+'；站内 '+JSON.stringify(v.actual??null)+'；'+(v.note||'')});
+ for(const b of [all,...(result.counties||[])]){
+  if(b.sourceConflictDeclared)issues.push({year,office,level:'evidence',county:b.county,id:'declared-source-conflict',status:'conflict',fields:'source_conflict',source:b.sourceReference||source,note:b.sourceConflictNote});
+  if(b.rosterDifferences)for(const [k,a] of Object.entries(b.rosterDifferences))if(a?.length)issues.push({year,office,level:'evidence',county:b.county,id:k,status:'unverified',fields:'roster_identity_difference',source:b.sourceReference||source,note:k+'：'+a.join('、')});
+ }
+ return {issues,coverage:[]};
+}
 function render(reports,revision){
  const issues=reports.flatMap(r=>r.issues),coverage=reports.flatMap(r=>r.coverage),errors=reports.flatMap(r=>r.errors||[]);
  issues.sort((a,b)=>a.year-b.year||[a.office,a.electorate,a.level,a.county,a.district,a.id,a.status,a.fields].join("|").localeCompare([b.office,b.electorate,b.level,b.county,b.district,b.id,b.status,b.fields].join("|")));
@@ -150,4 +170,4 @@ function render(reports,revision){
  const md=["# 数据完整性审计","",`数据基准：\`${revision}\`。行数为任务记录数，非缺失候选人总数。`,"","## 状态","",...Object.entries(counts).map(([k,v])=>`- ${k}: ${v}`),"","## 字段","",...Object.entries(fieldCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`),"","## 年度覆盖","","| 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |","|---|---|---|---:|---:|---|",...coverage.map(c=>`| ${c.year} | ${c.office} | ${c.electorate||"—"} | ${c.contests??"—"} | ${c.candidateRecords??"—"} | ${JSON.stringify(c.geographyGroups||{})} |`),"","## 扫描错误",...errors.map(e=>`- ${e}`),...(errors.length?[]:["无。"]),"","## 限制",...j.limitations.map(s=>"- "+s),"","## 复现","`python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。",""].join("\n");
  return {json:JSON.stringify(j)+"\n",csv,md};
 }
-module.exports={scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,render};
+module.exports={scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,scanVerification,render};

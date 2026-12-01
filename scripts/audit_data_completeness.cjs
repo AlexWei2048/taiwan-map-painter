@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('node:fs/promises'),path=require('node:path'),root=path.resolve(__dirname,'..');
-const {scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,extra,render}=require('./audit_data_completeness_core.cjs');
+const {scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,extra,scanVerification,render}=require('./audit_data_completeness_core.cjs');
 const L=require('../history-local.js'),P=require('../history-presidential.js'),G=require('../history-legislative.js'),T=require('../history-legislative-turnout.js'),party=require('../history-legislative-party.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
 const read=p=>fs.readFile(path.join(root,p),'utf8'),json=async p=>JSON.parse(await read(p)),fetcher=async p=>({ok:true,json:()=>json(p.split('?')[0])});
 (async()=>{const reports=[],run=async(y,kind,source,f)=>{try{reports.push(await f())}catch(e){reports.push({issues:[{year:y,office:kind,level:'file',status:'unscanned',fields:'read_or_runtime',source,note:String(e)}],coverage:[],errors:[y+' '+kind+': '+e]})}};
@@ -26,29 +26,34 @@ if(availability.status==='published')await run(2026,'local','assets/history-2026
  const bytes=await fs.readFile(path.join(root,availability.file));
  published2026=await Core.decodeOfficial2026(bytes,availability,roster,webcrypto);
  const r=scan(published2026,2026,'local',availability.file,{norm});
- const townBreakdown=new Set(published2026.rows.filter(x=>x.type==='council'&&x.level==='town').map(x=>x.candidateId));
+ const townRows=published2026.rows.filter(x=>x.type==='council'&&x.level==='town');
  const byContest=new Map();
  for(const c of published2026.candidacies){if(!byContest.has(c.contest_id))byContest.set(c.contest_id,[]);byContest.get(c.contest_id).push(c)}
  for(const d of published2026.contests.filter(x=>x.election_id==='2026-council')){
-  if(!(byContest.get(d.contest_id)||[]).every(c=>townBreakdown.has(c.candidate_id)))r.issues.push({year:2026,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,name:'',status:'missing',fields:'council_town_returns',source:availability.file,note:'选区级票数已完整；乡镇候选人票数未全量收录'});
+  const members=byContest.get(d.contest_id)||[],ids=new Set(members.map(c=>c.candidate_id||c.candidacy_id)),rows=townRows.filter(x=>ids.has(x.candidateId));
+  const a={...published2026,contests:[d]},by=rows.length?{[d.contest_id]:{rows}}:{};
+  const v=scanCouncilTownCoverage(a,by,availability.file);
+  r.issues.push(...v.issues);
  }
  return r;
 });
 reports.push(extra(await json('sources/history-1994-township.json'),await json('sources/history-1994-kinmen-partial.json'),availability,await json('reports/1994-township-backfill-queue.json')));
 const C=require('../history-coverage.js');
 const evidence=await json('reports/coverage-evidence-v2.json');
-const matrix={schemaVersion:2,offices:{},evidence:'reports/coverage-evidence-v2.json'};
+const matrix={schemaVersion:3,revision:require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),offices:{},evidence:'reports/coverage-evidence-v2.json'};
 for(const office of ['mayor','council','township','president','legislative']){
  const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:L.years(office,!!published2026),results=[];
  for(const year of years){try{
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
   const turnout=office==='legislative'?await T.load(year,fetcher):null;
   const options=await C.prepareOptions(snapshot,office,{turnout,evidence,local:L,party,fetcher});
-  results.push(C.analyze(snapshot,office,norm,options));
+  const result=C.analyze(snapshot,office,norm,options);
+  reports.push(scanVerification(result,year,office,'reports/coverage-evidence-v2.json'));
+  results.push(result);
  }catch(e){results.push({error:String(e),year})}}
- const names=C.countyRows(results),counts={};
- const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;return{year,status:cell.status,reason:cell.reason||'',rosterVerified:cell.rosterVerified??null,sourceState:cell.sourceState||null,metrics:cell.metrics||[],notes:cell.coverageNotes||[],verifiedFieldCount:cell.verifiedFieldCount||0,verificationChecks:cell.verificationChecks||[]}})}));
- matrix.offices[office]={years,counts,rows,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
+ const names=C.countyRows(results),counts={},dataCounts={},verificationCounts={};
+ const rows=names.map(county=>({county,years:years.map((year,i)=>{const cell=C.matrixEntry(results[i],county,year,office);counts[cell.status]=(counts[cell.status]||0)+1;const ds=cell.dataStatus||cell.status,vs=cell.verificationStatus||(['na','error'].includes(cell.status)?cell.status:'unverified');dataCounts[ds]=(dataCounts[ds]||0)+1;verificationCounts[vs]=(verificationCounts[vs]||0)+1;return{year,status:cell.status,reason:cell.reason||'',rosterVerified:cell.rosterVerified??null,sourceState:cell.sourceState||null,dataStatus:cell.dataStatus||cell.status,verificationStatus:cell.verificationStatus||null,evidenceDimensions:cell.evidenceDimensions||null,verificationSummary:cell.verificationSummary||null,rosterDifferences:cell.rosterDifferences||null,geographyGaps:cell.geographyGaps||[],metrics:cell.metrics||[],notes:cell.coverageNotes||[],verifiedFieldCount:cell.verifiedFieldCount||0,verificationChecks:cell.verificationChecks||[]}})}));
+ matrix.offices[office]={years,counts,dataCounts,verificationCounts,rows,all:results.map((r,i)=>({year:years[i],...(r.all||{status:'error'})})),errors:results.filter(r=>r.error)};
 }
 await fs.mkdir(path.join(root,'reports'),{recursive:true});
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');

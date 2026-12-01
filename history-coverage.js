@@ -147,6 +147,13 @@
 
  // Coverage v2: independent expected roster, observed fields, geography and source evidence.
  // Counts from the snapshot itself are never treated as an independent expected roster.
+ // Only unambiguous whole-town scopes are used as expected geography. A village-level
+ // description, a countywide minority electorate, or an unspecified scope is not a roster.
+ function explicitTownScope(d,norm=defaultNorm){
+  if(d?.electorate&&d.electorate!=='regional')return null;
+  const a=(d?.scope_names||[]).flatMap(t=>String(t).split(/[、，,；;]+/)).map(norm).filter(Boolean);
+  return a.length&&a.every(t=>/^[^\s（）()]+[乡鄉镇鎮市区區]$/.test(t)&&!/(原住民|少数民族|全县|全市|全縣|全區|全区|部分|所辖|所轄|及|与|與)/.test(t))?new Set(a):null;
+ }
  function evaluateV2(snapshot,office,norm,options,result,contestById,members,legislativeProfile){
   const year=Number(snapshot.year),all=result.all,bs=new Map(result.counties.map(b=>[b.county,b]));
   const get=name=>bs.get(countyKey(norm(name),year));
@@ -180,7 +187,7 @@
   const groupByCounty=group([...contestById.values()],d=>countyKey(norm(d.county_name),year));
   const candidateIds=new Map(observed.map(b=>[b,new Set()]));
   const contestIds=new Map(observed.map(b=>[b,new Set()]));
-  const localConflicts=new Set();
+  const localConflicts=new Set(),geographyGaps=new Map(observed.map(b=>[b,[]]));
   const duplicate=(b)=>{localConflicts.add(all);if(b)localConflicts.add(b)};
   for(const [id,d] of contestById){
    const b=get(d.county_name),targets=[all,b].filter(Boolean),cs=members.get(id)||[],party=office==='legislative'&&d.electorate==='party',legacyParty=party&&year<2008;
@@ -201,8 +208,17 @@
    if(office==='township'||legacyParty)continue;
    // Archive loader validates each candidate and town against district totals; no inferred split.
    const archive=office==='council'?options.councilTown?.[id]:null;
-   let split=!!archive?.rows?.length,splitProfiles=split&&!!archive.town_profiles?.length;
-   if(!split){
+   let split=!!archive?.rows?.length,splitProfiles=false;
+   const expectedScope=office==='council'?explicitTownScope(d,norm):null;
+   if(split){
+    const towns=group(archive.rows,r=>norm(r.town));
+    const missing=expectedScope?[...expectedScope].filter(t=>!towns.has(t)):[];
+    if(missing.length){split=false;for(const x of targets)geographyGaps.get(x).push({contestId:id,district:d.district_name,towns:missing});}
+    const pp=group(archive.town_profiles||[],p=>norm(p.town));
+    const fs=Object.keys(fields);
+    splitProfiles=split&&pp.size===towns.size&&[...towns].every(([t,rr])=>pp.get(t)?.length===1&&profileOK(pp.get(t)[0],rr.reduce((n,r)=>n+r.votes,0)))&&fs.every(f=>valid(d[f])&&[...pp.values()].reduce((n,p)=>n+p[0][f],0)===d[f]);
+   }
+   if(!archive?.rows?.length){
     const picked=[];let ok=cs.length>0;
     for(const c of cs){
      const key=party?norm(c.party_name):ident(c.ballot_number,c.candidate_name);
@@ -213,10 +229,8 @@
     }
     const towns=group(picked,r=>norm(r.county)+'|'+norm(r.town));
     // Every observed town must have one row per candidate, including recorded zeros.
-    const scopeParts=(d.scope_names||[]).flatMap(t=>String(t).split(/[、，,；;]+/)).map(norm).filter(Boolean);
-    // Village-level scope descriptions and countywide minority eligibility are not town names.
-    // Candidate sums can still reconcile at town grain; exact historical scope remains independently gated.
-    const expectedScope=office==='council'&&scopeParts.length&&scopeParts.every(t=>/^[^\s（）()]+[乡镇市区]$/.test(t)&&!/(原住民|少数民族|全县|全市)/.test(t))?new Set(scopeParts):null;
+    const missing=expectedScope?[...expectedScope].filter(t=>![...towns.keys()].some(k=>k.endsWith('|'+t))):[];
+    if(missing.length)for(const x of targets)geographyGaps.get(x).push({contestId:id,district:d.district_name,towns:missing});
     split=ok&&towns.size>0&&[...towns.values()].every(a=>a.length===cs.length&&new Set(a.map(r=>r.candidateId|| (party?norm(r.party):ident(r.number,r.name||r.candidate)))).size===cs.length)&&(!expectedScope||[...expectedScope].every(t=>[...towns.keys()].some(k=>k.endsWith('|'+t))));
     if(split&&(office==='mayor'||office==='president'))splitProfiles=[...towns].every(([k,a])=>profileOK(townProfileIndex.get(k),a.reduce((n,r)=>n+r.votes,0)));
     if(split&&office==='legislative')splitProfiles=null; // checked independently in the ballot-level audit, not inferred from candidate returns
@@ -252,7 +266,7 @@
   const byEvidence=new Map(entries.map(e=>[e.county==='全部地区'?e.county:countyKey(norm(e.county),year),e]));
   // Evidence rows may identify a wholly missing county, not only records already present.
   for(const [key,e] of byEvidence)if(key!=='全部地区'&&!bs.has(key)&&valid(e.expectedContests)&&e.expectedContests>0){
-   const b={county:key,contests:0,candidates:0,countyRows:0,townRows:0,towns:0,status:'missing',missingFields:{},coverageNotes:[]};result.counties.push(b);observed.push(b);bs.set(key,b);metrics.set(b,new Map());candidateIds.set(b,new Set());contestIds.set(b,new Set())
+   const b={county:key,contests:0,candidates:0,countyRows:0,townRows:0,towns:0,status:'missing',missingFields:{},coverageNotes:[]};result.counties.push(b);observed.push(b);bs.set(key,b);metrics.set(b,new Map());candidateIds.set(b,new Set());contestIds.set(b,new Set());geographyGaps.set(b,[])
   }
 
   // Compare field-level evidence against the effective snapshot, not the raw archive.
@@ -298,12 +312,22 @@
    const coverage=[{key:'contest_coverage',label:'选区覆盖',group:'coverage',complete:actualContests,total:valid(ev.expectedContests)?ev.expectedContests:null,reference:!!ev.referenceOnly},{key:'candidate_coverage',label:'候选人／政党记录覆盖',group:'coverage',complete:actualCandidates,total:valid(ev.expectedCandidates)?ev.expectedCandidates:null,reference:!!ev.referenceOnly}];
    // All matching IDs, not simply equal counts, are necessary for verified roster coverage.
    const exact=(ids,set)=>Array.isArray(ids)&&ids.length===set.size&&ids.every(id=>set.has(id))&&new Set(ids).size===ids.length;
-   const verified=ev.rosterVerified===true&&exact(ev.contestIds,contestIds.get(b))&&exact(ev.candidateIds,candidateIds.get(b));
+   const verified=ev.rosterVerified===true&&!ev.referenceOnly&&exact(ev.contestIds,contestIds.get(b))&&exact(ev.candidateIds,candidateIds.get(b))&&(!valid(ev.expectedContests)||ev.expectedContests===actualContests)&&(!valid(ev.expectedCandidates)||ev.expectedCandidates===actualCandidates);
+   const missingIds=(ids,set)=>Array.isArray(ids)?[...new Set(ids)].filter(id=>!set.has(id)):null;
+   const extraIds=(ids,set)=>Array.isArray(ids)?[...set].filter(id=>!ids.includes(id)):null;
+   b.rosterDifferences={missingContests:missingIds(ev.contestIds,contestIds.get(b)),extraContests:extraIds(ev.contestIds,contestIds.get(b)),missingCandidates:missingIds(ev.candidateIds,candidateIds.get(b)),extraCandidates:extraIds(ev.candidateIds,candidateIds.get(b))};
+   b.geographyGaps=geographyGaps.get(b)||[];
    b.rosterVerified=verified;b.metrics=[...coverage,...m];b.sourceState=ev.sourceConflict||localConflicts.has(b)?'conflict':ev.sourceVerified===true&&snapshot.publicationStatus!=='provisional'?'verified':snapshot.publicationStatus==='provisional'?'provisional':'unverified';
    b.sourceReference=ev.source||null;b.coverageNotes=b.coverageNotes||[];
    const fieldChecks=checked.filter(e=>b===all||countyKey(norm(e.county),year)===b.county);
    b.verificationChecks=fieldChecks;
    const passed=fieldChecks.filter(e=>e.passed);
+   const mismatched=fieldChecks.filter(e=>!e.passed&&e.actual!=null);
+   if(mismatched.length)b.sourceState='conflict';
+   b.verificationSummary={passed:passed.length,conflicts:mismatched.length,unread:fieldChecks.filter(e=>e.actual==null).length,total:fieldChecks.length};
+   b.evidenceDimensions={roster:verified,source:ev.sourceVerified===true,geography:ev.geographyVerified===true,boundary:ev.boundaryVerified===true};
+   b.sourceConflictDeclared=!!ev.sourceConflict;
+   b.sourceConflictNote=ev.conflictNote||ev.note||'';
    b.verifiedFieldCount=passed.length;
    const archiveCount=office==='council'&&options.councilTown?([...contestById.values()].filter(d=>(b===all||countyKey(norm(d.county_name),year)===b.county)&&options.councilTown[d.contest_id]?.rows?.length).length):0;
    if(archiveCount>0){b.archiveVerifiedCount=archiveCount;b.coverageNotes.push('已加载并通过逐候选人乡镇票数对账的议员档案：'+archiveCount+'区；此项不等于历史边界、选举名录或全部投票统计均已核实。')}
@@ -315,18 +339,31 @@
    for(const note of [ev.note,ev.knownGap,ev.conflictNote,options.archiveError&&office==='council'?'乡镇拆分档案无法读取或尚未提供：'+options.archiveError:null])if(note)b.coverageNotes.push(note);
    const has=actualContests>0||b.countyRows>0||b.townRows>0,knownMissing=coverage.some(x=>x.total!==null&&x.complete<x.total);
    const excess=coverage.some(x=>x.total!==null&&!x.reference&&x.complete>x.total);
+   const rosterMismatch=ev.rosterVerified===true&&!ev.referenceOnly&&Object.values(b.rosterDifferences).some(a=>a?.length);
+   const knownDenominators=coverage.every(x=>x.total!==null&&!x.reference);
+   const fieldGaps=m.some(x=>x.complete<x.total);
+   const absent=b.status==='missing'||knownMissing&&!has;
+   // Two independent axes: missing data is not the same as missing verification.
+   b.dataStatus=b.status==='na'?'na':b.status==='error'?'error':localConflicts.has(b)||excess?'conflict':!has?(absent?'missing':'unknown'):knownMissing||fieldGaps||b.partialArchives||b.townProfileGaps||b.geographyGaps.length?'partial':knownDenominators&&verified?'complete':'unknown';
+   b.verificationStatus=b.status==='na'?'na':b.status==='error'?'error':ev.sourceConflict||localConflicts.has(b)||mismatched.length||rosterMismatch?'conflict':snapshot.publicationStatus==='provisional'?'provisional':verified&&ev.sourceVerified===true&&ev.geographyVerified===true&&ev.boundaryVerified===true&&!b.verificationSummary.unread?'verified':verified||passed.length||archiveCount?'partial':'unverified';
    const coreGap=m.some(x=>x.group==='core'&&x.complete<x.total);
    const otherGap=m.some(x=>x.group!=='core'&&x.complete<x.total)||!!ev.knownGap||!!b.townProfileGaps;
    const coreOK=verified&&!knownMissing&&!coreGap&&!b.partialArchives;
    const fullOK=coreOK&&!otherGap&&b.sourceState==='verified'&&ev.geographyVerified===true&&ev.boundaryVerified===true;
    if(b.status==='na'||b.status==='error')continue;
-   b.status=ev.sourceConflict||localConflicts.has(b)||excess?'conflict':!has?(b.partialArchives?'partial':b.status==='missing'||knownMissing?'missing':'unknown'):coreGap||knownMissing||b.partialArchives?'partial':fullOK?'recorded':coreOK?'core':otherGap?'partial':'unknown';
+   b.status=ev.sourceConflict||localConflicts.has(b)||excess||mismatched.length?'conflict':!has?(b.partialArchives?'partial':b.status==='missing'||knownMissing?'missing':'unknown'):coreGap||knownMissing||b.partialArchives?'partial':fullOK?'recorded':coreOK?'core':otherGap?'partial':'unknown';
    if(b.status==='unknown'&&has&&(passed.length||archiveCount||b.sourceState==='verified'))b.status='partial_verified';
    if(b.status==='unknown'&&has)b.coverageNotes.push('已有记录；当届完整名录或来源核验不足，不能据现存字段认定100%收录。');
    if(!verified&&has)b.coverageNotes.push('选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。');
    if(b.sourceState==='provisional')b.coverageNotes.push('开票结果尚待正式公告，不认定为最终完整收录。');
    if(ev.boundaryVerified!==true&&has)b.coverageNotes.push('历史边界尚无完整核验凭据。');
   }
+  const applicable=result.counties.filter(b=>b.status!=='na');
+  if(applicable.some(b=>b.dataStatus==='conflict'))all.dataStatus='conflict';
+  else if(all.dataStatus!=='conflict'&&applicable.some(b=>['missing','partial'].includes(b.dataStatus)))all.dataStatus='partial';
+  else if(all.dataStatus==='complete'&&applicable.some(b=>b.dataStatus==='unknown'||b.dataStatus==='error'))all.dataStatus='unknown';
+  if(applicable.some(b=>b.verificationStatus==='conflict'))all.verificationStatus='conflict';
+  else if(all.verificationStatus==='verified'&&applicable.some(b=>b.verificationStatus!=='verified'))all.verificationStatus='partial';
   if(result.counties.some(b=>b.status==='conflict')){all.status='conflict';all.sourceState='conflict'}
   else if(!['conflict','missing','na','error'].includes(all.status)&&result.counties.some(b=>['partial','missing'].includes(b.status)))all.status='partial';
   else if(all.status==='recorded'&&result.counties.some(b=>['unknown','partial_verified','core'].includes(b.status)))all.status='core';
@@ -339,7 +376,7 @@
   return options;
  }
 
- const api={analyze,prepareOptions,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry};
+ const api={analyze,prepareOptions,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -395,6 +432,16 @@
    detail.append(element('p',entry.status==='unknown'?'尚无对应记录或明确覆盖声明。':entry.status==='error'?'资料读取失败，不作为缺档统计。':entry.status==='na'?(entry.reason||'当届未举行此类选举。'):'已确认应有选举结果，但当前未收录。'));return;
   }
   const sourceLabels={verified:'已核验',partial_verified:'部分数据已核验',archive_checked:'档案对账通过，外部待核',provisional:'开票结果（待正式公告）',conflict:'来源冲突',unverified:'尚待完整核验'};
+  const dataLabels={complete:'已确认齐全',partial:'有数据缺项',missing:'缺档',unknown:'应有范围待核',conflict:'内部对账冲突',na:'不适用',error:'读取失败'};
+  const verificationLabels={verified:'全部适用证据通过',partial:'部分已核验',unverified:'待核验',conflict:'存在来源／名录冲突',provisional:'待正式公告',na:'不适用',error:'读取失败'};
+  const axes=element('div',undefined,'coverage-v2-grid');
+  for(const [label,value] of [['数据收录完整度',dataLabels[entry.dataStatus]],['数据核验完整度',verificationLabels[entry.verificationStatus]]]){
+   const panel=element('section',undefined,'coverage-v2-panel');panel.append(element('h5',label),element('strong',value||'待核实'));axes.append(panel);
+  }
+  detail.append(axes);
+  if(entry.verificationSummary?.total){const v=entry.verificationSummary;detail.append(element('p','专项证据：通过 '+v.passed+' 项；冲突 '+v.conflicts+' 项；无法核对 '+v.unread+' 项。不能将专项通过率等同全量核验率。','data-help'))}
+  if(entry.rosterDifferences){const keys={missingContests:'缺少选区ID',extraContests:'额外选区ID',missingCandidates:'缺少候选人ID',extraCandidates:'额外候选人ID'};for(const [k,label] of Object.entries(keys)){const a=entry.rosterDifferences[k];if(a?.length){const d=element('details');d.append(element('summary',label+'：'+a.length+' 条'),element('p',a.join('、')));detail.append(d)}}}
+  for(const g of entry.geographyGaps||[])detail.append(element('p',g.district+'：乡镇明细缺少 '+g.towns.join('、'),'data-help'));
   detail.append(element('p','来源核验：'+(sourceLabels[entry.sourceState]||'待核实')+' · 名录核验：'+(entry.rosterVerified?'已核验':entry.rosterCountVerified?'人数已核实，逐人待核':'待核实'),'data-help'));
   detail.append(element('p','已存 '+(entry.contests||0)+' 个选区或票种、'+(entry.candidates||0)+' 条候选人／政党记录；乡镇得票明细 '+(entry.townRows||0)+' 条。'));
   if(entry.verificationChecks?.length){
@@ -435,7 +482,7 @@
   const body=element('tbody');
   for(const county of names){
    const tr=element('tr');tr.append(element('th',county));
-   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.dataset.coverageStatus=cell.status;b.setAttribute('aria-label',countyLabel(county,y)+' '+root.HistoryLocal.yearLabel(y,office)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
+   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待正式公告'}[cell.verificationStatus]||caption);b.dataset.coverageStatus=cell.status;b.setAttribute('aria-label',countyLabel(county,y)+' '+root.HistoryLocal.yearLabel(y,office)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }
   table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p','没有符合筛选条件的记录。'));
