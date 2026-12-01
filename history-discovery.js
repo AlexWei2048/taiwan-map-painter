@@ -177,7 +177,7 @@ if(pd){
     const totals=new Map();for(const entry of summary.counties.values())if(entry.complete)for(const [p,v] of Object.entries(entry.parties))totals.set(p,(totals.get(p)||0)+v.votes);
     const verified=summary.all.complete&&finite(official.votes)&&summary.all.valid===official.votes&&official.parties.every(p=>totals.get(p.party)===p.votes)&&totals.size===official.parties.length;
     m=verified&&x?.complete?{votes:x.valid,seats:null,parties:Object.entries(x.parties).map(([party,v])=>({party,...v}))}:{votes:null,seats:null,parties:[]}
-   }else m=C.model(s,o,ballot,county,norm);
+   }else m=C.model(s,o,ballot,county,norm,true);
    if(o==='president'&&!county&&finite(s.national?.valid_votes)&&s.national.valid_votes!==m.votes)m={votes:null,seats:null,parties:m.parties};
    return {office:o,ballot,y,label:label(y,o),...partyArchiveRecord(m,name,norm)}
   },(done,total)=>ps.textContent='已查询 '+done+' / '+total+' 届…');if(!active())return;
