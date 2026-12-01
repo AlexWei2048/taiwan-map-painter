@@ -125,6 +125,33 @@ async function importChecks(){
   evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==taichungFile);
   evidence.verifiedChecks.push(...checks);records+=checks.length;
  }
+ // Official Changhua term list, with two explicitly documented name variants.
+ // Verify elected names only; the original full candidate register is still missing.
+ const changhuaReport='assets/history-local-1994-council.json#changhua-1994-winner-roster';
+ const changhua=read('assets/history-local-1994-council.json').independent_source_checks?.find(x=>x.county==='彰化縣'&&x.status==='official_term_winner_roster_crosscheck');
+ if(changhua){
+  const county='彰化县',ds=snapshot.contests.filter(d=>d.election_id==='1994-council-counties'&&d.county_name===county);
+  const cs=snapshot.candidacies.filter(c=>ds.some(d=>d.contest_id===c.contest_id)),p=changhua.verified;
+  assert.equal(ds.length,8);assert.equal(cs.length,109);
+  assert.equal(p.official_names.length,54);assert.equal(p.name_variant.official_roster,'張良烱');
+  const expected=p.official_names.map(n=>norm(n==='張良烱'?p.name_variant.retained:n));
+  assert.equal(new Set(expected).size,54);
+  assert.deepEqual(cs.filter(c=>c.elected_official===true).map(c=>norm(c.candidate_name)).sort(),[...expected].sort());
+  for(const v of [p.name_correction,p.name_variant]){
+   const d=ds.find(d=>d.district_number===v.district),c=cs.find(c=>c.contest_id===d?.contest_id&&Number(c.ballot_number)===v.ballot);
+   assert.ok(c);assert.equal(norm(c.candidate_name),norm(v.accepted||v.retained));assert.equal(c.votes,v.votes);assert.equal(c.elected_official,true);
+  }
+  const checks=expected.map(name=>{
+   const matches=cs.filter(c=>norm(c.candidate_name)===name);assert.equal(matches.length,1);
+   const c=matches[0],d=ds.find(d=>d.contest_id===c.contest_id);
+   return {year:1994,office:'council',county,kind:'candidate_elected:'+c.candidate_name,
+    electorate:d.electorate,expected:true,label:c.candidate_name+'：彰化县第13届议员任期名录',
+    source:changhua.source_url,report:changhuaReport,contest_id:d.contest_id,ballotNumber:Number(c.ballot_number),
+    note:'54名当选姓名匹配，两个姓名异文有后续官方选举公报佐证；未独立核实全部候选人得票、党籍或现任身份。'};
+  });
+  evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==changhuaReport);
+  evidence.verifiedChecks.push(...checks);records+=checks.length;
+ }
  const result=C.analyze(snapshot,'council',norm,{evidence});
  for(const file of reports){
   const checks=result.all.verificationChecks.filter(c=>c.report===file);
@@ -142,6 +169,10 @@ async function importChecks(){
  if(fs.existsSync(path.join(root,taichungFile))){
   const checks=result.all.verificationChecks.filter(c=>c.report===taichungFile);
   assert.equal(checks.length,102);assert.ok(checks.every(c=>c.passed),JSON.stringify(checks.filter(c=>!c.passed)));
+ }
+ if(changhua){
+  const checks=result.all.verificationChecks.filter(c=>c.report===changhuaReport);
+  assert.equal(checks.length,54);assert.ok(checks.every(c=>c.passed),JSON.stringify(checks.filter(c=>!c.passed)));
  }
  evidence.verificationUpdated='2026-12-02';
  fs.writeFileSync(path.join(root,'reports/coverage-evidence-v2.json'),JSON.stringify(evidence,null,2)+'\n');
