@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "ced9a4827aab7f2f11bf8a08f0f349006d0b462f",
+  "revision": "ed12d42bc224914d30a0bcecceb8fd9cb8c5d479",
   "offices": {
     "mayor": {
       "years": [
@@ -40142,15 +40142,15 @@
         2026
       ],
       "counts": {
-        "partial": 41,
-        "partial_verified": 146,
+        "partial": 40,
+        "partial_verified": 147,
         "core": 22,
         "na": 42,
         "conflict": 1
       },
       "dataCounts": {
-        "partial": 63,
-        "unknown": 146,
+        "partial": 62,
+        "unknown": 147,
         "na": 42,
         "missing": 1
       },
@@ -60049,11 +60049,11 @@
             },
             {
               "year": 2002,
-              "status": "partial",
+              "status": "partial_verified",
               "reason": "",
               "rosterVerified": false,
               "sourceState": "archive_checked",
-              "dataStatus": "partial",
+              "dataStatus": "unknown",
               "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
@@ -60228,7 +60228,7 @@
                   "key": "town_statistics",
                   "label": "分乡镇市区投票统计",
                   "group": "geography",
-                  "complete": 6,
+                  "complete": 7,
                   "total": 7
                 }
               ],
@@ -84100,7 +84100,7 @@
               "key": "town_statistics",
               "label": "分乡镇市区投票统计",
               "group": "geography",
-              "complete": 201,
+              "complete": 202,
               "total": 208
             }
           ],
