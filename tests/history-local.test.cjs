@@ -188,7 +188,13 @@ test('The partial 1994 township archive reconciles all 96 contests across nine c
    const entries=contestants(shard,contest);
    assert.equal(entries.reduce((sum,c)=>sum+c.votes,0),contest.valid_votes);
    assert.equal(entries.filter(c=>c.elected_official).length,1);
-   assert.equal(contest.registered_voters,null);
+   if(county==='连江县'){
+    const expected={'南竿乡':1995,'北竿乡':711,'莒光乡':385,'东引乡':423};
+    assert.equal(contest.registered_voters,expected[contest.district_name]);
+    assert.equal(contest.registered_voters_source?.county_total,3514);
+    assert.match(contest.registered_voters_source?.source_url||'',/1994_01\.pdf#page=47$/);
+    if(contest.ballots_cast!=null)assert.equal(contest.ballots_cast,contest.valid_votes+contest.invalid_votes);
+   }else assert.equal(contest.registered_voters,null);
    assert.ok(contest.source_url&&geometry.towns.some(t=>t.county===county&&t.name===contest.district_name),contest.district_name);
   }
  }
