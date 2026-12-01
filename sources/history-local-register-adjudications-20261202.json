@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "method": "Read original district-level elctks rows; preserve candidate register conflict, use matching district-level tally mark; no vote or result mutation.",
+  "sourceBlob": "ac10043c9e7d94099a290bd2c504d6db41fd2d23",
+  "winners": [
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": 5,
+      "number": 2,
+      "name": "劉美華",
+      "registerWinner": true,
+      "certifiedWinner": false,
+      "votes": 172,
+      "source": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "rawRow": "01,000,05,000,0000,0,2,172,0.08 , "
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "台北市",
+      "electorate": "regional",
+      "district": 6,
+      "number": 6,
+      "name": "林慶隆",
+      "registerWinner": false,
+      "certifiedWinner": true,
+      "votes": 14523,
+      "source": "https://github.com/kiang/db.cec.gov.tw/blob/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1994直轄市議員/區域/elctks.csv",
+      "rawRow": "01,000,06,000,0000,0,6,14523,5.00 ,*"
+    }
+  ]
+}

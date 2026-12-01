@@ -6,7 +6,7 @@ const norm=v=>convert(String(v??'').normalize('NFKC')).replace(/\s+/g,'').replac
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const sourcePath='sources/history-local-original-registers-20261202.json',reportPath='reports/local-original-register-verification-20261202.json';
 const countyKey=(v,y)=>C.countyKey(norm(v),Number(y));
-function matchCounty(source,ds,cs,office){
+function matchCounty(source,ds,cs,office,context={}){
  const contests=new Map(ds.map(d=>[d.contest_id,d]));
  const region=d=>Number.isInteger(d.district_number)?d.district_number:G.districtNumber(d.district_name);
  const district=d=>office==='township'?C.canonicalTown(norm(d.district_name)):region(d);
@@ -14,21 +14,27 @@ function matchCounty(source,ds,cs,office){
  const key=(e,d,n)=>JSON.stringify([e,d,n]);
  const index=new Map();
  for(const c of cs){const d=contests.get(c.contest_id);if(!d)throw Error('missing contest');const k=key(d.electorate,district(d),Number(c.ballot_number));if(!index.has(k))index.set(k,[]);index.get(k).push(c)}
- const matched=[],unmatched=[],differentWinners=[];
+ const matched=[],unmatched=[],differentWinners=[],adjudications=[];
  for(const r of source){
   const candidates=(index.get(key(r.electorate,sourceDistrict(r),r.number))||[]).filter(c=>norm(r.name)!==''&&(norm(c.candidate_name)===norm(r.name)||norm(c.candidate_name_official)===norm(r.name)));
   if(candidates.length!==1){unmatched.push({...r,matches:candidates.length});continue}
   const c=candidates[0];matched.push(c);
-  if(typeof r.elected!=='boolean'||c.elected_official!==r.elected)differentWinners.push({source:r,actual:c.elected_official,id:c.candidacy_id});
+  if(typeof r.elected!=='boolean'||c.elected_official!==r.elected){
+   const proof=(context.proofs||[]).find(p=>p.year===context.year&&p.office===office&&p.county===context.county&&p.electorate===r.electorate&&p.district===r.district&&p.number===r.number&&norm(p.name)===norm(r.name)&&p.registerWinner===r.elected&&p.certifiedWinner===c.elected_official&&p.votes===c.votes);
+   if(proof)adjudications.push({source:r,id:c.candidacy_id,proof});else differentWinners.push({source:r,actual:c.elected_official,id:c.candidacy_id});
+  }
  }
  const ids=[...new Set(matched.map(c=>c.candidacy_id))].sort(),contestIds=[...new Set(matched.map(c=>c.contest_id))].sort();
  const expectedContests=new Set(source.map(r=>JSON.stringify([r.electorate,sourceDistrict(r)]))).size;
  const extra=cs.filter(c=>!ids.includes(c.candidacy_id)).map(c=>({id:c.candidacy_id,name:c.candidate_name,officialName:c.candidate_name_official,number:c.ballot_number,contest:c.contest_id,elected:c.elected_official}));
  const complete=source.length>0&&!unmatched.length&&!differentWinners.length&&!extra.length&&ids.length===source.length&&ids.length===cs.length&&contestIds.length===ds.length&&expectedContests===ds.length;
- return {complete,expectedContests,actualContests:ds.length,expectedCandidates:source.length,actualCandidates:cs.length,candidateIds:ids,contestIds,unmatched,differentWinners,extra};
+ return {complete,expectedContests,actualContests:ds.length,expectedCandidates:source.length,actualCandidates:cs.length,candidateIds:ids,contestIds,unmatched,differentWinners,extra,adjudications};
 }
 async function main(){
  const src=read(sourcePath),evidence=read('reports/coverage-evidence-v2.json');
+ const proof=read('sources/history-local-register-adjudications-20261202.json');
+ const high=read('sources/history-1994-kaohsiung-indigenous-official-20261201.json');
+ const proofs=[...proof.winners,...high.candidates.filter(c=>[1,5].includes(c.ballot_number)).map(c=>({year:1994,office:'council',county:'原高雄市',electorate:'indigenous',district:0,number:c.ballot_number,name:c.official_name,registerWinner:!c.elected,certifiedWinner:c.elected,votes:c.votes,source:high.source,method:'previously visually transcribed certified original return'}))];
  const entries=new Map(evidence.entries.map(e=>[[e.year,e.office,countyKey(e.county,e.year)].join('|'),e])),results=[];
  const fetcher=async p=>({ok:true,json:()=>read(p.split('?')[0])});
  const groups=new Map();
@@ -40,10 +46,10 @@ async function main(){
   const electionIds=new Set(snapshot.elections.filter(e=>e.office===office&&Number(e.year)===y).map(e=>e.election_id));
   const all=snapshot.contests.filter(d=>electionIds.has(d.election_id));
   const counties=new Map();
-  for(const f of files)for(const r of f.records){const county=countyKey(r[0],y);if(!counties.has(county))counties.set(county,[]);counties.get(county).push({electorate:f.electorate,district:r[1],number:r[2],name:r[3],elected:r[4],source:f.folder})}
+  for(const f of files)for(const r of f.records){const county=countyKey(r[0],y);if(!counties.has(county))counties.set(county,[]);counties.get(county).push({electorate:f.electorate,district:r[1],number:r[2],name:r[3],elected:r[4],rawMark:r[5]??null,source:f.folder})}
   for(const [county,rows] of counties){
    const ds=all.filter(d=>countyKey(d.county_name,y)===county),dids=new Set(ds.map(d=>d.contest_id)),cs=snapshot.candidacies.filter(c=>dids.has(c.contest_id));
-   const r=matchCounty(rows,ds,cs,office),key=[y,office,county].join('|'),old=entries.get(key)||{};
+   const r=matchCounty(rows,ds,cs,office,{year:y,county,proofs}),key=[y,office,county].join('|'),old=entries.get(key)||{};
    const incompatible=old.referenceOnly!==true&&((Number.isSafeInteger(old.expectedCandidates)&&old.expectedCandidates!==r.expectedCandidates)||(Number.isSafeInteger(old.expectedContests)&&old.expectedContests!==r.expectedContests));
    const conflict=old.sourceConflict===true;
    const previouslyVerified=old.rosterVerified===true;
@@ -51,7 +57,7 @@ async function main(){
    results.push({year:y,office,county,eligible,previouslyVerified,incompatible,conflict,...r});
    if(!eligible||previouslyVerified)continue;
    const selected=files.filter(f=>rows.some(row=>row.source===f.folder));
-   const links=[...new Set([old.source,...selected.flatMap(f=>[f.candidateSource.url,f.baseSource.url])].filter(Boolean))].join('；');
+   const links=[...new Set([old.source,...selected.flatMap(f=>[f.candidateSource.url,f.baseSource.url]),...r.adjudications.map(x=>x.proof.source)].filter(Boolean))].join('；');
    entries.set(key,{...old,year:y,office,county,expectedCandidates:r.expectedCandidates,expectedContests:r.expectedContests,candidateIds:r.candidateIds,contestIds:r.contestIds,rosterVerified:true,referenceOnly:false,source:links,rosterVerificationReport:reportPath,note:[old.note,'中选会原始候选人名录公开镜像逐选区、号次、姓名及当选标记核对；并非独立得票、党籍、身份、边界认证。'].filter(Boolean).join('；')});
   }
  }

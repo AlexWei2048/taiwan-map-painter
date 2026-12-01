@@ -52,16 +52,21 @@ def fetch(job):
                 raise ValueError("invalid candidate row "+repr(r[:7]))
             county=g.get(tuple(r[:2])+("00","000","0000"))
             district=int(r[2]) if office=="council" else (g.get(tuple(r[:4])+("0000",)) or g.get(tuple(r[:2])+("00",r[3],"0000")))
-            if not county or district is None or district=="" or r[14] not in ("","*","!","＊","！","?","？"):
+            if not county or district is None or district=="" or r[14] not in ("","*","!","＊","！","?","？","-"):
                 raise ValueError("unmapped candidate row "+repr(r[:7]))
-            records.append([county,district,int(r[5]),r[6],True if r[14] in ("*","!","＊","！") else None if r[14] in ("?","？") else False])
+            records.append([county,district,int(r[5]),r[6],True if r[14] in ("*","!","＊","！") else None if r[14] in ("?","？","-") else False,r[14]])
         if not records or len({tuple(r[:3]) for r in records})!=len(records):
             raise ValueError("empty or duplicate candidate keys")
         return dict(result,records=records,candidateSource=cs,baseSource=bs)
     except Exception as e: return dict(result,error=str(e))
 def main():
-    if OUT.exists(): return
-    with ThreadPoolExecutor(max_workers=8) as pool: results=list(pool.map(fetch,jobs))
+    old=json.loads(OUT.read_text(encoding="utf8")) if OUT.exists() else {}
+    if old and old.get("mirrorCommit")!=REF: raise ValueError("Unexpected source revision")
+    cache={x["folder"]:x for x in old.get("files",[]) if "error" not in x}
+    todo=[j for j in jobs if j[3] not in cache]
+    with ThreadPoolExecutor(max_workers=8) as pool: fresh=list(pool.map(fetch,todo))
+    cache.update({x["folder"]:x for x in fresh})
+    results=[cache[j[3]] for j in jobs]
     doc={"schemaVersion":1,"mirrorCommit":REF,"scope":"Original CEC register mirrors; direct record matching only, not independent vote-source verification.","files":results}
     OUT.write_text(json.dumps(doc,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf8")
     print("LOCAL_REGISTER_FETCH",json.dumps({"files":len(results),"errors":[[x["folder"],x["error"]] for x in results if "error" in x],"records":sum(len(x.get("records",[])) for x in results)},ensure_ascii=False))
