@@ -434,7 +434,7 @@
   const body=element('tbody');
   for(const county of names){
    const tr=element('tr');tr.append(element('th',county));
-   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),verified=cell.verifiedFieldCount||0,archive=cell.archiveVerifiedCount||0,suffix=[verified?'已核'+verified+'项':'',archive?'对账'+archive+'区':''].filter(Boolean).join(' · '),caption=labels[cell.status]+(suffix?' · '+suffix:''),b=element('button',caption);b.type='button';b.dataset.coverageStatus=cell.status;b.setAttribute('aria-label',countyLabel(county,y)+' '+root.HistoryLocal.yearLabel(y,office)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
+   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.dataset.coverageStatus=cell.status;b.setAttribute('aria-label',countyLabel(county,y)+' '+root.HistoryLocal.yearLabel(y,office)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }
   table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p','没有符合筛选条件的记录。'));
