@@ -34,3 +34,25 @@
 @media(max-width:600px){#analysisViews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;width:100%;box-sizing:border-box}#analysisViews[hidden]{display:none!important}#analysisViews button{font-size:12px;min-height:44px;padding:5px 2px;white-space:normal;line-height:1.2}dialog.history-discovery-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);padding:12px}.history-discovery-dialog form.observation-toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:8px}.history-discovery-dialog .observation-filter{min-width:0}.history-discovery-dialog .observation-toolbar button[type=submit]{grid-column:1/-1;width:100%;min-height:44px}.history-discovery-dialog .observation-filter:has(input){grid-column:1/-1}.history-discovery-dialog .observation-toolbar :is(input,select){font-size:16px;min-height:44px}.history-discovery-dialog .coverage-heading button{min-height:44px}.history-discovery-dialog .discovery-table-wrap{max-height:44dvh}.history-discovery-dialog .region-trend-output .trend-card svg{min-width:520px}.history-discovery-dialog .trend-card-actions{flex-wrap:wrap}.history-discovery-dialog .observation-detail select{display:block;width:100%;margin-top:8px}#partyArchiveDialog .observation-filter input{width:100%;min-width:0}}
 
 .history-discovery-dialog [hidden]{display:none!important}
+/* Observation reading and navigation: scroll inside tables, not the entire page. */
+#observationContent,.observation-card,.observation-detail{min-width:0;max-width:100%;box-sizing:border-box}
+.observation-scroll{position:relative;overflow:auto;max-width:100%;max-height:65dvh;overscroll-behavior:contain;border:1px solid #dce5df;border-radius:6px}
+.observation-scroll .history-candidate-table{margin:0;min-width:max-content;width:100%}
+.observation-scroll th{position:sticky;top:0;z-index:2;background:#edf3ef}
+.observation-scroll :is(th,td):first-child{position:sticky;left:0;z-index:1;background:#fff;box-shadow:1px 0 0 #dce5df}
+.observation-scroll th:first-child{z-index:3;background:#edf3ef}
+.observation-scroll tr:hover td:first-child{background:#e6f2ec}
+.observation-party-link{border:0!important;background:none!important;box-shadow:none!important;color:#147d68!important;padding:4px 2px!important;font:inherit;text-decoration:underline;text-underline-offset:3px}
+.observation-party-link:focus-visible,.observation-scroll:focus-visible{outline:2px solid #147d68;outline-offset:2px}
+@media(max-width:600px){
+ #observationContent .observation-toolbar{display:flex;gap:8px;min-width:0;align-items:end}
+ #observationContent .observation-filter{min-width:0;flex:1 1 calc(50% - 8px)}
+ #observationContent .observation-filter :is(input,select){font-size:16px;min-height:44px;min-width:0;max-width:100%}
+ #observationContent .observation-search .observation-filter:has(input){flex-basis:100%}
+ #observationContent .observation-search button[type=submit]{flex-basis:100%;min-height:44px}
+ #observationContent .observation-scroll{max-height:55dvh}
+ #observationContent .observation-scroll td,#observationContent .observation-scroll th{font-size:13px;padding:8px}
+ #observationContent .observation-card .trend-actions{display:flex;flex-wrap:wrap;gap:6px}
+ #observationContent .observation-card .trend-actions button{min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){[data-observation-party]{transition:none}}
