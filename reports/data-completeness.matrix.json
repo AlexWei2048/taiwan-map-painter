@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": "cabf1c62f059c761f2ae625f150627da9e9eeef2",
+  "revision": "0e5a0828d8aec32bb5eab8f836d72083849b1fbc",
   "offices": {
     "mayor": {
       "years": [
@@ -40133,15 +40133,15 @@
         2026
       ],
       "counts": {
-        "partial": 47,
-        "partial_verified": 140,
+        "partial": 43,
+        "partial_verified": 144,
         "core": 22,
         "na": 42,
         "conflict": 1
       },
       "dataCounts": {
-        "partial": 69,
-        "unknown": 140,
+        "partial": 65,
+        "unknown": 144,
         "na": 42,
         "missing": 1
       },
@@ -79719,11 +79719,11 @@
             },
             {
               "year": 2010,
-              "status": "partial",
+              "status": "partial_verified",
               "reason": "",
               "rosterVerified": false,
               "sourceState": "archive_checked",
-              "dataStatus": "partial",
+              "dataStatus": "unknown",
               "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
@@ -79743,15 +79743,7 @@
                 "missingCandidates": null,
                 "extraCandidates": null
               },
-              "geographyGaps": [
-                {
-                  "contestId": "2009-council:金门县:regional:第1选举区",
-                  "district": "第1选举区",
-                  "towns": [
-                    "乌丘乡"
-                  ]
-                }
-              ],
+              "geographyGaps": [],
               "metrics": [
                 {
                   "key": "contest_coverage",
@@ -79899,14 +79891,14 @@
                   "key": "town_split",
                   "label": "分乡镇市区候选人得票明细",
                   "group": "geography",
-                  "complete": 1,
+                  "complete": 2,
                   "total": 2
                 },
                 {
                   "key": "town_statistics",
                   "label": "分乡镇市区投票统计",
                   "group": "geography",
-                  "complete": 1,
+                  "complete": 2,
                   "total": 2
                 }
               ],
@@ -79920,11 +79912,11 @@
             },
             {
               "year": 2014,
-              "status": "partial",
+              "status": "partial_verified",
               "reason": "",
               "rosterVerified": false,
               "sourceState": "archive_checked",
-              "dataStatus": "partial",
+              "dataStatus": "unknown",
               "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
@@ -79944,15 +79936,7 @@
                 "missingCandidates": null,
                 "extraCandidates": null
               },
-              "geographyGaps": [
-                {
-                  "contestId": "2014-council:金门县:regional:第1选举区",
-                  "district": "第1选举区",
-                  "towns": [
-                    "乌丘乡"
-                  ]
-                }
-              ],
+              "geographyGaps": [],
               "metrics": [
                 {
                   "key": "contest_coverage",
@@ -80100,14 +80084,14 @@
                   "key": "town_split",
                   "label": "分乡镇市区候选人得票明细",
                   "group": "geography",
-                  "complete": 2,
+                  "complete": 3,
                   "total": 3
                 },
                 {
                   "key": "town_statistics",
                   "label": "分乡镇市区投票统计",
                   "group": "geography",
-                  "complete": 2,
+                  "complete": 3,
                   "total": 3
                 }
               ],
@@ -80121,11 +80105,11 @@
             },
             {
               "year": 2018,
-              "status": "partial",
+              "status": "partial_verified",
               "reason": "",
               "rosterVerified": false,
               "sourceState": "archive_checked",
-              "dataStatus": "partial",
+              "dataStatus": "unknown",
               "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
@@ -80145,15 +80129,7 @@
                 "missingCandidates": null,
                 "extraCandidates": null
               },
-              "geographyGaps": [
-                {
-                  "contestId": "2018-council:金门县:regional:第1选举区",
-                  "district": "第1选举区",
-                  "towns": [
-                    "乌丘乡"
-                  ]
-                }
-              ],
+              "geographyGaps": [],
               "metrics": [
                 {
                   "key": "contest_coverage",
@@ -80301,14 +80277,14 @@
                   "key": "town_split",
                   "label": "分乡镇市区候选人得票明细",
                   "group": "geography",
-                  "complete": 2,
+                  "complete": 3,
                   "total": 3
                 },
                 {
                   "key": "town_statistics",
                   "label": "分乡镇市区投票统计",
                   "group": "geography",
-                  "complete": 2,
+                  "complete": 3,
                   "total": 3
                 }
               ],
@@ -80322,11 +80298,11 @@
             },
             {
               "year": 2022,
-              "status": "partial",
+              "status": "partial_verified",
               "reason": "",
               "rosterVerified": false,
               "sourceState": "archive_checked",
-              "dataStatus": "partial",
+              "dataStatus": "unknown",
               "verificationStatus": "partial",
               "evidenceDimensions": {
                 "roster": false,
@@ -80346,15 +80322,7 @@
                 "missingCandidates": null,
                 "extraCandidates": null
               },
-              "geographyGaps": [
-                {
-                  "contestId": "2022-council:dcfa6138b99cfb8e04b1",
-                  "district": "第1选举区",
-                  "towns": [
-                    "乌坵乡"
-                  ]
-                }
-              ],
+              "geographyGaps": [],
               "metrics": [
                 {
                   "key": "contest_coverage",
@@ -80502,14 +80470,14 @@
                   "key": "town_split",
                   "label": "分乡镇市区候选人得票明细",
                   "group": "geography",
-                  "complete": 2,
+                  "complete": 3,
                   "total": 3
                 },
                 {
                   "key": "town_statistics",
                   "label": "分乡镇市区投票统计",
                   "group": "geography",
-                  "complete": 2,
+                  "complete": 3,
                   "total": 3
                 }
               ],
@@ -84374,22 +84342,14 @@
           ],
           "declared": false,
           "notApplicable": false,
-          "status": "partial",
+          "status": "partial_verified",
           "rosterDifferences": {
             "missingContests": null,
             "extraContests": null,
             "missingCandidates": null,
             "extraCandidates": null
           },
-          "geographyGaps": [
-            {
-              "contestId": "2009-council:金门县:regional:第1选举区",
-              "district": "第1选举区",
-              "towns": [
-                "乌丘乡"
-              ]
-            }
-          ],
+          "geographyGaps": [],
           "rosterVerified": false,
           "metrics": [
             {
@@ -84538,14 +84498,14 @@
               "key": "town_split",
               "label": "分乡镇市区候选人得票明细",
               "group": "geography",
-              "complete": 212,
+              "complete": 213,
               "total": 213
             },
             {
               "key": "town_statistics",
               "label": "分乡镇市区投票统计",
               "group": "geography",
-              "complete": 212,
+              "complete": 213,
               "total": 213
             }
           ],
@@ -84568,7 +84528,7 @@
           "sourceConflictNote": "",
           "verifiedFieldCount": 0,
           "archiveVerifiedCount": 213,
-          "dataStatus": "partial",
+          "dataStatus": "unknown",
           "verificationStatus": "partial"
         },
         {
@@ -84601,22 +84561,14 @@
           ],
           "declared": false,
           "notApplicable": false,
-          "status": "partial",
+          "status": "partial_verified",
           "rosterDifferences": {
             "missingContests": null,
             "extraContests": null,
             "missingCandidates": null,
             "extraCandidates": null
           },
-          "geographyGaps": [
-            {
-              "contestId": "2014-council:金门县:regional:第1选举区",
-              "district": "第1选举区",
-              "towns": [
-                "乌丘乡"
-              ]
-            }
-          ],
+          "geographyGaps": [],
           "rosterVerified": false,
           "metrics": [
             {
@@ -84765,14 +84717,14 @@
               "key": "town_split",
               "label": "分乡镇市区候选人得票明细",
               "group": "geography",
-              "complete": 216,
+              "complete": 217,
               "total": 217
             },
             {
               "key": "town_statistics",
               "label": "分乡镇市区投票统计",
               "group": "geography",
-              "complete": 216,
+              "complete": 217,
               "total": 217
             }
           ],
@@ -84795,7 +84747,7 @@
           "sourceConflictNote": "",
           "verifiedFieldCount": 0,
           "archiveVerifiedCount": 217,
-          "dataStatus": "partial",
+          "dataStatus": "unknown",
           "verificationStatus": "partial"
         },
         {
@@ -84828,22 +84780,14 @@
           ],
           "declared": false,
           "notApplicable": false,
-          "status": "partial",
+          "status": "partial_verified",
           "rosterDifferences": {
             "missingContests": null,
             "extraContests": null,
             "missingCandidates": null,
             "extraCandidates": null
           },
-          "geographyGaps": [
-            {
-              "contestId": "2018-council:金门县:regional:第1选举区",
-              "district": "第1选举区",
-              "towns": [
-                "乌丘乡"
-              ]
-            }
-          ],
+          "geographyGaps": [],
           "rosterVerified": false,
           "metrics": [
             {
@@ -84992,14 +84936,14 @@
               "key": "town_split",
               "label": "分乡镇市区候选人得票明细",
               "group": "geography",
-              "complete": 213,
+              "complete": 214,
               "total": 214
             },
             {
               "key": "town_statistics",
               "label": "分乡镇市区投票统计",
               "group": "geography",
-              "complete": 213,
+              "complete": 214,
               "total": 214
             }
           ],
@@ -85022,7 +84966,7 @@
           "sourceConflictNote": "",
           "verifiedFieldCount": 0,
           "archiveVerifiedCount": 214,
-          "dataStatus": "partial",
+          "dataStatus": "unknown",
           "verificationStatus": "partial"
         },
         {
@@ -85055,22 +84999,14 @@
           ],
           "declared": false,
           "notApplicable": false,
-          "status": "partial",
+          "status": "partial_verified",
           "rosterDifferences": {
             "missingContests": null,
             "extraContests": null,
             "missingCandidates": null,
             "extraCandidates": null
           },
-          "geographyGaps": [
-            {
-              "contestId": "2022-council:dcfa6138b99cfb8e04b1",
-              "district": "第1选举区",
-              "towns": [
-                "乌坵乡"
-              ]
-            }
-          ],
+          "geographyGaps": [],
           "rosterVerified": false,
           "metrics": [
             {
@@ -85219,14 +85155,14 @@
               "key": "town_split",
               "label": "分乡镇市区候选人得票明细",
               "group": "geography",
-              "complete": 214,
+              "complete": 215,
               "total": 215
             },
             {
               "key": "town_statistics",
               "label": "分乡镇市区投票统计",
               "group": "geography",
-              "complete": 214,
+              "complete": 215,
               "total": 215
             }
           ],
@@ -85249,7 +85185,7 @@
           "sourceConflictNote": "",
           "verifiedFieldCount": 0,
           "archiveVerifiedCount": 215,
-          "dataStatus": "partial",
+          "dataStatus": "unknown",
           "verificationStatus": "partial"
         },
         {

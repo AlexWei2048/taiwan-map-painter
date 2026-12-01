@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": "cabf1c62f059c761f2ae625f150627da9e9eeef2",
-  "taskCount": 6836,
+  "revision": "0e5a0828d8aec32bb5eab8f836d72083849b1fbc",
+  "taskCount": 6832,
   "byPriority": {
     "P0": 499,
     "P1": 394,
-    "P2": 280,
+    "P2": 276,
     "P3": 3451,
     "P4": 2212
   },
@@ -22,27 +22,27 @@
     "2005": 222,
     "2006": 186,
     "2008": 307,
-    "2009": 73,
+    "2009": 72,
     "2010": 154,
     "2012": 285,
-    "2014": 223,
+    "2014": 222,
     "2016": 337,
-    "2018": 223,
+    "2018": 222,
     "2020": 374,
-    "2022": 223,
+    "2022": 222,
     "2024": 336,
     "2026": 191
   },
   "byOffice": {
     "legislative": 2265,
-    "council": 2432,
+    "council": 2428,
     "mayor": 632,
     "president": 567,
     "township": 940
   },
   "byAuditStatus": {
     "conflict": 13,
-    "missing": 2972,
+    "missing": 2968,
     "unverified": 3624,
     "partial": 227
   },
@@ -27180,102 +27180,6 @@
       ],
       "notes": [
         "候选人乡镇得票已收录；缺投票统计：registered_voters、ballots_cast、valid_votes、invalid_votes"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "9427afa6d776246c04005d49",
-      "year": 2009,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "金门县",
-      "district": "第1选举区",
-      "recordId": "2009-council:金门县:regional:第1选举区",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2009.json + validated turnout supplements"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：乌丘乡"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "f983996bbec76d32ed71bd15",
-      "year": 2014,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "金门县",
-      "district": "第1选举区",
-      "recordId": "2014-council:金门县:regional:第1选举区",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2014.json + validated turnout supplements"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：乌丘乡"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "d8d0e1e07a1e7db5bba3e057",
-      "year": 2018,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "金门县",
-      "district": "第1选举区",
-      "recordId": "2018-council:金门县:regional:第1选举区",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2018.json + validated turnout supplements"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：乌丘乡"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "0e5e15460cc238d442e24aa6",
-      "year": 2022,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "金门县",
-      "district": "第1选举区",
-      "recordId": "2022-council:dcfa6138b99cfb8e04b1",
-      "name": "",
-      "field": "council_town_returns",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-council-town-2022.json + validated turnout supplements"
-      ],
-      "notes": [
-        "已知选区范围缺少乡镇明细：乌坵乡"
       ],
       "priority": "P2",
       "research": null,

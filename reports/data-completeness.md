@@ -1,13 +1,13 @@
 # 数据完整性审计
 
-数据基准：`cabf1c62f059c761f2ae625f150627da9e9eeef2`。行数为任务记录数，非缺失候选人总数。
+数据基准：`0e5a0828d8aec32bb5eab8f836d72083849b1fbc`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - conflict: 13
 - partial: 226
-- missing: 2686
+- missing: 2682
 - not_applicable: 6
 
 ## 字段
@@ -15,7 +15,7 @@
 - incumbent_at_election: 2079
 - council_town_statistics: 257
 - candidate_results: 224
-- council_town_returns: 140
+- council_town_returns: 136
 - gender: 133
 - party: 96
 - ballots_cast: 92
@@ -101,15 +101,15 @@
 | 2005 | council | town_statistics | 185 | — | {"expectedTownProfiles":797,"completeTownProfiles":647,"incompleteTownProfiles":150} |
 | 2006 | council | town_breakdown | 13 | 422 | {"expectedContests":13,"missingContests":0} |
 | 2006 | council | town_statistics | 12 | — | {"expectedTownProfiles":46,"completeTownProfiles":35,"incompleteTownProfiles":11} |
-| 2009 | council | town_breakdown | 143 | 2720 | {"expectedContests":144,"missingContests":1} |
+| 2009 | council | town_breakdown | 144 | 2720 | {"expectedContests":144,"missingContests":0} |
 | 2009 | council | town_statistics | 144 | — | {"expectedTownProfiles":525,"completeTownProfiles":525,"incompleteTownProfiles":0} |
 | 2010 | council | town_breakdown | 69 | 2722 | {"expectedContests":69,"missingContests":0} |
 | 2010 | council | town_statistics | 69 | — | {"expectedTownProfiles":435,"completeTownProfiles":435,"incompleteTownProfiles":0} |
-| 2014 | council | town_breakdown | 216 | 5077 | {"expectedContests":217,"missingContests":1} |
+| 2014 | council | town_breakdown | 217 | 5077 | {"expectedContests":217,"missingContests":0} |
 | 2014 | council | town_statistics | 217 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
-| 2018 | council | town_breakdown | 213 | 5605 | {"expectedContests":214,"missingContests":1} |
+| 2018 | council | town_breakdown | 214 | 5605 | {"expectedContests":214,"missingContests":0} |
 | 2018 | council | town_statistics | 214 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
-| 2022 | council | town_breakdown | 214 | 5349 | {"expectedContests":215,"missingContests":1} |
+| 2022 | council | town_breakdown | 215 | 5349 | {"expectedContests":215,"missingContests":0} |
 | 2022 | council | town_statistics | 215 | — | {"expectedTownProfiles":976,"completeTownProfiles":976,"incompleteTownProfiles":0} |
 | 1996 | president | regional | 25 | 100 | {} |
 | 2000 | president | regional | 25 | 125 | {} |
