@@ -555,7 +555,7 @@ function parliamentSvg(row,conf,totalLeg){
 
  return g;
 }
-let parliamentDisplay='full';
+let parliamentDisplay='full';const parliamentSources=new WeakMap();
 function parliamentDisplayGraph(original,mode){
  const clone=original.cloneNode(true),height=Number(clone.dataset.seatOnlyHeight),marker=clone.querySelector('[data-seat-scale="linear"]');
  if(!marker||!Number.isFinite(height))return clone;
@@ -585,9 +585,8 @@ function renderParliaments(out,rows,conf,totalLeg){
    const title=row.label+(row.scopeLabel?' · '+row.scopeLabel:'')+' · 席次分布',graph=parliamentSvg(row,conf,totalLeg);
    const item=card(title,graph?'':(({na:'不适用',unknown:'待核实',missing:'缺档',error:'读取失败'}[row.status]||'待核实')+'：'+(row.reason||'无完整席次资料')),graph?parliamentDisplayGraph(graph,'full'):null);
    if(graph){
-    // Keep a detached source in a hidden holder for full batch exports. Single exports use the visible SVG.
-    const shown=item.querySelector('svg[data-seat-only-height]'),holder=node('div');holder.hidden=true;holder.append(graph);item.append(holder);
-    shown.removeAttribute('data-seat-only-height');
+    // Keep one detached source for batch exports; never duplicate SVG IDs in the live document.
+    const shown=item.querySelector('svg[data-seat-only-height]');parliamentSources.set(shown,graph);
     displays.push(value=>{
      const next=parliamentDisplayGraph(graph,value);shown.replaceChildren(...next.childNodes);shown.setAttribute('viewBox',next.getAttribute('viewBox'));shown.setAttribute('aria-label',next.getAttribute('aria-label'));
     });
@@ -613,7 +612,7 @@ function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
  const groups=parliamentExportGroups(cards),gap=18,padding=24,cardWidth=590,inset=10,tileWidth=cardWidth+2*inset,columns=Math.min(groups.length,requestedColumns|| (groups.length<=4?2:groups.length<=9?3:4));
  const width=padding*2+columns*tileWidth+(columns-1)*gap;
  const tiles=groups.map(group=>group.map(card=>{
-  const original=card.querySelector('svg[data-seat-only-height]'),category=card.dataset.seatCategory||'';
+  const visible=card.querySelector('svg[data-seat-only-height]'),original=parliamentSources.get(visible)||visible,category=card.dataset.seatCategory||'';
   let graph,height;
   if(original){
    graph=original.cloneNode(true);const box=graph.getAttribute('viewBox').split(/\s+/).map(Number);height=box[3];
