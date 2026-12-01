@@ -30,6 +30,10 @@ function matchCounty(source,contests,candidates,context={}){
    const rule=context.corrections?.find(x=>x.year===2004&&x.electorate==='regional'&&x.old_name==='刘ㄧ德'&&x.name==='刘一德'&&x.votes===27691&&Number(x.ballot_number)===2);
    if(rule){a=(index.get(signature(2,2,rule.name))||[]).filter(x=>x.votes===rule.votes&&x.elected===false);if(a.length===1)nameAliases.push({source:r,actual:a[0],rule});}
   }
+  if(!a.length&&context.year===1992&&context.county==='台北市'&&r[1]===1&&r[2]===5&&norm(r[3])==='王建火宣'&&r[4]===true&&r[5]===129019){
+   const rule=context.corrections?.find(x=>x.year===1992&&x.electorate==='regional'&&x.old_name==='王建火宣'&&x.name==='王建煊'&&x.votes===129019&&Number(x.ballot_number)===5);
+   if(rule){a=(index.get(signature(1,5,rule.name))||[]).filter(x=>x.votes===129019&&x.elected===true);if(a.length===1)nameAliases.push({source:r,actual:a[0],rule});}
+  }
   if(a.length!==1){unmatched.push({source:r,matches:a.length});continue}
   mapped.push(a[0]);if(Number.isSafeInteger(r[5])&&a[0].votes!==r[5])voteDifferences.push({source:r,actual:a[0]});if(a[0].elected!==r[4])electedDifferences.push({source:r,actual:a[0]});
  }

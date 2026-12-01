@@ -58,6 +58,9 @@ jobs:
           node --test tests/history-legislative-original-registers.test.cjs
           python scripts/fetch_1992_nccu_original_register.py || echo '1992 direct register unavailable; existing coverage remains unchanged'
           node scripts/import_legislative_original_rosters.cjs
+          node --test tests/history-local-original-registers.test.cjs
+          python scripts/fetch_local_original_registers.py
+          node scripts/import_local_original_rosters.cjs
           node --test tests/history-penghu-aggregation-adjudication.test.cjs
           node --test tests/history-1994-original-returns-integration.test.cjs tests/history-party-coverage.test.cjs tests/history-taipei-adjudication-hsinchu-source.test.cjs
       - name: Preserve prior manual research and refresh generated completeness audit
@@ -88,6 +91,7 @@ jobs:
           PY
           cp reports/data-completeness.md /tmp/old-data-completeness.md
           node scripts/audit_data_completeness.cjs
+          node -e 'const m=require("./reports/data-completeness.matrix.json"); const a=[]; for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!["core","recorded","na"].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==="core"&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});require("fs").writeFileSync("reports/core-completeness-remaining-20261202.json",JSON.stringify({revision:m.revision,remaining:a},null,2)+"\n");console.log("CORE_REMAINING "+JSON.stringify(a))'
           python - <<'PY'
           import pathlib,json
           path=pathlib.Path('reports/data-completeness.md')
@@ -136,7 +140,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f reports/legislative-original-register-verification-20261202.json assets/history-local-2002.json assets/history-council-town-2002.json assets/history-local-1994-council.json sources/history-1994-party-audit.json reports/coverage-evidence-v2.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git add -f sources/history-local-original-registers-20261202.json reports/local-original-register-verification-20261202.json reports/core-completeness-remaining-20261202.json reports/legislative-original-register-verification-20261202.json assets/history-local-2002.json assets/history-council-town-2002.json assets/history-local-1994-council.json sources/history-1994-party-audit.json reports/coverage-evidence-v2.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           if test -f sources/history-legislative-1992-nccu-original-register-20261202.json; then git add -f sources/history-legislative-1992-nccu-original-register-20261202.json; fi
           git diff --cached --stat
           git fetch origin main
