@@ -1,40 +1,40 @@
 {
   "schemaVersion": 1,
-  "revision": "e60b11c0fb7c565e4b23cd036480337cd43bd211",
-  "taskCount": 5018,
+  "revision": "18e05394d6d71fc3665d857a66841236e77023aa",
+  "taskCount": 4806,
   "byPriority": {
     "P0": 483,
     "P1": 394,
     "P2": 34,
-    "P3": 3205,
+    "P3": 2993,
     "P4": 902
   },
   "byYear": {
     "1992": 140,
     "1994": 1851,
-    "1995": 104,
+    "1995": 79,
     "1996": 76,
-    "1998": 321,
+    "1998": 296,
     "2000": 76,
-    "2001": 104,
+    "2001": 79,
     "2002": 210,
-    "2004": 179,
+    "2004": 155,
     "2005": 60,
     "2006": 160,
-    "2008": 179,
+    "2008": 154,
     "2009": 44,
     "2010": 138,
-    "2012": 158,
+    "2012": 136,
     "2014": 187,
-    "2016": 158,
+    "2016": 136,
     "2018": 187,
-    "2020": 158,
+    "2020": 136,
     "2022": 187,
-    "2024": 158,
+    "2024": 136,
     "2026": 183
   },
   "byOffice": {
-    "legislative": 1028,
+    "legislative": 816,
     "council": 1966,
     "township": 828,
     "mayor": 630,
@@ -43,7 +43,7 @@
   "byAuditStatus": {
     "conflict": 4,
     "missing": 1392,
-    "unverified": 3372,
+    "unverified": 3160,
     "partial": 250
   },
   "records": [
@@ -25580,30 +25580,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "065de950317e6566613e0417",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0cc2d6ab6ecfd1f2ca80223d",
       "year": 1995,
       "office": "legislative",
@@ -25700,30 +25676,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0f256571bbd483db526d7e82",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "121c17c2bab6d56087f45549",
       "year": 1995,
       "office": "legislative",
@@ -25734,78 +25686,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1294701ccc2705480f400434",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "14a7e980225d38a7ab288f14",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "15bfc9fcff076775a270d872",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -25844,30 +25724,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1cda0b5fed77cfaf2a7850fa",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1f983d1b92a0508646998c20",
       "year": 1995,
       "office": "legislative",
@@ -25892,54 +25748,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "228a349a4afb21eb47a8f66b",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "23d54ba794329379be413cb9",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "24ed8e333880e6e551af2549",
       "year": 1995,
       "office": "legislative",
@@ -25950,54 +25758,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "296b13671eba97d6d6fd8bb8",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "297d7120c22516cded63185e",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -26132,30 +25892,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "3a62e1bfe15739613e2b1f9c",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "3b62e5e9fbba3cc0d34012bc",
       "year": 1995,
       "office": "legislative",
@@ -26228,54 +25964,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4367438755f8c88c79a13763",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "45e13467352cae69af6d7339",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "49a5241e7919d069f04a0583",
       "year": 1995,
       "office": "legislative",
@@ -26286,30 +25974,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "4a4b370074e3898be47a073b",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -26540,30 +26204,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "722c2d5301ce2f6183508571",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "731842c06c36ff68bc71e014",
       "year": 1995,
       "office": "legislative",
@@ -26766,54 +26406,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "85b7e70505240b6673fb48c8",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8f49ac341156ceeaba2cda95",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -27164,30 +26756,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "baaec2e4b7e84c41c6c88d20",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "bf2960fb990dbd52a9a86425",
       "year": 1995,
       "office": "legislative",
@@ -27356,78 +26924,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "cd37c5bf44c13faebb5d2794",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "cda2241b5b600693aec545bd",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d11d5dab5ea8c9c91f708f90",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "d2a323534b5995d9b7582fbd",
       "year": 1995,
       "office": "legislative",
@@ -27486,30 +26982,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d7745d6203601bc56d326897",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -27620,30 +27092,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e720c2fdd2a8093b12bb52d8",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "e778925f3e8f8710f947727a",
       "year": 1995,
       "office": "legislative",
@@ -27740,30 +27188,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "eba5c917bdeccd1305e916d1",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "f1fb3ebe05523c43d5544fa4",
       "year": 1995,
       "office": "legislative",
@@ -27822,30 +27246,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f668ad4fa8443920b8e81b3a",
-      "year": 1995,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -31916,30 +31316,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "085cd03fc6239b35683b622a",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0bf7fc8809ad6391a484d98d",
       "year": 1998,
       "office": "legislative",
@@ -31974,54 +31350,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "127033c4c9f84b474c256ee6",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "130cd4efd59e55e5c0e9425f",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -32180,54 +31508,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "2dc0932869567e4a9962d829",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3080dcdbdab1dd355bb5f5a7",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "38d7e24cdb74ae48d683460f",
       "year": 1998,
       "office": "legislative",
@@ -32262,78 +31542,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3bc55d34fd93f21192e0e63d",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3c498ab22965f8845c711c56",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3cb152564a9535ee44b34de6",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -32396,30 +31604,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4336a4d45d1c1456ecefe107",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "438b98af9122888530cf4ab4",
       "year": 1998,
       "office": "legislative",
@@ -32430,30 +31614,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "4755efbc1328de033530c797",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -32636,30 +31796,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5861026c5ca169bf9abe680d",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5a0820757ee07554973adbd2",
       "year": 1998,
       "office": "legislative",
@@ -32694,30 +31830,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5dd31a79f2607235527e2c9d",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -32804,30 +31916,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "65ce1624375c7f27d1deb489",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "68b679dab7638f033ef49ced",
       "year": 1998,
       "office": "legislative",
@@ -32838,30 +31926,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "68f47312dd6d9a6131f830eb",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -33140,30 +32204,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "8680d3b672cffe1b8765d736",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "8786a6c7561343cb39a1fe95",
       "year": 1998,
       "office": "legislative",
@@ -33246,78 +32286,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8f627982ceb4181f00f3df4b",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "924567425b5ad5ac438f1c12",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "97a782d64d2a3cfffd629883",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -33428,30 +32396,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "9d0b4f9a4bb9e889a2cb30ed",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "9d0cbaea7c5468d3bfc59aaa",
       "year": 1998,
       "office": "legislative",
@@ -33524,54 +32468,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a440e411bec2ddbd872d8325",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a4e10f76ff9d86531954ba88",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "a5a4fd696785ec24562f6bb4",
       "year": 1998,
       "office": "legislative",
@@ -33606,30 +32502,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "afb267c7882e2078f52bf05a",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -33702,30 +32574,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b910ed7849481653b4c9d519",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -33990,54 +32838,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "dfd249522c049be529a16277",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "e24163d0a4c3bc9abceece92",
-      "year": 1998,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -39308,30 +38108,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0059c16cca1f7248ed6b8618",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "015d14b23a0665d77e6bd584",
       "year": 2001,
       "office": "legislative",
@@ -39380,30 +38156,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "045f632104483a795cccda02",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "084eac8dd09ee743d83ce54b",
       "year": 2001,
       "office": "legislative",
@@ -39422,30 +38174,6 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "09abeaae5d9fac25db0954d1",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
@@ -39476,78 +38204,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0adb745c31285c2b096a9f23",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0b27872b6e9a72fecd6f5d4f",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "116e458900b0452562135dbd",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "12154cae1dd80f7b542d4c68",
       "year": 2001,
       "office": "legislative",
@@ -39558,54 +38214,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "12a63724d17e23fdd46e46ce",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "12e7c243f22619830af99472",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -39764,30 +38372,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "21aede8d3ad2eef2fa02d6c7",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2d5392b8acdc1ad75b7639fc",
       "year": 2001,
       "office": "legislative",
@@ -39846,54 +38430,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "2fd03e6ee42bfb8125afdcc2",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3135c6130ea7b1869f1f04fb",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -40124,30 +38660,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4ea19c543fe107c18e9015de",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "4eb35d2c313ff985337d401d",
       "year": 2001,
       "office": "legislative",
@@ -40268,30 +38780,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5b63059193b257681801ef03",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "5e2e46fa86a1432240b99041",
       "year": 2001,
       "office": "legislative",
@@ -40388,30 +38876,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "6969bd492df9fb8b41de1a66",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "6bb22c85fba5a5e44df04bae",
       "year": 2001,
       "office": "legislative",
@@ -40436,30 +38900,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "75cd533400e0778830111535",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "75d625e50728814d2942b226",
       "year": 2001,
       "office": "legislative",
@@ -40470,54 +38910,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "7bcaaca4a28a717385bbf9d6",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "7f6bc0bf9710464de6990e37",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -40638,30 +39030,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8f33bafb0fd88dee989a705c",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -40820,54 +39188,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "9db6ff0940506cc61d83d638",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9fd86aa65ae1c41dc1d7dd84",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "a07c19fb9c1d280f95daba88",
       "year": 2001,
       "office": "legislative",
@@ -40902,30 +39222,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a2694f86b5c278f5c334d1f3",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -41204,30 +39500,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "c227c8a8e18d82597d51f4a6",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "c5b5d10f7589cf478bd5e2a1",
       "year": 2001,
       "office": "legislative",
@@ -41468,30 +39740,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "d5b39a865d4678c4a7d5d654",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "d5f65c1ac4ded03089355f3d",
       "year": 2001,
       "office": "legislative",
@@ -41636,30 +39884,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e169c5e12d49bac50e5334d0",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "e211b872abb9182e1f99f772",
       "year": 2001,
       "office": "legislative",
@@ -41670,30 +39894,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "e58f6aac5933a67eca18370e",
-      "year": 2001,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -46844,30 +45044,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0000020fe8a33be53375bb62",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "00e6069ad025a87ddb38f5c7",
       "year": 2004,
       "office": "legislative",
@@ -46878,30 +45054,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "06d74dd9e280f7184289fb55",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -46950,30 +45102,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0e6a95bf8b5803bf17931cfa",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -47046,30 +45174,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "14f23e2eea290475fc99840a",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -47204,30 +45308,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "21962609cb60148e7da9f1ef",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2c28b8deb4401b3e7399e077",
       "year": 2004,
       "office": "legislative",
@@ -47262,30 +45342,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3297267e067eff31054d0473",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -47420,30 +45476,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4713a078d5460d242d6f6b54",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "48936745dc562ab8083a7998",
       "year": 2004,
       "office": "legislative",
@@ -47454,30 +45486,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5026ec42aac2dd4d77747461",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -47598,30 +45606,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "60b77fd666f9a78e42251d88",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -47828,30 +45812,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "763269d8697ea67feeda85af",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "7bba6e4fc3816479959a2467",
       "year": 2004,
       "office": "legislative",
@@ -48020,30 +45980,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "915ccc213164896d6ac5ad8c",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "91f6429b445276844954e68e",
       "year": 2004,
       "office": "legislative",
@@ -48116,30 +46052,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "98216b65fde10a01f082bb0e",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "98c6d148233d6c5e99020e9e",
       "year": 2004,
       "office": "legislative",
@@ -48164,30 +46076,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a209a6d0fdc0ee06f9444266",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "a4e8d943ea5d0f4ce5bd8571",
       "year": 2004,
       "office": "legislative",
@@ -48198,30 +46086,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a4fcee220ef3b841e968bd8c",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -48308,30 +46172,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b0885cc0d820340ed25f238a",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "b0f430d7b3f9f2ea529eb11a",
       "year": 2004,
       "office": "legislative",
@@ -48342,30 +46182,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b17790fb7b72a0c79d9c5ea8",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -48428,30 +46244,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "bb7fbf3d818d136bd15d1a46",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "bcc0098a6eaf92fec0ffc6d1",
       "year": 2004,
       "office": "legislative",
@@ -48462,30 +46254,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bef9d41088f441ab0ce398a1",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -48534,30 +46302,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c162620e1a5cd8f94b9a0740",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -49004,30 +46748,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e7b5a2a4a217d7ceecab09cc",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "eae6480d2e6163042ba27318",
       "year": 2004,
       "office": "legislative",
@@ -49100,54 +46820,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "f3717b215278561979a5495c",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f3806d9caeb83bd7dc55647f",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "f72b8d63bf071d6e28bb88b4",
       "year": 2004,
       "office": "legislative",
@@ -49196,30 +46868,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "fb915ae70b5a09c0060148fb",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "fd0d39f20d493ea2a19d1129",
       "year": 2004,
       "office": "legislative",
@@ -49254,30 +46902,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fe0f60d6d4d9f92bfb63eb3e",
-      "year": 2004,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -56420,30 +54044,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "00fc585587a8f88aff005dd0",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "01a63170d30f628b2930a43b",
       "year": 2008,
       "office": "legislative",
@@ -56550,30 +54150,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "12dc1c629241cb89ae921c62",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -56804,30 +54380,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "2330fdf169079fdb0e1574ef",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2449aab91d3008dd7e1aa9b7",
       "year": 2008,
       "office": "legislative",
@@ -56900,30 +54452,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "26f710c588da4633f55e8335",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2db899e3aa9c162e4c784ae3",
       "year": 2008,
       "office": "legislative",
@@ -56958,30 +54486,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3270ad9ae68214041bacf35f",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -57068,30 +54572,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "3e3025bd1787b1faf2392355",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "41001078ee4e0d526a8f9726",
       "year": 2008,
       "office": "legislative",
@@ -57102,30 +54582,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "44c72b6ec5847da57c7a96a5",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -57260,30 +54716,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "50bfec45940e7ff04c692a0f",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "50f5401445239010741c293a",
       "year": 2008,
       "office": "legislative",
@@ -57342,30 +54774,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5869e1544cb12f879ab68b6c",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -57476,30 +54884,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "64da6e2776713d0085d716ed",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "67c633ad6abae8beb527f8c1",
       "year": 2008,
       "office": "legislative",
@@ -57510,78 +54894,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "67f4d06c0d9351be9e6a266b",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "693c4acd9b48d9c9d72c3783",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "694ed112cc0d875cfc42f45a",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -57668,30 +54980,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "7a14cb0d3e3aa0364a010d99",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "808fe6c55c8b1ff8245ba981",
       "year": 2008,
       "office": "legislative",
@@ -57734,30 +55022,6 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "83cb8ca08b0c0358cccda64a",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
@@ -57966,30 +55230,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "98d89c4de690c16ff812a123",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -58364,30 +55604,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b3eff3e0510fb825fc5a14c5",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "b424de688065bbc8167a1b7e",
       "year": 2008,
       "office": "legislative",
@@ -58398,30 +55614,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b765030c68fe35450291759e",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -58484,30 +55676,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b9e598c3818bc79ffaaed97a",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "bbe0f3f17ca9ba5b43ceecd1",
       "year": 2008,
       "office": "legislative",
@@ -58518,30 +55686,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bc38f269e5806d8e45aeddf0",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -58604,30 +55748,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "cc50d05d0b94dde7abfcceb5",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原高雄县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "cc62bc3d000dce38387c41e0",
       "year": 2008,
       "office": "legislative",
@@ -58638,54 +55758,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d0bcae9018b591dd383be4c8",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d3ed337a0fba57689e00d08f",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -58820,30 +55892,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "f396ac8419f3c73c9ba69ba1",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "f4fa5c77c7fd7e8db324f1f6",
       "year": 2008,
       "office": "legislative",
@@ -58854,30 +55902,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fd1dac057f87c2060e107702",
-      "year": 2008,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -65084,30 +62108,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "012a53ff2f455f00a2d4fc2c",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "01e825104b4a309a9297600a",
       "year": 2012,
       "office": "legislative",
@@ -65252,30 +62252,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1ecf6c869f074026c2431929",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1f5c0dd1959ac7dd7a7495d0",
       "year": 2012,
       "office": "legislative",
@@ -65286,78 +62262,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "22201e68ea923ef77353539c",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "22f92b2b9e26787701c74e9c",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "26b39b7b438e959f4bfb9299",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -65444,30 +62348,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "331e1faf96d80b1e61a1f887",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "380ee25cc35472cfec1c1a01",
       "year": 2012,
       "office": "legislative",
@@ -65502,30 +62382,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "3bc8f09d5924af2e1e86c1bd",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -65588,30 +62444,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "42b0e4969311300b5423ca6c",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "45741f6697bf56d23886a1c5",
       "year": 2012,
       "office": "legislative",
@@ -65660,54 +62492,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4c025d11f7b9e83e910dfdcb",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "4dbb02c63dc0b5b9fc301bb6",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "4e77b6b1aa2b18af8ccf7c07",
       "year": 2012,
       "office": "legislative",
@@ -65742,30 +62526,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "52a97683a1429c7d63b9fe8b",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -65900,30 +62660,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5f770c439b8a43072a523f13",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "6047eb0902e9f47bee21adf2",
       "year": 2012,
       "office": "legislative",
@@ -65934,30 +62670,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6658691a5550a22f4981c145",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -66078,30 +62790,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "7a7230a9cd49ef314943cd06",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -66356,30 +63044,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "9282c3f415d04f65215162ab",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "93c6d0a1bd2d7c2eae8f31fc",
       "year": 2012,
       "office": "legislative",
@@ -66476,30 +63140,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a527dde4ceb1c7f5692c2ebb",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "a6dd0bd75c14b69d411cfff2",
       "year": 2012,
       "office": "legislative",
@@ -66534,30 +63174,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b04aa6eab3244d1083b9c0fa",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -66702,30 +63318,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bce3358469615263c147dc1b",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -67028,30 +63620,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e7f7138577d9d1da56fa4f1d",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "eb28100235bcaaba412439d0",
       "year": 2012,
       "office": "legislative",
@@ -67110,30 +63678,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f3e08bf18810191731ce40a4",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -67220,30 +63764,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "f8c35dcca1df0aa648d1d1e1",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "fa04b017c194a29aff633faa",
       "year": 2012,
       "office": "legislative",
@@ -67254,30 +63774,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fd94d5068dc9b428891e8e9b",
-      "year": 2012,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -73508,30 +70004,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0deb93978f5bee331d95098e",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "0e12934f4df7fce89dad66c9",
       "year": 2016,
       "office": "legislative",
@@ -73604,30 +70076,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "127cc244ab2d114775b594a4",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "17358e1cc944950f595b5123",
       "year": 2016,
       "office": "legislative",
@@ -73638,30 +70086,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "18471c58c2f87a8fc0ed6322",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -73830,54 +70254,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "331e9ea3736470605c77ae4a",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "344fc9c74c8849d6ab88a632",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -74300,30 +70676,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "60656ff4bcef8e8deb2c46a5",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "63f2315e688e1385b1d6c5c4",
       "year": 2016,
       "office": "legislative",
@@ -74358,30 +70710,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6d0a03eb820d7dec13512c07",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -74468,54 +70796,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "767d1138de96014ce1da175e",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "77c989fcc70f1b38e5531987",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "7e49683fad5f8aa6f99e9557",
       "year": 2016,
       "office": "legislative",
@@ -74564,30 +70844,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "89995d6f8336e09ba18da950",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "89c59e9a0b632772d63c5bf1",
       "year": 2016,
       "office": "legislative",
@@ -74598,54 +70854,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8c4083f322202a78fcefe156",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8ccf520d238ef44ac221a4fd",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -74718,78 +70926,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "999f0e3bceb7a9e8ba46dffe",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9a86f1dbddfd3db16319d7ce",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9fe374439278927dc2612171",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -74972,30 +71108,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "bb9bfb0c2267f49b6475f6fe",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "bc08c09d8a860bac3d15890b",
       "year": 2016,
       "office": "legislative",
@@ -75062,30 +71174,6 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bf17cb0c3066da0a6cff30be",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
@@ -75212,30 +71300,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "dfe1dac05e2229320ba46250",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "e0a9bf85f0b288021db4c7ee",
       "year": 2016,
       "office": "legislative",
@@ -75284,30 +71348,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e75948aed2d3b0c2a88a97d0",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "e85130c90a8983ebd3ec913a",
       "year": 2016,
       "office": "legislative",
@@ -75342,78 +71382,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "eb793a6289044ed21b8e3faf",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "eca657ef5ea29fc0a30c0119",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ed6260187db5129bdd6a610b",
-      "year": 2016,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -81788,54 +77756,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "13dfd0d388e6975ed84b67c0",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "188815cb4d92f12c7cd7bcbf",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1bb26ed2d19deababe47d2ba",
       "year": 2020,
       "office": "legislative",
@@ -82172,30 +78092,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "393d42acdc41504d34bd48f8",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "3d8b4c53545dae55e6bca33d",
       "year": 2020,
       "office": "legislative",
@@ -82364,30 +78260,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4ffe36cece8a7ac185c5a414",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "50f38d2d1203e9e9d7afc588",
       "year": 2020,
       "office": "legislative",
@@ -82398,54 +78270,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "51aca6ae453927bd18659acb",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5374421456e9c3cfef786751",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -82556,30 +78380,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "5da76aa086799eb0baf491bf",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "642e5b6caad06e848423fab9",
       "year": 2020,
       "office": "legislative",
@@ -82628,30 +78428,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "6b7bc8cd815ac0a138de57d5",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "72cb1420009064c6f56c7aa3",
       "year": 2020,
       "office": "legislative",
@@ -82676,78 +78452,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "77e87b9509977d7a6bbe9fa1",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "781fa6203cd622baa3715e67",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "87f01cbb8c6fc357469b32cf",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "8b6af015e8ed036d24d88b71",
       "year": 2020,
       "office": "legislative",
@@ -82758,30 +78462,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "90bee7c49f93b80ceca3dcbd",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -82916,30 +78596,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "a40f0bb8da1d234feb76e54a",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "a770ea5ef370b8f5454e8b52",
       "year": 2020,
       "office": "legislative",
@@ -83006,78 +78662,6 @@
       ],
       "notes": [
         "全区及不分区名录独立证据待核"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b229767eaf9549bae6a32085",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b3237dead0793fff2397ae1d",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "b386484f700736c39993b745",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
       "research": null,
@@ -83228,30 +78812,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "bbae5b373d63f833b1a479b9",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "bc043180f7ca555128035d57",
       "year": 2020,
       "office": "legislative",
@@ -83300,30 +78860,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "c6ebe1be815015520854ef43",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "c83d663b700350b234e23d3b",
       "year": 2020,
       "office": "legislative",
@@ -83334,30 +78870,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c9fa16e77f599168bb9aafd8",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -83588,30 +79100,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "e4fa880c87ff5753af2028de",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "ea7b1e7adc1f8cb0ec10bc2b",
       "year": 2020,
       "office": "legislative",
@@ -83684,30 +79172,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "f2234ee54d7d69a35454980e",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "f275904a3f5817096d6cfe31",
       "year": 2020,
       "office": "legislative",
@@ -83766,30 +79230,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f507080f36446934492cdafc",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -89972,54 +85412,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "0b0e12d747eaabc40d17b0b3",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "云林县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "0c0fc18cf368529373ac0d9d",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "彰化县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1748a9e70a5fa85869af72e9",
       "year": 2024,
       "office": "legislative",
@@ -90068,30 +85460,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1b928aa7d2a5a7099feb44a1",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1ea8a241e3bd605a9bc09106",
       "year": 2024,
       "office": "legislative",
@@ -90126,30 +85494,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "202d710801fe2eed9167d46f",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -90260,30 +85604,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "2b450ef8e5063ddac026b3e0",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "355e53cd6be16e0e9c99f7ee",
       "year": 2024,
       "office": "legislative",
@@ -90318,30 +85638,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "46b78e9de74c776a6d0799e1",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -90510,54 +85806,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "57e8f7f9545d34f64dea99c1",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5c303e47b00e414f376c5486",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -90932,30 +86180,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "87e5f8bde3048ec700536346",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "880c0cbc84d6fbc13f5e30d9",
       "year": 2024,
       "office": "legislative",
@@ -91172,30 +86396,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "9b37ee17a4faa90e4b173e4c",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "9f7a4963c088310ea5187ee3",
       "year": 2024,
       "office": "legislative",
@@ -91254,30 +86454,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "a206c145732135314a31c3db",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -91484,30 +86660,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "b488314959d238d31c3dde87",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "b71a38a0fc2537ffcdec9f56",
       "year": 2024,
       "office": "legislative",
@@ -91604,102 +86756,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "bd011a5d778efb8102cc261e",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bf345cb7779894ab19be6d9d",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "bf8c3c659493b4566f5f331f",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "c48a1bfc99b12099ebbc38e0",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "高雄市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "c912413ae26dadd09f6df952",
       "year": 2024,
       "office": "legislative",
@@ -91782,30 +86838,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "dbf0a1064d1feab8ef7c9f7f",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -91940,54 +86972,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "f928f2b9a41c4049950a1484",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新北市／台北县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "f998e0b02592fbfa09b1b053",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "fa437fe476c2bd2d0d90a3e0",
       "year": 2024,
       "office": "legislative",
@@ -91998,54 +86982,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fa72895f8c9a231777f4c5ed",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fb5952ff31cd57c8b1842b87",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -92094,30 +87030,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ffc7044d54ba83a3b0cd720a",
-      "year": 2024,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
