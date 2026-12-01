@@ -32,10 +32,10 @@ test('Legislative historical coverage uses verified separate turnout files in al
   assert.equal(summary.missingParty,0,year+' party must be known');
   assert.equal(summary.missingNumber,0,year+' ballot numbers must be available');
   if(year===1992){
-   assert.equal(summary.status,'partial','1992 regional township archives remain partial');
+   assert.ok(['partial','conflict'].includes(summary.status),'1992 regional township archives remain incomplete or conflicted');
    assert.equal(summary.missingTurnout,0,'1992 national turnout profiles are cross-checked');
    assert.equal(summary.missingIncumbent,0,'1992 candidate incumbent attributes are complete, including a source-graded crosscheck');
-   for(const county of ['原高雄市','金门县','连江县'])assert.equal(result.counties.find(c=>c.county===county).dataStatus,'partial',county+' known township gaps must remain visible');
+   for(const county of ['原高雄市','金门县','连江县'])assert.ok(['partial','conflict'].includes(result.counties.find(c=>c.county===county).dataStatus),county+' known township gaps must remain visible');
    assert.equal(result.all.townProfileGaps,19);
    assert.equal(result.all.missingVotes,0);
   }else{

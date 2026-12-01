@@ -37,3 +37,10 @@ test('minority and village scope descriptions are not invented town rosters',()=
  assert.equal(C.explicitTownScope({scope_names:['甲乡某村']}),null);
  assert.equal(C.explicitTownScope({scope_names:['全市']}),null);
 });
+
+test('Wuqiu variants identify the same township and do not create false gaps',()=>{
+ const s={...snapshot,contests:[{...snapshot.contests[0],scope_names:['甲乡','乌丘乡']}]};
+ const r=[rows[0],{...rows[1],town:'乌坵乡'}],p=[profiles[0],{...profiles[1],town:'乌丘乡'}];
+ assert.equal(analyze(evidence,r,p,s).dataStatus,'complete');
+ assert.equal(A.scanCouncilTownCoverage(s,{d:{rows:r}},'fixture').issues.length,0);
+});

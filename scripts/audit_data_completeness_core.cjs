@@ -84,10 +84,10 @@ function scan(s,year,kind,source,ctx={}){
 function scanCouncilTownCoverage(s,byContest,source){
  const issues=[],coverage=[],ids=new Set(s.elections.filter(e=>e.office==='council').map(e=>e.election_id));
  const contests=s.contests.filter(c=>ids.has(c.election_id)&&String(c.election_date||s.year).slice(0,4)===String(s.year));
- const {explicitTownScope}=require('../history-coverage.js');
+ const {explicitTownScope,canonicalTown}=require('../history-coverage.js');
  const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('鄉','乡').replaceAll('鎮','镇').replaceAll('區','区');
  for(const d of contests){
-  const a=byContest[d.contest_id],expected=explicitTownScope(d,norm),actual=new Set((a?.rows||[]).map(r=>norm(r.town)));
+  const a=byContest[d.contest_id],expected=explicitTownScope(d,norm),actual=new Set((a?.rows||[]).map(r=>canonicalTown(norm(r.town))));
   const missing=expected?[...expected].filter(t=>!actual.has(t)):[];
   if(a?.rows?.length&&missing.length)issues.push({year:s.year,office:'council',electorate:d.electorate,level:'contest',county:d.county_name,district:d.district_name,id:d.contest_id,status:'missing',fields:'council_town_returns',source,note:'已知选区范围缺少乡镇明细：'+missing.join('、')});
   else if(!a?.rows?.length)issues.push({

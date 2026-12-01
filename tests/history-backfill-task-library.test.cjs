@@ -16,3 +16,8 @@ test('stale or incomplete scans may not replace the task library',()=>{
  assert.throws(()=>buildTaskLibrary(audit,{...matrix,revision:'b'},policy),/revision/);
  assert.throws(()=>buildTaskLibrary({...audit,errors:['read failed']},matrix,policy),/incomplete/);
 });
+
+test('unpublished results are not a historical data gap',()=>{
+ const a={...audit,issues:[[2026,'mayor','','year','','','','','not_yet_available','official_results','','']]};
+ const b=buildTaskLibrary(a,{revision:'a',offices:{}},policy);assert.equal(b.taskCount,0);
+});

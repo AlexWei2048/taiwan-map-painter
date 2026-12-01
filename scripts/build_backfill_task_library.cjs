@@ -3,7 +3,7 @@ const crypto=require('node:crypto');
 const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
-const active=new Set(['missing','partial','unverified','conflict','unscanned','not_yet_available']);
+const active=new Set(['missing','partial','unverified','conflict','unscanned']); // not yet available is not a missing historical record
 const norm=s=>String(s??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('鄉','乡').replaceAll('鎮','镇').replaceAll('區','区').replaceAll('連','连').replaceAll('門','门').replaceAll('東','东').replaceAll('蓮','莲').replaceAll('雲','云').replaceAll('園','园');
 const identityFields=new Set(['gender','incumbent','incumbent_at_election','deputy_gender','nominee_gender','nominee_incumbent']);
 const priority=t=>t.auditStatus==='unscanned'?'P0':identityFields.has(t.field)?'P4':t.auditStatus==='conflict'?'P0':t.year===1994&&t.office==='council'?'P0':t.year===1994&&t.office==='township'?'P1':/town|profile|registered|ballots|invalid|valid_votes|turnout/.test(t.field)?'P2':'P3';

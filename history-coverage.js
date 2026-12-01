@@ -5,6 +5,8 @@
  const officeNames={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'};
  const labels={recorded:'完整收录',core:'核心完整',partial:'部分缺失',missing:'缺档',conflict:'数据冲突',unknown:'待核实',partial_verified:'部分已核实',na:'不适用',error:'读取失败'};
  const valid=v=>Number.isSafeInteger(v)&&v>=0;
+ // Exact aliases confirmed in the original council town archives. Never infer a missing vote.
+ const canonicalTown=v=>String(v??'').trim().replace(/^[乌烏][丘坵][乡鄉]$/,'乌坵乡');
  const defaultNorm=v=>String(v||'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('蓮','莲').replaceAll('東','东').replaceAll('門','门').replaceAll('雲','云').replaceAll('連','连').replaceAll('園','园');
  // Administrative existence is not a vote result. Preserve each merger's old city/county.
  const mergedCities=['台中市','台南市','高雄市'];
@@ -151,7 +153,7 @@
  // description, a countywide minority electorate, or an unspecified scope is not a roster.
  function explicitTownScope(d,norm=defaultNorm){
   if(d?.electorate&&d.electorate!=='regional')return null;
-  const a=(d?.scope_names||[]).flatMap(t=>String(t).split(/[、，,；;]+/)).map(norm).filter(Boolean);
+  const a=(d?.scope_names||[]).flatMap(t=>String(t).split(/[、，,；;]+/)).map(t=>canonicalTown(norm(t))).filter(Boolean);
   return a.length&&a.every(t=>/^[^\s（）()]+[乡鄉镇鎮市区區]$/.test(t)&&!/(原住民|少数民族|全县|全市|全縣|全區|全区|部分|所辖|所轄|及|与|與)/.test(t))?new Set(a):null;
  }
  function evaluateV2(snapshot,office,norm,options,result,contestById,members,legislativeProfile){
@@ -182,7 +184,7 @@
   const rowKey=(el,county,id)=>el+'|'+county+'|'+id;
   const rowIndex=group(townRows,r=>rowKey(r.electorate||'regional',norm(r.county),r.electorate==='party'?norm(r.party):ident(r.number,r.name||r.candidate)));
   const nationalIndex=group(townRows,r=>rowKey(r.electorate||'regional','*',r.electorate==='party'?norm(r.party):ident(r.number,r.name||r.candidate)));
-  const townProfileIndex=new Map((snapshot.townProfiles||[]).filter(p=>!p.office||p.office===office).map(p=>[norm(p.county)+'|'+norm(p.town),p]));
+  const townProfileIndex=new Map((snapshot.townProfiles||[]).filter(p=>!p.office||p.office===office).map(p=>[norm(p.county)+'|'+canonicalTown(norm(p.town)),p]));
   const profileOK=(p,v)=>p&&Object.keys(fields).every(k=>valid(p[k]))&&p.registered_voters>=p.ballots_cast&&p.ballots_cast===p.valid_votes+p.invalid_votes&&p.valid_votes===v;
   const groupByCounty=group([...contestById.values()],d=>countyKey(norm(d.county_name),year));
   const candidateIds=new Map(observed.map(b=>[b,new Set()]));
@@ -211,10 +213,10 @@
    let split=!!archive?.rows?.length,splitProfiles=false;
    const expectedScope=office==='council'?explicitTownScope(d,norm):null;
    if(split){
-    const towns=group(archive.rows,r=>norm(r.town));
+    const towns=group(archive.rows,r=>canonicalTown(norm(r.town)));
     const missing=expectedScope?[...expectedScope].filter(t=>!towns.has(t)):[];
     if(missing.length){split=false;for(const x of targets)geographyGaps.get(x).push({contestId:id,district:d.district_name,towns:missing});}
-    const pp=group(archive.town_profiles||[],p=>norm(p.town));
+    const pp=group(archive.town_profiles||[],p=>canonicalTown(norm(p.town)));
     const fs=Object.keys(fields);
     splitProfiles=split&&pp.size===towns.size&&[...towns].every(([t,rr])=>pp.get(t)?.length===1&&profileOK(pp.get(t)[0],rr.reduce((n,r)=>n+r.votes,0)))&&fs.every(f=>valid(d[f])&&[...pp.values()].reduce((n,p)=>n+p[0][f],0)===d[f]);
    }
@@ -227,7 +229,7 @@
      if(!rr.length||rr.some(r=>!valid(r.votes))||rr.reduce((a,r)=>a+r.votes,0)!==c.votes)ok=false;
      picked.push(...rr);
     }
-    const towns=group(picked,r=>norm(r.county)+'|'+norm(r.town));
+    const towns=group(picked,r=>norm(r.county)+'|'+canonicalTown(norm(r.town)));
     // Every observed town must have one row per candidate, including recorded zeros.
     const missing=expectedScope?[...expectedScope].filter(t=>![...towns.keys()].some(k=>k.endsWith('|'+t))):[];
     if(missing.length)for(const x of targets)geographyGaps.get(x).push({contestId:id,district:d.district_name,towns:missing});
@@ -244,6 +246,7 @@
     const a=snapshot.geographicProfiles?.[el]?.[level]?.[county],t=options.turnout?.ballots?.[el]?.[level]?.[county];
     const v=level==='town'?(a?.[town]??t?.[town]):(a??t);
     const p=Array.isArray(v)?Object.fromEntries(Object.keys(fields).map((f,i)=>[f,v[i]])):null;
+    if(p&&Object.keys(fields).every(f=>valid(p[f]))&&!profileOK(p,n))duplicate(b);
     for(const x of [all,b].filter(Boolean))add(x,level==='town'?'legislative_town_profile':'legislative_county_profile',level==='town'?'乡镇分票种投票统计':'县市分票种投票统计','geography',profileOK(p,n));
    }
   }
@@ -377,7 +380,7 @@
   return options;
  }
 
- const api={analyze,prepareOptions,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope};
+ const api={analyze,prepareOptions,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
