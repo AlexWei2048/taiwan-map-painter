@@ -441,7 +441,13 @@ function legislativeParliamentSections(snapshot,year){
    const votes=records.reduce((n,c)=>n+(Number.isFinite(c.votes)?c.votes:0),0);
    complete=records.length>0&&contests.every(c=>{const rs=records.filter(r=>r.contest_id===c.contest_id);return rs.length>0&&rs.every(r=>Number.isSafeInteger(r.votes)&&r.votes>=0&&String(r.party_name??'').trim()&&!/缺失|待核|未知/.test(r.party_name))&&(!Number.isSafeInteger(c.valid_votes)||rs.reduce((n,r)=>n+r.votes,0)===c.valid_votes)})&&(expected===null||expected===votes);
    // Seats are independently verifiable even if a candidate vote is missing.
-   seatsComplete=contests.length>0&&contests.every(c=>{const rs=records.filter(r=>r.contest_id===c.contest_id);return Number.isSafeInteger(c.seats)&&c.seats>0&&rs.length>0&&rs.every(r=>typeof r.elected_official==='boolean'&&String(r.party_name??'').trim()&&!/缺失|待核|未知/.test(r.party_name))&&rs.filter(r=>r.elected_official).length===c.seats});
+   // Independently verify the statutory national seat quota; a missing entire
+   // district must not masquerade as a complete ballot.
+   const nationalQuotas=year===1992?[119,3,3]:year===1995?[122,3,3]:[1998,2001,2004].includes(year)?[168,4,4]:[2008,2012,2016,2020,2024].includes(year)?[73,3,3]:null;
+   const quota=nationalQuotas?.[['regional','mountain','plains'].indexOf(ballot)];
+   const coverage=Number.isSafeInteger(quota)&&contests.every(c=>Number.isSafeInteger(c.seats)&&c.seats>0)&&contests.reduce((n,c)=>n+c.seats,0)===quota;
+   complete=complete&&coverage;
+   seatsComplete=coverage&&contests.every(c=>{const rs=records.filter(r=>r.contest_id===c.contest_id);return rs.length>0&&rs.every(r=>typeof r.elected_official==='boolean'&&String(r.party_name??'').trim()&&!/缺失|待核|未知/.test(r.party_name))&&rs.filter(r=>r.elected_official).length===c.seats});
    nominationsComplete=complete;valid=complete?votes:null;
    for(const c of records){const r=add(c.party_name);r.votes+=Number.isFinite(c.votes)?c.votes:0;r.candidates++;r.elected+=Number(c.elected_official===true)}
   }
