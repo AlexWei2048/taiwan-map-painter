@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-01",
+  "baseline": "ab65667382323f50c6e853487d755958f35789c3",
+  "fields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "checks": [
+    {
+      "year": 2002,
+      "county": "台北县",
+      "district": 10,
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "58c30998d981378ba1a2ccc47e15cbe06802e4bd",
+      "towns": [
+        [
+          "新店市",
+          200011,
+          76009,
+          75275,
+          734
+        ],
+        [
+          "深坑乡",
+          14658,
+          7017,
+          6862,
+          155
+        ],
+        [
+          "石碇乡",
+          5923,
+          4479,
+          4372,
+          107
+        ],
+        [
+          "坪林乡",
+          4923,
+          4390,
+          4279,
+          111
+        ],
+        [
+          "乌来乡",
+          1971,
+          893,
+          875,
+          18
+        ]
+      ],
+      "districtMirror": [
+        227304,
+        92788,
+        91663,
+        1125
+      ],
+      "districtNccuAlternate": [
+        227304,
+        92727,
+        91603,
+        1124
+      ],
+      "countyTownSum": [
+        2512566,
+        1087981,
+        1072216,
+        15765
+      ],
+      "countyMirror": [
+        2512384,
+        1087987,
+        1072216,
+        15771
+      ],
+      "candidateVoteSum": 91663,
+      "decision": "保留冲突；镜像全部台北县选区行 DistrictName 均为10，末行与现有第10区统计相符，但不可仅按该代码匹配。差异源自上游，选举人数不推算。",
+      "townSum": [
+        227486,
+        92788,
+        91663,
+        1125
+      ],
+      "townDistrictDifference": [
+        182,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "year": 1998,
+      "county": "新竹县",
+      "district": 11,
+      "electorate": "mountain",
+      "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1998_87年山地原住民縣市議員選舉/VoteRegionProfile.csv",
+      "sourceBlob": "c464db3f8776fa5877fd1c2edb561d88bba5a2cb",
+      "towns": [
+        [
+          "竹东镇",
+          951,
+          438,
+          430,
+          8
+        ],
+        [
+          "芎林乡",
+          54,
+          23,
+          21,
+          2
+        ],
+        [
+          "北埔乡",
+          15,
+          11,
+          11,
+          0
+        ],
+        [
+          "宝山乡",
+          6,
+          7,
+          5,
+          2
+        ],
+        [
+          "峨眉乡",
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          "五峰乡",
+          2991,
+          2420,
+          2359,
+          61
+        ]
+      ],
+      "districtMirror": [
+        4018,
+        2900,
+        2827,
+        73
+      ],
+      "countyMirror": [
+        8678,
+        6264,
+        6088,
+        176
+      ],
+      "decision": "保留冲突；宝山乡投票数大于选举人数，不能因六乡镇总和一致而消除冲突。",
+      "townSum": [
+        4018,
+        2900,
+        2827,
+        73
+      ],
+      "townDistrictDifference": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
