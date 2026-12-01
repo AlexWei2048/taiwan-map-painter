@@ -2950,8 +2950,9 @@ test('Published-only 2026 results can load in history, switch offices and return
  await page.locator('#regions path[data-region]').first().waitFor();
  await page.locator('#categoryHistory').click();
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
- await page.locator('#historyRefresh2026').click();
- await page.waitForFunction(()=>document.querySelector('#historyRefresh2026Status').textContent.includes('尚未发布'));
+ assert.equal(await page.locator('#historyRefresh2026,#historyRetry').count(),0);
+ await page.evaluate(()=>History2022View.check2026Availability());
+ assert.equal(await page.evaluate(()=>History2022View.publicationCheckStatus()),'awaiting');
  assert.equal(await page.locator('#historyYear').inputValue(),'2022');
  const fake=await page.evaluate(()=>{
   const ds=candidateDatabase.districts,cs=candidateDatabase.candidates,byDistrict=new Map(ds.map(d=>[d.id,d]));
@@ -2990,14 +2991,14 @@ test('Published-only 2026 results can load in history, switch offices and return
  await page.route('**/assets/history-2026-availability.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({
   schemaVersion:1,year:2026,status:'published',resultStatus:'provisional',file:'assets/history-2026.json',candidateCount:2049,districtCount:447,sha256
  })}));
- await page.locator('#historyRefresh2026').click();
- await page.waitForFunction(()=>document.querySelector('#historyRefresh2026Status').textContent.includes('已发现2026年结果发布清单'));
+ await page.evaluate(()=>History2022View.check2026Availability());
+ assert.equal(await page.evaluate(()=>History2022View.publicationCheckStatus()),'published');
  assert.equal(await page.locator('#historyYear').inputValue(),'2022');
  assert.equal(await page.locator('#historyYear option[value="2026"]').count(),1);
  // Same open page: publish a manifest but temporarily return a mismatched file.
  await page.route('**/assets/history-2026.json*',route=>route.fulfill({contentType:'application/json',body:body+' '}));
  await page.locator('#latestElectionLink').click();
- await page.waitForFunction(()=>!document.querySelector('#historyRetry').hidden&&document.querySelector('#historyLoadStatus').textContent.includes('2026年官方结果载入失败'));
+ await page.waitForFunction(()=>document.querySelector('#historyLoadStatus').textContent.includes('2026年官方结果载入失败'));
  assert.equal(await page.evaluate(()=>History2022View.snapshot()?.year),2022);
  // The corrected release uses a new digest; retry must fetch the current manifest.
  const revisedBody=JSON.stringify({...fake,revision:'TEST FIXTURE ONLY'}),revisedHash=(await import('node:crypto')).createHash('sha256').update(revisedBody).digest('hex');
@@ -3007,7 +3008,7 @@ test('Published-only 2026 results can load in history, switch offices and return
  })}));
  await page.unroute('**/assets/history-2026.json*');
  await page.route('**/assets/history-2026.json*',route=>route.fulfill({contentType:'application/json',body:revisedBody}));
- await page.locator('#historyRetry').click();
+ await page.locator('#historyYear').selectOption('2026');
  await page.waitForFunction(()=>History2022View.year()===2026&&History2022View.snapshot()?.year===2026);
  assert.equal(await page.evaluate(()=>window.HISTORY_2026_RESULT_VERSION),revisedHash);
  assert.match(await page.locator('#scopeTitle').textContent(),/开票结果（尚待正式公告）/);
@@ -3036,8 +3037,8 @@ test('Published-only 2026 results can load in history, switch offices and return
  await page.route('**/assets/history-2026-availability.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({
   schemaVersion:1,year:2026,status:'published',resultStatus:'certified',file:'assets/history-2026.json',candidateCount:2049,districtCount:447,sha256:certifiedHash
  })}));
- await page.locator('#historyRefresh2026').click();
- await page.waitForFunction(()=>document.querySelector('#historyRefresh2026Status').textContent.includes('发现新版发布清单'));
+ await page.evaluate(()=>History2022View.check2026Availability());
+ assert.equal(await page.evaluate(()=>History2022View.publicationCheckStatus()),'published');
  assert.equal(await page.evaluate(()=>History2022View.publicationLabel()),'开票结果（尚待正式公告）');
  assert.match(await page.evaluate(()=>exportMapTitle()),/开票结果（尚待正式公告）/);
  await page.locator('#historyYear').selectOption('2022');
@@ -4098,3 +4099,18 @@ test('Township executive comparison supports town grain and retains map nodes wh
  test('Archive links retain office and county when navigating from historical results to party and candidate queries',async t=>{
  const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);await page.locator('#historyViewCandidates').click();const row=page.locator('#historyResults tr[data-map-link="history|台北市"]').first();await row.waitFor({state:'visible'});await row.locator('.archive-inline-link').last().click();assert.equal(await page.locator('#partyArchiveDialog').isVisible(),true);assert.equal(await page.locator('#partyArchiveOffice').inputValue(),'mayor');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'台北市');await page.locator('#partyArchiveDialog').getByRole('button',{name:'关闭',exact:true}).click();await row.locator('.archive-inline-link').first().click();assert.equal(await page.locator('#siteSearchDialog').isVisible(),true);assert.equal(await page.locator('#siteSearchType').inputValue(),'candidate');assert.equal(await page.locator('#siteSearchOffice').inputValue(),'mayor');assert.ok(await page.locator('#siteSearchQuery').inputValue());
  });
+
+
+test('Switching older council archives to 2024 legislative results never builds 2022 council geometry',async t=>{
+ const page=await pageFor(t,{width:1440,height:960});
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.locator('#historyOffice').selectOption('council');
+ await page.locator('#historyYear').selectOption('2018');
+ await page.waitForFunction(()=>History2022View.snapshot()?.year===2018);
+ await page.locator('#historyOffice').selectOption('legislative');
+ await page.locator('#historyYear').selectOption('2024');
+ await page.waitForFunction(()=>History2022View.snapshot()?.year===2024&&document.querySelector('#historyLoadStatus').hidden&&document.querySelectorAll('#regions path[data-region]').length>0);
+ assert.equal(await page.locator('#historyOffice').inputValue(),'legislative');
+ assert.equal(await page.locator('#historyRetry,#historyRefresh2026').count(),0);
+});
