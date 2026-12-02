@@ -403,7 +403,7 @@
  function analyze(){
   unmatchedDistricts=new Set();
   if(!legislativeMode&&!presidentialMode&&kind==='council')ensureHistoryGeometry();
-  const rows=recordsInView(),groups=new Map(),partySeats=new Map(),regions=new Map();
+  const scope=typeof exportPanelFilter!=='undefined'&&!legislativeMode&&kind==='council'?exportPanelFilter:'',rows=recordsInView().filter(r=>!scope||r.electorate===scope),groups=new Map(),partySeats=new Map(),regions=new Map();
   for(const r of rows){const key=areaKey(r);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r)}
   for(const [key,entries] of groups){
    const total=entries.reduce((n,r)=>n+r.votes,0),ranked=[...entries].sort((a,b)=>b.votes-a.votes),winners=ranked.filter(r=>r.elected);
@@ -502,7 +502,7 @@
   return 'result';
  }
  function historicalStatusRows(){
-  const found=new Set((historyItems()||[]).map(historicalStatus));
+  const found=new Set((currentItems()||[]).map(historicalStatus));
   return ['missing','unresolved','unselected','vote-tie','no-seat','no-category'].filter(s=>found.has(s));
  }
  function historyLegendLayout(result){
