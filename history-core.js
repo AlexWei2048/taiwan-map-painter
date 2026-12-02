@@ -34,6 +34,28 @@
   if(p==='大爱宪改')return Number(year)<2015?'制宪联盟':'大爱宪改联盟';
   return p;
  }
+ // Null, blank, booleans and placeholders are not valid zero-vote records.
+ function historicalVote(value){
+  if(typeof value!=='number'&&(typeof value!=='string'||!/^\d+$/.test(value.trim())))return null;
+  const n=Number(value);return Number.isSafeInteger(n)&&n>=0?n:null;
+ }
+ function historicalParty(value,normalize=String){
+  const name=normalize(String(value??'')).trim();
+  if(!name||/^(?:—|–|-|未知|不详|缺失|暂无资料|政党资料缺失)$/.test(name))return '政党资料缺失';
+  if(name==='无'||name==='無'||name.includes('无党籍及未经政党推荐')||name.includes('无党籍及未经政党推薦'))return '无党籍';
+  return name;
+ }
+ // An explicitly listed contest with a missing result must not become a non-election.
+ function townshipNoElection({snapshot,county,town,hasVotes,normalize=String}={}){
+  if(!snapshot||!county||!town||county===town||hasVotes)return false;
+  const elections=(snapshot.elections||[]).filter(e=>e.office==='township');
+  if(!elections.length||elections.some(e=>e.coverage==='partial')||snapshot.completeness==='partial')return false;
+  const ids=new Set(elections.map(e=>e.election_id));
+  const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id));
+  if(!contests.length)return false;
+  if(contests.some(c=>normalize(c.county_name)===normalize(county)&&normalize(c.district_name)===normalize(town)))return false;
+  return true;
+ }
  const identity=value=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[value]||value||'regional');
  function districtNumber(value){
   const direct=String(value??'').trim();
@@ -410,6 +432,6 @@
   if(hex!==manifest.sha256.toLowerCase())throw Error('2026正式结果文件校验值不一致，请重新载入');
   return validateOfficial2026(JSON.parse(new TextDecoder().decode(bytes)),manifest,directory);
  }
- const api={partyIdentity,partyElectionLabel,official2026Label,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
