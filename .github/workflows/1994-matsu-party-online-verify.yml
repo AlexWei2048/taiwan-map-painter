@@ -1,0 +1,36 @@
+name: Verify deployed Matsu party backfill
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/1994-matsu-party-online-verify.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'f9196ceacc6902e11e3ee29f1a2cbb9a6b46be2a'
+      - name: Verify live election assets and completeness audit
+        run: |
+          python - <<'PY'
+          import hashlib,json,urllib.request
+          from pathlib import Path
+          base='https://alexwei2048.github.io/taiwan-map-painter/'
+          paths=['assets/history-local-1994.json','assets/history-local-1994-council.json','history-local.js','history-loader.js','reports/data-completeness.json','reports/data-completeness.matrix.json']
+          results=[]
+          for name in paths:
+              try:
+                  req=urllib.request.Request(base+name+'?v=f9196cea',headers={'User-Agent':'IslandPaletteDataVerification/1.0'})
+                  with urllib.request.urlopen(req,timeout=20) as response:
+                      actual=response.read(); status=response.status
+                  expected=Path(name).read_bytes()
+                  results.append({'path':name,'status':status,'expected_sha256':hashlib.sha256(expected).hexdigest(),'online_sha256':hashlib.sha256(actual).hexdigest(),'equal':actual==expected})
+              except Exception as e:
+                  results.append({'path':name,'error':str(e),'equal':False})
+          print('ONLINE_MATSU_VERIFICATION '+json.dumps(results,ensure_ascii=False))
+          assert all(r['equal'] for r in results),'Some published assets could not be verified'
+          PY

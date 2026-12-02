@@ -46,4 +46,7 @@ if(cCount){
  const loc='tests/history-local.test.cjs';let ls=fs.readFileSync(loc,'utf8');const oldLocal="assert.equal(candidate.party_name,'政党资料缺失');";assert.equal(ls.split(oldLocal).length,2);ls=ls.replace(oldLocal,"assert.equal(candidate.party_name,'中国国民党');\n assert.match(candidate.party_recommendation_evidence.source_url,/1993_12\\.pdf#page=47$/);\n const jy=shard.contests.find(c=>c.election_id===election.election_id&&c.district_name==='莒光乡');\n assert.equal(contestants(shard,jy)[0].party_name,'政党资料缺失');");fs.writeFileSync(loc,ls);
 }
 write(ap,a);write(tp,t);write(lp,l);write(pp,p);
+const queuePath='reports/1994-township-backfill-queue.json',q=read(queuePath),crypto=require('node:crypto');
+const gitBlob=p=>{const bytes=fs.readFileSync(p);return crypto.createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex')};
+q.base_archive_blob=gitBlob(tp);q.runtime_asset_blob=gitBlob(lp);write(queuePath,q);
 console.log('MATSU_NEW_PARTY_FIELDS',JSON.stringify({council:cCount,township:tCount,roster_ballot_matches:15,new_votes:0}));
