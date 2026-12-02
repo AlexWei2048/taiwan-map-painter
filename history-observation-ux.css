@@ -2,8 +2,6 @@
 .analysis-mode[data-observation-tab]:not([data-observation-tab="trends"]) #historyControls :is(label[for="historyMetric"],#historyMetric,#historyScaleBox,#historyFocusBox,#historyTownFocusBox,#historyTownBoundaryBox,#historyPartyBox,#historyCandidateScopeBox,#historyCandidateBox,#historyLegislativeMapHint){display:none!important}
 .analysis-mode[data-observation-tab="candidate"] #historyControls :is(label[for="historyOffice"],#historyOffice,label[for="historyYear"],#historyYear,label[for="historyCounty"],#historyCounty,#historyElectorateBox,#historyLoadStatus,#historyRetry){display:none!important}
 .analysis-mode[data-observation-tab="categories"] #historyElectorateBox{display:none!important}
-/* The statistical tools do not expose map-only controls. */
-.analysis-mode[data-observation-tab]:not([data-observation-tab="trends"]) #historyControls #historyResetFilters{display:none!important}
 
 .analysis-mode[data-observation-tab="candidate"] #historyControls{display:none!important}
 .observation-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:10px 0}
