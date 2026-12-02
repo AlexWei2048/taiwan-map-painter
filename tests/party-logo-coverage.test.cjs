@@ -45,7 +45,7 @@ test('Historical party icons are clipped in tables and the parliamentary chart',
  const css=fs.readFileSync(path.join(root,'style.css'),'utf8');
  assert.match(css,/\.history-party-cell img,\.history-party-inline img,\.party-logo\{border-radius:50%/);
  const trends=fs.readFileSync(path.join(root,'history-trends-ui.js'),'utf8');
- assert.ok(trends.includes("appendCircularPartyLogo(g,logo,x+12,y-15,17"));
+ assert.ok(trends.includes("appendCircularPartyLogo(g,logo,28,y-14,17"));
 });
 
 test('Historical incumbency uses the same visible badge as prediction, not a yes flag',()=>{

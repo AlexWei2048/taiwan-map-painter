@@ -108,7 +108,10 @@ test('Avoid comparing one candidate against unrelated national districts',()=>{
 });
 test('Autobackup and export preserve existing behavior',()=>{
  assert.match(app,/window\.addEventListener\('pagehide'/);
- assert.match(index,/下载备份方案 JSON/);
+ assert.match(index,/<button[^>]*id="planBackupAll"[^>]*>下载全部方案<\/button>/);
+ assert.match(read('plan-ui.js'),/planBackupAll'\)\.onclick/);
+ assert.match(read('plan-ui.js'),/MapPlanStore\.capture\(planBundle\|\|MapPlanStore\.initial\(state\),projectStateForSave\(\)\)/);
+ assert.match(read('map-v60.html'),/下载备份方案 JSON/);
  assert.match(app,/55000000\/\(width\*height\)/);
  assert.match(app,/16[0]{3}\/Math\.max\(width,height\)/);
  assert.match(index,/id="exportSvg"/);
@@ -1030,7 +1033,9 @@ test('Both historical entry pages include the controls wired by history JavaScri
   for(const id of ids)assert.equal(html.split('id="'+id+'"').length-1,1,name+': '+id);
   for(const id of ['historyFromPrediction','editLegend','legendDialog'])assert.ok(!html.includes('id="'+id+'"'),name+': removed '+id);
   assert.doesNotMatch(html,/画出你的选举预测|选一场选举，点选区，开始预测。|图例显示与配色|查看同范围\s*2022\s*结果/);
-  assert.ok(html.indexOf('id="siteAbout"')<html.indexOf('class="workspace-categories"'),name+': site information precedes modes');
+  assert.equal(html.split('id="siteAbout"').length-1,1,name+': site information exists');
+  const about=html.indexOf('id="siteAbout"'),modes=html.indexOf('class="workspace-categories"');
+  assert.ok(modes>=0&&(name==='index.html'?about>modes:about<modes),name+': current entry layout');
  }
 });
 
@@ -1046,7 +1051,8 @@ test('Unified historical workspace keeps the map and has two toggleable result d
   'historyCandidate','historyParty','historyViewCandidates','historyViewOverview',
   'historyMapPanel','historyCandidatesPanel','historyOverviewPanel','historyLoadStatus','historyCoverage'];
  for(const id of ids)assert.equal(index.split('id="'+id+'"').length-1,1,id+' must be unique');
- for(const label of ['候选人结果','选举概况','县市议员','平地少数民族议员','山地少数民族议员'])assert.match(index,new RegExp(label));
+ for(const label of ['候选人结果','选举概况','县市议员','少数民族议员'])assert.match(index,new RegExp(label));
+ for(const label of ['平地少数民族议员','山地少数民族议员','少数民族（合设）'])assert.ok(read('history-workspace.js').includes(label),label);
  assert.doesNotMatch(index,/id="historyViewMap"|>结果地图<\/button>/);
  assert.match(index,/id="historyViewCandidates" aria-pressed="false"/);
  assert.match(index,/id="historyViewOverview" aria-pressed="false"/);
@@ -1088,7 +1094,7 @@ test('Historical actual-result dashboard exposes revised KPI labels, chart panel
 
 test('Historical exports use normalized metadata without entering saved prediction state',()=>{
  const historyWorkspace=read('history-workspace.js'),historyView=read('history-2022.js');
- assert.match(app,/HistoryWorkspace\.exportStem\(HistoryWorkspace\.selection\(\)\)/);
+ assert.match(app,/HistoryWorkspace\.exportStem\(\{\.\.\.HistoryWorkspace\.selection\(\),publicationStatus:History2022View\.snapshot\?\.\(\)\?\.publicationStatus\}\)/);
  assert.match(historyWorkspace,/id='historyExportCsv'/);
  assert.match(historyWorkspace,/csvPercent/);
  assert.match(historyWorkspace,/const headers=\['年份','选举类别','县市','选区'/);
@@ -1156,7 +1162,7 @@ test('Historical data tools are removed and footer credits use separate lines',(
   const html=read(name);
   assert.doesNotMatch(html,/id="history(?:Browse|Load|Import|CsvExport|Files|Status)"/);
   if(name==='index.html'){
-   assert.match(html,/<details class="site-about-card" id="siteAbout"[^>]*><summary class="about-heading">/);
+   assert.match(html,/<section class="site-about-card" id="siteAbout" aria-labelledby="aboutSiteTitle"><div class="about-heading"><h2 id="aboutSiteTitle">关于本站<\/h2>/);
    assert.match(html,/<h3>数据来源<\/h3><ul><li>台湾地区选举事务主管机构及地方政府公开资料<\/li><li>政治大学选举研究中心<\/li><li>Taiwan Votes（张进逸先生开发制作）<\/li><li>其他公开数据库、地方志、历史报刊及研究文献<\/li><\/ul>/);
    assert.ok(html.indexOf('class="about-sources"')<html.indexOf('class="about-credits"'),'Data source precedes author credits');
    assert.match(html,/<dt>网页开发<\/dt><dd>Alex Wei<\/dd><dt>测试和推广<\/dt><dd>星夜长街<\/dd>/);
@@ -1243,7 +1249,8 @@ test('historical results expose CSV exports without a redundant batch JSON downl
  assert.doesNotMatch(read('index.html'),/historyBatchDownload|历届数据下载/);
  assert.doesNotMatch(read('history-observation-ui.js'),/historyBatchDownload|历届历史数据\.json/);
  assert.match(read('history-observation-ui.js'),/导出 CSV/);
- assert.match(read('index.html'),/下载备份方案 JSON/);
+ assert.match(read('index.html'),/<button[^>]*id="planBackupAll"[^>]*>下载全部方案<\/button>/);
+ assert.match(read('plan-ui.js'),/岛屿调色盘-全部方案\.json/);
 });
 
 test('History controls omit manual reload and update buttons in both entrances',()=>{
