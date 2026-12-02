@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const Core=require('../history-core.js');
-const src=fs.readFileSync('history-2022.js','utf8'),start=src.indexOf(' function districtWinnerExportRecords('),end=src.indexOf(' // Export a semantic party assignment',start);
+const src=fs.readFileSync('history-2022.js','utf8'),start=src.indexOf(' function districtExportKey('),end=src.indexOf(' // Export a semantic party assignment',start);
 assert.ok(start>=0&&end>start);
 const row=(county,electorate,district,town,number,name,votes,elected,level)=>({county,electorate,district,town,number,name,votes,elected,level,gender:'女',party:'甲党',incumbent:false,_share:99});
 const a=row('台北市','regional','第1选区','','1','甲',300,true,'district'),b=row('台北市','regional','第1选区','','2','乙',100,false,'district'),c=row('台北市','regional','第2选区','','1','丙',90,true,'district'),d=row('台北市','plains','第1选区','','1','丁',40,true,'district');
@@ -33,4 +33,11 @@ test('Legislative and council exports keep separate town and constituency groups
   const ten=groups.findIndex(x=>x[0].includes('第10选区')),two=groups.findIndex(x=>x[0].includes('第2选区'));assert.ok(two>=0&&ten>two);
   assert.ok(out.every(r=>r.voteBasis===''));
  }
+});
+
+test('Equivalent numeric district names match without crossing county or electorate',()=>{
+ const rows=local.map(r=>({...r,district:'第一选举区'}));
+ const out=run(false,false,rows,full);
+ assert.equal(out.length,1);assert.equal(out[0].votes,'300');assert.equal(out[0].share,'75.00%');
+ assert.deepEqual(run(false,false,rows,[{...a,county:'高雄市'},d]),[]);
 });

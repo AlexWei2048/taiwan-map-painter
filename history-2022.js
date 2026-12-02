@@ -1620,10 +1620,13 @@
  }
  // Elected-only exports from constituency town maps use the original
  // election districts, not repeated town-level copies of elected candidates.
+ function districtExportKey(r){
+  const name=String(r.district||'').trim(),district=HistoryCore.districtNumber(name)||(/^(?:原住民|少数民族)选(?:举)?区$/.test(name)?'0':name);
+  return JSON.stringify([r.county,HistoryCore.identity(r.electorate),district]);
+ }
  function districtWinnerExportRecords(localRows,districtRows){
-  const key=r=>JSON.stringify([r.county,r.electorate,r.district]);
-  const selected=new Set(localRows.map(key));
-  return districtRows.filter(r=>r.level==='district'&&selected.has(key(r)));
+  const selected=new Set(localRows.map(districtExportKey));
+  return districtRows.filter(r=>r.level==='district'&&selected.has(districtExportKey(r)));
  }
  // Preserve county/electorate/town/district groups before sorting candidates by votes.
  function compareHistoricalExportRows(a,b,office){
@@ -1646,7 +1649,7 @@
   const records=(countyWinner?db.mayor.filter(r=>r.level==='county'&&(!county||r.county===county)):districtWinner?districtWinnerExportRecords(recordsInView(),legislativeMode?db.legislative:db.council):legislativeMode&&(legislativeBallot!=='regional'||regionalLegislativeTownView())?legislativeResultRows():recordsInView())
    .filter(r=>!exportPanelFilter||kind!=='council'||r.electorate===exportPanelFilter);
   const totals=new Map();
-  const officialKey=r=>countyWinner?r.county:JSON.stringify([r.county,r.electorate,r.district]);
+  const officialKey=r=>countyWinner?r.county:districtExportKey(r);
   if(countyWinner||districtWinner)for(const row of records){const key=officialKey(row);totals.set(key,(totals.get(key)||0)+row.votes)}
   const ordered=showAll||legislativeMode&&legislativeBallot==='party'?records:records.filter(r=>r.electorate!=='party'&&isOfficialWinner(r));
   ordered.sort((a,b)=>compareHistoricalExportRows(a,b,kind));

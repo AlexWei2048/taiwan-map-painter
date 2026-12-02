@@ -4193,14 +4193,19 @@ test('Search windows fit the mobile viewport and preserve content after minimize
 async function verifyOfficialTownExport(page,office){
  const result=await page.evaluate(office=>{
   const view=History2022View,snap=view.snapshot(),route=view.routeSelection(),old={...state.exportSettings};
-  const canon=v=>simplify(String(v||'')).trim(),key=r=>[canon(r.county),HistoryCore.identity(r.electorate),canon(r.district)].join('|');
+  const canon=v=>simplify(String(v||'')).trim(),districtKey=v=>HistoryCore.districtNumber(canon(v))||canon(v),key=r=>[canon(r.county),HistoryCore.identity(r.electorate),districtKey(r.district)].join('|');
   const townRows=(office==='council'?(snap.councilTownData.districtRows||snap.councilTownData.rows):snap.legislativeTownRows).filter(r=>canon(r.county)===route.county&&r.electorate==='regional'&&(!route.focus||!route.focus.startsWith('district:')||route.focus.slice(9)===r.electorate+'|'+canon(r.district))&&(!route.townFocus||canon(r.town)===route.townFocus));
-  const selected=new Set(townRows.map(key)),districtRows=snap.rows.filter(r=>r.type===office&&r.level==='district'&&selected.has(key(r)));
+  const selected=new Set(townRows.map(key));
+  let districtRows;
+  if(office==='council'){
+   const contestIds=new Set(townRows.map(r=>r.contest_id)),contests=new Map(snap.contests.filter(c=>contestIds.has(c.contest_id)).map(c=>[c.contest_id,c]));
+   districtRows=snap.candidacies.filter(c=>contests.has(c.contest_id)).map(c=>{const d=contests.get(c.contest_id);return {county:d.county_name,electorate:d.electorate,district:d.district_name,number:c.ballot_number,votes:c.votes,elected:c.elected_official}});
+  }else districtRows=snap.rows.filter(r=>r.type===office&&r.level==='district'&&selected.has(key(r)));
   const totals=new Map();for(const r of districtRows)totals.set(key(r),(totals.get(key(r))||0)+Number(r.votes));
-  const expected=districtRows.filter(r=>r.elected===true||r.elected==='true').map(r=>[canon(r.county)+' · '+canon(r.district),String(r.number||''),Number(r.votes).toLocaleString('zh-CN'),(Number(r.votes)/totals.get(key(r))*100).toFixed(2)+'%'].join('|')).sort();
+  const expected=districtRows.filter(r=>r.elected===true||r.elected==='true').map(r=>[canon(r.county)+'|'+districtKey(r.district),String(r.number||''),Number(r.votes).toLocaleString('zh-CN'),(Number(r.votes)/totals.get(key(r))*100).toFixed(2)+'%'].join('|')).sort();
   try{
    state.exportSettings.winnerTable=true;state.exportSettings.candidateScope='winners';
-   const winners=view.exportRows(),actual=winners.map(r=>[r.district,r.number,r.votes,r.share].join('|')).sort(),basis=winners.every(r=>r.voteBasis==='district');
+   const winners=view.exportRows(),actual=winners.map(r=>{const [county,district]=r.district.split(' · ');return [canon(county)+'|'+districtKey(district),r.number,r.votes,r.share].join('|')}).sort(),basis=winners.every(r=>r.voteBasis==='district');
    const headers=exportPredictionTableLayout(winners).headers;
    state.exportSettings.candidateScope='all';const local=view.exportRows();
    return {expected,actual,basis,headers,localCount:local.length,expectedLocalCount:townRows.length,unique:new Set(actual).size};
