@@ -14,6 +14,92 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/"scripts"))
 import build_2026_official_results as B
 
+def check_source_links(snapshot, today):
+    """Official results remain official-only; ancillary evidence has a separate, scoped contract.
+
+    An exception is an exact URL/date from a retained evidence record, not a
+    domain whitelist. Pre-election documents cover electorate counts only.
+    Secondary turnout and media corroboration cannot serve as winner sources.
+    """
+    provenance = snapshot["provenance"]
+    links = provenance["sourceLinks"]
+    official = []
+    ancillary = {}
+    for source in links:
+        url, day = source.get("url"), source.get("sourceDate")
+        if not isinstance(url, str) or not isinstance(day, str):
+            raise ValueError("Invalid source URL or date")
+        d = date.fromisoformat(day)
+        if d > today:
+            raise ValueError("Published result has a future source date")
+        if B.trusted_source(url) and d >= B.ELECTION_DAY:
+            official.append(B.official({"source_url":url,"source_date":day}))
+        else:
+            ancillary[(url,day)] = source
+    if not official:
+        raise ValueError("Published result lacks official result sources")
+    if not ancillary:
+        return
+    staging = ROOT/"sources/election-2026/results-staging"
+    allowed = {}
+    def allow(url,day,role):
+        allowed[(url,day)] = role
+    def verify_fields(actual, evidence, fields):
+        if actual is None or any(evidence.get(f) is not None and actual.get(f)!=evidence[f] for f in fields):
+            raise ValueError("Ancillary evidence does not reconcile to released records")
+    profiles = {(r.get("county"),r.get("town")):r for r in snapshot.get("townProfiles",[]) if r.get("office")=="mayor"}
+    contests = {r["contest_id"]:r for r in snapshot.get("contests",[])}
+    fields = ("registered_voters","valid_votes","ballots_cast","invalid_votes")
+    h = json.loads((staging/"hualien-yilan-turnout-reconciliation-20261129.json").read_text(encoding="utf-8"))
+    for group in h["groups"]:
+        url,day = group["source_url"],h["date"]
+        if (url,day) not in ancillary:
+            continue
+        rows = [r for r in h["added"] if r["source_url"]==url]
+        if not rows or group["reported_stations"]!=group["total_stations"]:
+            raise ValueError("Unreconciled secondary town turnout")
+        for row in rows:
+            verify_fields(profiles.get((row["county"],row["town"])),row,fields)
+        allow(url,day,"secondary_turnout_only")
+    for row in h["confirmed"]:
+        url,day = row.get("url"),row.get("retrievedOn")
+        if (url,day) not in ancillary:
+            continue
+        if row.get("reportedStations")!=row.get("totalStations"):
+            raise ValueError("Incomplete secondary district count")
+        verify_fields(contests.get(row["district"]),row,fields)
+        allow(url,day,"secondary_turnout_only")
+    k = json.loads((staging/"kaohsiung-mayor-town-electorates-20261129.json").read_text(encoding="utf-8"))
+    pairs = [(k["source_url"],k["source_date"]),(k["turnout_source_url"],k["retrieved_on"])]
+    if any(pair in ancillary for pair in pairs):
+        if not B.trusted_source(k["source_url"]) or len(k["rows"])!=38:
+            raise ValueError("Invalid electorate announcement evidence")
+        for row in k["rows"]:
+            verify_fields(profiles.get((row["county"],row["town"])),row,fields)
+        allow(*pairs[0],"pre_election_electorate_only")
+        allow(*pairs[1],"secondary_turnout_only")
+    c = provenance.get("taipeiMayor929Correction20261201",{})
+    if any((url,c.get("date")) in ancillary for url in c.get("sources",[])):
+        if c.get("official_notice") not in {url for url,day in official} or c.get("publication_status")!="provisional":
+            raise ValueError("Correction corroboration lacks official notice or provisional status")
+        if sum(c["station_before"])!=sum(c["station_after"]):
+            raise ValueError("Correction station total changed")
+        candidates = {r["candidate_id"]:r for r in snapshot.get("candidacies",[])}
+        for change in c["changes"]:
+            if candidates.get(change["candidate_id"],{}).get("votes")!=change["county_after"]:
+                raise ValueError("Correction evidence differs from released result")
+        for url in c["sources"]:
+            allow(url,c["date"],"correction_corroboration_only")
+    unknown = set(ancillary)-set(allowed)
+    if unknown:
+        raise ValueError("Unclassified ancillary source: "+repr(sorted(unknown)))
+    # Ancillary URLs cannot be presented as direct candidate result/winner evidence.
+    for candidate in snapshot.get("candidacies",[]):
+        for url,day in ancillary:
+            if url in json.dumps(candidate,ensure_ascii=False):
+                raise ValueError("Ancillary source attached to candidate result")
+
+
 def check_release_pair(manifest_path, result_path, today=None):
     """Check actual release assets, never generate or publish any data."""
     today = today or B.publication_day()
@@ -42,10 +128,7 @@ def check_release_pair(manifest_path, result_path, today=None):
     links = provenance.get("sourceLinks")
     if not isinstance(links, list) or not links or provenance.get("officialWinnerMarksOnly") is not True:
         raise ValueError("Published result lacks official source provenance")
-    for source in links:
-        _, day = B.official({"source_url": source.get("url"), "source_date": source.get("sourceDate")})
-        if date.fromisoformat(day) > today:
-            raise ValueError("Published result has a future source date")
+    check_source_links(snapshot, today)
     return snapshot
 
 
@@ -65,6 +148,19 @@ C.decodeOfficial2026(fs.readFileSync(process.argv[1]),JSON.parse(fs.readFileSync
  .catch(e=>{console.error(e);process.exitCode=1});
 """
         subprocess.run(["node","-e",script,str(result),str(manifest)],cwd=ROOT,check=True)
+
+    def test_ancillary_sources_cannot_bypass_official_intake(self):
+        with self.assertRaises(ValueError):
+            B.official({"source_url":"https://www.opendata.vip/tool/election2026/","source_date":"2026-11-29"})
+        base={"url":"https://vote.cec.gov.tw/2026-local/zh-TW/","sourceDate":"2026-11-29"}
+        for extra in (
+            {"url":"https://www.opendata.vip/tool/election2026/unreviewed","sourceDate":"2026-11-29"},
+            {"url":"https://web.cec.gov.tw/api/file/unreviewed.pdf","sourceDate":"2026-11-24"},
+        ):
+            with self.assertRaisesRegex(ValueError,"Unclassified ancillary"):
+                check_source_links({"provenance":{"sourceLinks":[base,extra]}},date(2026,12,2))
+        with self.assertRaisesRegex(ValueError,"official result sources"):
+            check_source_links({"provenance":{"sourceLinks":[extra]}},date(2026,12,2))
 
     def test_release_pair_rejects_orphan_missing_and_changed_files(self):
         with tempfile.TemporaryDirectory() as directory:
