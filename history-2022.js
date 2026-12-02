@@ -1427,9 +1427,9 @@
  }
  function renderCouncilTownDetail(contest){
   document.getElementById('historyCouncilTownDetail')?.remove();
-  if(legislativeMode||presidentialMode||kind!=='council'||councilTownView()||!contest||!snapshotData||localYear===2026)return;
-  const year=Number(contest.election_date?.slice(0,4)||snapshotData.elections.find(e=>e.election_id===contest.election_id)?.year);
-  if(![1994,1998,2002,2005,2006,2009,2010,2014,2018,2022].includes(year))return;
+  if(legislativeMode||presidentialMode||kind!=='council'||councilTownView()||!contest||!snapshotData)return;
+  const year=Number(contest.election_date?.slice(0,4)||snapshotData.elections.find(e=>e.election_id===contest.election_id)?.year||snapshotData.year);
+  if(![1994,1998,2002,2005,2006,2009,2010,2014,2018,2022,2026].includes(year))return;
   const snap=snapshotData,details=document.createElement('details'),summary=document.createElement('summary'),content=document.createElement('div');
   details.id='historyCouncilTownDetail';summary.textContent='分乡镇市区候选人得票';content.className='data-help';
   details.append(summary,content);el('historyDialogRows').closest('table').parentElement.after(details);
@@ -1438,15 +1438,15 @@
    if(!details.open||started)return;
    started=true;content.textContent='正在读取并核对分区得票…';
    try{
-    const source=year===1994||year===2022?snap:await HistoryLocal.load(year);
-    const by=await HistoryLocal.loadCouncilTownArchive(source);
+    const source=year===1994||year===2022||year===2026?snap:await HistoryLocal.load(year);
+    const by=year===2026?HistoryLocal.councilTownDetail2026(source,contest.contest_id):await HistoryLocal.loadCouncilTownArchive(source);
     if(!details.isConnected||snapshotData!==snap)return;
     const item=by[contest.contest_id];
     if(!item){content.textContent='本选区尚无可核实的乡镇市区拆分得票。缺档不等于零票。';return}
     content.replaceChildren();
     const note=document.createElement('p');
     note.textContent=item.geographic_method==='single_town_scope_identity_from_existing_returns'?'该选区仅含一个乡镇市区，得票直接沿用已收录的选区结果；来源证据与原选区相同。':'乡镇明细已与各候选人的选区总票及选区有效票核对。';
-    if(year===1994)note.append(' 1994年仅部分选区有明细。');
+    if(year===1994)note.append(' 1994年仅部分选区有明细。');if(year===2026&&snap.publicationStatus!=='certified')note.append(' 2026年开票结果，尚待正式公告。');
     note.append(' 得票率以同一选区、同一乡镇市区的有效候选人票为分母；当地得票不代表当选。');
     if(item.source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 数据来源';note.append(link)}
     content.append(note);
@@ -1455,7 +1455,7 @@
     for(const [town,rows] of [...towns].sort((a,b)=>a[0].localeCompare(b[0],'zh-CN'))){
      const total=rows.reduce((n,r)=>n+r.votes,0),label=document.createElement('p');label.textContent=town+' · 有效票 '+total.toLocaleString('zh-CN');content.append(label);
      const p=item.town_profiles?.find(p=>p.town===town);
-     if(p){const stats=document.createElement('p');stats.textContent='选举人数 '+p.registered_voters.toLocaleString('zh-CN')+' · 投票人数 '+p.ballots_cast.toLocaleString('zh-CN')+' · 无效票 '+p.invalid_votes.toLocaleString('zh-CN')+' · 投票率 '+(p.registered_voters?(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%':'—');if(p.original_town_subtotal)stats.append(' · 原汇总有误，已按投开票所核对修正');if(item.town_profile_source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.town_profile_source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 统计来源';stats.append(link)}content.append(stats)}
+     if(p){const fmt=v=>Number.isSafeInteger(v)?v.toLocaleString('zh-CN'):'—';const stats=document.createElement('p');stats.textContent='选举人数 '+fmt(p.registered_voters)+' · 投票人数 '+fmt(p.ballots_cast)+' · 无效票 '+fmt(p.invalid_votes)+' · 投票率 '+(p.registered_voters>0&&Number.isSafeInteger(p.ballots_cast)?(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%':'—');if(p.original_town_subtotal)stats.append(' · 原汇总有误，已按投开票所核对修正');if(item.town_profile_source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.town_profile_source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 统计来源';stats.append(link)}content.append(stats)}
      const wrap=document.createElement('div'),table=document.createElement('table'),head=table.createTHead().insertRow(),body=table.createTBody();
      wrap.className='history-table-wrap';table.className='history-candidate-table';
      for(const h of ['号次','候选人','政党','得票数','得票率']){const th=document.createElement('th');th.scope='col';th.textContent=h;head.append(th)}
