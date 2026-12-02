@@ -356,14 +356,14 @@ function mapLeaderSegments(points){
  return points.slice(1).map((end,i)=>[points[i],end]);
 }
 function mapLeaderSegmentConflict(a,b,pad=1.0){
- const [[x1,y1],[x2,y2]]=a,[[u1,v1],[u2,v2]]=b;
- const ah=Math.abs(y1-y2)<.01,bh=Math.abs(v1-v2)<.01;
- const between=(v,p,q)=>v>=Math.min(p,q)-pad&&v<=Math.max(p,q)+pad;
- const overlap=(p,q,u,v)=>Math.min(Math.max(p,q),Math.max(u,v))>=Math.max(Math.min(p,q),Math.min(u,v))-pad;
- if(ah&&bh)return Math.abs(y1-v1)<pad&&overlap(x1,x2,u1,u2);
- if(!ah&&!bh)return Math.abs(x1-u1)<pad&&overlap(y1,y2,v1,v2);
- const h=ah?a:b,vert=ah?b:a;
- return between(vert[0][0],h[0][0],h[1][0])&&between(h[0][1],vert[0][1],vert[1][1]);
+ // Check actual geometry, including diagonal fan segments. Bounding boxes
+ // alone cannot distinguish crossing diagonal lines from separate ones.
+ const cross=(p,q,r)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);
+ const on=(p,q,r)=>Math.abs(cross(p,q,r))<1e-8&&r[0]>=Math.min(p[0],q[0])-1e-8&&r[0]<=Math.max(p[0],q[0])+1e-8&&r[1]>=Math.min(p[1],q[1])-1e-8&&r[1]<=Math.max(p[1],q[1])+1e-8;
+ const [p,q]=a,[u,v]=b,c1=cross(p,q,u),c2=cross(p,q,v),c3=cross(u,v,p),c4=cross(u,v,q);
+ if(c1*c2<0&&c3*c4<0||on(p,q,u)||on(p,q,v)||on(u,v,p)||on(u,v,q))return true;
+ const distance=(r,x,y)=>{const dx=y[0]-x[0],dy=y[1]-x[1],d=dx*dx+dy*dy,t=d?Math.max(0,Math.min(1,((r[0]-x[0])*dx+(r[1]-x[1])*dy)/d)):0;return Math.hypot(r[0]-x[0]-t*dx,r[1]-x[1]-t*dy)};
+ return Math.min(distance(p,u,v),distance(q,u,v),distance(u,p,q),distance(v,p,q))<pad;
 }
 function mapLeaderRectIsClear(rect,leaders){
  const box=[rect[0]-.75,rect[1]-.75,rect[2]+.75,rect[3]+.75];
@@ -697,7 +697,7 @@ function mapAdaptiveLabel(f,t,text,font,used,area,reserve){
  }
  return null;
 }
-function mapOutsideLabelFit(f,t,text,font,used,area,reserve,items){
+function mapOutsideLabelFit(f,t,text,font,used,area,reserve,items,leaders=[]){
  const anchor=mapLabelAnchor(f,t);if(!anchor)return null;
  const width=Array.from(text).length*font+12,height=font*1.5+6;
  const boxes=items.map(item=>[item.box[0]*t.scale+t.tx,item.box[1]*t.scale+t.ty,item.box[2]*t.scale+t.tx,item.box[3]*t.scale+t.ty]);
@@ -706,8 +706,11 @@ function mapOutsideLabelFit(f,t,text,font,used,area,reserve,items){
   if(rect[0]<area.left||rect[2]>area.right||rect[1]<area.top||rect[3]>area.bottom)continue;
   if(reserve&&leaderOverlap(rect,[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]))continue;
   if(used.some(other=>leaderOverlap(rect,other))||boxes.some(box=>leaderOverlap(rect,box)))continue;
-  if(leaderFrames(t,5).some(box=>leaderOverlap(rect,box)))continue;
-  return{x,y,rect,font,leaderAnchor:anchor};
+  const frames=leaderFrames(t,5);if(frames.some(box=>leaderOverlap(rect,box))||!mapLeaderRectIsClear(rect,leaders))continue;
+  const side=x<anchor.x?'left':'right',end=x+(side==='left'?width/2+3:-width/2-3),elbow=anchor.x+(side==='left'?-12:12);
+  const points=[[anchor.x,anchor.y],[elbow,anchor.y],[elbow,y],[end,y]];
+  if(!mapLeaderClear(points,leaders,used.concat(reserve?[[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]]:[]),frames))continue;
+  return{x,y,rect,font,leaderAnchor:anchor,leaderPoints:points,leaderPath:`M${anchor.x},${anchor.y}H${elbow}V${y}H${end}`};
  }
  return null;
 }
@@ -754,7 +757,9 @@ function mapLabelColumnEdge(items,t,side,ys,font,fallback){
 }
 function mapOutsideLabelColumns(pending,t,used,area,reserve,items){
  if(!pending.length)return[];
- const frames=leaderFrames(t,0),groups=new Map(),placed=[];
+ const frames=leaderFrames(t,0),groups=new Map(),placed=[],leaders=[];
+ const reserved=reserve?[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]:null;
+ const clear=(rect,points)=>mapLeaderRectIsClear(rect,leaders)&&mapLeaderClear(points,leaders,used.concat(reserved?[reserved]:[]),frames);
  for(const q of pending){
   const anchor=mapLabelAnchor(q.f,t);if(!anchor)continue;
   const frame=frames.findIndex(box=>leaderIn(anchor.x,anchor.y,box));
@@ -806,8 +811,10 @@ function mapOutsideLabelColumns(pending,t,used,area,reserve,items){
     // The horizontal stems end outside the geometry. Ordered fan segments
     // stay in the margin, so adjacent callouts cannot cross one another.
     if(!frame&&frames.some(other=>leaderCross(q.anchor.x,q.anchor.y,rail,q.anchor.y,other)||leaderCross(rail,q.anchor.y,end,y,other)))return;
+    const points=[[q.anchor.x,q.anchor.y],[rail,q.anchor.y],[end,y]];
+    if(!clear(rect,points))return;
     const leaderPath=`M${q.anchor.x},${q.anchor.y}H${rail}L${end},${y}`;
-    used.push(rect);placed.push({...q,x,y,rect,leaderAnchor:q.anchor,leaderPath,column:side});
+    used.push(rect);leaders.push(points);placed.push({...q,x,y,rect,leaderAnchor:q.anchor,leaderPath,leaderPoints:points,column:side});
    });
   }
  }
@@ -815,8 +822,8 @@ function mapOutsideLabelColumns(pending,t,used,area,reserve,items){
  // checked local callout rather than silently dropping a district number.
  const done=new Set(placed.map(q=>q.f.id));
  for(const q of pending)if(!done.has(q.f.id)){
-  const pos=mapOutsideLabelFit(q.f,t,q.text,q.font,used,area,reserve,items);
-  if(pos){used.push(pos.rect);placed.push({...q,...pos})}
+  const pos=mapOutsideLabelFit(q.f,t,q.text,q.font,used,area,reserve,items,leaders);
+  if(pos){used.push(pos.rect);leaders.push(pos.leaderPoints);placed.push({...q,...pos})}
  }
  // A nationwide panel can exhaust a cluster's local margin. Allocate the
  // remaining numbers in the panel's outer gutters, preserving latitude order.
@@ -825,7 +832,6 @@ function mapOutsideLabelColumns(pending,t,used,area,reserve,items){
  const complete=new Set(placed.map(q=>q.f.id));
  const missing=pending.filter(q=>!complete.has(q.f.id)).map(q=>({...q,anchor:mapLabelAnchor(q.f,t)}))
   .filter(q=>q.anchor).sort((a,b)=>a.anchor.y-b.anchor.y||a.anchor.x-b.anchor.x||String(a.f.id).localeCompare(String(b.f.id)));
- const reserved=reserve?[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]:null;
  for(const q of missing){
   const width=Array.from(q.text).length*q.font*.68+12,height=q.font*1.2+6,gap=height+7;
   const sides=q.anchor.x<(area.left+area.right)/2?['left','right']:['right','left'];
@@ -838,14 +844,16 @@ function mapOutsideLabelColumns(pending,t,used,area,reserve,items){
      if(used.some(r=>leaderOverlap(rect,r))||reserved&&leaderOverlap(rect,reserved)||frames.some(r=>leaderOverlap(rect,r)))continue;
      if(items.some(f=>x>=f.box[0]*t.scale+t.tx&&x<=f.box[2]*t.scale+t.tx&&y>=f.box[1]*t.scale+t.ty&&y<=f.box[3]*t.scale+t.ty&&regionContains(f,x,y,t)))continue;
      const score=Math.abs(y-q.anchor.y)+Math.abs(x-q.anchor.x)*.12+column*gap;
-     if(!best||score<best.score)best={x,y,rect,score,side};
+     if(best&&score>=best.score)continue;
+     const end=x+(side==='left'?width/2+3:-width/2-3),rail=side==='left'?end+8:end-8,points=[[q.anchor.x,q.anchor.y],[rail,q.anchor.y],[rail,y],[end,y]];
+     if(clear(rect,points))best={x,y,rect,score,side,points};
     }
    }
   }
   if(!best)continue;
   const {x,y,rect,side}=best,end=x+(side==='left'?width/2+3:-width/2-3);
   const rail=side==='left'?end+8:end-8;
-  used.push(rect);placed.push({...q,x,y,rect,leaderAnchor:q.anchor,
+  used.push(rect);leaders.push(best.points);placed.push({...q,x,y,rect,leaderAnchor:q.anchor,leaderPoints:best.points,
    leaderPath:`M${q.anchor.x},${q.anchor.y}H${rail}V${y}H${end}`,column:side});
  }
  return placed;
