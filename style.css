@@ -1275,3 +1275,22 @@ dialog.is-window-maximized[id]>.floating-dialog-drag{cursor:default}
 .comparison-embedded #mapWithKey>.canvas.history-combined-mode,.comparison-embedded #mapWithKey>.canvas.council-overview-mode,.comparison-embedded #mapWithKey>.canvas.council-seats-mode{height:620px!important;min-height:620px!important}
 .comparison-embedded #mapWithKey>.map-number-key .map-number-key-scroll{max-height:180px}
 @media(max-width:360px){.comparison-embedded #historyControls:not([hidden]){grid-template-columns:minmax(0,1fr)}.comparison-embedded #mapWithKey>.canvas{height:350px!important;min-height:350px!important}}
+
+.compare-import-panel{border:1px solid #c9ded0;border-radius:12px;padding:14px;margin:12px 0;background:#f7fbf8}
+.compare-import-panel[hidden],.compare-import-fields [hidden],.compare-multi-summary[hidden]{display:none!important}
+.compare-import-heading,.compare-import-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.compare-import-heading h3{flex:1;margin:0;font-size:16px}
+.compare-import-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;margin:8px 0 12px}
+.compare-import-fields label{display:grid;gap:5px;font-size:12px;min-width:0}
+.compare-import-fields input,.compare-import-fields select{width:100%;min-width:0;margin:0}
+.compare-import-scroll{overflow:auto;max-height:430px;overscroll-behavior:contain;border:1px solid #dce7de;border-radius:8px;background:#fff}
+.compare-import-scroll th{position:sticky;top:0;background:#f0f6f1;z-index:1}
+.compare-import-scroll td{white-space:normal;min-width:76px;vertical-align:top}
+.compare-import-scroll td:first-child,.compare-import-scroll th:first-child{min-width:34px}
+.compare-import-scroll td:last-child{min-width:170px}
+.compare-table-toggle{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:#345b49;margin:4px}
+.compare-import-note{font-size:12px;color:#426c59;background:#eef6ef;padding:8px;border-radius:7px}
+.compare-detail-table{margin:10px 0;border:1px solid #dce7de;border-radius:8px;padding:10px;background:#fff}
+.compare-detail-table summary{cursor:pointer;font-weight:600}
+@media(max-width:700px){.compare-import-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.compare-import-panel{padding:10px}}
+@media(max-width:420px){.compare-import-fields{grid-template-columns:minmax(0,1fr)}}

@@ -373,6 +373,8 @@
  const matchesDistrictFocus=r=>!districtFocus()||districtFocus()===r.electorate+'|'+r.district;
  const matchesTownFocus=r=>!townFocus||r.town===townFocus;
  const separateTownFilters=()=>councilTownView()||regionalLegislativeTownView();
+ const localTownFocus=()=>!legislativeMode&&scale==='town'&&!councilTownView();
+ const hasTownFocusControl=()=>separateTownFilters()||localTownFocus();
  const councilTownRows=()=>snapshotData?.councilTownData?.districtRows||snapshotData?.councilTownData?.rows||[];
  function recordsInView(){
   if(legislativeMode){
@@ -386,7 +388,7 @@
   if(councilTownView())return councilTownRows().filter(r=>(!county||r.county===county)&&councilAccept(r.electorate)&&matchesDistrictFocus(r)&&matchesTownFocus(r));
   const all=db[kind].filter(r=>!county||r.county===county);
   const level=kind==='mayor'?(mayorTownView()?'town':'county'):kind==='council'?'district':'town';
-  const rows=all.filter(r=>r.level===level&&(kind!=='council'||councilAccept(r.electorate)));
+  const rows=all.filter(r=>r.level===level&&(kind!=='council'||councilAccept(r.electorate)&&matchesDistrictFocus(r))&&(level!=='town'||matchesTownFocus(r)));
   if(!presidentialMode||presidentialYear>2000||level!=='town')return rows;
   const combined=new Map(),ordinary=[];
   for(const r of rows){
@@ -1032,7 +1034,7 @@
  }
  function historyItems(){
   if(!active)return null;
-  if(presidentialMode&&presidentialGeometry)return(scale==='town'?presidentialGeometry.towns:presidentialGeometry.counties).filter(f=>!county||f.county===county);
+  if(presidentialMode&&presidentialGeometry)return(scale==='town'?presidentialGeometry.towns:presidentialGeometry.counties).filter(f=>(!county||f.county===county)&&(scale!=='town'||!townFocus||f.name===townFocus));
   if(legislativeMode){
    if(allLegislative())return combinedIdentities().flatMap(id=>{const level=id==='regional'&&regionalCountySummary()?'county':localLegislativeLevel(id),source=level==='town'?(legislativeAreaGeometry?.towns||[]):id==='regional'?(regionalCountySummary()?(legislativeAreaGeometry?.counties||data.counties):legislativeGeometry):level==='town'?(legislativeAreaGeometry?.towns||[]):(legislativeAreaGeometry?.counties||data.counties);const filtered=source.filter(f=>!county||f.county===county);return (level==='town'&&id==='regional'?constituencyTownItems(filtered,id,true):filtered).map(f=>({...f,id:id+':'+f.id,electorate:id,combinedLevel:level,legislativeTown:level==='town'||id!=='regional',fillRule:f.fillRule||(id==='regional'?'nonzero':'evenodd')}))});
    if(legislativeBallot==='regional'&&!regionalLegislativeTownView()){
@@ -1055,14 +1057,14 @@
   if(allCouncil()&&!county){const source=localGeometry?.counties||data.counties;return combinedIdentities().flatMap(id=>source.map(f=>({...f,id:id+':'+f.id,electorate:id,combinedLevel:'county'})))}
   if(localGeometry){
    if(historyOverview()&&kind==='council')return localGeometry.counties;
-   if(kind==='council')return historicalFeatures.filter(f=>f.county===county&&(councilAccept(f.electorate)));
+   if(kind==='council')return historicalFeatures.filter(f=>f.county===county&&(councilAccept(f.electorate))&&(!districtFocus()||districtFocus().split('|')[0]===f.electorate&&districtNumber(districtFocus().split('|')[1])===districtNumber(f.number??f.name)));
    const items=kind==='mayor'&&!mayorTownView()?localGeometry.counties:localGeometry.towns;
-   return items.filter(f=>!county||f.county===county);
+   return items.filter(f=>(!county||f.county===county)&&(!localTownFocus()||!townFocus||f.name===townFocus));
   }
   if(historyOverview())return kind==='township'?data.towns:data.counties;
-  if(kind==='council'){ensureHistoryGeometry();return historicalFeatures.filter(f=>(!county||f.county===county)&&(councilAccept(f.electorate)))}
+  if(kind==='council'){ensureHistoryGeometry();return historicalFeatures.filter(f=>(!county||f.county===county)&&(councilAccept(f.electorate))&&(!districtFocus()||districtFocus().split('|')[0]===f.electorate&&districtNumber(districtFocus().split('|')[1])===districtNumber(f.number??f.name)))}
   const items=kind==='mayor'&&!mayorTownView()?data.counties:data.towns;
-  return items.filter(f=>!county||f.county===county);
+  return items.filter(f=>(!county||f.county===county)&&(!localTownFocus()||!townFocus||f.name===townFocus));
  }
  function noElection(f){return f.name!==f.county&&active&&kind==='township'&&!partialTownship()&&(loaded||localGeometry)&&!db.township.some(r=>r.county===f.county&&r.town===f.name)}
  function councilScopeText(d){
@@ -1301,10 +1303,10 @@
  function syncTownFocusControl(){
   let box=el('historyTownFocusBox');
   if(!box){box=document.createElement('div');box.id='historyTownFocusBox';const label=document.createElement('label');label.className='label';label.htmlFor='historyTownFocus';label.textContent='乡镇市区范围';const select=document.createElement('select');select.id='historyTownFocus';box.append(label,select);el('historyFocusBox').after(box);select.onchange=()=>{townFocus=select.value;resultPage=0;switchMode();render()};}
-  box.hidden=!county||!separateTownFilters();
+  box.hidden=!county||!hasTownFocusControl();
   if(box.hidden){townFocus='';el('historyTownFocus').value='';return}
-  const source=councilTownView()?councilTownRows():db.legislative;
-  const names=[...new Set(source.filter(r=>r.county===county&&r.level==='town'&&(councilTownView()?councilAccept(r.electorate):r.electorate==='regional')&&matchesDistrictFocus(r)).map(r=>r.town))].sort((a,b)=>a.localeCompare(b,'zh',{numeric:true}));
+  const source=councilTownView()?councilTownRows():legislativeMode?db.legislative:db[kind];
+  const names=[...new Set(source.filter(r=>r.county===county&&r.level==='town'&&(councilTownView()?councilAccept(r.electorate):!legislativeMode||r.electorate==='regional')&&matchesDistrictFocus(r)).map(r=>r.town))].sort((a,b)=>a.localeCompare(b,'zh',{numeric:true}));
   if(!names.includes(townFocus))townFocus='';
   syncHistoryOptions(el('historyTownFocus'),[['全部乡镇市区',''],...names.map(n=>[n,n])]);el('historyTownFocus').value=townFocus;
  }
@@ -1358,7 +1360,7 @@
     !county?'':scale==='county'?'县市得票分布；选择乡镇市区层级可继续下钻。':'点击乡镇市区查看得票分布。';el('historyLegislativeMapHint').hidden=allLegislative()||!el('historyLegislativeMapHint').textContent;}
 
   }else{if(el('historyFocusBox'))el('historyFocusBox').hidden=true;if(el('historyLegislativeMapHint'))el('historyLegislativeMapHint').hidden=true;
-   if(councilTownView()&&county){
+   if(kind==='council'&&county){
     const opts=[['全部选区（分别统计）',''],...[...new Map(db.council.filter(r=>r.county===county&&r.level==='district'&&councilAccept(r.electorate)).map(r=>[r.electorate+'|'+r.district,r])).values()].sort((a,b)=>Number(districtNumber(a.district))-Number(districtNumber(b.district))).map(r=>[r.district+' · '+electorateName(r.electorate),'district:'+r.electorate+'|'+r.district])];
     if(!opts.some(x=>x[1]===legislativeFocus)){legislativeFocus='';townFocus='';}
     if(el('historyLegislativeMapHint')){el('historyLegislativeMapHint').hidden=false;el('historyLegislativeMapHint').textContent='同一乡镇市区分属多个选区时分别统计，按已核实的选区边界裁切；缺少当届里界时不填色。'}
@@ -1651,7 +1653,7 @@
    if(scope==='town'){if(regionalLegislativeTownView()){townFocus=area.startsWith('town:')?area.slice(5).split('|')[0]:area;if(area.startsWith('town:'))legislativeFocus='district:'+area.slice(5).split('|').slice(1).join('|');}else legislativeFocus=area;}
   }else{
    scale=scope==='town'?'town':'district';
-   if(scope==='town'&&kind==='council'){townFocus=area.startsWith('town:')?area.slice(5).split('|')[0]:area;if(area.startsWith('town:'))legislativeFocus='district:'+area.slice(5).split('|').slice(1).join('|');}
+   if(scope==='town'&&!legislativeMode){townFocus=area.startsWith('town:')?area.slice(5).split('|')[0]:area;if(area.startsWith('town:'))legislativeFocus='district:'+area.slice(5).split('|').slice(1).join('|');}
   }
   el('historyCounty').value=county;
   resultPage=0;switchMode();render();
@@ -1690,7 +1692,7 @@
   const workspace=window.HistoryWorkspace?.selection?.(),v=workspace?.view||'map';
   const overview=v==='overview'?window.HistoryWorkspace?.selectedOverviewScope?.():null;
   const result={office,year,yearLabel:yearLabel(),county,level:legislativeMode?scale:kind==='mayor'?(scale==='town'?'town':'county'):kind==='council'?(councilTownView()?'town':county?'district':'county'):kind==='township'?(townshipCountySummary()?'county':'town'):'town',metric,
-   electorate:legislativeMode?legislativeBallot:kind==='council'?electorate:undefined,focus:legislativeMode||councilTownView()?legislativeFocus:undefined,townFocus:separateTownFilters()?townFocus:undefined,view:v,
+   electorate:legislativeMode?legislativeBallot:kind==='council'?electorate:undefined,focus:legislativeMode||kind==='council'?legislativeFocus:undefined,townFocus:hasTownFocusControl()?townFocus:undefined,view:v,
    candidateScope:voteMetric()?candidateScope:undefined,candidate:voteMetric()&&candidateScope==='candidate'?selectedCandidate:undefined,party:metric==='seats'?selectedParty:undefined,
    scope:overview?.scope,overviewCounty:overview?.scope!=='all'?overview?.county:undefined,overviewArea:['district','town'].includes(overview?.scope)?overview?.area:undefined,
    years:v==='trends'?window.HistoryTrendsUI?.routeYears?.():undefined};
@@ -1732,7 +1734,7 @@
    scale=levels.includes(route.level)?route.level:levels[0];legislativeFocus=route.focus||'';
   }else{
    scale=kind==='mayor'?(route.level==='town'?'town':'district'):kind==='council'?(route.level==='town'?'town':county?'district':'county'):kind==='township'?(route.level==='county'&&!county?'county':'town'):'district';
-   if(kind==='council'){electorate=['all','regional','minority'].includes(mainBallot(route.electorate))?mainBallot(route.electorate):'all';legislativeFocus=scale==='town'?route.focus||'':'';}
+   if(kind==='council'){electorate=['all','regional','minority'].includes(mainBallot(route.electorate))?mainBallot(route.electorate):'all';legislativeFocus=route.focus||'';}
   }
   townFocus=route.townFocus||'';if(separateTownFilters()&&legislativeFocus&&!districtFocus()){townFocus=legislativeFocus;legislativeFocus='';}
   metric=['party','seats','share','votes'].includes(route.metric)?route.metric:'party';
