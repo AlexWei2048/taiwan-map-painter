@@ -498,10 +498,14 @@ const opts=(el,items,value)=>{el.replaceChildren(...items.map(([v,l])=>new Optio
 const makeButton=(label,action)=>{const b=node('button',label);b.type='button';b.className='button quiet';b.onclick=action;return b};
 const element=(tag,cls,t)=>{const el=node(tag,t);if(cls)el.className=cls;return el};
 const oldOpen=open.onclick,legacyHost=element('div','compare-legacy'),multi=element('section','compare-multi');
-const controls=dialog.querySelector('.compare-controls');for(let n=controls;n;){const next=n.nextElementSibling;legacyHost.append(n);n=next}
-dialog.append(legacyHost);
+// The floating-window controller already wraps the dialog contents in a
+// fixed-height scrolling body before the lazy history scripts are loaded.
+// Keep the comparison UI inside that body, not after it in the clipped dialog.
+const controls=dialog.querySelector('.compare-controls'),bodyHost=controls.parentElement;
+bodyHost.insertBefore(legacyHost,controls);
+for(let n=controls;n;){const next=n.nextElementSibling;if(n.matches('.floating-dialog-corner, .floating-dialog-drag, .floating-dialog-scroll'))break;legacyHost.append(n);n=next}
 const tabs=element('div','compare-workspace-tabs'),multiTab=makeButton('多场独立对比',()=>showMulti()),legacyTab=makeButton('同类选举变化分析',()=>showLegacy());
-tabs.setAttribute('role','group');tabs.setAttribute('aria-label','对比方式');tabs.append(multiTab,legacyTab);dialog.insertBefore(tabs,legacyHost);dialog.insertBefore(multi,legacyHost);
+tabs.setAttribute('role','group');tabs.setAttribute('aria-label','对比方式');tabs.append(multiTab,legacyTab);bodyHost.insertBefore(tabs,legacyHost);bodyHost.insertBefore(multi,legacyHost);
 const intro=element('p','data-help','每张地图独立选择选举、年份、票种、范围和显示指标。不同口径只并列展示，不自动计算增减；同类型、同范围的变化请使用“同类选举变化分析”。');
 const top=element('div','compare-multi-toolbar'),cardsHost=element('div','compare-card-grid'),tableHost=element('section','compare-multi-summary'),multiStatus=element('p','data-help');
 multiStatus.setAttribute('role','status');let cards=[],serial=0,independent=true,exportingMulti=false;
