@@ -41,6 +41,7 @@ jobs:
           if marker in old:p.write_text(p.read_text('utf8').rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf8')
           PY
           node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+          node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
       - name: Commit validated results
         run: |
           cat >> reports/data-completeness-chat-handoff-20261202.md <<'EOF'
@@ -50,7 +51,7 @@ jobs:
           EOF
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f sources/history-1994-township.json assets/history-local-1994.json assets/history-local-1994-council.json sources/history-1994-party-audit.json tests/history-party-coverage.test.cjs
+          git add -f sources/history-1994-township.json assets/history-local-1994.json assets/history-local-1994-council.json sources/history-1994-party-audit.json tests/history-party-coverage.test.cjs tests/history-local.test.cjs
           git add history-local.js history-2022.js history-loader.js index.html map-v60.html reports/data-completeness-chat-handoff-20261202.md
           git add -f assets/history-trend-summary-v1 reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           git diff --cached --check

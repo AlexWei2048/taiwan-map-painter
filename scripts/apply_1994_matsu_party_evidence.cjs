@@ -43,6 +43,7 @@ if(cCount){
  assert.ok(s.includes(old));s=s.replace(old,"const resolved=audit.updated.find(r=>r.name==='陳鳳儀'&&r.county==='連江縣');assert.equal(resolved.party,'中國國民黨');assert.equal(resolved.previous_unresolved.supplemental_evidence.length,2);assert.ok(resolved.previous_unresolved.supplemental_evidence.every(e=>e.source.startsWith('https://')&&e.locator&&e.finding));");
  s=s.replace("[name,'','男']","[name,'中國國民黨','男']").replace("[1,'陳鵬舉',108,'','男',false]","[1,'陳鵬舉',108,'中國國民黨','男',false]").replace("without changing party coverage","retain verified gender and separately verified party coverage");
  fs.writeFileSync(test,s);
+ const loc='tests/history-local.test.cjs';let ls=fs.readFileSync(loc,'utf8');const oldLocal="assert.equal(candidate.party_name,'政党资料缺失');";assert.equal(ls.split(oldLocal).length,2);ls=ls.replace(oldLocal,"assert.equal(candidate.party_name,'中国国民党');\n assert.match(candidate.party_recommendation_evidence.source_url,/1993_12\\.pdf#page=47$/);\n const jy=shard.contests.find(c=>c.election_id===election.election_id&&c.district_name==='莒光乡');\n assert.equal(contestants(shard,jy)[0].party_name,'政党资料缺失');");fs.writeFileSync(loc,ls);
 }
 write(ap,a);write(tp,t);write(lp,l);write(pp,p);
 console.log('MATSU_NEW_PARTY_FIELDS',JSON.stringify({council:cCount,township:tCount,roster_ballot_matches:15,new_votes:0}));
