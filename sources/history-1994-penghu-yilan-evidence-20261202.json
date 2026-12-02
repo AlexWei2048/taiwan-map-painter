@@ -1,0 +1,138 @@
+{
+  "checked": "2026-12-02",
+  "base_commit": "0fc9028024a89a438adc4f047e5a7dba60a53e60",
+  "penghu": {
+    "county": "澎湖縣",
+    "election_date": "1994-01-29",
+    "source_url": "https://penghu.info/OBA9521A3A59796F1BC7",
+    "source_title": "續修澎湖縣志（政事志）／澎湖縣議會及議員選舉",
+    "locator": "第十二、十三屆縣議會議員選舉段落；1994-03-01正副議長連任",
+    "candidate_count": 42,
+    "seats": 19,
+    "district_seats": [
+      10,
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    "elected_officeholders": [
+      {
+        "district": 1,
+        "name": "黃建築",
+        "role": "議長"
+      },
+      {
+        "district": 2,
+        "name": "劉陳昭玲",
+        "role": "副議長"
+      }
+    ],
+    "secondary_winner_roster": {
+      "url": "https://zh.wikipedia.org/wiki/澎湖縣議會第十三屆議員列表",
+      "original_reference": "1994澎湖縣選舉實錄202–203頁（原頁未取得）",
+      "districts": [
+        [
+          "林素妹",
+          "洪榮郎",
+          "張再扶",
+          "許麗音",
+          "陳百川",
+          "陳海山",
+          "陳記順",
+          "黃建築",
+          "顏重慶",
+          "蘇崑雄"
+        ],
+        [
+          "李毓璋",
+          "陳進兩",
+          "劉陳昭玲"
+        ],
+        [
+          "方榮一",
+          "陳富厚"
+        ],
+        [
+          "莊雙喜",
+          "歐中慨"
+        ],
+        [
+          "許長福"
+        ],
+        [
+          "張啟明"
+        ]
+      ],
+      "limitation": "与现档均为次级转录，不能证明独立原始名录；不计为19个独立候选人核验。"
+    },
+    "limitation": "县志已曾用于现任与席次证据；此次仅将可证参选数、实际应选数及正副议长当选纳入机器可复算检查，不重复计为新增原件。不能核实每人得票或党籍、完整名录、历史边界。"
+  },
+  "yilan": {
+    "county": "宜蘭縣",
+    "election_date": "1994-01-29",
+    "source_url": "https://web.cec.gov.tw/api/file/c652eb55-4a8c-4be7-bf96-ec7a2b33648a.pdf",
+    "source_title": "宜蘭縣第十二屆鄉鎮市長選舉結果清冊",
+    "read_method": "原始PDF页面图像及文字核对",
+    "rows": [
+      [
+        "羅東鎮",
+        1,
+        "游榮華",
+        14071,
+        true
+      ],
+      [
+        "頭城鎮",
+        1,
+        "陳忠茂",
+        8339,
+        true
+      ],
+      [
+        "頭城鎮",
+        3,
+        "林正泰",
+        3139,
+        false
+      ],
+      [
+        "冬山鄉",
+        1,
+        "林定國",
+        19784,
+        true
+      ],
+      [
+        "大同鄉",
+        1,
+        "李文達",
+        1084,
+        false
+      ],
+      [
+        "南澳鄉",
+        2,
+        "游成義",
+        303,
+        false
+      ]
+    ],
+    "original_party_column": "blank",
+    "decision": "维持六个推荐政党null；不得用1998党籍、姓名或空白推为无党籍。仅确认缺值在当届原件已经存在，需寻找其他当届证据。",
+    "status": "pending_contemporary_party_evidence"
+  },
+  "deferred": [
+    {
+      "item": "1994連江南竿鄉長投票統計",
+      "url": "https://www.nankan.gov.tw/chhtml/Detail/2417?mcid=33000",
+      "reason": "鄉志确认陳書禮同额当选，现档已有；没有投票统计。"
+    },
+    {
+      "item": "1994屏東縣議員、鄉鎮市長原始票表",
+      "url": "https://dcm.s3.hicloud.net.tw/e_upload/excel/object/2019-05-02/3ca27251-2119-4c97-88dc-0fea64d4f3d6/重修屏東縣志舊版.%20卷三政事志，選舉篇.pdf",
+      "reason": "旧版县志截至1990届，不能用于1994；泰武乡论文全文仍未取得。"
+    }
+  ]
+}

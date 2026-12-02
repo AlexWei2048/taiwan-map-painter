@@ -178,7 +178,39 @@ async function importChecks(){
   assert.equal(checks.length,72);
   evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==extraWinnerFile);evidence.verifiedChecks.push(...checks);records+=checks.length;
  }
+ // Source-limited Penghu checks and confirmation of blank Yilan party cells.
+ const sourceLimitedFile='sources/history-1994-penghu-yilan-evidence-20261202.json';
+ if(fs.existsSync(path.join(root,sourceLimitedFile))){
+  const src=read(sourceLimitedFile),p=src.penghu,county=norm(p.county);
+  const ds=snapshot.contests.filter(d=>d.election_id==='1994-council-counties'&&d.county_name===county);
+  const cs=snapshot.candidacies.filter(c=>ds.some(d=>d.contest_id===c.contest_id));
+  assert.deepEqual([...ds].sort((a,b)=>a.district_number-b.district_number).map(d=>d.seats),p.district_seats);
+  assert.equal(cs.length,p.candidate_count);assert.equal(cs.filter(c=>c.elected_official===true).length,p.seats);
+  const checks=[
+   {year:1994,office:'council',county,kind:'council_candidates',expected:p.candidate_count,label:'县志：第十三届参选人数',source:p.source_url,report:sourceLimitedFile,note:p.limitation},
+   {year:1994,office:'council',county,kind:'council_elected',expected:p.seats,label:'县志：第十三届应选席次与现档当选数',source:p.source_url,report:sourceLimitedFile,note:p.limitation}
+  ];
+  for(const row of p.elected_officeholders){
+   const d=ds.find(d=>d.district_number===row.district);assert.ok(d);
+   const matches=cs.filter(c=>norm(c.candidate_name)===norm(row.name));
+   assert.equal(matches.length,1);const c=matches[0];assert.equal(c.contest_id,d.contest_id);assert.equal(c.elected_official,true);
+   checks.push({year:1994,office:'council',county,kind:'candidate_elected:'+c.candidate_name,electorate:d.electorate,expected:true,label:c.candidate_name+'：县志记载第十三届'+row.role+'连任',source:p.source_url,report:sourceLimitedFile,contest_id:d.contest_id,ballotNumber:Number(c.ballot_number),note:'县志已用于现任核验；此项只核对当选身份，不是新增独立原始票表。'});
+  }
+  for(const [i,names] of p.secondary_winner_roster.districts.entries()){
+   const d=ds.find(d=>d.district_number===i+1);assert.ok(d);
+   assert.deepEqual(cs.filter(c=>c.contest_id===d.contest_id&&c.elected_official===true).map(c=>norm(c.candidate_name)).sort(),names.map(norm).sort());
+  }
+  const prior=evidence.entries.find(e=>e.year===1994&&e.office==='council'&&C.countyKey(norm(e.county),1994)===county);assert.ok(prior);
+  prior.expectedContests=p.district_seats.length;prior.expectedCandidates=p.candidate_count;
+  prior.aggregateCoverageEvidence=sourceLimitedFile; // leave rosterVerified/sourceConflict untouched
+  evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==sourceLimitedFile);evidence.verifiedChecks.push(...checks);records+=checks.length;
+  // Explicitly verify the original archive's six blank party fields; null is not no-party.
+  const y=src.yilan,a=read('sources/history-1994-township.json').counties.find(c=>c.county===y.county);assert.ok(a);assert.equal(a.results_url,y.source_url);
+  const blanks=a.districts.flatMap(d=>d.candidates.filter(c=>c[2]===null).map(c=>[d.town,c[0],c[1],c[4],c[5]]));
+  assert.deepEqual(blanks,y.rows);
+ }
  const result=C.analyze(snapshot,'council',norm,{evidence});
+ if(fs.existsSync(path.join(root,sourceLimitedFile))){const checks=result.all.verificationChecks.filter(c=>c.report===sourceLimitedFile);assert.equal(checks.length,4);assert.ok(checks.every(c=>c.passed),JSON.stringify(checks.filter(c=>!c.passed)));}
  if(fs.existsSync(path.join(root,extraWinnerFile))){const checks=result.all.verificationChecks.filter(c=>c.report===extraWinnerFile);assert.equal(checks.length,72);assert.ok(checks.every(c=>c.passed),JSON.stringify(checks.filter(c=>!c.passed)));}
 
  for(const file of reports){
