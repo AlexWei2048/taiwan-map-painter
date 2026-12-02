@@ -24,6 +24,11 @@
  const blockedControls=[get('map'),get('mapNumberKey'),results,resultsJump,
   get('skipMap'),get('returnTaiwanMap'),canvas.querySelector('.zoom-controls'),
   document.querySelector('.header-menu.export-menu'),document.querySelector('.regions-panel')].filter(Boolean);
+ // Only the office and year selectors may remain interactive while their dependent data is stale.
+ const dependentIds=['historyElectorate','historyScale','historyCounty','historyFocus','historyTownBoundaries','historyMetric','historyParty','historyCandidateScope','historyCandidate','historyResetFilters'];
+ function dependentControls(){
+  return dependentIds.flatMap(id=>[get(id),...document.querySelectorAll('label[for="'+id+'"], [data-find-select="'+id+'"]')]).filter(Boolean);
+ }
  retry.onclick=()=>{
   message.focus({preventScroll:true});
   get('historyYear')?.dispatchEvent(new Event('change',{bubbles:true}));
@@ -41,7 +46,9 @@
   retry.hidden=!failed;
   message.textContent=failed?'选举资料暂时无法载入。':'正在载入所选选举…';
   get('map')?.setAttribute('aria-busy',String(busy));
-  for(const element of blockedControls)element.toggleAttribute('inert',blocked);
+  const dependent=dependentControls();
+  if(blocked&&dependent.some(element=>element===document.activeElement))get('historyYear')?.focus({preventScroll:true});
+  for(const element of [...blockedControls,...dependent])element.toggleAttribute('inert',blocked);
   if(resultsJump)resultsJump.disabled=blocked;
  }
  new MutationObserver(sync).observe(status,{attributes:true,attributeFilter:['hidden'],childList:true,subtree:true,characterData:true});
