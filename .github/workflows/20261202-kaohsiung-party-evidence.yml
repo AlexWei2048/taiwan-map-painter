@@ -1,0 +1,64 @@
+name: Verify archived Kaohsiung mixed-page party blanks
+on:
+  push:
+    paths:
+      - .github/workflows/20261202-kaohsiung-party-evidence.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regenerate independent checks without changing source values
+        run: |
+          cp reports/data-completeness.md /tmp/prior-completeness.md
+          cp assets/history-local-1994.json /tmp/before-1994.json
+          node scripts/import_1994_township_reviewed_checks.cjs
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const r=require('./reports/1994-township-reviewed-register-verification-20261202.json');
+          const e=require('./reports/coverage-evidence-v2.json');
+          const source=require('./sources/history-1994-township-reviewed-registers-20261202.json');
+          const k=source.counties.find(c=>c.county==='高雄縣');
+          assert.deepEqual(k.pages.map(p=>p.rows.filter(r=>r[5]===null).length),[7,4,9]);
+          const checks=e.verifiedChecks.filter(x=>x.report==='reports/1994-township-reviewed-register-verification-20261202.json'&&x.county==='高雄縣');
+          assert.equal(checks.length,66);
+          assert.equal(checks.filter(x=>x.partyInterpretation==='official_mixed_page_blank_means_no_party_recommendation'&&x.expected[0]==='无党籍').length,20);
+          assert.equal(checks.filter(x=>x.kind.startsWith('candidate_record:')).length,66);
+          assert.ok(r.results.every(x=>x.failures.length===0));
+          console.log('Kaohsiung 66/66 full candidate records, 20 newly independently verified independent-party fields');
+          JS
+          cmp /tmp/before-1994.json assets/history-local-1994.json
+          node scripts/audit_data_completeness.cjs
+          node scripts/export_core_gap_diagnostics.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node scripts/build_history_trend_summaries.cjs --check
+          node -e 'const m=require("./reports/data-completeness.matrix.json");const a=[];for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!["core","recorded","na"].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==="core"&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});require("fs").writeFileSync("reports/core-completeness-remaining-20261202.json",JSON.stringify({revision:m.revision,remaining:a},null,2)+"\n");const report=require("./reports/data-completeness.json");console.log("NEW_COUNTS",JSON.stringify(report.counts));if(report.errors.length)throw Error(JSON.stringify(report.errors))'
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('reports/data-completeness.md');old=Path('/tmp/prior-completeness.md').read_text('utf8');marker='## 人工复核与下一阶段优先级'
+          if marker in old:p.write_text(p.read_text('utf8').rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf8')
+          PY
+          node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
+          python3 tests/test_official_2026_contract.py
+      - name: Publish validated verification records
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f reports/1994-township-reviewed-register-verification-20261202.json reports/coverage-evidence-v2.json reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git commit -m 'Verify twenty already recorded Kaohsiung independent nominations from original mixed pages'
+          git push origin HEAD:main
