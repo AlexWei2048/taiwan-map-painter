@@ -19,6 +19,7 @@ function archiveAction(county,context={}){return button('查看地区档案',()=
 function markTab(){document.body.dataset.observationTab=tab;syncTabs();
  const label=document.querySelector('label[for="historyYear"]');if(label)label.textContent=tab==='trends'?'范围参照年份':'选举年份';
  let help=$('historyReferenceYearHelp');if(!help){help=el('p','用于地区与选区选项；实际比较年份请在“比较届次”中勾选。','data-help');help.id='historyReferenceYearHelp';$('historyYear').after(help)}help.hidden=tab!=='trends';
+ const reset=$('historyResetFilters');if(reset){const text=tab==='trends'?'重置地区与指标':'重置地区';reset.textContent=text;reset.title='保留选举类别与年份，'+text}
 }
 let lastAnalysis='seats';
 function syncTabs(){const active=$('partyArchiveDialog')?.open?'partyArchive':$('regionArchiveDialog')?.open?'archive':$('historyCompareDialog')?.open?'compare':tab;for(const b of [$('historyViewTrends'),...buttons,$('historyCompareOpen'),$('observationRegionOpen'),$('observationPartyOpen')]){if(!b)continue;const key=b.dataset.observation||({historyViewTrends:'trends',historyCompareOpen:'compare',observationRegionOpen:'archive',observationPartyOpen:'partyArchive'}[b.id]);const selected=key===active;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected))}
