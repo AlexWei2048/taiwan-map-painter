@@ -358,6 +358,8 @@ function mapLeaderSegments(points){
 function mapLeaderSegmentConflict(a,b,pad=1.0){
  // Check actual geometry, including diagonal fan segments. Bounding boxes
  // alone cannot distinguish crossing diagonal lines from separate ones.
+ const [aa,ab]=a,[ba,bb]=b;
+ if([0,1].some(i=>Math.max(aa[i],ab[i])+pad<Math.min(ba[i],bb[i])||Math.max(ba[i],bb[i])+pad<Math.min(aa[i],ab[i])))return false;
  const cross=(p,q,r)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);
  const on=(p,q,r)=>Math.abs(cross(p,q,r))<1e-8&&r[0]>=Math.min(p[0],q[0])-1e-8&&r[0]<=Math.max(p[0],q[0])+1e-8&&r[1]>=Math.min(p[1],q[1])-1e-8&&r[1]<=Math.max(p[1],q[1])+1e-8;
  const [p,q]=a,[u,v]=b,c1=cross(p,q,u),c2=cross(p,q,v),c3=cross(u,v,p),c4=cross(u,v,q);
@@ -709,7 +711,7 @@ function mapOutsideLabelFit(f,t,text,font,used,area,reserve,items,leaders=[]){
   const frames=leaderFrames(t,5);if(frames.some(box=>leaderOverlap(rect,box))||!mapLeaderRectIsClear(rect,leaders))continue;
   const side=x<anchor.x?'left':'right',end=x+(side==='left'?width/2+3:-width/2-3),elbow=anchor.x+(side==='left'?-12:12);
   const points=[[anchor.x,anchor.y],[elbow,anchor.y],[elbow,y],[end,y]];
-  if(!mapLeaderClear(points,leaders,used.concat(reserve?[[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]]:[]),frames))continue;
+  if(!mapLeaderRectIsClear(rect,[points])||!mapLeaderClear(points,leaders,used.concat(reserve?[[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]]:[]),frames))continue;
   return{x,y,rect,font,leaderAnchor:anchor,leaderPoints:points,leaderPath:`M${anchor.x},${anchor.y}H${elbow}V${y}H${end}`};
  }
  return null;
@@ -759,7 +761,7 @@ function mapOutsideLabelColumns(pending,t,used,area,reserve,items){
  if(!pending.length)return[];
  const frames=leaderFrames(t,0),groups=new Map(),placed=[],leaders=[];
  const reserved=reserve?[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]:null;
- const clear=(rect,points)=>mapLeaderRectIsClear(rect,leaders)&&mapLeaderClear(points,leaders,used.concat(reserved?[reserved]:[]),frames);
+ const clear=(rect,points)=>mapLeaderRectIsClear(rect,leaders.concat([points]))&&mapLeaderClear(points,leaders,used.concat(reserved?[reserved]:[]),frames);
  for(const q of pending){
   const anchor=mapLabelAnchor(q.f,t);if(!anchor)continue;
   const frame=frames.findIndex(box=>leaderIn(anchor.x,anchor.y,box));
@@ -1571,7 +1573,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
        reserve&&leaderOverlap(rect,[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]))continue;
       const direction=side==='left'?-1:1,end=x-direction*(w/2+3),elbow=anchor.x+direction*13;
       const points=[[anchor.x,anchor.y],[elbow,anchor.y],[elbow,y],[end,y]],frames=leaderFrames(transform,5);
-      if(frames.some(r=>leaderOverlap(r,rect))||!mapLeaderRectIsClear(rect,routes)||!mapLeaderClear(points,routes,used.concat(reserve?[[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]]:[]),frames))continue;
+      if(frames.some(r=>leaderOverlap(r,rect))||!mapLeaderRectIsClear(rect,routes.concat([points]))||!mapLeaderClear(points,routes,used.concat(reserve?[[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]]:[]),frames))continue;
       pos={x,y,font,rect,leaderAnchor:anchor,column:side,leaderPoints:points,
        leaderPath:'M'+anchor.x+','+anchor.y+'H'+elbow+'V'+y+'H'+end};
       break;
