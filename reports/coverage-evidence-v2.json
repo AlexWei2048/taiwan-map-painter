@@ -6763,7 +6763,10 @@
         "limitation": "此为基于可复算数值的口径诊断，不是作者明示公式或正式勘误。1994原始逐人选举实录仍未取得；不因此把42名候选人、现任或乡镇统计提升为独立核实。论文表3马公席次11与当届10的差异另有既存官方县志证据支持10；此处不重做该项。"
       },
       "aggregationResolutionReport": "reports/penghu-aggregation-diagnosis-20261202.json",
-      "note": "统计口径裁定见 reports/penghu-aggregation-diagnosis-20261202.json；本次未改原始记录，也不等于1994逐人原件已独立核验。"
+      "note": "统计口径裁定见 reports/penghu-aggregation-diagnosis-20261202.json；本次未改原始记录，也不等于1994逐人原件已独立核验。",
+      "expectedContests": 6,
+      "expectedCandidates": 42,
+      "aggregateCoverageEvidence": "sources/history-1994-penghu-yilan-evidence-20261202.json"
     },
     {
       "year": 1994,
@@ -204812,6 +204815,56 @@
       "contest_id": "1994-council-counties:嘉义县:regional:第2选举区",
       "ballotNumber": 1,
       "note": "只核验当选姓名；非完整候选清册，不证明票数、推荐政党或现任。异文另存待核。"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "澎湖县",
+      "kind": "council_candidates",
+      "expected": 42,
+      "label": "县志：第十三届参选人数",
+      "source": "https://penghu.info/OBA9521A3A59796F1BC7",
+      "report": "sources/history-1994-penghu-yilan-evidence-20261202.json",
+      "note": "县志已曾用于现任与席次证据；此次仅将可证参选数、实际应选数及正副议长当选纳入机器可复算检查，不重复计为新增原件。不能核实每人得票或党籍、完整名录、历史边界。"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "澎湖县",
+      "kind": "council_elected",
+      "expected": 19,
+      "label": "县志：第十三届应选席次与现档当选数",
+      "source": "https://penghu.info/OBA9521A3A59796F1BC7",
+      "report": "sources/history-1994-penghu-yilan-evidence-20261202.json",
+      "note": "县志已曾用于现任与席次证据；此次仅将可证参选数、实际应选数及正副议长当选纳入机器可复算检查，不重复计为新增原件。不能核实每人得票或党籍、完整名录、历史边界。"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "澎湖县",
+      "kind": "candidate_elected:黄建筑",
+      "electorate": "regional",
+      "expected": true,
+      "label": "黄建筑：县志记载第十三届議長连任",
+      "source": "https://penghu.info/OBA9521A3A59796F1BC7",
+      "report": "sources/history-1994-penghu-yilan-evidence-20261202.json",
+      "contest_id": "1994-council-counties:澎湖县:regional:第1选举区",
+      "ballotNumber": 17,
+      "note": "县志已用于现任核验；此项只核对当选身份，不是新增独立原始票表。"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "county": "澎湖县",
+      "kind": "candidate_elected:刘陈昭玲",
+      "electorate": "regional",
+      "expected": true,
+      "label": "刘陈昭玲：县志记载第十三届副議長连任",
+      "source": "https://penghu.info/OBA9521A3A59796F1BC7",
+      "report": "sources/history-1994-penghu-yilan-evidence-20261202.json",
+      "contest_id": "1994-council-counties:澎湖县:regional:第2选举区",
+      "ballotNumber": 1,
+      "note": "县志已用于现任核验；此项只核对当选身份，不是新增独立原始票表。"
     },
     {
       "year": 1994,
