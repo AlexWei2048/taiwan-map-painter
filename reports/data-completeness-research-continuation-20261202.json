@@ -193,6 +193,15 @@
       "outcome": "官方文字表格确认桃园33、原台中18、原台南24，均为此前缺失县级实值；其他原有统计完全匹配；截图未取得。",
       "difficulty": "completed_county_statistics",
       "report": "sources/history-1994-township.json"
+    },
+    {
+      "topic": "1994桃园、原台南县议员县级已领未投票数",
+      "sources": [
+        "https://ws.tycg.gov.tw/Download.ashx?n=MDAzLTk35bm06KGM5pS%2F57WE57mULnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjAvMTI0MDIyNy8wMDMtOTflubTooYzmlL%2FntYTnuZQucGRm",
+        "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf"
+      ],
+      "outcome": "官方公开文字表格确认7、8票，10个已有字段逐项对账一致。截图未取得；无新增独立原始清册。不分配县级值。另同步前轮3条乡长统计至运行档和队列指针，非本轮新增。",
+      "difficulty": "completed_county_statistics"
     }
   ],
   "next": [
@@ -222,60 +231,53 @@
     }
   ],
   "latest_checked": "2026-12-02",
-  "latest_baseline": "9f4c5e5a26569675eae9f242564ca261e54e8a51",
+  "latest_baseline": "a276b0a9eaec199e89e96b6e777ecf05f586a58f",
   "latest_evidence": {
-    "type": "three_official_county_yearbook_issued_not_cast",
+    "type": "county_council_uncast_ballots_and_runtime_sync",
     "records": [
       {
         "county": "桃園縣",
-        "value": 33,
+        "value": 7,
+        "profile": [
+          899231,
+          650294,
+          634634,
+          15660,
+          137,
+          122,
+          15,
+          60,
+          53,
+          7
+        ],
         "source": "https://ws.tycg.gov.tw/Download.ashx?n=MDAzLTk35bm06KGM5pS%2F57WE57mULnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjAvMTI0MDIyNy8wMDMtOTflubTooYzmlL%2FntYTnuZQucGRm",
-        "locator": "97年桃園縣統計要覽表3-10，第12屆，PDF第20–21頁；83/1/29，同列已領未投33票",
-        "profile_totals": [
-          891365,
-          646373,
-          612280,
-          34093
-        ],
-        "candidate_count": 29,
-        "male_candidates": 28,
-        "female_candidates": 1
-      },
-      {
-        "county": "臺中縣",
-        "value": 18,
-        "source": "https://www.dbas.taichung.gov.tw/media/296526/92%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf",
-        "locator": "92年臺中縣統計要覽表3-11，第12屆，PDF第70頁；83/1/29，同列已領未投18票",
-        "profile_totals": [
-          827426,
-          667208,
-          644150,
-          23058
-        ],
-        "candidate_count": 53,
-        "male_candidates": 49,
-        "female_candidates": 4
+        "locator": "97年桃園縣統計要覽表3-11，印刷頁98–99（PDF第22–23頁），第十三屆83/1/29；已領未投7票；公開文字表格，截圖未取得。"
       },
       {
         "county": "臺南縣",
-        "value": 24,
-        "source": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
-        "locator": "99年臺南縣統計要覽表3-11，第2、5、8、12屆，PDF第166–167頁；83/1/29，同列已領未投24票",
-        "profile_totals": [
-          703292,
-          564270,
-          552266,
-          12004
+        "value": 8,
+        "profile": [
+          707461,
+          566668,
+          556192,
+          10476,
+          97,
+          83,
+          14,
+          50,
+          43,
+          7
         ],
-        "candidate_count": 86,
-        "male_candidates": 84,
-        "female_candidates": 2
+        "source": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
+        "locator": "99年臺南縣統計要覽表3-9，PDF第162–163頁（印刷3-24–3-25），第十三屆83/1/29；已領未投8票；公開文字表格，截圖未取得。"
       }
     ],
-    "scope": "county only",
-    "new_values": 3,
-    "independent_new_original_registers": 0,
-    "source_image_available": false
+    "previous_values_synchronized": [
+      "桃園縣",
+      "臺中縣",
+      "臺南縣"
+    ],
+    "new_values": 2
   },
   "previous_next_queue": [
     {
@@ -350,18 +352,19 @@
     "visual_workflow": 46841129589,
     "visual_status": "success",
     "online_independent_verification": "unavailable",
-    "new_election_values_this_round": 3,
+    "new_election_values_this_round": 2,
     "new_independent_primary_registers_this_round": 0,
     "new_independent_nomination_corroborations_this_round": 0,
     "new_independent_publications_this_round": 0,
     "unresolved_nomination_name_variants": 1,
     "previous_pages_workflow": 46842973037,
     "previous_pages_status": "success",
-    "new_commit_validation": "three_county_profiles_and_original_data_preservation_checked",
+    "new_commit_validation": "connector_exact_profile_and_source_runtime_equality_checks_passed_full_suite_not_run",
     "previous_regression_workflow": 46842975417,
     "previous_regression_status": "failure_browser_and_compatibility_only",
     "new_rejected_mislabeled_attachment_count": 1,
     "new_precinct_fields_this_round": 0,
-    "new_complete_council_town_contests_this_round": 0
+    "new_complete_council_town_contests_this_round": 0,
+    "previous_values_synchronized": 3
   }
 }

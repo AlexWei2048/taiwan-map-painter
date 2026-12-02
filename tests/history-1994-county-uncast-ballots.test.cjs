@@ -1,0 +1,7 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict');
+const s=require('../sources/history-1994-township.json'),r=require('../assets/history-local-1994.json'),c=require('../assets/history-local-1994-council.json');
+const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+function check(p,v){assert.equal(p.issued_not_cast,v);assert(p.issued_not_cast_source_url.startsWith('https://'));assert(p.issued_not_cast_source_locator);assert.equal(p.valid_votes+p.invalid_votes,p.ballots_cast);assert(p.ballots_cast+v<=p.registered_voters);}
+test('1994 county township statistics source and runtime synchronize without distributing uncast ballots',()=>{assert.deepEqual(r.partialTownshipReturns,s.partial_counties);for(const [county,v] of [['桃園縣',33],['臺中縣',18],['臺南縣',24]]){const rows=s.partial_counties.filter(x=>x.county===county&&x.summary_scope==='county');assert.equal(rows.length,1);const p=rows[0].profiles.find(x=>x.town==='全縣合計');check(p,v);assert.deepEqual(fields.map(f=>p[f]),rows[0].profile_totals);}});
+test('1994 council county uncast ballots retain county-only scope',()=>{for(const [county,v,totals] of [['桃園縣',7,[899231,650294,634634,15660]],['臺南縣',8,[707461,566668,556192,10476]]]){const rows=c.verified_county_profiles.filter(x=>x.county===county&&x.election_date==='1994-01-29');assert.equal(rows.length,1);const p=rows[0];assert.equal(p.level,'county');check(p,v);assert.deepEqual(fields.map(f=>p[f]),totals);}});
