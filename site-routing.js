@@ -52,7 +52,15 @@
   }
   return '#/'+path.map(part).join('/')+(q.size?'?'+q.toString():'');
  }
- const api={parse,format};
+ // Old forecast bookmarks are geographic shortcuts, not editable forecast sessions.
+ function canvasRoute(r){
+  if(!r)return null;
+  if(r.mode==='free')return {mode:'free',level:choose(r.level,layers,'county'),county:r.county||'',...(r.level==='council'?{electorate:choose(r.electorate,['regional','plains','mountain'],'regional')}: {})};
+  if(r.mode!=='prediction')return null;
+  const level=r.office==='council'?'council':r.office==='township'||['town','overlay'].includes(r.level)?'town':'county';
+  return {mode:'free',level,county:r.county||'',...(level==='council'?{electorate:choose(r.electorate||r.scope,['regional','plains','mountain'],'regional')}: {})};
+ }
+ const api={parse,format,canvasRoute};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.SiteRouting=api;
  const $=id=>document.getElementById(id);
@@ -98,27 +106,11 @@
   clearTimeout(timer);timer=setTimeout(()=>write(false),80);
  }
  function applyFuture(r){
-  // Legacy forecast links now open the corresponding free-paint map.
-  if(r.mode==='prediction')r={mode:'free',level:r.office==='council'?'council':r.office==='township'||r.level==='town'?'town':'county',county:r.county};
-  const county=data?.counties.some(f=>f.name===r.county)?r.county:'';
-  if(r.mode==='free'){
-   $('workspaceFree').click();
-   state.level=mapLevel[r.level]||'counties';state.county=county;
-   if(state.level==='council')state.electorate.council=choose(r.electorate,['regional','plains','mountain'],'regional');
-  }else{
-   $('workspacePrediction').click();
-   enterPrediction(r.office);
-   state.county=county;
-   state.predictionScale=r.office==='mayor'&&r.level==='town'?'overlay':'district';
-   state.level=state.predictionScale==='overlay'?'towns':({mayor:'counties',council:'council',township:'towns'}[r.office]);
-   state.predictionDisplay=choose(r.display,r.office==='council'?['composition']:['composition','topVote','candidateVote'],'composition');
-   state.predictionCandidateScope=state.predictionDisplay==='candidateVote'?'candidateVote':'topVote';
-   state.predictionVoteMetric=choose(r.metric,['share','votes'],'share');
-   if(r.district&&candidateDatabase?.districts.some(d=>d.id===r.district&&d.type===r.office&&(!county||d.county===county)))state.predictionRegion=r.district;
-   if(r.candidate&&candidateById.has(r.candidate))state.localDisplayCandidate=r.candidate;
-   if(r.office==='council')state.councilViewScope=choose(r.scope,['all','regional','plains','mountain'],'all');
-   if(r.fill==='solid')state.fillMode='solid';
-  }
+  const route=canvasRoute(r);if(!route)return;
+  const county=data?.counties.some(f=>f.name===route.county)?route.county:'';
+  if(root.History2022View?.active()||state.workspaceMode!=='free'||state.fillMode==='prediction')$('workspaceFree').click();
+  state.level=mapLevel[route.level]||'counties';state.county=county;
+  if(state.level==='council')state.electorate.council=route.electorate;
   state.villageTown='';erase=false;syncInputs();render();persist();
  }
  async function apply(hash,initial=false){

@@ -8,12 +8,16 @@ let browser;
 before(async()=>{browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})})});
 after(async()=>{await browser?.close()});
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
-async function pageFor(t,viewport){
+// Most older prediction regression cases deliberately exercise saved legacy projects.
+// Public canvas tests pass false to use the actual fresh-visitor defaults.
+async function pageFor(t,viewport,legacyPrediction=true){
  const context=await browser.newContext(viewport?{viewport}:{});t.after(()=>context.close());
  const page=await context.newPage(),errors=[];
  page.on('pageerror',error=>errors.push(error.stack||error.message));
  t.after(()=>assert.deepEqual(errors,[],'No application exceptions'));
- await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor();assert.equal(await page.locator('#loadError').isVisible(),false);return page;
+ await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor();assert.equal(await page.locator('#loadError').isVisible(),false);
+ if(legacyPrediction)await page.evaluate(()=>{state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties';syncInputs();render()});
+ return page;
 }
 async function download(page,selector){
  const [event]=await Promise.all([page.waitForEvent('download'),page.locator(selector).click()]);
@@ -1164,7 +1168,7 @@ test('Free-paint nationwide township map displays the same township edges as the
  assert.match(svg,/data-shared-boundary="towns"/);
  assert.match(svg,/data-shared-boundary="counties"/);
  // Both views must use exactly the same geometry, not a simplified county subdivision.
- await page.locator('#workspacePrediction').click();
+ await page.evaluate(()=>enterPrediction('mayor'));
  await page.locator('#predictionScale').selectOption('overlay');
  await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length>300);
  assert.equal(await page.locator('#districtBorders path[data-shared-boundary="towns"]').getAttribute('d'),baseline.township);
@@ -3152,7 +3156,7 @@ test('The earliest local cycle shows dated council returns and preserves actual 
  const nonWinners=page.locator('#historyPartialCouncilReturns tbody tr:not(.history-district-divider):not(.history-elected-row)');
  assert.equal(await nonWinners.count(),19);
  assert.deepEqual(await nonWinners.filter({hasText:'陈沧江'}).locator('td').allTextContents(),
-  ['第4选举区','','陈沧江','','','中国国民党','371','','']);
+  ['第4选举区','','陈沧江','男','','中国国民党','371','','']);
  await page.locator('#historyPartialCouncilReturns summary').click();
  await page.locator('#historyCounty').selectOption('台北县');
  await page.locator('#returnTaiwanMap').waitFor({state:'visible'});
@@ -3377,7 +3381,7 @@ test('Shareable URL restores history and future query settings',async t=>{
  await page.goBack();await page.waitForFunction(()=>window.History2022View?.routeSelection?.().metric==='share');
  await page.reload();await page.waitForFunction(()=>window.History2022View?.routeSelection?.().county==='台北市'&&window.History2022View.routeSelection().metric==='share');
  await page.goto(base+'#/prediction/2026/mayor/'+encodeURIComponent('高雄市')+'?level=town');
- await page.waitForFunction(()=>document.querySelector('#county').value==='高雄市'&&document.querySelector('#predictionScale').value==='overlay');
+ await page.waitForFunction(()=>state.county==='高雄市'&&state.workspaceMode==='free'&&state.level==='towns');
  await page.locator('#categoryFuture').click();
  await page.waitForFunction(()=>location.hash.startsWith('#/free/'));
 });
@@ -3648,30 +3652,41 @@ test('Historical coverage matrix opens on demand and reveals known partial archi
 });
 
 
-test('Named local plans migrate the original, copy independently and survive reload',async t=>{
- const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#workspacePrediction').click();
- await selectMayor(page);
- const original=await page.evaluate(()=>JSON.stringify(state.predictions));
+test('Named local plans copy canvas edits independently and survive reload',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ await page.locator('#countyLevel').click();
+ const id=await page.locator('#regions path[data-region]').first().getAttribute('data-region');
+ await page.locator('#regions path[data-region="'+id+'"]').dispatchEvent('click');
+ const original=await page.evaluate(()=>JSON.stringify(state.fills.counties));
  assert.notEqual(original,'{}');
- 
  await page.locator('#managePlans').click();
  await page.locator('#planNameInput').fill('测试方案');
  await page.locator('#planCopy').click();
  assert.equal(await page.locator('#planError').textContent(),'');
- assert.equal(await page.evaluate(()=>JSON.stringify(state.predictions)),original);
+ assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.counties)),original);
  await page.locator('#planNameInput').fill('空白方案');
  await page.locator('#planCreate').click();
- assert.equal(await page.evaluate(()=>JSON.stringify(state.predictions)),'{}');
+ assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.counties)),'{}');
  assert.equal(await page.locator('#activePlanSelect option').count(),3);
  await page.locator('#activePlanSelect').selectOption('original');
- assert.equal(await page.evaluate(()=>JSON.stringify(state.predictions)),original);
+ assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.counties)),original);
  await page.locator('#planDialog').getByRole('button',{name:'关闭',exact:true}).click();
  await page.reload();await page.locator('#regions path[data-region]').first().waitFor();
- assert.equal(await page.evaluate(()=>JSON.stringify(state.predictions)),original);
+ assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.counties)),original);
  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('island-palette-plans-v1')).plans.length),3);
 });
 
+test('Fresh visitors see the public canvas and old forecast links restore only map geography',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ assert.equal(await page.evaluate(()=>state.workspaceMode),'free');
+ assert.equal(await page.locator('#freeLayerPicker').isVisible(),true);
+ assert.equal(await page.locator('#futureModes').isVisible(),false);
+ assert.equal(await page.locator('#predictionModeChoices').isVisible(),false);
+ assert.equal(await page.locator('#bulkPaintOpen').isVisible(),true);
+ await page.goto(base+'#/prediction/2026/mayor/'+encodeURIComponent('台北市')+'?level=overlay');
+ await page.waitForFunction(()=>state.workspaceMode==='free'&&state.level==='towns'&&state.county==='台北市'&&location.hash.startsWith('#/free/'));
+ assert.equal(await page.locator('#freeLayerPicker').isVisible(),true);
+});
 
 test('Historical two-year comparison synchronizes maps, county selection and party change',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
@@ -4093,7 +4108,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.locator('#categoryFuture').click();
  const blank=page.locator('#regions path[data-map-status="unpainted"]').first();assert.equal(await blank.getAttribute('fill'),'#f8faf7');assert.match(await page.locator('#legend [data-map-status-legend="unpainted"]').textContent(),/尚未填色/);
  const id=await blank.getAttribute('data-region');await blank.dispatchEvent('click');assert.equal(await page.locator('#regions path[data-region="'+id+'"]').getAttribute('data-map-status'),'result');
- await page.locator('#workspacePrediction').click();await page.locator('#predictionOffice').selectOption('township');await page.waitForFunction(()=>document.querySelector('#regions path[data-map-status="no-election"]'));
+ await page.evaluate(()=>enterPrediction(state.predictionOffice||'mayor'));await page.locator('#predictionOffice').selectOption('township');await page.waitForFunction(()=>document.querySelector('#regions path[data-map-status="no-election"]'));
  assert.equal(await page.locator('#regions path[data-map-status="no-election"]').first().getAttribute('fill'),'#ffffff');
  });
 
@@ -4106,7 +4121,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  assert.equal(await page.locator('#showLabels').isVisible(),true);assert.equal(await page.locator('#boundaryColor').isVisible(),false);
  await page.locator('#mapAdvancedAppearance>summary').click();assert.equal(await page.locator('#boundaryColor').isVisible(),true);
  await page.locator('#categoryFuture').click();assert.equal(await page.locator('#predictionModeChoices').isVisible(),false);assert.equal(await page.locator('#bulkPaintOpen').isVisible(),true);
- await page.locator('#workspacePrediction').click();assert.equal(await page.locator('#predictionModeChoices').isVisible(),true);
+ await page.evaluate(()=>enterPrediction(state.predictionOffice||'mayor'));assert.equal(await page.locator('#predictionModeChoices').isVisible(),true);
  });
 
  test('Comparison ranking uses verified changes and locates the same county without rebuilding maps',async t=>{

@@ -19,3 +19,15 @@ test('Malformed routes safely rejected; unknown parameters ignored',()=>{
  for(const h of ['#oops','#/history/foo/2024','#/history/mayor/xxx','#/history/mayor/2022/%ZZ','#/free/unknown','#/prediction/2024/mayor'])assert.equal(R.parse(h),null);
  assert.equal(R.parse('#/history/mayor/2022?predictions=private').predictions,undefined);
 });
+
+test('Legacy forecast bookmarks restore geography only, keeping specific council electorate where possible',()=>{
+ assert.deepEqual(R.canvasRoute(R.parse('#/prediction/2026/mayor/'+encodeURIComponent('台北市')+'?level=overlay&candidate=private')),{mode:'free',level:'town',county:'台北市'});
+ assert.deepEqual(R.canvasRoute(R.parse('#/prediction/2026/council/'+encodeURIComponent('花莲县')+'?scope=mountain')),{mode:'free',level:'council',county:'花莲县',electorate:'mountain'});
+ assert.deepEqual(R.canvasRoute(R.parse('#/prediction/2026/township')),{mode:'free',level:'town',county:''});
+ assert.equal(R.canvasRoute({mode:'history'}),null);
+});
+test('Fresh canvas no longer overrides free defaults with a prediction session',()=>{
+ const fs=require('node:fs'),app=fs.readFileSync('app.js','utf8'),workspace=fs.readFileSync('workspace-ui.js','utf8');
+ assert.match(app,/const defaults=\(\)=>\(\{[^\n]*workspaceMode:'free'/);
+ assert.doesNotMatch(workspace,/if\(!localStorage\.getItem\(KEY\)\)\{state\.workspaceMode='prediction'/);
+});

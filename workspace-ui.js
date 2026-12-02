@@ -317,7 +317,8 @@ $('predictionCandidateScope').onchange=()=>{pushHistory();state.predictionCandid
 $('predictionDisplay').onchange=()=>{pushHistory();state.predictionDisplay=$('predictionDisplay').value==='composition'?'composition':state.predictionCandidateScope==='candidateVote'?'candidateVote':'topVote';state.gradient.min=0;state.gradient.max=predictionMarginMode()||predictionIsVotes()?null:predictionUsesGradient()?100:null;state.gradient.marginManual=false;render();persist()};
 // Map and directory can both lead into the same candidate drawer.
 const allCandidates=$('allCandidates');allCandidates.onclick=()=>openDirectory(true);
-if(!localStorage.getItem(KEY)){state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties'}
+// Fresh visitors use the free canvas defaults from app.js. Saved legacy projects
+// keep their stored data and remain available through local backup management.
 syncInputs();syncWorkspace();if(data)render();
 // Keep dense edit labels readable. Exports continue to draw every enabled label.
 // The main renderer now synchronizes region numbers and their adjacent table; do not override it.
