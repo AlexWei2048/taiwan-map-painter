@@ -1,6 +1,6 @@
 {
   "year": 1994,
-  "method": "當屆政黨提名或同屆黨籍證據，非後來黨籍回填。未取得原公報者保留證據來源；不得把空白視為無黨籍。",
+  "method": "當屆政黨推薦或同屆證據，非後來黨籍回填。未取得原公報者保留證據來源。未知、全頁缺欄、OCR空白不可視為無黨籍；僅同一原始官方混合頁明列其他人的政黨、經原圖確認本人欄確實空白時，依已確認規則映射無黨籍（無推薦，不推斷個人黨員身分）。",
   "updated": [
     {
       "county": "臺南市",
@@ -752,13 +752,45 @@
       "resolution": "仍待查1994年正式推薦政黨；不以後來黨齡資料推定選舉推薦政黨。"
     }
   ],
-  "conflicts": [
+  "conflicts": [],
+  "resolved_conflicts": [
     {
       "county": "高雄縣",
       "district": 4,
       "name": "張志錠",
       "source": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
-      "note": "既有官方清冊校訂留空，維基新版列民主進步黨，未取得足以推翻原清冊的當屆提名證據，保留待查。"
+      "note": "原清冊已於2026-12-01逐頁核對；第4選區2號張志錠2430票，黨籍欄確實空白，同頁有其他明列政黨者，既有無黨籍映射有原件支持。保留原始空白及先前異文，不計為現行未解衝突。",
+      "original_note": "既有官方清冊校訂留空，維基新版列民主進步黨，未取得足以推翻原清冊的當屆提名證據，保留待查。",
+      "status": "resolved_by_prior_original_register_verification",
+      "verification_report": "reports/1994-kaohsiung-council-official-results-crosscheck-20261201.json",
+      "source_locator": "印刷第601頁；PDF第4頁",
+      "raw_candidate": [
+        2,
+        "張志錠",
+        2430,
+        "",
+        "男",
+        false
+      ],
+      "current_candidate": [
+        2,
+        "張志錠",
+        2430,
+        "無黨籍",
+        "男",
+        false
+      ]
     }
-  ]
+  ],
+  "reconciliation": {
+    "date": "2026-12-02",
+    "baseline": "13757001fbb62eb7b24a1e3b74f2260912637bd0",
+    "method": "逐筆比對縣市、選區、票種、號次、姓名、得票、當選狀態；不改選舉實值",
+    "unresolved_count": 73,
+    "by_county": {
+      "臺南市": 67,
+      "連江縣": 6
+    },
+    "note": "現存73筆未知推薦政黨完全吻合，不重複計入既有高雄修復。"
+  }
 }
