@@ -56,6 +56,13 @@
   if(contests.some(c=>normalize(c.county_name)===normalize(county)&&normalize(c.district_name)===normalize(town)))return false;
   return true;
  }
+ // Equal votes do not establish a unique local leader or alter official winners.
+ function voteLeaders(rows=[]){
+  const valid=rows.filter(r=>historicalVote(r.votes)!==null);
+  if(!valid.length)return [];
+  const highest=valid.reduce((n,r)=>Math.max(n,Number(r.votes)),0);
+  return valid.filter(r=>Number(r.votes)===highest);
+ }
  const identity=value=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[value]||value||'regional');
  function districtNumber(value){
   const direct=String(value??'').trim();
@@ -432,6 +439,6 @@
   if(hex!==manifest.sha256.toLowerCase())throw Error('2026正式结果文件校验值不一致，请重新载入');
   return validateOfficial2026(JSON.parse(new TextDecoder().decode(bytes)),manifest,directory);
  }
- const api={historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
