@@ -509,7 +509,7 @@
   const font=historyLegendFont(),geometry=legendRowGeometry(font),width=Math.max(identityPanelsActive()?560:detailedLegend()?480:isNationwide()?350:300,geometry.labelX+font*8+18);
   const localLeaders=areaLeading()&&(!voteMetric()||candidateScope==='top');
   const title=presidentialMode?yearLabel()+' 台湾地区领导人选举 · '+(localLeaders?'各地区最高票候选人':'候选人得票'):mayorTownView()?yearLabel()+' 县市长选举 · '+(localLeaders?'乡镇市区最高票候选人':'乡镇市区得票'):yearLabel()+' '+officeTitle()+'选举结果';
-  const titleLines=legendTextLines(title,width-36,font+1),headerHeight=Math.max(52,28+titleLines.length*(font+1)*1.3);
+  const titleLines=legendTextLines(title,width-36,font+1),headingBaseline=Math.max(27,font+11),headerHeight=Math.max(52,headingBaseline+(titleLines.length-1)*(font+1)*1.3+22);
   const entries=legendEntries(result).sort((a,b)=>b.count-a.count).map(entry=>{
    const text=allLegislative()?legendLabel(entry):legendLabel(entry)+'（'+entry.count+(voteMetric()||areaLeading()?'个地区':'席')+'）';
    const lines=legendTextLines(text,width-geometry.labelX-18,font);
@@ -520,7 +520,7 @@
   if(kind==='township'&&!partialTownship()&&(historyItems()||[]).some(noElection))statuses.unshift({status:'no-election',text:'无乡镇市区长选举'});
   for(const row of statuses){row.lines=legendTextLines(row.text,width-46-font,font*.9);row.height=Math.max(font*1.85,row.lines.length*font*1.25+8)}
   const height=headerHeight+18+entries.reduce((n,e)=>n+e.height,0)+statuses.reduce((n,e)=>n+e.height,0)+(gradients.length?gradients.reduce((n,e)=>n+font*4.3+e.extra,0)+font*2.3:0);
-  return {font,width,geometry,titleLines,headerHeight,entries,gradients,statuses,height};
+  return {font,width,geometry,titleLines,headingBaseline,headerHeight,entries,gradients,statuses,height};
  }
  function legendHeight(result){return historyLegendLayout(result).height}
  const partyLinkKey=(party,name='')=>name?'history-candidate:'+party+'|'+name:'history-party:'+party;
@@ -542,12 +542,12 @@
  }
  function drawLegend(result){
   const root=el('legend');if(!root)return;root.replaceChildren();delete root.dataset.historyBox;if(!state.legend.show)return;
-  const {entries,gradients,statuses,font,width,height,geometry,titleLines,headerHeight}=historyLegendLayout(result);if(!entries.length&&!gradients.length&&!statuses.length)return;
+  const {entries,gradients,statuses,font,width,height,geometry,titleLines,headingBaseline,headerHeight}=historyLegendLayout(result);if(!entries.length&&!gradients.length&&!statuses.length)return;
   const spec=sceneSpec(),x=spec.width-width-25,y=spec.height-furnitureFooterHeight()+20;
   const svg=(tag,attrs)=>{const node=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs||{}))node.setAttribute(k,v);return node};
   root.dataset.historyBox=[x,y,width,height].join(',');
   root.append(svg('rect',{x,y,width,height,rx:12,fill:'#fff',stroke:'#dce5df','stroke-width':1}));
-  const heading=svg('text',{x:x+18,y:y+27,'font-size':font+1,'font-weight':600,fill:'#294a3a'});
+  const heading=svg('text',{x:x+18,y:y+headingBaseline,'font-size':font+1,'font-weight':600,fill:'#294a3a'});
   const count=entries.reduce((sum,entry)=>sum+entry.count,0);
   appendLegendLines(root,heading,titleLines,x+18,(font+1)*1.3);
   const unit=metric==='seats'?'席':metric==='votes'?'票':'%';
@@ -595,7 +595,7 @@
   for(const row of statuses){
    const {status}=row,g=svg('g',status==='no-election'?{'data-no-township-election-legend':'true'}:{'data-map-status-legend':status});
    g.append(svg('rect',{x:x+18,y:rowY+3,width:font,height:font,fill:status==='no-election'?'#fff':status==='vote-tie'?'#aebdb4':mapStatusFill(status),stroke:'#9eaaa2'}));
-   const t=svg('text',{x:x+font+28,y:rowY+font+1,'font-size':font*.9,fill:'#426052'});appendLegendLines(g,t,row.lines,x+font+28,font*1.25);root.append(g);rowY+=row.height;
+   const t=svg('text',{x:x+font+28,y:rowY+font+1,'font-size':font*.9,fill:'#426052',...(status==='no-election'?{'data-no-township-election-legend':'true'}:{})});appendLegendLines(g,t,row.lines,x+font+28,font*1.25);root.append(g);rowY+=row.height;
   }
  }
  // Link rows at the exact current map grain. A county summary is a county,
