@@ -22,7 +22,7 @@
  overlay.append(message,retry);canvas.append(overlay);
  const results=get('historyResultSection'),resultsJump=get('mobileResultsJump');
  const blockedControls=[get('map'),get('mapNumberKey'),results,resultsJump,
-  get('skipMap'),get('returnTaiwanMap'),canvas.querySelector('.zoom-controls'),
+  get('skipMap'),get('returnParentMap'),get('returnTaiwanMap'),canvas.querySelector('.zoom-controls'),
   document.querySelector('.header-menu.export-menu'),document.querySelector('.regions-panel')].filter(Boolean);
  // Only the office and year selectors may remain interactive while their dependent data is stale.
  const dependentIds=['historyElectorate','historyScale','historyCounty','historyFocus','historyTownFocus','historyTownBoundaries','historyMetric','historyParty','historyCandidateScope','historyCandidate','historyResetFilters'];
