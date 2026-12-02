@@ -745,6 +745,52 @@
   if(new Set(profiles.map(p=>p.town)).size!==totals.size||profiles.length!==totals.size||fields.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))return byContest;
   return {...byContest,[source.contestId]:{...a,town_profiles:profiles,town_profile_source_url:url,town_profile_evidence:'NCCU named township and district overview independently parsed and reconciled to candidate totals; rejected paper values retained in adjudication report'}};
  }
+ // Build a town layer only from fully reconciled contest returns.
+ function councilTownViewData(shard,archive={},normalize=String){
+  const norm=v=>normalize(String(v??'')).trim(),identity=v=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[v]||v),safe=n=>Number.isSafeInteger(n)&&n>=0;
+  const ids=new Set((shard.elections||[]).filter(e=>e.office==='council').map(e=>e.election_id));
+  const members=new Map(),raw=new Map(),groups=new Map(),blocked=new Set(),blockedCounty=new Set(),profiles={},rows=[];
+  for(const c of shard.candidacies||[]){const a=members.get(c.contest_id)||[];a.push(c);members.set(c.contest_id,a)}
+  if(shard.year===2026)for(const row of shard.rows||[]){if(row.type!=='council'||row.level!=='town'||!row.candidateId)continue;const a=raw.get(row.candidateId)||[];a.push(row);raw.set(row.candidateId,a)}
+  for(const d of (shard.contests||[]).filter(c=>ids.has(c.election_id))){
+   const county=norm(d.county_name),electorate=identity(d.electorate),district=norm(d.district_name),prefix=county+'|'+electorate;
+   const cs=members.get(d.contest_id)||[],item=archive[d.contest_id],byId=new Map(cs.map(c=>[c.candidacy_id,c]));
+   const values=item?.rows||(shard.year===2026?cs.flatMap(c=>(raw.get(c.candidacy_id)||[]).map(row=>({candidacy_id:c.candidacy_id,ballot_number:row.number,town:row.town,votes:row.votes}))):[]);
+   const townsById=new Map(),sums=new Map(),keys=new Set(),part=[];
+   let ok=cs.length>0&&safe(d.valid_votes)&&values.length>0;
+   for(const v of values){
+    const c=byId.get(v.candidacy_id),town=norm(v.town),key=JSON.stringify([v.candidacy_id,town]);
+    if(!c||!town||!safe(v.votes)||String(c.ballot_number)!==String(v.ballot_number)||keys.has(key)){ok=false;break}
+    keys.add(key);const set=townsById.get(c.candidacy_id)||new Set();set.add(town);townsById.set(c.candidacy_id,set);sums.set(c.candidacy_id,(sums.get(c.candidacy_id)||0)+v.votes);
+    part.push({type:'council',level:'town',county,town,district,electorate,number:String(c.ballot_number),name:norm(c.candidate_name),party:norm(c.party_name),gender:norm(c.gender),incumbent:c.incumbent_at_election,elected:c.elected_official===true,votes:v.votes,contest_id:d.contest_id,candidacy_id:c.candidacy_id,election_date:d.election_date});
+   }
+   const signatures=new Set([...townsById.values()].map(t=>JSON.stringify([...t].sort())));
+   ok=ok&&signatures.size===1&&cs.every(c=>sums.has(c.candidacy_id)&&sums.get(c.candidacy_id)===c.votes)&&part.reduce((n,v)=>n+v.votes,0)===d.valid_votes;
+   if(!ok){
+    const scope=(d.scope_names||[]).map(norm);
+    if(shard.year!==2026&&scope.length&&scope.every(t=>/^[^、，,（）()；;\s]+[鄉乡鎮镇市區区]$/.test(t)&&!t.includes('全县')&&!t.includes('全市')&&!t.includes('全縣')))for(const town of scope)blocked.add(prefix+'|'+town);
+    else blockedCounty.add(prefix);
+    continue;
+   }
+   for(const town of new Set(part.map(v=>v.town))){
+    const k=prefix+'|'+town,local=part.filter(v=>v.town===town),valid=local.reduce((n,v)=>n+v.votes,0),p=item?.town_profiles?.find(p=>norm(p.town)===town);
+    const profile={valid_votes:valid,registered_voters:null,ballots_cast:null,invalid_votes:null};
+    if(p&&p.valid_votes===valid){
+     for(const field of ['registered_voters','ballots_cast','invalid_votes'])if(safe(p[field]))profile[field]=p[field];
+     if(profile.ballots_cast!==null&&profile.invalid_votes!==null&&profile.ballots_cast!==valid+profile.invalid_votes){profile.ballots_cast=null;profile.invalid_votes=null}
+     if(profile.registered_voters!==null&&(profile.registered_voters<valid||profile.ballots_cast!==null&&profile.registered_voters<profile.ballots_cast))profile.registered_voters=null;
+    }
+    const g=groups.get(k)||{county,electorate,town,parts:[],profiles:[]};g.parts.push(...local);g.profiles.push(profile);groups.set(k,g);
+   }
+  }
+  for(const [k,g] of groups){
+   if(blocked.has(k)||blockedCounty.has(g.county+'|'+g.electorate))continue;
+   rows.push(...g.parts);const p={county:g.county,town:g.town,electorate:g.electorate};
+   for(const field of ['valid_votes','registered_voters','ballots_cast','invalid_votes'])p[field]=g.profiles.every(q=>safe(q[field]))?g.profiles.reduce((n,q)=>n+q[field],0):null;
+   profiles[k]=p;
+  }
+  return {rows,profiles,blocked:[...blocked],blockedCounty:[...blockedCounty]};
+ }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
   if(!councilTownYears.has(shard.year))return {};
@@ -793,7 +839,7 @@
   }
   return [...new Set(names.filter(n=>typeof n==='string'&&n.trim()).map(normalize))];
  }
- const api={availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={councilTownViewData,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
