@@ -46,6 +46,7 @@
   if($c('mobileResultsJump')){$c('mobileResultsJump').hidden=group==='analysis';$c('mobileResultsJump').textContent=group==='history'?'结果列表':'填写／填色'}
   const yearLabel=document.querySelector('label[for="historyYear"]');if(yearLabel)yearLabel.textContent=group==='analysis'&&window.HistoryObservation?.tab()==='trends'?'范围参照年份':'选举年份';
   const referenceHelp=$c('historyReferenceYearHelp');if(referenceHelp)referenceHelp.hidden=group!=='analysis'||window.HistoryObservation?.tab()!=='trends';
+  const reset=$c('historyResetFilters');if(reset){const text=group==='analysis'&&window.HistoryObservation?.tab()!=='trends'?'重置地区':'重置地区与指标';reset.textContent=text;reset.title='保留选举类别与年份，'+text}
   const metricLabel=document.querySelector('label[for="historyMetric"]');if(metricLabel)metricLabel.textContent=group==='analysis'?'统计指标':'地图显示内容';
   const countyLabel=document.querySelector('label[for="historyCounty"]');if(countyLabel)countyLabel.textContent=group==='analysis'?'统计范围':'地图范围';
   const scaleLabel=document.querySelector('label[for="historyScale"]');if(scaleLabel)scaleLabel.textContent=group==='analysis'?'统计层级':'地图层级';
@@ -96,7 +97,7 @@
   if(route.office==='legislative')target.electorate='all';
   else if(route.office==='council')target.electorate='all';
   const button=$c('historyResetFilters');button.disabled=true;
-  try{if(await openHistory(target,()=>true,group))toast('已重置地区与指标，保留选举类别和年份')}
+  try{if(await openHistory(target,()=>true,group))toast('已'+button.textContent+'，保留选举类别和年份')}
   finally{button.disabled=false}
  });
  $c('historyOpenTrends')?.addEventListener('click',()=>{
