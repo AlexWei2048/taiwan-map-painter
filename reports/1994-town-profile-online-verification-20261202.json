@@ -70,7 +70,18 @@
   ],
   "limitations": [
     "95个趋势缓存通过内容校验，不等于浏览器中逐张图人工巡检。",
-    "全站回归仍有12个基线失败；未宣称全站所有CI通过。",
-    "独立视觉回归工作流仍在执行，尚不计为通过。"
-  ]
+    "全站回归仍有12个基线失败；未宣称全站所有CI通过。"
+  ],
+  "visual_regression": {
+    "run": 46788850107,
+    "status": "failure",
+    "consistent_cases": 8,
+    "zero_pixel_difference_cases": 8,
+    "capture_error_cases": [
+      "free-overview-mobile",
+      "free-taitung-mobile"
+    ],
+    "reason": "两项自由填色移动端脚本点击不可见旧按钮 #workspaceFree，30秒超时；没有取得这两项比较截图，不能声称全部视觉回归通过。其余8项包含历史地图及导出，像素差为0。",
+    "scope": "未为通过测试而改动既定界面或隐藏错误。"
+  }
 }

@@ -344,5 +344,17 @@
     "tests": "以实际1994全部补充记录执行渲染并验证县市过滤、三乡镇统计、苏忠春1383票及待核线索标签。",
     "commit": "d01dcf4623c19456cd189b3f208fbf4a378c5205",
     "cache_commit": "41d7366d7884f8ebe9d3c385710686fe1509ceeb"
+  },
+  "visual_regression": {
+    "run": 46788850107,
+    "status": "failure",
+    "consistent_cases": 8,
+    "zero_pixel_difference_cases": 8,
+    "capture_error_cases": [
+      "free-overview-mobile",
+      "free-taitung-mobile"
+    ],
+    "reason": "两项自由填色移动端脚本点击不可见旧按钮 #workspaceFree，30秒超时；没有取得这两项比较截图，不能声称全部视觉回归通过。其余8项包含历史地图及导出，像素差为0。",
+    "scope": "未为通过测试而改动既定界面或隐藏错误。"
   }
 }
