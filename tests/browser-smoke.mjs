@@ -286,24 +286,20 @@ test('Mayor township county return control restores the full national map with e
  assert.equal(await page.locator('#county').inputValue(),'');
  assert.equal(await back.isVisible(),false);
 });
-test('Published-site update time uses the last successful Pages deployment, minute-precision Taipei time',async t=>{
+test('Published-site update time uses the served HTML Last-Modified time to minute precision',async t=>{
  const context=await browser.newContext();t.after(()=>context.close());
- const page=await context.newPage();
- await page.route('https://api.github.com/repos/AlexWei2048/taiwan-map-painter/actions/runs?**',route=>route.fulfill({
-  status:200,contentType:'application/json',body:JSON.stringify({workflow_runs:[
-   {name:'Website regression checks',conclusion:'success',head_branch:'main',updated_at:'2026-11-01T09:59:10Z'},
-   {name:'pages build and deployment',conclusion:'success',head_branch:'main',updated_at:'2026-11-01T09:17:33Z'}
-  ]})
- }));
- await page.route('**/index.html?_site_updated=*',route=>route.fulfill({status:200,headers:{
-  'Last-Modified':'Sat, 31 Oct 2026 09:00:00 GMT'
- }}));
+ const page=await context.newPage();let requests=0;
+ await page.route('**/index.html',route=>{
+  if(route.request().method()!=='HEAD')return route.continue();
+  requests++;return route.fulfill({status:200,headers:{'Last-Modified':'Sun, 01 Nov 2026 09:17:33 GMT'}});
+ });
  await page.goto(base);
- await page.waitForFunction(()=>document.querySelector('#siteUpdatedAt')?.dataset.source==='github-pages');
+ await page.waitForFunction(()=>document.querySelector('#siteUpdatedAt')?.dataset.source==='site-header');
  const stamp=page.locator('#siteUpdatedAt');
- assert.equal(await stamp.textContent(),'更新时间：2026年11月1日 17:17（GMT+8）');
+ assert.equal(requests,1);
+ assert.equal(await stamp.textContent(),'更新时间：2026年11月1日 17:17（UTC+8）');
  assert.equal(await stamp.getAttribute('datetime'),'2026-11-01T09:17:33.000Z');
- assert.match(await stamp.getAttribute('title'),/成功部署/);
+ assert.match(await stamp.getAttribute('title'),/已发布页面的文件修改时间/);
 });
 test('Independent-candidate emblem is bundled for sidebar, legend and standalone SVG',async t=>{
  const page=await pageFor(t);
@@ -1486,7 +1482,7 @@ test('A fresh visitor can open history and loads its resources only when needed'
  await page.locator('#categoryFuture').click();
  assert.equal(await page.locator('#historyControls').isVisible(),false);
  assert.equal(await page.locator('#siteAbout').isVisible(),true);
- await page.locator('#siteAbout summary').click();
+ assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
  assert.match(await page.locator('#siteAbout .about-credits').innerText(),/网页开发\s+Alex Wei\s+测试和推广\s+星夜长街/);
  assert.match(await page.locator('#siteAbout .about-sources').innerText(),/数据来源/);
  assert.equal(await page.locator('#siteUpdatedAt').count(),1);
@@ -1874,7 +1870,7 @@ test('Presidential history loads real 2024 and 1996 shards, navigates historical
  await page.locator('#historyOffice').selectOption('mayor');
  await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022&&
   document.querySelector('#historySummary').textContent.includes('个地区'));
- assert.deepEqual(await page.locator('#historyYear option').allTextContents(),['1993/1994','1997/1998','2001/2002','2005/2006','2009/2010','2014','2018','2022']);
+ assert.deepEqual(await page.locator('#historyYear option').allTextContents(),['1993/1994','1997/1998','2001/2002','2005/2006','2009/2010','2014','2018','2022',...(await page.evaluate(()=>window.HISTORY_2026_RESULTS_AVAILABLE===true)?['2026']:[])]);
  assert.equal(await page.locator('#historyYear').inputValue(),'2022');
 });
 
@@ -2200,7 +2196,7 @@ test('Presidential, mayor and township overviews expose all/county/town levels w
   await page.waitForFunction(office=>History2022View.office()===office,office);
   if(await page.locator('#historyOverviewPanel').isHidden())await page.locator('#historyViewOverview').click();
   const scope=page.locator('#historyOverviewScope'),county=page.locator('#historyOverviewCounty'),area=page.locator('#historyOverviewContest');
-  assert.deepEqual(await scope.locator('option').allTextContents(),['全部地区（含金门、马祖）','县市','乡镇市区']);
+  assert.deepEqual(await scope.locator('option').evaluateAll(opts=>opts.map(o=>o.value)),['all','county','town']);
   await scope.selectOption('all');
   const all=await page.evaluate(()=>({
    counties:[...new Set(HistoryWorkspace.result().contests.map(c=>c.county_name))],
@@ -3364,7 +3360,7 @@ test('Sidebar keeps site information directly above the mode switch and removes 
  assert.equal(await page.locator('.settings-panel .section-label').innerText(),'外观与工具');
  assert.equal(await page.locator('#siteAbout').isVisible(),true);
  assert.equal(await page.locator('#siteGuide').count(),0);assert.equal(await page.locator('header #managePlans').count(),0);assert.equal(await page.locator('.sidebar #managePlans').count(),1);
- await page.locator('#siteAbout summary').click();
+ assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
  assert.equal(await page.locator('#siteAbout .about-sources').isVisible(),true);
  assert.equal(await page.locator('#siteAbout .about-credits').isVisible(),true);
 });
@@ -3701,12 +3697,11 @@ test('Historical two-year comparison synchronizes maps, county selection and par
 });
 
 
-test('Mobile shortcuts, expandable site information and touch zoom preserve predictions',async t=>{
+test('Mobile shortcuts, site information and touch zoom preserve saved map data',async t=>{
  const page=await pageFor(t,{width:390,height:844});
- assert.equal(await page.locator('#siteAbout').evaluate(el=>el.open),false);
- await page.locator('#siteAbout summary').click();
- assert.equal(await page.locator('#siteAbout').evaluate(el=>el.open),true);
- await page.locator('#siteAbout summary').click();
+ assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
+ assert.equal(await page.locator('#siteAbout .about-sources').isVisible(),true);
+ assert.equal(await page.locator('#siteAbout .about-credits').isVisible(),true);
  await page.locator('#mobileMapJump').click();
  await page.waitForFunction(()=>Math.abs(document.querySelector('.map-column').getBoundingClientRect().top-76)<12);
  const result=await page.evaluate(()=>{
@@ -3974,7 +3969,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
  test('Search shortcuts and workspace hints simplify first-time navigation without publishing unverified results',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- assert.equal(await page.locator('#siteAbout').evaluate(el=>el.open),false);
+ assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
  assert.equal(await page.locator('.workspace-tab-hint').count(),3);
  await page.locator('#categoryFuture').focus();await page.keyboard.press('ArrowRight');assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryHistory');
  await page.locator('#siteSearchOpen').click();await page.locator('#siteSearchQuery').fill('2022年台北市长');await page.locator('#siteSearchForm button[type=submit]').click();
@@ -4180,6 +4175,28 @@ test('Search windows fit the mobile viewport and preserve content after minimize
 });
 
 
+async function verifyOfficialTownExport(page,office){
+ const result=await page.evaluate(office=>{
+  const view=History2022View,snap=view.snapshot(),route=view.routeSelection(),old={...state.exportSettings};
+  const canon=v=>simplify(String(v||'')).trim(),key=r=>[canon(r.county),HistoryCore.identity(r.electorate),canon(r.district)].join('|');
+  const townRows=(office==='council'?(snap.councilTownData.districtRows||snap.councilTownData.rows):snap.legislativeTownRows).filter(r=>canon(r.county)===route.county&&r.electorate==='regional'&&(!route.focus||!route.focus.startsWith('district:')||route.focus.slice(9)===r.electorate+'|'+canon(r.district))&&(!route.townFocus||canon(r.town)===route.townFocus));
+  const selected=new Set(townRows.map(key)),districtRows=snap.rows.filter(r=>r.type===office&&r.level==='district'&&selected.has(key(r)));
+  const totals=new Map();for(const r of districtRows)totals.set(key(r),(totals.get(key(r))||0)+Number(r.votes));
+  const expected=districtRows.filter(r=>r.elected===true||r.elected==='true').map(r=>[canon(r.county)+' · '+canon(r.district),String(r.number||''),Number(r.votes).toLocaleString('zh-CN'),(Number(r.votes)/totals.get(key(r))*100).toFixed(2)+'%'].join('|')).sort();
+  try{
+   state.exportSettings.winnerTable=true;state.exportSettings.candidateScope='winners';
+   const winners=view.exportRows(),actual=winners.map(r=>[r.district,r.number,r.votes,r.share].join('|')).sort(),basis=winners.every(r=>r.voteBasis==='district');
+   const headers=exportPredictionTableLayout(winners).headers;
+   state.exportSettings.candidateScope='all';const local=view.exportRows();
+   return {expected,actual,basis,headers,localCount:local.length,expectedLocalCount:townRows.length,unique:new Set(actual).size};
+  }finally{state.exportSettings=old}
+ },office);
+ assert.ok(result.expected.length>0);assert.deepEqual(result.actual,result.expected);
+ assert.equal(result.unique,result.actual.length);assert.equal(result.basis,true);
+ assert.ok(result.headers.includes('选区得票数')&&result.headers.includes('选区得票率'));
+ assert.equal(result.localCount,result.expectedLocalCount);
+}
+
 test('Historical township vote layers reconcile maps and official winners for council and legislature',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await page.locator('#categoryHistory').click();
@@ -4194,6 +4211,7 @@ test('Historical township vote layers reconcile maps and official winners for co
  assert.equal(await page.locator('#historyDialogRows img[alt="当选"]').count(),council.elected);
  assert.match(await page.locator('#historyDialogMessage').textContent(),/有效票/);
  await page.locator('#closeHistoryResult').click();
+ await verifyOfficialTownExport(page,'council');
  await page.locator('#historyMetric').selectOption('votes');assert.equal(await page.locator('#historyMetric').inputValue(),'votes');
  await page.locator('#historyViewCandidates').click();const csv=await download(page,'#historyExportCsv');assert.match(csv,/乡镇市区/);assert.match(csv,/士林区/);assert.match(csv,/原选区当选/);
  await page.locator('#historyOffice').selectOption('legislative');
@@ -4210,6 +4228,7 @@ test('Historical township vote layers reconcile maps and official winners for co
  const clipped=await page.evaluate(()=>History2022View.items().filter(f=>f.name==='士林区').map(f=>({district:f.voteDistrict,coverage:f.coverage,partial:f.partialTown,d:f.d})));assert.equal(clipped.length,1);assert.equal(clipped[0].district,focus.slice(18));assert.ok(clipped[0].partial&&clipped[0].coverage<1);assert.equal(clipped[0].d,fragments.find(f=>f.district===clipped[0].district).d);
  const leg=await page.evaluate(()=>{const f=History2022View.items().find(f=>f.name==='士林区');const district=History2022View.routeSelection().focus.slice(18);const rows=History2022View.snapshot().legislativeTownRows.filter(r=>r.county==='台北市'&&r.town==='士林区'&&r.electorate==='regional'&&r.district===district);History2022View.openRegion(f);return{count:rows.length,elected:rows.filter(r=>r.elected).length}});
  assert.ok(leg.count>1);assert.equal(await page.locator('#historyDialogRows tr').count(),leg.count);assert.equal(await page.locator('#historyDialogRows img[alt="当选"]').count(),leg.elected);
+ await page.locator('#closeHistoryResult').click();await verifyOfficialTownExport(page,'legislative');
 });
 
 test('Independent election comparison allows three different elections without linked selectors',async t=>{
