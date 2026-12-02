@@ -801,10 +801,9 @@
   const rows=data.districtRows.filter(r=>r.contest_id===id);
   if(!rows.length)return {};
   const supplementary=Object.entries(shard.provenance||{}).filter(([key])=>key.startsWith('taiwanVotesCouncilTown')).flatMap(([,v])=>v.added||[]).find(x=>x.contest_id===id);
-  const derivation=(shard.provenance?.councilTownDerivations||[]);
-  const single=Array.isArray(derivation)&&derivation.some(x=>x.contest_id===id);
+  const single=new Set(rows.map(r=>r.town)).size===1&&!supplementary;
   const election=shard.elections.find(e=>e.election_id===contest.election_id);
-  return {[id]:{rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:Object.values(data.districtProfiles).filter(p=>p.contest_id===id&&[p.registered_voters,p.ballots_cast,p.invalid_votes].some(Number.isSafeInteger)),source_url:supplementary?.source_url||contest.source_url||election?.source_url,geographic_method:single?'single_town_scope_identity_from_existing_returns':'reconciled_snapshot'}};
+  return {[id]:{rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:Object.values(data.districtProfiles).filter(p=>p.contest_id===id&&[p.registered_voters,p.ballots_cast,p.invalid_votes].some(Number.isSafeInteger)),source_url:supplementary?.source_url||contest.source_url||election?.source_url,geographic_method:single?'contained_town_scope_identity':'reconciled_snapshot'}};
  }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
