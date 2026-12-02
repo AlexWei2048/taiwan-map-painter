@@ -436,5 +436,141 @@
     "Names were not independently transcribed character by character; match uses district and ballot number with exact vote counts.",
     "The county count does not by itself resolve the all-area 883/884 seat discrepancy.",
     "The page 1 and page 2 scans are the evidence; machine extracted text contains multiple misread names and numbers."
-  ]
+  ],
+  "ballot_accounting_extension": {
+    "checked": "2026-12-02",
+    "source": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
+    "method": "Visually transcribed both original scanned pages. New fields only: issued_not_cast, issued_ballots, unused_ballots; county total is reconciliation, not additional independent values.",
+    "fields": [
+      "valid_votes",
+      "invalid_votes",
+      "ballots_cast",
+      "issued_not_cast",
+      "issued_ballots",
+      "unused_ballots",
+      "registered_voters"
+    ],
+    "rows": [
+      {
+        "district": 1,
+        "page": 1,
+        "valid_votes": 209941,
+        "invalid_votes": 3875,
+        "ballots_cast": 213816,
+        "issued_not_cast": 7,
+        "issued_ballots": 213823,
+        "unused_ballots": 66953,
+        "registered_voters": 280776
+      },
+      {
+        "district": 2,
+        "page": 1,
+        "valid_votes": 85600,
+        "invalid_votes": 1484,
+        "ballots_cast": 87084,
+        "issued_not_cast": 12,
+        "issued_ballots": 87096,
+        "unused_ballots": 22189,
+        "registered_voters": 109285
+      },
+      {
+        "district": 3,
+        "page": 1,
+        "valid_votes": 81383,
+        "invalid_votes": 1540,
+        "ballots_cast": 82923,
+        "issued_not_cast": 1,
+        "issued_ballots": 82924,
+        "unused_ballots": 20567,
+        "registered_voters": 103491
+      },
+      {
+        "district": 4,
+        "page": 2,
+        "valid_votes": 22634,
+        "invalid_votes": 398,
+        "ballots_cast": 23032,
+        "issued_not_cast": 0,
+        "issued_ballots": 23032,
+        "unused_ballots": 4381,
+        "registered_voters": 27413
+      },
+      {
+        "district": 5,
+        "page": 2,
+        "valid_votes": 98150,
+        "invalid_votes": 1559,
+        "ballots_cast": 99709,
+        "issued_not_cast": 5,
+        "issued_ballots": 99714,
+        "unused_ballots": 18784,
+        "registered_voters": 118498
+      },
+      {
+        "district": 6,
+        "page": 2,
+        "valid_votes": 48365,
+        "invalid_votes": 877,
+        "ballots_cast": 49242,
+        "issued_not_cast": 1,
+        "issued_ballots": 49243,
+        "unused_ballots": 13842,
+        "registered_voters": 63085
+      },
+      {
+        "district": 7,
+        "page": 2,
+        "valid_votes": 37393,
+        "invalid_votes": 688,
+        "ballots_cast": 38081,
+        "issued_not_cast": 0,
+        "issued_ballots": 38081,
+        "unused_ballots": 11104,
+        "registered_voters": 49185
+      },
+      {
+        "district": 8,
+        "page": 2,
+        "valid_votes": 1156,
+        "invalid_votes": 40,
+        "ballots_cast": 1196,
+        "issued_not_cast": 0,
+        "issued_ballots": 1196,
+        "unused_ballots": 256,
+        "registered_voters": 1452
+      },
+      {
+        "district": 9,
+        "page": 2,
+        "valid_votes": 2321,
+        "invalid_votes": 50,
+        "ballots_cast": 2371,
+        "issued_not_cast": 0,
+        "issued_ballots": 2371,
+        "unused_ballots": 493,
+        "registered_voters": 2864
+      },
+      {
+        "district": 10,
+        "page": 2,
+        "valid_votes": 1410,
+        "invalid_votes": 21,
+        "ballots_cast": 1431,
+        "issued_not_cast": 0,
+        "issued_ballots": 1431,
+        "unused_ballots": 207,
+        "registered_voters": 1638
+      }
+    ],
+    "county_total": {
+      "valid_votes": 588353,
+      "invalid_votes": 10532,
+      "ballots_cast": 598885,
+      "issued_not_cast": 26,
+      "issued_ballots": 598911,
+      "unused_ballots": 158776,
+      "registered_voters": 757687
+    },
+    "ocr_warning": "OCR 265 vs original image 26; district 1 uncast 7, district 4 registered 27413. Use original scan."
+  }
 }

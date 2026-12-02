@@ -107,7 +107,8 @@
     contest_id:id,election_id:electionId,county_id:county,county_name:county,county_name_official:item.county,
     district_id:id,district_name:district,district_name_official:'第'+item.number+'選舉區',
     district_number:item.number,election_date:'1994-01-29',source_url,scope_names,scope_label:mixed?mixed.label:normalize(item.scope).replaceAll('山胞','少数民族'),...(mixed?{scope_source:yilan1994ScopeSource,scope_geometry_note:'按乡镇范围示意；山地少数民族选民另属专门选区，不代表所有选民均属区域选区。'}:item.scope_source?{scope_source:item.scope_source,scope_geometry_note:item.scope_geometry_note}:{}),
-    electorate,seats,reserved_seats,registered_voters,ballots_cast,valid_votes,invalid_votes
+    electorate,seats,reserved_seats,registered_voters,ballots_cast,valid_votes,invalid_votes,
+    ...Object.fromEntries(['issued_not_cast','issued_ballots','unused_ballots','ballot_accounting_source_url','ballot_accounting_source_locator'].filter(k=>item[k]!=null).map(k=>[k,item[k]]))
    });
    for(const [ballot,originalName,votes,originalParty,gender,elected] of item.candidates){
     const number=String(ballot),name=originalName.split('乾').map(normalize).join('乾');
