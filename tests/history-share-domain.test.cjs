@@ -15,6 +15,6 @@ test('Absolute vote maps keep a zero baseline and actual finite maximum',()=>{
 test('Public save status opens the existing local backup and is hidden when browsing history',()=>{
  const html=fs.readFileSync('index.html','utf8'),css=fs.readFileSync('style.css','utf8'),plan=fs.readFileSync('plan-ui.js','utf8');
  assert.match(html,/<button type="button" class="save-status save-status-action" id="saved" aria-haspopup="dialog"/);
- assert.match(css,/body\.history-mode \.save-status\{display:none\}/);
+ assert.match(css,/body\.history-mode \.save-status,body\.history-mode \.sidebar \.sidebar-save-note\{display:none\}/);
  assert.match(plan,/\$\('saved'\)\?\.addEventListener\('click',\(\)=>\{if\(!window\.History2022View\?\.active\(\)\)\$\('managePlans'\)\.click\(\)\}\)/);
 });
