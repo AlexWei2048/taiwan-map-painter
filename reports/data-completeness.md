@@ -1,21 +1,21 @@
 # 数据完整性审计
 
-数据基准：`cc1cac58b4e49b202db3363dd2c5bf13167135fe`。行数为任务记录数，非缺失候选人总数。
+数据基准：`85953849706c056fa596c71f00325db887da4a7f`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
 - conflict: 5
 - partial: 247
-- missing: 1112
+- missing: 1114
 - not_applicable: 6
 
 ## 字段
 
 - incumbent_at_election: 769
 - candidate_results: 224
+- council_town_returns: 134
 - gender: 133
-- council_town_returns: 132
 - ballots_cast: 92
 - invalid_votes: 92
 - party: 80
@@ -35,12 +35,12 @@
 | 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |
 |---|---|---|---:|---:|---|
 | 1993 | mayor | regional | 23 | 77 | {} |
-| 1994 | council | regional | 157 | 1941 | {} |
+| 1994 | council | regional | 156 | 1937 | {} |
 | 1994 | council | indigenous | 2 | 13 | {} |
 | 1994 | mayor | regional | 2 | 9 | {} |
 | 1994 | township | regional | 96 | 215 | {} |
 | 1994 | council | plains | 13 | 66 | {} |
-| 1994 | council | mountain | 25 | 61 | {} |
+| 1994 | council | mountain | 26 | 65 | {} |
 | 1997 | mayor | regional | 23 | 80 | {} |
 | 1998 | council | regional | 161 | 2008 | {} |
 | 1998 | council | indigenous | 2 | 10 | {} |
@@ -90,8 +90,8 @@
 | 2022 | township | mountain | 6 | 20 | {} |
 | 2022 | council | plains | 22 | 73 | {} |
 | 2022 | council | mountain | 33 | 80 | {} |
-| 1994 | council | town_breakdown | 65 | 1042 | {"expectedContests":197,"missingContests":132} |
-| 1994 | council | town_statistics | 45 | — | {"expectedTownProfiles":76,"completeTownProfiles":56,"incompleteTownProfiles":20,"partialTownProfiles":20,"knownTownFieldCounts":{"registered_voters":61,"ballots_cast":56,"valid_votes":76,"invalid_votes":56}} |
+| 1994 | council | town_breakdown | 63 | 1033 | {"expectedContests":197,"missingContests":134} |
+| 1994 | council | town_statistics | 43 | — | {"expectedTownProfiles":74,"completeTownProfiles":54,"incompleteTownProfiles":20,"partialTownProfiles":20,"knownTownFieldCounts":{"registered_voters":59,"ballots_cast":54,"valid_votes":74,"invalid_votes":54}} |
 | 1998 | council | town_breakdown | 207 | 6235 | {"expectedContests":207,"missingContests":0} |
 | 1998 | council | town_statistics | 206 | — | {"expectedTownProfiles":797,"completeTownProfiles":796,"incompleteTownProfiles":1,"partialTownProfiles":1,"knownTownFieldCounts":{"registered_voters":796,"ballots_cast":797,"valid_votes":797,"invalid_votes":797}} |
 | 2002 | council | town_breakdown | 208 | 6738 | {"expectedContests":208,"missingContests":0} |

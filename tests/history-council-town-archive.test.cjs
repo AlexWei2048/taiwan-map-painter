@@ -16,15 +16,15 @@ for(const year of years)test('Council town detail validates all candidates and p
  assert.throws(()=>Local.validateCouncilTownArchive(s,dup),/重复/);
 });
 
- test('1994 partial council town archives reconcile 65 contests and 1042 rows without inventing split-town data',async()=>{
+ test('1994 partial council town archives reconcile 63 contests and 1033 rows without inventing split-town data',async()=>{
   const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
   const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
   const shard=await Local.loadCycle(1994,'council',fetcher);
   const before=JSON.stringify(shard);
   const municipal=read('sources/history-1994-municipal-council-town.json'),single=read('sources/history-1994-single-town-council.json');
   const a=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,a);
-  assert.equal(Object.keys(by).length,65);
-  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1042);
+  assert.equal(Object.keys(by).length,63);
+  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1033);
   for(const [n,votes,scope] of [[7,3202,['尖石乡','关西镇','新埔镇','横山乡','芎林乡','北埔乡','峨眉乡']],[8,2808,['五峰乡','竹北市','湖口乡','新丰乡','竹东镇','宝山乡']]]){
    const d=shard.contests.find(c=>c.election_id==='1994-council-counties'&&c.county_name==='新竹县'&&c.district_number===n);
    assert.equal(d.electorate,'mountain');assert.equal(d.valid_votes,votes);assert.deepEqual(d.scope_names,scope);assert.ok(d.scope_source);assert.equal(by[d.contest_id],undefined);
@@ -59,7 +59,7 @@ for(const year of years)test('Council town detail validates all candidates and p
  const archive=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,archive);
  const profiles=Object.values(by).filter(a=>a.geographic_method==='official_town_subtotals'&&a.electorate==='regional').flatMap(a=>a.town_profiles||[]);
  assert.equal(profiles.length,23);assert.equal(profiles.reduce((n,p)=>n+p.station_count,0),901);
- assert.equal(Object.values(by).flatMap(a=>a.town_profiles||[]).length,56);
+ assert.equal(Object.values(by).flatMap(a=>a.town_profiles||[]).length,54);
  const x=profiles.find(p=>p.town==='新兴区');assert.deepEqual([x.registered_voters,x.ballots_cast,x.valid_votes,x.invalid_votes],[47784,38306,37360,946]);assert.equal(x.original_town_subtotal.valid_votes,111266);
  const bad=structuredClone(archive);bad.contests[0].town_profiles[0].registered_voters++;
  assert.throws(()=>Local.validateCouncilTownArchive(shard,bad),/投票统计/);

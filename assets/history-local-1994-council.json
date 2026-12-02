@@ -5466,9 +5466,10 @@
       "county": "桃園縣",
       "number": 5,
       "electorate": "regional",
-      "scope": "大溪鎮",
+      "scope": "大溪鎮、復興鄉（非山地少數民族選民）",
       "scope_names": [
-        "大溪鎮"
+        "大溪鎮",
+        "復興鄉"
       ],
       "seats": 3,
       "reserved_seats": 0,
@@ -5531,7 +5532,10 @@
           "votes": 7687,
           "limitation": "研究文献按届列名，不等同选举日逐日任免档案；政党以当届选举原始记录为准。"
         }
-      }
+      },
+      "scope_source": "https://ws.tycg.gov.tw/001/Upload/111/relfile/14630/1064683/deec531b-0286-45e2-98e4-b0270fcce2c3.pdf#page=283",
+      "scope_source_locator": "印刷頁258–259、263–267，PDF頁283–284、288–292；表6-15引桃園縣選委會2000年資料209–217頁",
+      "scope_geometry_note": "区域选区含复兴乡非山地少数民族选民；地图按乡镇范围示意，不能将选区票数全部记为大溪镇。"
     },
     {
       "county": "桃園縣",
@@ -6295,8 +6299,22 @@
       "county": "桃園縣",
       "number": 11,
       "electorate": "plains",
-      "scope": "平地山胞",
-      "scope_names": [],
+      "scope": "全縣平地少數民族",
+      "scope_names": [
+        "桃園市",
+        "中壢市",
+        "平鎮市",
+        "八德鄉",
+        "大溪鎮",
+        "楊梅鎮",
+        "蘆竹鄉",
+        "大園鄉",
+        "龜山鄉",
+        "龍潭鄉",
+        "新屋鄉",
+        "觀音鄉",
+        "復興鄉"
+      ],
       "seats": 2,
       "reserved_seats": 0,
       "registered_voters": 5341,
@@ -6353,14 +6371,29 @@
           "男",
           false
         ]
-      ]
+      ],
+      "scope_source": "https://ws.tycg.gov.tw/001/Upload/111/relfile/14630/1064683/deec531b-0286-45e2-98e4-b0270fcce2c3.pdf#page=283",
+      "scope_source_locator": "印刷頁258–259、263–267，PDF頁283–284、288–292；表6-15引桃園縣選委會2000年資料209–217頁",
+      "scope_geometry_note": "全县该类少数民族选民选区；地图按当届乡镇行政范围示意，不代表乡镇全体选民，不能将选区票数全部记为复兴乡。"
     },
     {
       "county": "桃園縣",
       "number": 12,
-      "electorate": "regional",
-      "scope": "復興鄉",
+      "electorate": "mountain",
+      "scope": "全縣山地少數民族",
       "scope_names": [
+        "桃園市",
+        "中壢市",
+        "平鎮市",
+        "八德鄉",
+        "大溪鎮",
+        "楊梅鎮",
+        "蘆竹鄉",
+        "大園鄉",
+        "龜山鄉",
+        "龍潭鄉",
+        "新屋鄉",
+        "觀音鄉",
         "復興鄉"
       ],
       "seats": 1,
@@ -6403,7 +6436,10 @@
           "男",
           false
         ]
-      ]
+      ],
+      "scope_source": "https://ws.tycg.gov.tw/001/Upload/111/relfile/14630/1064683/deec531b-0286-45e2-98e4-b0270fcce2c3.pdf#page=283",
+      "scope_source_locator": "印刷頁258–259、263–267，PDF頁283–284、288–292；表6-15引桃園縣選委會2000年資料209–217頁",
+      "scope_geometry_note": "全县该类少数民族选民选区；地图按当届乡镇行政范围示意，不代表乡镇全体选民，不能将选区票数全部记为复兴乡。"
     },
     {
       "county": "新竹縣",
@@ -33937,6 +33973,24 @@
       ],
       "limitation": "縣志按1994選務工作總報告轉錄，非原清冊掃描。四筆姓名異文待原清冊，原姓名不改；不提升rosterVerified，不填投票統計。山地選區跨鄉鎮，撤回單鄉鎮票數推定，原區總票不改。",
       "report": "reports/1994-hsinchu-council-scope-evidence-20261202.json"
+    },
+    {
+      "county": "桃園縣",
+      "election_date": "1994-01-29",
+      "office": "council",
+      "status": "official_gazette_scope_and_elected_names_only",
+      "report": "reports/1994-taoyuan-council-scope-evidence-20261202.json",
+      "source_url": "https://ws.tycg.gov.tw/001/Upload/111/relfile/14630/1064683/deec531b-0286-45e2-98e4-b0270fcce2c3.pdf",
+      "source_locator": "印刷頁258–259、263–267，PDF頁283–284、288–292；表6-15引桃園縣選委會2000年資料209–217頁",
+      "source_sha256": "7ea7c6938808b1f14667e7ad158fca414f83158cabd654b5b3d4bc4e7f7884a9",
+      "verified": {
+        "scopes": 3,
+        "elected_names": 59
+      },
+      "unmatched_names": [
+        "王唯任"
+      ],
+      "limitation": "縣志是官方後修史料，非1994完整原始候選清冊；不得提升rosterVerified。；表6-15的編號是表格順序，不是候選人號次；鄉鎮是居住地，不是選區範圍。；不以黨籍欄倒推當屆推薦政黨；不以第12屆當選或第13屆任期履歷直接補1994投票日現任。；第5區只含非山地少數民族選民；第11/12區範圍為全縣，不以現行邊界或人口分攤票數。；原始逐人票數、有效票及投票統計全部保留在選區層，不分配到鄉鎮。"
     }
   ]
 }

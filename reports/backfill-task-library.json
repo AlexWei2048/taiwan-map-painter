@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "cc1cac58b4e49b202db3363dd2c5bf13167135fe",
-  "taskCount": 4696,
+  "revision": "85953849706c056fa596c71f00325db887da4a7f",
+  "taskCount": 4698,
   "byPriority": {
-    "P0": 477,
+    "P0": 479,
     "P1": 377,
     "P2": 34,
     "P3": 2906,
@@ -11,7 +11,7 @@
   },
   "byYear": {
     "1992": 116,
-    "1994": 1828,
+    "1994": 1830,
     "1995": 78,
     "1996": 76,
     "1998": 285,
@@ -35,14 +35,14 @@
   },
   "byOffice": {
     "legislative": 782,
-    "council": 1930,
+    "council": 1932,
     "township": 788,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 5,
-    "missing": 1377,
+    "missing": 1379,
     "unverified": 3066,
     "partial": 248
   },
@@ -6346,6 +6346,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "916eaf7ae87e71a9dc2244d1",
+      "year": 1994,
+      "office": "council",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "桃园县",
+      "district": "第5选举区",
+      "recordId": "1994-council-counties:桃园县:regional:第5选举区",
+      "name": "",
+      "field": "council_town_returns",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "1994 independent council town archives"
+      ],
+      "notes": [
+        "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "91c8e2b97fea48723d8e7fd7",
       "year": 1994,
       "office": "council",
@@ -7697,6 +7721,30 @@
         "assets/history-local-1994.json"
       ],
       "notes": [],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b2a0472ed3456f0759cc7f5d",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "桃园县",
+      "district": "第12选举区",
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区",
+      "name": "",
+      "field": "council_town_returns",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "1994 independent council town archives"
+      ],
+      "notes": [
+        "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
+      ],
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -92992,6 +93040,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "1eb8753a073a30aa3cf47db4",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "candidate",
+      "county": "桃园县",
+      "district": "第12选举区",
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区:2",
+      "name": "高春生",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "1f865cdd7958186247cf5175",
       "year": 1994,
       "office": "council",
@@ -93794,28 +93864,6 @@
       "recordId": "1994-council-counties:连江县:regional:第4选举区:1",
       "name": "陈凤仪",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "2b1bce7a7c5e8791b6036428",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "桃园县",
-      "district": "第12选举区",
-      "recordId": "1994-council-counties:桃园县:regional:第12选举区:1",
-      "name": "陈荣贵",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -98866,28 +98914,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "6bae6eefe5948c519279f488",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "桃园县",
-      "district": "第12选举区",
-      "recordId": "1994-council-counties:桃园县:regional:第12选举区:2",
-      "name": "高春生",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "6bccebbf16b3097bda7bc603",
       "year": 1994,
       "office": "council",
@@ -100472,28 +100498,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "7fddc474c5dd9299da09e5ca",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "桃园县",
-      "district": "第12选举区",
-      "recordId": "1994-council-counties:桃园县:regional:第12选举区:4",
-      "name": "黄文吉",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "8055910db90e5548693abc44",
       "year": 1994,
       "office": "council",
@@ -101339,6 +101343,28 @@
       "district": "第10选举区",
       "recordId": "1994-council-counties:台南县:regional:第10选举区:6",
       "name": "陈来助",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "8a3a5165decfd0c2739a8bbd",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "candidate",
+      "county": "桃园县",
+      "district": "第12选举区",
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区:3",
+      "name": "林诚荣",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -103715,6 +103741,28 @@
       "district": "第4选举区",
       "recordId": "1994-council-counties:云林县:regional:第4选举区:2",
       "name": "吴顺丰",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ab07ecd485175d66019293a8",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "candidate",
+      "county": "桃园县",
+      "district": "第12选举区",
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区:4",
+      "name": "黄文吉",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -107336,6 +107384,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "dd46e1d02a69d9642c32ab31",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "candidate",
+      "county": "桃园县",
+      "district": "第12选举区",
+      "recordId": "1994-council-counties:桃园县:mountain:第12选举区:1",
+      "name": "陈荣贵",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "dd6c77943083481034fdf776",
       "year": 1994,
       "office": "council",
@@ -109744,28 +109814,6 @@
       "recordId": "1994-council-counties:苗栗县:regional:第5选举区:11",
       "name": "陈妙光",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "fb8c05719a82c7a1f95a1a75",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "桃园县",
-      "district": "第12选举区",
-      "recordId": "1994-council-counties:桃园县:regional:第12选举区:3",
-      "name": "林诚荣",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
