@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "62021c0216c2438c5abce86f2c8391745e9a53ef",
-  "taskCount": 4701,
+  "revision": "cc1cac58b4e49b202db3363dd2c5bf13167135fe",
+  "taskCount": 4696,
   "byPriority": {
-    "P0": 482,
+    "P0": 477,
     "P1": 377,
     "P2": 34,
     "P3": 2906,
@@ -11,7 +11,7 @@
   },
   "byYear": {
     "1992": 116,
-    "1994": 1833,
+    "1994": 1828,
     "1995": 78,
     "1996": 76,
     "1998": 285,
@@ -35,15 +35,15 @@
   },
   "byOffice": {
     "legislative": 782,
-    "council": 1935,
+    "council": 1930,
     "township": 788,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 9,
+    "conflict": 5,
     "missing": 1377,
-    "unverified": 3067,
+    "unverified": 3066,
     "partial": 248
   },
   "records": [
@@ -1270,30 +1270,6 @@
       "priority": "P0",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1f1e592e657c309a8c7355db",
-      "year": 1994,
-      "office": "council",
-      "electorate": "",
-      "level": "evidence",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "missingContests",
-      "name": "",
-      "field": "roster_identity_difference",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
-      ],
-      "notes": [
-        "missingContests：1994-council-counties:新竹县:regional:第7选举区、1994-council-counties:新竹县:regional:第8选举区"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "1f89b4b4d50581495f883d4b",
@@ -6278,30 +6254,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "8dbb71e02d4c5291afe999b6",
-      "year": 1994,
-      "office": "council",
-      "electorate": "",
-      "level": "evidence",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "extraContests",
-      "name": "",
-      "field": "roster_identity_difference",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
-      ],
-      "notes": [
-        "extraContests：1994-council-counties:新竹县:mountain:第7选举区、1994-council-counties:新竹县:mountain:第8选举区"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
-    },
-    {
       "taskId": "8eb3801590bcf446ce9ebf37",
       "year": 1994,
       "office": "council",
@@ -6784,30 +6736,6 @@
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "9c00234058be3803afbddde7",
-      "year": 1994,
-      "office": "council",
-      "electorate": "",
-      "level": "evidence",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "missingCandidates",
-      "name": "",
-      "field": "roster_identity_difference",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
-      ],
-      "notes": [
-        "missingCandidates：1994-council-counties:新竹县:regional:第7选举区:1、1994-council-counties:新竹县:regional:第7选举区:2、1994-council-counties:新竹县:regional:第8选举区:1、1994-council-counties:新竹县:regional:第8选举区:2"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "9c5eaf66b8df605c92a3f39f",
@@ -8354,30 +8282,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "c0bf9df1389c3d5443dc65ba",
-      "year": 1994,
-      "office": "council",
-      "electorate": "",
-      "level": "evidence",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "extraCandidates",
-      "name": "",
-      "field": "roster_identity_difference",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
-      ],
-      "notes": [
-        "extraCandidates：1994-council-counties:新竹县:mountain:第7选举区:1、1994-council-counties:新竹县:mountain:第7选举区:2、1994-council-counties:新竹县:mountain:第8选举区:1、1994-council-counties:新竹县:mountain:第8选举区:2"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
-    },
-    {
       "taskId": "c0c6b01b063b47e549fc42a0",
       "year": 1994,
       "office": "council",
@@ -9182,30 +9086,6 @@
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "d24bfb1d41ec9916e1145e8f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
       "taskId": "d293f586ebd6e6796a6d0237",

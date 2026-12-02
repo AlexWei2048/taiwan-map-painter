@@ -295,6 +295,83 @@
     {
       "office": "council",
       "county": "新竹县",
+      "year": 1994,
+      "status": "conflict",
+      "coreGaps": [],
+      "rosterVerified": false,
+      "direct": [],
+      "evidence": [
+        {
+          "year": 1994,
+          "rosterVerified": true,
+          "expectedContests": 8,
+          "expectedCandidates": 61,
+          "referenceOnly": false,
+          "source": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+          "note": "官方县志表3-3-12（转引1994当届选务总报告804–810页）已按选区、号次、姓名匹配全部61人；党籍、性别、得票及当选逐项核对。原表无现任栏；乡镇票表和历史边界仍独立检查。"
+        }
+      ],
+      "rosterDifferences": {
+        "missingContests": [],
+        "extraContests": [],
+        "missingCandidates": [],
+        "extraCandidates": []
+      },
+      "verificationSummary": {
+        "passed": 61,
+        "conflicts": 0,
+        "unread": 0,
+        "total": 61
+      },
+      "metrics": [
+        {
+          "key": "registered_voters",
+          "label": "选举人数",
+          "group": "statistics",
+          "complete": 0,
+          "total": 8
+        },
+        {
+          "key": "ballots_cast",
+          "label": "投票人数",
+          "group": "statistics",
+          "complete": 0,
+          "total": 8
+        },
+        {
+          "key": "invalid_votes",
+          "label": "无效票",
+          "group": "statistics",
+          "complete": 0,
+          "total": 8
+        },
+        {
+          "key": "profile",
+          "label": "完整投票概况",
+          "group": "statistics",
+          "complete": 0,
+          "total": 8
+        },
+        {
+          "key": "town_split",
+          "label": "分乡镇市区候选人得票明细",
+          "group": "geography",
+          "complete": 1,
+          "total": 8
+        },
+        {
+          "key": "town_statistics",
+          "label": "分乡镇市区投票统计",
+          "group": "geography",
+          "complete": 0,
+          "total": 8
+        }
+      ],
+      "verificationConflicts": []
+    },
+    {
+      "office": "council",
+      "county": "新竹县",
       "year": 1998,
       "status": "conflict",
       "coreGaps": [],
