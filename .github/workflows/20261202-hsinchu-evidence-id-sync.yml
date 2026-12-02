@@ -1,0 +1,61 @@
+name: Synchronize Hsinchu corrected electorate evidence IDs
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/20261202-hsinchu-evidence-id-sync.yml']
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply and test scoped evidence
+        run: |
+          node scripts/sync_1994_hsinchu_evidence_ids.cjs
+          node scripts/sync_1994_hsinchu_evidence_ids.cjs
+          node --test tests/history-council-town-archive.test.cjs tests/history-local.test.cjs
+      - name: Rebuild and verify
+        run: |
+          node scripts/build_history_trend_summaries.cjs
+          node scripts/build_history_trend_summaries.cjs --check
+          node --test tests/history-trend-summary.test.cjs tests/history-local.test.cjs
+          cp reports/data-completeness.md /tmp/prior-completeness.md
+          node scripts/audit_data_completeness.cjs
+          node scripts/export_core_gap_diagnostics.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node -e 'const m=require("./reports/data-completeness.matrix.json");const a=[];for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!["core","recorded","na"].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==="core"&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});require("fs").writeFileSync("reports/core-completeness-remaining-20261202.json",JSON.stringify({revision:m.revision,remaining:a},null,2)+"\n");const report=require("./reports/data-completeness.json");console.log("NEW_COUNTS",JSON.stringify(report.counts));if(report.errors.length)throw Error(JSON.stringify(report.errors));const c=m.offices.council.rows.find(r=>r.county==="新竹县").years.find(c=>c.year===1994);if(!c.rosterVerified||Object.values(c.rosterDifferences||{}).some(x=>Array.isArray(x)&&x.length))throw Error("Hsinchu stale roster IDs")'
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('reports/data-completeness.md');old=Path('/tmp/prior-completeness.md').read_text('utf8');marker='## 人工复核与下一阶段优先级'
+          if marker in old:p.write_text(p.read_text('utf8').rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf8')
+          PY
+          node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+          node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
+      - name: Commit validated results
+        run: |
+          cat >> reports/data-completeness-chat-handoff-20261202.md <<'EOF'
+
+          ## 接续：新竹县证据ID同步
+          - 上一提交 e0a802a 已上线。新竹县志同一SHA256的61条逐人核验早在12月1日已登记，本轮不重复计新增独立候选人证据；新增地理范围证据4区。同步两条选区ID、四条候选人ID及对应核验索引，不变更既有rosterVerified判断或核验值。撤回两区错误乡镇归属后，1994议员分乡镇明细实际为65/197区、1042条候选人乡镇票数；区级6010票完整保留。不得把撤回项再当作完整区。此前证据映射产生的4项身份差异属技术性假冲突。台北公报15人同值复核不计新增字段，连江2月史料未提供可采用的新统计。
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f reports/coverage-evidence-v2.json
+          git add reports/data-completeness-chat-handoff-20261202.md
+          git add -f assets/history-trend-summary-v1 reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git commit -m 'Synchronize Hsinchu evidence IDs after electorate correction'
+          git push origin HEAD:main
