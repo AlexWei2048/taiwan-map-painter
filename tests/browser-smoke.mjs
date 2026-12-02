@@ -4152,3 +4152,28 @@ test('Search windows fit the mobile viewport and preserve content after minimize
  await dialog.getByRole('button',{name:'还原窗口',exact:true}).click();assert.equal(await page.locator('#siteSearchQuery').inputValue(),'2024');
  await dialog.getByRole('button',{name:'关闭',exact:true}).click();assert.equal(await dialog.isVisible(),false);
 });
+
+
+test('Historical township vote layers reconcile maps and official winners for council and legislature',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await page.locator('#categoryHistory').click();
+ await page.locator('#historyOffice').selectOption('council');
+ await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.snapshot()?.councilTownData?.rows?.length>0,null,{timeout:40000});
+ await page.locator('#historyCounty').selectOption({label:'台北市'});
+ await page.locator('#historyElectorate').selectOption('regional');
+ await page.locator('#historyScale').selectOption('town');
+ await page.waitForFunction(()=>History2022View.routeSelection().level==='town'&&History2022View.items().some(f=>f.name==='士林区'));
+ const council=await page.evaluate(()=>{const f=History2022View.items().find(f=>f.name==='士林区');const rows=History2022View.snapshot().councilTownData.rows.filter(r=>r.county==='台北市'&&r.town==='士林区'&&r.electorate==='regional');History2022View.openRegion(f);return{count:rows.length,elected:rows.filter(r=>r.elected).length}});
+ assert.ok(council.count>1);assert.equal(await page.locator('#historyDialogRows tr').count(),council.count);
+ assert.equal(await page.locator('#historyDialogRows img[alt="当选"]').count(),council.elected);
+ assert.match(await page.locator('#historyDialogMessage').textContent(),/有效票/);
+ await page.locator('#closeHistoryResult').click();
+ await page.locator('#historyMetric').selectOption('votes');assert.equal(await page.locator('#historyMetric').inputValue(),'votes');
+ await page.locator('#historyViewCandidates').click();const csv=await download(page,'#historyExportCsv');assert.match(csv,/乡镇市区/);assert.match(csv,/士林区/);assert.match(csv,/原选区当选/);
+ await page.locator('#historyOffice').selectOption('legislative');
+ await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.snapshot()?.year===2024&&History2022View.snapshot()?.legislativeTownRows?.length>0,null,{timeout:40000});
+ await page.locator('#historyElectorate').selectOption('regional');await page.locator('#historyCounty').selectOption({label:'台北市'});
+ await page.locator('#historyScale').selectOption('town');await page.waitForFunction(()=>History2022View.routeSelection().level==='town'&&History2022View.items().some(f=>f.name==='士林区'));
+ const leg=await page.evaluate(()=>{const f=History2022View.items().find(f=>f.name==='士林区');const rows=History2022View.snapshot().legislativeTownRows.filter(r=>r.county==='台北市'&&r.town==='士林区'&&r.electorate==='regional');History2022View.openRegion(f);return{count:rows.length,elected:rows.filter(r=>r.elected).length}});
+ assert.ok(leg.count>1);assert.equal(await page.locator('#historyDialogRows tr').count(),leg.count);assert.equal(await page.locator('#historyDialogRows img[alt="当选"]').count(),leg.elected);
+});

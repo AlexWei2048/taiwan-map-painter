@@ -19,7 +19,7 @@
   const county=selection.county||'';
   const areas=electorate==='regional'&&selection.scope!=='town'?s.contests.filter(c=>c.electorate==='regional'&&c.county_name===county)
    .map(c=>({value:c.contest_id,label:c.district_name})):
-   [...new Set(legislativeTownRows(s).filter(r=>accept(r.electorate,electorate)&&r.level==='town'&&r.county===county).map(r=>r.town))]
+   [...new Set([...legislativeTownRows(s).filter(r=>accept(r.electorate,electorate)&&r.level==='town'&&r.county===county).map(r=>r.town),...(selection.scope==='town'?(selection.towns||[]).filter(f=>f.county===county).map(f=>f.name):[])])]
     .map(town=>({value:town,label:town}));
   areas.sort((a,b)=>a.label.localeCompare(b.label,'zh',{numeric:true}));
   return{counties,areas};

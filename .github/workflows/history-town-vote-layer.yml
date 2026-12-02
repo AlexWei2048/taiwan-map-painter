@@ -1,0 +1,30 @@
+name: Historical township vote layers
+on:
+  push:
+    branches: [feature/historical-town-votes-20261202, main]
+    paths:
+      - 'history-2022.js'
+      - 'history-local.js'
+      - 'history-legislative*.js'
+      - 'history-workspace.js'
+      - 'tests/browser-smoke.mjs'
+      - '.github/workflows/history-town-vote-layer.yml'
+  workflow_dispatch:
+jobs:
+  township-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install chromium
+      - name: Verify township map, candidate table and export
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/map-test-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node --test --test-name-pattern 'Historical township vote layers' tests/browser-smoke.mjs
