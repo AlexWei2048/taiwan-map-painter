@@ -19,6 +19,7 @@ on:
       - 'scripts/build_history_trend_summaries.cjs'
       - 'scripts/adjudicate_penghu_aggregation.cjs'
       - 'scripts/apply_1994_reviewed_town_profiles.cjs'
+      - 'scripts/apply_1994_taoyuan_scope_evidence.cjs'
       - 'reports/penghu-aggregation-diagnosis-20261202.json'
       - 'scripts/apply_2002_taipei_adjudication.cjs'
       - 'reports/1994-hsinchu-council-gazette-crosscheck-20261201.json'
@@ -50,6 +51,7 @@ jobs:
           node-version: '22'
       - name: Apply reviewed original-register evidence without replacing later backfills
         run: |
+          node scripts/apply_1994_taoyuan_scope_evidence.cjs
           node scripts/apply_1994_reviewed_town_profiles.cjs
           node --test tests/history-1994-reviewed-town-profiles.test.cjs tests/history-1994-township-evidence-sync.test.cjs
           node scripts/apply_reviewed_rosters_and_electorate.cjs
