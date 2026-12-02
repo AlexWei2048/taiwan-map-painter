@@ -525,7 +525,7 @@ body.history-mode .intro > h1,body.history-mode .intro > p{display:none!importan
 .history-result-dialog .history-elected-row td:nth-child(-n+2){background:#eaf5ee}
 
 /* Distinct groups in the paginated historical candidate results. */
-#historyResults .history-district-divider th{position:sticky;top:32px;z-index:2;min-width:100%;padding:10px 12px;background:#eaf3ed;color:#245d46;font-size:12px;text-align:left;font-weight:750;border-top:2px solid #c4d9cd;border-bottom:1px solid #c4d9cd;white-space:normal}
+#historyResults .history-district-divider th{position:sticky;top:var(--candidate-head-height,38px);z-index:2;min-width:100%;padding:10px 12px;background:#eaf3ed;color:#245d46;font-size:12px;text-align:left;font-weight:750;border-top:2px solid #c4d9cd;border-bottom:1px solid #c4d9cd;white-space:normal}
 #historyResults .history-district-divider:first-child th{border-top:0}
 #historyResults .history-district-divider+tr td{border-top:0}
 #historyResults .history-candidate-table tbody tr:not(.history-district-divider):nth-child(2n) td{background:#fbfdfa}
@@ -1321,3 +1321,22 @@ body.history-mode:has(#canvas.history-loading) :is(#historyResultSection,#mapNum
 
 .export-preview-options label[hidden]{display:none!important}
 .export-preview-dialog.floating-prediction-dialog .floating-dialog-scroll>#exportPreviewTitle{display:none}
+
+/* Shared results-table typography and scroll behaviour. Group headings stay
+   below the measured main header even when narrow screens wrap the labels. */
+#historyResults .history-candidate-table thead th{z-index:4}
+.history-candidate-table .history-number{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.history-table-wrap,.reference-table-wrap,.compare-table-scroll,.plan-comparison-scroll,.prediction-table-wrap,.vote-table-wrap{max-width:100%;min-width:0;overscroll-behavior-x:contain}
+.history-table-wrap:focus-visible,.reference-table-wrap:focus-visible{outline:2px solid #147d68;outline-offset:2px}
+dialog.floating-prediction-dialog[id]>.floating-dialog-drag{padding-right:25px}
+dialog.floating-prediction-dialog[id]>.floating-dialog-drag>h2,.floating-window-label{min-width:0}
+.floating-window-command:focus-visible,.floating-dialog-drag>.dialog-close:focus-visible{outline:2px solid #147d68;outline-offset:2px}
+@media(max-width:650px){
+ dialog.floating-prediction-dialog[id]>.floating-dialog-drag{padding:0 14px 0 10px;gap:3px}
+ .floating-window-controls{gap:3px}
+ .floating-window-command,.floating-dialog-drag>.dialog-close{min-width:36px;width:36px;height:36px;padding:0}
+ .floating-dialog-drag>.dialog-close{flex-basis:36px}
+ .floating-dialog-drag>.floating-dialog-move{width:24px;flex-basis:24px}
+ .floating-dialog-drag>form .button{min-height:36px;padding:5px 8px;white-space:nowrap}
+ .floating-dialog-corner[data-dialog-resize="nw"],.floating-dialog-corner[data-dialog-resize="ne"]{width:12px;height:12px}
+}
