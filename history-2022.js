@@ -1615,7 +1615,7 @@
   for(const feature of historyItems()){
    const match=target.get(norm(feature.county||feature.name)+'|'+norm(feature.name));
    const key=featureKey(feature),region=currentResult.regions.get(key);
-   if(!match||level==='towns'&&feature.sourceId&&String(feature.sourceId)!==String(match.id)||feature.unresolvedHistorical||feature.partialTown||feature.historicalBoundaryNote||noElection(feature)||!region?.party||region.tie||voteLeaders.get(key)?.tie){skipped++;continue}
+   if(!match||level==='towns'&&feature.sourceId&&String(feature.sourceId)!==String(match.id)||feature.unresolvedHistorical||feature.partialTown||feature.historicalBoundaryNote||noElection(feature)||!region?.party||region.party==='政党资料缺失'||region.tie||voteLeaders.get(key)?.tie){skipped++;continue}
    const id=String(match.id),name=region.party==='连署'?'无党籍':region.party;
    if(conflicts.has(id)){skipped++;continue}
    if(assignments.has(id)&&assignments.get(id).name!==name){assignments.delete(id);conflicts.add(id);skipped+=2;continue}
