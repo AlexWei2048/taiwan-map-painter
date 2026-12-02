@@ -97,3 +97,13 @@ test('Overlapping extreme polygons retain all district identifiers in export cov
  assert.equal(new Set([...labels.map(q=>q.f.id),...unplaced.map(q=>q.id)]).size,items.length);
  assert.ok(unplaced.every(q=>q.value==='第'+items.find(f=>f.id===q.id).number+'选区'));
 });
+
+test('Live index retains unplaced names without inventing numbers or contaminating export keys',()=>{
+ const begin=app.indexOf('let mapNumberRows=[]'),end=app.indexOf('function mapNumberNameCounts',begin);
+ const run=new Function('featureElectorate',app.slice(begin,end)+';return {recordUnplacedMapLabels,mapNumberRecord,mapNumberSorted,rows:()=>mapNumberRows,exportRows:()=>exportNumberRows,beginExport:()=>{exportNumberRows=[]}}')(()=> 'regional');
+ const a={id:'a',name:'甲区',county:'高雄市'},b={id:'b',name:'乙区',county:'高雄市'},c={id:'c',name:'丙区',county:'高雄市'};
+ run.recordUnplacedMapLabels([a,b,c],[{f:a},{f:b}]);run.mapNumberRecord(b,1);
+ assert.deepEqual(run.mapNumberSorted(run.rows()).map(r=>[r.id,r.number]),[['b','1'],['c','—']]);
+ run.recordUnplacedMapLabels([a,b,c],[{f:a},{f:b}]);assert.equal(run.rows().length,2);
+ run.beginExport();run.recordUnplacedMapLabels([a,b,c],[]);assert.deepEqual(run.exportRows(),[]);
+});

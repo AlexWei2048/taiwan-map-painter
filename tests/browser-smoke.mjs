@@ -311,7 +311,7 @@ test('Independent-candidate emblem is bundled for sidebar, legend and standalone
  assert.ok(shared.gray.startsWith('data:image/png;base64,'));
  assert.equal(shared.primary,shared.gray);
  assert.equal(shared.traditional,shared.gray);
- await page.locator('#workspaceFree').click();
+ await page.locator('#categoryFuture').click();
  const logo=page.locator('.palette-manage-row[data-party="gray"] img.party-logo');
  assert.equal(await logo.count(),1);
  assert.ok((await logo.getAttribute('src')).startsWith('data:image/png;base64,'));
@@ -519,14 +519,14 @@ test('Every council and regional legislative district is labelled in all 22 coun
  const page=await pageFor(t);await page.locator('#predictionOffice').selectOption('council');
  await page.locator('#county').selectOption({label:'台北市'});await page.waitForFunction(()=>document.querySelectorAll('#regions [data-region]').length===8);
  for(const county of counties){await page.locator('#county').selectOption({value:county});assert.deepEqual(await missingLabels(page),[],county+' council')}
- await page.locator('#workspaceFree').click();await page.locator('#legislativeLevel').click();
+ await page.locator('#categoryFuture').click();await page.locator('#legislativeLevel').click();
  await page.waitForFunction(()=>document.querySelector('#regions [data-region][data-electorate="regional"]'));
  for(const county of counties){await page.locator('#county').selectOption({value:county});assert.deepEqual(await missingLabels(page,'#regions [data-region][data-electorate="regional"]'),[],county+' legislative')}
 });
 async function assertAdministrativeKey(page){
  const r=await page.evaluate(()=>{
   const items=currentItems(),labels=[...document.querySelectorAll('#labels text[data-label]')];
-  const rows=[...document.querySelectorAll('#mapNumberKeyRows tr')].map(tr=>({number:tr.querySelector('th').textContent,name:tr.querySelector('td').textContent}));
+  const rows=[...document.querySelectorAll('#mapNumberKeyRows tr')].map(tr=>({id:tr.dataset.region,number:tr.querySelector('th').textContent,name:tr.querySelector('td').textContent,unplaced:tr.dataset.unplacedLabel==='true',action:!!tr.querySelector('button')}));
   const bad=[];
   for(const el of labels){
    const f=items.find(f=>String(f.id)===el.dataset.label);if(!f)continue;
@@ -540,11 +540,15 @@ async function assertAdministrativeKey(page){
    const overlap=(a,b)=>a.left<b.right-1&&a.right>b.left+1&&a.top<b.bottom-1&&a.bottom>b.top+1;
    const obstacles=[...document.querySelectorAll('#labels [data-label],#mapFurniture [data-decoration],#legend > rect')];
    const blocked=!key.hidden&&obstacles.some(el=>overlap(k,el.getBoundingClientRect()));
-   return{total:items.length,labelled:labels.length,numbers:labels.filter(el=>el.dataset.numberKey).length,
+   const labelIds=new Set(labels.map(el=>el.dataset.label)),omitted=rows.filter(row=>row.unplaced);
+   for(const row of omitted){if(row.number!=='—'||labelIds.has(row.id)||!row.action||!items.some(f=>String(f.id)===row.id))bad.push('Invalid unplaced index entry: '+row.id)}
+   const covered=new Set([...labelIds,...omitted.map(row=>row.id)]);
+   for(const f of items)if(!covered.has(String(f.id)))bad.push('Missing map or index label: '+f.id);
+   return{total:items.length,labelled:labels.length,numbers:labels.filter(el=>el.dataset.numberKey).length,omitted:omitted.length,covered:covered.size,
     rows:rows.length,bad,inside:key.hidden||(key.parentElement.id==='mapWithKey'&&k.top>=m.bottom-1&&k.left>=m.left-1&&k.right<=m.right+1),
     unblocked:!blocked};
   });
-  assert.equal(r.labelled,r.total);assert.deepEqual(r.bad,[]);assert.equal(r.rows,r.numbers);
+  assert.equal(r.covered,r.total);assert.deepEqual(r.bad,[]);assert.equal(r.rows,r.numbers+r.omitted);
   assert.ok(r.inside,'index must remain in normal flow below the map without covering geography');
   assert.ok(r.unblocked,'index must avoid all labels, legend and map furniture');
   return r;
@@ -594,7 +598,7 @@ test('Administrative index fits the responsive map layout with legible text',asy
 
 test('Boundary trees retain identical paths and historical references retain expanded groups',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#workspaceFree').click();await page.locator('#councilLevel').click();await page.locator('#county').selectOption('台北市');
+ await page.locator('#categoryFuture').click();await page.locator('#councilLevel').click();await page.locator('#county').selectOption('台北市');
  await page.waitForFunction(()=>document.querySelector('#districtBorders path')&&document.querySelector('#townBorders path')&&document.querySelector('#mapLoadingStatus').hidden);
  const result=await page.evaluate(()=>{
   const roots=['borders','districtBorders','townBorders'].map(id=>document.getElementById(id));
@@ -980,7 +984,7 @@ test('Township-chief maps show white for ineligible areas while retaining eligib
  assert.equal(exported.fill,'#ffffff');assert.equal(exported.legend,true);
  await page.locator('#solidMode').click();
  assert.equal(await page.locator('#regions path[data-region="'+result.excluded.id+'"]').getAttribute('fill'),'#ffffff');
- await page.locator('#workspaceFree').click();
+ await page.locator('#categoryFuture').click();
  await page.locator('#county').selectOption({label:'台北市'});
  assert.notEqual(await page.locator('#regions path[data-region="'+result.excluded.id+'"]').getAttribute('fill'),'#ffffff');
 });
@@ -1130,7 +1134,7 @@ test('All 2026 township candidates have complete, source-traced ballot numbers w
 });
 test('Free-paint nationwide township map displays the same township edges as the 2026 map',async t=>{
  const page=await pageFor(t);
- await page.locator('#workspaceFree').click();
+ await page.locator('#categoryFuture').click();
  await page.locator('#townLevel').click();
  const baseline=await page.evaluate(()=>({
   overview:freeCountyOverview(),
@@ -1170,7 +1174,7 @@ test('Free-paint nationwide township map displays the same township edges as the
  assert.equal(await page.locator('#districtBorders path[data-shared-boundary="towns"]').getAttribute('d'),baseline.township);
 });
 test('Free nationwide council is regional-only with county labels and drills into all identities; legislators retain independent districts',async t=>{
- const page=await pageFor(t);await page.locator('#workspaceFree').click();
+ const page=await pageFor(t);await page.locator('#categoryFuture').click();
  assert.equal(await page.locator('#freeLayerPicker button').count(),4);
  await page.locator('#townLevel').click();
  assert.equal(await page.locator('#regions path[data-region]').count(),22);
@@ -1288,7 +1292,7 @@ test('Free nationwide council is regional-only with county labels and drills int
  assert.equal(await page.evaluate(id=>state.fills.towns[id],town),townParty);
 });
 test('Free regional legislators use a single unframed regional-only map and show district totals in the legend',async t=>{
- const page=await pageFor(t);await page.locator('#workspaceFree').click();
+ const page=await pageFor(t);await page.locator('#categoryFuture').click();
  assert.deepEqual(await page.locator('#freeLayerPicker button').allTextContents(),['县市','乡镇市区','议员','立法机构区域民代']);
  await page.locator('#legislativeLevel').click();
  await page.waitForFunction(()=>document.querySelector('#legend').textContent.includes('共 73 个选区'));
@@ -2036,7 +2040,7 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
  assert.equal(await page.evaluate(()=>state.countyBorderColor),expected.county.color);
  assert.equal((await inspect('#districtBorders path')).color,'#849f91');
  // The free-coloring workspace uses the same outline settings.
- await page.locator('#workspaceFree').click();
+ await page.locator('#categoryFuture').click();
  await page.locator('#townLevel').click();
  await page.locator('#county').selectOption({label:'台北市'});
  assert.deepEqual(await inspect('#borders path'),expected.county);
@@ -2059,7 +2063,7 @@ test('2502 wording policy covers live UI, SVG image export and 2026/2022 CSV dow
  const source=await page.locator('#siteAbout .about-sources').textContent();
  assert.match(source,/台湾地区选举事务主管机构/);
  assert.doesNotMatch(source,/中选会/);
- await page.locator('#workspaceFree').click();
+ await page.locator('#categoryFuture').click();
  await page.waitForFunction(()=>document.querySelector('#palette')?.textContent.includes('“时代力量”'));
  assert.equal(await page.evaluate(()=>partyMatch('“时代力量”')?.id),'npp');
  await page.waitForFunction(()=>document.querySelector('#palette')?.textContent.includes('“台湾团结联盟”'));
@@ -3372,7 +3376,7 @@ test('Shareable URL restores history and future query settings',async t=>{
  await page.reload();await page.waitForFunction(()=>window.History2022View?.routeSelection?.().county==='台北市'&&window.History2022View.routeSelection().metric==='share');
  await page.goto(base+'#/prediction/2026/mayor/'+encodeURIComponent('高雄市')+'?level=town');
  await page.waitForFunction(()=>document.querySelector('#county').value==='高雄市'&&document.querySelector('#predictionScale').value==='overlay');
- await page.locator('#workspaceFree').click();
+ await page.locator('#categoryFuture').click();
  await page.waitForFunction(()=>location.hash.startsWith('#/free/'));
 });
 
@@ -3648,7 +3652,7 @@ test('Named local plans migrate the original, copy independently and survive rel
  await selectMayor(page);
  const original=await page.evaluate(()=>JSON.stringify(state.predictions));
  assert.notEqual(original,'{}');
- await page.locator('.header-menu:not(.export-menu) summary').click();
+ 
  await page.locator('#managePlans').click();
  await page.locator('#planNameInput').fill('测试方案');
  await page.locator('#planCopy').click();
@@ -3715,7 +3719,7 @@ test('Mobile shortcuts, expandable site information and touch zoom preserve pred
 });
 test('Management dialogs use available desktop width and stay within mobile viewport',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('.header-menu:not(.export-menu) summary').click();
+ 
  await page.locator('#managePlans').click();
  assert.ok((await page.locator('#planDialog').boundingBox()).width>700);
  await page.locator('#planDialog').getByRole('button',{name:'关闭',exact:true}).click();
@@ -3762,7 +3766,7 @@ test('Unreadable legacy plan is preserved and available as a raw backup',async t
   return {error,raw:localStorage.getItem(KEY),bundle:localStorage.getItem(MapPlanStore.KEY)}
  });
  assert.match(result.error,/原有方案无法读取/);assert.equal(result.raw,'{damaged-original');assert.equal(result.bundle,null);
- await page.locator('.header-menu:not(.export-menu) summary').click();
+ 
  await page.locator('#managePlans').click();
  assert.equal(await page.locator('#planBackupAll').isDisabled(),true);
  const raw=JSON.parse(await download(page,'#planRawBackup'));
@@ -3771,7 +3775,7 @@ test('Unreadable legacy plan is preserved and available as a raw backup',async t
 test('Full plan backup merges without replacing current forecast',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await selectMayor(page);
- await page.locator('.header-menu:not(.export-menu) summary').click();await page.locator('#managePlans').click();
+ await page.locator('#managePlans').click();
  const backup=JSON.parse(await download(page,'#planBackupAll'));
  const before=await page.evaluate(()=>JSON.stringify(state.predictions));
  page.once('dialog',d=>d.accept());
@@ -3931,7 +3935,7 @@ test('Historical search opens an exact year and region without editing saved pre
  await page.locator('#siteSearchForm button[type=submit]').click();
  const result=page.locator('#siteSearchResults a').filter({hasText:'2022'}).first();await result.waitFor({timeout:90000});await result.click();
  await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View?.routeSelection().county==='台北市'&&window.History2022View?.year()===2022);
- await page.locator('#regionArchiveOpen').click();
+ await page.locator('#categoryAnalysis').click();await page.locator('#observationRegionOpen').click();
  await page.locator('#regionArchiveOffice').selectOption('mayor');
  await page.locator('#regionArchiveForm button[type=submit]').click();
  await page.locator('#regionArchiveResults table').first().waitFor({timeout:90000});
@@ -3977,7 +3981,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
  test('Workspace queries remember independent filters and return to an unchanged free canvas',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#workspaceFree').click();await page.locator('#townLevel').click();
+ await page.locator('#categoryFuture').click();await page.locator('#townLevel').click();
  await page.locator('#county').selectOption('台北市');
  await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
  await page.locator('#historyCounty').selectOption('台北市');await page.locator('#historyMetric').selectOption('share');
@@ -4005,8 +4009,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.locator('[data-find-select="county"]').click();await page.locator('#optionFinderQuery').press('Escape');await page.locator('#optionFinderDialog').waitFor({state:'hidden'});
  await page.locator('.export-menu summary').click();await page.locator('#previewExport').click();await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
  assert.equal(await page.locator('#previewWinnerTable').isVisible(),false);assert.equal(await page.locator('#previewCandidateScope').isVisible(),false);await page.locator('#previewNote').fill('测试注释');assert.equal(await page.locator('#previewExportSvg').isDisabled(),true);
- assert.equal(await page.locator('#exportPreviewImage').getAttribute('src'),null);
- await page.locator('#refreshExportPreview').click();await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
+ await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
  assert.equal(await page.locator('#exportNote').inputValue(),'测试注释');
  await page.locator('#closeExportPreview').click();
  await page.waitForFunction(()=>!document.querySelector('#exportPreviewImage').hasAttribute('src'));
@@ -4031,7 +4034,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
  test('Free painting supports county batch fill, protects existing colors and undoes the whole operation',async t=>{
  const page=await pageFor(t,{width:1440,height:950});assert.equal(await page.locator('#bulkPaintOpen').isVisible(),false);
- await page.locator('#workspaceFree').click();await page.locator('#townLevel').click();await page.locator('#county').selectOption('台北市');
+ await page.locator('#categoryFuture').click();await page.locator('#townLevel').click();await page.locator('#county').selectOption('台北市');
  const ids=await page.evaluate(()=>data.towns.filter(f=>f.county==='台北市').map(f=>f.id));assert.equal(ids.length,12);
  const before=await page.evaluate(()=>{state.fills.towns[data.towns.find(f=>f.county==='台北市').id]='blue';render();return {predictions:JSON.stringify(state.predictions),fills:JSON.stringify(state.fills),undos:undo.length}});
  await page.locator('#bulkPaintOpen').click();assert.equal(await page.locator('#bulkPaintCounty').inputValue(),'台北市');await page.locator('#bulkPaintParty').selectOption('green');assert.match(await page.locator('#bulkPaintStatus').textContent(),/11 个区域/);
@@ -4063,7 +4066,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.waitForFunction(()=>document.querySelector('#regions path[data-map-link="history|台北市"]').classList.contains('map-linked-highlight'));
  assert.equal(await path.getAttribute('fill'),fill);assert.equal(await page.locator('#historyResults tr.map-linked-highlight').count(),await page.locator('#historyResults tr[data-map-link="history|台北市"]').count());
  await page.locator('#historySearch').focus();assert.equal(await path.evaluate(e=>e.classList.contains('map-linked-highlight')),false);
- await page.locator('#categoryFuture').click();await page.locator('#workspaceFree').click();await page.locator('#councilLevel').click();await page.locator('#county').selectOption('台北市');
+ await page.locator('#categoryFuture').click();await page.locator('#categoryFuture').click();await page.locator('#councilLevel').click();await page.locator('#county').selectOption('台北市');
  await page.waitForFunction(()=>document.querySelector('#regions path[data-region="63000-01"]'));
  const ref=page.locator('#districtTableGroups tr[data-map-link="modern|63000-01|regional"]');await ref.locator('button').first().focus();
  const district=page.locator('#regions path[data-region="63000-01"]');await page.waitForFunction(()=>document.querySelector('#regions path[data-region="63000-01"]').classList.contains('map-linked-highlight'));
@@ -4085,7 +4088,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  const page=await pageFor(t,{width:1440,height:950});
  await page.waitForFunction(()=>document.querySelector('#regions path[data-map-status="unpredicted"]'));
  assert.match(await page.locator('#legend [data-map-status-legend="unpredicted"]').textContent(),/尚无可用预测/);
- await page.locator('#workspaceFree').click();
+ await page.locator('#categoryFuture').click();
  const blank=page.locator('#regions path[data-map-status="unpainted"]').first();assert.equal(await blank.getAttribute('fill'),'#f8faf7');assert.match(await page.locator('#legend [data-map-status-legend="unpainted"]').textContent(),/尚未填色/);
  const id=await blank.getAttribute('data-region');await blank.dispatchEvent('click');assert.equal(await page.locator('#regions path[data-region="'+id+'"]').getAttribute('data-map-status'),'result');
  await page.locator('#workspacePrediction').click();await page.locator('#predictionOffice').selectOption('township');await page.waitForFunction(()=>document.querySelector('#regions path[data-map-status="no-election"]'));
@@ -4100,7 +4103,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.locator('#predictionDataTools summary').click();
  assert.equal(await page.locator('#showLabels').isVisible(),true);assert.equal(await page.locator('#boundaryColor').isVisible(),false);
  await page.locator('#mapAdvancedAppearance>summary').click();assert.equal(await page.locator('#boundaryColor').isVisible(),true);
- await page.locator('#workspaceFree').click();assert.equal(await page.locator('#predictionModeChoices').isVisible(),false);assert.equal(await page.locator('#bulkPaintOpen').isVisible(),true);
+ await page.locator('#categoryFuture').click();assert.equal(await page.locator('#predictionModeChoices').isVisible(),false);assert.equal(await page.locator('#bulkPaintOpen').isVisible(),true);
  await page.locator('#workspacePrediction').click();assert.equal(await page.locator('#predictionModeChoices').isVisible(),true);
  });
 
@@ -4289,7 +4292,6 @@ test('Export downloads the displayed preview and uses its dimensions for PNG and
  await page.locator('#categoryFuture').click();
  await openExportPreview(page);
  await page.locator('#previewNote').fill('本次导出核验');
- await page.locator('#refreshExportPreview').click();
  await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
  const preview=await page.locator('#exportPreviewImage').evaluate(async image=>(await fetch(image.src)).text());
  const svg=await download(page,'#previewExportSvg');

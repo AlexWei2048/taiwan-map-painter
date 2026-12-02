@@ -585,7 +585,13 @@ function mapNumberRecord(f,number){
  const dest=exportNumberRows===null?mapNumberRows:exportNumberRows;
  if(!dest.some(r=>r.id===record.id&&r.group===record.group))dest.push(record);
 }
-function mapNumberSorted(rows){return [...rows].sort((a,b)=>Number(a.number)-Number(b.number)||a.name.localeCompare(b.name,'zh'))}
+function mapNumberSorted(rows){return [...rows].sort((a,b)=>(a.number==='—'?Infinity:Number(a.number))-(b.number==='—'?Infinity:Number(b.number))||a.name.localeCompare(b.name,'zh'))}
+// Unplaced labels remain selectable in the existing index; never invent a map number.
+function recordUnplacedMapLabels(named,placements){
+ if(exportNumberRows!==null)return;
+ const shown=new Set(placements.map(q=>String(q.f.id)));
+ for(const feature of named)if(!shown.has(String(feature.id)))mapNumberRecord(feature,'—');
+}
 function mapNumberNameCounts(rows){
  const counts=new Map();for(const row of rows)counts.set(row.name,(counts.get(row.name)||0)+1);return counts;
 }
@@ -605,10 +611,12 @@ function renderMapNumberTable(){
  if(!same){
  const active=document.activeElement,focused=body.contains(active)?active.closest('tr[data-region]')?.dataset.region:null;
  const fragment=document.createDocumentFragment();
- $('mapNumberKeyCount').textContent=rows.length+'项';
+ const omitted=rows.filter(r=>r.number==='—').length;
+ $('mapNumberKeyCount').textContent=rows.length+'项'+(omitted?' · '+omitted+'项未标注':'');
  for(const row of rows){
   const tr=document.createElement('tr'),code=document.createElement('th'),name=document.createElement('td');
   code.scope='row';code.className='number-key-number';code.textContent=row.number;
+  if(row.number==='—'){code.title='地图空间不足，未放置标注；可点击名称定位';code.setAttribute('aria-label','地图未标注');tr.dataset.unplacedLabel='true'}
   const button=document.createElement('button');button.type='button';
   button.className='number-key-action';button.textContent=mapNumberDisplayName(row,rows,nameCounts);
   button.setAttribute('aria-label',(state.workspaceMode==='history'?'查看结果：':'选择区域：')+button.textContent);
@@ -1488,6 +1496,7 @@ function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=fals
  const named=rendered.filter(f=>shownLabel(f));
  if(exportLabelExpected!==null)exportLabelExpected.push(...named);
  const placements=countyNamesOnly||typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof councilCountyOverview==='function'&&councilCountyOverview()?countyMayorLabelLayout(named,t,font,t.area||contentArea(sceneSpec()),state.legend.show?legendBox(sceneSpec()):null):labelLayout(named,t,font);
+ if(interactive&&!countyNamesOnly)recordUnplacedMapLabels(named,placements);
  for(const q of placements){
   const g=svgEl('g',{'class':'map-label'});group.append(g);
   if(q.leaderAnchor&&!omitLeaderLines){
