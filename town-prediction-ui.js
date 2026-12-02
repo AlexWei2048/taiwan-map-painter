@@ -125,8 +125,8 @@ function syncLocalControls(){if(localSyncing||!$('predictionScale'))return;local
  const desired=mayor?'overlay':'town';
  if(!scaleSelect.querySelector('option[value="'+desired+'"]'))scaleSelect.add(new Option('乡镇市区',desired));
  scaleSelect.value=mayor&&(mayorTownBoundaryOverlay()||active)?'overlay':active?'town':'district';
- // County-scoped township-chief and mayoral township maps return to their overview.
- if(state.workspaceMode!=='history'){const belowRoot=!!state.county||state.level!=='counties';$('returnTaiwanMap').hidden=!belowRoot;$('returnParentMap').hidden=!belowRoot;}
+ // Use the same destinations to determine visibility and handle navigation.
+ if(state.workspaceMode!=='history'){for(const [id,all] of [['returnTaiwanMap',true],['returnParentMap',false]])$(id).hidden=!editableMapReturnTarget(state,all);}
  $('localForecastControls').hidden=!active;$('localCandidateControl').hidden=state.predictionDisplay!=='candidateVote';$('predictionCandidateScopeBox').hidden=state.predictionDisplay==='composition';$('predictionCandidateScope').value=state.predictionDisplay==='candidateVote'?'candidateVote':'topVote';$('localForecastHelp').hidden=!active;$('onlyIncomplete').closest('label').hidden=active;document.querySelector('.prediction-step').textContent=councilCountyOverview()?'点击县市进入该县市的议员预测。':townshipCountyOverview()||mayorTownBoundaryOverlay()?'点击县市进入乡镇市区预测，再逐个填写。':active?'点选乡镇市区，填写胜负与得票。':'点击地图填写预测；手动选当选者或录入得票。';if(active)$('electorateControls').hidden=true;if(active&&state.predictionOffice==='council')ensureTownPredictionAreas();
  $('editPrediction').textContent=active?'填写所选乡镇预测':'填写所选区预测';$('nextPrediction').textContent=active?'下一个未完成乡镇 →':'下一个未完成选区 →';$('openElectionDirectory').textContent=active?'查看本选区候选人':'查看所选区候选人';
  if(active&&data){const d=localParentDistrict(),features=localDistrictItems(d),townSelect=$('localTownSelect'),old=state.localTown||townSelect.value;syncPredictionOptions(townSelect,features.map(f=>[f.townId,f.scope||f.name]));if(features.some(f=>f.townId===old))townSelect.value=old;state.localTown=townSelect.value;
@@ -144,14 +144,18 @@ function syncLocalControls(){if(localSyncing||!$('predictionScale'))return;local
 }
 const districtSyncWorkspace=syncWorkspace;syncWorkspace=function(){districtSyncWorkspace();syncLocalControls()};
 $('predictionScale').onchange=()=>applyLocalScale($('predictionScale').value);
+function editableMapReturnTarget(project,allCounties=false){
+ if(project.workspaceMode==='history')return null;
+ const free=project.workspaceMode==='free',root=free?'counties':({council:'council',township:'towns'}[project.predictionOffice]||'counties');
+ const county=!allCounties&&project.level!=='counties'&&(free||project.predictionScale!=='district')?project.county:'';
+ if(project.county===county&&project.level===root&&(free||project.predictionScale==='district'))return null;
+ return {county,level:root};
+}
 function returnEditableMap(allCounties=false){
- if(state.workspaceMode==='history')return;
- if(!state.county&&state.level==='counties')return;
+ const target=editableMapReturnTarget(state,allCounties);if(!target)return;
  const free=state.workspaceMode==='free';
- const parentCounty=!allCounties&&state.level!=='counties'?state.county:'';
- pushHistory();state.county=parentCounty;state.predictionRegion='';state.localTown='';state.villageTown='';state.showTownBoundaries=false;
- if(free)state.level='counties';
- else{state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition';state.level=state.predictionOffice==='council'?'council':state.predictionOffice==='township'?'towns':'counties';if(!allCounties&&localPredictionActive())state.predictionScale='district'}
+ pushHistory();state.county=target.county;state.level=target.level;state.predictionRegion='';state.localTown='';state.villageTown='';state.showTownBoundaries=false;
+ if(!free){state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
  $('tooltip').hidden=true;syncInputs();render();persist();
 }
 $('returnTaiwanMap').onclick=()=>returnEditableMap(true);

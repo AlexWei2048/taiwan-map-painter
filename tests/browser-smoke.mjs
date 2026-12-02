@@ -243,53 +243,22 @@ test('Nationwide mayor township map colours each town from its own saved forecas
  assert.equal(await page.evaluate(()=>state.level),'counties');
  assert.ok(await page.locator('#regions path[data-region]').evaluateAll(els=>els.some(e=>e.getAttribute('fill')!=='#edf1e9')),'County-level predictions remain independent');
 });
-test('Mayor township county return control restores the full national map with existing town colours',async t=>{
- const page=await pageFor(t),back=page.locator('#returnTaiwanMap');
- assert.equal(await back.count(),1);
+test('Canvas map return controls preserve town fills and distinguish parent from all counties',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false),back=page.locator('#returnTaiwanMap'),parent=page.locator('#returnParentMap');
  assert.equal(await back.isVisible(),false);
- await page.locator('#predictionScale').selectOption('overlay');
- assert.equal(await back.isVisible(),false);
- assert.ok(await page.locator('#regions path[data-region]').count()>300);
- await page.locator('#county').selectOption({label:'台北市'});
+ await page.locator('#townLevel').click();
  assert.equal(await back.isVisible(),true);
- assert.equal(await page.getByRole('button',{name:'返回全部地区地图',exact:true}).count(),1);
- const geometry=await page.evaluate(()=>{
-  const r=document.querySelector('#returnTaiwanMap').getBoundingClientRect();
-  const canvas=document.querySelector('#canvas').getBoundingClientRect();
-  const info=document.querySelector('.canvas-info').getBoundingClientRect();
-  return{inside:r.left>=canvas.left&&r.right<=canvas.right&&r.top>=canvas.top&&r.bottom<=canvas.bottom,
-   belowInfo:r.top>=info.bottom};
- });
- assert.equal(geometry.inside,true);assert.equal(geometry.belowInfo,true);
+ await page.locator('#county').selectOption('台北市');
  const id=await page.locator('#regions path[data-region]').first().getAttribute('data-region');
  await page.locator('#regions path[data-region="'+id+'"]').dispatchEvent('click');
- await page.getByRole('radio',{name:'预测蒋万安胜出',exact:true}).check();
- await page.locator('#saveLocal').click();
- const before=await page.locator('#regions path[data-region="'+id+'"]').getAttribute('fill');
- assert.notEqual(before,'#edf1e9');
- await back.click();
- assert.equal(await back.isVisible(),false);
- const after=await page.evaluate(id=>{
-  const f=currentItems().find(f=>f.id===id);
-  return{county:state.county,level:state.level,scale:state.predictionScale,
-   local:localPredictionActive(),count:currentItems().length,expected:data.towns.length,
-   fill:document.querySelector('#regions path[data-region="'+id+'"]')?.getAttribute('fill'),
-   winner:localRecord(directoryDistrictById.get(f.parentDistrictId),f).leaderId};
- },id);
- assert.equal(after.county,'');assert.equal(after.level,'towns');assert.equal(after.scale,'overlay');
- assert.equal(after.local,true);assert.equal(after.count,after.expected);
- assert.ok(after.winner);assert.equal(after.fill,before);
- await page.locator('#county').selectOption({label:'台北市'});
- assert.equal(await back.isVisible(),true);
- assert.equal(await page.locator('#regions path[data-region="'+id+'"]').getAttribute('fill'),before);
- await page.locator('#predictionScale').selectOption('district');
- assert.equal(await back.isVisible(),false);
- await page.locator('#predictionOffice').selectOption('council');
- assert.equal(await back.isVisible(),true);
- await back.click();
- assert.equal(await page.locator('#county').inputValue(),'');
- assert.equal(await back.isVisible(),false);
+ const saved=await page.evaluate(id=>state.fills.towns[id],id);assert.ok(saved);
+ await parent.click();assert.equal(await page.evaluate(()=>state.level),'counties');assert.equal(await page.locator('#county').inputValue(),'台北市');
+ await back.click();assert.equal(await page.locator('#county').inputValue(),'');assert.equal(await back.isVisible(),false);
+ await page.locator('#townLevel').click();await page.locator('#county').selectOption('台北市');
+ assert.equal(await page.evaluate(id=>state.fills.towns[id],id),saved);
+ await back.click();assert.equal(await page.evaluate(()=>state.level),'counties');assert.equal(await page.locator('#county').inputValue(),'');
 });
+
 test('Published-site update time uses the served HTML Last-Modified time to minute precision',async t=>{
  const context=await browser.newContext();t.after(()=>context.close());
  const page=await context.newPage();let requests=0;
@@ -638,16 +607,16 @@ test('Map paths keep their identity and update predicted fill in the same scope'
 });
 
 test('Map camera survives same-scope redraw and full export but resets on navigation or Fit',async t=>{
- const page=await pageFor(t,{width:1440,height:950});
+ const page=await pageFor(t,{width:1440,height:950},false);
  await page.locator('#county').selectOption('台北市');
  const initial=await page.locator('#map').getAttribute('viewBox');
  await page.locator('#zoomIn').click();
  await page.waitForFunction(old=>document.querySelector('#map').getAttribute('viewBox')!==old,initial);
  const result=await page.evaluate(()=>{
   view={...view,x:view.x+12,y:view.y+8};flushView();
-  const before=document.querySelector('#map').getAttribute('viewBox'),option=document.querySelector('#predictionRegion option');
+  const before=document.querySelector('#map').getAttribute('viewBox'),option=document.querySelector('#county option');
   render();const after=document.querySelector('#map').getAttribute('viewBox');
-  const sameOption=option===document.querySelector('#predictionRegion option');
+  const sameOption=option===document.querySelector('#county option');
   const source=preparedExportSvg();
   return {before,after,afterExport:document.querySelector('#map').getAttribute('viewBox'),sameOption,exported:source.includes('<svg')};
  });
@@ -3735,7 +3704,7 @@ test('Mobile shortcuts, site information and touch zoom preserve saved map data'
  assert.ok(result.after<result.before);assert.equal(result.unchanged,true);assert.equal(result.dialog,false);
  await page.locator('#mobileSettingsJump').click();
  await page.waitForFunction(()=>Math.abs(document.querySelector('.workspace-categories').getBoundingClientRect().top-76)<12);
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>History2022View.active()&&History2022View.snapshot());
+ await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.snapshot());
  assert.equal(await page.locator('#managePlans').isVisible(),false);
  assert.equal(await page.locator('#mobileResultsJump').textContent(),'结果列表');
  await page.locator('#categoryFuture').click();
