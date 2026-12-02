@@ -115,6 +115,34 @@
       "sha256": "3f26d0bb46915573217c0abc826d044c0e7743e216ba79bc66e3d6e117ffe36f",
       "outcome": "取得776961字节原PDF。PDF12–13/印刷43–44为原已收录莊玉光1990–1998任期名录，未见1994投票概况或全候选票表，不重复计入。",
       "difficulty": "completed_no_new_fields"
+    },
+    {
+      "topic": "1994台东第7选区太麻里乡平地少数民族议员票数合计",
+      "sources": [
+        "https://lawplayer.com/valuable-judgment/646b3de9c3e2a9cc78b31bc9",
+        "https://lawplayer.com/valuable-judgment/646b3531c3e2a9cc78b21772",
+        "https://lawplayer.com/valuable-judgment/646b34fdc3e2a9cc78b21150"
+      ],
+      "locator": "花莲分院92年度重选上更（六）字第6号事实一；后两件同案，不独立",
+      "outcome": "正文记载四人合计1878票；与现存第7区四人六乡5429有效票相容。3077为省议员选举预估选举人数，61%为计算比例，均不适用于1994县议员正式统计。未取得当届选务原表或逐人分票，不填入运行时数据或关闭任务。",
+      "difficulty": "high_pending_primary_table"
+    },
+    {
+      "topic": "1994台中县议员及乡镇市长选举实录馆藏",
+      "sources": [
+        "https://catalog.digitalarchives.tw/item/00/31/20/de.html"
+      ],
+      "locator": "国图乡土书目系统识别号0000722785，351页",
+      "outcome": "仅书目，无原始逐人票表可读，不计数据核验。",
+      "difficulty": "high_catalogue_only"
+    },
+    {
+      "topic": "TaiwanVotes 1994议员政见CSV",
+      "sources": [
+        "https://www.taiwanvotes.tw/data/platform-csv/%E5%85%AC%E5%A0%B1%E6%94%BF%E8%A6%8B_1994_%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1.csv?v=20261130151021"
+      ],
+      "outcome": "链接当前不能读取，未核实内容；不作党籍/性别/现任证据。",
+      "difficulty": "blocked_access"
     }
   ],
   "next": [
@@ -144,7 +172,7 @@
     }
   ],
   "latest_checked": "2026-12-02",
-  "latest_baseline": "18230cc2952840b2ea0e18bdaeb65386aa6ee3d6",
+  "latest_baseline": "7be51c2a15952d7ae8177e85076e293de9006917",
   "latest_evidence": "reports/1994-taoyuan-council-scope-evidence-20261202.json",
   "previous_next_queue": [
     {
@@ -193,5 +221,33 @@
       "webkit": "failure_hidden_workspaceFree",
       "seven_chromium_groups": "in_progress_at_handoff"
     }
+  },
+  "latest_checkpoint": {
+    "audit_revision": "39b711717244adb06346ca7851963f128ce9c2b7",
+    "core": "1005/1045",
+    "county_core": "964/1000",
+    "aggregate_core": "41/45",
+    "issues": 1371,
+    "missing": 1114,
+    "partial": 247,
+    "conflict": 5,
+    "unverified": 5,
+    "not_applicable": 6,
+    "tasks": 4698,
+    "party": 80,
+    "gender": 133,
+    "incumbent": 769,
+    "pages_workflow": 46841265280,
+    "pages_status": "success",
+    "regression_workflow": 46841129664,
+    "regression_status": "failure_browser_and_compatibility_only",
+    "data_audit": "success",
+    "node": "success",
+    "performance": "success",
+    "visual_workflow": 46841129589,
+    "visual_status": "success",
+    "online_independent_verification": "unavailable",
+    "new_election_values_this_round": 0,
+    "new_independent_primary_registers_this_round": 0
   }
 }
