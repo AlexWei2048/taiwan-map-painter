@@ -52,7 +52,7 @@
   const name=String(x||'').trim();
   return protectedCandidateNames.has(name)?name:name.split('乾').map(simplify).join('乾');
  };
- const normalizeParty=name=>{let s=norm(name||'无党籍').replace(/^中国台湾少数民族党$/,'中国台湾原住民党');if(s.includes('无党籍及未经政党推荐')||s==='无党籍及未经政党推薦')s='无党籍';return s};
+ const normalizeParty=name=>HistoryCore.historicalParty(name,norm).replace(/^中国台湾少数民族党$/,'中国台湾原住民党');
  const partyColor=p=>predictionParty(p).color;
  // Independent tickets retain distinct candidate records, but share black.
  const ticketMapColor=party=>isIndependentParty(party)?'#000000':partyColor(party);
@@ -62,7 +62,7 @@
  const dbIds=new Set();
  const addRows=rows=>{let added=0;for(const src of rows){
   if(!['mayor','council','township','legislative'].includes(src.type))continue;
-  const r={type:src.type,electorate:HistoryCore.identity(src.electorate),level:src.level||'raw',county:norm(src.county),town:norm(src.town),village:norm(src.village),district:norm(src.district),number:String(src.number||''),name:normCandidate(src.name),gender:norm(src.gender),deputyName:norm(src.deputy_name),deputyGender:norm(src.deputy_gender),incumbent:src.incumbent,party:normalizeParty(src.party),votes:Number(src.votes),elected:src.elected===true||src.elected==='true'};
+  const r={type:src.type,electorate:HistoryCore.identity(src.electorate),level:src.level||'raw',county:norm(src.county),town:norm(src.town),village:norm(src.village),district:norm(src.district),number:String(src.number||''),name:normCandidate(src.name),gender:norm(src.gender),deputyName:norm(src.deputy_name),deputyGender:norm(src.deputy_gender),incumbent:src.incumbent,party:normalizeParty(src.party),votes:HistoryCore.historicalVote(src.votes),elected:src.elected===true||src.elected==='true'};
   if(!r.county||!r.name||!Number.isFinite(r.votes)||r.votes<0)continue;
   const key=electionKey(r);if(dbIds.has(key))continue;dbIds.add(key);db[r.type].push(r);added++;
  }return added};
@@ -350,9 +350,9 @@
   return(snapshotData?.rows||[]).filter(r=>r.electorate===legislativeBallot&&r.level==='national').map(src=>({
    type:'legislative',electorate:src.electorate,level:'national',county:'全部地区（含金门、马祖）',town:'',
    district:src.district||'',number:String(src.number||''),name:normCandidate(src.name),
-   party:normalizeParty(src.party),votes:Number(src.votes)||0,elected:src.elected===true,
+   party:normalizeParty(src.party),votes:HistoryCore.historicalVote(src.votes),elected:src.elected===true,
    gender:norm(src.gender),incumbent:src.incumbent
-  }));
+  })).filter(r=>r.votes!==null);
  }
  function legislativeDisplayRows(){
   if(legislativeMode&&legislativeYear===1992&&!county&&scale==='county'&&
@@ -1064,7 +1064,7 @@
   const items=kind==='mayor'&&!mayorTownView()?data.counties:data.towns;
   return items.filter(f=>(!county||f.county===county)&&(!localTownFocus()||!townFocus||f.name===townFocus));
  }
- function noElection(f){return f.name!==f.county&&active&&kind==='township'&&!partialTownship()&&(loaded||localGeometry)&&!db.township.some(r=>r.county===f.county&&r.town===f.name)}
+ function noElection(f){return active&&!legislativeMode&&!presidentialMode&&kind==='township'&&HistoryCore.townshipNoElection({snapshot:snapshotData,county:f.county,town:f.name,hasVotes:db.township.some(r=>r.county===f.county&&r.town===f.name),normalize:norm})}
  function councilScopeText(d){
   if(!d)return '';
   const split=localYear===2022&&d.county==='新竹市'&&d.electorate==='regional'?
