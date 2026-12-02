@@ -1147,7 +1147,7 @@
     }
     for(const candidate of record.other_candidates||[]){
      const item=document.createElement('li');
-     const facts=[norm(candidate.town),normCandidate(candidate.name),'未当选'];
+     const facts=[norm(candidate.town),normCandidate(candidate.name),candidate.elected===false?'未当选':'参选记载（最终票表待核）'];
      if(candidate.incumbent_at_election===true)facts.push('选举时现任');
      if(Number.isFinite(candidate.votes))facts.push(candidate.votes.toLocaleString('zh-CN')+'票');
      item.textContent=facts.join(' · ');list.append(item);
