@@ -16,7 +16,7 @@
  function change(id,value,event='change'){const target=$(id);if(target.type==='checkbox')target.checked=value;else target.value=value;target.dispatchEvent(new Event(event,{bubbles:true}))}
  function applyNote(){if(dirty){change('exportNote',$('previewNote').value,'input');dirty=false}}
  async function preview(){
-  clearNoteTimer();applyNote();if(!dialog.open){sync();exportMenu.open=false;dialog.showModal()}else{$('previewCandidateScope').disabled=!$('previewWinnerTable').checked}
+  clearNoteTimer();applyNote();sync();if(!dialog.open){exportMenu.open=false;dialog.showModal()}
   const token=++revision;setReady();retry.hidden=true;prepared=null;status.textContent=url?'正在更新预览，暂不可下载…':'正在准备当前地图与完整标注…';
   try{
    await ensureExportMapReady();if(token!==revision||!dialog.open)return;
@@ -41,7 +41,7 @@
  $('previewCouncilScope').onchange=()=>{change('councilExportScope',$('previewCouncilScope').value);preview()};
  $('previewNote').oninput=()=>{dirty=true;revision++;prepared=null;setReady();retry.hidden=true;clearNoteTimer();status.textContent='注释已修改，正在更新预览…';noteTimer=setTimeout(()=>{if(dialog.open)preview()},650)};
  previewButton.onclick=preview;$('exportPdf').onclick=preview;$('refreshExportPreview').onclick=preview;
- $('closeExportPreview').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{if(!dialog.open){revision++;clearNoteTimer();dirty=false;release();setReady();retry.hidden=true;exportMenu.querySelector('summary')?.focus({preventScroll:true})}});
+ $('closeExportPreview').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{if(!dialog.open){revision++;clearNoteTimer();applyNote();release();setReady();retry.hidden=true;exportMenu.querySelector('summary')?.focus({preventScroll:true})}});
  async function downloadPreview(format){
   const current=prepared;
   if(!current||format!=='svg'&&current.scale<1)return;
