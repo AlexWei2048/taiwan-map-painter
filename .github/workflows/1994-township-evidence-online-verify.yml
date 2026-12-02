@@ -1,0 +1,41 @@
+name: Verify deployed 1994 evidence reconciliation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/1994-township-evidence-online-verify.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '9608485a5652f7ec48b9a140c21da4f62b53a985'
+      - name: Compare published assets with verified data commit
+        run: |
+          python - <<'PY'
+          import hashlib,json,urllib.request
+          from pathlib import Path
+          base='https://alexwei2048.github.io/taiwan-map-painter/'
+          paths=['assets/history-local-1994.json','history-local.js','history-loader.js','assets/history-2026.json','assets/history-2026-availability.json','reports/data-completeness.matrix.json','reports/1994-township-backfill-queue.json']
+          results=[]
+          for name in paths:
+              try:
+                  req=urllib.request.Request(base+name+'?v=9608485a5652f7ec48b9a140c21da4f62b53a985',headers={'User-Agent':'IslandPaletteDataVerification/1.0'})
+                  with urllib.request.urlopen(req,timeout=20) as response:
+                      actual=response.read(); status=response.status
+                  expected=Path(name).read_bytes()
+                  results.append({'path':name,'status':status,'expected_sha256':hashlib.sha256(expected).hexdigest(),'online_sha256':hashlib.sha256(actual).hexdigest(),'equal':actual==expected})
+              except Exception as e:
+                  results.append({'path':name,'error':str(e),'equal':False})
+          print('ONLINE_EVIDENCE_VERIFICATION '+json.dumps(results,ensure_ascii=False))
+          assert all(r['equal'] for r in results),'Some published assets could not be verified'
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run full Node regression on deployed data revision
+        run: node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
