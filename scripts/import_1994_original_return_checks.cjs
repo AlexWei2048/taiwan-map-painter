@@ -152,7 +152,35 @@ async function importChecks(){
   evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==changhuaReport);
   evidence.verifiedChecks.push(...checks);records+=checks.length;
  }
+ // Independently match exact names from official term lists; do not treat
+ // unresolved spelling/identity differences as confirmed matches.
+ const extraWinnerFile='sources/history-1994-miaoli-chiayi-winners-20261202.json';
+ if(fs.existsSync(path.join(root,extraWinnerFile))){
+  const src=read(extraWinnerFile),checks=[];
+  for(const row of src.counties){
+   const county=norm(row.county),ds=snapshot.contests.filter(d=>d.election_id==='1994-council-counties'&&d.county_name===county);
+   const cs=snapshot.candidacies.filter(c=>ds.some(d=>d.contest_id===c.contest_id)),wins=cs.filter(c=>c.elected_official===true);
+   assert.equal(ds.length,row.districts);assert.equal(cs.length,row.candidates);assert.equal(wins.length,row.seats);
+   const official=row.members.map(norm);assert.equal(new Set(official).size,row.seats);
+   const exact=official.filter(n=>!row.unresolved.some(u=>norm(u.official)===n));
+   const retained=row.unresolved.map(u=>norm(u.local));
+   assert.deepEqual(wins.map(c=>norm(c.candidate_name)).sort(),[...exact,...retained].sort());
+   for(const u of row.unresolved){
+    const d=ds.find(d=>d.district_number===u.district),c=cs.find(c=>c.contest_id===d?.contest_id&&Number(c.ballot_number)===u.ballot);
+    assert.ok(c);assert.equal(norm(c.candidate_name),norm(u.local));assert.equal(c.votes,u.votes);assert.equal(c.elected_official,true);
+   }
+   for(const name of exact){
+    const matches=cs.filter(c=>norm(c.candidate_name)===name);assert.equal(matches.length,1);
+    const c=matches[0],d=ds.find(d=>d.contest_id===c.contest_id);assert.equal(c.elected_official,true);
+    checks.push({year:1994,office:'council',county,kind:'candidate_elected:'+c.candidate_name,electorate:d.electorate,expected:true,label:c.candidate_name+'：第十三届议会任期名录姓名一致',source:row.sourceUrl,report:extraWinnerFile,contest_id:c.contest_id,ballotNumber:Number(c.ballot_number),note:'只核验当选姓名；非完整候选清册，不证明票数、推荐政党或现任。异文另存待核。'});
+   }
+  }
+  assert.equal(checks.length,72);
+  evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==extraWinnerFile);evidence.verifiedChecks.push(...checks);records+=checks.length;
+ }
  const result=C.analyze(snapshot,'council',norm,{evidence});
+ if(fs.existsSync(path.join(root,extraWinnerFile))){const checks=result.all.verificationChecks.filter(c=>c.report===extraWinnerFile);assert.equal(checks.length,72);assert.ok(checks.every(c=>c.passed),JSON.stringify(checks.filter(c=>!c.passed)));}
+
  for(const file of reports){
   const checks=result.all.verificationChecks.filter(c=>c.report===file);
   assert.equal(checks.length,read(file).totals.candidates);
