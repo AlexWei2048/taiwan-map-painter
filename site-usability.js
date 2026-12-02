@@ -25,7 +25,7 @@
   get('skipMap'),get('returnTaiwanMap'),canvas.querySelector('.zoom-controls'),
   document.querySelector('.header-menu.export-menu'),document.querySelector('.regions-panel')].filter(Boolean);
  // Only the office and year selectors may remain interactive while their dependent data is stale.
- const dependentIds=['historyElectorate','historyScale','historyCounty','historyFocus','historyTownBoundaries','historyMetric','historyParty','historyCandidateScope','historyCandidate','historyResetFilters'];
+ const dependentIds=['historyElectorate','historyScale','historyCounty','historyFocus','historyTownFocus','historyTownBoundaries','historyMetric','historyParty','historyCandidateScope','historyCandidate','historyResetFilters'];
  function dependentControls(){
   return dependentIds.flatMap(id=>[get(id),...document.querySelectorAll('label[for="'+id+'"], [data-find-select="'+id+'"]')]).filter(Boolean);
  }
@@ -53,5 +53,7 @@
  }
  new MutationObserver(sync).observe(status,{attributes:true,attributeFilter:['hidden'],childList:true,subtree:true,characterData:true});
  new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});
+ // Township controls and option-finder buttons can be created after loading starts.
+ const controls=get('historyControls');if(controls)new MutationObserver(sync).observe(controls,{childList:true,subtree:true});
  sync();
 })();
