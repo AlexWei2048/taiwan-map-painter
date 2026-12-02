@@ -792,6 +792,20 @@
   }
   return {rows,profiles,districtRows,districtProfiles,blocked:[...blocked],blockedCounty:[...blockedCounty]};
  }
+ // 2026 uses its already validated official-result snapshot, not a second vote archive.
+ function councilTownDetail2026(shard,id){
+  if(shard.year!==2026)return {};
+  const contest=shard.contests.find(d=>d.contest_id===id&&shard.elections.some(e=>e.election_id===d.election_id&&e.office==='council'));
+  if(!contest)return {};
+  const data=shard.councilTownData||councilTownViewData(shard,{},v=>String(v??''));
+  const rows=data.districtRows.filter(r=>r.contest_id===id);
+  if(!rows.length)return {};
+  const supplementary=Object.entries(shard.provenance||{}).filter(([key])=>key.startsWith('taiwanVotesCouncilTown')).flatMap(([,v])=>v.added||[]).find(x=>x.contest_id===id);
+  const derivation=(shard.provenance?.councilTownDerivations||[]);
+  const single=Array.isArray(derivation)&&derivation.some(x=>x.contest_id===id);
+  const election=shard.elections.find(e=>e.election_id===contest.election_id);
+  return {[id]:{rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:Object.values(data.districtProfiles).filter(p=>p.contest_id===id&&[p.registered_voters,p.ballots_cast,p.invalid_votes].some(Number.isSafeInteger)),source_url:supplementary?.source_url||contest.source_url||election?.source_url,geographic_method:single?'single_town_scope_identity_from_existing_returns':'reconciled_snapshot'}};
+ }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
   if(!councilTownYears.has(shard.year))return {};
@@ -840,7 +854,7 @@
   }
   return [...new Set(names.filter(n=>typeof n==='string'&&n.trim()).map(normalize))];
  }
- const api={councilTownViewData,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
