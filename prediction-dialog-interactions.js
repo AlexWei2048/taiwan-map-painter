@@ -47,7 +47,7 @@
    handles[corner]=el;
   }
   let frame=null;
-  let pending=null,minimized=false,maximized=false,restoreFrame=null,minFrame=null;
+  let pending=null,minimized=false,maximized=false,restoreFrame=null,minFrame=null,minWasMaximized=false;
   function requestClose(){const ev=new Event('cancel',{cancelable:true});if(dialog.dispatchEvent(ev))dialog.close()}
   function minSize(){
    const v=viewport();
@@ -76,9 +76,9 @@
    minimize.textContent=minimized?'▣':'−';minimize.setAttribute('aria-label',minimized?'还原窗口':'最小化窗口');minimize.title=minimize.getAttribute('aria-label');
    maximize.textContent=maximized?'❐':'□';maximize.setAttribute('aria-label',maximized?'还原窗口大小':'最大化窗口');maximize.title=maximize.getAttribute('aria-label');
   }
-  function restore(){if(!minimized)return;minimized=false;paint(minFrame||initial());minFrame=null;syncControls()}
+  function restore(){if(!minimized)return;minimized=false;maximized=minWasMaximized;minWasMaximized=false;const v=viewport();paint(maximized?{x:PADDING,y:PADDING,w:v.w-2*PADDING,h:v.h-2*PADDING}:minFrame||initial());minFrame=null;syncControls()}
   function full(){restore();if(maximized){maximized=false;paint(restoreFrame||initial());restoreFrame=null}else{restoreFrame={...frame};maximized=true;const v=viewport();paint({x:PADDING,y:PADDING,w:v.w-2*PADDING,h:v.h-2*PADDING})}syncControls()}
-  minimize.onclick=()=>{if(minimized){restore();return}minFrame={...frame};minimized=true;maximized=false;restoreFrame=null;paint({...frame,h:50});syncControls();minimize.focus()};
+  minimize.onclick=()=>{if(minimized){restore();return}minFrame={...frame};minWasMaximized=maximized;minimized=true;maximized=false;paint({...frame,h:50});syncControls();minimize.focus()};
   maximize.onclick=full;
   controllers.set(dialog,{restore});
   // Each corner controls its two adjacent edges. The opposite corner stays put.
@@ -152,7 +152,7 @@
   },true);
   dialog.addEventListener('close',()=>{stop();restore()});
   const title=dialog.getAttribute('aria-labelledby')&&document.getElementById(dialog.getAttribute('aria-labelledby'));
-  if(title&&dragHint.isConnected){const update=()=>dragHint.textContent=title.textContent.trim()||'选举资料';update();new MutationObserver(update).observe(title,{subtree:true,childList:true,characterData:true})}
+  if(title){const update=()=>{const label=title.textContent.trim()||'选举资料';if(dragHint.isConnected){dragHint.textContent=label;dragHint.title=label}else title.title=label};update();new MutationObserver(update).observe(title,{subtree:true,childList:true,characterData:true})}
   const titleIds={predictionDialog:'predictionDialogTitle',localDialog:'localDialogTitle',historyResultDialog:'historyDialogTitle',historyCoverageDialog:'historyCoverageTitle'},focusTitle=document.getElementById(titleIds[id]);
   if(focusTitle){dialog.setAttribute('aria-labelledby',focusTitle.id);focusTitle.tabIndex=-1;focusTitle.setAttribute('autofocus','')}
  }
