@@ -1,0 +1,39 @@
+name: Validate scoped 2026 ancillary evidence contract
+on:
+  push:
+    paths:
+      - .github/workflows/20261202-validate-source-contract.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate proposed source contract and all Node tests
+        run: |
+          cp scripts/test_official_2026_contract_proposed.py tests/test_official_2026_contract.py
+          python3 -m unittest discover -s tests -p 'test_official_2026_contract.py' -v
+          node --test test-ui-contract.cjs tests/*.test.cjs
+      - name: Publish validated source classification contract
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/test_official_2026_contract.py
+          git diff --cached --check
+          git commit -m "Distinguish exact reconciled ancillary source evidence from official 2026 results"
+          git fetch origin main
+          test "$(git rev-parse HEAD^)" = "$(git rev-parse origin/main)"
+          git push origin HEAD:main
