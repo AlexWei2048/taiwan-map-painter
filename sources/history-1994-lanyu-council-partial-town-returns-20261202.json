@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "date": "1994-01-29",
+  "status": "partial_research_staging",
+  "county": "臺東縣",
+  "district_number": 14,
+  "electorate": "mountain",
+  "scope_names": [
+    "蘭嶼鄉",
+    "臺東市",
+    "綠島鄉"
+  ],
+  "source": {
+    "title": "蘭嶼雙週刊",
+    "issue": 145,
+    "published": "1994-01-30",
+    "page": 1,
+    "locator": "右下方縣議員各投票所統計表及附註；同版左欄報導",
+    "url": "https://catalog.digitalarchives.tw/item/00/26/11/27.html",
+    "image_url": "https://image.digitalarchives.tw/ImageCache/00/27/85/f5.jpg",
+    "prior_image_sha256": "7a1e1640d43b4fec5584fff9ce304454152a4436a267bd798592631678e8ff30",
+    "hash_status": "recorded in existing township archive; image visually re-read this round via catalogue image link, bytes not independently rehashed",
+    "evidence_type": "contemporary newspaper tabulation, not official return register",
+    "limitation": "同一版原圖先前已用於鄉長；此次只計新提取的議員表，不重計獨立來源份數或鄉長數值。"
+  },
+  "contest_snapshot": {
+    "path": "assets/history-local-1994-council.json",
+    "blob_sha": "86274e02b71621373c243aad0c919a6a47e4ee22",
+    "revision": "b9daac52d2f9ee130771bd57d6d910b6dfd2aa46",
+    "registered_voters": 1900,
+    "ballots_cast": 1281,
+    "valid_votes": 1216,
+    "invalid_votes": 65,
+    "reserved_seats": 0,
+    "candidates": [
+      {
+        "ballot_number": 1,
+        "name": "郭健平",
+        "votes": 683,
+        "elected": false
+      },
+      {
+        "ballot_number": 2,
+        "name": "周雅雯",
+        "votes": 533,
+        "elected": true
+      }
+    ]
+  },
+  "precinct_columns": [
+    "village",
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes",
+    "candidate_1_votes",
+    "candidate_2_votes"
+  ],
+  "precinct_returns": [
+    [
+      "椰油村",
+      333,
+      268,
+      259,
+      9,
+      146,
+      113
+    ],
+    [
+      "紅頭村",
+      465,
+      290,
+      270,
+      20,
+      98,
+      172
+    ],
+    [
+      "東清村",
+      546,
+      355,
+      336,
+      19,
+      187,
+      149
+    ],
+    [
+      "朗島村",
+      308,
+      245,
+      238,
+      7,
+      212,
+      26
+    ]
+  ],
+  "observed_town": {
+    "town": "蘭嶼鄉",
+    "registered_voters": 1652,
+    "ballots_cast": 1158,
+    "valid_votes": 1103,
+    "invalid_votes": 55,
+    "candidates": [
+      {
+        "ballot_number": 1,
+        "name": "郭健平",
+        "votes": 643
+      },
+      {
+        "ballot_number": 2,
+        "name": "周雅雯",
+        "votes": 460
+      }
+    ]
+  },
+  "observed_district_note": {
+    "candidate_votes": [
+      683,
+      533
+    ],
+    "elected_name": "周雅雯",
+    "elected_reason": "婦女保障名額",
+    "limitation": "未見正式保障名額分配公告；不改現有reserved_seats、不以新聞推定各選區共享規則。"
+  },
+  "derived_unallocated_remainder": {
+    "scope_names": [
+      "臺東市",
+      "綠島鄉"
+    ],
+    "registered_voters": 248,
+    "ballots_cast": 123,
+    "valid_votes": 113,
+    "invalid_votes": 10,
+    "candidate_votes": [
+      40,
+      73
+    ],
+    "method": "district total minus observed Lanyu subtotal; combined only, not a town result"
+  },
+  "missing_towns": [
+    {
+      "town": "臺東市",
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "candidate_votes": [
+        null,
+        null
+      ]
+    },
+    {
+      "town": "綠島鄉",
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "candidate_votes": [
+        null,
+        null
+      ]
+    }
+  ],
+  "integration": "Source staging only; full-contest loader requires all three towns and exact per-candidate reconciliation. No map, complete coverage, or task closure claimed."
+}

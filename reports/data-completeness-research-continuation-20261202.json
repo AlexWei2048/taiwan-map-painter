@@ -172,6 +172,16 @@
       ],
       "outcome": "第十二届名册有性别栏；与1994彰化21名缺性别者无精确姓名交集。零填值。",
       "difficulty": "no_match"
+    },
+    {
+      "topic": "1994台东第14区兰屿乡山地议员逐投票所实值",
+      "sources": [
+        "https://catalog.digitalarchives.tw/item/00/26/11/27.html",
+        "https://image.digitalarchives.tw/ImageCache/00/27/85/f5.jpg"
+      ],
+      "outcome": "实际读取同期报纸图像，4投票所逐人及统计完整；乡合计643/460、1103有效、55无效、1158投票、1652选举人。其余两乡合计余量不可拆分。同一报刊既用于乡长，不增加独立出版物或完整名录数。暂存不关闭审计。",
+      "difficulty": "partial_observed_returns",
+      "report": "sources/history-1994-lanyu-council-partial-town-returns-20261202.json"
     }
   ],
   "next": [
@@ -201,8 +211,8 @@
     }
   ],
   "latest_checked": "2026-12-02",
-  "latest_baseline": "c5ee51fb12caf87a138a0ce0de77f2d8a782c572",
-  "latest_evidence": null,
+  "latest_baseline": "b9daac52d2f9ee130771bd57d6d910b6dfd2aa46",
+  "latest_evidence": "sources/history-1994-lanyu-council-partial-town-returns-20261202.json",
   "previous_next_queue": [
     {
       "priority": 1,
@@ -276,16 +286,18 @@
     "visual_workflow": 46841129589,
     "visual_status": "success",
     "online_independent_verification": "unavailable",
-    "new_election_values_this_round": 0,
+    "new_election_values_this_round": 6,
     "new_independent_primary_registers_this_round": 0,
     "new_independent_nomination_corroborations_this_round": 0,
     "new_independent_publications_this_round": 0,
     "unresolved_nomination_name_variants": 1,
     "previous_pages_workflow": 46842973037,
     "previous_pages_status": "success",
-    "new_commit_validation": "not_verified",
+    "new_commit_validation": "connector_arithmetic_identity_checked_full_suite_not_run",
     "previous_regression_workflow": 46842975417,
     "previous_regression_status": "failure_browser_and_compatibility_only",
-    "new_rejected_mislabeled_attachment_count": 1
+    "new_rejected_mislabeled_attachment_count": 1,
+    "new_precinct_fields_this_round": 24,
+    "new_complete_council_town_contests_this_round": 0
   }
 }
