@@ -920,7 +920,7 @@
  function update(){if(!active||!data)return;el('map').setAttribute('aria-label','历史选举结果地图，点击区域查看结果');const result=currentResult;showRows(result);showComparison(result);paintHistory(result);renderHistoryDistrictReference();el('predictionScopeLabel').textContent=yearLabel()+' 历史选举结果'+(publicationLabel()?' · '+publicationLabel():'');el('brushName').textContent=historyOverview()&&kind==='council'&&metric==='party'?
   '各县市按最多当选席次政党填色 · 点击县市查看议员选区':
   historyOverview()?'点击县市查看'+yearLabel()+'年结果':
-  yearLabel()+'选举结果 · 点击区域查看候选人与得票';el('returnTaiwanMap').hidden=!county;el('historyResultSection').hidden=false;el('headerExportPredictions').hidden=true;el('undo').disabled=true;el('redo').disabled=true;window.HistoryWorkspace?.render()}
+  yearLabel()+'选举结果 · 点击区域查看候选人与得票';syncHistoryReturnNavigation();el('historyResultSection').hidden=false;el('headerExportPredictions').hidden=true;el('undo').disabled=true;el('redo').disabled=true;window.HistoryWorkspace?.render()}
  function switchMode(){
   if(!legislativeMode&&kind==='township'){if(county)scale='town';else if(!['county','town'].includes(scale))scale='town';}
   if(!legislativeMode&&kind==='council'&&scale!=='town')scale=county?'district':'county';
@@ -1553,7 +1553,7 @@
   hint.hidden=true;if(!dialog.open)dialog.showModal();window.dispatchEvent(new Event('site-route-change'));
   wrap.scrollLeft=0;wrap.scrollTop=0;
   hint.hidden=wrap.scrollWidth<=wrap.clientWidth;
-  el('historyDialogDrilldown').hidden=!((kind==='mayor'&&scale==='district')||(kind==='council'&&!councilTownView())||(legislativeMode&&!legislativeTownView()&&HistoryLegislative.levels(legislativeYear,legislativeBallot).some(([v])=>v==='town')));el('historyDialogBack').hidden=!county;
+  el('historyDialogDrilldown').hidden=!((kind==='mayor'&&scale==='district')||(kind==='council'&&!councilTownView())||(legislativeMode&&!legislativeTownView()&&HistoryLegislative.levels(legislativeYear,legislativeBallot).some(([v])=>v==='town')));el('historyDialogBack').hidden=!currentHistoryParent();
  }
  function openContestById(contestId,summary){
   if(!summary)return;
@@ -1585,7 +1585,7 @@
   const archiveButton=el('historyDialogArchive');if(archiveButton){archiveButton.hidden=!contest.county_name||/全部地区|台闽地区|全台|\u5168\u56fd/.test(contest.county_name);archiveButton.onclick=()=>{el('historyResultDialog').close();window.HistoryDiscovery?.openRegion(contest.county_name,{office:routeSelection().office,ballot:contest.electorate})}};
   const drill=kind==='council'&&!councilTownView()||legislativeMode&&contest.electorate==='regional'&&!legislativeTownView();
   if(drill)lastOpenedFeature={county:norm(contest.county_name),name:norm(contest.district_name),electorate:HistoryCore.identity(contest.electorate)};
-  el('historyDialogDrilldown').hidden=!drill;el('historyDialogBack').hidden=!county;if(!el('historyResultDialog').open)el('historyResultDialog').showModal();window.dispatchEvent(new Event('site-route-change'));
+  el('historyDialogDrilldown').hidden=!drill;el('historyDialogBack').hidden=!currentHistoryParent();if(!el('historyResultDialog').open)el('historyResultDialog').showModal();window.dispatchEvent(new Event('site-route-change'));
  }
  // Read-only selected records for the comparison card; retain original
  // constituency/town keys, vote denominator and official winner identity.
@@ -1787,8 +1787,28 @@
  if(!el('historyResultParty')){const partyLabel=document.createElement('label');partyLabel.className='label';partyLabel.htmlFor='historyResultParty';partyLabel.textContent='筛选政党';const partySelect=document.createElement('select');partySelect.id='historyResultParty';partySelect.append(new Option('全部政党',''));el('historySearchTools').append(partyLabel,partySelect)}
  const dialogNav=document.createElement('div');dialogNav.className='history-dialog-navigation';const dialogBack=document.createElement('button');dialogBack.type='button';dialogBack.id='historyDialogBack';dialogBack.className='button quiet';dialogBack.textContent='返回上一级';const dialogDrilldown=document.createElement('button');dialogDrilldown.type='button';dialogDrilldown.id='historyDialogDrilldown';dialogDrilldown.className='button primary';dialogDrilldown.textContent='查看乡镇市区得票分布';dialogNav.append(dialogBack,dialogDrilldown);const resultDialog=el('historyResultDialog');(resultDialog.querySelector('.floating-dialog-scroll')||resultDialog).append(dialogNav);
  dialogDrilldown.onclick=()=>{if(!lastOpenedFeature)return;const f=lastOpenedFeature;county=f.county;legislativeFocus='';townFocus='';if(kind==='council'&&!legislativeMode||legislativeMode&&legislativeBallot==='regional'){const row=(legislativeMode?db.legislative:db.council).find(r=>r.level==='district'&&r.county===county&&r.electorate===(f.electorate||'regional')&&districtNumber(r.district)===districtNumber(f.number??f.name));if(row)legislativeFocus='district:'+row.electorate+'|'+row.district}scale='town';el('historyCounty').value=county;el('historyScale').value=scale;el('historyResultDialog').close();switchMode();render()};
+ // Navigation is based on the current map scope rather than browser history.
+ function historyParentScope({office,ballot,scale,county,focus,townFocus}){
+  const root={county:'',scale:['legislative','council','township'].includes(office)?'county':'district',focus:'',townFocus:''};
+  if(townFocus)return {county,scale,focus,townFocus:''};
+  if(focus&&!(scale==='town'&&focus.startsWith('district:')))return {county,scale,focus:'',townFocus:''};
+  if(scale==='town'){
+   if(!county||office==='township')return root;
+   return {county,scale:office==='council'||office==='legislative'&&ballot==='regional'?'district':office==='legislative'?'county':'district',focus:'',townFocus:''};
+  }
+  if(county||scale!==root.scale)return root;
+  return null;
+ }
+ function currentHistoryParent(){return historyParentScope({office:presidentialMode?'president':legislativeMode?'legislative':kind,ballot:legislativeBallot,scale,county,focus:legislativeFocus,townFocus})}
+ function syncHistoryReturnNavigation(){const parent=currentHistoryParent();el('returnParentMap').hidden=!parent;el('returnTaiwanMap').hidden=!parent}
+ function returnHistoryParent(){
+  const parent=currentHistoryParent();if(!parent)return;
+  if(!parent.county&&parent.scale!=='town'&&!parent.focus&&!parent.townFocus){returnCountyOverview();return}
+  county=parent.county;scale=parent.scale;legislativeFocus=parent.focus;townFocus=parent.townFocus;routeDetail=null;resultPage=0;
+  el('historyCounty').value=county;switchMode();render();window.HistoryWorkspace?.restoreRouteView?.({view:'map'});
+ }
  function returnCountyOverview(){county='';legislativeFocus='';townFocus='';routeDetail=null;scale=legislativeMode||kind==='council'||kind==='township'?'county':'district';metric='party';candidateScope='top';selectedCandidate='';state.showTownBoundaries=false;resultPage=0;el('historyCounty').value='';switchMode();render();window.HistoryWorkspace?.restoreRouteView?.({view:'map'})}
- dialogBack.onclick=()=>{el('historyResultDialog').close();returnCountyOverview()};
+ dialogBack.onclick=()=>{el('historyResultDialog').close();returnHistoryParent()};
  const historyTableWrap=el('historyDialogRows').closest('.history-table-wrap');
  new ResizeObserver(()=>{
   el('historyDialogScroll').hidden=historyTableWrap.scrollWidth<=historyTableWrap.clientWidth;
@@ -1826,6 +1846,7 @@
  const defaultDistrictDownload=el('downloadDistrictTable').onclick;
  el('downloadDistrictTable').onclick=event=>{if(!active||kind!=='council')return defaultDistrictDownload?.(event);const lines=[['县市','选区','类别','选区范围','应选名额','妇保名额','地图匹配'],...districtMetadata.filter(d=>(!county||norm(d.county)===county)).map(d=>[norm(d.county),d.name,DistrictCore.identityName(d),mainlandTerms(councilScopeText(d)),d.seats,sharedWomenText(d.womenReservedGroup)||d.womenReserved,d.mapAvailable===false||unmatchedDistricts.has(norm(d.county)+'|'+d.electorate+'|'+d.number)?'未匹配':'已匹配'])];const blob=new Blob(['\uFEFF'+lines.map(row=>row.map(csvCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=yearLabel().replaceAll('/','_')+'议员选区范围与名额.csv';a.click();URL.revokeObjectURL(url)};
  const formerReturn=el('returnTaiwanMap').onclick;el('returnTaiwanMap').onclick=()=>{if(!active)return formerReturn?.();returnCountyOverview()};
+ const formerParent=el('returnParentMap').onclick;el('returnParentMap').onclick=()=>{if(!active)return formerParent?.();returnHistoryParent()};
  const defaultColor=fillColor;fillColor=function(feature){
   if(!active)return defaultColor(feature);
   const status=historicalStatus(feature);if(status==='missing'||status==='unresolved')return mapStatusFill(status);
