@@ -2971,11 +2971,11 @@ function legendMetrics(entries=legendEntries()){
   ?'总共'+new Set(currentItems().filter(f=>!noTownshipElection(f)).map(f=>f.townId||f.sourceId||f.id)).size+(state.predictionOffice==='mayor'&&typeof mayorLegendUnit==='function'?mayorLegendUnit():'个选区')
   :typeof regionalLegislativeOnly==='function'&&regionalLegislativeOnly()?'共 '+(data?.legislative||[]).filter(f=>featureElectorate(f)==='regional'&&(!state.county||f.county===state.county)).length+' 个选区'+(state.legend.caption?' · '+state.legend.caption:''):state.legend.caption||'';
  const captionLines=legendTextLines(captionText,width-36,font*.8);
- const headerHeight=Math.max(48,titleLines.length*(font+1)*1.3+22)+captionLines.length*font*1.25;
+ const headingBaseline=Math.max(27,font+11),headerHeight=Math.max(48,headingBaseline+(titleLines.length-1)*(font+1)*1.3+22)+captionLines.length*font*1.25;
  const noElection=currentItems().some(noTownshipElection);
  const statusRows=state.workspaceMode==='history'?[]:state.fillMode==='solid'&&currentItems().some(f=>modernMapStatus(f)==='unpainted')?['unpainted']:state.fillMode==='prediction'&&!gradient&&currentItems().some(f=>modernMapStatus(f)==='unpredicted')?['unpredicted']:[];
  const statuses=gradient?currentItems().filter(f=>!noTownshipElection(f)).map(f=>state.fillMode==='prediction'?(typeof predictionMapResult==='function'?predictionMapResult(f):{status:typeof predictionDisplayResult==='function'&&predictionDisplayResult(predictionDistrictFor(f))?'winner':'missing'}):regionResult(f)):[],tie=statuses.some(r=>r?.status==='tie'),missing=statuses.some(r=>!['winner','tie'].includes(r?.status)),showGradientHint=gradient&&state.fillMode!=='prediction',footerHeight=statusRows.length*font*1.9+(noElection?font*1.9:0)+(tie?font*1.7:0)+(missing?font*1.7:0)+(showGradientHint?font*1.4:0);
- return{font,width,labelX,geometry,rows,titleLines,captionLines,headerHeight,gradient,tie,missing,noElection,statusRows,showGradientHint,footerHeight,height:headerHeight+rows.reduce((n,r)=>n+r.height,0)+footerHeight};
+ return{font,width,labelX,geometry,rows,titleLines,captionLines,headingBaseline,headerHeight,gradient,tie,missing,noElection,statusRows,showGradientHint,footerHeight,height:headerHeight+rows.reduce((n,r)=>n+r.height,0)+footerHeight};
 }
 
 function decorationClear(rect){
@@ -3002,8 +3002,8 @@ function drawLegend(group,spec,interactive=false){
  group.replaceChildren();if(!state.legend.show)return;
  const m=legendMetrics(),box=legendBox(spec),x=box.x,y=box.y,domain=m.gradient?(state.fillMode==='prediction'?predictionDomain():gradientDomain()):{min:0,max:100};
  group.append(svgEl('rect',{x,y,width:m.width,height:m.height,rx:12,fill:'#fff',stroke:'#dce5df','stroke-width':1}));
- const heading=svgEl('text',{x:x+18,y:y+27,'font-size':m.font+1,'font-weight':600,fill:'#294a3a'});m.titleLines.forEach((line,i)=>{const t=svgEl('tspan',{x:x+18,dy:i?(m.font+1)*1.3:0});t.textContent=line;heading.append(t)});group.append(heading);
- let cy=y+27+(m.titleLines.length-1)*(m.font+1)*1.3+m.font*1.5;
+ const heading=svgEl('text',{x:x+18,y:y+m.headingBaseline,'font-size':m.font+1,'font-weight':600,fill:'#294a3a'});m.titleLines.forEach((line,i)=>{const t=svgEl('tspan',{x:x+18,dy:i?(m.font+1)*1.3:0});t.textContent=line;heading.append(t)});group.append(heading);
+ let cy=y+m.headingBaseline+(m.titleLines.length-1)*(m.font+1)*1.3+m.font*1.5;
  for(const line of m.captionLines){const t=svgEl('text',{x:x+18,y:cy,'font-size':m.font*.8,fill:'#728477'});t.textContent=line;group.append(t);cy+=m.font*1.25;}
  group.append(svgEl('line',{x1:x+18,y1:y+m.headerHeight-10,x2:x+m.width-18,y2:y+m.headerHeight-10,stroke:'#e5ece6'}));
  let rowY=y+m.headerHeight;
