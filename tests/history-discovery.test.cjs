@@ -7,3 +7,24 @@ test('Region trends separate merger periods, preserve absent parties and unverif
 test('Party archive never fills absent parties or incomplete metrics with zeros',()=>{const m={votes:100,seats:2,parties:[{party:'甲党',votes:60,seats:1},{party:'乙党',votes:40,seats:0}]};assert.deepEqual(D.partyArchiveRecord(m,'甲党'),{status:'已收录',votes:60,share:60,seats:1,seatShare:50});assert.equal(D.partyArchiveRecord(m,'乙党').seats,0);assert.equal(D.partyArchiveRecord(m,'丙党').votes,null);assert.equal(D.partyArchiveRecord({votes:null,seats:null,parties:[]},'甲党').status,'未核实');assert.equal(D.partyArchiveRecord({votes:100,seats:null,parties:m.parties},'甲党').seats,null);assert.equal(D.partyArchiveCSV([{office:'mayor',ballot:'all',y:2022,status:'未核实'}],'甲党','台北市')[1][6],'')});
 
 test('Unidentified party votes cannot support verified party totals',()=>{assert.equal(D.partyArchiveRecord({votes:100,seats:1,parties:[{party:'甲党',votes:60,seats:1},{party:'政党资料缺失',votes:40,seats:0}]},'甲党').votes,null)});
+
+test('recent search keeps the newest filters for one normalized keyword and caps history',()=>{
+ const a={raw:'侯友宜',kind:'all',office:'all'},b={raw:' 侯友宜 ',kind:'candidate',office:'president'},c={raw:'2024',kind:'region',office:'president'};
+ assert.deepEqual(D.recentEntries([b,a,c]),[b,c]);assert.equal(D.recentEntries([a,{raw:'',kind:'all',office:'all'}]).length,1);
+ assert.equal(D.recentEntries(Array.from({length:10},(_,i)=>({raw:String(i),kind:'all',office:'all'}))).length,6);
+});
+test('presidential searches use official national totals, not county results',()=>{
+ for(const year of [1996,2000,2004,2008,2012,2016,2020,2024]){
+  const shard=require('../assets/history-president-'+year+'.json'),rows=D.presidentSearchRecords(shard);
+  assert.equal(rows.length,shard.national.candidate_totals.length);
+  assert.equal(rows.reduce((s,r)=>s+r.votes,0),shard.national.valid_votes);
+  assert.ok(rows.every(r=>r.national&&r.county===''&&r.district===''));
+  assert.equal(rows.filter(r=>r.elected===true).length,1);
+  assert.equal(rows.find(r=>r.elected===true).name,shard.national.winner);
+ }
+ const rows=D.presidentSearchRecords(require('../assets/history-president-2024.json'));
+ const hou=rows.find(r=>r.name==='侯友宜');assert.equal(hou.votes,4671021);assert.equal(hou.elected,false);
+ assert.equal(D.presidentSearchRecords({year:2024,national:{valid_votes:100,candidate_totals:[{name:'A',votes:50}]}}).length,0);
+ const route=D.searchResultRoutes(hou);assert.equal(route.detail.county,'');assert.equal(route.detail.contest,undefined);assert.equal(route.map.metric,'share');assert.equal(route.map.candidate,'president|2024|3|侯友宜');
+ const local=D.searchResultRoutes({office:'council',year:2022,county:'台北市',ballot:'regional',contest:'abc'});assert.equal(local.detail.contest,'abc');assert.equal(local.map.contest,undefined);assert.equal(local.map.county,'台北市');
+});

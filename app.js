@@ -607,7 +607,7 @@ function positionMapNumberTable(){
  if(!panel||!layout)return;
  // Keep the interactive index in normal flow so zoom never obscures the map.
  if(panel.parentElement!==layout)layout.append(panel);
- panel.removeAttribute('style');
+ if(!panel.classList.contains('index-window-floating'))panel.removeAttribute('style');
  panel.classList.remove('map-number-key--compact');
 }
 if(typeof window!=='undefined')window.addEventListener('resize',()=>positionMapNumberTable());
