@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const Core=require('../history-core.js'),src=fs.readFileSync('history-2022.js','utf8');
-const analyze=src.slice(src.indexOf(' function analyze(){'),src.indexOf(' function splitFeatureKey(')),legend=src.slice(src.indexOf(' function legendEntries('),src.indexOf(' function gradientParties('));
+const analyze=src.slice(src.indexOf(' function historicalVoteRange('),src.indexOf(' function splitFeatureKey(')),legend=src.slice(src.indexOf(' function legendEntries('),src.indexOf(' function gradientParties('));
 const run=vm.runInNewContext('(HistoryCore,rows,options)=>{const {metric="party",leadingMode=true,candidateScope="top",selectedCandidate=""}=options;let unmatchedDistricts,lastResult;const kind="mayor",legislativeMode=false,presidentialMode=false,recordsInView=()=>rows,areaKey=r=>r.area||"a",allLegislative=()=>false,areaLeading=()=>leadingMode,voteMetric=()=>metric==="share"||metric==="votes",candidateKey=r=>r.name,councilTownView=()=>false,legislativeTownView=()=>false,townshipCountySummary=()=>false,allCouncil=()=>false,detailedLegend=()=>false;'+analyze+legend+';const result=analyze();return {region:result.regions.get("a"),counts:[...result.partySeats],legend:legendEntries(result)}}');
 const rows=()=>[{name:'甲',party:'甲党',votes:100,elected:false},{name:'乙',party:'乙党',votes:100,elected:true},{name:'丙',party:'丙党',votes:20,elected:false}];
 test('highest vote ties do not assign arbitrary leaders in party or rate maps',()=>{for(const metric of ['party','share']){const r=run(Core,rows(),{metric});assert.equal(r.region.voteTie,true);assert.equal(r.region.top,null);assert.equal(r.legend.length,0)}});
