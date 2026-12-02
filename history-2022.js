@@ -1041,7 +1041,7 @@
     const dk=[norm(town.county),id,districtNumber(d)].join('|'),shape=byDistrict.get(dk),definition=meta.get(dk);
     const townName=norm(town.name);
     const scope=norm(shape?.scope||definition?.scope||'');
-    const explicitPartial=['－','—','–','-','（部分','(部分','部分','之'].some(s=>scope.includes(townName+s))||Boolean(shape?.townFragments?.[town.name]);
+    const explicitPartial=['－','—','–','-','（部分','(部分','部分'].some(s=>scope.includes(townName+s))||id==='regional'&&scope.includes(townName+'之')||Boolean(shape?.townFragments?.[town.name]);
     const partial=shared||explicitPartial;
     // Modern constituency geometry is available for 2020–2024 and unchanged
     // 2008–2016 constituencies. For older reconstructed maps only a verified
