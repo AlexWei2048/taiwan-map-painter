@@ -27,7 +27,7 @@ test(engine+' desktop and mobile core workflows', {timeout:180000},async t=>{
    await page.waitForFunction(()=>!document.getElementById('compareExportSvg').disabled,{},{timeout:90000});
    const dialog=page.locator('#historyCompareDialog'),box=await dialog.boundingBox();assert.ok(box&&box.x>=-1&&box.x+box.width<=viewport.width+1,'dialog must fit viewport');
    const event=page.waitForEvent('download');await page.locator('#compareExportSvg').click();const file=await event;
-   assert.match(file.suggestedFilename(),/\.svg$/);const svg=await readFile(await file.path(),'utf8');assert.match(svg,/<svg\b/);assert.match(svg,/历届选举对比/);
+   assert.match(file.suggestedFilename(),/\.svg$/);const svg=await readFile(await file.path(),'utf8');assert.match(svg,/<svg\b/);assert.match(svg,/选举地图对比/);
    await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});
    assert.deepEqual(errors,[],engine+' '+viewport.width+' page exceptions');
   }finally{await context.close()}
