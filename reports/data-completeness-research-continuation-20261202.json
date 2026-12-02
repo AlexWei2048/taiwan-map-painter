@@ -153,6 +153,25 @@
       "outcome": "14名提名者，13人姓名/选区与现存党籍完全吻合；候永利/侯永利异文1人不合并。只核党部提名旁证，不作最终推荐登记/原始名录，不增实值、不改变完整度。结构化证据及自动核对测试已加入。",
       "difficulty": "completed_independent_nomination_only",
       "report": "reports/1994-keelung-nomination-evidence-20261202.json"
+    },
+    {
+      "topic": "连江官方乡民代表名册届次错标及陈凤仪性别",
+      "sources": [
+        "https://web.cec.gov.tw/lcec/article/12827",
+        "https://web.cec.gov.tw/api/file/0504703f-b633-4078-984f-1a4ed6b15c33.pdf",
+        "https://www.dongyin.gov.tw/chhtml/content/2529"
+      ],
+      "locator": "附件第1页原图",
+      "outcome": "网页题名第六届，原件第四届；未见陈凤仪。乡公所仅载第五届主席，无性别字段。不得填值；目标为真实第五届名册或1994议员登记清册。原始字节不可下载，未计算哈希。",
+      "difficulty": "high_wrong_attachment"
+    },
+    {
+      "topic": "彰化1994议员缺性别与第十二届议会名册",
+      "sources": [
+        "https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,36"
+      ],
+      "outcome": "第十二届名册有性别栏；与1994彰化21名缺性别者无精确姓名交集。零填值。",
+      "difficulty": "no_match"
     }
   ],
   "next": [
@@ -182,8 +201,8 @@
     }
   ],
   "latest_checked": "2026-12-02",
-  "latest_baseline": "11a6e16d14f06bb5c46a388bff0fb535187b10f8",
-  "latest_evidence": "reports/1994-keelung-nomination-evidence-20261202.json",
+  "latest_baseline": "c5ee51fb12caf87a138a0ce0de77f2d8a782c572",
+  "latest_evidence": null,
   "previous_next_queue": [
     {
       "priority": 1,
@@ -233,7 +252,7 @@
     }
   },
   "latest_checkpoint": {
-    "audit_revision": "39b711717244adb06346ca7851963f128ce9c2b7",
+    "audit_revision": "6c6febf2aae7d7984bc16f8e4f7d397c8a8b0491",
     "core": "1005/1045",
     "county_core": "964/1000",
     "aggregate_core": "41/45",
@@ -259,11 +278,14 @@
     "online_independent_verification": "unavailable",
     "new_election_values_this_round": 0,
     "new_independent_primary_registers_this_round": 0,
-    "new_independent_nomination_corroborations_this_round": 13,
-    "new_independent_publications_this_round": 1,
+    "new_independent_nomination_corroborations_this_round": 0,
+    "new_independent_publications_this_round": 0,
     "unresolved_nomination_name_variants": 1,
     "previous_pages_workflow": 46842973037,
     "previous_pages_status": "success",
-    "new_commit_validation": "pending"
+    "new_commit_validation": "not_verified",
+    "previous_regression_workflow": 46842975417,
+    "previous_regression_status": "failure_browser_and_compatibility_only",
+    "new_rejected_mislabeled_attachment_count": 1
   }
 }
