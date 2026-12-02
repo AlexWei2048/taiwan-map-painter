@@ -1545,12 +1545,13 @@ function drawIdentityPanelLabels(group,interactive=false,exportAll=false){
  if(historicalCombinedMap()){for(const panel of identityPanelLayouts()){const layer=svgEl('g',{'data-electorate-labels':panel.identity});group.append(layer);if(History2022View.allLegislative()&&panel.identity==='regional'&&historicalLegislativeMultiBadges()){if(typeof drawHistoricalLegislativeSeats==='function')drawHistoricalLegislativeSeats(layer,panel.t,interactive,panel.items);continue}if(!state.labels)continue;const national=!state.county;const items=national&&panel.identity==='regional'&&History2022View.allLegislative()?History2022View.historicalCountyFeatures():panel.items;const showLabels=panel.identity==='regional'||!panelIdentities().includes('regional')&&panel.identity===panelIdentities()[0]; if(showLabels&&items.length)drawLabels(layer,items,panel.t,panel.identity==='regional'?sceneSpec().font:18,interactive&&!national,national); }return}
  const countyOverview=state.level==='council'&&!state.county;
  const condensed=state.level==='legislative'&&!state.county&&!exportAll&&view&&view.w>=sceneSpec().width*.72;
- for(const panel of identityPanelLayouts()){
+ const panels=identityPanelLayouts();
+ for(const panel of panels){
   const layer=svgEl('g',{'data-electorate-labels':panel.identity});if(countyOverview)layer.setAttribute('data-county-name-overview','true');group.append(layer);
   const counties=new Set(panel.items.map(f=>f.county));
   const items=countyOverview?data.counties.filter(f=>counties.has(f.name)||panel.items.some(item=>item.statewide)).map(f=>({...f,number:'',electorate:panel.identity})):
    condensed&&panel.identity!=='regional'?data.counties.map(f=>({...f,number:''})):panel.items;
-  if(panel.identity==='regional'&&items.length)drawLabels(layer,items,panel.t,countyOverview||condensed?17:sceneSpec().font,interactive&&!condensed&&!countyOverview,countyOverview)
+  if((panel.identity==='regional'||panels.length===1)&&items.length)drawLabels(layer,items,panel.t,countyOverview||condensed?17:sceneSpec().font,interactive&&!condensed&&!countyOverview,countyOverview)
  }
 }
 // County-name-only labels without electoral numbers or leader lines, shared by screen and export.
