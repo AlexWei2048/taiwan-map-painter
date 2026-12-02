@@ -337,75 +337,21 @@
     }
   },
   "latest_checkpoint": {
-    "baseline_main": "57bc8a65ee27cd31b72c723abc6fadc5207a02e8",
-    "data_commit": "aff16400fa0c10825701759e9b6befa8c9c02fbc",
-    "previous_audit_workflow": 46854539092,
-    "previous_pages_workflow": 46854653097,
+    "baseline_main": "2f8b239664213b349243b69809d0a2f3bfb9017d",
+    "previous_audit_workflow": 46856133194,
+    "previous_audit_attempt": 2,
+    "previous_pages_workflow": 46856513413,
     "previous_pages_status": "success",
     "core": "1005/1045",
     "issues": 1371,
     "tasks": 4698,
-    "new_election_values_this_round": 30,
-    "previous_values_structured_this_round": 1,
-    "new_independent_primary_registers_this_round": 0,
-    "source": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
-    "source_report": "reports/1994-kaohsiung-county-counting-crosscheck-20261201.json",
-    "constituencies": 10,
-    "county_accounting_totals": {
-      "valid_votes": 588353,
-      "invalid_votes": 10532,
-      "ballots_cast": 598885,
-      "issued_not_cast": 26,
-      "issued_ballots": 598911,
-      "unused_ballots": 158776,
-      "registered_voters": 757687
-    },
-    "validation": "connector_exact_match_and_arithmetic_pass",
-    "workflows": [
-      {
-        "id": 46856133194,
-        "name": "Refresh historical data completeness after verified backfills",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 46856133480,
-        "name": "Map performance and label audit",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 46856133263,
-        "name": "Website regression checks",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 46856133191,
-        "name": "Verify published map labels",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 46856133214,
-        "name": "Build 2022 election history snapshot",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 46856133471,
-        "name": "Verify historical council town archive integration",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 46856131588,
-        "name": "pages build and deployment",
-        "status": "queued",
-        "conclusion": null
-      }
-    ],
-    "remaining": "original roster and town splits; Tainan party fields, Nantou inaccessible attachment; no artificial closure"
+    "new_election_values_this_round": 3,
+    "independent_new_numeric_values": 1,
+    "withheld_town_rows": 12,
+    "original_image": "unavailable",
+    "source": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf",
+    "report": "reports/1994-kaohsiung-township-accounting-text-review-20261202.json",
+    "validation": "exact row and source/runtime non-target equality checks passed; CI pending"
   },
   "previous_checkpoints": [
     {
@@ -500,6 +446,77 @@
         "scope": "county",
         "image_second_page": "unavailable"
       }
+    },
+    {
+      "baseline_main": "57bc8a65ee27cd31b72c723abc6fadc5207a02e8",
+      "data_commit": "aff16400fa0c10825701759e9b6befa8c9c02fbc",
+      "previous_audit_workflow": 46854539092,
+      "previous_pages_workflow": 46854653097,
+      "previous_pages_status": "success",
+      "core": "1005/1045",
+      "issues": 1371,
+      "tasks": 4698,
+      "new_election_values_this_round": 30,
+      "previous_values_structured_this_round": 1,
+      "new_independent_primary_registers_this_round": 0,
+      "source": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
+      "source_report": "reports/1994-kaohsiung-county-counting-crosscheck-20261201.json",
+      "constituencies": 10,
+      "county_accounting_totals": {
+        "valid_votes": 588353,
+        "invalid_votes": 10532,
+        "ballots_cast": 598885,
+        "issued_not_cast": 26,
+        "issued_ballots": 598911,
+        "unused_ballots": 158776,
+        "registered_voters": 757687
+      },
+      "validation": "connector_exact_match_and_arithmetic_pass",
+      "workflows": [
+        {
+          "id": 46856133194,
+          "name": "Refresh historical data completeness after verified backfills",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 46856133480,
+          "name": "Map performance and label audit",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 46856133263,
+          "name": "Website regression checks",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 46856133191,
+          "name": "Verify published map labels",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 46856133214,
+          "name": "Build 2022 election history snapshot",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 46856133471,
+          "name": "Verify historical council town archive integration",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 46856131588,
+          "name": "pages build and deployment",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "remaining": "original roster and town splits; Tainan party fields, Nantou inaccessible attachment; no artificial closure"
     }
   ]
 }
