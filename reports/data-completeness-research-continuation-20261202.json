@@ -120,7 +120,7 @@
   "next": [
     {
       "priority": 0,
-      "task": "确认桃园范围纠错最终生成版本、Pages与线上三类地图及候选表；禁止恢复9条假乡镇归属。"
+      "task": "数据、审计、Pages及6文件线上字节均验证完成。先按当前可见入口逐项修复旧浏览器场景（Firefox/WebKit卡隐藏#workspaceFree），保留原行为和导出断言；禁止恢复桃园9条假分乡归属。"
     },
     {
       "priority": 1,
@@ -144,7 +144,7 @@
     }
   ],
   "latest_checked": "2026-12-02",
-  "latest_baseline": "3a93fb5822bc07f128042bac664a0726b41ebb4a",
+  "latest_baseline": "18230cc2952840b2ea0e18bdaeb65386aa6ee3d6",
   "latest_evidence": "reports/1994-taoyuan-council-scope-evidence-20261202.json",
   "previous_next_queue": [
     {
@@ -163,5 +163,35 @@
       "priority": 4,
       "task": "1994普通县市议员独立逐人原表及223个乡镇完整候选票表；继续按可获得性排序。"
     }
-  ]
+  ],
+  "latest_publication": {
+    "data_commit": "b3295741e225e3e4313ecbb6ccbce717ff8ed11b",
+    "audit_commit": "18230cc2952840b2ea0e18bdaeb65386aa6ee3d6",
+    "audit_revision": "74719512a69bcf7d4483b50b2484253f258cf257",
+    "data_workflow": 46831885469,
+    "refresh_workflow": 46832042968,
+    "pages_workflow": 46832151316,
+    "pages_status": "success",
+    "online_bytes_matching": 6,
+    "core": "1005/1045",
+    "county_core": "964/1000",
+    "aggregate_core": "41/45",
+    "issues": 1371,
+    "tasks": 4698,
+    "new_numeric_candidate_fields": 0,
+    "corrected_scopes": 3,
+    "corrected_electorate_classifications": 1,
+    "new_elected_name_checks": 59,
+    "independent_publications": 1,
+    "browser_check": "Chrome affected map, candidate result, trends, coverage, CSV download checked; not full cross-engine acceptance",
+    "ci": {
+      "run": 46832042966,
+      "test": "success",
+      "data-audit": "success",
+      "performance": "success",
+      "firefox": "failure_hidden_workspaceFree",
+      "webkit": "failure_hidden_workspaceFree",
+      "seven_chromium_groups": "in_progress_at_handoff"
+    }
+  }
 }
