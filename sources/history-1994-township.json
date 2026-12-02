@@ -6866,11 +6866,14 @@
           "incumbent_method": "historical_successive_term_roster_inference",
           "previous_term_holder": "郭福連",
           "gender": "男",
-          "votes": null,
+          "votes": 1383,
           "ballot_number": null,
           "party_recommendation": null,
           "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B3%B0%E9%84%89_(%E5%8F%B0%E7%81%A3)",
-          "corroboration_url": "https://votetw.com/data/candidate?page=304"
+          "corroboration_url": "https://votetw.com/data/candidate?page=304",
+          "votes_source_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+          "votes_source_locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+          "votes_evidence_tier": "official_single_candidate_valid_votes"
         }
       ]
     },
@@ -11193,6 +11196,140 @@
           "evidence_type": "official_contemporaneous_winner"
         }
       ]
+    },
+    {
+      "county": "雲林縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://www.mlvillage.gov.tw/df_ufiles/183/104年麥寮鄉統計年報.zip",
+      "source_locator": "104年麥寮鄉統計年報/104統計年報/3-行政組織/T3-6.xls，工作表3-6，Excel第7列（印刷頁42–43）",
+      "source_sha256": "450f1aa09fb18200bc1723841b008eefa2918b84caac97a5d15537ffac0b59f6",
+      "corroboration_sources": [
+        {
+          "url": "https://www.mlvillage.gov.tw/df_ufiles/183/105年麥寮鄉統計年報.zip",
+          "title": "105年麥寮鄉統計年報",
+          "sha256": "651bc4ea0247e6d9ddf905f155907a193bd3abf888aaf01f08e305e1125f6c3c",
+          "bytes": 1234864,
+          "locator": "105年麥寮鄉統計年報/105統計年報/3-行政組織/T3-6.xls，工作表3-6，Excel第7列（印刷頁42–43）",
+          "member": "105年麥寮鄉統計年報/105統計年報/3-行政組織/T3-6.xls",
+          "member_sha256": "f19df31a646b5dc9ba11f40b3508cd59d8dd9c75d85500e05df43072dbf80eb5",
+          "sheet": "3-6",
+          "row_1_based": 7,
+          "original_cells": [
+            "第十二屆 The 12th Term",
+            "83/1/29",
+            21012,
+            4,
+            4,
+            0,
+            18178,
+            17834,
+            344,
+            "許茂雄",
+            86.51,
+            25
+          ],
+          "read_method": "original_xls_cells"
+        }
+      ],
+      "profile_totals": [
+        21012,
+        18178,
+        17834,
+        344
+      ],
+      "profiles": [
+        {
+          "town": "麥寮鄉",
+          "registered_voters": 21012,
+          "ballots_cast": 18178,
+          "valid_votes": 17834,
+          "invalid_votes": 344,
+          "candidate_count": 4
+        }
+      ],
+      "validation_note": "仅补录当届乡镇投票统计与候选人数；未取得完整逐人原表，不推定号次、党籍或落选者得票，不提升核心完整度。"
+    },
+    {
+      "county": "臺東縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://www.taimali.gov.tw/home/attachments/article/5094/112年統計年報.pdf",
+      "source_locator": "表3-6，印刷43頁／PDF52頁，第12屆83/01/29列",
+      "source_sha256": "0530d4d77bc99fd878f5d5e4adc2655b36e8ab04c20b63243842402b03828a2b",
+      "corroboration_sources": [],
+      "profile_totals": [
+        9852,
+        6679,
+        6556,
+        123
+      ],
+      "profiles": [
+        {
+          "town": "太麻里鄉",
+          "registered_voters": 9852,
+          "ballots_cast": 6679,
+          "valid_votes": 6556,
+          "invalid_votes": 123,
+          "candidate_count": 2
+        }
+      ],
+      "validation_note": "仅补录当届乡镇投票统计与候选人数；未取得完整逐人原表，不推定号次、党籍或落选者得票，不提升核心完整度。"
+    },
+    {
+      "county": "臺東縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+      "source_locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+      "source_sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+      "corroboration_sources": [
+        {
+          "url": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls",
+          "title": "112年金峰鄉統計年報",
+          "sha256": "3c4d27163c15e63e561f26b3972a78170f31c5bbcb2baaee92d2dbb48f76a584",
+          "bytes": 109056,
+          "sheet": "3-6",
+          "row_1_based": 21,
+          "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+          "original_cells": [
+            "第 12 屆",
+            "12th Assembly",
+            "83/01/29",
+            2213,
+            1,
+            1,
+            0,
+            1542,
+            1383,
+            159,
+            0,
+            "蘇忠春",
+            "",
+            "",
+            69.68,
+            100
+          ],
+          "read_method": "original_xls_cells"
+        }
+      ],
+      "profile_totals": [
+        2213,
+        1542,
+        1383,
+        159
+      ],
+      "profiles": [
+        {
+          "town": "金峰鄉",
+          "registered_voters": 2213,
+          "ballots_cast": 1542,
+          "valid_votes": 1383,
+          "invalid_votes": 159,
+          "candidate_count": 1
+        }
+      ],
+      "validation_note": "仅补录当届乡镇投票统计与候选人数；未取得完整逐人原表，不推定号次、党籍或落选者得票，不提升核心完整度。"
     }
   ]
 }

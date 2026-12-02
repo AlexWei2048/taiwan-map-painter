@@ -2537,10 +2537,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        98
+        98,
+        222
       ],
       "required": [
         "complete_candidate_roster",
@@ -2553,7 +2557,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-1994-reviewed-town-profiles-20261202.json"
     },
     {
       "county": "雲林縣",
@@ -5313,10 +5318,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        70
+        70,
+        223
       ],
       "required": [
         "complete_candidate_roster",
@@ -5329,7 +5338,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-1994-reviewed-town-profiles-20261202.json"
     },
     {
       "county": "臺東縣",
@@ -5416,10 +5426,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        90
+        90,
+        224
       ],
       "required": [
         "complete_candidate_roster",
@@ -5432,7 +5446,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-1994-reviewed-town-profiles-20261202.json"
     },
     {
       "county": "臺東縣",

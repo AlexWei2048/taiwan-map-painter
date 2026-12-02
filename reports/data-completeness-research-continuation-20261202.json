@@ -1,0 +1,101 @@
+{
+  "checked": "2026-12-02",
+  "baseline": "ad696855da757ff6419544202892d2144c9caee3",
+  "accepted_evidence": "sources/history-1994-reviewed-town-profiles-20261202.json",
+  "withheld_evidence": "same file withheld_records: 臺東縣達仁鄉",
+  "research": [
+    {
+      "topic": "新竹市1994完整名录",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=167276&indexCode=Culture_Object",
+        "https://tm.ncl.edu.tw/article?u=006_002_0000690593"
+      ],
+      "outcome": "文化库页面可读，但当前浏览器图集显示0笔；旧原图链接403。国家图书馆馆藏限制馆内使用，未获得候选人原表。停止相同路径重试。",
+      "difficulty": "high"
+    },
+    {
+      "topic": "云林土库/古坑/二仑1994乡长统计",
+      "sources": [
+        "https://tuku.yunlin.gov.tw/News.aspx?n=9664&sms=16236",
+        "https://gukeng.yunlin.gov.tw/News.aspx?n=8242&sms=15275",
+        "https://ehlg.yunlin.gov.tw/News_Content.aspx?n=21976&s=504572"
+      ],
+      "outcome": "113版PDF30–77MB，搜索读取超过文件限制；容器及GitHub runner下载均403。46785070788工作流进程成功不代表恢复原件；实际三份全失败，零数据修复。脚本现已在零表恢复时失败，改为手动触发。",
+      "difficulty": "medium_blocked_access"
+    },
+    {
+      "topic": "云林较早统计资料",
+      "sources": [
+        "https://bggov.yunlin.gov.tw/News.aspx?n=20735&sms=21004",
+        "https://lunbei.yunlin.gov.tw/News.aspx?n=9659&sms=16233"
+      ],
+      "outcome": "北港109/113 PDF约19MB；崙背109/113为145MB/43MB，旧107zip/108rar不支持搜索读取且下载域403；土库101PDF逾时，102–104rar不可读取。现有莿桐/四湖/口湖/水林/西螺/斗南统计已齐，不重复计数。",
+      "difficulty": "medium_blocked_access"
+    },
+    {
+      "topic": "清水镇1994候选票表",
+      "sources": [
+        "https://www.taichung.gov.tw/media/270401/551110255171.pdf"
+      ],
+      "outcome": "实际下载500页镇志，确认只获既有吴金生22567票与任期表，没有全体候选人票表；不重复补录。",
+      "difficulty": "high"
+    },
+    {
+      "topic": "连江1994同期报纸",
+      "sources": [
+        "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf",
+        "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf"
+      ],
+      "outcome": "本次增看2月PDF1、4页，1月24/25日前后版面；未获南竿/莒光投票总数及无效票。1月存档末页为1月28日前后，未见29–31日结果刊页。既有选民数及当选人不重复计数。",
+      "difficulty": "high"
+    },
+    {
+      "topic": "延平乡1994乡长统计",
+      "sources": [
+        "https://www.ttypg.gov.tw/home/attachments/article/2118/臺東縣延平鄉統計年報22期.pdf"
+      ],
+      "sha256": "4486c7f51d917e3b39f045ec2badc3b50c8d8228696aff9cfc49cfb2b7fe3ec5",
+      "outcome": "下载原PDF。表3-8仅2002年以来乡长，1994只有7月乡民代表行且为空，不能用于1月乡长。",
+      "difficulty": "high_missing_original"
+    },
+    {
+      "topic": "关山/成功/池上1994乡镇长统计",
+      "sources": [
+        "https://www.guanshan.gov.tw/info/acc/統計專區",
+        "https://www.changkang.gov.tw/info/info11/detail/8833",
+        "https://cs.gov.tw/home/index.php/news/financial-and-statistical-information/8376-113-68"
+      ],
+      "outcome": "发现关山113zip、成功113两份xls，原文件下载403；池上官方113doc/xls与ODF压缩档页面逾时、容器503，未取得下载地址。不把页面标题当已读资料。",
+      "difficulty": "medium_blocked_access"
+    },
+    {
+      "topic": "金峰/太麻里/麦寮原表",
+      "sources": [
+        "https://www.ttjfng.gov.tw/home/index.php/info/inancial/financial-3/2224-113",
+        "https://www.ttjfng.gov.tw/home/index.php/info/inancial/financial-3/2012-112",
+        "https://www.taimali.gov.tw/home/index.php/2020-06-23-01-41-6/5094-臺東縣太麻里鄉公所112年統計年報.html",
+        "https://www.mlvillage.gov.tw/form/index.aspx?Parser=2,10,183,180"
+      ],
+      "outcome": "原件已取得并读单元格/读图，采用值及SHA256、页码、工作表、原始行存accepted_evidence，不重复下载。",
+      "difficulty": "completed"
+    }
+  ],
+  "next": [
+    {
+      "priority": 1,
+      "task": "独立1994达仁乡原始票表，裁定年报复制疑点；现值不采用。"
+    },
+    {
+      "priority": 2,
+      "task": "关山/成功/池上年报公共下载可用后，读取第12届行并核票；已有链接请复用。"
+    },
+    {
+      "priority": 3,
+      "task": "宜兰6名乡长1994当届推荐政党，须直接当届证据。"
+    },
+    {
+      "priority": 4,
+      "task": "1994普通县市议员独立逐人原表及223个乡镇完整候选票表；继续按可获得性排序。"
+    }
+  ]
+}

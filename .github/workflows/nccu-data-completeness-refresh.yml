@@ -18,6 +18,7 @@ on:
       - 'scripts/build_backfill_task_library.cjs'
       - 'scripts/build_history_trend_summaries.cjs'
       - 'scripts/adjudicate_penghu_aggregation.cjs'
+      - 'scripts/apply_1994_reviewed_town_profiles.cjs'
       - 'reports/penghu-aggregation-diagnosis-20261202.json'
       - 'scripts/apply_2002_taipei_adjudication.cjs'
       - 'reports/1994-hsinchu-council-gazette-crosscheck-20261201.json'
@@ -49,6 +50,8 @@ jobs:
           node-version: '22'
       - name: Apply reviewed original-register evidence without replacing later backfills
         run: |
+          node scripts/apply_1994_reviewed_town_profiles.cjs
+          node --test tests/history-1994-reviewed-town-profiles.test.cjs tests/history-1994-township-evidence-sync.test.cjs
           node scripts/apply_reviewed_rosters_and_electorate.cjs
           node scripts/apply_2002_taipei_adjudication.cjs
           node --test tests/history-reviewed-rosters-electorate.test.cjs tests/history-local-conflict-town-profiles.test.cjs
@@ -146,6 +149,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f sources/history-1994-township.json assets/history-local-1994.json reports/1994-township-backfill-queue.json
           git add -f reports/1994-township-reviewed-register-verification-20261202.json sources/history-legislative-national-registers-20261202.json reports/legislative-national-register-verification-20261202.json reports/core-aggregate-completeness-20261202.json sources/history-local-register-followup-20261202.json reports/core-gap-diagnostics-20261202.json sources/history-local-original-registers-20261202.json reports/local-original-register-verification-20261202.json reports/core-completeness-remaining-20261202.json reports/legislative-original-register-verification-20261202.json assets/history-local-2002.json assets/history-council-town-2002.json assets/history-local-1994-council.json sources/history-1994-party-audit.json reports/coverage-evidence-v2.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           if test -f sources/history-legislative-1992-nccu-original-register-20261202.json; then git add -f sources/history-legislative-1992-nccu-original-register-20261202.json; fi
           git diff --cached --stat

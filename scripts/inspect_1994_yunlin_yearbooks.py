@@ -29,6 +29,10 @@ def inspect(job):
         return dict(job, error=str(error))
 
 if __name__ == '__main__':
+    recovered = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         for result in pool.map(inspect, JOBS):
             print('YEARBOOK_RESULT ' + json.dumps(result, ensure_ascii=False), flush=True)
+            recovered += bool(result.get('tables'))
+    if not recovered:
+        raise SystemExit('No original election tables recovered; no data was verified or changed.')

@@ -287,6 +287,7 @@ test('The partial 1994 township archive reconciles all 96 contests across nine c
   ['莿桐鄉',20793,16257,15947,310],['四湖鄉',23307,14907,14467,440],
   ['斗南鎮',30951,24399,23904,495],['西螺鎮',33754,26078,25737,341],
   ['水林鄉',25077,18426,18180,246],
+  ['麥寮鄉',21012,18178,17834,344],
  ]);
  const qingshui=extra.find(r=>r.winners?.some(w=>w.town==='清水鎮')).winners;
  assert.deepEqual(qingshui.map(w=>({town:w.town,name:w.name})),[{town:'清水鎮',name:'吳金生'}]);

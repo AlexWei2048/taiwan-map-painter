@@ -1,8 +1,5 @@
 name: Inspect public Yunlin yearbook election tables
 on:
-  push:
-    branches: [main]
-    paths: ['scripts/inspect_1994_yunlin_yearbooks.py', '.github/workflows/1994-yunlin-yearbooks-inspect.yml']
   workflow_dispatch:
 permissions:
   contents: read
