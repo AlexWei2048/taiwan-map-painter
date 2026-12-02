@@ -2,6 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const read=p=>fs.readFileSync(p,'utf8');
 const app=read('app.js'),town=read('town-prediction-ui.js'),workspace=read('workspace-ui.js'),index=read('index.html');
+const leaderGeometry=app.slice(app.indexOf('function leaderIn('),app.indexOf('/* A shared orthogonal callout router.'));
 test('Map display choices and candidate directory follow the election scope, before editing',()=>{
  const sectionStart=index.indexOf('<section class="panel" id="mapSettings">'),sectionEnd=index.indexOf('</section>',sectionStart);
  const scope=index.slice(sectionStart,sectionEnd),editor=index.slice(sectionEnd,index.indexOf('id="manualBrushTools"'));
@@ -483,7 +484,7 @@ test('Mayor election legends count seats while local maps count townships',()=>{
   'County-scoped councillor seat mode retains its existing seat unit');
 });
 test('Prediction legend contains only the displayed election-district count',()=>{
- const start=app.indexOf('function legendMetrics(entries=legendEntries()){');
+ const start=app.indexOf('function legendRowGeometry(font){');
  const end=app.indexOf('\nfunction legendBox(spec)',start);
  assert.ok(start>=0&&end>start);
  const maker=new Function('state','isNationwide','counts','predictionUsesVoteDisplay',
@@ -584,7 +585,7 @@ test('SVG party emblems have identical circular clipping in legend and export',(
  assert.equal(first.attributes['clip-path'],'url(#'+g.children[0].children[0].attributes.id+')');
  const second=logo(g,'data:image/png;base64,ZGVm',25,26,22,{'data-party-logo':'green'});
  assert.notEqual(first.attributes['clip-path'],second.attributes['clip-path'],'Clipping IDs must be unique');
- assert.match(app,/appendCircularPartyLogo\(g,emblem,x\+36,rowY,m\.font\*1\.6/);
+ assert.match(app,/appendCircularPartyLogo\(g,emblem,x\+m\.geometry\.logoX,rowY,m\.geometry\.logoSize/);
  assert.match(app,/appendCircularPartyLogo\(group,row\.logo,xs\[4\]\+15,rowY\+height\/2-8,16/);
 });
 test('Uploaded party logos crop to a transparent circular 128px PNG',async()=>{
@@ -625,7 +626,7 @@ test('Existing party logos are displayed as circles in every HTML view',()=>{
  assert.match(app,/customLogo=await readLogo\(e\.target\.files\[0\]\)/);
 });
 test('Electoral districts display their own numbers without numeric lookup entries; administrative areas use overflow numbering',()=>{
- const src=app.slice(app.indexOf('let mapNumberRows=[]'),app.indexOf('\nfunction activeInsetDefinitions(){'));
+ const src=leaderGeometry+app.slice(app.indexOf('function mapLeaderSegments('),app.indexOf('\nfunction activeInsetDefinitions(){'));
  assert.ok(src.includes('function districtMapNumber('));
  assert.match(src,/data-label-leader/);
  const state={level:'council',county:'台北市',labels:true,legend:{show:false}};
@@ -672,7 +673,7 @@ test('Electoral districts display their own numbers without numeric lookup entri
  assert.ok(islandLabel.y>=island.box[1]&&islandLabel.y<=island.box[3]);
 });
 test('Export recovers every label omitted by collision-free main map placement, including districts',()=>{
- const src=app.slice(app.indexOf('let mapNumberRows=[]'),app.indexOf('\nfunction activeInsetDefinitions(){'));
+ const src=leaderGeometry+app.slice(app.indexOf('function mapLeaderSegments('),app.indexOf('\nfunction activeInsetDefinitions(){'));
  const state={level:'towns',county:'高雄市',labels:true,legend:{show:false}};
  const svgEl=(tag,attrs)=>({tag,attrs:attrs||{},style:{},textContent:'',children:[],setAttribute(k,v){this.attrs[k]=v},append(...x){this.children.push(...x)},replaceChildren(){this.children=[]}});
  const overlap=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
@@ -896,7 +897,7 @@ test('Missing election results never crash gradient map legends',()=>{
  assert.equal(makeResult(false,null,null)(region).status,'missing');
  assert.equal(makeResult(true,null,null)(region).status,'missing');
  assert.equal(makeResult(false,null,{status:'winner'})(region).status,'winner');
- const start=app.indexOf('function legendMetrics('),end=app.indexOf('\nfunction legendBox(',start);
+ const start=app.indexOf('function legendRowGeometry(font){'),end=app.indexOf('\nfunction legendBox(',start);
  assert.ok(start>=0&&end>start);
  const legendCode='const noTownshipElection=()=>false;'+app.slice(start,end)+';return legendMetrics';
  const legend=new Function('state','isNationwide','currentItems','predictionUsesGradient','predictionMapResult',
@@ -1127,9 +1128,10 @@ test('Historical map legend has no subtitle and export images omit provenance pa
  const history=read('history-2022.js'),app=read('app.js');
  assert.doesNotMatch(history,/caption\.textContent=voteMetric\(\)/);
  assert.doesNotMatch(history,/root\.append\(caption\)/);
- assert.match(history,/let rowY=y\+52/);
- assert.match(history,/y1:y\+43.*y2:y\+43/);
- assert.match(history,/return 71\+/);
+ assert.match(history,/let rowY=y\+headerHeight/);
+ assert.match(history,/y1:y\+headerHeight-9.*y2:y\+headerHeight-9/);
+ assert.match(history,/const height=headerHeight\+18\+entries\.reduce/);
+ assert.match(history,/headerHeight=Math\.max\(52,/);
  assert.doesNotMatch(app,/data-export-history-metadata/);
  assert.doesNotMatch(app,/appendHistoryExportMetadata/);
  assert.match(read('history-loader.js'),/history-2022\.js/);
@@ -1218,20 +1220,23 @@ test('Independent export column packing balances variable-height rows without mi
  assert.ok(Math.max(...heights)<entries.reduce((sum,e)=>sum+e.height,0));
  assert.deepEqual(columns.columnEntries.flat().filter(e=>e.row.district==='第1选区').map(e=>e.row.name),['A0','A1','A2','A3','A4']);
 });
-test('Council map export scope appears only for council election category',()=>{
- const start=app.indexOf('function syncCouncilExportScopeVisibility(){');
- const end=app.indexOf('function syncInputs(){',start);
+test('Council export scope describes only actual displayed council panels',()=>{
+ const start=app.indexOf('function councilExportChoices(){'),end=app.indexOf('function syncInputs(){',start);
  assert.ok(start>=0&&end>start);
- const box={hidden:false};
- const state={workspaceMode:'prediction',predictionOffice:'mayor'};
- const make=history=>new Function('state','History2022View','$',app.slice(start,end)+';return syncCouncilExportScopeVisibility;')
- (state,history,()=>box);
- const refresh=make({active:()=>false});
+ const box={hidden:false},select={options:[],value:'',replaceChildren(...o){this.options=o}};
+ const state={workspaceMode:'prediction',predictionOffice:'mayor',level:'council',county:'台北市',fillMode:'prediction',exportSettings:{councilScope:'mountain'}};
+ let history={active:()=>false};
+ const make=()=>new Function('state','History2022View','historicalCombinedMap','featureElectorate','electorateName','Option','$',app.slice(start,end)+';return {syncCouncilExportScopeVisibility,effectiveCouncilExportScope}')(
+ state,history,()=>history.combinedMap?.()===true,f=>f.electorate,id=>id,function(label,value){this.textContent=label;this.value=value},id=>id==='councilExportScopeBox'?box:select);
+ const refresh=()=>make().syncCouncilExportScopeVisibility();
  refresh();assert.equal(box.hidden,true);
- state.predictionOffice='council';refresh();assert.equal(box.hidden,false);
- state.workspaceMode='free';refresh();assert.equal(box.hidden,true);
- make({active:()=>true,office:()=> 'mayor'})();assert.equal(box.hidden,true);
- make({active:()=>true,office:()=> 'council'})();assert.equal(box.hidden,false);
+ state.predictionOffice='council';refresh();assert.equal(box.hidden,false);assert.equal(select.value,'mountain');
+ state.county='';refresh();assert.equal(box.hidden,true);assert.equal(select.value,'all');
+ state.county='台北市';state.workspaceMode='free';refresh();assert.equal(box.hidden,true);
+ history={active:()=>true,office:()=> 'mayor'};refresh();assert.equal(box.hidden,true);
+ history={active:()=>true,office:()=> 'council',combinedMap:()=>true,combinedIdentities:()=>['regional','indigenous','mountain'],items:()=>[{electorate:'regional'},{electorate:'indigenous'}]};
+ refresh();assert.equal(box.hidden,false);assert.deepEqual(select.options.map(o=>o.value),['all','regional','indigenous']);assert.equal(select.value,'all');
+ history.items=()=>[{electorate:'regional'}];refresh();assert.equal(box.hidden,true);
 });
 
 test('historical legislative export titles never show an undefined office',()=>{assert.match(app,/president:'台湾地区领导人',legislative:'立法机构民代'/);});

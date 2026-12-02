@@ -2,7 +2,7 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const app=fs.readFileSync('app.js','utf8');
-const src=app.slice(app.indexOf('let mapNumberRows=[]'),app.indexOf('\nfunction activeInsetDefinitions(){'));
+const src=app.slice(app.indexOf('function leaderIn('),app.indexOf('/* A shared orthogonal callout router.'))+app.slice(app.indexOf('function mapLeaderSegments('),app.indexOf('\nfunction activeInsetDefinitions(){'));
 const area={left:20,right:980,top:30,bottom:760},t={scale:1,tx:0,ty:0,area};
 const overlap=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
 function layout(level='council',overrides={}){
@@ -17,7 +17,7 @@ function layout(level='council',overrides={}){
 }
 const tiny=(id,x,y)=>({id,county:'高雄市',name:'狭小区域'+id,center:[x,y],box:[x-3,y-3,x+3,y+3]});
 test('Crowded official district numbers are complete, equally sized and keep their original values',()=>{
- const items=Array.from({length:15},(_,i)=>({...tiny('d'+(i+1),400,300+i*4),number:i+1,name:'第'+(i+1)+'选区'}));
+ const items=Array.from({length:15},(_,i)=>({...tiny('d'+(i+1),400,300+i*7),number:i+1,name:'第'+(i+1)+'选区'}));
  const before=JSON.stringify(items),labels=layout().labelLayout(items,t,15);
  assert.equal(labels.length,items.length);assert.equal(JSON.stringify(items),before);
  assert.deepEqual(labels.map(q=>Number(q.text)).sort((a,b)=>a-b),items.map(f=>f.number));
@@ -82,4 +82,18 @@ test('Green Island, Orchid Island and Liuqiu retain full names centred beneath t
   assert.equal(label.text,name);assert.equal(label.numeric,false);assert.equal(label.islandTownBottom,true);
   assert.equal(label.x,410);assert.ok(label.rect[1]>313);assert.equal(label.leaderAnchor,undefined);
  }
+});
+
+test('Overlapping extreme polygons retain all district identifiers in export coverage without overlapping map labels',()=>{
+ const items=Array.from({length:15},(_,i)=>({...tiny('d'+(i+1),400,300+i*4),number:i+1,name:'第'+(i+1)+'选区'}));
+ const labels=layout().labelLayout(items,t,15);
+ for(let i=0;i<labels.length;i++)for(let j=i+1;j<labels.length;j++)assert.ok(!overlap(labels[i].rect,labels[j].rect));
+ const begin=app.indexOf('function exportLabelCoverage('),end=app.indexOf('// Export-only detail maps',begin);
+ assert.ok(begin>=0&&end>begin);
+ const coverage=new Function('state','featureElectorate','districtMapNumber','exportNumberRows',app.slice(begin,end)+';return exportLabelCoverage')(
+  {level:'council',county:'高雄市'},()=> 'regional',f=>String(f.number),[]);
+ const map={querySelectorAll:()=>labels.map(q=>({hasAttribute:()=>false,getAttribute:()=>q.f.id}))};
+ const unplaced=coverage(items,map);
+ assert.equal(new Set([...labels.map(q=>q.f.id),...unplaced.map(q=>q.id)]).size,items.length);
+ assert.ok(unplaced.every(q=>q.value==='第'+items.find(f=>f.id===q.id).number+'选区'));
 });

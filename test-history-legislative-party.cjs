@@ -107,7 +107,7 @@ test('Legislative party district dialogue keeps full party names and resets shar
  const ui=fs.readFileSync('history-2022.js','utf8');
  const css=fs.readFileSync('history-legislative.css','utf8');
  assert.match(ui,/history-party-vote-dialog',partyBallotDialog/);
- assert.match(ui,/partyBallotDialog\?r\.party:displayedCandidateName\(r\)/);
+ assert.match(ui,/partyBallotDialog\?party:name/);
  assert.match(ui,/headers\]\.forEach\(cell=>\{cell\.hidden=false\}\)/);
  assert.match(ui,/popupWrap\.hidden=false/);
  assert.match(css,/history-party-vote-dialog.*history-candidate-table/s);
@@ -116,7 +116,7 @@ test('Legislative party district dialogue keeps full party names and resets shar
  assert.match(css,/td>\.history-party-inline\{display:inline-flex;justify-content:center/);
  assert.match(ui,/'候选人','性别','选举时现任','政党'/);
  assert.match(ui,/else if\(i===3\)appendIncumbentTag\(td,value\)/);
- assert.match(ui,/if\(i===3&&r\.incumbent==null\)td\.title='现任资料缺失'/);
+ assert.match(ui,/if\(i===3&&incumbent==null\)td\.title='现任资料缺失'/);
 });
 
 
