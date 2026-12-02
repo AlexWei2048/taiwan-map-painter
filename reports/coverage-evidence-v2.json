@@ -6151,7 +6151,7 @@
       "expectedContests": 27,
       "referenceOnly": false,
       "source": "reports/1994-township-backfill-queue.json；https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf",
-      "note": "相邻届次行政区参照，待1994年原始公告核定；现有候选人票表缺口单列。；原始清册／县志逐人核对选区、号次、姓名、得票及当选；原表党籍空白不视为核实无党籍。",
+      "note": "相邻届次行政区参照，待1994年原始公告核定；现有候选人票表缺口单列。；原始清册／县志逐人核对选区、号次、姓名、得票及当选；当届官方混合页空白推荐政党经原图核实，按无党籍记载；无完整原件或无法辨识的空白仍保留未知。",
       "expectedCandidates": 66,
       "candidateIds": [
         "1994-township:高雄县:regional:三民乡:1",
@@ -6343,7 +6343,7 @@
       "expectedContests": 12,
       "referenceOnly": false,
       "source": "reports/1994-township-backfill-queue.json；https://web.cec.gov.tw/api/file/c652eb55-4a8c-4be7-bf96-ec7a2b33648a.pdf",
-      "note": "相邻届次行政区参照，待1994年原始公告核定；现有候选人票表缺口单列。；原始清册／县志逐人核对选区、号次、姓名、得票及当选；原表党籍空白不视为核实无党籍。",
+      "note": "相邻届次行政区参照，待1994年原始公告核定；现有候选人票表缺口单列。；原始清册／县志逐人核对选区、号次、姓名、得票及当选；当届官方混合页空白推荐政党经原图核实，按无党籍记载；无完整原件或无法辨识的空白仍保留未知。",
       "expectedCandidates": 25,
       "candidateIds": [
         "1994-township:宜兰县:regional:三星乡:1",
@@ -204882,7 +204882,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "鳳山市 1号 杨秋兴：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:凤山市",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -204900,33 +204900,47 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "鳳山市 2号 林龙瑞：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:凤山市",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:江吉源",
+      "kind": "candidate_record:江吉源",
       "electorate": "regional",
-      "expected": 38602,
+      "expected": [
+        "无党籍",
+        "男",
+        38602,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=1",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "鳳山市 3号 江吉源：原始清册得票核对（党籍原表空白）",
+      "label": "鳳山市 3号 江吉源：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:凤山市",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:李天水",
+      "kind": "candidate_record:李天水",
       "electorate": "regional",
-      "expected": 4967,
+      "expected": [
+        "无党籍",
+        "男",
+        4967,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=1",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "林園鄉 1号 李天水：原始清册得票核对（党籍原表空白）",
+      "label": "林園鄉 1号 李天水：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:林园乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -204944,7 +204958,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "林園鄉 2号 王方员：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:林园乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -204962,20 +204976,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "林園鄉 3号 陈本源：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:林园乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:徐志明",
+      "kind": "candidate_record:徐志明",
       "electorate": "regional",
-      "expected": 28968,
+      "expected": [
+        "无党籍",
+        "男",
+        28968,
+        true
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=1",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "大寮鄉 1号 徐志明：原始清册得票核对（党籍原表空白）",
+      "label": "大寮鄉 1号 徐志明：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:大寮乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -204993,7 +205014,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "大寮鄉 2号 简益章：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:大寮乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205011,7 +205032,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "大樹鄉 1号 黄登勇：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:大树乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205029,7 +205050,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "大樹鄉 2号 黄宝源：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:大树乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205047,20 +205068,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "仁武鄉 1号 杨文礼：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:仁武乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:刘龙泉",
+      "kind": "candidate_record:刘龙泉",
       "electorate": "regional",
-      "expected": 9608,
+      "expected": [
+        "无党籍",
+        "男",
+        9608,
+        true
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=1",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "仁武鄉 2号 刘龙泉：原始清册得票核对（党籍原表空白）",
+      "label": "仁武鄉 2号 刘龙泉：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:仁武乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205078,20 +205106,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "仁武鄉 3号 洪建财：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:仁武乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:陈清渊",
+      "kind": "candidate_record:陈清渊",
       "electorate": "regional",
-      "expected": 450,
+      "expected": [
+        "无党籍",
+        "男",
+        450,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=1",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "仁武鄉 4号 陈清渊：原始清册得票核对（党籍原表空白）",
+      "label": "仁武鄉 4号 陈清渊：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:仁武乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205109,7 +205144,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "大社鄉 1号 陈福财：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:大社乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205127,7 +205162,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "大社鄉 2号 许正雄：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:大社乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205145,33 +205180,47 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "鳥松鄉 1号 陈秋东：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:鸟松乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:何坚心",
+      "kind": "candidate_record:何坚心",
       "electorate": "regional",
-      "expected": 4820,
+      "expected": [
+        "无党籍",
+        "男",
+        4820,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=1",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "鳥松鄉 2号 何坚心：原始清册得票核对（党籍原表空白）",
+      "label": "鳥松鄉 2号 何坚心：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:鸟松乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:林惠文",
+      "kind": "candidate_record:林惠文",
       "electorate": "regional",
-      "expected": 4274,
+      "expected": [
+        "无党籍",
+        "男",
+        4274,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=1",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "鳥松鄉 3号 林惠文：原始清册得票核对（党籍原表空白）",
+      "label": "鳥松鄉 3号 林惠文：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:鸟松乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205189,7 +205238,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "岡山鎮 1号 石丁玉：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:冈山镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205207,7 +205256,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "岡山鎮 2号 吴森发：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:冈山镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205225,7 +205274,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "橋頭鄉 1号 李清福：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:桥头乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205243,7 +205292,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "橋頭鄉 2号 高宏霖：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:桥头乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205261,20 +205310,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "燕巢鄉 1号 郑复临：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:燕巢乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:潘建芳",
+      "kind": "candidate_record:潘建芳",
       "electorate": "regional",
-      "expected": 8134,
+      "expected": [
+        "无党籍",
+        "男",
+        8134,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=2",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "燕巢鄉 2号 潘建芳：原始清册得票核对（党籍原表空白）",
+      "label": "燕巢鄉 2号 潘建芳：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:燕巢乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205292,7 +205348,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "田寮鄉 1号 潘荣参：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:田寮乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205310,20 +205366,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "田寮鄉 2号 陈文成：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:田寮乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:黄万全",
+      "kind": "candidate_record:黄万全",
       "electorate": "regional",
-      "expected": 3659,
+      "expected": [
+        "无党籍",
+        "男",
+        3659,
+        true
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=2",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "田寮鄉 3号 黄万全：原始清册得票核对（党籍原表空白）",
+      "label": "田寮鄉 3号 黄万全：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:田寮乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205341,7 +205404,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "阿蓮鄉 1号 林懋荣：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:阿莲乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205359,7 +205422,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "阿蓮鄉 2号 陈明看：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:阿莲乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205377,7 +205440,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "路竹鄉 1号 洪仲捷：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:路竹乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205395,7 +205458,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "路竹鄉 2号 林东碧：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:路竹乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205413,7 +205476,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "湖內鄉 1号 刘宏添：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:湖内乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205431,7 +205494,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "湖內鄉 2号 苏宗麟：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:湖内乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205449,7 +205512,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "茄萣鄉 1号 郑进兴：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:茄萣乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205467,7 +205530,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "茄萣鄉 2号 林奇宾：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:茄萣乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205485,20 +205548,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "彌陀鄉 1号 吴荣重：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:弥陀乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:蔡昭次",
+      "kind": "candidate_record:蔡昭次",
       "electorate": "regional",
-      "expected": 642,
+      "expected": [
+        "无党籍",
+        "男",
+        642,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=2",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "彌陀鄉 2号 蔡昭次：原始清册得票核对（党籍原表空白）",
+      "label": "彌陀鄉 2号 蔡昭次：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:弥陀乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205516,20 +205586,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "彌陀鄉 3号 林天霖：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:弥陀乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:苏益生",
+      "kind": "candidate_record:苏益生",
       "electorate": "regional",
-      "expected": 3673,
+      "expected": [
+        "无党籍",
+        "男",
+        3673,
+        true
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=2",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "永安鄉 1号 苏益生：原始清册得票核对（党籍原表空白）",
+      "label": "永安鄉 1号 苏益生：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:永安乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205547,7 +205624,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "永安鄉 2号 薛照全：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:永安乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205565,7 +205642,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "梓官鄉 1号 张汉雄：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:梓官乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205583,7 +205660,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "梓官鄉 2号 黄茂生：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:梓官乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205601,7 +205678,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "旗山鎮 1号 陈铳成：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:旗山镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205619,7 +205696,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "旗山鎮 2号 陈王景：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:旗山镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205637,7 +205714,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "美濃鎮 1号 钟新财：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:美浓镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205655,20 +205732,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "美濃鎮 2号 涂贤雄：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:美浓镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:罗平杰",
+      "kind": "candidate_record:罗平杰",
       "electorate": "regional",
-      "expected": 5651,
+      "expected": [
+        "无党籍",
+        "男",
+        5651,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "美濃鎮 3号 罗平杰：原始清册得票核对（党籍原表空白）",
+      "label": "美濃鎮 3号 罗平杰：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:美浓镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205686,7 +205770,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "美濃鎮 4号 沈银香：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:美浓镇",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205704,20 +205788,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "六龜鄉 1号 陈俊生：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:六龟乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:陈秀雄",
+      "kind": "candidate_record:陈秀雄",
       "electorate": "regional",
-      "expected": 4236,
+      "expected": [
+        "无党籍",
+        "男",
+        4236,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "六龜鄉 2号 陈秀雄：原始清册得票核对（党籍原表空白）",
+      "label": "六龜鄉 2号 陈秀雄：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:六龟乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205735,7 +205826,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "甲仙鄉 1号 陈双：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:甲仙乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205753,20 +205844,27 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "杉林鄉 1号 钟盛有：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:杉林乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:张壬水",
+      "kind": "candidate_record:张壬水",
       "electorate": "regional",
-      "expected": 2915,
+      "expected": [
+        "无党籍",
+        "男",
+        2915,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "杉林鄉 2号 张壬水：原始清册得票核对（党籍原表空白）",
+      "label": "杉林鄉 2号 张壬水：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:杉林乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205784,33 +205882,47 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "杉林鄉 3号 林商略：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:杉林乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:方进德",
+      "kind": "candidate_record:方进德",
       "electorate": "regional",
-      "expected": 2119,
+      "expected": [
+        "无党籍",
+        "男",
+        2119,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "內門鄉 1号 方进德：原始清册得票核对（党籍原表空白）",
+      "label": "內門鄉 1号 方进德：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:内门乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:邓王水赵",
+      "kind": "candidate_record:邓王水赵",
       "electorate": "regional",
-      "expected": 2722,
+      "expected": [
+        "无党籍",
+        "女",
+        2722,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "內門鄉 2号 邓王水赵：原始清册得票核对（党籍原表空白）",
+      "label": "內門鄉 2号 邓王水赵：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:内门乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205828,7 +205940,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "內門鄉 3号 卓顺诚：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:内门乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205846,33 +205958,47 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "茂林鄉 1号 吕一平：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:茂林乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:宋能正",
+      "kind": "candidate_record:宋能正",
       "electorate": "regional",
-      "expected": 235,
+      "expected": [
+        "无党籍",
+        "男",
+        235,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "茂林鄉 2号 宋能正：原始清册得票核对（党籍原表空白）",
+      "label": "茂林鄉 2号 宋能正：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:茂林乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:陈𬭸嘉",
+      "kind": "candidate_record:陈𬭸嘉",
       "electorate": "regional",
-      "expected": 352,
+      "expected": [
+        "无党籍",
+        "男",
+        352,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "茂林鄉 3号 陈𬭸嘉：原始清册得票核对（党籍原表空白）",
+      "label": "茂林鄉 3号 陈𬭸嘉：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:茂林乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205890,7 +206016,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "桃源鄉 1号 谢进发：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:桃源乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -205908,33 +206034,47 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "桃源鄉 2号 吴清雄：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:桃源乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:颜国昌",
+      "kind": "candidate_record:颜国昌",
       "electorate": "regional",
-      "expected": 731,
+      "expected": [
+        "无党籍",
+        "男",
+        731,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "桃源鄉 3号 颜国昌：原始清册得票核对（党籍原表空白）",
+      "label": "桃源鄉 3号 颜国昌：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:桃源乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
       "office": "township",
       "county": "高雄縣",
-      "kind": "candidate_votes:林国财",
+      "kind": "candidate_record:林国财",
       "electorate": "regional",
-      "expected": 692,
+      "expected": [
+        "无党籍",
+        "男",
+        692,
+        false
+      ],
       "source": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf#page=3",
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
-      "label": "三民鄉 1号 林国财：原始清册得票核对（党籍原表空白）",
+      "label": "三民鄉 1号 林国财：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:三民乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -205952,7 +206092,7 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "三民鄉 2号 孙荣显：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:高雄县:regional:三民乡",
-      "note": "高雄县选委会官方清册，原表党籍空白不等于已独立核实无党籍。"
+      "note": "高雄县选委会当届官方清册原图3页；第1/2/3页分别有16/20/10条明确推荐政党、7/4/9个空白；用户确认混合页推荐政党空白表示无党籍参选。原转录null保留，不推定私人党员身份。"
     },
     {
       "year": 1994,
@@ -206492,7 +206632,9 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "羅東鎮 1号 游荣华：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:宜兰县:regional:罗东镇",
-      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。"
+      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -206564,7 +206706,9 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "頭城鎮 1号 陈忠茂：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:宜兰县:regional:头城镇",
-      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。"
+      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -206600,7 +206744,9 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "頭城鎮 3号 林正泰：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:宜兰县:regional:头城镇",
-      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。"
+      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -206744,7 +206890,9 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "冬山鄉 1号 林定国：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:宜兰县:regional:冬山乡",
-      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。"
+      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -206798,7 +206946,9 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "大同鄉 1号 李文达：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:宜兰县:regional:大同乡",
-      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。"
+      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
@@ -206852,7 +207002,9 @@
       "report": "reports/1994-township-reviewed-register-verification-20261202.json",
       "label": "南澳鄉 2号 游成义：原始清册政党、性别、票数、当选核对",
       "contest_id": "1994-township:宜兰县:regional:南澳乡",
-      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。"
+      "note": "宜兰县选委会官方清册；6个原栏空白保留在转录中，依据同页19个明确推荐政党判定为无党籍。",
+      "printedParty": null,
+      "partyInterpretation": "official_mixed_page_blank_means_no_party_recommendation"
     },
     {
       "year": 1994,
