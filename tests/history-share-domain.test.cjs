@@ -1,0 +1,20 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
+const source=fs.readFileSync('history-2022.js','utf8'),start=source.indexOf(' function historicalVoteRange('),end=source.indexOf(' function analyze(){',start);
+assert.ok(start>=0&&end>start);
+const range=new Function(source.slice(start,end)+';return historicalVoteRange')();
+test('Vote share maps keep an absolute domain across years, regions, candidates and zero observations',()=>{
+ for(const values of [[35,36,42],[0,100],[0],[],[null,NaN],[62,63,64]])assert.deepEqual(range('share',values),{min:0,max:100});
+ assert.match(source,/const \{min,max\}=historicalVoteRange\(metric,values\)/);
+ assert.match(fs.readFileSync('history-compare.js','utf8'),/ElectionCore\.shade\(color\(selected\),share,0,100\)/);
+});
+test('Absolute vote maps keep a zero baseline and actual finite maximum',()=>{
+ assert.deepEqual(range('votes',[10,40,100000]),{min:0,max:100000});
+ assert.deepEqual(range('votes',[0,null,NaN,-1]),{min:0,max:1});
+});
+test('Public save status opens the existing local backup and is hidden when browsing history',()=>{
+ const html=fs.readFileSync('index.html','utf8'),css=fs.readFileSync('style.css','utf8'),plan=fs.readFileSync('plan-ui.js','utf8');
+ assert.match(html,/<button type="button" class="save-status save-status-action" id="saved" aria-haspopup="dialog"/);
+ assert.match(css,/body\.history-mode \.save-status\{display:none\}/);
+ assert.match(plan,/\$\('saved'\)\?\.addEventListener\('click',\(\)=>\{if\(!window\.History2022View\?\.active\(\)\)\$\('managePlans'\)\.click\(\)\}\)/);
+});

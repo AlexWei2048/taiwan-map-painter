@@ -400,6 +400,10 @@
  const splitTownKey=r=>r.town+(r.electorate==='regional'||councilTownView()?'|'+r.district:'');
  const areaKey=r=>councilTownView()?r.county+'|'+r.electorate+'|'+splitTownKey(r):allLegislative()?(r.electorate+'|'+(r.level==='district'?r.county+'|'+districtNumber(r.district):r.level==='town'?r.county+'|'+splitTownKey(r):r.county)):legislativeMode?(r.level==='district'?r.county+'|'+r.electorate+'|'+districtNumber(r.district):r.level==='town'?r.county+'|'+splitTownKey(r):r.county):kind==='mayor'?(mayorTownView()?r.county+'|'+r.town:r.county):kind==='township'?r.county+'|'+r.town:r.county+'|'+r.electorate+'|'+districtNumber(r.district);
  function districtNumber(s){return /^(?:原住民|少数民族)选(?:举)?区$/.test(String(s))?'0':HistoryCore.districtNumber(s)}
+ // Shares use the same absolute 0–100% domain as cross-election comparisons.
+ function historicalVoteRange(metric,values){
+  return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>Number.isFinite(v)&&v>=0)):100};
+ }
  function analyze(){
   unmatchedDistricts=new Set();
   if(!legislativeMode&&!presidentialMode&&kind==='council')ensureHistoryGeometry();
@@ -421,9 +425,7 @@
    for(const r of entries)r._share=total?r.votes/total*100:0;
   }
   const values=[...regions.values()].filter(r=>r.party).map(r=>metric==='votes'?r.top?.votes||0:r.share).sort((a,b)=>a-b);
-  const percentile=q=>values.length?values[Math.min(values.length-1,Math.floor(q*(values.length-1)))]:0;
-  let min=Math.floor(percentile(.05)/5)*5,max=Math.ceil(percentile(.95)/5)*5;
-  if(metric==='votes'){min=0;max=Math.max(1,...values)}else if(max-min<15){const mid=(min+max)/2;min=Math.max(0,Math.floor((mid-10)/5)*5);max=Math.min(100,Math.ceil((mid+10)/5)*5)}
+  const {min,max}=historicalVoteRange(metric,values);
   lastResult=rows;
   const countySeats=new Map();if(!councilTownView()&&!legislativeTownView()&&(kind==='council'||townshipCountySummary()||legislativeMode&&['regional','all'].includes(legislativeBallot)))for(const r of rows.filter(r=>r.elected&&(!legislativeMode||r.electorate==='regional'))){if(!countySeats.has(r.county))countySeats.set(r.county,new Map());const counts=countySeats.get(r.county);counts.set(r.party,(counts.get(r.party)||0)+1)}
   const panelSeats=new Map();

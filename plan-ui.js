@@ -64,7 +64,7 @@ function refreshPlanManager(){
   const row=document.createElement('div');row.className='plan-list-row';
   const title=document.createElement('strong');title.textContent=p.name+(p.id===bundle.activeId?'（当前）':'');row.append(title);
   const project=p.id===bundle.activeId?state:p.project;
-  const counts=document.createElement('span');counts.textContent=Object.keys(project.predictions||{}).length+' 个选区已录入';row.append(counts);
+  const counts=document.createElement('span');const fills=Object.values(project.fills||{}).reduce((n,layer)=>n+Object.keys(layer||{}).length,0);counts.textContent=project.workspaceMode==='prediction'?Object.keys(project.predictions||{}).length+' 个选区已录入':fills+' 条填色记录';row.append(counts);
   const save=document.createElement('button');save.type='button';save.className='button quiet';save.textContent='下载 JSON';save.onclick=()=>download(new Blob([JSON.stringify(project,null,2)],{type:'application/json'}),p.name.replace(/[\\/:*?"<>|]/g,'_')+'.json');row.append(save);list.append(row);
  }
  if(typeof renderPlanComparison==='function')renderPlanComparison(bundle);
@@ -72,6 +72,7 @@ function refreshPlanManager(){
 function handlePlan(action){try{applyPlanAction(action);$('planError').textContent=''}catch(e){$('planError').textContent=e.message||'方案操作失败';$('activePlanSelect').value=planBundle?.activeId||'original'}}
 $('planComparisonOffice').onchange=()=>renderPlanComparison();$('planCompletionMetric').onchange=()=>renderPlanComparison();
 $('managePlans').onclick=()=>{if(window.History2022View?.active()){toast('请先返回岛屿画布');return}$('planError').textContent='';$('planComparisonOffice').value=state.predictionOffice;refreshPlanManager();$('planDialog').showModal()};
+$('saved')?.addEventListener('click',()=>{if(!window.History2022View?.active())$('managePlans').click()});
 $('activePlanSelect').onchange=()=>handlePlan({type:'switch',id:$('activePlanSelect').value});
 $('planRename').onclick=()=>handlePlan({type:'rename',name:$('planNameInput').value});
 $('planCreate').onclick=()=>handlePlan({type:'create',id:'plan-'+Date.now()+'-'+Math.random().toString(36).slice(2,8),name:$('planNameInput').value,project:defaults()});

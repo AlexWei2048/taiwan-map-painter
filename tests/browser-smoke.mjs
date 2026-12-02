@@ -1398,8 +1398,7 @@ test('2022 township and mayor maps navigate by county with actual numeric result
   assert.equal(new Set(row.stops).size,11,'Gradient has distinguishable shade steps: '+row.party);
   assert.equal(row.rates.length,5,'Five share labels for percentage mode: '+row.party);
   assert.equal(row.votes.length,0,'Do not mix vote-count labels into percentage mode: '+row.party);
-  assert.ok(row.rates.every(t=>t.endsWith('%')),'Rate labels include percent units');
-  assert.ok(row.rates.every(t=>t.endsWith('%')),'Rate labels include percent units');
+  assert.deepEqual(row.rates,['0%','25%','50%','75%','100%'],'All share maps use the same absolute scale');
  }
 
  const compactLegend=await page.locator('#legend').textContent();
@@ -1434,7 +1433,7 @@ test('2022 vote percentage and absolute-count maps have distinct color ranges an
  });
  assert.equal(share.rates.length,5);
  assert.equal(share.votes.length,0);
- assert.ok(share.rates.every(t=>/%$/.test(t)));
+ assert.deepEqual(share.rates,['0%','25%','50%','75%','100%']);
  assert.match(share.summary,/得票率渐变/);
  assert.doesNotMatch(share.legend,/按得票率着色|按得票数着色/);
  assert.doesNotMatch(share.legend,/参考|中位数换算/);
@@ -3720,7 +3719,8 @@ test('Mobile shortcuts, expandable site information and touch zoom preserve pred
 test('Management dialogs use available desktop width and stay within mobile viewport',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  
- await page.locator('#managePlans').click();
+ await page.locator('#categoryFuture').click();
+ await page.locator('#saved').click();
  assert.ok((await page.locator('#planDialog').boundingBox()).width>700);
  await page.locator('#planDialog').getByRole('button',{name:'关闭',exact:true}).click();
  await page.locator('#categoryHistory').click();

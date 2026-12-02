@@ -1342,3 +1342,10 @@ dialog.floating-prediction-dialog[id]>.floating-dialog-drag>h2,.floating-window-
  .floating-dialog-drag>form .button{min-height:36px;padding:5px 8px;white-space:nowrap}
  .floating-dialog-corner[data-dialog-resize="nw"],.floating-dialog-corner[data-dialog-resize="ne"]{width:12px;height:12px}
 }
+
+/* Saving applies to the editable canvas, not to historical queries. */
+.save-status-action{appearance:none;background:transparent;border:0;border-radius:6px;font:inherit;font-size:12px;color:var(--small-text-readable,var(--muted));padding:6px 8px;cursor:pointer;white-space:nowrap}
+.save-status-action:hover{text-decoration:underline;background:#edf5e9}
+.save-status-action:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+body.history-mode .save-status{display:none}
+@media(max-width:1000px){.save-status-action{display:none}}
