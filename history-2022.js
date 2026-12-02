@@ -1618,6 +1618,13 @@
   comparisonCache=currentResult?{result:currentResult,snapshot:snapshotData,key,rows:projected}:null;
   return projected;
  }
+ // Elected-only exports from constituency town maps use the original
+ // election districts, not repeated town-level copies of elected candidates.
+ function districtWinnerExportRecords(localRows,districtRows){
+  const key=r=>JSON.stringify([r.county,r.electorate,r.district]);
+  const selected=new Set(localRows.map(key));
+  return districtRows.filter(r=>r.level==='district'&&selected.has(key(r)));
+ }
  function exportRows(){
   const result=currentResult;
   if(!state.exportSettings.winnerTable||!result||(metric==='seats'&&state.exportSettings.candidateScope!=='all')||(historyOverview()&&kind==='mayor'))return [];
@@ -1626,19 +1633,21 @@
   // elected county-wide. Use the county-wide result for elected-only tables
   // instead of misleadingly showing one township's tally as the winner total.
   const countyWinner=kind==='mayor'&&!presidentialMode&&mayorTownView()&&!showAll;
-  const records=(countyWinner?db.mayor.filter(r=>r.level==='county'&&(!county||r.county===county)):legislativeMode&&(legislativeBallot!=='regional'||regionalLegislativeTownView())?legislativeResultRows():recordsInView())
+  const districtWinner=!showAll&&(councilTownView()||regionalLegislativeTownView());
+  const records=(countyWinner?db.mayor.filter(r=>r.level==='county'&&(!county||r.county===county)):districtWinner?districtWinnerExportRecords(recordsInView(),legislativeMode?db.legislative:db.council):legislativeMode&&(legislativeBallot!=='regional'||regionalLegislativeTownView())?legislativeResultRows():recordsInView())
    .filter(r=>!exportPanelFilter||kind!=='council'||r.electorate===exportPanelFilter);
   const totals=new Map();
-  if(countyWinner)for(const row of records)totals.set(row.county,(totals.get(row.county)||0)+row.votes);
+  const officialKey=r=>countyWinner?r.county:JSON.stringify([r.county,r.electorate,r.district]);
+  if(countyWinner||districtWinner)for(const row of records){const key=officialKey(row);totals.set(key,(totals.get(key)||0)+row.votes)}
   const ordered=showAll||legislativeMode&&legislativeBallot==='party'?records:records.filter(r=>r.electorate!=='party'&&isOfficialWinner(r));
-  ordered.sort((a,b)=>councilTownView()?a.county.localeCompare(b.county,'zh')||a.electorate.localeCompare(b.electorate)||a.town.localeCompare(b.town,'zh')||a.district.localeCompare(b.district,'zh',{numeric:true})||b.votes-a.votes:HistoryCore.compareResultRows(a,b,kind));
+  ordered.sort((a,b)=>districtWinner?HistoryCore.compareResultRows(a,b,'council'):councilTownView()?a.county.localeCompare(b.county,'zh')||a.electorate.localeCompare(b.electorate)||a.town.localeCompare(b.town,'zh')||a.district.localeCompare(b.district,'zh',{numeric:true})||b.votes-a.votes:HistoryCore.compareResultRows(a,b,kind));
   return ordered.map(r=>{
    const party=predictionParty(r.party);
    const scope=[allLegislative()||kind==='council'&&r.electorate!=='regional'?electorateName(r.electorate):'',r.county,legislativeMode&&r.electorate==='plains'?'平地少数民族选区':legislativeMode&&r.electorate==='mountain'?'山地少数民族选区':r.town||r.district,legislativeMode&&['plains','mountain'].includes(r.electorate)?r.town:councilTownView()||legislativeTownView()&&r.electorate==='regional'?r.district:''].filter(Boolean).filter((name,i,items)=>items.indexOf(name)===i).join(' · ');
-   const share=countyWinner?(totals.get(r.county)?r.votes/totals.get(r.county)*100:0):(r._share||0);
+   const share=countyWinner||districtWinner?(totals.get(officialKey(r))?r.votes/totals.get(officialKey(r))*100:null):(Number.isFinite(r._share)?r._share:null);
    return {historical:true,presidentialTicket:presidentialMode,estimated:false,district:scope,
     number:r.number,name:displayedCandidateName(r),gender:displayedGender(r),incumbent:r.incumbent===true?'现任':'',party:r.party,color:party.color,logo:logoFor(party),
-    votes:r.votes.toLocaleString('zh-CN'),share:share.toFixed(2)+'%',elected:isOfficialWinner(r),allCandidates:showAll};
+    votes:r.votes.toLocaleString('zh-CN'),share:Number.isFinite(share)?share.toFixed(2)+'%':'—',elected:r.electorate!=='party'&&isOfficialWinner(r),allCandidates:showAll};
   });
  }
  // Export a semantic party assignment, not SVG colors or seat badges.
