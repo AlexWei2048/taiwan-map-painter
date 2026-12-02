@@ -1153,6 +1153,15 @@
      item.textContent=facts.join(' · ');list.append(item);
     }
     details.append(intro,list);
+   }else if(record.unverified_winners){
+    intro.textContent=norm(record.county)+' · '+record.election_date+' 投票 · 待核名单线索，尚未确认为当届当选人。';
+    const list=document.createElement('ul');
+    for(const lead of record.unverified_winners){
+     const item=document.createElement('li');
+     item.textContent=[norm(lead.town),normCandidate(lead.name),record.status||'待原始资料确认'].filter(Boolean).join(' · ');
+     list.append(item);
+    }
+    details.append(intro,list);
    }else if(record.county_party_shares){
     intro.textContent=norm(record.county)+' · '+record.election_date+' 投票 · 全县乡市长选举政党得票率。逐候选人票数待核。';
     const list=document.createElement('ul');
