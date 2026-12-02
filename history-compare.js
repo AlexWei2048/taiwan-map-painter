@@ -647,15 +647,16 @@ function showImportResults(entries,mode){
  importResults.replaceChildren();if(!entries.length)return;
  const bar=element('div','compare-import-actions'),checks=[],confirm=mode==='candidate'?node('input'):null;
  const all=makeButton('全选',()=>{for(const x of checks)x.checked=true;sync()}),none=makeButton('取消全选',()=>{for(const x of checks)x.checked=false;sync()});
- const append=makeButton('导入所选场次',()=>apply(false)),replace=makeButton('替换为所选场次',()=>apply(true));bar.append(all,none,append,replace);
- const sync=()=>{const count=checks.filter(x=>x.checked).length;append.textContent='导入所选 '+count+' 场';replace.textContent='替换为 '+count+' 场';append.disabled=replace.disabled=!count||!!confirm&&!confirm.checked};
+ const append=makeButton('导入所选场次',apply);bar.append(all,none,append);
+ const sync=()=>{const count=checks.filter(x=>x.checked).length;append.textContent='导入所选 '+count+' 场';append.disabled=!count||!!confirm&&!confirm.checked};
  if(confirm){confirm.type='checkbox';const l=element('label','compare-table-toggle');l.append(confirm,node('span','我已核对所选记录确属同一人（含曾用名）'));confirm.onchange=sync;bar.append(l)}
  const wrap=element('div','compare-import-scroll'),table=element('table','history-candidate-table'),head=node('thead'),tr=node('tr');
  for(const v of ['选择','届次','选举／姓名','当届地区','政党','得票数','得票率','当选','身份／范围说明'])tr.append(node('th',v));head.append(tr);table.append(head);const body=node('tbody');
  for(const x of entries){const tr=node('tr'),td=node('td'),check=node('input');check.type='checkbox';check.checked=x.checked;check.setAttribute('aria-label',x.route.year+' '+x.label+' '+x.scope);check.onchange=sync;checks.push(check);td.append(check);tr.append(td);const r=x.record||{};for(const v of [label(x.route.year,x.route.office),x.label,x.scope,x.party||'—',fmtVote(r.votes),fmtShare(r.share),r.elected===true?'当选':r.elected===false?'未当选':'—',x.relation+(x.detail?' · '+x.detail:'')])tr.append(node('td',v));if(x.source&&/^https?:\/\//.test(x.source)){const a=node('a','来源');a.href=x.source;a.target='_blank';a.rel='noopener noreferrer';tr.lastChild.append(node('br'),a)}body.append(tr)}
- table.append(body);wrap.append(table);importResults.append(bar,wrap);sync();
- function apply(clear){const chosen=entries.filter((x,i)=>checks[i].checked);if(!chosen.length||confirm&&!confirm.checked)return;if(clear){for(const c of cards)c.card.remove();cards=[];imported=[]}
-  for(const x of chosen){if(imported.some(y=>y.key===x.key)&&!clear)continue;if(mode==='candidate')x.relation='用户已确认（非独立身份核验）';const c=addCard(x.route);c.importInfo=x;imported.push(x);c.card.insertBefore(element('p','compare-import-note',x.label+' · '+x.scope+' · '+x.relation+(x.record?.listCandidate?'（无个人得票）':'')),c.frame)}
+ table.append(body);wrap.append(table);importResults.append(element('p','data-help','导入后将替换当前全部地图，并按所选场次从地图 1 重新编号。'),bar,wrap);sync();
+ function apply(){const chosen=entries.filter((x,i)=>checks[i].checked);if(!chosen.length||confirm&&!confirm.checked)return;
+  for(const c of cards)c.card.remove();cards=[];imported=[];
+  for(const x of chosen){if(mode==='candidate')x.relation='用户已确认（非独立身份核验）';const c=addCard(x.route);c.importInfo=x;imported.push(x);c.card.insertBefore(element('p','compare-import-note',x.label+' · '+x.scope+' · '+x.relation+(x.record?.listCandidate?'（无个人得票）':'')),c.frame)}
   importPanel.hidden=true;renderSummary();
  }
 }
