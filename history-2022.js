@@ -643,6 +643,16 @@
   for(const r of rows){const key=legislativeRowArea(r);totals.set(key,(totals.get(key)||0)+r.votes)}
   return rows.map(r=>({...r,_share:totals.get(legislativeRowArea(r))?r.votes/totals.get(legislativeRowArea(r))*100:0}));
  }
+ // The group divider follows the actual sticky header, including wrapped mobile headings.
+ let candidateHeaderObserver=null;
+ function syncCandidateHeaderHeight(table){
+  candidateHeaderObserver?.disconnect();
+  candidateHeaderObserver=null;
+  const head=table?.tHead;if(!head)return;
+  const measure=()=>{const height=head.getBoundingClientRect().height;if(height>0)table.style.setProperty('--candidate-head-height',Math.ceil(height)+'px')};
+  measure();
+  if(typeof ResizeObserver!=='undefined'){candidateHeaderObserver=new ResizeObserver(measure);candidateHeaderObserver.observe(head)}
+ }
  function createHistoryElement(tag,className='',text=''){
   const node=document.createElement(tag);if(className)node.className=className;
   if(text!==undefined)node.textContent=text;return node;
@@ -737,7 +747,7 @@
  }
  function showLegislativeRows(){
   renderLegislativeSummary();
-  const root=el('historyResults');root.replaceChildren();
+  const root=el('historyResults');candidateHeaderObserver?.disconnect();candidateHeaderObserver=null;root.replaceChildren();
   const search=normCandidate(el('historySearch').value),partySelect=el('historyResultParty');
   const all=legislativeResultRows(),parties=[...new Set(all.map(r=>r.party))].sort((a,b)=>a.localeCompare(b,'zh'));
   const previous=partySelect?.value||'';
@@ -790,7 +800,7 @@
    if(!partyBallot){const mark=document.createElement('td');if(r.electorate!=='party')appendResultMark(mark,r);tr.append(mark)}
    body.append(tr);
   }
-  table.append(body);wrap.append(table);root.append(wrap);
+  table.append(body);wrap.append(table);root.append(wrap);syncCandidateHeaderHeight(table);
   updateHistoryPager(rows.length);
  }
  function appendMobileCandidateDetails(row,items){
@@ -826,7 +836,7 @@
   const {parties}=resultTableRows(result,kind,search,priorParty);
   if(partySelect){syncHistoryOptions(partySelect,[['全部政党',''],...parties.map(p=>[p,p])]);partySelect.value=parties.includes(priorParty)?priorParty:''}
   const partyFilter=partySelect?.value||'',rows=resultTableRows(result,kind,search,partyFilter).filtered.rows;
-  const root=el('historyResults');root.replaceChildren();
+  const root=el('historyResults');candidateHeaderObserver?.disconnect();candidateHeaderObserver=null;root.replaceChildren();
   resultPage=Math.min(resultPage,Math.max(0,Math.ceil(rows.length/100)-1));
   el('historyPage').textContent='';el('historyPrev').disabled=true;el('historyNext').disabled=true;
   const seats=[...result.partySeats.values()].reduce((a,b)=>a+b,0);
@@ -863,7 +873,7 @@
    appendMobileCandidateDetails(tr,[['号次',values[2]],['性别',values[4]],['选举时现任',values[5]],['得票率',rate.textContent]]);
    body.append(tr)
   }
-  table.append(body);wrap.append(table);root.append(wrap);
+  table.append(body);wrap.append(table);root.append(wrap);syncCandidateHeaderHeight(table);
   updateHistoryPager(rows.length);
  }
  function sharedWomenText(group){
