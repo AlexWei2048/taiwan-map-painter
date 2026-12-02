@@ -143,6 +143,16 @@
       ],
       "outcome": "链接当前不能读取，未核实内容；不作党籍/性别/现任证据。",
       "difficulty": "blocked_access"
+    },
+    {
+      "topic": "1994基隆市议员当届民进党提名独立佐证",
+      "sources": [
+        "https://tm.ncl.edu.tw/article?u=017_087_0000837869"
+      ],
+      "locator": "重修基隆市志 卷首 大事記；國家圖書館臺灣記憶藏品002529769",
+      "outcome": "14名提名者，13人姓名/选区与现存党籍完全吻合；候永利/侯永利异文1人不合并。只核党部提名旁证，不作最终推荐登记/原始名录，不增实值、不改变完整度。结构化证据及自动核对测试已加入。",
+      "difficulty": "completed_independent_nomination_only",
+      "report": "reports/1994-keelung-nomination-evidence-20261202.json"
     }
   ],
   "next": [
@@ -172,8 +182,8 @@
     }
   ],
   "latest_checked": "2026-12-02",
-  "latest_baseline": "7be51c2a15952d7ae8177e85076e293de9006917",
-  "latest_evidence": "reports/1994-taoyuan-council-scope-evidence-20261202.json",
+  "latest_baseline": "11a6e16d14f06bb5c46a388bff0fb535187b10f8",
+  "latest_evidence": "reports/1994-keelung-nomination-evidence-20261202.json",
   "previous_next_queue": [
     {
       "priority": 1,
@@ -248,6 +258,12 @@
     "visual_status": "success",
     "online_independent_verification": "unavailable",
     "new_election_values_this_round": 0,
-    "new_independent_primary_registers_this_round": 0
+    "new_independent_primary_registers_this_round": 0,
+    "new_independent_nomination_corroborations_this_round": 13,
+    "new_independent_publications_this_round": 1,
+    "unresolved_nomination_name_variants": 1,
+    "previous_pages_workflow": 46842973037,
+    "previous_pages_status": "success",
+    "new_commit_validation": "pending"
   }
 }
