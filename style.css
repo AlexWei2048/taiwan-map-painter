@@ -1310,12 +1310,14 @@ body.history-mode #historyCopyPaint{margin:0;min-height:38px}
 .comparison-embedded .comparison-embed-settings>summary:focus-visible{outline:2px solid #147d68;outline-offset:2px}
 .comparison-embedded .comparison-embed-settings[open]>summary{margin-bottom:8px}
 
-/* Loading feedback covers stale geography without changing its saved camera. */
-#canvas.history-loading::after{content:'正在载入所选选举…';position:absolute;inset:0;z-index:9;display:grid;place-items:center;background:#ffffffed;color:#294f40;font-size:15px;font-weight:600;border-radius:inherit}
-#canvas.history-loading #map,#canvas.history-loading #mapNumberKey,#canvas.history-loading .zoom-controls{pointer-events:none}
+/* Loading feedback covers stale geography and results during archive changes. */
+.history-load-overlay{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:24px;background:#fff;color:#294f40;font-size:15px;text-align:center;border-radius:inherit}
+.history-load-overlay[hidden]{display:none}
+.history-load-overlay p{margin:0}
+.history-load-overlay button{min-height:44px;padding-inline:20px}
+body.history-mode:has(#canvas.history-loading) :is(#historyResultSection,#mapNumberKey,.map-topbar){visibility:hidden}
+@media(max-width:700px){.map-topbar,#canvas.history-loading{scroll-margin-top:76px}}
 .comparison-embedded body>.mobile-map-nav{display:none!important}
-
-#canvas.history-load-error::after{content:'选举资料载入失败，请重新选择年份重试。';padding:24px;text-align:center}
 
 .export-preview-options label[hidden]{display:none!important}
 .export-preview-dialog.floating-prediction-dialog .floating-dialog-scroll>#exportPreviewTitle{display:none}

@@ -15,8 +15,20 @@ async function pageFor(t,viewport){
  t.after(()=>assert.deepEqual(errors,[],'No application exceptions'));
  await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor();assert.equal(await page.locator('#loadError').isVisible(),false);return page;
 }
-async function download(page,selector){const event=page.waitForEvent('download');await page.locator(selector).click();const path=await(await event).path();return readFile(path,'utf8')}
-async function exportSvg(page){await page.locator('.export-menu summary').click();return download(page,'#exportSvg')}
+async function download(page,selector){
+ const [event]=await Promise.all([page.waitForEvent('download'),page.locator(selector).click()]);
+ return readFile(await event.path(),'utf8');
+}
+async function openExportPreview(page){
+ await page.locator('.export-menu summary').click();
+ await page.locator('#previewExport').click();
+}
+async function exportSvg(page){
+ await openExportPreview(page);
+ const svg=await download(page,'#previewExportSvg');
+ await page.locator('#closeExportPreview').click();
+ return svg;
+}
 async function selectMayor(page){await page.locator('#county').selectOption({label:'台北市'});await page.locator('#editPrediction').click();await page.getByRole('radio',{name:'预测蒋万安当选',exact:true}).check();await page.locator('#savePrediction').click()}
 async function enterRates(page){
  await page.locator('#predictionDisplay').selectOption('topVote');await page.locator('#editPrediction').click();
@@ -470,8 +482,8 @@ test('Historical detail insets use the same party colors as their main map',asyn
  assert.ok(colors.every(row=>row.main&&row.main===row.detail&&row.detail!=='#edf1e9'));
 });
 test('Compact export and preview are available at mobile width',async t=>{
- const page=await pageFor(t,{width:390,height:844});await page.locator('.export-menu summary').click();assert.equal(await page.locator('#exportSvg').isVisible(),true);
- assert.equal(await page.locator('#exportLayout').count(),0);await page.locator('#previewExport').click();assert.equal(await page.locator('#previewLayout').count(),0);await page.waitForFunction(()=>document.querySelector('#exportPreviewStatus').textContent.includes('像素'));
+ const page=await pageFor(t,{width:390,height:844});await openExportPreview(page);
+ assert.equal(await page.locator('#exportLayout').count(),0);assert.equal(await page.locator('#previewLayout').count(),0);await page.waitForFunction(()=>document.querySelector('#exportPreviewStatus').textContent.includes('像素'));
  assert.equal(await page.locator('#exportPreviewImage').isVisible(),true);await page.locator('#closeExportPreview').click();
  await page.evaluate(()=>{state.exportSettings.layout='complete'});
  const svg=await exportSvg(page);assert.ok(!svg.includes('data-export-detail-maps'));assert.ok(svg.includes('data-map-number-key='),'Compact exports preserve every administrative number mapping');
@@ -1516,22 +1528,22 @@ test('All exported image titles and filenames preserve the office even with a cu
 });
 test('Image export candidate range switches between elected and all historical candidates',async t=>{
  const page=await pageFor(t);await page.locator('#categoryHistory').click();
- await page.locator('#historyOffice').selectOption('mayor');
- await page.locator('.export-menu summary').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
+ await openExportPreview(page);
  const winners=await page.evaluate(()=>History2022View.exportRows());
  assert.ok(winners.length>0&&winners.every(r=>r.elected));
- await page.locator('#exportCandidateScope').selectOption('all');
+ await page.locator('#previewCandidateScope').selectOption('all');
  const all=await page.evaluate(()=>History2022View.exportRows());
  assert.ok(all.length>winners.length&&all.some(r=>!r.elected));
  const fullSvg=await page.evaluate(()=>preparedExportSvg());
  const count=await page.evaluate(s=>new DOMParser().parseFromString(s,'image/svg+xml').querySelectorAll('[data-export-winner-entry]').length,fullSvg);
  assert.equal(count,all.length);
- await page.locator('#exportCandidateScope').selectOption('winners');
+ await page.locator('#previewCandidateScope').selectOption('winners');
  const shortSvg=await page.evaluate(()=>preparedExportSvg());
  const selectedCount=await page.evaluate(s=>new DOMParser().parseFromString(s,'image/svg+xml').querySelectorAll('[data-export-winner-entry]').length,shortSvg);
  assert.equal(selectedCount,winners.length);
- await page.locator('#exportWinnerTable').uncheck();
- assert.equal(await page.locator('#exportCandidateScope').isDisabled(),true);
+ await page.locator('#previewWinnerTable').uncheck();
+ assert.equal(await page.locator('#previewCandidateScope').isDisabled(),true);
  const none=await page.evaluate(()=>preparedExportSvg());
  assert.doesNotMatch(none,/data-export-winner-entry/);
 });
@@ -2869,6 +2881,7 @@ test('Official Kaohsiung 2008–2016 village splits fill exactly one historic co
  for(const year of [2008,2012,2016]){
   await page.locator('#historyYear').selectOption(String(year));
   await page.waitForFunction(y=>History2022View.year()===y&&History2022View.legislativeFeatures().length===73,year);
+  await page.locator('#historyScale').selectOption('district');
   const result=await page.evaluate(async y=>{
    const villages=await HistoryLegislative.loadKaohsiungVillages(y);
    const north8=new Set(['复国里','竹中里','竹北里','兴东里','竹西里','竹东里','竹内里','竹南里']);
@@ -3781,7 +3794,7 @@ test('Full plan backup merges without replacing current forecast',async t=>{
 test('Observation topics remain isolated from the history map and removed batch download stays absent',async t=>{
  const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryAnalysis').click();
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
- await page.locator('[data-observation="seats"]').click();
+ await page.locator('#observationAnalysisGroup').click();
  await page.locator('#observationContent svg[aria-label="政党半圆形席次构成图"]').waitFor({timeout:60000});
  assert.equal(await page.locator('#observationContent svg[aria-label="政党半圆形席次构成图"] circle').count(),22);
  assert.equal(await page.locator('#mapWithKey').isVisible(),false);
@@ -3932,8 +3945,8 @@ test('Observation evolution changes verified county map by election year and exp
 test('Observation topic selection is exclusive even after history workspace updates and modal close',async t=>{
  const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryAnalysis').click();
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&window.HistoryObservation);
- const active=()=>page.locator('#analysisViews button[aria-pressed="true"]').evaluateAll(nodes=>nodes.map(n=>n.id||n.dataset.observation));
- await page.locator('[data-observation="seats"]').click();assert.deepEqual(await active(),['seats']);
+ const active=()=>page.locator('#analysisViews button[aria-pressed="true"]:not(#observationAnalysisGroup), #observationSubViews button[aria-pressed="true"]:visible').evaluateAll(nodes=>nodes.map(n=>n.id||n.dataset.observation));
+ await page.locator('#observationAnalysisGroup').click();assert.deepEqual(await active(),['seats']);
  await page.evaluate(()=>window.HistoryWorkspace.render());assert.deepEqual(await active(),['seats']);
  assert.equal(await page.locator('#historyViewTrends').evaluate(n=>n.classList.contains('active')),false);
  assert.equal(await page.locator('#historyTrendsPanel').isVisible(),false);
@@ -3979,6 +3992,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
  test('Searchable native select and export preview settings reuse existing selection and export logic',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
+ await page.locator('#categoryFuture').click();
  await page.locator('[data-find-select="county"]').click();
  const finder=page.locator('#optionFinderQuery');await finder.fill('');
  await finder.press('ArrowDown');assert.equal(await page.locator('#optionFinderResults button').first().evaluate(e=>e===document.activeElement),true);
@@ -4230,3 +4244,66 @@ test('Independent election comparison content is visible inside the floating win
 test('Independent election comparison archive import lists candidates without assuming identity and toggles data tables',async t=>{const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();await page.getByRole('button',{name:'按候选人导入'}).click();const form=page.locator('.compare-import-panel form');await form.locator('input[type=text]').fill('蔡英文');await form.locator('select').selectOption('president');await form.getByRole('button',{name:'查询可导入场次'}).click();const results=page.locator('.compare-import-results');await results.locator('tbody tr').first().waitFor({timeout:90000});assert.ok(await results.locator('tbody tr').count()>=3);assert.equal(await results.locator('tbody input:checked').count(),0);const oldFrames=await page.locator('.compare-atlas-frame').elementHandles();const count=await results.locator('tbody input').count();await results.getByRole('button',{name:'全选',exact:true}).click();assert.equal(await results.getByRole('button',{name:/导入所选/}).isDisabled(),true);await results.getByLabel('我已核对所选记录确属同一人（含曾用名）').check();await results.getByRole('button',{name:/导入所选/}).click();assert.equal(await page.locator('.compare-election-card').count(),count);assert.equal(await page.locator('.compare-card-number').first().textContent(),'地图 1');for(const frame of oldFrames)assert.equal(await frame.evaluate(el=>el.isConnected),false);await page.getByLabel('显示数据表格').uncheck();assert.equal(await page.locator('.compare-multi-summary').isVisible(),false);await page.getByLabel('显示数据表格').check();assert.equal(await page.locator('.compare-multi-summary').isVisible(),true);});
 
 test('Independent election comparison archive import preserves municipality merger scopes',async t=>{const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();await page.getByRole('button',{name:'按地区导入'}).click();const form=page.locator('.compare-import-panel form');await form.locator('select').nth(0).selectOption('county');await form.locator('select').nth(1).selectOption('mayor');await form.locator('select').nth(2).selectOption('台中市');await form.getByRole('button',{name:'查询可导入场次'}).click();const result=page.locator('.compare-import-results');await result.locator('tbody tr').first().waitFor({timeout:90000});assert.match(await result.textContent(),/合并前县/);assert.match(await result.textContent(),/合并前市/);assert.match(await result.textContent(),/合并后市/);assert.equal(await page.locator('.compare-election-card').count(),2);await result.getByRole('button',{name:'取消全选',exact:true}).click();assert.equal(await result.getByRole('button',{name:/导入所选/}).isDisabled(),true);await result.locator('tbody input').last().check();await result.getByRole('button',{name:/导入所选/}).click();assert.equal(await page.locator('.compare-election-card').count(),1);assert.equal(await page.locator('.compare-card-number').textContent(),'地图 1');assert.match(await page.locator('.compare-import-note').textContent(),/台中市/);});
+
+test('History archive masks stale results and retries the selected year after a request fails',async t=>{
+ const page=await pageFor(t,{width:390,height:844});
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
+ const asset='**/assets/history-local-2018.json*';
+ await page.route(asset,route=>route.fulfill({status:503,body:'Unavailable'}),{times:1});
+ await page.locator('#historyYear').selectOption('2018');
+ const retry=page.locator('#canvas').getByRole('button',{name:'重试',exact:true});
+ await retry.waitFor({state:'visible'});
+ assert.equal(await page.locator('#historyResultSection').isVisible(),false);
+ assert.equal(await page.locator('#map').getAttribute('inert'),'');
+ assert.equal(await page.locator('#mobileResultsJump').isDisabled(),true);
+ await retry.click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2018&&document.querySelector('#historyLoadStatus').hidden);
+ assert.match(await page.locator('#scopeTitle').innerText(),/2018/);
+ assert.equal(await page.locator('#map').getAttribute('inert'),null);
+ assert.equal(await page.locator('#mobileResultsJump').isEnabled(),true);
+
+ await page.route('**/assets/history-president-2024.json*',route=>route.fulfill({status:503,body:'Unavailable'}),{times:1});
+ await page.locator('#historyOffice').selectOption('president');
+ await retry.waitFor({state:'visible'});
+ assert.equal(await page.locator('#historyOffice').inputValue(),'president');
+ assert.equal(await page.locator('#historyYear').inputValue(),'2024');
+ await retry.click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2024&&document.querySelector('#historyLoadStatus').hidden);
+ assert.match(await page.locator('#scopeTitle').innerText(),/2024.*台湾地区领导人/);
+});
+
+test('Mobile analysis shortcut lands on analysis and focuses its heading',async t=>{
+ const page=await pageFor(t,{width:390,height:844});
+ await page.locator('#categoryAnalysis').click();
+ await page.getByRole('button',{name:'查看分析',exact:true}).click();
+ assert.equal(await page.evaluate(()=>document.activeElement.id),'analysisWorkspaceTitle');
+ await page.waitForFunction(()=>{
+  const heading=document.querySelector('#analysisWorkspaceTitle').getBoundingClientRect();
+  return heading.top>=60&&heading.bottom<innerHeight/2;
+ });
+});
+
+test('Export downloads the displayed preview and uses its dimensions for PNG and PDF',async t=>{
+ const page=await pageFor(t,{width:390,height:844});
+ await page.locator('#categoryFuture').click();
+ await openExportPreview(page);
+ await page.locator('#previewNote').fill('本次导出核验');
+ await page.locator('#refreshExportPreview').click();
+ await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
+ const preview=await page.locator('#exportPreviewImage').evaluate(async image=>(await fetch(image.src)).text());
+ const svg=await download(page,'#previewExportSvg');
+ assert.equal(svg,preview);
+ assert.match(svg,/本次导出核验/);
+ const [width,height]=svg.match(/<svg[^>]*width="(\d+)" height="(\d+)"/).slice(1).map(Number);
+ const format=async id=>{
+  const [item]=await Promise.all([page.waitForEvent('download'),page.locator(id).click()]);
+  return readFile(await item.path());
+ };
+ const png=await format('#previewExportPng');
+ assert.equal(png.readUInt32BE(16),width*3);
+ assert.equal(png.readUInt32BE(20),height*3);
+ const pdf=await format('#previewExportPdf');
+ assert.equal(pdf.subarray(0,8).toString(),'%PDF-1.4');
+ assert.match(pdf.toString('latin1'),new RegExp(`/Width ${width*3} /Height ${height*3}\\b`));
+});

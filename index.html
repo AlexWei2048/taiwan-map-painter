@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#147d68" name="theme-color"/><meta content="岛屿调色盘是一个免费的、面向中国大陆及其他简体中文用户的台湾地区选举可视化工具，主要服务于相关研究者及爱好者，提供交互式地图填色、历届选举数据查询与可视化等功能，致力于让选举数据的获取、分析与呈现更加便捷、直观。" name="description"/><title>岛屿调色盘</title><link rel="icon" type="image/webp" sizes="160x160" href="assets/island-palette-logo.webp?v=20261103"/><link href="style.css?v=20261203-usability1" rel="stylesheet"/><link rel="preload" as="fetch" href="assets/map-base.json?v=20261031-split-v25" crossorigin="anonymous"/><style>[data-election-fixed-choice]{display:none!important}</style><link rel="stylesheet" href="history-observation-ux.css?v=20261203-usability1"/><link rel="stylesheet" href="guestbook.css?v=20261128-v8"/><style>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#147d68" name="theme-color"/><meta content="岛屿调色盘是一个免费的、面向中国大陆及其他简体中文用户的台湾地区选举可视化工具，主要服务于相关研究者及爱好者，提供交互式地图填色、历届选举数据查询与可视化等功能，致力于让选举数据的获取、分析与呈现更加便捷、直观。" name="description"/><title>岛屿调色盘</title><link rel="icon" type="image/webp" sizes="160x160" href="assets/island-palette-logo.webp?v=20261103"/><link href="style.css?v=20261203-usability3" rel="stylesheet"/><link rel="preload" as="fetch" href="assets/map-base.json?v=20261031-split-v25" crossorigin="anonymous"/><style>[data-election-fixed-choice]{display:none!important}</style><link rel="stylesheet" href="history-observation-ux.css?v=20261203-usability1"/><link rel="stylesheet" href="guestbook.css?v=20261128-v8"/><style>
 /* Workspace refresh: prioritize task controls, preserve chart geometry and mobile behavior. */
 @media(min-width:901px){
  .workspace{max-width:1680px;grid-template-columns:clamp(288px,22vw,340px) minmax(0,1fr)}
@@ -95,7 +95,7 @@
 
 <script defer src="town-prediction-ui.js?v=20261130-return-county1"></script>
 
-<script defer src="history-loader.js?v=20261203-usability2"></script>
+<script defer src="history-loader.js?v=20261203-usability3"></script>
 
 <script defer src="workspace-categories.js?v=20261203-usability1"></script>
 
@@ -103,7 +103,7 @@
 
 <script defer src="import-ui.js?v=20261101-functional-review-v57"></script>
 
-<script defer src="export-ui.js?v=20261203-usability1"></script>
+<script defer src="export-ui.js?v=20261203-usability3"></script>
 
 <script defer src="prediction-vote-entry.js?v=20261103-council-winners-v96"></script>
 
@@ -191,10 +191,15 @@
 (()=>{
  const scroll=(target,focus)=>{const el=document.querySelector(target);if(!el||!el.getClientRects().length)return;const destination=document.querySelector(focus);if(destination?.getClientRects().length)destination.focus({preventScroll:true});el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})};
  document.getElementById('mobileSettingsJump').onclick=()=>scroll('.workspace-categories','.workspace-categories [aria-selected="true"]');
- document.getElementById('mobileMapJump').onclick=()=>scroll('.map-column','#scopeTitle');
+ document.getElementById('mobileMapJump').onclick=()=>{
+  if(window.SiteWorkspaceCategories?.group()==='analysis')scroll('#analysisResultSection','#analysisWorkspaceTitle');
+  else if(document.querySelector('#canvas.history-loading'))scroll('#canvas','.history-load-overlay p');
+  else scroll('.map-topbar','#scopeTitle');
+ };
  document.getElementById('mobileResultsJump').onclick=()=>{
   const group=window.SiteWorkspaceCategories?.group()||'future';
   if(group==='history'){
+   if(document.getElementById('historyResultSection').inert)return;
    if(window.HistoryWorkspace?.selection().view!=='candidates')document.getElementById('historyViewCandidates').click();
    scroll('#historyResultSection','#historyWorkspaceTitle');
   }else if(group==='analysis')scroll('#analysisResultSection','#analysisWorkspaceTitle');
@@ -202,7 +207,7 @@
  };
 })();
 </script>
-<script defer src="site-usability.js?v=20261203-usability1"></script>
+<script defer src="site-usability.js?v=20261203-usability3"></script>
 <script defer src="guestbook-config.js?v=20261128-v2"></script><script defer src="guestbook.js?v=20261128-v8"></script>
 <script>
 /* Keep electorate labels specific to the selected office, including dynamically rebuilt options. */
