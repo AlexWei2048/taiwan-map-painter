@@ -1,0 +1,61 @@
+name: Apply verified 1994 judicial candidate evidence
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/20261202-judicial-candidate-evidence.yml']
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply and test scoped evidence
+        run: |
+          node scripts/apply_1994_judicial_candidate_evidence.cjs
+          node --test tests/history-1994-judicial-candidate-evidence.test.cjs tests/history-1994-township-evidence-sync.test.cjs tests/history-1994-nantou-partial.test.cjs tests/history-1994-judicial-crosscheck.test.cjs
+      - name: Rebuild and verify
+        run: |
+          node scripts/build_history_trend_summaries.cjs
+          node scripts/build_history_trend_summaries.cjs --check
+          node --test tests/history-trend-summary.test.cjs tests/history-local.test.cjs
+          cp reports/data-completeness.md /tmp/prior-completeness.md
+          node scripts/audit_data_completeness.cjs
+          node scripts/export_core_gap_diagnostics.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node -e 'const m=require("./reports/data-completeness.matrix.json");const a=[];for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!["core","recorded","na"].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==="core"&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});require("fs").writeFileSync("reports/core-completeness-remaining-20261202.json",JSON.stringify({revision:m.revision,remaining:a},null,2)+"\n");const report=require("./reports/data-completeness.json");console.log("NEW_COUNTS",JSON.stringify(report.counts));if(report.errors.length)throw Error(JSON.stringify(report.errors))'
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('reports/data-completeness.md');old=Path('/tmp/prior-completeness.md').read_text('utf8');marker='## 人工复核与下一阶段优先级'
+          if marker in old:p.write_text(p.read_text('utf8').rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf8')
+          PY
+          node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+      - name: Commit validated results
+        run: |
+          cat >> reports/data-completeness-chat-handoff-20261202.md <<'EOF'
+
+          ## 接续：1994年司法名录证据
+          - 竹山镇新收录郑印清、洪诗鸣两名竞选阶段参选姓名，最高法院84年度台上字4693号转述原审认定；最终票表、号次、票数、性别、党籍、现任及当选字段保持null，不采信退选传闻。新增部分候选记录2，不增加完整票表。
+          - 新竹市第4选区最高法院85年度台上字529号记载11个号次，10个姓名精确一致，10号黄锦燕与现有李黄锦燕异文待原始清册，不更改任何议员字段。独立证据及测试在 reports/1994-judicial-candidate-evidence-20261202.json 和 tests/history-1994-judicial-candidate-evidence.test.cjs；不等同当届选委会原始清册，不提升核心完整度。
+          - 原台南市1994选举总务报告及续修台南市志卷七仅找到书目；新竹市志馆藏图片此前不可读，仍需取原件；二仑乡长任期日期重叠，不据此新增现任字段。寿丰乡两人已录入，不重复计数。
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f sources/history-1994-township.json assets/history-local-1994.json reports/1994-township-backfill-queue.json
+          git add history-local.js history-2022.js history-loader.js index.html map-v60.html reports/data-completeness-chat-handoff-20261202.md
+          git add -f assets/history-trend-summary-v1 reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git commit -m 'Backfill two 1994 campaign candidate records and verify judicial name list'
+          git push origin HEAD:main
