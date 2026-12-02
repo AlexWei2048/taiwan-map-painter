@@ -1425,6 +1425,40 @@
   if(!choices.has(selectedCandidate))selectedCandidate=choices.keys().next().value||'';
   syncHistoryOptions(el('historyCandidate'),[...choices].map(([id,r])=>[isPartyVote?r.party:(presidentialMode?'':r.county+' · ')+displayedCandidateName(r)+' · '+r.party,id]));el('historyCandidate').value=selectedCandidate;
  }
+ // Shared presentation for district and geographic candidate results.
+ function appendDialogCandidateRow(body,{number,name,gender,incumbent,party,votes,share,officialWinner,markWinner=officialWinner},partyBallotDialog=false){
+  const tr=document.createElement('tr');
+  if(officialWinner)tr.className='history-elected-row';
+  const incumbentText=incumbentLabel({incumbent}),shareText=Number.isFinite(share)?share.toFixed(2)+'%':'—';
+  const hiddenColumns=partyBallotDialog?new Set([0,2,3,4,7,8]):new Set();
+  const values=[number||'—',partyBallotDialog?party:name,gender||'—',incumbentText,party,Number.isFinite(votes)?votes.toLocaleString('zh-CN'):'—',shareText,''];
+  for(const [i,value] of values.entries()){
+   if(hiddenColumns.has(i))continue;
+   const td=document.createElement('td');
+   if(i===3&&incumbent==null)td.title='现任资料缺失';
+   const logo=i===4||partyBallotDialog&&i===1?logoFor(predictionParty(party)):'';
+   if(logo){const img=document.createElement('img');img.src=logo;img.alt='';const cell=document.createElement('span');cell.className='history-party-cell';cell.append(img,value);td.append(cell)}
+   if(i===7){if(markWinner){const mark=document.createElement('img');mark.src='assets/elected-mark.png';mark.alt='当选';mark.width=18;mark.height=18;td.append(mark)}}
+   else if(i===3)appendIncumbentTag(td,value);
+   else if(!logo)td.append(value);
+   tr.append(td);
+  }
+  if(!partyBallotDialog)appendMobileCandidateDetails(tr,[['号次',number],['性别',gender],['选举时现任',incumbentText],['得票率',shareText]]);
+  body.append(tr);
+  return tr;
+ }
+ function renderTownCandidateTable(rows,town,parentTable){
+  const total=rows.reduce((n,r)=>n+r.votes,0);
+  const wrap=document.createElement('div'),table=document.createElement('table');
+  wrap.className=parentTable.parentElement.className;wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label',town+'候选人得票表');
+  table.className=parentTable.className;table.append(parentTable.tHead.cloneNode(true));
+  const body=table.createTBody();
+  const ballot=r=>{const n=Number(r.ballot_number);return Number.isSafeInteger(n)&&n>0?n:Infinity};
+  for(const r of [...rows].sort((a,b)=>b.votes-a.votes||ballot(a)-ballot(b)||String(a.name).localeCompare(String(b.name),'zh-CN'))){
+   appendDialogCandidateRow(body,{number:r.ballot_number,name:normCandidate(r.name),gender:norm(r.gender),incumbent:r.incumbent,party:normalizeParty(r.party),votes:r.votes,share:total>0?r.votes/total*100:null,officialWinner:r.elected===true});
+  }
+  wrap.append(table);return wrap;
+ }
  function renderCouncilTownDetail(contest){
   document.getElementById('historyCouncilTownDetail')?.remove();
   if(legislativeMode||presidentialMode||kind!=='council'||councilTownView()||!contest||!snapshotData)return;
@@ -1447,7 +1481,7 @@
     const note=document.createElement('p');
     note.textContent=item.geographic_method==='contained_town_scope_identity'?'本选区得票全部归于同一乡镇市区；仅统计本选区，不代表该乡镇全部选举票。':item.geographic_method==='single_town_scope_identity_from_existing_returns'?'该选区仅含一个乡镇市区，得票直接沿用已收录的选区结果；来源证据与原选区相同。':'乡镇明细已与各候选人的选区总票及选区有效票核对。';
     if(year===1994)note.append(' 1994年仅部分选区有明细。');if(year===2026&&snap.publicationStatus!=='certified')note.append(' 2026年开票结果，尚待正式公告。');
-    note.append(' 得票率以同一选区、同一乡镇市区的有效候选人票为分母；当地得票不代表当选。');
+    note.append(' 各乡镇市区按当地得票数从高到低排序，得票率以当地本选区有效票为分母；当选标记依据整个选区的选举结果，不代表当地得票排名。');
     if(item.source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 数据来源';note.append(link)}
     content.append(note);
     const towns=new Map();
@@ -1456,14 +1490,7 @@
      const total=rows.reduce((n,r)=>n+r.votes,0),label=document.createElement('p');label.textContent=town+' · 有效票 '+total.toLocaleString('zh-CN');content.append(label);
      const p=item.town_profiles?.find(p=>p.town===town);
      if(p){const fmt=v=>Number.isSafeInteger(v)?v.toLocaleString('zh-CN'):'—';const stats=document.createElement('p');stats.textContent='选举人数 '+fmt(p.registered_voters)+' · 投票人数 '+fmt(p.ballots_cast)+' · 无效票 '+fmt(p.invalid_votes)+' · 投票率 '+(p.registered_voters>0&&Number.isSafeInteger(p.ballots_cast)?(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%':'—');if(p.original_town_subtotal)stats.append(' · 原汇总有误，已按投开票所核对修正');if(item.town_profile_source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.town_profile_source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 统计来源';stats.append(link)}content.append(stats)}
-     const wrap=document.createElement('div'),table=document.createElement('table'),head=table.createTHead().insertRow(),body=table.createTBody();
-     wrap.className='history-table-wrap';table.className='history-candidate-table';
-     for(const h of ['号次','候选人','政党','得票数','得票率']){const th=document.createElement('th');th.scope='col';th.textContent=h;head.append(th)}
-     for(const r of [...rows].sort((a,b)=>b.votes-a.votes||Number(a.ballot_number)-Number(b.ballot_number))){
-      const tr=body.insertRow();
-      for(const v of [r.ballot_number,r.name,r.party,r.votes.toLocaleString('zh-CN'),total?(r.votes/total*100).toFixed(2)+'%':'—'])tr.insertCell().textContent=v??'—';
-     }
-     wrap.append(table);content.append(wrap);
+     content.append(renderTownCandidateTable(rows,town,el('historyDialogRows').closest('table')));
     }
    }catch(error){if(details.isConnected&&snapshotData===snap)content.textContent='分区得票读取失败：'+error.message+'。收起后可重试。';started=false}
   });
@@ -1492,18 +1519,8 @@
   missing.textContent='本选区历史资料缺少'+[...hiddenColumns].map(i=>table.tHead.rows[0].cells[i].textContent).join('、')+'字段。';
   body.replaceChildren();
   for(const r of [...rows].sort((a,b)=>b.votes-a.votes)){
-   const tr=document.createElement('tr');
-   if(isOfficialWinner(r))tr.className='history-elected-row';
-   for(const [i,value] of [r.number||'—',partyBallotDialog?r.party:displayedCandidateName(r)+((councilTownView()||legislativeTownView()&&r.electorate==='regional')&&r.district?' · '+r.district:''),displayedGender(r),incumbentLabel(r),r.party,r.votes.toLocaleString('zh-CN'),(r._share||0).toFixed(2)+'%',''].entries()){
-    if(hiddenColumns.has(i))continue;
-    const td=document.createElement('td');
-    if(i===3&&r.incumbent==null)td.title='现任资料缺失';
-    const logo=i===4||partyBallotDialog&&i===1?logoFor(predictionParty(r.party)):'';
-    if(logo){const img=document.createElement('img');img.src=logo;img.alt='';const party=document.createElement('span');party.className='history-party-cell';party.append(img,value);td.append(party)}
-    if(i===7){if(r.electorate!=='party')appendResultMark(td,r)}else if(i===3)appendIncumbentTag(td,value);else if(!logo)td.append(value);tr.append(td);
-   }
-   if(!partyBallotDialog)appendMobileCandidateDetails(tr,[['号次',r.number],['性别',displayedGender(r)],['选举时现任',incumbentLabel(r)],['得票率',(r._share||0).toFixed(2)+'%']]);
-   body.append(tr);
+   const officialWinner=isOfficialWinner(r);
+   appendDialogCandidateRow(body,{number:r.number,name:displayedCandidateName(r)+((councilTownView()||legislativeTownView()&&r.electorate==='regional')&&r.district?' · '+r.district:''),gender:displayedGender(r),incumbent:r.incumbent,party:r.party,votes:r.votes,share:r._share||0,officialWinner,markWinner:officialWinner&&r.electorate!=='party'},partyBallotDialog);
   }
   el('historyDialogMessage').textContent=!rows.length?(noElection(f)?yearLabel()+'年本区域不举行乡镇市区长选举。':'暂无该层级的历史数据。'):district?
    '应选 '+district.seats+' 席 · 妇保 '+(sharedWomenText(district.womenReservedGroup)||(district.womenReserved==null?'暂无资料':district.womenReserved+' 席'))+' · 有效票 '+rows.reduce((n,r)=>n+r.votes,0).toLocaleString('zh-CN'):
@@ -1575,9 +1592,8 @@
   renderCouncilTownDetail(contest);
   if(contest.reserved_seats_method==='statutory')el('historyDialogMessage').append(' · 妇保按当届规定计算');
   if(contest.source_url)appendContestSource(contest);
-  for(const r of [...rows].sort((a,b)=>b.votes-a.votes)){const tr=document.createElement('tr');if(r.elected_official)tr.className='history-elected-row';for(const [i,value] of [r.ballot_number||'—',r.candidate_name,r.gender||'—',r.incumbent_at_election===true?'现任':'',r.party_name,r.votes.toLocaleString('zh-CN'),Number(r.vote_share||0).toFixed(2)+'%',''].entries()){const td=document.createElement('td');if(i===7&&r.elected_official){const mark=document.createElement('img');mark.src='assets/elected-mark.png';mark.alt='当选';mark.width=18;mark.height=18;td.append(mark)}else if(i===4){const logo=logoFor(predictionParty(value));if(logo){const img=document.createElement('img');img.src=logo;img.alt='';const party=document.createElement('span');party.className='history-party-cell';party.append(img,value);td.append(party)}else td.textContent=value}else if(i===3)appendIncumbentTag(td,value);else td.textContent=value;if(i===3&&r.incumbent_at_election==null)td.title='现任资料缺失';tr.append(td)}
-   appendMobileCandidateDetails(tr,[['号次',r.ballot_number],['性别',r.gender],['选举时现任',tr.cells[3].textContent],['得票率',tr.cells[6].textContent]]);
-   body.append(tr)
+  for(const r of [...rows].sort((a,b)=>b.votes-a.votes)){
+   appendDialogCandidateRow(body,{number:r.ballot_number,name:normCandidate(r.candidate_name),gender:norm(r.gender),incumbent:r.incumbent_at_election,party:normalizeParty(r.party_name),votes:r.votes,share:Number(r.vote_share||0),officialWinner:r.elected_official===true});
   }
   const overviewButton=el('historyDialogOverview');
   if(overviewButton){overviewButton.hidden=false;overviewButton.textContent='查看本选区概况';
