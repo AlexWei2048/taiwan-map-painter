@@ -77,7 +77,8 @@
   if(office==='council'&&selection.scope==='town'){
    const towns=new Set((indexed.snapshot.councilTownData?.districtRows||indexed.snapshot.councilTownData?.rows||[]).filter(r=>r.county===county&&(selection.electorate==='all'||!selection.electorate||selection.electorate===r.electorate||selection.electorate==='minority'&&r.electorate!=='regional')).map(r=>r.town));
    for(const item of selection.towns||[])if(item.county===county&&item.name)towns.add(item.name);
-   areas=[...towns].sort((a,b)=>a.localeCompare(b,'zh',{numeric:true})).map(town=>({value:town,label:town}));
+   const rows=(indexed.snapshot.councilTownData?.districtRows||indexed.snapshot.councilTownData?.rows||[]).filter(r=>r.county===county&&(selection.electorate==='all'||!selection.electorate||selection.electorate===r.electorate||selection.electorate==='minority'&&r.electorate!=='regional'));
+   areas=[...towns].sort((a,b)=>a.localeCompare(b,'zh',{numeric:true})).flatMap(town=>{const groups=[...new Map(rows.filter(r=>r.town===town).map(r=>[r.electorate+'|'+r.district,r])).values()];return groups.length>1?groups.map(r=>({value:'town:'+town+'|'+r.electorate+'|'+r.district,label:town+' · '+r.district+' · '+(labels[r.electorate]||r.electorate)})):[{value:town,label:town}]});
   }else if(office==='council'||office==='township'){
    areas=source.contests.filter(c=>c.county_name===county).sort((a,b)=>Core.compareResultRows(a,b,office))
     .map(c=>({value:c.contest_id,label:office==='council'?
@@ -113,13 +114,15 @@
   return{counties,areas};
  }
  const councilTownKey=r=>r.county+'|'+r.electorate+'|'+r.town+'|'+r.district;
+ const selectedTown=(r,area)=>!area||(area.startsWith('town:')?area.slice(5)===r.town+'|'+r.electorate+'|'+r.district:r.town===area);
+ const councilTownProfile=(data,key,part)=>{const p=data.districtProfiles?.[key];if(p)return p;const r=part[0],old=data.profiles?.[r.county+'|'+r.electorate+'|'+r.town];return old&&old.valid_votes===part.reduce((n,x)=>n+x.votes,0)&&new Set((data.districtRows||data.rows||[]).filter(x=>x.county===r.county&&x.electorate===r.electorate&&x.town===r.town).map(x=>x.district)).size===1?old:{}};
  function councilTownResult(indexed,selection={}){
   const county=String(selection.county||''),area=String(selection.area||''),electorate=selection.electorate||'all';
-  const data=indexed?.snapshot?.councilTownData||{},rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!county||r.county===county)&&(!area||r.town===area)&&(electorate==='all'||electorate===r.electorate||electorate==='minority'&&r.electorate!=='regional'));
+  const data=indexed?.snapshot?.councilTownData||{},rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!county||r.county===county)&&selectedTown(r,area)&&(electorate==='all'||electorate===r.electorate||electorate==='minority'&&r.electorate!=='regional'));
   const groups=new Map(),contests=[],candidacies=[],summaries=[];
   for(const r of rows){const k=councilTownKey(r),a=groups.get(k)||[];a.push(r);groups.set(k,a)}
   for(const [key,part] of groups){
-   const first=part[0],p=data.districtProfiles?.[key]||{},valid=part.reduce((n,r)=>n+r.votes,0),id='council-town:'+key;
+   const first=part[0],p=councilTownProfile(data,key,part),valid=part.reduce((n,r)=>n+r.votes,0),id='council-town:'+key;
    const contest={contest_id:id,election_id:'council-town:'+selection.year,county_name:first.county,county_id:first.county,district_name:first.town+' · '+first.district,electorate:first.electorate,valid_votes:valid,registered_voters:p.registered_voters??null,ballots_cast:p.ballots_cast??null,invalid_votes:p.invalid_votes??null};
    const cs=part.map((r,i)=>({candidacy_id:id+':'+i,contest_id:id,original_candidacy_id:r.candidacy_id,candidate_name:r.name,party_name:r.party,ballot_number:r.number,gender:r.gender,incumbent_at_election:r.incumbent,elected_official:r.elected,votes:r.votes,vote_share:valid?r.votes/valid*100:null}));
    cs.sort((a,b)=>b.votes-a.votes);contests.push(contest);candidacies.push(...cs);summaries.push({contest,candidacies:cs,leader:cs[0]||null,winners:[],validVotes:valid,partySeats:new Map()});
@@ -131,10 +134,11 @@
  }
  function councilTownCsv(snapshot,selection={}){
   const data=snapshot?.councilTownData||{},electorate=selection.electorate||'all';
-  const rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!selection.county||r.county===selection.county)&&(!selection.area||r.town===selection.area)&&(electorate==='all'||r.electorate===electorate||electorate==='minority'&&r.electorate!=='regional'));
+  const rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!selection.county||r.county===selection.county)&&selectedTown(r,selection.area||'')&&(electorate==='all'||r.electorate===electorate||electorate==='minority'&&r.electorate!=='regional'));
   rows.sort((a,b)=>a.county.localeCompare(b.county,'zh')||a.electorate.localeCompare(b.electorate)||a.town.localeCompare(b.town,'zh')||a.district.localeCompare(b.district,'zh',{numeric:true})||b.votes-a.votes);
   const out=[['年份','选举类别','县市','乡镇市区','原选区','选区类型','候选人','性别','选举时现任','政党','号次','得票数','得票率','原选区当选','当地有效票','选举人数','投票人数','无效票','资料来源']];
-  for(const r of rows){const p=data.districtProfiles?.[councilTownKey(r)]||{valid_votes:rows.filter(x=>councilTownKey(x)===councilTownKey(r)).reduce((n,x)=>n+x.votes,0)};out.push([r.election_date?.slice(0,4)||selection.year,'县市议员',r.county,r.town,r.district,labels[r.electorate],r.name,r.gender,r.incumbent===true?'现任':'',r.party,r.number,r.votes,p.valid_votes?csvPercent(r.votes/p.valid_votes*100):'',r.elected?'是':'',p.valid_votes,p.registered_voters,p.ballots_cast,p.invalid_votes,r.source_url||''])}
+  const grouped=new Map();for(const r of rows){const k=councilTownKey(r),a=grouped.get(k)||[];a.push(r);grouped.set(k,a)}
+  for(const r of rows){const k=councilTownKey(r),part=grouped.get(k),p={...councilTownProfile(data,k,part),valid_votes:part.reduce((n,x)=>n+x.votes,0)};out.push([r.election_date?.slice(0,4)||selection.year,'县市议员',r.county,r.town,r.district,labels[r.electorate],r.name,r.gender,r.incumbent===true?'现任':'',r.party,r.number,r.votes,p.valid_votes?csvPercent(r.votes/p.valid_votes*100):'',r.elected?'是':'',p.valid_votes,p.registered_voters,p.ballots_cast,p.invalid_votes,r.source_url||''])}
   return '\uFEFF'+out.map(row=>row.map(csvCell).join(',')).join('\r\n');
  }
  function overviewRegionData(indexed,selection={}){
@@ -520,7 +524,7 @@
   const all=overviewScope==='all',county=overviewCounty;
   // overviewArea is often a stable contest id, never human-facing text.
   const geographicArea=overviewArea&&indexed?.contestsById?.get(overviewArea)?.district_name||
-   (overviewScope==='town'?overviewArea:'');
+   (overviewScope==='town'?overviewArea.startsWith('town:')?overviewArea.slice(5).split('|')[0]:overviewArea:'');
   const district=['district','town'].includes(overviewScope)?
    scoped?.result?.contests?.[0]?.district_name||geographicArea||'':'';
   const identity=scoped?.result?.contests?.length===1&&state.office==='council'?
@@ -571,7 +575,7 @@
     choices.areas.find(area=>area.value===contestForFeature(feature)):
     state.office==='township'?
      choices.areas.find(area=>area.value===contestForFeature(feature)):
-     choices.areas.find(area=>area.value===feature.name);
+     choices.areas.find(area=>area.value===feature.name||area.value.startsWith('town:'+feature.name+'|')&&area.value.slice(5).split('|').slice(1).join('|')===(el('historyFocus')?.value||'').slice(9));
    if(wanted){overviewScope=level;overviewArea=wanted.value}
   }else if(state.office==='council'){
    const wanted=choices.areas.find(area=>area.value===contestForFeature(feature));
