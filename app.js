@@ -1475,7 +1475,7 @@ function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=fals
    const line=svgEl('path',{d:leaderPath,fill:'none',
     style:'fill:none;stroke:#537d6b;stroke-width:0.9px;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:.78',
     'vector-effect':'non-scaling-stroke','pointer-events':'none',
-    'data-label-leader':q.f.id,'data-label-column':q.column||'local',
+    'data-label-leader':q.f.id,'data-leader-points':JSON.stringify(q.leaderPoints||[[q.leaderAnchor.x,q.leaderAnchor.y],[elbow,q.leaderAnchor.y],[elbow,q.y],[end,q.y]]),'data-label-column':q.column||'local',
     'data-prominent-leader':'true'});
    mapLeaderLayer.append(line);
    mapLeaderLayer.append(svgEl('circle',{cx:q.leaderAnchor.x,cy:q.leaderAnchor.y,
@@ -1541,7 +1541,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
     return[x-w/2,y-h/2,x+w/2,y+h/2];
    });
    const labelScale=typeof freeNationwideDistrictMap==='function'&&freeNationwideDistrictMap()?1.15:1;
-   const routes=[],area=transform.area||contentArea(sceneSpec()),
+   const routes=[...group.querySelectorAll('[data-leader-points]')].map(el=>JSON.parse(el.getAttribute('data-leader-points'))),area=transform.area||contentArea(sceneSpec()),
     reserve=state.legend.show?legendBox(sceneSpec()):null,
     layer=group.querySelector('[data-map-leader-layer]')||group;
    for(const countyFeature of names){
@@ -1549,7 +1549,8 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
     if(!labelName||placed.has(String(countyFeature.id)))continue;
     let pos=null;
     if(isInsetIslandFeature(countyFeature)){
-     pos=countyIslandName(countyFeature,transform,labelName,17*labelScale);
+     const candidate=countyIslandName(countyFeature,transform,labelName,17*labelScale);
+     if(candidate&&!used.some(r=>leaderOverlap(r,candidate.rect))&&mapLeaderRectIsClear(candidate.rect,routes)&&!(reserve&&leaderOverlap(candidate.rect,[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height])))pos=candidate;
     }
     if(!pos)for(const font of [17,15,13].map(v=>v*labelScale)){
      pos=countyCityCallout(countyFeature,transform,labelName,font,used,area,reserve,names,routes);
@@ -1569,18 +1570,17 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
        used.some(other=>leaderOverlap(other,rect))||
        reserve&&leaderOverlap(rect,[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]))continue;
       const direction=side==='left'?-1:1,end=x-direction*(w/2+3),elbow=anchor.x+direction*13;
-      pos={x,y,font,rect,leaderAnchor:anchor,column:side,
+      const points=[[anchor.x,anchor.y],[elbow,anchor.y],[elbow,y],[end,y]],frames=leaderFrames(transform,5);
+      if(frames.some(r=>leaderOverlap(r,rect))||!mapLeaderRectIsClear(rect,routes)||!mapLeaderClear(points,routes,used.concat(reserve?[[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]]:[]),frames))continue;
+      pos={x,y,font,rect,leaderAnchor:anchor,column:side,leaderPoints:points,
        leaderPath:'M'+anchor.x+','+anchor.y+'H'+elbow+'V'+y+'H'+end};
       break;
      }
     }
     if(!pos){
-     // Do not drop a county identity merely because its preferred lane is
-     // crowded: place it close to the feature with an explicit leader.
-     const anchor=townVisualCenter(countyFeature,transform),font=14*labelScale,
-      x=anchor.x+50,y=anchor.y-31,w=Array.from(labelName).length*font+8;
-     pos={x,y,font,rect:[x-w/2,y-font,x+w/2,y+font],leaderAnchor:anchor,
-      leaderPath:'M'+anchor.x+','+anchor.y+'H'+(anchor.x+12)+'V'+y+'H'+(x-w/2)};
+     // Try alternate nearby positions without bypassing the collision checks.
+     pos=mapOutsideLabelFit(countyFeature,transform,labelName,14*labelScale,used,area,reserve,names,routes);
+     if(!pos)continue;
     }
     if(pos.leaderAnchor){
      const d=pos.leaderPath;
@@ -1590,7 +1590,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
      layer.append(svgEl('path',{d,fill:'none',
       style:'fill:none;stroke:#537d6b;stroke-width:0.9px;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:.78',
       'vector-effect':'non-scaling-stroke','pointer-events':'none',
-      'data-label-leader':countyFeature.id,'data-prominent-leader':'true'}));
+      'data-label-leader':countyFeature.id,'data-leader-points':JSON.stringify(pos.leaderPoints||[]),'data-prominent-leader':'true'}));
      layer.append(svgEl('circle',{cx:pos.leaderAnchor.x,cy:pos.leaderAnchor.y,
       r:1.9,fill:'#537d6b',style:'stroke:#fff;stroke-width:1.1px',
       'pointer-events':'none','data-label-anchor':countyFeature.id}));
