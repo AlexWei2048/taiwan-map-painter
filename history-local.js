@@ -408,7 +408,7 @@
    };
    districts.push(district);
    if(!complete)continue;
-   const shape=split?.d?{d:split.d,box:split.box,center:split.center,historicalBoundaryNote:split.boundaryNote||'按当届里别归属，以现行或沿革对应的里界近似绘制'}:
+   const shape=split?.d?{d:split.d,box:split.box,center:split.center,townClipVerified:true,historicalBoundaryNote:split.boundaryNote||'按当届里别归属，以现行或沿革对应的里界近似绘制'}:
     {...areaShape(towns,mergePaths),...(mergedTainan?{historicalBoundaryNote:'旧中区、西区同属这个选区，以合并后的中西区轮廓近似绘制'}:contest.scope_geometry_note?{historicalBoundaryNote:contest.scope_geometry_note}:{})};
    features.push({...shape,...district,id:'history-'+district.id,historyId:district.id});
   }

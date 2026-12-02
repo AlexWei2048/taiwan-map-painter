@@ -575,7 +575,7 @@
     choices.areas.find(area=>area.value===contestForFeature(feature)):
     state.office==='township'?
      choices.areas.find(area=>area.value===contestForFeature(feature)):
-     choices.areas.find(area=>area.value===feature.name||area.value.startsWith('town:'+feature.name+'|')&&area.value.slice(5).split('|').slice(1).join('|')===(el('historyFocus')?.value||'').slice(9));
+     choices.areas.find(area=>area.value===feature.name||area.value.startsWith('town:'+feature.name+'|')&&area.value.slice(5).split('|').slice(1).join('|')===(feature.voteDistrict?feature.electorate+'|'+feature.voteDistrict:(el('historyFocus')?.value||'').slice(9)));
    if(wanted){overviewScope=level;overviewArea=wanted.value}
   }else if(state.office==='council'){
    const wanted=choices.areas.find(area=>area.value===contestForFeature(feature));

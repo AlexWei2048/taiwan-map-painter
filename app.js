@@ -1905,7 +1905,9 @@ function render(){
     History2022View.office()==='legislative'&&History2022View.legislativeScale()==='county'&&
     History2022View.legislativeBallot()==='regional'&&History2022View.legislativeNationwide();
    const historicalCountyMap=typeof History2022View!=='undefined'&&History2022View.active()&&state.level==='counties';
-   if(!historicalCountySeats&&!historicalCountyMap)
+   const clippedHistoryTowns=typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.isConstituencyTownMap?.();
+  if(clippedHistoryTowns){const d=items.map(f=>f.d).filter(Boolean).join(' ');if(d)districtGroup.append(svgEl('path',{d,fill:'none','vector-effect':'non-scaling-stroke','data-shared-boundary':'towns','data-constituency-town-boundary':'true'}));}
+  else if(!historicalCountySeats&&!historicalCountyMap)
     appendSharedBorders(districtGroup,mayorTownBoundaryOverlay()||councilCountyOverview()||townshipCountyOverview()?'counties':state.level,'regional',state.level==='villages');
   if(reuseRegions){for(let i=0;i<items.length;i++)refreshRegionPath(regionGroup.children[i],items[i])}
   else for(const f of items)regionGroup.append(regionPath(f));
@@ -2654,7 +2656,7 @@ function loadMapDetail(name,url,apply){
 function ensureMapDetails(){
  if(!data)return;
  const layer=state.level;
- if(layer==='council'&&!data.council.length)loadMapDetail('议员选区','assets/map-council.json?v=20261031-split-v25',part=>{if(!Array.isArray(part.council)||part.council.length!==161||!Array.isArray(part.councilIndigenous)||part.councilIndigenous.length!==60)throw Error('议员选区数据不完整');data.council=part.council;data.councilIndigenous=part.councilIndigenous;});
+ if((layer==='council'||typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='council'&&History2022View.year()===2026)&&!data.council.length)loadMapDetail('议员选区','assets/map-council.json?v=20261031-split-v25',part=>{if(!Array.isArray(part.council)||part.council.length!==161||!Array.isArray(part.councilIndigenous)||part.councilIndigenous.length!==60)throw Error('议员选区数据不完整');data.council=part.council;data.councilIndigenous=part.councilIndigenous;});
  if(layer==='legislative'&&!data.legislative.length)loadMapDetail('立法机构民代选区','assets/map-legislative.json?v=20261031-split-v25',part=>{if(!Array.isArray(part.legislative)||part.legislative.length!==73||!Array.isArray(part.legislativeIndigenous))throw Error('立法机构民代数据不完整');data.legislative=part.legislative;data.legislativeIndigenous=part.legislativeIndigenous;for(const f of data.legislative)if(data.legislative.filter(x=>x.county===f.county).length===1)f.name=f.county;});
  if(layer==='villages'&&!data.villages.length&&!detailRequests.villages){
   mapLoadState.villages='loading';
@@ -3040,6 +3042,7 @@ function moveParty(id,direction){const index=state.palette.findIndex(p=>p.id===i
 
 function renderTownBorders(group=$('townBorders')){
  group.replaceChildren();if(councilCountyOverview()&&!historicalCombinedMap()||freeCountyOverview())return;
+ if(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.isConstituencyTownMap?.())return;
  const historicLegislative=typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative';
  if(!historicLegislative&&!['legislative','council','villages'].includes(state.level)&&!mayorTownBoundaryOverlay())return;
  if(identityPanelsActive()){

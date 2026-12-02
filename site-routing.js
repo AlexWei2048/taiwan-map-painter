@@ -4,7 +4,7 @@
  const offices=['president','legislative','mayor','council','township'];
  const futureOffices=['mayor','council','township'];
  const layers=['county','town','council','legislative'];
- const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','contest','years','analysis'];
+ const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis'];
  const predictionKeys=['level','display','metric','electorate','candidate','district','scope','fill'];
  const freeKeys=['electorate'];
  const choose=(v,allowed,fallback)=>allowed.includes(v)?v:fallback;

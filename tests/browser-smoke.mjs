@@ -4176,9 +4176,11 @@ test('Historical township vote layers reconcile maps and official winners for co
  await page.locator('#historyScale').selectOption('town');await page.waitForFunction(()=>History2022View.routeSelection().level==='town'&&History2022View.items().some(f=>f.name==='士林区'));
  const split=await page.evaluate(()=>[...new Set(History2022View.snapshot().legislativeTownRows.filter(r=>r.county==='台北市'&&r.town==='士林区'&&r.electorate==='regional').map(r=>r.district))]);
  assert.ok(split.length>1,'士林区跨选区');
+ const fragments=await page.evaluate(()=>History2022View.items().filter(f=>f.name==='士林区').map(f=>({district:f.voteDistrict,coverage:f.coverage,partial:f.partialTown,unresolved:f.unresolvedHistorical,d:f.d})));assert.equal(fragments.length,2);assert.ok(fragments.every(f=>f.partial&&!f.unresolved&&f.coverage>0&&f.coverage<1));assert.ok(Math.abs(fragments.reduce((n,f)=>n+f.coverage,0)-1)<0.005);assert.notEqual(fragments[0].d,fragments[1].d);
  const selected=await page.locator('#historyFocus option').evaluateAll(opts=>opts.filter(o=>o.value.startsWith('district:regional|')).map(o=>o.value));
  const focus=selected.find(v=>split.includes(v.slice(18)));assert.ok(focus);
  await page.locator('#historyFocus').selectOption(focus);
+ const clipped=await page.evaluate(()=>History2022View.items().filter(f=>f.name==='士林区').map(f=>({district:f.voteDistrict,coverage:f.coverage,partial:f.partialTown,d:f.d})));assert.equal(clipped.length,1);assert.equal(clipped[0].district,focus.slice(18));assert.ok(clipped[0].partial&&clipped[0].coverage<1);assert.equal(clipped[0].d,fragments.find(f=>f.district===clipped[0].district).d);
  const leg=await page.evaluate(()=>{const f=History2022View.items().find(f=>f.name==='士林区');const district=History2022View.routeSelection().focus.slice(18);const rows=History2022View.snapshot().legislativeTownRows.filter(r=>r.county==='台北市'&&r.town==='士林区'&&r.electorate==='regional'&&r.district===district);History2022View.openRegion(f);return{count:rows.length,elected:rows.filter(r=>r.elected).length}});
  assert.ok(leg.count>1);assert.equal(await page.locator('#historyDialogRows tr').count(),leg.count);assert.equal(await page.locator('#historyDialogRows img[alt="当选"]').count(),leg.elected);
 });

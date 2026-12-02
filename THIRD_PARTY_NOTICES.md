@@ -21,3 +21,7 @@
 2026-10-30：社会民主党党徽使用用户上传的 `SDparty_logo.png`，作为政党识别图案。原图留存于源码包 `sources/party-logos/sdp.png`；权利归原权利人。本次补充的候选人号次参考用户指定的中文维基百科2026年议员及乡镇市区长选举列表，逐人来源与页面快照保存在 `sources/election-2026/wikipedia-20261030/`。
 
 2026-10-30：司法改革党标章取自该党官网（https://jgm071023.wixsite.com/jrporg ）公开的“标章.jpg”，原图留存于 `sources/party-logos/jrp.jpg`；权利归原权利人，仅作政党识别。该党党章未规定官方代表色，网页使用标章中占比最高的蓝色 `#549DBF` 作为地图识别色，不表示该党正式指定了官方色彩。
+
+## 地图几何运算
+
+选区与乡镇市区图形求交使用 polygon-clipping v0.15.7（https://github.com/mfogel/polygon-clipping），MIT 许可；发行版自带依赖声明，完整许可见 `assets/LICENSE-polygon-clipping.txt`。不改变选区原始地理资料。

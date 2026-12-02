@@ -238,7 +238,7 @@
     sourceTownIds,d:mergePaths(parts.map(f=>f.d)),box,center:[(box[0]+box[2])/2,(box[1]+box[3])/2],fillRule,
     historicalBoundarySourceYear:referenceYear,historicalBoundaryQuality:boundaryQuality,historicalBoundaryMissingTowns:missingTowns,
     historicalBoundarySourceTowns:[...townNames],historicalBoundaryNote:notes.join('；'),boundaryApproximate:true,
-    ...(splits.length?{historicalVillageSplit:true}:{})});
+    ...(splits.length?{historicalVillageSplit:true,townFragments:Object.fromEntries(splits.map(s=>[s.town,{d:s.d,box:s.box,fillRule:s.fillRule,name:s.town}]))}:{})});
   }
   return features;
  }
