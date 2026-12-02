@@ -23,5 +23,5 @@ test('Historical councillor map renders one accessible emblem per elected seat',
  assert.match(seats,/'data-history-seat-badge'/);assert.match(seats,/'data-history-seat-count'/);
  assert.match(seats,/role:'img'/);assert.match(seats,/'aria-label':c\.party\+'当选1席'/);
  assert.match(seats,/'data-history-badge-mode':historical\?'seats':'predicted'/);
- assert.match(history,/kind==='council'&&metric==='party'\)return featurePresentation\(feature\)\.fill/);
+ assert.match(history,/kind==='council'&&!councilTownView\(\)&&metric==='party'\)return featurePresentation\(feature\)\.fill/);
 });

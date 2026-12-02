@@ -762,7 +762,7 @@
     const c=byId.get(v.candidacy_id),town=norm(v.town),key=JSON.stringify([v.candidacy_id,town]);
     if(!c||!town||!safe(v.votes)||String(c.ballot_number)!==String(v.ballot_number)||keys.has(key)){ok=false;break}
     keys.add(key);const set=townsById.get(c.candidacy_id)||new Set();set.add(town);townsById.set(c.candidacy_id,set);sums.set(c.candidacy_id,(sums.get(c.candidacy_id)||0)+v.votes);
-    part.push({type:'council',level:'town',county,town,district,electorate,number:String(c.ballot_number),name:String(c.candidate_name||c.candidate_name_official||''),party:norm(c.party_name),gender:norm(c.gender),incumbent:c.incumbent_at_election,elected:c.elected_official===true,votes:v.votes,contest_id:d.contest_id,candidacy_id:c.candidacy_id,election_date:d.election_date});
+    part.push({type:'council',level:'town',county,town,district,electorate,number:String(c.ballot_number),name:String(c.candidate_name||c.candidate_name_official||''),party:norm(c.party_name),gender:norm(c.gender),incumbent:c.incumbent_at_election,elected:c.elected_official===true,votes:v.votes,contest_id:d.contest_id,candidacy_id:c.candidacy_id,election_date:d.election_date,source_url:item?.source_url||d.source_url||''});
    }
    const signatures=new Set([...townsById.values()].map(t=>JSON.stringify([...t].sort())));
    ok=ok&&signatures.size===1&&cs.every(c=>sums.has(c.candidacy_id)&&sums.get(c.candidacy_id)===c.votes)&&part.reduce((n,v)=>n+v.votes,0)===d.valid_votes;

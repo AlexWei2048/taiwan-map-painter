@@ -124,7 +124,7 @@
    cs.sort((a,b)=>b.votes-a.votes);contests.push(contest);candidacies.push(...cs);summaries.push({contest,candidacies:cs,leader:cs[0]||null,winners:[],validVotes:valid,partySeats:new Map()});
   }
   const result={index:indexed,selection:{year:selection.year,office:'council',electorate,countyId:county},contests,candidacies,summaries};
-  const overview={...Core.overview(result),electedCount:null,electedGender:{},incumbentCount:null,candidateCount:new Set(rows.map(r=>r.candidacy_id)).size};
+  const overview={...Core.overview(result),electedCount:null,electedGender:{},gender:{},incumbentCount:null,candidateCount:new Set(rows.map(r=>r.candidacy_id)).size};
   if(!rows.length)Object.assign(overview,{registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,candidateCount:null});
   return{result,overview,scope:'town',county,area,townVotesVerified:rows.length>0,geographicVoteOnly:true};
  }
@@ -132,8 +132,8 @@
   const data=snapshot?.councilTownData||{},electorate=selection.electorate||'all';
   const rows=(data.rows||[]).filter(r=>(!selection.county||r.county===selection.county)&&(!selection.area||r.town===selection.area)&&(electorate==='all'||r.electorate===electorate||electorate==='minority'&&r.electorate!=='regional'));
   rows.sort((a,b)=>a.county.localeCompare(b.county,'zh')||a.electorate.localeCompare(b.electorate)||a.town.localeCompare(b.town,'zh')||b.votes-a.votes);
-  const out=[['年份','选举类别','县市','乡镇市区','原选区','选区类型','候选人','性别','选举时现任','政党','号次','得票数','得票率','原选区当选','当地有效票','选举人数','投票人数','无效票']];
-  for(const r of rows){const p=data.profiles?.[r.county+'|'+r.electorate+'|'+r.town]||{};out.push([r.election_date?.slice(0,4)||selection.year,'县市议员',r.county,r.town,r.district,labels[r.electorate],r.name,r.gender,r.incumbent===true?'现任':'',r.party,r.number,r.votes,p.valid_votes?csvPercent(r.votes/p.valid_votes*100):'',r.elected?'是':'',p.valid_votes,p.registered_voters,p.ballots_cast,p.invalid_votes])}
+  const out=[['年份','选举类别','县市','乡镇市区','原选区','选区类型','候选人','性别','选举时现任','政党','号次','得票数','得票率','原选区当选','当地有效票','选举人数','投票人数','无效票','资料来源']];
+  for(const r of rows){const p=data.profiles?.[r.county+'|'+r.electorate+'|'+r.town]||{};out.push([r.election_date?.slice(0,4)||selection.year,'县市议员',r.county,r.town,r.district,labels[r.electorate],r.name,r.gender,r.incumbent===true?'现任':'',r.party,r.number,r.votes,p.valid_votes?csvPercent(r.votes/p.valid_votes*100):'',r.elected?'是':'',p.valid_votes,p.registered_voters,p.ballots_cast,p.invalid_votes,r.source_url||''])}
   return '\uFEFF'+out.map(row=>row.map(csvCell).join(',')).join('\r\n');
  }
  function overviewRegionData(indexed,selection={}){
@@ -311,7 +311,7 @@
  }
  function exportStem(selection={}){
   const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'},metrics={party:selection.office==='legislative'?((selection.electorate||'regional')==='regional'?'当选席次':'领先政党'):selection.office==='council'&&selection.level!=='town'?'当选席次':selection.office==='president'||selection.level==='town'?(selection.level==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'当选政党',seats:'指定政党席次',vote:'得票率',share:'得票率',votes:'得票数'};
-  return[displayYear(selection.year||2022,selection.office,'_'),offices[selection.office]||'历史选举',selection.level==='town'?'乡镇市区':selection.office==='president'?'县市':null,selection.county||'全台',metrics[selection.metric]||selection.metric||'结果',Core.official2026Label({year:Number(selection.year),publicationStatus:selection.publicationStatus})].filter(Boolean).join('-').replace(/[\\/:*?"<>|]/g,'_');
+  return[displayYear(selection.year||2022,selection.office,'_'),offices[selection.office]||'历史选举',selection.level==='town'&&['president','council','legislative'].includes(selection.office)?'乡镇市区':selection.office==='president'?'县市':null,selection.county||'全台',metrics[selection.metric]||selection.metric||'结果',Core.official2026Label({year:Number(selection.year),publicationStatus:selection.publicationStatus})].filter(Boolean).join('-').replace(/[\\/:*?"<>|]/g,'_');
  }
  function historyCsv(result={contests:[],candidacies:[]},selection={}){
   const presidential=selection.office==='president',council=['council','legislative'].includes(selection.office);
