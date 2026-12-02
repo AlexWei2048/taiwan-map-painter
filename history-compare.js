@@ -524,7 +524,7 @@ function syncCard(c){
   const snap=api.snapshot();if(!snap){if(c.snapshot){c.snapshot=null;c.key='';c.status.textContent='正在载入所选选举…';return true}return false}
   const key=JSON.stringify([snap.route,snap.title,snap.rows.length,snap.boundary,snap.warning]);
   if(key===c.key)return false;
-  c.key=key;c.route=mapRoute(snap.route);c.snapshot=snap;c.heading.textContent=snap.title;c.status.textContent=snap.warning||snap.boundary||'';c.status.hidden=!c.status.textContent;
+  c.key=key;c.route=mapRoute(snap.route);c.snapshot=snap;c.heading.textContent=snap.title;const wanted=c.importInfo?.route;const mismatch=wanted&&(!c.importInfo.loaded)&&(['county','focus','townFocus','candidate'].some(k=>wanted[k]&&wanted[k]!==snap.route[k]));if(wanted)c.importInfo.loaded=true;c.status.textContent=(mismatch?'导入范围或候选人未能完全恢复，请核对当前筛选条件；不得将此图当作原目标结果。 ':'')+(snap.warning||snap.boundary||'');c.status.hidden=!c.status.textContent;
   return true;
  }catch(err){c.status.hidden=false;c.status.textContent='地图载入失败：'+err.message;return false}
 }
@@ -577,7 +577,7 @@ function openImport(mode){
  const submit=node('button','查询可导入场次');submit.type='submit';submit.className='button primary';importForm.append(submit);
  importForm.onsubmit=async ev=>{ev.preventDefault();const run=++importRun;importResults.replaceChildren();submit.disabled=true;
   try{
-   const selected=office.value==='all'?Object.keys(officeNames):[office.value],tasks=selected.flatMap(o=>years(o).map(y=>[o,y]));let done=0;const all=[],failed=[];
+   const selected=office.value==='all'?Object.keys(officeNames):[office.value],tasks=selected.flatMap(o=>years(o).map(y=>[o,y]));if(mode==='candidate'&&selected.includes('legislative'))await root.HistoryLoader.loadLegislativeCandidates().catch(()=>null);let done=0;const all=[],failed=[];
    async function worker(){while(tasks.length&&run===importRun){const [o,y]=tasks.shift();try{all.push({o,y,s:await snapshot(o,y)})}catch(err){failed.push(officeNames[o]+' '+y)}if(run===importRun)importStatus.textContent='正在读取选举档案：'+(++done)+' 份…'}}
    await Promise.all(Array.from({length:4},worker));if(run!==importRun)return;
    let entries=[];
@@ -590,7 +590,7 @@ function openImport(mode){
      for(const row of rows.filter(r=>Import.candidateMatch(r.name,aliases,normal))){
       const raw=s.candidacies?.find(x=>x.contest_id===row.contestId&&String(x.ballot_number||'')===String(row.number||'')&&Import.candidateMatch(x.candidate_name,[row.name],normal));
       const source=s.contests?.find(x=>x.contest_id===row.contestId)?.source_url||raw?.source_url||'';
-      const actual=(s.rows||[]).find(x=>x.level!=='town'||o==='township' ? Import.candidateMatch(x.name,[row.ticketName||row.name],normal)&&normal(x.county)===normal(row.county)&&normal(x.district)===normal(row.district)&&String(x.number||'')===String(row.number||''):false);
+      const possible=(s.rows||[]).filter(x=>x.type===o&&(x.level!=='town'||o==='township')&&Import.candidateMatch(x.name,[row.ticketName||row.name],normal)&&normal(x.county)===normal(row.county)&&String(x.number||'')===String(row.number||'')&&(x.electorate||'regional')===(row.ballot||'regional'));const exact=possible.find(x=>normal(x.district)===normal(row.district));const actual=exact|| (new Set(possible.map(x=>normal(x.district))).size===1?possible[0]:null);
       const record={...row,routeYear:y,town:actual?.town||row.town};let route=Import.candidateRoute(record,normal);
       if(actual&&o!=='president'&&!row.listCandidate)route=Import.candidateRoute({...record,name:actual.name,district:actual.district,county:actual.county,ballot:actual.electorate||record.ballot,town:actual.town},normal);
       entries.push({route,record,key:recordKey(record),label:row.name+' · '+(row.role||officeNames[o]),scope:[row.county,row.district].filter(Boolean).join(' · '),party:row.party,detail:[raw?.gender,raw?.birth_date||raw?.birth_year,raw?.age!=null?'年龄 '+raw.age:'',row.incumbent===true?'当届现任':'',row.listCandidate?'名单，无个人得票':row.role||''].filter(Boolean).join(' · '),source,relation:'身份待确认',checked:false});
@@ -602,7 +602,7 @@ function openImport(mode){
     let reference=null;
     if(k==='district'){
      const source=all.find(x=>x.o===office.value&&x.y===refYear);
-     const matches=source?contests(source).filter(x=>normal(x.county_name)===target&&(normal(x.district_name)===d||(/^\d+$/.test(d)&&Number(x.district_number||root.HistoryCore.districtNumber(x.district_name))===Number(d)))):[];
+     const matches=source?contests(source).filter(x=>normal(x.county_name)===target&&(normal(x.district_name)===d||((/^\d+$/.test(d)?Number(d):root.HistoryCore.districtNumber(d))>0&&Number(x.district_number||root.HistoryCore.districtNumber(x.district_name))===(/^\d+$/.test(d)?Number(d):root.HistoryCore.districtNumber(d))))):[];
      if(matches.length!==1){importStatus.textContent='基准选区未唯一识别，请填写当届完整选区名称（必要时区分少数民族类别）。';return}
      reference={...Import.scopeRoster(matches[0],source.s,normal),contest:matches[0],year:refYear};
     }
@@ -617,14 +617,14 @@ function openImport(mode){
       }
       continue;
      }
-     const countyNames=[...new Set([...cs.map(x=>normal(x.county_name)),...(s.rows||[]).filter(r=>r.level==='county'||r.level==='town').map(r=>normal(r.county))])].filter(x=>Import.family(x)===Import.family(target));
+     const countyNames=[...new Set([...cs.map(x=>normal(x.county_name)),...(s.rows||[]).filter(r=>r.type===o&&(r.level==='county'||r.level==='town')).map(r=>normal(r.county))])].filter(x=>Import.family(x)===Import.family(target));
      for(const actualCounty of countyNames){
       if(k==='county'){
-       const has=cs.some(x=>normal(x.county_name)===actualCounty)||(s.rows||[]).some(r=>normal(r.county)===actualCounty&&r.level==='county');
+       const has=cs.some(x=>normal(x.county_name)===actualCounty)||(s.rows||[]).some(r=>r.type===o&&normal(r.county)===actualCounty&&r.level==='county');
        if(has)entries.push({route:{office:o,year:y,county:actualCounty,level:o==='council'?'district':'county',electorate:'all',metric:'party'},key:[o,y,actualCounty].join('|'),label:officeNames[o],scope:actualCounty,relation:Import.countyEpoch(actualCounty,y),checked:true});continue;
       }
-      const actualTowns=[...new Set((s.rows||[]).filter(r=>r.level==='town'&&normal(r.county)===actualCounty&&r.town).map(r=>normal(r.town)))];
-      if(o==='council')for(const r of s.councilTownData?.districtRows||[])if(normal(r.county)===actualCounty&&r.town&&!actualTowns.includes(normal(r.town)))actualTowns.push(normal(r.town));
+      const actualTowns=[...new Set((s.rows||[]).filter(r=>r.type===o&&r.level==='town'&&normal(r.county)===actualCounty&&r.town&&(o!=='legislative'&&o!=='council'||r.electorate==='regional')).map(r=>normal(r.town)))];
+      if(o==='council')for(const r of s.councilTownData?.districtRows||[])if(r.electorate==='regional'&&normal(r.county)===actualCounty&&r.town&&!actualTowns.includes(normal(r.town)))actualTowns.push(normal(r.town));
       for(const actualTown of actualTowns){
        const rel=Import.townRelation(actualCounty,actualTown,target,t);if(!rel)continue;
        const route={office:o,year:y,county:actualCounty,level:'town',electorate:o==='legislative'||o==='council'?'regional':undefined,metric:'party'};
@@ -655,7 +655,7 @@ function showImportResults(entries,mode){
  for(const x of entries){const tr=node('tr'),td=node('td'),check=node('input');check.type='checkbox';check.checked=x.checked;check.setAttribute('aria-label',x.route.year+' '+x.label+' '+x.scope);check.onchange=sync;checks.push(check);td.append(check);tr.append(td);const r=x.record||{};for(const v of [label(x.route.year,x.route.office),x.label,x.scope,x.party||'—',fmtVote(r.votes),fmtShare(r.share),r.elected===true?'当选':r.elected===false?'未当选':'—',x.relation+(x.detail?' · '+x.detail:'')])tr.append(node('td',v));if(x.source&&/^https?:\/\//.test(x.source)){const a=node('a','来源');a.href=x.source;a.target='_blank';a.rel='noopener noreferrer';tr.lastChild.append(node('br'),a)}body.append(tr)}
  table.append(body);wrap.append(table);importResults.append(bar,wrap);sync();
  function apply(clear){const chosen=entries.filter((x,i)=>checks[i].checked);if(!chosen.length||confirm&&!confirm.checked)return;if(clear){for(const c of cards)c.card.remove();cards=[];imported=[]}
-  for(const x of chosen){if(imported.some(y=>y.key===x.key)&&!clear)continue;const c=addCard(x.route);c.importInfo=x;imported.push(x);c.card.insertBefore(element('p','compare-import-note',x.label+' · '+x.scope+' · '+x.relation+(x.record?.listCandidate?'（无个人得票）':'')),c.frame)}
+  for(const x of chosen){if(imported.some(y=>y.key===x.key)&&!clear)continue;if(mode==='candidate')x.relation='用户已确认（非独立身份核验）';const c=addCard(x.route);c.importInfo=x;imported.push(x);c.card.insertBefore(element('p','compare-import-note',x.label+' · '+x.scope+' · '+x.relation+(x.record?.listCandidate?'（无个人得票）':'')),c.frame)}
   importPanel.hidden=true;renderSummary();
  }
 }
