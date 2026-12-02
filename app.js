@@ -944,14 +944,14 @@ function countyMayorLabelLayout(items,t,font,area,reserve){
   else if(COUNTY_CITY_CALLOUTS.has(f.name))cities.push(f);
   else regular.push(f);
  }
+ for(const f of offshore){
+  const name=shownLabel(f),pos=countyIslandName(f,t,name,font);
+  if(pos&&!used.some(r=>leaderOverlap(r,pos.rect))&&!(reserve&&leaderOverlap(pos.rect,[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]))){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false})}
+  else missing.push(f);
+ }
  regular.sort((a,b)=>sizes(b)-sizes(a));
  for(const f of regular){
   const name=shownLabel(f),pos=countyInsideName(f,t,name,font,used,area,reserve);
-  if(pos){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false})}
-  else missing.push(f);
- }
- for(const f of offshore){
-  const name=shownLabel(f),pos=countyIslandName(f,t,name,font);
   if(pos){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false})}
   else missing.push(f);
  }
@@ -1346,13 +1346,20 @@ function labelLayout(items,t,font=15){
  const baseArea=t.area||contentArea(sceneSpec()),area={...baseArea,right:Math.min(baseArea.right,sceneSpec().width-((typeof document!=='undefined')?mapKeyRailWidth(sceneSpec()):290))},reserve=state.legend.show?legendBox(sceneSpec()):null;
  const sizes=f=>(f.box[2]-f.box[0])*(f.box[3]-f.box[1]);
  const sorted=[...items].sort((a,b)=>sizes(b)-sizes(a)),used=[],labels=[],needsNumber=[],outside=[],islandNames=[];
+ // Place fixed offshore titles before flexible interior labels and callouts.
+ const fixed=new Set();
  for(const f of sorted){
   const name=shownLabel(f);if(!name)continue;
-  if(belowIslandTown(f)){const pos=belowIslandTownLabel(f,t,name,font);used.push(pos.rect);labels.push({f,...pos});continue}
-  if(OFFSHORE_COUNTIES.has(f.name)&&f.name===f.county){
-   const pos=countyIslandName(f,t,name,font);
-   if(pos){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false});continue}
-  }
+  let pos=null;
+  if(belowIslandTown(f))pos=belowIslandTownLabel(f,t,name,font);
+  else if(OFFSHORE_COUNTIES.has(f.name)&&f.name===f.county)pos=countyIslandName(f,t,name,font);
+  if(pos&&!used.some(r=>leaderOverlap(r,pos.rect))&&!(reserve&&leaderOverlap(pos.rect,[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]))){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false});fixed.add(f)}
+ }
+ for(const f of sorted){
+  if(fixed.has(f))continue;
+  const name=shownLabel(f);if(!name)continue;
+  // A fixed island label that could not be safely placed uses the normal
+  // checked name/number placement path rather than overlapping another label.
   if(['council','legislative'].includes(state.level)&&!f.parentDistrictId&&!f.legislativeTown&&districtMapNumber(f)){
    const districtNumber=districtMapNumber(f),text=districtNumber||name;
    const pos=mapNumberLabelFit(f,t,text,font,used,area,reserve);
@@ -1420,9 +1427,20 @@ function toggleLabelRegionHighlight(f,active){
  if(key)for(const row of key.querySelectorAll('tr'+selector))row.classList.toggle('number-key-highlighted',highlighted);
 }
 
+// County overview labels must use the same election-era geography as their map.
+function overviewCountyLabelFeatures(items){
+ const history=typeof History2022View!=='undefined'&&History2022View.active()?History2022View:null;
+ if(history){
+  const counties=history.historicalCountyFeatures?.()||[];
+  if(counties.length)return counties;
+  // Never silently substitute modern administrative names for a historical scope.
+  return items.filter(f=>f.name===f.county);
+ }
+ return data?.counties||[];
+}
 function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=false,omitLeaderLines=false){
  const overview=state.level==='towns'&&!state.county&&!(typeof mayorTownBoundaryOverlay==='function'&&mayorTownBoundaryOverlay());
- const rendered=overview?(data?.counties||[]):items;
+ const rendered=overview?overviewCountyLabelFeatures(items):items;
  if(typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof councilCountyOverview==='function'&&councilCountyOverview())font=19;
  if(overview){font=19;interactive=interactive&&(typeof History2022View!=='undefined'&&History2022View.overview()||typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof townshipCountyOverview==='function'&&townshipCountyOverview())}
  const zoomRatio=interactive&&view&&items.some(f=>districtMapNumber(f))?Math.min(1,view.w/sceneSpec().width):1;
@@ -1506,7 +1524,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
    // existing collision-aware orthogonal callout routing, including the
    // inset exclusion boxes and legend space.
    const placed=new Set([...group.querySelectorAll('text[data-label]')]
-    .map(node=>node.textContent.replaceAll('臺','台')));
+    .map(node=>String(node.getAttribute('data-label'))));
    const textNodes=[...group.querySelectorAll('text[data-label]')];
    const used=textNodes.map(el=>{
     const x=Number(el.getAttribute('x')),y=Number(el.getAttribute('y')),
@@ -1520,7 +1538,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
     layer=group.querySelector('[data-map-leader-layer]')||group;
    for(const countyFeature of names){
     const labelName=String(countyFeature.name||countyFeature.county||'').replaceAll('臺','台');
-    if(!labelName||placed.has(labelName))continue;
+    if(!labelName||placed.has(String(countyFeature.id)))continue;
     let pos=null;
     if(isInsetIslandFeature(countyFeature)){
      pos=countyIslandName(countyFeature,transform,labelName,17*labelScale);
@@ -1579,7 +1597,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
       select.value=countyFeature.county||labelName;select.dispatchEvent(new Event('change',{bubbles:true}))};
      label.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();label.onclick()}};
     }
-    group.append(label);placed.add(labelName);used.push(pos.rect);
+    group.append(label);placed.add(String(countyFeature.id));used.push(pos.rect);
     if(pos.leaderPoints)routes.push(pos.leaderPoints);
    }
 }
