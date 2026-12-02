@@ -126,7 +126,7 @@ function syncLocalControls(){if(localSyncing||!$('predictionScale'))return;local
  if(!scaleSelect.querySelector('option[value="'+desired+'"]'))scaleSelect.add(new Option('乡镇市区',desired));
  scaleSelect.value=mayor&&(mayorTownBoundaryOverlay()||active)?'overlay':active?'town':'district';
  // County-scoped township-chief and mayoral township maps return to their overview.
- $('returnTaiwanMap').hidden=!(state.workspaceMode==='free'&&!!state.county||state.workspaceMode==='prediction'&&state.predictionOffice==='council'&&!!state.county&&state.level==='council'||(mayor&&active&&state.predictionScale==='overlay'||state.workspaceMode==='prediction'&&state.predictionOffice==='township')&&!!state.county&&state.level==='towns');
+ if(state.workspaceMode!=='history'){const belowRoot=!!state.county||state.level!=='counties';$('returnTaiwanMap').hidden=!belowRoot;$('returnParentMap').hidden=!belowRoot;}
  $('localForecastControls').hidden=!active;$('localCandidateControl').hidden=state.predictionDisplay!=='candidateVote';$('predictionCandidateScopeBox').hidden=state.predictionDisplay==='composition';$('predictionCandidateScope').value=state.predictionDisplay==='candidateVote'?'candidateVote':'topVote';$('localForecastHelp').hidden=!active;$('onlyIncomplete').closest('label').hidden=active;document.querySelector('.prediction-step').textContent=councilCountyOverview()?'点击县市进入该县市的议员预测。':townshipCountyOverview()||mayorTownBoundaryOverlay()?'点击县市进入乡镇市区预测，再逐个填写。':active?'点选乡镇市区，填写胜负与得票。':'点击地图填写预测；手动选当选者或录入得票。';if(active)$('electorateControls').hidden=true;if(active&&state.predictionOffice==='council')ensureTownPredictionAreas();
  $('editPrediction').textContent=active?'填写所选乡镇预测':'填写所选区预测';$('nextPrediction').textContent=active?'下一个未完成乡镇 →':'下一个未完成选区 →';$('openElectionDirectory').textContent=active?'查看本选区候选人':'查看所选区候选人';
  if(active&&data){const d=localParentDistrict(),features=localDistrictItems(d),townSelect=$('localTownSelect'),old=state.localTown||townSelect.value;syncPredictionOptions(townSelect,features.map(f=>[f.townId,f.scope||f.name]));if(features.some(f=>f.townId===old))townSelect.value=old;state.localTown=townSelect.value;
@@ -144,18 +144,18 @@ function syncLocalControls(){if(localSyncing||!$('predictionScale'))return;local
 }
 const districtSyncWorkspace=syncWorkspace;syncWorkspace=function(){districtSyncWorkspace();syncLocalControls()};
 $('predictionScale').onchange=()=>applyLocalScale($('predictionScale').value);
-$('returnTaiwanMap').onclick=()=>{
+function returnEditableMap(allCounties=false){
+ if(state.workspaceMode==='history')return;
+ if(!state.county&&state.level==='counties')return;
  const free=state.workspaceMode==='free';
- const council=state.workspaceMode==='prediction'&&state.predictionOffice==='council'&&state.level==='council';
- const township=state.workspaceMode==='prediction'&&state.predictionOffice==='township'&&state.level==='towns';
- const mayor=state.workspaceMode==='prediction'&&state.fillMode==='prediction'&&state.predictionOffice==='mayor'&&state.predictionScale==='overlay'&&state.level==='towns';
- if(!(state.county&&(free||township||mayor||council)))return;
- pushHistory();state.county='';state.predictionRegion='';state.localTown='';state.villageTown='';state.showTownBoundaries=false;
+ const parentCounty=!allCounties&&state.level!=='counties'?state.county:'';
+ pushHistory();state.county=parentCounty;state.predictionRegion='';state.localTown='';state.villageTown='';state.showTownBoundaries=false;
  if(free)state.level='counties';
- if(mayor){state.predictionScale='district';state.level='counties';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
- if(council||township){state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
+ else{state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition';state.level=state.predictionOffice==='council'?'council':state.predictionOffice==='township'?'towns':'counties';if(!allCounties&&localPredictionActive())state.predictionScale='district'}
  $('tooltip').hidden=true;syncInputs();render();persist();
-};
+}
+$('returnTaiwanMap').onclick=()=>returnEditableMap(true);
+$('returnParentMap').onclick=()=>returnEditableMap(false);
 const districtSelectRegion=$('predictionRegion').onchange;$('predictionRegion').onchange=()=>{if(!localPredictionActive())return districtSelectRegion();const d=directoryDistrictById.get($('predictionRegion').value);if(!d)return;state.predictionRegion=d.id;if(state.county)state.county=d.county;if(d.type==='council')state.electorate.council=DistrictCore.identity(d);state.localTown='';syncInputs();render();persist()};
 const districtEditClick=$('editPrediction').onclick;$('editPrediction').onclick=()=>{if(!localPredictionActive())return districtEditClick();const f=localDistrictItems().find(f=>f.townId===$('localTownSelect').value);if(f)openLocalForecast(f)};
 const districtNextClick=$('nextPrediction').onclick;$('nextPrediction').onclick=()=>{if(!localPredictionActive())return districtNextClick();const f=predictionNextUnfinished(localDistrictItems(),localPredictionComplete);if(f)openLocalForecast(f)};
