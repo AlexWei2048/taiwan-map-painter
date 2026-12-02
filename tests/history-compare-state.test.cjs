@@ -1,0 +1,11 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const source=fs.readFileSync('history-compare.js','utf8');
+const exp=source.slice(source.indexOf("async function multiExport(fmt){"),source.lastIndexOf("})(typeof window"));
+const sync=source.slice(source.indexOf("function syncCard(c){"),source.indexOf("function startSync()"));
+const create=vm.runInNewContext('(initial)=>{let cards=initial,exportingMulti=false,exportStatus="",renders=0,saved=[];const root={},officeNames={mayor:"县市长"},csvCell=v=>String(v??""),saveFile=(blob,name)=>saved.push(name),Blob=class{},renderSummary=()=>renders++;'+exp+';return {run:multiExport,replace:v=>cards=v,state:()=>({exportingMulti,exportStatus,renders,saved})}}');
+const make=(exportMap=async()=>{throw Error('模拟导出错误')})=>{const snap={route:{office:'mayor',year:2022},title:'县市长',rows:[]};return {snapshot:snap,frame:{isConnected:true,contentWindow:{IslandComparisonCard:{snapshot:()=>snap,exportMap}}}}};
+test('comparison export error remains available and busy state is cleared',async()=>{const a=create([make()]);await a.run('svg');assert.match(a.state().exportStatus,/模拟导出错误/);assert.equal(a.state().exportingMulti,false)});
+test('comparison refuses export after maps are replaced during preparation',async()=>{let resolve;const card=make(()=>new Promise(r=>resolve=r)),a=create([card]);const pending=a.run('svg');a.replace([make()]);resolve('<svg/>');await pending;assert.match(a.state().exportStatus,/地图已变化/);assert.equal(a.state().saved.length,0)});
+test('comparison CSV still exports with unchanged maps',async()=>{const a=create([make()]);await a.run('csv');assert.equal(a.state().saved[0],'选举地图对比-1场.csv');assert.equal(a.state().exportStatus,'已生成 CSV')});
+test('comparison clears stale snapshots and exposes failed loading state',()=>{const run=vm.runInNewContext('(c)=>{'+sync+';return syncCard(c)}');const c={snapshot:{title:'old'},key:'old',status:{hidden:true},frame:{contentWindow:{document:{getElementById:()=>({hidden:false,textContent:'载入失败'})}},getBoundingClientRect:()=>({height:0}),style:{}}};assert.equal(run(c),true);assert.equal(c.snapshot,null);assert.equal(c.status.hidden,false);assert.match(c.status.textContent,/重试/)});
