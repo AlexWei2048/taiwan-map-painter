@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "date": "1994-01-29",
+  "status": "partial_research_staging",
+  "contest_id": "1994-council-counties:宜兰县:regional:第2选举区",
+  "county": "宜蘭縣",
+  "district_number": 2,
+  "electorate": "regional",
+  "scope_names": [
+    "頭城鎮",
+    "礁溪鄉"
+  ],
+  "source": {
+    "url": "https://nccur.lib.nccu.edu.tw/retrieve/79437/100801.pdf#page=154",
+    "locator": "表5-7，印刷第147頁，註36",
+    "original_source_cited": "宜蘭縣第十三屆縣議員選舉選務資料彙編",
+    "access": "indexed PDF text table and footnote; direct PDF and screenshot unavailable",
+    "limitation": "僅列礁溪鄉的候選人及其礁溪鄉得票；表內百分比為六人小計比例，不是全鄉有效票比例。"
+  },
+  "contest_snapshot": {
+    "path": "assets/history-local-1994-council.json",
+    "blob_sha": "a29ed44ebaa9ff49ea7c20e1016c81e7996f36e6",
+    "revision": "33014bb202501513c3ebdd75da91ee2ea1e56782",
+    "valid_votes": 37916,
+    "candidate_count": 9,
+    "roster_evidence": "reports/local-original-register-verification-20261202.json",
+    "official_return_url": "https://web.cec.gov.tw/api/file/8c0c7bea-1128-43b9-aec7-47e7f5c1bfd9.pdf"
+  },
+  "rows": [
+    {
+      "ballot_number": 1,
+      "name": "林政盛",
+      "contest_votes": 4838,
+      "jiaoxi_votes_observed": 3960,
+      "toucheng_votes_derived": 878
+    },
+    {
+      "ballot_number": 3,
+      "name": "林懋倉",
+      "contest_votes": 5527,
+      "jiaoxi_votes_observed": 3635,
+      "toucheng_votes_derived": 1892
+    },
+    {
+      "ballot_number": 5,
+      "name": "吳朝煌",
+      "contest_votes": 3165,
+      "jiaoxi_votes_observed": 2256,
+      "toucheng_votes_derived": 909
+    },
+    {
+      "ballot_number": 6,
+      "name": "游旺欉",
+      "contest_votes": 4103,
+      "jiaoxi_votes_observed": 2878,
+      "toucheng_votes_derived": 1225
+    },
+    {
+      "ballot_number": 7,
+      "name": "李清林",
+      "contest_votes": 2416,
+      "jiaoxi_votes_observed": 1918,
+      "toucheng_votes_derived": 498
+    },
+    {
+      "ballot_number": 9,
+      "name": "吳坤鐘",
+      "contest_votes": 4037,
+      "jiaoxi_votes_observed": 3484,
+      "toucheng_votes_derived": 553
+    }
+  ],
+  "missing_candidates": [
+    {
+      "ballot_number": 2,
+      "name": "林樂善",
+      "contest_votes": 4494,
+      "jiaoxi_votes": null,
+      "toucheng_votes": null
+    },
+    {
+      "ballot_number": 4,
+      "name": "林月霞",
+      "contest_votes": 3823,
+      "jiaoxi_votes": null,
+      "toucheng_votes": null
+    },
+    {
+      "ballot_number": 8,
+      "name": "陳秀暖",
+      "contest_votes": 5513,
+      "jiaoxi_votes": null,
+      "toucheng_votes": null
+    }
+  ],
+  "checks": {
+    "observed_rows": 6,
+    "derived_rows": 6,
+    "observed_subtotal": 18131,
+    "derived_subtotal": 5955,
+    "matched_contest_votes": 24086,
+    "unallocated_contest_votes": 13830,
+    "full_contest_rows_expected": 18,
+    "full_town_returns_complete": false
+  },
+  "derivation": "頭城鎮候選人票=已核對的兩鄉鎮選區候選人總票−礁溪鄉該候選人票；僅兩鄉鎮範圍內使用；不推算其餘三人、全鄉有效票、投票率或政黨得票率。",
+  "integration": "Not used in full-return loader or maps; do not count as a complete contest. Retain observed and derived fields separately."
+}
