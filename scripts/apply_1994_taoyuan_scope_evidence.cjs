@@ -33,7 +33,14 @@ function apply(archive,evidence,proof){
    note:'县志为事后编修史料；只核当选姓名，不独立确认完整候选名录、得票、推荐政党或投票日现任；表内编号不是号次、乡镇不是选区。'});
  }
  assert.equal(checks.length,59);assert.deepEqual(unmatched,['王唯任']);
- e.verifiedChecks=e.verifiedChecks.filter(c=>c.report!==report);e.verifiedChecks.push(...checks);
+ // Preserve existing evidence order, including order established by other importers.
+ const pending=new Map(checks.map(c=>[c.sourceRow,c]));
+ e.verifiedChecks=e.verifiedChecks.map(c=>{
+  if(c.report!==report)return c;
+  assert.ok(pending.has(c.sourceRow),'duplicate or obsolete reviewed check');
+  const replacement=pending.get(c.sourceRow);pending.delete(c.sourceRow);return replacement;
+ });
+ e.verifiedChecks.push(...pending.values());
  // Other existing references to the corrected contest must keep the same identity.
  const map=id=>typeof id==='string'?id.replace(/^1994-council-counties:桃园县:regional:第12选举区(?=:|$)/,'1994-council-counties:桃园县:mountain:第12选举区'):id;
  for(const entry of e.entries){if(entry.year!==1994||entry.office!=='council'||normalize(entry.county)!=='桃园县')continue;

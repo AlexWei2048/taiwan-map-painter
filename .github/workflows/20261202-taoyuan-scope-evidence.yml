@@ -37,7 +37,7 @@ jobs:
           node scripts/build_history_trend_summaries.cjs
           node scripts/build_history_trend_summaries.cjs --check
           cp reports/data-completeness.md /tmp/prior-completeness.md
-          node scripts/audit_data_completeness.cjs
+          node scripts/audit_data_completeness.cjs > /tmp/completeness-audit.log 2>&1 || { tail -80 /tmp/completeness-audit.log; exit 1; }
           node scripts/export_core_gap_diagnostics.cjs
           node scripts/build_data_backfill_priority.cjs
           node scripts/build_backfill_task_library.cjs
@@ -52,7 +52,8 @@ jobs:
           p=Path('reports/data-completeness.md');old=Path('/tmp/prior-completeness.md').read_text();marker='## 人工复核与下一阶段优先级'
           if marker in old and marker not in p.read_text():p.write_text(p.read_text().rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n')
           PY
-          node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
+          node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs > /tmp/node-regression.log 2>&1 || { tail -100 /tmp/node-regression.log; exit 1; }
+          tail -12 /tmp/node-regression.log
           python3 tests/test_official_2026_contract.py
       - name: Publish only the validated tree and reject a stale base
         run: |
