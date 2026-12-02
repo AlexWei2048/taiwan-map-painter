@@ -32,7 +32,7 @@ test('Every named Chromium browser test belongs to exactly one CI shard',()=>{
  for(const name of names)assert.equal(patterns.filter(p=>p.test(name)).length,1,'Uncovered or duplicate browser shard: '+name);
 });
 
-test('Every static dialog has an accessible heading; help and correction guide is discoverable without JavaScript',()=>{
+test('Every static dialog has an accessible heading; removed help and plan shortcuts stay absent',()=>{
  for(const page of ['index.html','map-v60.html']){
   const html=read(page).replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'');
   const dialogs=[...html.matchAll(/<dialog\b([^>]*)>([\s\S]*?)<\/dialog>/gi)];
@@ -44,11 +44,10 @@ test('Every static dialog has an accessible heading; help and correction guide i
   }
  }
  const html=read('index.html');
- const guide=html.match(/<details\b[^>]*\bid="siteGuide"[^>]*>([\s\S]*?)<\/details>/);
- assert.ok(guide,'missing guide');
- assert.match(guide[1],/<summary\b[^>]*>[\s\S]*使用指南与纠错/);
- for(const phrase of ['岛屿画布','岛屿图鉴','岛屿观测','JSON','缺档','问题反馈','不要上传私人预测方案'])assert.ok(guide[1].includes(phrase),phrase);
- assert.match(guide[1],/href="https:\/\/github\.com\/AlexWei2048\/taiwan-map-painter\/issues"/);
+ assert.doesNotMatch(html,/<details\b[^>]*\bid="siteGuide"/);
+ assert.doesNotMatch(html,/使用指南与纠错/);
+ const header=html.match(/<header\b[\s\S]*?<\/header>/)?.[0];assert.ok(header);assert.doesNotMatch(header,/id="managePlans"/);
+ assert.match(html,/<div class="sidebar-save-note"[\s\S]*?id="managePlans"[\s\S]*?本机备份/);
  assert.match(html,/<button\b[^>]*id="siteSearchOpen"[^>]*aria-keyshortcuts="Control\+K Meta\+K"/);
 });
 

@@ -812,11 +812,12 @@ test('Administrative lookup is outside canvas and exports every entry',()=>{
  const start=app.indexOf('function positionMapNumberTable(){'),finish=app.indexOf("\nif(typeof window",start);
  assert.ok(start>=0&&finish>start);
  const calls=[];const layout={append(panel){calls.push('append');panel.parentElement=this}};
- const panel={parentElement:{},removeAttribute(name){calls.push(name)},classList:{remove(name){calls.push(name)}}};
+ let floating=false;const panel={parentElement:{},removeAttribute(name){calls.push(name)},classList:{contains(name){return floating&&name==='index-window-floating'},remove(name){calls.push(name)}}};
  const position=new Function('$',app.slice(start,finish)+';return positionMapNumberTable')(id=>id==='mapNumberKey'?panel:layout);
  position();position();
  assert.equal(panel.parentElement,layout);
  assert.deepEqual(calls,['append','style','map-number-key--compact','style','map-number-key--compact']);
+ floating=true;position();assert.deepEqual(calls,['append','style','map-number-key--compact','style','map-number-key--compact','map-number-key--compact'],'floating index geometry must survive a map redraw');
  assert.match(app,/function mapNumberDisplayName\(/);
  const table=app.slice(app.indexOf('function renderMapNumberTable(){'),app.indexOf('\nfunction mapLabelCandidatePoints('));
  assert.doesNotMatch(table,/number-key-group|th\.colSpan/);
@@ -1166,7 +1167,7 @@ test('Historical data tools are removed and footer credits use separate lines',(
    assert.match(html,/<h3>数据来源<\/h3><ul><li>台湾地区选举事务主管机构及地方政府公开资料<\/li><li>政治大学选举研究中心<\/li><li>Taiwan Votes（张进逸先生开发制作）<\/li><li>其他公开数据库、地方志、历史报刊及研究文献<\/li><\/ul>/);
    assert.ok(html.indexOf('class="about-sources"')<html.indexOf('class="about-credits"'),'Data source precedes author credits');
    assert.match(html,/<dt>网页开发<\/dt><dd>Alex Wei<\/dd><dt>测试和推广<\/dt><dd>星夜长街<\/dd>/);
-   assert.match(html,/class="sidebar-save-note"[\s\S]*?自动保存于当前浏览器；<\/span><span>下载方案可跨设备继续。<\/span>[\s\S]*?<\/aside>/);
+   assert.match(html,/class="sidebar-save-note"[\s\S]*?自动保存于当前浏览器；<\/span><span>下载备份可跨设备继续。<\/span>[\s\S]*?<\/aside>/);
   }else{
    assert.match(html,/数据来源：台湾地区选举事务主管机构公开选举资料、政治大学历届公职人员选举资料、Taiwan Votes（张进逸先生开发制作）。/);
    assert.ok(html.indexOf('class="footer-data-source"')<html.indexOf('class="footer-credits"'),'Data source precedes author credits');

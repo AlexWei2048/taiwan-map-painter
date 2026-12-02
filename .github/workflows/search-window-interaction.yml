@@ -1,0 +1,27 @@
+name: Search and floating window interaction
+on:
+  push:
+    branches: [main]
+    paths: ['index.html','style.css','history-discovery.js','prediction-dialog-interactions.js','tests/browser-smoke.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search-windows:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: National results, search history and window interaction
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/search-server.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          curl -fsS http://127.0.0.1:8765/ >/dev/null
+          node --test --test-name-pattern '^Search windows' tests/browser-smoke.mjs

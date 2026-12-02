@@ -3340,7 +3340,7 @@ test('Sidebar keeps site information directly above the mode switch and removes 
  assert.equal(await page.locator('#historyControls .section-label').innerText(),'历史选举数据');
  assert.equal(await page.locator('.settings-panel .section-label').innerText(),'外观与工具');
  assert.equal(await page.locator('#siteAbout').isVisible(),true);
- assert.equal(await page.locator('#siteAbout').evaluate(el=>el.open),false);
+ assert.equal(await page.locator('#siteGuide').count(),0);assert.equal(await page.locator('header #managePlans').count(),0);assert.equal(await page.locator('.sidebar #managePlans').count(),1);
  await page.locator('#siteAbout summary').click();
  assert.equal(await page.locator('#siteAbout .about-sources').isVisible(),true);
  assert.equal(await page.locator('#siteAbout .about-credits').isVisible(),true);
@@ -3954,7 +3954,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.locator('#siteSearchOpen').click();await page.locator('#siteSearchQuery').fill('2022年台北市长');await page.locator('#siteSearchForm button[type=submit]').click();
  await page.locator('#searchRecentList button').first().waitFor();assert.equal(await page.locator('#searchRecentList button').first().textContent(),'2022年台北市长');
  await page.locator('#searchRecentClear').click();assert.equal(await page.locator('#searchRecent').isVisible(),false);
- await page.locator('[data-search-workspace="workspaceFree"]').click();assert.equal(await page.locator('#siteSearchDialog').evaluate(el=>el.open),false);assert.equal(await page.locator('#workspaceFree').getAttribute('aria-pressed'),'true');
+ await page.locator('[data-search-workspace="categoryFuture"]').click();assert.equal(await page.locator('#siteSearchDialog').evaluate(el=>el.open),false);assert.equal(await page.locator('#categoryFuture').getAttribute('aria-selected'),'true');
  await page.route('**/assets/history-2026-availability.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({schemaVersion:1,year:2026,status:'awaiting_results'})}));
  await page.locator('#latestElectionLink').click();await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  assert.equal(await page.locator('#historyYear option[value="2026"]').count(),0);assert.equal(await page.locator('#historyYear').inputValue(),'2022');
@@ -4113,4 +4113,42 @@ test('Switching older council archives to 2024 legislative results never builds 
  await page.waitForFunction(()=>History2022View.snapshot()?.year===2024&&document.querySelector('#historyLoadStatus').hidden&&document.querySelectorAll('#regions path[data-region]').length>0);
  assert.equal(await page.locator('#historyOffice').inputValue(),'legislative');
  assert.equal(await page.locator('#historyRetry,#historyRefresh2026').count(),0);
+});
+
+test('Search windows deduplicate keywords, delete one item and open national candidate maps',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await page.locator('#siteSearchOpen').click();const dialog=page.locator('#siteSearchDialog');
+ assert.equal(await dialog.locator('.floating-dialog-corner').count(),4);
+ const initial=await dialog.boundingBox();await dialog.getByRole('button',{name:'最大化窗口',exact:true}).click();
+ const max=await dialog.boundingBox();assert.ok(max.width>initial.width&&max.height>initial.height);
+ await dialog.getByRole('button',{name:'还原窗口大小',exact:true}).click();assert.ok(Math.abs((await dialog.boundingBox()).width-initial.width)<3);
+ await dialog.getByRole('button',{name:'最小化窗口',exact:true}).click();assert.equal(await dialog.locator('.floating-dialog-scroll').isVisible(),false);
+ assert.ok((await dialog.boundingBox()).height<=52);
+ assert.equal(await dialog.evaluate(d=>d.matches(':modal')),false);
+ await page.locator('#siteSearchOpen').click();assert.equal(await dialog.locator('.floating-dialog-scroll').isVisible(),true);
+ const submit=()=>page.locator('#siteSearchForm button[type=submit]').click();
+ await page.locator('#siteSearchQuery').fill('侯友宜');await page.locator('#siteSearchType').selectOption('candidate');await page.locator('#siteSearchOffice').selectOption('president');await submit();
+ const card=page.locator('#siteSearchResults .search-result-card');
+ await card.first().waitFor({timeout:90000});assert.equal(await card.count(),1);
+ assert.match(await card.textContent(),/4,671,021/);assert.match(await card.textContent(),/33\.49%/);
+ assert.doesNotMatch(await card.textContent(),/南投县|新北市|嘉义市/);
+ const bounds=await page.evaluate(()=>{const h=document.querySelector('#siteSearchResults').getBoundingClientRect(),c=document.querySelector('.search-result-card').getBoundingClientRect();return {left:h.left,card:c.left,width:h.width}});
+ assert.ok(Math.abs(bounds.left-bounds.card)<=3&&bounds.width>600);
+ await page.locator('#siteSearchType').selectOption('all');await submit();await card.first().waitFor({timeout:90000});
+ assert.equal(await page.locator('#searchRecentList .search-recent-chip').count(),1);
+ await page.locator('#siteSearchQuery').fill('赖清德');await submit();await page.locator('#siteSearchResults .search-result-card').first().waitFor({timeout:90000});
+ assert.equal(await page.locator('#searchRecentList .search-recent-chip').count(),2);
+ await page.getByRole('button',{name:'删除最近查询：赖清德',exact:true}).click();assert.equal(await page.locator('#searchRecentList .search-recent-chip').count(),1);
+ await page.locator('#searchRecentList .search-recent-query').first().click();await card.first().waitFor({timeout:90000});
+ await card.getByRole('link',{name:'查看 侯友宜 2024年地图',exact:true}).click();
+ await page.waitForFunction(()=>{const r=window.History2022View?.routeSelection();return r?.office==='president'&&r.year===2024&&r.county===''&&r.metric==='share'&&r.candidateScope==='candidate'&&r.candidate==='president|2024|3|侯友宜'},{},{timeout:90000});
+ assert.equal(await dialog.isVisible(),false);assert.equal(await page.locator('#historyCandidate').inputValue(),'president|2024|3|侯友宜');
+});
+test('Search windows fit the mobile viewport and preserve content after minimize',async t=>{
+ const page=await pageFor(t,{width:390,height:844});await page.locator('#siteSearchOpen').click();const dialog=page.locator('#siteSearchDialog');
+ await page.locator('#siteSearchQuery').fill('2024');
+ const before=await dialog.boundingBox();assert.ok(before.x>=0&&before.x+before.width<=391);
+ await dialog.getByRole('button',{name:'最小化窗口',exact:true}).click();
+ await dialog.getByRole('button',{name:'还原窗口',exact:true}).click();assert.equal(await page.locator('#siteSearchQuery').inputValue(),'2024');
+ await dialog.getByRole('button',{name:'关闭',exact:true}).click();assert.equal(await dialog.isVisible(),false);
 });
