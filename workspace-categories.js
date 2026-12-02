@@ -16,7 +16,7 @@
   if(!view?.active())return null;
   const route=view.routeSelection();
   if(!view.routeReady(route)||$c('historyOffice').value!==route.office||Number($c('historyYear').value)!==route.year)return null;
-  const {area,detailCounty,identity,contest,...query}=route;
+  const {area,detailCounty,identity,detailDistrict,contest,...query}=route;
   return {...query,mode:'history',analysis:query.view==='trends'?(window.HistoryObservation?.tab()||'trends'):undefined};
  }
  function remember(){
@@ -24,9 +24,14 @@
   const route=currentRoute();
   if(route)remembered[group]=route;
  }
- const baseKeys=['office','year','county','level','metric','electorate','focus','candidateScope','candidate','party'];
+ const baseKeys=['office','year','county','level','metric','electorate','focus','townFocus','candidateScope','candidate','party'];
  function sameBase(a,b){return !!a&&!!b&&baseKeys.every(k=>String(a[k]??'')===String(b[k]??''))}
- function forGroup(route,target){return {...route,view:target==='analysis'?'trends':route.view==='trends'?'map':route.view||'map',analysis:target==='analysis'?(route.analysis||'trends'):undefined}}
+ function forGroup(route,target){
+  const next={...route,view:target==='analysis'?'trends':route.view==='trends'?'map':route.view||'map',analysis:target==='analysis'?(route.analysis||'trends'):undefined};
+  if(next.view!=='overview')for(const key of ['scope','overviewCounty','overviewArea'])delete next[key];
+  if(next.view!=='trends')delete next.years;
+  return next;
+ }
  function notify(){window.dispatchEvent(new Event('site-route-change'))}
 
  function select(next){
@@ -36,10 +41,11 @@
   document.body.classList.toggle('analysis-mode',group==='analysis');
   if($c('analysisViews'))$c('analysisViews').hidden=group!=='analysis';
   if($c('analysisResultSection'))$c('analysisResultSection').hidden=group!=='analysis';
-  if($c('historyControlTitle'))$c('historyControlTitle').textContent=group==='analysis'?'观测范围':'历史选举数据';
+  if($c('historyControlTitle'))$c('historyControlTitle').textContent=group==='analysis'?'观测范围':'选举与范围';
   if($c('mobileMapJump'))$c('mobileMapJump').textContent=group==='analysis'?'查看分析':'查看地图';
   if($c('mobileResultsJump')){$c('mobileResultsJump').hidden=group==='analysis';$c('mobileResultsJump').textContent=group==='history'?'结果列表':'填写／填色'}
   const yearLabel=document.querySelector('label[for="historyYear"]');if(yearLabel)yearLabel.textContent=group==='analysis'&&window.HistoryObservation?.tab()==='trends'?'范围参照年份':'选举年份';
+  const referenceHelp=$c('historyReferenceYearHelp');if(referenceHelp)referenceHelp.hidden=group!=='analysis'||window.HistoryObservation?.tab()!=='trends';
   const metricLabel=document.querySelector('label[for="historyMetric"]');if(metricLabel)metricLabel.textContent=group==='analysis'?'统计指标':'地图显示内容';
   const countyLabel=document.querySelector('label[for="historyCounty"]');if(countyLabel)countyLabel.textContent=group==='analysis'?'统计范围':'地图范围';
   const scaleLabel=document.querySelector('label[for="historyScale"]');if(scaleLabel)scaleLabel.textContent=group==='analysis'?'统计层级':'地图层级';
@@ -95,7 +101,7 @@
  });
  $c('historyOpenTrends')?.addEventListener('click',()=>{
   const route=currentRoute();if(!route||transitioning)return;
-  openHistory({...route,view:'trends',analysis:'trends',years:undefined},()=>true,'analysis');
+  openHistory({...forGroup(route,'analysis'),analysis:'trends',years:undefined},()=>true,'analysis');
  });
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
