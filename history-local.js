@@ -749,7 +749,7 @@
  function councilTownViewData(shard,archive={},normalize=String){
   const norm=v=>normalize(String(v??'')).trim(),identity=v=>({plainsIndigenous:'plains',mountainIndigenous:'mountain'}[v]||v),safe=n=>Number.isSafeInteger(n)&&n>=0;
   const ids=new Set((shard.elections||[]).filter(e=>e.office==='council').map(e=>e.election_id));
-  const members=new Map(),raw=new Map(),groups=new Map(),blocked=new Set(),blockedCounty=new Set(),profiles={},rows=[];
+  const members=new Map(),raw=new Map(),groups=new Map(),blocked=new Set(),blockedCounty=new Set(),profiles={},rows=[],districtRows=[],districtProfiles={};
   for(const c of shard.candidacies||[]){const a=members.get(c.contest_id)||[];a.push(c);members.set(c.contest_id,a)}
   if(shard.year===2026)for(const row of shard.rows||[]){if(row.type!=='council'||row.level!=='town'||!row.candidateId)continue;const a=raw.get(row.candidateId)||[];a.push(row);raw.set(row.candidateId,a)}
   for(const d of (shard.contests||[]).filter(c=>ids.has(c.election_id))){
@@ -780,6 +780,7 @@
      if(profile.ballots_cast!==null&&profile.invalid_votes!==null&&profile.ballots_cast!==valid+profile.invalid_votes){profile.ballots_cast=null;profile.invalid_votes=null}
      if(profile.registered_voters!==null&&(profile.registered_voters<valid||profile.ballots_cast!==null&&profile.registered_voters<profile.ballots_cast))profile.registered_voters=null;
     }
+    districtRows.push(...local);districtProfiles[k+'|'+district]={...profile,county,electorate,town,district,contest_id:d.contest_id};
     const g=groups.get(k)||{county,electorate,town,parts:[],profiles:[]};g.parts.push(...local);g.profiles.push(profile);groups.set(k,g);
    }
   }
@@ -789,7 +790,7 @@
    for(const field of ['valid_votes','registered_voters','ballots_cast','invalid_votes'])p[field]=g.profiles.every(q=>safe(q[field]))?g.profiles.reduce((n,q)=>n+q[field],0):null;
    profiles[k]=p;
   }
-  return {rows,profiles,blocked:[...blocked],blockedCounty:[...blockedCounty]};
+  return {rows,profiles,districtRows,districtProfiles,blocked:[...blocked],blockedCounty:[...blockedCounty]};
  }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
