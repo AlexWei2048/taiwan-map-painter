@@ -16,15 +16,21 @@ for(const year of years)test('Council town detail validates all candidates and p
  assert.throws(()=>Local.validateCouncilTownArchive(s,dup),/重复/);
 });
 
- test('1994 partial council town archives reconcile 67 contests and 1046 rows without inventing split-town data',async()=>{
+ test('1994 partial council town archives reconcile 65 contests and 1042 rows without inventing split-town data',async()=>{
   const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
   const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
   const shard=await Local.loadCycle(1994,'council',fetcher);
   const before=JSON.stringify(shard);
   const municipal=read('sources/history-1994-municipal-council-town.json'),single=read('sources/history-1994-single-town-council.json');
   const a=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,a);
-  assert.equal(Object.keys(by).length,67);
-  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1046);
+  assert.equal(Object.keys(by).length,65);
+  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1042);
+  for(const [n,votes,scope] of [[7,3202,['尖石乡','关西镇','新埔镇','横山乡','芎林乡','北埔乡','峨眉乡']],[8,2808,['五峰乡','竹北市','湖口乡','新丰乡','竹东镇','宝山乡']]]){
+   const d=shard.contests.find(c=>c.election_id==='1994-council-counties'&&c.county_name==='新竹县'&&c.district_number===n);
+   assert.equal(d.electorate,'mountain');assert.equal(d.valid_votes,votes);assert.deepEqual(d.scope_names,scope);assert.ok(d.scope_source);assert.equal(by[d.contest_id],undefined);
+   assert.equal(shard.candidacies.filter(c=>c.contest_id===d.contest_id).reduce((s,c)=>s+c.votes,0),votes);
+  }
+  for(const [n,scope] of [[4,['横山乡','芎林乡','尖石乡']],[5,['竹东镇','宝山乡','五峰乡']]]){const d=shard.contests.find(c=>c.election_id==='1994-council-counties'&&c.county_name==='新竹县'&&c.district_number===n);assert.equal(d.electorate,'regional');assert.deepEqual(d.scope_names,scope);assert.ok(d.scope_source)}
   // Official Yilan register: districts 7 and 8 each include voters in a
   // second township. Preserve district results, withhold invalid town totals.
   for(const [n,scope,votes,count] of [[7,['三星乡','大同乡'],11976,4],[8,['苏澳镇','南澳乡'],24894,8]]){

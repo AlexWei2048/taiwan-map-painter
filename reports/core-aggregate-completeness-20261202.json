@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "9650f9d64947c98bba7cb31f76d940ba2361ca22",
+  "revision": "62021c0216c2438c5abce86f2c8391745e9a53ef",
   "scope": "所有县市",
   "before": {
     "core": 28,
@@ -258,7 +258,7 @@
           "key": "town_split",
           "label": "分乡镇市区候选人得票明细",
           "group": "geography",
-          "complete": 67,
+          "complete": 65,
           "total": 197
         },
         {
@@ -291,6 +291,10 @@
         {
           "county": "原台南县",
           "status": "partial"
+        },
+        {
+          "county": "新竹县",
+          "status": "conflict"
         },
         {
           "county": "苗栗县",

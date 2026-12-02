@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "9650f9d64947c98bba7cb31f76d940ba2361ca22",
-  "taskCount": 4696,
+  "revision": "62021c0216c2438c5abce86f2c8391745e9a53ef",
+  "taskCount": 4701,
   "byPriority": {
-    "P0": 477,
+    "P0": 482,
     "P1": 377,
     "P2": 34,
     "P3": 2906,
@@ -11,7 +11,7 @@
   },
   "byYear": {
     "1992": 116,
-    "1994": 1828,
+    "1994": 1833,
     "1995": 78,
     "1996": 76,
     "1998": 285,
@@ -35,16 +35,16 @@
   },
   "byOffice": {
     "legislative": 782,
-    "council": 1930,
+    "council": 1935,
     "township": 788,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 5,
-    "missing": 1375,
-    "unverified": 3066,
-    "partial": 250
+    "conflict": 9,
+    "missing": 1377,
+    "unverified": 3067,
+    "partial": 248
   },
   "records": [
     {
@@ -810,28 +810,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "143467f7a85cccb64dbd4743",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第8选举区",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "144c8d9293a08ff8db0c9f95",
       "year": 1994,
       "office": "council",
@@ -1086,6 +1064,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "194dde7c6691336fdfee87b5",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第8选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第8选举区",
+      "name": "",
+      "field": "council_town_returns",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "1994 independent council town archives"
+      ],
+      "notes": [
+        "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "19fe7f1441d6b247669b2434",
       "year": 1994,
       "office": "council",
@@ -1268,6 +1270,30 @@
       "priority": "P0",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1f1e592e657c309a8c7355db",
+      "year": 1994,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "missingContests",
+      "name": "",
+      "field": "roster_identity_difference",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
+      ],
+      "notes": [
+        "missingContests：1994-council-counties:新竹县:regional:第7选举区、1994-council-counties:新竹县:regional:第8选举区"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "1f89b4b4d50581495f883d4b",
@@ -2866,30 +2892,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "419162849c8fbd035596847f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "新竹县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第7选举区",
-      "name": "尖石乡",
-      "field": "council_town_statistics",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "1994 independent council town archives"
-      ],
-      "notes": [
-        "已有可对账字段：valid_votes=3202 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "41ae54ce626fdebe36f12b6a",
       "year": 1994,
       "office": "council",
@@ -3096,6 +3098,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "44eb935b531e53bb72d32c1d",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第7选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第7选举区",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "4671061608b8d08fbe825cc4",
       "year": 1994,
       "office": "council",
@@ -3106,6 +3130,28 @@
       "recordId": "1994-council-counties:嘉义县:regional:第5选举区",
       "name": "",
       "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "470598a5eb166c8db77229c5",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第7选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第7选举区",
+      "name": "",
+      "field": "registered_voters",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -4212,28 +4258,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "6075a4f0e9a1e0fe6965f4a5",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第7选举区",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "60c5ed5e2e236c79a837a110",
       "year": 1994,
       "office": "council",
@@ -4310,6 +4334,28 @@
       "recordId": "1994-council-counties:南投县:regional:第5选举区",
       "name": "",
       "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "645db92617eca2a643681dee",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第8选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第8选举区",
+      "name": "",
+      "field": "invalid_votes",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -4774,6 +4820,28 @@
       "priority": "P0",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "6c7790bb0bd514a7bc570250",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第8选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第8选举区",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "6ce0daba46afa63a8459afab",
@@ -5292,28 +5360,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "7a5093eaa265996b2d15ff8c",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第8选举区",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "7a77ea0264609b72bf9fc8b5",
       "year": 1994,
       "office": "council",
@@ -5460,28 +5506,6 @@
       "recordId": "1994-council-counties:连江县:regional:第3选举区",
       "name": "",
       "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "7cd206b46c0ee8ace294fa93",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第7选举区",
-      "name": "",
-      "field": "registered_voters",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -5736,6 +5760,28 @@
       "recordId": "1994-council-counties:云林县:regional:第2选举区",
       "name": "",
       "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "836829d3340dfa55f55d3f24",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第7选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第7选举区",
+      "name": "",
+      "field": "invalid_votes",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -6232,6 +6278,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "8dbb71e02d4c5291afe999b6",
+      "year": 1994,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "extraContests",
+      "name": "",
+      "field": "roster_identity_difference",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
+      ],
+      "notes": [
+        "extraContests：1994-council-counties:新竹县:mountain:第7选举区、1994-council-counties:新竹县:mountain:第8选举区"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
       "taskId": "8eb3801590bcf446ce9ebf37",
       "year": 1994,
       "office": "council",
@@ -6504,6 +6574,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "9766d08b2cd7ca9e06ae3a71",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第7选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第7选举区",
+      "name": "",
+      "field": "council_town_returns",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "1994 independent council town archives"
+      ],
+      "notes": [
+        "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "977bf3193a0d94d3d9158095",
       "year": 1994,
       "office": "council",
@@ -6692,6 +6786,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "9c00234058be3803afbddde7",
+      "year": 1994,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "missingCandidates",
+      "name": "",
+      "field": "roster_identity_difference",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
+      ],
+      "notes": [
+        "missingCandidates：1994-council-counties:新竹县:regional:第7选举区:1、1994-council-counties:新竹县:regional:第7选举区:2、1994-council-counties:新竹县:regional:第8选举区:1、1994-council-counties:新竹县:regional:第8选举区:2"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
       "taskId": "9c5eaf66b8df605c92a3f39f",
       "year": 1994,
       "office": "council",
@@ -6710,30 +6828,6 @@
       ],
       "notes": [
         "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "9d2177f8dd5a79cadf36c9b8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "town",
-      "county": "新竹县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第8选举区",
-      "name": "五峰乡",
-      "field": "council_town_statistics",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "1994 independent council town archives"
-      ],
-      "notes": [
-        "已有可对账字段：valid_votes=2808 (same_town_district_return)；待补字段：registered_voters、ballots_cast、invalid_votes；仍需完整原始统计表核验"
       ],
       "priority": "P0",
       "research": null,
@@ -7890,28 +7984,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "b7d5272f539ccfc1ca0cde72",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第8选举区",
-      "name": "",
-      "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "b82febd028e28256c75b228e",
       "year": 1994,
       "office": "council",
@@ -8280,6 +8352,30 @@
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "c0bf9df1389c3d5443dc65ba",
+      "year": 1994,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "extraCandidates",
+      "name": "",
+      "field": "roster_identity_difference",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8"
+      ],
+      "notes": [
+        "extraCandidates：1994-council-counties:新竹县:mountain:第7选举区:1、1994-council-counties:新竹县:mountain:第7选举区:2、1994-council-counties:新竹县:mountain:第8选举区:1、1994-council-counties:新竹县:mountain:第8选举区:2"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "c0c6b01b063b47e549fc42a0",
@@ -9086,6 +9182,30 @@
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "d24bfb1d41ec9916e1145e8f",
+      "year": 1994,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
       "taskId": "d293f586ebd6e6796a6d0237",
@@ -10604,28 +10724,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "f5c2f5bc39401285522aa3dc",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:新竹县:regional:第7选举区",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "f6f3e4a93bdfe31989bced81",
       "year": 1994,
       "office": "council",
@@ -10989,6 +11087,28 @@
       "notes": [
         "选区级候选人结果已收录；缺少可核实的乡镇拆分明细（扩展数据，不等于整组选举缺档）"
       ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ffab4c640db8250c814cb12a",
+      "year": 1994,
+      "office": "council",
+      "electorate": "mountain",
+      "level": "contest",
+      "county": "新竹县",
+      "district": "第8选举区",
+      "recordId": "1994-council-counties:新竹县:mountain:第8选举区",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"

@@ -7023,10 +7023,11 @@
       "county": "新竹縣",
       "number": 4,
       "electorate": "regional",
-      "scope": "橫山鄉、芎林鄉",
+      "scope": "橫山鄉、芎林鄉、尖石鄉（非山地原住民選民）",
       "scope_names": [
         "橫山鄉",
-        "芎林鄉"
+        "芎林鄉",
+        "尖石鄉"
       ],
       "seats": 3,
       "reserved_seats": 0,
@@ -7108,16 +7109,20 @@
           "basis": "未列入新竹縣第十二屆29席完整官方任期名冊",
           "roster_term": "1990–1994"
         }
-      }
+      },
+      "scope_source": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8#page=242",
+      "scope_source_locator": "表3-3-12，印刷頁239–241（PDF頁240–242）；表引1994.05選務工作總報告頁804–810",
+      "scope_geometry_note": "区域选区含山地乡的非山地少数民族选民；地图为行政区范围示意。"
     },
     {
       "county": "新竹縣",
       "number": 5,
       "electorate": "regional",
-      "scope": "竹東鎮、寶山鄉",
+      "scope": "竹東鎮、寶山鄉、五峰鄉（非山地原住民選民）",
       "scope_names": [
         "竹東鎮",
-        "寶山鄉"
+        "寶山鄉",
+        "五峰鄉"
       ],
       "seats": 7,
       "reserved_seats": 1,
@@ -7283,7 +7288,10 @@
           "basis": "列入同縣市第十二屆議會官方任期名冊",
           "roster_term": "1990–1994"
         }
-      }
+      },
+      "scope_source": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8#page=242",
+      "scope_source_locator": "表3-3-12，印刷頁239–241（PDF頁240–242）；表引1994.05選務工作總報告頁804–810",
+      "scope_geometry_note": "区域选区含山地乡的非山地少数民族选民；地图为行政区范围示意。"
     },
     {
       "county": "新竹縣",
@@ -7337,10 +7345,16 @@
     {
       "county": "新竹縣",
       "number": 7,
-      "electorate": "regional",
-      "scope": "尖石鄉",
+      "electorate": "mountain",
+      "scope": "尖石鄉、關西鎮、新埔鎮、橫山鄉、芎林鄉、北埔鄉、峨眉鄉之山地原住民",
       "scope_names": [
-        "尖石鄉"
+        "尖石鄉",
+        "關西鎮",
+        "新埔鎮",
+        "橫山鄉",
+        "芎林鄉",
+        "北埔鄉",
+        "峨眉鄉"
       ],
       "seats": 1,
       "reserved_seats": 0,
@@ -7380,15 +7394,23 @@
           "basis": "未列入新竹縣第十二屆29席完整官方任期名冊",
           "roster_term": "1990–1994"
         }
-      }
+      },
+      "scope_source": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8#page=242",
+      "scope_source_locator": "表3-3-12，印刷頁239–241（PDF頁240–242）；表引1994.05選務工作總報告頁804–810",
+      "scope_geometry_note": "山地少数民族选民跨多个乡镇；地图为行政区范围示意，不可将选区总票分配给单一乡镇。"
     },
     {
       "county": "新竹縣",
       "number": 8,
-      "electorate": "regional",
-      "scope": "五峰鄉",
+      "electorate": "mountain",
+      "scope": "五峰鄉、竹北市、湖口鄉、新豐鄉、竹東鎮、寶山鄉之山地原住民",
       "scope_names": [
-        "五峰鄉"
+        "五峰鄉",
+        "竹北市",
+        "湖口鄉",
+        "新豐鄉",
+        "竹東鎮",
+        "寶山鄉"
       ],
       "seats": 1,
       "reserved_seats": 0,
@@ -7428,7 +7450,10 @@
           "basis": "列入同縣市第十二屆議會官方任期名冊",
           "roster_term": "1990–1994"
         }
-      }
+      },
+      "scope_source": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8#page=242",
+      "scope_source_locator": "表3-3-12，印刷頁239–241（PDF頁240–242）；表引1994.05選務工作總報告頁804–810",
+      "scope_geometry_note": "山地少数民族选民跨多个乡镇；地图为行政区范围示意，不可将选区总票分配给单一乡镇。"
     },
     {
       "county": "苗栗縣",
@@ -33864,6 +33889,54 @@
       },
       "limitation": "同期報紙非官方最終完整票表。兩期同一報紙不同事件；名單、號次及推薦獨立於既有二手轉錄交叉核對，不新增得票、性別、當選、現任、投票統計或 rosterVerified。",
       "report": "reports/1994-matsu-nomination-evidence-20261202.json"
+    },
+    {
+      "county": "新竹縣",
+      "election_date": "1994-01-29",
+      "office": "council",
+      "status": "official_county_gazette_candidate_returns_crosscheck",
+      "source_url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+      "source_locator": "表3-3-12，印刷頁239–241（PDF頁240–242）；表引1994.05選務工作總報告頁804–810",
+      "source_sha256": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+      "verified": {
+        "district_count": 8,
+        "candidate_count": 61,
+        "exact_name_count": 57,
+        "all_ballot_votes_gender_party_elected_match": true,
+        "candidate_vote_total": 195660
+      },
+      "name_variants": [
+        {
+          "district": 1,
+          "ballot": 12,
+          "retained": "戴陳鳳鶯",
+          "gazette": "戴陳凰鶯",
+          "votes": 884
+        },
+        {
+          "district": 2,
+          "ballot": 6,
+          "retained": "徐里杰",
+          "gazette": "徐里江",
+          "votes": 5338
+        },
+        {
+          "district": 2,
+          "ballot": 12,
+          "retained": "溫張𨥴",
+          "gazette": "溫張碒",
+          "votes": 1475
+        },
+        {
+          "district": 4,
+          "ballot": 3,
+          "retained": "莊乾槿",
+          "gazette": "莊乾權",
+          "votes": 3463
+        }
+      ],
+      "limitation": "縣志按1994選務工作總報告轉錄，非原清冊掃描。四筆姓名異文待原清冊，原姓名不改；不提升rosterVerified，不填投票統計。山地選區跨鄉鎮，撤回單鄉鎮票數推定，原區總票不改。",
+      "report": "reports/1994-hsinchu-council-scope-evidence-20261202.json"
     }
   ]
 }

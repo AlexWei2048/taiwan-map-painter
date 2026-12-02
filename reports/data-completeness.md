@@ -1,13 +1,13 @@
 # 数据完整性审计
 
-数据基准：`9650f9d64947c98bba7cb31f76d940ba2361ca22`。行数为任务记录数，非缺失候选人总数。
+数据基准：`62021c0216c2438c5abce86f2c8391745e9a53ef`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 5
-- conflict: 5
-- partial: 249
-- missing: 1110
+- conflict: 9
+- partial: 247
+- missing: 1112
 - not_applicable: 6
 
 ## 字段
@@ -15,13 +15,14 @@
 - incumbent_at_election: 769
 - candidate_results: 224
 - gender: 133
-- council_town_returns: 130
+- council_town_returns: 132
 - ballots_cast: 92
 - invalid_votes: 92
 - party: 80
 - registered_voters: 75
-- council_town_statistics: 23
+- council_town_statistics: 21
 - source_conflict: 5
+- roster_identity_difference: 4
 - district_scope: 4
 - historical_boundary: 3
 - regional_town_candidate_transposition: 1
@@ -35,12 +36,12 @@
 | 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |
 |---|---|---|---:|---:|---|
 | 1993 | mayor | regional | 23 | 77 | {} |
-| 1994 | council | regional | 159 | 1945 | {} |
+| 1994 | council | regional | 157 | 1941 | {} |
 | 1994 | council | indigenous | 2 | 13 | {} |
 | 1994 | mayor | regional | 2 | 9 | {} |
 | 1994 | township | regional | 96 | 215 | {} |
 | 1994 | council | plains | 13 | 66 | {} |
-| 1994 | council | mountain | 23 | 57 | {} |
+| 1994 | council | mountain | 25 | 61 | {} |
 | 1997 | mayor | regional | 23 | 80 | {} |
 | 1998 | council | regional | 161 | 2008 | {} |
 | 1998 | council | indigenous | 2 | 10 | {} |
@@ -90,8 +91,8 @@
 | 2022 | township | mountain | 6 | 20 | {} |
 | 2022 | council | plains | 22 | 73 | {} |
 | 2022 | council | mountain | 33 | 80 | {} |
-| 1994 | council | town_breakdown | 67 | 1046 | {"expectedContests":197,"missingContests":130} |
-| 1994 | council | town_statistics | 45 | — | {"expectedTownProfiles":78,"completeTownProfiles":56,"incompleteTownProfiles":22,"partialTownProfiles":22,"knownTownFieldCounts":{"registered_voters":61,"ballots_cast":56,"valid_votes":78,"invalid_votes":56}} |
+| 1994 | council | town_breakdown | 65 | 1042 | {"expectedContests":197,"missingContests":132} |
+| 1994 | council | town_statistics | 45 | — | {"expectedTownProfiles":76,"completeTownProfiles":56,"incompleteTownProfiles":20,"partialTownProfiles":20,"knownTownFieldCounts":{"registered_voters":61,"ballots_cast":56,"valid_votes":76,"invalid_votes":56}} |
 | 1998 | council | town_breakdown | 207 | 6235 | {"expectedContests":207,"missingContests":0} |
 | 1998 | council | town_statistics | 206 | — | {"expectedTownProfiles":797,"completeTownProfiles":796,"incompleteTownProfiles":1,"partialTownProfiles":1,"knownTownFieldCounts":{"registered_voters":796,"ballots_cast":797,"valid_votes":797,"invalid_votes":797}} |
 | 2002 | council | town_breakdown | 208 | 6738 | {"expectedContests":208,"missingContests":0} |
@@ -230,17 +231,3 @@
 
 ## 复现
 `python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。
-
-
-
-## 1998年共享妇保补录与2020/2024乡镇统计审计校正（2026-11-25）
-
-- 依据2009、2014、2018年当届选举公告，校正24组、90个少数民族议员选区的共享妇女保障名额，消除86条待核实项，修正4条此前单区记录。正数共享名额不重复算入各个选区，零席共享组明确标记0。公告原始链接随数据存储。
-- 1998年花莲县平地、台东县平地及山地3组共享妇女保障名额，依据当届适用法制及历史结果注释交叉核对，新增12个选区成员记录。该年合计24个共享组成员选区及14个有来源的单区零席记录，共38条；正数共享名额仅在组层级计算，不重复分配至各成员选区。 1998年三组的总应选席次分别为7、8、5席，按1998年旧制（1–4席0名、5–14席1名、15–24席2名）各设1个共享妇女保障名额；共享名额仅记录在组层级，不分摊至每个成员选区。
-- 2008、2012、2016年各补12个跨选区乡镇投票统计，按原始投票所与选区乡镇小计双向汇总、独立候选人得票和县市四字段总数核对。
-- 中选会原始elbase/elprof镜像另恢复2004年11条及2008年3条乡镇统计，均有原始行政代码、候选人票数与县市合计验证。共新增50条乡镇统计。
-- 2020、2024年区域民代各368个乡镇市区投票概况已存于对应turnout JSON，按中选会原始elbase/elprof、乡镇候选人有效票与县市四字段总数逐项对账；本轮重新生成完整性报告，避免把已存在的乡镇统计继续列为缺失。
-
-## 优先冲突及待核事项修正（2026-11-25）
-- 2018年台北市长12区共60条重计后候选人得票取自中选会原始CSV的GitHub镜像，并与1563个投开票所逐候选人加总、四项分区统计、VoteTW重计票表及法院核定全市总票一致。原投票日记录保留在源档，55条票数修正，地图、表格、导出和审计统一采用重计版本。
-- 2004年无党团结联盟5人不分区提名排序依据中选会第339次会议及当年报道核实，未改变当选或票数。
