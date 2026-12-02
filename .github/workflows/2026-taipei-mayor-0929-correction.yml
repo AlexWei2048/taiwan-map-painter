@@ -1,0 +1,54 @@
+name: Correct Taipei 2026 mayor tally station 0929
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/2026-taipei-mayor-0929-correction.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 2026-taipei-mayor-0929-correction
+  cancel-in-progress: false
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python scripts/correct_2026_taipei_mayor_0929.py
+          python scripts/correct_2026_taipei_mayor_0929.py
+          node <<'NODE'
+          const fs=require('node:fs'),assert=require('node:assert/strict'),{webcrypto}=require('node:crypto');
+          const Core=require('./history-core.js');
+          const raw=fs.readFileSync('assets/election-2026.js','utf8').trim();
+          const directory=JSON.parse(raw.slice('window.ELECTION_2026_DATA='.length,-1));
+          const manifest=JSON.parse(fs.readFileSync('assets/history-2026-availability.json'));
+          (async()=>{
+            const s=await Core.decodeOfficial2026(fs.readFileSync(manifest.file),manifest,directory,webcrypto);
+            assert.equal(s.candidacies.length,2049);assert.equal(s.contests.length,447);
+            for(const [number,city,town] of [['5',781665,65002],['4',1664,139]]){
+              const c=s.candidacies.find(c=>c.contest_id==='mayor:63000'&&c.ballot_number===number);
+              assert.equal(c.votes,city);assert.equal(s.rows.find(r=>r.candidateId===c.candidate_id&&r.town==='中山区').votes,town);
+            }
+            console.log('2026 snapshot decoder and tally checks passed');
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
+      - name: Commit verified correction atomically
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/history-2026.json assets/history-2026-availability.json
+          git add -f reports/2026-taipei-mayor-0929-correction-20261202.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Apply verified 353-vote Taipei Zhongshan correction'
+            git push origin HEAD:main
+          fi
