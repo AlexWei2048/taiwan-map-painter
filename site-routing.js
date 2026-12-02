@@ -89,7 +89,7 @@
   if(!hash)return;
   // Compare against the browser's encoded canonical fragment, not decoded text.
   if(root.location.hash!==hash){
-   root.history[replace?'replaceState':'pushState'](null,'',root.location.pathname+root.location.search+hash);
+   root.history[replace||root.parent!==root&&new URLSearchParams(root.location.search).get('compareCard')==='1'?'replaceState':'pushState'](null,'',root.location.pathname+root.location.search+hash);
   }
   lastHash=root.location.hash;
  }

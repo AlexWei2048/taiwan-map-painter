@@ -1247,3 +1247,31 @@ dialog.is-window-maximized[id]>.floating-dialog-drag{cursor:default}
 .compare-multi-summary table th{white-space:normal;min-width:140px}.compare-multi-summary table th:first-child{min-width:95px}
 @media(max-width:800px){.compare-card-grid{grid-template-columns:minmax(0,1fr)}.compare-election-card{padding:12px}.compare-card-map{height:340px}}
 @media(max-width:420px){.compare-card-controls{grid-template-columns:minmax(0,1fr)}.compare-card-map{height:280px}}
+
+/* Independent comparison cards are compact, read-only instances of the atlas. */
+.compare-atlas-frame{display:block;width:100%;height:900px;border:0;background:#fff;min-width:0}
+.compare-election-card{overflow:hidden}
+.comparison-embedded body{background:#fff;min-height:0;margin:0;overflow-x:hidden}
+.comparison-embedded body>.header,.comparison-embedded body>.mobile-workspace-nav,.comparison-embedded body>.mobile-quick-nav{display:none!important}
+.comparison-embedded .workspace{display:block!important;width:100%;max-width:none;min-height:0!important;margin:0;padding:0}
+.comparison-embedded .workspace>.sidebar{display:block!important;position:static;width:100%;height:auto;max-height:none;overflow:visible;padding:0;border:0;margin:0}
+.comparison-embedded .sidebar>*:not(#historyControls){display:none!important}
+.comparison-embedded #historyControls:not([hidden]){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;border:0;padding:4px 0 10px;margin:0;min-width:0;background:#fff}
+.comparison-embedded #historyControls>.section-label{display:none}
+.comparison-embedded #historyControls>div,.comparison-embedded #historyControls>label{min-width:0}
+.comparison-embedded #historyControls>p,.comparison-embedded #historyControls>#historyResetFilters,.comparison-embedded #historyControls>#historyTownBoundaryBox{grid-column:1/-1}
+.comparison-embedded #historyControls .label{display:block;font-size:12px;margin:0 0 4px}
+.comparison-embedded #historyControls select{width:100%;min-width:0;max-width:100%;margin:0!important;padding:7px 9px;min-height:36px;font-size:13px}
+.comparison-embedded #historyControls [hidden],.comparison-embedded #historyControls [data-election-fixed-choice]{display:none!important}
+.comparison-embedded #historyControls .data-help{font-size:11px;line-height:1.5;margin:4px 0}
+.comparison-embedded .map-column{display:block!important;min-width:0;width:100%;padding:0;margin:0}
+.comparison-embedded .map-column>*:not(#mapWithKey):not(.map-topbar){display:none!important}
+.comparison-embedded .map-topbar{padding:6px 0;margin:0}
+.comparison-embedded .map-topbar .history,.comparison-embedded .map-topbar .eyebrow{display:none!important}
+.comparison-embedded #scopeTitle{font-size:13px;line-height:1.4;margin:0}
+.comparison-embedded #progress{font-size:11px}
+.comparison-embedded #mapWithKey{display:block;width:100%;min-width:0}
+.comparison-embedded #mapWithKey>.canvas{height:430px!important;min-height:430px!important;max-height:none!important;margin:0;border-radius:8px}
+.comparison-embedded #mapWithKey>.canvas.history-combined-mode,.comparison-embedded #mapWithKey>.canvas.council-overview-mode,.comparison-embedded #mapWithKey>.canvas.council-seats-mode{height:620px!important;min-height:620px!important}
+.comparison-embedded #mapWithKey>.map-number-key .map-number-key-scroll{max-height:180px}
+@media(max-width:360px){.comparison-embedded #historyControls:not([hidden]){grid-template-columns:minmax(0,1fr)}.comparison-embedded #mapWithKey>.canvas{height:350px!important;min-height:350px!important}}

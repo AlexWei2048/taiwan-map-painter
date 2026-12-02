@@ -4188,7 +4188,24 @@ test('Historical township vote layers reconcile maps and official winners for co
  assert.ok(leg.count>1);assert.equal(await page.locator('#historyDialogRows tr').count(),leg.count);assert.equal(await page.locator('#historyDialogRows img[alt="当选"]').count(),leg.elected);
 });
 
-test('Independent election comparison allows three different elections without linked selectors',async t=>{const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();const cards=page.locator('.compare-election-card');await cards.nth(0).locator('svg path').first().waitFor({timeout:90000});await cards.nth(1).locator('svg path').first().waitFor({timeout:90000});const first=await cards.nth(0).locator('select').nth(0).inputValue(),firstYear=await cards.nth(0).locator('select').nth(2).inputValue();assert.match(await cards.nth(0).locator('h3').textContent(),new RegExp(firstYear));await cards.nth(1).locator('select').nth(0).selectOption('president');await cards.nth(1).locator('svg path').first().waitFor({timeout:90000});assert.match(await cards.nth(1).locator('h3').textContent(),/台湾地区领导人/);assert.equal(await cards.nth(0).locator('select').nth(0).inputValue(),first);assert.equal(await cards.nth(0).locator('select').nth(2).inputValue(),firstYear);await page.getByRole('button',{name:'＋ 添加选举'}).click();assert.equal(await cards.count(),3);await cards.nth(2).locator('select').nth(0).selectOption('legislative');await cards.nth(2).locator('svg path').first().waitFor({timeout:90000});assert.match(await cards.nth(2).locator('h3').textContent(),/立法机构民代/);assert.equal(await cards.nth(1).locator('select').nth(0).inputValue(),'president');await cards.nth(1).locator('select').nth(4).selectOption('台北市');assert.equal(await cards.nth(0).locator('select').nth(4).inputValue(),'');await page.setViewportSize({width:390,height:844});const box=await page.locator('#historyCompareDialog').boundingBox();assert.ok(box.x>=0&&box.x+box.width<=391);await cards.nth(2).getByRole('button',{name:'移除'}).click();assert.equal(await cards.count(),2);});
+test('Independent election comparison allows three different elections without linked selectors',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();
+ const cards=page.locator('.compare-election-card'),frame=i=>cards.nth(i).frameLocator('iframe');
+ await page.waitForFunction(()=>[...document.querySelectorAll('.compare-atlas-frame')].every(f=>f.contentWindow.IslandComparisonCard?.snapshot()),null,{timeout:90000});
+ const first=await frame(0).locator('#historyOffice').inputValue(),firstYear=await frame(0).locator('#historyYear').inputValue();
+ await frame(1).locator('#historyOffice').selectOption('president');await page.waitForFunction(()=>document.querySelectorAll('.compare-atlas-frame')[1].contentWindow.IslandComparisonCard?.snapshot()?.route.office==='president',null,{timeout:90000});
+ assert.equal(await frame(0).locator('#historyOffice').inputValue(),first);assert.equal(await frame(0).locator('#historyYear').inputValue(),firstYear);
+ await page.getByRole('button',{name:'＋ 添加选举'}).click();assert.equal(await cards.count(),3);await page.waitForFunction(()=>document.querySelectorAll('.compare-atlas-frame')[2].contentWindow.IslandComparisonCard?.snapshot(),null,{timeout:90000});
+ await frame(2).locator('#historyOffice').selectOption('legislative');await page.waitForFunction(()=>document.querySelectorAll('.compare-atlas-frame')[2].contentWindow.IslandComparisonCard?.snapshot()?.route.office==='legislative',null,{timeout:90000});
+ await frame(2).locator('#historyElectorate').selectOption('regional');await frame(2).locator('#historyCounty').selectOption('台北市');await frame(2).locator('#historyScale').selectOption('town');
+ assert.equal(await frame(2).locator('#historyFocusLabel').textContent(),'选区范围');assert.equal(await frame(2).locator('#historyTownFocusBox').isVisible(),true);
+ assert.ok(!(await frame(2).locator('#historyScale').textContent()).includes('行政区汇总'));
+ await frame(2).locator('#historyMetric').selectOption('share');await frame(2).locator('#historyCandidateScope').selectOption('candidate');assert.equal(await frame(2).locator('#historyCandidateBox').isVisible(),true);
+ assert.equal(await frame(1).locator('#historyOffice').inputValue(),'president');assert.equal(await frame(0).locator('#historyCounty').inputValue(),'');
+ await page.setViewportSize({width:390,height:844});const box=await page.locator('#historyCompareDialog').boundingBox();assert.ok(box.x>=0&&box.x+box.width<=391);
+ await cards.nth(2).getByRole('button',{name:'移除'}).click();assert.equal(await cards.count(),2);
+});
 
 
 test('Independent election comparison content is visible inside the floating window on open and reopen',async t=>{
@@ -4196,7 +4213,7 @@ test('Independent election comparison content is visible inside the floating win
  await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();
  const dialog=page.locator('#historyCompareDialog'),body=dialog.locator(':scope > .floating-dialog-scroll');
  const tabs=body.locator(':scope > .compare-workspace-tabs'),multi=body.locator(':scope > .compare-multi'),legacy=body.locator(':scope > .compare-legacy');
- await tabs.waitFor({state:'visible'});await multi.locator('.compare-card-map path').first().waitFor({timeout:90000});
+ await tabs.waitFor({state:'visible'});await page.waitForFunction(()=>document.querySelector('.compare-atlas-frame')?.contentWindow.IslandComparisonCard?.snapshot(),null,{timeout:90000});
  const assertOnScreen=async()=>{const v=await tabs.evaluate(el=>{const r=el.getBoundingClientRect(),p=el.querySelector('button').getBoundingClientRect(),b=el.parentElement.getBoundingClientRect();const hit=document.elementFromPoint(p.x+p.width/2,p.y+p.height/2);return {inside:r.top>=b.top-1&&r.top<b.bottom&&r.bottom>b.top,hit:!!hit&&el.contains(hit)}});assert.ok(v.inside&&v.hit,'comparison tabs must be visibly inside the scroll viewport, not clipped below it')};
  await assertOnScreen();assert.equal(await dialog.locator(':scope > .compare-multi, :scope > .compare-legacy, :scope > .compare-workspace-tabs').count(),0);
  await tabs.getByRole('button',{name:'同类选举变化分析'}).click();await legacy.locator('#compareMapA path').first().waitFor({timeout:90000});assert.equal(await multi.isVisible(),false);

@@ -1,4 +1,6 @@
 'use strict';
+const comparisonEmbedded=window.parent!==window&&new URLSearchParams(location.search).get('compareCard')==='1';
+if(comparisonEmbedded)document.documentElement.classList.add('comparison-embedded');
 const $=s=>document.getElementById(s),NS='http://www.w3.org/2000/svg',KEY='island-palette-v1';
 const simplify=OpenCC.Converter({from:'t',to:'cn'});
 const mainlandTerms=value=>{const text=String(value??'').replaceAll('平地原住民族','平地少数民族').replaceAll('山地原住民族','山地少数民族').replaceAll('原住民族','少数民族').replaceAll('平地原住民','平地少数民族').replaceAll('山地原住民','山地少数民族').replaceAll('原住民','少数民族').replaceAll('立委','立法机构民代').replaceAll('115年','2026年');return typeof XinhuaWording!=='undefined'?XinhuaWording.normalize(text):text};
@@ -48,13 +50,14 @@ function cleanProject(s){
  out.title=simplify(String(s.title||'')).slice(0,80);out.legendTitle=simplify(String(s.legendTitle||'图例')).slice(0,40);out.county=simplify(String(s.county||''));out.level=LEVELS.includes(s.level)?s.level:'towns';out.labels=s.labels!==false;out.selected=ids.has(s.selected)?s.selected:out.palette[0].id;if(s.settingsRevision!==2){for(const p of out.palette){const preset=partyMatch(p.name)||PARTY_PRESETS.find(x=>x.id===p.id&&['blue','green','aqua','gray','red'].includes(x.id));if(preset){p.name=preset.name;p.color=preset.color}}for(const p of presetPalette())if(!out.palette.some(x=>partyMatch(x.name)?.id===p.id))out.palette.push(p);out.labels=true;}out.settingsRevision=2;if(![2,3].includes(Number(s.paletteRevision)))out.palette=upgradeDefaultPalette(out.palette);out.paletteRevision=Number(s.paletteRevision)===3?3:2;migrateBoundaryStyle(out,s);out.showTownBoundaries=s.showTownBoundaries!==false;out.villageTown=String(s.villageTown||'').slice(0,11);out.districtLeaders=s.districtLeaders===true;const cleaned=sanitizeElectionState(out,s);if(cleaned.paletteRevision!==3){pruneUnusedAutoPredictionPalette(cleaned);cleaned.paletteRevision=3}standardIndependentColors(cleaned.palette);return cleaned;
 }
 let planBundle=null,planRaw=null,legacyRaw=null,legacyStorageBlocked=false,planStorageBlocked=false;
-try{legacyRaw=localStorage.getItem(KEY);if(legacyRaw!==null)state=cleanProject(JSON.parse(legacyRaw))}catch(e){legacyStorageBlocked=true;console.warn('浏览器保存的方案未载入，保留原始存储',e.message)}
+try{if(!comparisonEmbedded)legacyRaw=localStorage.getItem(KEY);if(legacyRaw!==null)state=cleanProject(JSON.parse(legacyRaw))}catch(e){legacyStorageBlocked=true;console.warn('浏览器保存的方案未载入，保留原始存储',e.message)}
 try{
- planRaw=localStorage.getItem(MapPlanStore.KEY);
+ if(!comparisonEmbedded)planRaw=localStorage.getItem(MapPlanStore.KEY);
  if(planRaw!==null){const bundle=MapPlanStore.validate(JSON.parse(planRaw));const project=cleanProject(bundle.plans.find(p=>p.id===bundle.activeId).project);planBundle=bundle;state=project}
 }catch(e){planStorageBlocked=true;console.warn('多方案未载入，保留原始存储',e.message)}
 function projectStateForSave(){return state}
 function writeProject(){
+ if(comparisonEmbedded)return;
  if(planStorageBlocked)throw Error('多方案存储无法读取，请先下载备份');
  if(planBundle){
   const next=MapPlanStore.capture(planBundle,projectStateForSave());
@@ -66,7 +69,7 @@ function writeProject(){
   const raw=JSON.stringify(projectStateForSave());if(raw!==legacyRaw){localStorage.setItem(KEY,raw);legacyRaw=raw}
  }
 }
-function persist(){clearTimeout(persistTimer);persistTimer=setTimeout(()=>{try{writeProject();const when=new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'});$('saved').textContent='● 已保存 '+when;$('saved').title='只保存在本机（'+when+'），请定期下载备份';}catch(e){$('saved').textContent='自动保存失败，请下载方案';$('saved').title=e.message;}},140)}
+function persist(){if(comparisonEmbedded)return;clearTimeout(persistTimer);persistTimer=setTimeout(()=>{try{writeProject();const when=new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'});$('saved').textContent='● 已保存 '+when;$('saved').title='只保存在本机（'+when+'），请定期下载备份';}catch(e){$('saved').textContent='自动保存失败，请下载方案';$('saved').title=e.message;}},140)}
 window.addEventListener('pagehide',()=>{clearTimeout(persistTimer);try{writeProject()}catch(e){/* leave existing storage intact */}});
 function currentPlanName(){return planBundle?.plans.find(p=>p.id===planBundle.activeId)?.name||'原有方案'}
 function applyPlanAction(action){
@@ -2610,6 +2613,29 @@ function exportSvg(){
 }
 
 function preparedExportSvg(){const oldFilter=exportPanelFilter,oldLegend=state.legend.show,oldCouncilView=state.councilViewScope,oldLabels=state.labels,oldView=view&&{...view},oldBase=baseView&&{...baseView},oldScope=renderedMapScope;state.councilViewScope='all';exportPanelFilter=state.level==='council'&&state.exportSettings.councilScope!=='all'?state.exportSettings.councilScope:'';state.legend.show=true;state.labels=true;try{view=null;baseView=null;render();return exportSvg()}finally{exportPanelFilter=oldFilter;state.legend.show=oldLegend;state.councilViewScope=oldCouncilView;state.labels=oldLabels;view=oldView;baseView=oldBase;renderedMapScope=oldScope;render()}}
+// Comparison frames share the real atlas renderer but never modify saved plans.
+if(comparisonEmbedded){
+ const panel=$('historyControls');
+ for(const label of [...panel.querySelectorAll(':scope > label[for]')]){
+  const input=$(label.htmlFor);if(input?.parentElement!==panel)continue;
+  const wrap=document.createElement('div');wrap.className='comparison-embed-field';panel.insertBefore(wrap,label);wrap.append(label,input);
+ }
+ window.IslandComparisonCard={
+  height:()=>{const el=document.querySelector('.workspace');return Math.max(480,Math.ceil(el.getBoundingClientRect().bottom+window.scrollY+12))},
+  snapshot:()=>{
+   const v=window.History2022View,r=v?.routeSelection?.();
+   if(!r||!v.active()||!v.routeReady(r)||$('historyOffice').value!==r.office||Number($('historyYear').value)!==r.year||!$('historyLoadStatus').hidden||!$('regions').querySelector('path[data-region]'))return null;
+   const requested=window.SiteRouting?.parse(location.hash);if(requested?.mode==='history'&&!v.routeReady(requested))return null;
+   const text=id=>{const e=$(id);return e?.selectedOptions?.[0]?.textContent||''};
+   const scope=[r.county||'全部地区（含金门、马祖）',r.focus?text('historyFocus'):'',r.townFocus?text('historyTownFocus'):''].filter(Boolean).join(' · ');
+   return {route:r,title:v.yearLabel()+'年 '+({president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[r.office])+(r.electorate? ' · '+text('historyElectorate'):'' )+(v.publicationLabel()?' · '+v.publicationLabel():''),scope,level:text('historyScale'),focus:text('historyFocus'),town:text('historyTownFocus'),metric:text('historyMetric'),boundary:$('historyBoundaryNote')?.hidden?'':$('historyBoundaryNote')?.textContent||'',warning:'',rows:v.comparisonRows()};
+  },
+  exportMap:async()=>{
+   await ensureExportMapReady();if(!window.IslandComparisonCard.snapshot())throw Error('地图仍在载入');
+   const old=state.exportSettings.winnerTable;state.exportSettings.winnerTable=false;try{return preparedExportSvg()}finally{state.exportSettings.winnerTable=old}
+  }
+ };
+}
 function exportElectionType(){
  if(typeof History2022View!=='undefined'&&History2022View.active())return History2022View.yearLabel()+' '+({mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'}[History2022View.office()]);
  if(state.workspaceMode==='prediction')return '2026 '+directoryOfficeName[state.predictionOffice];
