@@ -78,9 +78,75 @@
       ],
       "outcome": "原件已取得并读单元格/读图，采用值及SHA256、页码、工作表、原始行存accepted_evidence，不重复下载。",
       "difficulty": "completed"
+    },
+    {
+      "topic": "1994桃园县议员选区及当选姓名",
+      "sources": [
+        "https://culture.tycg.gov.tw/News_Content.aspx?n=11241&s=1064683",
+        "https://ws.tycg.gov.tw/001/Upload/111/relfile/14630/1064683/deec531b-0286-45e2-98e4-b0270fcce2c3.pdf"
+      ],
+      "sha256": "7ea7c6938808b1f14667e7ad158fca414f83158cabd654b5b3d4bc4e7f7884a9",
+      "outcome": "取得10754206字节完整官方县志PDF并读图283、284、288–292页。3区范围修复，12区票种改山地；撤回第5/12区9条错误单乡镇归属及两份错误乡镇统计，选区数据全保留。59名当选姓名精确一致，王唯任/王惟任不合并。非完整参选清册，不提升核心状态，不补现任/政党。",
+      "difficulty": "completed_scope_and_elected_name_checks_only"
+    },
+    {
+      "topic": "苗栗文献第9期页27原图不可读的具体原因",
+      "sources": [
+        "https://twlld.nmth.gov.tw/literal-detail/606/8/1"
+      ],
+      "outcome": "本次取到完整HTML与公开内嵌状态。网站说明正在内部测试，尚未正式开放数位图档；该条imageList为空，imageAuthority.type=11、unitLicense不得利用、license不得授权。不是可以直接读表的公开原件；停止重复目录和下载按钮探测。",
+      "difficulty": "high_original_not_published"
+    },
+    {
+      "topic": "台西103/113乡长统计原件",
+      "sources": [
+        "https://taihsi.yunlin.gov.tw/News.aspx?n=25126&sms=22030",
+        "https://ws.yunlin.gov.tw/001/Upload/501/relfile/22030/572329/0dcf62a1-867d-4e81-b596-805cc8d520f7.pdf",
+        "https://ws.yunlin.gov.tw/001/Upload/501/uploads/newsfile/2127_doKpjJ_f.rar"
+      ],
+      "outcome": "检索入口可读，容器页面及两个新定位的原文件均403；搜索读取113/112文件不可访问，103为不支持的RAR。未取得目标表，零录入；没有新公开入口前不重复。",
+      "difficulty": "medium_blocked_access"
+    },
+    {
+      "topic": "平镇105年统计年报复用核对",
+      "sources": [
+        "https://ws.tycg.gov.tw/001/Upload/75/RelFile/11847/681525/105年統計年報.pdf"
+      ],
+      "sha256": "3f26d0bb46915573217c0abc826d044c0e7743e216ba79bc66e3d6e117ffe36f",
+      "outcome": "取得776961字节原PDF。PDF12–13/印刷43–44为原已收录莊玉光1990–1998任期名录，未见1994投票概况或全候选票表，不重复计入。",
+      "difficulty": "completed_no_new_fields"
     }
   ],
   "next": [
+    {
+      "priority": 0,
+      "task": "确认桃园范围纠错最终生成版本、Pages与线上三类地图及候选表；禁止恢复9条假乡镇归属。"
+    },
+    {
+      "priority": 1,
+      "task": "取得1994台南市67条党籍及其余地区当届原始结果/登记清册；连江仅莒光王大捷乡长党籍仍缺，勿重复9个已补字段。"
+    },
+    {
+      "priority": 2,
+      "task": "桃园/屏东/台南县投票日现任的同期名册与任期内异动记录；县志第12届当选或第13届履历不能单独裁定115项现任。"
+    },
+    {
+      "priority": 2,
+      "task": "1994议员分乡镇明细现为63/197，桃园第5区大溪/复兴和第12区全县山地须实际分乡票表；宜兰第2区12个暂存值不算完整票表。"
+    },
+    {
+      "priority": 3,
+      "task": "公开原件恢复后再读苗栗文献页26–52、南投选举纪要、新竹市志；苗栗当前明确未开放图档，停止无新线索重复请求。"
+    },
+    {
+      "priority": 3,
+      "task": "南竿、莒光投票/无效票，1992/1994/1998既有冲突及姓名异文待独立当届原件。"
+    }
+  ],
+  "latest_checked": "2026-12-02",
+  "latest_baseline": "3a93fb5822bc07f128042bac664a0726b41ebb4a",
+  "latest_evidence": "reports/1994-taoyuan-council-scope-evidence-20261202.json",
+  "previous_next_queue": [
     {
       "priority": 1,
       "task": "独立1994达仁乡原始票表，裁定年报复制疑点；现值不采用。"

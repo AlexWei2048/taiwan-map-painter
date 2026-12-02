@@ -1,0 +1,204 @@
+diff --git a/.github/workflows/nccu-data-completeness-refresh.yml b/.github/workflows/nccu-data-completeness-refresh.yml
+index b34d5791..acd8ef80 100644
+--- a/.github/workflows/nccu-data-completeness-refresh.yml
++++ b/.github/workflows/nccu-data-completeness-refresh.yml
+@@ -19,6 +19,7 @@ on:
+       - 'scripts/build_history_trend_summaries.cjs'
+       - 'scripts/adjudicate_penghu_aggregation.cjs'
+       - 'scripts/apply_1994_reviewed_town_profiles.cjs'
++      - 'scripts/apply_1994_taoyuan_scope_evidence.cjs'
+       - 'reports/penghu-aggregation-diagnosis-20261202.json'
+       - 'scripts/apply_2002_taipei_adjudication.cjs'
+       - 'reports/1994-hsinchu-council-gazette-crosscheck-20261201.json'
+@@ -50,6 +51,7 @@ jobs:
+           node-version: '22'
+       - name: Apply reviewed original-register evidence without replacing later backfills
+         run: |
++          node scripts/apply_1994_taoyuan_scope_evidence.cjs
+           node scripts/apply_1994_reviewed_town_profiles.cjs
+           node --test tests/history-1994-reviewed-town-profiles.test.cjs tests/history-1994-township-evidence-sync.test.cjs
+           node scripts/apply_reviewed_rosters_and_electorate.cjs
+diff --git a/history-loader.js b/history-loader.js
+index 3b64f60f..cc25d1b4 100644
+--- a/history-loader.js
++++ b/history-loader.js
+@@ -19,7 +19,7 @@
+  ];
+  const LEGISLATIVE_CANDIDATES='assets/history-legislative-candidates.js';
+  const TREND_SCRIPTS=['history-trends.js','history-trend-summary.js','history-trends-ui.js'];
+- const versions={'history-legislative-party.js':'20261130-list-ages1','history-query-cache.js':'20261127-usability18','history-export-core.js':'20261130-trend-map-export2','history-legislative-turnout.js':'20261201-lienchiang-plains-reconciled','assets/history-legislative-candidates.js':'20261130-1992-incumbents5','history-legislative-data.js':'20261130-minority-group6','history-compare.js':'20261201-observation-unified3','history-coverage.js':'20261201-original-tables2','history-observation-core.js':'20261201-observation-unified2','history-observation-ui.js':'20261201-observation-unified3','history-core.js':'20261130-party-identity2','history-legislative.css':'20261130-trend-map-export2','history-legislative.js':'20261201-plains-geography2','history-trends-ui.js':'20261201-history-scope-fix2','history-trends.js':'20261130-township-ballots3','history-trend-summary.js':'20261126-performance-v102','history-presidential.js':'20261201-final-national-turnout1','history-presidential-turnout.js':'20261201-final-national-turnout1','history-local.js':'20261202-hsinchu-scope1','history-workspace.js':'20261201-history-scope-fix1','history-2022.js':'20261202-judicial-candidates1'};
++ const versions={'history-legislative-party.js':'20261130-list-ages1','history-query-cache.js':'20261127-usability18','history-export-core.js':'20261130-trend-map-export2','history-legislative-turnout.js':'20261201-lienchiang-plains-reconciled','assets/history-legislative-candidates.js':'20261130-1992-incumbents5','history-legislative-data.js':'20261130-minority-group6','history-compare.js':'20261201-observation-unified3','history-coverage.js':'20261201-original-tables2','history-observation-core.js':'20261201-observation-unified2','history-observation-ui.js':'20261201-observation-unified3','history-core.js':'20261130-party-identity2','history-legislative.css':'20261130-trend-map-export2','history-legislative.js':'20261201-plains-geography2','history-trends-ui.js':'20261201-history-scope-fix2','history-trends.js':'20261130-township-ballots3','history-trend-summary.js':'20261126-performance-v102','history-presidential.js':'20261201-final-national-turnout1','history-presidential-turnout.js':'20261201-final-national-turnout1','history-local.js':'20261202-taoyuan-scope1','history-workspace.js':'20261201-history-scope-fix1','history-2022.js':'20261202-judicial-candidates1'};
+  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
+  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
+  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
+diff --git a/history-local.js b/history-local.js
+index 741eddd4..bc5706c6 100644
+--- a/history-local.js
++++ b/history-local.js
+@@ -17,7 +17,7 @@
+   return splitYear?CYCLES[year]+separator+year:String(year);
+  }
+  const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'71':year===2018?'7':year===2002?'8':year===2006?'6':'5');
+- const legacyCouncilUrl='assets/history-local-1994-council.json?v=73',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
++ const legacyCouncilUrl='assets/history-local-1994-council.json?v=74',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
+  const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(localUrl).concat([legacyCouncilUrl,legacyProfileUrl,supplementUrl]));
+  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
+  let supplementRequest;
+@@ -451,8 +451,18 @@
+   const convert=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
+   const norm=v=>convert(String(v||'')).replaceAll('臺','台');
+   const contests=municipal.contests.map(a=>({...a,geographic_method:'official_town_subtotals'}));
+-  const withheld=new Set(),hsinchuWithheld=new Set();
++  const withheld=new Set(),hsinchuWithheld=new Set(),taoyuanWithheld=new Set();
+   for(const a of single.districts){
++   // Official county gazette pp258–259/263: district 5 includes Fuxing's
++   // non-mountain electorate; district 12 covers mountain voters countywide.
++   if(a.county==='桃園縣'&&a.electorate==='regional'&&[5,12].includes(a.district_number)){
++    const original=a.district_number===5?{town:'大溪鎮',votes:36400,count:5,electorate:'regional'}:{town:'復興鄉',votes:4540,count:4,electorate:'mountain'};
++    const ds=legacy.filter(c=>c.county_name_official===a.county&&c.district_number===a.district_number&&c.electorate===original.electorate),d=ds[0];
++    if(taoyuanWithheld.has(a.district_number)||ds.length!==1||d.scope_names.length<=1||d.valid_votes!==original.votes||a.valid_votes!==original.votes||a.town_official!==original.town||a.candidates.length!==original.count||!d.scope_source?.includes('deec531b-0286-45e2-98e4-b0270fcce2c3.pdf'))throw Error('1994桃园待撤回乡镇推定记录不符');
++    const cs=shard.candidacies.filter(c=>c.contest_id===d.contest_id);
++    if(cs.length!==original.count||a.candidates.some(p=>!cs.some(c=>String(c.ballot_number)===String(p.ballot_number)&&c.candidate_name_official===p.name&&c.votes===p.votes)))throw Error('1994桃园撤回候选人未能对账');
++    taoyuanWithheld.add(a.district_number);continue;
++   }
+    if(a.county==='新竹縣'&&a.electorate==='regional'&&[7,8].includes(a.district_number)){
+     const d=legacy.filter(c=>c.county_name_official===a.county&&c.district_number===a.district_number&&c.electorate==='mountain');
+     const original=a.district_number===7?{town:'尖石鄉',votes:3202}:{town:'五峰鄉',votes:2808};
+@@ -484,13 +494,13 @@
+    contests.push({contest_id:d.contest_id,county:d.county_name,electorate:d.electorate,district:d.district_name,source_url:a.source_url,
+     geographic_method:'single_town_scope_identity_from_existing_returns',evidence_level:a.evidence_level,rows,...(profile?{town_profiles:[{...profile,town:d.scope_names[0]}],town_profile_source_url:profile.source_url}:{})});
+   }
+-  if(withheld.size!==2||hsinchuWithheld.size!==2||contests.length!==65||contests.reduce((n,c)=>n+c.rows.length,0)!==1042)throw Error('1994议员乡镇明细记录数量不符');
++  if(withheld.size!==2||hsinchuWithheld.size!==2||taoyuanWithheld.size!==2||contests.length!==63||contests.reduce((n,c)=>n+c.rows.length,0)!==1033)throw Error('1994议员乡镇明细记录数量不符');
+   return {schemaVersion:1,year:1994,partial:true,contests};
+  }
+  function validateCouncilTownArchive(shard,archive){
+   if(!councilTownYears.has(shard.year)||archive?.schemaVersion!==1||archive.year!==shard.year||!Array.isArray(archive.contests))throw Error('议员乡镇明细格式错误');
+   const partial=shard.year===1994;
+-  if(partial&&(archive.partial!==true||archive.contests.length!==65)||!partial&&archive.partial===true)throw Error('议员乡镇明细覆盖标记不符');
++  if(partial&&(archive.partial!==true||archive.contests.length!==63)||!partial&&archive.partial===true)throw Error('议员乡镇明细覆盖标记不符');
+   const contests=new Map(shard.contests.filter(c=>c.election_id===shard.year+'-council'||partial&&c.election_id==='1994-council-counties').map(c=>[c.contest_id,c]));
+   const members=new Map(),seen=new Set(),byContest={};
+   for(const c of shard.candidacies){
+@@ -525,7 +535,7 @@
+    byContest[a.contest_id]={...a,rows};
+   }
+   if(!partial&&seen.size!==contests.size)throw Error('议员乡镇明细覆盖不足');
+-  if(partial&&(seen.size!==65||Object.values(byContest).reduce((n,c)=>n+c.rows.length,0)!==1042))throw Error('1994议员乡镇明细覆盖不足');
++  if(partial&&(seen.size!==63||Object.values(byContest).reduce((n,c)=>n+c.rows.length,0)!==1033))throw Error('1994议员乡镇明细覆盖不足');
+   return byContest;
+  }
+ 
+diff --git a/index.html b/index.html
+index 617ca082..68171c2f 100644
+--- a/index.html
++++ b/index.html
+@@ -95,7 +95,7 @@
+ 
+ <script defer src="town-prediction-ui.js?v=20261130-return-county1"></script>
+ 
+-<script defer src="history-loader.js?v=20261202-hsinchu-scope1"></script>
++<script defer src="history-loader.js?v=20261202-taoyuan-scope1"></script>
+ 
+ <script defer src="workspace-categories.js?v=20261130-canvas-parliament1"></script>
+ 
+diff --git a/map-v60.html b/map-v60.html
+index 3aa609bd..9a6b82f6 100644
+--- a/map-v60.html
++++ b/map-v60.html
+@@ -59,7 +59,7 @@
+ 
+ <script defer src="town-prediction-ui.js?v=20261127-usability22"></script>
+ 
+-<script defer src="history-loader.js?v=20261202-hsinchu-scope1"></script>
++<script defer src="history-loader.js?v=20261202-taoyuan-scope1"></script>
+ 
+ <script defer src="workspace-categories.js?v=20261126-island-brand-v99"></script>
+ 
+diff --git a/tests/history-1994-taoyuan-scope-evidence.test.cjs b/tests/history-1994-taoyuan-scope-evidence.test.cjs
+new file mode 100644
+index 00000000..be119e53
+--- /dev/null
++++ b/tests/history-1994-taoyuan-scope-evidence.test.cjs
+@@ -0,0 +1,49 @@
++'use strict';
++const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
++const L=require('../history-local.js'),{apply}=require('../scripts/apply_1994_taoyuan_scope_evidence.cjs');
++const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
++const proof=read('reports/1994-taoyuan-council-scope-evidence-20261202.json');
++const fetcher=async p=>({ok:true,json:async()=>read(p.split('?')[0])});
++test('Taoyuan historic scopes preserve all candidate values and withdraw nine false township assignments',async()=>{
++ const s=await L.loadCycle(1994,'council',fetcher),d=s.contests.filter(c=>c.election_id==='1994-council-counties'&&c.county_name==='桃园县');
++ const by=await L.loadCouncilTownArchive(s,fetcher);
++ assert.equal(d.length,12);assert.equal(s.candidacies.filter(c=>d.some(t=>t.contest_id===c.contest_id)).length,137);
++ for(const row of proof.changes){
++  const a=d.find(c=>c.district_number===row.number);assert.equal(a.electorate,row.after.electorate);
++  const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
++  assert.deepEqual(a.scope_names,row.after.scope_names.map(n=>norm(n).replaceAll('臺','台')));
++  assert.equal(a.valid_votes,row.valid_votes);assert.ok(a.scope_source.includes('deec531b'));
++  const cs=s.candidacies.filter(c=>c.contest_id===a.contest_id);
++  assert.equal(cs.reduce((v,c)=>v+c.votes,0),row.valid_votes);
++  assert.deepEqual(cs.map(c=>[Number(c.ballot_number),c.candidate_name_official,c.votes,c.gender,c.elected_official]),row.candidates.map(c=>[c[0],c[1],c[2],c[4],c[5]]));
++  if(row.number!==11)assert.equal(by[a.contest_id],undefined);
++ }
++ const withdrawn=proof.withdrawn_town_rows;
++ assert.equal(withdrawn.reduce((n,d)=>n+d.candidates.length,0),9);
++ assert.equal(withdrawn.reduce((n,d)=>n+d.valid_votes,0),40940);
++ assert.equal(withdrawn.reduce((n,d)=>n+d.town_profile.ballots_cast,0),42076);
++ assert.equal(withdrawn.reduce((n,d)=>n+d.town_profile.invalid_votes,0),1136);
++ assert.equal(withdrawn.reduce((n,d)=>n+d.town_profile.registered_voters,0),59097);
++ // Reject source changes instead of silently dropping different records.
++ const single=read('sources/history-1994-single-town-council.json');
++ single.districts.find(d=>d.county==='桃園縣'&&d.district_number===5).candidates[0].votes++;
++ assert.throws(()=>L.assemble1994CouncilTownArchive(s,read('sources/history-1994-municipal-council-town.json'),single),/桃园撤回候选人/);
++});
++test('Official gazette verifies 59 unique elected names without treating a name variant as an exact match',()=>{
++ const e=read('reports/coverage-evidence-v2.json'),checks=e.verifiedChecks.filter(c=>c.report==='reports/1994-taoyuan-council-scope-evidence-20261202.json');
++ assert.equal(checks.length,59);assert.equal(new Set(checks.map(c=>c.contest_id+':'+c.ballotNumber)).size,59);
++ assert.ok(checks.every(c=>c.kind.startsWith('candidate_elected:')&&c.expected===true));
++ assert.ok(!checks.some(c=>c.originalName==='王唯任'||c.originalName==='王惟任'));
++ const entry=e.entries.find(c=>c.year===1994&&c.office==='council'&&/桃[园園]/.test(c.county));
++ assert.notEqual(entry.rosterVerified,true);
++ assert.ok(checks.some(c=>c.contest_id==='1994-council-counties:桃园县:mountain:第12选举区'));
++});
++test('Taoyuan reviewed-source replay is idempotent and refuses candidate or later geographic changes',()=>{
++ const a=read('assets/history-local-1994-council.json'),e=read('reports/coverage-evidence-v2.json');
++ const once=apply(a,e,proof),twice=apply(once.archive,once.evidence,proof);
++ assert.deepEqual(once,twice);assert.deepEqual(once.archive,a);assert.deepEqual(once.evidence,e);
++ const bad=structuredClone(a);bad.districts.find(d=>d.county==='桃園縣'&&d.number===12).candidates[0][2]++;
++ assert.throws(()=>apply(bad,e,proof),/candidate values/);
++ const scope=structuredClone(a);scope.districts.find(d=>d.county==='桃園縣'&&d.number===5).scope_names=['大溪鎮'];
++ assert.throws(()=>apply(scope,e,proof),/refuse later conflicting scope/);
++});
+diff --git a/tests/history-council-town-archive.test.cjs b/tests/history-council-town-archive.test.cjs
+index 7bc83cf3..339b2c83 100644
+--- a/tests/history-council-town-archive.test.cjs
++++ b/tests/history-council-town-archive.test.cjs
+@@ -16,15 +16,15 @@ for(const year of years)test('Council town detail validates all candidates and p
+  assert.throws(()=>Local.validateCouncilTownArchive(s,dup),/重复/);
+ });
+ 
+- test('1994 partial council town archives reconcile 65 contests and 1042 rows without inventing split-town data',async()=>{
++ test('1994 partial council town archives reconcile 63 contests and 1033 rows without inventing split-town data',async()=>{
+   const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+   const fetcher=async url=>({ok:true,json:async()=>read(url.split('?')[0])});
+   const shard=await Local.loadCycle(1994,'council',fetcher);
+   const before=JSON.stringify(shard);
+   const municipal=read('sources/history-1994-municipal-council-town.json'),single=read('sources/history-1994-single-town-council.json');
+   const a=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,a);
+-  assert.equal(Object.keys(by).length,65);
+-  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1042);
++  assert.equal(Object.keys(by).length,63);
++  assert.equal(Object.values(by).reduce((n,c)=>n+c.rows.length,0),1033);
+   for(const [n,votes,scope] of [[7,3202,['尖石乡','关西镇','新埔镇','横山乡','芎林乡','北埔乡','峨眉乡']],[8,2808,['五峰乡','竹北市','湖口乡','新丰乡','竹东镇','宝山乡']]]){
+    const d=shard.contests.find(c=>c.election_id==='1994-council-counties'&&c.county_name==='新竹县'&&c.district_number===n);
+    assert.equal(d.electorate,'mountain');assert.equal(d.valid_votes,votes);assert.deepEqual(d.scope_names,scope);assert.ok(d.scope_source);assert.equal(by[d.contest_id],undefined);
+@@ -59,7 +59,7 @@ for(const year of years)test('Council town detail validates all candidates and p
+  const archive=Local.assemble1994CouncilTownArchive(shard,municipal,single),by=Local.validateCouncilTownArchive(shard,archive);
+  const profiles=Object.values(by).filter(a=>a.geographic_method==='official_town_subtotals'&&a.electorate==='regional').flatMap(a=>a.town_profiles||[]);
+  assert.equal(profiles.length,23);assert.equal(profiles.reduce((n,p)=>n+p.station_count,0),901);
+- assert.equal(Object.values(by).flatMap(a=>a.town_profiles||[]).length,56);
++ assert.equal(Object.values(by).flatMap(a=>a.town_profiles||[]).length,54);
+  const x=profiles.find(p=>p.town==='新兴区');assert.deepEqual([x.registered_voters,x.ballots_cast,x.valid_votes,x.invalid_votes],[47784,38306,37360,946]);assert.equal(x.original_town_subtotal.valid_votes,111266);
+  const bad=structuredClone(archive);bad.contests[0].town_profiles[0].registered_voters++;
+  assert.throws(()=>Local.validateCouncilTownArchive(shard,bad),/投票统计/);
