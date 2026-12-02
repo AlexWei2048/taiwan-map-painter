@@ -1347,5 +1347,7 @@ dialog.floating-prediction-dialog[id]>.floating-dialog-drag>h2,.floating-window-
 .save-status-action{appearance:none;background:transparent;border:0;border-radius:6px;font:inherit;font-size:12px;color:var(--small-text-readable,var(--muted));padding:6px 8px;cursor:pointer;white-space:nowrap}
 .save-status-action:hover{text-decoration:underline;background:#edf5e9}
 .save-status-action:focus-visible{outline:2px solid var(--green);outline-offset:2px}
-body.history-mode .save-status{display:none}
+body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{display:none}
+/* Keep the backup action reachable without squeezing its explanatory text. */
+@media(max-width:700px){.sidebar .sidebar-save-note{flex-wrap:wrap;align-items:center}.sidebar-save-note p{flex:1;min-width:0}.sidebar-save-note #managePlans{min-height:44px;max-width:100%;white-space:normal}.sidebar-save-note .site-plan-name{overflow-wrap:anywhere}}
 @media(max-width:1000px){.save-status-action{display:none}}

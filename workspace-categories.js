@@ -42,8 +42,9 @@
   if($c('analysisViews'))$c('analysisViews').hidden=group!=='analysis';
   if($c('analysisResultSection'))$c('analysisResultSection').hidden=group!=='analysis';
   if($c('historyControlTitle'))$c('historyControlTitle').textContent=group==='analysis'?'观测范围':'选举与范围';
+  if($c('mobileSettingsJump'))$c('mobileSettingsJump').textContent=group==='future'?'地图与设置':group==='analysis'?'观测设置':'选举与设置';
   if($c('mobileMapJump'))$c('mobileMapJump').textContent=group==='analysis'?'查看分析':'查看地图';
-  if($c('mobileResultsJump')){$c('mobileResultsJump').hidden=group==='analysis';$c('mobileResultsJump').textContent=group==='history'?'结果列表':'填写／填色'}
+  if($c('mobileResultsJump')){$c('mobileResultsJump').hidden=group==='analysis';$c('mobileResultsJump').textContent=group==='history'?'结果列表':'地图填色'}
   const yearLabel=document.querySelector('label[for="historyYear"]');if(yearLabel)yearLabel.textContent=group==='analysis'&&window.HistoryObservation?.tab()==='trends'?'范围参照年份':'选举年份';
   const referenceHelp=$c('historyReferenceYearHelp');if(referenceHelp)referenceHelp.hidden=group!=='analysis'||window.HistoryObservation?.tab()!=='trends';
   const reset=$c('historyResetFilters');if(reset){const text=group==='analysis'&&window.HistoryObservation?.tab()!=='trends'?'重置地区':'重置地区与指标';reset.textContent=text;reset.title='保留选举类别与年份，'+text}

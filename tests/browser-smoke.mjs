@@ -3713,25 +3713,34 @@ test('Historical two-year comparison synchronizes maps, county selection and par
 
 
 test('Mobile shortcuts, site information and touch zoom preserve saved map data',async t=>{
- const page=await pageFor(t,{width:390,height:844});
+ const page=await pageFor(t,{width:390,height:844},false);
+ assert.equal(await page.locator('#mobileResultsJump').textContent(),'地图填色');
+ assert.equal(await page.locator('#mobileSettingsJump').textContent(),'地图与设置');
+ assert.equal(await page.locator('#managePlans').isVisible(),true);
  assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
  assert.equal(await page.locator('#siteAbout .about-sources').isVisible(),true);
  assert.equal(await page.locator('#siteAbout .about-credits').isVisible(),true);
  await page.locator('#mobileMapJump').click();
- await page.waitForFunction(()=>Math.abs(document.querySelector('.map-column').getBoundingClientRect().top-76)<12);
+ await page.waitForFunction(()=>Math.abs(document.querySelector('.map-topbar').getBoundingClientRect().top-76)<12);
  const result=await page.evaluate(()=>{
   const map=document.querySelector('#map'),p=map.querySelector('[data-region]'),r=map.getBoundingClientRect();
   const cx=r.left+r.width/2,cy=r.top+r.height/2;
-  const before=map.viewBox.baseVal.width,original=JSON.stringify(state.predictions),send=(target,type,id,x,y)=>target.dispatchEvent(new PointerEvent(type,{bubbles:true,pointerType:'touch',pointerId:id,button:0,clientX:x,clientY:y}));
+  const before=map.viewBox.baseVal.width,original=JSON.stringify(state.fills),send=(target,type,id,x,y)=>target.dispatchEvent(new PointerEvent(type,{bubbles:true,pointerType:'touch',pointerId:id,button:0,clientX:x,clientY:y}));
   send(p,'pointerdown',11,cx-30,cy);send(p,'pointerdown',12,cx+30,cy);
   send(window,'pointermove',11,cx-60,cy);send(window,'pointermove',12,cx+60,cy);
   send(window,'pointerup',11,cx-60,cy);send(window,'pointerup',12,cx+60,cy);
   p.dispatchEvent(new MouseEvent('click',{bubbles:true,detail:1}));
-  return {before,after:view.w,unchanged:JSON.stringify(state.predictions)===original,dialog:!!document.querySelector('dialog[open]')};
+  return {before,after:view.w,unchanged:JSON.stringify(state.fills)===original,dialog:!!document.querySelector('dialog[open]')};
  });
  assert.ok(result.after<result.before);assert.equal(result.unchanged,true);assert.equal(result.dialog,false);
  await page.locator('#mobileSettingsJump').click();
  await page.waitForFunction(()=>Math.abs(document.querySelector('.workspace-categories').getBoundingClientRect().top-76)<12);
+ await page.locator('#categoryHistory').click();await page.waitForFunction(()=>History2022View.active()&&History2022View.snapshot());
+ assert.equal(await page.locator('#managePlans').isVisible(),false);
+ assert.equal(await page.locator('#mobileResultsJump').textContent(),'结果列表');
+ await page.locator('#categoryFuture').click();
+ assert.equal(await page.locator('#managePlans').isVisible(),true);
+ assert.equal(await page.locator('#mobileResultsJump').textContent(),'地图填色');
 });
 test('Management dialogs use available desktop width and stay within mobile viewport',async t=>{
  const page=await pageFor(t,{width:1440,height:950});

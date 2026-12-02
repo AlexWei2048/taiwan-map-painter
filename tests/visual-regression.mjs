@@ -14,15 +14,15 @@ const prev=process.env.VISUAL_BASE_URL||'http://127.0.0.1:8766/';
 const output=process.env.VISUAL_OUTPUT||'reports/visual-regression';
 const desktop={width:1440,height:900},mobile={width:390,height:844};
 const scenarios=[
- {id:'mayor-all-desktop',viewport:desktop,kind:'mayor'},
- {id:'mayor-all-mobile',viewport:mobile,kind:'mayor'},
- {id:'council-taipei-desktop',viewport:desktop,kind:'council',county:'台北市'},
- {id:'town-kaohsiung-mobile',viewport:mobile,kind:'township',county:'高雄市'},
- {id:'free-overview-mobile',viewport:mobile,kind:'free'},
- {id:'free-taitung-mobile',viewport:mobile,kind:'free',county:'台东县'},
+ {id:'canvas-counties-desktop',viewport:desktop,kind:'free',layer:'county'},
+ {id:'canvas-counties-mobile',viewport:mobile,kind:'free',layer:'county'},
+ {id:'council-taipei-desktop',viewport:desktop,kind:'free',layer:'council',county:'台北市'},
+ {id:'town-kaohsiung-mobile',viewport:mobile,kind:'free',layer:'town',county:'高雄市'},
+ {id:'free-overview-mobile',viewport:mobile,kind:'free',layer:'town'},
+ {id:'free-taitung-mobile',viewport:mobile,kind:'free',layer:'town',county:'台东县'},
  {id:'history-2004-taipei-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市'},
  {id:'history-2024-national-mobile',viewport:mobile,kind:'history',year:2024},
- {id:'mayor-export-svg-desktop',viewport:desktop,kind:'mayor',export:true},
+ {id:'canvas-export-svg-desktop',viewport:desktop,kind:'free',layer:'county',export:true},
  {id:'history-2004-export-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市',export:true}
 ];
 const browser=await chromium.launch({headless:true});
@@ -40,12 +40,9 @@ async function capture(base,scenario,suffix){
   const response=await page.goto(base,{waitUntil:'domcontentloaded',timeout:60000});
   if(response?.status()!==200)throw new Error('HTML status '+response?.status());
   await page.locator('#regions path[data-region]').first().waitFor({timeout:60000});
-  if(scenario.kind==='council'||scenario.kind==='township'){
-   await page.locator('#predictionOffice').selectOption(scenario.kind);
-   if(scenario.county)await page.locator('#county').selectOption(scenario.county);
-  }else if(scenario.kind==='free'){
+  if(scenario.kind==='free'){
    await page.locator('#categoryFuture').click();
-   await page.locator('#townLevel').click();
+   await page.locator('#'+scenario.layer+'Level').click();
    if(scenario.county)await page.locator('#county').selectOption(scenario.county);
   }else if(scenario.kind==='history'){
    await page.locator('#categoryHistory').click();
@@ -56,8 +53,9 @@ async function capture(base,scenario,suffix){
     scenario.year,{timeout:60000});
    if(scenario.county)await page.locator('#historyCounty').selectOption(scenario.county);
   }
+  if(scenario.kind==='free')await page.waitForFunction(({layer,county})=>state.workspaceMode==='free'&&state.level===({county:'counties',town:'towns',council:'council'}[layer])&&state.county===(county||''),scenario);
   await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length>0
-    &&document.querySelector('#mapLoadingStatus')?.hidden!==false,{timeout:60000});
+    &&document.querySelector('#mapLoadingStatus')?.hidden!==false,null,{timeout:60000});
   await page.evaluate(()=>document.fonts.ready);
   await page.addStyleTag({content:'*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}'});
   await page.locator('#canvas').scrollIntoViewIfNeeded();

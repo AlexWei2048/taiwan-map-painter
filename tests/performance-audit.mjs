@@ -44,9 +44,10 @@ try{
    });
    metrics.resourcesAtFirstMap=await page.evaluate(()=>performance.getEntriesByType('resource').map(r=>({path:new URL(r.name).pathname,transferBytes:r.transferSize,durationMs:Math.round(r.duration)})).filter(r=>r.path.includes('/assets/')||r.path.endsWith('.js')));
    metrics.ms.denseTownMap=await measured(page,async()=>{
+    await page.locator('#categoryFuture').click();
+    await page.locator('#townLevel').click();
     await page.locator('#county').selectOption('高雄市');
-    await page.locator('#predictionScale').selectOption('overlay');
-    await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length===38);
+    await page.waitForFunction(()=>state.workspaceMode==='free'&&state.level==='towns'&&state.county==='高雄市'&&document.querySelectorAll('#regions path[data-region]').length===38);
    });
    metrics.denseTownLabels=await labelAudit(page);
    if(run===1)await page.locator('#map').screenshot({path:join(out,'dense-town-'+viewport.width+'.png')});
