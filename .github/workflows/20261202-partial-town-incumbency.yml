@@ -1,0 +1,104 @@
+name: Verify three 1994 partial township incumbent fields
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/20261202-partial-town-incumbency.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply scoped evidence and validate invariants
+        run: |
+          node - <<'JS'
+          const fs=require('node:fs'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+          const ap='sources/history-1994-township.json',rp='assets/history-local-1994.json',qp='reports/1994-township-backfill-queue.json',proof='reports/1994-partial-town-incumbency-20261202.json';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
+          const blob=p=>{const b=fs.readFileSync(p);return crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')};
+          const a=read(ap),r=read(rp),q=read(qp),before=structuredClone(a),rb=structuredClone(r);
+          assert.deepEqual(a.partial_counties,r.partialTownshipReturns);
+          const fixes=[
+            {county:'苗栗縣',town:'泰安鄉',name:'黃津',holder:'黃見德',url:'https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=10921&race=0&search=%E6%96%B0%E7%A4%BE&writer=',locator:'Malabang馬那邦部落，重要人物與事蹟第4項；黃見德在黃天才去世後補選上任，黃津1994年受提名挑戰、1998年才當選第13屆。',method:'documented_predecessor_and_first_term',image_status:'HTML全文已讀取',secondary:'https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=10925&race=0&search=&writer='},
+            {county:'臺中縣',town:'外埔鄉',name:'劉陳吻',holder:'姚應龍',url:'https://www.taichung.gov.tw/media/268294/472514495371.pdf',locator:'外埔鄉誌政事篇表6-7，姚應龍第11屆任期1990-03-01至1994-03-01；印刷頁391記載1994年另一參選人劉陳吻。',method:'dated_previous_term_roster_nonmatch',image_status:'PDF文字表可讀，截圖無法擷取；票數原文互相矛盾，不採用'},
+            {county:'苗栗縣',town:'卓蘭鎮',name:'詹豐治',holder:'陸慶助',url:'https://gozhuolan.com.tw/wp-content/uploads/2023/09/13%E4%BA%BA%E7%89%A9%E7%AF%87.pdf',locator:'卓蘭鎮志人物篇頁958、縣議員任期表頁1025：詹豐治任第12屆縣議員至1994-02-28，1994年轉選第12屆鎮長失利；既有張明豐傳及前任鎮長資料。',method:'documented_other_office_and_previous_township_term',image_status:'PDF文字可讀，截圖無法擷取'}
+          ];
+          let added=0;const detail=[];
+          for(const f of fixes){
+            const matches=a.partial_counties.flatMap((p,i)=>p.county===f.county?(p.other_candidates||[]).filter(c=>c.town===f.town&&c.name===f.name).map(c=>({p,c,i})):[]);
+            assert.equal(matches.length,1);const {p,c,i}=matches[0];assert.equal(p.election_date,'1994-01-29');assert.equal(c.elected,false);
+            assert(c.incumbent_at_election==null||c.incumbent_at_election===false);
+            const old=c.incumbent_at_election??null;
+            if(old===null){c.incumbent_at_election=false;added++}
+            c.incumbent_method=f.method;c.previous_term_holder=f.holder;c.incumbent_source_url=f.url;c.incumbent_source_locator=f.locator;c.incumbent_evidence_tier='documented_historical_office_timeline';
+            if(f.secondary)c.incumbent_corroboration_url=f.secondary;
+            const tasks=q.tasks.filter(t=>t.county===f.county&&t.town===f.town);assert.equal(tasks.length,1);assert(tasks[0].partial_archive_indices.includes(i));
+            tasks[0].reviewed_partial_incumbency_source=proof;
+            detail.push({...f,index:i,previous:old,accepted:false});
+            assert.equal(c.votes,null);assert.equal(c.ballot_number,null);
+          }
+          r.partialTownshipReturns=structuredClone(a.partial_counties);
+          assert.deepEqual(a.counties,before.counties);
+          for(const k of Object.keys(r).filter(k=>k!=='partialTownshipReturns'))assert.deepEqual(r[k],rb[k]);
+          assert.equal(a.partial_counties.length,before.partial_counties.length);
+          assert.equal(added,3,'initial application must add exactly three previously missing values');
+          write(ap,a);write(rp,r);
+          q.base_archive_blob=blob(ap);q.runtime_asset_blob=blob(rp);write(qp,q);
+          write(proof,{checked:'2026-12-02',scope:'partial candidate records only',newIncumbencyValues:added,completeReturnsAdded:0,newVotes:0,records:detail,limitations:['卓蘭另一候選人姓名在不同文字抽取版本為詹程或詹程皓，原圖不可取，暫保留原值並等待公報。','外埔票數矛盾仍未解決，泰安、卓蘭完整候選人得票與當屆推薦政黨仍待原件。','不將部分檔案的現任資料提升核心完整度。']});
+          assert.deepEqual(read(ap).partial_counties,read(rp).partialTownshipReturns);
+          console.log('ADDED_PARTIAL_INCUMBENCY',added);
+          JS
+          node --test tests/history-1994-township-evidence-sync.test.cjs tests/history-1994-reviewed-town-profiles.test.cjs
+      - name: Update cache and verify history
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          edits=[('history-local.js',"year===1994?'67'","year===1994?'68'"),('history-loader.js',"'history-local.js':'20261202-yilan-blank-party1'","'history-local.js':'20261202-partial-town-incumbency1'"),('index.html','history-loader.js?v=20261202-yilan-blank-party1','history-loader.js?v=20261202-partial-town-incumbency1'),('map-v60.html','history-loader.js?v=20261202-yilan-blank-party1','history-loader.js?v=20261202-partial-town-incumbency1')]
+          for p,a,b in edits:
+              f=Path(p);s=f.read_text('utf8');assert s.count(a)==1,(p,a);f.write_text(s.replace(a,b),'utf8')
+          PY
+          node scripts/build_history_trend_summaries.cjs
+          node scripts/build_history_trend_summaries.cjs --check
+          node --test tests/history-trend-summary.test.cjs tests/history-local.test.cjs
+          cp reports/data-completeness.md /tmp/prior-completeness.md
+          node scripts/audit_data_completeness.cjs
+          node scripts/export_core_gap_diagnostics.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node -e 'const m=require("./reports/data-completeness.matrix.json");const a=[];for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!["core","recorded","na"].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==="core"&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});require("fs").writeFileSync("reports/core-completeness-remaining-20261202.json",JSON.stringify({revision:m.revision,remaining:a},null,2)+"\n");const report=require("./reports/data-completeness.json");console.log("NEW_COUNTS",JSON.stringify(report.counts));if(report.errors.length)throw Error(JSON.stringify(report.errors))'
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('reports/data-completeness.md');old=Path('/tmp/prior-completeness.md').read_text('utf8');marker='## 人工复核与下一阶段优先级'
+          if marker in old:p.write_text(p.read_text('utf8').rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf8')
+          PY
+          node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+      - name: Commit validated changes and handoff together
+        run: |
+          cat >> reports/data-completeness-chat-handoff-20261202.md <<'EOF'
+
+          ## 接续：1994年乡镇市长部分候选人现任字段
+          - 新增三条非现任：苗栗泰安乡黄津、台中县外埔乡刘陈吻、苗栗卓兰镇詹丰治。详细来源、任期证据及限制见 reports/1994-partial-town-incumbency-20261202.json。原始档案与运行数据同步；未增加完整票表或票数，不提升核心完整度。
+          - 泰安已取得原住民族事典全文（原档只注明搜索索引）；黄津1994党籍已录入，不重复计入。外埔乡志票数自相矛盾，仍不采用。卓兰詹程/詹程皓异文原图未取得，保留待核。
+          - 1994新竹市第1–4选区市志《卷四选举志》895–904页馆藏 id=167276 已定位，原图读取失败；不以现行里界代替历史选区。1994台南县第10区公报馆藏2012.025.0017已定位但原件不可读。1994省议员区域票表按县市及原始姓名与未知性别交叉比对，无新增精确匹配。不要重复计入旧资料；下一轮优先取得当届原表及原件图像。
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f sources/history-1994-township.json assets/history-local-1994.json reports/1994-township-backfill-queue.json reports/1994-partial-town-incumbency-20261202.json
+          git add history-local.js history-loader.js index.html map-v60.html reports/data-completeness-chat-handoff-20261202.md
+          git add -f assets/history-trend-summary-v1 reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git commit -m 'Backfill three documented 1994 partial township incumbent fields'
+          git push origin HEAD:main
