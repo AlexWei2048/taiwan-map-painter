@@ -55,6 +55,7 @@ function localDistrictItems(d=localParentDistrict()){
  return localMayorFeatureCache.get(d.id);
 }
 function localRecord(d,f){return state.localPredictions[d.id]?.[f.townId]||{estimates:{},leaderId:'',totalVotes:null}}
+function localPredictionComplete(f){const r=localMapResult(f);return r.status==='winner'&&(state.predictionDisplay==='candidateVote'||!r.partial)||r.status==='tie'}
 function localMapResult(f){const d=directoryDistrictById.get(f.parentDistrictId);return d?TownPredictionCore.summary(directoryCandidates(d),localRecord(d,f),state.predictionDisplay,state.localDisplayCandidate,true):{status:'missing',message:'没有对应选区'}}
 function predictionMapResult(f){const result=localPredictionActive()?localMapResult(f):predictionDisplayResult(predictionDistrictFor(f));return result??{status:'missing',message:'该选区尚无可用的预测数据'}}
 function localDisplayOptions(){return [['composition','预测胜负'],['topVote','预测得票']]}
@@ -131,13 +132,13 @@ function syncLocalControls(){if(localSyncing||!$('predictionScale'))return;local
  if(active&&data){const d=localParentDistrict(),features=localDistrictItems(d),townSelect=$('localTownSelect'),old=state.localTown||townSelect.value;syncPredictionOptions(townSelect,features.map(f=>[f.townId,f.scope||f.name]));if(features.some(f=>f.townId===old))townSelect.value=old;state.localTown=townSelect.value;
  const select=$('localCandidate'),cs=directoryCandidates(d);if(!cs.some(c=>c.id===state.localDisplayCandidate))state.localDisplayCandidate=cs[0]?.id||'';syncPredictionOptions(select,cs.map(c=>[c.id,(c.number==='待补'?'号次待补':c.number+'号')+' · '+candidateDisplayName(c)]));select.value=state.localDisplayCandidate;
  const visibleFeatures=!state.county&&state.predictionOffice==='mayor'?localPredictionItems():features;
-  const usable=visibleFeatures.filter(f=>localMapResult(f).status==='winner').length,recorded=visibleFeatures.filter(f=>{const parent=directoryDistrictById.get(f.parentDistrictId);return parent&&(Object.keys(localRecord(parent,f).estimates||{}).length||localRecord(parent,f).leaderId)}).length;
+  const usable=visibleFeatures.filter(localPredictionComplete).length,recorded=visibleFeatures.filter(f=>{const parent=directoryDistrictById.get(f.parentDistrictId);return parent&&(Object.keys(localRecord(parent,f).estimates||{}).length||localRecord(parent,f).leaderId)}).length;
   const scope=!state.county&&state.predictionOffice==='mayor'?'全台':'本选区';
-  $('predictionCoverage').textContent=`${scope} ${visibleFeatures.length} 个乡镇市区 · 已填写 ${recorded} 个 · 当前显示可用 ${usable} 个`;
-  $('predictionSeatSummary').replaceChildren();$('predictionProgressBar').value=visibleFeatures.length?Math.round(100*recorded/visibleFeatures.length):0;
-  $('predictionProgressText').textContent=`${scope}已填写 ${recorded}/${visibleFeatures.length} 个乡镇市区（${$('predictionProgressBar').value}%）`;
+  $('predictionCoverage').textContent=`${scope}已完成 ${usable}/${visibleFeatures.length} 个乡镇市区 · 已录入 ${recorded} 个`;
+  $('predictionSeatSummary').replaceChildren();$('predictionProgressBar').value=visibleFeatures.length?Math.round(100*usable/visibleFeatures.length):0;
+  $('predictionProgressText').textContent=`${$('predictionProgressBar').value}%`;
   $('localForecastHelp').textContent=!state.county&&state.predictionOffice==='mayor'?'全台地图按各乡镇市区已保存的县市长预测胜负或得票着色；点击任何乡镇市区可直接修改。编辑器下拉选项对应当前选择的县市。':d.type==='mayor'?'各乡镇沿用本县市的县市长候选人；乡镇胜出与县市最终当选分别保存。':'各乡镇仅录入当前议员选区候选人的得票；跨选区乡镇只显示本选区部分，高票不代表独立分配席次。';
-  $('editPrediction').disabled=!features.length;$('nextPrediction').disabled=!features.length;
+  $('editPrediction').disabled=!features.length;syncPredictionNextButton(features,localPredictionComplete,'乡镇');
  }
  localSyncing=false;
 }
@@ -157,7 +158,7 @@ $('returnTaiwanMap').onclick=()=>{
 };
 const districtSelectRegion=$('predictionRegion').onchange;$('predictionRegion').onchange=()=>{if(!localPredictionActive())return districtSelectRegion();const d=directoryDistrictById.get($('predictionRegion').value);if(!d)return;state.predictionRegion=d.id;if(state.county)state.county=d.county;if(d.type==='council')state.electorate.council=DistrictCore.identity(d);state.localTown='';syncInputs();render();persist()};
 const districtEditClick=$('editPrediction').onclick;$('editPrediction').onclick=()=>{if(!localPredictionActive())return districtEditClick();const f=localDistrictItems().find(f=>f.townId===$('localTownSelect').value);if(f)openLocalForecast(f)};
-const districtNextClick=$('nextPrediction').onclick;$('nextPrediction').onclick=()=>{if(!localPredictionActive())return districtNextClick();const features=localDistrictItems(),f=features.find(f=>localMapResult(f).status!=='winner')||features[0];if(f)openLocalForecast(f)};
+const districtNextClick=$('nextPrediction').onclick;$('nextPrediction').onclick=()=>{if(!localPredictionActive())return districtNextClick();const f=predictionNextUnfinished(localDistrictItems(),localPredictionComplete);if(f)openLocalForecast(f)};
 $('localTownSelect').onchange=()=>{state.localTown=$('localTownSelect').value;persist()};$('localCandidate').onchange=()=>{state.localDisplayCandidate=$('localCandidate').value;render();persist()};
 let localEditFeature=null,localEditDistrict=null,localDraft={estimates:{}};
 function openLocalForecast(f){const d=directoryDistrictById.get(f.parentDistrictId);if(!d)return;localEditFeature=f;localEditDistrict=d;state.predictionRegion=d.id;state.localTown=f.townId;syncLocalControls();$('predictionRegion').value=d.id;$('localTownSelect').value=f.townId;localDraft=clone(localRecord(d,f));$('localDialogTitle').textContent=d.county+' · '+f.name;$('localDialogScope').textContent=shortDirectoryName(d)+' · '+(f.partial?'本乡镇在当前选区内的部分范围':'本乡镇范围')+' · '+directoryOfficeName[d.type];$('localDialog').classList.toggle('council-local',d.type==='council');$('localDialog').querySelector('.data-help').textContent=d.type==='mayor'?'选择得票模式后，填写票数或得票率，即可自动确定最高票者；手动模式可指定胜出者。' :'预测胜负可指定本乡镇预计领先者（不代表议员在此独立当选）；预测得票须选择得票数或得票率其中一种。';$('localNote').value=localDraft.note||'';syncLocalVoteMode();renderLocalRows();$('localDialog').showModal();persist()}
