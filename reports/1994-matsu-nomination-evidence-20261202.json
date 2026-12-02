@@ -1,0 +1,219 @@
+{
+  "county": "連江縣",
+  "election_date": "1994-01-29",
+  "method": "contemporaneous_newspaper_visual_transcription",
+  "recovery": {
+    "workflow_run": 46811517128,
+    "artifact_id": 15571263099,
+    "preparation_commit": "92626de1fe5ef69801b5c416a6d9c938fdb6ca73"
+  },
+  "sources": {
+    "registration": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_12.pdf#page=55",
+      "sha256": "a3676ff6f3af219e72b51657480eee1327fae771656cab366ed1477d37b11139",
+      "date": "1993-12-28",
+      "locator": "第2版，PDF55，登記截止後十五名縣議員候選人名單",
+      "finding": "四選區十五名登記候選人；他們均為中國國民黨推薦候選人。四鄉鄉長各一人登記。"
+    },
+    "nomination": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_12.pdf#page=47",
+      "sha256": "a3676ff6f3af219e72b51657480eee1327fae771656cab366ed1477d37b11139",
+      "date": "1993-12-24",
+      "locator": "第2版，PDF47，連江縣黨部發出政黨推薦書／葉世福仍為國民黨推薦候選人",
+      "finding": "南北竿及東引鄉長分別提名陳書禮、王詩乾、林日福；縣議員及莒光鄉長採不提名方式。政黨推薦與提名並非同義；不得將莒光鄉不提名判成無黨籍。"
+    },
+    "ballot": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=31",
+      "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+      "date": "1994-01-16",
+      "locator": "第2版，PDF31，昨日候選人號次抽籤結果",
+      "finding": "四選區十五名候選人姓名與號次逐一匹配現有檔案。"
+    }
+  },
+  "council_columns": [
+    "district",
+    "ballot",
+    "name",
+    "existing_votes_not_transcribed_from_newspaper",
+    "existing_elected_not_transcribed_from_newspaper"
+  ],
+  "council": [
+    [
+      1,
+      1,
+      "李金梅",
+      85,
+      true
+    ],
+    [
+      1,
+      2,
+      "陳瑄健",
+      109,
+      false
+    ],
+    [
+      1,
+      3,
+      "林貽祥",
+      244,
+      false
+    ],
+    [
+      1,
+      4,
+      "陳振清",
+      258,
+      true
+    ],
+    [
+      1,
+      5,
+      "曹以雄",
+      299,
+      true
+    ],
+    [
+      1,
+      6,
+      "陳書建",
+      295,
+      true
+    ],
+    [
+      1,
+      7,
+      "葉世福",
+      305,
+      true
+    ],
+    [
+      2,
+      1,
+      "陳鵬舉",
+      108,
+      false
+    ],
+    [
+      2,
+      2,
+      "陳貴忠",
+      176,
+      true
+    ],
+    [
+      2,
+      3,
+      "陳兆鎮",
+      99,
+      false
+    ],
+    [
+      2,
+      4,
+      "陳功漢",
+      196,
+      true
+    ],
+    [
+      3,
+      1,
+      "陳寶官",
+      183,
+      true
+    ],
+    [
+      3,
+      2,
+      "劉美官",
+      169,
+      false
+    ],
+    [
+      4,
+      1,
+      "陳鳳儀",
+      104,
+      false
+    ],
+    [
+      4,
+      2,
+      "陳杭輝",
+      192,
+      true
+    ]
+  ],
+  "missing": [
+    [
+      1,
+      2,
+      "陳瑄健",
+      109,
+      false
+    ],
+    [
+      1,
+      3,
+      "林貽祥",
+      244,
+      false
+    ],
+    [
+      2,
+      1,
+      "陳鵬舉",
+      108,
+      false
+    ],
+    [
+      2,
+      3,
+      "陳兆鎮",
+      99,
+      false
+    ],
+    [
+      3,
+      2,
+      "劉美官",
+      169,
+      false
+    ],
+    [
+      4,
+      1,
+      "陳鳳儀",
+      104,
+      false
+    ]
+  ],
+  "township_columns": [
+    "town",
+    "name",
+    "existing_votes_not_transcribed_from_newspaper"
+  ],
+  "township": [
+    [
+      "南竿鄉",
+      "陳書禮",
+      1430
+    ],
+    [
+      "北竿鄉",
+      "王詩乾",
+      478
+    ],
+    [
+      "東引鄉",
+      "林日福",
+      281
+    ]
+  ],
+  "unresolved_township": {
+    "town": "莒光鄉",
+    "name": "王大捷",
+    "reason": "不提名不等於無政黨推薦；未取得本人正式推薦資料"
+  },
+  "limitation": "同期報紙非官方最終完整票表。兩期同一報紙不同事件；名單、號次及推薦獨立於既有二手轉錄交叉核對，不新增得票、性別、當選、現任、投票統計或 rosterVerified。"
+}

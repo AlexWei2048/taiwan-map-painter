@@ -1,0 +1,60 @@
+name: Apply verified Matsu 1994 party recommendations
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/20261202-matsu-party-evidence.yml']
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply and test scoped evidence
+        run: |
+          node scripts/apply_1994_matsu_party_evidence.cjs
+          node scripts/apply_1994_matsu_party_evidence.cjs
+          node --test tests/history-party-coverage.test.cjs tests/history-local.test.cjs tests/history-1994-township-evidence-sync.test.cjs tests/history-1994-original-returns-integration.test.cjs
+      - name: Rebuild and verify
+        run: |
+          node scripts/build_history_trend_summaries.cjs
+          node scripts/build_history_trend_summaries.cjs --check
+          node --test tests/history-trend-summary.test.cjs tests/history-local.test.cjs
+          cp reports/data-completeness.md /tmp/prior-completeness.md
+          node scripts/audit_data_completeness.cjs
+          node scripts/export_core_gap_diagnostics.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node -e 'const m=require("./reports/data-completeness.matrix.json");const a=[];for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!["core","recorded","na"].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==="core"&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});require("fs").writeFileSync("reports/core-completeness-remaining-20261202.json",JSON.stringify({revision:m.revision,remaining:a},null,2)+"\n");const report=require("./reports/data-completeness.json");console.log("NEW_COUNTS",JSON.stringify(report.counts));if(report.errors.length)throw Error(JSON.stringify(report.errors))'
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('reports/data-completeness.md');old=Path('/tmp/prior-completeness.md').read_text('utf8');marker='## 人工复核与下一阶段优先级'
+          if marker in old:p.write_text(p.read_text('utf8').rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf8')
+          PY
+          node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+      - name: Commit validated results
+        run: |
+          cat >> reports/data-completeness-chat-handoff-20261202.md <<'EOF'
+
+          ## 接续：1994连江同期推荐书与登记名单
+          - 起点 75cdefe；恢复工作流46811517128取得1993年12月及1994年1月原始报纸。12月28日第2版（PDF55）明确15名正式登记县议员候选人均为国民党推荐，1月16日第2版（PDF31）逐一核对15个姓名及号次。补6条推荐政党，其他9条不重复计数。12月24日第2版（PDF47）明确南竿、北竿、东引乡长3人提名；莒光不提名不等于无党籍，继续留空。总计9条新增政党字段，不新增票数或现任、性别。报纸并非最终官方票表，不提升 rosterVerified。证据 reports/1994-matsu-nomination-evidence-20261202.json。
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f sources/history-1994-township.json assets/history-local-1994.json assets/history-local-1994-council.json sources/history-1994-party-audit.json tests/history-party-coverage.test.cjs
+          git add history-local.js history-2022.js history-loader.js index.html map-v60.html reports/data-completeness-chat-handoff-20261202.md
+          git add -f assets/history-trend-summary-v1 reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git commit -m 'Backfill nine Matsu 1994 documented party recommendations'
+          git push origin HEAD:main
