@@ -574,10 +574,10 @@ function shortLeader(q,t,occupied,reserve){
  occupied.push(best.rect);Object.assign(q,{x:best.x,y:best.y,side:best.side,leader:best.leader});return q;
 }
 
-let mapNumberRows=[],exportNumberRows=null;
+let mapNumberRows=[],exportNumberRows=null,exportLabelExpected=null;
 function mapNumberGroup(f){
- const identity=['council','legislative'].includes(state.level)?featureElectorate(f):'regional';
- const type=identity&&identity!=='regional'?' · '+({plains:'平地少数民族',mountain:'山地少数民族'}[identity]||identity):'';
+ const identity=featureElectorate(f);
+ const type=identity&&identity!=='regional'?' · '+electorateName(identity):'';
  return (f.county||'全台')+type;
 }
 function mapNumberRecord(f,number){
@@ -773,9 +773,9 @@ function mapLabelColumnEdge(items,t,side,ys,font,fallback){
  }
  return Number.isFinite(edge)?edge:fallback;
 }
-function mapOutsideLabelColumns(pending,t,used,area,reserve,items){
+function mapOutsideLabelColumns(pending,t,used,area,reserve,items,existingLeaders=[]){
  if(!pending.length)return[];
- const frames=leaderFrames(t,0),groups=new Map(),placed=[],leaders=[];
+ const frames=leaderFrames(t,0),groups=new Map(),placed=[],leaders=[...existingLeaders];
  const reserved=reserve?[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]:null;
  const clear=(rect,points)=>mapLeaderRectIsClear(rect,leaders.concat([points]))&&mapLeaderClear(points,leaders,used.concat(reserved?[reserved]:[]),frames);
  for(const q of pending){
@@ -1433,7 +1433,15 @@ function labelLayout(items,t,font=15){
   }
   nextNumber++;
  }
- labels.push(...mapOutsideLabelColumns(outside,t,used,area,reserve,items));
+ labels.push(...mapOutsideLabelColumns(outside,t,used,area,reserve,items,nearbyLeaders));
+ return compactPlacedNumbers(labels,numberRows.length);
+}
+
+// Compact only successful placements, in their original geographic order.
+// Numbers never grow in length, so the reserved label rectangles stay valid.
+function compactPlacedNumbers(labels,offset){
+ const numbered=labels.filter(q=>q.numeric).sort((a,b)=>Number(a.number)-Number(b.number));
+ numbered.forEach((q,i)=>{q.number=q.text=String(offset+i+1)});
  return labels;
 }
 
@@ -1478,6 +1486,7 @@ function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=fals
  if(directTownNameLabels())mapLeaderLayer.setAttribute('data-town-leader-layer','true');
  group.append(mapLeaderLayer);
  const named=rendered.filter(f=>shownLabel(f));
+ if(exportLabelExpected!==null)exportLabelExpected.push(...named);
  const placements=countyNamesOnly||typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof councilCountyOverview==='function'&&councilCountyOverview()?countyMayorLabelLayout(named,t,font,t.area||contentArea(sceneSpec()),state.legend.show?legendBox(sceneSpec()):null):labelLayout(named,t,font);
  for(const q of placements){
   const g=svgEl('g',{'class':'map-label'});group.append(g);
@@ -2611,7 +2620,7 @@ function exportSvg(){
  title.setAttribute('data-export-title','true');titleLines.forEach((line,i)=>{const span=svgEl('tspan',{x:60,dy:i?34:0});span.textContent=line;title.append(span)});root.append(title);
  if(annotationLines.length)appendExportNote(root,annotationLines,72+titleExtra);
  const map=svgEl('svg',{x:40,y:mapY,width:contentWidth,height:contentHeight,viewBox:'0 0 '+spec.width+' '+spec.height,preserveAspectRatio:'xMidYMid meet'});
- exportNumberRows=[];
+ exportNumberRows=[];exportLabelExpected=[];
  try{
   for(const id of ['seatTiePatterns','predictionPatterns','insetFrames','regions','townBorders','districtBorders','borders','labels','mapFurniture','legend']){
    if(id==='labels'&&!state.labels&&!historicalLegislativeMultiBadges())continue;if(!$(id))continue;
@@ -2665,7 +2674,7 @@ function exportSvg(){
     sidebarHeight=legendTop+legendHeight+24;
    }else sidebarHeight=ly+keyHeight+24;
   }
-  const originalItems=currentItems();
+  const originalItems=exportLabelExpected.length?exportLabelExpected:currentItems();
   const detailY=mapY+contentHeight+(appendixHeight?appendixHeight+24:14);
   const details={height:0,labelled:new Set()};
   const coverageRows=exportLabelCoverage(originalItems,map,details.labelled);
@@ -2679,7 +2688,7 @@ function exportSvg(){
   root.setAttribute('width',actualWidth);root.setAttribute('height',height);root.setAttribute('viewBox','0 0 '+actualWidth+' '+height);
   root.firstChild?.setAttribute('width',actualWidth);root.firstChild?.setAttribute('height',height);
   return new XMLSerializer().serializeToString(root);
- }finally{exportNumberRows=null}
+ }finally{exportNumberRows=null;exportLabelExpected=null}
 }
 
 function preparedExportSvg(){const oldFilter=exportPanelFilter,oldLegend=state.legend.show,oldCouncilView=state.councilViewScope,oldLabels=state.labels,oldView=view&&{...view},oldBase=baseView&&{...baseView},oldScope=renderedMapScope;state.councilViewScope='all';exportPanelFilter=effectiveCouncilExportScope();if(exportPanelFilter==='all')exportPanelFilter='';state.legend.show=true;state.labels=true;try{view=null;baseView=null;render();return exportSvg()}finally{exportPanelFilter=oldFilter;state.legend.show=oldLegend;state.councilViewScope=oldCouncilView;state.labels=oldLabels;view=oldView;baseView=oldBase;renderedMapScope=oldScope;render()}}
