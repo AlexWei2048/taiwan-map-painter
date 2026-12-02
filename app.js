@@ -257,10 +257,10 @@ function contentArea(spec){return{left:45,right:spec.width-115,top:145,bottom:sp
 function fittedView(){const s=sceneSpec();return{x:0,y:0,w:s.width,h:s.height}}
 // Keep geometry movement cheap; expensive collision/leader layout runs only
 // after navigation settles. Ordinary county/town labels move with the SVG.
-let viewFrame=0,navigationLabelTimer=0;
+let viewFrame=0,navigationLabelTimer=0,paintedView=null;
 function flushView(){
  if(viewFrame){cancelAnimationFrame(viewFrame);viewFrame=0}
- if(view)$('map').setAttribute('viewBox',`${view.x} ${view.y} ${view.w} ${view.h}`);
+ if(view){$('map').setAttribute('viewBox',`${view.x} ${view.y} ${view.w} ${view.h}`);paintedView={...view}}
  // The index is in normal document flow; map-only viewBox updates need no DOM repositioning.
 }
 function scheduleNavigationLabels(){
@@ -280,7 +280,7 @@ function mapViewScope(){
  const local=!h&&typeof localPredictionActive==='function'&&localPredictionActive();
  return JSON.stringify([state.workspaceMode,state.level,state.county,state.villageTown,
   activeElectorate(),identityPanelsActive()?panelIdentities():null,exportPanelFilter,
-  h?[h.office(),h.year(),h.legislativeBallot(),h.legislativeScale(),h.routeSelection().electorate,h.routeSelection().focus]:null,
+  h?[h.office(),h.year(),h.legislativeBallot(),h.legislativeScale(),h.routeSelection().electorate,h.routeSelection().focus,h.routeSelection().townFocus]:null,
   !h&&state.workspaceMode==='prediction'?[state.predictionOffice,state.predictionScale,local?state.predictionRegion:'']:null]);
 }
 function cameraForLayout(previous,oldBase,nextBase){
@@ -575,12 +575,18 @@ function mapNumberDisplayName(row,rows,nameCounts=mapNumberNameCounts(rows)){
  if((nameCounts.get(row.name)||0)<=1)return row.name;
  return [row.group,row.town,row.name].filter(Boolean).join(' · ');
 }
+let mapNumberTableCache=null;
 function renderMapNumberTable(){
  const panel=$('mapNumberKey'),layout=$('mapWithKey'),body=$('mapNumberKeyRows');
  if(!panel||!layout||!body)return;
  if(panel.parentElement!==layout)layout.append(panel);
  const rows=state.labels?mapNumberSorted(mapNumberRows):[],nameCounts=mapNumberNameCounts(rows);
- panel.hidden=!rows.length;layout.classList.toggle('has-number-key',!!rows.length);body.replaceChildren();
+ panel.hidden=!rows.length;layout.classList.toggle('has-number-key',!!rows.length);
+ const mode=state.workspaceMode,previous=mapNumberTableCache;
+ const same=previous?.mode===mode&&previous.rows.length===rows.length&&body.children.length===rows.length&&rows.every((r,i)=>{const p=previous.rows[i];return r.id===p.id&&r.number===p.number&&r.name===p.name&&r.group===p.group&&r.town===p.town&&r.feature===p.feature});
+ if(!same){
+ const active=document.activeElement,focused=body.contains(active)?active.closest('tr[data-region]')?.dataset.region:null;
+ const fragment=document.createDocumentFragment();
  $('mapNumberKeyCount').textContent=rows.length+'项';
  for(const row of rows){
   const tr=document.createElement('tr'),code=document.createElement('th'),name=document.createElement('td');
@@ -597,7 +603,10 @@ function renderMapNumberTable(){
    tr.addEventListener('focusout',()=>toggleLabelRegionHighlight(feature,false));
    tr.addEventListener('click',()=>{toggleLabelRegionHighlight(feature,false);paint(feature)});
   }
-  tr.append(code,name);body.append(tr);
+  tr.append(code,name);fragment.append(tr);
+ }
+ body.replaceChildren(fragment);mapNumberTableCache={mode,rows};
+ if(focused){const button=[...body.children].find(tr=>tr.dataset.region===focused)?.querySelector('button');button?.focus({preventScroll:true})}
  }
  // Use actual label typography as the index's baseline, rather than an
  // unrelated fixed HTML size. Cache this at label render time so panning is cheap.
@@ -1937,9 +1946,21 @@ function render(){
 }
 function recolor(){if(state.fillMode==='prediction'){render();return}const features=new Map(currentItems().map(f=>[String(f.id),f]));if(state.fillMode==='gradient'){for(const p of $('regions').querySelectorAll('path')){const f=features.get(p.dataset.region);if(!f)continue;p.dataset.partyKeys=JSON.stringify(mapPartyKeys(f));p.dataset.mapStatus=modernMapStatus(f);p.setAttribute('fill',fillColor(f));p.setAttribute('aria-label',f.county+(f.name===f.county?'':f.name)+'，'+regionDetail(f));}return;}for(const p of $('regions').querySelectorAll('path')){const f=features.get(p.dataset.region);if(!f)continue;p.dataset.partyKeys=JSON.stringify(mapPartyKeys(f));p.dataset.mapStatus=modernMapStatus(f);const pal=paletteById(featureFillId(f));p.setAttribute('fill',fillColor(f));p.setAttribute('aria-label',f.county+(f.name===f.county?'':f.name)+'，'+(pal?.name||'未填色'))}}
 function paint(f){if(freeNationwideDistrictMap()){pushHistory();state.county=f.county;state.villageTown='';$('tooltip').hidden=true;syncInputs();render();persist();return}if(freeCountyOverview()){pushHistory();state.county=f.county||f.name;state.villageTown='';$('tooltip').hidden=true;syncInputs();render();persist();return}if((councilCountyOverview()||townshipCountyOverview())&&typeof openPredictionRegion==='function'){openPredictionRegion(f);return}if(noTownshipElection(f))return toast('本区域不举行乡镇市区长选举');if(state.fillMode==='prediction'&&typeof openPredictionRegion==='function'){openPredictionRegion(f);return}if(state.fillMode==='gradient'){if(erase){pushHistory();delete state.elections[state.level][f.id];afterElectionEdit();return;}openVoteEditor(f);return;}const id=erase?undefined:state.selected,store=f.legislativeTown?state.legislativeTownFills[featureElectorate(f)]:state.fills[state.level],key=f.legislativeTown?f.sourceId:f.id;if(store[key]===id)return;pushHistory();if(id)store[key]=id;else delete store[key];recolor();renderPalette();renderLegend();renderList();updateProgress();persist()}
-function zoom(factor,anchor){if(!view)return;const next=view.w*factor;if(next<baseView.w/16||next>baseView.w*2)return;const a=anchor||[.5,.5];view={x:view.x+view.w*a[0]*(1-factor),y:view.y+view.h*a[1]*(1-factor),w:next,h:view.h*factor};applyView();if(state.labels&&['council','legislative'].includes(state.level))scheduleNavigationLabels()}
+function zoomedView(current,base,factor,anchor=[.5,.5]){
+ if(!current||!base||!Number.isFinite(factor)||factor<=0||!(current.w>0&&base.w>0))return null;
+ const w=Math.max(base.w/16,Math.min(base.w*2,current.w*factor));if(w===current.w)return null;
+ const ratio=w/current.w;return {x:current.x+current.w*anchor[0]*(1-ratio),y:current.y+current.h*anchor[1]*(1-ratio),w,h:current.h*ratio};
+}
+function zoom(factor,anchor){const next=zoomedView(view,baseView,factor,anchor);if(!next)return;view=next;applyView();if(state.labels&&['council','legislative'].includes(state.level))scheduleNavigationLabels()}
 $('county').onchange=()=>{state.county=$('county').value;state.villageTown='';syncVillageControls();render();persist()};for(const [id,level]of [['townLevel','towns'],['countyLevel','counties'],['councilLevel','council'],['legislativeLevel','legislative']])$(id).onclick=()=>{if(state.level===level)return;state.level=level;if(state.fillMode==='prediction'&&state.predictionOffice==='mayor'&&state.predictionScale==='town'&&['towns','counties'].includes(level))state.predictionScale='district';if(typeof predictionLevelChanged==='function')predictionLevelChanged(level);syncInputs();render();persist();toast('各地图图层的填色和数据分别保存')};$('showLabels').onchange=()=>{state.labels=$('showLabels').checked;render();persist()};$('search').oninput=renderList;for(const [id,key]of [['mapTitle','title'],['legendTitle','legendTitle']]){let editing=false;$(id).onfocus=()=>editing=false;$(id).oninput=()=>{if(!editing){pushHistory();editing=true}state[key]=simplify($(id).value);if(key==='legendTitle')renderLegend();persist()};}$('eraser').onclick=()=>{erase=!erase;renderPalette();updateBrush()};$('undo').onclick=()=>restore('undo');$('redo').onclick=()=>restore('redo');$('zoomIn').onclick=()=>zoom(.8);$('zoomOut').onclick=()=>zoom(1.25);$('fit').onclick=fit;
-$('map').addEventListener('wheel',e=>{if(!view)return;e.preventDefault();flushView();const p=new DOMPoint(e.clientX,e.clientY).matrixTransform($('map').getScreenCTM().inverse());zoom(e.deltaY>0?1.1:1/1.1,[(p.x-view.x)/view.w,(p.y-view.y)/view.h])},{passive:false});
+$('map').addEventListener('wheel',e=>{
+ if(!view||!paintedView||!e.deltaY)return;e.preventDefault();
+ // The CTM reflects the last painted view, not the pending animation frame.
+ // Use its relative anchor so consecutive wheel events can share one SVG write.
+ const matrix=$('map').getScreenCTM();if(!matrix)return;
+ let p;try{p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse())}catch{return}
+ zoom(e.deltaY>0?1.1:1/1.1,[(p.x-paintedView.x)/paintedView.w,(p.y-paintedView.y)/paintedView.h]);
+},{passive:false});
 // Touch gestures share the SVG viewBox and never trigger a region paint.
 const mapPointers=new Map();let mapPinch=null,gestureConsumed=false;
 function pinchView(initial,base,startDistance,distance,startPoint,point){
@@ -1963,6 +1984,7 @@ $('map').addEventListener('pointerdown',e=>{
   mapPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(mapPointers.size>=2){beginMapPinch();return}
  }else{if(mapPointers.size)return;gestureConsumed=false;moved=false}
+ flushView();
  drag={x:e.clientX,y:e.clientY,v:{...view},pointer:e.pointerId,matrix:$('map').getScreenCTM()?.inverse()};
 });
 window.addEventListener('pointermove',e=>{
