@@ -19,3 +19,13 @@ test('multiple wheel events before animation frame produce one SVG write',()=>{
  harness.finish();const result=harness.read();assert.equal(result.writes,2);
  near(result.view.x+result.view.w*.25,300);near(result.view.y+result.view.h*.7,630);assert.equal(result.paintedView.w,result.view.w);
 });
+
+test('unchanged index rows are reused while label, scope and mode changes rebuild them',()=>{
+ const src=source.slice(source.indexOf('let mapNumberTableCache=null;'),source.indexOf('function positionMapNumberTable()'));
+ const harness=vm.runInNewContext("(()=>{const node=()=>({children:[],dataset:{},classList:{toggle(){}},append(...xs){this.children.push(...xs);for(const x of xs)x.parentElement=this},replaceChildren(f){this.children=f.children.slice()},setAttribute(){},addEventListener(){},contains(){return false}});const panel=node(),layout=node(),body=node(),count=node();let writes=0;body.replaceChildren=function(f){writes++;this.children=f.children.slice()};layout.append(panel);const els={mapNumberKey:panel,mapWithKey:layout,mapNumberKeyRows:body,mapNumberKeyCount:count};const $=id=>els[id],document={activeElement:null,createDocumentFragment:node,createElement:node,querySelectorAll:()=>[]},state={labels:true,workspaceMode:'history'},feature={id:1};let mapNumberRows=[{id:'1',number:'1',name:'甲',group:'甲县',town:'',feature}];const mapNumberSorted=r=>r.slice(),mapNumberNameCounts=()=>new Map(),mapNumberDisplayName=r=>r.name,sceneSpec=()=>({font:15}),positionMapNumberTable=()=>{};"+src+";return {render:renderMapNumberTable,writes:()=>writes,change:()=>mapNumberRows=[{...mapNumberRows[0],name:'乙'}],hide:()=>state.labels=false,show:()=>state.labels=true,mode:()=>state.workspaceMode='free',count:()=>body.children.length}})()");
+ harness.render();harness.render();assert.equal(harness.writes(),1);
+ harness.change();harness.render();assert.equal(harness.writes(),2);
+ harness.hide();harness.render();assert.equal(harness.count(),0);
+ harness.show();harness.render();assert.equal(harness.count(),1);
+ const n=harness.writes();harness.mode();harness.render();assert.equal(harness.writes(),n+1);
+});
