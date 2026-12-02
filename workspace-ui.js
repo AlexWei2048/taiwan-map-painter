@@ -121,6 +121,17 @@ function syncDistrictCandidatePicker(){
  select.disabled=!cs.length;
 }
 let syncingWorkspace=false;
+function predictionDistrictComplete(d){
+ if(predictionUsesVoteDisplay()){const result=predictionDisplayResult(d);return !!result&&(state.predictionDisplay==='candidateVote'||!result.partial)}
+ return predictionSummary(d).status==='complete';
+}
+function predictionNextUnfinished(items,complete){return items.find(d=>!complete(d))||null}
+function syncPredictionNextButton(items,complete,label){
+ const button=$('nextPrediction'),next=predictionNextUnfinished(items,complete);
+ button.disabled=!next;button.textContent=next?'下一个未完成'+label+' →':items.length?'当前范围已全部完成':'暂无可填写'+label;
+ return next;
+}
+$('nextPrediction').onclick=()=>{const next=predictionNextUnfinished(predictionDistricts(),predictionDistrictComplete);if(next)openPredictionDistrict(next)};
 syncPredictionControls=function(){
  const active=state.fillMode==='prediction',task=state.workspaceMode==='prediction';
  $('predictionMode').classList.toggle('active',active);$('predictionMode').setAttribute('aria-pressed',active);$('predictionControls').hidden=!active;$('predictionOffice').value=state.predictionOffice;
@@ -136,7 +147,7 @@ syncPredictionControls=function(){
  $('predictionCandidateScope').value=state.predictionDisplay==='candidateVote'?'candidateVote':'topVote';
  if(!active||!candidateDatabase||!data){$('localCandidateControl').hidden=true;return}
  syncDistrictCandidatePicker();
- const ds=predictionDistricts(),picker=$('predictionRegion'),old=state.predictionRegion||picker.value,complete=d=>{if(predictionUsesVoteDisplay()){const result=predictionDisplayResult(d);return !!result&&(state.predictionDisplay==='candidateVote'||!result.partial)}return predictionSummary(d).status==='complete'},visible=$('onlyIncomplete').checked?ds.filter(d=>!complete(d)):ds;picker.replaceChildren();
+ const ds=predictionDistricts(),picker=$('predictionRegion'),old=state.predictionRegion||picker.value,complete=predictionDistrictComplete,visible=$('onlyIncomplete').checked?ds.filter(d=>!complete(d)):ds;picker.replaceChildren();
  const countyPicker=$('predictionCountyPicker');
  const twoLevel=!!countyPicker&&state.predictionOffice==='council'&&!state.county;
  if(countyPicker)$('predictionCountyPickerBox').hidden=!twoLevel;
@@ -152,12 +163,12 @@ syncPredictionControls=function(){
  }
  if(shown.some(d=>d.id===old))picker.value=old;
  picker.disabled=!shown.length;
- $('editPrediction').disabled=!shown.length;$('openElectionDirectory').disabled=!shown.length;$('nextPrediction').disabled=!ds.length;
+ $('editPrediction').disabled=!shown.length;$('openElectionDirectory').disabled=!shown.length;syncPredictionNextButton(ds,complete,'选区');
  const done=ds.filter(complete),seats=predictionUsesVoteDisplay()?0:(state.predictionOffice==='council'?ds.filter(d=>['complete','partial'].includes(predictionSummary(d).status)):done).reduce((n,d)=>n+predictionSummary(d).winners.length,0);
  const numeric=ds.filter(d=>directoryCandidates(d).some(c=>{const e=state.predictions[d.id]?.estimates?.[c.id];return e&&(e.votes!==null&&e.votes!==undefined||e.share!==null&&e.share!==undefined)})).length;
  const marks=ds.filter(d=>state.fills[{mayor:'counties',council:'council',township:'towns'}[d.type]][d.mapRegionId]).length;
  $('predictionCoverage').textContent=state.predictionOffice==='council'?`已选当选人 ${done.length}/${ds.length} 区 · 已预测 ${seats} 席 · 手动标色 ${marks} 区`:predictionUsesVoteDisplay()?`得票数据完整 ${done.length}/${ds.length} 区 · 已录入 ${numeric} 区`:`已选当选人 ${done.length}/${ds.length} 区 · 已预测 ${seats} 席 · 已填得票 ${numeric} 区 · 手动标色 ${marks} 区`;
- $('predictionProgressBar').value=ds.length?Math.round(100*done.length/ds.length):0;$('predictionProgressText').textContent=`当前范围已完成 ${done.length}/${ds.length} 个选区（${$('predictionProgressBar').value}%）`;
+ $('predictionProgressBar').value=ds.length?Math.round(100*done.length/ds.length):0;$('predictionProgressText').textContent=`${$('predictionProgressBar').value}%`;
  const summary=$('predictionSeatSummary');summary.replaceChildren();const counts={};for(const d of state.predictionOffice==='council'?ds.filter(d=>['complete','partial'].includes(predictionSummary(d).status)):done)for(const row of predictionSummary(d).parties)counts[row.name]=(counts[row.name]||0)+row.seats;
  for(const [name,n]of Object.entries(counts)){if(predictionUsesVoteDisplay())continue;const item=dirText('span',name+' '+n+'席');item.style.borderLeft='4px solid '+predictionParty(name).color;summary.append(item)}
  if(task&&!syncingWorkspace)syncWorkspace();
@@ -255,7 +266,7 @@ function syncWorkspace(){
  $('predictionOffice').hidden=!task;document.querySelector('label[for="predictionOffice"]').hidden=!task;
  $('councilViewScopeBox').hidden=!(task&&state.fillMode==='prediction'&&state.predictionOffice==='council');$('councilViewScope').value=state.councilViewScope||'all';
  $('map').setAttribute('aria-label',task?'选举预测地图，点击区域填写预测':'自由填色地图，点击区域填色或进入县市');
- $('freeMapTools').hidden=task;if(!task)$('freeMapHelp').textContent=state.level==='counties'?'选择政党画笔，点击县市上色。':state.county?'选择政党画笔，点击区域上色；可随时返回全台。':freeNationwideCouncilMap()?'全台议员图仅显示区域选区及县市名称；鼠标悬停查看选区信息，点击选区进入县市后可显示并填色少数民族选区。':freeNationwideDistrictMap()?'全台区域民代图保留各选区独立颜色，只标县市名称；鼠标悬停查看选区信息，点击选区进入所属县市后再填色。':'点击县市进入地图填色；县市颜色按已填区域最多的政党显示，并列为灰色。';$('manualBrushTools').hidden=!manual;$('scopeDisplayTools').hidden=!task||manual;$('predictionDisplayBox').hidden=!task||manual;
+ $('freeMapTools').hidden=task;if(!task)$('freeMapHelp').textContent=state.level==='counties'?'':state.county?'':freeNationwideCouncilMap()?'全台议员图仅显示区域选区及县市名称；鼠标悬停查看选区信息，点击选区进入县市后可显示并填色少数民族选区。':freeNationwideDistrictMap()?'全台区域民代图保留各选区独立颜色，只标县市名称；鼠标悬停查看选区信息，点击选区进入所属县市后再填色。':'点击县市进入地图填色；县市颜色按已填区域最多的政党显示，并列为灰色。';$('manualBrushTools').hidden=!manual;$('scopeDisplayTools').hidden=!task||manual;$('predictionDisplayBox').hidden=!task||manual;
  if($('bulkPaintOpen'))$('bulkPaintOpen').hidden=state.workspaceMode!=='free'||!manual;
  $('predictionMode').hidden=!task;$('predictionModeChoices')?.toggleAttribute('hidden',!task);$('solidMode').textContent=task?'按政党手动上色':'直接给地图上色';
  $('predictionPanel').querySelector('h2').textContent=task?'填写预测':'地图上色';$('mapSettings').querySelector('h2').textContent=task?'选举与范围':'地图与范围';
@@ -263,7 +274,7 @@ function syncWorkspace(){
  $('predictionScopeLabel').textContent=task?'2026 用户预测':'自由填色 · 自行录入数据';
  $('predictionGradientRange').hidden=!(task&&state.fillMode==='prediction'&&predictionUsesGradient()&&!predictionMarginMode());
  if(task&&predictionUsesGradient()){$('predictionRangeMin').value=state.gradient.min;$('predictionRangeMax').value=predictionMarginMode()?(state.gradient.marginManual===true?state.gradient.max:''):state.gradient.max??(predictionIsVotes()?'':100);$('predictionRangeMax').placeholder=predictionMarginMode()?'自动（领先差距）':predictionIsVotes()?'票数自动':'100';$('predictionRangeUnit').textContent=predictionMarginMode()?'百分点':predictionIsVotes()?'票':'%'}
- $('openElectionDirectory').textContent='候选人查询 · 本选区';$('allCandidates').textContent='候选人查询';
+ $('openElectionDirectory').textContent='查看本选区候选人';$('allCandidates').textContent='查看范围内候选人';
  syncingWorkspace=false;
 }
 let districtTableKey='';
