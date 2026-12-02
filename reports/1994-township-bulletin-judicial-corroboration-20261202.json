@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-02",
+  "baseline": "751a582f61c8e511942bb8e82c54f918bc0d5dd7",
+  "election_date": "1994-01-29",
+  "office": "township",
+  "method": "只核查可读且与原清册及运行档号次、原姓名精确匹配的公报字段。未读取公报原图；不改变正式核验等级、核心审计、候选字段或票表完整状态。司法辑要原图已读，仅作票数佐证，不还原匿名姓名或填票券字段。",
+  "bulletins": [
+    {
+      "county": "臺北縣",
+      "town": "板橋市",
+      "source_url": "https://web.cec.gov.tw/api/file/222042fc-7971-476b-9eec-a8e88e268aba.pdf",
+      "pdf_page": 1,
+      "original_image": "unavailable",
+      "fields": [
+        "ballot_number",
+        "name",
+        "gender",
+        "party"
+      ],
+      "rows": [
+        [
+          1,
+          "康義雄",
+          "男",
+          "民主進步黨"
+        ],
+        [
+          2,
+          "石璟文",
+          "男",
+          "無黨籍"
+        ],
+        [
+          3,
+          "吳清池",
+          "男",
+          "中國國民黨"
+        ]
+      ],
+      "note": "文本明确列無；仅复核已存值，不新增党籍裁定。年龄及经历未采用。"
+    },
+    {
+      "county": "臺北縣",
+      "town": "烏來鄉",
+      "source_url": "https://web.cec.gov.tw/api/file/d7229e71-45a2-4e91-aa3b-bd4211caee63.pdf",
+      "pdf_page": 1,
+      "original_image": "unavailable",
+      "fields": [
+        "ballot_number",
+        "name",
+        "gender",
+        "party"
+      ],
+      "rows": [
+        [
+          1,
+          "張娛樂",
+          "男",
+          "中國國民黨"
+        ],
+        [
+          2,
+          "簡福源",
+          "男",
+          "民主進步黨"
+        ]
+      ],
+      "note": "文本列民進黨，按既有标准名称映射。公报标题届次与既有任期表存在异文，不用于裁定任期；按明确投票日期及两人清册身份匹配。"
+    },
+    {
+      "county": "臺北縣",
+      "town": "金山鄉",
+      "source_url": "https://web.cec.gov.tw/api/file/8a2c8490-2d44-43c4-8d80-8deef6731f8c.pdf",
+      "pdf_page": 1,
+      "original_image": "unavailable",
+      "fields": [
+        "ballot_number",
+        "name",
+        "gender"
+      ],
+      "rows": [
+        [
+          1,
+          "許春財",
+          "男"
+        ],
+        [
+          2,
+          "何嬌",
+          "女"
+        ],
+        [
+          3,
+          "黃良彥",
+          "男"
+        ],
+        [
+          4,
+          "張孝勤",
+          "男"
+        ],
+        [
+          5,
+          "蕭福助",
+          "男"
+        ]
+      ],
+      "note": "政党与年龄栏文本有乱码，不作政党/年龄证据；姓名、号次、性别与现有原清册完全一致。"
+    }
+  ],
+  "judicial_corroboration": {
+    "source_url": "https://web.cec.gov.tw/api/file/3927b9a7-1380-429a-bf98-919c6822cf33.pdf",
+    "source_locator": "《選舉訴訟輯要》印刷第5页，PDF第27页；高雄地方法院83年選字第1號判決（二）",
+    "original_image": "read",
+    "court_reported_votes": [
+      8840,
+      8575
+    ],
+    "difference": 265,
+    "matching_contest": "1994-township:高雄县:regional:茄萣乡",
+    "match_basis": "两名候选人票数、胜负及265票差唯一匹配既有高雄县27区数据；判决摘录未明确乡名且姓名匿名，仅数值旁证。",
+    "limitation": "既有选务原清册载林奇賓，计票表文本异文林奇寄；司法摘录仅匿名，不替代计票原图。已领未投0、发出17781、用余3804仍按上一轮严格门槛留待原图，不填入运行档。"
+  },
+  "blocked": [
+    {
+      "source_url": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf",
+      "note": "第1页索引仅显示表头占位符，无可读取行；截图不可访问；第2页已由上一轮审查，不重复计数。"
+    }
+  ],
+  "new_election_values": 0,
+  "complete_original_registers_added": 0,
+  "formal_verification_upgrades": 0,
+  "validation": {
+    "matched_candidate_rows": 10,
+    "matched_fields": 35,
+    "matching_kaohsiung_contests": 1,
+    "existing_vote_corroborations": 2,
+    "source_runtime_exact_checks": "passed",
+    "full_node_test": "not_run"
+  }
+}

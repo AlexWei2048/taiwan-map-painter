@@ -337,21 +337,25 @@
     }
   },
   "latest_checkpoint": {
-    "baseline_main": "2f8b239664213b349243b69809d0a2f3bfb9017d",
-    "previous_audit_workflow": 46856133194,
-    "previous_audit_attempt": 2,
-    "previous_pages_workflow": 46856513413,
-    "previous_pages_status": "success",
+    "baseline_main": "751a582f61c8e511942bb8e82c54f918bc0d5dd7",
+    "audit_revision": "856ebfb8d60abcf3b388862792beaea091d5ecbb",
     "core": "1005/1045",
     "issues": 1371,
     "tasks": 4698,
-    "new_election_values_this_round": 3,
-    "independent_new_numeric_values": 1,
-    "withheld_town_rows": 12,
-    "original_image": "unavailable",
-    "source": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf",
-    "report": "reports/1994-kaohsiung-township-accounting-text-review-20261202.json",
-    "validation": "exact row and source/runtime non-target equality checks passed; CI pending"
+    "party": 80,
+    "gender": 133,
+    "incumbent": 769,
+    "new_election_values_this_round": 0,
+    "existing_candidate_text_corroborations": 10,
+    "existing_candidate_vote_corroborations": 2,
+    "formal_verification_upgrades": 0,
+    "report": "reports/1994-township-bulletin-judicial-corroboration-20261202.json",
+    "previous_pages_workflow": 46857390320,
+    "previous_pages_status": "success",
+    "previous_regression_workflow": 46857235467,
+    "previous_regression_status": "test_data_audit_performance_success_firefox_webkit_and_O_failed",
+    "online_independent_verification": "unavailable",
+    "next": "1994当届正式原清册、可读计票原图及完整分乡票表；不重复失败下载；保留223个乡长完整票表缺口及134个议员分乡缺口。"
   },
   "previous_checkpoints": [
     {
@@ -517,6 +521,23 @@
         }
       ],
       "remaining": "original roster and town splits; Tainan party fields, Nantou inaccessible attachment; no artificial closure"
+    },
+    {
+      "baseline_main": "2f8b239664213b349243b69809d0a2f3bfb9017d",
+      "previous_audit_workflow": 46856133194,
+      "previous_audit_attempt": 2,
+      "previous_pages_workflow": 46856513413,
+      "previous_pages_status": "success",
+      "core": "1005/1045",
+      "issues": 1371,
+      "tasks": 4698,
+      "new_election_values_this_round": 3,
+      "independent_new_numeric_values": 1,
+      "withheld_town_rows": 12,
+      "original_image": "unavailable",
+      "source": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf",
+      "report": "reports/1994-kaohsiung-township-accounting-text-review-20261202.json",
+      "validation": "exact row and source/runtime non-target equality checks passed; CI pending"
     }
   ]
 }
