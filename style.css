@@ -1217,3 +1217,33 @@ dialog.is-window-maximized[id]>.floating-dialog-drag{cursor:default}
 .index-resize-handle::after{content:'';position:absolute;bottom:4px;right:4px;width:10px;height:10px;border-right:2px solid #43896b;border-bottom:2px solid #43896b}
 #mapWithKey>.map-number-key:not(.index-window-floating){position:relative}
 @media(max-width:450px){.index-window-controls .floating-window-command{min-width:26px;padding:0 4px}.map-number-key-heading h3{font-size:13px}#mapWithKey>.map-number-key .map-number-key-heading span{padding:3px 6px}}
+
+/* Independent election comparison */
+.history-compare-dialog{width:min(1500px,97vw)}
+.compare-workspace-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;border-bottom:1px solid #d6e0d9;padding-bottom:10px}
+.compare-workspace-tabs button[aria-pressed=true]{background:#244f40;color:#fff;border-color:#244f40}
+.compare-multi[hidden],.compare-legacy[hidden]{display:none!important}
+.compare-multi-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
+.compare-multi-toolbar button:first-child{background:#244f40;color:#fff;border-color:#244f40}
+.compare-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.compare-election-card{min-width:0;padding:16px;border:1px solid #d9e3dd;border-radius:12px;background:#fff;box-shadow:0 2px 8px #2547370b}
+.compare-card-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.compare-card-head h3{margin:0;font-size:17px;flex:1 1 200px}
+.compare-card-number{font-size:12px;font-weight:700;color:#426c59}
+.compare-card-actions{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.compare-card-actions button{width:auto;font-size:12px;min-height:32px}
+.compare-card-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+.compare-card-controls label{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:12px}
+.compare-card-controls label[hidden]{display:none}
+.compare-card-controls select{width:100%;min-width:0;margin:0}
+.compare-card-caption{margin:12px 0 8px;font-weight:600;font-size:13px;overflow-wrap:anywhere}
+.compare-card-map{width:100%;height:clamp(280px,45vh,480px);display:block;margin:8px 0;background:#f7faf8;border:1px solid #e0e8e2;border-radius:8px;touch-action:none}
+.compare-card-map path:focus{outline:none;stroke:#162f25;stroke-width:2}
+.compare-card-legend{display:flex;flex-wrap:wrap;gap:8px 12px;font-size:12px}
+.compare-legend-chip{display:inline-flex;align-items:center;gap:5px}
+.compare-legend-chip i{width:13px;height:13px;display:inline-block;border:1px solid #c7d0c9;border-radius:2px}
+.compare-inspection{min-height:20px;font-size:12px;margin:8px 0;color:#345b49}
+.compare-multi-summary{margin-top:20px}.compare-multi-summary h3{font-size:16px}
+.compare-multi-summary table th{white-space:normal;min-width:140px}.compare-multi-summary table th:first-child{min-width:95px}
+@media(max-width:800px){.compare-card-grid{grid-template-columns:minmax(0,1fr)}.compare-election-card{padding:12px}.compare-card-map{height:340px}}
+@media(max-width:420px){.compare-card-controls{grid-template-columns:minmax(0,1fr)}.compare-card-map{height:280px}}

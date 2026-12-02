@@ -2666,7 +2666,7 @@ function ensureMapDetails(){
 // Export must not silently switch to a different map while its assets load.
 function exportContextKey(){
  const h=typeof History2022View!=='undefined'&&History2022View.active()?History2022View.routeSelection():null;
- const history=h?[h.office,h.year,h.county,h.level,h.metric,h.electorate,h.focus,h.candidateScope,h.candidate,h.party]:null;
+ const history=h?[h.office,h.year,h.county,h.level,h.metric,h.electorate,h.focus,h.townFocus,h.candidateScope,h.candidate,h.party]:null;
  return JSON.stringify([state.workspaceMode,state.level,state.county,state.villageTown,state.electorate,
   state.fillMode,state.predictionOffice,state.predictionScale,state.predictionRegion,state.predictionDisplay,
   state.predictionCandidateScope,state.predictionVoteMetric,state.localDisplayCandidate,state.councilViewScope,history]);

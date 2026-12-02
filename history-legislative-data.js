@@ -62,7 +62,7 @@
   const level=scope==='town'?'town':'county';
   const allTownRows=level==='town'?legislativeTownRows(s):[];
   const rows=(level==='town'?allTownRows:s.rows).filter(r=>r.electorate===electorate&&r.level===level&&r.county===county&&
-   (level!=='town'||matchTown(r,area)));
+   (level!=='town'||matchTown(r,area)&&(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)));
   if(!rows.length&&scope!=='town')return null;
   const groups=new Map();
   for(const r of rows){
@@ -94,7 +94,7 @@
   }
   const result={index:indexed,selection:{year,office:'legislative',electorate,countyId:county},
    contests,candidacies,summaries};
-  return{result,overview:{...(scope==='town'&&electorate==='regional'&&(contests.length>1||area.startsWith('town:'))?Core.overview(result):Turnout.enrich(Core.overview(result),{year,electorate,scope,county,area})),...(scope==='town'&&!rows.length?{validVotes:null,registeredVoters:null,ballotsCast:null,invalidVotes:null,turnout:null}:{}),electedCount:null,incumbentCount:null},
+  return{result,overview:{...(scope==='town'&&electorate==='regional'&&(contests.length>1||area.startsWith('town:')||selection.focus?.startsWith('district:'))?Core.overview(result):Turnout.enrich(Core.overview(result),{year,electorate,scope,county,area})),...(scope==='town'&&!rows.length?{validVotes:null,registeredVoters:null,ballotsCast:null,invalidVotes:null,turnout:null}:{}),electedCount:null,incumbentCount:null},
    scope,county,area,geographicVoteOnly:true};
  }
  function exportCsv(snapshot,selection={}){
@@ -111,7 +111,7 @@
    return Core.csv([['年份','票种','县市','选区 / 乡镇市区','候选人 / 政党','号次','性别','选举时现任','所属政党','得票数','得票率','当选'],...records.map(r=>[year,BALLOT_LABELS[r.electorate],r.county,displayDistrict(r),r.name,r.electorate==='party'?'':r.number||'',r.electorate==='party'?'':r.gender||'',r.electorate!=='party'&&r.incumbent===true?'现任':'',r.party,r.votes,(totals.get(key(r))?r.votes/totals.get(key(r))*100:0).toFixed(2)+'%',r.electorate!=='party'&&r.elected?'是':''])]);
   }
   const focus=String(selection.focus||'');
-  const records=(level==='town'?legislativeTownRows(snapshot):snapshot.rows).filter(r=>r.electorate===electorate&&r.level===level&&(!county||r.county===county)&&
+  const records=(level==='town'?legislativeTownRows(snapshot):snapshot.rows).filter(r=>r.electorate===electorate&&r.level===level&&(!county||r.county===county)&&(!selection.town||level!=='town'||r.town===selection.town)&&
    (!focus||level==='district'&&root.HistoryLegislative?.districtNumber(r.district)===root.HistoryLegislative?.districtNumber(focus)||
     level==='town'&&(focus.startsWith('district:')?focus.slice(9)===r.electorate+'|'+r.district:matchTown(r,focus))));
   const area=r=>level==='national'?'全区':level==='town'?r.county+'|'+townKey(r):

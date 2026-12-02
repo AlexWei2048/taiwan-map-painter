@@ -118,7 +118,7 @@
  const councilTownProfile=(data,key,part)=>{const p=data.districtProfiles?.[key];if(p)return p;const r=part[0],old=data.profiles?.[r.county+'|'+r.electorate+'|'+r.town];return old&&old.valid_votes===part.reduce((n,x)=>n+x.votes,0)&&new Set((data.districtRows||data.rows||[]).filter(x=>x.county===r.county&&x.electorate===r.electorate&&x.town===r.town).map(x=>x.district)).size===1?old:{}};
  function councilTownResult(indexed,selection={}){
   const county=String(selection.county||''),area=String(selection.area||''),electorate=selection.electorate||'all';
-  const data=indexed?.snapshot?.councilTownData||{},rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!county||r.county===county)&&selectedTown(r,area)&&(electorate==='all'||electorate===r.electorate||electorate==='minority'&&r.electorate!=='regional'));
+  const data=indexed?.snapshot?.councilTownData||{},rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.town||r.town===selection.town)&&(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!county||r.county===county)&&selectedTown(r,area)&&(electorate==='all'||electorate===r.electorate||electorate==='minority'&&r.electorate!=='regional'));
   const groups=new Map(),contests=[],candidacies=[],summaries=[];
   for(const r of rows){const k=councilTownKey(r),a=groups.get(k)||[];a.push(r);groups.set(k,a)}
   for(const [key,part] of groups){
@@ -134,7 +134,7 @@
  }
  function councilTownCsv(snapshot,selection={}){
   const data=snapshot?.councilTownData||{},electorate=selection.electorate||'all';
-  const rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!selection.county||r.county===selection.county)&&selectedTown(r,selection.area||'')&&(electorate==='all'||r.electorate===electorate||electorate==='minority'&&r.electorate!=='regional'));
+  const rows=(data.districtRows||data.rows||[]).filter(r=>(!selection.town||r.town===selection.town)&&(!selection.focus||!selection.focus.startsWith('district:')||selection.focus.slice(9)===r.electorate+'|'+r.district)&&(!selection.county||r.county===selection.county)&&selectedTown(r,selection.area||'')&&(electorate==='all'||r.electorate===electorate||electorate==='minority'&&r.electorate!=='regional'));
   rows.sort((a,b)=>a.county.localeCompare(b.county,'zh')||a.electorate.localeCompare(b.electorate)||a.town.localeCompare(b.town,'zh')||a.district.localeCompare(b.district,'zh',{numeric:true})||b.votes-a.votes);
   const out=[['年份','选举类别','县市','乡镇市区','原选区','选区类型','候选人','性别','选举时现任','政党','号次','得票数','得票率','原选区当选','当地有效票','选举人数','投票人数','无效票','资料来源']];
   const grouped=new Map();for(const r of rows){const k=councilTownKey(r),a=grouped.get(k)||[];a.push(r);grouped.set(k,a)}
@@ -627,13 +627,14 @@
  function fullSelectionData(){
   if(!indexed||!root.HistoryCore||Number(indexed.snapshot?.year)!==state.year||
      !indexed.snapshot?.elections?.some(e=>e.office===state.office))return null;
-  const key=JSON.stringify(['full',state.year,state.office,state.electorate,state.county,state.level,el('historyFocus')?.value||'']);
+  const key=JSON.stringify(['full',state.year,state.office,state.electorate,state.county,state.level,el('historyFocus')?.value||'',el('historyTownFocus')?.value||'']);
   return memo(workspaceMemo,key,()=>{
-   if(state.office==='council'&&state.level==='town')return councilTownResult(indexed,{...state,focus:el('historyFocus')?.value||''});
+   if(state.office==='council'&&state.level==='town')return councilTownResult(indexed,{...state,focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''});
    if(state.office==='legislative'){
-    const data=root.HistoryLegislativeData?.localResult(indexed,{year:state.year,electorate:state.electorate,scope:state.county?'county':'all',county:state.county});
+    const town=state.level==='town'&&!!state.county,area=town?(el('historyTownFocus')?.value||(!el('historyFocus')?.value?.startsWith('district:')?el('historyFocus')?.value||'':'')):'';
+    const data=root.HistoryLegislativeData?.localResult(indexed,{year:state.year,electorate:state.electorate,scope:town?'town':state.county?'county':'all',county:state.county,area,focus:el('historyFocus')?.value||''});
     const result=data?.result||null;
-    return {result,overview:['all','minority'].includes(state.electorate)&&data?.overview?data.overview:result?root.HistoryCore.overview(result):null};
+    return {result,overview:(town||['all','minority'].includes(state.electorate))&&data?.overview?data.overview:result?root.HistoryCore.overview(result):null};
    }
    const countyId=state.county?[...indexed.contestsById.values()].find(contest=>contest.county_name===state.county)?.county_id:'';
    const result=root.HistoryCore.filter(indexed,{year:state.year,office:state.office,electorate:state.electorate,countyId});
@@ -821,9 +822,9 @@
   const mayorDistricts=state.office==='mayor'&&state.year===2018&&
    (state.view==='overview'?overviewScope==='town':state.view==='map'&&state.level==='town');
   const councilTowns=state.office==='council'&&(state.view==='overview'?overviewScope==='town':state.level==='town');
-  const content=councilTowns?councilTownCsv(indexed?.snapshot||{},state.view==='overview'?{...state,county:overviewCounty,area:overviewArea}:{...state,focus:el('historyFocus')?.value||''}):mayorDistricts?mayorTownCsv(indexed.snapshot,state.view==='overview'?
+  const content=councilTowns?councilTownCsv(indexed?.snapshot||{},state.view==='overview'?{...state,county:overviewCounty,area:overviewArea}:{...state,focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''}):mayorDistricts?mayorTownCsv(indexed.snapshot,state.view==='overview'?
    {...state,county:overviewCounty,area:overviewArea}:state):
-   state.office==='legislative'?root.HistoryLegislativeData?.exportCsv(indexed?.snapshot||{},{...state,...(state.view==='overview'&&overviewScope==='town'?{level:'town',county:overviewCounty,focus:overviewArea}:{focus:el('historyFocus')?.value||''})}):
+   state.office==='legislative'?root.HistoryLegislativeData?.exportCsv(indexed?.snapshot||{},{...state,...(state.view==='overview'&&overviewScope==='town'?{level:'town',county:overviewCounty,focus:overviewArea}:{focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''})}):
    state.office==='president'&&state.level==='town'?presidentialTownCsv(indexed?.snapshot||{},state):historyCsv(currentResult,state);
   const exportSelection={...state,publicationStatus:indexed?.snapshot?.year===state.year?indexed.snapshot.publicationStatus:undefined};
   const stem=mayorDistricts?exportStem({...exportSelection,county:state.view==='overview'?overviewCounty:state.county})+'-乡镇市区':exportStem(exportSelection);
