@@ -1,0 +1,41 @@
+name: Recover contemporaneous 1994 Matsu nomination announcements
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/1994-matsu-nomination-originals.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install --disable-pip-version-check pymupdf
+      - name: Recover previously unreviewed announcement dates
+        run: |
+          python - <<'PY'
+          import urllib.request,hashlib,json,pathlib,concurrent.futures,fitz,base64
+          out=pathlib.Path('matsu-nomination-review');out.mkdir(exist_ok=True)
+          def get(key):
+              u='https://client.matsu.idv.tw/literature/matsunews/'+key+'.pdf'
+              with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=90) as r: data=r.read(65*1024*1024)
+              if not data.startswith(b'%PDF'):raise ValueError('not PDF')
+              d=fitz.open(stream=data,filetype='pdf')
+              wanted={'1993_11':[48],'1993_12':list(range(max(0,len(d)-20),len(d))),'1994_01':list(range(24,min(42,len(d))))}[key]
+              for i in wanted:
+                  p=d[i];s=2100/max(p.rect.width,p.rect.height)
+                  pix=p.get_pixmap(matrix=fitz.Matrix(s,s),alpha=False)
+                  name=key+'-'+str(i+1)+'.jpg'
+                  (out/name).write_bytes(pix.tobytes('jpeg',jpg_quality=80))
+              return {'archive':key,'url':u,'sha256':hashlib.sha256(data).hexdigest(),'pages':len(d),'review_pages':[i+1 for i in wanted]}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex: a=list(ex.map(get,['1993_11','1993_12','1994_01']))
+          (out/'downloads.json').write_text(json.dumps(a,ensure_ascii=False,indent=2)+'\n')
+          print('ORIGINAL_ARCHIVES',json.dumps(a,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matsu-nomination-originals
+          path: matsu-nomination-review/
+          retention-days: 3
