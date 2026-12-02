@@ -23447,7 +23447,7 @@
       "county": "苗栗縣",
       "election_date": "1994-01-29",
       "source_url": "https://zh.wikipedia.org/wiki/獅潭鄉",
-      "source_locator": "歷屆鄉長表第11、12屆列黃國光；其他新聞只證實同名人士曾任鄉公所秘書，未證實當屆鄉長身分。僅單一次級名錄，保留待核線索，不列為已核實當選者。",
+      "source_locator": "歷屆鄉長表第11、12屆列黃國光；其他新聞只證實同名人士曾任鄉公所秘書，未證實當屆鄉長身分。僅單一次級名錄，保留待核線索，不列為已核實當選者。 同一維基名錄重複記錄已合併；相鄰任期推定不作投票日現任證據。",
       "supplement_type": "unverified_roster_lead",
       "unverified_winners": [
         {
@@ -23456,7 +23456,12 @@
           "incumbent_at_election": null
         }
       ],
-      "status": "待官方名錄或原始選舉清冊確認"
+      "status": "待官方名錄或原始選舉清冊確認",
+      "superseded_duplicate_evidence": {
+        "source": "reports/1994-township-evidence-reconciliation-20261202.json",
+        "original_index": 165,
+        "reason": "同一來源，不是獨立核驗"
+      }
     },
     {
       "county": "屏東縣",
@@ -26978,29 +26983,6 @@
           "incumbent_source_url": "https://www.tccc.gov.tw/ebook/no03/files/basic-html/page48.html",
           "incumbent_source_locator": "台中縣議會回顧專輯第48頁，經歷列梧棲鎮第12、13屆鎮長；依任期履歷推定。",
           "incumbent_limitation": "依相鄰任期、公開履歷或前次當選記錄核對，並非逐日任免證明；若有代理、停職或補選資料須再核。"
-        }
-      ]
-    },
-    {
-      "county": "苗栗縣",
-      "election_date": "1994-01-29",
-      "supplement_type": "historical_term_roster_winners_only",
-      "source_url": "https://zh.wikipedia.org/wiki/%E7%8D%85%E6%BD%AD%E9%84%89",
-      "source_locator": "歷屆鄉長表第11、12任均列黃國光；尚無獨立原件。",
-      "evidence_tier": "secondary_term_roster_only",
-      "validation_note": "非當屆完整開票表；現任按相鄰任期推定，未核逐日任免；票數、號次、當屆推薦政黨留空。",
-      "winners": [
-        {
-          "town": "獅潭鄉",
-          "name": "黃國光",
-          "gender": null,
-          "incumbent_at_election": true,
-          "incumbent_method": "historical_successive_term_roster_inference",
-          "previous_term_holder": "黃國光",
-          "votes": null,
-          "ballot_number": null,
-          "party_recommendation": null,
-          "source_url": "https://zh.wikipedia.org/wiki/%E7%8D%85%E6%BD%AD%E9%84%89"
         }
       ]
     },

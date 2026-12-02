@@ -1,0 +1,891 @@
+{
+  "checked": "2026-12-02",
+  "scope": "1994 township partial evidence and queue only",
+  "originalRecords": [
+    {
+      "index": 54,
+      "record": {
+        "county": "苗栗縣",
+        "election_date": "1994-01-29",
+        "source_url": "https://zh.wikipedia.org/wiki/獅潭鄉",
+        "source_locator": "歷屆鄉長表第11、12屆列黃國光；其他新聞只證實同名人士曾任鄉公所秘書，未證實當屆鄉長身分。僅單一次級名錄，保留待核線索，不列為已核實當選者。",
+        "supplement_type": "unverified_roster_lead",
+        "unverified_winners": [
+          {
+            "town": "獅潭鄉",
+            "name": "黃國光",
+            "incumbent_at_election": null
+          }
+        ],
+        "status": "待官方名錄或原始選舉清冊確認"
+      }
+    },
+    {
+      "index": 165,
+      "record": {
+        "county": "苗栗縣",
+        "election_date": "1994-01-29",
+        "supplement_type": "historical_term_roster_winners_only",
+        "source_url": "https://zh.wikipedia.org/wiki/%E7%8D%85%E6%BD%AD%E9%84%89",
+        "source_locator": "歷屆鄉長表第11、12任均列黃國光；尚無獨立原件。",
+        "evidence_tier": "secondary_term_roster_only",
+        "validation_note": "非當屆完整開票表；現任按相鄰任期推定，未核逐日任免；票數、號次、當屆推薦政黨留空。",
+        "winners": [
+          {
+            "town": "獅潭鄉",
+            "name": "黃國光",
+            "gender": null,
+            "incumbent_at_election": true,
+            "incumbent_method": "historical_successive_term_roster_inference",
+            "previous_term_holder": "黃國光",
+            "votes": null,
+            "ballot_number": null,
+            "party_recommendation": null,
+            "source_url": "https://zh.wikipedia.org/wiki/%E7%8D%85%E6%BD%AD%E9%84%89"
+          }
+        ]
+      }
+    }
+  ],
+  "sourceResearch": [
+    {
+      "url": "https://zh.wikipedia.org/wiki/獅潭鄉",
+      "result": "第11、12任同名；非獨立當屆選舉資料"
+    },
+    {
+      "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+      "result": "1994年苗栗文獻第9期頁27有當選人票數表目錄，原頁尚未取得"
+    },
+    {
+      "url": "https://tm.ncl.edu.tw/article?u=017_098_0000848456",
+      "result": "獅潭鄉志條目，原文無法讀取"
+    }
+  ],
+  "archiveCountBefore": 225,
+  "archiveCountAfter": 224,
+  "queueCount": 223,
+  "semanticIndexChanges": 21,
+  "changes": [
+    {
+      "county": "桃園縣",
+      "town": "蘆竹鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        34
+      ],
+      "new_indices": [
+        34
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "桃園縣",
+      "town": "龜山鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        35
+      ],
+      "new_indices": [
+        35
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "苗栗縣",
+      "town": "獅潭鄉",
+      "added": [],
+      "removed": [
+        "winner_record"
+      ],
+      "old_indices": [
+        54,
+        165
+      ],
+      "new_indices": [
+        54
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "彰化市",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        166
+      ],
+      "new_indices": [
+        165,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "鹿港鎮",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        38
+      ],
+      "new_indices": [
+        38,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "和美鎮",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        168
+      ],
+      "new_indices": [
+        167,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "線西鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        181
+      ],
+      "new_indices": [
+        180,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "福興鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        183
+      ],
+      "new_indices": [
+        182,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "秀水鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        23
+      ],
+      "new_indices": [
+        23,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "花壇鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        128
+      ],
+      "new_indices": [
+        128,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "員林鎮",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        191
+      ],
+      "new_indices": [
+        190,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "溪湖鎮",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        167
+      ],
+      "new_indices": [
+        166,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "大村鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        184
+      ],
+      "new_indices": [
+        183,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "永靖鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        147
+      ],
+      "new_indices": [
+        147,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "二水鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        129
+      ],
+      "new_indices": [
+        129,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "北斗鎮",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        192
+      ],
+      "new_indices": [
+        191,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "二林鎮",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        21
+      ],
+      "new_indices": [
+        21,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "田尾鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        193
+      ],
+      "new_indices": [
+        192,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "埤頭鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        37
+      ],
+      "new_indices": [
+        37,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "芳苑鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        205
+      ],
+      "new_indices": [
+        204,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "大城鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        209
+      ],
+      "new_indices": [
+        208,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "竹塘鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        203
+      ],
+      "new_indices": [
+        202,
+        220
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "彰化縣",
+      "town": "溪州鄉",
+      "added": [
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        206
+      ],
+      "new_indices": [
+        220
+      ],
+      "superseded_indices": [
+        205
+      ]
+    },
+    {
+      "county": "雲林縣",
+      "town": "斗南鎮",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        15
+      ],
+      "new_indices": [
+        15
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "雲林縣",
+      "town": "西螺鎮",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        16
+      ],
+      "new_indices": [
+        16
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "雲林縣",
+      "town": "莿桐鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        13
+      ],
+      "new_indices": [
+        13
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "雲林縣",
+      "town": "四湖鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        14
+      ],
+      "new_indices": [
+        14
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "雲林縣",
+      "town": "口湖鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        6
+      ],
+      "new_indices": [
+        6
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "雲林縣",
+      "town": "水林鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        30
+      ],
+      "new_indices": [
+        30
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "臺南縣",
+      "town": "新營市",
+      "added": [
+        "other_candidate_record"
+      ],
+      "removed": [],
+      "old_indices": [
+        154
+      ],
+      "new_indices": [
+        154
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "臺南縣",
+      "town": "西港鄉",
+      "added": [
+        "other_candidate_record"
+      ],
+      "removed": [],
+      "old_indices": [
+        177
+      ],
+      "new_indices": [
+        176
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "花蓮市",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        2
+      ],
+      "new_indices": [
+        1,
+        2
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "鳳林鎮",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        81
+      ],
+      "new_indices": [
+        1,
+        81
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "玉里鎮",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        80
+      ],
+      "new_indices": [
+        1,
+        80
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "新城鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        82
+      ],
+      "new_indices": [
+        1,
+        82
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "吉安鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        2
+      ],
+      "new_indices": [
+        1,
+        2
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "壽豐鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        56
+      ],
+      "new_indices": [
+        1,
+        56
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "豐濱鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        78
+      ],
+      "new_indices": [
+        1,
+        78
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "瑞穗鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        79
+      ],
+      "new_indices": [
+        1,
+        79
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "富里鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        2
+      ],
+      "new_indices": [
+        1,
+        2
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "秀林鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        77
+      ],
+      "new_indices": [
+        1,
+        77
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "萬榮鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        76
+      ],
+      "new_indices": [
+        1,
+        76
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "花蓮縣",
+      "town": "卓溪鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        1,
+        217
+      ],
+      "new_indices": [
+        1,
+        216
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "臺東縣",
+      "town": "鹿野鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        4,
+        219
+      ],
+      "new_indices": [
+        4,
+        218
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "臺東縣",
+      "town": "東河鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        3,
+        218
+      ],
+      "new_indices": [
+        3,
+        217
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "臺東縣",
+      "town": "大武鄉",
+      "added": [
+        "candidate_count"
+      ],
+      "removed": [],
+      "old_indices": [
+        5,
+        220
+      ],
+      "new_indices": [
+        5,
+        219
+      ],
+      "superseded_indices": []
+    },
+    {
+      "county": "臺東縣",
+      "town": "金峰鄉",
+      "added": [
+        "winner_vote_record"
+      ],
+      "removed": [],
+      "old_indices": [
+        90,
+        224
+      ],
+      "new_indices": [
+        90,
+        223
+      ],
+      "superseded_indices": []
+    }
+  ],
+  "coverageBefore": {
+    "winner_record": 223,
+    "winner_vote_record": 9,
+    "profile_record": 23,
+    "complete_turnout_profile": 23,
+    "other_candidate_record": 5,
+    "unverified_winner_lead": 1,
+    "complete_candidate_roster": 3
+  },
+  "coverageAfter": {
+    "winner_record": 222,
+    "winner_vote_record": 10,
+    "profile_record": 46,
+    "complete_turnout_profile": 46,
+    "candidate_count": 46,
+    "other_candidate_record": 7,
+    "unverified_winner_lead": 1,
+    "complete_candidate_roster": 3
+  },
+  "completeReturnsAdded": 0,
+  "newVoteValues": 0,
+  "unchangedCompleteReturns": true
+}
