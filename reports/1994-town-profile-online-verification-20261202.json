@@ -1,0 +1,76 @@
+{
+  "verified_at": "2026-12-02T01:41:08.867211+00:00",
+  "deployment": {
+    "status": "success_with_known_baseline_regression_failures",
+    "data_commit": "f376a120d2315a029b94573dd48458f7ae14d66d",
+    "renderer_commit": "d01dcf4623c19456cd189b3f208fbf4a378c5205",
+    "cache_commit": "41d7366d7884f8ebe9d3c385710686fe1509ceeb",
+    "pages_run": 46788848374,
+    "pages_result": "success",
+    "completeness_run": 46788850164,
+    "completeness_result": "success",
+    "map_labels_run": 46788850093,
+    "map_labels_result": "success",
+    "map_performance_run": 46788850103,
+    "map_performance_result": "success",
+    "regression_run": 46788850100,
+    "regression_result": "failure; same 12 pre-existing Node failures; dependent browser/performance/compatibility jobs skipped",
+    "browser_observation": "Public site 1994 township archive loaded successfully; all-area supplement showed all three new profiles and Su Zhongchun 1383 votes; Taitung filter retained Taimali/Jinfeng and excluded Mailiao.",
+    "verified_url": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/1994?level=town&metric=party&view=map"
+  },
+  "published_files": [
+    {
+      "path": "history-2022.js",
+      "status": 200,
+      "sha256": "0931d6bdecde6a0900f807c0f8f40b00d88ca6616a8664c36075a41967ebe44a",
+      "local_sha256": "0931d6bdecde6a0900f807c0f8f40b00d88ca6616a8664c36075a41967ebe44a",
+      "matches": true
+    },
+    {
+      "path": "assets/history-local-1994.json",
+      "status": 200,
+      "sha256": "e22b2919cc3c70db4df79de2e0f420abf25e44616643c3feff97251a2f80691b",
+      "local_sha256": "e22b2919cc3c70db4df79de2e0f420abf25e44616643c3feff97251a2f80691b",
+      "matches": true
+    },
+    {
+      "path": "sources/history-1994-reviewed-town-profiles-20261202.json",
+      "status": 200,
+      "sha256": "7041d60b6099031941266d14fff1a6f5d2f8bafa2d2ab4d14ee513badd1b7468",
+      "local_sha256": "7041d60b6099031941266d14fff1a6f5d2f8bafa2d2ab4d14ee513badd1b7468",
+      "matches": true
+    },
+    {
+      "path": "reports/1994-township-backfill-queue.json",
+      "status": 200,
+      "sha256": "e017a18a85c244f9c521324978a28dc97437d97a8403ca6b91e926c06b7724b2",
+      "local_sha256": "e017a18a85c244f9c521324978a28dc97437d97a8403ca6b91e926c06b7724b2",
+      "matches": true
+    },
+    {
+      "path": "assets/history-trend-summary-v1/manifest.json",
+      "status": 200,
+      "sha256": "edf6dd2dfbd3478b04bfcfd01ba45de4d54fbd3e11ac330930dc84a46c388c4f",
+      "local_sha256": "edf6dd2dfbd3478b04bfcfd01ba45de4d54fbd3e11ac330930dc84a46c388c4f",
+      "matches": true
+    },
+    {
+      "path": "assets/history-trend-summary-v1/manifest-township.json",
+      "status": 200,
+      "sha256": "dd4aa00b07a129b022e0250200eb6ece8c483ad690a54356eab343af0b69145f",
+      "local_sha256": "dd4aa00b07a129b022e0250200eb6ece8c483ad690a54356eab343af0b69145f",
+      "matches": true
+    }
+  ],
+  "browser_rows_observed": [
+    "麦寮乡\t21,012\t18,178\t17,834\t344\t86.51%\t4",
+    "太麻里乡\t9,852\t6,679\t6,556\t123\t67.79%\t2",
+    "金峰乡\t2,213\t1,542\t1,383\t159\t69.68%\t1",
+    "金峰乡 · 苏忠春 · 1,383票"
+  ],
+  "limitations": [
+    "95个趋势缓存通过内容校验，不等于浏览器中逐张图人工巡检。",
+    "全站回归仍有12个基线失败；未宣称全站所有CI通过。",
+    "独立视觉回归工作流仍在执行，尚不计为通过。"
+  ]
+}

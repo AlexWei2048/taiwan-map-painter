@@ -280,8 +280,8 @@
   ],
   "validation": {
     "focused_tests": {
-      "tests": 17,
-      "pass": 17,
+      "tests": 19,
+      "pass": 19,
       "fail": 0
     },
     "full_suite_before": {
@@ -290,15 +290,20 @@
       "fail": 12
     },
     "full_suite_after": {
-      "tests": 553,
-      "pass": 541,
+      "tests": 555,
+      "pass": 543,
       "fail": 12
     },
     "new_failing_tests": 0,
     "idempotent_replay": true,
     "trend_cache_files_checked": 95,
     "trend_data_files_changed": 0,
-    "trend_manifest_source_hashes_refreshed": true
+    "trend_manifest_source_hashes_refreshed": true,
+    "loader_and_renderer_tests": {
+      "tests": 10,
+      "pass": 10,
+      "fail": 0
+    }
   },
   "unchanged_data": [
     "schemaVersion",
@@ -316,6 +321,28 @@
     "地图及趋势的完整候选结果与票数不变；新增资料通过1994乡镇市长补充档案显示。"
   ],
   "deployment": {
-    "status": "pending_at_report_creation"
+    "status": "success_with_known_baseline_regression_failures",
+    "data_commit": "f376a120d2315a029b94573dd48458f7ae14d66d",
+    "renderer_commit": "d01dcf4623c19456cd189b3f208fbf4a378c5205",
+    "cache_commit": "41d7366d7884f8ebe9d3c385710686fe1509ceeb",
+    "pages_run": 46788848374,
+    "pages_result": "success",
+    "completeness_run": 46788850164,
+    "completeness_result": "success",
+    "map_labels_run": 46788850093,
+    "map_labels_result": "success",
+    "map_performance_run": 46788850103,
+    "map_performance_result": "success",
+    "regression_run": 46788850100,
+    "regression_result": "failure; same 12 pre-existing Node failures; dependent browser/performance/compatibility jobs skipped",
+    "browser_observation": "Public site 1994 township archive loaded successfully; all-area supplement showed all three new profiles and Su Zhongchun 1383 votes; Taitung filter retained Taimali/Jinfeng and excluded Mailiao.",
+    "verified_url": "https://alexwei2048.github.io/taiwan-map-painter/#/history/township/1994?level=town&metric=party&view=map"
+  },
+  "ui_repair": {
+    "problem": "unverified_roster_lead记录没有profiles，旧渲染分支调用profiles.some导致1994全县补充档案载入失败；属既有记录类型未处理，并非新统计数据错误。",
+    "change": "独立显示待核名单线索及原状态，不将线索当作已核实当选者；两入口更新loader及renderer缓存版本。",
+    "tests": "以实际1994全部补充记录执行渲染并验证县市过滤、三乡镇统计、苏忠春1383票及待核线索标签。",
+    "commit": "d01dcf4623c19456cd189b3f208fbf4a378c5205",
+    "cache_commit": "41d7366d7884f8ebe9d3c385710686fe1509ceeb"
   }
 }
