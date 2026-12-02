@@ -129,7 +129,7 @@ function townshipCountyOverview(){
 }
 
 function activeLayerItems(){if(freeCountyOverview())return data.counties;if(freeNationwideCouncilMap())return(data.council||[]).filter(f=>featureElectorate(f)==='regional');if(regionalLegislativeOnly())return (data.legislative||[]).filter(f=>featureElectorate(f)==='regional');if(councilCountyOverview()||townshipCountyOverview())return data.counties;if(mayorTownBoundaryOverlay())return data.counties;if(legislativeFourPanelsActive())return[...allLayerItems().filter(f=>featureElectorate(f)==='regional'),...LEGISLATIVE_FREE_ORDER.slice(1).flatMap(legislativeTownItems)];if(identityPanelsActive())return allLayerItems().filter(f=>state.level!=='council'||councilVisibleIdentity()==='all'||featureElectorate(f)===councilVisibleIdentity());return['council','legislative'].includes(state.level)?allLayerItems().filter(f=>featureElectorate(f)===activeElectorate()):data[state.level]}
-const currentItems=()=>typeof History2022View!=='undefined'&&History2022View.active()?History2022View.items():councilCountyOverview()?data.counties:typeof localPredictionActive==='function'&&localPredictionActive()?localPredictionItems():activeLayerItems().flatMap(f=>f.statewide&&state.county?[f.byCounty[state.county]].filter(Boolean):(!state.county||f.county===state.county)?[f]:[]).filter(f=>state.level!=='villages'||!state.villageTown||f.townId===state.villageTown);
+const currentItems=()=>typeof History2022View!=='undefined'&&History2022View.active()?(exportPanelFilter&&History2022View.office()==='council'?History2022View.items().filter(f=>featureElectorate(f)===exportPanelFilter):History2022View.items()):councilCountyOverview()?data.counties:typeof localPredictionActive==='function'&&localPredictionActive()?localPredictionItems():activeLayerItems().flatMap(f=>f.statewide&&state.county?[f.byCounty[state.county]].filter(Boolean):(!state.county||f.county===state.county)?[f]:[]).filter(f=>state.level!=='villages'||!state.villageTown||f.townId===state.villageTown);
 function activeBorderKey(){return ['council','legislative'].includes(state.level)&&activeElectorate()!=='regional'?state.level+(activeElectorate()==='plains'?'Plains':'Mountain'):state.level}
 function borderKeyForElectorate(id){return state.level+(id==='regional'?'':id==='plains'?'Plains':'Mountain')}
 function syncElectorateControls(){$('electorateControls').hidden=true;$('electorate').value=activeElectorate();$('electorateNote').textContent=legislativeFourPanelsActive()?'区域、不分区政党、平地少数民族与山地少数民族四类在同一张图中显示。':'区域、平地少数民族与山地少数民族选区在同一张图中并列显示。'}
@@ -179,10 +179,26 @@ function syncCountyChoices(){
  }
 
 }
-function syncCouncilExportScopeVisibility(){
- const box=$('councilExportScopeBox');if(!box)return;
+// Export choices describe actual panels, not an assumed three-way division.
+function councilExportChoices(){
  const historical=typeof History2022View!=='undefined'&&History2022View.active();
- box.hidden=!(historical?History2022View.office()==='council':state.workspaceMode==='prediction'&&state.predictionOffice==='council');
+ if(historical){
+  if(History2022View.office()!=='council'||!historicalCombinedMap())return [];
+  const ids=History2022View.combinedIdentities();
+  const actual=new Set((History2022View.items()||[]).map(f=>featureElectorate(f)));
+  return ids.filter(id=>actual.has(id));
+ }
+ return state.workspaceMode==='prediction'&&state.predictionOffice==='council'&&state.level==='council'&&!!state.county&&state.fillMode==='prediction'?['regional','plains','mountain']:[];
+}
+function effectiveCouncilExportScope(choices=councilExportChoices(),requested=state.exportSettings.councilScope){
+ return choices.length>1&&choices.includes(requested)?requested:'all';
+}
+function syncCouncilExportScopeVisibility(){
+ const box=$('councilExportScopeBox'),select=$('councilExportScope');if(!box||!select)return;
+ const choices=councilExportChoices(),options=[['all','全部适用类别'],...choices.map(id=>[id,'仅'+electorateName(id)])];
+ box.hidden=choices.length<=1;
+ if(JSON.stringify([...select.options].map(o=>[o.value,o.textContent]))!==JSON.stringify(options))select.replaceChildren(...options.map(([value,label])=>new Option(label,value)));
+ select.value=effectiveCouncilExportScope(choices);
 }
 function syncInputs(){if(regionalLegislativeOnly())state.electorate.legislative='regional';if(state.workspaceMode==='free'&&state.level==='villages'){state.level='towns';state.villageTown=''}syncCountyChoices();$('county').value=state.county;syncBorderControls();$('showLabels').checked=state.labels;$('mapTitle').value=state.title;$('legendTitle').value=state.legendTitle;if($('exportWinnerTable'))$('exportWinnerTable').checked=state.exportSettings.winnerTable;if($('exportCandidateScope')){$('exportCandidateScope').value=state.exportSettings.candidateScope||'winners';$('exportCandidateScope').disabled=!state.exportSettings.winnerTable}if($('exportNote'))$('exportNote').value=state.exportSettings.note;if($('councilExportScope'))$('councilExportScope').value=state.exportSettings.councilScope;syncCouncilExportScopeVisibility();$('townLevel').classList.toggle('active',state.level==='towns');$('countyLevel').classList.toggle('active',state.level==='counties');$('townLevel').setAttribute('aria-pressed',state.level==='towns');$('countyLevel').setAttribute('aria-pressed',state.level==='counties');for(const [id,level]of [['councilLevel','council'],['legislativeLevel','legislative']]){$(id).classList.toggle('active',state.level===level);$(id).setAttribute('aria-pressed',state.level===level)}syncVillageControls();syncElectorateControls();syncElectionControls();updateHistory()}
 function setBrush(id){state.selected=id;erase=false;renderPalette();renderLegend();updateBrush();persist()}
@@ -2666,7 +2682,7 @@ function exportSvg(){
  }finally{exportNumberRows=null}
 }
 
-function preparedExportSvg(){const oldFilter=exportPanelFilter,oldLegend=state.legend.show,oldCouncilView=state.councilViewScope,oldLabels=state.labels,oldView=view&&{...view},oldBase=baseView&&{...baseView},oldScope=renderedMapScope;state.councilViewScope='all';exportPanelFilter=state.level==='council'&&state.exportSettings.councilScope!=='all'?state.exportSettings.councilScope:'';state.legend.show=true;state.labels=true;try{view=null;baseView=null;render();return exportSvg()}finally{exportPanelFilter=oldFilter;state.legend.show=oldLegend;state.councilViewScope=oldCouncilView;state.labels=oldLabels;view=oldView;baseView=oldBase;renderedMapScope=oldScope;render()}}
+function preparedExportSvg(){const oldFilter=exportPanelFilter,oldLegend=state.legend.show,oldCouncilView=state.councilViewScope,oldLabels=state.labels,oldView=view&&{...view},oldBase=baseView&&{...baseView},oldScope=renderedMapScope;state.councilViewScope='all';exportPanelFilter=effectiveCouncilExportScope();if(exportPanelFilter==='all')exportPanelFilter='';state.legend.show=true;state.labels=true;try{view=null;baseView=null;render();return exportSvg()}finally{exportPanelFilter=oldFilter;state.legend.show=oldLegend;state.councilViewScope=oldCouncilView;state.labels=oldLabels;view=oldView;baseView=oldBase;renderedMapScope=oldScope;render()}}
 // Comparison frames share the real atlas renderer but never modify saved plans.
 if(comparisonEmbedded){
  const panel=$('historyControls');
@@ -2698,7 +2714,7 @@ function exportElectionType(){
  return {counties:'县市地图',towns:'乡镇市区地图',council:'议员选区',legislative:'立法机构区域民代',villages:'村里地图'}[state.level]||'行政区地图';
 }
 function exportMapTitle(){const type=exportElectionType();if(typeof History2022View!=='undefined'&&History2022View.active())return type+'选举结果 · '+(state.county||'全台')+' · '+History2022View.metricLabel()+(History2022View.publicationLabel?.()?' · '+History2022View.publicationLabel():'');const custom=String(state.title||'').trim();if(custom)return custom.includes(type)?custom:type+' · '+custom;return type+' · '+(state.county||'全台')+(state.workspaceMode==='prediction'?'预测地图':'地图')}
-function exportFilename(){if(typeof History2022View!=='undefined'&&History2022View.active()&&window.HistoryWorkspace)return HistoryWorkspace.exportStem({...HistoryWorkspace.selection(),publicationStatus:History2022View.snapshot?.()?.publicationStatus});const suffix=state.level==='council'&&state.exportSettings.councilScope!=='all'?'_'+electorateName(state.exportSettings.councilScope):'';return exportMapTitle().replace(/[\\/:*?"<>|]/g,'_').slice(0,120)+suffix}
+function exportFilename(){const scope=effectiveCouncilExportScope(),suffix=scope!=='all'?'_'+electorateName(scope):'';if(typeof History2022View!=='undefined'&&History2022View.active()&&window.HistoryWorkspace)return HistoryWorkspace.exportStem({...HistoryWorkspace.selection(),publicationStatus:History2022View.snapshot?.()?.publicationStatus})+suffix;return exportMapTitle().replace(/[\\/:*?"<>|]/g,'_').slice(0,120)+suffix}
 $('exportWinnerTable').onchange=()=>{state.exportSettings.winnerTable=$('exportWinnerTable').checked;$('exportCandidateScope').disabled=!state.exportSettings.winnerTable;persist()};$('exportCandidateScope').onchange=()=>{state.exportSettings.candidateScope=$('exportCandidateScope').value==='all'?'all':'winners';persist()};$('exportNote').oninput=()=>{state.exportSettings.note=simplify($('exportNote').value).trim().slice(0,500);persist()};$('councilExportScope').onchange=()=>{state.exportSettings.councilScope=$('councilExportScope').value;persist()};$('exportSvg').onclick=async()=>{const button=$('exportSvg');if(button.disabled)return;button.disabled=true;try{await ensureExportMapReady();download(new Blob([preparedExportSvg()],{type:'image/svg+xml;charset=utf-8'}),exportFilename()+'.svg');toast('SVG 矢量图已导出，包含比例尺、指北针和对应图例')}catch(e){toast(e.message||'SVG 导出失败')}finally{button.disabled=false}};$('exportPng').onclick=async()=>{const b=$('exportPng');if(b.disabled)return;b.disabled=true;const old=b.textContent;b.textContent='正在导出…';let url,img,c;try{await ensureExportMapReady();const source=preparedExportSvg(),name=exportFilename()+'.png',doc=new DOMParser().parseFromString(source,'image/svg+xml'),height=Number(doc.documentElement.getAttribute('height')),width=Number(doc.documentElement.getAttribute('width'));if(!Number.isFinite(width)||!Number.isFinite(height)||width<=0||height<=0)throw Error('图片尺寸无效');const scale=Math.min(3,Math.floor(16000/Math.max(width,height)),Math.floor(Math.sqrt(55000000/(width*height))));if(scale<1)throw Error('图片过大，请选择“仅显示当选人”，或改用 SVG 矢量图完整导出');url=URL.createObjectURL(new Blob([source],{type:'image/svg+xml;charset=utf-8'}));img=new Image();await new Promise((ok,no)=>{img.onload=ok;img.onerror=()=>no(Error('SVG 图像读取失败，请改用 SVG 导出'));img.src=url});c=document.createElement('canvas');c.width=width*scale;c.height=height*scale;const ctx=c.getContext('2d');if(!ctx)throw Error('设备无法创建图片画布，请改用 SVG');ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(img,0,0,c.width,c.height);const blob=await new Promise(ok=>c.toBlob(ok,'image/png'));if(!blob)throw Error('图片生成失败，请改用 SVG');download(blob,name);toast(scale===3?'已导出 3 倍清晰度 PNG 图片':'大图已自动调整为 '+scale+' 倍清晰度 PNG')}catch(e){toast(e.message||'导出失败，请尝试导出 SVG 矢量图')}finally{if(c){c.width=0;c.height=0}if(img){img.onload=null;img.onerror=null;img.removeAttribute('src')}if(url)URL.revokeObjectURL(url);b.disabled=false;b.textContent=old}};
 // Retry large static map downloads without losing locally saved election projects.
 // The retry URL bypasses stale/corrupt intermediary caches while remaining same-origin.
@@ -2906,7 +2922,7 @@ function sanitizeElectionState(out,s){
  if(s.gradient?.max!==null&&s.gradient?.max!==undefined&&s.gradient?.max!==''){const max=Number(s.gradient.max);if(Number.isFinite(max)&&max>out.gradient.min&&(out.gradient.metric==='votes'||out.fillMode==='prediction'&&['votes','partyVotes','winnerVotes','candidateVotes'].includes(out.predictionDisplay)||max<=100))out.gradient.max=max;else out.gradient.min=0;}
  if(out.gradient.metric==='share'&&out.gradient.min>=100)out.gradient.min=0;
  out.legend={show:true,onlyUsed:true,fontSize:Math.max(9,Math.min(22,Number(s.legend?.fontSize)||12)),caption:String(s.legend?.caption||'').slice(0,80),hidden:[]};
- out.exportSettings={winnerTable:s.exportSettings?.winnerTable!==false,candidateScope:s.exportSettings?.candidateScope==='all'?'all':'winners',note:simplify(String(s.exportSettings?.note||'')).trim().slice(0,500),councilScope:['all','regional','plains','mountain'].includes(s.exportSettings?.councilScope)?s.exportSettings.councilScope:'all',layout:'compact'};
+ out.exportSettings={winnerTable:s.exportSettings?.winnerTable!==false,candidateScope:s.exportSettings?.candidateScope==='all'?'all':'winners',note:simplify(String(s.exportSettings?.note||'')).trim().slice(0,500),councilScope:['all','regional','plains','mountain','indigenous'].includes(s.exportSettings?.councilScope)?s.exportSettings.councilScope:'all',layout:'compact'};
  out.elections=Object.fromEntries(LEVELS.map(level=>[level,{}]));
  for(const level of LEVELS)for(const [id,record]of Object.entries(s.elections?.[level]||{})){
   if(!/^[0-9]{5,11}(?:-[0-9]{2})?$/.test(id))continue;
