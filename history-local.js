@@ -316,6 +316,16 @@
    }
   }
 
+  if(year===1994)for(const record of shard.partialTownshipReturns||[]){
+   // Source-backed historical labels also apply to supplementary-only towns.
+   // This labels existing geometry; it never supplies missing vote totals.
+   for(const candidate of [...(record.winners||[]),...(record.other_candidates||[])]){
+    if(!record.county||!candidate.town)continue;
+    const county=normalize(record.county),town=normalize(candidate.town),key=historicPair(county,town);
+    if(!aliases.has(key))aliases.set(key,town);
+   }
+  }
+
   const shapesByCounty=new Map();
   if(modern){
    for(const county of map.counties)shapesByCounty.set(county.name,map.towns.filter(town=>town.county===county.name));
