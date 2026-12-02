@@ -1428,7 +1428,8 @@ function labelLayout(items,t,font=15){
   (a.center?.[1]??a.box[1])-(b.center?.[1]??b.box[1])||
   (a.center?.[0]??a.box[0])-(b.center?.[0]??b.box[0])||String(a.id).localeCompare(String(b.id)));
  const numberRows=exportNumberRows===null?mapNumberRows:exportNumberRows;
- let nextNumber=numberRows.length+1;
+ const offset=numberRows.filter(r=>r.number!=='—').length;
+ let nextNumber=offset+1;
  for(const f of needsNumber){
   const value=String(nextNumber);
   const pos=mapNumberLabelFit(f,t,value,font,used,area,reserve);
@@ -1442,7 +1443,7 @@ function labelLayout(items,t,font=15){
   nextNumber++;
  }
  labels.push(...mapOutsideLabelColumns(outside,t,used,area,reserve,items,nearbyLeaders));
- return compactPlacedNumbers(labels,numberRows.length);
+ return compactPlacedNumbers(labels,offset);
 }
 
 // Compact only successful placements, in their original geographic order.

@@ -107,3 +107,13 @@ test('Live index retains unplaced names without inventing numbers or contaminati
  run.recordUnplacedMapLabels([a,b,c],[{f:a},{f:b}]);assert.equal(run.rows().length,2);
  run.beginExport();run.recordUnplacedMapLabels([a,b,c],[]);assert.deepEqual(run.exportRows(),[]);
 });
+
+test('Unplaced index entries never advance the numeric reference sequence',()=>{
+ const solver=layout('towns');
+ const town=tiny('next',450,350);
+ const start=app.indexOf('function mapNumberRecord('),end=app.indexOf('function mapNumberNameCounts',start);
+ const body=src.replace('let mapNumberRows=[],exportNumberRows=null,exportLabelExpected=null;',"let mapNumberRows=[{number:'1'},{number:'—'}],exportNumberRows=null,exportLabelExpected=null;");
+ const state={level:'towns',county:'高雄市',labels:true,legend:{show:false}};
+ const run=new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap','leaderIn','contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames',body+';return labelLayout')(state,{counties:[]},()=> 'regional',f=>f.name,(f,x,y)=>x>=f.box[0]&&x<=f.box[2]&&y>=f.box[1]&&y<=f.box[3],overlap,(x,y,b)=>x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3],()=>area,()=>({height:900}),()=>null,()=>{},()=>{},()=>null,()=>false,{},()=>[]);
+ assert.equal(run([town],t,15)[0].text,'2');
+});
