@@ -1,0 +1,22 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const ap='sources/history-1994-township.json',rp='assets/history-local-1994.json',qp='reports/1994-township-backfill-queue.json',pp='reports/1994-baihe-judicial-candidate-evidence-20261202.json';
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),write=(p,v)=>fs.writeFileSync(p,JSON.stringify(v,null,2)+'\n');
+const blob=p=>{const b=fs.readFileSync(p);return crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')};
+const a=read(ap),r=read(rp),q=read(qp),t=read(pp),before=structuredClone(a),rb=structuredClone(r);
+assert.deepEqual(a.partial_counties,r.partialTownshipReturns);
+const m=a.partial_counties.map((x,i)=>({x,i})).filter(({x})=>x.county===t.county&&x.winners?.some(w=>w.town===t.town&&w.name===t.existing_winner));assert.equal(m.length,1);
+const {x,i}=m[0];assert.equal(x.election_date,t.election_date);
+assert(!a.counties.some(c=>c.county===t.county&&c.districts.some(d=>d.town===t.town)));
+const rec={town:t.town,name:t.new_campaign_candidate,candidate_stage:'campaign_documented_final_ballot_unverified',elected:null,votes:null,ballot_number:null,party_recommendation:null,gender:null,incumbent_at_election:null,source_url:t.source_url,source_locator:t.source_locator,evidence_note:t.limitation,corroboration_url:t.corroboration_url};
+const tasks=q.tasks.filter(z=>z.county===t.county&&z.town===t.town);assert.equal(tasks.length,1);const task=tasks[0];assert(task.partial_archive_indices.includes(i));assert.equal(task.status,'missing_complete_candidate_returns');
+const existing=a.partial_counties.filter(z=>z.county===t.county).flatMap(z=>z.other_candidates||[]).filter(z=>z.town===t.town&&z.name===rec.name);
+if(existing.length){assert.equal(existing.length,1);assert.deepEqual(existing[0],rec);assert(task.known.includes('other_candidate_record'));assert.equal(task.reviewed_campaign_candidate_source,pp);console.log('IDEMPOTENT: no new records');process.exit(0)}
+assert(!x.other_candidates?.some(c=>c.town===t.town));assert(!task.known.includes('other_candidate_record'));
+x.other_candidates=[...(x.other_candidates||[]),rec];x.candidate_roster_complete=false;x.individual_votes_complete=false;
+task.known.push('other_candidate_record');task.reviewed_campaign_candidate_source=pp;q.evidence_coverage.other_candidate_record=q.tasks.filter(z=>z.known.includes('other_candidate_record')).length;
+r.partialTownshipReturns=structuredClone(a.partial_counties);
+assert.deepEqual(a.counties,before.counties);assert.equal(a.partial_counties.length,before.partial_counties.length);for(const k of Object.keys(r).filter(k=>k!=='partialTownshipReturns'))assert.deepEqual(r[k],rb[k]);
+const replacements=[['history-local.js',"year===1994?'69'","year===1994?'70'"],['history-loader.js',"'history-local.js':'20261202-judicial-candidates1'","'history-local.js':'20261202-baihe-candidate1'"],['index.html','history-loader.js?v=20261202-judicial-candidates1','history-loader.js?v=20261202-baihe-candidate1'],['map-v60.html','history-loader.js?v=20261202-judicial-candidates1','history-loader.js?v=20261202-baihe-candidate1']].map(([f,old,n])=>{const s=fs.readFileSync(f,'utf8');assert.equal(s.split(old).length,2,f);return [f,s.replace(old,n)]});
+write(ap,a);write(rp,r);q.base_archive_blob=blob(ap);q.runtime_asset_blob=blob(rp);write(qp,q);for(const [f,s] of replacements)fs.writeFileSync(f,s);assert.deepEqual(read(ap).partial_counties,read(rp).partialTownshipReturns);
+console.log('NEW_CAMPAIGN_CANDIDATE_NAMES=1; NEW_FULL_RETURNS=0; NEW_VOTES=0');

@@ -1,0 +1,61 @@
+name: Apply scoped Baihe 1994 judicial candidate lead
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/20261202-baihe-candidate-evidence.yml']
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply and test scoped evidence
+        run: |
+          node scripts/apply_1994_baihe_candidate_evidence.cjs
+          node scripts/apply_1994_baihe_candidate_evidence.cjs
+          node --test tests/history-1994-baihe-candidate-evidence.test.cjs tests/history-1994-judicial-candidate-evidence.test.cjs tests/history-1994-township-evidence-sync.test.cjs tests/history-1994-nantou-partial.test.cjs tests/history-1994-judicial-crosscheck.test.cjs
+      - name: Rebuild and verify
+        run: |
+          node scripts/build_history_trend_summaries.cjs
+          node scripts/build_history_trend_summaries.cjs --check
+          node --test tests/history-trend-summary.test.cjs tests/history-local.test.cjs
+          cp reports/data-completeness.md /tmp/prior-completeness.md
+          node scripts/audit_data_completeness.cjs
+          node scripts/export_core_gap_diagnostics.cjs
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node -e 'const m=require("./reports/data-completeness.matrix.json");const a=[];for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!["core","recorded","na"].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==="core"&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});require("fs").writeFileSync("reports/core-completeness-remaining-20261202.json",JSON.stringify({revision:m.revision,remaining:a},null,2)+"\n");const report=require("./reports/data-completeness.json");console.log("NEW_COUNTS",JSON.stringify(report.counts));if(report.errors.length)throw Error(JSON.stringify(report.errors))'
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('reports/data-completeness.md');old=Path('/tmp/prior-completeness.md').read_text('utf8');marker='## 人工复核与下一阶段优先级'
+          if marker in old:p.write_text(p.read_text('utf8').rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf8')
+          PY
+          node --test tests/data-backfill-priority.test.cjs tests/history-backfill-task-library.test.cjs tests/history-coverage-dual-audit.test.cjs
+      - name: Commit validated results
+        run: |
+          cat >> reports/data-completeness-chat-handoff-20261202.md <<'EOF'
+
+          ## 接续：1994白河镇司法参选线索
+          - 起点 e90fb79ac5a5dbefd6ffe4eef164f6b8d4dc78d1；新增曾中山当届竞选阶段身份，司法裁判正文索引明确记载；两份裁判同一事件，不作两份独立原表。原有张自兴不重复；最终号次、票数、政党、性别、现任和当选均未知。不增加完整票表或核心完整度。证据 reports/1994-baihe-judicial-candidate-evidence-20261202.json；直接打开裁判原页cache miss，不声称已取得原件。
+          - 新脚本二次执行应无增量；源/运行档及任务索引一致性专项、审计、趋势缓存通过才写入。Pages与完整回归状态以实际工作流为准。此前竹山两人、新竹市名录核验及西港曾丁财均已存在，不计新成果。台南99年统计摘要仅近期乡镇结果，未取得1994目标表；其余历史缺口继续保留。
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f sources/history-1994-township.json assets/history-local-1994.json reports/1994-township-backfill-queue.json
+          git add history-local.js history-2022.js history-loader.js index.html map-v60.html reports/data-completeness-chat-handoff-20261202.md
+          git add -f assets/history-trend-summary-v1 reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
+          git diff --cached --check
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git commit -m 'Record Baihe 1994 documented campaign candidate lead'
+          git push origin HEAD:main
