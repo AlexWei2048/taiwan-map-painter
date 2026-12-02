@@ -1445,7 +1445,7 @@
     if(!item){content.textContent='本选区尚无可核实的乡镇市区拆分得票。缺档不等于零票。';return}
     content.replaceChildren();
     const note=document.createElement('p');
-    note.textContent=item.geographic_method==='single_town_scope_identity_from_existing_returns'?'该选区仅含一个乡镇市区，得票直接沿用已收录的选区结果；来源证据与原选区相同。':'乡镇明细已与各候选人的选区总票及选区有效票核对。';
+    note.textContent=item.geographic_method==='contained_town_scope_identity'?'本选区得票全部归于同一乡镇市区；仅统计本选区，不代表该乡镇全部选举票。':item.geographic_method==='single_town_scope_identity_from_existing_returns'?'该选区仅含一个乡镇市区，得票直接沿用已收录的选区结果；来源证据与原选区相同。':'乡镇明细已与各候选人的选区总票及选区有效票核对。';
     if(year===1994)note.append(' 1994年仅部分选区有明细。');if(year===2026&&snap.publicationStatus!=='certified')note.append(' 2026年开票结果，尚待正式公告。');
     note.append(' 得票率以同一选区、同一乡镇市区的有效候选人票为分母；当地得票不代表当选。');
     if(item.source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 数据来源';note.append(link)}
