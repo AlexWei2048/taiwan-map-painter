@@ -21,3 +21,14 @@ test('unpublished results are not a historical data gap',()=>{
  const a={...audit,issues:[[2026,'mayor','','year','','','','','not_yet_available','official_results','','']]};
  const b=buildTaskLibrary(a,{revision:'a',offices:{}},policy);assert.equal(b.taskCount,0);
 });
+
+test('production policy excludes ballot accounting from both queues without suppressing required votes or identity',()=>{
+ const p=require('../sources/backfill-priority.json');
+ const {build}=require('../scripts/build_data_backfill_priority.cjs');
+ const excluded=['issued_not_cast','issued_ballots','unused_ballots','registered_voters_male','registered_voters_female'];
+ const required=['registered_voters','ballots_cast','valid_votes','invalid_votes','party','gender','incumbent_at_election'];
+ const a={...audit,issues:[[...row.slice(0,9),[...excluded,...required].join(';'),'source','note'],[...row.slice(0,9),excluded.join(';'),'source','note']]};
+ const library=buildTaskLibrary(a,{revision:'a',offices:{}},p);
+ assert.deepEqual(library.records.map(t=>t.field).sort(),required.slice().sort());
+ const queue=build(a,p);assert.equal(queue.activeCount,1);assert.deepEqual(queue.activeIssues[0][9].split(';'),required);
+});

@@ -11,7 +11,7 @@ const verificationFields=/^(external_evidence|source_conflict|roster_identity_di
 function buildTaskLibrary(a,m,policy,ledger={}){
  if(!a.revision||a.revision!==m.revision)throw Error('audit and matrix must share one revision');
  if(a.errors?.length||Object.values(m.offices||{}).some(o=>o.errors?.length))throw Error('incomplete audit; do not replace task library');
- const optional=new Set(policy.optionalElectorateFields||[]),tasks=new Map();
+ const optional=new Set([...(policy.optionalElectorateFields||[]),...(policy.optionalBallotAccountingFields||[])]),tasks=new Map();
  const push=(r,field)=>{
   if(!field||optional.has(field))return;
   const key=JSON.stringify([r.year,r.office,r.electorate||'',r.level||'',norm(r.county),norm(r.district),r.id||r.name||'',r.level==='town'?norm(r.name):'',field]);
