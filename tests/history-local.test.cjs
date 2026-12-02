@@ -217,7 +217,10 @@ test('The partial 1994 township archive reconciles all 96 contests across nine c
  assert.ok(candidate.ballot_number_source?.source_url);
  assert.ok(candidate.ballot_number_source?.contest_source_url);
  assert.match(candidate.ballot_number_source?.source_locator || '', /未直接取得/);
- assert.equal(candidate.party_name,'政党资料缺失');
+ assert.equal(candidate.party_name,'中国国民党');
+ assert.match(candidate.party_recommendation_evidence.source_url,/1993_12\.pdf#page=47$/);
+ const jy=shard.contests.find(c=>c.election_id===election.election_id&&c.district_name==='莒光乡');
+ assert.equal(contestants(shard,jy)[0].party_name,'政党资料缺失');
  for(const [county,town,name,profile] of [
   ['台东县','海端乡','余梦蝶',[2979,1471,1426,45]],
   ['云林县','褒忠乡','柯清雄',[11627,7360,6719,641]],
