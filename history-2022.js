@@ -1566,9 +1566,16 @@
  }
  // Read-only selected records for the comparison card; retain original
  // constituency/town keys, vote denominator and official winner identity.
+ // Comparison frames poll this read-only projection frequently. Reuse it until
+ // the historical analysis or underlying snapshot changes.
+ let comparisonCache=null;
  function comparisonRows(){
+  const key=JSON.stringify(routeSelection());
+  if(currentResult&&comparisonCache?.result===currentResult&&comparisonCache.snapshot===snapshotData&&comparisonCache.key===key)return comparisonCache.rows;
   const rows=legislativeMode?legislativeResultRows():recordsInView();
-  return rows.map(r=>({county:r.county,district:r.district,town:r.town,number:r.number,name:displayedCandidateName(r),party:r.party,electorate:r.electorate,electorateLabel:legislativeMode||kind==='council'?electorateName(r.electorate):'',votes:r.votes,share:Number.isFinite(r._share)?r._share:null,elected:r.electorate!=='party'&&isOfficialWinner(r)}));
+  const projected=rows.map(r=>({county:r.county,district:r.district,town:r.town,number:r.number,name:displayedCandidateName(r),party:r.party,electorate:r.electorate,electorateLabel:legislativeMode||kind==='council'?electorateName(r.electorate):'',votes:r.votes,share:Number.isFinite(r._share)?r._share:null,elected:r.electorate!=='party'&&isOfficialWinner(r)}));
+  comparisonCache=currentResult?{result:currentResult,snapshot:snapshotData,key,rows:projected}:null;
+  return projected;
  }
  function exportRows(){
   const result=currentResult;
