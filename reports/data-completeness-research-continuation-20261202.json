@@ -337,55 +337,75 @@
     }
   },
   "latest_checkpoint": {
-    "audit_revision": "653325c4e73184c4b869b16cfed462597130e1f4",
-    "core": "1005/1045",
-    "county_core": "964/1000",
-    "aggregate_core": "41/45",
-    "issues": 1371,
-    "missing": 1114,
-    "partial": 247,
-    "conflict": 5,
-    "unverified": 5,
-    "not_applicable": 6,
-    "tasks": 4698,
-    "party": 80,
-    "gender": 133,
-    "incumbent": 769,
-    "pages_workflow": 46853882163,
-    "pages_status": "success",
-    "regression_workflow": 46853736864,
-    "regression_status": "node_python_data_audit_performance_pass_browser_failures_and_pending",
-    "data_audit": "success",
-    "node": "578/578",
-    "performance": "success",
-    "visual_workflow": 46841129589,
-    "visual_status": "success",
-    "online_independent_verification": "unavailable",
-    "new_election_values_this_round": 1,
-    "new_independent_primary_registers_this_round": 0,
-    "new_independent_nomination_corroborations_this_round": 0,
-    "new_independent_publications_this_round": 0,
-    "unresolved_nomination_name_variants": 1,
-    "previous_pages_workflow": 46842973037,
+    "baseline_main": "57bc8a65ee27cd31b72c723abc6fadc5207a02e8",
+    "data_commit": "aff16400fa0c10825701759e9b6befa8c9c02fbc",
+    "previous_audit_workflow": 46854539092,
+    "previous_pages_workflow": 46854653097,
     "previous_pages_status": "success",
-    "new_commit_validation": "connector_exact_diff_and_10_field_arithmetic_pass_CI_pending",
-    "previous_regression_workflow": 46842975417,
-    "previous_regression_status": "failure_browser_and_compatibility_only",
-    "new_rejected_mislabeled_attachment_count": 1,
-    "new_precinct_fields_this_round": 0,
-    "new_complete_council_town_contests_this_round": 0,
-    "previous_values_synchronized": 2,
-    "previous_values_structured_this_round": 0,
-    "previous_values_reconfirmed_this_round": 0,
-    "baseline_main": "5469d9c85cc54bb1d52295a5fde996859dff6823",
-    "python": "7/7",
-    "keelung_uncast": {
-      "value": 2,
-      "source_url": "https://www.klcg.gov.tw/wSite/public/Attachment/022/f1638788728150.pdf",
-      "source_locator": "基隆市統計年報表3-9「基隆市議員選舉概況」，頁3-32至3-33，83/01/29第十三屆；已領未投欄（PDF第34頁公開文字表格；第33頁首半表截圖可讀，第34頁截圖未取得）",
-      "scope": "county",
-      "image_second_page": "unavailable"
-    }
+    "core": "1005/1045",
+    "issues": 1371,
+    "tasks": 4698,
+    "new_election_values_this_round": 30,
+    "previous_values_structured_this_round": 1,
+    "new_independent_primary_registers_this_round": 0,
+    "source": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
+    "source_report": "reports/1994-kaohsiung-county-counting-crosscheck-20261201.json",
+    "constituencies": 10,
+    "county_accounting_totals": {
+      "valid_votes": 588353,
+      "invalid_votes": 10532,
+      "ballots_cast": 598885,
+      "issued_not_cast": 26,
+      "issued_ballots": 598911,
+      "unused_ballots": 158776,
+      "registered_voters": 757687
+    },
+    "validation": "connector_exact_match_and_arithmetic_pass",
+    "workflows": [
+      {
+        "id": 46856133194,
+        "name": "Refresh historical data completeness after verified backfills",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 46856133480,
+        "name": "Map performance and label audit",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 46856133263,
+        "name": "Website regression checks",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 46856133191,
+        "name": "Verify published map labels",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 46856133214,
+        "name": "Build 2022 election history snapshot",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 46856133471,
+        "name": "Verify historical council town archive integration",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46856131588,
+        "name": "pages build and deployment",
+        "status": "queued",
+        "conclusion": null
+      }
+    ],
+    "remaining": "original roster and town splits; Tainan party fields, Nantou inaccessible attachment; no artificial closure"
   },
   "previous_checkpoints": [
     {
@@ -429,6 +449,57 @@
       "previous_values_synchronized": 3,
       "previous_values_structured_this_round": 2,
       "previous_values_reconfirmed_this_round": 3
+    },
+    {
+      "audit_revision": "653325c4e73184c4b869b16cfed462597130e1f4",
+      "core": "1005/1045",
+      "county_core": "964/1000",
+      "aggregate_core": "41/45",
+      "issues": 1371,
+      "missing": 1114,
+      "partial": 247,
+      "conflict": 5,
+      "unverified": 5,
+      "not_applicable": 6,
+      "tasks": 4698,
+      "party": 80,
+      "gender": 133,
+      "incumbent": 769,
+      "pages_workflow": 46853882163,
+      "pages_status": "success",
+      "regression_workflow": 46853736864,
+      "regression_status": "node_python_data_audit_performance_pass_browser_failures_and_pending",
+      "data_audit": "success",
+      "node": "578/578",
+      "performance": "success",
+      "visual_workflow": 46841129589,
+      "visual_status": "success",
+      "online_independent_verification": "unavailable",
+      "new_election_values_this_round": 1,
+      "new_independent_primary_registers_this_round": 0,
+      "new_independent_nomination_corroborations_this_round": 0,
+      "new_independent_publications_this_round": 0,
+      "unresolved_nomination_name_variants": 1,
+      "previous_pages_workflow": 46842973037,
+      "previous_pages_status": "success",
+      "new_commit_validation": "connector_exact_diff_and_10_field_arithmetic_pass_CI_pending",
+      "previous_regression_workflow": 46842975417,
+      "previous_regression_status": "failure_browser_and_compatibility_only",
+      "new_rejected_mislabeled_attachment_count": 1,
+      "new_precinct_fields_this_round": 0,
+      "new_complete_council_town_contests_this_round": 0,
+      "previous_values_synchronized": 2,
+      "previous_values_structured_this_round": 0,
+      "previous_values_reconfirmed_this_round": 0,
+      "baseline_main": "5469d9c85cc54bb1d52295a5fde996859dff6823",
+      "python": "7/7",
+      "keelung_uncast": {
+        "value": 2,
+        "source_url": "https://www.klcg.gov.tw/wSite/public/Attachment/022/f1638788728150.pdf",
+        "source_locator": "基隆市統計年報表3-9「基隆市議員選舉概況」，頁3-32至3-33，83/01/29第十三屆；已領未投欄（PDF第34頁公開文字表格；第33頁首半表截圖可讀，第34頁截圖未取得）",
+        "scope": "county",
+        "image_second_page": "unavailable"
+      }
     }
   ]
 }
