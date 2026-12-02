@@ -178,8 +178,7 @@
   const districts=geometry?HistoryLocal.councilMap(shard,geometry,HistoryCore.mergePaths):null;
   districtMetadata=districts?.districts||(localYear===2026?year2026DistrictMetadata():original2022DistrictMetadata.slice());
   historicalFeatures=districts?.features||[];
-  const electionIds=new Set(shard.elections.filter(item=>item.office===office).map(item=>item.election_id));
-  const counties=geometry?shard.contests.filter(c=>electionIds.has(c.election_id)).map(c=>c.county_name):COUNTY_ORDER;
+  const counties=geometry?HistoryLocal.availableCounties(shard,office,norm):COUNTY_ORDER;
   updateHistoricCounties(counties);
   candidateScope='top';selectedCandidate='';resultPage=0;
   el('historyYear').value=String(localYear);

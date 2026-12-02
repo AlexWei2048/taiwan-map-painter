@@ -21,3 +21,9 @@ test('1994 supplement renders every archive variant and labels unverified leads 
 test('county filtering keeps turnout profiles and winner votes in their own county',()=>{
  const text=render('臺東縣');assert.match(text,/蘇忠春 · 1,383票/);assert.match(text,/太麻里鄉/);assert.doesNotMatch(text,/麥寮鄉|黃國光/);
 });
+
+test('supplement-only Taichung county shows the new candidates without another county archive',()=>{
+ const text=render('臺中縣');
+ for(const name of ['余振瑩','洪皇琳','謝扶憲'])assert.ok(text.includes(name),name);
+ assert.doesNotMatch(text,/麥寮鄉|太麻里鄉|黃國光/);
+});
