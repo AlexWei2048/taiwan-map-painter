@@ -2942,21 +2942,40 @@ function legendTotalSeats(){
  // Legislative indigenous seats are nationwide seats, not repeated for each county.
  return relevant.reduce((sum,d)=>sum+(Number(d.seats)||((office==='mayor'||office==='township')?1:0)),0);
 }
+// Shared legend geometry: colour swatch, party emblem, and text never overlap.
+function legendRowGeometry(font){
+ const swatchX=18,logoX=swatchX+font+8,logoSize=font*1.55;
+ return {swatchX,logoX,logoSize,labelX:logoX+logoSize+10,rowHeight:Math.max(font*1.85,logoSize+8)};
+}
+function legendTextLines(value,width,font){
+ const lines=[];let line='',used=0;
+ for(const char of Array.from(String(value??''))){
+  const size=font*(/^[\x20-\x7e]$/.test(char)?.62:1.04);
+  if(line&&used+size>width){lines.push(line);line='';used=0}
+  line+=char;used+=size;
+ }
+ if(line)lines.push(line);
+ return lines;
+}
+function appendLegendLines(group,node,lines,x,lineHeight){
+ lines.forEach((line,i)=>{const t=svgEl('tspan',{x,dy:i?lineHeight:0});t.textContent=line;node.append(t)});group.append(node);
+}
 function legendMetrics(entries=legendEntries()){
- const wide=isNationwide(),panelScale=identityPanelsActive()?2:1,font=state.legend.fontSize*(wide?1.4:1)*panelScale,width=(wide?350:280)*panelScale,labelX=Math.max(63,44+font*1.6),limit=Math.max(4,Math.floor((width-labelX-18)/font)),gradient=state.fillMode==='gradient'||state.fillMode==='prediction'&&predictionUsesGradient();
- const rows=entries.map(p=>{const predictionLabel=Object.hasOwn(p,'legendSuffix')?p.name+p.legendSuffix:p.name+'（'+(counts()[p.id]||0)+(typeof predictionLegendCountUnit==='function'?predictionLegendCountUnit():predictionUsesVoteDisplay()?'区':'席')+'）',chars=Array.from(state.fillMode==='prediction'?predictionLabel:p.name),lines=[];for(let i=0;i<chars.length;i+=limit)lines.push(chars.slice(i,i+limit).join(''));return{p,lines,height:Math.max(font*1.85,lines.length*font*1.4+10)+(gradient?font*3.4:0)}});
- const title=Array.from(state.legendTitle||'图例'),titleLimit=Math.max(4,Math.floor((width-36)/(font+1))),titleLines=[];for(let i=0;i<title.length;i+=titleLimit)titleLines.push(title.slice(i,i+titleLimit).join(''));
+ const wide=isNationwide(),panelScale=identityPanelsActive()?2:1,font=state.legend.fontSize*(wide?1.4:1)*panelScale,width=Math.max((wide?350:280)*panelScale,legendRowGeometry(font).labelX+font*8+18),geometry=legendRowGeometry(font),labelX=geometry.labelX,gradient=state.fillMode==='gradient'||state.fillMode==='prediction'&&predictionUsesGradient();
+ const totals=state.fillMode==='prediction'?counts():{};
+ const rows=entries.map(p=>{const predictionLabel=Object.hasOwn(p,'legendSuffix')?p.name+p.legendSuffix:p.name+'（'+(totals[p.id]||0)+(typeof predictionLegendCountUnit==='function'?predictionLegendCountUnit():predictionUsesVoteDisplay()?'区':'席')+'）',lines=legendTextLines(state.fillMode==='prediction'?predictionLabel:p.name,width-labelX-18,font);return{p,lines,height:Math.max(geometry.rowHeight,lines.length*font*1.4+10)+(gradient?font*3.4:0)}});
+ const titleLines=legendTextLines(state.legendTitle||'图例',width-36,font+1);
  // Prediction legends show only the count of currently displayed electoral areas.
  // Keep the candidates, party emblems and color-bin labels, but omit explanatory prose.
  const captionText=state.fillMode==='prediction'
   ?'总共'+new Set(currentItems().filter(f=>!noTownshipElection(f)).map(f=>f.townId||f.sourceId||f.id)).size+(state.predictionOffice==='mayor'&&typeof mayorLegendUnit==='function'?mayorLegendUnit():'个选区')
   :typeof regionalLegislativeOnly==='function'&&regionalLegislativeOnly()?'共 '+(data?.legislative||[]).filter(f=>featureElectorate(f)==='regional'&&(!state.county||f.county===state.county)).length+' 个选区'+(state.legend.caption?' · '+state.legend.caption:''):state.legend.caption||'';
- const caption=Array.from(captionText),captionLines=[],captionLimit=Math.max(5,Math.floor((width-36)/(font*.8)));for(let i=0;i<caption.length;i+=captionLimit)captionLines.push(caption.slice(i,i+captionLimit).join(''));
+ const captionLines=legendTextLines(captionText,width-36,font*.8);
  const headerHeight=Math.max(48,titleLines.length*(font+1)*1.3+22)+captionLines.length*font*1.25;
  const noElection=currentItems().some(noTownshipElection);
  const statusRows=state.workspaceMode==='history'?[]:state.fillMode==='solid'&&currentItems().some(f=>modernMapStatus(f)==='unpainted')?['unpainted']:state.fillMode==='prediction'&&!gradient&&currentItems().some(f=>modernMapStatus(f)==='unpredicted')?['unpredicted']:[];
  const statuses=gradient?currentItems().filter(f=>!noTownshipElection(f)).map(f=>state.fillMode==='prediction'?(typeof predictionMapResult==='function'?predictionMapResult(f):{status:typeof predictionDisplayResult==='function'&&predictionDisplayResult(predictionDistrictFor(f))?'winner':'missing'}):regionResult(f)):[],tie=statuses.some(r=>r?.status==='tie'),missing=statuses.some(r=>!['winner','tie'].includes(r?.status)),showGradientHint=gradient&&state.fillMode!=='prediction',footerHeight=statusRows.length*font*1.9+(noElection?font*1.9:0)+(tie?font*1.7:0)+(missing?font*1.7:0)+(showGradientHint?font*1.4:0);
- return{font,width,labelX,rows,titleLines,captionLines,headerHeight,gradient,tie,missing,noElection,statusRows,showGradientHint,footerHeight,height:headerHeight+rows.reduce((n,r)=>n+r.height,0)+footerHeight};
+ return{font,width,labelX,geometry,rows,titleLines,captionLines,headerHeight,gradient,tie,missing,noElection,statusRows,showGradientHint,footerHeight,height:headerHeight+rows.reduce((n,r)=>n+r.height,0)+footerHeight};
 }
 
 function decorationClear(rect){
@@ -2989,9 +3008,9 @@ function drawLegend(group,spec,interactive=false){
  group.append(svgEl('line',{x1:x+18,y1:y+m.headerHeight-10,x2:x+m.width-18,y2:y+m.headerHeight-10,stroke:'#e5ece6'}));
  let rowY=y+m.headerHeight;
  for(const row of m.rows){const g=svgEl('g',{'data-legend-party':row.p.id});if(interactive){g.dataset.partyLink=row.p.candidateId?'candidate:'+row.p.candidateId:'party:'+row.p.id;g.setAttribute('tabindex','0');g.setAttribute('aria-label',row.p.name+'，聚焦关联地图区域');}g.append(svgEl('rect',{x:x+18,y:rowY+4,width:m.font,height:m.font,rx:3,fill:row.p.color}));
-  const emblem=logoFor(row.p);if(emblem)appendCircularPartyLogo(g,emblem,x+36,rowY,m.font*1.6,{'data-party-logo':row.p.id});const txt=svgEl('text',{x:x+m.labelX,y:rowY+m.font+2,'font-size':m.font,fill:'#466253'});row.lines.forEach((line,i)=>{const t=svgEl('tspan',{x:x+m.labelX,dy:i?m.font*1.4:0});t.textContent=line;txt.append(t)});g.append(txt);
+  const emblem=logoFor(row.p);if(emblem)appendCircularPartyLogo(g,emblem,x+m.geometry.logoX,rowY,m.geometry.logoSize,{'data-party-logo':row.p.id});const txt=svgEl('text',{x:x+m.labelX,y:rowY+m.font+2,'font-size':m.font,fill:'#466253'});row.lines.forEach((line,i)=>{const t=svgEl('tspan',{x:x+m.labelX,dy:i?m.font*1.4:0});t.textContent=line;txt.append(t)});g.append(txt);
   if(m.gradient){
-  const gy=rowY+row.lines.length*m.font*1.4+7,barHeight=m.font*1.4,barWidth=m.width-36;
+  const gy=rowY+Math.max(m.geometry.logoSize+7,row.lines.length*m.font*1.4+7),barHeight=m.font*1.4,barWidth=m.width-36;
   if(state.fillMode==='prediction'&&predictionMarginMode()){
    // Match the actual fixed-band colors used by the map, instead of a 0-100% gradient.
    const samples=[0,3,8,13,18,23,27,30],labels=ElectionCore.marginBandLabels;
@@ -3026,15 +3045,15 @@ function drawLegend(group,spec,interactive=false){
  for(const status of m.statusRows){
   const row=svgEl('g',{'data-map-status-legend':status});
   row.append(svgEl('rect',{x:x+18,y:rowY+2,width:m.font,height:m.font,rx:3,fill:mapStatusFill(status),stroke:'#aeb4bc','stroke-width':.6}));
-  const label=svgEl('text',{x:x+40,y:rowY+m.font,'font-size':m.font*.85,fill:'#65717b'});label.textContent=MAP_STATUS_STYLES[status].label;row.append(label);group.append(row);rowY+=m.font*1.9;
+  const label=svgEl('text',{x:x+18+m.font+10,y:rowY+m.font,'font-size':m.font*.85,fill:'#65717b'});label.textContent=MAP_STATUS_STYLES[status].label;row.append(label);group.append(row);rowY+=m.font*1.9;
  }
  if(m.noElection){
   const row=svgEl('g',{'data-no-township-election-legend':'true'});
   row.append(svgEl('rect',{x:x+18,y:rowY+2,width:m.font,height:m.font,rx:3,fill:NO_TOWNSHIP_ELECTION_COLOR,stroke:'#aeb4bc','stroke-width':.6}));
-  const label=svgEl('text',{x:x+40,y:rowY+m.font,'font-size':m.font*.85,fill:'#65717b'});
+  const label=svgEl('text',{x:x+18+m.font+10,y:rowY+m.font,'font-size':m.font*.85,fill:'#65717b'});
   label.textContent='无乡镇市区长选举';row.append(label);group.append(row);rowY+=m.font*1.9;
  }
- if(m.gradient){for(const [show,color,label]of [[m.tie,'#aebdb4','并列最高'],[m.missing,'#edf1e9',state.fillMode==='prediction'?'尚无可用预测':'缺少可用数据']]){if(!show)continue;group.append(svgEl('rect',{x:x+18,y:rowY+2,width:m.font*.8,height:m.font*.8,rx:2,fill:color,stroke:'#b5c3b8','stroke-width':.5}));const t=svgEl('text',{x:x+35,y:rowY+m.font*.8,'font-size':m.font*.8,fill:'#718376'});t.textContent=label;group.append(t);rowY+=m.font*1.7}if(m.showGradientHint){const t=svgEl('text',{x:x+18,y:rowY+m.font*.75,'font-size':m.font*.72,fill:'#8a9a8e'});t.textContent='浅色 → 深色：数值由低到高';group.append(t)}}
+ if(m.gradient){for(const [show,color,label]of [[m.tie,'#aebdb4','并列最高'],[m.missing,'#edf1e9',state.fillMode==='prediction'?'尚无可用预测':'缺少可用数据']]){if(!show)continue;group.append(svgEl('rect',{x:x+18,y:rowY+2,width:m.font*.8,height:m.font*.8,rx:2,fill:color,stroke:'#b5c3b8','stroke-width':.5}));const t=svgEl('text',{x:x+18+m.font*.8+9,y:rowY+m.font*.8,'font-size':m.font*.8,fill:'#718376'});t.textContent=label;group.append(t);rowY+=m.font*1.7}if(m.showGradientHint){const t=svgEl('text',{x:x+18,y:rowY+m.font*.75,'font-size':m.font*.72,fill:'#8a9a8e'});t.textContent='浅色 → 深色：数值由低到高';group.append(t)}}
 }
 function syncElectionControls(){
  $('solidMode').classList.toggle('active',state.fillMode==='solid');$('gradientMode').classList.toggle('active',state.fillMode==='gradient');$('solidMode').setAttribute('aria-pressed',state.fillMode==='solid');$('gradientMode').setAttribute('aria-pressed',state.fillMode==='gradient');$('gradientControls').hidden=state.fillMode!=='gradient';if(typeof syncPredictionControls==='function')syncPredictionControls();syncElectorateControls();
