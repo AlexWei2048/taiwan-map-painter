@@ -1,0 +1,41 @@
+name: Recover unreviewed Taipei 1994 council bulletin pages
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/1994-taipei-bulletin-new-pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: python -m pip install --disable-pip-version-check pymupdf requests beautifulsoup4
+      - name: Retrieve original bulletin and inspect candidate biographies
+        run: |
+          python - <<'PY'
+          import requests,fitz,hashlib,json,pathlib,concurrent.futures
+          out=pathlib.Path('review');out.mkdir()
+          urls={'taipei-10-12':'https://web.cec.gov.tw/api/file/dbb84abe-5403-4aa5-9f13-72a4ba8a8de1.pdf','matsu-feb':'https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf'}
+          def get(kv):
+              k,u=kv
+              try:
+                  r=requests.get(u,headers={'User-Agent':'Mozilla/5.0'},timeout=70);r.raise_for_status();data=r.content
+                  assert data.startswith(b'%PDF')
+                  d=fitz.open(stream=data,filetype='pdf')
+                  pages=list(range(len(d))) if k.startswith('taipei') else [i for i in range(min(14,len(d))) if i not in [0,3]]
+                  for i in pages:
+                      p=d[i];scale=(3600 if k.startswith('taipei') else 2000)/max(p.rect.width,p.rect.height)
+                      pix=p.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False);pix.save(out/(k+'-'+str(i+1)+'.jpg'))
+                  return {'key':k,'url':u,'sha256':hashlib.sha256(data).hexdigest(),'pages':len(d),'review_pages':[i+1 for i in pages]}
+              except Exception as e:return {'key':k,'url':u,'error':str(e)}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex: a=list(ex.map(get,urls.items()))
+          print(json.dumps(a,ensure_ascii=False));(out/'downloads.json').write_text(json.dumps(a,ensure_ascii=False,indent=2))
+          assert any('sha256' in x for x in a)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-originals
+          path: review/
+          retention-days: 3
