@@ -431,7 +431,7 @@ for(const id of ['compareMapA','compareMapB']){
 // Export is independent of the page stylesheet and does not change the live maps.
 function comparisonFilename(){
  const [a,b]=models.map(x=>x.summary);
- return ('历届选举对比-'+office.selectedOptions[0].textContent+'-'+label(a.year,a.office)+'-'+label(b.year,b.office)+'-'+mode.selectedOptions[0].textContent+(a.level==='town'?'-乡镇市区':'')+(party.value?'-'+party.value:'')).replace(/[\\/:*?"<>|]/g,'_');
+ return ('选举地图对比-'+office.selectedOptions[0].textContent+'-'+label(a.year,a.office)+'-'+label(b.year,b.office)+'-'+mode.selectedOptions[0].textContent+(a.level==='town'?'-乡镇市区':'')+(party.value?'-'+party.value:'')).replace(/[\\/:*?"<>|]/g,'_');
 }
 function exportGraph(){
  const W=1440,H=940,pad=36,gap=24,panel=(W-pad*2-gap)/2,mapY=160,mapH=640;
@@ -439,7 +439,7 @@ function exportGraph(){
  root.append(svg('rect',{width:W,height:H,fill:'#fff'}));
  const text=(str,x,y,size=22,attrs={})=>{const t=svg('text',{x,y,'font-size':size,fill:'#233d39',...attrs});t.textContent=str;root.append(t)};
  const [a,b]=models.map(x=>x.summary);
- text('历届选举对比 · '+office.selectedOptions[0].textContent+(a.level==='town'?' · 乡镇市区':''),W/2,50,32,{'font-weight':700,'text-anchor':'middle'});
+ text('选举地图对比 · '+office.selectedOptions[0].textContent+(a.level==='town'?' · 乡镇市区':''),W/2,50,32,{'font-weight':700,'text-anchor':'middle'});
  text([label(a.year,a.office)+' → '+label(b.year,b.office),ballot.options.length>1?ballot.selectedOptions[0].textContent:'',mode.selectedOptions[0].textContent,party.value].filter(Boolean).join('  |  '),W/2,88,20,{'text-anchor':'middle'});
  for(const [index,id] of ['compareMapA','compareMapB'].entries()){
   const x=pad+index*(panel+gap);
@@ -515,7 +515,7 @@ function addCard(initial=initialRoute()){
  c.remove=makeButton('移除',()=>{cards=cards.filter(x=>x!==c);if(c.importInfo)imported=imported.filter(x=>x.key!==c.importInfo.key);card.remove();renumber();renderSummary()});
  actions.append(makeButton('复制',()=>addCard(c.snapshot?.route||c.route)),c.remove);
  header.append(c.num,c.heading,actions);c.frame.className='compare-atlas-frame';c.frame.setAttribute('title','独立历史选举地图');c.frame.setAttribute('loading','eager');
- card.append(header,c.status,c.frame);cardsHost.append(card);cards.push(c);renumber();c.frame.src=frameURL(c.route);c.frame.addEventListener('load',()=>{c.key='';syncCard(c)});renderSummary();return c;
+ card.append(header,c.frame,c.status);cardsHost.append(card);cards.push(c);renumber();c.frame.src=frameURL(c.route);c.frame.addEventListener('load',()=>{c.key='';syncCard(c)});renderSummary();return c;
 }
 function syncCard(c){
  try{
@@ -682,7 +682,7 @@ function prefixSvgIds(graph,prefix){
 async function multiExport(fmt){
  if(exportingMulti||cards.some(c=>!c.snapshot))return;exportingMulti=true;renderSummary();
  try{
-  const filename='历届选举对比-'+cards.length+'场';
+  const filename='选举地图对比-'+cards.length+'场';
   const snapshots=cards.map(c=>c.frame.contentWindow.IslandComparisonCard.snapshot());if(snapshots.some(s=>!s))throw Error('部分地图仍在载入，请重试');
   if(fmt==='csv'){
    const rows=[['地图','选举类别','年份','民代类别','地图层级','地图范围','选区','乡镇市区','地图显示内容','县市','原选区','乡镇市区','号次','候选人／政党','所属政党','得票数','得票率(%)','原选区当选','导入参选姓名','导入当届范围','身份／区划说明']];
@@ -695,7 +695,7 @@ async function multiExport(fmt){
   for(const [i,g]of parsed.entries()){const h=panel*g.h/g.w;rowHeights[Math.floor(i/cols)]=Math.max(rowHeights[Math.floor(i/cols)]||0,h+42)}
   const H=84+rowHeights.reduce((n,h)=>n+h+gap,0)+32,out=svg('svg',{xmlns:'http://www.w3.org/2000/svg',width:W,height:H,viewBox:'0 0 '+W+' '+H,'font-family':'Microsoft YaHei, PingFang SC, sans-serif'});out.append(svg('rect',{width:W,height:H,fill:'#fff'}));
   const txt=(str,x,y,size=18)=>{const t=svg('text',{x,y,'font-size':size,fill:'#233d39'});t.textContent=str;out.append(t)};
-  txt('历届选举对比',pad,42,30);
+  txt('选举地图对比',pad,42,30);
   for(const [i,g]of parsed.entries()){const x=pad+(i%cols)*(panel+gap),y=72+rowHeights.slice(0,Math.floor(i/cols)).reduce((n,h)=>n+h+gap,0);txt('地图 '+(i+1),x,y+23,18);g.graph.setAttribute('x',x);g.graph.setAttribute('y',y+34);g.graph.setAttribute('width',panel);g.graph.setAttribute('height',panel*g.h/g.w);out.append(g.graph)}
   txt('地图及统计口径与岛屿图鉴一致 · 岛屿调色盘',pad,H-16,15);const source=new XMLSerializer().serializeToString(out);
   saveFile(fmt==='svg'?new Blob([source],{type:'image/svg+xml;charset=utf-8'}):await (fmt==='pdf'?root.HistoryExport.pdfBlob(source,W,H):root.HistoryExport.pngBlob(source,W,H)),filename+'.'+fmt);

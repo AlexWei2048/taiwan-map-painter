@@ -896,7 +896,7 @@
   }
   historyReferenceCache={metadata:districtMetadata,geometry:hsinchuGeometry,key,county,first:root.firstElementChild,count:root.childElementCount};
  }
- function update(){if(!active||!data)return;const result=currentResult;showRows(result);showComparison(result);paintHistory(result);renderHistoryDistrictReference();el('predictionScopeLabel').textContent=yearLabel()+' 历史选举结果'+(publicationLabel()?' · '+publicationLabel():'');el('brushName').textContent=historyOverview()&&kind==='council'&&metric==='party'?
+ function update(){if(!active||!data)return;el('map').setAttribute('aria-label','历史选举结果地图，点击区域查看结果');const result=currentResult;showRows(result);showComparison(result);paintHistory(result);renderHistoryDistrictReference();el('predictionScopeLabel').textContent=yearLabel()+' 历史选举结果'+(publicationLabel()?' · '+publicationLabel():'');el('brushName').textContent=historyOverview()&&kind==='council'&&metric==='party'?
   '各县市按最多当选席次政党填色 · 点击县市查看议员选区':
   historyOverview()?'点击县市查看'+yearLabel()+'年结果':
   yearLabel()+'选举结果 · 点击区域查看候选人与得票';el('returnTaiwanMap').hidden=!county;el('historyResultSection').hidden=false;el('headerExportPredictions').hidden=true;el('undo').disabled=true;el('redo').disabled=true;window.HistoryWorkspace?.render()}
@@ -1311,7 +1311,7 @@
   syncHistoryOptions(el('historyTownFocus'),[['全部乡镇市区',''],...names.map(n=>[n,n])]);el('historyTownFocus').value=townFocus;
  }
  function syncHistoryControls(){
-  if(el('historyWorkspaceTitle'))el('historyWorkspaceTitle').textContent=yearLabel()+' '+officeTitle()+'选举结果';
+  if(el('historyWorkspaceTitle'))el('historyWorkspaceTitle').textContent='结果与统计';
   if(el('historyBoundaryNote')){
   el('historyBoundaryNote').hidden=!presidentialMode&&!legislativeMode&&localYear===2022&&!councilTownView();
   if(legislativeMode)el('historyBoundaryNote').textContent=legislativePartyTownView()?'政党票票数均为当届乡镇市区的实际统计值，完整对账至县市与全区；2008及2012年的行政区名称遵循当届，轮廓采用对应现行乡镇市区图形，并不保证还原每一处历史边界。':legislativeYear===1992?(legislativeBallot==='regional'?'1992年区域选区主要按政大当届乡镇归属显示，轮廓采用现行底图近似。金门选区范围依据当届选举公报，马祖乡镇归属依据当年报纸，图形仍为近似边界。':'1992年少数民族民代地方票数来自政大逐乡镇档案。行政区名称沿用资料库，部分名称为后来升格后的用法。'):legislativeYear<2008?'1995—2004年区域选区按当届选区归属重建，使用现行乡镇市区轮廓近似绘制；县市内部分界或旧村里界线可能不精确，点选选区可查看具体说明。':legislativeYear>=2008&&legislativeYear<2020?

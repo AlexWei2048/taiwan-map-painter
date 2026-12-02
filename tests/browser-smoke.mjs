@@ -3990,10 +3990,10 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.waitForFunction(()=>document.activeElement?.dataset.findSelect==='county'||document.activeElement?.id==='county');
  await page.locator('[data-find-select="county"]').click();await page.locator('#optionFinderQuery').press('Escape');await page.locator('#optionFinderDialog').waitFor({state:'hidden'});
  await page.locator('.export-menu summary').click();await page.locator('#previewExport').click();await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
- await page.locator('#previewWinnerTable').check();await page.locator('#previewCandidateScope').selectOption('all');await page.locator('#previewNote').fill('测试注释');assert.equal(await page.locator('#previewExportSvg').isDisabled(),true);
+ assert.equal(await page.locator('#previewWinnerTable').isVisible(),false);assert.equal(await page.locator('#previewCandidateScope').isVisible(),false);await page.locator('#previewNote').fill('测试注释');assert.equal(await page.locator('#previewExportSvg').isDisabled(),true);
  assert.equal(await page.locator('#exportPreviewImage').getAttribute('src'),null);
  await page.locator('#refreshExportPreview').click();await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
- assert.equal(await page.locator('#exportCandidateScope').inputValue(),'all');assert.equal(await page.locator('#exportNote').inputValue(),'测试注释');
+ assert.equal(await page.locator('#exportNote').inputValue(),'测试注释');
  await page.locator('#closeExportPreview').click();
  await page.waitForFunction(()=>!document.querySelector('#exportPreviewImage').hasAttribute('src'));
  assert.equal(await page.locator('#previewExportSvg').isDisabled(),true);
@@ -4194,9 +4194,13 @@ test('Independent election comparison allows three different elections without l
  const cards=page.locator('.compare-election-card'),frame=i=>cards.nth(i).frameLocator('iframe');
  await page.waitForFunction(()=>[...document.querySelectorAll('.compare-atlas-frame')].every(f=>f.contentWindow.IslandComparisonCard?.snapshot()),null,{timeout:90000});
  const first=await frame(0).locator('#historyOffice').inputValue(),firstYear=await frame(0).locator('#historyYear').inputValue();
+ assert.equal(await frame(1).locator('#historyControls').isVisible(),false);
+ await frame(1).getByText('调整选举与范围',{exact:true}).click();
+ assert.equal(await frame(1).locator('#historyControls').isVisible(),true);
  await frame(1).locator('#historyOffice').selectOption('president');await page.waitForFunction(()=>document.querySelectorAll('.compare-atlas-frame')[1].contentWindow.IslandComparisonCard?.snapshot()?.route.office==='president',null,{timeout:90000});
  assert.equal(await frame(0).locator('#historyOffice').inputValue(),first);assert.equal(await frame(0).locator('#historyYear').inputValue(),firstYear);
  await page.getByRole('button',{name:'＋ 添加选举'}).click();assert.equal(await cards.count(),3);await page.waitForFunction(()=>document.querySelectorAll('.compare-atlas-frame')[2].contentWindow.IslandComparisonCard?.snapshot(),null,{timeout:90000});
+ await frame(2).getByText('调整选举与范围',{exact:true}).click();
  await frame(2).locator('#historyOffice').selectOption('legislative');await page.waitForFunction(()=>document.querySelectorAll('.compare-atlas-frame')[2].contentWindow.IslandComparisonCard?.snapshot()?.route.office==='legislative',null,{timeout:90000});
  await frame(2).locator('#historyElectorate').selectOption('regional');await frame(2).locator('#historyCounty').selectOption('台北市');await frame(2).locator('#historyScale').selectOption('town');
  assert.equal(await frame(2).locator('#historyFocusLabel').textContent(),'选区范围');assert.equal(await frame(2).locator('#historyTownFocusBox').isVisible(),true);

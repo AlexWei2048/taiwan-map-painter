@@ -6,3 +6,19 @@
  for(const id of ['latestElectionLink','searchLatestElection'])$(id)?.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();check()},{capture:true});
  retry.onclick=check;$('siteResultsPast').onclick=()=>{dialog.close();const hash='#/history/mayor/2022?view=map';if(location.hash===hash)window.SiteWorkspaceCategories?.openHistory({mode:'history',office:'mayor',year:2022,view:'map'});else location.hash=hash};
 })();
+
+/* Never present an old election as an interactive result while its replacement loads. */
+(()=>{
+ 'use strict';
+ const status=document.getElementById('historyLoadStatus'),canvas=document.getElementById('canvas'),map=document.getElementById('map'),key=document.getElementById('mapNumberKey');
+ if(!status||!canvas||!map)return;
+ function sync(){
+  const message=status.textContent.trim(),active=document.body.classList.contains('history-mode')&&!status.hidden;
+  const busy=active&&/^正在/.test(message),failed=active&&/载入失败|未能载入/.test(message),blocked=busy||failed;
+  canvas.classList.toggle('history-loading',blocked);canvas.classList.toggle('history-load-error',failed);canvas.setAttribute('aria-busy',String(busy));
+  for(const element of [map,key])if(element){element.toggleAttribute('inert',blocked);if(blocked)element.setAttribute('aria-hidden','true');else element.removeAttribute('aria-hidden')}
+ }
+ new MutationObserver(sync).observe(status,{attributes:true,attributeFilter:['hidden'],childList:true,subtree:true,characterData:true});
+ new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});
+ sync();
+})();

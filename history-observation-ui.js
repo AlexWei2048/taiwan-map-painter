@@ -16,7 +16,10 @@ const button=(title,action)=>{const b=el('button',title,'button quiet');b.type='
 function control(parent,title,options,value,change){const l=el('label',undefined,'observation-filter'),s=el('select');l.append(el('span',title),s);for(const [v,t] of options)s.add(new Option(t,v));s.value=value;s.onchange=()=>change(s.value);parent.append(l);return s}
 function inputControl(parent,title,value,placeholder,change){const l=el('label',undefined,'observation-filter'),i=el('input');i.type=title==='候选人姓名'?'search':'text';i.value=value;i.placeholder=placeholder;i.oninput=()=>change(i.value);l.append(el('span',title),i);parent.append(l);return i}
 function archiveAction(county,context={}){return button('查看地区档案',()=>root.HistoryDiscovery?.openRegion(county,context))}
-function markTab(){document.body.dataset.observationTab=tab;syncTabs()}
+function markTab(){document.body.dataset.observationTab=tab;syncTabs();
+ const label=document.querySelector('label[for="historyYear"]');if(label)label.textContent=tab==='trends'?'范围参照年份':'选举年份';
+ let help=$('historyReferenceYearHelp');if(!help){help=el('p','用于地区与选区选项；实际比较年份请在“比较届次”中勾选。','data-help');help.id='historyReferenceYearHelp';$('historyYear').after(help)}help.hidden=tab!=='trends';
+}
 let lastAnalysis='seats';
 function syncTabs(){const active=$('partyArchiveDialog')?.open?'partyArchive':$('regionArchiveDialog')?.open?'archive':$('historyCompareDialog')?.open?'compare':tab;for(const b of [$('historyViewTrends'),...buttons,$('historyCompareOpen'),$('observationRegionOpen'),$('observationPartyOpen')]){if(!b)continue;const key=b.dataset.observation||({historyViewTrends:'trends',historyCompareOpen:'compare',observationRegionOpen:'archive',observationPartyOpen:'partyArchive'}[b.id]);const selected=key===active;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected))}
  const analysis=['seats','margin','categories'].includes(tab),trend=['trends','evolution'].includes(tab),group=$('observationAnalysisGroup'),sub=$('observationSubViews');

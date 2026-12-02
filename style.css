@@ -1255,7 +1255,7 @@ dialog.is-window-maximized[id]>.floating-dialog-drag{cursor:default}
 .comparison-embedded body>.header,.comparison-embedded body>.mobile-workspace-nav,.comparison-embedded body>.mobile-quick-nav{display:none!important}
 .comparison-embedded .workspace{display:block!important;width:100%;max-width:none;min-height:0!important;margin:0;padding:0}
 .comparison-embedded .workspace>.sidebar{display:block!important;position:static;width:100%;height:auto;max-height:none;overflow:visible;padding:0;border:0;margin:0}
-.comparison-embedded .sidebar>*:not(#historyControls){display:none!important}
+.comparison-embedded .sidebar>*:not(#historyControls):not(.comparison-embed-settings){display:none!important}
 .comparison-embedded #historyControls:not([hidden]){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;border:0;padding:4px 0 10px;margin:0;min-width:0;background:#fff}
 .comparison-embedded #historyControls>.section-label{display:none}
 .comparison-embedded #historyControls>div,.comparison-embedded #historyControls>label{min-width:0}
@@ -1294,3 +1294,28 @@ dialog.is-window-maximized[id]>.floating-dialog-drag{cursor:default}
 .compare-detail-table summary{cursor:pointer;font-weight:600}
 @media(max-width:700px){.compare-import-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.compare-import-panel{padding:10px}}
 @media(max-width:420px){.compare-import-fields{grid-template-columns:minmax(0,1fr)}}
+
+/* Result browsing: one map title and only relevant actions in the heading. */
+body.history-mode:not(.analysis-mode) .map-topbar .history{display:none}
+body.history-mode:not(.analysis-mode) #predictionScopeLabel{display:none}
+body.history-mode #historyMapPanel{display:flex;flex-wrap:wrap;gap:10px;align-items:start}
+body.history-mode #historyMapPanel .data-help{flex:1 1 280px;margin:0;line-height:1.7}
+body.history-mode #historyCopyPaint{margin:0;min-height:38px}
+#historyResultSection .history-result-heading{gap:10px;flex-wrap:wrap}
+#historyResultSection .history-view-switch{flex-wrap:wrap;justify-content:start}
+@media(max-width:700px){body.history-mode #historyMapPanel{display:block}body.history-mode #historyMapPanel .data-help{margin-top:10px}#historyResultSection .history-view-switch{width:100%;display:flex;gap:4px}#historyResultSection .history-view-switch button{flex:1 1 auto;min-height:44px}}
+
+.comparison-embedded .comparison-embed-settings{display:block;margin:0 0 8px;border:1px solid #dce7de;border-radius:8px;padding:8px 10px;background:#f7faf8}
+.comparison-embedded .comparison-embed-settings>summary{cursor:pointer;font-size:13px;font-weight:600;min-height:28px;line-height:28px;color:#216b54}
+.comparison-embedded .comparison-embed-settings>summary:focus-visible{outline:2px solid #147d68;outline-offset:2px}
+.comparison-embedded .comparison-embed-settings[open]>summary{margin-bottom:8px}
+
+/* Loading feedback covers stale geography without changing its saved camera. */
+#canvas.history-loading::after{content:'正在载入所选选举…';position:absolute;inset:0;z-index:9;display:grid;place-items:center;background:#ffffffed;color:#294f40;font-size:15px;font-weight:600;border-radius:inherit}
+#canvas.history-loading #map,#canvas.history-loading #mapNumberKey,#canvas.history-loading .zoom-controls{pointer-events:none}
+.comparison-embedded body>.mobile-map-nav{display:none!important}
+
+#canvas.history-load-error::after{content:'选举资料载入失败，请重新选择年份重试。';padding:24px;text-align:center}
+
+.export-preview-options label[hidden]{display:none!important}
+.export-preview-dialog.floating-prediction-dialog .floating-dialog-scroll>#exportPreviewTitle{display:none}

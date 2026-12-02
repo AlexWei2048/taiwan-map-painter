@@ -254,6 +254,7 @@ function syncWorkspace(){
  $('workspacePrediction').classList.toggle('active',task);$('workspacePrediction').setAttribute('aria-pressed',task);$('workspaceFree').classList.toggle('active',!task);$('workspaceFree').setAttribute('aria-pressed',!task);
  $('predictionOffice').hidden=!task;document.querySelector('label[for="predictionOffice"]').hidden=!task;
  $('councilViewScopeBox').hidden=!(task&&state.fillMode==='prediction'&&state.predictionOffice==='council');$('councilViewScope').value=state.councilViewScope||'all';
+ $('map').setAttribute('aria-label',task?'选举预测地图，点击区域填写预测':'自由填色地图，点击区域填色或进入县市');
  $('freeMapTools').hidden=task;if(!task)$('freeMapHelp').textContent=state.level==='counties'?'选择政党画笔，点击县市上色。':state.county?'选择政党画笔，点击区域上色；可随时返回全台。':freeNationwideCouncilMap()?'全台议员图仅显示区域选区及县市名称；鼠标悬停查看选区信息，点击选区进入县市后可显示并填色少数民族选区。':freeNationwideDistrictMap()?'全台区域民代图保留各选区独立颜色，只标县市名称；鼠标悬停查看选区信息，点击选区进入所属县市后再填色。':'点击县市进入地图填色；县市颜色按已填区域最多的政党显示，并列为灰色。';$('manualBrushTools').hidden=!manual;$('scopeDisplayTools').hidden=!task||manual;$('predictionDisplayBox').hidden=!task||manual;
  if($('bulkPaintOpen'))$('bulkPaintOpen').hidden=state.workspaceMode!=='free'||!manual;
  $('predictionMode').hidden=!task;$('predictionModeChoices')?.toggleAttribute('hidden',!task);$('solidMode').textContent=task?'按政党手动上色':'直接给地图上色';
