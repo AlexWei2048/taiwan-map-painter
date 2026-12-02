@@ -74,6 +74,8 @@ jobs:
           node scripts/apply_1998_kinmen_winner_reconciliation.cjs
           node scripts/import_local_original_rosters.cjs
           node scripts/import_1994_township_reviewed_checks.cjs
+          node scripts/import_1994_organization_outcome_checks.cjs
+          node scripts/import_1994_organization_outcome_checks.cjs
           node --test tests/history-penghu-aggregation-adjudication.test.cjs
           node --test tests/history-1994-original-returns-integration.test.cjs tests/history-party-coverage.test.cjs tests/history-taipei-adjudication-hsinchu-source.test.cjs
       - name: Preserve prior manual research and refresh generated completeness audit
