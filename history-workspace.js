@@ -534,10 +534,8 @@
   if(description){
    const fullArea=all?'全部地区（含金门、马祖）':
     [county,district].filter(Boolean).join(' · ');
-   const groups=scoped?.overview?.turnoutGroups||[];
    description.textContent='当前统计范围：'+fullArea+
     (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':'')+
-    (groups.length>1?' · 关键指标为各选举类别合计，图表保留分类统计':'')+
     (scoped?.overview?.turnoutSource?' · 投票统计来自已核验的选举概况':'')+
     (scoped?.tallyBasis==='certified_recount'?' · 本区投票统计和候选人分区得票均采用重计后数据。':
     overviewScope==='town'&&['president','mayor'].includes(state.office)?
@@ -747,7 +745,7 @@
   }
   renderOverviewCharts();
   const note=el('historyOverviewNote');
-  if(note){note.hidden=!(currentOverview.turnoutGroups?.length>1);note.textContent=state.electorate==='minority'?'平地、山地及少数民族（合设）按实际票种统计；地方得票不等同于正式当选席次。':'各类别投票统计分别展示，不合并不同类别的选民。';}
+  if(note){note.hidden=!(currentOverview.turnoutGroups?.length>1);note.textContent=state.electorate==='minority'?'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。 平地、山地及少数民族（合设）按当届实际票种统计。':'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。';}
  }
  let trendLoading=null;
  function syncTrends(){

@@ -1317,7 +1317,8 @@ test('2022 council uses all historical district geometries and actual elected se
   ['区域议员','平地少数民族议员','山地少数民族议员','候选与当选对比']);
  assert.equal(await page.locator('#historyOverviewCharts .history-chart-track').count(),6);
  assert.equal(await page.locator('#historyOverviewNote').isVisible(),true);
- assert.match(await page.locator('#historyOverviewPanel').textContent(),/分别统计，不合并/);
+ assert.match(await page.locator('#historyOverviewNote').textContent(),/未跨类别去重.*分别统计，不合并/);
+ assert.equal(await page.locator('#historyCompare').count(),0);
  await page.locator('#historyViewCandidates').click();assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);assert.equal(await page.locator('#historyResultParty').count(),1);
  await page.locator('#historyViewCandidates').click();
  assert.equal(await page.locator('#historyMapPanel').isVisible(),true);
@@ -1402,7 +1403,7 @@ test('2022 township and mayor maps navigate by county with actual numeric result
  }
 
  const compactLegend=await page.locator('#legend').textContent();
- assert.match(compactLegend,/乡镇市区最高票候选人.*领先地区数/);
+ assert.match(compactLegend,/乡镇市区最高票候选人.*唯一最高票地区数（共 12 个）/);
  assert.doesNotMatch(compactLegend,/按得票率着色|按得票数着色|按实际当选人统计/);
  assert.match(await exportSvg(page),/data-history-gradient-party="中国国民党"/);
  await page.locator('#historyCandidateScope').selectOption('candidate');assert.equal(await page.locator('#historyCandidate').isVisible(),true);
@@ -2167,7 +2168,7 @@ test('Council headline figures sum separate electorates but charts preserve thre
  assert.equal(numbers.rate.toFixed(6),numbers.expectedRate.toFixed(6));
  assert.ok(numbers.cards.slice(0,6).every(value=>value!=='按类别分别统计'&&value!=='暂无资料'));
  assert.deepEqual(numbers.charts,['区域议员','平地少数民族议员','山地少数民族议员','候选与当选对比']);
- assert.match(numbers.note,/选民可能被重复计入/);
+ assert.match(numbers.note,/未跨类别去重.*可能被重复计入.*分别统计，不合并/);
 });
 test('2024 presidential county overview fills voter turnout from reconciled county records',async t=>{
  const page=await pageFor(t);
@@ -2463,8 +2464,14 @@ test('2008–2024 party votes map all 368 actual townships, support party-specif
  await page.locator('#historyCounty').selectOption('台北市');
  assert.equal(await page.locator('#historyScale').inputValue(),'town','choosing a county keeps the fine geographic level');
  assert.equal(await page.evaluate(()=>History2022View.items().length),12);
+ await page.locator('#returnParentMap').click();
+ assert.equal(await page.locator('#historyCounty').inputValue(),'台北市','parent remains within the selected county');
+ assert.equal(await page.locator('#historyScale').inputValue(),'county');
  await page.locator('#returnTaiwanMap').click();
- assert.equal(await page.locator('#historyScale').inputValue(),'town','return restores nationwide township granularity');
+ assert.equal(await page.locator('#historyCounty').inputValue(),'');
+ assert.equal(await page.locator('#historyScale').inputValue(),'county','return all restores the nationwide county overview');
+ assert.equal(await page.evaluate(()=>History2022View.items().length),22);
+ await page.locator('#historyScale').selectOption('town');
  assert.equal(await page.evaluate(()=>History2022View.items().length),368);
  await page.locator('#regions path[data-region="legislative-area:2024:台北市|北投区"]').click({force:true});
  assert.equal(await page.locator('#historyCounty').inputValue(),'台北市');

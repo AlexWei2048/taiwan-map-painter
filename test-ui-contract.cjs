@@ -1029,7 +1029,7 @@ test('County and township map callouts use one readable font and never share a l
 
 test('Both historical entry pages include the controls wired by history JavaScript',()=>{
  const ids=['historyParty','historySearch','historyPrev','historyNext','historyPage',
-  'historyPager','historyCompare','historyCompareStatus','historyCompareRows'];
+  'historyPager'];
  for(const name of ['index.html','map-v60.html']){
   const html=read(name);
   for(const id of ids)assert.equal(html.split('id="'+id+'"').length-1,1,name+': '+id);
