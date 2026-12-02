@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-01",
+  "polling_station": "0929",
+  "county": "台北市",
+  "town": "中山区",
+  "village": "康乐里",
+  "official_notice": "https://web.cec.gov.tw/mect/article/66469",
+  "official_notice_access": "cache miss; election commission statement independently corroborated via CNA and Taiwan FactCheck Center",
+  "sources": [
+    "https://www.cna.com.tw/news/aipl/202612010299.aspx",
+    "https://tfc-taiwan.org.tw/fact-check-reports/taipei-polling-929-vote-misentry-rectified-facts/",
+    "https://news.nextapple.com/politics/20261201/57E8F068DBCFEC4CD1717F130706DB55"
+  ],
+  "station_before": [
+    1,
+    0,
+    325,
+    353,
+    0,
+    0
+  ],
+  "station_after": [
+    1,
+    0,
+    325,
+    0,
+    353,
+    0
+  ],
+  "changes": [
+    {
+      "candidate_id": "mayor:63000:001",
+      "ballot_number": "5",
+      "name": "蒋万安",
+      "county_before": 781312,
+      "county_after": 781665,
+      "town_before": 64649,
+      "town_after": 65002,
+      "vote_share": 53.744548
+    },
+    {
+      "candidate_id": "mayor:63000:004",
+      "ballot_number": "4",
+      "name": "萧文乾",
+      "county_before": 2017,
+      "county_after": 1664,
+      "town_before": 492,
+      "town_after": 139,
+      "vote_share": 0.114411
+    }
+  ],
+  "original_snapshot_sha256": "27725794886c44fd076fddceeddef8d788364ff0628b03e73e4f0c9e9d48da55",
+  "original_record_digest": "918141d83519fd2df9c9b8ec31f52560024cc5c35dacd3ae29dd3182c8f95a17",
+  "computed_original_record_digests": {
+    "str": "9b3a0631af1e5e1b4068aee6da24c51f68b1059803b4bc7177b162c65c84e246",
+    "int": "918141d83519fd2df9c9b8ec31f52560024cc5c35dacd3ae29dd3182c8f95a17"
+  },
+  "valid_votes": {
+    "county": 1454408,
+    "town": 126643,
+    "station": 679
+  },
+  "publication_status": "provisional",
+  "new_snapshot_sha256": "367c07635283becaed369b9a4eb3bf447f8bbb8b9d871ca2036c92324335f216",
+  "new_record_digest": "c55fe02c215a63bd86f473bb4de56328301363ac20013565daea2b405c14c82e",
+  "validation": {
+    "candidate_changes": 2,
+    "row_changes": 4,
+    "all_six_city_town_sums_match": true,
+    "unchanged_turnout": true,
+    "unchanged_other_data": true,
+    "original_manifest_verified": true
+  }
+}
