@@ -1,0 +1,86 @@
+diff --git a/history-loader.js b/history-loader.js
+index cc25d1b4..8a091655 100644
+--- a/history-loader.js
++++ b/history-loader.js
+@@ -19,7 +19,7 @@
+  ];
+  const LEGISLATIVE_CANDIDATES='assets/history-legislative-candidates.js';
+  const TREND_SCRIPTS=['history-trends.js','history-trend-summary.js','history-trends-ui.js'];
+- const versions={'history-legislative-party.js':'20261130-list-ages1','history-query-cache.js':'20261127-usability18','history-export-core.js':'20261130-trend-map-export2','history-legislative-turnout.js':'20261201-lienchiang-plains-reconciled','assets/history-legislative-candidates.js':'20261130-1992-incumbents5','history-legislative-data.js':'20261130-minority-group6','history-compare.js':'20261201-observation-unified3','history-coverage.js':'20261201-original-tables2','history-observation-core.js':'20261201-observation-unified2','history-observation-ui.js':'20261201-observation-unified3','history-core.js':'20261130-party-identity2','history-legislative.css':'20261130-trend-map-export2','history-legislative.js':'20261201-plains-geography2','history-trends-ui.js':'20261201-history-scope-fix2','history-trends.js':'20261130-township-ballots3','history-trend-summary.js':'20261126-performance-v102','history-presidential.js':'20261201-final-national-turnout1','history-presidential-turnout.js':'20261201-final-national-turnout1','history-local.js':'20261202-taoyuan-scope1','history-workspace.js':'20261201-history-scope-fix1','history-2022.js':'20261202-judicial-candidates1'};
++ const versions={'history-legislative-party.js':'20261130-list-ages1','history-query-cache.js':'20261127-usability18','history-export-core.js':'20261130-trend-map-export2','history-legislative-turnout.js':'20261201-lienchiang-plains-reconciled','assets/history-legislative-candidates.js':'20261130-1992-incumbents5','history-legislative-data.js':'20261130-minority-group6','history-compare.js':'20261201-observation-unified3','history-coverage.js':'20261201-original-tables2','history-observation-core.js':'20261201-observation-unified2','history-observation-ui.js':'20261201-observation-unified3','history-core.js':'20261130-party-identity2','history-legislative.css':'20261130-trend-map-export2','history-legislative.js':'20261201-plains-geography2','history-trends-ui.js':'20261201-history-scope-fix2','history-trends.js':'20261130-township-ballots3','history-trend-summary.js':'20261126-performance-v102','history-presidential.js':'20261201-final-national-turnout1','history-presidential-turnout.js':'20261201-final-national-turnout1','history-local.js':'20261202-taiping-candidates1','history-workspace.js':'20261201-history-scope-fix1','history-2022.js':'20261202-judicial-candidates1'};
+  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
+  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
+  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
+diff --git a/history-local.js b/history-local.js
+index bc5706c6..e6eb2677 100644
+--- a/history-local.js
++++ b/history-local.js
+@@ -16,7 +16,7 @@
+   const splitYear=groupedOffice(office)&&CYCLES[year]&&!(office==='council'&&Number(year)<=2002);
+   return splitYear?CYCLES[year]+separator+year:String(year);
+  }
+- const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'71':year===2018?'7':year===2002?'8':year===2006?'6':'5');
++ const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1994?'72':year===2018?'7':year===2002?'8':year===2006?'6':'5');
+  const legacyCouncilUrl='assets/history-local-1994-council.json?v=74',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
+  const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(localUrl).concat([legacyCouncilUrl,legacyProfileUrl,supplementUrl]));
+  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
+diff --git a/index.html b/index.html
+index 68171c2f..0b1faa14 100644
+--- a/index.html
++++ b/index.html
+@@ -95,7 +95,7 @@
+ 
+ <script defer src="town-prediction-ui.js?v=20261130-return-county1"></script>
+ 
+-<script defer src="history-loader.js?v=20261202-taoyuan-scope1"></script>
++<script defer src="history-loader.js?v=20261202-taiping-candidates1"></script>
+ 
+ <script defer src="workspace-categories.js?v=20261130-canvas-parliament1"></script>
+ 
+diff --git a/map-v60.html b/map-v60.html
+index 9a6b82f6..94cddcfd 100644
+--- a/map-v60.html
++++ b/map-v60.html
+@@ -59,7 +59,7 @@
+ 
+ <script defer src="town-prediction-ui.js?v=20261127-usability22"></script>
+ 
+-<script defer src="history-loader.js?v=20261202-taoyuan-scope1"></script>
++<script defer src="history-loader.js?v=20261202-taiping-candidates1"></script>
+ 
+ <script defer src="workspace-categories.js?v=20261126-island-brand-v99"></script>
+ 
+diff --git a/tests/history-1994-taiping-gazette-evidence.test.cjs b/tests/history-1994-taiping-gazette-evidence.test.cjs
+new file mode 100644
+index 00000000..572364da
+--- /dev/null
++++ b/tests/history-1994-taiping-gazette-evidence.test.cjs
+@@ -0,0 +1,28 @@
++'use strict';
++const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
++const {apply}=require('../scripts/apply_1994_taiping_gazette_evidence.cjs');
++const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
++const p=read('reports/1994-taiping-gazette-candidate-evidence-20261202.json');
++const a=read('sources/history-1994-township.json'),r=read('assets/history-local-1994.json'),q=read('reports/1994-township-backfill-queue.json'),e=read('reports/coverage-evidence-v2.json'),c=read('assets/history-local-1994-council.json');
++test('Taiping later official gazette restores three named candidates without claiming a complete vote return',()=>{
++ assert.deepEqual(a.partial_counties,r.partialTownshipReturns);
++ const x=a.partial_counties.find(x=>x.county===p.county&&x.winners?.some(w=>w.town===p.town));assert.deepEqual(x,p.after_entry);
++ assert.equal(x.winners[0].gender,'男');assert.equal(x.winners[0].incumbent_at_election,true);
++ assert.equal(x.gazette_named_candidate_count,3);assert.equal(x.candidate_roster_complete,false);assert.equal(x.individual_votes_complete,false);
++ assert.deepEqual(x.other_candidates.map(c=>c.name),['洪皇琳','謝扶憲']);
++ for(const candidate of x.other_candidates){assert.equal(candidate.elected,false);assert.equal(candidate.incumbent_at_election,false);for(const f of ['votes','ballot_number','party_recommendation','gender'])assert.equal(candidate[f],null)}
++ assert.equal(r.contests.filter(c=>c.election_id==='1994-township').length,96);
++ const task=q.tasks.find(t=>t.county===p.county&&t.town===p.town);assert(task.known.includes('other_candidate_record'));assert.equal(task.status,'missing_complete_candidate_returns');
++});
++test('Taiping replay preserves all unrelated values and refuses later changed source evidence',()=>{
++ const once=apply(a,r,q,e,p,c),twice=apply(once.archive,once.runtime,once.queue,once.evidence,p,c);assert.deepEqual(once,twice);
++ assert.deepEqual(once.archive,a);assert.deepEqual(once.runtime,r);assert.deepEqual(once.evidence,e);
++ assert.deepEqual(once.evidence.entries,e.entries);assert.deepEqual(once.archive.counties,a.counties);
++ const bad=structuredClone(a);bad.partial_counties.find(x=>x.county===p.county&&x.winners?.some(w=>w.town===p.town)).other_candidates[0].votes=1;
++ const badRuntime=structuredClone(r);badRuntime.partialTownshipReturns=bad.partial_counties;
++ assert.throws(()=>apply(bad,badRuntime,q,e,p,c),/refuse later conflicting/);
++ const badCouncil=structuredClone(c);badCouncil.districts.find(d=>d.county===p.county&&d.number===7).candidates.find(c=>c[1]==='余文欽')[5]=false;assert.throws(()=>apply(a,r,q,e,p,badCouncil));
++});
++test('Taiping four winner checks retain a single publication and never certify the whole constituency',()=>{
++ const checks=e.verifiedChecks.filter(c=>c.report==='reports/1994-taiping-gazette-candidate-evidence-20261202.json');assert.equal(checks.length,4);assert.equal(new Set(checks.map(c=>c.ballotNumber)).size,4);assert(checks.every(c=>c.kind.startsWith('candidate_elected:')&&c.expected===true));assert.equal(new Set(checks.map(c=>c.source)).size,1);
++});
