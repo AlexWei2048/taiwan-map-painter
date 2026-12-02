@@ -1,0 +1,17 @@
+name: Inspect public Yunlin yearbook election tables
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/inspect_1994_yunlin_yearbooks.py', '.github/workflows/1994-yunlin-yearbooks-inspect.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install --disable-pip-version-check pymupdf
+      - name: Inspect original election overview pages without altering data
+        run: python -u scripts/inspect_1994_yunlin_yearbooks.py
