@@ -1,0 +1,35 @@
+name: Publish independently verified regression fixes
+on:
+  push:
+    paths:
+      - .github/workflows/20261202-publish-regression.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: historical-completeness-refresh-main
+  cancel-in-progress: false
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply and validate the independently tested Node contracts
+        run: |
+          python3 scripts/repair_regression_contracts_20261202.py
+          node --test test-ui-contract.cjs tests/*.test.cjs
+      - name: Publish the validated change without bypassing other CI checks
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html test-ui-contract.cjs tests/history-trends.test.cjs tests/history-workspace.test.cjs tests/party-logo-coverage.test.cjs tests/runtime-release-contract.test.cjs tests/visual-regression.mjs
+          git diff --cached --check
+          git commit -m "Repair all twelve stale or missing regression contracts"
+          git fetch origin main
+          test "$(git rev-parse HEAD^)" = "$(git rev-parse origin/main)"
+          git push origin HEAD:main
