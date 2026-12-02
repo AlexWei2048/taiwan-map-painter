@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "taipei": {
+    "source_url": "https://web.cec.gov.tw/api/file/dbb84abe-5403-4aa5-9f13-72a4ba8a8de1.pdf",
+    "sha256": "faa4083a5c2d0219aca50a208e2681dc3a27fe5aa9151d05de7bfbc7ebd5a281",
+    "source_locator": "原公報第7版，PDF1，第10–12選區",
+    "recovery_run": 46813796412,
+    "reviewed_candidates": 15,
+    "checked": "姓名、號次、性別及推薦政黨",
+    "new_fields": 0,
+    "limitation": "未取得缺漏現任候選人於投票日的明確現任或非現任證據；原結果清冊已核，不重複計入完整名錄。"
+  },
+  "matsu": {
+    "source_url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf",
+    "sha256": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+    "recovery_run": 46813796412,
+    "reviewed_pages": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "finding": "版面檢查未見所缺選舉投票數、無效票統計；不推定王大捷推薦政黨、陳鳳儀性別或陳書建現任。"
+  },
+  "hsinchu_township": {
+    "finding": "縣志表3-3-24為此前既有27名13區之來源，原件雜湊相同，不重複計數。"
+  }
+}
