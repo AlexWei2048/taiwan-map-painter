@@ -1,5 +1,5 @@
 'use strict';
-// Independent page-transcribed register checks. Never fill unknown party from a blank.
+// Independent page-transcribed register checks. Only reviewed mixed official pages authorize blank-to-independent.
 const fs=require('node:fs'),path=require('node:path'),root=path.resolve(__dirname,'..');
 const L=require('../history-local.js'),C=require('../history-coverage.js');
 const convert=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
@@ -18,14 +18,14 @@ async function main(){
    const d=ds.filter(d=>C.canonicalTown(norm(d.district_name))===C.canonicalTown(norm(town)));
    const m=cs.filter(c=>d.length===1&&c.contest_id===d[0].contest_id&&Number(c.ballot_number)===number&&norm(c.candidate_name)===norm(name));
    if(m.length!==1||m[0].votes!==votes||m[0].elected_official!==(elected===1)){failures.push({row:r,actual:m.map(c=>[c.candidacy_id,c.votes,c.elected_official])});continue;}
-   const c=m[0],partyExpected=party===null?null:party==='無'?'无党籍':norm(party);
-   if(partyExpected===null)blank.push({id:c.candidacy_id,name:c.candidate_name,currentParty:c.party_name});
+   const c=m[0],adjudicated=party===null&&f.county==='宜蘭縣'&&p.pdfPage===1&&p.rows.some(row=>row[5]!==null)&&c.party_recommendation_evidence?.interpretation==='official_mixed_page_blank_means_no_party_recommendation',partyExpected=adjudicated?'无党籍':party===null?null:party==='無'?'无党籍':norm(party);
+   if(party===null)blank.push({id:c.candidacy_id,name:c.candidate_name,currentParty:c.party_name});
    const expected=partyExpected===null?votes:[partyExpected,gender,votes,elected===1];
    const actual=partyExpected===null?c.votes:[c.party_name,c.gender,c.votes,c.elected_official];
    if(JSON.stringify(expected)!==JSON.stringify(actual)){failures.push({row:r,actual});continue;}
    // Name-only legacy check API: add checks only for names unique within county.
    if(cs.filter(x=>norm(x.candidate_name)===norm(name)).length!==1){failures.push({row:r,reason:'nonunique name for legacy check'});continue;}
-   check.push({year:1994,office:'township',county:f.county,kind:(party===null?'candidate_votes:':'candidate_record:')+c.candidate_name,electorate:'regional',expected,source:f.sourceUrl+'#page='+p.pdfPage,report,label:town+' '+number+'号 '+c.candidate_name+'：原始清册'+(party===null?'得票核对（党籍原表空白）':'政党、性别、票数、当选核对'),contest_id:c.contest_id,note:f.note});
+   check.push({year:1994,office:'township',county:f.county,kind:(partyExpected===null?'candidate_votes:':'candidate_record:')+c.candidate_name,electorate:'regional',expected,source:f.sourceUrl+'#page='+p.pdfPage,report,label:town+' '+number+'号 '+c.candidate_name+'：原始清册'+(partyExpected===null?'得票核对（党籍原表空白）':'政党、性别、票数、当选核对'),contest_id:c.contest_id,note:f.note});
   }
   ev.verifiedChecks.push(...check);
   results.push({county:f.county,source:f.sourceUrl,expectedCandidates:f.totalCandidates,expectedContests:f.totalContests,actualCandidates:cs.length,actualContests:ds.length,checked:check.length,blankParty:blank,failures,observedCountyNames:[...new Set(all.map(d=>d.county_name))]});

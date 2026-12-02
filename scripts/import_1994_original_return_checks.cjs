@@ -204,9 +204,9 @@ async function importChecks(){
   prior.expectedContests=p.district_seats.length;prior.expectedCandidates=p.candidate_count;
   prior.aggregateCoverageEvidence=sourceLimitedFile; // leave rosterVerified/sourceConflict untouched
   evidence.verifiedChecks=evidence.verifiedChecks.filter(e=>e.report!==sourceLimitedFile);evidence.verifiedChecks.push(...checks);records+=checks.length;
-  // Explicitly verify the original archive's six blank party fields; null is not no-party.
+  // The six original mixed-page blank fields have been adjudicated as no recommendation; preserve the literal blanks in the evidence.
   const y=src.yilan,a=read('sources/history-1994-township.json').counties.find(c=>c.county===y.county);assert.ok(a);assert.equal(a.results_url,y.source_url);
-  const blanks=a.districts.flatMap(d=>d.candidates.filter(c=>c[2]===null).map(c=>[d.town,c[0],c[1],c[4],c[5]]));
+  const blanks=a.districts.flatMap(d=>d.candidates.filter(c=>d.party_recommendation_evidence?.[String(c[0])]?.interpretation==='official_mixed_page_blank_means_no_party_recommendation'&&c[2]==='無黨籍').map(c=>[d.town,c[0],c[1],c[4],c[5]]));
   assert.deepEqual(blanks,y.rows);
  }
  const result=C.analyze(snapshot,'council',norm,{evidence});
