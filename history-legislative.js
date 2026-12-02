@@ -10,8 +10,8 @@
  }
  // "全部地区" is a map-range choice, not an administrative hierarchy.
  function levels(year,electorate){
-  if(electorate==='all')return [['county','县市']];
-  if(electorate==='regional')return [['county','县市'],['district','选举区'],...(Number(year)===1992?[['town','乡镇市区']]:[])];
+  if(electorate==='all')return [['county','县市'],['town','乡镇市区']];
+  if(electorate==='regional')return [['county','县市'],['district','选举区'],['town','乡镇市区']];
   if(Number(year)===1992&&electorate==='party')return [['county','县市']];
   return [['county','县市'],['town','乡镇市区']];
  }
@@ -84,6 +84,33 @@
  function renderMode(year,electorate){
   if(electorate==='regional')return Number(year)>=2008?'fill':'badges';
   return 'leader-fill';
+ }
+ // Regional township candidate returns must reconcile to every original
+ // constituency candidate; no allocation from constituency/county totals.
+ function townRows(snapshot){
+  const source=snapshot?.rows||[],safe=n=>Number.isSafeInteger(n)&&n>=0;
+  const dkey=r=>JSON.stringify([r.county,r.district]),ckey=r=>JSON.stringify([String(r.number||''),r.name,r.party]);
+  const districts=new Map(),byDistrict=new Map(),national=new Map();
+  for(const r of source){
+   if(r.electorate==='regional'&&r.level==='district'){const k=dkey(r),m=districts.get(k)||new Map();m.set(ckey(r),r);districts.set(k,m)}
+   if(r.level==='national'&&r.electorate!=='regional'&&r.electorate!=='party'){const k=r.electorate+'|'+ckey(r);const a=national.get(k)||[];a.push(r);national.set(k,a)}
+   if(r.electorate==='regional'&&r.level==='town'){const k=dkey(r),a=byDistrict.get(k)||[];a.push(r);byDistrict.set(k,a)}
+  }
+  const out=[];
+  for(const [k,part] of byDistrict){
+   const roster=districts.get(k);if(!roster?.size)continue;
+   const counts=new Map(),groups=new Map();let ok=true;
+   for(const r of part){const id=ckey(r),group=groups.get(r.town)||new Set();if(!r.town||!roster.has(id)||!safe(r.votes)||group.has(id)){ok=false;break}group.add(id);groups.set(r.town,group);counts.set(id,(counts.get(id)||0)+r.votes)}
+   if(!ok||[...groups.values()].some(g=>g.size!==roster.size)||[...roster].some(([id,r])=>counts.get(id)!==r.votes))continue;
+   out.push(...part.map(r=>({...r,elected:roster.get(ckey(r)).elected===true})));
+  }
+  // Other ballot types keep their existing official geographic vote rows;
+  // restore a national winner flag only on an exact unambiguous match.
+  for(const r of source){if(r.level!=='town'||r.electorate==='regional'||!r.town||!r.county||!safe(r.votes))continue;
+   const matches=national.get(r.electorate+'|'+ckey(r))||[];
+   out.push({...r,elected:r.electorate==='party'?false:matches.length===1?matches[0].elected===true:r.elected===true});
+  }
+  return out;
  }
  function rows(snapshot,selection={}){
   return (snapshot?.rows||[]).filter(row=>
@@ -676,7 +703,7 @@
   if(!mapLoad)mapLoad=(async()=>{const response=await fetcher('assets/map-legislative.json?v=20261031-split-v25',{cache:'default'});if(!response.ok)throw Error('立法机构民代选区地图 HTTP '+response.status);const map=await response.json();if(!Array.isArray(map.legislative)||map.legislative.length!==73)throw Error('立法机构民代选区地图校验未通过');return map})().catch(error=>{mapLoad=null;throw error});
   return mapLoad;
  }
- const api={apply1992Local,apply2001Corrections:verified2001,YEARS,ballots,levels,multiMember,countyLabelsOnly,seatBadgeComposition,districtKey,winners,composition,renderMode,rows,note,districtNumber,districtGeometry,scopeGeometry,auditPartyTownVotes,singleMemberGeometry,periodSingleMemberGeometry,load,loadMap,loadKaohsiungVillages,kaohsiungSplitFragment};
+ const api={townRows,apply1992Local,apply2001Corrections:verified2001,YEARS,ballots,levels,multiMember,countyLabelsOnly,seatBadgeComposition,districtKey,winners,composition,renderMode,rows,note,districtNumber,districtGeometry,scopeGeometry,auditPartyTownVotes,singleMemberGeometry,periodSingleMemberGeometry,load,loadMap,loadKaohsiungVillages,kaohsiungSplitFragment};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLegislative=api;
 })(typeof window==='undefined'?{}:window);

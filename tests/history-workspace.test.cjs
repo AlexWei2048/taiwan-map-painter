@@ -9,7 +9,7 @@ test('history selection normalizes incompatible office, level, electorate and me
   year:2022,office:'mayor',electorate:'regional',county:'',level:'county',metric:'party',candidate:'',party:'',view:'map'
  });
  assert.deepEqual(Workspace.normalizeSelection({year:2022,office:'council',level:'town',electorate:'mountain',metric:'seats',view:'overview'},[2022]),{
-  year:2022,office:'council',electorate:'minority',county:'',level:'district',metric:'seats',candidate:'',party:'',view:'overview'
+  year:2022,office:'council',electorate:'minority',county:'',level:'town',metric:'party',candidate:'',party:'',view:'overview'
  });
  assert.equal(Workspace.normalizeSelection({office:'township',level:'county',electorate:'plains'},[2022]).level,'county');
  assert.equal(Workspace.normalizeSelection({office:'mayor',metric:'vote'},[2022]).metric,'share','Old combined view defaults to vote share');
@@ -19,7 +19,7 @@ test('history selection normalizes incompatible office, level, electorate and me
 
 test('workspace offers the correct geography levels and electorate choices',()=>{
  assert.deepEqual(Workspace.levelOptions('mayor'),[['county','县市'],['town','乡镇市区']]);
- assert.deepEqual(Workspace.levelOptions('council'),[['district','选举区'],['county','县市']]);
+ assert.deepEqual(Workspace.levelOptions('council'),[['district','选举区'],['county','县市'],['town','乡镇市区']]);
  assert.deepEqual(Workspace.levelOptions('township'),[['town','乡镇市区'],['county','县市']]);
  assert.deepEqual(Workspace.electorateOptions('council').map(item=>item[0]),['all','regional','minority']);
  assert.deepEqual(Workspace.electorateOptions('mayor'),[['regional','区域选举']]);
