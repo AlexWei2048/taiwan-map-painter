@@ -202,6 +202,15 @@
       ],
       "outcome": "官方公开文字表格确认7、8票，10个已有字段逐项对账一致。截图未取得；无新增独立原始清册。不分配县级值。另同步前轮3条乡长统计至运行档和队列指针，非本轮新增。",
       "difficulty": "completed_county_statistics"
+    },
+    {
+      "topic": "1994原台中及彰化县级已领未投统计",
+      "sources": [
+        "https://www.dbas.taichung.gov.tw/media/296525/91%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf",
+        "https://ctrl.chcg.gov.tw/files/101%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1_16_1081217_2025.pdf"
+      ],
+      "outcome": "原台中议员新增17票；原台中乡长18票旧值由91年版原表重新确认。彰化议员4票此前已记在limitations，彰化乡长15票等于原26乡镇合计，两项仅转为结构化县级值。原县级统计及全部乡镇数据保留，截屏未取得。",
+      "difficulty": "completed_county_statistics"
     }
   ],
   "next": [
@@ -231,7 +240,7 @@
     }
   ],
   "latest_checked": "2026-12-02",
-  "latest_baseline": "a276b0a9eaec199e89e96b6e777ecf05f586a58f",
+  "latest_baseline": "a7c3b8e2ba68effae7123b8c26dba548372cce52",
   "latest_evidence": {
     "type": "county_council_uncast_ballots_and_runtime_sync",
     "records": [
@@ -328,7 +337,7 @@
     }
   },
   "latest_checkpoint": {
-    "audit_revision": "6fd609d70bcbc77e04a8a8c84a41be6b26241305",
+    "audit_revision": "a17ca024a8f71b0bb86f24edca23652e000e4e4b",
     "core": "1005/1045",
     "county_core": "964/1000",
     "aggregate_core": "41/45",
@@ -352,19 +361,21 @@
     "visual_workflow": 46841129589,
     "visual_status": "success",
     "online_independent_verification": "unavailable",
-    "new_election_values_this_round": 2,
+    "new_election_values_this_round": 3,
     "new_independent_primary_registers_this_round": 0,
     "new_independent_nomination_corroborations_this_round": 0,
     "new_independent_publications_this_round": 0,
     "unresolved_nomination_name_variants": 1,
     "previous_pages_workflow": 46842973037,
     "previous_pages_status": "success",
-    "new_commit_validation": "connector_exact_profile_and_source_runtime_equality_checks_passed_full_suite_not_run",
+    "new_commit_validation": "two_batches_connector_checks_passed_first_auto_audit_generated_second_pending",
     "previous_regression_workflow": 46842975417,
     "previous_regression_status": "failure_browser_and_compatibility_only",
     "new_rejected_mislabeled_attachment_count": 1,
     "new_precinct_fields_this_round": 0,
     "new_complete_council_town_contests_this_round": 0,
-    "previous_values_synchronized": 3
+    "previous_values_synchronized": 3,
+    "previous_values_structured_this_round": 2,
+    "previous_values_reconfirmed_this_round": 3
   }
 }
