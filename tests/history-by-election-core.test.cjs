@@ -275,3 +275,18 @@ test('2007 Qingshui township uses the official return and leaves blank recommend
  assert.deepEqual(c.candidates.map(r=>r.party),['民主進步黨','政党资料缺失','政党资料缺失']);
  assert.deepEqual(c.turnout,{electorate:62935,ballots:25774,valid:25468,invalid:306});
 });
+
+test('2003 and 2007 Taichung plains indigenous council by-elections preserve verified totals',()=>{
+ const a=manifest.contests.find(c=>c.id==='by:council:2003-12-27:台中市:7');
+ const b=manifest.contests.find(c=>c.id==='by:council:2007-12-22:台中市:7');
+ assert.deepEqual(a.candidates.map(c=>c.votes),[41,141,264]);
+ assert.deepEqual(a.turnout,{electorate:1206,ballots:453,valid:446,invalid:7});
+ assert.deepEqual(b.candidates.map(c=>c.votes),[211,273]);
+ assert.deepEqual(b.turnout,{electorate:1638,ballots:484,valid:484,invalid:0});
+ assert.equal(b.town_results.length,7);
+ for(const k of ['electorate','ballots','valid','invalid'])assert.equal(b.town_results.reduce((n,t)=>n+t.turnout[k],0),b.turnout[k]);
+ for(const c of b.candidates)assert.equal(b.town_results.reduce((n,t)=>n+t.candidates.find(x=>x.number===c.number).votes,0),c.votes);
+ assert.equal(a.result_source_status,'secondary-primary-pending');
+ const altered=JSON.parse(JSON.stringify(manifest));altered.contests.find(c=>c.id===a.id).source_url='https://example.org/';
+ assert.ok(core.validate(altered).some(e=>e.includes('缺少官方来源')));
+});

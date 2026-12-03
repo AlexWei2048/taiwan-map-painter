@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 104,
+    "supplemental": 106,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,38 +46,38 @@
     }
   },
   "total": {
-    "known": 151,
+    "known": 153,
     "tickets": {
-      "checked": 118,
-      "expected": 151
+      "checked": 120,
+      "expected": 153
     },
     "turnout": {
-      "checked": 107,
-      "expected": 151
+      "checked": 109,
+      "expected": 153
     },
     "town": {
-      "checked": 39,
-      "expected": 75
+      "checked": 40,
+      "expected": 77
     },
-    "sourceReviewPending": 10,
-    "townRecords": 241,
+    "sourceReviewPending": 11,
+    "townRecords": 248,
     "number": {
-      "checked": 388,
-      "expected": 395
+      "checked": 393,
+      "expected": 400
     },
     "gender": {
-      "checked": 386,
-      "expected": 395
+      "checked": 390,
+      "expected": 400
     },
     "incumbent": {
-      "checked": 395,
-      "expected": 395
+      "checked": 400,
+      "expected": 400
     },
     "party": {
-      "checked": 380,
-      "expected": 395
+      "checked": 384,
+      "expected": 400
     },
-    "pendingTasks": 84
+    "pendingTasks": 88
   },
   "offices": {
     "legislative": {
@@ -149,38 +149,38 @@
       "pendingTasks": 16
     },
     "council": {
-      "known": 33,
+      "known": 35,
       "tickets": {
-        "checked": 13,
-        "expected": 33
+        "checked": 15,
+        "expected": 35
       },
       "turnout": {
-        "checked": 13,
-        "expected": 33
+        "checked": 15,
+        "expected": 35
       },
       "town": {
-        "checked": 9,
-        "expected": 33
+        "checked": 10,
+        "expected": 35
       },
-      "sourceReviewPending": 0,
-      "townRecords": 15,
+      "sourceReviewPending": 1,
+      "townRecords": 22,
       "number": {
-        "checked": 44,
-        "expected": 44
+        "checked": 49,
+        "expected": 49
       },
       "gender": {
-        "checked": 44,
-        "expected": 44
+        "checked": 48,
+        "expected": 49
       },
       "incumbent": {
-        "checked": 44,
-        "expected": 44
+        "checked": 49,
+        "expected": 49
       },
       "party": {
-        "checked": 44,
-        "expected": 44
+        "checked": 48,
+        "expected": 49
       },
-      "pendingTasks": 24
+      "pendingTasks": 28
     },
     "township": {
       "known": 76,
@@ -3859,6 +3859,41 @@
       }
     },
     {
+      "id": "by:council:2007-12-22:台中市:7",
+      "office": "council",
+      "year": 2007,
+      "date": "2007-12-22",
+      "county": "台中市",
+      "district": "第7选区",
+      "source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=63",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=63",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=65",
+      "townSource": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=67",
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 7,
+      "number": {
+        "checked": 2,
+        "expected": 2
+      },
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 1,
+        "expected": 2
+      }
+    },
+    {
       "id": "by:township:2007-11-10:高雄县:鳥松鄉",
       "office": "township",
       "year": 2007,
@@ -4556,6 +4591,41 @@
       "party": {
         "checked": 0,
         "expected": 0
+      }
+    },
+    {
+      "id": "by:council:2003-12-27:台中市:7",
+      "office": "council",
+      "year": 2003,
+      "date": "2003-12-27",
+      "county": "台中市",
+      "district": "第7选区",
+      "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://www.taichung.gov.tw/8868/8872/9962/920806",
+      "turnoutSource": "https://www.taichung.gov.tw/8868/8872/9962/920806",
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 2,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
       }
     },
     {
@@ -5946,6 +6016,16 @@
       "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
     },
     {
+      "id": "by:council:2003-12-27:台中市:7",
+      "office": "council",
+      "date": "2003-12-27",
+      "county": "台中市",
+      "district": "第7选区",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://www.taichung.gov.tw/8868/8872/9962/920806"
+    },
+    {
       "id": "by:mayor:2003-08-02:花蓮县:all",
       "office": "mayor",
       "date": "2003-08-02",
@@ -6106,6 +6186,16 @@
       "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
     },
     {
+      "id": "by:council:2003-12-27:台中市:7",
+      "office": "council",
+      "date": "2003-12-27",
+      "county": "台中市",
+      "district": "第7选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://www.taichung.gov.tw/8868/8872/9962/920806"
+    },
+    {
       "id": "by:mayor:2003-08-02:花蓮县:all",
       "office": "mayor",
       "date": "2003-08-02",
@@ -6246,6 +6336,16 @@
       "source": "https://rueifang.com/xuite-153262515/"
     },
     {
+      "id": "by:council:2007-12-22:台中市:7",
+      "office": "council",
+      "date": "2007-12-22",
+      "county": "台中市",
+      "district": "第7选区",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=63"
+    },
+    {
       "id": "by:township:2007-10-20:台中县:清水鎮",
       "office": "township",
       "date": "2007-10-20",
@@ -6284,6 +6384,16 @@
       "field": "party",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf"
+    },
+    {
+      "id": "by:council:2003-12-27:台中市:7",
+      "office": "council",
+      "date": "2003-12-27",
+      "county": "台中市",
+      "district": "第7选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://www.taichung.gov.tw/8868/8872/9962/920806"
     },
     {
       "id": "by:legislative:1998-01-24:基隆市:all",

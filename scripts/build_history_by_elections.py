@@ -120,7 +120,7 @@ def main():
         if id in indexed_ids:continue
         c=g.get('catalog')
         assert c and c['id']==id and c['nature']=='by-election' and c['office'] in SUBJECTS.values(), 'A gazette result lost its catalog identity'
-        assert c['source_url'].startswith('https://web.cec.gov.tw/') and c['catalogSourceType']=='supplemental-official-return'
+        assert (c['source_url'].startswith('https://web.cec.gov.tw/') or c['source_url']=='https://www.taichung.gov.tw/8868/8872/9962/920806') and c['catalogSourceType']=='supplemental-official-return'
         records.append({**c,'status':'catalog-only','seats':None,'candidates':None,'turnout':None,'geometry':None})
     for c in records:
         if c['id'] not in gazettes:continue
