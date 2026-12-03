@@ -2913,7 +2913,7 @@ const borderControls=[['boundaryColor','borderColor'],['boundaryHex','borderColo
 // Editing the primary control edits that same boundary tier, not an unrelated
 // hidden setting. County/town overlay controls share the corresponding setting.
 function primaryBoundaryTier(){
- const by=window.HistoryByElection?.appearance();if(by)return by.tier;
+ const by=globalThis.HistoryByElection?.appearance?.();if(by)return by.tier;
  if(state.level==='counties'||mayorTownBoundaryOverlay()||councilCountyOverview()||townshipCountyOverview())return 'county';
  if(state.level==='towns'||state.level==='villages')return 'town';
  return 'district';
@@ -2930,7 +2930,7 @@ function borderControlKey(id,original){
  return id==='boundaryWidth'?keys.width:keys.color;
 }
 function syncBorderControls(){
- const tier=primaryBoundaryTier(),by=window.HistoryByElection?.appearance();
+ const tier=primaryBoundaryTier(),by=globalThis.HistoryByElection?.appearance?.();
  $('primaryBoundaryLabel').textContent=(tier==='county'?'县市':tier==='town'?'乡镇市区':by?'选区':levelLabel(state.level))+'边界';
  $('countyBoundarySettings').hidden=by?!by.countyOverlay:tier==='county'||mayorTownBoundaryOverlay();
  $('townBoundarySettings').hidden=!!by||!['legislative','council','villages'].includes(state.level)&&!mayorTownBoundaryOverlay()&&!(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative');
