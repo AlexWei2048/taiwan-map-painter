@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 94,
-  "affectedContests": 64,
+  "taskCount": 89,
+  "affectedContests": 62,
   "byOffice": {
-    "township": 37,
+    "township": 32,
     "council": 28,
     "legislative": 14,
     "mayor": 15
@@ -30,7 +30,7 @@
     "2006": 5,
     "2007": 14,
     "2008": 7,
-    "2011": 10,
+    "2011": 5,
     "2016": 1,
     "2019": 1,
     "2020": 3,
@@ -38,18 +38,18 @@
   },
   "byField": {
     "tickets": 36,
-    "primary-source": 14,
-    "turnout": 11,
+    "primary-source": 12,
+    "turnout": 9,
     "town": 17,
-    "gender": 6,
+    "gender": 5,
     "party": 7,
     "number": 3
   },
   "byPriority": {
     "1": 36,
-    "2": 25,
+    "2": 21,
     "3": 17,
-    "4": 16
+    "4": 15
   },
   "catalog": {
     "universe": "unknown",
@@ -100,14 +100,14 @@
       "expected": 160
     },
     "turnout": {
-      "checked": 113,
+      "checked": 115,
       "expected": 160
     },
     "town": {
       "checked": 40,
       "expected": 79
     },
-    "sourceReviewPending": 14,
+    "sourceReviewPending": 12,
     "partialRoster": {
       "contests": 24,
       "candidates": 75,
@@ -121,7 +121,7 @@
       "expected": 411
     },
     "gender": {
-      "checked": 405,
+      "checked": 406,
       "expected": 411
     },
     "incumbent": {
@@ -132,7 +132,7 @@
       "checked": 394,
       "expected": 411
     },
-    "pendingTasks": 94
+    "pendingTasks": 89
   },
   "offices": {
     "legislative": {
@@ -265,14 +265,14 @@
         "expected": 81
       },
       "turnout": {
-        "checked": 62,
+        "checked": 64,
         "expected": 81
       },
       "town": {
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 8,
+      "sourceReviewPending": 6,
       "partialRoster": {
         "contests": 14,
         "candidates": 21,
@@ -286,7 +286,7 @@
         "expected": 222
       },
       "gender": {
-        "checked": 218,
+        "checked": 219,
         "expected": 222
       },
       "incumbent": {
@@ -297,7 +297,7 @@
         "checked": 207,
         "expected": 222
       },
-      "pendingTasks": 37
+      "pendingTasks": 32
     }
   },
   "records": [
@@ -949,47 +949,6 @@
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
     {
-      "taskId": "by:township:2011-10-01:彰化县:花壇鄉#primary-source",
-      "nature": "by-election",
-      "contestId": "by:township:2011-10-01:彰化县:花壇鄉",
-      "year": 2011,
-      "date": "2011-10-01",
-      "office": "township",
-      "county": "彰化县",
-      "district": "花壇鄉",
-      "field": "primary-source",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html",
-      "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
-    },
-    {
-      "taskId": "by:township:2011-10-01:彰化县:花壇鄉#turnout",
-      "nature": "by-election",
-      "contestId": "by:township:2011-10-01:彰化县:花壇鄉",
-      "year": 2011,
-      "date": "2011-10-01",
-      "office": "township",
-      "county": "彰化县",
-      "district": "花壇鄉",
-      "field": "turnout",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html",
-      "research": {
-        "date": "2026-12-03",
-        "state": "pending",
-        "findings": "同期报道支持六人得票，但黄健彰4130/4131仍有差异；2012年联合报回顾第一次补选投票率约52.8%，不可混入第二次补选数据。",
-        "sources": [
-          "https://paper.udn.com/udnpaper/PID0001/210945/web/",
-          "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
-        ],
-        "acceptance": "仍需满足原任务验收条件，未关闭。"
-      },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
-    },
-    {
       "taskId": "by:township:2011-09-17:南投县:集集鎮#primary-source",
       "nature": "by-election",
       "contestId": "by:township:2011-09-17:南投县:集集鎮",
@@ -1038,38 +997,6 @@
         ],
         "acceptance": "仍需满足原任务验收条件，未关闭。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
-    },
-    {
-      "taskId": "by:township:2011-09-10:彰化县:員林鎮#primary-source",
-      "nature": "by-election",
-      "contestId": "by:township:2011-09-10:彰化县:員林鎮",
-      "year": 2011,
-      "date": "2011-09-10",
-      "office": "township",
-      "county": "彰化县",
-      "district": "員林鎮",
-      "field": "primary-source",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433",
-      "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
-    },
-    {
-      "taskId": "by:township:2011-09-10:彰化县:員林鎮#turnout",
-      "nature": "by-election",
-      "contestId": "by:township:2011-09-10:彰化县:員林鎮",
-      "year": 2011,
-      "date": "2011-09-10",
-      "office": "township",
-      "county": "彰化县",
-      "district": "員林鎮",
-      "field": "turnout",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433",
-      "research": null,
       "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
@@ -1671,22 +1598,6 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
-      "taskId": "by:township:2011-10-01:彰化县:花壇鄉#gender",
-      "nature": "by-election",
-      "contestId": "by:township:2011-10-01:彰化县:花壇鄉",
-      "year": 2011,
-      "date": "2011-10-01",
-      "office": "township",
-      "county": "彰化县",
-      "district": "花壇鄉",
-      "field": "gender",
-      "priority": 4,
-      "missingCount": 1,
-      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html",
-      "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
-    },
-    {
       "taskId": "by:township:2011-09-17:南投县:集集鎮#gender",
       "nature": "by-election",
       "contestId": "by:township:2011-09-17:南投县:集集鎮",
@@ -1921,7 +1832,83 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     }
   ],
-  "inactiveLedger": [],
+  "inactiveLedger": [
+    {
+      "taskId": "by:township:2011-10-01:彰化县:花壇鄉#turnout",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "四项投票统计为当届原件，选区合计及逐候选人票数校验通过。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=237",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=238",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=239"
+        ],
+        "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2011-10-01:彰化县:花壇鄉#primary-source",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "当届原始清册与既有逐人票、胜负、号次和政党核对一致。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=237",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=238",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=239"
+        ],
+        "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2011-10-01:彰化县:花壇鄉#gender",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "李文龙在当届原始清册及公报均列男。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=237",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=238",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=239"
+        ],
+        "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2011-09-10:彰化县:員林鎮#primary-source",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "当届原始清册与既有逐人票、胜负、号次和政党核对一致。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=206",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=207",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=208"
+        ],
+        "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2011-09-10:彰化县:員林鎮#turnout",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "四项投票统计为当届原件，选区合计及逐候选人票数校验通过。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=206",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=207",
+          "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=208"
+        ],
+        "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    }
+  ],
   "limitations": [
     "仅统计补选；历史完整目录应有总量未知，不得作为100%完整。",
     "任务单位为场次及字段类别，不是缺失人数或缺失字段值；缺完整票表的场次只先排票表任务，其他字段待取得票表后重审。",

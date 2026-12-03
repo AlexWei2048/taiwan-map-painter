@@ -172,8 +172,15 @@ test('early by-election returns retain primary-source follow-up and verified Hsi
 });
 
 
-test('disputed contemporary tables retain conflicting values and primary-source tasks',()=>{
- const c=manifest.contests.find(x=>x.date==='2011-10-01'&&x.district==='花壇鄉');assert.equal(c.candidates.reduce((s,r)=>s+r.votes,0),18594);assert.equal(c.turnout,null);assert.equal(c.source_conflicts[0].alternative,4131);const report=core.completeness(manifest);for(const id of [c.id,'by:mayor:2003-08-02:花蓮县:all'])assert.ok(report.tasks.some(t=>t.id===id&&t.field==='primary-source'));
+test('2003 Hualien remains pending while the 2011 Huatan source conflict is resolved',()=>{
+ const h=manifest.contests.find(x=>x.id==='by:mayor:2003-08-02:花蓮县:all');
+ const report=core.completeness(manifest);assert.ok(report.tasks.some(t=>t.id===h.id&&t.field==='primary-source'));
+ assert.ok(h.source_conflicts?.length);
+ const c=manifest.contests.find(x=>x.date==='2011-10-01'&&x.district==='花壇鄉');
+ assert.equal(c.candidates.find(r=>r.number===6).votes,4130);
+ assert.equal(c.candidates.find(r=>r.number===5).gender,'男');
+ assert.equal(c.source_conflicts,undefined);
+ assert.ok(!report.tasks.some(t=>t.id===c.id&&['primary-source','turnout','gender'].includes(t.field)));
 });
 test('2004 Kaohsiung announced council by-election scope is five contests for eighteen seats',()=>{
  const r=core.contestsFor(manifest,'council',2004).filter(c=>c.county==='高雄市'&&c.date==='2004-07-17');
@@ -298,11 +305,25 @@ test('Same-term district identity backfills preserve independently verified retu
 test('Partial candidate evidence is visible metadata without becoming complete vote returns',()=>{const proof=require('../sources/history-by-election-partial-candidates-20261203.json'),source=require('../sources/history-by-election-gazette-returns.json');let count=0;for(const [id,p] of Object.entries(proof.records)){const c=manifest.contests.find(x=>x.id===id);assert.equal(c.status,'catalog-only');assert.equal(core.candidateRows(c),null);assert.deepEqual(c.partial_candidate_returns,p);assert.deepEqual(source[id].catalog.partial_candidate_returns,p);count+=p.rows.length}assert.equal(count,9);assert.deepEqual(core.validate(manifest),[]);const bad=structuredClone(manifest);bad.contests.find(c=>c.partial_candidate_returns).partial_candidate_returns.rows[0].votes=-1;assert.ok(core.validate(bad).length>0)});
 
 
-test('2011 Wangan and Yuanlin returns preserve evidence and unknown turnout',()=>{
+test('2011 Wangan keeps its exact returns; Changhua Huatan and Yuanlin match the original result book',()=>{
  const w=manifest.contests.find(c=>c.id==='by:township:2011-03-05:澎湖县:望安鄉');
  assert.deepEqual(w.candidates.map(r=>r.votes),[834,135,232,902]);assert.equal(w.candidates.find(r=>r.elected).number,4);assert.deepEqual(w.turnout,{electorate:3932,ballots:2135,valid:2103,invalid:32});
- const y=manifest.contests.find(c=>c.id==='by:township:2011-09-10:彰化县:員林鎮');assert.deepEqual(y.candidates.map(r=>r.votes),[559,14864,3441,19383]);assert.equal(y.turnout,null);assert.equal(y.result_source_status,'secondary-primary-pending');assert.match(y.source_notes,/约41%/);assert.ok(core.completeness(manifest).tasks.some(x=>x.id===y.id&&x.field==='primary-source'));
+ const proof=require('../sources/history-by-election-changhua-2011-official-returns.json');
+ const rebuild=require('../sources/history-by-election-gazette-returns.json');
+ assert.equal(proof.records.length,2);
+ for(const e of proof.records){
+  const c=manifest.contests.find(x=>x.id===e.id);
+  assert.deepEqual(c.turnout,e.turnout);
+  assert.deepEqual(c.candidates.map(r=>[r.number,r.name,r.gender,r.party,r.votes,r.elected]),e.rows);
+  assert.deepEqual(rebuild[c.id].turnout,c.turnout);
+  assert.deepEqual(rebuild[c.id].candidates,c.candidates);
+  assert.equal(c.result_source,proof.pdf+'#page='+e.pdfPages.result);
+  assert.equal(c.turnout_source,proof.pdf+'#page='+e.pdfPages.turnout);
+  assert.ok(!core.completeness(manifest).tasks.some(x=>x.id===c.id));
+ }
 });
+
+
 
 
 test('1993 Xindian national archive is an exact partial-catalog exception',()=>{const c=manifest.contests.find(x=>x.id==="by:township:1993-03-13:台北县:新店市");assert.equal(c.term,11);assert.equal(c.status,'catalog-only');assert.deepEqual(c.partial_candidate_returns.rows.map(r=>[r.name,r.party,r.votes,r.elected]),[['鄭三元','中國國民黨',null,true],['許曹德','民主進步黨',null,false]]);assert.equal(core.candidateRows(c),null);assert.deepEqual(require('../sources/history-by-election-gazette-returns.json')[c.id].catalog.partial_candidate_returns,c.partial_candidate_returns);assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);const bad=structuredClone(c);bad.source_url='https://example.com/';assert.ok(core.validate({...manifest,contests:[bad]}).length);const badRow=structuredClone(c);badRow.partial_candidate_returns.rows[0].source='https://example.com/';assert.ok(core.validate({...manifest,contests:[badRow]}).length);assert.ok(core.validate({...manifest,contests:[{...c,id:'other'}]}).length);});

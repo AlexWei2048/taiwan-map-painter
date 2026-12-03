@@ -52,14 +52,14 @@
       "expected": 160
     },
     "turnout": {
-      "checked": 113,
+      "checked": 115,
       "expected": 160
     },
     "town": {
       "checked": 40,
       "expected": 79
     },
-    "sourceReviewPending": 14,
+    "sourceReviewPending": 12,
     "partialRoster": {
       "contests": 24,
       "candidates": 75,
@@ -73,7 +73,7 @@
       "expected": 411
     },
     "gender": {
-      "checked": 405,
+      "checked": 406,
       "expected": 411
     },
     "incumbent": {
@@ -84,7 +84,7 @@
       "checked": 394,
       "expected": 411
     },
-    "pendingTasks": 94
+    "pendingTasks": 89
   },
   "offices": {
     "legislative": {
@@ -217,14 +217,14 @@
         "expected": 81
       },
       "turnout": {
-        "checked": 62,
+        "checked": 64,
         "expected": 81
       },
       "town": {
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 8,
+      "sourceReviewPending": 6,
       "partialRoster": {
         "contests": 14,
         "candidates": 21,
@@ -238,7 +238,7 @@
         "expected": 222
       },
       "gender": {
-        "checked": 218,
+        "checked": 219,
         "expected": 222
       },
       "incumbent": {
@@ -249,7 +249,7 @@
         "checked": 207,
         "expected": 222
       },
-      "pendingTasks": 37
+      "pendingTasks": 32
     }
   },
   "records": [
@@ -2817,13 +2817,13 @@
       "district": "花壇鄉",
       "source": "https://web.cec.gov.tw/central/article/13930",
       "catalogSourceType": "supplemental-official-return",
-      "resultSource": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html",
-      "turnoutSource": null,
+      "resultSource": "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=237",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=238",
       "townSource": null,
-      "sourceReview": "pending",
-      "status": "partial",
+      "sourceReview": "na",
+      "status": "core",
       "tickets": "verified",
-      "turnout": "pending",
+      "turnout": "verified",
       "town": "na",
       "towns": 0,
       "number": {
@@ -2831,7 +2831,7 @@
         "expected": 6
       },
       "gender": {
-        "checked": 5,
+        "checked": 6,
         "expected": 6
       },
       "incumbent": {
@@ -2888,13 +2888,13 @@
       "district": "員林鎮",
       "source": "https://web.cec.gov.tw/api/file/7b2d8c50-07a0-4288-856d-a4dec6e19a7f.pdf#page=1",
       "catalogSourceType": "supplemental-official-return",
-      "resultSource": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433",
-      "turnoutSource": null,
+      "resultSource": "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=206",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=207",
       "townSource": null,
-      "sourceReview": "pending",
-      "status": "partial",
+      "sourceReview": "na",
+      "status": "core",
       "tickets": "verified",
-      "turnout": "pending",
+      "turnout": "verified",
       "town": "na",
       "towns": 0,
       "number": {
@@ -6408,26 +6408,6 @@
       "source": "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4"
     },
     {
-      "id": "by:township:2011-10-01:彰化县:花壇鄉",
-      "office": "township",
-      "date": "2011-10-01",
-      "county": "彰化县",
-      "district": "花壇鄉",
-      "field": "primary-source",
-      "priority": 2,
-      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
-    },
-    {
-      "id": "by:township:2011-10-01:彰化县:花壇鄉",
-      "office": "township",
-      "date": "2011-10-01",
-      "county": "彰化县",
-      "district": "花壇鄉",
-      "field": "turnout",
-      "priority": 2,
-      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
-    },
-    {
       "id": "by:township:2011-09-17:南投县:集集鎮",
       "office": "township",
       "date": "2011-09-17",
@@ -6446,26 +6426,6 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
-    },
-    {
-      "id": "by:township:2011-09-10:彰化县:員林鎮",
-      "office": "township",
-      "date": "2011-09-10",
-      "county": "彰化县",
-      "district": "員林鎮",
-      "field": "primary-source",
-      "priority": 2,
-      "source": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433"
-    },
-    {
-      "id": "by:township:2011-09-10:彰化县:員林鎮",
-      "office": "township",
-      "date": "2011-09-10",
-      "county": "彰化县",
-      "district": "員林鎮",
-      "field": "turnout",
-      "priority": 2,
-      "source": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433"
     },
     {
       "id": "by:township:2008-05-11:台北县:瑞芳鎮",
@@ -6816,16 +6776,6 @@
       "field": "gender",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/28eda0c9-9170-4a05-a1c5-851fcca16540.pdf#page=2"
-    },
-    {
-      "id": "by:township:2011-10-01:彰化县:花壇鄉",
-      "office": "township",
-      "date": "2011-10-01",
-      "county": "彰化县",
-      "district": "花壇鄉",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
     },
     {
       "id": "by:township:2011-09-17:南投县:集集鎮",

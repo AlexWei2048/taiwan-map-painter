@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "provider": "彰化縣選舉委員會",
+  "publication": "99-102年遞補暨補選選舉實錄",
+  "index": "https://web.cec.gov.tw/chec/article/14667",
+  "pdf": "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf",
+  "pdfSha256": "5d051d3f20191835f3bfc1a4661ae8c59fd62a4122593c094832171c3f9e40c3",
+  "scope": "只采两场2011年第16届乡镇长缺额补选；同页村里长场次和票券管理栏不采。",
+  "columns": [
+    "number",
+    "name",
+    "gender",
+    "party",
+    "votes",
+    "elected"
+  ],
+  "records": [
+    {
+      "id": "by:township:2011-10-01:彰化县:花壇鄉",
+      "date": "2011-10-01",
+      "district": "花壇鄉",
+      "pdfPages": {
+        "result": 237,
+        "turnout": 238,
+        "bulletin": 239
+      },
+      "printedPages": {
+        "result": 217,
+        "turnout": 218,
+        "bulletin": 219
+      },
+      "rows": [
+        [
+          1,
+          "黃連財",
+          "男",
+          "無黨籍",
+          807,
+          false
+        ],
+        [
+          2,
+          "顧金土",
+          "男",
+          "無黨籍",
+          5771,
+          true
+        ],
+        [
+          3,
+          "李成濟",
+          "男",
+          "民主進步黨",
+          5240,
+          false
+        ],
+        [
+          4,
+          "唐楊罔市",
+          "女",
+          "無黨籍",
+          1304,
+          false
+        ],
+        [
+          5,
+          "李文龍",
+          "男",
+          "無黨籍",
+          1342,
+          false
+        ],
+        [
+          6,
+          "黃健彰",
+          "男",
+          "無黨籍",
+          4130,
+          false
+        ]
+      ],
+      "turnout": {
+        "electorate": 35548,
+        "ballots": 18789,
+        "valid": 18594,
+        "invalid": 195
+      },
+      "printedTurnoutPercent": 52.86
+    },
+    {
+      "id": "by:township:2011-09-10:彰化县:員林鎮",
+      "date": "2011-09-10",
+      "district": "員林鎮",
+      "pdfPages": {
+        "result": 206,
+        "turnout": 207,
+        "bulletin": 208
+      },
+      "printedPages": {
+        "result": 187,
+        "turnout": 188,
+        "bulletin": 189
+      },
+      "rows": [
+        [
+          1,
+          "賴聰朗",
+          "男",
+          "無黨籍",
+          559,
+          false
+        ],
+        [
+          2,
+          "江瑞演",
+          "男",
+          "民主進步黨",
+          14864,
+          false
+        ],
+        [
+          3,
+          "游月霞",
+          "女",
+          "無黨籍",
+          3441,
+          false
+        ],
+        [
+          4,
+          "張錦昆",
+          "男",
+          "中國國民黨",
+          19383,
+          true
+        ]
+      ],
+      "turnout": {
+        "electorate": 94225,
+        "ballots": 38716,
+        "valid": 38247,
+        "invalid": 469
+      },
+      "printedTurnoutPercent": 41.09
+    }
+  ]
+}

@@ -13,14 +13,15 @@
       "acceptance": "仍需满足原任务验收条件，未关闭。"
     },
     "by:township:2011-10-01:彰化县:花壇鄉#turnout": {
-      "date": "2026-12-03",
-      "state": "pending",
-      "findings": "同期报道支持六人得票，但黄健彰4130/4131仍有差异；2012年联合报回顾第一次补选投票率约52.8%，不可混入第二次补选数据。",
+      "date": "2026-12-04",
+      "state": "resolved",
+      "findings": "四项投票统计为当届原件，选区合计及逐候选人票数校验通过。",
       "sources": [
-        "https://paper.udn.com/udnpaper/PID0001/210945/web/",
-        "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=237",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=238",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=239"
       ],
-      "acceptance": "仍需满足原任务验收条件，未关闭。"
+      "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
     },
     "by:legislative:1998-01-24:基隆市:all#party": {
       "date": "2026-12-03",
@@ -128,6 +129,50 @@
         "https://web.cec.gov.tw/ntec/article/52224"
       ],
       "acceptance": "仍需独立官方全票表，未关闭。"
+    },
+    "by:township:2011-10-01:彰化县:花壇鄉#primary-source": {
+      "date": "2026-12-04",
+      "state": "resolved",
+      "findings": "当届原始清册与既有逐人票、胜负、号次和政党核对一致。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=237",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=238",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=239"
+      ],
+      "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+    },
+    "by:township:2011-10-01:彰化县:花壇鄉#gender": {
+      "date": "2026-12-04",
+      "state": "resolved",
+      "findings": "李文龙在当届原始清册及公报均列男。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=237",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=238",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=239"
+      ],
+      "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+    },
+    "by:township:2011-09-10:彰化县:員林鎮#primary-source": {
+      "date": "2026-12-04",
+      "state": "resolved",
+      "findings": "当届原始清册与既有逐人票、胜负、号次和政党核对一致。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=206",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=207",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=208"
+      ],
+      "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+    },
+    "by:township:2011-09-10:彰化县:員林鎮#turnout": {
+      "date": "2026-12-04",
+      "state": "resolved",
+      "findings": "四项投票统计为当届原件，选区合计及逐候选人票数校验通过。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=206",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=207",
+        "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=208"
+      ],
+      "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
     }
   }
 }
