@@ -1,0 +1,24 @@
+{
+  "year": 2026,
+  "office": "council",
+  "county": "台南市",
+  "publication_status": "provisional",
+  "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/67000000000000000.html",
+  "source_sha256": "fec4a6f5ba47dc951ef4c6efe139ec8a9bb4a3137861164b78a0fe0b631b38a3",
+  "boundary_source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032154/ch02/type3/gov15/num2/Eg.htm",
+  "boundary_source_sha256": "a36e28ba521da1edaf79e248cb708954b9bd6c5036d1a68b2846061f002cc0a8a",
+  "existing_source_cache": "sources/election-2026/results-staging/tainan-council-overview-20261129.json",
+  "identity": {
+    "council:67000:06": "安南区",
+    "council:67000:07": "永康区",
+    "council:67000:10": "东区"
+  },
+  "new_numeric_values": 0,
+  "new_below_district_groups": 0,
+  "existing_exact_scope_profiles_connected": 3,
+  "method": "Reuse existing district turnout at the town level only where the original government gazette gives one whole town, the official provisional election overview agrees, and every current town candidate vote reconciles to the exact district. No new turnout or candidate votes entered and no split-town or Indigenous scope imputed.",
+  "coverage": {
+    "tainan": {"before": [0, 13], "after": [3, 13]},
+    "national": {"before": [28, 221], "after": [31, 221]}
+  }
+}

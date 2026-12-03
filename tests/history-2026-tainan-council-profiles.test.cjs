@@ -1,0 +1,31 @@
+'use strict';
+const assert=require('node:assert/strict');
+const test=require('node:test');
+const fs=require('node:fs/promises');
+const path=require('node:path');
+const L=require('../history-local.js');
+const C=require('../history-coverage.js');
+const shard=require('../assets/history-2026.json');
+const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+const expected={'06':['安南区',167946,109640,107737,1903],'07':['永康区',195210,122534,120706,1828],'10':['东区',146574,93382,92073,1309]};
+const fetcher=async href=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.resolve(__dirname,'..',href.split('?')[0]),'utf8'))});
+const target='council:67000:';
+test('three exact whole-town Tainan districts expose existing district turnout without rewriting votes',async()=>{
+ const opts=await C.prepareOptions(shard,'council',{local:L,fetcher}),archive=opts.councilTown;
+ assert.deepEqual(Object.keys(archive).filter(k=>k.startsWith(target)).sort(),Object.keys(expected).map(k=>target+k).sort());
+ const fields=['town','registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ for(const [id,counts] of Object.entries(expected))assert.deepEqual(fields.map(f=>archive[target+id].town_profiles[0][f]),counts);
+ const voteKeys=a=>L.councilTownViewData(shard,a,norm).districtRows.map(r=>[r.candidacy_id,r.town,r.votes]);
+ assert.deepEqual(voteKeys(archive),voteKeys({}));
+ const c=C.analyze(shard,'council',norm,{...opts,county:''});
+ assert.equal((c.all??c).metrics.find(x=>x.key==='town_statistics'||x.id==='town_statistics').complete,31);
+ assert.equal(shard.publicationStatus,'provisional');
+});
+test('rejects split geography, non-official totals, and drift against the source without affecting unrelated coverage',async()=>{
+ const s=structuredClone(shard),find=id=>s.contests.find(x=>x.contest_id===target+id);
+ find('06').scope_names=['安南区部分里'];
+ find('07').turnout_source.kind='secondary';
+ find('10').registered_voters++;
+ const a=await L.loadCouncilTownArchive(s,fetcher);
+ assert.equal(Object.keys(a).length,28);
+});

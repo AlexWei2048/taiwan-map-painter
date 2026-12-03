@@ -871,6 +871,31 @@
   }
   return out;
  }
+ // The government gazette maps these three Tainan regional districts to
+ // whole administrative areas. Reuse their existing district turnout.
+ function reconcile2026TainanCouncilTownIdentity(shard,overview){
+  const source='https://vote.cec.gov.tw/2026-local/zh-TW/ST/67000000000000000.html';
+  const boundary='https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032154/ch02/type3/gov15/num2/Eg.htm';
+  const scopes=new Map([['06','安南区'],['07','永康区'],['10','东区']]);
+  const kind='official_cec_election_overview';
+  if(shard.year!==2026||shard.publicationStatus!=='provisional'||overview?.source?.kind!==kind||
+    overview.source.url!==source||overview.source.pendingOfficialTable!==false||!Array.isArray(overview.records))return {};
+  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],out={};
+  const rows=councilTownViewData(shard).districtRows;
+  for(const [district,town] of scopes){
+   const id='council:67000:'+district;
+   const d=shard.contests.find(c=>c.contest_id===id&&c.election_id==='2026-council'&&c.county_name==='台南市');
+   if(!d||d.electorate!=='regional'||d.scope_names?.length!==1||d.scope_names[0]!==town||
+     d.turnout_source?.kind!==kind||d.turnout_source.url!==source||d.turnout_source.pendingOfficialTable!==false)continue;
+   const proof=overview.records.filter(p=>p?.contest_id===id);
+   const local=rows.filter(r=>r.contest_id===id);
+   if(proof.length!==1||!local.length||local.some(r=>r.town!==town)||fields.some(f=>!Number.isSafeInteger(d[f])||d[f]<0||d[f]!==proof[0][f])||
+     d.valid_votes+d.invalid_votes!==d.ballots_cast||d.ballots_cast>d.registered_voters)continue;
+   out[id]={rows:local.map(r=>({...r,ballot_number:r.number})),town_profiles:[{town,...Object.fromEntries(fields.map(f=>[f,d[f]])),source_url:source}],
+    town_profile_source_url:source,boundary_source_url:boundary,geographic_method:'contained_town_scope_identity'};
+  }
+  return out;
+ }
  // 2026 uses its already validated official-result snapshot, not a second vote archive.
  function councilTownDetail2026(shard,id){
   if(shard.year!==2026)return {};
@@ -896,11 +921,12 @@
   const request=(async()=>{
    if(shard.year===2026){
     const load2026=async(path,verify)=>{try{const r=await fetcher(path);return r.ok?verify(shard,await r.json()):{}}catch(e){return {}}};
-    const [newTaipei,kaohsiung]=await Promise.all([
+    const [newTaipei,kaohsiung,tainan]=await Promise.all([
      load2026('sources/history-council-town-profiles-2026-new-taipei.json?v=20261203-newtaipei1',reconcile2026CouncilTownProfiles),
-     load2026(kaohsiungTownSource+'?v=20261203-kaohsiung1',reconcile2026KaohsiungCouncilTownProfiles)
+     load2026(kaohsiungTownSource+'?v=20261203-kaohsiung1',reconcile2026KaohsiungCouncilTownProfiles),
+     load2026('sources/election-2026/results-staging/tainan-council-overview-20261129.json',reconcile2026TainanCouncilTownIdentity)
     ]);
-    return {...newTaipei,...kaohsiung};
+    return {...newTaipei,...kaohsiung,...tainan};
    }
    if(shard.year===1994){
     const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{

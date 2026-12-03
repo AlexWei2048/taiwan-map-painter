@@ -26,7 +26,7 @@ if(availability.status==='published')await run(2026,'local','assets/history-2026
  const bytes=await fs.readFile(path.join(root,availability.file));
  published2026=await Core.decodeOfficial2026(bytes,availability,roster,webcrypto);
  const r=scan(published2026,2026,'local',availability.file,{norm});
- const townSource='2026 reconciled council town profiles from the local election commissions (New Taipei and Kaohsiung)';
+ const townSource='2026 reconciled official council town profiles (New Taipei, Kaohsiung, and verified same-scope Tainan districts)';
  const verifiedProfiles=await L.loadCouncilTownArchive(published2026,fetcher);
  const p=scanCouncilTownProfiles(published2026,verifiedProfiles,townSource);
  r.issues.push(...p.issues);r.coverage.push(...p.coverage);
