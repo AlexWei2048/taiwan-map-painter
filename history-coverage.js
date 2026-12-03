@@ -556,7 +556,7 @@
  }
  emblemDetails?.addEventListener('toggle',showEmblems);
  const statusFilter=$('coverageStatusFilter'),countyFilter=$('coverageCountyFilter');
- const nature=$('historyCoverageNature'),byYear=$('coverageByYear'),byYearBox=$('coverageByYearBox');
+ const nature=$('historyCoverageNature');
  const regularStatusOptions=[...statusFilter.options].map(o=>[o.value,o.textContent]);
  let byReport=null,byMatrix=null,coverageMode='regular';
  const link=(label,href)=>{const a=element('a',label);a.href=href;return a};
@@ -565,20 +565,17 @@
   const president=select.querySelector('option[value="president"]');
   if(president){president.hidden=isBy;president.disabled=isBy}
   if(isBy&&select.value==='president')select.value='mayor';
-  if(byYearBox)byYearBox.hidden=!isBy;
   const dataHelp=dialog.querySelector(':scope > p.data-help');
-  if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市和实际补选年份检查。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示不适用，不计为缺档；历史目录整体覆盖仍待核。':dataHelp.dataset.regularText;}
+  if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市列出所选类别的所有已收录补选年份。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示不适用，不计为缺档；历史目录整体覆盖仍待核。':dataHelp.dataset.regularText;}
   const next=isBy?'by-election':'regular';
   if(coverageMode!==next){coverageMode=next;statusFilter.replaceChildren(...regularStatusOptions.map(([v,t])=>new Option(t,v)));}
   return isBy;
  }
  function drawByElection(){
    if(!byReport||!byMatrix)return;
-   const indices=byMatrix.years.map((y,i)=>({y,i})).filter(v=>!byYear.value||v.y===Number(byYear.value));
-   if(!indices.length&&byYear.value)indices.push({y:Number(byYear.value),i:-1});
-   const ys=indices.map(v=>v.y),results=indices.map(v=>byMatrix.results[v.i]||{byElection:true,all:{status:'na',byElection:true,dataStatus:'na',verificationStatus:'na',reason:'当前补选目录无该年份场次。'},counties:[]});
-   const selected=byReport.records.filter(r=>r.office===select.value&&(!byYear.value||r.year===Number(byYear.value)));
-   status.textContent='已确认 '+selected.length+' 场；无场次的县市及年份不适用；历史目录应有总量待核。点击单元格查看详情。';
+   const {years:ys,results}=byMatrix;
+   const selected=byReport.records.filter(r=>r.office===select.value);
+   status.textContent='已确认 '+selected.length+' 场（所有已收录年份）；无已知场次的单元格不计为缺档；历史目录应有总量待核。点击单元格查看详情。';
    detail.replaceChildren();draw(select.value,ys,results,true);
   }
   function appendByElectionDetails(entry){
@@ -589,8 +586,8 @@
   for(const r of entry.byRecords){
    const row=element('tr'),reg=element('td'),source=element('td'),url=root.SiteRouting.format({mode:'history',office:r.office,year:r.year,nature:'by-election',byContest:r.id});
    reg.append(link(r.district===r.county?r.county:r.county+' · '+r.district,url));
-   for(const [name,ref] of [['官方目录',r.source],['票表',r.resultSource],['投票概况',r.turnoutSource],['乡镇明细',r.townSource]]){
-    if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?(?:gov\.tw|electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw|stat\.nuk\.edu\.tw|tw\.news\.yahoo\.com)\//.test(ref))continue;
+   for(const [name,ref] of [[r.catalogSourceType==='official-index'?'官方目录':'场次来源',r.source],['票表',r.resultSource],['投票概况',r.turnoutSource],['乡镇明细',r.townSource]]){
+    if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?(?:gov\.tw|electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw|stat\.nuk\.edu\.tw|tw\.news\.yahoo\.com|rueifang\.com)\//.test(ref))continue;
     if(source.childNodes.length)source.append(' · ');const a=link(name,ref);a.target='_blank';a.rel='noopener noreferrer';source.append(a);
    }
    const gaps=[['号次',r.number],['政党',r.party],['性别',r.gender],['现任',r.incumbent]].filter(([,v])=>v.checked<v.expected).map(([k,v])=>k+' '+(v.expected-v.checked)+'条');
@@ -599,17 +596,13 @@
   }
   const wrap=element('div',undefined,'discovery-table-wrap');wrap.append(table);detail.append(element('h5','补选场次及核验来源'),wrap,link('查看补选核查报告与待补清单','reports/by-election-completeness.json'));
   }
-  async function refreshByElection({reload=false,selectedYear=null}={}){
+  async function refreshByElection({reload=false}={}){
   const token=++request;
   lastMatrix=null;byReport=null;byMatrix=null;host.replaceChildren();detail.replaceChildren();
   status.textContent='正在检查补选档案…';
   try{
    const manifest=await root.HistoryLoader.loadByElectionData({refresh:reload});if(token!==request)return;
    byReport=root.HistoryByElectionCore.completeness(manifest);byMatrix=byElectionMatrix(byReport,manifest,select.value);
-   const prior=selectedYear===null?byYear.value:String(selectedYear),years=root.HistoryByElectionCore.years(manifest,select.value);
-   byYear.replaceChildren(new Option('所有年份',''),...years.map(y=>new Option(y+'年',y)));
-   if(prior&&!years.includes(Number(prior)))byYear.add(new Option(prior+'年（目录未收录）',prior));
-   byYear.value=prior;
    drawByElection();
   }catch(e){if(token===request){status.textContent='补选完整度暂不可读，不记为资料缺失。';host.replaceChildren(element('p',e.message,'data-help'))}}
  }
@@ -721,17 +714,16 @@
   const geoReport=await geoPromise;
   if(token!==request)return;lastMatrix={office,ys,results:results.map((r,i)=>applyGeographicReport(r,ys[i],office,geoReport))};filteredDraw();status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
  }
- function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor',year=null}={}){
+ function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor'}={}){
   select.value=office;countyFilter.value='';statusFilter.value='';if(nature)nature.value=mode;
-  if(byYear)byYear.value='';
   if(!dialog.open)dialog.showModal();
-  if(syncNature())refreshByElection({selectedYear:year});else refresh();
+  if(syncNature())refreshByElection();else refresh();
  }
  api.openDialog=openDialog;
  button.onclick=()=>openDialog();
  const refreshMode=()=>{if(syncNature())refreshByElection();else refresh()};
- if(nature)nature.onchange=refreshMode;if(byYear)byYear.onchange=drawByElection;
- select.onchange=()=>{if(byYear)byYear.value='';refreshMode()};
+ if(nature)nature.onchange=refreshMode;
+ select.onchange=refreshMode;
  $('historyCoverageRetry').onclick=()=>{if(syncNature())refreshByElection({reload:true});else {cache.clear();evidencePromise=null;refresh()}};
  const drawMode=()=>coverageMode==='by-election'?drawByElection():filteredDraw();
  statusFilter.onchange=drawMode;countyFilter.oninput=drawMode;
