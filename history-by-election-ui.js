@@ -151,7 +151,7 @@
   if(c.source_notes)result.append(el('p',c.source_notes,'data-help'));
   if(c.status==='district-results')result.append(el('p','现任仅指本次补缺席位，不代表候选人未担任其他职务。','data-help'));
   const rows=candidateRows(c,town);
-  if(!rows){if(town?.turnout)result.append(turnoutNode(town.turnout,true));result.append(el('p','候选人票表待补。','data-help'));return result}
+  if(!rows){if(town?.turnout)result.append(turnoutNode(town.turnout,true));result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票表待补。':'候选人票表待补。','data-help'));return result}
   const provisional=!town&&!c.turnout?c.partial_turnout:null;
   if(provisional){const note=el('p','投票统计（部分已核实／官方原表待核）：'+provisional.notes,'data-help');for(const [i,u] of provisional.sources.entries())note.append(' · ',official('来源'+(i+1),u));result.append(note)}
   result.append(turnoutNode(town?town.turnout:(c.turnout||provisional),!!town));
