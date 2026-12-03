@@ -67,3 +67,15 @@ test('checked-in by-election audit is identical to the shared live calculation',
  const audit=require('../reports/by-election-completeness.json');
  assert.deepEqual(audit,core.completeness(manifest));
 });
+test('traditional and simplified county names select identical official supplements',()=>{
+ const report=core.completeness(manifest);
+ const f=county=>core.coverageSelection(report,{county}).records.map(r=>r.id);
+ assert.deepEqual(f('桃園县'),f('桃园县'));
+ assert.deepEqual(f('花蓮县'),f('花莲县'));
+ assert.ok(f('桃园县').length&&f('花莲县').length);
+});
+test('official archive inventory keeps two distinct town elections in one term',()=>{
+ const list=manifest.contests.filter(c=>c.office==='township'&&c.district==='竹南鎮'&&c.term===16);
+ assert.deepEqual(list.map(c=>c.date).sort(),['2012-01-14','2013-02-02']);
+ assert.equal(list.filter(c=>c.status==='district-results').length,2);
+});

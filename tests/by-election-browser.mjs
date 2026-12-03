@@ -74,3 +74,43 @@ test('An incomplete catalog is visible on mobile and never treated as non-electi
  await page.locator('#historyCoverageOpen').click();
  assert.equal(await page.locator('#historyCoverageNature').inputValue(),'regular');
 });
+test('By-election maps use readable labels, fitted town focus and standard map controls and export furniture',{timeout:100000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const contest='by:mayor:2020-08-15:高雄市:all';
+ for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
+  const page=await browser.newPage({viewport});t.after(()=>page.close());
+  await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent(contest));
+  const map=page.locator('[aria-label="补选地图"]');
+  await map.locator('path[data-by-region="杉林區"]').waitFor();
+  assert.ok(await map.locator('text[data-label]').count()>5,'county overview retains town names');
+  const fit=await map.getAttribute('viewBox');
+  await page.getByRole('button',{name:'放大地图',exact:true}).filter({visible:true}).click();
+  assert.notEqual(await map.getAttribute('viewBox'),fit);
+  await page.getByRole('button',{name:'适合画布',exact:true}).filter({visible:true}).click();
+  assert.equal(await map.getAttribute('viewBox'),fit);
+  await page.locator('#byElectionTown').selectOption('杉林區');
+  await map.locator('path[data-by-region="杉林區"]').waitFor();
+  assert.equal(await map.locator('path[data-by-region]').count(),1,'like regular elections, focused town has its own map extent');
+  assert.equal(await map.locator('[data-label]').allTextContents().then(v=>v.join('')), '杉林区');
+  assert.equal(await page.locator('#primaryBoundaryLabel').textContent(),'乡镇市区边界');
+  await page.locator('#boundaryColor').evaluate(input=>{input.value='#4a6961';input.dispatchEvent(new Event('input',{bubbles:true}))});
+  assert.equal(await map.locator('path[data-by-region="杉林區"]').getAttribute('stroke'),'#4a6961');
+  await page.getByRole('button',{name:'返回选区合计',exact:true}).click();
+  await map.locator('path[data-by-region="旗山區"]').waitFor();
+  await page.locator('#byElectionTown').selectOption('杉林區');
+  await map.locator('path[data-by-region="杉林區"]').waitFor();
+  const labelSize=await map.locator('text[data-label]').evaluate(label=>parseFloat(getComputedStyle(label).fontSize)*label.getScreenCTM().a);
+  assert.ok(labelSize>=11,'labels are readable in rendered CSS pixels');
+  await page.locator('#showLabels').uncheck();
+  assert.equal(await map.locator('text[data-label]:visible').count(),0);
+  await page.locator('#showLabels').check();
+  await map.locator('text[data-label]').waitFor();
+  const scale=await map.locator('[data-decoration="scale-bar"]').getAttribute('data-distance-km');
+  await page.getByRole('button',{name:'放大地图',exact:true}).filter({visible:true}).click();
+  const [file]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'下载 SVG',exact:true}).click()]);
+  const svg=await readFile(await file.path(),'utf8');
+  assert.match(svg,/data-decoration="north-arrow"/);assert.ok(svg.includes('data-decoration="scale-bar" data-distance-km="'+scale+'"'),'export keeps the fitted map scale while displayed map is zoomed');
+  assert.match(svg,/杉林区/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ }
+});

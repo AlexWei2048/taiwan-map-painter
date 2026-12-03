@@ -2913,6 +2913,7 @@ const borderControls=[['boundaryColor','borderColor'],['boundaryHex','borderColo
 // Editing the primary control edits that same boundary tier, not an unrelated
 // hidden setting. County/town overlay controls share the corresponding setting.
 function primaryBoundaryTier(){
+ const by=window.HistoryByElection?.appearance();if(by)return by.tier;
  if(state.level==='counties'||mayorTownBoundaryOverlay()||councilCountyOverview()||townshipCountyOverview())return 'county';
  if(state.level==='towns'||state.level==='villages')return 'town';
  return 'district';
@@ -2929,10 +2930,10 @@ function borderControlKey(id,original){
  return id==='boundaryWidth'?keys.width:keys.color;
 }
 function syncBorderControls(){
- const tier=primaryBoundaryTier();
- $('primaryBoundaryLabel').textContent=(tier==='county'?'县市':tier==='town'?'乡镇市区':levelLabel(state.level))+'边界';
- $('countyBoundarySettings').hidden=tier==='county'||mayorTownBoundaryOverlay();
- $('townBoundarySettings').hidden=!['legislative','council','villages'].includes(state.level)&&!mayorTownBoundaryOverlay()&&!(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative');
+ const tier=primaryBoundaryTier(),by=window.HistoryByElection?.appearance();
+ $('primaryBoundaryLabel').textContent=(tier==='county'?'县市':tier==='town'?'乡镇市区':by?'选区':levelLabel(state.level))+'边界';
+ $('countyBoundarySettings').hidden=by?!by.countyOverlay:tier==='county'||mayorTownBoundaryOverlay();
+ $('townBoundarySettings').hidden=!!by||!['legislative','council','villages'].includes(state.level)&&!mayorTownBoundaryOverlay()&&!(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative');
  $('showTownBoundaries').checked=state.showTownBoundaries;
  for(const [id,key]of borderControls){const value=state[borderControlKey(id,key)];$(id).value=id.endsWith('Hex')?value.toUpperCase():value;}
  $('boundaryWidthValue').value=Number(state[primaryBoundaryKeys().width]).toFixed(1)+' px';

@@ -22,7 +22,7 @@
  const LEGISLATIVE_CANDIDATES='assets/history-legislative-candidates.js';
  const TREND_SCRIPTS=['history-trends.js','history-trend-summary.js','history-trends-ui.js'];
  const versions={'history-town-geometry.js':'20261202-town-clip1','assets/polygon-clipping-0.15.7.min.js':'0.15.7','history-legislative-party.js':'20261130-list-ages1','history-query-cache.js':'20261127-usability18','history-export-core.js':'20261130-trend-map-export2','history-legislative-turnout.js':'20261201-lienchiang-plains-reconciled','assets/history-legislative-candidates.js':'20261130-1992-incumbents5','history-legislative-data.js':'20261202-independent-compare1','history-compare.js':'20261203-usability3','history-compare-import.js':'20261202-archive-import2','history-coverage.js':'20261203-bycoverage1','history-observation-core.js':'20261201-observation-unified2','history-observation-ui.js':'20261203-usability2','history-core.js':'20261203-vote-tie1','history-legislative.css':'20261130-trend-map-export2','history-legislative.js':'20261202-town-clip1','history-trends-ui.js':'20261201-history-scope-fix2','history-trends.js':'20261130-township-ballots3','history-trend-summary.js':'20261126-performance-v102','history-presidential.js':'20261201-final-national-turnout1','history-presidential-turnout.js':'20261201-final-national-turnout1','history-local.js':'20261203-council-town1','history-workspace.js':'20261203-regression1','history-2022.js':'20261202-export-district-key3'};
- Object.assign(versions,{'history-by-election-core.js':'20261203-bycoverage1','history-by-election-ui.js':'20261203-bycoverage1','history-by-election.css':'20261203-by1'});
+ Object.assign(versions,{'history-by-election-core.js':'20261203-bymap2','history-by-election-ui.js':'20261203-bymap2','history-by-election.css':'20261203-bymap2'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
@@ -76,7 +76,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=loadByElectionCore().then(async core=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261203-bycoverage1');
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261203-bysurvey1');
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      const manifest=await r.json(),errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return manifest
     });

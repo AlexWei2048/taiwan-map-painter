@@ -104,7 +104,8 @@
    total:coverageStats(records),offices:Object.fromEntries(offices.map(o=>[o,coverageStats(records.filter(r=>r.office===o))])),records,tasks};
  }
  function coverageSelection(report,{office='',year:y='',county='',status=''}={}){
-  const key=s=>String(s||'').replaceAll('臺','台').replaceAll('縣','县').replaceAll('蘭','兰').replaceAll('東','东').trim();
+  const countyAliases={'臺':'台','縣':'县','蘭':'兰','東':'东','園':'园','蓮':'莲','雲':'云','連':'连','門':'门','義':'义','龍':'龙'};
+  const key=s=>String(s||'').replace(/[臺縣蘭東園蓮雲連門義龍]/g,c=>countyAliases[c]).trim();
   const scope=report.records.filter(r=>(!office||r.office===office)&&(!y||r.year===Number(y))&&(!county||key(r.county).includes(key(county))));
   const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||['gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};

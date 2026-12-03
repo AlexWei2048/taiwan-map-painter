@@ -125,7 +125,14 @@ def main():
     for c in records:
         if c['id'] not in gazettes:continue
         g={k:v for k,v in gazettes[c['id']].items() if k!='catalog'}
-        assert valid(g['candidates'],g['turnout']) and sum(r['elected'] for r in g['candidates'])==g['seats']
+        if not g:continue  # Official result announcement confirms a date, but no verified full table.
+        roster=g['candidates']
+        assert roster and len({r['number'] for r in roster})==len(roster)
+        assert all(isinstance(r['number'],int) and r['number']>0 and r['name'] and r['party']
+                   and isinstance(r['votes'],int) and r['votes']>=0 and isinstance(r['elected'],bool) for r in roster)
+        assert sum(r['elected'] for r in roster)==g['seats']
+        assert g['turnout'] is None or valid(roster,g['turnout'])
+        assert (g['turnout'] is not None or not g.get('town_results'))
         if c['status']=='district-results':
             assert sorted((v['number'],v['votes'],v['elected']) for v in c['candidates'])==sorted((v['number'],v['votes'],v['elected']) for v in g['candidates']),c['id']
         c.update(g)
