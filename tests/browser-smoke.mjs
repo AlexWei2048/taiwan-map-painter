@@ -4416,3 +4416,17 @@ test('New Taipei 2026 council town statistics appear with source and provisional
  const metric=page.locator('#historyCoverageDetail .coverage-v2-metric').filter({hasText:'分乡镇市区投票统计'});
  assert.match(await metric.textContent(),/13\/13/);
 });
+
+test('Kaohsiung 2026 council town turnout preserves provisional status and source scope',{timeout:70000},async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.goto(base+'#/history/council/2026?county='+encodeURIComponent('高雄市'));
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2026&&window.History2022View?.snapshot()?.councilTownArchive2026?.['council:64000:02']);
+ const p=await page.evaluate(()=>History2022View.snapshot().councilTownArchive2026['council:64000:02'].town_profiles.find(x=>x.valid_votes===15615));
+ assert.deepEqual([p.registered_voters,p.ballots_cast,p.valid_votes,p.invalid_votes],[24844,16011,15615,396]);
+ assert.equal(p.source_url,'https://web.cec.gov.tw/api/file/0f411348-fe8f-4064-a5c8-128941bbebdf.pdf#page=4');
+ assert.match(await page.locator('#scopeTitle').textContent(),/尚待正式公告/);
+ await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageMatrix').getByRole('button',{name:/^高雄市.*2026/}).click();
+ const metric=page.locator('#historyCoverageDetail .coverage-v2-metric').filter({hasText:'分乡镇市区投票统计'});
+ assert.match(await metric.textContent(),/15\/15/);
+});

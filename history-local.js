@@ -826,6 +826,51 @@
   }
   return out;
  }
+ // The Kaohsiung source supplies turnout, never new or replacement candidate votes.
+ const kaohsiungTownSource='sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json';
+ function reconcile2026KaohsiungCouncilTownProfiles(shard,doc){
+  const table='https://web.cec.gov.tw/api/file/0f411348-fe8f-4064-a5c8-128941bbebdf.pdf';
+  const overview='https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf';
+  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(shard.year!==2026||doc?.schemaVersion!==1||doc.year!==2026||doc.county!=='高雄市'||doc.office!=='council'||
+   doc.publication!=='provisional'||doc.source_url!==table||doc.check_source_url!==overview||
+   doc.source_sha256!=='156c5305a092b2664e3298f552f43f1dd42d8563acd08445b64798a912b6d9d2'||
+   JSON.stringify(doc.fields)!==JSON.stringify(fields)||!Array.isArray(doc.records))return {};
+  const pages=[[3],[4],[6],[8],[10],[11],[13],[15],[17],[19],[21],[22,23],[24],[25],[26]];
+  const safe=n=>Number.isSafeInteger(n)&&n>=0, contests=new Map(), current=new Map(), out={};
+  for(const p of doc.records){
+   const group=contests.get(p?.contest_id)||[];group.push(p);contests.set(p?.contest_id,group);
+  }
+  for(const r of councilTownViewData(shard).districtRows){
+   if(r.county!=='高雄市')continue;
+   const group=current.get(r.contest_id)||[];group.push(r);current.set(r.contest_id,group);
+  }
+  for(const d of shard.contests){
+   if(d.election_id!=='2026-council'||d.county_name!=='高雄市')continue;
+   const id=d.contest_id, match=/^council:64000:(0[1-9]|1[0-5])$/.exec(id);
+   const records=contests.get(id), rows=current.get(id);
+   if(!match||!records?.length||!rows?.length||!fields.every(f=>safe(d[f])))continue;
+   const valid=new Map();for(const row of rows)valid.set(row.town,(valid.get(row.town)||0)+row.votes);
+   if(records.length!==valid.size)continue;
+   const used=new Set(),profiles=[],sameScope=match[1]==='07'||match[1]==='09';
+   for(const row of records){
+    const {town,page,counts:v}=row;
+    if(!valid.has(town)||used.has(town)||!pages[Number(match[1])-1].includes(page)||!Array.isArray(v)||v.length!==4||!v.every(safe)||
+      v[2]!==valid.get(town)||v[2]+v[3]!==v[1]||v[1]>v[0])break;
+    // These two regional districts are entire, single administrative areas.
+    // Use the already published same-scope district counts, not a copied dataset.
+    if(sameScope&&(records.length!==1||d.electorate!=='regional'||d.scope_names?.length!==1||d.scope_names[0]!==town||
+       d.turnout_source?.url!==overview||d.turnout_source?.page!==2||fields.some((f,i)=>d[f]!==v[i])))break;
+    used.add(town);
+    profiles.push({town,registered_voters:sameScope?d.registered_voters:v[0],ballots_cast:sameScope?d.ballots_cast:v[1],
+     valid_votes:valid.get(town),invalid_votes:sameScope?d.invalid_votes:v[3],source_url:sameScope?overview+'#page=2':table+'#page='+page});
+   }
+   if(profiles.length!==valid.size||fields.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))continue;
+   out[id]={rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:profiles,
+    town_profile_source_url:sameScope?overview+'#page=2':table,geographic_method:sameScope?'contained_town_scope_identity':'reconciled_snapshot'};
+  }
+  return out;
+ }
  // 2026 uses its already validated official-result snapshot, not a second vote archive.
  function councilTownDetail2026(shard,id){
   if(shard.year!==2026)return {};
@@ -850,7 +895,12 @@
   if(cache.has(shard))return cache.get(shard);
   const request=(async()=>{
    if(shard.year===2026){
-    try{const r=await fetcher('sources/history-council-town-profiles-2026-new-taipei.json?v=20261203-newtaipei1');return r.ok?reconcile2026CouncilTownProfiles(shard,await r.json()):{}}catch(e){return {}}
+    const load2026=async(path,verify)=>{try{const r=await fetcher(path);return r.ok?verify(shard,await r.json()):{}}catch(e){return {}}};
+    const [newTaipei,kaohsiung]=await Promise.all([
+     load2026('sources/history-council-town-profiles-2026-new-taipei.json?v=20261203-newtaipei1',reconcile2026CouncilTownProfiles),
+     load2026(kaohsiungTownSource+'?v=20261203-kaohsiung1',reconcile2026KaohsiungCouncilTownProfiles)
+    ]);
+    return {...newTaipei,...kaohsiung};
    }
    if(shard.year===1994){
     const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{

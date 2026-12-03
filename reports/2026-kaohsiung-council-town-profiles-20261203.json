@@ -1,0 +1,21 @@
+{
+  "year": 2026,
+  "office": "council",
+  "county": "高雄市",
+  "publication_status": "provisional",
+  "source_url": "https://web.cec.gov.tw/api/file/0f411348-fe8f-4064-a5c8-128941bbebdf.pdf",
+  "district_source_url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+  "evidence": "sources/election-2026/results-staging/kaohsiung-council-town-table2-2-reviewed-20261203.json",
+  "districts": 15,
+  "district_town_groups": 114,
+  "new_below_district_groups": 112,
+  "new_below_district_fields": ["registered_voters", "ballots_cast", "invalid_votes"],
+  "whole_single_town_scopes_reused": ["council:64000:07", "council:64000:09"],
+  "unchanged_candidate_town_votes": 471,
+  "unchanged_valid_vote_totals": 114,
+  "validation": "Original tally fields and 114 valid-vote sums reconciled to existing candidate rows; all four quantities checked against 15 existing district totals. District 2 independently cross-checked 25 individual candidate vote cells. No provisional outcome, candidate data or district scope was changed.",
+  "coverage": {
+    "kaohsiung": {"before": [0, 15], "after": [15, 15]},
+    "national": {"before": [13, 221], "after": [28, 221]}
+  }
+}
