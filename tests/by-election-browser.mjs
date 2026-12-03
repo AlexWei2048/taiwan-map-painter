@@ -24,7 +24,7 @@ test('The public archive can browse, map, export and restore by-elections withou
  assert.match(await page.locator('#byElectionResult').textContent(),/7,113/);
  await page.locator('#byElectionResult img[alt="原选区当选"]').waitFor();
  await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor();
- const svg=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'下载 SVG',exact:true}).click()]);
+ const svg=await Promise.all([page.waitForEvent('download'),(async()=>{await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg').click();await page.locator('#closeExportPreview').click()})()]);
  assert.match(await readFile(await svg[0].path(),'utf8'),/高雄市.*补选|补选.*高雄市/);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.locator('#byElectionTitle').filter({hasText:'立法机构民代补选'}).waitFor();
@@ -110,7 +110,7 @@ test('By-election maps use readable labels, fitted town focus and standard map c
   await map.locator('text[data-label]').waitFor();
   const scale=await map.locator('[data-decoration="scale-bar"]').getAttribute('data-distance-km');
   await page.getByRole('button',{name:'放大地图',exact:true}).filter({visible:true}).click();
-  const [file]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'下载 SVG',exact:true}).click()]);
+  const [file]=await Promise.all([page.waitForEvent('download'),(async()=>{await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg').click();await page.locator('#closeExportPreview').click()})()]);
   const svg=await readFile(await file.path(),'utf8');
   assert.match(svg,/data-decoration="north-arrow"/);assert.ok(svg.includes('data-decoration="scale-bar" data-distance-km="'+scale+'"'),'export keeps the fitted map scale while displayed map is zoomed');
   assert.match(svg,/杉林区/);

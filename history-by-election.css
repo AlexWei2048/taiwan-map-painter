@@ -1,5 +1,5 @@
 .by-election-mode #historyControls > :not(.section-label,#historyOffice,label[for="historyOffice"],#historyNatureBox,#historyByFilters){display:none!important}
-.by-election-mode #mapWithKey,.by-election-mode #historyResultSection,.by-election-mode #districtReference,.by-election-mode .export-menu,.by-election-mode #mobileResultsJump,.by-election-mode #regionSearchTools,.by-election-mode .map-topbar{display:none!important}
+.by-election-mode #mapWithKey,.by-election-mode #historyResultSection,.by-election-mode #districtReference,.by-election-mode #mobileResultsJump,.by-election-mode #regionSearchTools,.by-election-mode .map-topbar{display:none!important}
 .by-election-pane{min-width:0;max-width:100%;overflow:hidden}
 .by-election-pane h2,.by-election-pane h3{overflow-wrap:anywhere}
 .by-election-map{margin:12px 0 22px}
@@ -31,3 +31,20 @@
 .by-election-label-index{margin-top:8px;border:1px solid #dce6dd;border-radius:7px;padding:7px 9px}
 .by-election-label-index summary{cursor:pointer;color:#315b48;font-weight:600;font-size:12px}
 .by-election-label-index ul{display:flex;flex-wrap:wrap;gap:6px 10px;list-style:none;padding:0;margin:7px 0 0}
+
+/* Match the regular history workspace and export entry; keep data isolation. */
+.by-election-pane{padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;overflow:visible}
+.by-election-pane>h2{font-size:20px;margin:4px 0 10px;color:#233d39}
+.by-election-map-stage{background:#fff;border:1px solid #dce6dd;border-radius:12px;box-shadow:0 5px 15px #284e3912}
+.by-election-map-toolbar{inset:12px 12px auto 16px;justify-content:space-between;align-items:center}
+.by-election-navigation{margin-left:auto;gap:0}
+.by-election-return{position:static;display:flex;gap:5px}
+.by-election-map-stage .by-election-map-legend{position:absolute;right:2%;bottom:20px;max-width:38%;background:#fff;border:1px solid #dce6dd;border-radius:8px;padding:8px;flex-direction:column;box-shadow:0 2px 7px #284e3910;font-size:11px}
+.by-election-map-legend li{border:0;background:transparent;padding:2px}
+.by-election-label-index.map-number-key{position:relative;inset:auto;width:100%;max-width:none;margin-top:12px;background:#fff;border-top:4px solid #26775d;border-radius:10px;padding:12px;box-sizing:border-box;transform:none;display:block}
+.by-election-label-index ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}
+.by-election-label-index li button{width:100%;background:#f1f6f2}
+.by-election-results{margin-top:12px}
+.by-election-results input[type=search]{width:100%;margin:10px 0;padding:9px;border:1px solid #dce6dd;border-radius:8px}
+.by-election-mode .export-menu{display:revert!important}
+@media(max-width:600px){.by-election-map-stage .by-election-map-legend{position:static;max-width:none;margin:8px;flex-direction:row}.by-election-map-toolbar{inset:8px 8px auto}.by-election-return{flex-wrap:wrap}.by-election-label-index ul{grid-template-columns:repeat(3,minmax(0,1fr))}}

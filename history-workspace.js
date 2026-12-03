@@ -640,11 +640,11 @@
   });
  }
  function resultForSelection(){return fullSelectionData()?.result||null}
- function renderOverviewCharts(){
-  const rootNode=el('historyOverviewCharts');if(!rootNode)return;
+ function renderSharedOverviewCharts(rootNode,currentOverview,selection){
+  if(!rootNode)return;
   rootNode.replaceChildren();
   if(!currentOverview)return;
-  const models=overviewCharts(currentOverview,{...state,electorate:'all'});
+  const models=overviewCharts(currentOverview,{...selection,electorate:'all'});
   rootNode.classList.toggle('history-overview-charts--grouped',models.some(model=>model.type==='electorate'));
   const fmt=n=>summaryFormat(n);
   const make=(tag,className,text)=>{
@@ -707,6 +707,7 @@
    rootNode.append(card);
   }
  }
+ function renderOverviewCharts(){renderSharedOverviewCharts(el('historyOverviewCharts'),currentOverview,state)}
  function renderTurnoutCards(){
   const rootNode=el('historyOverviewCards');if(!rootNode)return;
   const context=overviewContextKey();
@@ -839,7 +840,7 @@
  root.addEventListener('historysnapshotready',event=>setSnapshot(event.detail.snapshot));
  const existing=root.History2022View?.snapshot?.();if(existing)setSnapshot(existing);
  const heading=el('historyResultSection')?.querySelector('.history-result-heading');if(heading&&!el('historyExportCsv')){const button=doc.createElement('button');button.type='button';button.id='historyExportCsv';button.className='button quiet';button.textContent='导出当前结果 CSV';button.onclick=exportCsv;heading.append(button)}
- root.HistoryWorkspace={...api,activate,deactivate,restoreRouteView,selection:()=>({...state}),render,openContest,
+ root.HistoryWorkspace={...api,renderSharedOverviewCharts,activate,deactivate,restoreRouteView,selection:()=>({...state}),render,openContest,
   openContestOverview,openFeatureOverview,contestForFeature,selectedOverviewContest:()=>overviewContestId,
   selectedOverviewScope:()=>({scope:overviewScope,county:overviewCounty,area:overviewArea}),
   setSnapshot,exportCsv,result:()=>currentResult,overview:()=>currentOverview,active:()=>active};
