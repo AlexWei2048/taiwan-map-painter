@@ -290,3 +290,5 @@ test('2003 and 2007 Taichung plains indigenous council by-elections preserve ver
  const altered=JSON.parse(JSON.stringify(manifest));altered.contests.find(c=>c.id===a.id).source_url='https://example.org/';
  assert.ok(core.validate(altered).some(e=>e.includes('缺少官方来源')));
 });
+
+test('Council by-election filters preserve unknown and separate minority constituencies',()=>{const manifest={contests:[{office:'council',date:'2024-04-13',id:'a',electorate:'regional'},{office:'council',date:'2024-06-01',id:'b',electorate:'mountain'},{office:'council',date:'2024-06-01',id:'c',electorate:'unknown'}]};const B=require('../history-by-election-core.js');assert.equal(B.contestsFor(manifest,'council',2024).length,3);assert.deepEqual(B.contestsFor(manifest,'council',2024,'mountain').map(c=>c.id),['b']);assert.deepEqual(B.contestsFor(manifest,'council',2024,'unknown').map(c=>c.id),['c']);});

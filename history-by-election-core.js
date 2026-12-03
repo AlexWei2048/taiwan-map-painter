@@ -87,7 +87,7 @@
   return errors;
  }
  function years(manifest,office){return [...new Set(manifest.contests.filter(c=>c.office===office).map(year))].sort((a,b)=>b-a)}
- function contestsFor(manifest,office,y){return manifest.contests.filter(c=>c.office===office&&year(c)===Number(y)).sort(order)}
+ function contestsFor(manifest,office,y,electorate='all'){return manifest.contests.filter(c=>c.office===office&&year(c)===Number(y)&&(electorate==='all'||(c.electorate||'unknown')===electorate)).sort(order)}
  function latestForMap(contests){
   // Latest only for a given historical district; do not use this list for event totals.
   const seen=new Set();
