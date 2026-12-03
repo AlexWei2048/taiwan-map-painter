@@ -18532,10 +18532,16 @@
           "number": 1,
           "name": "楊壽",
           "gender": "男",
-          "party": "政党资料缺失",
+          "party": "無黨籍",
           "votes": 211,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=63",
+            "https://web.cec.gov.tw/api/file/a0dc4c36-86fb-424f-afa5-5c8de197ab45.pdf#page=40"
+          ],
+          "party_source_status": "official-registration-cross-checked",
+          "party_source_note": "当届结果清册推荐栏空白，选委会登记报告仅在溫建華名后注明国民党推荐；两人均登记，按未获政党推荐口径收录，不判断个人党籍。"
         },
         {
           "number": 2,
@@ -18770,7 +18776,7 @@
       "turnout_source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=65",
       "town_result_source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=67",
       "town_turnout_source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=66",
-      "source_notes": "台中市选委会第16届第7选区议员补选实录，纸本第52—56页（PDF第63—67页）载候选人、当选人、投票统计及7区分区票表。按正式候选人姓名楊壽、溫建華，楊壽推荐政党栏空白，暂留缺项；逐区候选人票、投票人数、选举人数全部与全区合计对账，零无效票。中西區为2007年行政区范围；不据此推定历史地图边界。PDF截图获取失败，依据可读官方文本及逐项算术复核。"
+      "source_notes": "台中市选委会第16届第7选区议员补选实录，纸本第52—56页（PDF第63—67页）载候选人、当选人、投票统计及7区分区票表。按正式候选人姓名楊壽、溫建華，楊壽推荐政党栏空白，暂留缺项；逐区候选人票、投票人数、选举人数全部与全区合计对账，零无效票。中西區为2007年行政区范围；不据此推定历史地图边界。PDF截图获取失败，依据可读官方文本及逐项算术复核。 2026-12-03复核选委会登记报告，二人中仅溫建華注明中国国民党推荐，结合楊壽结果清册推荐栏空白，按未获政党推荐录入无党籍。原图仍无法获取。https://web.cec.gov.tw/api/file/a0dc4c36-86fb-424f-afa5-5c8de197ab45.pdf#page=40"
     },
     {
       "id": "by:township:2007-11-10:高雄县:鳥松鄉",
@@ -19001,10 +19007,16 @@
           "number": 2,
           "name": "劉八郎",
           "gender": "男",
-          "party": "政党资料缺失",
+          "party": "無黨籍",
           "votes": 4359,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1",
+            "https://www.epochtimes.com/b5/7/7/16/n1774547.htm"
+          ],
+          "party_source_status": "official-return-contemporaneous-cross-check",
+          "party_source_note": "当届官方结果清册推荐栏空白；2007年7月16日就职报道明确区分三位候选人当届推荐与无党籍身份。"
         },
         {
           "number": 3,
@@ -19025,7 +19037,7 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1",
       "turnout_source": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
-      "source_notes": "结果清册与当选人名册逐项核对，候选人得票共21,244票，与《台中县统计要览》有效票相符。刘八郎在结果清册的推荐政党栏为空，不沿用2005年定期选举推荐。 本轮找到台中县选委会原始程序表 https://web.cec.gov.tw/api/file/e33a01b8-78e8-47d8-a031-b09bec2d2d93.pdf#page=6 ，名册编造日6月10日为投票日前20日，与现有6月30日相符；次级日期汇编所列6月23日不采用。",
+      "source_notes": "结果清册与当选人名册逐项核对，候选人得票共21,244票，与《台中县统计要览》有效票相符。刘八郎在结果清册的推荐政党栏为空，不沿用2005年定期选举推荐。 本轮找到台中县选委会原始程序表 https://web.cec.gov.tw/api/file/e33a01b8-78e8-47d8-a031-b09bec2d2d93.pdf#page=6 ，名册编造日6月10日为投票日前20日，与现有6月30日相符；次级日期汇编所列6月23日不采用。 2026-12-03同期就职报道明确刘八郎以无党籍参选，与当届清册推荐栏空白相符，补录无党籍，不使用其他届次推荐。https://www.epochtimes.com/b5/7/7/16/n1774547.htm",
       "winner_source": "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=2"
     },
     {
@@ -19681,16 +19693,16 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 7,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-03重新读取第333次会议PDF第10页文本，明确列蘇峻照；与同期登记报道的蘇○照对应，补录第18人，字形原图待核。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
       "geometry": null,
       "partial_candidate_returns": {
-        "rosterComplete": false,
+        "rosterComplete": true,
         "expectedCandidates": 18,
-        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。另1名姓名原文转录不一致，暂不录入。",
+        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。另1名姓名原文转录不一致，暂不录入。 另1名候选人官方资格审定文本作蘇峻照，暂录此字形，原图待核；名录覆盖指资格审定人数，不等同最终票表。",
         "rows": [
           {
             "number": null,
@@ -19758,6 +19770,16 @@
             "votes": null,
             "elected": null,
             "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "蘇峻照",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "sourceNote": "资格审定会议可读文本作蘇峻照，同期登记报道作蘇○照；原图未能获取，暂录官方文本字形。"
           },
           {
             "number": null,
