@@ -48,11 +48,11 @@
   "total": {
     "known": 153,
     "tickets": {
-      "checked": 120,
+      "checked": 121,
       "expected": 153
     },
     "turnout": {
-      "checked": 110,
+      "checked": 111,
       "expected": 153
     },
     "town": {
@@ -69,20 +69,20 @@
     "partialTurnoutContests": 3,
     "townRecords": 248,
     "number": {
-      "checked": 393,
-      "expected": 400
+      "checked": 394,
+      "expected": 401
     },
     "gender": {
-      "checked": 394,
-      "expected": 400
+      "checked": 395,
+      "expected": 401
     },
     "incumbent": {
-      "checked": 400,
-      "expected": 400
+      "checked": 401,
+      "expected": 401
     },
     "party": {
-      "checked": 387,
-      "expected": 400
+      "checked": 388,
+      "expected": 401
     },
     "pendingTasks": 85
   },
@@ -172,11 +172,11 @@
     "council": {
       "known": 35,
       "tickets": {
-        "checked": 15,
+        "checked": 16,
         "expected": 35
       },
       "turnout": {
-        "checked": 15,
+        "checked": 16,
         "expected": 35
       },
       "town": {
@@ -193,20 +193,20 @@
       "partialTurnoutContests": 0,
       "townRecords": 22,
       "number": {
-        "checked": 49,
-        "expected": 49
+        "checked": 50,
+        "expected": 50
       },
       "gender": {
-        "checked": 48,
-        "expected": 49
+        "checked": 49,
+        "expected": 50
       },
       "incumbent": {
-        "checked": 49,
-        "expected": 49
+        "checked": 50,
+        "expected": 50
       },
       "party": {
-        "checked": 49,
-        "expected": 49
+        "checked": 50,
+        "expected": 50
       },
       "pendingTasks": 27
     },
@@ -3874,30 +3874,30 @@
       "district": "第14选区",
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=19",
       "catalogSourceType": "supplemental-official-return",
-      "resultSource": null,
-      "turnoutSource": null,
+      "resultSource": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236",
       "townSource": null,
       "sourceReview": "na",
-      "status": "missing",
-      "tickets": "pending",
-      "turnout": "pending",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
       "town": "pending",
       "towns": 0,
       "number": {
-        "checked": 0,
-        "expected": 0
+        "checked": 1,
+        "expected": 1
       },
       "gender": {
-        "checked": 0,
-        "expected": 0
+        "checked": 1,
+        "expected": 1
       },
       "incumbent": {
-        "checked": 0,
-        "expected": 0
+        "checked": 1,
+        "expected": 1
       },
       "party": {
-        "checked": 0,
-        "expected": 0
+        "checked": 1,
+        "expected": 1
       }
     },
     {
@@ -5743,16 +5743,6 @@
       "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
     },
     {
-      "id": "by:council:2008-04-19:屏东县:14",
-      "office": "council",
-      "date": "2008-04-19",
-      "county": "屏东县",
-      "district": "第14选区",
-      "field": "tickets",
-      "priority": 1,
-      "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=19"
-    },
-    {
       "id": "by:township:2007-11-10:高雄县:鳥松鄉",
       "office": "township",
       "date": "2007-11-10",
@@ -6321,6 +6311,16 @@
       "field": "town",
       "priority": 3,
       "source": "https://web.cec.gov.tw/api/file/791c74a2-9b79-42df-8a7e-cdfa95dc24d2.pdf"
+    },
+    {
+      "id": "by:council:2008-04-19:屏东县:14",
+      "office": "council",
+      "date": "2008-04-19",
+      "county": "屏东县",
+      "district": "第14选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237"
     },
     {
       "id": "by:mayor:2007-05-12:基隆市:all",

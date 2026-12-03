@@ -18491,10 +18491,25 @@
       "electorate": "mountain",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=19",
       "catalogSourceType": "supplemental-official-return",
-      "status": "catalog-only",
-      "seats": null,
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "seats": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "李冀香",
+          "gender": "女",
+          "party": "中國國民黨",
+          "votes": 1162,
+          "elected": true,
+          "incumbent": false
+        }
+      ],
+      "turnout": {
+        "electorate": 3519,
+        "ballots": 1208,
+        "valid": 1162,
+        "invalid": 46
+      },
       "geometry": null,
       "electorateEvidence": {
         "method": "same-term-regular-election-unique-district",
@@ -18509,7 +18524,11 @@
         ],
         "notes": "补选公告（中选一字第0973100071号）明确狮子乡、枋山乡山地原住民，和同届定期选举一致。",
         "byElectionSource": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0973100071&rtype=E"
-      }
+      },
+      "result_source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237",
+      "turnout_source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236",
+      "winner_source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+      "source_notes": "2026-12-03：屏东县选举实录印刷页227、230—231分别记录号次及姓名、投票概况、全体候选人结果；中选会第377次会议明确仅1名候选人及当选得票1162，屏东县选委会第327次会议确认选举人数3519、投票1208、投票率34.33%。行政院公报中选一字第0973100151号公告姓名李冀香、女、国民党推荐、得票1162；选举实录印刷页227候选人名单与该公报姓名一致。其他页可读文本出现多个异体/识别误字，采用正式公告姓名；PDF原页截图访问失败。原有选区范围依据保留。狮子乡及枋山乡分别得票与投票统计尚未取得，不填写乡镇拆分。来源：https://web.cec.gov.tw/api/file/cf582128-072d-4545-b6fc-cf52bd3ee4d7.pdf#page=3；https://web.cec.gov.tw/api/file/9b319637-116a-4c92-ad6c-ba62114d19d7.pdf#page=2；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
     },
     {
       "id": "by:council:2007-12-22:台中市:7",
