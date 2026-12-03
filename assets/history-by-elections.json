@@ -92,11 +92,14 @@
         {
           "number": 1,
           "name": "蔡銘軒",
-          "gender": null,
+          "gender": "男",
           "party": "民主進步黨",
           "votes": 14397,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/65fca3ad-64ce-41b8-9aac-26fd731e6943.pdf#page=20"
+          ]
         },
         {
           "number": 2,
@@ -120,7 +123,8 @@
       "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
       "result_source": "https://web.cec.gov.tw/api/file/de22fadf-1983-46ac-ab79-963fcea3e930.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/de22fadf-1983-46ac-ab79-963fcea3e930.pdf",
-      "winner_source": "https://web.cec.gov.tw/api/file/9dd4fa78-e362-4dfc-9512-9b6901ed4732.pdf"
+      "winner_source": "https://web.cec.gov.tw/api/file/9dd4fa78-e362-4dfc-9512-9b6901ed4732.pdf",
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/65fca3ad-64ce-41b8-9aac-26fd731e6943.pdf#page=20"
     },
     {
       "id": "by:township:2025-01-11:屏东县:新埤鄉",
@@ -616,20 +620,26 @@
         {
           "number": 1,
           "name": "謝萬得",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 988,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
+          ]
         },
         {
           "number": 2,
           "name": "藍萬義",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 3763,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
+          ]
         },
         {
           "number": 3,
@@ -643,11 +653,14 @@
         {
           "number": 4,
           "name": "劉燦輝",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 58,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
+          ]
         }
       ],
       "turnout": {
@@ -666,7 +679,8 @@
       "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_T2.json",
       "result_source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
-      "winner_source": "https://web.cec.gov.tw/api/file/2ad2e6ba-4a34-4fce-8ed7-9b67d9ad0735.pdf"
+      "winner_source": "https://web.cec.gov.tw/api/file/2ad2e6ba-4a34-4fce-8ed7-9b67d9ad0735.pdf",
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
     },
     {
       "id": "by:council:2024-04-13:台中市:15",
@@ -962,11 +976,14 @@
         {
           "number": 1,
           "name": "吴怡农",
-          "gender": null,
+          "gender": "男",
           "party": "民主进步党",
           "votes": 54739,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
+          ]
         },
         {
           "number": 2,
@@ -980,11 +997,14 @@
         {
           "number": 3,
           "name": "萧赫麟",
-          "gender": null,
+          "gender": "男",
           "party": "无党籍",
           "votes": 542,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
+          ]
         }
       ],
       "turnout": {
@@ -999,7 +1019,8 @@
       "winner_source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
       "turnout_source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1",
       "officialThemeId": "362dd46e41a35dc9bc56093519c24ca7",
-      "officialTitle": "第10屆立法委員臺北市第3選舉區缺額補選"
+      "officialTitle": "第10屆立法委員臺北市第3選舉區缺額補選",
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
     },
     {
       "id": "by:legislative:2022-01-09:台中市:2",
@@ -3164,56 +3185,74 @@
         {
           "number": 1,
           "name": "洪麗萍",
-          "gender": null,
+          "gender": "女",
           "party": "中國國民黨",
           "votes": 5681,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+          ]
         },
         {
           "number": 2,
           "name": "陳滄江",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 6020,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+          ]
         },
         {
           "number": 3,
           "name": "蔡西湖",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 5175,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+          ]
         },
         {
           "number": 4,
           "name": "盧冠宇",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 570,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+          ]
         },
         {
           "number": 5,
           "name": "洪志恒",
-          "gender": null,
+          "gender": "男",
           "party": "金門高粱黨",
           "votes": 240,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+          ]
         },
         {
           "number": 6,
           "name": "陳玉珍",
-          "gender": null,
+          "gender": "女",
           "party": "無黨籍",
           "votes": 7117,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+          ]
         }
       ],
       "turnout": {
@@ -3235,56 +3274,74 @@
             {
               "number": 1,
               "name": "洪麗萍",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 1768,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 2,
               "name": "陳滄江",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 2024,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 3,
               "name": "蔡西湖",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 940,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 4,
               "name": "盧冠宇",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 215,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 5,
               "name": "洪志恒",
-              "gender": null,
+              "gender": "男",
               "party": "金門高粱黨",
               "votes": 90,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 6,
               "name": "陳玉珍",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 2513,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             }
           ],
           "turnout": {
@@ -3301,56 +3358,74 @@
             {
               "number": 1,
               "name": "洪麗萍",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 642,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 2,
               "name": "陳滄江",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 869,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 3,
               "name": "蔡西湖",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 611,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 4,
               "name": "盧冠宇",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 96,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 5,
               "name": "洪志恒",
-              "gender": null,
+              "gender": "男",
               "party": "金門高粱黨",
               "votes": 13,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 6,
               "name": "陳玉珍",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 1372,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             }
           ],
           "turnout": {
@@ -3367,56 +3442,74 @@
             {
               "number": 1,
               "name": "洪麗萍",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 768,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 2,
               "name": "陳滄江",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 1153,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 3,
               "name": "蔡西湖",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 2591,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 4,
               "name": "盧冠宇",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 149,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 5,
               "name": "洪志恒",
-              "gender": null,
+              "gender": "男",
               "party": "金門高粱黨",
               "votes": 43,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 6,
               "name": "陳玉珍",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 1454,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             }
           ],
           "turnout": {
@@ -3433,56 +3526,74 @@
             {
               "number": 1,
               "name": "洪麗萍",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 1095,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 2,
               "name": "陳滄江",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 1705,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 3,
               "name": "蔡西湖",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 659,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 4,
               "name": "盧冠宇",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 97,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 5,
               "name": "洪志恒",
-              "gender": null,
+              "gender": "男",
               "party": "金門高粱黨",
               "votes": 42,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 6,
               "name": "陳玉珍",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 1524,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             }
           ],
           "turnout": {
@@ -3499,56 +3610,74 @@
             {
               "number": 1,
               "name": "洪麗萍",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 1398,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 2,
               "name": "陳滄江",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 269,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 3,
               "name": "蔡西湖",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 366,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 4,
               "name": "盧冠宇",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 12,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 5,
               "name": "洪志恒",
-              "gender": null,
+              "gender": "男",
               "party": "金門高粱黨",
               "votes": 52,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 6,
               "name": "陳玉珍",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 244,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             }
           ],
           "turnout": {
@@ -3565,56 +3694,74 @@
             {
               "number": 1,
               "name": "洪麗萍",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 10,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 2,
               "name": "陳滄江",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 0,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 3,
               "name": "蔡西湖",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 8,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 4,
               "name": "盧冠宇",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 1,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 5,
               "name": "洪志恒",
-              "gender": null,
+              "gender": "男",
               "party": "金門高粱黨",
               "votes": 0,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             },
             {
               "number": 6,
               "name": "陳玉珍",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 10,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
+              ]
             }
           ],
           "turnout": {
@@ -3626,7 +3773,8 @@
         }
       ],
       "town_result_source": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf",
-      "town_turnout_source": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf"
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf",
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/62dbe8e9-4b59-4a5d-b94a-ba51626b9b67.pdf#page=1"
     },
     {
       "id": "by:legislative:2019-03-16:新北市:3",
@@ -3645,11 +3793,14 @@
         {
           "number": 1,
           "name": "蘇卿彥",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 1303,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/dae24331-a1c1-4b8d-9516-edb2a3518a49.pdf#page=12"
+          ]
         },
         {
           "number": 2,
@@ -3681,7 +3832,7 @@
       "officialTitle": "第9屆立法委員新北市第03選舉區缺額補選",
       "result_source": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf",
-      "source_notes": "三重区仅计当届该选区辖内范围，不是全区得票。",
+      "source_notes": "三重区仅计当届该选区辖内范围，不是全区得票。 候选人性别补录依据：https://web.cec.gov.tw/api/file/dae24331-a1c1-4b8d-9516-edb2a3518a49.pdf#page=12",
       "town_results": [
         {
           "name": "三重區",
@@ -3690,11 +3841,14 @@
             {
               "number": 1,
               "name": "蘇卿彥",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 1303,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/dae24331-a1c1-4b8d-9516-edb2a3518a49.pdf#page=12"
+              ]
             },
             {
               "number": 2,
@@ -4035,56 +4189,74 @@
         {
           "number": 1,
           "name": "楊筱如",
-          "gender": null,
+          "gender": "女",
           "party": "無黨籍",
           "votes": 492,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+          ]
         },
         {
           "number": 2,
           "name": "郭國文",
-          "gender": null,
+          "gender": "男",
           "party": "民主進步黨",
           "votes": 62858,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+          ]
         },
         {
           "number": 3,
           "name": "吳炳輝",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 350,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+          ]
         },
         {
           "number": 4,
           "name": "謝龍介",
-          "gender": null,
+          "gender": "男",
           "party": "中國國民黨",
           "votes": 59194,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+          ]
         },
         {
           "number": 5,
           "name": "陳筱諭",
-          "gender": null,
+          "gender": "女",
           "party": "無黨籍",
           "votes": 10424,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+          ]
         },
         {
           "number": 6,
           "name": "徐國棟",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 269,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+          ]
         }
       ],
       "turnout": {
@@ -4106,56 +4278,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 91,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 8920,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 52,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 5565,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 3527,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 36,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4172,56 +4362,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 17,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 1720,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 11,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 1466,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 457,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 3,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4238,56 +4446,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 79,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 11015,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 73,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 9830,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 1166,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 55,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4304,56 +4530,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 13,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 4851,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 37,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 3610,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 430,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 14,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4370,56 +4614,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 23,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 4260,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 30,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 3140,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 507,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 18,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4436,56 +4698,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 53,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 6758,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 21,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 8141,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 1097,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 20,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4502,56 +4782,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 73,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 8279,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 41,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 7222,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 1022,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 26,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4568,56 +4866,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 56,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 6151,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 24,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 5759,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 558,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 19,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4634,56 +4950,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 38,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 5262,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 27,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 4758,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 985,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 26,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4700,56 +5034,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 4,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 1176,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 8,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 1236,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 162,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 4,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4766,56 +5118,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 13,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 1730,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 11,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 3248,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 212,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 8,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4832,56 +5202,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 12,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 992,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 6,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 2499,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 86,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 4,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4898,56 +5286,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 14,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 978,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 7,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 1914,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 145,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 32,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -4964,56 +5370,74 @@
             {
               "number": 1,
               "name": "楊筱如",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 6,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 2,
               "name": "郭國文",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 766,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 3,
               "name": "吳炳輝",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 2,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 4,
               "name": "謝龍介",
-              "gender": null,
+              "gender": "男",
               "party": "中國國民黨",
               "votes": 806,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 5,
               "name": "陳筱諭",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 70,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             },
             {
               "number": 6,
               "name": "徐國棟",
-              "gender": null,
+              "gender": "男",
               "party": "無黨籍",
               "votes": 4,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
+              ]
             }
           ],
           "turnout": {
@@ -5025,7 +5449,8 @@
         }
       ],
       "town_result_source": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf",
-      "town_turnout_source": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf"
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf",
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/3544f682-3e6a-4a46-b10a-552caebd67bd.pdf#page=176"
     },
     {
       "id": "by:legislative:2019-01-27:台北市:2",
@@ -5044,11 +5469,14 @@
         {
           "number": 1,
           "name": "陳源奇",
-          "gender": null,
+          "gender": "男",
           "party": "全民無黨聯盟",
           "votes": 89,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/34676d00-ee15-451a-ac37-3793ad1345ac.pdf#page=1"
+          ]
         },
         {
           "number": 2,
@@ -5098,7 +5526,7 @@
       "officialTitle": "第9屆立法委員臺北市第02選舉區缺額補選",
       "result_source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
-      "source_notes": "士林区仅计当届该选区辖内范围，不是全区得票。",
+      "source_notes": "士林区仅计当届该选区辖内范围，不是全区得票。 候选人性别补录依据：https://web.cec.gov.tw/api/file/34676d00-ee15-451a-ac37-3793ad1345ac.pdf#page=1",
       "town_results": [
         {
           "name": "大同區",
@@ -5107,11 +5535,14 @@
             {
               "number": 1,
               "name": "陳源奇",
-              "gender": null,
+              "gender": "男",
               "party": "全民無黨聯盟",
               "votes": 34,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/34676d00-ee15-451a-ac37-3793ad1345ac.pdf#page=1"
+              ]
             },
             {
               "number": 2,
@@ -5164,11 +5595,14 @@
             {
               "number": 1,
               "name": "陳源奇",
-              "gender": null,
+              "gender": "男",
               "party": "全民無黨聯盟",
               "votes": 55,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/34676d00-ee15-451a-ac37-3793ad1345ac.pdf#page=1"
+              ]
             },
             {
               "number": 2,
@@ -5236,38 +5670,50 @@
         {
           "number": 1,
           "name": "邱于珊",
-          "gender": null,
+          "gender": "女",
           "party": "無黨籍",
           "votes": 2910,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+          ]
         },
         {
           "number": 2,
           "name": "林忠勝",
-          "gender": null,
+          "gender": "男",
           "party": "聯合黨",
           "votes": 157,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+          ]
         },
         {
           "number": 3,
           "name": "王義川",
-          "gender": null,
+          "gender": "男",
           "party": "民主進步黨",
           "votes": 32903,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+          ]
         },
         {
           "number": 4,
           "name": "沈智慧",
-          "gender": null,
+          "gender": "女",
           "party": "中國國民黨",
           "votes": 49230,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+          ]
         }
       ],
       "turnout": {
@@ -5289,38 +5735,50 @@
             {
               "number": 1,
               "name": "邱于珊",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 2069,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             },
             {
               "number": 2,
               "name": "林忠勝",
-              "gender": null,
+              "gender": "男",
               "party": "聯合黨",
               "votes": 94,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             },
             {
               "number": 3,
               "name": "王義川",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 21062,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             },
             {
               "number": 4,
               "name": "沈智慧",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 31500,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             }
           ],
           "turnout": {
@@ -5337,38 +5795,50 @@
             {
               "number": 1,
               "name": "邱于珊",
-              "gender": null,
+              "gender": "女",
               "party": "無黨籍",
               "votes": 841,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             },
             {
               "number": 2,
               "name": "林忠勝",
-              "gender": null,
+              "gender": "男",
               "party": "聯合黨",
               "votes": 63,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             },
             {
               "number": 3,
               "name": "王義川",
-              "gender": null,
+              "gender": "男",
               "party": "民主進步黨",
               "votes": 11841,
               "elected": false,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             },
             {
               "number": 4,
               "name": "沈智慧",
-              "gender": null,
+              "gender": "女",
               "party": "中國國民黨",
               "votes": 17730,
               "elected": true,
-              "incumbent": false
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
+              ]
             }
           ],
           "turnout": {
@@ -5381,7 +5851,8 @@
       ],
       "town_result_source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
       "town_turnout_source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
-      "winner_source": "https://web.cec.gov.tw/central/article/45353"
+      "winner_source": "https://web.cec.gov.tw/central/article/45353",
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/f4bf2e71-69e4-4e16-8bd1-46525f0beec0.pdf#page=11"
     },
     {
       "id": "by:township:2016-09-11:云林县:口湖鄉",

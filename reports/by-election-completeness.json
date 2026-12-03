@@ -65,7 +65,7 @@
       "expected": 331
     },
     "gender": {
-      "checked": 289,
+      "checked": 313,
       "expected": 331
     },
     "incumbent": {
@@ -76,7 +76,7 @@
       "checked": 310,
       "expected": 331
     },
-    "pendingTasks": 76
+    "pendingTasks": 70
   },
   "offices": {
     "legislative": {
@@ -99,7 +99,7 @@
         "expected": 105
       },
       "gender": {
-        "checked": 71,
+        "checked": 91,
         "expected": 105
       },
       "incumbent": {
@@ -110,7 +110,7 @@
         "checked": 102,
         "expected": 105
       },
-      "pendingTasks": 24
+      "pendingTasks": 20
     },
     "mayor": {
       "known": 8,
@@ -165,7 +165,7 @@
         "expected": 44
       },
       "gender": {
-        "checked": 41,
+        "checked": 44,
         "expected": 44
       },
       "incumbent": {
@@ -176,7 +176,7 @@
         "checked": 44,
         "expected": 44
       },
-      "pendingTasks": 30
+      "pendingTasks": 29
     },
     "township": {
       "known": 50,
@@ -198,7 +198,7 @@
         "expected": 162
       },
       "gender": {
-        "checked": 159,
+        "checked": 160,
         "expected": 162
       },
       "incumbent": {
@@ -209,7 +209,7 @@
         "checked": 145,
         "expected": 162
       },
-      "pendingTasks": 12
+      "pendingTasks": 11
     }
   },
   "records": [
@@ -269,7 +269,7 @@
         "expected": 2
       },
       "gender": {
-        "checked": 1,
+        "checked": 2,
         "expected": 2
       },
       "incumbent": {
@@ -473,7 +473,7 @@
         "expected": 4
       },
       "gender": {
-        "checked": 1,
+        "checked": 4,
         "expected": 4
       },
       "incumbent": {
@@ -745,7 +745,7 @@
         "expected": 3
       },
       "gender": {
-        "checked": 1,
+        "checked": 3,
         "expected": 3
       },
       "incumbent": {
@@ -1153,7 +1153,7 @@
         "expected": 6
       },
       "gender": {
-        "checked": 0,
+        "checked": 6,
         "expected": 6
       },
       "incumbent": {
@@ -1221,7 +1221,7 @@
         "expected": 3
       },
       "gender": {
-        "checked": 0,
+        "checked": 1,
         "expected": 3
       },
       "incumbent": {
@@ -1255,7 +1255,7 @@
         "expected": 6
       },
       "gender": {
-        "checked": 0,
+        "checked": 6,
         "expected": 6
       },
       "incumbent": {
@@ -1289,7 +1289,7 @@
         "expected": 4
       },
       "gender": {
-        "checked": 0,
+        "checked": 4,
         "expected": 4
       },
       "incumbent": {
@@ -1323,7 +1323,7 @@
         "expected": 5
       },
       "gender": {
-        "checked": 0,
+        "checked": 1,
         "expected": 5
       },
       "incumbent": {
@@ -4830,46 +4830,6 @@
       "source": "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Zyw5pa56Ieq5rK75b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY4My9kZWVjNTMxYi0wMjg2LTQ1ZTItOThlNC1iMDI3MGZjY2UyYzMucGRm#page=212"
     },
     {
-      "id": "by:township:2025-01-18:南投县:草屯鎮",
-      "office": "township",
-      "date": "2025-01-18",
-      "county": "南投县",
-      "district": "草屯鎮",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/de22fadf-1983-46ac-ab79-963fcea3e930.pdf"
-    },
-    {
-      "id": "by:council:2024-04-13:宜兰县:4",
-      "office": "council",
-      "date": "2024-04-13",
-      "county": "宜兰县",
-      "district": "第4选区",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf"
-    },
-    {
-      "id": "by:legislative:2023-01-08:台北市:3",
-      "office": "legislative",
-      "date": "2023-01-08",
-      "county": "台北市",
-      "district": "第3选区",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1"
-    },
-    {
-      "id": "by:legislative:2019-03-16:台南市:2",
-      "office": "legislative",
-      "date": "2019-03-16",
-      "county": "台南市",
-      "district": "第2选区",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf"
-    },
-    {
       "id": "by:legislative:2019-03-16:彰化县:1",
       "office": "legislative",
       "date": "2019-03-16",
@@ -4888,26 +4848,6 @@
       "field": "gender",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf"
-    },
-    {
-      "id": "by:legislative:2019-03-16:金门县:all",
-      "office": "legislative",
-      "date": "2019-03-16",
-      "county": "金门县",
-      "district": "金门县",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf"
-    },
-    {
-      "id": "by:legislative:2019-01-27:台中市:5",
-      "office": "legislative",
-      "date": "2019-01-27",
-      "county": "台中市",
-      "district": "第5选区",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf"
     },
     {
       "id": "by:legislative:2019-01-27:台北市:2",

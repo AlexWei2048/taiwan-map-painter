@@ -139,3 +139,8 @@ test('supplemented candidate sources preserve original vote counts and partial t
  assert.equal(j.candidates.filter(r=>r.elected).length,1);assert.equal(j.candidates.find(r=>r.elected).name,'嚴鴻邦');
  assert.ok(j.candidates.every(r=>r.incumbent===false));
 });
+
+
+test('candidate gender supplements propagate to all corresponding township rows',()=>{
+ for(const c of manifest.contests){for(const r of c.candidates||[]){if(!r.gender_sources)continue;assert.ok(['男','女'].includes(r.gender));for(const t of c.town_results||[]){const tr=t.candidates.find(x=>x.number===r.number&&x.name===r.name);assert.equal(tr.gender,r.gender);}}}
+});
