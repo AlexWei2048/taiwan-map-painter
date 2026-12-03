@@ -48,7 +48,7 @@
   "total": {
     "known": 121,
     "tickets": {
-      "checked": 98,
+      "checked": 99,
       "expected": 121
     },
     "turnout": {
@@ -61,22 +61,22 @@
     },
     "townRecords": 212,
     "number": {
-      "checked": 321,
-      "expected": 328
+      "checked": 324,
+      "expected": 331
     },
     "gender": {
-      "checked": 286,
-      "expected": 328
+      "checked": 289,
+      "expected": 331
     },
     "incumbent": {
-      "checked": 328,
-      "expected": 328
+      "checked": 331,
+      "expected": 331
     },
     "party": {
-      "checked": 297,
-      "expected": 328
+      "checked": 310,
+      "expected": 331
     },
-    "pendingTasks": 82
+    "pendingTasks": 76
   },
   "offices": {
     "legislative": {
@@ -99,7 +99,7 @@
         "expected": 105
       },
       "gender": {
-        "checked": 69,
+        "checked": 71,
         "expected": 105
       },
       "incumbent": {
@@ -107,10 +107,10 @@
         "expected": 105
       },
       "party": {
-        "checked": 98,
+        "checked": 102,
         "expected": 105
       },
-      "pendingTasks": 27
+      "pendingTasks": 24
     },
     "mayor": {
       "known": 8,
@@ -181,7 +181,7 @@
     "township": {
       "known": 50,
       "tickets": {
-        "checked": 48,
+        "checked": 49,
         "expected": 50
       },
       "turnout": {
@@ -194,22 +194,22 @@
       },
       "townRecords": 0,
       "number": {
-        "checked": 159,
-        "expected": 159
+        "checked": 162,
+        "expected": 162
       },
       "gender": {
-        "checked": 158,
-        "expected": 159
+        "checked": 159,
+        "expected": 162
       },
       "incumbent": {
-        "checked": 159,
-        "expected": 159
+        "checked": 162,
+        "expected": 162
       },
       "party": {
-        "checked": 136,
-        "expected": 159
+        "checked": 145,
+        "expected": 162
       },
-      "pendingTasks": 15
+      "pendingTasks": 12
     }
   },
   "records": [
@@ -2181,7 +2181,7 @@
         "expected": 3
       },
       "party": {
-        "checked": 2,
+        "checked": 3,
         "expected": 3
       }
     },
@@ -2215,7 +2215,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 0,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -2466,29 +2466,29 @@
       "district": "集集鎮",
       "source": "https://web.cec.gov.tw/ntec/article/52224",
       "catalogSourceType": "supplemental-official-return",
-      "resultSource": null,
+      "resultSource": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
       "turnoutSource": null,
       "townSource": null,
-      "status": "missing",
-      "tickets": "pending",
+      "status": "partial",
+      "tickets": "verified",
       "turnout": "pending",
       "town": "na",
       "towns": 0,
       "number": {
-        "checked": 0,
-        "expected": 0
+        "checked": 3,
+        "expected": 3
       },
       "gender": {
-        "checked": 0,
-        "expected": 0
+        "checked": 1,
+        "expected": 3
       },
       "incumbent": {
-        "checked": 0,
-        "expected": 0
+        "checked": 3,
+        "expected": 3
       },
       "party": {
-        "checked": 0,
-        "expected": 0
+        "checked": 3,
+        "expected": 3
       }
     },
     {
@@ -2521,7 +2521,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 0,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -2691,7 +2691,7 @@
         "expected": 3
       },
       "party": {
-        "checked": 2,
+        "checked": 3,
         "expected": 3
       }
     },
@@ -3915,7 +3915,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 0,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -3941,7 +3941,7 @@
         "expected": 2
       },
       "gender": {
-        "checked": 0,
+        "checked": 2,
         "expected": 2
       },
       "incumbent": {
@@ -3949,7 +3949,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 0,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -4340,16 +4340,6 @@
       "source": "https://web.cec.gov.tw/central/article/13930"
     },
     {
-      "id": "by:township:2011-09-17:南投县:集集鎮",
-      "office": "township",
-      "date": "2011-09-17",
-      "county": "南投县",
-      "district": "集集鎮",
-      "field": "tickets",
-      "priority": 1,
-      "source": "https://web.cec.gov.tw/ntec/article/52224"
-    },
-    {
       "id": "by:council:2008-04-19:屏东县:14",
       "office": "council",
       "date": "2008-04-19",
@@ -4558,6 +4548,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=2"
+    },
+    {
+      "id": "by:township:2011-09-17:南投县:集集鎮",
+      "office": "township",
+      "date": "2011-09-17",
+      "county": "南投县",
+      "district": "集集鎮",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
     },
     {
       "id": "by:mayor:2006-04-01:台东县:all",
@@ -4920,26 +4920,6 @@
       "source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf"
     },
     {
-      "id": "by:township:2012-09-08:宜兰县:礁溪鄉",
-      "office": "township",
-      "date": "2012-09-08",
-      "county": "宜兰县",
-      "district": "礁溪鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/4204fb76-14ee-44b9-826b-8dbb2b6ad6a2.pdf"
-    },
-    {
-      "id": "by:township:2012-08-18:台东县:海端鄉",
-      "office": "township",
-      "date": "2012-08-18",
-      "county": "台东县",
-      "district": "海端鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/c1824c37-ba7f-4ab6-bede-42704b3fb8cd.pdf"
-    },
-    {
       "id": "by:township:2012-08-11:花莲县:壽豐鄉",
       "office": "township",
       "date": "2012-08-11",
@@ -4950,14 +4930,14 @@
       "source": "https://web.cec.gov.tw/api/file/ad5dda6c-b228-484e-9e7b-2717c491976a.pdf"
     },
     {
-      "id": "by:township:2011-08-27:云林县:斗六市",
+      "id": "by:township:2011-09-17:南投县:集集鎮",
       "office": "township",
-      "date": "2011-08-27",
-      "county": "云林县",
-      "district": "斗六市",
-      "field": "party",
+      "date": "2011-09-17",
+      "county": "南投县",
+      "district": "集集鎮",
+      "field": "gender",
       "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/7a77810c-2031-4ed8-9283-408731d3e46b.pdf"
+      "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
     },
     {
       "id": "by:township:2011-07-09:台东县:達仁鄉",
@@ -4988,16 +4968,6 @@
       "field": "party",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/47db316e-3f7d-49d9-9340-3e2b6233297d.pdf"
-    },
-    {
-      "id": "by:township:2011-03-26:彰化县:二水鄉",
-      "office": "township",
-      "date": "2011-03-26",
-      "county": "彰化县",
-      "district": "二水鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/2ef5afd1-b629-4c63-9c7d-f254ad276c9d.pdf"
     },
     {
       "id": "by:township:2011-03-12:花莲县:光復鄉",
@@ -5105,16 +5075,6 @@
       "date": "1998-01-24",
       "county": "新竹县",
       "district": "新竹县",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
-    },
-    {
-      "id": "by:legislative:1998-01-24:新竹县:all",
-      "office": "legislative",
-      "date": "1998-01-24",
-      "county": "新竹县",
-      "district": "新竹县",
       "field": "gender",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
@@ -5126,26 +5086,6 @@
       "county": "嘉义市",
       "district": "嘉义市",
       "field": "number",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
-    },
-    {
-      "id": "by:legislative:1997-11-29:嘉义市:all",
-      "office": "legislative",
-      "date": "1997-11-29",
-      "county": "嘉义市",
-      "district": "嘉义市",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
-    },
-    {
-      "id": "by:legislative:1997-11-29:嘉义市:all",
-      "office": "legislative",
-      "date": "1997-11-29",
-      "county": "嘉义市",
-      "district": "嘉义市",
-      "field": "gender",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
     }

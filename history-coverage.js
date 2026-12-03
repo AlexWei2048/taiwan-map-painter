@@ -569,7 +569,7 @@
    const row=element('tr'),reg=element('td'),source=element('td'),url=root.SiteRouting.format({mode:'history',office:r.office,year:r.year,nature:'by-election',byContest:r.id});
    reg.append(link(r.district===r.county?r.county:r.county+' · '+r.district,url));
    for(const [name,ref] of [['官方目录',r.source],['票表',r.resultSource],['投票概况',r.turnoutSource],['乡镇明细',r.townSource]]){
-    if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(ref))continue;
+    if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?(?:gov\.tw|electionsarchive\.com|zh\.wikipedia\.org)\//.test(ref))continue;
     if(source.childNodes.length)source.append(' · ');const a=link(name,ref);a.target='_blank';a.rel='noopener noreferrer';source.append(a);
    }
    const gaps=[['号次',r.number],['政党',r.party],['性别',r.gender],['现任',r.incumbent]].filter(([,v])=>v.checked<v.expected).map(([k,v])=>k+' '+(v.expected-v.checked)+'条');

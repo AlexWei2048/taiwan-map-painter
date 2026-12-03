@@ -8982,10 +8982,14 @@
           "number": 1,
           "name": "林成功",
           "gender": "男",
-          "party": "政党资料缺失",
+          "party": "無黨籍",
           "votes": 3872,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://news.pts.org.tw/article/220554",
+            "https://n.yam.com/Article/20120909790212"
+          ]
         },
         {
           "number": 2,
@@ -9014,7 +9018,8 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/4204fb76-14ee-44b9-826b-8dbb2b6ad6a2.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/4204fb76-14ee-44b9-826b-8dbb2b6ad6a2.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/4204fb76-14ee-44b9-826b-8dbb2b6ad6a2.pdf",
+      "source_notes": "公视与同期中央社报道等确认林成功以无党籍参选。 https://news.pts.org.tw/article/220554 https://n.yam.com/Article/20120909790212"
     },
     {
       "id": "by:township:2012-08-18:台东县:海端鄉",
@@ -9035,19 +9040,25 @@
           "number": 1,
           "name": "胡金至",
           "gender": "男",
-          "party": "政党资料缺失",
+          "party": "無黨籍",
           "votes": 725,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://web.cec.gov.tw/api/file/98c047cd-ff1a-4765-b0ac-6a1125434111.pdf#page=102"
+          ]
         },
         {
           "number": 2,
           "name": "余忠義",
           "gender": "男",
-          "party": "政党资料缺失",
+          "party": "無黨籍",
           "votes": 799,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://web.cec.gov.tw/api/file/98c047cd-ff1a-4765-b0ac-6a1125434111.pdf#page=102"
+          ]
         }
       ],
       "turnout": {
@@ -9058,7 +9069,8 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/c1824c37-ba7f-4ab6-bede-42704b3fb8cd.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/c1824c37-ba7f-4ab6-bede-42704b3fb8cd.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/c1824c37-ba7f-4ab6-bede-42704b3fb8cd.pdf",
+      "source_notes": "台东县选举实录第102页正式结果清册明确列两人推荐政党为无；不据原空栏推断。 https://web.cec.gov.tw/api/file/98c047cd-ff1a-4765-b0ac-6a1125434111.pdf#page=102"
     },
     {
       "id": "by:township:2012-08-11:花莲县:壽豐鄉",
@@ -9340,7 +9352,8 @@
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "source_notes": "同期中国时报报道黄健彰4130票，维基百科4131票；其余五人票数一致。保留待核，不混用。https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html；https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
     },
     {
       "id": "by:township:2011-09-17:南投县:集集鎮",
@@ -9354,11 +9367,42 @@
       "electorate": "regional",
       "source_url": "https://web.cec.gov.tw/ntec/article/52224",
       "catalogSourceType": "supplemental-official-return",
-      "status": "catalog-only",
-      "seats": null,
-      "candidates": null,
+      "status": "district-results",
+      "seats": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "嚴鴻邦",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 2079,
+          "elected": true,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "陳榮森",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 1397,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 3,
+          "name": "蔡鋒河",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 2036,
+          "elected": false,
+          "incumbent": false
+        }
+      ],
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "result_source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
+      "winner_source": "https://web.cec.gov.tw/ntec/article/4086",
+      "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。同期抽签报道确认三人号次，选前报道确认国民党未提名、三人均未获政党推荐。其余两人票数暂取维基百科，尚未独立核对官方全票表；不将投票统计或未确认性别补为推测值。来源：https://news.tnn.tw/news.html?c=1&id=31736；https://www.5ch.com.tw/news.php?act=view&id=32467"
     },
     {
       "id": "by:township:2011-08-27:云林县:斗六市",
@@ -9379,19 +9423,27 @@
           "number": 1,
           "name": "謝淑亞",
           "gender": "女",
-          "party": "政党资料缺失",
+          "party": "中國國民黨",
           "votes": 19215,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://news.pts.org.tw/article/185167",
+            "https://news.pts.org.tw/article/189337"
+          ]
         },
         {
           "number": 2,
           "name": "張聰明",
           "gender": "男",
-          "party": "政党资料缺失",
+          "party": "民主進步黨",
           "votes": 17192,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://news.pts.org.tw/article/185167",
+            "https://news.pts.org.tw/article/189337"
+          ]
         }
       ],
       "turnout": {
@@ -9402,7 +9454,8 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/7a77810c-2031-4ed8-9283-408731d3e46b.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/7a77810c-2031-4ed8-9283-408731d3e46b.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/7a77810c-2031-4ed8-9283-408731d3e46b.pdf",
+      "source_notes": "公视同期登记及当选报道明确两党提名；得票数保留官方清册。 https://news.pts.org.tw/article/185167 https://news.pts.org.tw/article/189337"
     },
     {
       "id": "by:township:2011-07-16:彰化县:北斗鎮",
@@ -9653,10 +9706,14 @@
           "number": 3,
           "name": "葉淑玲",
           "gender": "女",
-          "party": "政党资料缺失",
+          "party": "無黨籍",
           "votes": 3190,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://tw.news.yahoo.com/彰化二水鄉長補選-許文耀當選-20110326-053434-125.html",
+            "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+          ]
         }
       ],
       "turnout": {
@@ -9667,7 +9724,8 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/2ef5afd1-b629-4c63-9c7d-f254ad276c9d.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/2ef5afd1-b629-4c63-9c7d-f254ad276c9d.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/2ef5afd1-b629-4c63-9c7d-f254ad276c9d.pdf",
+      "source_notes": "同期中央社报道明确其参选身份，票数保留原清册。 https://tw.news.yahoo.com/彰化二水鄉長補選-許文耀當選-20110326-053434-125.html https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
     },
     {
       "id": "by:township:2011-03-12:苗栗县:三義鄉",
@@ -14450,26 +14508,34 @@
           "number": null,
           "name": "范振宗",
           "gender": null,
-          "party": "政党资料缺失",
+          "party": "民主進步黨",
           "votes": 96302,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://zh.wikipedia.org/wiki/新竹縣立法委員選舉區",
+            "https://www.ly.gov.tw/Pages/List.aspx?nodeid=858"
+          ]
         },
         {
           "number": null,
           "name": "陳濬全",
           "gender": null,
-          "party": "政党资料缺失",
+          "party": "中國國民黨",
           "votes": 84230,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://zh.wikipedia.org/wiki/新竹縣立法委員選舉區",
+            "https://www.ly.gov.tw/Pages/List.aspx?nodeid=858"
+          ]
         }
       ],
       "turnout": null,
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "winner_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
-      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。候选人姓名采用审定结果原文「陳濬全」。"
+      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。候选人姓名采用审定结果原文「陳濬全」。 补选史料列两人政党；第三届民代名录确认范振宗政党。陈濬全推荐政党为次级资料补录，原票数保留。 https://zh.wikipedia.org/wiki/新竹縣立法委員選舉區 https://www.ly.gov.tw/Pages/List.aspx?nodeid=858"
     },
     {
       "id": "by:legislative:1998-01-24:基隆市:all",
@@ -14538,27 +14604,41 @@
         {
           "number": null,
           "name": "蔡同榮",
-          "gender": null,
-          "party": "政党资料缺失",
+          "gender": "男",
+          "party": "民主進步黨",
           "votes": 63801,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選",
+            "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+          ],
+          "gender_sources": [
+            "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+          ]
         },
         {
           "number": null,
           "name": "黃敏惠",
-          "gender": null,
-          "party": "政党资料缺失",
+          "gender": "女",
+          "party": "中國國民黨",
           "votes": 50616,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選",
+            "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+          ],
+          "gender_sources": [
+            "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+          ]
         }
       ],
       "turnout": null,
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
       "winner_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
-      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。"
+      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 补选史料明确两党对决；性别由中选会同一选区其他届次候选人记录核对。号次仍待查。 https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選 https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
     },
     {
       "id": "by:mayor:1997-03-15:桃園县:all",

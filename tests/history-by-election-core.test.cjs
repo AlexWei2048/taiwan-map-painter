@@ -129,3 +129,13 @@ test('by-election incumbency is seat-specific and does not create identity gaps'
  const bad=structuredClone(c);bad.candidates[0].incumbent=true;
  assert.match(core.validate({...manifest,contests:[bad]}).join(' '),/补缺席位/);
 });
+
+
+test('supplemented candidate sources preserve original vote counts and partial turnout',()=>{
+ const hai=manifest.contests.find(c=>c.date==='2012-08-18'&&c.district==='海端鄉');
+ assert.deepEqual(hai.candidates.map(r=>[r.party,r.votes]),[['無黨籍',725],['無黨籍',799]]);
+ const j=manifest.contests.find(c=>c.date==='2011-09-17'&&c.district==='集集鎮');
+ assert.equal(j.turnout,null);assert.equal(j.candidates.reduce((s,r)=>s+r.votes,0),5512);
+ assert.equal(j.candidates.filter(r=>r.elected).length,1);assert.equal(j.candidates.find(r=>r.elected).name,'嚴鴻邦');
+ assert.ok(j.candidates.every(r=>r.incumbent===false));
+});
