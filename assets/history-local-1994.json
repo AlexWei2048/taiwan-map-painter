@@ -23524,7 +23524,7 @@
             "blob_sha": "6899aae0a83753408ffc6e33f5382446e12e1d0c",
             "gender": "男"
           },
-          "gender_corroboration_url": "https://mldigest.blogspot.com/?m=0",
+          "gender_corroboration_url": "https://tw.news.yahoo.com/news/%E4%B8%89%E7%BE%A9%E9%84%89%E9%95%B7%E8%A3%9C%E9%81%B8-%E5%BE%90%E6%96%87%E9%81%943%E6%8A%AB%E6%88%B0%E8%A2%8D-%E8%88%87%E9%84%AD%E6%B7%91%E5%A6%82%E7%8E%8B%E6%8B%9A%E7%8E%8B-20110123-110143-607.html",
           "gender_evidence_tier": "official_return_existing_snapshot_crosschecked_identity"
         }
       ]
@@ -24151,7 +24151,7 @@
           "incumbent_source_locator": "當屆投票敘述明確認定余振瑩為尋求連任的在任鄉長，表4-2-3任期連續覆蓋投票日；非僅依前屆當選或後任履歷推定",
           "source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
           "source_locator": "第十二屆太平鄉長三名參選人與余振瑩勝選敘述",
-          "evidence_note": "非當屆原始結果表；姓名與落選、非現任狀態可由當屆敘述確認，號次/票數/性別/推薦政黨均未取得；不將1991國代或後屆參選資料轉填。 2026-12-03：僅以2002及2010同地選舉記錄補性別，其他屆次號次、票數、政黨未轉填。",
+          "evidence_note": "非當屆原始結果表；姓名與落選、非現任狀態可由當屆敘述確認。2026-12-03：2002及2010同地同名參選資料均為男，暫以跨屆身份推論補性別；1994當屆性別原件仍缺，其他屆次號次、票數、政黨未轉填。",
           "gender_source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
           "gender_source_locator": "2002年臺中縣議員第8選舉區（太平市）11號謝扶憲，性別男；2010年太平區頭汴里里長2號同名參選人亦明載男。1994太平市志原始姓名與同一行政區及後兩屆同名選舉記錄交叉核對；非1994年當屆性別原件。",
           "gender_method": "cross_election_exact_name_same_locality_two_records",
@@ -28695,7 +28695,7 @@
       "source_url": "https://zh.wikipedia.org/wiki/虎尾鎮",
       "source_locator": "1993年3月日記明載虎尾鎮長張世和；歷任首長表第11、12任姓名合併列。",
       "evidence_tier": "secondary_term_roster_with_identity_corroboration",
-      "validation_note": "非當屆開票表。第12屆姓名依歷任首長表合併欄推定，現任依相鄰任期推定，待原始選舉實錄複核；票數、號次及當屆推薦政黨留空。 2026-12-03：已取得官方統計年報確認當選者及完整四項投票統計，逐人票數、號次、推薦政黨仍未取得。",
+      "validation_note": "113年及112年官方統計年報確認第11、12屆當選人均為張世和，並提供第12屆完整四項投票統計；現任依連續任期核對，仍非逐日任免原件。逐人票數、號次、推薦政黨未取得。",
       "corroboration_url": "https://books.masterhsingyun.org/ArticleDetail/artcle2381",
       "additional_corroboration_url": "https://tcmb.culture.tw/zh-tw/detail?id=159740&indexCode=Culture_Invisible",
       "winners": [
@@ -28717,7 +28717,8 @@
           "gender_corroboration_url": "https://tcmb.culture.tw/zh-tw/detail?id=159740&indexCode=Culture_Invisible",
           "winner_source_url": "https://ws.yunlin.gov.tw/Download.ashx?n=6JmO5bC%2B6Y6uMTEz5bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTMyL3JlbGZpbGUvMjA5MTgvNDU2NDk3LzZlMzBhMjJhLTgzZTAtNDlmMC04MmQ5LWEyMmY3Y2VlMWI3Ni5wZGY%3D#page=65",
           "winner_source_locator": "113年虎尾鎮統計年報表3-6，印刷頁44–45（PDF第64–65頁），第12屆83年1月29日明列張世和當選，前第11屆亦為張世和。",
-          "winner_evidence_tier": "official_statistical_yearbook_explicit_winner"
+          "winner_evidence_tier": "official_statistical_yearbook_explicit_winner",
+          "winner_corroboration_url": "https://ws.yunlin.gov.tw/Download.ashx?n=6JmO5bC%2B6Y6uMTEy5bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTMyL3JlbGZpbGUvMjA5MTgvNDU2NDk3L2JkZDgyNmU3LTJjYmItNGJjMy1iMGFlLTUxNTZjOWNkYmJmNC5wZGY%3D#page=65"
         }
       ]
     },
@@ -29433,7 +29434,15 @@
           "turnout_pct": 75.69
         }
       ],
-      "validation_note": "選舉人數43,985、投票數33,293、有效32,341、無效952；有效加無效等於投票數，計算投票率75.69%與原表一致。3名候選人皆男，但僅有當選人姓名；不將有效票當作當選人票數。PDF截圖未取得，採可讀文字核對。"
+      "validation_note": "選舉人數43,985、投票數33,293、有效32,341、無效952；有效加無效等於投票數，計算投票率75.69%與原表一致。3名候選人皆男，但僅有當選人姓名；不將有效票當作當選人票數。PDF截圖未取得，採可讀文字核對。",
+      "profile_totals": [
+        43985,
+        33293,
+        32341,
+        952
+      ],
+      "corroboration_url": "https://ws.yunlin.gov.tw/Download.ashx?n=6JmO5bC%2B6Y6uMTEy5bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTMyL3JlbGZpbGUvMjA5MTgvNDU2NDk3L2JkZDgyNmU3LTJjYmItNGJjMy1iMGFlLTUxNTZjOWNkYmJmNC5wZGY%3D",
+      "corroboration_locator": "112年虎尾鎮統計年報表3-6，印刷頁44–45，PDF第64–65頁；與113年版同列數字、候選人數及當選人完全一致。本輪兩版文字核對，PDF截圖仍未取得。"
     }
   ]
 }
