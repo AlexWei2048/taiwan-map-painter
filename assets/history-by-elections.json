@@ -18217,8 +18217,10 @@
           "elected": false,
           "incumbent": false,
           "gender_sources": [
-            "https://votetw.com/data/candidate/%E6%9D%9C%E5%8D%B4"
-          ]
+            "https://votetw.com/data/election/19941201J1F2?%E7%9C%81%E5%B8%82=01&%E7%B8%A3%E5%B8%82=017&%E9%84%89%E9%8E%AE%E5%B8%82%E5%8D%80=007",
+            "https://tm.ncl.edu.tw/article?u=017_087_0000838190"
+          ],
+          "gender_source_status": "cross-checked-other-records"
         },
         {
           "number": null,
@@ -18229,15 +18231,17 @@
           "elected": false,
           "incumbent": false,
           "gender_sources": [
-            "https://votetw.com/data/candidate/%E5%BE%90%E5%B0%91%E8%90%8D"
-          ]
+            "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3DI8888888888iii%28%28",
+            "https://votetw.com/data/candidate/%E6%B1%9F%E9%91%92%E8%82%B2"
+          ],
+          "gender_source_status": "cross-checked-other-records"
         }
       ],
       "turnout": null,
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "winner_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
-      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 其他届次同市选举数据库补录：https://votetw.com/data/candidate/%E4%BD%95%E8%81%96%E9%9A%86 1994省议员同人选举资料补录：https://votetw.com/data/candidate/%E6%9D%9C%E5%8D%B4 1998年底同市民代选举资料补录：https://votetw.com/data/candidate/%E5%BE%90%E5%B0%91%E8%90%8D 回顾报道明确1998补选代表国民党，历史民代名录交叉核对；正式推荐书仍待查。 https://m.cnyes.com/news/print/861936 https://www.taiwan-database.net/LL-M05.htm"
+      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 其他届次同市选举数据库补录：https://votetw.com/data/candidate/%E4%BD%95%E8%81%96%E9%9A%86 1994省议员同人选举资料补录：https://votetw.com/data/candidate/%E6%9D%9C%E5%8D%B4 1998年底同市民代选举资料补录：https://votetw.com/data/candidate/%E5%BE%90%E5%B0%91%E8%90%8D 回顾报道明确1998补选代表国民党，历史民代名录交叉核对；正式推荐书仍待查。 https://m.cnyes.com/news/print/861936 https://www.taiwan-database.net/LL-M05.htm 另据1998年中选会第237次会议确认三名登记候选人；政大1995年基隆民代票表及1994年省议员票表直接列明李彌、程惠卿性别。两人其他届次政党不能替代当届推荐，仍待核。会议：https://web.cec.gov.tw/api/file/6ee6906d-53d9-40b7-ae63-e6ec40089422.pdf#page=9 。"
     },
     {
       "id": "by:legislative:1997-11-29:嘉义市:all",
@@ -18466,7 +18470,11 @@
           "party": "民主進步黨",
           "votes": 11957,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://www.dpp.org.tw/content_print/media/2241"
+          ],
+          "party_source_status": "contemporaneous-party-nomination"
         },
         {
           "number": 2,
