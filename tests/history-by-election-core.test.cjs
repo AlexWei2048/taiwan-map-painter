@@ -144,3 +144,11 @@ test('supplemented candidate sources preserve original vote counts and partial t
 test('candidate gender supplements propagate to all corresponding township rows',()=>{
  for(const c of manifest.contests){for(const r of c.candidates||[]){if(!r.gender_sources)continue;assert.ok(['男','女'].includes(r.gender));for(const t of c.town_results||[]){const tr=t.candidates.find(x=>x.number===r.number&&x.name===r.name);assert.equal(tr.gender,r.gender);}}}
 });
+
+
+test('2019 three by-election bulletins reconcile candidate gender fields',()=>{
+ for(const id of ['by:legislative:2019-03-16:新北市:3','by:legislative:2019-03-16:彰化县:1','by:legislative:2019-01-27:台北市:2']){
+  const c=manifest.contests.find(c=>c.id===id);assert.ok(c.candidates.every(r=>['男','女'].includes(r.gender)));
+  for(const t of c.town_results||[])for(const r of t.candidates)assert.equal(r.gender,c.candidates.find(x=>x.number===r.number).gender);
+ }
+});
