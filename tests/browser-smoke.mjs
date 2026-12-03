@@ -3051,8 +3051,15 @@ test('Published-only 2026 results can load in history, switch offices and return
  assert.equal(await page.locator('#historyYear').inputValue(),'2026');
  await page.locator('#historyOffice').selectOption('council');
  assert.equal(await page.locator('#historyYear').inputValue(),'2026');
+ // The workspace result index is available before the council map has finished loading.
+ await page.waitForFunction(()=>document.querySelector('#historyLoadStatus').hidden&&
+  History2022View.snapshot()?.year===2026&&History2022View.snapshot()?.councilTownData);
  await page.locator('#historyCounty').selectOption('台北市');
- await page.waitForFunction(()=>HistoryWorkspace?.result()?.contests?.length>0);
+ await page.waitForFunction(()=>{
+  const result=HistoryWorkspace.result();
+  return result?.contests.length>0&&result.contests.every(x=>x.county_name==='台北市')&&
+   document.querySelectorAll('#regions path[data-region]').length>0;
+ });
  const filtered=await page.evaluate(()=>({
   year:HistoryWorkspace.result().index.snapshot.year,
   counties:[...new Set(HistoryWorkspace.result().contests.map(x=>x.county_name))],
