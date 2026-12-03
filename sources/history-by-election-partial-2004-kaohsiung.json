@@ -3,7 +3,7 @@
   "county": "高雄市",
   "status": "partial-evidence",
   "checkedOn": "2026-12-03",
-  "notes": "市级总计来自市府统计表，不可拆填至各选区；候选名单为同期登记报道，未取得正式候选人清册，不证明最终参选名单及号次；当选名单来自开票报道，异体字及缺字待官方公告核验。名单顺序并非号次。未获得逐人票数、各区投票统计，不得升级完整度。市府PDF截图访问失败，按可读文本记录。 2026-12-03取得中选会第333次会议资格审定文本与议会官方补选当选人历史名录；正式姓名可交叉核定46人，另1人待核字形。候选人部分资料接入主数据，不将资格审定名单冒充最终完整票表。 本轮补录第5选区第18人蘇峻照（资格审定文本可读，字形原图待核），47名登记名录均有记录。",
+  "notes": "市级总计来自市府统计表，不可拆填至各选区；候选名单为同期登记报道，未取得正式候选人清册，不证明最终参选名单及号次；当选名单来自开票报道，异体字及缺字待官方公告核验。名单顺序并非号次。未获得逐人票数、各区投票统计，不得升级完整度。市府PDF截图访问失败，按可读文本记录。 2026-12-03取得中选会第333次会议资格审定文本与议会官方补选当选人历史名录；正式姓名可交叉核定46人，另1人待核字形。候选人部分资料接入主数据，不将资格审定名单冒充最终完整票表。 本轮补录第5选区第18人蘇峻照（资格审定文本可读，字形原图待核），47名登记名录均有记录。 2026-12-03：逐区登记报道补齐47名性别、26名明确推荐政党；其余21名不将未获推荐或其他政党合并项视为无党籍。官方当选名录核定18名当选，余29名登记人未当选；最终正式号次、得票及区级统计仍缺。",
   "sources": {
     "cityStatistics": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221667/158fe76d-9471-474b-926e-011b14c301f7.pdf#page=39",
     "registration": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
@@ -50,7 +50,15 @@
       "verifiedNames": 9,
       "verifiedWinners": 3,
       "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
-      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+      "registrationIdentityReview": {
+        "source": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+        "genderCount": 9,
+        "explicitPartyCount": 6,
+        "winnerStatusCount": 9,
+        "sourceStatus": "secondary-registration-and-official-winner-roster",
+        "finalTicketPending": true
+      }
     },
     {
       "contestId": "by:council:2004-07-17:高雄市:3",
@@ -78,7 +86,15 @@
       "verifiedNames": 7,
       "verifiedWinners": 4,
       "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
-      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+      "registrationIdentityReview": {
+        "source": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+        "genderCount": 7,
+        "explicitPartyCount": 5,
+        "winnerStatusCount": 7,
+        "sourceStatus": "secondary-registration-and-official-winner-roster",
+        "finalTicketPending": true
+      }
     },
     {
       "contestId": "by:council:2004-07-17:高雄市:4",
@@ -106,7 +122,15 @@
       "verifiedNames": 8,
       "verifiedWinners": 3,
       "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
-      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+      "registrationIdentityReview": {
+        "source": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+        "genderCount": 8,
+        "explicitPartyCount": 5,
+        "winnerStatusCount": 8,
+        "sourceStatus": "secondary-registration-and-official-winner-roster",
+        "finalTicketPending": true
+      }
     },
     {
       "contestId": "by:council:2004-07-17:高雄市:5",
@@ -154,6 +178,14 @@
         "officialText": "蘇峻照",
         "status": "official-text-recorded-image-pending",
         "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+      },
+      "registrationIdentityReview": {
+        "source": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+        "genderCount": 18,
+        "explicitPartyCount": 8,
+        "winnerStatusCount": 18,
+        "sourceStatus": "secondary-registration-and-official-winner-roster",
+        "finalTicketPending": true
       }
     },
     {
@@ -177,7 +209,15 @@
       "verifiedNames": 5,
       "verifiedWinners": 1,
       "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
-      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+      "registrationIdentityReview": {
+        "source": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+        "genderCount": 5,
+        "explicitPartyCount": 2,
+        "winnerStatusCount": 5,
+        "sourceStatus": "secondary-registration-and-official-winner-roster",
+        "finalTicketPending": true
+      }
     }
   ]
 }
