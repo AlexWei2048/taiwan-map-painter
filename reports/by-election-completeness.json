@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 6,
+    "supplemental": 7,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,33 +46,33 @@
     }
   },
   "total": {
-    "known": 53,
+    "known": 54,
     "tickets": {
-      "checked": 49,
-      "expected": 53
+      "checked": 50,
+      "expected": 54
     },
     "turnout": {
-      "checked": 49,
-      "expected": 53
+      "checked": 50,
+      "expected": 54
     },
     "town": {
       "checked": 25,
-      "expected": 40
+      "expected": 41
     },
     "townRecords": 193,
     "gender": {
-      "checked": 139,
-      "expected": 172
+      "checked": 144,
+      "expected": 177
     },
     "incumbent": {
       "checked": 58,
-      "expected": 172
+      "expected": 177
     },
     "party": {
-      "checked": 172,
-      "expected": 172
+      "checked": 177,
+      "expected": 177
     },
-    "pendingTasks": 54
+    "pendingTasks": 56
   },
   "offices": {
     "legislative": {
@@ -105,33 +105,33 @@
       "pendingTasks": 21
     },
     "mayor": {
-      "known": 5,
+      "known": 6,
       "tickets": {
-        "checked": 1,
-        "expected": 5
+        "checked": 2,
+        "expected": 6
       },
       "turnout": {
-        "checked": 1,
-        "expected": 5
+        "checked": 2,
+        "expected": 6
       },
       "town": {
         "checked": 1,
-        "expected": 5
+        "expected": 6
       },
       "townRecords": 38,
       "gender": {
-        "checked": 3,
-        "expected": 3
+        "checked": 8,
+        "expected": 8
       },
       "incumbent": {
         "checked": 3,
-        "expected": 3
+        "expected": 8
       },
       "party": {
-        "checked": 3,
-        "expected": 3
+        "checked": 8,
+        "expected": 8
       },
-      "pendingTasks": 4
+      "pendingTasks": 6
     },
     "council": {
       "known": 7,
@@ -1754,6 +1754,36 @@
       }
     },
     {
+      "id": "by:mayor:1999-11-06:云林县:all",
+      "office": "mayor",
+      "year": 1999,
+      "date": "1999-11-06",
+      "county": "云林县",
+      "district": "云林县",
+      "source": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 5,
+        "expected": 5
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 5
+      },
+      "party": {
+        "checked": 5,
+        "expected": 5
+      }
+    },
+    {
       "id": "by:mayor:1997-03-15:桃園县:all",
       "office": "mayor",
       "year": 1997,
@@ -1934,6 +1964,16 @@
       "field": "town",
       "priority": 3,
       "source": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/3bd9ce20362418919a1a1d801fa14fb0/A/05_000_00_000_0000.json"
+    },
+    {
+      "id": "by:mayor:1999-11-06:云林县:all",
+      "office": "mayor",
+      "date": "1999-11-06",
+      "county": "云林县",
+      "district": "云林县",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9"
     },
     {
       "id": "by:township:2025-02-15:台东县:兰嶼鄉",
@@ -2324,6 +2364,16 @@
       "field": "incumbent",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf"
+    },
+    {
+      "id": "by:mayor:1999-11-06:云林县:all",
+      "office": "mayor",
+      "date": "1999-11-06",
+      "county": "云林县",
+      "district": "云林县",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9"
     }
   ]
 }

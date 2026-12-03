@@ -3479,5 +3479,78 @@
     "winner_source": "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf",
     "candidate_source": "https://web.cec.gov.tw/api/file/1c43c1db-18a6-489a-bb29-8f65ac0db2f2.pdf",
     "source_notes": "姓名与推荐政党依补选报名表，票数按开票统计表；县选委会已审定本次补选结果。"
+  },
+  "by:mayor:1999-11-06:云林县:all": {
+    "catalog": {
+      "id": "by:mayor:1999-11-06:云林县:all",
+      "office": "mayor",
+      "nature": "by-election",
+      "term": 13,
+      "date": "1999-11-06",
+      "county": "云林县",
+      "district": "云林县",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9",
+      "catalogSourceType": "supplemental-official-return"
+    },
+    "status": "district-results",
+    "seats": 1,
+    "candidates": [
+      {
+        "number": 1,
+        "name": "張正雄",
+        "gender": "男",
+        "party": "中國國民黨",
+        "votes": 96334,
+        "elected": false,
+        "incumbent": null
+      },
+      {
+        "number": 2,
+        "name": "蔡桓生",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 1515,
+        "elected": false,
+        "incumbent": null
+      },
+      {
+        "number": 3,
+        "name": "林中禮",
+        "gender": "男",
+        "party": "民主進步黨",
+        "votes": 129271,
+        "elected": false,
+        "incumbent": null
+      },
+      {
+        "number": 4,
+        "name": "簡錦全",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 537,
+        "elected": false,
+        "incumbent": null
+      },
+      {
+        "number": 5,
+        "name": "張榮味",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 137106,
+        "elected": true,
+        "incumbent": null
+      }
+    ],
+    "turnout": {
+      "electorate": 533690,
+      "ballots": 369048,
+      "valid": 364763,
+      "invalid": 4285
+    },
+    "result_source": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9",
+    "turnout_source": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9",
+    "source_notes": "中选会第265次会议附表列出县级选举人数、投票人数和逐人票数；有效票为候选人票数之和，无效票为投票人数减有效票。未取得乡镇明细。"
   }
 }
