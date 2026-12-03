@@ -195,3 +195,20 @@ test('Previously omitted Fuxing district elections have distinct full results an
   await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor();
  }
 });
+test('Mobile distinguishes Chiayi County Dapu official totals and older catalog-only events',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const route=(year,date,town)=>base+'#/history/township/'+year+'?nature=by-election&byContest='+encodeURIComponent('by:township:'+date+':嘉义县:'+town);
+ await page.goto(route(2011,'2011-03-19','大埔鄉'));
+ let result=page.locator('#byElectionResult').filter({hasText:'大埔乡'});
+ await result.locator('img[alt="当选"]').waitFor();
+ assert.match(await result.textContent(),/3,702/);
+ assert.match(await result.textContent(),/1,388/);
+ await result.locator('a[href*="081ff5ef-e918"]').waitFor();
+ await page.goto(route(1996,'1996-09-22','溪口鄉'));
+ result=page.locator('#byElectionResult').filter({hasText:'溪口乡'});
+ await result.getByText('已确认场次，候选人票表待补。').waitFor();
+ assert.match(await result.textContent(),/刘邦诗|劉邦詩/);
+ assert.equal(await result.locator('table, img[alt="当选"]').count(),0);
+ assert.equal(await page.locator('#byElectionContest option').filter({hasText:'水上乡'}).count(),1);
+});

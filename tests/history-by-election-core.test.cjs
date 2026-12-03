@@ -228,3 +228,22 @@ test('omitted township and autonomous district by-elections use their own local 
   assert.deepEqual([row.tickets,row.turnout,row.town],['verified','verified','na']);
  }
 });
+
+test('Chiayi County township by-elections distinguish official catalog entries from a complete return',()=>{
+ const records=manifest.contests.filter(c=>c.office==='township'&&c.county==='嘉义县');
+ const catalog=records.filter(c=>['1993-02-20','1996-09-22','1997-01-25'].includes(c.date));
+ assert.deepEqual(catalog.map(c=>[c.date,c.district]).sort(),[
+  ['1993-02-20','六腳鄉'],['1996-09-22','水上鄉'],['1996-09-22','溪口鄉'],['1997-01-25','竹崎鄉']
+ ]);
+ for(const c of catalog){
+  assert.equal(c.status,'catalog-only');assert.equal(c.scheduledSeats,1);
+  assert.equal(core.candidateRows(c),null);
+  assert.equal(c.turnout,null);
+  assert.match(c.source_url,/\/cycec\/article\/15378$/);
+ }
+ const dapu=records.find(c=>c.date==='2011-03-19'&&c.district==='大埔鄉');
+ assert.deepEqual(dapu.candidates.map(r=>[r.votes,r.elected]),[[1388,true],[602,false],[535,false]]);
+ assert.deepEqual(dapu.turnout,{electorate:3702,ballots:2553,valid:2525,invalid:28});
+ const audit=core.completeness(manifest);
+ assert.deepEqual(audit.tasks.filter(t=>catalog.some(c=>c.id===t.id)).map(t=>t.field),['tickets','tickets','tickets','tickets']);
+});

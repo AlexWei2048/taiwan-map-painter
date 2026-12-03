@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 83,
+    "supplemental": 88,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 130,
+    "known": 135,
     "tickets": {
-      "checked": 109,
-      "expected": 130
+      "checked": 110,
+      "expected": 135
     },
     "turnout": {
-      "checked": 100,
-      "expected": 130
+      "checked": 101,
+      "expected": 135
     },
     "town": {
       "checked": 39,
@@ -62,22 +62,22 @@
     "sourceReviewPending": 7,
     "townRecords": 241,
     "number": {
-      "checked": 361,
-      "expected": 368
+      "checked": 364,
+      "expected": 371
     },
     "gender": {
-      "checked": 363,
-      "expected": 368
+      "checked": 366,
+      "expected": 371
     },
     "incumbent": {
-      "checked": 368,
-      "expected": 368
+      "checked": 371,
+      "expected": 371
     },
     "party": {
-      "checked": 365,
-      "expected": 368
+      "checked": 368,
+      "expected": 371
     },
-    "pendingTasks": 61
+    "pendingTasks": 65
   },
   "offices": {
     "legislative": {
@@ -183,14 +183,14 @@
       "pendingTasks": 24
     },
     "township": {
-      "known": 55,
+      "known": 60,
       "tickets": {
-        "checked": 55,
-        "expected": 55
+        "checked": 56,
+        "expected": 60
       },
       "turnout": {
-        "checked": 53,
-        "expected": 55
+        "checked": 54,
+        "expected": 60
       },
       "town": {
         "checked": 0,
@@ -199,22 +199,22 @@
       "sourceReviewPending": 2,
       "townRecords": 0,
       "number": {
-        "checked": 185,
-        "expected": 185
+        "checked": 188,
+        "expected": 188
       },
       "gender": {
-        "checked": 183,
-        "expected": 185
+        "checked": 186,
+        "expected": 188
       },
       "incumbent": {
-        "checked": 185,
-        "expected": 185
+        "checked": 188,
+        "expected": 188
       },
       "party": {
-        "checked": 184,
-        "expected": 185
+        "checked": 187,
+        "expected": 188
       },
-      "pendingTasks": 7
+      "pendingTasks": 11
     }
   },
   "records": [
@@ -2949,6 +2949,41 @@
       }
     },
     {
+      "id": "by:township:2011-03-19:嘉义县:大埔鄉",
+      "office": "township",
+      "year": 2011,
+      "date": "2011-03-19",
+      "county": "嘉义县",
+      "district": "大埔鄉",
+      "source": "https://web.cec.gov.tw/cycec/article/15378",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/5120431f-53d9-425a-bd20-cccfe1d1b68b.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/081ff5ef-e918-44b9-8944-36b8b43fa8d4.pdf",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
       "id": "by:township:2011-03-12:花莲县:光復鄉",
       "office": "township",
       "year": 2011,
@@ -4419,6 +4454,41 @@
       }
     },
     {
+      "id": "by:township:1997-01-25:嘉义县:竹崎鄉",
+      "office": "township",
+      "year": 1997,
+      "date": "1997-01-25",
+      "county": "嘉义县",
+      "district": "竹崎鄉",
+      "source": "https://web.cec.gov.tw/cycec/article/15378",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:council:1997-01-19:屏东县:16",
       "office": "council",
       "year": 1997,
@@ -4435,6 +4505,76 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "pending",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:1996-09-22:嘉义县:水上鄉",
+      "office": "township",
+      "year": 1996,
+      "date": "1996-09-22",
+      "county": "嘉义县",
+      "district": "水上鄉",
+      "source": "https://web.cec.gov.tw/cycec/article/15378",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:1996-09-22:嘉义县:溪口鄉",
+      "office": "township",
+      "year": 1996,
+      "date": "1996-09-22",
+      "county": "嘉义县",
+      "district": "溪口鄉",
+      "source": "https://web.cec.gov.tw/cycec/article/15378",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4556,6 +4696,41 @@
       "party": {
         "checked": 2,
         "expected": 2
+      }
+    },
+    {
+      "id": "by:township:1993-02-20:嘉义县:六腳鄉",
+      "office": "township",
+      "year": 1993,
+      "date": "1993-02-20",
+      "county": "嘉义县",
+      "district": "六腳鄉",
+      "source": "https://web.cec.gov.tw/cycec/article/15378",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
       }
     },
     {
@@ -4911,6 +5086,16 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11"
     },
     {
+      "id": "by:township:1997-01-25:嘉义县:竹崎鄉",
+      "office": "township",
+      "date": "1997-01-25",
+      "county": "嘉义县",
+      "district": "竹崎鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/cycec/article/15378"
+    },
+    {
       "id": "by:council:1997-01-19:屏东县:16",
       "office": "council",
       "date": "1997-01-19",
@@ -4921,6 +5106,26 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=9"
     },
     {
+      "id": "by:township:1996-09-22:嘉义县:水上鄉",
+      "office": "township",
+      "date": "1996-09-22",
+      "county": "嘉义县",
+      "district": "水上鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/cycec/article/15378"
+    },
+    {
+      "id": "by:township:1996-09-22:嘉义县:溪口鄉",
+      "office": "township",
+      "date": "1996-09-22",
+      "county": "嘉义县",
+      "district": "溪口鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/cycec/article/15378"
+    },
+    {
       "id": "by:council:1995-09-23:台东县:13",
       "office": "council",
       "date": "1995-09-23",
@@ -4929,6 +5134,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=8"
+    },
+    {
+      "id": "by:township:1993-02-20:嘉义县:六腳鄉",
+      "office": "township",
+      "date": "1993-02-20",
+      "county": "嘉义县",
+      "district": "六腳鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/cycec/article/15378"
     },
     {
       "id": "by:legislative:1990-08-18:嘉义市:all",
