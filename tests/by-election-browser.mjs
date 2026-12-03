@@ -98,7 +98,7 @@ test('By-election maps use readable labels, fitted town focus and standard map c
   assert.equal(await page.locator('#primaryBoundaryLabel').textContent(),'乡镇市区边界');
   await page.locator('#boundaryColor').evaluate(input=>{input.value='#4a6961';input.dispatchEvent(new Event('input',{bubbles:true}))});
   assert.equal(await map.locator('path[data-by-region="杉林區"]').getAttribute('stroke'),'#4a6961');
-  await page.getByRole('button',{name:'返回选区合计',exact:true}).click();
+  await page.locator('#byElectionPane').getByRole('button',{name:'← 返回上一级地图',exact:true}).click();
   await map.locator('path[data-by-region="旗山區"]').waitFor();
   await page.locator('#byElectionTown').selectOption('杉林區');
   await map.locator('path[data-by-region="杉林區"]').waitFor();
@@ -251,3 +251,5 @@ test('Official catalog events retain labeled provisional statistics and missing 
  assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),['8,342','3,014','2,979','35']);
  assert.equal(await result.locator('table').count(),0);
 });
+
+ test('By-election uses the shared export dialog and regular result statistics for Kaohsiung',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.equal(await page.locator('.export-menu').isVisible(),true);assert.equal(await page.locator('#byElectionLevel').inputValue(),'town');await page.locator('#byElectionMetric').selectOption('share');await page.locator('#byElectionParty').selectOption({label:'民主进步党'});await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.ok(await page.locator('#byElectionPane .by-election-map-legend').textContent().then(s=>s.includes('100%')));await page.locator('#byElectionPane').getByRole('button',{name:'选举概况',exact:true}).click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),8);assert.equal(await page.locator('#byElectionPane .history-chart-card').count(),3);assert.match(await page.locator('#byElectionPane').textContent(),/政党得票与席次统计/);await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg:enabled').waitFor();assert.equal(await page.locator('#previewWinnerTable').isVisible(),true);await page.locator('#closeExportPreview').click()});
