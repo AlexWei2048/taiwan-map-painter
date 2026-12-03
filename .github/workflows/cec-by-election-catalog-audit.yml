@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/cec-by-election-catalog-audit.yml'
       - 'scripts/audit_cec_by_election_catalog.py'
+      - 'scripts/inspect_cec_by_election_downloads.py'
 permissions:
   contents: read
 jobs:
@@ -16,9 +17,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Compare live official indexes and tables
         run: python3 scripts/audit_cec_by_election_catalog.py --output /tmp/cec-audit/report.json --cache /tmp/cec-audit/raw
+      - name: Inspect additional official download index and Taichung mirror
+        run: python3 scripts/inspect_cec_by_election_downloads.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: cec-by-election-catalog-audit
-          path: /tmp/cec-audit
+          path: |
+            /tmp/cec-audit
+            /tmp/cec-supplemental
           if-no-files-found: warn
