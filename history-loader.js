@@ -76,7 +76,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=loadByElectionCore().then(async core=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261203-party-roster3');
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261203-partial-winners4');
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      const manifest=await r.json(),errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return manifest
     });

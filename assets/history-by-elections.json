@@ -5805,7 +5805,7 @@
       "result_source": "https://web.cec.gov.tw/api/file/28eda0c9-9170-4a05-a1c5-851fcca16540.pdf#page=2",
       "turnout_source": "https://www.cna.com.tw/news/aloc/202005160197.aspx",
       "winner_source": "https://www.miaoli.gov.tw/News_Content2.aspx?n=275&s=320945",
-      "source_notes": "县政府颁证报道列全部号次、票数；中央社引县选委会统计列选举人数及投票数，有效及无效与次级表核对。推荐政党暂据次级票表为无党籍，尚需当届公报核实；古素馨为前乡长之妻，谢昌年性别由其他届次中选会资料核对，刘彦村性别不推测。次级表：https://zh.wikipedia.org/wiki/2020年中華民國鄉鎮市區長補選；同人资料：https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=005&dataLevel=D&dataType=tickets&deptCode=000&legisId=00&liCode=0000&prvCode=10&subjectId=D2&themeId=664d46a37f4f38296ad0b9d0f24adab4&typeId=ELC 本轮另据苗栗县选委会会议正式记录核实投票日期、全体候选人号次、票数、当选及投票率52.04%，与现有资料一致。仍待正式清册核实推荐政党及各项投票统计。",
+      "source_notes": "县政府颁证报道列全部号次、票数；中央社引县选委会统计列选举人数及投票数，有效及无效与次级表核对。推荐政党暂据次级票表为无党籍，尚需当届公报核实；古素馨为前乡长之妻，谢昌年性别由其他届次中选会资料核对，刘彦村性别不推测。次级表：https://zh.wikipedia.org/wiki/2020年中華民國鄉鎮市區長補選；同人资料：https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=005&dataLevel=D&dataType=tickets&deptCode=000&legisId=00&liCode=0000&prvCode=10&subjectId=D2&themeId=664d46a37f4f38296ad0b9d0f24adab4&typeId=ELC 本轮另据苗栗县选委会会议正式记录核实投票日期、全体候选人号次、票数、当选及投票率52.04%，与现有资料一致。仍待正式清册核实推荐政党及各项投票统计。 2026-12-03第377次会议纪要确认3人登记及资格审定通过，但正文未附可读登记册。县政府新闻稿明确谢昌年为无党籍且逐人号次票数一致。其他两人正式推荐及刘彦村性别未获明确原件。https://web.cec.gov.tw/api/file/c6a339c6-e1a0-4077-aaa8-cbd27a5820b5.pdf#page=3；https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=316884",
       "result_source_status": "secondary-primary-pending"
     },
     {
@@ -18842,10 +18842,16 @@
           "number": 2,
           "name": "顏秋月",
           "gender": "女",
-          "party": "政党资料缺失",
+          "party": "中國國民黨",
           "votes": 11600,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "party_sources": [
+            "https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+            "https://zh.wikipedia.org/wiki/%E9%A1%8F%E7%A7%8B%E6%9C%88"
+          ],
+          "party_source_status": "official-gazette-representative-party-primary-pending",
+          "party_source_note": "清水镇志表4-1-9明确当届代表政党为国民党、得票11600；与当届票表相符，但票表推荐栏为空，正式推荐书仍待查，暂据镇志代表政党收录。原页图像无法访问。"
         },
         {
           "number": 3,
@@ -18866,7 +18872,8 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
       "turnout_source": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
-      "source_notes": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。"
+      "source_notes": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。 2026-12-03依据台中市政府发布清水镇志表4-1-9代表政党及11600票，补录颜秋月国民党，注明正式推荐书待核；杨世党仍留缺项。https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+      "result_source_status": "secondary-primary-pending"
     },
     {
       "id": "by:township:2007-07-22:台北县:林口鄉",
@@ -19256,12 +19263,29 @@
       "source_url": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "苗栗县选委会2008-12-30会议附历年实际办理补选日期一览表明确2007-03-31；第249次会议第2页确认第248次会议审定当选名单并于4月6日以苗县选一字第0960900360号公告（https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=3）。林月珠当选据历任首长整理页 https://zh.wikipedia.org/wiki/苑裡鎮 ，仍待正式清册核实；不补推票数及政党。目录PDF图像不可访问，采用可读官方文本。",
+      "source_notes": "苗栗县选委会2008-12-30会议附历年实际办理补选日期一览表明确2007-03-31；第249次会议第2页确认第248次会议审定当选名单并于4月6日以苗县选一字第0960900360号公告（https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=3）。林月珠当选据历任首长整理页 https://zh.wikipedia.org/wiki/苑裡鎮 ，仍待正式清册核实；不补推票数及政党。目录PDF图像不可访问，采用可读官方文本。 2026-12-03将已知当选人接入部分名录；县选委会纪要确认补选当选名单已经审定，历任乡长整理页明确补选当选及性别；地方代表会会议记录确认曾任镇长。正式当选公告待查，不填票数及政党。 https://zh.wikipedia.org/wiki/%E8%8B%91%E8%A3%A1%E9%8E%AE",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "县选委会纪要确认补选当选名单已经审定，历任乡长整理页明确补选当选及性别；地方代表会会议记录确认曾任镇长。正式当选公告待查，不填票数及政党。",
+        "rows": [
+          {
+            "number": null,
+            "name": "林月珠",
+            "gender": "女",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7",
+            "winnerSource": "https://zh.wikipedia.org/wiki/%E8%8B%91%E8%A3%A1%E9%8E%AE"
+          }
+        ]
+      }
     },
     {
       "id": "by:township:2007-03-31:屏东县:滿州鄉",
@@ -19276,12 +19300,29 @@
       "source_url": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "屏东县选委会第308次会议审定第15届乡长补选投票日为2007-03-31。同期补选日期汇编 https://chc988.pixnet.net/blog/posts/10024525574 与该日期一致；后续报道确认熊师范补选上任 https://tw.news.yahoo.com/5%E5%B9%B4%E7%B4%A2%E8%B3%84560%E8%90%AC-%E5%89%8D%E6%BB%BF%E5%B7%9E%E9%84%89%E9%95%B7%E8%A2%AB%E8%A8%B4-215005107.html 。当选人、全部票数及投票统计仍待本次正式原件；不混用2009年定期选举。PDF图像访问失败，据可读官方文本。",
+      "source_notes": "屏东县选委会第308次会议审定第15届乡长补选投票日为2007-03-31。同期补选日期汇编 https://chc988.pixnet.net/blog/posts/10024525574 与该日期一致；后续报道确认熊师范补选上任 https://tw.news.yahoo.com/5%E5%B9%B4%E7%B4%A2%E8%B3%84560%E8%90%AC-%E5%89%8D%E6%BB%BF%E5%B7%9E%E9%84%89%E9%95%B7%E8%A2%AB%E8%A8%B4-215005107.html 。当选人、全部票数及投票统计仍待本次正式原件；不混用2009年定期选举。PDF图像访问失败，据可读官方文本。 2026-12-03将已知当选人接入部分名录；县选委会记录补选日，报道明确补选上任、男性身份；历任乡长名录相符，正式推荐及票数待查。 https://news.housefun.com.tw/news/article/147578112429.html",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "县选委会记录补选日，报道明确补选上任、男性身份；历任乡长名录相符，正式推荐及票数待查。",
+        "rows": [
+          {
+            "number": null,
+            "name": "熊師範",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
+            "winnerSource": "https://news.housefun.com.tw/news/article/147578112429.html"
+          }
+        ]
+      }
     },
     {
       "id": "by:township:2007-03-17:台中县:霧峰鄉",
@@ -19359,12 +19400,29 @@
       "source_url": "https://web.cec.gov.tw/tyec/article/641",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "桃园县选委会监察小组第149次会议明确2007-02-10为第15届乡长补选投票日；第232次会议确认补选已办理（https://web.cec.gov.tw/tyec/article/48111）。同期报道证实黄茂实当选（https://news.cts.com.tw/cts/society/200703/200703020217411.html）；完整票表及正式推荐政党尚待原件。区公所统计年报人名异体暂不据以修改。",
+      "source_notes": "桃园县选委会监察小组第149次会议明确2007-02-10为第15届乡长补选投票日；第232次会议确认补选已办理（https://web.cec.gov.tw/tyec/article/48111）。同期报道证实黄茂实当选（https://news.cts.com.tw/cts/society/200703/200703020217411.html）；完整票表及正式推荐政党尚待原件。区公所统计年报人名异体暂不据以修改。 2026-12-03将已知当选人接入部分名录；同期报道及历任乡长名录确认补选当选，同地2005年候选人记录核实性别；不沿用其他届次推荐。性别来源：https://votetw.com/data/candidate/%E5%BC%B5%E6%B0%B8%E8%BC%9D https://news.cts.com.tw/cts/society/200703/200703020217411.html",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "同期报道及历任乡长名录确认补选当选，同地2005年候选人记录核实性别；不沿用其他届次推荐。性别来源：https://votetw.com/data/candidate/%E5%BC%B5%E6%B0%B8%E8%BC%9D",
+        "rows": [
+          {
+            "number": null,
+            "name": "黃茂實",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/tyec/article/641",
+            "winnerSource": "https://news.cts.com.tw/cts/society/200703/200703020217411.html"
+          }
+        ]
+      }
     },
     {
       "id": "by:mayor:2006-04-01:台东县:all",
@@ -20965,12 +21023,29 @@
       "source_url": "https://web.cec.gov.tw/cycec/article/15378",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人劉邦詩。完整候选人票表及投票统计仍待补，不使用定期选举票数。",
+      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人劉邦詩。完整候选人票表及投票统计仍待补，不使用定期选举票数。 2026-12-03将已知当选人接入部分名录；沿用此前已记录的县选委会历年补选名录；本轮后续报道确认曾补选当选，2005年同地官方议员选举公报列男。目录附件本轮无法读取，不沿用其他届次推荐。 https://paper.udn.com/udnpaper/PID0001/220414/web/",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "沿用此前已记录的县选委会历年补选名录；本轮后续报道确认曾补选当选，2005年同地官方议员选举公报列男。目录附件本轮无法读取，不沿用其他届次推荐。",
+        "rows": [
+          {
+            "number": null,
+            "name": "劉邦詩",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/cycec/article/15378",
+            "winnerSource": "https://paper.udn.com/udnpaper/PID0001/220414/web/"
+          }
+        ]
+      }
     },
     {
       "id": "by:township:1996-09-22:嘉义县:水上鄉",
@@ -20985,12 +21060,29 @@
       "source_url": "https://web.cec.gov.tw/cycec/article/15378",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人鄭來居。完整候选人票表及投票统计仍待补，不使用定期选举票数。",
+      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人鄭來居。完整候选人票表及投票统计仍待补，不使用定期选举票数。 2026-12-03将已知当选人接入部分名录；沿用此前县选委会补选名录，水上国中官方网页明确称补选乡长郑来居先生；本轮目录附件无法读取。 https://www.ssjh.cyc.edu.tw/modules/tadnews/page.php?nsn=87",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "沿用此前县选委会补选名录，水上国中官方网页明确称补选乡长郑来居先生；本轮目录附件无法读取。",
+        "rows": [
+          {
+            "number": null,
+            "name": "鄭來居",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/cycec/article/15378",
+            "winnerSource": "https://www.ssjh.cyc.edu.tw/modules/tadnews/page.php?nsn=87"
+          }
+        ]
+      }
     },
     {
       "id": "by:council:1995-09-23:台东县:13",
@@ -21136,12 +21228,29 @@
       "source_url": "https://web.cec.gov.tw/cycec/article/15378",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人楊再興。完整候选人票表及投票统计仍待补，不使用定期选举票数。",
+      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人楊再興。完整候选人票表及投票统计仍待补，不使用定期选举票数。 2026-12-03将已知当选人接入部分名录；沿用此前已记录的县选委会补选名录，历任乡长整理页交叉确认补选上任；同地区1998议员候选人记录列男，本轮目录附件无法读取，正式推荐仍待核。性别来源：https://zh.100ke.info/zh/1998年中華民國縣市議員選舉選舉區投票結果列表 https://zh.wikipedia.org/wiki/%E5%85%AD%E8%85%B3%E9%84%89",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "沿用此前已记录的县选委会补选名录，历任乡长整理页交叉确认补选上任；同地区1998议员候选人记录列男，本轮目录附件无法读取，正式推荐仍待核。性别来源：https://zh.100ke.info/zh/1998年中華民國縣市議員選舉選舉區投票結果列表",
+        "rows": [
+          {
+            "number": null,
+            "name": "楊再興",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/cycec/article/15378",
+            "winnerSource": "https://zh.wikipedia.org/wiki/%E5%85%AD%E8%85%B3%E9%84%89"
+          }
+        ]
+      }
     },
     {
       "id": "by:legislative:1990-08-18:嘉义市:all",

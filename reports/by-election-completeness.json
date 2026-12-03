@@ -59,11 +59,11 @@
       "checked": 40,
       "expected": 77
     },
-    "sourceReviewPending": 11,
+    "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 9,
-      "candidates": 56,
-      "knownWinners": 22,
+      "contests": 15,
+      "candidates": 62,
+      "knownWinners": 28,
       "completeRosters": 7
     },
     "partialTurnoutContests": 3,
@@ -81,10 +81,10 @@
       "expected": 400
     },
     "party": {
-      "checked": 386,
+      "checked": 387,
       "expected": 400
     },
-    "pendingTasks": 84
+    "pendingTasks": 85
   },
   "offices": {
     "legislative": {
@@ -224,11 +224,11 @@
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 5,
+      "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 4,
-        "candidates": 9,
-        "knownWinners": 4,
+        "contests": 10,
+        "candidates": 15,
+        "knownWinners": 10,
         "completeRosters": 2
       },
       "partialTurnoutContests": 1,
@@ -246,10 +246,10 @@
         "expected": 212
       },
       "party": {
-        "checked": 200,
+        "checked": 201,
         "expected": 212
       },
-      "pendingTasks": 29
+      "pendingTasks": 30
     }
   },
   "records": [
@@ -3989,7 +3989,7 @@
       "resultSource": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
       "turnoutSource": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
       "townSource": null,
-      "sourceReview": "na",
+      "sourceReview": "pending",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
@@ -4008,7 +4008,7 @@
         "expected": 3
       },
       "party": {
-        "checked": 1,
+        "checked": 2,
         "expected": 3
       }
     },
@@ -4289,6 +4289,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4324,6 +4331,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4394,6 +4408,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/tyec/article/641"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -5271,6 +5292,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/cycec/article/15378"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -5306,6 +5334,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/cycec/article/15378"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -5446,6 +5481,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/cycec/article/15378"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -6085,6 +6127,16 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://rueifang.com/xuite-153262515/"
+    },
+    {
+      "id": "by:township:2007-10-20:台中县:清水鎮",
+      "office": "township",
+      "date": "2007-10-20",
+      "county": "台中县",
+      "district": "清水鎮",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1"
     },
     {
       "id": "by:township:2007-04-21:苗栗县:頭份鎮",
