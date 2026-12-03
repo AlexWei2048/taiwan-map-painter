@@ -1,0 +1,1069 @@
+{
+  "checkedAt": "2026-12-03",
+  "contestId": "by:council:2024-04-13:台中市:15",
+  "officialThemeId": "d9d06f1896abfb172e8a2b716b07097e",
+  "status": "partial-town-evidence",
+  "notes": "28个行政区镜像候选人票数逐人合计与官方结果清册完全一致；北区未出现镜像记录，虽然其余地区票数已覆盖全区，仍保留缺项，不能直接当成北区零票。29区选举人数来自35所官方统计表。无效票及投票人数未获取，不能提升为完整town_results。",
+  "sources": {
+    "votes": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+    "electorate": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf",
+    "officialResult": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
+    "auditRun": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47057479853"
+  },
+  "checks": {
+    "candidateTotalsMatch": true,
+    "electorateTotal": 10851,
+    "mirrorTownCount": 28,
+    "officialTownCount": 29,
+    "missingMirrorTowns": [
+      "北區"
+    ],
+    "validTotal": 2300
+  },
+  "towns": [
+    {
+      "name": "大甲區",
+      "code": "66000110",
+      "electorate": 115,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 1
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 1
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 5
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 0
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 3
+        }
+      ],
+      "valid": 10,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "大安區",
+      "code": "66000220",
+      "electorate": 26,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 1
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 2
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 0
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 0
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 1
+        }
+      ],
+      "valid": 4,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "外埔區",
+      "code": "66000210",
+      "electorate": 82,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 0
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 4
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 1
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 10
+        }
+      ],
+      "valid": 15,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "清水區",
+      "code": "66000120",
+      "electorate": 278,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 3
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 7
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 23
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 4
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 23
+        }
+      ],
+      "valid": 60,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "梧棲區",
+      "code": "66000140",
+      "electorate": 461,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 2
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 5
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 56
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 36
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 27
+        }
+      ],
+      "valid": 126,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "沙鹿區",
+      "code": "66000130",
+      "electorate": 402,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 7
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 2
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 32
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 11
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 42
+        }
+      ],
+      "valid": 94,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "龍井區",
+      "code": "66000250",
+      "electorate": 443,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 4
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 1
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 39
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 28
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 51
+        }
+      ],
+      "valid": 123,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "大肚區",
+      "code": "66000240",
+      "electorate": 603,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 3
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 76
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 8
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 84
+        }
+      ],
+      "valid": 171,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "烏日區",
+      "code": "66000230",
+      "electorate": 303,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 0
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 18
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 3
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 21
+        }
+      ],
+      "valid": 42,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "后里區",
+      "code": "66000150",
+      "electorate": 206,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 2
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 0
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 14
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 1
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 29
+        }
+      ],
+      "valid": 46,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "豐原區",
+      "code": "66000090",
+      "electorate": 444,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 3
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 1
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 31
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 14
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 33
+        }
+      ],
+      "valid": 82,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "神岡區",
+      "code": "66000160",
+      "electorate": 317,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 5
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 18
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 12
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 51
+        }
+      ],
+      "valid": 86,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "大雅區",
+      "code": "66000180",
+      "electorate": 761,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 2
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 5
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 30
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 13
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 235
+        }
+      ],
+      "valid": 285,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "潭子區",
+      "code": "66000170",
+      "electorate": 519,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 5
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 1
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 36
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 17
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 50
+        }
+      ],
+      "valid": 109,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "西屯區",
+      "code": "66000060",
+      "electorate": 697,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 2
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 5
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 29
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 17
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 46
+        }
+      ],
+      "valid": 99,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "南屯區",
+      "code": "66000070",
+      "electorate": 467,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 4
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 3
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 19
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 11
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 45
+        }
+      ],
+      "valid": 82,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "北屯區",
+      "code": "66000080",
+      "electorate": 1008,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 5
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 10
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 58
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 41
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 77
+        }
+      ],
+      "valid": 191,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "北區",
+      "code": "66000050",
+      "electorate": 434,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": null
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": null
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": null
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": null
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": null
+        }
+      ],
+      "valid": null,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "electorate-only"
+    },
+    {
+      "name": "中區",
+      "code": "66000010",
+      "electorate": 30,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 0
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 1
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 1
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 0
+        }
+      ],
+      "valid": 2,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "西區",
+      "code": "66000040",
+      "electorate": 176,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 1
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 3
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 4
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 3
+        }
+      ],
+      "valid": 11,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "東區",
+      "code": "66000020",
+      "electorate": 170,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 3
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 2
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 7
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 11
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 4
+        }
+      ],
+      "valid": 27,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "南區",
+      "code": "66000030",
+      "electorate": 313,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 2
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 5
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 3
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 6
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 22
+        }
+      ],
+      "valid": 38,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "太平區",
+      "code": "66000270",
+      "electorate": 1173,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 7
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 7
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 95
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 90
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 101
+        }
+      ],
+      "valid": 300,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "大里區",
+      "code": "66000280",
+      "electorate": 728,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 5
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 3
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 42
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 22
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 60
+        }
+      ],
+      "valid": 132,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "霧峰區",
+      "code": "66000260",
+      "electorate": 312,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 1
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 0
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 50
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 16
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 12
+        }
+      ],
+      "valid": 79,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "東勢區",
+      "code": "66000100",
+      "electorate": 100,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 2
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 1
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 5
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 5
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 4
+        }
+      ],
+      "valid": 17,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "石岡區",
+      "code": "66000200",
+      "electorate": 26,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 0
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 0
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 0
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 5
+        }
+      ],
+      "valid": 5,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "新社區",
+      "code": "66000190",
+      "electorate": 61,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 1
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 0
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 9
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 8
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 0
+        }
+      ],
+      "valid": 18,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    },
+    {
+      "name": "和平區",
+      "code": "66000290",
+      "electorate": 196,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "余俊宏",
+          "votes": 0
+        },
+        {
+          "number": 2,
+          "name": "曾健基",
+          "votes": 6
+        },
+        {
+          "number": 3,
+          "name": "吳軍",
+          "votes": 11
+        },
+        {
+          "number": 4,
+          "name": "林清發",
+          "votes": 8
+        },
+        {
+          "number": 5,
+          "name": "吳建德",
+          "votes": 21
+        }
+      ],
+      "valid": 46,
+      "ballots": null,
+      "invalid": null,
+      "sourceStatus": "mirror-votes-official-electorate"
+    }
+  ]
+}
