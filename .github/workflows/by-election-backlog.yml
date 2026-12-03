@@ -1,0 +1,40 @@
+name: Refresh independent by-election backlog
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/history-by-elections.json'
+      - 'history-by-election-core.js'
+      - 'scripts/build_by_election_backfill_queue.cjs'
+      - 'sources/by-election-backfill-research-ledger.json'
+      - 'tests/election-queue-isolation.test.cjs'
+      - '.github/workflows/by-election-backlog.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: by-election-backlog-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/election-queue-isolation.test.cjs
+      - run: node scripts/build_by_election_backfill_queue.cjs
+      - name: Publish only by-election audit and queue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f reports/by-election-completeness.json reports/by-election-backfill-queue.json reports/by-election-backfill-queue.csv
+          if git diff --cached --quiet; then exit 0; fi
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" # refuse stale snapshots
+          git commit -m 'Refresh independent by-election audit and backlog'
+          git push origin HEAD:main

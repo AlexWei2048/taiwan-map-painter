@@ -4,6 +4,7 @@ const root=path.resolve(__dirname,'..');
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const statuses=new Set(['missing','partial','unverified','conflict','unscanned']);
 function build(a,p){
+ if(a.nature==='by-election')throw Error('expected regular election audit');
  const optional=new Set([...(p.optionalElectorateFields||[]),...(p.optionalBallotAccountingFields||[])]);
  const open=a.issues.filter(r=>statuses.has(r[8])).map(r=>{const row=[...r];row[9]=String(row[9]).split(';').filter(f=>!optional.has(f)).join(';');return row}).filter(r=>r[9]);
  const active=open.filter(r=>!p.deferredYears.includes(r[0])),deferred=open.filter(r=>p.deferredYears.includes(r[0]));

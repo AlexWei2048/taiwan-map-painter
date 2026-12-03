@@ -40,7 +40,8 @@ if(availability.status==='published')await run(2026,'local','assets/history-2026
 reports.push(extra(await json('sources/history-1994-township.json'),await json('sources/history-1994-kinmen-partial.json'),availability,await json('reports/1994-township-backfill-queue.json')));
 const C=require('../history-coverage.js');
 const By=require('../history-by-election-core.js');
-const byElection=By.completeness(await json('assets/history-by-elections.json'));
+let byElection=null,byElectionError=null;
+try{byElection=By.completeness(await json('assets/history-by-elections.json'))}catch(e){byElectionError=String(e);console.warn('Independent by-election audit unavailable: '+byElectionError)}
 const Geo=require('./audit_data_completeness_geography.cjs'),geoParts=[];
 const geoEvidence=await json('reports/historical-electorate-source-reconciliation-20261201.json');
 const evidence=await json('reports/coverage-evidence-v2.json');
@@ -102,6 +103,7 @@ for(const table of Object.values(matrix.offices))for(const cell of [...table.all
   return short;
  });
 }
+if(byElection){
 matrix.byElection=byElection;
 result.byElection={report:'reports/by-election-completeness.json',catalog:byElection.catalog,total:byElection.total,offices:byElection.offices,taskCount:byElection.tasks.length};
 out.json=JSON.stringify(result,null,2)+'\n';
@@ -110,7 +112,12 @@ out.md+='\n## 补选完整度（独立评价）\n\n'+
  '，投票概况 '+byElection.total.turnout.checked+' / '+byElection.total.turnout.expected+
  '，已核验分乡镇明细 '+byElection.total.town.checked+' / '+byElection.total.town.expected+' 个适用场次。适用场次不含本级即乡镇的乡镇市区长补选。完整历史目录的应有总量仍未知，不据缺项认定未举行。\n\n'+
  '逐场核验与待补优先级见 [补选完整度报告](by-election-completeness.json)。\n';
-await fs.writeFile(path.join(root,'reports/by-election-completeness.json'),JSON.stringify(byElection,null,2)+'\n');
+}else{
+ result.byElection={report:'reports/by-election-completeness.json',status:'unavailable',error:byElectionError};
+ out.json=JSON.stringify(result,null,2)+'\n';
+ out.md+='\n## 补选完整度（独立评价）\n\n本次补选读取失败，不计入定期选举缺口；请运行独立补选审计。\n';
+}
+// The standalone by-election generator owns its report and task queue.
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');
 console.log('Administrative coverage matrix: '+JSON.stringify(Object.fromEntries(Object.entries(matrix.offices).map(([k,v])=>[k,v.counts]))));
 await fs.mkdir(path.join(root,'reports'),{recursive:true});for(const [ext,data] of Object.entries(out))await fs.writeFile(path.join(root,'reports/data-completeness.'+ext),data);

@@ -109,6 +109,8 @@ jobs:
           node-version: '22'
       - name: Rescan historical data completeness
         run: python3 scripts/audit_data_completeness.py
+      - name: Rescan independent by-election backlog
+        run: node scripts/build_by_election_backfill_queue.cjs
       - name: Verify historical boundary provenance
         run: node scripts/audit_legacy_legislative_boundaries.cjs
       - uses: actions/upload-artifact@v4
@@ -124,6 +126,7 @@ jobs:
           path: |
             reports/data-completeness.*
             reports/by-election-completeness.json
+            reports/by-election-backfill-queue.*
           if-no-files-found: error
 
   performance:

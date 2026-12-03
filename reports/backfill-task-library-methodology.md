@@ -8,3 +8,10 @@ sources/backfill-research-ledger.json 按 taskId 持久保存人工检索记录�
 
 本轮未改任何原始选举结果。完整度报告通过后仍须独立处理全站回归失败；审计任务数不是缺失候选人数。
 2026-12-03 用户明确范围：已领未投票数（issued_not_cast）、发出票数（issued_ballots）、剩余选票数（unused_ballots）均不属于完整度任务，不主动查找、补录或计作成果。既有核实原始记录保留，上一批29条台北县票券数值不得再算作范围内修复量。选举人数、投票人数、有效票、无效票及候选人身份仍须核验，不放松既有质量标准。两个任务生成器按 sources/backfill-priority.json 排除此类字段，并用专项回归测试验证混合缺项仍保留必需字段。
+
+## 定期选举与补选独立任务队列（2026-12-03）
+
+- 定期选举：`reports/backfill-task-library.json` / `reports/backfill-task-library.csv`，旧任务ID与 `sources/backfill-research-ledger.json` 不变；只读取定期选举 issues 和矩阵 offices，补选摘要不进入计数。旧行级优先队列 `reports/data-backfill-priority.json` 同样仅用于定期选举。
+- 补选：`reports/by-election-backfill-queue.json` / `reports/by-election-backfill-queue.csv`，由 `node scripts/build_by_election_backfill_queue.cjs` 直接读取补选资产，独立生成专项完整度和队列，按场次ID（含日期）+字段稳定去重，人工研究独立保存在 `sources/by-election-backfill-research-ledger.json`。缺完整票表的场次先排票表任务，后续字段待取得票表再重审；历史目录总量未知，不得算作100%。
+- 两队列的任务粒度、分母及优先级独立，不相加、不互相抵扣、不自动关闭不在当前审计的研究记录。定期选举报告可保留补选独立摘要链接供兼容查看，不参与定期选举统计。任何一类读取失败不得记为另一类缺失。
+- 补选独立刷新工作流 `by-election-backlog.yml` 仅提交补选三份报告；定期选举工作流不提交补选报告。专项隔离测试 `tests/election-queue-isolation.test.cjs` 覆盖任务ID、数量、研究记录、输入混用与不适用层级。

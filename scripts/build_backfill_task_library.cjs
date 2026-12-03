@@ -9,6 +9,7 @@ const identityFields=new Set(['gender','incumbent','incumbent_at_election','depu
 const priority=t=>t.auditStatus==='unscanned'?'P0':identityFields.has(t.field)?'P4':t.auditStatus==='conflict'?'P0':t.year===1994&&t.office==='council'?'P0':t.year===1994&&t.office==='township'?'P1':/town|profile|registered|ballots|invalid|valid_votes|turnout/.test(t.field)?'P2':'P3';
 const verificationFields=/^(external_evidence|source_conflict|roster_identity_difference|independent_roster|source_verification|geography_verification|boundary_verification|historical_boundary)$/;
 function buildTaskLibrary(a,m,policy,ledger={}){
+ if(a.nature==='by-election'||m.nature==='by-election')throw Error('expected regular election audit and matrix');
  if(!a.revision||a.revision!==m.revision)throw Error('audit and matrix must share one revision');
  if(a.errors?.length||Object.values(m.offices||{}).some(o=>o.errors?.length))throw Error('incomplete audit; do not replace task library');
  const optional=new Set([...(policy.optionalElectorateFields||[]),...(policy.optionalBallotAccountingFields||[])]),tasks=new Map();
