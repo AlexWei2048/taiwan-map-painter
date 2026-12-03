@@ -73,10 +73,10 @@
       "expected": 331
     },
     "party": {
-      "checked": 310,
+      "checked": 327,
       "expected": 331
     },
-    "pendingTasks": 65
+    "pendingTasks": 57
   },
   "offices": {
     "legislative": {
@@ -140,10 +140,10 @@
         "expected": 20
       },
       "party": {
-        "checked": 19,
+        "checked": 20,
         "expected": 20
       },
-      "pendingTasks": 9
+      "pendingTasks": 8
     },
     "council": {
       "known": 29,
@@ -206,10 +206,10 @@
         "expected": 162
       },
       "party": {
-        "checked": 145,
+        "checked": 161,
         "expected": 162
       },
-      "pendingTasks": 11
+      "pendingTasks": 4
     }
   },
   "records": [
@@ -2589,7 +2589,7 @@
         "expected": 4
       },
       "party": {
-        "checked": 1,
+        "checked": 4,
         "expected": 4
       }
     },
@@ -2623,7 +2623,7 @@
         "expected": 3
       },
       "party": {
-        "checked": 1,
+        "checked": 3,
         "expected": 3
       }
     },
@@ -2657,7 +2657,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 1,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -2725,7 +2725,7 @@
         "expected": 6
       },
       "party": {
-        "checked": 1,
+        "checked": 6,
         "expected": 6
       }
     },
@@ -2759,7 +2759,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 0,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -2895,7 +2895,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 1,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -2963,7 +2963,7 @@
         "expected": 2
       },
       "party": {
-        "checked": 0,
+        "checked": 2,
         "expected": 2
       }
     },
@@ -3473,7 +3473,7 @@
         "expected": 4
       },
       "party": {
-        "checked": 3,
+        "checked": 4,
         "expected": 4
       }
     },
@@ -4848,86 +4848,6 @@
       "field": "gender",
       "priority": 4,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
-    },
-    {
-      "id": "by:township:2011-07-09:台东县:達仁鄉",
-      "office": "township",
-      "date": "2011-07-09",
-      "county": "台东县",
-      "district": "達仁鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/2e737158-7997-4b1c-bb4a-a5490df1da5d.pdf"
-    },
-    {
-      "id": "by:township:2011-05-07:屏东县:萬巒鄉",
-      "office": "township",
-      "date": "2011-05-07",
-      "county": "屏东县",
-      "district": "萬巒鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/cc9f4573-8d4a-4dc3-a28e-8cc79722b86f.pdf"
-    },
-    {
-      "id": "by:township:2011-04-09:屏东县:枋山鄉",
-      "office": "township",
-      "date": "2011-04-09",
-      "county": "屏东县",
-      "district": "枋山鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/47db316e-3f7d-49d9-9340-3e2b6233297d.pdf"
-    },
-    {
-      "id": "by:township:2011-03-12:花莲县:光復鄉",
-      "office": "township",
-      "date": "2011-03-12",
-      "county": "花莲县",
-      "district": "光復鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/fff8a87c-e8ea-437d-834a-eadd0324e5d4.pdf"
-    },
-    {
-      "id": "by:township:2011-03-12:苗栗县:三義鄉",
-      "office": "township",
-      "date": "2011-03-12",
-      "county": "苗栗县",
-      "district": "三義鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/29b6c26b-5990-445d-862d-5c341ca3ff6d.pdf"
-    },
-    {
-      "id": "by:township:2011-01-15:屏东县:三地門鄉",
-      "office": "township",
-      "date": "2011-01-15",
-      "county": "屏东县",
-      "district": "三地門鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/10a2eb09-8153-4d83-ab71-076276cf669c.pdf"
-    },
-    {
-      "id": "by:township:2010-08-21:苗栗县:造橋鄉",
-      "office": "township",
-      "date": "2010-08-21",
-      "county": "苗栗县",
-      "district": "造橋鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/c802caad-aaf2-47ec-a5d3-c0f5ebed1dfe.pdf"
-    },
-    {
-      "id": "by:mayor:2006-04-01:台东县:all",
-      "office": "mayor",
-      "date": "2006-04-01",
-      "county": "台东县",
-      "district": "台东县",
-      "field": "party",
-      "priority": 4,
-      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
     },
     {
       "id": "by:legislative:1998-01-24:基隆市:all",

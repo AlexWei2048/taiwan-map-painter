@@ -108,7 +108,8 @@ test('2006 Taitung roster uses valid votes and preserves unresolved fields',()=>
  const rows=core.candidateRows(c);
  assert.deepEqual(rows.map(r=>r.votes),[42578,19228,4793,976]);
  assert.equal(rows[0].elected,true);assert.equal(c.turnout,null);
- assert.equal(c.candidates.find(r=>r.number===4).party,'政党资料缺失');
+ assert.equal(c.candidates.find(r=>r.number===4).party,'無黨籍');
+ assert.equal(c.candidates.find(r=>r.number===4).party_source_status,'cross-checked-conflict-pending');
  assert.ok(Math.abs(rows.reduce((s,r)=>s+r.share,0)-100)<1e-8);
  const h=manifest.contests.find(x=>x.id==='by:mayor:2003-08-02:花蓮县:all');
  assert.equal(h.status,'catalog-only');assert.equal(h.candidates,null);
@@ -151,4 +152,12 @@ test('2019 three by-election bulletins reconcile candidate gender fields',()=>{
   const c=manifest.contests.find(c=>c.id===id);assert.ok(c.candidates.every(r=>['男','女'].includes(r.gender)));
   for(const t of c.town_results||[])for(const r of t.candidates)assert.equal(r.gender,c.candidates.find(x=>x.number===r.number).gender);
  }
+});
+
+
+test('Guangfu recommendation differs from party membership',()=>{
+ const c=manifest.contests.find(x=>x.date==='2011-03-12'&&x.district==='光復鄉');
+ assert.equal(c.candidates.filter(r=>r.party==='無黨籍').length,5);
+ assert.equal(c.candidates.find(r=>r.elected).votes,1545);
+ assert.equal(c.candidates.find(r=>r.number===4).party,'民主進步黨');
 });
