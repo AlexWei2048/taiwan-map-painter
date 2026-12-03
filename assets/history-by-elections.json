@@ -21,13 +21,60 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "周孋珠 Sinan Rapongan",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 249,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "黃天德",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 286,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "吳清美",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 623,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 4,
+          "name": "夏曼威廉斯 Syamen Womzas",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 399,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 4283,
+        "ballots": 1587,
+        "valid": 1557,
+        "invalid": 30
+      },
       "geometry": null,
       "officialThemeId": "cf7ca9d248221fbd82e9d4f1cf6b6263",
       "officialTitle": "臺東縣蘭嶼鄉第19屆鄉長補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "result_source": "https://web.cec.gov.tw/api/file/1fa3612c-e551-4b25-baa7-34148fcc0e22.pdf",
+      "turnout_source": "https://web.cec.gov.tw/api/file/1fa3612c-e551-4b25-baa7-34148fcc0e22.pdf",
+      "winner_source": "https://web.cec.gov.tw/api/file/c8d1ba31-0bea-420e-8b2b-0d8f14c4d0a4.pdf",
+      "candidate_source": "https://web.cec.gov.tw/api/file/1c43c1db-18a6-489a-bb29-8f65ac0db2f2.pdf",
+      "source_notes": "姓名与推荐政党依补选报名表，票数按开票统计表；县选委会已审定本次补选结果。"
     },
     {
       "id": "by:township:2025-01-18:南投县:草屯鎮",
@@ -328,13 +375,48 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林志豪",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 1049,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "徐筱菁",
+          "gender": "女",
+          "party": "民主進步黨",
+          "votes": 6905,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "余文忠",
+          "gender": "男",
+          "party": "中國國民黨",
+          "votes": 12950,
+          "elected": true,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 71790,
+        "ballots": 21080,
+        "valid": 20904,
+        "invalid": 176
+      },
       "geometry": null,
       "officialThemeId": "b4770952e51d674b095dab2dd12ab3ea",
       "officialTitle": "苗栗縣苗栗市第12屆市長補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "result_source": "https://web.cec.gov.tw/api/file/7c436100-0d69-495b-b704-b77250f92022.pdf",
+      "turnout_source": "https://web.cec.gov.tw/api/file/7c436100-0d69-495b-b704-b77250f92022.pdf"
     },
     {
       "id": "by:township:2024-04-13:台东县:大武鄉",
@@ -347,13 +429,50 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "王景昌",
+          "gender": "男",
+          "party": "中國國民黨",
+          "votes": 1364,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "高春花",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 955,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "蕭國書",
+          "gender": "男",
+          "party": "民主進步黨",
+          "votes": 73,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 4721,
+        "ballots": 2409,
+        "valid": 2392,
+        "invalid": 17
+      },
       "geometry": null,
       "officialThemeId": "70fdb93b0d4cee8604ed6af8dc2bcd9f",
       "officialTitle": "臺東縣大武鄉第19屆鄉長補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "result_source": "https://web.cec.gov.tw/api/file/9019919f-aa14-4240-a37e-a50a6caf6c6b.pdf",
+      "turnout_source": "https://web.cec.gov.tw/api/file/9019919f-aa14-4240-a37e-a50a6caf6c6b.pdf",
+      "winner_source": "https://web.cec.gov.tw/api/file/7b6a1e38-bb41-4048-8d87-e57783db23ee.pdf",
+      "candidate_source": "https://web.cec.gov.tw/api/file/13e73c76-6d72-461d-b5f3-295849739421.pdf"
     },
     {
       "id": "by:township:2024-04-13:云林县:麥寮鄉",
@@ -366,13 +485,57 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林宜豐",
+          "gender": "男",
+          "party": "台灣民眾黨",
+          "votes": 2048,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "許留賓",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 909,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "許忠富",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 9047,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 4,
+          "name": "許志豪",
+          "gender": "男",
+          "party": "中國國民黨",
+          "votes": 6561,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 39665,
+        "ballots": 18711,
+        "valid": 18565,
+        "invalid": 146
+      },
       "geometry": null,
       "officialThemeId": "8e9adc4ce6c8e61fa17840d8f0d3d607",
       "officialTitle": "雲林縣麥寮鄉第19屆鄉長補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "result_source": "https://web.cec.gov.tw/api/file/97126981-72a7-4ec0-be22-304c9dde0af3.pdf",
+      "turnout_source": "https://web.cec.gov.tw/api/file/a607e71e-6c11-4885-ae02-732bd39a932f.pdf"
     },
     {
       "id": "by:township:2024-04-13:云林县:虎尾鎮",
@@ -385,13 +548,57 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林嘉弘",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 10657,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "黃美瑤",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 7974,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "林明正",
+          "gender": "男",
+          "party": "民主進步黨",
+          "votes": 2489,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 4,
+          "name": "吳炳輝",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 103,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 57224,
+        "ballots": 21360,
+        "valid": 21223,
+        "invalid": 137
+      },
       "geometry": null,
       "officialThemeId": "334e240a29adbcd1d29f548b07000b8d",
       "officialTitle": "雲林縣虎尾鎮第19屆鎮長補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "result_source": "https://web.cec.gov.tw/api/file/7ad2a8fe-c228-46c0-95af-3ef9aefc7021.pdf",
+      "turnout_source": "https://web.cec.gov.tw/api/file/7ad2a8fe-c228-46c0-95af-3ef9aefc7021.pdf"
     },
     {
       "id": "by:council:2024-04-13:宜兰县:4",
@@ -549,13 +756,66 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "洪參民",
+          "gender": "男",
+          "party": "司法正義黨",
+          "votes": 287,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "江熊一楓",
+          "gender": "女",
+          "party": "民主進步黨",
+          "votes": 2523,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "楊麗香",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 4266,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 4,
+          "name": "顏宏霖",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 5697,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 5,
+          "name": "林政興",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 90,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 27105,
+        "ballots": 12990,
+        "valid": 12863,
+        "invalid": 127
+      },
       "geometry": null,
       "officialThemeId": "2be9db4e304539197893fae7c7f81e93",
       "officialTitle": "彰化縣北斗鎮第19屆鎮長缺額補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "result_source": "https://web.cec.gov.tw/api/file/95c0c979-ee15-4954-9c0c-3caa5dfb9efb.pdf",
+      "turnout_source": "https://web.cec.gov.tw/api/file/95c0c979-ee15-4954-9c0c-3caa5dfb9efb.pdf"
     },
     {
       "id": "by:township:2023-06-18:花蓮县:富里鄉",
@@ -568,13 +828,58 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "彭玲芬",
+          "gender": "女",
+          "party": "無黨籍",
+          "votes": 139,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "劉文祥",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 1174,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "江東成",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 1962,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 4,
+          "name": "蘇孝信",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 464,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 8431,
+        "ballots": 3790,
+        "valid": 3739,
+        "invalid": 51
+      },
       "geometry": null,
       "officialThemeId": "983027ba48909be9fa38920b8a68f9c7",
       "officialTitle": "花蓮縣富里鄉第19屆鄉長補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "result_source": "https://web.cec.gov.tw/api/file/0873c99f-7fc6-41cd-b330-1e774c993f4c.pdf",
+      "turnout_source": "https://web.cec.gov.tw/api/file/0873c99f-7fc6-41cd-b330-1e774c993f4c.pdf",
+      "winner_source": "https://web.cec.gov.tw/api/file/bb026e54-ac5e-48ef-87a2-e4598fef5c89.pdf"
     },
     {
       "id": "by:legislative:2023-03-04:南投县:2",
@@ -907,7 +1212,7 @@
       "id": "by:township:2020-08-22:屏东县:恆春鎮",
       "office": "township",
       "nature": "by-election",
-      "term": 11,
+      "term": 18,
       "date": "2020-08-22",
       "county": "屏东县",
       "district": "恆春鎮",
