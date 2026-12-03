@@ -238,8 +238,10 @@
  }
  function bindMapLabel(node,q){
   if(!q?.path||!q.action)return node;
+  // Interior labels lie entirely within their polygon: let the region own the hit target.
+  if(node.getAttribute('data-placement')==='inside'){node.style.pointerEvents='none';return node}
   node.style.pointerEvents='auto';node.style.cursor='pointer';
-  node.addEventListener('click',q.action);
+  node.addEventListener('click',q.action);node.addEventListener('pointermove',e=>q.path.dispatchEvent(new PointerEvent('pointermove',{clientX:e.clientX,clientY:e.clientY,pointerType:e.pointerType})));node.addEventListener('pointerleave',()=>q.path.dispatchEvent(new PointerEvent('pointerleave')));
   for(const [event,active] of [['pointerenter',true],['pointerleave',false],['focus',true],['blur',false]])node.addEventListener(event,()=>q.path.classList.toggle('by-election-highlighted',active));
   return node;
  }
@@ -273,7 +275,7 @@
     }
     if(done)break;
    }
-   if(!done&&q.action&&!numbered)withoutLabels.push(q);
+   if(!done&&q.action){if(numbered){const row=withoutLabels.find(r=>r.path===q.path);if(row)row.number='—';number--}else withoutLabels.push({...q,number:'—'})}
   }
   layer.append(leaders,texts);return withoutLabels;
  }
@@ -459,7 +461,7 @@
    const info=el('div','','canvas-info');info.append(el('span','','tiny-dot'),el('span','补选结果 · 点击区域查看候选人与得票'));const tip=el('div','','tooltip');tip.hidden=true;const footer=el('div','','canvas-bottom');footer.append(el('span',mapCaption.textContent),el('span','滚轮缩放 · 拖动平移'));body.append(info,toolbar,map,tip,key,footer);
    host.replaceChildren(body,description);
    if(overflow.length){
-    indexCleanup?.();const index=el('aside','','map-number-key'),heading=el('div','','map-number-key-heading'),count=el('span',overflow.length+'项'),scroll=el('div','','map-number-key-scroll'),table=el('table'),tbody=el('tbody');heading.append(el('h3','行政区索引表'),count);table.append(tbody);scroll.append(table);index.append(heading,scroll);host.append(index);
+    indexCleanup?.();const index=el('aside','','map-number-key'),heading=el('div','','map-number-key-heading'),count=el('span',overflow.length+'项'+(overflow.some(q=>q.number==='—')?' · '+overflow.filter(q=>q.number==='—').length+'项未标注':'')),scroll=el('div','','map-number-key-scroll'),table=el('table'),tbody=el('tbody');heading.append(el('h3','行政区索引表'),count);table.append(tbody);scroll.append(table);index.append(heading,scroll);host.append(index);
     for(const q of overflow){const row=el('tr'),number=el('td',q.number||'—','number-key-number'),label=el('td',q.label);row.dataset.byIndexKey=q.path?.dataset.byRegion||'';row.tabIndex=0;row.setAttribute('role','button');row.setAttribute('aria-label',q.label);row.onclick=q.action;row.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();q.action?.()}};for(const [event,active] of [['pointerenter',true],['pointerleave',false],['focus',true],['blur',false]])row.addEventListener(event,()=>q.path?.classList.toggle('label-region-highlighted',active));row.append(number,label);tbody.append(row)}
     indexCleanup=window.IslandWindows?.attachIndex?.(index)||null;
    }

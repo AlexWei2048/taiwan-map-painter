@@ -63,7 +63,8 @@ test('An incomplete catalog is visible on mobile and never treated as non-electi
  await page.locator('#byElectionContest').selectOption(pending.id);
  assert.match(await page.locator('#byElectionResult').textContent(),/已确认场次，候选人票表待补/);
  await page.locator('#byElectionCoverageOpen').click();
- await page.locator('#historyCoverageMatrix [data-coverage-status="missing"]').first().click();
+ // A county/year can contain both complete and catalog-only events; its aggregate is partial.
+ await page.locator('#historyCoverageMatrix [data-by-has-missing="true"]').first().click();
  assert.equal(await page.locator('#historyCoverageNature').inputValue(),'by-election');
  assert.equal(await page.locator('#coverageByYear').inputValue(),year);
  assert.match(await page.locator('#historyCoverageDetail').textContent(),/应有总量待核/);
