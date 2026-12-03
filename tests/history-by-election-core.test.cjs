@@ -247,3 +247,31 @@ test('Chiayi County township by-elections distinguish official catalog entries f
  const audit=core.completeness(manifest);
  assert.deepEqual(audit.tasks.filter(t=>catalog.some(c=>c.id===t.id)).map(t=>t.field),['tickets','tickets','tickets','tickets']);
 });
+
+test('2007 Taichung County township returns and 2012 Shoufeng ballot recommendation are source-scoped',()=>{
+ const [w,s]=['2007-03-17:台中县:霧峰鄉','2007-06-30:台中县:神岡鄉'].map(k=>manifest.contests.find(c=>c.id==='by:township:'+k));
+ assert.ok(w&&s,'both historical township races are cataloged separately');
+ assert.deepEqual(w.candidates.map(r=>[r.number,r.name,r.votes,r.elected]),[[1,'曾瑞昌',7450,false],[2,'吳耀中',912,false],[3,'林栢裕',3682,false],[4,'林海清',8071,true]]);
+ assert.deepEqual(w.turnout,{electorate:47746,ballots:20332,valid:20115,invalid:217});
+ assert.match(w.source_notes,/初步/);
+ assert.ok(w.candidates.every(r=>r.gender==='男'));
+ assert.deepEqual(s.candidates.map(r=>[r.number,r.name,r.gender,r.votes,r.elected]),[[1,'吳富貴','男',6944,false],[2,'劉八郎','男',4359,false],[3,'羅永珍','女',9941,true]]);
+ assert.equal(s.candidates[1].party,'政党资料缺失');
+ assert.deepEqual(s.turnout,{electorate:46716,ballots:21564,valid:21244,invalid:320});
+ const f=manifest.contests.find(c=>c.id==='by:township:2012-08-11:花莲县:壽豐鄉');
+ assert.equal(f.candidates[0].party,'無黨籍');
+ assert.match(f.candidate_source,/20f018e2-/);
+ const rows=core.completeness(manifest).records;
+ for(const [c,turnout] of [[w,'verified'],[s,'verified']]){
+  const row=rows.find(r=>r.id===c.id);
+  assert.deepEqual([row.tickets,row.turnout,row.town],['verified',turnout,'na']);
+ }
+});
+
+test('2007 Qingshui township uses the official return and leaves blank recommendation fields unknown',()=>{
+ const c=manifest.contests.find(r=>r.id==='by:township:2007-10-20:台中县:清水鎮');
+ assert.ok(c);
+ assert.deepEqual(c.candidates.map(r=>[r.number,r.name,r.votes,r.elected]),[[1,'楊典忠',9598,false],[2,'顏秋月',11600,true],[3,'楊世黨',4270,false]]);
+ assert.deepEqual(c.candidates.map(r=>r.party),['民主進步黨','政党资料缺失','政党资料缺失']);
+ assert.deepEqual(c.turnout,{electorate:62935,ballots:25774,valid:25468,invalid:306});
+});

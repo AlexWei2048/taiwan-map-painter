@@ -212,3 +212,18 @@ test('Mobile distinguishes Chiayi County Dapu official totals and older catalog-
  assert.equal(await result.locator('table, img[alt="当选"]').count(),0);
  assert.equal(await page.locator('#byElectionContest option').filter({hasText:'水上乡'}).count(),1);
 });
+
+test('Mobile Taichung County selects 2007 township shapes and shows only documented turnout',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ for(const [date,town,votes,pdf] of [['03-17','霧峰鄉','8,071','e0a100f2-'],['06-30','神岡鄉','9,941','b31f3e45-'],['10-20','清水鎮','11,600','c18c374c-']]){
+  const id='by:township:2007-'+date+':台中县:'+town;
+  await page.goto(base+'#/history/township/2007?nature=by-election&byContest='+encodeURIComponent(id));
+  const result=page.locator('#byElectionResult');
+  await result.locator('img[alt="当选"]').waitFor();
+  await result.locator('a[href*="'+pdf+'"]').first().waitFor();
+  assert.ok((await result.textContent()).includes(votes));
+  assert.match(await result.textContent(),date==='03-17'?/47,746/:date==='06-30'?/46,716/:/62,935/);
+  await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor();
+ }
+});

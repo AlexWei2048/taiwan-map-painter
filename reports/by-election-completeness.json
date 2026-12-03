@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 88,
+    "supplemental": 91,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 135,
+    "known": 138,
     "tickets": {
-      "checked": 110,
-      "expected": 135
+      "checked": 113,
+      "expected": 138
     },
     "turnout": {
-      "checked": 101,
-      "expected": 135
+      "checked": 104,
+      "expected": 138
     },
     "town": {
       "checked": 39,
@@ -62,22 +62,22 @@
     "sourceReviewPending": 7,
     "townRecords": 241,
     "number": {
-      "checked": 364,
-      "expected": 371
+      "checked": 374,
+      "expected": 381
     },
     "gender": {
-      "checked": 366,
-      "expected": 371
+      "checked": 376,
+      "expected": 381
     },
     "incumbent": {
-      "checked": 371,
-      "expected": 371
+      "checked": 381,
+      "expected": 381
     },
     "party": {
-      "checked": 368,
-      "expected": 371
+      "checked": 372,
+      "expected": 381
     },
-    "pendingTasks": 65
+    "pendingTasks": 67
   },
   "offices": {
     "legislative": {
@@ -183,14 +183,14 @@
       "pendingTasks": 24
     },
     "township": {
-      "known": 60,
+      "known": 63,
       "tickets": {
-        "checked": 56,
-        "expected": 60
+        "checked": 59,
+        "expected": 63
       },
       "turnout": {
-        "checked": 54,
-        "expected": 60
+        "checked": 57,
+        "expected": 63
       },
       "town": {
         "checked": 0,
@@ -199,22 +199,22 @@
       "sourceReviewPending": 2,
       "townRecords": 0,
       "number": {
-        "checked": 188,
-        "expected": 188
+        "checked": 198,
+        "expected": 198
       },
       "gender": {
-        "checked": 186,
-        "expected": 188
+        "checked": 196,
+        "expected": 198
       },
       "incumbent": {
-        "checked": 188,
-        "expected": 188
+        "checked": 198,
+        "expected": 198
       },
       "party": {
-        "checked": 187,
-        "expected": 188
+        "checked": 191,
+        "expected": 198
       },
-      "pendingTasks": 11
+      "pendingTasks": 13
     }
   },
   "records": [
@@ -2489,7 +2489,7 @@
         "expected": 1
       },
       "party": {
-        "checked": 0,
+        "checked": 1,
         "expected": 1
       }
     },
@@ -3684,6 +3684,76 @@
       }
     },
     {
+      "id": "by:township:2007-10-20:台中县:清水鎮",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-10-20",
+      "county": "台中县",
+      "district": "清水鎮",
+      "source": "https://web.cec.gov.tw/tcec/article/11079",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
+      "turnoutSource": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 1,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:township:2007-06-30:台中县:神岡鄉",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-06-30",
+      "county": "台中县",
+      "district": "神岡鄉",
+      "source": "https://web.cec.gov.tw/tcec/article/11075",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1",
+      "turnoutSource": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 2,
+        "expected": 3
+      }
+    },
+    {
       "id": "by:mayor:2007-05-12:基隆市:all",
       "office": "mayor",
       "year": 2007,
@@ -3751,6 +3821,41 @@
       "party": {
         "checked": 0,
         "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2007-03-17:台中县:霧峰鄉",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-03-17",
+      "county": "台中县",
+      "district": "霧峰鄉",
+      "source": "https://web.cec.gov.tw/tcec/article/11112",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf",
+      "turnoutSource": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 4,
+        "expected": 4
+      },
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 0,
+        "expected": 4
       }
     },
     {
@@ -5506,16 +5611,6 @@
       "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選"
     },
     {
-      "id": "by:township:2012-08-11:花莲县:壽豐鄉",
-      "office": "township",
-      "date": "2012-08-11",
-      "county": "花莲县",
-      "district": "壽豐鄉",
-      "field": "party",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/ad5dda6c-b228-484e-9e7b-2717c491976a.pdf"
-    },
-    {
       "id": "by:township:2011-10-01:彰化县:花壇鄉",
       "office": "township",
       "date": "2011-10-01",
@@ -5534,6 +5629,36 @@
       "field": "gender",
       "priority": 4,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+    },
+    {
+      "id": "by:township:2007-10-20:台中县:清水鎮",
+      "office": "township",
+      "date": "2007-10-20",
+      "county": "台中县",
+      "district": "清水鎮",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1"
+    },
+    {
+      "id": "by:township:2007-06-30:台中县:神岡鄉",
+      "office": "township",
+      "date": "2007-06-30",
+      "county": "台中县",
+      "district": "神岡鄉",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1"
+    },
+    {
+      "id": "by:township:2007-03-17:台中县:霧峰鄉",
+      "office": "township",
+      "date": "2007-03-17",
+      "county": "台中县",
+      "district": "霧峰鄉",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf"
     },
     {
       "id": "by:legislative:1998-01-24:基隆市:all",
