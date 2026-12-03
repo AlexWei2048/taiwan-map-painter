@@ -48,7 +48,7 @@
   "total": {
     "known": 121,
     "tickets": {
-      "checked": 102,
+      "checked": 104,
       "expected": 121
     },
     "turnout": {
@@ -59,25 +59,25 @@
       "checked": 27,
       "expected": 71
     },
-    "sourceReviewPending": 5,
+    "sourceReviewPending": 7,
     "townRecords": 212,
     "number": {
-      "checked": 333,
-      "expected": 340
+      "checked": 344,
+      "expected": 351
     },
     "gender": {
-      "checked": 330,
-      "expected": 340
+      "checked": 338,
+      "expected": 351
     },
     "incumbent": {
-      "checked": 340,
-      "expected": 340
+      "checked": 351,
+      "expected": 351
     },
     "party": {
-      "checked": 336,
-      "expected": 340
+      "checked": 348,
+      "expected": 351
     },
-    "pendingTasks": 67
+    "pendingTasks": 72
   },
   "offices": {
     "legislative": {
@@ -101,7 +101,7 @@
         "expected": 108
       },
       "gender": {
-        "checked": 104,
+        "checked": 106,
         "expected": 108
       },
       "incumbent": {
@@ -109,7 +109,7 @@
         "expected": 108
       },
       "party": {
-        "checked": 105,
+        "checked": 106,
         "expected": 108
       },
       "pendingTasks": 18
@@ -117,7 +117,7 @@
     "mayor": {
       "known": 8,
       "tickets": {
-        "checked": 7,
+        "checked": 8,
         "expected": 8
       },
       "turnout": {
@@ -128,25 +128,25 @@
         "checked": 1,
         "expected": 8
       },
-      "sourceReviewPending": 3,
+      "sourceReviewPending": 4,
       "townRecords": 38,
       "number": {
-        "checked": 26,
-        "expected": 26
+        "checked": 31,
+        "expected": 31
       },
       "gender": {
-        "checked": 21,
-        "expected": 26
+        "checked": 24,
+        "expected": 31
       },
       "incumbent": {
-        "checked": 26,
-        "expected": 26
+        "checked": 31,
+        "expected": 31
       },
       "party": {
-        "checked": 26,
-        "expected": 26
+        "checked": 31,
+        "expected": 31
       },
-      "pendingTasks": 15
+      "pendingTasks": 18
     },
     "council": {
       "known": 29,
@@ -185,7 +185,7 @@
     "township": {
       "known": 50,
       "tickets": {
-        "checked": 49,
+        "checked": 50,
         "expected": 50
       },
       "turnout": {
@@ -196,25 +196,25 @@
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 1,
+      "sourceReviewPending": 2,
       "townRecords": 0,
       "number": {
-        "checked": 162,
-        "expected": 162
+        "checked": 168,
+        "expected": 168
       },
       "gender": {
-        "checked": 161,
-        "expected": 162
+        "checked": 164,
+        "expected": 168
       },
       "incumbent": {
-        "checked": 162,
-        "expected": 162
+        "checked": 168,
+        "expected": 168
       },
       "party": {
-        "checked": 161,
-        "expected": 162
+        "checked": 167,
+        "expected": 168
       },
-      "pendingTasks": 5
+      "pendingTasks": 7
     }
   },
   "records": [
@@ -2502,30 +2502,30 @@
       "district": "花壇鄉",
       "source": "https://web.cec.gov.tw/central/article/13930",
       "catalogSourceType": "supplemental-official-return",
-      "resultSource": null,
+      "resultSource": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html",
       "turnoutSource": null,
       "townSource": null,
-      "sourceReview": "na",
-      "status": "missing",
-      "tickets": "pending",
+      "sourceReview": "pending",
+      "status": "partial",
+      "tickets": "verified",
       "turnout": "pending",
       "town": "na",
       "towns": 0,
       "number": {
-        "checked": 0,
-        "expected": 0
+        "checked": 6,
+        "expected": 6
       },
       "gender": {
-        "checked": 0,
-        "expected": 0
+        "checked": 3,
+        "expected": 6
       },
       "incumbent": {
-        "checked": 0,
-        "expected": 0
+        "checked": 6,
+        "expected": 6
       },
       "party": {
-        "checked": 0,
-        "expected": 0
+        "checked": 6,
+        "expected": 6
       }
     },
     {
@@ -3657,30 +3657,30 @@
       "district": "花蓮县",
       "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
       "catalogSourceType": "official-index",
-      "resultSource": null,
+      "resultSource": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734",
       "turnoutSource": null,
       "townSource": null,
-      "sourceReview": "na",
-      "status": "missing",
-      "tickets": "pending",
+      "sourceReview": "pending",
+      "status": "partial",
+      "tickets": "verified",
       "turnout": "pending",
       "town": "pending",
       "towns": 0,
       "number": {
-        "checked": 0,
-        "expected": 0
+        "checked": 5,
+        "expected": 5
       },
       "gender": {
-        "checked": 0,
-        "expected": 0
+        "checked": 2,
+        "expected": 5
       },
       "incumbent": {
-        "checked": 0,
-        "expected": 0
+        "checked": 5,
+        "expected": 5
       },
       "party": {
-        "checked": 0,
-        "expected": 0
+        "checked": 5,
+        "expected": 5
       }
     },
     {
@@ -3994,7 +3994,7 @@
         "expected": 3
       },
       "party": {
-        "checked": 0,
+        "checked": 1,
         "expected": 3
       }
     },
@@ -4196,7 +4196,7 @@
         "expected": 3
       },
       "gender": {
-        "checked": 0,
+        "checked": 2,
         "expected": 3
       },
       "incumbent": {
@@ -4371,7 +4371,7 @@
         "expected": 4
       },
       "gender": {
-        "checked": 0,
+        "checked": 1,
         "expected": 4
       },
       "incumbent": {
@@ -4456,16 +4456,6 @@
   ],
   "tasks": [
     {
-      "id": "by:township:2011-10-01:彰化县:花壇鄉",
-      "office": "township",
-      "date": "2011-10-01",
-      "county": "彰化县",
-      "district": "花壇鄉",
-      "field": "tickets",
-      "priority": 1,
-      "source": "https://web.cec.gov.tw/central/article/13930"
-    },
-    {
       "id": "by:council:2008-04-19:屏东县:14",
       "office": "council",
       "date": "2008-04-19",
@@ -4494,16 +4484,6 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=15"
-    },
-    {
-      "id": "by:mayor:2003-08-02:花蓮县:all",
-      "office": "mayor",
-      "date": "2003-08-02",
-      "county": "花蓮县",
-      "district": "花蓮县",
-      "field": "tickets",
-      "priority": 1,
-      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
     },
     {
       "id": "by:council:2000-04-08:台东县:10",
@@ -4646,6 +4626,26 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=2"
     },
     {
+      "id": "by:township:2011-10-01:彰化县:花壇鄉",
+      "office": "township",
+      "date": "2011-10-01",
+      "county": "彰化县",
+      "district": "花壇鄉",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
+    },
+    {
+      "id": "by:township:2011-10-01:彰化县:花壇鄉",
+      "office": "township",
+      "date": "2011-10-01",
+      "county": "彰化县",
+      "district": "花壇鄉",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
+    },
+    {
       "id": "by:township:2011-09-17:南投县:集集鎮",
       "office": "township",
       "date": "2011-09-17",
@@ -4684,6 +4684,26 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
+    },
+    {
+      "id": "by:mayor:2003-08-02:花蓮县:all",
+      "office": "mayor",
+      "date": "2003-08-02",
+      "county": "花蓮县",
+      "district": "花蓮县",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734"
+    },
+    {
+      "id": "by:mayor:2003-08-02:花蓮县:all",
+      "office": "mayor",
+      "date": "2003-08-02",
+      "county": "花蓮县",
+      "district": "花蓮县",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734"
     },
     {
       "id": "by:legislative:1998-01-24:基隆市:all",
@@ -4946,6 +4966,16 @@
       "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
     },
     {
+      "id": "by:mayor:2003-08-02:花蓮县:all",
+      "office": "mayor",
+      "date": "2003-08-02",
+      "county": "花蓮县",
+      "district": "花蓮县",
+      "field": "town",
+      "priority": 3,
+      "source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734"
+    },
+    {
       "id": "by:mayor:1999-11-06:云林县:all",
       "office": "mayor",
       "date": "1999-11-06",
@@ -5036,6 +5066,16 @@
       "source": "https://web.cec.gov.tw/api/file/ad5dda6c-b228-484e-9e7b-2717c491976a.pdf"
     },
     {
+      "id": "by:township:2011-10-01:彰化县:花壇鄉",
+      "office": "township",
+      "date": "2011-10-01",
+      "county": "彰化县",
+      "district": "花壇鄉",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
+    },
+    {
       "id": "by:township:2011-09-17:南投县:集集鎮",
       "office": "township",
       "date": "2011-09-17",
@@ -5044,6 +5084,16 @@
       "field": "gender",
       "priority": 4,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+    },
+    {
+      "id": "by:mayor:2003-08-02:花蓮县:all",
+      "office": "mayor",
+      "date": "2003-08-02",
+      "county": "花蓮县",
+      "district": "花蓮县",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734"
     },
     {
       "id": "by:legislative:1998-01-24:基隆市:all",

@@ -9931,12 +9931,77 @@
       "electorate": "regional",
       "source_url": "https://web.cec.gov.tw/central/article/13930",
       "catalogSourceType": "supplemental-official-return",
-      "status": "catalog-only",
-      "seats": null,
-      "candidates": null,
+      "status": "district-results",
+      "seats": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "黃連財",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 807,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "顧金土",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 5771,
+          "elected": true,
+          "incumbent": false
+        },
+        {
+          "number": 3,
+          "name": "李成濟",
+          "gender": "男",
+          "party": "民主進步黨",
+          "votes": 5240,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 4,
+          "name": "唐楊罔市",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 1304,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 5,
+          "name": "李文龍",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 1342,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 6,
+          "name": "黃健彰",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 4130,
+          "elected": false,
+          "incumbent": false
+        }
+      ],
       "turnout": null,
       "geometry": null,
-      "source_notes": "同期中国时报报道黄健彰4130票，维基百科4131票；其余五人票数一致。保留待核，不混用。https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html；https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+      "source_notes": "中国时报同期报道列全六人票数，采用整份报道；号次据历史整理页，公视及联合报确认顾金土当选、民进党提名李成济及国民党未提名。黄健彰4130票与整理页4131票冲突，保留原件待核；不根据报道四舍五入投票率推算投票统计。顾金土性别据政大2009年同人候选人资料，李成济、黄健彰据2012年同乡官方补选清册。https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選；https://news.pts.org.tw/article/192413；https://paper.udn.com/udnpaper/PID0001/210945/web/；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A88A8%3E%3A8%3F888888iii%28%28；https://web.cec.gov.tw/api/file/2674af52-5ecb-4e3e-bf95-13863ebb76f9.pdf",
+      "result_source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html",
+      "result_source_status": "secondary-primary-pending",
+      "source_conflicts": [
+        {
+          "candidate": "黃健彰",
+          "selected": 4130,
+          "alternative": 4131,
+          "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+        }
+      ]
     },
     {
       "id": "by:township:2011-09-17:南投县:集集鎮",
@@ -14979,14 +15044,70 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "吳國棟",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 26205,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "齊淑英",
+          "gender": null,
+          "party": "綠黨",
+          "votes": 749,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 3,
+          "name": "游盈隆",
+          "gender": null,
+          "party": "民主進步黨",
+          "votes": 41508,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 4,
+          "name": "謝深山",
+          "gender": "男",
+          "party": "中國國民黨",
+          "votes": 73710,
+          "elected": true,
+          "incumbent": false
+        },
+        {
+          "number": 5,
+          "name": "許家琛",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 304,
+          "elected": false,
+          "incumbent": false
+        }
+      ],
       "turnout": null,
       "geometry": null,
       "officialThemeId": "d27ce304528a50653890fae171bab85d",
       "officialTitle": "花蓮縣第14屆縣長出缺補選",
       "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
-      "source_notes": "中选会第316次会议确认五名登记候选人；次级票表对吴国栋得票数有26,205与26,263两种记载。保留票表待补，待正式结果清册裁定。"
+      "source_notes": "2003年8月3日中央日报（高雄大学统计新闻网留存）列出全部五人号次与票数。采用整份同期报道票表；TVBS亦报吴国栋26205票，另一整理页为26263票；同日报报道的有效票143511与五人合计142476不符，整理页亦为不同口径，故投票概况不填。谢深山当选由花莲县政府历任县长名录确认；第316次会议要求国亲联合推荐仅择一政党，暂按整理页国民党收录，正式公报待核。绿党及其余政党据同期报道、整理页。官方原表与冲突仍待核。https://news.tvbs.com.tw/life/406479；https://zh.wikipedia.org/wiki/2003年花蓮縣縣長補選；https://www.hl.gov.tw/cp.aspx?n=32742；https://web.cec.gov.tw/api/file/2d3cd323-44fa-43a8-97bc-acac9232654c.pdf#page=5",
+      "result_source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734",
+      "result_source_status": "secondary-primary-pending",
+      "source_conflicts": [
+        {
+          "candidate": "吳國棟",
+          "selected": 26205,
+          "alternative": 26263,
+          "source": "https://zh.wikipedia.org/wiki/2003年花蓮縣縣長補選"
+        }
+      ]
     },
     {
       "id": "by:council:2000-04-08:台东县:10",
@@ -15256,13 +15377,18 @@
           "number": null,
           "name": "何聖隆",
           "gender": "男",
-          "party": "政党资料缺失",
+          "party": "中國國民黨",
           "votes": 55167,
           "elected": true,
           "incumbent": false,
           "gender_sources": [
             "https://votetw.com/data/candidate/%E4%BD%95%E8%81%96%E9%9A%86"
-          ]
+          ],
+          "party_sources": [
+            "https://m.cnyes.com/news/print/861936",
+            "https://www.taiwan-database.net/LL-M05.htm"
+          ],
+          "party_source_status": "cross-checked"
         },
         {
           "number": null,
@@ -15293,7 +15419,7 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "winner_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
-      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 其他届次同市选举数据库补录：https://votetw.com/data/candidate/%E4%BD%95%E8%81%96%E9%9A%86 1994省议员同人选举资料补录：https://votetw.com/data/candidate/%E6%9D%9C%E5%8D%B4 1998年底同市民代选举资料补录：https://votetw.com/data/candidate/%E5%BE%90%E5%B0%91%E8%90%8D"
+      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 其他届次同市选举数据库补录：https://votetw.com/data/candidate/%E4%BD%95%E8%81%96%E9%9A%86 1994省议员同人选举资料补录：https://votetw.com/data/candidate/%E6%9D%9C%E5%8D%B4 1998年底同市民代选举资料补录：https://votetw.com/data/candidate/%E5%BE%90%E5%B0%91%E8%90%8D 回顾报道明确1998补选代表国民党，历史民代名录交叉核对；正式推荐书仍待查。 https://m.cnyes.com/news/print/861936 https://www.taiwan-database.net/LL-M05.htm"
     },
     {
       "id": "by:legislative:1997-11-29:嘉义市:all",
@@ -15467,20 +15593,26 @@
         {
           "number": 2,
           "name": "張偉",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 31670,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://votetw.com/data/candidate/%E5%BC%B5%E5%81%89"
+          ]
         },
         {
           "number": 3,
           "name": "吳國棟",
-          "gender": null,
+          "gender": "男",
           "party": "中國國民黨",
           "votes": 30531,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://zh.wikipedia.org/wiki/吳國棟"
+          ]
         }
       ],
       "turnout": {
@@ -15491,7 +15623,7 @@
       },
       "geometry": null,
       "result_source": "https://zh.wikipedia.org/wiki/花蓮縣立法委員選舉區",
-      "source_notes": "候选人票数、号次及投票统计暂据历史选举资料整理页，票数与统计内部对账一致；民进党1995年1月25日会议决议确认徵召黄钦群：https://www.dpp.org.tw/content_print/media/2241；另见补选专题所引同期报道，张伟违纪参选、领先1139票：https://zh.wikipedia.org/wiki/1995年花蓮縣選舉區立法委員缺額補選。完整官方原表待核。",
+      "source_notes": "候选人票数、号次及投票统计暂据历史选举资料整理页，票数与统计内部对账一致；民进党1995年1月25日会议决议确认徵召黄钦群：https://www.dpp.org.tw/content_print/media/2241；另见补选专题所引同期报道，张伟违纪参选、领先1139票：https://zh.wikipedia.org/wiki/1995年花蓮縣選舉區立法委員缺額補選。完整官方原表待核。 VoteTW同人1995及1998定期选举记录及第2届民代资料明确性别。 https://votetw.com/data/candidate/%E5%BC%B5%E5%81%89 同一前花莲县长人物资料明确性别，次级资料。 https://zh.wikipedia.org/wiki/吳國棟",
       "result_source_status": "secondary-primary-pending",
       "turnout_source": "https://zh.wikipedia.org/wiki/花蓮縣立法委員選舉區"
     },
@@ -15619,11 +15751,14 @@
         {
           "number": 2,
           "name": "施性忠",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 64301,
           "elected": true,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://news.tnn.tw/news.html?c=1&id=80529"
+          ]
         },
         {
           "number": 3,
@@ -15647,7 +15782,7 @@
       "turnout": null,
       "geometry": null,
       "result_source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
-      "source_notes": "候选人票数及号次暂取历史资料整理页，官方历届选举概况确认施性忠当选、选举人数172962、投票人数116259、投票率67.21%：https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1。转载候选人有效票合计114617，无效票1634，两者之和116251，与官方投票人数差8；转载另列领取未投票5张，仍不能完整对账。投票概况保留未完成，不以差额倒推无效票；政党栏沿用历史资料所列身份，正式推荐口径及完整原表待核。",
+      "source_notes": "候选人票数及号次暂取历史资料整理页，官方历届选举概况确认施性忠当选、选举人数172962、投票人数116259、投票率67.21%：https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1。转载候选人有效票合计114617，无效票1634，两者之和116251，与官方投票人数差8；转载另列领取未投票5张，仍不能完整对账。投票概况保留未完成，不以差额倒推无效票；政党栏沿用历史资料所列身份，正式推荐口径及完整原表待核。 同期以后省府主席拜访报道明确称先生，身份为前新竹市长。 https://news.tnn.tw/news.html?c=1&id=80529",
       "result_source_status": "secondary-primary-pending"
     },
     {

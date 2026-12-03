@@ -18,7 +18,7 @@
  function svg(tag,attrs={},text){const node=document.createElementNS(NS,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);if(text)node.textContent=text;return node}
  function button(text,handler){const b=el('button',text,'button quiet');b.type='button';b.addEventListener('click',handler);return b}
  function link(text,href){const a=el('a',text);a.href=href;a.target='_blank';a.rel='noopener noreferrer';return a}
- function official(text,href){try{const u=new URL(href);return u.protocol==='https:'&&(/(^|\.)gov\.tw$/.test(u.hostname)||['electionsarchive.com','zh.wikipedia.org','jestw.nccu.edu.tw'].includes(u.hostname))?link(text,u.href):el('span')}catch{return el('span')}}
+ function official(text,href){try{const u=new URL(href);return u.protocol==='https:'&&(/(^|\.)gov\.tw$/.test(u.hostname)||['electionsarchive.com','zh.wikipedia.org','jestw.nccu.edu.tw','stat.nuk.edu.tw','tw.news.yahoo.com'].includes(u.hostname))?link(text,u.href):el('span')}catch{return el('span')}}
  function select(id,label,opts,chosen,handler){
   const l=el('label',label,'label');l.htmlFor=id;const s=el('select');s.id=id;
   s.replaceChildren(...opts.map(([v,t])=>new Option(t,v)));
@@ -137,7 +137,7 @@
   result.append(el('h3',contestText(c)+(town?' · '+n(town.name):'')));
   const source=el('p','','data-help');source.append(official('官方场次来源',c.source_url));
   const ticketSource=town?c.town_result_source:c.result_source,profileSource=town?c.town_turnout_source:c.turnout_source;
-  if(ticketSource)source.append(' · ',official(/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(ticketSource)?'候选人票表（次级资料，原表待核）':'候选人票表',ticketSource));
+  if(ticketSource)source.append(' · ',official((!town&&c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(ticketSource))?'候选人票表（次级资料，原表待核）':'候选人票表',ticketSource));
   if(profileSource)source.append(' · ',official('投开票概况',profileSource));
   if(c.winner_source)source.append(' · ',official('当选公告',c.winner_source));
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
@@ -157,7 +157,7 @@
   const headed=[['选举性质','选举类别','投票日期','县市','选区','乡镇市区','资料状态','号次','候选人','政党','性别','现任','得票数','得票率','原选区当选','选举人数','投票人数','有效票','无效票','资料来源']];
   for(const c of batch){
    const rows=candidateRows(c,town),t=town?town.turnout:c.turnout;
-   const crossChecked=/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(c.result_source||'');
+   const crossChecked=c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(c.result_source||'');
    const fields=['补选',labels[c.office],c.date,n(c.county),n(c.district),town?n(town.name):'',c.status==='catalog-only'?'已确认场次，票表待补':crossChecked?'次级票表，官方原表待核':t?'已核对':'票表已核，投票统计待补'];
    if(!rows)headed.push([...fields,'','','','','','','','','','','','',c.source_url]);
    else for(const r of rows)headed.push([...fields,r.number,n(r.name),partyName(r.party),r.gender??'',r.incumbent===true?'是':r.incumbent===false?'否':'',r.votes,Number.isFinite(r.share)?r.share.toFixed(4):'',r.elected?'是':'否',t?.electorate,t?.ballots,t?.valid,t?.invalid,(town?c.town_result_source:c.result_source)||c.source_url]);

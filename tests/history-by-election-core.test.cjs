@@ -112,7 +112,7 @@ test('2006 Taitung roster uses valid votes and preserves unresolved fields',()=>
  assert.equal(c.candidates.find(r=>r.number===4).party_source_status,'cross-checked-conflict-pending');
  assert.ok(Math.abs(rows.reduce((s,r)=>s+r.share,0)-100)<1e-8);
  const h=manifest.contests.find(x=>x.id==='by:mayor:2003-08-02:花蓮县:all');
- assert.equal(h.status,'catalog-only');assert.equal(h.candidates,null);
+ assert.equal(h.status,'district-results');assert.equal(h.turnout,null);assert.equal(h.result_source_status,'secondary-primary-pending');assert.equal(h.candidates.reduce((s,r)=>s+r.votes,0),142476);assert.equal(h.source_conflicts[0].alternative,26263);
 });
 
 
@@ -169,4 +169,9 @@ test('early by-election returns retain primary-source follow-up and unresolved t
  const p=manifest.contests.find(c=>c.date==='1993-02-27');assert.equal(p.candidates.reduce((n,r)=>n+r.votes,0),40384);
  const l=manifest.contests.find(c=>c.date==='1995-03-12');assert.equal(l.turnout.valid,74158);
  const report=core.completeness(manifest);for(const c of [h,p,l])assert.ok(report.tasks.some(t=>t.id===c.id&&t.field==='primary-source'));
+});
+
+
+test('disputed contemporary tables retain conflicting values and primary-source tasks',()=>{
+ const c=manifest.contests.find(x=>x.date==='2011-10-01'&&x.district==='花壇鄉');assert.equal(c.candidates.reduce((s,r)=>s+r.votes,0),18594);assert.equal(c.turnout,null);assert.equal(c.source_conflicts[0].alternative,4131);const report=core.completeness(manifest);for(const id of [c.id,'by:mayor:2003-08-02:花蓮县:all'])assert.ok(report.tasks.some(t=>t.id===id&&t.field==='primary-source'));
 });
