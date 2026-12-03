@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 101,
+    "supplemental": 104,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 148,
+    "known": 151,
     "tickets": {
-      "checked": 117,
-      "expected": 148
+      "checked": 118,
+      "expected": 151
     },
     "turnout": {
       "checked": 107,
-      "expected": 148
+      "expected": 151
     },
     "town": {
       "checked": 39,
@@ -62,22 +62,22 @@
     "sourceReviewPending": 10,
     "townRecords": 241,
     "number": {
-      "checked": 386,
-      "expected": 393
+      "checked": 388,
+      "expected": 395
     },
     "gender": {
-      "checked": 384,
-      "expected": 393
+      "checked": 386,
+      "expected": 395
     },
     "incumbent": {
-      "checked": 393,
-      "expected": 393
+      "checked": 395,
+      "expected": 395
     },
     "party": {
       "checked": 380,
-      "expected": 393
+      "expected": 395
     },
-    "pendingTasks": 80
+    "pendingTasks": 84
   },
   "offices": {
     "legislative": {
@@ -183,14 +183,14 @@
       "pendingTasks": 24
     },
     "township": {
-      "known": 73,
+      "known": 76,
       "tickets": {
-        "checked": 63,
-        "expected": 73
+        "checked": 64,
+        "expected": 76
       },
       "turnout": {
         "checked": 60,
-        "expected": 73
+        "expected": 76
       },
       "town": {
         "checked": 0,
@@ -199,22 +199,22 @@
       "sourceReviewPending": 5,
       "townRecords": 0,
       "number": {
-        "checked": 210,
-        "expected": 210
+        "checked": 212,
+        "expected": 212
       },
       "gender": {
-        "checked": 204,
-        "expected": 210
+        "checked": 206,
+        "expected": 212
       },
       "incumbent": {
-        "checked": 210,
-        "expected": 210
+        "checked": 212,
+        "expected": 212
       },
       "party": {
         "checked": 199,
-        "expected": 210
+        "expected": 212
       },
-      "pendingTasks": 26
+      "pendingTasks": 30
     }
   },
   "records": [
@@ -4104,6 +4104,41 @@
       }
     },
     {
+      "id": "by:township:2007-04-21:苗栗县:頭份鎮",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-04-21",
+      "county": "苗栗县",
+      "district": "頭份鎮",
+      "source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "partial",
+      "tickets": "verified",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 2,
+        "expected": 2
+      },
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 0,
+        "expected": 2
+      }
+    },
+    {
       "id": "by:council:2007-04-15:彰化县:9",
       "office": "council",
       "year": 2007,
@@ -4120,6 +4155,76 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "pending",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2007-03-31:屏东县:滿州鄉",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-03-31",
+      "county": "屏东县",
+      "district": "滿州鄉",
+      "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2007-03-31:苗栗县:苑裡鎮",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-03-31",
+      "county": "苗栗县",
+      "district": "苑裡鎮",
+      "source": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
       "towns": 0,
       "number": {
         "checked": 0,
@@ -5471,6 +5576,26 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17"
     },
     {
+      "id": "by:township:2007-03-31:屏东县:滿州鄉",
+      "office": "township",
+      "date": "2007-03-31",
+      "county": "屏东县",
+      "district": "滿州鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5"
+    },
+    {
+      "id": "by:township:2007-03-31:苗栗县:苑裡鎮",
+      "office": "township",
+      "date": "2007-03-31",
+      "county": "苗栗县",
+      "district": "苑裡鎮",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7"
+    },
+    {
       "id": "by:township:2007-02-10:桃園县:觀音鄉",
       "office": "township",
       "date": "2007-02-10",
@@ -5789,6 +5914,16 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://rueifang.com/xuite-153262515/"
+    },
+    {
+      "id": "by:township:2007-04-21:苗栗县:頭份鎮",
+      "office": "township",
+      "date": "2007-04-21",
+      "county": "苗栗县",
+      "district": "頭份鎮",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5"
     },
     {
       "id": "by:mayor:2006-04-01:台东县:all",
@@ -6129,6 +6264,16 @@
       "field": "party",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1"
+    },
+    {
+      "id": "by:township:2007-04-21:苗栗县:頭份鎮",
+      "office": "township",
+      "date": "2007-04-21",
+      "county": "苗栗县",
+      "district": "頭份鎮",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5"
     },
     {
       "id": "by:township:2007-03-17:台中县:霧峰鄉",
