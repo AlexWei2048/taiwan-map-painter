@@ -143,6 +143,7 @@
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
   result.append(source);
   if(c.source_notes)result.append(el('p',c.source_notes,'data-help'));
+  if(c.status==='district-results')result.append(el('p','现任仅指本次补缺席位，不代表候选人未担任其他职务。','data-help'));
   const rows=candidateRows(c,town);
   if(!rows){result.append(el('p','已确认场次，候选人票表待补。','data-help'));return result}
   result.append(turnoutNode(town?town.turnout:c.turnout,!!town));

@@ -551,9 +551,9 @@
   const report=byReport;if(!report)return;
   const choice=root.HistoryByElectionCore.coverageSelection(report,{office:select.value,year:byYear.value,county:countyFilter.value,status:statusFilter.value});
   const stats=choice.stats, scope=element('p',select.options[select.selectedIndex].textContent+' · '+(byYear.value||'所有年份')+(countyFilter.value?' · '+countyFilter.value:''),'data-help');
-  const note=element('p','场次分母只含已核对目录内的场次；完整历史目录的应有数量仍未知。乡镇市区长补选的本级票表已是乡镇结果，不重复计入分乡镇明细。候选人字段只按已收录候选人数评价。','data-help');
+  const note=element('p','场次分母只含已核对目录内的场次；完整历史目录的应有数量仍未知。乡镇市区长补选的本级票表已是乡镇结果，不重复计入分乡镇明细。候选人字段只按已收录候选人数评价。补选现任按本次补缺席位统一为否。','data-help');
   const cards=element('div',undefined,'coverage-v2-grid');
-  const rows=[['已确认补选场次',{checked:stats.known,expected:null}],['选区候选人票表',stats.tickets],['投票概况',stats.turnout],['分乡镇明细（适用场次）',stats.town],['候选人号次',stats.number],['候选人政党',stats.party],['候选人性别',stats.gender],['当届现任标记',stats.incumbent]];
+  const rows=[['已确认补选场次',{checked:stats.known,expected:null}],['选区候选人票表',stats.tickets],['投票概况',stats.turnout],['分乡镇明细（适用场次）',stats.town],['候选人号次',stats.number],['候选人政党',stats.party],['候选人性别',stats.gender],['现任（补缺席位）',stats.incumbent]];
   for(const [title,m] of rows){const card=element('div',undefined,'coverage-v2-panel');
    const label=m.expected===null?m.checked+' 场（应有总量待核）':m.expected===0?'—（无可评价样本）':m.checked+' / '+m.expected+'（'+Math.round(1000*m.checked/m.expected)/10+'%）';
    card.append(element('h5',title),element('strong',label));cards.append(card)

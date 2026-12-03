@@ -22,6 +22,7 @@
     const missingNumber=r.number===null&&c.catalogSourceType==='supplemental-official-return'&&!c.town_results;
     const validIdentity=missingNumber?!unnumberedNames.has(r.name):isCount(r.number)&&r.number>0&&!nums.has(r.number);
     if(!validIdentity||!r.name||!r.party||!isCount(r.votes)||typeof r.elected!=="boolean")issue("候选人记录无效");
+    if(r.incumbent!==false)issue("补选候选人现任字段必须按补缺席位记为否");
     if(missingNumber)unnumberedNames.add(r.name);else nums.add(r.number);
    }
    if(c.candidates.filter(r=>r.elected).length!==c.seats)issue("当选人数与补选席次不一致");
@@ -42,7 +43,7 @@
       const rs=town.candidates,st=town.turnout;
       if(!town.name||seen.has(town.name)||!Array.isArray(rs)||rs.length!==names.size||new Set(rs.map(r=>r.number)).size!==names.size||!st||
        !["electorate","ballots","valid","invalid"].every(k=>isCount(st[k]))||st.valid+st.invalid!==st.ballots||st.ballots>st.electorate||
-       rs.some(r=>names.get(r.number)!==r.name||!isCount(r.votes))||rs.reduce((n,r)=>n+r.votes,0)!==st.valid){issue("乡镇票表无法对账");continue}
+       rs.some(r=>names.get(r.number)!==r.name||!isCount(r.votes)||r.incumbent!==false)||rs.reduce((n,r)=>n+r.votes,0)!==st.valid){issue("乡镇票表无法对账");continue}
       seen.add(town.name);
       for(const r of rs)summed.set(r.number,(summed.get(r.number)||0)+r.votes);
      }

@@ -54,3 +54,9 @@
 - 2006-04-01 台东县长：四名候选人票数由 [Elections Archive](https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county)、[VoteTW](https://votetw.com/wiki/賴坤成) 与[维基百科](https://zh.wikipedia.org/wiki/2006年臺東縣縣長補選)交叉核对，号次由后两者核对；[中选会第356次会议](https://web.cec.gov.tw/api/file/5eacdddc-9528-4111-bb40-e8f322108cbb.pdf#page=2)确认当选人。选举人数、投票人数、无效票仍待正式县级原表，刘櫂豪推荐政党有冲突，不填推测值。四人有效票合计67575，得票率按有效票重算。
 - 2003-08-02 花莲县长：两份次级表的吴国栋票数为26205/26263（[Elections Archive](https://electionsarchive.com/tw/2003-08-02-local-by-election-hualien-county)、[维基百科](https://zh.wikipedia.org/wiki/2003年花蓮縣縣長補選)）；[中选会第316次会议](https://web.cec.gov.tw/api/file/2d3cd323-44fa-43a8-97bc-acac9232654c.pdf#page=24)确认五人登记但未给票数，保留目录状态。
 - 修复政府来源链接、乡镇统计不回退至县级、CSV标注交叉核对；审计按稳定字符顺序排序以消除不同环境的 localeCompare 排序差异。现121场、98场有候选人票表（其中2006台东为次级交叉核对）、94场有完整投票概况、27/71场分乡镇对账。
+
+## 补选现任字段口径（2026-12-03）
+
+- 用户确认：补选候选人按本次补缺的席位认定现任身份，统一记为 false，不将担任其他席位或职务的经历作为本次补选席位的现任身份。定期选举不受影响。
+- 中选会原始资料的肯定现任标记不删除：2011年3月5日台南市第4选区陈淑慧及其分乡镇记录原值另存为 source_incumbent=true，标准展示值为 false。
+- 选区级328名候选人均已应用此口径；分乡镇重复记录同步调整，尚无候选人票表的场次不计入字段评价分母。重建脚本、验证、完整度及网页说明同步更新。

@@ -61,7 +61,7 @@ test('coverage does not classify an empty year as not held or make candidate ide
  const selected=core.coverageSelection(r,{office:'legislative',year:2023,county:'南投县'});
  assert.deepEqual(selected.records.map(x=>x.id),[nantou.id]);
  assert.equal(selected.stats.tickets.checked,1);
- assert.equal(selected.stats.incumbent.checked,0);
+ assert.equal(selected.stats.incumbent.checked,selected.stats.incumbent.expected);
 });
 test('checked-in by-election audit is identical to the shared live calculation',()=>{
  const audit=require('../reports/by-election-completeness.json');
@@ -112,4 +112,20 @@ test('2006 Taitung roster uses valid votes and preserves unresolved fields',()=>
  assert.ok(Math.abs(rows.reduce((s,r)=>s+r.share,0)-100)<1e-8);
  const h=manifest.contests.find(x=>x.id==='by:mayor:2003-08-02:花蓮县:all');
  assert.equal(h.status,'catalog-only');assert.equal(h.candidates,null);
+});
+
+
+test('by-election incumbency is seat-specific and does not create identity gaps',()=>{
+ const report=core.completeness(manifest);
+ assert.equal(report.total.incumbent.checked,report.total.incumbent.expected);
+ assert.ok(!report.tasks.some(t=>t.field==='incumbent'));
+ for(const c of manifest.contests){
+  assert.ok((c.candidates||[]).every(r=>r.incumbent===false));
+  assert.ok((c.town_results||[]).every(t=>t.candidates.every(r=>r.incumbent===false)));
+ }
+ const c=manifest.contests.find(c=>c.id==='by:legislative:2011-03-05:台南市:4');
+ const row=c.candidates.find(r=>r.name==='陳淑慧');
+ assert.equal(row.source_incumbent,true);assert.equal(row.incumbent,false);
+ const bad=structuredClone(c);bad.candidates[0].incumbent=true;
+ assert.match(core.validate({...manifest,contests:[bad]}).join(' '),/补缺席位/);
 });

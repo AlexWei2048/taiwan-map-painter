@@ -140,6 +140,13 @@ def main():
         if c['status']=='district-results':
             assert sorted((v['number'] or 0,v['votes'],v['elected']) for v in c['candidates'])==sorted((v['number'] or 0,v['votes'],v['elected']) for v in g['candidates']),c['id']
         c.update(g)
+    # A by-election fills a vacant seat; the display field is specific to that seat.
+    # Preserve any affirmative official source flag separately, rather than discarding it.
+    for c in records:
+        for r in (c.get('candidates') or []) + [r for t in c.get('town_results', []) for r in t['candidates']]:
+            if r.get('incumbent') is True:
+                r['source_incumbent'] = True
+            r['incumbent'] = False
     updated={**old,'updated':a.date,'catalogCoverage':dict.fromkeys(SUBJECTS.values(),'partial'),
              'sourceCatalogs':{k:{'source':u,'count':sum(x==u for x,_ in payload)} for u,k in INDEX.items()},
              'notes':'收录中选会网站补选目录的六个相关原始分表，另补收中选会或地方选委会正式结果清册所证实的目录外补选。整个历史范围仍未知；未列不等于未举行。',
