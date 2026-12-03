@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedAt": "2026-12-03",
-  "basis": "01f24695c2f36e25eaac5502c92143b1a27b4d3e",
+  "basis": "3804f6ee8dc7629d980e179bcd88831da1cb8c30",
   "scope": "全部场次库存筛查；本轮独立重新打开原件文本复审6场，不把其他场次未标待核当作已独立核验。",
   "summary": {
     "known": 155,
@@ -9,9 +9,13 @@
     "supplemental": 108,
     "completeRoster": 123,
     "sourceReviewPending": 13,
-    "rechecked": 6,
+    "rechecked": 12,
     "officialReturnRechecked": 5,
-    "officialMeetingRechecked": 1
+    "officialMeetingRechecked": 1,
+    "officialPrecinctRechecked": 2,
+    "officialPreliminaryReleaseRechecked": 1,
+    "officialCrossTermIdentityRechecked": 2,
+    "officialMeetingDateRechecked": 1
   },
   "records": [
     {
@@ -336,8 +340,15 @@
       "resultSource": "https://web.cec.gov.tw/api/file/1d86a76d-15f9-45c8-9819-d8291a369589.pdf",
       "collection": "complete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "独立复审来源及具体字段"
+      "independentReview": "official-precinct-text-rechecked",
+      "next": "独立复审来源及具体字段",
+      "priorIndependentReview": "not-rechecked-this-round",
+      "evidence": {
+        "id": "by:township:2020-07-11:屏东县:崁頂鄉",
+        "url": "https://web.cec.gov.tw/api/file/c5a21ac6-0516-4521-aba1-592858c39f33.pdf#page=1",
+        "kind": "official-precinct-text-rechecked",
+        "note": "12所逐行对账；全票数与统计一致。未由票表核验性别和政党。"
+      }
     },
     {
       "id": "by:township:2020-05-16:苗栗县:銅鑼鄉",
@@ -828,8 +839,15 @@
       "resultSource": "https://web.cec.gov.tw/api/file/296a29f0-818d-4321-9a24-ff9bdb28135d.pdf",
       "collection": "complete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "独立复审来源及具体字段"
+      "independentReview": "official-precinct-text-rechecked",
+      "next": "独立复审来源及具体字段",
+      "priorIndependentReview": "not-rechecked-this-round",
+      "evidence": {
+        "id": "by:township:2015-11-14:花莲县:秀林鄉",
+        "url": "https://web.cec.gov.tw/api/file/296a29f0-818d-4321-9a24-ff9bdb28135d.pdf#page=1",
+        "kind": "official-precinct-text-rechecked",
+        "note": "14所逐行对账；全票数与统计一致。未由票表核验性别和政党。"
+      }
     },
     {
       "id": "by:township:2015-09-19:屏东县:琉球鄉",
@@ -1023,8 +1041,15 @@
       "resultSource": "https://web.cec.gov.tw/api/file/4204fb76-14ee-44b9-826b-8dbb2b6ad6a2.pdf",
       "collection": "complete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "独立复审来源及具体字段"
+      "independentReview": "official-preliminary-release-rechecked",
+      "next": "独立复审来源及具体字段",
+      "priorIndependentReview": "not-rechecked-this-round",
+      "evidence": {
+        "id": "by:township:2012-09-08:宜兰县:礁溪鄉",
+        "url": "https://web.cec.gov.tw/api/file/50952032-44a2-402f-8ebd-1f3c9bcd8680.pdf#page=1",
+        "kind": "official-preliminary-release-rechecked",
+        "note": "选委会当日初步新闻稿核对票数及投票率；未核验其余统计。"
+      }
     },
     {
       "id": "by:township:2012-08-18:台东县:海端鄉",
@@ -1548,8 +1573,15 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-cross-term-identity-rechecked",
+      "next": "正式完整候选人票表",
+      "priorIndependentReview": "not-rechecked-this-round",
+      "evidence": {
+        "id": "by:township:2008-05-11:台北县:烏來鄉",
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/02%E6%96%B0%E5%8C%97%E5%B8%82/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC11%2C12%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+        "kind": "official-cross-term-identity-rechecked",
+        "note": "公报确认张金荣性别与曾任乡长身份；其他缺项未补。"
+      }
     },
     {
       "id": "by:township:2008-05-11:台北县:瑞芳鎮",
@@ -1730,8 +1762,15 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-meeting-date-rechecked",
+      "next": "正式完整候选人票表",
+      "priorIndependentReview": "not-rechecked-this-round",
+      "evidence": {
+        "id": "by:township:2007-03-31:苗栗县:苑裡鎮",
+        "url": "https://web.cec.gov.tw/api/file/f1ed6554-3475-47e7-a0d3-2afe3983ffae.pdf#page=18",
+        "kind": "official-meeting-date-rechecked",
+        "note": "确认投票日期，票表仍缺。"
+      }
     },
     {
       "id": "by:township:2007-03-17:台中县:霧峰鄉",
@@ -1756,8 +1795,15 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-cross-term-identity-rechecked",
+      "next": "正式完整候选人票表",
+      "priorIndependentReview": "not-rechecked-this-round",
+      "evidence": {
+        "id": "by:township:2007-02-10:桃園县:觀音鄉",
+        "url": "https://web.cec.gov.tw/api/file/8f64a1b7-1bb2-4b5e-8ff0-f13dc858d8bf.pdf#page=1",
+        "kind": "official-cross-term-identity-rechecked",
+        "note": "公报确认黄茂实性别与第15届乡长身份；无跨届政党转填。"
+      }
     },
     {
       "id": "by:mayor:2006-04-01:台东县:all",
@@ -2230,6 +2276,27 @@
       "sources": [
         "https://ah.lib.nccu.edu.tw/bitstream/140.119/116001/1/900401.pdf#page=165"
       ]
+    },
+    {
+      "county": "花莲县",
+      "district": "寿丰乡",
+      "status": "date-conflict",
+      "source": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=3",
+      "note": "选举实录索引载2007-01-20；次级报道整理载2006-11-04，政府网站转载报道支持两人参选但原页无法打开。待取得原票表厘清日期；不新增正式场次。",
+      "otherSources": [
+        "https://zh.wikipedia.org/wiki/2005%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89",
+        "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4876&pid=9880"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "county": "彰化县",
+      "district": "线西乡",
+      "date": "2015-02-07",
+      "status": "excluded-rerun",
+      "source": "https://web.cec.gov.tw/api/file/73813d9d-25bc-408c-a07f-12edd9faa34b.pdf#page=1",
+      "note": "正式清册明确为重行选举，不是出缺补选，不纳入。"
     }
   ]
 }
