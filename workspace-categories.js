@@ -12,6 +12,7 @@
  // Store only validated query selections, never prediction data or open dialog state.
  const remembered={history:null,analysis:null};
  function currentRoute(){
+  if(window.HistoryByElection?.active())return window.HistoryByElection.route();
   const view=window.History2022View;
   if(!view?.active())return null;
   const route=view.routeSelection();
@@ -28,6 +29,7 @@
  function sameBase(a,b){return !!a&&!!b&&baseKeys.every(k=>String(a[k]??'')===String(b[k]??''))}
  function forGroup(route,target){
   const next={...route,view:target==='analysis'?'trends':route.view==='trends'?'map':route.view||'map',analysis:target==='analysis'?(route.analysis||'trends'):undefined};
+  if(target==='analysis'){delete next.nature;delete next.byContest;delete next.byTown}
   if(next.view!=='overview')for(const key of ['scope','overviewCounty','overviewArea'])delete next[key];
   if(next.view!=='trends')delete next.years;
   return next;
@@ -36,6 +38,7 @@
 
  function select(next){
   group=next;
+  syncNature();
   for(const [key,tab] of Object.entries(tabs))if(tab){tab.classList.toggle('active',key===group);tab.setAttribute('aria-selected',String(key===group));tab.tabIndex=key===group?0:-1}
   futureModes.hidden=true;
   document.body.classList.toggle('analysis-mode',group==='analysis');
@@ -55,6 +58,7 @@
  function selectFuture(){navigation++;transitioning=0;select('future')}
  future.addEventListener('click',()=>{
   remember();
+  window.HistoryByElection?.close();
   const wasHistory=window.History2022View?.active();
   selectFuture();
   // History already keeps a complete copy of the editable canvas state.
@@ -76,7 +80,16 @@
    const prior=currentRoute();
    const destination=route||remembered[desired]||(prior?forGroup(prior,desired):null);
    select(desired);
-   if(destination&&(route||!sameBase(prior,destination))){
+   if(desired==='history'&&destination?.nature==='by-election'&&destination.office!=='president'){
+    await window.HistoryLoader.loadByElections();
+    if(request!==navigation||!isCurrent())return false;
+    if(!view.active())view.activate();
+    await window.HistoryByElection.open(destination,()=>request===navigation&&isCurrent());
+    if(request!==navigation||!isCurrent())return false;
+    notify();return true;
+   }
+   window.HistoryByElection?.close();
+   if(destination&&(route||prior?.nature==='by-election'||!sameBase(prior,destination))){
     await view.restoreRoute(destination,()=>request===navigation&&isCurrent());
     if(request!==navigation||!isCurrent()||!view.routeReady(destination))return false;
    }else{
@@ -107,10 +120,33 @@
  });
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
+ const nature=$c('historyNature'),office=$c('historyOffice');
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=office.value==='president'||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
+ nature?.addEventListener('change',()=>{
+  if(nature.value==='by-election'){
+   const target=office.value;
+   openHistory({mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history').then(ok=>{if(!ok)syncNature()});
+  }else if(window.HistoryByElection?.active()){
+   const target=office.value;
+   openHistory({mode:'history',office:target,year:target==='legislative'?2024:2022,view:'map'});
+  }
+ });
+ office?.addEventListener('change',event=>{
+  if(window.HistoryByElection?.active()){
+   event.stopImmediatePropagation();
+   const target=office.value;
+   openHistory(target==='president'?{mode:'history',office:target,year:2024,view:'map'}:{mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history');
+  }
+  syncNature();
+ },true);
+ window.addEventListener('site-route-change',syncNature);
+ window.addEventListener('historysnapshotready',syncNature);
+ syncNature();
  window.addEventListener('historyselectionchange',event=>{
-  if(transitioning||group==='future'||!window.History2022View?.active())return;
+  if(transitioning||group==='future'||window.HistoryByElection?.active()||!window.History2022View?.active())return;
   if(event.detail?.view==='trends')select('analysis');
   else if(group==='analysis')select('history');
+  syncNature();
  });
  $c('workspacePrediction').addEventListener('click',selectFuture);
  $c('workspaceFree').addEventListener('click',selectFuture);

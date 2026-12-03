@@ -4,7 +4,7 @@
  const offices=['president','legislative','mayor','council','township'];
  const futureOffices=['mayor','council','township'];
  const layers=['county','town','council','legislative'];
- const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','townFocus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis'];
+ const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','townFocus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis','nature','byContest','byTown'];
  const predictionKeys=['level','display','metric','electorate','candidate','district','scope','fill'];
  const freeKeys=['electorate'];
  const choose=(v,allowed,fallback)=>allowed.includes(v)?v:fallback;
@@ -30,6 +30,7 @@
    }else return null;
    const params=new URLSearchParams(query);
    for(const k of queryKeys(mode)){const v=params.get(k);if(v!==null&&v.length<=1024)r[k]=v}
+   if(mode==='history'&&(r.office==='president'||r.nature!=='by-election')){delete r.nature;delete r.byContest;delete r.byTown}
    return r;
   }catch(e){return null}
  }
@@ -69,6 +70,7 @@
  const mapLevel={county:'counties',town:'towns',council:'council',legislative:'legislative'};
  const textValue=id=>$(id)?.value||'';
  function read(){
+  if(root.HistoryByElection?.active())return root.HistoryByElection.route();
   if(root.History2022View?.active()){
    const r=root.History2022View.routeSelection();
    return {...r,mode:'history',analysis:r.view==='trends'&&root.HistoryObservation?.tab()!=='trends'?root.HistoryObservation?.tab():undefined};
@@ -87,7 +89,7 @@
   if(!started||restoring)return;
   const r=read();
   if(!r)return;
-  if(r.mode==='history'){
+  if(r.mode==='history'&&r.nature!=='by-election'){
    const snap=root.History2022View.snapshot();
    if(!snap||snap.year!==r.year||!snap.elections?.some(e=>e.office===r.office))return;
    if($('historyOffice')?.value!==r.office||Number($('historyYear')?.value)!==r.year)return;
@@ -132,7 +134,7 @@
   }finally{
    if(valid()){
     restoring=false;lastHash=root.location.hash;
-    if(!r||r.mode!=='history'||root.History2022View?.routeReady?.(r))write(true);
+    if(!r||r.mode!=='history'||r.nature==='by-election'&&root.HistoryByElection?.active()||root.History2022View?.routeReady?.(r))write(true);
    }
   }
  }

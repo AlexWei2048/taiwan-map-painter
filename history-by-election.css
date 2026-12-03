@@ -1,0 +1,20 @@
+.by-election-mode #historyControls > :not(.section-label,#historyOffice,label[for="historyOffice"],#historyNatureBox,#historyByFilters){display:none!important}
+.by-election-mode #mapWithKey,.by-election-mode #historyResultSection,.by-election-mode #districtReference,.by-election-mode .export-menu,.by-election-mode #mobileResultsJump{display:none!important}
+.by-election-pane{min-width:0;max-width:100%;overflow:hidden}
+.by-election-pane h2,.by-election-pane h3{overflow-wrap:anywhere}
+.by-election-map{margin:12px 0 22px;background:#f7f9f5;border:1px solid #d9e3db;border-radius:12px;padding:12px}
+.by-election-map svg{display:block;width:100%;height:clamp(290px,64vh,660px)}
+.by-election-map [role="button"]{cursor:pointer}
+.by-election-map [role="button"]:focus-visible,.by-election-map [role="button"]:hover{stroke:#1c483a;stroke-width:2.6;outline:none}
+.by-election-map-legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;padding:0;margin:8px 0 0}
+.by-election-map-legend span{display:inline-block;vertical-align:middle;margin-right:5px;width:.85rem;height:.85rem;border-radius:.2rem}
+.by-election-result{margin-block:22px}
+.by-election-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:6px}
+.by-election-stats div{background:#f0f5f0;padding:9px;border-radius:8px}
+.by-election-stats dt{font-size:.8rem}
+.by-election-stats dd{margin:4px 0 0;font-weight:650}
+.by-election-downloads{display:flex;flex-wrap:wrap;gap:6px}
+.by-election-pane .history-table-wrap{max-width:100%;overflow:auto}
+.by-election-pane .history-candidate-table{min-width:520px}
+#historyByFilters label,#historyNatureBox label{margin-top:8px}
+#historyByFilters select,#historyNatureBox select{width:100%;min-width:0}

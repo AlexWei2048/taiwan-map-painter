@@ -51,12 +51,15 @@ jobs:
           set -o pipefail
           mkdir -p artifacts/browser-regression
           node --test --test-name-pattern "$BROWSER_PATTERN" tests/browser-smoke.mjs | tee artifacts/browser-regression/results.tap
+          if [ "$BROWSER_PATTERN" = '^O' ]; then
+            node --test tests/by-election-browser.mjs | tee artifacts/browser-regression/by-elections.tap
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: browser-regression-${{ strategy.job-index }}
           path: |
-            artifacts/browser-regression/results.tap
+            artifacts/browser-regression/
             /tmp/map-test-server.log
           if-no-files-found: warn
 

@@ -1,0 +1,41 @@
+'use strict';
+const assert=require('node:assert/strict');
+const test=require('node:test');
+const core=require('../history-by-election-core.js');
+const manifest=require('../assets/history-by-elections.json');
+const mayor=manifest.contests.find(c=>c.id==='by:mayor:2020-08-15:高雄市:all');
+const taipei=manifest.contests.find(c=>c.id==='by:legislative:2023-01-08:台北市:3');
+const nantou=manifest.contests.find(c=>c.id==='by:legislative:2023-03-04:南投县:2');
+const key=c=>JSON.stringify([c.office,c.county,c.electorate,c.district]);
+test('official catalog is valid and isolated from regular elections',()=>assert.deepEqual(core.validate(manifest),[]));
+test('only years with known contests are offered',()=>assert.deepEqual(core.years(manifest,'legislative'),[...new Set(manifest.contests.filter(c=>c.office==='legislative').map(c=>Number(c.date.slice(0,4))))].sort((a,b)=>b-a)));
+test('presidential elections have no by-election options',()=>assert.deepEqual(core.years(manifest,'president'),[]));
+test('multiple events in one year remain independent',()=>assert.ok(core.contestsFor(manifest,'legislative',2019).length>=6));
+test('vote rates use valid votes, not electors or ballots',()=>{for(const c of [mayor,taipei,nantou]){const rows=core.candidateRows(c);assert.ok(Math.abs(rows.reduce((n,r)=>n+r.share,0)-100)<1e-8);assert.equal(rows[0].elected,true)}});
+test('latest event for annual map does not overwrite the original event',()=>{const older={...mayor,id:'older',date:'2020-01-01'};const original=[older,mayor];assert.deepEqual(core.latestForMap(original),[mayor]);assert.equal(original.length,2)});
+test('absence from an incomplete catalog is not a confirmed non-election',()=>{assert.equal(core.mapStatus([mayor],'unmatched'), 'unverified');assert.equal(core.mapStatus([mayor],'unmatched',true),'not-held')});
+test('catalog-only records never produce invented candidate rows',()=>{const c={...mayor,status:'catalog-only',candidates:null,turnout:null};assert.equal(core.candidateRows(c),null);assert.equal(core.mapStatus([c],key(c)),'missing')});
+test('invalid arithmetic is rejected',()=>{const bad={...manifest,contests:[{...mayor,turnout:{...mayor.turnout,valid:1}}]};assert.ok(core.validate(bad).length>0)});
+test('regular and by-election records cannot be mixed',()=>assert.ok(core.validate({...manifest,contests:[{...mayor,nature:'regular'}]}).length>0));
+test('all six official catalogs reconcile to stable archive identifiers',()=>{
+ assert.equal(Object.values(manifest.sourceCatalogs).reduce((n,x)=>n+x.count,0),manifest.contests.length);
+ assert.equal(new Set(manifest.contests.map(c=>c.officialThemeId)).size,manifest.contests.length);
+ for(const office of core.offices)assert.ok(core.years(manifest,office).length>0);
+ assert.equal(manifest.contests.find(c=>c.office==='council').seats,null);
+});
+test('town returns must reconcile to both the district candidate totals and turnout',()=>{
+ const original=manifest.contests.find(c=>c.town_results?.length);
+ assert.ok(original);
+ const c=structuredClone(original);
+ c.town_results[0].candidates[0].votes++;
+ assert.match(core.validate({...manifest,contests:[c]}).join(' '),/乡镇/);
+});
+test('routes identify by-elections without contaminating regular election URLs',()=>{
+ const routing=require('../site-routing.js');
+ const r={mode:'history',office:'legislative',year:2023,nature:'by-election',byContest:nantou.id,byTown:'名间乡'};
+ const hash=routing.format(r);
+ assert.equal(routing.parse(hash).byContest,nantou.id);
+ assert.equal(routing.parse(hash).byTown,'名间乡');
+ assert.equal(routing.parse('#/history/president/2024?nature=by-election').nature,undefined);
+ assert.equal(routing.parse('#/history/mayor/2022?byContest=bad').byContest,undefined);
+});
