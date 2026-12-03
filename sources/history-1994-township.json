@@ -11655,5 +11655,27 @@
       "corroboration_url": "https://ws.yunlin.gov.tw/Download.ashx?n=6JmO5bC%2B6Y6uMTEy5bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTMyL3JlbGZpbGUvMjA5MTgvNDU2NDk3L2JkZDgyNmU3LTJjYmItNGJjMy1iMGFlLTUxNTZjOWNkYmJmNC5wZGY%3D",
       "corroboration_locator": "112年虎尾鎮統計年報表3-6，印刷頁44–45，PDF第64–65頁；與113年版同列數字、候選人數及當選人完全一致。本輪兩版文字核對，PDF截圖仍未取得。"
     }
+  ],
+  "reviewed_backfill_notes": [
+    {
+      "checked": "2026-12-03",
+      "county": "雲林縣",
+      "town": "虎尾鎮",
+      "status": "official_yearbook_text_crosschecked",
+      "sources": [
+        "https://ws.yunlin.gov.tw/Download.ashx?n=6JmO5bC%2B6Y6uMTEz5bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTMyL3JlbGZpbGUvMjA5MTgvNDU2NDk3LzZlMzBhMjJhLTgzZTAtNDlmMC04MmQ5LWEyMmY3Y2VlMWI3Ni5wZGY%3D",
+        "https://ws.yunlin.gov.tw/Download.ashx?n=6JmO5bC%2B6Y6uMTEy5bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTMyL3JlbGZpbGUvMjA5MTgvNDU2NDk3L2JkZDgyNmU3LTJjYmItNGJjMy1iMGFlLTUxNTZjOWNkYmJmNC5wZGY%3D"
+      ],
+      "values": {
+        "registered_voters": 43985,
+        "ballots_cast": 33293,
+        "valid_votes": 32341,
+        "invalid_votes": 952,
+        "candidate_count": 3,
+        "winner": "張世和"
+      },
+      "limitations": "兩版年報表3-6文字一致，原頁截圖未取得；不視為完整候選人票表。",
+      "synchronization": "主資料與來源檔、補齊任務及趨勢來源指紋已同步；褒忠鄉投票率差異早已在counties中保留，本次不重複計入。"
+    }
   ]
 }
