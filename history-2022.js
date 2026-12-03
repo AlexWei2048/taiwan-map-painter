@@ -176,8 +176,8 @@
  async function prepareCouncilTownSnapshot(shard,office){
   if(office!=='council')return shard;
   let archive={},townError='';
-  if(shard.year!==2026)try{archive=await HistoryLocal.loadCouncilTownArchive(shard)}catch(error){townError=error.message}
-  return {...shard,councilTownData:HistoryLocal.councilTownViewData(shard,archive,norm),councilTownError:townError};
+  try{archive=await HistoryLocal.loadCouncilTownArchive(shard)}catch(error){townError=error.message}
+  return {...shard,...(shard.year===2026?{councilTownArchive2026:archive}:{}),councilTownData:HistoryLocal.councilTownViewData(shard,archive,norm),councilTownError:townError};
  }
  function showLocalSnapshot(shard,office,geometry=null){
   presidentialMode=false;presidentialGeometry=null;legislativeMode=false;
@@ -1491,7 +1491,7 @@
     for(const [town,rows] of [...towns].sort((a,b)=>a[0].localeCompare(b[0],'zh-CN'))){
      const total=rows.reduce((n,r)=>n+r.votes,0),label=document.createElement('p');label.textContent=town+' · 有效票 '+total.toLocaleString('zh-CN');content.append(label);
      const p=item.town_profiles?.find(p=>p.town===town);
-     if(p){const fmt=v=>Number.isSafeInteger(v)?v.toLocaleString('zh-CN'):'—';const stats=document.createElement('p');stats.textContent='选举人数 '+fmt(p.registered_voters)+' · 投票人数 '+fmt(p.ballots_cast)+' · 无效票 '+fmt(p.invalid_votes)+' · 投票率 '+(p.registered_voters>0&&Number.isSafeInteger(p.ballots_cast)?(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%':'—');if(p.original_town_subtotal)stats.append(' · 原汇总有误，已按投开票所核对修正');if(item.town_profile_source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.town_profile_source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 统计来源';stats.append(link)}content.append(stats)}
+     if(p){const fmt=v=>Number.isSafeInteger(v)?v.toLocaleString('zh-CN'):'—';const stats=document.createElement('p');stats.textContent='选举人数 '+fmt(p.registered_voters)+' · 投票人数 '+fmt(p.ballots_cast)+' · 无效票 '+fmt(p.invalid_votes)+' · 投票率 '+(p.registered_voters>0&&Number.isSafeInteger(p.ballots_cast)?(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%':'—');if(p.original_town_subtotal)stats.append(' · 原汇总有误，已按投开票所核对修正');const profileUrl=year===2026?source.councilTownArchive2026?.[contest.contest_id]?.town_profiles?.find(t=>norm(t.town)===town)?.source_url||item.town_profile_source_url:item.town_profile_source_url;if(profileUrl?.startsWith('https://')){const link=document.createElement('a');link.href=profileUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 统计来源';stats.append(link)}content.append(stats)}
      content.append(renderTownCandidateTable(rows,town,el('historyDialogRows').closest('table')));
     }
    }catch(error){if(details.isConnected&&snapshotData===snap)content.textContent='分区得票读取失败：'+error.message+'。收起后可重试。';started=false}

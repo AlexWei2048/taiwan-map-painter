@@ -792,28 +792,66 @@
   }
   return {rows,profiles,districtRows,districtProfiles,blocked:[...blocked],blockedCounty:[...blockedCounty]};
  }
+ // Add only profiles from a contemporaneous official table that still matches
+ // every current ballot-number/town row and all four original district totals.
+ function reconcile2026CouncilTownProfiles(shard,supplement){
+  const source='https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf';
+  if(shard.year!==2026||supplement?.year!==2026||supplement.schemaVersion!==1||supplement.source_url!==source||
+    supplement.result_status!=='provisional'||!Array.isArray(supplement.contests))return {};
+  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],safe=n=>Number.isSafeInteger(n)&&n>=0;
+  const key=t=>String(t??'').trim().replaceAll('區','区');
+  const staged=councilTownViewData(shard),rowsById=new Map(),out={},counts=new Map();
+  for(const r of staged.districtRows){const list=rowsById.get(r.contest_id)||[];list.push(r);rowsById.set(r.contest_id,list)}
+  for(const item of supplement.contests)counts.set(item?.contest_id,(counts.get(item?.contest_id)||0)+1);
+  for(const item of supplement.contests){
+   const id=item?.contest_id,d=shard.contests.find(c=>c.contest_id===id&&c.county_name==='新北市'&&c.election_id==='2026-council');
+   const rows=rowsById.get(id),profiles=item?.town_profiles;
+   if(!d||counts.get(id)!==1||!rows?.length||!Array.isArray(profiles)||!profiles.length)continue;
+   const towns=new Map();
+   for(const r of rows){const k=key(r.town),local=towns.get(k)||[];local.push(r);towns.set(k,local)}
+   const seen=new Set(),verified=[];
+   for(const p of profiles){
+    const k=key(p?.town),actual=towns.get(k);
+    if(!actual||seen.has(k)||!fields.every(f=>safe(p[f]))||p.valid_votes+p.invalid_votes!==p.ballots_cast||
+      p.ballots_cast>p.registered_voters||!Array.isArray(p.numbered_votes)||p.numbered_votes.length!==actual.length||
+      p.numbered_votes.some(pair=>!Array.isArray(pair)||pair.length!==2||!safe(pair[0])||pair[0]===0||!safe(pair[1]))||
+      !Number.isInteger(p.source_page)||p.source_page<3||p.source_page>29)break;
+    const votes=new Map(p.numbered_votes.map(([number,n])=>[String(number),n]));
+    if(votes.size!==actual.length||actual.some(r=>votes.get(r.number)!==r.votes)||actual.reduce((n,r)=>n+r.votes,0)!==p.valid_votes)break;
+    seen.add(k);
+    verified.push({town:actual[0].town,...Object.fromEntries(fields.map(f=>[f,p[f]])),source_url:source+'#page='+p.source_page});
+   }
+   if(verified.length!==profiles.length||seen.size!==towns.size||fields.some(f=>!safe(d[f])||verified.reduce((n,p)=>n+p[f],0)!==d[f]))continue;
+   out[id]={rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:verified,source_url:source,town_profile_source_url:source,geographic_method:'reconciled_snapshot'};
+  }
+  return out;
+ }
  // 2026 uses its already validated official-result snapshot, not a second vote archive.
  function councilTownDetail2026(shard,id){
   if(shard.year!==2026)return {};
   const contest=shard.contests.find(d=>d.contest_id===id&&shard.elections.some(e=>e.election_id===d.election_id&&e.office==='council'));
   if(!contest)return {};
-  const data=shard.councilTownData||councilTownViewData(shard,{},v=>String(v??''));
+  const archive=shard.councilTownArchive2026||{};
+  const data=shard.councilTownData||councilTownViewData(shard,archive,v=>String(v??''));
   const rows=data.districtRows.filter(r=>r.contest_id===id);
   if(!rows.length)return {};
   const supplementary=Object.entries(shard.provenance||{}).filter(([key])=>key.startsWith('taiwanVotesCouncilTown')).flatMap(([,v])=>v.added||[]).find(x=>x.contest_id===id);
   const single=new Set(rows.map(r=>r.town)).size===1&&!supplementary;
   const election=shard.elections.find(e=>e.election_id===contest.election_id);
-  return {[id]:{rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:Object.values(data.districtProfiles).filter(p=>p.contest_id===id&&[p.registered_voters,p.ballots_cast,p.invalid_votes].some(Number.isSafeInteger)),source_url:supplementary?.source_url||contest.source_url||election?.source_url,geographic_method:single?'contained_town_scope_identity':'reconciled_snapshot'}};
+  return {[id]:{rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:Object.values(data.districtProfiles).filter(p=>p.contest_id===id&&[p.registered_voters,p.ballots_cast,p.invalid_votes].some(Number.isSafeInteger)),source_url:archive[id]?.source_url||supplementary?.source_url||contest.source_url||election?.source_url,town_profile_source_url:archive[id]?.town_profile_source_url,geographic_method:single?'contained_town_scope_identity':'reconciled_snapshot'}};
  }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
-  if(!councilTownYears.has(shard.year))return {};
+  if(shard.year!==2026&&!councilTownYears.has(shard.year))return {};
   // Cache by fetcher and exact shard identity to avoid mixing test fixtures,
   // changed candidate rosters or the two constituent years of an election cycle.
   let cache=councilTownCache.get(fetcher);
   if(!cache){cache=new WeakMap();councilTownCache.set(fetcher,cache)}
   if(cache.has(shard))return cache.get(shard);
   const request=(async()=>{
+   if(shard.year===2026){
+    try{const r=await fetcher('sources/history-council-town-profiles-2026-new-taipei.json?v=20261203-newtaipei1');return r.ok?reconcile2026CouncilTownProfiles(shard,await r.json()):{}}catch(e){return {}}
+   }
    if(shard.year===1994){
     const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{
      const response=await fetcher(path+'?v=20261130-3');

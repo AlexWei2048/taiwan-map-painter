@@ -474,7 +474,7 @@
  }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
-  if(office==='council'&&services.local?.loadCouncilTownArchive&&Number(snapshot.year)!==2026){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
+  if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
   if(office==='legislative'&&services.party){options.partyModel=services.party.build(snapshot.year,snapshot);options.nominationCount=services.party.nominationCount?.(snapshot.year)}
   return options;
  }

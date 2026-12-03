@@ -4400,3 +4400,19 @@ test('Export downloads the displayed preview and uses its dimensions for PNG and
  assert.equal(pdf.subarray(0,8).toString(),'%PDF-1.4');
  assert.match(pdf.toString('latin1'),new RegExp(`/Width ${width*3} /Height ${height*3}\\b`));
 });
+
+test('New Taipei 2026 council town statistics appear with source and provisional status',{timeout:70000},async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.goto(base+'#/history/council/2026?county='+encodeURIComponent('新北市'));
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2026&&window.History2022View?.snapshot()?.councilTownArchive2026?.['council:65000:01']);
+ const p=await page.evaluate(()=>Object.values(History2022View.snapshot().councilTownData.districtProfiles).find(x=>x.contest_id==='council:65000:01'&&x.town==='石门区'));
+ assert.equal(p.registered_voters,8826);
+ assert.equal(p.ballots_cast,5722);
+ assert.equal(p.invalid_votes,111);
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().councilTownArchive2026['council:65000:01'].town_profiles.find(x=>x.registered_voters===8826).source_url),'https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf#page=3');
+ assert.match(await page.locator('#scopeTitle').textContent(),/尚待正式公告/);
+ await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageMatrix').getByRole('button',{name:/^新北市.*2026/}).click();
+ const metric=page.locator('#historyCoverageDetail .coverage-v2-metric').filter({hasText:'分乡镇市区投票统计'});
+ assert.match(await metric.textContent(),/13\/13/);
+});

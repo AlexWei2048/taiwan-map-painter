@@ -26,6 +26,10 @@ if(availability.status==='published')await run(2026,'local','assets/history-2026
  const bytes=await fs.readFile(path.join(root,availability.file));
  published2026=await Core.decodeOfficial2026(bytes,availability,roster,webcrypto);
  const r=scan(published2026,2026,'local',availability.file,{norm});
+ const townSource='sources/history-council-town-profiles-2026-new-taipei.json';
+ const verifiedProfiles=await L.loadCouncilTownArchive(published2026,fetcher);
+ const p=scanCouncilTownProfiles(published2026,verifiedProfiles,townSource);
+ r.issues.push(...p.issues);r.coverage.push(...p.coverage);
  const townRows=published2026.rows.filter(x=>x.type==='council'&&x.level==='town');
  const byContest=new Map();
  for(const c of published2026.candidacies){if(!byContest.has(c.contest_id))byContest.set(c.contest_id,[]);byContest.get(c.contest_id).push(c)}

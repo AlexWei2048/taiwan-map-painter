@@ -1,0 +1,68 @@
+{
+  "year": 2026,
+  "office": "council",
+  "county": "新北市",
+  "publication_status": "provisional",
+  "source_url": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf#page=3",
+  "source_pages": [
+    3,
+    29
+  ],
+  "data": "sources/history-council-town-profiles-2026-new-taipei.json",
+  "extraction": "scripts/extract_2026_new_taipei_council_town.py",
+  "candidateTownVotesCrosschecked": 614,
+  "existingCandidateVotesChanged": 0,
+  "coverage": {
+    "year": 2026,
+    "office": "council",
+    "electorate": "town_statistics",
+    "contests": 13,
+    "source": "sources/history-council-town-profiles-2026-new-taipei.json",
+    "geographyGroups": {
+      "expectedTownProfiles": 87,
+      "completeTownProfiles": 87,
+      "incompleteTownProfiles": 0,
+      "partialTownProfiles": 0,
+      "knownTownFieldCounts": {
+        "registered_voters": 87,
+        "ballots_cast": 87,
+        "valid_votes": 87,
+        "invalid_votes": 87
+      }
+    }
+  },
+  "before": {
+    "national": {
+      "key": "town_statistics",
+      "label": "分乡镇市区投票统计",
+      "group": "geography",
+      "complete": 0,
+      "total": 221
+    },
+    "newTaipei": {
+      "key": "town_statistics",
+      "label": "分乡镇市区投票统计",
+      "group": "geography",
+      "complete": 0,
+      "total": 13
+    },
+    "publicationVerification": "provisional"
+  },
+  "after": {
+    "national": {
+      "key": "town_statistics",
+      "label": "分乡镇市区投票统计",
+      "group": "geography",
+      "complete": 13,
+      "total": 221
+    },
+    "newTaipei": {
+      "key": "town_statistics",
+      "label": "分乡镇市区投票统计",
+      "group": "geography",
+      "complete": 13,
+      "total": 13
+    },
+    "publicationVerification": "provisional"
+  }
+}
