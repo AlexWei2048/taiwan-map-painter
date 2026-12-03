@@ -77,7 +77,25 @@ try:
             (root/'hualien-2023-table-3-8.xls').write_bytes(data)
             book=xlrd.open_workbook(file_contents=data)
             for sheet in book.sheets():
+                if sheet.name.strip()!='3-8':continue
                 for row in range(sheet.nrows):
                     print('hualien-yearbook-row',json.dumps({'member':name,'sheet':sheet.name,'row':row+1,'values':sheet.row_values(row)},ensure_ascii=False))
 except Exception as e:
     print('hualien-yearbook-unverified',repr(e))
+
+# Taitung City official statistical yearbook, administration workbook.
+try:
+    city_url='https://www.taitungcity.gov.tw/archive/article/9/M_ihjOaUv_e1hOe5lDExMy4xNTM3NzU5OTE%3D.xls'
+    with urllib.request.urlopen(urllib.request.Request(city_url,headers={'User-Agent':'Mozilla/5.0'}),timeout=35) as resp:
+        city_raw=resp.read(25_000_001)
+    if len(city_raw)>25_000_000:raise ValueError('workbook too large')
+    (root/'taitung-city-2024-administration.xls').write_bytes(city_raw)
+    city_book=xlrd.open_workbook(file_contents=city_raw)
+    print('taitung-city-sheets',json.dumps({'url':city_url,'sha256':hashlib.sha256(city_raw).hexdigest(),'sheets':city_book.sheet_names()},ensure_ascii=False))
+    for sh in city_book.sheets():
+        preview=' '.join(str(v) for n in range(min(sh.nrows,5)) for v in sh.row_values(n))
+        if '縣長選舉' not in preview.replace(' ','') and '縣長' not in sh.name:continue
+        for n in range(sh.nrows):
+            print('taitung-city-yearbook-row',json.dumps({'sheet':sh.name,'row':n+1,'values':sh.row_values(n)},ensure_ascii=False))
+except Exception as e:
+    print('taitung-city-yearbook-unverified',repr(e))
