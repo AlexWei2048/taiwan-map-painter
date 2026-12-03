@@ -579,6 +579,7 @@
   detail.append(element('p','来源核验：'+(sourceLabels[entry.sourceState]||'待核实')+' · 名录核验：'+(entry.rosterVerified?'已核验':entry.rosterCountVerified?'人数已核实，逐人待核':'待核实'),'data-help'));
   for(const file of entry.verificationReports||[]){const p=element('p'),label=file.includes('council-nccu-town')?'查看乡镇原表与逐候选人核验记录':file.includes('2004-tainan-plains')?'查看台南县地名修正及原表记录':'查看逐项核验记录与来源',a=element('a',label);a.href=file;a.target='_blank';a.rel='noopener noreferrer';p.append(a);detail.append(p)}
   detail.append(element('p','已存 '+(entry.contests||0)+' 个选区或票种、'+(entry.candidates||0)+' 条候选人／政党记录；乡镇得票明细 '+(entry.townRows||0)+' 条。'));
+  if(entry.partialArchives)detail.append(element('p','部分档案条目：'+entry.partialArchives+'。不计入完整选区结果。','data-help'));
   if(entry.verificationChecks?.length){
    const records=entry.verificationChecks,passed=records.filter(r=>r.passed),panel=element('details',undefined,'region-trend-disclosure');
    panel.open=records.length<=12;

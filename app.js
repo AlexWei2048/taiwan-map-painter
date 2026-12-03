@@ -989,7 +989,7 @@ function countyMayorLabelLayout(items,t,font,area,reserve){
   if(pos){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false})}
   else missing.push(f);
  }
- const order=['基隆市','台北市','新竹市','嘉义市'];
+ const order=historicalLegislativeNationalRegional()?['台北市','基隆市','新竹市','嘉义市']:['基隆市','台北市','新竹市','嘉义市'];
  cities.sort((a,b)=>order.indexOf(a.name)-order.indexOf(b.name));
  for(const f of [...cities,...missing]){
   const name=shownLabel(f),pos=countyCityCallout(f,t,name,font,used,area,reserve,items,leaders);
@@ -1618,6 +1618,38 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
     if(!pos){
      // Try alternate nearby positions without bypassing the collision checks.
      pos=mapOutsideLabelFit(countyFeature,transform,labelName,14*labelScale,used,area,reserve,names,routes);
+     if(!pos&&historicalLegislativeNationalRegional()){
+      // Tight historic shapes can leave no common external lane. Only accept
+      // an interior fallback if the whole label and its margins fit the polygon.
+      for(const font of [15,13,11]){
+       const inside=countyInsideName(countyFeature,transform,labelName,font,used,area,reserve);
+       if(inside&&mapLeaderRectIsClear(inside.rect,routes)){pos=inside;break}
+      }
+     }
+     if(!pos&&historicalLegislativeNationalRegional()){
+      // Historic borders can crowd the conventional lanes. Search both map
+      // margins without relaxing the label, inset or leader collision checks.
+      const anchor=townVisualCenter(countyFeature,transform),font=14;
+      const w=Array.from(labelName).length*font*1.04+8,h=font*1.5+5;
+      const frames=leaderFrames(transform,5);
+      const obstacles=used.concat(reserve?[[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]]:[]);
+      let best=Infinity;
+      for(const side of ['left','right'])for(let column=0;column<3;column++){
+       const sign=side==='left'?-1:1;
+       const x=side==='left'?area.left+w/2+8+column*(w+12):area.right-w/2-8-column*(w+12);
+       for(let y=area.top+h/2+5;y<=area.bottom-h/2;y+=h+7){
+        const score=Math.abs(y-anchor.y)+.2*Math.abs(x-anchor.x);
+        if(score>=best)continue;
+        const rect=[x-w/2,y-h/2,x+w/2,y+h/2];
+        if(obstacles.some(r=>leaderOverlap(r,rect))||frames.some(r=>leaderOverlap(r,rect))||!mapLeaderRectIsClear(rect,routes))continue;
+        if([-.45,0,.45].some(dx=>[-.45,0,.45].some(dy=>names.some(f=>!isInsetIslandFeature(f)&&regionContains(f,x+dx*w,y+dy*h,transform)))))continue;
+        const end=x-sign*(w/2+3),rail=end-sign*10,points=[[anchor.x,anchor.y],[rail,anchor.y],[rail,y],[end,y]];
+        if(!mapLeaderRectIsClear(rect,[points])||!mapLeaderClear(points,routes,obstacles,frames))continue;
+        best=score;pos={x,y,font,rect,leaderAnchor:anchor,column:side,leaderPoints:points,
+         leaderPath:`M${anchor.x},${anchor.y}H${rail}V${y}H${end}`};
+       }
+      }
+     }
      if(!pos)continue;
     }
     if(pos.leaderAnchor){
@@ -1635,7 +1667,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
     }
     const label=svgEl('text',{x:pos.x,y:pos.y,'font-size':pos.font,'font-weight':600,
      'text-anchor':'middle','dominant-baseline':'middle','data-label':countyFeature.id,
-     'data-history-county-name':labelName,'data-placement':pos.leaderAnchor?'outside':'inset-bottom',
+     'data-history-county-name':labelName,'data-placement':pos.leaderAnchor?'outside':pos.insetBottom?'inset-bottom':'inside',
      fill:'#294c39',stroke:'#fff','stroke-width':2.6,'paint-order':'stroke'});
     label.textContent=labelName;
     if(interactive){label.style.cursor='pointer';label.style.pointerEvents='auto';label.setAttribute('tabindex','0');

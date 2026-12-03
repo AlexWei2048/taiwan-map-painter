@@ -468,7 +468,7 @@
   const choices=cachedChoices({year:state.year,office:state.office,electorate:state.electorate,county:overviewCounty,towns,scope:overviewScope});
   const scopeSelect=el('historyOverviewScope');
   if(scopeSelect){
-   const opts=[['all','全部地区（含金门、马祖）'],['county','县市'],['district',legislative?'选举区':'议员选区'],['town','乡镇市区']]
+   const opts=[['all','所有县市'],['county','县市'],['district',legislative?'选举区':'议员选区'],['town','乡镇市区']]
     .filter(([value])=>available.includes(value));
    replaceOptionsIfChanged(scopeSelect,opts);
    scopeSelect.value=overviewScope;
