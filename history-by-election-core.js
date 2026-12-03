@@ -35,6 +35,27 @@
      if(c.candidates.reduce((n,r)=>n+r.votes,0)!==t.valid)issue("候选人票数合计与有效票不一致");
     }
    }
+   if(c.partial_town_results!==undefined){
+    const names=new Map(c.candidates.map(r=>[r.number,r.name])),seen=new Set(),summed=new Map();
+    const parts=c.partial_town_results;
+    if(!Array.isArray(parts)||!parts.length||c.town_results)issue("部分乡镇明细状态无效");
+    else {
+     for(const tr of parts){
+      const st=tr.turnout,rs=tr.candidates;
+      if(!tr.name||seen.has(tr.name)||!st||!isCount(st.electorate)||!["ballots","valid","invalid"].every(k=>st[k]===null||isCount(st[k]))||
+        (st.ballots!==null&&st.ballots>st.electorate)||(st.valid!==null&&st.valid>st.electorate)||
+        (st.ballots!==null&&st.valid!==null&&st.invalid!==null&&st.valid+st.invalid!==st.ballots)||
+        !["mirror-votes-official-electorate","electorate-only","official-statistics-only"].includes(tr.sourceStatus)||
+        typeof tr.profileSource!=="string"||!tr.profileSource.startsWith("https://")||
+        (rs!==null&&(!Array.isArray(rs)||rs.length!==names.size||new Set(rs.map(r=>r.number)).size!==names.size||
+          rs.some(r=>names.get(r.number)!==r.name||!isCount(r.votes)||r.incumbent!==false)||rs.reduce((n,r)=>n+r.votes,0)!==st.valid||typeof tr.ticketSource!=="string"||!tr.ticketSource.startsWith("https://")))){
+       issue("部分乡镇记录无法对账");continue
+      }
+      seen.add(tr.name);for(const r of rs||[])summed.set(r.number,(summed.get(r.number)||0)+r.votes);
+     }
+     if(c.candidates.some(r=>(summed.get(r.number)||0)>r.votes)||(t&&["electorate","ballots","valid","invalid"].some(k=>parts.reduce((n,r)=>n+(r.turnout?.[k]||0),0)>t[k])))issue("部分乡镇票数超过场次总计");
+    }
+   }
    if(c.town_results!==undefined){
     const seen=new Set(),summed=new Map();
     const names=new Map(c.candidates.map(r=>[r.number,r.name]));
@@ -62,7 +83,7 @@
   return [...contests].sort(order).filter(c=>{const k=JSON.stringify([c.office,c.county,c.electorate,c.district]);if(seen.has(k))return false;seen.add(k);return true});
  }
  function candidateRows(contest){
-  if(contest.status!=="district-results")return null;
+  if(contest.status!=="district-results"||!Array.isArray(contest.candidates)||!contest.candidates.length)return null;
   const valid=contest.turnout?.valid??contest.candidates.reduce((n,r)=>n+r.votes,0);
   return [...contest.candidates].sort((a,b)=>b.votes-a.votes||(a.number??Number.MAX_SAFE_INTEGER)-(b.number??Number.MAX_SAFE_INTEGER)||a.name.localeCompare(b.name)).map(r=>({...r,share:valid>0?r.votes/valid*100:null}));
  }
