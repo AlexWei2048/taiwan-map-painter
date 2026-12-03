@@ -35,6 +35,17 @@
      if(c.candidates.reduce((n,r)=>n+r.votes,0)!==t.valid)issue("候选人票数合计与有效票不一致");
     }
    }
+   if(c.partial_turnout!==undefined){
+    const p=c.partial_turnout;
+    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending"].includes(p.status)||
+      !isCount(p.electorate)||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
+      !Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100||
+      !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
+    else if(p.status==="secondary-conflict-pending"){
+     if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
+    }else if(!["ballots","valid","invalid"].every(k=>isCount(p[k]))||p.ballots>p.electorate||p.valid+p.invalid!==p.ballots||
+       c.candidates.reduce((sum,r)=>sum+r.votes,0)!==p.valid||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.011)issue("次级投票统计无法对账");
+   }
    if(c.partial_town_results!==undefined){
     const names=new Map(c.candidates.map(r=>[r.number,r.name])),seen=new Set(),summed=new Map();
     const parts=c.partial_town_results;
