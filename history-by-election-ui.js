@@ -507,7 +507,7 @@
   const totals=core.coverage(ctx.data,ctx.office),title=[year?year+'年':'',labels[ctx.office]+'补选',ctx.office==='council'&&ctx.electorate!=='all'?electorateLabels[ctx.electorate]:'',selected?region(selected)+'（'+selected.date+'）':ctx.county?ctx.county+' · 全年汇总':'全年汇总',town?n(town.name):''].filter(Boolean).join(' · ');
   currentTitle=title+(ctx.metric==='party'?(ctx.level==='town'?' · 各乡镇市区最高票候选人':''):' · '+(ctx.party||ctx.candidate||'最高票候选人')+(ctx.metric==='share'?'得票率':'得票数'));const heading=el('h2',currentTitle);heading.id='byElectionTitle';
   const coverage=el('p','','data-help');
-  coverage.append('补选数据完整度：已收录 '+totals.knownContests+' 场，其中 '+totals.districtResults+' 场有核对过的选区票表。未收录不等于未举行。',document.createTextNode(' '),link('查看中选会补选目录',indexURL));
+  coverage.append('补选数据完整度：已收录 '+totals.knownContests+' 场，其中 '+totals.districtResults+' 场已收录完整选区票表（部分仍待官方原件核验）。未收录不等于未举行。',document.createTextNode(' '),link('查看中选会补选目录',indexURL));
   const openCoverage=button('数据完整度',()=>window.HistoryCoverage.openDialog({nature:'by-election',office:ctx.office,year:ctx.year}));
   openCoverage.setAttribute('aria-haspopup','dialog');openCoverage.id='byElectionCoverageOpen';
   pane.append(heading);
