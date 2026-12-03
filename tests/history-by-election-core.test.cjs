@@ -306,3 +306,31 @@ test('2011 Wangan and Yuanlin returns preserve evidence and unknown turnout',()=
 
 
 test('1993 Xindian national archive is an exact partial-catalog exception',()=>{const c=manifest.contests.find(x=>x.id==="by:township:1993-03-13:台北县:新店市");assert.equal(c.term,11);assert.equal(c.status,'catalog-only');assert.deepEqual(c.partial_candidate_returns.rows.map(r=>[r.name,r.party,r.votes,r.elected]),[['鄭三元','中國國民黨',null,true],['許曹德','民主進步黨',null,false]]);assert.equal(core.candidateRows(c),null);assert.deepEqual(require('../sources/history-by-election-gazette-returns.json')[c.id].catalog.partial_candidate_returns,c.partial_candidate_returns);assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);const bad=structuredClone(c);bad.source_url='https://example.com/';assert.ok(core.validate({...manifest,contests:[bad]}).length);const badRow=structuredClone(c);badRow.partial_candidate_returns.rows[0].source='https://example.com/';assert.ok(core.validate({...manifest,contests:[badRow]}).length);assert.ok(core.validate({...manifest,contests:[{...c,id:'other'}]}).length);});
+
+test('2000 Kaohsiung council by-election preserves the official two-person roster separately from unverified votes',()=>{
+ const c=manifest.contests.find(r=>r.id==='by:council:2000-11-19:高雄市:indigenous');
+ assert.ok(c,'the CEC chronicle confirms the election was held');
+ assert.equal(c.term,5);
+ assert.equal(c.scheduledSeats,1);
+ assert.equal(c.electorate,'indigenous');
+ assert.equal(c.status,'catalog-only');
+ assert.equal(c.candidates,null);
+ assert.equal(c.turnout,null);
+ const p=c.partial_candidate_returns;
+ assert.equal(p.rosterComplete,true);
+ assert.equal(p.expectedCandidates,2);
+ assert.deepEqual(p.rows.map(r=>r.name),['高玉生','曾福三']);
+ assert.ok(p.rows.every(r=>r.votes===null&&/44939745/.test(r.source)));
+ const a=core.completeness(manifest);
+ assert.ok(a.tasks.some(t=>t.id===c.id&&t.field==='tickets'));
+ assert.equal(a.records.find(r=>r.id===c.id).town,'pending');
+});
+
+test('2008 Pingtung council return is preserved by the gazette rebuild source',()=>{
+ const id='by:council:2008-04-19:屏东县:14';
+ const source=require('../sources/history-by-election-gazette-returns.json')[id];
+ const c=manifest.contests.find(r=>r.id===id);
+ for(const key of ['status','seats','candidates','turnout','result_source','turnout_source','winner_source']) assert.deepEqual(source[key],c[key],key);
+ assert.equal(source.candidates[0].votes,1162);
+ assert.deepEqual(source.turnout,{electorate:3519,ballots:1208,valid:1162,invalid:46});
+});

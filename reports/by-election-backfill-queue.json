@@ -3,11 +3,11 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-03",
-  "taskCount": 93,
-  "affectedContests": 63,
+  "taskCount": 94,
+  "affectedContests": 64,
   "byOffice": {
     "township": 37,
-    "council": 27,
+    "council": 28,
     "legislative": 14,
     "mayor": 15
   },
@@ -24,7 +24,7 @@
     "1997": 6,
     "1998": 7,
     "1999": 7,
-    "2000": 1,
+    "2000": 2,
     "2003": 6,
     "2004": 5,
     "2006": 5,
@@ -37,7 +37,7 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 35,
+    "tickets": 36,
     "primary-source": 14,
     "turnout": 11,
     "town": 17,
@@ -46,7 +46,7 @@
     "number": 3
   },
   "byPriority": {
-    "1": 35,
+    "1": 36,
     "2": 25,
     "3": 17,
     "4": 16
@@ -85,7 +85,7 @@
         "count": 10
       }
     ],
-    "supplemental": 112,
+    "supplemental": 113,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -94,25 +94,25 @@
     }
   },
   "total": {
-    "known": 159,
+    "known": 160,
     "tickets": {
       "checked": 124,
-      "expected": 159
+      "expected": 160
     },
     "turnout": {
       "checked": 113,
-      "expected": 159
+      "expected": 160
     },
     "town": {
       "checked": 40,
-      "expected": 78
+      "expected": 79
     },
     "sourceReviewPending": 14,
     "partialRoster": {
-      "contests": 23,
-      "candidates": 73,
+      "contests": 24,
+      "candidates": 75,
       "knownWinners": 34,
-      "completeRosters": 7
+      "completeRosters": 8
     },
     "partialTurnoutContests": 3,
     "townRecords": 248,
@@ -132,7 +132,7 @@
       "checked": 394,
       "expected": 411
     },
-    "pendingTasks": 93
+    "pendingTasks": 94
   },
   "offices": {
     "legislative": {
@@ -218,25 +218,25 @@
       "pendingTasks": 15
     },
     "council": {
-      "known": 35,
+      "known": 36,
       "tickets": {
         "checked": 16,
-        "expected": 35
+        "expected": 36
       },
       "turnout": {
         "checked": 16,
-        "expected": 35
+        "expected": 36
       },
       "town": {
         "checked": 10,
-        "expected": 35
+        "expected": 36
       },
       "sourceReviewPending": 1,
       "partialRoster": {
-        "contests": 7,
-        "candidates": 49,
+        "contests": 8,
+        "candidates": 51,
         "knownWinners": 19,
-        "completeRosters": 5
+        "completeRosters": 6
       },
       "partialTurnoutContests": 0,
       "townRecords": 22,
@@ -256,7 +256,7 @@
         "checked": 50,
         "expected": 50
       },
-      "pendingTasks": 27
+      "pendingTasks": 28
     },
     "township": {
       "known": 81,
@@ -559,6 +559,22 @@
         ],
         "acceptance": "取得正式或独立可信逐人票数，完成全区票表对账。"
       },
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+    },
+    {
+      "taskId": "by:council:2000-11-19:高雄市:indigenous#tickets",
+      "nature": "by-election",
+      "contestId": "by:council:2000-11-19:高雄市:indigenous",
+      "year": 2000,
+      "date": "2000-11-19",
+      "office": "council",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "tickets",
+      "priority": 1,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12",
+      "research": null,
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {

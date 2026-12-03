@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 112,
+    "supplemental": 113,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,25 +46,25 @@
     }
   },
   "total": {
-    "known": 159,
+    "known": 160,
     "tickets": {
       "checked": 124,
-      "expected": 159
+      "expected": 160
     },
     "turnout": {
       "checked": 113,
-      "expected": 159
+      "expected": 160
     },
     "town": {
       "checked": 40,
-      "expected": 78
+      "expected": 79
     },
     "sourceReviewPending": 14,
     "partialRoster": {
-      "contests": 23,
-      "candidates": 73,
+      "contests": 24,
+      "candidates": 75,
       "knownWinners": 34,
-      "completeRosters": 7
+      "completeRosters": 8
     },
     "partialTurnoutContests": 3,
     "townRecords": 248,
@@ -84,7 +84,7 @@
       "checked": 394,
       "expected": 411
     },
-    "pendingTasks": 93
+    "pendingTasks": 94
   },
   "offices": {
     "legislative": {
@@ -170,25 +170,25 @@
       "pendingTasks": 15
     },
     "council": {
-      "known": 35,
+      "known": 36,
       "tickets": {
         "checked": 16,
-        "expected": 35
+        "expected": 36
       },
       "turnout": {
         "checked": 16,
-        "expected": 35
+        "expected": 36
       },
       "town": {
         "checked": 10,
-        "expected": 35
+        "expected": 36
       },
       "sourceReviewPending": 1,
       "partialRoster": {
-        "contests": 7,
-        "candidates": 49,
+        "contests": 8,
+        "candidates": 51,
         "knownWinners": 19,
-        "completeRosters": 5
+        "completeRosters": 6
       },
       "partialTurnoutContests": 0,
       "townRecords": 22,
@@ -208,7 +208,7 @@
         "checked": 50,
         "expected": 50
       },
-      "pendingTasks": 27
+      "pendingTasks": 28
     },
     "township": {
       "known": 81,
@@ -4947,6 +4947,48 @@
       }
     },
     {
+      "id": "by:council:2000-11-19:高雄市:indigenous",
+      "office": "council",
+      "year": 2000,
+      "date": "2000-11-19",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "source": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "partialRoster": {
+        "count": 2,
+        "expected": 2,
+        "complete": true,
+        "knownWinners": 0,
+        "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:council:2000-04-08:台东县:10",
       "office": "council",
       "year": 2000,
@@ -6133,6 +6175,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19"
+    },
+    {
+      "id": "by:council:2000-11-19:高雄市:indigenous",
+      "office": "council",
+      "date": "2000-11-19",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12"
     },
     {
       "id": "by:council:2000-04-08:台东县:10",

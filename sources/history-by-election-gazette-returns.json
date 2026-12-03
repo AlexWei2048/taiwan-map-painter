@@ -9521,7 +9521,7 @@
         "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
       }
     ],
-    "source_notes": "中国时报同期报道列全六人票数，采用整份报道；号次据历史整理页，公视及联合报确认顾金土当选、民进党提名李成济及国民党未提名。黄健彰4130票与整理页4131票冲突，保留原件待核；不根据报道四舍五入投票率推算投票统计。顾金土性别据政大2009年同人候选人资料，李成济、黄健彰据2012年同乡官方补选清册。https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選；https://news.pts.org.tw/article/192413；https://paper.udn.com/udnpaper/PID0001/210945/web/；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A88A8%3E%3A8%3F888888iii%28%28；https://web.cec.gov.tw/api/file/2674af52-5ecb-4e3e-bf95-13863ebb76f9.pdf"
+    "source_notes": "中国时报同期报道列全六人票数，采用整份报道；号次据历史整理页，公视及联合报确认顾金土当选、民进党提名李成济及国民党未提名。黄健彰4130票与整理页4131票冲突，保留原件待核；不根据报道四舍五入投票率推算投票统计。顾金土性别据政大2009年同人候选人资料，李成济、黄健彰据2012年同乡官方补选清册。https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選；https://news.pts.org.tw/article/192413；https://paper.udn.com/udnpaper/PID0001/210945/web/；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A88A8%3E%3A8%3F888888iii%28%28；https://web.cec.gov.tw/api/file/2674af52-5ecb-4e3e-bf95-13863ebb76f9.pdf 2026-12-03另据2012-02-12联合报对第一次补选的回顾，2011-10-01投票率为约52.8%，为次级报道口径；不与2012-02-11第二次补选的47.3%混用，不倒推投票人数。https://paper.udn.com/udnpaper/PID0001/210945/web/。"
   },
   "by:township:2011-09-17:南投县:集集鎮": {
     "catalog": {
@@ -9574,7 +9574,7 @@
     "turnout": null,
     "result_source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
     "winner_source": "https://web.cec.gov.tw/ntec/article/4086",
-    "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。同期抽签报道确认三人号次，选前报道确认国民党未提名、三人均未获政党推荐。其余两人票数暂取维基百科，尚未独立核对官方全票表；不将投票统计或未确认性别补为推测值。来源：https://news.tnn.tw/news.html?c=1&id=31736；https://www.5ch.com.tw/news.php?act=view&id=32467 2022年同镇代表候选人登记册交叉核对补录：https://web.cec.gov.tw/api/file/3088c8fd-7b47-4598-8257-f9ec9d9c1fcb.pdf#page=5"
+    "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。同期抽签报道确认三人号次，选前报道确认国民党未提名、三人均未获政党推荐。其余两人票数暂取维基百科，尚未独立核对官方全票表；不将投票统计或未确认性别补为推测值。来源：https://news.tnn.tw/news.html?c=1&id=31736；https://www.5ch.com.tw/news.php?act=view&id=32467 2022年同镇代表候选人登记册交叉核对补录：https://web.cec.gov.tw/api/file/3088c8fd-7b47-4598-8257-f9ec9d9c1fcb.pdf#page=5 2026-12-03南投县选委会第258次会议纪录（2011-09-20）明确本次镇长补选投票率59.32%，并确认9月9日公告选举人数、选举结果清册已审议通过。精确人数公告网页尚未取得附件数值；不以四舍五入投票率倒推四项整数。https://web.cec.gov.tw/ntec/article/52224；https://web.cec.gov.tw/ntec/article/2514。"
   },
   "by:mayor:2007-05-12:基隆市:all": {
     "status": "district-results",
@@ -10763,26 +10763,48 @@
       {
         "number": 3,
         "name": "陳國棟",
-        "gender": null,
+        "gender": "男",
         "party": "中國國民黨",
         "votes": 7968,
         "elected": false,
-        "incumbent": false
+        "incumbent": false,
+        "gender_sources": [
+          "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
+          "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
+          "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=40",
+          "https://zh.wikipedia.org/wiki/1998年中華民國縣市議員選舉選舉區投票結果列表"
+        ],
+        "gender_source_status": "official-roster-aggregate-reconciled",
+        "gender_source_note": "同届官方候选人性别汇总3男1女与完整四人名录及已确认的唯一女性交叉确定，尚未见逐人公报。"
       },
       {
         "number": 4,
         "name": "陳鈨雄",
-        "gender": null,
+        "gender": "男",
         "party": "無黨籍",
         "votes": 5910,
         "elected": false,
-        "incumbent": false
+        "incumbent": false,
+        "gender_sources": [
+          "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
+          "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
+          "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=40",
+          "https://zh.wikipedia.org/wiki/1998年中華民國縣市議員選舉選舉區投票結果列表"
+        ],
+        "gender_source_status": "official-roster-aggregate-reconciled",
+        "gender_source_note": "同届官方候选人性别汇总3男1女与完整四人名录及已确认的唯一女性交叉确定，尚未见逐人公报。"
       }
     ],
-    "turnout": null,
+    "turnout": {
+      "electorate": 172962,
+      "ballots": 116254,
+      "valid": 114617,
+      "invalid": 1637
+    },
     "result_source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
-    "source_notes": "候选人票数及号次暂取历史资料整理页，官方历届选举概况确认施性忠当选、选举人数172962、投票人数116259、投票率67.21%：https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1。转载候选人有效票合计114617，无效票1634，两者之和116251，与官方投票人数差8；转载另列领取未投票5张，仍不能完整对账。投票概况保留未完成，不以差额倒推无效票；政党栏沿用历史资料所列身份，正式推荐口径及完整原表待核。 同期以后省府主席拜访报道明确称先生，身份为前新竹市长。 https://news.tnn.tw/news.html?c=1&id=80529",
-    "result_source_status": "secondary-primary-pending"
+    "source_notes": "候选人票数及号次暂取历史资料整理页，官方历届选举概况确认施性忠当选、选举人数172962、投票人数116259、投票率67.21%：https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1。转载候选人有效票合计114617，无效票1634，两者之和116251，与官方投票人数差8；转载另列领取未投票5张，仍不能完整对账。投票概况保留未完成，不以差额倒推无效票；政党栏沿用历史资料所列身份，正式推荐口径及完整原表待核。 同期以后省府主席拜访报道明确称先生，身份为前新竹市长。 https://news.tnn.tw/news.html?c=1&id=80529 2026-12-03新增核验：新竹市政府101年统计要览表3-8（印刷页136–137）及106年统计年报表3-8均注明资料来源为新竹市选委会，载选举人数172962、实际投票116254、有效114617、无效1637、已领未投5（101年表）。四名候选人票数相加等于有效票，且有效+无效=投票；旧选委会简表116259比详细表实际投票多5，恰为已领未投数。依据详细表优先采用实际投票数，投票率仍67.21%。同表确认候选人共4名、男3女1；唯一女性柯秀莲此前已独立核实，且四人名录与总有效票对账，因此其余两位性别可由封闭名录与官方性别总数交叉确定（非姓名推测、非逐人公报核验）。逐人正式推荐政党及当届票表仍待核。两份统计年报可读文本相符，原页截图访问失败。来源：https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67；https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
+    "result_source_status": "secondary-primary-pending",
+    "turnout_source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67"
   },
   "by:mayor:1993-02-27:澎湖县:all": {
     "catalog": {
@@ -10864,7 +10886,9 @@
             "genderSource": "https://www.cw.com.tw/article/5107624"
           }
         ]
-      }
+      },
+      "source_notes": "2026-12-03补录庄国钦：黄秀端《为民服务：增额立法委员选区服务的分析》（第20期，第141—214页）第163页明确记载补选及继任；蔡同荣回忆录、1994年《天下杂志》人物报道与2023年国民党当选身份报道交叉核验。正式票数、号次、其他候选人、投票概况及推荐书仍待查；原始目录及论文原页图像访问失败。",
+      "scheduledSeats": 1
     }
   },
   "by:legislative:1995-03-12:花莲县:all": {
@@ -11566,7 +11590,30 @@
         "notes": "补选公告（中选一字第0973100071号）明确狮子乡、枋山乡山地原住民，和同届定期选举一致。",
         "byElectionSource": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0973100071&rtype=E"
       }
-    }
+    },
+    "status": "district-results",
+    "seats": 1,
+    "candidates": [
+      {
+        "number": 1,
+        "name": "李冀香",
+        "gender": "女",
+        "party": "中國國民黨",
+        "votes": 1162,
+        "elected": true,
+        "incumbent": false
+      }
+    ],
+    "turnout": {
+      "electorate": 3519,
+      "ballots": 1208,
+      "valid": 1162,
+      "invalid": 46
+    },
+    "result_source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237",
+    "turnout_source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=236",
+    "winner_source": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1",
+    "source_notes": "2026-12-03：屏东县选举实录印刷页227、230—231分别记录号次及姓名、投票概况、全体候选人结果；中选会第377次会议明确仅1名候选人及当选得票1162，屏东县选委会第327次会议确认选举人数3519、投票1208、投票率34.33%。行政院公报中选一字第0973100151号公告姓名李冀香、女、国民党推荐、得票1162；选举实录印刷页227候选人名单与该公报姓名一致。其他页可读文本出现多个异体/识别误字，采用正式公告姓名；PDF原页截图访问失败。原有选区范围依据保留。狮子乡及枋山乡分别得票与投票统计尚未取得，不填写乡镇拆分。来源：https://web.cec.gov.tw/api/file/cf582128-072d-4545-b6fc-cf52bd3ee4d7.pdf#page=3；https://web.cec.gov.tw/api/file/9b319637-116a-4c92-ad6c-ba62114d19d7.pdf#page=2；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
   },
   "by:council:2004-07-17:高雄市:4": {
     "catalog": {
@@ -11583,7 +11630,7 @@
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 3,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 8,
@@ -12479,7 +12526,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 3,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 9,
@@ -12630,7 +12677,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
       "scheduledSeats": 4,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 7,
@@ -12752,7 +12799,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 7,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2004-07-18同期報道及全市當選政黨席次核對，補入第五選區3名無黨籍當選人；來源：https://www.epochtimes.com/b5/news414_14288.htm；https://www.fhl.net/nbg/netopics/netopics1021593.html；https://news.tvbs.com.tw/life/484671；https://www.epochtimes.com/b5/news414_14350.htm。不補推票數。",
+      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-03重新读取第333次会议PDF第10页文本，明确列蘇峻照；与同期登记报道的蘇○照对应，补录第18人，字形原图待核。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10 2004-07-18同期報道及全市當選政黨席次核對，補入第五選區3名無黨籍當選人；來源：https://www.epochtimes.com/b5/news414_14288.htm；https://www.fhl.net/nbg/netopics/netopics1021593.html；https://news.tvbs.com.tw/life/484671；https://www.epochtimes.com/b5/news414_14350.htm。不補推票數。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 18,
@@ -13033,7 +13080,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 1,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 5,
@@ -13421,7 +13468,7 @@
       "source_url": "https://web.cec.gov.tw/cycec/article/15378",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人楊再興。完整候选人票表及投票统计仍待补，不使用定期选举票数。",
+      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人楊再興。完整候选人票表及投票统计仍待补，不使用定期选举票数。 2026-12-03将已知当选人接入部分名录；沿用此前已记录的县选委会补选名录，历任乡长整理页交叉确认补选上任；同地区1998议员候选人记录列男，本轮目录附件无法读取，正式推荐仍待核。性别来源：https://zh.100ke.info/zh/1998年中華民國縣市議員選舉選舉區投票結果列表 https://zh.wikipedia.org/wiki/%E5%85%AD%E8%85%B3%E9%84%89",
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
@@ -13455,7 +13502,7 @@
       "source_url": "https://web.cec.gov.tw/cycec/article/15378",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人鄭來居。完整候选人票表及投票统计仍待补，不使用定期选举票数。",
+      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人鄭來居。完整候选人票表及投票统计仍待补，不使用定期选举票数。 2026-12-03将已知当选人接入部分名录；沿用此前县选委会补选名录，水上国中官方网页明确称补选乡长郑来居先生；本轮目录附件无法读取。 https://www.ssjh.cyc.edu.tw/modules/tadnews/page.php?nsn=87",
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
@@ -13489,7 +13536,7 @@
       "source_url": "https://web.cec.gov.tw/cycec/article/15378",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人劉邦詩。完整候选人票表及投票统计仍待补，不使用定期选举票数。",
+      "source_notes": "嘉义县选委会历年补选名录确认投票日、补选1席及当选人劉邦詩。完整候选人票表及投票统计仍待补，不使用定期选举票数。 2026-12-03将已知当选人接入部分名录；沿用此前已记录的县选委会历年补选名录；本轮后续报道确认曾补选当选，2005年同地官方议员选举公报列男。目录附件本轮无法读取，不沿用其他届次推荐。 https://paper.udn.com/udnpaper/PID0001/220414/web/",
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
@@ -13697,10 +13744,16 @@
         "number": 2,
         "name": "劉八郎",
         "gender": "男",
-        "party": "政党资料缺失",
+        "party": "無黨籍",
         "votes": 4359,
         "elected": false,
-        "incumbent": false
+        "incumbent": false,
+        "party_sources": [
+          "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1",
+          "https://www.epochtimes.com/b5/7/7/16/n1774547.htm"
+        ],
+        "party_source_status": "official-return-contemporaneous-cross-check",
+        "party_source_note": "当届官方结果清册推荐栏空白；2007年7月16日就职报道明确区分三位候选人当届推荐与无党籍身份。"
       },
       {
         "number": 3,
@@ -13720,7 +13773,7 @@
     },
     "result_source": "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1",
     "turnout_source": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
-    "source_notes": "结果清册与当选人名册逐项核对，候选人得票共21,244票，与《台中县统计要览》有效票相符。刘八郎在结果清册的推荐政党栏为空，不沿用2005年定期选举推荐。 本轮找到台中县选委会原始程序表 https://web.cec.gov.tw/api/file/e33a01b8-78e8-47d8-a031-b09bec2d2d93.pdf#page=6 ，名册编造日6月10日为投票日前20日，与现有6月30日相符；次级日期汇编所列6月23日不采用。",
+    "source_notes": "结果清册与当选人名册逐项核对，候选人得票共21,244票，与《台中县统计要览》有效票相符。刘八郎在结果清册的推荐政党栏为空，不沿用2005年定期选举推荐。 本轮找到台中县选委会原始程序表 https://web.cec.gov.tw/api/file/e33a01b8-78e8-47d8-a031-b09bec2d2d93.pdf#page=6 ，名册编造日6月10日为投票日前20日，与现有6月30日相符；次级日期汇编所列6月23日不采用。 2026-12-03同期就职报道明确刘八郎以无党籍参选，与当届清册推荐栏空白相符，补录无党籍，不使用其他届次推荐。https://www.epochtimes.com/b5/7/7/16/n1774547.htm",
     "winner_source": "https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=2"
   },
   "by:township:2007-10-20:台中县:清水鎮": {
@@ -13753,10 +13806,16 @@
         "number": 2,
         "name": "顏秋月",
         "gender": "女",
-        "party": "政党资料缺失",
+        "party": "中國國民黨",
         "votes": 11600,
         "elected": true,
-        "incumbent": false
+        "incumbent": false,
+        "party_sources": [
+          "https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+          "https://zh.wikipedia.org/wiki/%E9%A1%8F%E7%A7%8B%E6%9C%88"
+        ],
+        "party_source_status": "official-gazette-representative-party-primary-pending",
+        "party_source_note": "清水镇志表4-1-9明确当届代表政党为国民党、得票11600；与当届票表相符，但票表推荐栏为空，正式推荐书仍待查，暂据镇志代表政党收录。原页图像无法访问。"
       },
       {
         "number": 3,
@@ -13776,7 +13835,8 @@
     },
     "result_source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
     "turnout_source": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
-    "source_notes": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。"
+    "source_notes": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。 2026-12-03依据台中市政府发布清水镇志表4-1-9代表政党及11600票，补录颜秋月国民党，注明正式推荐书待核；杨世党仍留缺项。https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+    "result_source_status": "secondary-primary-pending"
   },
   "by:township:2023-09-16:金门县:烏坵鄉": {
     "catalog": {
@@ -13986,7 +14046,7 @@
       "source_url": "https://web.cec.gov.tw/tyec/article/48111",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "桃园县选委会第232次会议确认第15届乡长补选已经举行及诉讼重新验票。桃园县志大事记载2007-04-22赵俞菊兰（国民党）胜选；乡志载5月1日就职。县选委会记载验票涉及29,411张投票、双方各减1票及争议票9张，未取得正式逐人票表，不据此倒推。县志：https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5b%2BX6aaWMjQucGRm&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3Ni80YzJiNWNlNS1jNTA4LTQxMmItOWJkOS1iNmIwMjY2NjdlMmQucGRm#page=50；实际投票日按县志，尚待当届公告复核。 次级同期日期汇编 https://chc988.pixnet.net/blog/posts/10024525574 记4月21日，与县志所载4月22日不同；保留当前暂录日期，待当届正式投票公告独立核验。",
+      "source_notes": "桃园县选委会第232次会议确认第15届乡长补选已经举行及诉讼重新验票。桃园县志大事记载2007-04-22赵俞菊兰（国民党）胜选；乡志载5月1日就职。县选委会记载验票涉及29,411张投票、双方各减1票及争议票9张，未取得正式逐人票表，不据此倒推。县志：https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5b%2BX6aaWMjQucGRm&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY3Ni80YzJiNWNlNS1jNTA4LTQxMmItOWJkOS1iNmIwMjY2NjdlMmQucGRm#page=50；实际投票日按县志，尚待当届公告复核。 次级同期日期汇编 https://chc988.pixnet.net/blog/posts/10024525574 记4月21日，与县志所载4月22日不同；保留当前暂录日期，待当届正式投票公告独立核验。 2026-12-03重读县志大事记及乡志历届首长表，县选委会第232次会议、2009年芦竹乡长公报和2014年桃园市议员第4选区公报，接入赵俞菊兰及李训求；不将其他届次政党移用。原页截图访问失败，依据可读文本。https://ws.tycg.gov.tw/Download.ashx?n=Q2gwOC01NDAtNTc3Uy5wZGY%3D&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMTQ5MS82MjI1NDAvQ2gwOC01NDAtNTc3Uy5wZGY%3D#page=35；https://web.cec.gov.tw/api/file/cf4c1241-f427-4a0e-afc4-c0a7d83e06bf.pdf#page=1；https://eebulletin.cec.gov.tw/103/04%E6%A1%83%E5%9C%92%E5%B8%82/%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC04%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
@@ -14334,7 +14394,20 @@
     "turnout": null,
     "result_source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
     "winner_source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
-    "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。"
+    "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。 2026-12-03补录论文表4-2明确的选举人数67148及官方会议确认的投票率40.01%；发出票数26865另记于部分统计说明，论文表格与正文相差20票，保留选委会已核票数，不倒推无效票。",
+    "partial_turnout": {
+      "electorate": 67148,
+      "ballots": null,
+      "valid": null,
+      "invalid": null,
+      "reportedTurnoutPercent": 40.01,
+      "status": "secondary-conflict-pending",
+      "sources": [
+        "https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=135",
+        "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5"
+      ],
+      "notes": "论文表4-2引用镇民政课数据，选举人数67148、发出票数26865；官方会议核实投票率40.01%及两人12803、13442票。论文表列第二人13422、正文13442，发出票数不等同实际投票数，故不填实际投票及无效票。"
+    }
   },
   "by:township:2007-03-31:苗栗县:苑裡鎮": {
     "catalog": {
@@ -14429,10 +14502,16 @@
         "number": 1,
         "name": "楊壽",
         "gender": "男",
-        "party": "政党资料缺失",
+        "party": "無黨籍",
         "votes": 211,
         "elected": false,
-        "incumbent": false
+        "incumbent": false,
+        "party_sources": [
+          "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=63",
+          "https://web.cec.gov.tw/api/file/a0dc4c36-86fb-424f-afa5-5c8de197ab45.pdf#page=40"
+        ],
+        "party_source_status": "official-registration-cross-checked",
+        "party_source_note": "当届结果清册推荐栏空白，选委会登记报告仅在溫建華名后注明国民党推荐；两人均登记，按未获政党推荐口径收录，不判断个人党籍。"
       },
       {
         "number": 2,
@@ -14667,7 +14746,7 @@
     "turnout_source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=65",
     "town_result_source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=67",
     "town_turnout_source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf#page=66",
-    "source_notes": "台中市选委会第16届第7选区议员补选实录，纸本第52—56页（PDF第63—67页）载候选人、当选人、投票统计及7区分区票表。按正式候选人姓名楊壽、溫建華，楊壽推荐政党栏空白，暂留缺项；逐区候选人票、投票人数、选举人数全部与全区合计对账，零无效票。中西區为2007年行政区范围；不据此推定历史地图边界。PDF截图获取失败，依据可读官方文本及逐项算术复核。"
+    "source_notes": "台中市选委会第16届第7选区议员补选实录，纸本第52—56页（PDF第63—67页）载候选人、当选人、投票统计及7区分区票表。按正式候选人姓名楊壽、溫建華，楊壽推荐政党栏空白，暂留缺项；逐区候选人票、投票人数、选举人数全部与全区合计对账，零无效票。中西區为2007年行政区范围；不据此推定历史地图边界。PDF截图获取失败，依据可读官方文本及逐项算术复核。 2026-12-03复核选委会登记报告，二人中仅溫建華注明中国国民党推荐，结合楊壽结果清册推荐栏空白，按未获政党推荐录入无党籍。原图仍无法获取。https://web.cec.gov.tw/api/file/a0dc4c36-86fb-424f-afa5-5c8de197ab45.pdf#page=40"
   },
   "by:council:2003-12-27:台中市:7": {
     "catalog": {
@@ -14991,7 +15070,8 @@
             "genderSource": "https://votetw.com/data/candidate/%E5%BC%B5%E6%A6%AE%E8%97%8F"
           }
         ]
-      }
+      },
+      "source_notes": "中选会大事纪（截至2024-03-31）第2—3页明确1983-08-03发布公告、1983-12-03投票；中央社1983-12-10颁发当选证书照片确认张博雅当选，人物传记载无党籍。李永腾《中国地方自治》2025年第78卷第11期文章明确张荣藏于民国72年与张博雅竞选市长；跨届候选人资料确认性别，未将其他届次政党移用。两人名录非完整名单，号次、票数、投票统计未知；官方PDF原页截图未取得，依据可读原文。 追加官方交叉核查：https://women.nmth.gov.tw/?p=20135；https://www.president.gov.tw/NEWS/20341。"
     }
   },
   "by:township:1993-03-13:台北县:新店市": {
@@ -15037,6 +15117,52 @@
             "winnerSource": "https://www.peoplemedia.tw/news/484c1ea8-722d-433d-930b-6b8e681b9e47",
             "partySource": "https://www.peoplemedia.tw/news/484c1ea8-722d-433d-930b-6b8e681b9e47",
             "genderSource": "https://www.sanmin.com.tw/product/index/006769972"
+          }
+        ]
+      }
+    }
+  },
+  "by:council:2000-11-19:高雄市:indigenous": {
+    "catalog": {
+      "id": "by:council:2000-11-19:高雄市:indigenous",
+      "office": "council",
+      "nature": "by-election",
+      "term": 5,
+      "date": "2000-11-19",
+      "county": "高雄市",
+      "districtNumber": null,
+      "catalogSourceType": "supplemental-official-return",
+      "district": "少数民族（合设）",
+      "electorate": "indigenous",
+      "source_url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12",
+      "scheduledSeats": 1,
+      "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3",
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 2,
+        "notes": "中选会第281次会议第四案审定两人资格（印刷页171—172）。两人性别据1998年同一届、同一选区正式资料核对；当届补选号次、正式推荐政党、当选结果及得票待原件，不能沿用1998年的票数、号次或正式推荐。",
+        "rows": [
+          {
+            "number": null,
+            "name": "高玉生",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+            "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "genderSourceStatus": "same-term-regular-election-crosscheck"
+          },
+          {
+            "number": null,
+            "name": "曾福三",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+            "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "genderSourceStatus": "same-term-regular-election-crosscheck"
           }
         ]
       }

@@ -21210,6 +21210,55 @@
       }
     },
     {
+      "id": "by:council:2000-11-19:高雄市:indigenous",
+      "office": "council",
+      "nature": "by-election",
+      "term": 5,
+      "date": "2000-11-19",
+      "county": "高雄市",
+      "districtNumber": null,
+      "catalogSourceType": "supplemental-official-return",
+      "district": "少数民族（合设）",
+      "electorate": "indigenous",
+      "source_url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12",
+      "scheduledSeats": 1,
+      "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3",
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 2,
+        "notes": "中选会第281次会议第四案审定两人资格（印刷页171—172）。两人性别据1998年同一届、同一选区正式资料核对；当届补选号次、正式推荐政党、当选结果及得票待原件，不能沿用1998年的票数、号次或正式推荐。",
+        "rows": [
+          {
+            "number": null,
+            "name": "高玉生",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+            "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "genderSourceStatus": "same-term-regular-election-crosscheck"
+          },
+          {
+            "number": null,
+            "name": "曾福三",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+            "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "genderSourceStatus": "same-term-regular-election-crosscheck"
+          }
+        ]
+      },
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null
+    },
+    {
       "id": "by:council:2000-04-08:台东县:10",
       "office": "council",
       "nature": "by-election",
@@ -22422,5 +22471,5 @@
       "count": 10
     }
   },
-  "supplementalCatalogCount": 112
+  "supplementalCatalogCount": 113
 }
