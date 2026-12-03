@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 107,
+    "supplemental": 108,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,20 +46,20 @@
     }
   },
   "total": {
-    "known": 154,
+    "known": 155,
     "tickets": {
-      "checked": 122,
-      "expected": 154
+      "checked": 123,
+      "expected": 155
     },
     "turnout": {
       "checked": 112,
-      "expected": 154
+      "expected": 155
     },
     "town": {
       "checked": 40,
       "expected": 77
     },
-    "sourceReviewPending": 12,
+    "sourceReviewPending": 13,
     "partialRoster": {
       "contests": 17,
       "candidates": 65,
@@ -69,22 +69,22 @@
     "partialTurnoutContests": 3,
     "townRecords": 248,
     "number": {
-      "checked": 398,
-      "expected": 405
+      "checked": 402,
+      "expected": 409
     },
     "gender": {
-      "checked": 399,
-      "expected": 405
+      "checked": 403,
+      "expected": 409
     },
     "incumbent": {
-      "checked": 405,
-      "expected": 405
+      "checked": 409,
+      "expected": 409
     },
     "party": {
-      "checked": 389,
-      "expected": 405
+      "checked": 393,
+      "expected": 409
     },
-    "pendingTasks": 86
+    "pendingTasks": 88
   },
   "offices": {
     "legislative": {
@@ -211,20 +211,20 @@
       "pendingTasks": 27
     },
     "township": {
-      "known": 77,
+      "known": 78,
       "tickets": {
-        "checked": 65,
-        "expected": 77
+        "checked": 66,
+        "expected": 78
       },
       "turnout": {
         "checked": 61,
-        "expected": 77
+        "expected": 78
       },
       "town": {
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 6,
+      "sourceReviewPending": 7,
       "partialRoster": {
         "contests": 11,
         "candidates": 17,
@@ -234,22 +234,22 @@
       "partialTurnoutContests": 1,
       "townRecords": 0,
       "number": {
-        "checked": 216,
-        "expected": 216
+        "checked": 220,
+        "expected": 220
       },
       "gender": {
-        "checked": 212,
-        "expected": 216
+        "checked": 216,
+        "expected": 220
       },
       "incumbent": {
-        "checked": 216,
-        "expected": 216
+        "checked": 220,
+        "expected": 220
       },
       "party": {
-        "checked": 202,
-        "expected": 216
+        "checked": 206,
+        "expected": 220
       },
-      "pendingTasks": 31
+      "pendingTasks": 33
     }
   },
   "records": [
@@ -2876,6 +2876,41 @@
       "party": {
         "checked": 3,
         "expected": 3
+      }
+    },
+    {
+      "id": "by:township:2011-09-10:彰化县:員林鎮",
+      "office": "township",
+      "year": 2011,
+      "date": "2011-09-10",
+      "county": "彰化县",
+      "district": "員林鎮",
+      "source": "https://web.cec.gov.tw/api/file/7b2d8c50-07a0-4288-856d-a4dec6e19a7f.pdf#page=1",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433",
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "partial",
+      "tickets": "verified",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 4,
+        "expected": 4
+      },
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
       }
     },
     {
@@ -6146,6 +6181,26 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+    },
+    {
+      "id": "by:township:2011-09-10:彰化县:員林鎮",
+      "office": "township",
+      "date": "2011-09-10",
+      "county": "彰化县",
+      "district": "員林鎮",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433"
+    },
+    {
+      "id": "by:township:2011-09-10:彰化县:員林鎮",
+      "office": "township",
+      "date": "2011-09-10",
+      "county": "彰化县",
+      "district": "員林鎮",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://city.udn.com/54543/4709959?cate_no=0&tpno=433"
     },
     {
       "id": "by:township:2008-05-11:台北县:瑞芳鎮",
