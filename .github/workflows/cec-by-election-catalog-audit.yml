@@ -1,0 +1,24 @@
+name: Audit live CEC by-election catalog
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cec-by-election-catalog-audit.yml'
+      - 'scripts/audit_cec_by_election_catalog.py'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare live official indexes and tables
+        run: python3 scripts/audit_cec_by_election_catalog.py --output /tmp/cec-audit/report.json --cache /tmp/cec-audit/raw
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cec-by-election-catalog-audit
+          path: /tmp/cec-audit
+          if-no-files-found: warn
