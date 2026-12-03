@@ -12857,7 +12857,23 @@
       "source_url": "https://web.cec.gov.tw/api/file/0950e718-6033-4c44-a75f-eed5b43ec8c9.pdf#page=2",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "第247次县选委会会议明确2007-11-10完成投票并审定结果；11月16日正式当选公告（高县选一字第0961650365号）列张美瑶、女、中国国民党、5,219票。完整候选人票表及投票统计未取得，不能把当选人票数当有效票总数。公告：https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1；PDF截图访问失败，据官方文本转录。"
+      "source_notes": "第247次县选委会会议明确2007-11-10完成投票并审定结果；11月16日正式当选公告（高县选一字第0961650365号）列张美瑶、女、中国国民党、5,219票。完整候选人票表及投票统计未取得，不能把当选人票数当有效票总数。公告：https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1；PDF截图访问失败，据官方文本转录。",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "高县选一字第0961650365号当选公告明确张美瑶为女性、中国国民党推荐、5219票当选。未取得完整候选人及票表。",
+        "rows": [
+          {
+            "number": null,
+            "name": "張美瑤",
+            "gender": "女",
+            "party": "中國國民黨",
+            "votes": 5219,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1"
+          }
+        ]
+      }
     }
   },
   "by:township:2007-04-22:桃園县:蘆竹鄉": {
@@ -12908,7 +12924,43 @@
       "source_url": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "当届官方候选人名录：1游盛政、2蘇利吟、3蘇有仁。第270次会议纪要另一转录为蘇利明，不覆盖正式名录。2007-07-08同期报道确认投票日 https://news.tvbs.com.tw/politics/318733 ，次日零时报道确认蘇有仁当选及游盛政获国民党提名 https://news.tvbs.com.tw/politics/318679 。全票表和投票统计待补。"
+      "source_notes": "当届官方候选人名录：1游盛政、2蘇利吟、3蘇有仁。第270次会议纪要另一转录为蘇利明，不覆盖正式名录。2007-07-08同期报道确认投票日 https://news.tvbs.com.tw/politics/318733 ，次日零时报道确认蘇有仁当选及游盛政获国民党提名 https://news.tvbs.com.tw/politics/318679 。全票表和投票统计待补。",
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 3,
+        "notes": "官方候选人名单确认3人；同期报道确认苏有仁当选及游盛政获国民党提名。未取得完整得票表。",
+        "rows": [
+          {
+            "number": 1,
+            "name": "游盛政",
+            "gender": null,
+            "party": "中國國民黨",
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
+            "partySource": "https://news.tvbs.com.tw/politics/318679"
+          },
+          {
+            "number": 2,
+            "name": "蘇利吟",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1"
+          },
+          {
+            "number": 3,
+            "name": "蘇有仁",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
+            "winnerSource": "https://news.tvbs.com.tw/politics/318679"
+          }
+        ]
+      }
     }
   },
   "by:township:2007-07-22:台北县:林口鄉": {
@@ -12925,7 +12977,42 @@
       "source_url": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "当届官方候选人名录：1陳建財、2王忠廉、3蔡宗一。2007-07-23人间福报记载前一日完成投票、蔡宗一当选：https://www.merit-times.com.tw/NewsPage.aspx?unid=55407 。区公所历任首长确认其2007-08-01补选就职：https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a 。完整票表与投票统计待补。"
+      "source_notes": "当届官方候选人名录：1陳建財、2王忠廉、3蔡宗一。2007-07-23人间福报记载前一日完成投票、蔡宗一当选：https://www.merit-times.com.tw/NewsPage.aspx?unid=55407 。区公所历任首长确认其2007-08-01补选就职：https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a 。完整票表与投票统计待补。",
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 3,
+        "notes": "官方候选人名册原图核对；公所历任首长资料确认蔡宗一补选就任。未取得完整得票表。",
+        "rows": [
+          {
+            "number": 1,
+            "name": "陳建財",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1"
+          },
+          {
+            "number": 2,
+            "name": "王忠廉",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1"
+          },
+          {
+            "number": 3,
+            "name": "蔡宗一",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
+            "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a"
+          }
+        ]
+      }
     }
   },
   "by:township:2008-05-11:台北县:烏來鄉": {
@@ -12942,7 +13029,32 @@
       "source_url": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "台北县选委会第283次会议第三案确认投票日期及張金榮以1443票当选；第一案确认4人登记。乌来乡志另确认2008-05-20补选就职。完整4人票表及投票统计尚缺。"
+      "source_notes": "台北县选委会第283次会议第三案确认投票日期及張金榮以1443票当选；第一案确认4人登记。乌来乡志另确认2008-05-20补选就职。完整4人票表及投票统计尚缺。",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": 4,
+        "notes": "县选委会第283次会议确认4人登记、张金荣1443票当选；未取得另外两人姓名、号次及完整票表。",
+        "rows": [
+          {
+            "number": null,
+            "name": "張金榮",
+            "gender": null,
+            "party": null,
+            "votes": 1443,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+          },
+          {
+            "number": null,
+            "name": "陳金明",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+          }
+        ]
+      }
     }
   },
   "by:township:2008-05-11:台北县:瑞芳鎮": {
