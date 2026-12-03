@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "fcf83f9e917d777260202fc45931fe23076ea48f",
+  "revision": "054d97849f95e88a044d06b85803f2e5520fae2c",
   "counts": {
     "unverified": 5,
     "conflict": 5,
@@ -1863,6 +1863,25 @@
       "candidateRecords": 475,
       "counties": 17,
       "source": "assets/history-2026.json"
+    },
+    {
+      "year": 2026,
+      "office": "council",
+      "electorate": "town_statistics",
+      "contests": 13,
+      "source": "sources/history-council-town-profiles-2026-new-taipei.json",
+      "geographyGroups": {
+        "expectedTownProfiles": 87,
+        "completeTownProfiles": 87,
+        "incompleteTownProfiles": 0,
+        "partialTownProfiles": 0,
+        "knownTownFieldCounts": {
+          "registered_voters": 87,
+          "ballots_cast": 87,
+          "valid_votes": 87,
+          "invalid_votes": 87
+        }
+      }
     },
     {
       "year": 1994,
