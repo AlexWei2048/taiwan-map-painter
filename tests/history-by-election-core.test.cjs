@@ -186,3 +186,45 @@ test('2023 Taipei and Nantou by-election files reconcile official town subtotals
  assert.equal(id('南投县',2).town_results?.length,7);
  assert.equal(id('南投县',2).town_results?.find(t=>t.name==='名間鄉').turnout.electorate,31284);
 });
+
+test('2012 Taitung council district 11 precinct returns reconcile across the four mountain-electorate towns',()=>{
+ const c=manifest.contests.find(r=>r.id==='by:council:2012-11-24:台东县:11');
+ assert.equal(c.electorate,'mountain');
+ assert.match(c.town_result_source,/98c047cd-ff1a-4765-b0ac-6a1125434111\.pdf#page=68$/);
+ assert.deepEqual(c.town_results.map(t=>[t.name,...t.candidates.map(x=>x.votes),t.turnout.electorate,t.turnout.ballots,t.turnout.valid,t.turnout.invalid]),[
+  ['海端鄉',811,565,2814,1392,1376,16],['鹿野鄉',20,7,116,28,27,1],['關山鎮',32,39,173,71,71,0],['池上鄉',17,9,93,26,26,0]
+ ]);
+ const record=core.completeness(manifest).records.find(r=>r.id===c.id);
+ assert.equal(record.town,'verified');
+ assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);
+});
+
+test('2016 Taitung council district 12 uses the four official town subtotals, not regular election votes',()=>{
+ const c=manifest.contests.find(r=>r.id==='by:council:2016-01-16:台东县:12');
+ assert.equal(c.electorate,'mountain');
+ assert.match(c.town_result_source,/9a3a1dc1-ee30-442f-acb2-e94118654b45\.pdf#page=298$/);
+ assert.deepEqual(c.town_results.map(t=>[t.name,...t.candidates.map(x=>x.votes),t.turnout.electorate,t.turnout.ballots,t.turnout.valid,t.turnout.invalid]),[
+  ['關山鎮',19,10,42,21,181,92,92,0],['鹿野鄉',12,3,29,11,121,58,55,3],['池上鄉',14,5,9,14,104,45,42,3],['海端鄉',398,227,694,221,2828,1570,1540,30]
+ ]);
+ assert.equal(core.completeness(manifest).records.find(r=>r.id===c.id).town,'verified');
+});
+
+test('omitted township and autonomous district by-elections use their own local election returns',()=>{
+ const expected=[
+  ['2015-07-11:桃園市:復興區',[732,643,1477,1128],3,8326,4020,3980,40],
+  ['2015-11-14:花莲县:秀林鄉',[918,133,2768,617,1652],3,11307,6150,6088,62],
+  ['2016-03-05:苗栗县:獅潭鄉',[1371,950],1,3973,2353,2321,32],
+  ['2020-08-22:台中市:和平區',[1790,2240,456],2,9058,4531,4486,45],
+  ['2023-10-21:桃園市:復興區',[2372,1634,1103],1,10195,5149,5109,40],
+ ];
+ const report=core.completeness(manifest);
+ for(const [id,votes,winner,electorate,ballots,valid,invalid] of expected){
+  const c=manifest.contests.find(r=>r.id==='by:township:'+id);
+  assert.ok(c,id);
+  assert.deepEqual(c.candidates.map(r=>r.votes),votes);
+  assert.equal(c.candidates.find(r=>r.elected).number,winner);
+  assert.deepEqual(c.turnout,{electorate,ballots,valid,invalid});
+  const row=report.records.find(r=>r.id===c.id);
+  assert.deepEqual([row.tickets,row.turnout,row.town],['verified','verified','na']);
+ }
+});

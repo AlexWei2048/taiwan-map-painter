@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 78,
+    "supplemental": 83,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,38 +46,38 @@
     }
   },
   "total": {
-    "known": 125,
+    "known": 130,
     "tickets": {
-      "checked": 104,
-      "expected": 125
+      "checked": 109,
+      "expected": 130
     },
     "turnout": {
-      "checked": 95,
-      "expected": 125
+      "checked": 100,
+      "expected": 130
     },
     "town": {
-      "checked": 37,
+      "checked": 39,
       "expected": 75
     },
     "sourceReviewPending": 7,
-    "townRecords": 233,
+    "townRecords": 241,
     "number": {
-      "checked": 344,
-      "expected": 351
+      "checked": 361,
+      "expected": 368
     },
     "gender": {
-      "checked": 346,
-      "expected": 351
+      "checked": 363,
+      "expected": 368
     },
     "incumbent": {
-      "checked": 351,
-      "expected": 351
+      "checked": 368,
+      "expected": 368
     },
     "party": {
-      "checked": 348,
-      "expected": 351
+      "checked": 365,
+      "expected": 368
     },
-    "pendingTasks": 63
+    "pendingTasks": 61
   },
   "offices": {
     "legislative": {
@@ -159,11 +159,11 @@
         "expected": 33
       },
       "town": {
-        "checked": 7,
+        "checked": 9,
         "expected": 33
       },
       "sourceReviewPending": 0,
-      "townRecords": 7,
+      "townRecords": 15,
       "number": {
         "checked": 44,
         "expected": 44
@@ -180,17 +180,17 @@
         "checked": 44,
         "expected": 44
       },
-      "pendingTasks": 26
+      "pendingTasks": 24
     },
     "township": {
-      "known": 50,
+      "known": 55,
       "tickets": {
-        "checked": 50,
-        "expected": 50
+        "checked": 55,
+        "expected": 55
       },
       "turnout": {
-        "checked": 48,
-        "expected": 50
+        "checked": 53,
+        "expected": 55
       },
       "town": {
         "checked": 0,
@@ -199,20 +199,20 @@
       "sourceReviewPending": 2,
       "townRecords": 0,
       "number": {
-        "checked": 168,
-        "expected": 168
+        "checked": 185,
+        "expected": 185
       },
       "gender": {
-        "checked": 166,
-        "expected": 168
+        "checked": 183,
+        "expected": 185
       },
       "incumbent": {
-        "checked": 168,
-        "expected": 168
+        "checked": 185,
+        "expected": 185
       },
       "party": {
-        "checked": 167,
-        "expected": 168
+        "checked": 184,
+        "expected": 185
       },
       "pendingTasks": 7
     }
@@ -639,6 +639,41 @@
       }
     },
     {
+      "id": "by:township:2023-10-21:桃園市:復興區",
+      "office": "township",
+      "year": 2023,
+      "date": "2023-10-21",
+      "county": "桃園市",
+      "district": "復興區",
+      "source": "https://web.cec.gov.tw/tyec/article/39828",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/cdc9d322-9d24-455a-a6ad-bd1566f9e2e6.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/cdc9d322-9d24-455a-a6ad-bd1566f9e2e6.pdf",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
       "id": "by:township:2023-08-05:彰化县:北斗鎮",
       "office": "township",
       "year": 2023,
@@ -866,6 +901,41 @@
       "turnout": "verified",
       "town": "verified",
       "towns": 1,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:township:2020-08-22:台中市:和平區",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-08-22",
+      "county": "台中市",
+      "district": "和平區",
+      "source": "https://web.cec.gov.tw/api/file/ddcc9901-0310-4700-98c0-ce7c3bcdda4a.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/ddcc9901-0310-4700-98c0-ce7c3bcdda4a.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/ddcc9901-0310-4700-98c0-ce7c3bcdda4a.pdf",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
       "number": {
         "checked": 3,
         "expected": 3
@@ -1654,6 +1724,41 @@
       }
     },
     {
+      "id": "by:township:2016-03-05:苗栗县:獅潭鄉",
+      "office": "township",
+      "year": 2016,
+      "date": "2016-03-05",
+      "county": "苗栗县",
+      "district": "獅潭鄉",
+      "source": "https://web.cec.gov.tw/mlec/article/51564",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/130c3dce-f176-434b-aaa7-cf965ff24e48.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/8cbacbe6-10d9-4dcc-9a3e-cbab31d5b7db.pdf",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 2,
+        "expected": 2
+      },
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
       "id": "by:council:2016-01-16:台东县:12",
       "office": "council",
       "year": 2016,
@@ -1664,13 +1769,13 @@
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://web.cec.gov.tw/api/file/bfd7a04b-e0bc-4005-9797-a3f41eb6dedd.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/bfd7a04b-e0bc-4005-9797-a3f41eb6dedd.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/9a3a1dc1-ee30-442f-acb2-e94118654b45.pdf#page=298",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 4,
       "number": {
         "checked": 4,
         "expected": 4
@@ -1759,6 +1864,41 @@
       }
     },
     {
+      "id": "by:township:2015-11-14:花莲县:秀林鄉",
+      "office": "township",
+      "year": 2015,
+      "date": "2015-11-14",
+      "county": "花莲县",
+      "district": "秀林鄉",
+      "source": "https://web.cec.gov.tw/hlec/article/16392",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/296a29f0-818d-4321-9a24-ff9bdb28135d.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/296a29f0-818d-4321-9a24-ff9bdb28135d.pdf",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 5,
+        "expected": 5
+      },
+      "gender": {
+        "checked": 5,
+        "expected": 5
+      },
+      "incumbent": {
+        "checked": 5,
+        "expected": 5
+      },
+      "party": {
+        "checked": 5,
+        "expected": 5
+      }
+    },
+    {
       "id": "by:township:2015-09-19:屏东县:琉球鄉",
       "office": "township",
       "year": 2015,
@@ -1811,6 +1951,41 @@
       "turnout": "verified",
       "town": "verified",
       "towns": 1,
+      "number": {
+        "checked": 4,
+        "expected": 4
+      },
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:township:2015-07-11:桃園市:復興區",
+      "office": "township",
+      "year": 2015,
+      "date": "2015-07-11",
+      "county": "桃園市",
+      "district": "復興區",
+      "source": "https://web.cec.gov.tw/tyec/article/15588",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/9d3a884c-a8de-4fa0-a03a-9f4244f29736.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/df2024f1-dc99-425e-a862-665433685845.pdf",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
       "number": {
         "checked": 4,
         "expected": 4
@@ -2154,13 +2329,13 @@
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://web.cec.gov.tw/api/file/f86e3a5b-9e46-4964-bdbc-4607428bb4b1.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/f86e3a5b-9e46-4964-bdbc-4607428bb4b1.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/98c047cd-ff1a-4765-b0ac-6a1125434111.pdf#page=68",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 4,
       "number": {
         "checked": 2,
         "expected": 2
@@ -4994,26 +5169,6 @@
       "field": "town",
       "priority": 3,
       "source": "https://web.cec.gov.tw/api/file/891103cd-581b-49ce-9aef-e005bad6ee3d.pdf"
-    },
-    {
-      "id": "by:council:2016-01-16:台东县:12",
-      "office": "council",
-      "date": "2016-01-16",
-      "county": "台东县",
-      "district": "第12选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/bfd7a04b-e0bc-4005-9797-a3f41eb6dedd.pdf"
-    },
-    {
-      "id": "by:council:2012-11-24:台东县:11",
-      "office": "council",
-      "date": "2012-11-24",
-      "county": "台东县",
-      "district": "第11选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/f86e3a5b-9e46-4964-bdbc-4607428bb4b1.pdf"
     },
     {
       "id": "by:council:2011-10-08:屏东县:15",

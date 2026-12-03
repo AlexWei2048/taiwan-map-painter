@@ -162,3 +162,36 @@ test('New official town returns open with the right regional vote table',{timeou
  assert.match(await table.textContent(),/7,645/);
  assert.doesNotMatch(await table.textContent(),/198,412/);
 });
+test('Taitung historical council returns show scoped turnout and original source on mobile',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const cases=[
+  [2012,11,'海端鄉','2,814','3,196','98c047cd-ff1a-4765-b0ac-6a1125434111.pdf#page=68'],
+  [2016,12,'海端鄉','2,828','3,234','9a3a1dc1-ee30-442f-acb2-e94118654b45.pdf#page=298']
+ ];
+ for(const [year,district,town,electors,districtElectors,pdf] of cases){
+  const day=year===2012?'11-24':'01-16';
+  const id='by:council:'+year+'-'+day+':台东县:'+district;
+  await page.goto(base+'#/history/council/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  await page.locator('#byElectionTown').selectOption(town);
+  const table=page.locator('#byElectionResult');
+  await table.locator('a[href$="'+pdf+'"]').first().waitFor();
+  assert.match(await table.textContent(),/海端乡.*山地少数民族/s);
+  assert.ok((await table.textContent()).includes(electors));
+  assert.ok(!(await table.textContent()).includes(districtElectors));
+  await table.locator('img[alt="原选区当选"]').waitFor();
+ }
+});
+test('Previously omitted Fuxing district elections have distinct full results and a town map',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ for(const [year,date,votes,electors] of [[2015,'07-11','1,477','8,326'],[2023,'10-21','2,372','10,195']]){
+  const id='by:township:'+year+'-'+date+':桃園市:復興區';
+  await page.goto(base+'#/history/township/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  const table=page.locator('#byElectionResult').filter({hasText:'复兴区'});
+  await table.locator('img[alt="当选"]').waitFor();
+  assert.ok((await table.textContent()).includes(votes));
+  assert.ok((await table.textContent()).includes(electors));
+  await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor();
+ }
+});
