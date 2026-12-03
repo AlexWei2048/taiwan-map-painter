@@ -1,5 +1,69 @@
 {
   "schemaVersion": 1,
   "nature": "by-election",
-  "tasks": {}
+  "tasks": {
+    "by:township:2011-09-17:南投县:集集鎮#turnout": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "官方会议明确投票率59.32%，9月9日选举人数公告及结果清册确实存在；公告页面仅取得标题。未获得精确选举人数、投票人数、有效票及无效票原表，不能由59.32%倒推。",
+      "sources": [
+        "https://web.cec.gov.tw/ntec/article/52224",
+        "https://web.cec.gov.tw/ntec/article/2514",
+        "https://web.cec.gov.tw/ntec/article/2513"
+      ],
+      "acceptance": "仍需满足原任务验收条件，未关闭。"
+    },
+    "by:township:2011-10-01:彰化县:花壇鄉#turnout": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "同期报道支持六人得票，但黄健彰4130/4131仍有差异；2012年联合报回顾第一次补选投票率约52.8%，不可混入第二次补选数据。",
+      "sources": [
+        "https://paper.udn.com/udnpaper/PID0001/210945/web/",
+        "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html"
+      ],
+      "acceptance": "仍需满足原任务验收条件，未关闭。"
+    },
+    "by:legislative:1998-01-24:基隆市:all#party": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "当次补选次级整理表列程惠卿民进党、李彌新党，与其他届次政党一致，但未找到当次正式推荐文件或独立同期证据，暂不改变候选人政党字段。第237次会议确认登记，第238次会议原文确认三人票数及当选。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/基隆市立法委員選舉區",
+        "https://web.cec.gov.tw/api/file/6ee6906d-53d9-40b7-ae63-e6ec40089422.pdf#page=9",
+        "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
+      ],
+      "acceptance": "仍需满足原任务验收条件，未关闭。"
+    },
+    "by:legislative:1998-01-24:基隆市:all#turnout": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "1998-01-26中选会第238次会议明确收到选举概况表、结果清册及当选名单影本，现有可读正文仅载候选人票数，未含精确投票统计附件。原PDF截图未能取得；保留当前缺口。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=4",
+        "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
+      ],
+      "acceptance": "仍需满足原任务验收条件，未关闭。"
+    },
+    "by:legislative:1998-01-24:新竹县:all#turnout": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "1998-01-26中选会第238次会议明确收到选举概况表、结果清册及当选名单影本，现有可读正文仅载候选人票数，未含精确投票统计附件。原PDF截图未能取得；保留当前缺口。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=4",
+        "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
+      ],
+      "acceptance": "仍需满足原任务验收条件，未关闭。"
+    },
+    "by:township:2020-05-16:苗栗县:銅鑼鄉#gender": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "同期中时转载、中央社及客家电视报道均明确候选人身份与登记事实，但未明确刘彥村性别；不能以名字、职业、外表或称谓推断。需取得当届选举公报。",
+      "sources": [
+        "https://ctinews.com/news/items/M9n6D4j4aR",
+        "https://www.cna.com.tw/news/aloc/202005110055.aspx",
+        "https://n.yam.com/Article/20200512992398"
+      ],
+      "acceptance": "仍需满足原任务验收条件，未关闭。"
+    }
+  }
 }

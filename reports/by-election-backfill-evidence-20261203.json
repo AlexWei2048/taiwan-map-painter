@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "scope": "by-election-only",
+  "baseCommit": "795a983d4da070ddfa3857683899181d53fc21ca",
+  "closedTasks": 0,
+  "findings": [
+    {
+      "contest": "by:township:2011-09-17:南投县:集集鎮",
+      "reportedTurnoutPercent": 59.32,
+      "status": "official-reported-rate-only",
+      "source": "https://web.cec.gov.tw/ntec/article/52224"
+    },
+    {
+      "contest": "by:township:2011-10-01:彰化县:花壇鄉",
+      "reportedTurnoutPercent": 52.8,
+      "status": "secondary-rounded-rate-only",
+      "source": "https://paper.udn.com/udnpaper/PID0001/210945/web/"
+    }
+  ],
+  "limitations": "新增来源说明、检索记录，不计为完整票表或完整投票统计。已入库的台中29区选举人数及台东3乡投票统计不重复计成果。"
+}
