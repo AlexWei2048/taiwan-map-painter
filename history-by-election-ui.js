@@ -141,7 +141,7 @@
   const source=el('p','','data-help');source.append(official('官方场次来源',c.source_url));
   const ticketSource=town?(town.ticketSource||c.town_result_source):c.result_source,profileSource=town?(town.profileSource||c.town_turnout_source):c.turnout_source;
   if(ticketSource)source.append(' · ',official((partialTown(town)||!town&&c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(ticketSource))?'候选人票表（次级资料，原表待核）':'候选人票表',ticketSource));
-  if(profileSource)source.append(' · ',official('投开票概况',profileSource));
+  if(profileSource)source.append(' · ',official(partialTown(town)&&town.sourceStatus!=='official-statistics-only'?'官方选举人数统计':'投开票概况',profileSource));
   if(c.winner_source)source.append(' · ',official('当选公告',c.winner_source));
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
   if(c.town_scope_source)source.append(' · ',official('单一乡镇范围依据',c.town_scope_source));
@@ -166,7 +166,7 @@
    const crossChecked=c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(c.result_source||'');
    const fields=['补选',labels[c.office],c.date,n(c.county),n(c.district),town?n(town.name):'',partialTown(town)?partialLabel(town):c.status==='catalog-only'?'已确认场次，票表待补':crossChecked?'次级票表，官方原表待核':t?'已核对':'票表已核，投票统计待补'];
    if(!rows)headed.push([...fields,'','','','','','','','',t?.electorate,t?.ballots,t?.valid,t?.invalid,town?.profileSource||c.source_url]);
-   else for(const r of rows)headed.push([...fields,r.number,n(r.name),partyName(r.party),r.gender??'',r.incumbent===true?'是':r.incumbent===false?'否':'',r.votes,Number.isFinite(r.share)?r.share.toFixed(4):'',r.elected?'是':'否',t?.electorate,t?.ballots,t?.valid,t?.invalid,(town?(town.ticketSource||c.town_result_source):c.result_source)||c.source_url]);
+   else for(const r of rows)headed.push([...fields,r.number,n(r.name),partyName(r.party),r.gender??'',r.incumbent===true?'是':r.incumbent===false?'否':'',r.votes,Number.isFinite(r.share)?r.share.toFixed(4):'',r.elected?'是':'否',t?.electorate,t?.ballots,t?.valid,t?.invalid,(town?(partialTown(town)?[town.ticketSource,town.profileSource].filter(Boolean).join('；'):c.town_result_source):c.result_source)||c.source_url]);
   }
   return '\uFEFF'+headed.map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
  }
