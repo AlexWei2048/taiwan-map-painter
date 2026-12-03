@@ -14033,13 +14033,53 @@
       "districtNumber": null,
       "electorate": "regional",
       "seats": 1,
-      "status": "catalog-only",
-      "candidates": null,
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "羅法尼耀學海",
+          "gender": null,
+          "party": "無黨籍",
+          "votes": 976,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "賴坤成",
+          "gender": "男",
+          "party": "無黨籍",
+          "votes": 4793,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "鄺麗貞",
+          "gender": "女",
+          "party": "中國國民黨",
+          "votes": 42578,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 4,
+          "name": "劉櫂豪",
+          "gender": null,
+          "party": "政党资料缺失",
+          "votes": 19228,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
       "turnout": null,
       "geometry": null,
       "officialThemeId": "73e034f3eb391c63bcca1a27f049fc2f",
       "officialTitle": "臺東縣第15屆縣長出缺補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+      "result_source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county",
+      "winner_source": "https://web.cec.gov.tw/api/file/5eacdddc-9528-4111-bb40-e8f322108cbb.pdf#page=2",
+      "source_notes": "四名候选人的得票数由 Elections Archive、VoteTW 与维基百科交叉核对，号次由后两者相互核对；中选会第356次会议确认鄺麗貞当选。尚未取得官方完整票表；刘櫂豪的正式推荐政党在次级资料间不一致，保留缺项；县级投票统计待原表复核。得票率按四人有效票合计67,575计算。"
     },
     {
       "id": "by:legislative:2006-03-11:嘉义市:all",
@@ -14186,7 +14226,8 @@
       "geometry": null,
       "officialThemeId": "d27ce304528a50653890fae171bab85d",
       "officialTitle": "花蓮縣第14屆縣長出缺補選",
-      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
+      "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+      "source_notes": "中选会第316次会议确认五名登记候选人；次级票表对吴国栋得票数有26,205与26,263两种记载。保留票表待补，待正式结果清册裁定。"
     },
     {
       "id": "by:council:2000-04-08:台东县:10",

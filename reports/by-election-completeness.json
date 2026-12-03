@@ -48,7 +48,7 @@
   "total": {
     "known": 121,
     "tickets": {
-      "checked": 97,
+      "checked": 98,
       "expected": 121
     },
     "turnout": {
@@ -61,22 +61,22 @@
     },
     "townRecords": 212,
     "number": {
-      "checked": 317,
-      "expected": 324
+      "checked": 321,
+      "expected": 328
     },
     "gender": {
-      "checked": 284,
-      "expected": 324
+      "checked": 286,
+      "expected": 328
     },
     "incumbent": {
       "checked": 58,
-      "expected": 324
+      "expected": 328
     },
     "party": {
-      "checked": 294,
-      "expected": 324
+      "checked": 297,
+      "expected": 328
     },
-    "pendingTasks": 157
+    "pendingTasks": 161
   },
   "offices": {
     "legislative": {
@@ -115,7 +115,7 @@
     "mayor": {
       "known": 8,
       "tickets": {
-        "checked": 4,
+        "checked": 5,
         "expected": 8
       },
       "turnout": {
@@ -128,22 +128,22 @@
       },
       "townRecords": 38,
       "number": {
-        "checked": 16,
-        "expected": 16
+        "checked": 20,
+        "expected": 20
       },
       "gender": {
-        "checked": 16,
-        "expected": 16
+        "checked": 18,
+        "expected": 20
       },
       "incumbent": {
         "checked": 3,
-        "expected": 16
+        "expected": 20
       },
       "party": {
-        "checked": 16,
-        "expected": 16
+        "checked": 19,
+        "expected": 20
       },
-      "pendingTasks": 10
+      "pendingTasks": 14
     },
     "council": {
       "known": 29,
@@ -1370,40 +1370,6 @@
       }
     },
     {
-      "id": "by:township:2016-08-27:花莲县:萬榮鄉",
-      "office": "township",
-      "year": 2016,
-      "date": "2016-08-27",
-      "county": "花莲县",
-      "district": "萬榮鄉",
-      "source": "https://web.cec.gov.tw/central/article/21881",
-      "catalogSourceType": "supplemental-official-return",
-      "resultSource": "https://web.cec.gov.tw/api/file/d35a15b5-7be3-4627-be79-e6aeade39c6d.pdf",
-      "turnoutSource": "https://web.cec.gov.tw/api/file/d35a15b5-7be3-4627-be79-e6aeade39c6d.pdf",
-      "townSource": null,
-      "status": "core",
-      "tickets": "verified",
-      "turnout": "verified",
-      "town": "na",
-      "towns": 0,
-      "number": {
-        "checked": 6,
-        "expected": 6
-      },
-      "gender": {
-        "checked": 6,
-        "expected": 6
-      },
-      "incumbent": {
-        "checked": 0,
-        "expected": 6
-      },
-      "party": {
-        "checked": 6,
-        "expected": 6
-      }
-    },
-    {
       "id": "by:township:2016-08-27:花莲县:花蓮市",
       "office": "township",
       "year": 2016,
@@ -1435,6 +1401,40 @@
       "party": {
         "checked": 5,
         "expected": 5
+      }
+    },
+    {
+      "id": "by:township:2016-08-27:花莲县:萬榮鄉",
+      "office": "township",
+      "year": 2016,
+      "date": "2016-08-27",
+      "county": "花莲县",
+      "district": "萬榮鄉",
+      "source": "https://web.cec.gov.tw/central/article/21881",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/d35a15b5-7be3-4627-be79-e6aeade39c6d.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/d35a15b5-7be3-4627-be79-e6aeade39c6d.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 6,
+        "expected": 6
+      },
+      "gender": {
+        "checked": 6,
+        "expected": 6
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 6
+      },
+      "party": {
+        "checked": 6,
+        "expected": 6
       }
     },
     {
@@ -3452,29 +3452,29 @@
       "district": "台东县",
       "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
       "catalogSourceType": "official-index",
-      "resultSource": null,
+      "resultSource": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county",
       "turnoutSource": null,
       "townSource": null,
-      "status": "missing",
-      "tickets": "pending",
+      "status": "partial",
+      "tickets": "verified",
       "turnout": "pending",
       "town": "pending",
       "towns": 0,
       "number": {
-        "checked": 0,
-        "expected": 0
+        "checked": 4,
+        "expected": 4
       },
       "gender": {
-        "checked": 0,
-        "expected": 0
+        "checked": 2,
+        "expected": 4
       },
       "incumbent": {
         "checked": 0,
-        "expected": 0
+        "expected": 4
       },
       "party": {
-        "checked": 0,
-        "expected": 0
+        "checked": 3,
+        "expected": 4
       }
     },
     {
@@ -4370,16 +4370,6 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17"
     },
     {
-      "id": "by:mayor:2006-04-01:台东县:all",
-      "office": "mayor",
-      "date": "2006-04-01",
-      "county": "台东县",
-      "district": "台东县",
-      "field": "tickets",
-      "priority": 1,
-      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
-    },
-    {
       "id": "by:council:2004-07-17:高雄市:4",
       "office": "council",
       "date": "2004-07-17",
@@ -4568,6 +4558,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=2"
+    },
+    {
+      "id": "by:mayor:2006-04-01:台东县:all",
+      "office": "mayor",
+      "date": "2006-04-01",
+      "county": "台东县",
+      "district": "台东县",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
     },
     {
       "id": "by:legislative:1998-01-24:基隆市:all",
@@ -4768,6 +4768,16 @@
       "field": "town",
       "priority": 3,
       "source": "https://web.cec.gov.tw/api/file/452aaf75-8bb5-49c8-a55e-9d28f1a08fc0.pdf#page=2"
+    },
+    {
+      "id": "by:mayor:2006-04-01:台东县:all",
+      "office": "mayor",
+      "date": "2006-04-01",
+      "county": "台东县",
+      "district": "台东县",
+      "field": "town",
+      "priority": 3,
+      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
     },
     {
       "id": "by:mayor:1999-11-06:云林县:all",
@@ -5240,16 +5250,6 @@
       "source": "https://web.cec.gov.tw/api/file/818c2942-ee2e-4778-b680-55476fae2f4f.pdf"
     },
     {
-      "id": "by:township:2016-08-27:花莲县:萬榮鄉",
-      "office": "township",
-      "date": "2016-08-27",
-      "county": "花莲县",
-      "district": "萬榮鄉",
-      "field": "incumbent",
-      "priority": 4,
-      "source": "https://web.cec.gov.tw/api/file/d35a15b5-7be3-4627-be79-e6aeade39c6d.pdf"
-    },
-    {
       "id": "by:township:2016-08-27:花莲县:花蓮市",
       "office": "township",
       "date": "2016-08-27",
@@ -5258,6 +5258,16 @@
       "field": "incumbent",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/0e64bebd-68f2-4b58-b03f-173b00b87819.pdf"
+    },
+    {
+      "id": "by:township:2016-08-27:花莲县:萬榮鄉",
+      "office": "township",
+      "date": "2016-08-27",
+      "county": "花莲县",
+      "district": "萬榮鄉",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/d35a15b5-7be3-4627-be79-e6aeade39c6d.pdf"
     },
     {
       "id": "by:township:2016-08-06:南投县:仁愛鄉",
@@ -5748,6 +5758,36 @@
       "field": "incumbent",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/452aaf75-8bb5-49c8-a55e-9d28f1a08fc0.pdf#page=2"
+    },
+    {
+      "id": "by:mayor:2006-04-01:台东县:all",
+      "office": "mayor",
+      "date": "2006-04-01",
+      "county": "台东县",
+      "district": "台东县",
+      "field": "party",
+      "priority": 4,
+      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
+    },
+    {
+      "id": "by:mayor:2006-04-01:台东县:all",
+      "office": "mayor",
+      "date": "2006-04-01",
+      "county": "台东县",
+      "district": "台东县",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
+    },
+    {
+      "id": "by:mayor:2006-04-01:台东县:all",
+      "office": "mayor",
+      "date": "2006-04-01",
+      "county": "台东县",
+      "district": "台东县",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county"
     },
     {
       "id": "by:legislative:2006-03-11:嘉义市:all",

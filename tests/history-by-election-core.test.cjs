@@ -101,3 +101,15 @@ test('official archived candidate counts survive missing ballot numbers and turn
  const numbered={...mayor,candidates:mayor.candidates.map(r=>({...r,number:null}))};
  assert.match(core.validate({...manifest,contests:[numbered]}).join(' '),/候选人记录无效/);
 });
+
+
+test('2006 Taitung roster uses valid votes and preserves unresolved fields',()=>{
+ const c=manifest.contests.find(x=>x.id==='by:mayor:2006-04-01:台东县:all');
+ const rows=core.candidateRows(c);
+ assert.deepEqual(rows.map(r=>r.votes),[42578,19228,4793,976]);
+ assert.equal(rows[0].elected,true);assert.equal(c.turnout,null);
+ assert.equal(c.candidates.find(r=>r.number===4).party,'政党资料缺失');
+ assert.ok(Math.abs(rows.reduce((s,r)=>s+r.share,0)-100)<1e-8);
+ const h=manifest.contests.find(x=>x.id==='by:mayor:2003-08-02:花蓮县:all');
+ assert.equal(h.status,'catalog-only');assert.equal(h.candidates,null);
+});

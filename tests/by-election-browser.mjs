@@ -133,3 +133,20 @@ test('Verified older votes show up even when the historical boundary and turnout
  await page.locator('#historyCoverageMatrix [data-by-coverage-status="partial"]').first().waitFor();
  assert.match(await page.locator('#historyCoverageMatrix').textContent(),/号次 3条/);
 });
+
+
+test('Older returns retain source links and distinguish cross-checked votes from missing turnout',{timeout:60000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage();
+ await page.goto(base+'#/history/mayor/1997?nature=by-election&byContest='+encodeURIComponent('by:mayor:1997-03-15:桃園县:all'));
+ await page.locator('#byElectionResult a[href*="ws.tycg.gov.tw"]').first().waitFor();
+ await page.goto(base+'#/history/mayor/2006?nature=by-election&byContest='+encodeURIComponent('by:mayor:2006-04-01:台东县:all'));
+ const result=page.locator('#byElectionResult');
+ await result.locator('a[href*="electionsarchive.com"]').waitFor();
+ assert.match(await result.textContent(),/42,578/);
+ assert.ok((await result.textContent()).includes('63.01%'));
+ assert.match(await result.textContent(),/投票统计待补/);
+ assert.match(await result.textContent(),/官方完整票表/);
+ const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
+ assert.match(await readFile(await csv.path(),'utf8'),/票数交叉核对，官方原表待核/);
+});

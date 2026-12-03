@@ -3,7 +3,8 @@
  const offices=["legislative","mayor","council","township"];
  const isCount=v=>Number.isSafeInteger(v)&&v>=0;
  const year=c=>Number(c.date.slice(0,4));
- const order=(a,b)=>b.date.localeCompare(a.date)||a.id.localeCompare(b.id);
+ const compareId=(a,b)=>a===b?0:a<b?-1:1;
+ const order=(a,b)=>compareId(b.date,a.date)||compareId(a.id,b.id);
  function validate(manifest){
   const errors=[],ids=new Set();
   if(manifest?.schemaVersion!==1||manifest?.nature!=="by-election"||!Array.isArray(manifest?.contests))return ["不兼容的补选数据"];
@@ -100,7 +101,7 @@
     ...(r.turnout==='pending'?[['turnout',2]]:[]),...(r.town==='pending'?[['town',3]]:[]),
     ...['number','party','gender','incumbent'].filter(k=>r[k].checked<r[k].expected).map(k=>[k,4])];
    return fields.map(([field,priority])=>({id:r.id,office:r.office,date:r.date,county:r.county,district:r.district,field,priority,source:r.resultSource||r.source}));
-  }).sort((a,b)=>a.priority-b.priority||b.date.localeCompare(a.date)||a.id.localeCompare(b.id));
+  }).sort((a,b)=>a.priority-b.priority||order(a,b));
   return {schemaVersion:1,nature:'by-election',source:'assets/history-by-elections.json',updated:manifest.updated,
    catalog:{universe:'unknown',sources,supplemental:records.filter(r=>r.catalogSourceType==='supplemental-official-return').length,coverage:manifest.catalogCoverage},
    total:coverageStats(records),offices:Object.fromEntries(offices.map(o=>[o,coverageStats(records.filter(r=>r.office===o))])),records,tasks};
