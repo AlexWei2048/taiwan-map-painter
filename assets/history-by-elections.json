@@ -22,10 +22,55 @@
       "electorate": "regional",
       "seats": 1,
       "source_url": "https://db.cec.gov.tw/ElecTable/ByElection?type=Legislator",
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
-      "geometry": null
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蔡培慧",
+          "gender": "女",
+          "party": "民主进步党",
+          "votes": 45218,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "林明溱",
+          "gender": "男",
+          "party": "中国国民党",
+          "votes": 43293,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "鲁昱君",
+          "gender": "女",
+          "party": "国家公义运动党",
+          "votes": 421,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 4,
+          "name": "陈聪鉴",
+          "gender": "男",
+          "party": "无党籍",
+          "votes": 2528,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 198412,
+        "ballots": 91964,
+        "valid": 91460,
+        "invalid": 504,
+        "issuedNotCast": 2
+      },
+      "geometry": null,
+      "result_source": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=1",
+      "turnout_source": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=3"
     },
     {
       "id": "by:legislative:2023-01-08:台北市:3",
@@ -39,10 +84,47 @@
       "electorate": "regional",
       "seats": 1,
       "source_url": "https://db.cec.gov.tw/ElecTable/ByElection?type=Legislator",
-      "status": "catalog-only",
-      "candidates": null,
-      "turnout": null,
-      "geometry": null
+      "status": "district-results",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "吴怡农",
+          "gender": null,
+          "party": "民主进步党",
+          "votes": 54739,
+          "elected": false,
+          "incumbent": null
+        },
+        {
+          "number": 2,
+          "name": "王鸿薇",
+          "gender": "女",
+          "party": "中国国民党",
+          "votes": 60519,
+          "elected": true,
+          "incumbent": null
+        },
+        {
+          "number": 3,
+          "name": "萧赫麟",
+          "gender": null,
+          "party": "无党籍",
+          "votes": 542,
+          "elected": false,
+          "incumbent": null
+        }
+      ],
+      "turnout": {
+        "electorate": 267965,
+        "ballots": 116155,
+        "valid": 115800,
+        "invalid": 355,
+        "issuedNotCast": 1
+      },
+      "geometry": null,
+      "result_source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1",
+      "winner_source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+      "turnout_source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1"
     },
     {
       "id": "by:legislative:2022-01-09:台中市:2",
