@@ -57,16 +57,27 @@ try:
     if len(raw)>50_000_000:raise ValueError('archive too large')
     (root/'hualien-2023-administration.zip').write_bytes(raw)
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
-        print('hualien-yearbook-archive',json.dumps({'url':url,'sha256':hashlib.sha256(raw).hexdigest(),'members':[i.filename for i in z.infolist()]},ensure_ascii=False))
+        def decode_member(name):
+            try: return name.encode('cp437').decode('cp950')
+            except (UnicodeError, LookupError): return name
+        names=[decode_member(i.filename) for i in z.infolist()]
+        print('hualien-yearbook-archive',json.dumps({'url':url,'sha256':hashlib.sha256(raw).hexdigest(),'members':names},ensure_ascii=False))
+        # Read the exact official table in its original spreadsheet format.
+        import sys
+        try: import xlrd
+        except ImportError:
+            subprocess.run([sys.executable,'-m','pip','install','--user','xlrd==2.0.1'],check=True,timeout=60)
+            import site
+            site.addsitedir(site.getusersitepackages())
+            import xlrd
         for n,i in enumerate(z.infolist()):
-            if i.is_dir() or not i.filename.lower().endswith('.pdf') or i.file_size>25_000_000:continue
-            p=root/f'hualien-2023-admin-{n}.pdf'
-            p.write_bytes(z.read(i))
-            result=subprocess.run(['pdftotext','-layout',str(p),'-'],capture_output=True,text=True,timeout=25)
-            if result.returncode:continue
-            pages=result.stdout.split('\f')
-            for page,body in enumerate(pages,1):
-                if ('縣長選舉概況' in body or 'County Magistrate' in body or '92/08/02' in body or '92/8/2' in body) and ('補' in body or 'by-election' in body.lower()):
-                    print('hualien-yearbook-page',json.dumps({'member':i.filename,'page':page,'text':body[:15000]},ensure_ascii=False))
+            name=decode_member(i.filename)
+            if i.is_dir() or '3-8' not in name or not name.lower().endswith('.xls') or i.file_size>25_000_000:continue
+            data=z.read(i)
+            (root/'hualien-2023-table-3-8.xls').write_bytes(data)
+            book=xlrd.open_workbook(file_contents=data)
+            for sheet in book.sheets():
+                for row in range(sheet.nrows):
+                    print('hualien-yearbook-row',json.dumps({'member':name,'sheet':sheet.name,'row':row+1,'values':sheet.row_values(row)},ensure_ascii=False))
 except Exception as e:
     print('hualien-yearbook-unverified',repr(e))
