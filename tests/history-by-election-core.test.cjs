@@ -79,3 +79,25 @@ test('official archive inventory keeps two distinct town elections in one term',
  assert.deepEqual(list.map(c=>c.date).sort(),['2012-01-14','2013-02-02']);
  assert.equal(list.filter(c=>c.status==='district-results').length,2);
 });
+
+test('official archived candidate counts survive missing ballot numbers and turnout',()=>{
+ const report=core.completeness(manifest);
+ const cases=[
+  ['1997-11-29','嘉义市',[63801,50616]],
+  ['1998-01-24','新竹县',[96302,84230]],
+  ['1998-01-24','基隆市',[55167,45179,33573]]
+ ];
+ for(const [date,county,votes] of cases){
+  const c=manifest.contests.find(row=>row.office==='legislative'&&row.date===date&&row.county===county);
+  const rows=core.candidateRows(c),record=report.records.find(row=>row.id===c.id);
+  assert.deepEqual(rows.map(r=>r.votes),votes);
+  assert.equal(rows[0].elected,true);
+  assert.ok(rows.every(r=>r.number===null));
+  assert.equal(record.status,'partial');
+  assert.deepEqual(record.number,{checked:0,expected:votes.length});
+  assert.ok(report.tasks.some(t=>t.id===c.id&&t.field==='number'));
+  assert.ok(report.tasks.some(t=>t.id===c.id&&t.field==='turnout'));
+ }
+ const numbered={...mayor,candidates:mayor.candidates.map(r=>({...r,number:null}))};
+ assert.match(core.validate({...manifest,contests:[numbered]}).join(' '),/候选人记录无效/);
+});

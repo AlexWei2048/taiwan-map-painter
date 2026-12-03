@@ -127,14 +127,18 @@ def main():
         g={k:v for k,v in gazettes[c['id']].items() if k!='catalog'}
         if not g:continue  # Official result announcement confirms a date, but no verified full table.
         roster=g['candidates']
-        assert roster and len({r['number'] for r in roster})==len(roster)
-        assert all(isinstance(r['number'],int) and r['number']>0 and r['name'] and r['party']
+        assert roster
+        numbers=[r['number'] for r in roster if r['number'] is not None]
+        unnumbered=[r['name'] for r in roster if r['number'] is None]
+        assert len(set(numbers))==len(numbers) and len(set(unnumbered))==len(unnumbered)
+        assert not unnumbered or (c.get('catalogSourceType')=='supplemental-official-return' and not g.get('town_results'))
+        assert all((r['number'] is None or isinstance(r['number'],int) and r['number']>0) and r['name'] and r['party']
                    and isinstance(r['votes'],int) and r['votes']>=0 and isinstance(r['elected'],bool) for r in roster)
         assert sum(r['elected'] for r in roster)==g['seats']
         assert g['turnout'] is None or valid(roster,g['turnout'])
         assert (g['turnout'] is not None or not g.get('town_results'))
         if c['status']=='district-results':
-            assert sorted((v['number'],v['votes'],v['elected']) for v in c['candidates'])==sorted((v['number'],v['votes'],v['elected']) for v in g['candidates']),c['id']
+            assert sorted((v['number'] or 0,v['votes'],v['elected']) for v in c['candidates'])==sorted((v['number'] or 0,v['votes'],v['elected']) for v in g['candidates']),c['id']
         c.update(g)
     updated={**old,'updated':a.date,'catalogCoverage':dict.fromkeys(SUBJECTS.values(),'partial'),
              'sourceCatalogs':{k:{'source':u,'count':sum(x==u for x,_ in payload)} for u,k in INDEX.items()},

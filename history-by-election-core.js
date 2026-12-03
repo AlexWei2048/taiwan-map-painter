@@ -16,10 +16,12 @@
    if(c.status==="catalog-only"){if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");continue}
    if(c.status!=="district-results"){issue("未知结果状态");continue}
    if(!Array.isArray(c.candidates)||!c.candidates.length){issue("缺少候选人票表");continue}
-   const nums=new Set();
+   const nums=new Set(),unnumberedNames=new Set();
    for(const r of c.candidates){
-    if(!isCount(r.number)||r.number===0||nums.has(r.number)||!r.name||!r.party||!isCount(r.votes)||typeof r.elected!=="boolean")issue("候选人记录无效");
-    nums.add(r.number);
+    const missingNumber=r.number===null&&c.catalogSourceType==='supplemental-official-return'&&!c.town_results;
+    const validIdentity=missingNumber?!unnumberedNames.has(r.name):isCount(r.number)&&r.number>0&&!nums.has(r.number);
+    if(!validIdentity||!r.name||!r.party||!isCount(r.votes)||typeof r.elected!=="boolean")issue("候选人记录无效");
+    if(missingNumber)unnumberedNames.add(r.name);else nums.add(r.number);
    }
    if(c.candidates.filter(r=>r.elected).length!==c.seats)issue("当选人数与补选席次不一致");
    const t=c.turnout;
@@ -59,7 +61,7 @@
  function candidateRows(contest){
   if(contest.status!=="district-results")return null;
   const valid=contest.turnout?.valid??contest.candidates.reduce((n,r)=>n+r.votes,0);
-  return [...contest.candidates].sort((a,b)=>b.votes-a.votes||a.number-b.number).map(r=>({...r,share:valid>0?r.votes/valid*100:null}));
+  return [...contest.candidates].sort((a,b)=>b.votes-a.votes||(a.number??Number.MAX_SAFE_INTEGER)-(b.number??Number.MAX_SAFE_INTEGER)||a.name.localeCompare(b.name)).map(r=>({...r,share:valid>0?r.votes/valid*100:null}));
  }
  function coverage(manifest,office){
   const c=manifest.contests.filter(x=>x.office===office);
@@ -78,7 +80,7 @@
   return {id:c.id,office:c.office,year:year(c),date:c.date,county:c.county,district:c.district,
    source:c.source_url,catalogSourceType:c.catalogSourceType||'official-index',resultSource:c.result_source||null,turnoutSource:c.turnout_source||null,townSource:c.town_result_source||null,
    status:tickets==='pending'?'missing':turnout==='pending'?'partial':'core',tickets,turnout,town,
-   towns:c.town_results?.length||0,gender:field('gender',v=>v==='男'||v==='女'),
+   towns:c.town_results?.length||0,number:field('number',v=>isCount(v)&&v>0),gender:field('gender',v=>v==='男'||v==='女'),
    incumbent:field('incumbent',v=>typeof v==='boolean'),
    party:field('party',v=>!!v&&v!=='政党资料缺失')};
  }
@@ -86,8 +88,8 @@
   const measure=k=>({checked:records.filter(r=>r[k]==='verified').length,expected:records.filter(r=>r[k]!=='na').length});
   const field=k=>({checked:records.reduce((n,r)=>n+r[k].checked,0),expected:records.reduce((n,r)=>n+r[k].expected,0)});
   return {known:records.length,tickets:measure('tickets'),turnout:measure('turnout'),town:measure('town'),
-   townRecords:records.reduce((n,r)=>n+r.towns,0),gender:field('gender'),incumbent:field('incumbent'),party:field('party'),
-   pendingTasks:records.reduce((n,r)=>n+(r.tickets==='pending'?1:(r.turnout==='pending')+(r.town==='pending')+['gender','incumbent','party'].filter(k=>r[k].checked<r[k].expected).length),0)};
+   townRecords:records.reduce((n,r)=>n+r.towns,0),number:field('number'),gender:field('gender'),incumbent:field('incumbent'),party:field('party'),
+   pendingTasks:records.reduce((n,r)=>n+(r.tickets==='pending'?1:(r.turnout==='pending')+(r.town==='pending')+['number','gender','incumbent','party'].filter(k=>r[k].checked<r[k].expected).length),0)};
  }
  function completeness(manifest){
   const errors=validate(manifest);if(errors.length)throw Error('补选评价：'+errors.join('；'));
@@ -96,7 +98,7 @@
   const tasks=records.flatMap(r=>{
    const fields=r.tickets==='pending'?[['tickets',1]]:[
     ...(r.turnout==='pending'?[['turnout',2]]:[]),...(r.town==='pending'?[['town',3]]:[]),
-    ...['party','gender','incumbent'].filter(k=>r[k].checked<r[k].expected).map(k=>[k,4])];
+    ...['number','party','gender','incumbent'].filter(k=>r[k].checked<r[k].expected).map(k=>[k,4])];
    return fields.map(([field,priority])=>({id:r.id,office:r.office,date:r.date,county:r.county,district:r.district,field,priority,source:r.resultSource||r.source}));
   }).sort((a,b)=>a.priority-b.priority||b.date.localeCompare(a.date)||a.id.localeCompare(b.id));
   return {schemaVersion:1,nature:'by-election',source:'assets/history-by-elections.json',updated:manifest.updated,
@@ -107,7 +109,7 @@
   const countyAliases={'臺':'台','縣':'县','蘭':'兰','東':'东','園':'园','蓮':'莲','雲':'云','連':'连','門':'门','義':'义','龍':'龙'};
   const key=s=>String(s||'').replace(/[臺縣蘭東園蓮雲連門義龍]/g,c=>countyAliases[c]).trim();
   const scope=report.records.filter(r=>(!office||r.office===office)&&(!y||r.year===Number(y))&&(!county||key(r.county).includes(key(county))));
-  const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||['gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
+  const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||['number','gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};
  }
  return {offices,validate,years,contestsFor,latestForMap,candidateRows,coverage,mapStatus,completeness,coverageSelection};

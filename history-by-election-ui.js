@@ -114,10 +114,17 @@
   if(p.logo){const img=el('img');img.src=p.logo;img.alt='';img.width=20;img.height=20;span.append(img)}
   span.append(document.createTextNode(p.name));return span;
  }
+ function electedMark(elected,town){
+  if(!elected)return '';
+  const mark=el('img');
+  mark.src='assets/elected-mark.png';mark.alt=town?'原选区当选':'当选';
+  mark.width=18;mark.height=18;
+  return mark;
+ }
  function turnoutNode(t,town=false){
   if(!t)return el('p','投票统计待补。','data-help');
   const dl=el('dl','','by-election-stats');
-  for(const [k,v] of [['选举人数',fmt(t.electorate)],['投票人数',fmt(t.ballots)],['有效票',fmt(t.valid)],['无效票',fmt(t.invalid)],['投票率',rate(t.electorate?100*t.ballots/t.electorate:null)]]){
+  for(const [k,v] of [['选举人数',fmt(t.electorate)],['投票人数',fmt(t.ballots)],['有效票',fmt(t.valid)],['无效票',fmt(t.invalid)],['投票率',rate(t.electorate?100*t.ballots/t.electorate:null)],['有效率',rate(t.ballots?100*t.valid/t.ballots:null)]]){
    const cell=el('div');cell.append(el('dt',k),el('dd',v));dl.append(cell)
   }
   dl.setAttribute('aria-label',town?'当前乡镇投票统计':'场次投票统计');return dl;
@@ -125,8 +132,8 @@
  function candidateRows(c,town){
   return core.candidateRows(town?{...c,candidates:town.candidates,turnout:town.turnout}:c);
  }
- function renderResult(c,town){
-  const result=el('section','','by-election-result');result.id='byElectionResult';
+ function renderResult(c,town,selected=false){
+  const result=el('section','','by-election-result');if(selected)result.id='byElectionResult';
   result.append(el('h3',contestText(c)+(town?' · '+n(town.name):'')));
   const source=el('p','','data-help');source.append(official('官方场次来源',c.source_url));
   if(c.result_source)source.append(' · ',official('候选人票表',town?c.town_result_source:c.result_source));
@@ -138,14 +145,16 @@
   const rows=candidateRows(c,town);
   if(!rows){result.append(el('p','已确认场次，候选人票表待补。','data-help'));return result}
   result.append(turnoutNode(town?.turnout||c.turnout,!!town));
-  result.append(table(['号次','候选人','政党','性别','当届现任','得票数','得票率','当选'],rows.map(r=>[r.number,n(r.name),partyCell(r.party),r.gender??'—',r.incumbent===true?'是':r.incumbent===false?'否':'—',fmt(r.votes),rate(r.share),r.elected?(town?'原选区当选':'当选'):''])));
-  if(c.office==='legislative'&&town)result.append(el('p','乡镇票数只计本补选选区辖内部分；乡镇领先不等于当选。','data-help'));
+  result.append(table(['号次','候选人','政党','性别','当届现任','得票数','得票率','当选'],rows.map(r=>[r.number,n(r.name),partyCell(r.party),r.gender??'—',r.incumbent===true?'是':r.incumbent===false?'否':'—',fmt(r.votes),rate(r.share),electedMark(r.elected,!!town)])));
+  if(town)result.append(el('p',c.office==='legislative'
+   ?'乡镇票数仅计本补选选区辖内部分。当选标记依据整个选区的结果。'
+   :'当选标记依据整个选区的结果。','data-help'));
   return result;
  }
  function rowsAsCsv(batch,town){
   const headed=[['选举性质','选举类别','投票日期','县市','选区','乡镇市区','资料状态','号次','候选人','政党','性别','现任','得票数','得票率','原选区当选','选举人数','投票人数','有效票','无效票','官方资料']];
   for(const c of batch){
-   const fields=['补选',labels[c.office],c.date,n(c.county),n(c.district),town?n(town.name):'',c.status==='catalog-only'?'已确认场次，票表待补':'已核对'];
+   const fields=['补选',labels[c.office],c.date,n(c.county),n(c.district),town?n(town.name):'',c.status==='catalog-only'?'已确认场次，票表待补':c.turnout?'已核对':'票表已核，投票统计待补'];
    const rows=candidateRows(c,town),t=town?.turnout||c.turnout;
    if(!rows)headed.push([...fields,'','','','','','','','','','','','',c.source_url]);
    else for(const r of rows)headed.push([...fields,r.number,n(r.name),partyName(r.party),r.gender??'',r.incumbent===true?'是':r.incumbent===false?'否':'',r.votes,Number.isFinite(r.share)?r.share.toFixed(4):'',r.elected?'是':'否',t?.electorate,t?.ballots,t?.valid,t?.invalid,(town?c.town_result_source:c.result_source)||c.source_url]);
@@ -355,7 +364,7 @@
      const loc=frame.find(g=>n(g.county||g.name)===n(c.county));
      if(loc){
       const [x,y]=geometryLabel(loc),marker=svg('circle',{cx:x*t.scale+t.tx,cy:y*t.scale+t.ty,r:5,fill:'#817561',stroke:'#fff','stroke-width':1.2,tabindex:0,role:'button','aria-label':contestText(c)+'，仅标位置，边界待核实'});
-      marker.onclick=action;marker.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action()}};
+      marker.setAttribute('pointer-events','all');marker.onclick=action;marker.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action()}};
       marker.append(svg('title',{},contestText(c)+' · 仅位置示意'));badges.append(marker);
      }
      continue;
@@ -469,7 +478,7 @@
    c.date,region(c),fmt(c.seats),c.status==='catalog-only'?'已确认场次，票表待补':'已核对选区票表',
    button('查看场次',()=>{choose(c.id);$('byElectionResult')?.scrollIntoView({block:'nearest'})})
   ])));
-  if(selected)pane.append(renderResult(selected,town));
+  if(selected)pane.append(renderResult(selected,town,true));
   else{
    const known=batch.filter(c=>core.candidateRows(c));
    if(!known.length)pane.append(el('p','此年收录的场次均尚无可展示票表。','data-help'));

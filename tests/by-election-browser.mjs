@@ -18,8 +18,11 @@ test('The public archive can browse, map, export and restore by-elections withou
  await page.locator('#byElectionContest').selectOption(mayor);
  await page.locator('#byElectionResult').filter({hasText:'陈其迈'}).waitFor();
  assert.match(await page.locator('#byElectionResult').textContent(),/671,804/);
+ await page.locator('#byElectionResult img[alt="当选"][src="assets/elected-mark.png"]').waitFor();
+ assert.match(await page.locator('#byElectionResult').textContent(),/有效率/);
  await page.locator('#byElectionTown').selectOption('鹽埕區');
  assert.match(await page.locator('#byElectionResult').textContent(),/7,113/);
+ await page.locator('#byElectionResult img[alt="原选区当选"]').waitFor();
  await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor();
  const svg=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'下载 SVG',exact:true}).click()]);
  assert.match(await readFile(await svg[0].path(),'utf8'),/高雄市.*补选|补选.*高雄市/);
@@ -113,4 +116,20 @@ test('By-election maps use readable labels, fitted town focus and standard map c
   assert.match(svg,/杉林区/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  }
+});
+
+test('Verified older votes show up even when the historical boundary and turnout are pending',{timeout:45000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage();
+ await page.goto(base+'#/history/legislative/1998?nature=by-election');
+ const point=page.locator('circle[role="button"]').filter({has:page.locator('title',{hasText:'基隆市'})});
+ await point.click();
+ const result=page.locator('#byElectionResult');
+ assert.match(await result.textContent(),/55,167/);
+ assert.match(await result.textContent(),/投票统计待补/);
+ assert.match(await result.locator('tbody tr').first().locator('td').first().textContent(),/—/);
+ await result.locator('img[alt="当选"]').waitFor();
+ await page.locator('#byElectionCoverageOpen').click();
+ await page.locator('#historyCoverageMatrix [data-by-coverage-status="partial"]').first().waitFor();
+ assert.match(await page.locator('#historyCoverageMatrix').textContent(),/号次 3条/);
 });

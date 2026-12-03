@@ -553,7 +553,7 @@
   const stats=choice.stats, scope=element('p',select.options[select.selectedIndex].textContent+' · '+(byYear.value||'所有年份')+(countyFilter.value?' · '+countyFilter.value:''),'data-help');
   const note=element('p','场次分母只含已核对目录内的场次；完整历史目录的应有数量仍未知。乡镇市区长补选的本级票表已是乡镇结果，不重复计入分乡镇明细。候选人字段只按已收录候选人数评价。','data-help');
   const cards=element('div',undefined,'coverage-v2-grid');
-  const rows=[['已确认补选场次',{checked:stats.known,expected:null}],['选区候选人票表',stats.tickets],['投票概况',stats.turnout],['分乡镇明细（适用场次）',stats.town],['候选人政党',stats.party],['候选人性别',stats.gender],['当届现任标记',stats.incumbent]];
+  const rows=[['已确认补选场次',{checked:stats.known,expected:null}],['选区候选人票表',stats.tickets],['投票概况',stats.turnout],['分乡镇明细（适用场次）',stats.town],['候选人号次',stats.number],['候选人政党',stats.party],['候选人性别',stats.gender],['当届现任标记',stats.incumbent]];
   for(const [title,m] of rows){const card=element('div',undefined,'coverage-v2-panel');
    const label=m.expected===null?m.checked+' 场（应有总量待核）':m.expected===0?'—（无可评价样本）':m.checked+' / '+m.expected+'（'+Math.round(1000*m.checked/m.expected)/10+'%）';
    card.append(element('h5',title),element('strong',label));cards.append(card)
@@ -572,7 +572,7 @@
     if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(ref))continue;
     if(source.childNodes.length)source.append(' · ');const a=link(name,ref);a.target='_blank';a.rel='noopener noreferrer';source.append(a);
    }
-   const gaps=[['政党',r.party],['性别',r.gender],['现任',r.incumbent]].filter(([,v])=>v.checked<v.expected).map(([k,v])=>k+' '+(v.expected-v.checked)+'条');
+   const gaps=[['号次',r.number],['政党',r.party],['性别',r.gender],['现任',r.incumbent]].filter(([,v])=>v.checked<v.expected).map(([k,v])=>k+' '+(v.expected-v.checked)+'条');
    const state=element('td',stage[r.status]);state.dataset.byCoverageStatus=r.status;
    row.append(element('td',r.date),reg,state,element('td',r.town==='verified'?'已对账':r.town==='na'?'不适用（本级即乡镇）':'待补'),element('td',r.tickets==='pending'?'票表未收录，暂不评价':gaps.join('；')||'无缺项'),source);body.append(row);
   }
