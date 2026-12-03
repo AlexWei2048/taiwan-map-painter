@@ -532,7 +532,7 @@
  const statusFilter=$('coverageStatusFilter'),countyFilter=$('coverageCountyFilter');
  const nature=$('historyCoverageNature'),byYear=$('coverageByYear'),byYearBox=$('coverageByYearBox');
  const regularStatusOptions=[...statusFilter.options].map(o=>[o.value,o.textContent]);
- const byStatusOptions=[['','全部状态'],['gaps','仅待补齐'],['missing','场次已确认，票表待补'],['partial','票表已核，投票统计待补'],['core','票表及投票统计已核']];
+ const byStatusOptions=[['','全部状态'],['gaps','仅待补齐'],['missing','场次已确认，票表待补'],['partial','票表已收录，投票统计待补'],['core','票表及投票统计已收录']];
  let byReport=null,coverageMode='regular';
  const link=(label,href)=>{const a=element('a',label);a.href=href;return a};
  function syncNature(){
@@ -551,7 +551,7 @@
   const report=byReport;if(!report)return;
   const choice=root.HistoryByElectionCore.coverageSelection(report,{office:select.value,year:byYear.value,county:countyFilter.value,status:statusFilter.value});
   const stats=choice.stats, scope=element('p',select.options[select.selectedIndex].textContent+' · '+(byYear.value||'所有年份')+(countyFilter.value?' · '+countyFilter.value:''),'data-help');
-  const note=element('p','场次分母只含已核对目录内的场次；完整历史目录的应有数量仍未知。乡镇市区长补选的本级票表已是乡镇结果，不重复计入分乡镇明细。候选人字段只按已收录候选人数评价。补选现任按本次补缺席位统一为否。','data-help');
+  const note=element('p','场次分母只含已核对目录内的场次；完整历史目录的应有数量仍未知。乡镇市区长补选的本级票表已是乡镇结果，不重复计入分乡镇明细。候选人字段只按已收录候选人数评价。补选现任按本次补缺席位统一为否。比例评价收录情况，不等同官方原件全部核验。','data-help');
   const cards=element('div',undefined,'coverage-v2-grid');
   const rows=[['已确认补选场次',{checked:stats.known,expected:null}],['选区候选人票表',stats.tickets],['投票概况',stats.turnout],['分乡镇明细（适用场次）',stats.town],['候选人号次',stats.number],['候选人政党',stats.party],['候选人性别',stats.gender],['现任（补缺席位）',stats.incumbent]];
   for(const [title,m] of rows){const card=element('div',undefined,'coverage-v2-panel');
@@ -564,16 +564,16 @@
   if(!choice.records.length){host.replaceChildren(scope,note,cards,element('p',stats.known?'没有符合当前状态筛选的场次。':'当前范围目录尚未确认，不等于未举行。'),tools);return}
   const table=element('table',undefined,'coverage-matrix'),head=element('thead'),tr=element('tr'),body=element('tbody');
   for(const k of ['日期','地区／选区','数据收录与核验','分乡镇明细','候选人字段待核','来源'])tr.append(element('th',k));head.append(tr);table.append(head,body);
-  const stage={missing:'场次已确认，票表待补',partial:'票表已核，投票统计待补',core:'票表及投票统计已核'};
+  const stage={missing:'场次已确认，票表待补',partial:'票表已收录，投票统计待补',core:'票表及投票统计已收录'};
   for(const r of choice.records){
    const row=element('tr'),reg=element('td'),source=element('td'),url=root.SiteRouting.format({mode:'history',office:r.office,year:r.year,nature:'by-election',byContest:r.id});
    reg.append(link(r.district===r.county?r.county:r.county+' · '+r.district,url));
    for(const [name,ref] of [['官方目录',r.source],['票表',r.resultSource],['投票概况',r.turnoutSource],['乡镇明细',r.townSource]]){
-    if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?(?:gov\.tw|electionsarchive\.com|zh\.wikipedia\.org)\//.test(ref))continue;
+    if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?(?:gov\.tw|electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw)\//.test(ref))continue;
     if(source.childNodes.length)source.append(' · ');const a=link(name,ref);a.target='_blank';a.rel='noopener noreferrer';source.append(a);
    }
    const gaps=[['号次',r.number],['政党',r.party],['性别',r.gender],['现任',r.incumbent]].filter(([,v])=>v.checked<v.expected).map(([k,v])=>k+' '+(v.expected-v.checked)+'条');
-   const state=element('td',stage[r.status]);state.dataset.byCoverageStatus=r.status;
+   const state=element('td',stage[r.status]+(r.sourceReview==='pending'?'；官方原表待核':''));state.dataset.byCoverageStatus=r.status;
    row.append(element('td',r.date),reg,state,element('td',r.town==='verified'?'已对账':r.town==='na'?'不适用（本级即乡镇）':'待补'),element('td',r.tickets==='pending'?'票表未收录，暂不评价':gaps.join('；')||'无缺项'),source);body.append(row);
   }
   host.replaceChildren(scope,note,cards,counts,table,tools);

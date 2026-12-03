@@ -161,3 +161,12 @@ test('Guangfu recommendation differs from party membership',()=>{
  assert.equal(c.candidates.find(r=>r.elected).votes,1545);
  assert.equal(c.candidates.find(r=>r.number===4).party,'民主進步黨');
 });
+
+
+test('early by-election returns retain primary-source follow-up and unresolved turnout',()=>{
+ const h=manifest.contests.find(c=>c.date==='1984-06-23'&&c.county==='新竹市');
+ assert.equal(h.turnout,null);assert.equal(h.candidates.reduce((n,r)=>n+r.votes,0),114617);
+ const p=manifest.contests.find(c=>c.date==='1993-02-27');assert.equal(p.candidates.reduce((n,r)=>n+r.votes,0),40384);
+ const l=manifest.contests.find(c=>c.date==='1995-03-12');assert.equal(l.turnout.valid,74158);
+ const report=core.completeness(manifest);for(const c of [h,p,l])assert.ok(report.tasks.some(t=>t.id===c.id&&t.field==='primary-source'));
+});
