@@ -227,3 +227,27 @@ test('Mobile Taichung County selects 2007 township shapes and shows only documen
   await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor();
  }
 });
+
+test('Official catalog events retain labeled provisional statistics and missing values',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const route=(year,id)=>base+'#/history/mayor/'+year+'?nature=by-election&byContest='+encodeURIComponent(id);
+ await page.goto(route(2003,'by:mayor:2003-08-02:花蓮县:all'));
+ const result=page.locator('#byElectionResult');
+ await result.locator('.by-election-stats').waitFor();
+ let stats=await result.locator('.by-election-stats dd').allTextContents();
+ assert.deepEqual(stats,['256,685','—','—','—','55.91%','—']);
+ assert.match(await result.textContent(),/官方原表待核/);
+ await page.goto(route(2006,'by:mayor:2006-04-01:台东县:all'));
+ await result.filter({hasText:'台东县'}).locator('.by-election-stats').waitFor();
+ stats=await result.locator('.by-election-stats dd').allTextContents();
+ assert.deepEqual(stats.slice(0,5),['178,426','68,110','67,575','535','38.17%']);
+ const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
+ const exported=await readFile(await csv.path(),'utf8');
+ assert.match(exported,/投票统计原表待核/);
+ assert.match(exported,/"178426","68110","67575","535"/);
+ await page.locator('#byElectionTown').selectOption('東河鄉');
+ await result.filter({hasText:'东河乡'}).locator('.by-election-stats').waitFor();
+ assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),['8,342','3,014','2,979','35']);
+ assert.equal(await result.locator('table').count(),0);
+});
