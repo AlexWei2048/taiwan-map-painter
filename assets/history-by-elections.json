@@ -909,7 +909,1703 @@
       "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_T1.json",
       "result_source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
-      "winner_source": "https://web.cec.gov.tw/api/file/2ad2e6ba-4a34-4fce-8ed7-9b67d9ad0735.pdf"
+      "winner_source": "https://web.cec.gov.tw/api/file/2ad2e6ba-4a34-4fce-8ed7-9b67d9ad0735.pdf",
+      "partial_town_results": [
+        {
+          "name": "大甲區",
+          "code": "66000110",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 115,
+            "ballots": null,
+            "valid": 10,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 3,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "大安區",
+          "code": "66000220",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 26,
+            "ballots": null,
+            "valid": 4,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 1,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "外埔區",
+          "code": "66000210",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 82,
+            "ballots": null,
+            "valid": 15,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 4,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 10,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "清水區",
+          "code": "66000120",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 278,
+            "ballots": null,
+            "valid": 60,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 7,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 23,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 4,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 23,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "梧棲區",
+          "code": "66000140",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 461,
+            "ballots": null,
+            "valid": 126,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 56,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 36,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 27,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "沙鹿區",
+          "code": "66000130",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 402,
+            "ballots": null,
+            "valid": 94,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 7,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 32,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 11,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 42,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "龍井區",
+          "code": "66000250",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 443,
+            "ballots": null,
+            "valid": 123,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 4,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 39,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 28,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 51,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "大肚區",
+          "code": "66000240",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 603,
+            "ballots": null,
+            "valid": 171,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 76,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 8,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 84,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "烏日區",
+          "code": "66000230",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 303,
+            "ballots": null,
+            "valid": 42,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 18,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 21,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "后里區",
+          "code": "66000150",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 206,
+            "ballots": null,
+            "valid": 46,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 14,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 29,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "豐原區",
+          "code": "66000090",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 444,
+            "ballots": null,
+            "valid": 82,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 31,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 14,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 33,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "神岡區",
+          "code": "66000160",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 317,
+            "ballots": null,
+            "valid": 86,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 18,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 12,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 51,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "大雅區",
+          "code": "66000180",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 761,
+            "ballots": null,
+            "valid": 285,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 30,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 13,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 235,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "潭子區",
+          "code": "66000170",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 519,
+            "ballots": null,
+            "valid": 109,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 36,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 17,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 50,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "西屯區",
+          "code": "66000060",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 697,
+            "ballots": null,
+            "valid": 99,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 29,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 17,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 46,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "南屯區",
+          "code": "66000070",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 467,
+            "ballots": null,
+            "valid": 82,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 4,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 19,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 11,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 45,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "北屯區",
+          "code": "66000080",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 1008,
+            "ballots": null,
+            "valid": 191,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 10,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 58,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 41,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 77,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "北區",
+          "code": "66000050",
+          "sourceStatus": "electorate-only",
+          "turnout": {
+            "electorate": 434,
+            "ballots": null,
+            "valid": null,
+            "invalid": null
+          },
+          "candidates": null,
+          "ticketSource": null,
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "中區",
+          "code": "66000010",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 30,
+            "ballots": null,
+            "valid": 2,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 0,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "西區",
+          "code": "66000040",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 176,
+            "ballots": null,
+            "valid": 11,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 4,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 3,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "東區",
+          "code": "66000020",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 170,
+            "ballots": null,
+            "valid": 27,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 7,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 11,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 4,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "南區",
+          "code": "66000030",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 313,
+            "ballots": null,
+            "valid": 38,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 6,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 22,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "太平區",
+          "code": "66000270",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 1173,
+            "ballots": null,
+            "valid": 300,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 7,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 7,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 95,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 90,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 101,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "大里區",
+          "code": "66000280",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 728,
+            "ballots": null,
+            "valid": 132,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 42,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 22,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 60,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "霧峰區",
+          "code": "66000260",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 312,
+            "ballots": null,
+            "valid": 79,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 50,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 16,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 12,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "東勢區",
+          "code": "66000100",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 100,
+            "ballots": null,
+            "valid": 17,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 4,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "石岡區",
+          "code": "66000200",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 26,
+            "ballots": null,
+            "valid": 5,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 5,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "新社區",
+          "code": "66000190",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 61,
+            "ballots": null,
+            "valid": 18,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 9,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 8,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 0,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        },
+        {
+          "name": "和平區",
+          "code": "66000290",
+          "sourceStatus": "mirror-votes-official-electorate",
+          "turnout": {
+            "electorate": 196,
+            "ballots": null,
+            "valid": 46,
+            "invalid": null
+          },
+          "candidates": [
+            {
+              "number": 1,
+              "name": "余俊宏",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 0,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "曾健基",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 6,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳軍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 11,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林清發",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 8,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "吳建德",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 21,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "ticketSource": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+          "profileSource": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf"
+        }
+      ]
     },
     {
       "id": "by:township:2023-10-21:桃園市:復興區",
@@ -17553,7 +19249,45 @@
       "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
       "result_source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county",
       "winner_source": "https://web.cec.gov.tw/api/file/5eacdddc-9528-4111-bb40-e8f322108cbb.pdf#page=2",
-      "source_notes": "四名候选人的得票数由 Elections Archive、VoteTW 与维基百科交叉核对，号次由后两者相互核对；中选会第356次会议确认鄺麗貞当选。尚未取得官方完整票表；县级投票统计待原表复核。得票率按四人有效票合计67,575计算。 其他届次选举数据库同名核对，次级来源补录：https://votetw.com/data/candidate?page=241 其他届次选举数据库同名核对，次级来源补录：https://votetw.com/data/candidate/%E5%8A%89%E6%AB%82%E8%B1%AA 两篇回顾报道及参选人赖坤成陈述具体区分重点支持和正式提名，均指刘櫂豪以无党籍参选；另有转述文章称民进党提名，故按明确区分正式提名的证据暂录无党籍，原始登记册待核。 另据东河乡2019年统计年报表3-7、海端乡2024年统计要览表3-6及大武乡2023年统计年报表3-7，补存三个乡的选举人数、投票人数、有效票和无效票，逐项算术核对，详见 sources/history-by-election-partial-2006-taitung.json。海端、大武原图获取失败，采用官方可读文字；海端原载投票率34.00%与票数计算34.29%不同。没有逐人分乡镇票数，县级及完整分乡镇统计状态不变。"
+      "source_notes": "四名候选人的得票数由 Elections Archive、VoteTW 与维基百科交叉核对，号次由后两者相互核对；中选会第356次会议确认鄺麗貞当选。尚未取得官方完整票表；县级投票统计待原表复核。得票率按四人有效票合计67,575计算。 其他届次选举数据库同名核对，次级来源补录：https://votetw.com/data/candidate?page=241 其他届次选举数据库同名核对，次级来源补录：https://votetw.com/data/candidate/%E5%8A%89%E6%AB%82%E8%B1%AA 两篇回顾报道及参选人赖坤成陈述具体区分重点支持和正式提名，均指刘櫂豪以无党籍参选；另有转述文章称民进党提名，故按明确区分正式提名的证据暂录无党籍，原始登记册待核。 另据东河乡2019年统计年报表3-7、海端乡2024年统计要览表3-6及大武乡2023年统计年报表3-7，补存三个乡的选举人数、投票人数、有效票和无效票，逐项算术核对，详见 sources/history-by-election-partial-2006-taitung.json。海端、大武原图获取失败，采用官方可读文字；海端原载投票率34.00%与票数计算34.29%不同。没有逐人分乡镇票数，县级及完整分乡镇统计状态不变。",
+      "partial_town_results": [
+        {
+          "name": "東河鄉",
+          "sourceStatus": "official-statistics-only",
+          "candidates": null,
+          "turnout": {
+            "electorate": 8342,
+            "ballots": 3014,
+            "valid": 2979,
+            "invalid": 35
+          },
+          "profileSource": "https://www.donghe.gov.tw/home/attachments/article/569/108%E5%B9%B4%E6%9D%B1%E6%B2%B3%E9%84%89%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B11.pdf#page=44"
+        },
+        {
+          "name": "海端鄉",
+          "sourceStatus": "official-statistics-only",
+          "candidates": null,
+          "turnout": {
+            "electorate": 3217,
+            "ballots": 1103,
+            "valid": 1090,
+            "invalid": 13
+          },
+          "profileSource": "https://www.haiduau.gov.tw/home/attachments/article/2192/113%E5%B9%B4%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%B5%B7%E7%AB%AF%E9%84%89%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD2024%E5%B9%B4%E7%AC%AC23%E6%9C%9FOK.pdf#page=77"
+        },
+        {
+          "name": "大武鄉",
+          "sourceStatus": "official-statistics-only",
+          "candidates": null,
+          "turnout": {
+            "electorate": 5809,
+            "ballots": 1904,
+            "valid": 1893,
+            "invalid": 11
+          },
+          "profileSource": "https://dwuu.gov.tw/wp-content/uploads/2024/10/%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%A4%A7%E6%AD%A6%E9%84%89112%E5%B9%B4%E5%BA%A6%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=53"
+        }
+      ]
     },
     {
       "id": "by:legislative:2006-03-11:嘉义市:all",
