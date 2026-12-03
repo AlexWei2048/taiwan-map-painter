@@ -6,52 +6,63 @@
     "by:township:2007-07-22:台北县:林口鄉": {
       "rosterComplete": true,
       "expectedCandidates": 3,
-      "notes": "官方候选人名册原图核对；公所历任首长资料确认蔡宗一补选就任。未取得完整得票表。",
+      "notes": "官方候选人名册原图核对；公所历任首长资料确认蔡宗一补选就任。未取得完整得票表。 2026-12-03跨届正式清册核对性别，逐人来源见genderSource；仅同名同地区且身份相符的候选人录入，不转填其他届次政党、号次或票数。原PDF截图访问失败，采用可读文本。",
       "rows": [
         {
           "number": 1,
           "name": "陳建財",
-          "gender": null,
+          "gender": "男",
           "party": null,
           "votes": null,
           "elected": null,
-          "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1"
+          "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
+          "genderSource": "https://web.cec.gov.tw/api/file/a83030d2-cf74-45e6-96a2-c3f5cdbe1a46.pdf#page=2",
+          "genderCrosscheck": "https://votetw.com/data/candidate/%E9%99%B3%E5%BB%BA%E8%B2%A1",
+          "genderSourceStatus": "cross-checked-other-records"
         },
         {
           "number": 2,
           "name": "王忠廉",
-          "gender": null,
+          "gender": "男",
           "party": null,
           "votes": null,
           "elected": null,
-          "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1"
+          "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
+          "genderSource": "https://web.cec.gov.tw/api/file/aae48554-07a0-4f9e-8790-83836a20f1cd.pdf#page=28",
+          "genderSourceStatus": "cross-checked-other-records"
         },
         {
           "number": 3,
           "name": "蔡宗一",
-          "gender": null,
+          "gender": "男",
           "party": null,
           "votes": null,
           "elected": true,
           "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
-          "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a"
+          "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "genderSource": "https://web.cec.gov.tw/api/file/a83030d2-cf74-45e6-96a2-c3f5cdbe1a46.pdf#page=2",
+          "genderCrosscheck": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "genderSourceStatus": "cross-checked-other-records"
         }
       ]
     },
     "by:township:2007-07-08:台北县:鶯歌鎮": {
       "rosterComplete": true,
       "expectedCandidates": 3,
-      "notes": "官方候选人名单确认3人；同期报道确认苏有仁当选及游盛政获国民党提名。未取得完整得票表。",
+      "notes": "官方候选人名单确认3人；同期报道确认苏有仁当选及游盛政获国民党提名。未取得完整得票表。 2026-12-03跨届正式清册核对性别，逐人来源见genderSource；仅同名同地区且身份相符的候选人录入，不转填其他届次政党、号次或票数。原PDF截图访问失败，采用可读文本。",
       "rows": [
         {
           "number": 1,
           "name": "游盛政",
-          "gender": null,
+          "gender": "男",
           "party": "中國國民黨",
           "votes": null,
           "elected": null,
           "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
-          "partySource": "https://news.tvbs.com.tw/politics/318679"
+          "partySource": "https://news.tvbs.com.tw/politics/318679",
+          "genderSource": "https://web.cec.gov.tw/api/file/1cefbc0f-0e81-4772-aadc-149f6432c1a2.pdf#page=116",
+          "genderCrosscheck": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf#page=52",
+          "genderSourceStatus": "cross-checked-other-records"
         },
         {
           "number": 2,
@@ -65,12 +76,14 @@
         {
           "number": 3,
           "name": "蘇有仁",
-          "gender": null,
+          "gender": "男",
           "party": null,
           "votes": null,
           "elected": true,
           "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
-          "winnerSource": "https://news.tvbs.com.tw/politics/318679"
+          "winnerSource": "https://news.tvbs.com.tw/politics/318679",
+          "genderSource": "https://eebulletin.cec.gov.tw/103/03%E6%96%B0%E5%8C%97%E5%B8%82/%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC07%E9%81%B8%E8%88%89%E5%8D%80%28%E6%A8%B9%E6%9E%97%E5%8D%80%E3%80%81%20%E9%B6%AF%E6%AD%8C%E5%8D%80%E3%80%81%E5%9C%9F%E5%9F%8E%E5%8D%80%E3%80%81%E4%B8%89%E5%B3%BD%E5%8D%80%29.pdf#page=2",
+          "genderSourceStatus": "cross-checked-other-records"
         }
       ]
     },

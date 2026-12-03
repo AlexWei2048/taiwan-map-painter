@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedAt": "2026-12-03",
-  "basis": "3804f6ee8dc7629d980e179bcd88831da1cb8c30",
+  "basis": "cc530c221964361c155b79f8641ca014282300b7",
   "scope": "全部场次库存筛查；本轮独立重新打开原件文本复审6场，不把其他场次未标待核当作已独立核验。",
   "summary": {
     "known": 155,
@@ -9,12 +9,12 @@
     "supplemental": 108,
     "completeRoster": 123,
     "sourceReviewPending": 13,
-    "rechecked": 12,
-    "officialReturnRechecked": 5,
-    "officialMeetingRechecked": 1,
+    "rechecked": 16,
+    "officialReturnRechecked": 6,
+    "officialMeetingRechecked": 2,
     "officialPrecinctRechecked": 2,
     "officialPreliminaryReleaseRechecked": 1,
-    "officialCrossTermIdentityRechecked": 2,
+    "officialCrossTermIdentityRechecked": 4,
     "officialMeetingDateRechecked": 1
   },
   "records": [
@@ -1658,8 +1658,34 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-cross-term-identity-rechecked",
+      "next": "本届正式完整票表、投票统计",
+      "evidence": {
+        "id": "by:township:2007-07-22:台北县:林口鄉",
+        "details": [
+          {
+            "id": "by:township:2007-07-22:台北县:林口鄉",
+            "name": "陳建財",
+            "source": "https://web.cec.gov.tw/api/file/a83030d2-cf74-45e6-96a2-c3f5cdbe1a46.pdf#page=2",
+            "extra": "2005同乡同职位正式清册；2005年票数10127，仅用于身份比对。",
+            "crosscheck": "https://votetw.com/data/candidate/%E9%99%B3%E5%BB%BA%E8%B2%A1"
+          },
+          {
+            "id": "by:township:2007-07-22:台北县:林口鄉",
+            "name": "王忠廉",
+            "source": "https://web.cec.gov.tw/api/file/aae48554-07a0-4f9e-8790-83836a20f1cd.pdf#page=28",
+            "extra": "2006年林口乡民代表正式结果清册，同名同乡。"
+          },
+          {
+            "id": "by:township:2007-07-22:台北县:林口鄉",
+            "name": "蔡宗一",
+            "source": "https://web.cec.gov.tw/api/file/a83030d2-cf74-45e6-96a2-c3f5cdbe1a46.pdf#page=2",
+            "extra": "2005同乡同职位正式清册及公所历任乡长名录确认身份。",
+            "crosscheck": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a"
+          }
+        ],
+        "note": "原PDF截图失败；跨届身份字段核查，不等于完整票表核实。"
+      }
     },
     {
       "id": "by:township:2007-07-08:台北县:鶯歌鎮",
@@ -1671,8 +1697,27 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-cross-term-identity-rechecked",
+      "next": "本届正式完整票表、投票统计",
+      "evidence": {
+        "id": "by:township:2007-07-08:台北县:鶯歌鎮",
+        "details": [
+          {
+            "id": "by:township:2007-07-08:台北县:鶯歌鎮",
+            "name": "蘇有仁",
+            "source": "https://eebulletin.cec.gov.tw/103/03%E6%96%B0%E5%8C%97%E5%B8%82/%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC07%E9%81%B8%E8%88%89%E5%8D%80%28%E6%A8%B9%E6%9E%97%E5%8D%80%E3%80%81%20%E9%B6%AF%E6%AD%8C%E5%8D%80%E3%80%81%E5%9C%9F%E5%9F%8E%E5%8D%80%E3%80%81%E4%B8%89%E5%B3%BD%E5%8D%80%29.pdf#page=2",
+            "extra": "2014年议员公报明确性别、曾任9年莺歌镇长。"
+          },
+          {
+            "id": "by:township:2007-07-08:台北县:鶯歌鎮",
+            "name": "游盛政",
+            "source": "https://web.cec.gov.tw/api/file/1cefbc0f-0e81-4772-aadc-149f6432c1a2.pdf#page=116",
+            "extra": "2022年鶯歌区中湖里正式候选人登记册同名同地区；跨届匹配，2007当届原件仍待核。",
+            "crosscheck": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf#page=52"
+          }
+        ],
+        "note": "原PDF截图失败；跨届身份字段核查，不等于完整票表核实。"
+      }
     },
     {
       "id": "by:township:2007-06-30:台中县:神岡鄉",
@@ -1828,8 +1873,43 @@
       "resultSource": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
       "collection": "complete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "独立复审来源及具体字段"
+      "independentReview": "official-return-text-rechecked",
+      "next": "独立复审来源及具体字段",
+      "evidence": {
+        "id": "by:legislative:2006-03-11:嘉义市:all",
+        "url": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf#page=1",
+        "note": "全市及东、西区开票统计小计，已领未投2张不得计入实际投票。",
+        "votes": [
+          39841,
+          42879
+        ],
+        "stat": [
+          195641,
+          83109,
+          82720,
+          389
+        ],
+        "districts": [
+          [
+            "東區",
+            17782,
+            21753,
+            92724,
+            39721,
+            39535,
+            186
+          ],
+          [
+            "西區",
+            22059,
+            21126,
+            102917,
+            43388,
+            43185,
+            203
+          ]
+        ]
+      }
     },
     {
       "id": "by:council:2004-07-17:高雄市:2",
@@ -2062,8 +2142,17 @@
       "resultSource": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
       "collection": "complete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "独立复审来源及具体字段"
+      "independentReview": "official-meeting-votes-rechecked",
+      "next": "当届投票统计及号次",
+      "evidence": {
+        "id": "by:legislative:1997-11-29:嘉义市:all",
+        "url": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+        "votes": [
+          63801,
+          50616
+        ],
+        "note": "第234次会议第2案正式审定票数及当选；未载投票统计或候选人号次。次级资料日期11月30日与既有日期不同，不据其更改。"
+      }
     },
     {
       "id": "by:mayor:1997-03-15:桃園县:all",
@@ -2297,6 +2386,13 @@
       "status": "excluded-rerun",
       "source": "https://web.cec.gov.tw/api/file/73813d9d-25bc-408c-a07f-12edd9faa34b.pdf#page=1",
       "note": "正式清册明确为重行选举，不是出缺补选，不纳入。"
+    }
+  ],
+  "researchLeads": [
+    {
+      "source": "https://srda.sinica.edu.tw/file/2d0dbbcd-06d6-4704-bc24-2d1059902305#page=10",
+      "target": "http://tpgis.nccu.edu.tw/",
+      "note": "研究成果报告第10页载1992至2004、2008至2012年立法机构民代资料含至2013各地缺额补选，最小单位村里；公开站点本轮无法访问。尚未获得任何原始数值，不计入完整度。"
     }
   ]
 }
