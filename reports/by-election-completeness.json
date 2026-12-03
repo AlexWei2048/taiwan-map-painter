@@ -60,6 +60,13 @@
       "expected": 77
     },
     "sourceReviewPending": 11,
+    "partialRoster": {
+      "contests": 9,
+      "candidates": 55,
+      "knownWinners": 22,
+      "completeRosters": 6
+    },
+    "partialTurnoutContests": 3,
     "townRecords": 248,
     "number": {
       "checked": 393,
@@ -95,6 +102,13 @@
         "expected": 34
       },
       "sourceReviewPending": 1,
+      "partialRoster": {
+        "contests": 0,
+        "candidates": 0,
+        "knownWinners": 0,
+        "completeRosters": 0
+      },
+      "partialTurnoutContests": 0,
       "townRecords": 188,
       "number": {
         "checked": 101,
@@ -129,6 +143,13 @@
         "expected": 8
       },
       "sourceReviewPending": 4,
+      "partialRoster": {
+        "contests": 0,
+        "candidates": 0,
+        "knownWinners": 0,
+        "completeRosters": 0
+      },
+      "partialTurnoutContests": 2,
       "townRecords": 38,
       "number": {
         "checked": 31,
@@ -163,6 +184,13 @@
         "expected": 35
       },
       "sourceReviewPending": 1,
+      "partialRoster": {
+        "contests": 5,
+        "candidates": 46,
+        "knownWinners": 18,
+        "completeRosters": 4
+      },
+      "partialTurnoutContests": 0,
       "townRecords": 22,
       "number": {
         "checked": 49,
@@ -197,6 +225,13 @@
         "expected": 0
       },
       "sourceReviewPending": 5,
+      "partialRoster": {
+        "contests": 4,
+        "candidates": 9,
+        "knownWinners": 4,
+        "completeRosters": 2
+      },
+      "partialTurnoutContests": 1,
       "townRecords": 0,
       "number": {
         "checked": 212,
@@ -3770,6 +3805,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 2,
+        "expected": 4,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -3910,6 +3952,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -3980,6 +4029,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 3,
+        "expected": 3,
+        "complete": true,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4015,6 +4071,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "na",
+      "partialRoster": {
+        "count": 3,
+        "expected": 3,
+        "complete": true,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4155,6 +4218,7 @@
       "tickets": "verified",
       "turnout": "pending",
       "town": "na",
+      "partialTurnout": true,
       "towns": 0,
       "number": {
         "checked": 2,
@@ -4365,6 +4429,7 @@
       "tickets": "verified",
       "turnout": "pending",
       "town": "pending",
+      "partialTurnout": true,
       "towns": 0,
       "number": {
         "checked": 4,
@@ -4435,6 +4500,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "pending",
+      "partialRoster": {
+        "count": 9,
+        "expected": 9,
+        "complete": true,
+        "knownWinners": 3,
+        "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4470,6 +4542,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "pending",
+      "partialRoster": {
+        "count": 7,
+        "expected": 7,
+        "complete": true,
+        "knownWinners": 4,
+        "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4505,6 +4584,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "pending",
+      "partialRoster": {
+        "count": 8,
+        "expected": 8,
+        "complete": true,
+        "knownWinners": 3,
+        "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4540,6 +4626,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "pending",
+      "partialRoster": {
+        "count": 17,
+        "expected": 18,
+        "complete": false,
+        "knownWinners": 7,
+        "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4575,6 +4668,13 @@
       "tickets": "pending",
       "turnout": "pending",
       "town": "pending",
+      "partialRoster": {
+        "count": 5,
+        "expected": 5,
+        "complete": true,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+      },
       "towns": 0,
       "number": {
         "checked": 0,
@@ -4645,6 +4745,7 @@
       "tickets": "verified",
       "turnout": "pending",
       "town": "pending",
+      "partialTurnout": true,
       "towns": 0,
       "number": {
         "checked": 5,

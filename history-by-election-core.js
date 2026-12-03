@@ -116,6 +116,8 @@
    source:c.source_url,catalogSourceType:c.catalogSourceType||'official-index',resultSource:c.result_source||null,turnoutSource:c.turnout_source||null,townSource:c.town_result_source||null,
    sourceReview:valid&&(c.result_source_status==='secondary-primary-pending'||!/^https:\/\/(?:[^/]+\.)?gov\.tw\//.test(c.result_source||''))?'pending':'na',
    status:tickets==='pending'?'missing':turnout==='pending'?'partial':'core',tickets,turnout,town,
+   ...(c.partial_candidate_returns?.rows?.length?{partialRoster:{count:c.partial_candidate_returns.rows.length,expected:c.partial_candidate_returns.expectedCandidates,complete:!!c.partial_candidate_returns.rosterComplete,knownWinners:c.partial_candidate_returns.rows.filter(r=>r.elected===true).length,source:c.partial_candidate_returns.rows[0]?.source||null}}:{}),
+   ...(c.partial_turnout?{partialTurnout:true}:{}),
    towns:c.town_results?.length||0,number:field('number',v=>isCount(v)&&v>0),gender:field('gender',v=>v==='男'||v==='女'),
    incumbent:field('incumbent',v=>typeof v==='boolean'),
    party:field('party',v=>!!v&&v!=='政党资料缺失')};
@@ -125,6 +127,8 @@
   const field=k=>({checked:records.reduce((n,r)=>n+r[k].checked,0),expected:records.reduce((n,r)=>n+r[k].expected,0)});
   return {known:records.length,tickets:measure('tickets'),turnout:measure('turnout'),town:measure('town'),
    sourceReviewPending:records.filter(r=>r.sourceReview==='pending').length,
+   partialRoster:{contests:records.filter(r=>r.partialRoster).length,candidates:records.reduce((n,r)=>n+(r.partialRoster?.count||0),0),knownWinners:records.reduce((n,r)=>n+(r.partialRoster?.knownWinners||0),0),completeRosters:records.filter(r=>r.partialRoster?.complete).length},
+   partialTurnoutContests:records.filter(r=>r.partialTurnout).length,
    townRecords:records.reduce((n,r)=>n+r.towns,0),number:field('number'),gender:field('gender'),incumbent:field('incumbent'),party:field('party'),
    pendingTasks:records.reduce((n,r)=>n+(r.tickets==='pending'?1:(r.turnout==='pending')+(r.town==='pending')+(r.sourceReview==='pending')+['number','gender','incumbent','party'].filter(k=>r[k].checked<r[k].expected).length),0)};
  }
