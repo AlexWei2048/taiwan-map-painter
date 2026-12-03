@@ -64,9 +64,10 @@ test('An incomplete catalog is visible on mobile and never treated as non-electi
  assert.match(await page.locator('#byElectionResult').textContent(),/已确认场次，候选人票表待补/);
  await page.locator('#byElectionCoverageOpen').click();
  // A county/year can contain both complete and catalog-only events; its aggregate is partial.
- await page.locator('#historyCoverageMatrix [data-by-has-missing="true"]').first().click();
+ const matrix=page.locator('#historyCoverageMatrix');
+ await matrix.getByRole('button',{name:new RegExp('^所有县市 '+year+' ')}).and(matrix.locator('[data-by-has-missing="true"]')).click();
  assert.equal(await page.locator('#historyCoverageNature').inputValue(),'by-election');
- assert.equal(await page.locator('#coverageByYear').inputValue(),year);
+ assert.match(await page.locator('#historyCoverageDetail h4').textContent(),new RegExp(year+'年补选'));
  assert.match(await page.locator('#historyCoverageDetail').textContent(),/应有总量待核/);
  assert.match(await page.locator('#historyCoverageDetail').textContent(),/缺档|票表待补/);
  await page.locator('#coverageCountyFilter').fill('不存在县');
@@ -133,7 +134,8 @@ test('Verified older votes show up even when the historical boundary and turnout
  assert.match(await result.locator('tbody tr').first().locator('td').first().textContent(),/—/);
  await result.locator('img[alt="当选"]').waitFor();
  await page.locator('#byElectionCoverageOpen').click();
- await page.locator('#historyCoverageMatrix [data-coverage-status="partial"]').first().click();
+ await page.locator('#historyCoverageMatrix').getByRole('button',{name:/^基隆市 1998 /}).click();
+ assert.match(await page.locator('#historyCoverageDetail').textContent(),/1998年补选 · 基隆市/);
  assert.match(await page.locator('#historyCoverageDetail').textContent(),/号次 3条/);
 });
 
@@ -213,7 +215,9 @@ test('Mobile distinguishes Chiayi County Dapu official totals and older catalog-
  result=page.locator('#byElectionResult').filter({hasText:'溪口乡'});
  await result.getByText('已确认场次，候选人票表待补。').waitFor();
  assert.match(await result.textContent(),/刘邦诗|劉邦詩/);
- assert.equal(await result.locator('table, img[alt="当选"]').count(),0);
+ assert.match(await result.textContent(),/候选人名册部分收录/);
+ const row=result.getByRole('row').filter({hasText:/刘邦诗|劉邦詩/});
+ assert.equal(await row.getByRole('cell').nth(5).textContent(),'—');
  assert.equal(await page.locator('#byElectionContest option').filter({hasText:'水上乡'}).count(),1);
 });
 
@@ -263,3 +267,16 @@ test('By-election map uses shared result dialog, hover tooltip and ordinary whee
 test('No recorded by-election is not applicable and candidate party filtering follows regular history',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage();await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionResultParty').selectOption({label:'民主进步党'});assert.equal(await page.locator('#byElectionResult tbody tr').count(),1);await page.locator('#byElectionCoverageOpen').click();const cell=page.locator('#historyCoverageMatrix button[aria-label="台北市 2020 不适用"]');await cell.click();assert.match(await page.locator('#historyCoverageDetail').textContent(),/不纳入完整度统计/);});
 
 test('Council by-election constituency type is filterable without reclassifying unknown records',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage();await page.goto(base+'#/history/council/2024?nature=by-election');const filter=page.locator('#byElectionElectorate');await filter.waitFor();await filter.selectOption('regional');assert.match(await page.locator('#byElectionTitle').textContent(),/区域/);await page.waitForFunction(()=>location.hash.includes('electorate=regional'));await page.reload();await filter.waitFor();assert.equal(await filter.inputValue(),'regional');});
+
+
+test('Mobile shows the 2000 Kaohsiung approved candidate roster without invented votes',{timeout:65000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const id='by:council:2000-11-19:高雄市:indigenous';
+ await page.goto(base+'#/history/council/2000?nature=by-election&byContest='+encodeURIComponent(id));
+ const result=page.locator('#byElectionResult');
+ await result.getByText('高玉生',{exact:true}).waitFor();
+ await result.getByText('曾福三',{exact:true}).waitFor();
+ assert.match(await result.textContent(),/已确认场次，候选人票表待补/);
+ assert.deepEqual(await result.locator('tbody tr').evaluateAll(rs=>rs.map(r=>r.cells[5].textContent)),['—','—']);
+});
