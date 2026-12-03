@@ -151,6 +151,7 @@
   if(profileSource)source.append(' · ',official(partialTown(town)&&town.sourceStatus!=='official-statistics-only'?'官方选举人数统计':'投开票概况',profileSource));
   if(c.winner_source)source.append(' · ',official('当选公告',c.winner_source));
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
+  if(c.electorateEvidence){const e=c.electorateEvidence;source.append(' · ',official(e.byElectionSource?'补选选区类型公告':'同届选区类型依据',e.byElectionSource||e.source));if(!e.byElectionSource)source.append('（同届定期选举选区匹配）')}
   if(c.town_scope_source)source.append(' · ',official('单一乡镇范围依据',c.town_scope_source));
   result.append(source);
   if(partialTown(town))result.append(el('p',partialLabel(town),'data-help'));

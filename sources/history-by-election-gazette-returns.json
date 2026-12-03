@@ -10931,9 +10931,24 @@
       "county": "台南县",
       "district": "第8选区",
       "districtNumber": 8,
-      "electorate": "unknown",
+      "electorate": "regional",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 1998,
+        "regularDate": "1998-01-24",
+        "regularContestId": "1998-council:台南县:regional:第8选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-1998.json",
+        "scopeNames": [
+          "南化乡",
+          "左镇乡",
+          "楠西乡",
+          "玉井乡"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:1999-06-26:台东县:2": {
@@ -10946,9 +10961,22 @@
       "county": "台东县",
       "district": "第2选区",
       "districtNumber": 2,
-      "electorate": "unknown",
+      "electorate": "regional",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 1998,
+        "regularDate": "1998-01-24",
+        "regularContestId": "1998-council:台东县:regional:第2选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-1998.json",
+        "scopeNames": [
+          "卑南乡",
+          "延平乡"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:1999-09-26:屏东县:5": {
@@ -10961,9 +10989,24 @@
       "county": "屏东县",
       "district": "第5选区",
       "districtNumber": 5,
-      "electorate": "unknown",
+      "electorate": "regional",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 1998,
+        "regularDate": "1998-01-24",
+        "regularContestId": "1998-council:屏东县:regional:第5选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-1998.json",
+        "scopeNames": [
+          "佳冬乡",
+          "南州乡",
+          "崁顶乡",
+          "林边乡"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:1999-09-26:屏东县:7": {
@@ -10976,9 +11019,21 @@
       "county": "屏东县",
       "district": "第7选区",
       "districtNumber": 7,
-      "electorate": "unknown",
+      "electorate": "regional",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 1998,
+        "regularDate": "1998-01-24",
+        "regularContestId": "1998-council:屏东县:regional:第7选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-1998.json",
+        "scopeNames": [
+          "琉球乡"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:1999-09-26:屏东县:8": {
@@ -10991,9 +11046,53 @@
       "county": "屏东县",
       "district": "第8选区",
       "districtNumber": 8,
-      "electorate": "unknown",
+      "electorate": "plains",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 1998,
+        "regularDate": "1998-01-24",
+        "regularContestId": "1998-council:屏东县:plains:第8选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-1998.json",
+        "scopeNames": [
+          "万丹乡",
+          "万峦乡",
+          "三地门乡",
+          "东港镇",
+          "九如乡",
+          "佳冬乡",
+          "内埔乡",
+          "南州乡",
+          "屏东市",
+          "崁顶乡",
+          "恒春镇",
+          "新园乡",
+          "新埤乡",
+          "春日乡",
+          "来义乡",
+          "枋寮乡",
+          "枋山乡",
+          "林边乡",
+          "泰武乡",
+          "满州乡",
+          "潮州镇",
+          "牡丹乡",
+          "狮子乡",
+          "玛家乡",
+          "琉球乡",
+          "盐埔乡",
+          "竹田乡",
+          "车城乡",
+          "里港乡",
+          "长治乡",
+          "雾台乡",
+          "高树乡",
+          "麟洛乡"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:1999-09-26:屏东县:9": {
@@ -11006,9 +11105,25 @@
       "county": "屏东县",
       "district": "第9选区",
       "districtNumber": 9,
-      "electorate": "unknown",
+      "electorate": "mountain",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 1998,
+        "regularDate": "1998-01-24",
+        "regularContestId": "1998-council:屏东县:mountain:第9选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-1998.json",
+        "scopeNames": [
+          "三地门乡",
+          "九如乡",
+          "盐埔乡",
+          "里港乡",
+          "高树乡"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:2000-04-08:台东县:10": {
@@ -11021,9 +11136,25 @@
       "county": "台东县",
       "district": "第10选区",
       "districtNumber": 10,
-      "electorate": "unknown",
+      "electorate": "mountain",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 1998,
+        "regularDate": "1998-01-24",
+        "regularContestId": "1998-council:台东县:mountain:第10选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-1998.json",
+        "scopeNames": [
+          "东河乡",
+          "卑南乡",
+          "延平乡",
+          "成功镇",
+          "长滨乡"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:2007-04-15:彰化县:9": {
@@ -11036,9 +11167,46 @@
       "county": "彰化县",
       "district": "第9选区",
       "districtNumber": 9,
-      "electorate": "unknown",
+      "electorate": "plains",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 2005,
+        "regularDate": "2005-12-03",
+        "regularContestId": "2005-council:彰化县:plains:第9选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-2005.json",
+        "scopeNames": [
+          "二林镇",
+          "二水乡",
+          "伸港乡",
+          "北斗镇",
+          "员林镇",
+          "和美镇",
+          "埔心乡",
+          "埔盐乡",
+          "埤头乡",
+          "大城乡",
+          "大村乡",
+          "彰化市",
+          "永靖乡",
+          "溪州乡",
+          "溪湖镇",
+          "田中镇",
+          "田尾乡",
+          "社头乡",
+          "福兴乡",
+          "秀水乡",
+          "竹塘乡",
+          "线西乡",
+          "芬园乡",
+          "花坛乡",
+          "芳苑乡",
+          "鹿港镇"
+        ],
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
+      }
     }
   },
   "by:council:2008-04-19:屏东县:14": {
@@ -11051,9 +11219,23 @@
       "county": "屏东县",
       "district": "第14选区",
       "districtNumber": 14,
-      "electorate": "unknown",
+      "electorate": "mountain",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=19",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "electorateEvidence": {
+        "method": "same-term-regular-election-unique-district",
+        "regularYear": 2005,
+        "regularDate": "2005-12-03",
+        "regularContestId": "2005-council:屏东县:mountain:第14选举区",
+        "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "repositorySource": "assets/history-local-2005.json",
+        "scopeNames": [
+          "枋山乡",
+          "狮子乡"
+        ],
+        "notes": "补选公告（中选一字第0973100071号）明确狮子乡、枋山乡山地原住民，和同届定期选举一致。",
+        "byElectionSource": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0973100071&rtype=E"
+      }
     }
   },
   "by:council:2004-07-17:高雄市:4": {
