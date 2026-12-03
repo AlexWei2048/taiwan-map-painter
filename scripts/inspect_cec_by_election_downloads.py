@@ -94,7 +94,7 @@ try:
     print('taitung-city-sheets',json.dumps({'url':city_url,'sha256':hashlib.sha256(city_raw).hexdigest(),'sheets':city_book.sheet_names()},ensure_ascii=False))
     for sh in city_book.sheets():
         preview=' '.join(str(v) for n in range(min(sh.nrows,5)) for v in sh.row_values(n))
-        if '縣長選舉' not in preview.replace(' ','') and '縣長' not in sh.name:continue
+        if sh.name.strip() not in ('3-4','3-5','3-6','3-7') and '縣長' not in ''.join(preview.split()) and '縣長' not in sh.name:continue
         for n in range(sh.nrows):
             print('taitung-city-yearbook-row',json.dumps({'sheet':sh.name,'row':n+1,'values':sh.row_values(n)},ensure_ascii=False))
 except Exception as e:
