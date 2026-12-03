@@ -1,6 +1,6 @@
 # 数据完整性审计
 
-数据基准：`434507525c359c411d8f5fb2e17fda1784ef7a77`。行数为任务记录数，非缺失候选人总数。
+数据基准：`257fd28b3834f99df75bcca97ecff4e0f6c4646e`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
@@ -213,7 +213,7 @@
 | 2026 | council | plains | 23 | 66 | {} |
 | 2026 | council | mountain | 37 | 112 | {} |
 | 2026 | township | regional | 204 | 475 | {} |
-| 2026 | council | town_statistics | 13 | — | {"expectedTownProfiles":87,"completeTownProfiles":87,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":87,"ballots_cast":87,"valid_votes":87,"invalid_votes":87}} |
+| 2026 | council | town_statistics | 28 | — | {"expectedTownProfiles":201,"completeTownProfiles":201,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":201,"ballots_cast":201,"valid_votes":201,"invalid_votes":201}} |
 | 1994 | township | provisional_roster | 96 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":223} |
 
 ## 扫描错误
