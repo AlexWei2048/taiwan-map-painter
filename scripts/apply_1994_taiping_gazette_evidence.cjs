@@ -10,9 +10,10 @@ function apply(archive,runtime,queue,evidence,proof,council){
  const [a,r,q,e]=structuredClone([archive,runtime,queue,evidence]);
  const matches=a.partial_counties.map((x,i)=>({x,i})).filter(({x})=>x.county===proof.county&&x.winners?.some(w=>w.town===proof.town&&w.name==='余振瑩'));
  assert.equal(matches.length,1);const {x,i}=matches[0];
- assert.ok(JSON.stringify(x)===JSON.stringify(proof.before_entry)||JSON.stringify(x)===JSON.stringify(proof.after_entry),'refuse later conflicting candidate evidence');
+ const finalEntry=proof.subsequent_after_entry??proof.after_entry;
+ assert.ok([proof.before_entry,proof.after_entry,finalEntry].some(entry=>JSON.stringify(x)===JSON.stringify(entry)),'refuse later conflicting candidate evidence');
  assert(!a.counties.some(c=>c.county===proof.county&&c.districts.some(d=>d.town===proof.town)));
- a.partial_counties[i]=structuredClone(proof.after_entry);r.partialTownshipReturns=structuredClone(a.partial_counties);
+ a.partial_counties[i]=structuredClone(finalEntry);r.partialTownshipReturns=structuredClone(a.partial_counties);
  const ts=q.tasks.filter(t=>t.county===proof.county&&t.town===proof.town);assert.equal(ts.length,1);const task=ts[0];
  assert(task.partial_archive_indices.includes(i));assert.equal(task.status,'missing_complete_candidate_returns');
  if(!task.known.includes('other_candidate_record'))task.known.push('other_candidate_record');
