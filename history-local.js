@@ -901,42 +901,66 @@
  function reconcile2026CouncilST(shard,doc){
   const rootUrl='https://vote.cec.gov.tw/2026-local/';
   const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
-  if(shard.year!==2026||shard.publicationStatus!=='provisional'||doc?.year!==2026||doc.schemaVersion!==1||
+  if(shard.year!==2026||shard.publicationStatus!=='provisional'||doc?.year!==2026||![1,2].includes(doc.schemaVersion)||
     doc.publication!=='provisional'||doc.source_index!==rootUrl+'assets/def/tree-compiled.2026-local.min.json'||
     JSON.stringify(doc.fields)!==JSON.stringify(fields)||!Array.isArray(doc.records))return {};
   const scopes={'10007':['彰化县','彰化縣 縣議員選舉',10],'67000':['台南市','臺南市 直轄市議員選舉',13]};
   const isCounts=v=>Array.isArray(v)&&v.length===4&&v.every(n=>Number.isSafeInteger(n)&&n>=0)&&v[1]<=v[0]&&v[2]+v[3]===v[1];
   const convert=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
+  const expanded=doc.schemaVersion===2, countyProofs=new Map();
+  const boundary='https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032154/ch02/type3/gov15/num2/Eg.htm';
+  if(expanded){
+   if(!Array.isArray(doc.county_overviews)||doc.boundary_source!==boundary)return {};
+   for(const p of doc.county_overviews)if(p?.code)countyProofs.set(p.code,countyProofs.has(p.code)?null:p);
+  }
   const out={},records=new Map(),byContest=new Map();
   for(const r of doc.records)if(r?.contest_id)records.set(r.contest_id,records.has(r.contest_id)?null:r);
   for(const row of councilTownViewData(shard,{},convert).districtRows){
    const rows=byContest.get(row.contest_id)||[];rows.push(row);byContest.set(row.contest_id,rows);
   }
   for(const d of shard.contests){
-   const m=/^council:(10007|67000):([0-9]{2})$/.exec(d.contest_id);
+   const m=/^council:([0-9]{5}):([0-9]{2})$/.exec(d.contest_id);
    if(!m||d.election_id!=='2026-council')continue;
-   const [,code,num]=m,[county,title,last]=scopes[code],r=records.get(d.contest_id),rows=byContest.get(d.contest_id);
-   if(!r||!rows?.length||Number(num)<1||Number(num)>last||d.county_name!==county||
-     (code==='67000'&&['06','07','10'].includes(num)))continue;
+   const [,code,num]=m,r=records.get(d.contest_id),rows=byContest.get(d.contest_id);
+   if(!r||!rows?.length||Number(num)<1)continue;
    const suffix={regional:'',plains:'(平地原住民)',mountain:'(山地原住民)'}[d.electorate];
    const url=rootUrl+'zh-TW/ST/'+code+num+'0000000000.html';
+   const countyUrl=rootUrl+'zh-TW/ST/'+code+'000000000000.html';
+   let title;
+   if(expanded){
+    if(Object.hasOwn(scopes,code)||['64000','65000'].includes(code))continue;
+    const p=countyProofs.get(code),match=/^(\S+) (直轄市議員選舉|縣議員選舉|市議員選舉) 選舉概況$/.exec(p?.title??'');
+    const councilType=/^6/.test(code)?'直轄市議員選舉':d.county_name.endsWith('县')?'縣議員選舉':'市議員選舉';
+    const district=p?.districts?.[num];
+    if(!match||convert(match[1])!==d.county_name||match[2]!==councilType||p.url!==countyUrl||
+     !/^[a-f0-9]{64}$/.test(p.sha256||'')||!isCounts(district)||fields.some((f,i)=>d[f]!==district[i]))continue;
+    title=match[1]+' '+match[2];
+   }else{
+    if(!Object.hasOwn(scopes,code))continue;
+    const [county,officialTitle,last]=scopes[code];
+    if(Number(num)>last||d.county_name!==county||(code==='67000'&&['06','07','10'].includes(num))||
+     d.turnout_source?.kind!=='official_cec_election_overview'||d.turnout_source.url!==countyUrl)continue;
+    title=officialTitle;
+   }
    if(suffix===undefined||r.title!==title+' 第'+Number(num)+'選舉區'+suffix+' 選舉概況'||r.url!==url||
      !/^[a-f0-9]{64}$/.test(r.sha256||'')||!isCounts(r.district)||fields.some((f,i)=>d[f]!==r.district[i])||
-     d.turnout_source?.kind!=='official_cec_election_overview'||d.turnout_source.url!==rootUrl+'zh-TW/ST/'+code+'000000000000.html'||
      !r.towns||typeof r.towns!=='object'||Array.isArray(r.towns))continue;
    const valid=new Map(),profiles=[],used=new Set();
    for(const row of rows)valid.set(row.town,(valid.get(row.town)||0)+row.votes);
    const towns=Object.entries(r.towns);
    if(towns.length!==valid.size)continue;
+   const whole=expanded&&towns.length===1&&d.electorate==='regional'&&d.scope_names?.length===1&&
+     doc.whole_towns?.[d.contest_id]===d.scope_names[0]&&convert(towns[0][0]).trim()===d.scope_names[0];
    for(const [label,v] of towns){
     const town=convert(label).trim();
     if(used.has(town)||!valid.has(town)||!isCounts(v)||valid.get(town)!==v[2])break;
     used.add(town);
-    profiles.push({town,...Object.fromEntries(fields.map((f,i)=>[f,v[i]])),source_url:url,source_sha256:r.sha256});
+    profiles.push({town,...Object.fromEntries(fields.map((f,i)=>[f,whole?d[f]:v[i]])),source_url:url,source_sha256:r.sha256});
    }
    if(profiles.length!==valid.size||fields.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))continue;
    out[d.contest_id]={rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:profiles,
-    town_profile_source_url:url,geographic_method:'reconciled_snapshot'};
+    town_profile_source_url:url,...(expanded?{town_profile_total_source_url:countyUrl}:{}),
+    ...(whole?{boundary_source_url:boundary}:{}),geographic_method:whole?'contained_town_scope_identity':'reconciled_snapshot'};
   }
   return out;
  }
@@ -952,7 +976,7 @@
   const supplementary=Object.entries(shard.provenance||{}).filter(([key])=>key.startsWith('taiwanVotesCouncilTown')).flatMap(([,v])=>v.added||[]).find(x=>x.contest_id===id);
   const single=new Set(rows.map(r=>r.town)).size===1&&!supplementary;
   const election=shard.elections.find(e=>e.election_id===contest.election_id);
-  return {[id]:{rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:Object.values(data.districtProfiles).filter(p=>p.contest_id===id&&[p.registered_voters,p.ballots_cast,p.invalid_votes].some(Number.isSafeInteger)),source_url:archive[id]?.source_url||supplementary?.source_url||contest.source_url||election?.source_url,town_profile_source_url:archive[id]?.town_profile_source_url,geographic_method:single?'contained_town_scope_identity':'reconciled_snapshot'}};
+  return {[id]:{rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:Object.values(data.districtProfiles).filter(p=>p.contest_id===id&&[p.registered_voters,p.ballots_cast,p.invalid_votes].some(Number.isSafeInteger)),source_url:archive[id]?.source_url||supplementary?.source_url||contest.source_url||election?.source_url,town_profile_source_url:archive[id]?.town_profile_source_url,geographic_method:archive[id]?.geographic_method||(single?'contained_town_scope_identity':'reconciled_snapshot')}};
  }
  const councilTownCache=new Map();
  async function loadCouncilTownArchive(shard,fetcher=root.fetch){
@@ -965,13 +989,14 @@
   const request=(async()=>{
    if(shard.year===2026){
     const load2026=async(path,verify)=>{try{const r=await fetcher(path);return r.ok?verify(shard,await r.json()):{}}catch(e){return {}}};
-    const [newTaipei,kaohsiung,tainan,st]=await Promise.all([
+    const [newTaipei,kaohsiung,tainan,st,remainingST]=await Promise.all([
      load2026('sources/history-council-town-profiles-2026-new-taipei.json?v=20261203-newtaipei1',reconcile2026CouncilTownProfiles),
      load2026(kaohsiungTownSource+'?v=20261203-kaohsiung1',reconcile2026KaohsiungCouncilTownProfiles),
      load2026('sources/election-2026/results-staging/tainan-council-overview-20261129.json',reconcile2026TainanCouncilTownIdentity),
-     load2026('sources/election-2026/results-staging/council-town-st-20261204.json?v=1',reconcile2026CouncilST)
+     load2026('sources/election-2026/results-staging/council-town-st-20261204.json?v=1',reconcile2026CouncilST),
+     load2026('sources/election-2026/results-staging/council-town-st-remaining-20261204.json?v=1',reconcile2026CouncilST)
     ]);
-    return {...st,...newTaipei,...kaohsiung,...tainan};
+    return {...remainingST,...st,...newTaipei,...kaohsiung,...tainan};
    }
    if(shard.year===1994){
     const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{

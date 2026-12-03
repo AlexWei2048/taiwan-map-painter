@@ -7,7 +7,7 @@ const shard=require('../assets/history-2026.json');
 const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
 const source='council-town-st-20261204.json';
 const doc=require('../sources/election-2026/results-staging/'+source);
-const fetcher=override=>async p=>({ok:true,json:async()=>p.includes(source)&&override?override:require('../'+p.split('?')[0])});
+const fetcher=override=>async p=>({ok:!p.includes('council-town-st-remaining-'),json:async()=>p.includes(source)&&override?override:require('../'+p.split('?')[0])});
 const metric=node=>node.metrics.find(x=>x.key==='town_statistics');
 test('official Changhua and Tainan ST tables fill only the 186 missing district-town profiles',async()=>{
  const o=await C.prepareOptions(shard,'council',{local:L,fetcher:fetcher()});

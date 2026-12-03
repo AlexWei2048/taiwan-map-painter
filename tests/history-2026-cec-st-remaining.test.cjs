@@ -1,0 +1,38 @@
+'use strict';
+const assert=require('node:assert/strict');
+const test=require('node:test');
+const L=require('../history-local.js');
+const C=require('../history-coverage.js');
+const shard=require('../assets/history-2026.json');
+const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+const source='council-town-st-remaining-20261204.json';
+const doc=require('../sources/election-2026/results-staging/'+source);
+const fetcher=override=>async p=>({ok:true,json:async()=>p.includes(source)&&override?override:require('../'+p.split('?')[0])});
+const metric=o=>o.metrics.find(x=>x.key==='town_statistics');
+test('remaining 170 districts reconcile all 663 official district-town groups with no candidate or status changes',async()=>{
+ const o=await C.prepareOptions(shard,'council',{local:L,fetcher:fetcher()}), a=o.councilTown;
+ const remaining=doc.records.map(r=>a[r.contest_id]).filter(Boolean);
+ assert.equal(remaining.length,170);
+ assert.equal(remaining.reduce((n,r)=>n+r.town_profiles.length,0),663);
+ assert.equal(remaining.filter(r=>r.geographic_method==='contained_town_scope_identity').length,54);
+ assert.equal(a['council:10004:01'].geographic_method,'reconciled_snapshot');
+ assert.equal(a['council:10013:16'].geographic_method,'reconciled_snapshot');
+ const countyProof='https://vote.cec.gov.tw/2026-local/zh-TW/ST/09007000000000000.html';
+ assert.equal(a['council:09007:01'].town_profile_total_source_url,countyProof);
+ const all=C.analyze(shard,'council',norm,{...o,county:''});
+ assert.deepEqual([metric(all.all??all).complete,metric(all.all??all).total],[221,221]);
+ const keys=x=>L.councilTownViewData(shard,x,norm).districtRows.map(r=>[r.candidacy_id,r.town,r.votes,r.electorate]);
+ assert.deepEqual(keys(a),keys({}));
+ assert.equal(shard.publicationStatus,'provisional');
+});
+test('remaining archive requires exact county corroboration and does not label split geography as whole',async()=>{
+ const d=structuredClone(doc),r=d.county_overviews.find(x=>x.code==='10004');r.districts['01'][0]++;
+ d.county_overviews.push(structuredClone(d.county_overviews.find(x=>x.code==='10018')));
+ d.whole_towns['council:10004:02']='竹北市';
+ const a=await L.loadCouncilTownArchive(shard,fetcher(d));
+ assert.equal(a['council:10004:01'],undefined);
+ assert.equal(a['council:10018:01'],undefined);
+ assert.equal(a['council:10004:02'].geographic_method,'reconciled_snapshot');
+ assert.equal(a['council:10007:01'].town_profiles.length,3);
+ assert.ok(a['council:63000:01']);
+});
