@@ -12,7 +12,7 @@
  const picker=$('historyByFilters'),pane=el('section','', 'history-result-section by-election-pane');
  pane.id='byElectionPane';pane.hidden=true;pane.setAttribute('aria-labelledby','byElectionTitle');
  $('mapWithKey').before(pane);
- let ctx=null, archive=null, request=0, drawToken=0, graph=null, graphNotes=[], graphLegend=[];
+ let ctx=null, request=0, drawToken=0, graph=null, graphNotes=[], graphLegend=[];
  const geoCache=new Map();
  function el(tag,text='',className=''){const node=document.createElement(tag);if(text)node.textContent=text;if(className)node.className=className;return node}
  function svg(tag,attrs={},text){const node=document.createElementNS(NS,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);if(text)node.textContent=text;return node}
@@ -36,12 +36,6 @@
  }
  const route=()=>ctx&&({mode:'history',office:ctx.office,year:ctx.year,nature:'by-election',byContest:ctx.id||undefined,byTown:ctx.town||undefined});
  const notify=()=>window.dispatchEvent(new Event('site-route-change'));
- function loadArchive(){
-  if(!archive)archive=fetch('assets/history-by-elections.json?v=20261203-by1').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(j=>{
-   const errors=core.validate(j);if(errors.length)throw Error(errors[0]);return j
-  }).catch(e=>{archive=null;throw e});
-  return archive;
- }
  async function open(r,valid=()=>true){
   const token=++request;
   ctx={office:r.office,year:Number(r.year)||null,id:r.byContest||'',town:r.byTown||'',data:null};
@@ -49,7 +43,7 @@
   $('historyNatureBox').hidden=false;picker.hidden=false;pane.hidden=false;document.body.classList.add('by-election-mode');
   picker.replaceChildren();pane.replaceChildren(el('p','正在载入补选资料…','data-help'));graph=null;
   try{
-   const [dataset]=await Promise.all([loadArchive(),mapPromise]);
+   const [dataset]=await Promise.all([window.HistoryLoader.loadByElectionData(),mapPromise]);
    if(token!==request||!valid())return;
    ctx.data=dataset;ctx.year=ctx.year||core.years(dataset,ctx.office)[0]||null;
    const batch=core.contestsFor(dataset,ctx.office,ctx.year),selected=batch.find(c=>c.id===ctx.id);
@@ -270,7 +264,9 @@
   const heading=el('h2',title);heading.id='byElectionTitle';
   const coverage=el('p','','data-help');
   coverage.append('补选数据完整度：已收录 '+totals.knownContests+' 场，其中 '+totals.districtResults+' 场有核对过的选区票表。未收录不等于未举行。',document.createTextNode(' '),link('查看中选会补选目录',indexURL));
-  pane.append(heading,coverage);
+  const openCoverage=button('数据完整度',()=>window.HistoryCoverage.openDialog({nature:'by-election',office:ctx.office,year:ctx.year}));
+  openCoverage.setAttribute('aria-haspopup','dialog');openCoverage.id='byElectionCoverageOpen';
+  pane.append(heading,coverage,openCoverage);
   if(!batch.length){pane.append(el('p','当前年份未收录可确认的补选场次。','data-help'));return}
   const bar=el('div','','data-actions by-election-downloads');
   bar.append(button('导出结果 CSV',()=>save(new Blob([rowsAsCsv(selected?[selected]:batch,town)],{type:'text/csv;charset=utf-8'}),HistoryExport.filename(title)+'.csv')));

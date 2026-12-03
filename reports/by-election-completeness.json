@@ -1,0 +1,2329 @@
+{
+  "schemaVersion": 1,
+  "nature": "by-election",
+  "source": "assets/history-by-elections.json",
+  "updated": "2026-12-03",
+  "catalog": {
+    "universe": "unknown",
+    "sources": [
+      {
+        "subject": "L0",
+        "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+        "count": 28
+      },
+      {
+        "subject": "C1",
+        "source": "https://db.cec.gov.tw/static/elections/list/BEL_C1.json",
+        "count": 1
+      },
+      {
+        "subject": "C2",
+        "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+        "count": 4
+      },
+      {
+        "subject": "T1",
+        "source": "https://db.cec.gov.tw/static/elections/list/BEL_T1.json",
+        "count": 1
+      },
+      {
+        "subject": "T2",
+        "source": "https://db.cec.gov.tw/static/elections/list/BEL_T2.json",
+        "count": 3
+      },
+      {
+        "subject": "D2",
+        "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+        "count": 10
+      }
+    ],
+    "supplemental": 6,
+    "coverage": {
+      "legislative": "partial",
+      "mayor": "partial",
+      "council": "partial",
+      "township": "partial"
+    }
+  },
+  "total": {
+    "known": 53,
+    "tickets": {
+      "checked": 42,
+      "expected": 53
+    },
+    "turnout": {
+      "checked": 42,
+      "expected": 53
+    },
+    "town": {
+      "checked": 25,
+      "expected": 40
+    },
+    "townRecords": 193,
+    "gender": {
+      "checked": 112,
+      "expected": 145
+    },
+    "incumbent": {
+      "checked": 58,
+      "expected": 145
+    },
+    "party": {
+      "checked": 145,
+      "expected": 145
+    },
+    "pendingTasks": 54
+  },
+  "offices": {
+    "legislative": {
+      "known": 28,
+      "tickets": {
+        "checked": 28,
+        "expected": 28
+      },
+      "turnout": {
+        "checked": 28,
+        "expected": 28
+      },
+      "town": {
+        "checked": 24,
+        "expected": 28
+      },
+      "townRecords": 155,
+      "gender": {
+        "checked": 67,
+        "expected": 96
+      },
+      "incumbent": {
+        "checked": 55,
+        "expected": 96
+      },
+      "party": {
+        "checked": 96,
+        "expected": 96
+      },
+      "pendingTasks": 21
+    },
+    "mayor": {
+      "known": 5,
+      "tickets": {
+        "checked": 1,
+        "expected": 5
+      },
+      "turnout": {
+        "checked": 1,
+        "expected": 5
+      },
+      "town": {
+        "checked": 1,
+        "expected": 5
+      },
+      "townRecords": 38,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      },
+      "pendingTasks": 4
+    },
+    "council": {
+      "known": 7,
+      "tickets": {
+        "checked": 7,
+        "expected": 7
+      },
+      "turnout": {
+        "checked": 7,
+        "expected": 7
+      },
+      "town": {
+        "checked": 0,
+        "expected": 7
+      },
+      "townRecords": 0,
+      "gender": {
+        "checked": 23,
+        "expected": 26
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 26
+      },
+      "party": {
+        "checked": 26,
+        "expected": 26
+      },
+      "pendingTasks": 15
+    },
+    "township": {
+      "known": 13,
+      "tickets": {
+        "checked": 6,
+        "expected": 13
+      },
+      "turnout": {
+        "checked": 6,
+        "expected": 13
+      },
+      "town": {
+        "checked": 0,
+        "expected": 0
+      },
+      "townRecords": 0,
+      "gender": {
+        "checked": 19,
+        "expected": 20
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 20
+      },
+      "party": {
+        "checked": 20,
+        "expected": 20
+      },
+      "pendingTasks": 14
+    }
+  },
+  "records": [
+    {
+      "id": "by:township:2025-02-15:台东县:兰嶼鄉",
+      "office": "township",
+      "year": 2025,
+      "date": "2025-02-15",
+      "county": "台东县",
+      "district": "兰嶼鄉",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2025-01-18:南投县:草屯鎮",
+      "office": "township",
+      "year": 2025,
+      "date": "2025-01-18",
+      "county": "南投县",
+      "district": "草屯鎮",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/de22fadf-1983-46ac-ab79-963fcea3e930.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/de22fadf-1983-46ac-ab79-963fcea3e930.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 1,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:township:2025-01-11:屏东县:新埤鄉",
+      "office": "township",
+      "year": 2025,
+      "date": "2025-01-11",
+      "county": "屏东县",
+      "district": "新埤鄉",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/2c85e2f9-78ec-4284-a1e5-07fe715658a0.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/2c85e2f9-78ec-4284-a1e5-07fe715658a0.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:township:2024-07-27:屏东县:長治鄉",
+      "office": "township",
+      "year": 2024,
+      "date": "2024-07-27",
+      "county": "屏东县",
+      "district": "長治鄉",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/45c53ba1-c9db-4f60-a80b-878aff207925.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/45c53ba1-c9db-4f60-a80b-878aff207925.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:council:2024-06-01:台东县:16",
+      "office": "council",
+      "year": 2024,
+      "date": "2024-06-01",
+      "county": "台东县",
+      "district": "第16选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_T2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:council:2024-06-01:新竹县:7",
+      "office": "council",
+      "year": 2024,
+      "date": "2024-06-01",
+      "county": "新竹县",
+      "district": "第7选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_T2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:council:2024-04-13:台中市:15",
+      "office": "council",
+      "year": 2024,
+      "date": "2024-04-13",
+      "county": "台中市",
+      "district": "第15选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_T1.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 5,
+        "expected": 5
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 5
+      },
+      "party": {
+        "checked": 5,
+        "expected": 5
+      }
+    },
+    {
+      "id": "by:council:2024-04-13:宜兰县:4",
+      "office": "council",
+      "year": 2024,
+      "date": "2024-04-13",
+      "county": "宜兰县",
+      "district": "第4选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_T2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 1,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:township:2024-04-13:云林县:虎尾鎮",
+      "office": "township",
+      "year": 2024,
+      "date": "2024-04-13",
+      "county": "云林县",
+      "district": "虎尾鎮",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2024-04-13:云林县:麥寮鄉",
+      "office": "township",
+      "year": 2024,
+      "date": "2024-04-13",
+      "county": "云林县",
+      "district": "麥寮鄉",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2024-04-13:台东县:大武鄉",
+      "office": "township",
+      "year": 2024,
+      "date": "2024-04-13",
+      "county": "台东县",
+      "district": "大武鄉",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2024-04-13:苗栗县:苗栗市",
+      "office": "township",
+      "year": 2024,
+      "date": "2024-04-13",
+      "county": "苗栗县",
+      "district": "苗栗市",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2023-08-05:彰化县:北斗鎮",
+      "office": "township",
+      "year": 2023,
+      "date": "2023-08-05",
+      "county": "彰化县",
+      "district": "北斗鎮",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2023-06-18:花蓮县:富里鄉",
+      "office": "township",
+      "year": 2023,
+      "date": "2023-06-18",
+      "county": "花蓮县",
+      "district": "富里鄉",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:legislative:2023-03-04:南投县:2",
+      "office": "legislative",
+      "year": 2023,
+      "date": "2023-03-04",
+      "county": "南投县",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=1",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=3",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:legislative:2023-01-08:台北市:3",
+      "office": "legislative",
+      "year": 2023,
+      "date": "2023-01-08",
+      "county": "台北市",
+      "district": "第3选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 1,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2022-01-09:台中市:2",
+      "office": "legislative",
+      "year": 2022,
+      "date": "2022-01-09",
+      "county": "台中市",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 5,
+        "expected": 5
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 5
+      },
+      "party": {
+        "checked": 5,
+        "expected": 5
+      }
+    },
+    {
+      "id": "by:council:2020-09-05:新竹县:4",
+      "office": "council",
+      "year": 2020,
+      "date": "2020-09-05",
+      "county": "新竹县",
+      "district": "第4选区",
+      "source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 6,
+        "expected": 6
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 6
+      },
+      "party": {
+        "checked": 6,
+        "expected": 6
+      }
+    },
+    {
+      "id": "by:council:2020-09-05:澎湖县:3",
+      "office": "council",
+      "year": 2020,
+      "date": "2020-09-05",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:township:2020-08-22:屏东县:恆春鎮",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-08-22",
+      "county": "屏东县",
+      "district": "恆春鎮",
+      "source": "https://web.cec.gov.tw/api/file/ee1e17d6-5359-48b5-a1ca-d862e5cc3314.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/ee1e17d6-5359-48b5-a1ca-d862e5cc3314.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/ee1e17d6-5359-48b5-a1ca-d862e5cc3314.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 5,
+        "expected": 5
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 5
+      },
+      "party": {
+        "checked": 5,
+        "expected": 5
+      }
+    },
+    {
+      "id": "by:mayor:2020-08-15:高雄市:all",
+      "office": "mayor",
+      "year": 2020,
+      "date": "2020-08-15",
+      "county": "高雄市",
+      "district": "高雄市",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C1.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/C1/00/4f9c64c708b10bbee8ff568fcc3529b8/C/00_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/C1/00/4f9c64c708b10bbee8ff568fcc3529b8/C/00_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/C1/00/4f9c64c708b10bbee8ff568fcc3529b8/D/64_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 38,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:township:2020-07-11:屏东县:崁頂鄉",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-07-11",
+      "county": "屏东县",
+      "district": "崁頂鄉",
+      "source": "https://web.cec.gov.tw/api/file/1d86a76d-15f9-45c8-9819-d8291a369589.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/1d86a76d-15f9-45c8-9819-d8291a369589.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/1d86a76d-15f9-45c8-9819-d8291a369589.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:township:2020-01-18:屏东县:來義鄉",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-01-18",
+      "county": "屏东县",
+      "district": "來義鄉",
+      "source": "https://web.cec.gov.tw/api/file/39bc145c-c51d-4a90-8297-941cde0166bc.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/39bc145c-c51d-4a90-8297-941cde0166bc.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/39bc145c-c51d-4a90-8297-941cde0166bc.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:council:2019-10-26:花莲县:8",
+      "office": "council",
+      "year": 2019,
+      "date": "2019-10-26",
+      "county": "花莲县",
+      "district": "第8选区",
+      "source": "https://web.cec.gov.tw/api/file/03a08e80-bb30-4451-bfe3-374ea9c7af79.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/03a08e80-bb30-4451-bfe3-374ea9c7af79.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/03a08e80-bb30-4451-bfe3-374ea9c7af79.pdf",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:legislative:2019-03-16:台南市:2",
+      "office": "legislative",
+      "year": 2019,
+      "date": "2019-03-16",
+      "county": "台南市",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf",
+      "townSource": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 14,
+      "gender": {
+        "checked": 0,
+        "expected": 6
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 6
+      },
+      "party": {
+        "checked": 6,
+        "expected": 6
+      }
+    },
+    {
+      "id": "by:legislative:2019-03-16:彰化县:1",
+      "office": "legislative",
+      "year": 2019,
+      "date": "2019-03-16",
+      "county": "彰化县",
+      "district": "第1选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/0071d9cf-1431-4ce7-9606-fbfb74d62577.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/0071d9cf-1431-4ce7-9606-fbfb74d62577.pdf",
+      "townSource": "https://web.cec.gov.tw/api/file/0071d9cf-1431-4ce7-9606-fbfb74d62577.pdf",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 6,
+      "gender": {
+        "checked": 0,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2019-03-16:新北市:3",
+      "office": "legislative",
+      "year": 2019,
+      "date": "2019-03-16",
+      "county": "新北市",
+      "district": "第3选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf",
+      "townSource": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 1,
+      "gender": {
+        "checked": 0,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2019-03-16:金门县:all",
+      "office": "legislative",
+      "year": 2019,
+      "date": "2019-03-16",
+      "county": "金门县",
+      "district": "金门县",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf",
+      "townSource": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 6,
+      "gender": {
+        "checked": 0,
+        "expected": 6
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 6
+      },
+      "party": {
+        "checked": 6,
+        "expected": 6
+      }
+    },
+    {
+      "id": "by:legislative:2019-01-27:台中市:5",
+      "office": "legislative",
+      "year": 2019,
+      "date": "2019-01-27",
+      "county": "台中市",
+      "district": "第5选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
+      "townSource": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 2,
+      "gender": {
+        "checked": 0,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:legislative:2019-01-27:台北市:2",
+      "office": "legislative",
+      "year": 2019,
+      "date": "2019-01-27",
+      "county": "台北市",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
+      "townSource": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 2,
+      "gender": {
+        "checked": 0,
+        "expected": 5
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 5
+      },
+      "party": {
+        "checked": 5,
+        "expected": 5
+      }
+    },
+    {
+      "id": "by:legislative:2015-02-07:南投县:2",
+      "office": "legislative",
+      "year": 2015,
+      "date": "2015-02-07",
+      "county": "南投县",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/0039dea4b54b1d3b3e7dd466c95a7bcc/A/10_008_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/0039dea4b54b1d3b3e7dd466c95a7bcc/A/10_008_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/0039dea4b54b1d3b3e7dd466c95a7bcc/D/10_008_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 7,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2015-02-07:台中市:6",
+      "office": "legislative",
+      "year": 2015,
+      "date": "2015-02-07",
+      "county": "台中市",
+      "district": "第6选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/1f40236d3a3675b4fad3e6c1c8b22ca5/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/1f40236d3a3675b4fad3e6c1c8b22ca5/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/1f40236d3a3675b4fad3e6c1c8b22ca5/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 4,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:legislative:2015-02-07:屏东县:3",
+      "office": "legislative",
+      "year": 2015,
+      "date": "2015-02-07",
+      "county": "屏东县",
+      "district": "第3选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/3bd9ce20362418919a1a1d801fa14fb0/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/3bd9ce20362418919a1a1d801fa14fb0/A/05_000_00_000_0000.json",
+      "townSource": null,
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:legislative:2015-02-07:彰化县:4",
+      "office": "legislative",
+      "year": 2015,
+      "date": "2015-02-07",
+      "county": "彰化县",
+      "district": "第4选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/4945e9265bd7a7dcdb8ef17ffe9e4134/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/4945e9265bd7a7dcdb8ef17ffe9e4134/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/4945e9265bd7a7dcdb8ef17ffe9e4134/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 7,
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:legislative:2015-02-07:苗栗县:2",
+      "office": "legislative",
+      "year": 2015,
+      "date": "2015-02-07",
+      "county": "苗栗县",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/299bfc750d34a49226dd018f36a200b7/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/299bfc750d34a49226dd018f36a200b7/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/299bfc750d34a49226dd018f36a200b7/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 10,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2013-01-26:台中市:2",
+      "office": "legislative",
+      "year": 2013,
+      "date": "2013-01-26",
+      "county": "台中市",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/3e6717538cbdc339051862a62fc2ff79/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/3e6717538cbdc339051862a62fc2ff79/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/3e6717538cbdc339051862a62fc2ff79/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 6,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2011-03-05:台南市:4",
+      "office": "legislative",
+      "year": 2011,
+      "date": "2011-03-05",
+      "county": "台南市",
+      "district": "第4选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/62de5cbd6e38b1ff2f8e71467eda8bbb/A/04_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/62de5cbd6e38b1ff2f8e71467eda8bbb/A/04_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/62de5cbd6e38b1ff2f8e71467eda8bbb/D/04_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 3,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2011-03-05:高雄市:4",
+      "office": "legislative",
+      "year": 2011,
+      "date": "2011-03-05",
+      "county": "高雄市",
+      "district": "第4选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/e85fa4cfd34d20d221626a46ea17a9e4/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/e85fa4cfd34d20d221626a46ea17a9e4/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/e85fa4cfd34d20d221626a46ea17a9e4/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 4,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:legislative:2010-02-27:嘉義县:2",
+      "office": "legislative",
+      "year": 2010,
+      "date": "2010-02-27",
+      "county": "嘉義县",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/a734584ff7bc3ae93057d6c5d17c1e7e/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/a734584ff7bc3ae93057d6c5d17c1e7e/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/a734584ff7bc3ae93057d6c5d17c1e7e/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 10,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:legislative:2010-02-27:新竹县:all",
+      "office": "legislative",
+      "year": 2010,
+      "date": "2010-02-27",
+      "county": "新竹县",
+      "district": "新竹县",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/e65b5f309d918ee677ce68cf80793c82/C/00_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/e65b5f309d918ee677ce68cf80793c82/C/00_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/e65b5f309d918ee677ce68cf80793c82/D/15_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 13,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:legislative:2010-02-27:桃園县:3",
+      "office": "legislative",
+      "year": 2010,
+      "date": "2010-02-27",
+      "county": "桃園县",
+      "district": "第3选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/74996d7fd4d0d59a84ea9b8fa56e4c05/A/01_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/74996d7fd4d0d59a84ea9b8fa56e4c05/A/01_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/74996d7fd4d0d59a84ea9b8fa56e4c05/D/01_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 1,
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 4,
+        "expected": 4
+      }
+    },
+    {
+      "id": "by:legislative:2010-02-27:花蓮县:all",
+      "office": "legislative",
+      "year": 2010,
+      "date": "2010-02-27",
+      "county": "花蓮县",
+      "district": "花蓮县",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/11a1c0827795c0f589952a1573a65351/C/00_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/11a1c0827795c0f589952a1573a65351/C/00_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/11a1c0827795c0f589952a1573a65351/D/15_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 13,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2010-01-09:台东县:all",
+      "office": "legislative",
+      "year": 2010,
+      "date": "2010-01-09",
+      "county": "台东县",
+      "district": "台东县",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/795becf44a82152ca16fa2a698ba5c90/C/00_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/795becf44a82152ca16fa2a698ba5c90/C/00_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/795becf44a82152ca16fa2a698ba5c90/D/10_014_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 16,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2010-01-09:台中县:3",
+      "office": "legislative",
+      "year": 2010,
+      "date": "2010-01-09",
+      "county": "台中县",
+      "district": "第3选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/0a057e47208b29804891675f59f3acd3/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/0a057e47208b29804891675f59f3acd3/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/0a057e47208b29804891675f59f3acd3/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 2,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:legislative:2010-01-09:桃園县:2",
+      "office": "legislative",
+      "year": 2010,
+      "date": "2010-01-09",
+      "county": "桃園县",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/7fe997ed504b7f51484bf53a3a61bdaa/A/01_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/7fe997ed504b7f51484bf53a3a61bdaa/A/01_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/7fe997ed504b7f51484bf53a3a61bdaa/D/01_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 4,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2009-12-05:南投县:1",
+      "office": "legislative",
+      "year": 2009,
+      "date": "2009-12-05",
+      "county": "南投县",
+      "district": "第1选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+      "townSource": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 6,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:legislative:2009-09-26:云林县:2",
+      "office": "legislative",
+      "year": 2009,
+      "date": "2009-09-26",
+      "county": "云林县",
+      "district": "第2选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/f34d7849299f8c8cb750df43a9a7bb8d/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/f34d7849299f8c8cb750df43a9a7bb8d/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/f34d7849299f8c8cb750df43a9a7bb8d/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 9,
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
+      "id": "by:legislative:2009-03-28:台北市:6",
+      "office": "legislative",
+      "year": 2009,
+      "date": "2009-03-28",
+      "county": "台北市",
+      "district": "第6选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/0943d5929e189967c434d70f5ced2ce4/A/01_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/0943d5929e189967c434d70f5ced2ce4/A/01_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/0943d5929e189967c434d70f5ced2ce4/D/01_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 1,
+      "gender": {
+        "checked": 7,
+        "expected": 7
+      },
+      "incumbent": {
+        "checked": 7,
+        "expected": 7
+      },
+      "party": {
+        "checked": 7,
+        "expected": 7
+      }
+    },
+    {
+      "id": "by:legislative:2009-03-14:苗栗县:1",
+      "office": "legislative",
+      "year": 2009,
+      "date": "2009-03-14",
+      "county": "苗栗县",
+      "district": "第1选区",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_L0.json",
+      "catalogSourceType": "official-index",
+      "resultSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/623024330d7a93c7c47bf75d9abe9e6f/A/05_000_00_000_0000.json",
+      "turnoutSource": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/623024330d7a93c7c47bf75d9abe9e6f/A/05_000_00_000_0000.json",
+      "townSource": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/623024330d7a93c7c47bf75d9abe9e6f/D/05_000_00_000_0000.json",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "verified",
+      "towns": 8,
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
+      "id": "by:mayor:2007-05-12:基隆市:all",
+      "office": "mayor",
+      "year": 2007,
+      "date": "2007-05-12",
+      "county": "基隆市",
+      "district": "基隆市",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:mayor:2006-04-01:台东县:all",
+      "office": "mayor",
+      "year": 2006,
+      "date": "2006-04-01",
+      "county": "台东县",
+      "district": "台东县",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:mayor:2003-08-02:花蓮县:all",
+      "office": "mayor",
+      "year": 2003,
+      "date": "2003-08-02",
+      "county": "花蓮县",
+      "district": "花蓮县",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:mayor:1997-03-15:桃園县:all",
+      "office": "mayor",
+      "year": 1997,
+      "date": "1997-03-15",
+      "county": "桃園县",
+      "district": "桃園县",
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+      "catalogSourceType": "official-index",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "by:township:2025-02-15:台东县:兰嶼鄉",
+      "office": "township",
+      "date": "2025-02-15",
+      "county": "台东县",
+      "district": "兰嶼鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+    },
+    {
+      "id": "by:township:2024-04-13:云林县:虎尾鎮",
+      "office": "township",
+      "date": "2024-04-13",
+      "county": "云林县",
+      "district": "虎尾鎮",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+    },
+    {
+      "id": "by:township:2024-04-13:云林县:麥寮鄉",
+      "office": "township",
+      "date": "2024-04-13",
+      "county": "云林县",
+      "district": "麥寮鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+    },
+    {
+      "id": "by:township:2024-04-13:台东县:大武鄉",
+      "office": "township",
+      "date": "2024-04-13",
+      "county": "台东县",
+      "district": "大武鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+    },
+    {
+      "id": "by:township:2024-04-13:苗栗县:苗栗市",
+      "office": "township",
+      "date": "2024-04-13",
+      "county": "苗栗县",
+      "district": "苗栗市",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+    },
+    {
+      "id": "by:township:2023-08-05:彰化县:北斗鎮",
+      "office": "township",
+      "date": "2023-08-05",
+      "county": "彰化县",
+      "district": "北斗鎮",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+    },
+    {
+      "id": "by:township:2023-06-18:花蓮县:富里鄉",
+      "office": "township",
+      "date": "2023-06-18",
+      "county": "花蓮县",
+      "district": "富里鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_D2.json"
+    },
+    {
+      "id": "by:mayor:2007-05-12:基隆市:all",
+      "office": "mayor",
+      "date": "2007-05-12",
+      "county": "基隆市",
+      "district": "基隆市",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
+    },
+    {
+      "id": "by:mayor:2006-04-01:台东县:all",
+      "office": "mayor",
+      "date": "2006-04-01",
+      "county": "台东县",
+      "district": "台东县",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
+    },
+    {
+      "id": "by:mayor:2003-08-02:花蓮县:all",
+      "office": "mayor",
+      "date": "2003-08-02",
+      "county": "花蓮县",
+      "district": "花蓮县",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
+    },
+    {
+      "id": "by:mayor:1997-03-15:桃園县:all",
+      "office": "mayor",
+      "date": "1997-03-15",
+      "county": "桃園县",
+      "district": "桃園县",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json"
+    },
+    {
+      "id": "by:council:2024-06-01:台东县:16",
+      "office": "council",
+      "date": "2024-06-01",
+      "county": "台东县",
+      "district": "第16选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf"
+    },
+    {
+      "id": "by:council:2024-06-01:新竹县:7",
+      "office": "council",
+      "date": "2024-06-01",
+      "county": "新竹县",
+      "district": "第7选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf"
+    },
+    {
+      "id": "by:council:2024-04-13:台中市:15",
+      "office": "council",
+      "date": "2024-04-13",
+      "county": "台中市",
+      "district": "第15选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf"
+    },
+    {
+      "id": "by:council:2024-04-13:宜兰县:4",
+      "office": "council",
+      "date": "2024-04-13",
+      "county": "宜兰县",
+      "district": "第4选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf"
+    },
+    {
+      "id": "by:legislative:2023-03-04:南投县:2",
+      "office": "legislative",
+      "date": "2023-03-04",
+      "county": "南投县",
+      "district": "第2选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=1"
+    },
+    {
+      "id": "by:legislative:2023-01-08:台北市:3",
+      "office": "legislative",
+      "date": "2023-01-08",
+      "county": "台北市",
+      "district": "第3选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1"
+    },
+    {
+      "id": "by:legislative:2022-01-09:台中市:2",
+      "office": "legislative",
+      "date": "2022-01-09",
+      "county": "台中市",
+      "district": "第2选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf"
+    },
+    {
+      "id": "by:council:2020-09-05:新竹县:4",
+      "office": "council",
+      "date": "2020-09-05",
+      "county": "新竹县",
+      "district": "第4选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf"
+    },
+    {
+      "id": "by:council:2020-09-05:澎湖县:3",
+      "office": "council",
+      "date": "2020-09-05",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf"
+    },
+    {
+      "id": "by:council:2019-10-26:花莲县:8",
+      "office": "council",
+      "date": "2019-10-26",
+      "county": "花莲县",
+      "district": "第8选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://web.cec.gov.tw/api/file/03a08e80-bb30-4451-bfe3-374ea9c7af79.pdf"
+    },
+    {
+      "id": "by:legislative:2015-02-07:屏东县:3",
+      "office": "legislative",
+      "date": "2015-02-07",
+      "county": "屏东县",
+      "district": "第3选区",
+      "field": "town",
+      "priority": 3,
+      "source": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/3bd9ce20362418919a1a1d801fa14fb0/A/05_000_00_000_0000.json"
+    },
+    {
+      "id": "by:township:2025-01-18:南投县:草屯鎮",
+      "office": "township",
+      "date": "2025-01-18",
+      "county": "南投县",
+      "district": "草屯鎮",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/de22fadf-1983-46ac-ab79-963fcea3e930.pdf"
+    },
+    {
+      "id": "by:township:2025-01-18:南投县:草屯鎮",
+      "office": "township",
+      "date": "2025-01-18",
+      "county": "南投县",
+      "district": "草屯鎮",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/de22fadf-1983-46ac-ab79-963fcea3e930.pdf"
+    },
+    {
+      "id": "by:township:2025-01-11:屏东县:新埤鄉",
+      "office": "township",
+      "date": "2025-01-11",
+      "county": "屏东县",
+      "district": "新埤鄉",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/2c85e2f9-78ec-4284-a1e5-07fe715658a0.pdf"
+    },
+    {
+      "id": "by:township:2024-07-27:屏东县:長治鄉",
+      "office": "township",
+      "date": "2024-07-27",
+      "county": "屏东县",
+      "district": "長治鄉",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/45c53ba1-c9db-4f60-a80b-878aff207925.pdf"
+    },
+    {
+      "id": "by:council:2024-06-01:台东县:16",
+      "office": "council",
+      "date": "2024-06-01",
+      "county": "台东县",
+      "district": "第16选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf"
+    },
+    {
+      "id": "by:council:2024-06-01:新竹县:7",
+      "office": "council",
+      "date": "2024-06-01",
+      "county": "新竹县",
+      "district": "第7选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf"
+    },
+    {
+      "id": "by:council:2024-04-13:台中市:15",
+      "office": "council",
+      "date": "2024-04-13",
+      "county": "台中市",
+      "district": "第15选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf"
+    },
+    {
+      "id": "by:council:2024-04-13:宜兰县:4",
+      "office": "council",
+      "date": "2024-04-13",
+      "county": "宜兰县",
+      "district": "第4选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf"
+    },
+    {
+      "id": "by:council:2024-04-13:宜兰县:4",
+      "office": "council",
+      "date": "2024-04-13",
+      "county": "宜兰县",
+      "district": "第4选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf"
+    },
+    {
+      "id": "by:legislative:2023-03-04:南投县:2",
+      "office": "legislative",
+      "date": "2023-03-04",
+      "county": "南投县",
+      "district": "第2选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=1"
+    },
+    {
+      "id": "by:legislative:2023-01-08:台北市:3",
+      "office": "legislative",
+      "date": "2023-01-08",
+      "county": "台北市",
+      "district": "第3选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1"
+    },
+    {
+      "id": "by:legislative:2023-01-08:台北市:3",
+      "office": "legislative",
+      "date": "2023-01-08",
+      "county": "台北市",
+      "district": "第3选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1"
+    },
+    {
+      "id": "by:legislative:2022-01-09:台中市:2",
+      "office": "legislative",
+      "date": "2022-01-09",
+      "county": "台中市",
+      "district": "第2选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf"
+    },
+    {
+      "id": "by:council:2020-09-05:新竹县:4",
+      "office": "council",
+      "date": "2020-09-05",
+      "county": "新竹县",
+      "district": "第4选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf"
+    },
+    {
+      "id": "by:council:2020-09-05:澎湖县:3",
+      "office": "council",
+      "date": "2020-09-05",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf"
+    },
+    {
+      "id": "by:township:2020-08-22:屏东县:恆春鎮",
+      "office": "township",
+      "date": "2020-08-22",
+      "county": "屏东县",
+      "district": "恆春鎮",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/ee1e17d6-5359-48b5-a1ca-d862e5cc3314.pdf"
+    },
+    {
+      "id": "by:township:2020-07-11:屏东县:崁頂鄉",
+      "office": "township",
+      "date": "2020-07-11",
+      "county": "屏东县",
+      "district": "崁頂鄉",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/1d86a76d-15f9-45c8-9819-d8291a369589.pdf"
+    },
+    {
+      "id": "by:township:2020-01-18:屏东县:來義鄉",
+      "office": "township",
+      "date": "2020-01-18",
+      "county": "屏东县",
+      "district": "來義鄉",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/39bc145c-c51d-4a90-8297-941cde0166bc.pdf"
+    },
+    {
+      "id": "by:council:2019-10-26:花莲县:8",
+      "office": "council",
+      "date": "2019-10-26",
+      "county": "花莲县",
+      "district": "第8选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/03a08e80-bb30-4451-bfe3-374ea9c7af79.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:台南市:2",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "台南市",
+      "district": "第2选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:台南市:2",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "台南市",
+      "district": "第2选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/328de937-ef41-4deb-9b25-a06c37ceba6d.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:彰化县:1",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "彰化县",
+      "district": "第1选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/0071d9cf-1431-4ce7-9606-fbfb74d62577.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:彰化县:1",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "彰化县",
+      "district": "第1选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/0071d9cf-1431-4ce7-9606-fbfb74d62577.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:新北市:3",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "新北市",
+      "district": "第3选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:新北市:3",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "新北市",
+      "district": "第3选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/86c9b149-f310-4980-9af1-9bd901984c3f.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:金门县:all",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "金门县",
+      "district": "金门县",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf"
+    },
+    {
+      "id": "by:legislative:2019-03-16:金门县:all",
+      "office": "legislative",
+      "date": "2019-03-16",
+      "county": "金门县",
+      "district": "金门县",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/ac3c243d-73f8-4ccb-a36f-c26822521c6b.pdf"
+    },
+    {
+      "id": "by:legislative:2019-01-27:台中市:5",
+      "office": "legislative",
+      "date": "2019-01-27",
+      "county": "台中市",
+      "district": "第5选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf"
+    },
+    {
+      "id": "by:legislative:2019-01-27:台中市:5",
+      "office": "legislative",
+      "date": "2019-01-27",
+      "county": "台中市",
+      "district": "第5选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf"
+    },
+    {
+      "id": "by:legislative:2019-01-27:台北市:2",
+      "office": "legislative",
+      "date": "2019-01-27",
+      "county": "台北市",
+      "district": "第2选区",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf"
+    },
+    {
+      "id": "by:legislative:2019-01-27:台北市:2",
+      "office": "legislative",
+      "date": "2019-01-27",
+      "county": "台北市",
+      "district": "第2选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/67587b28-f21c-412e-bb6d-5d33dd403b15.pdf"
+    },
+    {
+      "id": "by:legislative:2009-12-05:南投县:1",
+      "office": "legislative",
+      "date": "2009-12-05",
+      "county": "南投县",
+      "district": "第1选区",
+      "field": "incumbent",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf"
+    }
+  ]
+}

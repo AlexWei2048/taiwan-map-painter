@@ -115,17 +115,24 @@ def main():
             records.append(c)
             if error:failures.append(error)
     gazettes=json.loads((ROOT/'sources/history-by-election-gazette-returns.json').read_bytes())
-    assert set(gazettes)<= {c['id'] for c in records},'A gazette result lost its catalog identity'
+    indexed_ids={c['id'] for c in records}
+    for id,g in gazettes.items():
+        if id in indexed_ids:continue
+        c=g.get('catalog')
+        assert c and c['id']==id and c['nature']=='by-election' and c['office'] in SUBJECTS.values(), 'A gazette result lost its catalog identity'
+        assert c['source_url'].startswith('https://web.cec.gov.tw/') and c['catalogSourceType']=='supplemental-official-return'
+        records.append({**c,'status':'catalog-only','seats':None,'candidates':None,'turnout':None,'geometry':None})
     for c in records:
         if c['id'] not in gazettes:continue
-        g=gazettes[c['id']]
+        g={k:v for k,v in gazettes[c['id']].items() if k!='catalog'}
         assert valid(g['candidates'],g['turnout']) and sum(r['elected'] for r in g['candidates'])==g['seats']
         if c['status']=='district-results':
             assert sorted((v['number'],v['votes'],v['elected']) for v in c['candidates'])==sorted((v['number'],v['votes'],v['elected']) for v in g['candidates']),c['id']
         c.update(g)
     updated={**old,'updated':a.date,'catalogCoverage':dict.fromkeys(SUBJECTS.values(),'partial'),
              'sourceCatalogs':{k:{'source':u,'count':sum(x==u for x,_ in payload)} for u,k in INDEX.items()},
-             'notes':'已逐项收录中选会网站补选目录的六个相关原始分表。官方网页目录覆盖范围并非全部历年补选；未列不等于未举行。',
+             'notes':'收录中选会网站补选目录的六个相关原始分表，另补收中选会或地方选委会正式结果清册所证实的目录外补选。整个历史范围仍未知；未列不等于未举行。',
+             'supplementalCatalogCount':sum(c.get('catalogSourceType')=='supplemental-official-return' for c in records),
              'contests':sorted(records,key=lambda r:(r['date'],r['id']),reverse=True)}
     old_ids={c['id'] for c in old['contests'] if c['status']=='district-results'}
     assert old_ids <= {c['id'] for c in records if c['status']=='district-results'},'Would drop previously verified result'

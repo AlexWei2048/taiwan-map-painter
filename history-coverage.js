@@ -530,6 +530,69 @@
  }
  emblemDetails?.addEventListener('toggle',showEmblems);
  const statusFilter=$('coverageStatusFilter'),countyFilter=$('coverageCountyFilter');
+ const nature=$('historyCoverageNature'),byYear=$('coverageByYear'),byYearBox=$('coverageByYearBox');
+ const regularStatusOptions=[...statusFilter.options].map(o=>[o.value,o.textContent]);
+ const byStatusOptions=[['','全部状态'],['gaps','仅待补齐'],['missing','场次已确认，票表待补'],['partial','票表已核，投票统计待补'],['core','票表及投票统计已核']];
+ let byReport=null,coverageMode='regular';
+ const link=(label,href)=>{const a=element('a',label);a.href=href;return a};
+ function syncNature(){
+  const isBy=nature?.value==='by-election';
+  const president=select.querySelector('option[value="president"]');
+  if(president){president.hidden=isBy;president.disabled=isBy}
+  if(isBy&&select.value==='president')select.value='mayor';
+  if(byYearBox)byYearBox.hidden=!isBy;
+  const dataHelp=dialog.querySelector(':scope > p.data-help');
+  if(dataHelp)dataHelp.hidden=isBy;
+  const next=isBy?'by-election':'regular';
+  if(coverageMode!==next){coverageMode=next;statusFilter.replaceChildren(...(isBy?byStatusOptions:regularStatusOptions).map(([v,t])=>new Option(t,v)));}
+  return isBy;
+ }
+ function drawByElection(){
+  const report=byReport;if(!report)return;
+  const choice=root.HistoryByElectionCore.coverageSelection(report,{office:select.value,year:byYear.value,county:countyFilter.value,status:statusFilter.value});
+  const stats=choice.stats, scope=element('p',select.options[select.selectedIndex].textContent+' · '+(byYear.value||'所有年份')+(countyFilter.value?' · '+countyFilter.value:''),'data-help');
+  const note=element('p','场次分母只含已核对目录内的场次；完整历史目录的应有数量仍未知。乡镇市区长补选的本级票表已是乡镇结果，不重复计入分乡镇明细。候选人字段只按已收录候选人数评价。','data-help');
+  const cards=element('div',undefined,'coverage-v2-grid');
+  const rows=[['已确认补选场次',{checked:stats.known,expected:null}],['选区候选人票表',stats.tickets],['投票概况',stats.turnout],['分乡镇明细（适用场次）',stats.town],['候选人政党',stats.party],['候选人性别',stats.gender],['当届现任标记',stats.incumbent]];
+  for(const [title,m] of rows){const card=element('div',undefined,'coverage-v2-panel');
+   const label=m.expected===null?m.checked+' 场（应有总量待核）':m.expected===0?'—（无可评价样本）':m.checked+' / '+m.expected+'（'+Math.round(1000*m.checked/m.expected)/10+'%）';
+   card.append(element('h5',title),element('strong',label));cards.append(card)
+  }
+  status.textContent=stats.known?'已确认 '+stats.known+' 场；列出 '+choice.records.length+' 场；历史目录整体覆盖待核。':'当前范围无已确认场次；不判定为未举行。';
+  const counts=element('p','字段缺项按场次分别记录；同年同区有多次补选时保留每一场。','data-help');
+  const tools=element('p',undefined,'data-help');tools.append(link('补选核查报告与待补清单','reports/by-election-completeness.json'));
+  if(!choice.records.length){host.replaceChildren(scope,note,cards,element('p',stats.known?'没有符合当前状态筛选的场次。':'当前范围目录尚未确认，不等于未举行。'),tools);return}
+  const table=element('table',undefined,'coverage-matrix'),head=element('thead'),tr=element('tr'),body=element('tbody');
+  for(const k of ['日期','地区／选区','数据收录与核验','分乡镇明细','候选人字段待核','来源'])tr.append(element('th',k));head.append(tr);table.append(head,body);
+  const stage={missing:'场次已确认，票表待补',partial:'票表已核，投票统计待补',core:'票表及投票统计已核'};
+  for(const r of choice.records){
+   const row=element('tr'),reg=element('td'),source=element('td'),url=root.SiteRouting.format({mode:'history',office:r.office,year:r.year,nature:'by-election',byContest:r.id});
+   reg.append(link(r.district===r.county?r.county:r.county+' · '+r.district,url));
+   for(const [name,ref] of [['官方目录',r.source],['票表',r.resultSource],['投票概况',r.turnoutSource],['乡镇明细',r.townSource]]){
+    if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(ref))continue;
+    if(source.childNodes.length)source.append(' · ');const a=link(name,ref);a.target='_blank';a.rel='noopener noreferrer';source.append(a);
+   }
+   const gaps=[['政党',r.party],['性别',r.gender],['现任',r.incumbent]].filter(([,v])=>v.checked<v.expected).map(([k,v])=>k+' '+(v.expected-v.checked)+'条');
+   const state=element('td',stage[r.status]);state.dataset.byCoverageStatus=r.status;
+   row.append(element('td',r.date),reg,state,element('td',r.town==='verified'?'已对账':r.town==='na'?'不适用（本级即乡镇）':'待补'),element('td',r.tickets==='pending'?'票表未收录，暂不评价':gaps.join('；')||'无缺项'),source);body.append(row);
+  }
+  host.replaceChildren(scope,note,cards,counts,table,tools);
+ }
+ async function refreshByElection({reload=false,selectedYear=null}={}){
+  const token=++request;
+  lastMatrix=null;byReport=null;host.replaceChildren();detail.replaceChildren();
+  status.textContent='正在检查补选档案…';
+  try{
+   const manifest=await root.HistoryLoader.loadByElectionData({refresh:reload});if(token!==request)return;
+   byReport=root.HistoryByElectionCore.completeness(manifest);
+   const prior=selectedYear===null?byYear.value:String(selectedYear),years=root.HistoryByElectionCore.years(manifest,select.value);
+   byYear.replaceChildren(new Option('所有年份',''),...years.map(y=>new Option(y+'年',y)));
+   if(prior&&!years.includes(Number(prior)))byYear.add(new Option(prior+'年（目录未收录）',prior));
+   byYear.value=prior;
+   drawByElection();
+  }catch(e){if(token===request){status.textContent='补选完整度暂不可读，不记为资料缺失。';host.replaceChildren(element('p',e.message,'data-help'))}}
+ }
+
  const matchStatus=(s,v)=>!v||v==='gaps'?(!v||['core','partial','missing','conflict','unknown','partial_verified','error'].includes(s)):s===v;
  function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;draw(office,ys,results);}
  const years=office=>office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
@@ -634,7 +697,20 @@
   const geoReport=await geoPromise;
   if(token!==request)return;lastMatrix={office,ys,results:results.map((r,i)=>applyGeographicReport(r,ys[i],office,geoReport))};filteredDraw();status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
  }
- button.onclick=()=>{select.value=root.History2022View?.office()||'mayor';dialog.showModal();refresh()};
- select.onchange=refresh;$('historyCoverageRetry').onclick=()=>{cache.clear();evidencePromise=null;refresh()};statusFilter.onchange=filteredDraw;countyFilter.oninput=filteredDraw;
+ function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor',year=null}={}){
+  select.value=office;countyFilter.value='';statusFilter.value='';if(nature)nature.value=mode;
+  if(byYear)byYear.value='';
+  if(!dialog.open)dialog.showModal();
+  if(syncNature())refreshByElection({selectedYear:year});else refresh();
+ }
+ api.openDialog=openDialog;
+ button.onclick=()=>openDialog();
+ const refreshMode=()=>{if(syncNature())refreshByElection();else refresh()};
+ if(nature)nature.onchange=refreshMode;if(byYear)byYear.onchange=drawByElection;
+ select.onchange=()=>{if(byYear)byYear.value='';refreshMode()};
+ $('historyCoverageRetry').onclick=()=>{if(syncNature())refreshByElection({reload:true});else {cache.clear();evidencePromise=null;refresh()}};
+ const drawMode=()=>coverageMode==='by-election'?drawByElection():filteredDraw();
+ statusFilter.onchange=drawMode;countyFilter.oninput=drawMode;
+ dialog.addEventListener('click',event=>{if(event.target.closest?.('a[href^="#/history/"]'))dialog.close()});
  dialog.addEventListener('close',()=>{request++});
 })(typeof window==='undefined'?globalThis:window);

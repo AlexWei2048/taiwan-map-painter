@@ -18,10 +18,10 @@ test('catalog-only records never produce invented candidate rows',()=>{const c={
 test('invalid arithmetic is rejected',()=>{const bad={...manifest,contests:[{...mayor,turnout:{...mayor.turnout,valid:1}}]};assert.ok(core.validate(bad).length>0)});
 test('regular and by-election records cannot be mixed',()=>assert.ok(core.validate({...manifest,contests:[{...mayor,nature:'regular'}]}).length>0));
 test('all six official catalogs reconcile to stable archive identifiers',()=>{
- assert.equal(Object.values(manifest.sourceCatalogs).reduce((n,x)=>n+x.count,0),manifest.contests.length);
- assert.equal(new Set(manifest.contests.map(c=>c.officialThemeId)).size,manifest.contests.length);
+ assert.equal(Object.values(manifest.sourceCatalogs).reduce((n,x)=>n+x.count,0)+(manifest.supplementalCatalogCount||0),manifest.contests.length);
+ assert.equal(new Set(manifest.contests.filter(c=>c.officialThemeId).map(c=>c.officialThemeId)).size,manifest.contests.length-(manifest.supplementalCatalogCount||0));
  for(const office of core.offices)assert.ok(core.years(manifest,office).length>0);
- assert.equal(manifest.contests.find(c=>c.office==='council').seats,null);
+ assert.ok(manifest.contests.filter(c=>c.office==='council').every(c=>c.status==='district-results'||c.seats===null));
 });
 test('town returns must reconcile to both the district candidate totals and turnout',()=>{
  const original=manifest.contests.find(c=>c.town_results?.length);
@@ -38,4 +38,32 @@ test('routes identify by-elections without contaminating regular election URLs',
  assert.equal(routing.parse(hash).byTown,'名间乡');
  assert.equal(routing.parse('#/history/president/2024?nature=by-election').nature,undefined);
  assert.equal(routing.parse('#/history/mayor/2022?byContest=bad').byContest,undefined);
+});
+test('by-election completeness counts the event inventory, with field and applicability denominators separated',()=>{
+ const result=core.completeness(manifest);
+ assert.equal(result.catalog.universe,'unknown');
+ assert.equal(result.catalog.sources.length,6);
+ assert.equal(result.total.known,manifest.contests.length);
+ assert.equal(result.total.tickets.checked,result.records.filter(r=>r.tickets==='verified').length);
+ assert.equal(result.total.tickets.expected,result.total.known);
+ assert.equal(result.total.town.expected,result.records.filter(r=>r.town!=='na').length);
+ assert.ok(result.records.filter(r=>r.office==='township').every(r=>r.town==='na'));
+ assert.equal(result.total.gender.expected,manifest.contests.flatMap(c=>c.candidates||[]).length);
+ assert.equal(result.total.pendingTasks,result.tasks.length);
+ assert.ok(result.tasks.some(t=>t.field==='tickets'&&t.priority===1));
+});
+test('coverage does not classify an empty year as not held or make candidate identity missing counts from missing rosters',()=>{
+ const r=core.completeness(manifest);
+ const f=core.coverageSelection(r,{office:'mayor',year:1901});
+ assert.equal(f.catalogStatus,'unverified');
+ assert.equal(f.stats.known,0);
+ assert.equal(f.stats.gender.expected,0);
+ const selected=core.coverageSelection(r,{office:'legislative',year:2023,county:'南投县'});
+ assert.deepEqual(selected.records.map(x=>x.id),[nantou.id]);
+ assert.equal(selected.stats.tickets.checked,1);
+ assert.equal(selected.stats.incumbent.checked,0);
+});
+test('checked-in by-election audit is identical to the shared live calculation',()=>{
+ const audit=require('../reports/by-election-completeness.json');
+ assert.deepEqual(audit,core.completeness(manifest));
 });
