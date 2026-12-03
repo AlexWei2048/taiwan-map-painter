@@ -5,6 +5,8 @@
  const year=c=>Number(c.date.slice(0,4));
  const compareId=(a,b)=>a===b?0:a<b?-1:1;
  const order=(a,b)=>compareId(b.date,a.date)||compareId(a.id,b.id);
+ // Allow one documented national archive catalog entry, not arbitrary non-CEC URLs.
+ const isXindianArchive=(c,url)=>c.id==="by:township:1993-03-13:台北县:新店市"&&c.catalogSourceType==="supplemental-official-return"&&c.status==="catalog-only"&&url==="https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17";
  function validate(manifest){
   const errors=[],ids=new Set();
   if(manifest?.schemaVersion!==1||manifest?.nature!=="by-election"||!Array.isArray(manifest?.contests))return ["不兼容的补选数据"];
@@ -14,8 +16,8 @@
    if(!offices.includes(c.office)||c.nature!=="by-election"||!c.county||!c.district||!Number.isInteger(c.term)||c.term<1||(!(c.status==='catalog-only'&&c.seats===null)&&(!isCount(c.seats)||c.seats<1)))issue("场次基本信息无效");
    if(!/^\d{4}-\d{2}-\d{2}$/.test(c.date)||!Number.isFinite(Date.parse(c.date))||new Date(c.date).toISOString().slice(0,10)!==c.date)issue("投票日期无效");
    // Exact official municipal archive exception for the 2003 Taichung result release.
-   if(typeof c.source_url!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(c.source_url)&&!(c.catalogSourceType==="supplemental-official-return"&&c.source_url==="https://www.taichung.gov.tw/8868/8872/9962/920806")))issue("缺少官方来源");
-   if(c.status==="catalog-only"){if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");const p=c.partial_candidate_returns;if(p!==undefined){const nums=new Set(),names=new Set();if(!p||!Array.isArray(p.rows)||!p.rows.length||typeof p.rosterComplete!=="boolean"||!p.notes||p.expectedCandidates!==null&&(!isCount(p.expectedCandidates)||p.expectedCandidates<p.rows.length)||p.rosterComplete&&p.expectedCandidates!==p.rows.length)issue("部分候选人名录无效");else for(const r of p.rows){if(!r.name||names.has(r.name)||r.number!==null&&(!isCount(r.number)||r.number===0||nums.has(r.number))||r.votes!==null&&!isCount(r.votes)||![null,true,false].includes(r.elected)||![null,"男","女"].includes(r.gender)||r.party!==null&&typeof r.party!=="string"||!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(r.source||""))issue("部分候选人字段或官方来源无效");names.add(r.name);if(r.number!==null)nums.add(r.number)}}continue}
+   if(typeof c.source_url!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(c.source_url)&&!(c.catalogSourceType==="supplemental-official-return"&&c.source_url==="https://www.taichung.gov.tw/8868/8872/9962/920806")&&!isXindianArchive(c,c.source_url)))issue("缺少官方来源");
+   if(c.status==="catalog-only"){if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");const p=c.partial_candidate_returns;if(p!==undefined){const nums=new Set(),names=new Set();if(!p||!Array.isArray(p.rows)||!p.rows.length||typeof p.rosterComplete!=="boolean"||!p.notes||p.expectedCandidates!==null&&(!isCount(p.expectedCandidates)||p.expectedCandidates<p.rows.length)||p.rosterComplete&&p.expectedCandidates!==p.rows.length)issue("部分候选人名录无效");else for(const r of p.rows){if(!r.name||names.has(r.name)||r.number!==null&&(!isCount(r.number)||r.number===0||nums.has(r.number))||r.votes!==null&&!isCount(r.votes)||![null,true,false].includes(r.elected)||![null,"男","女"].includes(r.gender)||r.party!==null&&typeof r.party!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(r.source||"")&&!isXindianArchive(c,r.source)))issue("部分候选人字段或官方来源无效");names.add(r.name);if(r.number!==null)nums.add(r.number)}}continue}
    if(c.status!=="district-results"){issue("未知结果状态");continue}
    if(!Array.isArray(c.candidates)||!c.candidates.length){issue("缺少候选人票表");continue}
    const nums=new Set(),unnumberedNames=new Set();

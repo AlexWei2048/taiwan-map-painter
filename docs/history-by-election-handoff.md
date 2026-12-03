@@ -347,3 +347,9 @@
 - 1983嘉义市长：台湾历史博物馆人物专题明确张博雅当届以无党籍参选并当选，替换百科性别、政党来源；2016年官方授勋新闻独立确认当选。来源 https://women.nmth.gov.tw/?p=20135；https://www.president.gov.tw/NEWS/20341。国史馆档案号006-010901-00007-003（https://tcmb.culture.tw/zh-tw/detail?id=006-010901-00007-003&indexCode=drnh）为1983年7月补选相关文件，原档无法读取，不把相关人员当作候选人。票数及完整名单仍缺。
 - 新线索：1993-03-13台北县新店市长补选。国家档案目录（https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17）索引列当日员工投票公假通知；新店区公所（https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b）列郑贞德任至1993-01-13、卢庆忠代理至03-31、郑三元04-01就任。新闻影像目录（https://catalog.digitalarchives.tw/Organization/List.jsp?CID=48166&CShowPage=1&ShowPage=130）列03-07及03-14选情照片。国家图书馆1994《新店市志》藏品002368288（https://tm.ncl.edu.tw/article?u=006_001_0000408217）仅馆内可阅，1994公报PDF原图未取得；尚无当届选委会公告或完整票表，暂保存线索、不新增正式场次。
 - 1993澎湖县长论文表6仅有既知的42/58%得票率，未取得投票统计；1999云林论文仍仅有目录；2007基隆年报所列分区为2018年定期选举，不套用于补选。2011集集、花坛与2020铜锣的候选人性别尚无新证据。PDF截图失败。核心validate及completeness运行通过，完整度无变化。
+
+
+## 2026-12-03 新店市长补选由线索转为部分收录
+
+- 国家档案索引列民国82年3月13日新店市长补选员工投票公假通知；区公所历任首长确认郑三元4月1日就任，1993年10月15日《远见》明确同年3月国民党候选人郑三元参选；2016年民报人物报道明确许曹德代表民进党参选并落选。依同届1990台北县第11届乡镇市长正式目录定届次。两人性别由跨届选举记录及出版社人物资料核对。国家档案目录检索文字可读，原档未取得；未见当届正式推荐及完整票表，不宣称名录完整或填猜测票数。 来源：https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17；https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b；https://www.gvm.com.tw/article/3185；https://www.peoplemedia.tw/news/484c1ea8-722d-433d-930b-6b8e681b9e47；https://web.cec.gov.tw/tpcec/article/16620。
+- 新增1场、2名部分候选人；完整票表与投票统计均不增加。国家档案作为官方目录依据，只对本场精确ID及URL开放验证例外，重建脚本同步，不放开其他非中选会来源。运行核心validate/completeness及三项反向来源检查通过，新增回归测试尚待CI执行。
