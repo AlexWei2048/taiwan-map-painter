@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 106,
+    "supplemental": 107,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 153,
+    "known": 154,
     "tickets": {
-      "checked": 121,
-      "expected": 153
+      "checked": 122,
+      "expected": 154
     },
     "turnout": {
-      "checked": 111,
-      "expected": 153
+      "checked": 112,
+      "expected": 154
     },
     "town": {
       "checked": 40,
@@ -69,22 +69,22 @@
     "partialTurnoutContests": 3,
     "townRecords": 248,
     "number": {
-      "checked": 394,
-      "expected": 401
+      "checked": 398,
+      "expected": 405
     },
     "gender": {
-      "checked": 395,
-      "expected": 401
+      "checked": 399,
+      "expected": 405
     },
     "incumbent": {
-      "checked": 401,
-      "expected": 401
+      "checked": 405,
+      "expected": 405
     },
     "party": {
-      "checked": 388,
-      "expected": 401
+      "checked": 389,
+      "expected": 405
     },
-    "pendingTasks": 85
+    "pendingTasks": 86
   },
   "offices": {
     "legislative": {
@@ -211,14 +211,14 @@
       "pendingTasks": 27
     },
     "township": {
-      "known": 76,
+      "known": 77,
       "tickets": {
-        "checked": 64,
-        "expected": 76
+        "checked": 65,
+        "expected": 77
       },
       "turnout": {
-        "checked": 60,
-        "expected": 76
+        "checked": 61,
+        "expected": 77
       },
       "town": {
         "checked": 0,
@@ -234,22 +234,22 @@
       "partialTurnoutContests": 1,
       "townRecords": 0,
       "number": {
-        "checked": 212,
-        "expected": 212
+        "checked": 216,
+        "expected": 216
       },
       "gender": {
-        "checked": 208,
-        "expected": 212
+        "checked": 212,
+        "expected": 216
       },
       "incumbent": {
-        "checked": 212,
-        "expected": 212
+        "checked": 216,
+        "expected": 216
       },
       "party": {
-        "checked": 201,
-        "expected": 212
+        "checked": 202,
+        "expected": 216
       },
-      "pendingTasks": 30
+      "pendingTasks": 31
     }
   },
   "records": [
@@ -3261,6 +3261,41 @@
       "party": {
         "checked": 2,
         "expected": 2
+      }
+    },
+    {
+      "id": "by:township:2011-03-05:澎湖县:望安鄉",
+      "office": "township",
+      "year": 2011,
+      "date": "2011-03-05",
+      "county": "澎湖县",
+      "district": "望安鄉",
+      "source": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 4,
+        "expected": 4
+      },
+      "gender": {
+        "checked": 4,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 1,
+        "expected": 4
       }
     },
     {
@@ -6471,6 +6506,16 @@
       "field": "gender",
       "priority": 4,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+    },
+    {
+      "id": "by:township:2011-03-05:澎湖县:望安鄉",
+      "office": "township",
+      "date": "2011-03-05",
+      "county": "澎湖县",
+      "district": "望安鄉",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1"
     },
     {
       "id": "by:township:2008-05-11:台北县:瑞芳鎮",

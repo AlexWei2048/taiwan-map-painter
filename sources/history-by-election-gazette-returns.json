@@ -13525,5 +13525,74 @@
     "winner_source": "https://www.taichung.gov.tw/920874/post",
     "result_source_status": "secondary-primary-pending",
     "source_notes": "台中市政府发布当届选委会完整开票结果及省选委会审定记录，两份官方档案交叉确认日期、三人票数、投票统计、当选人。政府公告的登记参选党籍暂录为政党，正式推荐书尚待核对，不视作最终核验；林清華性别据2002年同选区候选人资料，溫建華性别据2007年同选区选委会实录，楊明性别未核实。7个投票所明细及原始清册待补。"
+  },
+  "by:township:2011-03-05:澎湖县:望安鄉": {
+    "catalog": {
+      "id": "by:township:2011-03-05:澎湖县:望安鄉",
+      "office": "township",
+      "nature": "by-election",
+      "term": 16,
+      "date": "2011-03-05",
+      "county": "澎湖县",
+      "district": "望安鄉",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
+      "catalogSourceType": "supplemental-official-return"
+    },
+    "status": "district-results",
+    "seats": 1,
+    "candidates": [
+      {
+        "number": 1,
+        "name": "許賢德",
+        "gender": "男",
+        "party": "政党资料缺失",
+        "votes": 834,
+        "elected": false,
+        "incumbent": false
+      },
+      {
+        "number": 2,
+        "name": "許文林",
+        "gender": "男",
+        "party": "政党资料缺失",
+        "votes": 135,
+        "elected": false,
+        "incumbent": false
+      },
+      {
+        "number": 3,
+        "name": "許銘軒",
+        "gender": "男",
+        "party": "政党资料缺失",
+        "votes": 232,
+        "elected": false,
+        "incumbent": false
+      },
+      {
+        "number": 4,
+        "name": "葉忠入",
+        "gender": "男",
+        "party": "無黨籍",
+        "votes": 902,
+        "elected": true,
+        "incumbent": false,
+        "party_sources": [
+          "https://ymlee.pixnet.net/blog/posts/3034667491",
+          "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+        ],
+        "party_source_status": "secondary-primary-pending"
+      }
+    ],
+    "turnout": {
+      "electorate": 3932,
+      "ballots": 2135,
+      "valid": 2103,
+      "invalid": 32
+    },
+    "result_source": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
+    "turnout_source": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
+    "source_notes": "澎湖县选委会正式结果清册可读文本：4人票数合计2103，投票2135=2103+32；原表推荐栏均为空，葉忠入无党籍由同期汇编及次级资料交叉支持，其他三人正式推荐仍待核；不采用维基误载的当选票数3190。原PDF截图无法获取。"
   }
 }
