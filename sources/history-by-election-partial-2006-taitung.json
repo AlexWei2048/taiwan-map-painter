@@ -69,5 +69,14 @@
       "computedTurnoutPercent": 38.17
     },
     "notes": "四字段为次级整理页原载，候选人总票与投票总数均可对账；同期媒体确认投票率。未取得独立官方四字段原表，暂不导入正式投票统计。"
-  }
+  },
+  "excludedSources": [
+    {
+      "source": "https://www.taitungcity.gov.tw/archive/article/9/M_ihjOaUv_e1hOe5lDExMy4xNTM3NzU5OTE%3D.xls",
+      "description": "台东市113年统计年报行政组织原始XLS",
+      "sha256": "496f1c6814c07fad7bd5529cbd18eb75df30b72333a4e0698e5220e64e16fa69",
+      "workflowRun": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47067002126",
+      "finding": "工作表3-5为市民代表选举、3-6为市长选举、3-7为里长选举，不是县长选举；不用于县长补选。"
+    }
+  ]
 }
