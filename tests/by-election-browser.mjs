@@ -63,11 +63,11 @@ test('An incomplete catalog is visible on mobile and never treated as non-electi
  await page.locator('#byElectionContest').selectOption(pending.id);
  assert.match(await page.locator('#byElectionResult').textContent(),/已确认场次，候选人票表待补/);
  await page.locator('#byElectionCoverageOpen').click();
- await page.locator('#historyCoverageMatrix [data-by-coverage-status="missing"]').first().waitFor();
+ await page.locator('#historyCoverageMatrix [data-coverage-status="missing"]').first().click();
  assert.equal(await page.locator('#historyCoverageNature').inputValue(),'by-election');
  assert.equal(await page.locator('#coverageByYear').inputValue(),year);
- assert.match(await page.locator('#historyCoverageMatrix').textContent(),/应有总量待核/);
- assert.match(await page.locator('#historyCoverageMatrix').textContent(),/已确认，票表待补/);
+ assert.match(await page.locator('#historyCoverageDetail').textContent(),/应有总量待核/);
+ assert.match(await page.locator('#historyCoverageDetail').textContent(),/缺档|票表待补/);
  await page.locator('#coverageCountyFilter').fill('不存在县');
  assert.match(await page.locator('#historyCoverageMatrix').textContent(),/目录尚未确认，不等于未举行/);
  await page.locator('#coverageCountyFilter').clear();
@@ -130,8 +130,8 @@ test('Verified older votes show up even when the historical boundary and turnout
  assert.match(await result.locator('tbody tr').first().locator('td').first().textContent(),/—/);
  await result.locator('img[alt="当选"]').waitFor();
  await page.locator('#byElectionCoverageOpen').click();
- await page.locator('#historyCoverageMatrix [data-by-coverage-status="partial"]').first().waitFor();
- assert.match(await page.locator('#historyCoverageMatrix').textContent(),/号次 3条/);
+ await page.locator('#historyCoverageMatrix [data-coverage-status="partial"]').first().click();
+ assert.match(await page.locator('#historyCoverageDetail').textContent(),/号次 3条/);
 });
 
 
