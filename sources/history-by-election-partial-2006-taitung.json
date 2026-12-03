@@ -51,5 +51,23 @@
     "ballots": 6021,
     "valid": 5962,
     "invalid": 59
+  },
+  "provisionalCountyTurnout": {
+    "electorate": 178426,
+    "ballots": 68110,
+    "valid": 67575,
+    "invalid": 535,
+    "source": "https://zh.wikipedia.org/wiki/2006年臺東縣縣長補選",
+    "status": "secondary-source-primary-pending",
+    "corroboration": {
+      "source": "https://news.tvbs.com.tw/politics/369267",
+      "reportedTurnoutPercent": 38.17
+    },
+    "checks": {
+      "candidateVotesSum": 67575,
+      "validPlusInvalid": 68110,
+      "computedTurnoutPercent": 38.17
+    },
+    "notes": "四字段为次级整理页原载，候选人总票与投票总数均可对账；同期媒体确认投票率。未取得独立官方四字段原表，暂不导入正式投票统计。"
   }
 }
