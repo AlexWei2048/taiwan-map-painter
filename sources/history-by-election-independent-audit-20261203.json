@@ -1,0 +1,95 @@
+{
+  "checked": "2026-12-03",
+  "period": {
+    "from": "2022-11-27",
+    "to": "2025-06-30",
+    "source": "https://web.cec.gov.tw/api/file/71234bdf-120f-4f3f-94f3-57afc4a6437e.pdf#page=2",
+    "sourceStatus": "official-text-checked-image-unavailable",
+    "scope": "seat totals only; excludes re-elections, village and township representatives",
+    "counts": {
+      "council": {
+        "officialSeats": 4,
+        "databaseSeats": 4,
+        "ids": [
+          "by:council:2024-06-01:台东县:16",
+          "by:council:2024-06-01:新竹县:7",
+          "by:council:2024-04-13:台中市:15",
+          "by:council:2024-04-13:宜兰县:4"
+        ]
+      },
+      "township": {
+        "officialSeats": 12,
+        "databaseSeats": 12,
+        "ids": [
+          "by:township:2025-02-15:台东县:兰嶼鄉",
+          "by:township:2025-01-18:南投县:草屯鎮",
+          "by:township:2025-01-11:屏东县:新埤鄉",
+          "by:township:2024-07-27:屏东县:長治鄉",
+          "by:township:2024-04-13:云林县:虎尾鎮",
+          "by:township:2024-04-13:云林县:麥寮鄉",
+          "by:township:2024-04-13:台东县:大武鄉",
+          "by:township:2024-04-13:苗栗县:苗栗市",
+          "by:township:2023-10-21:桃園市:復興區",
+          "by:township:2023-09-16:金门县:烏坵鄉",
+          "by:township:2023-08-05:彰化县:北斗鎮",
+          "by:township:2023-06-18:花蓮县:富里鄉"
+        ]
+      }
+    }
+  },
+  "taichung": {
+    "id": "by:council:2024-04-13:台中市:15",
+    "source": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf",
+    "precinctCount": 35,
+    "townCount": 29,
+    "electorate": 10851,
+    "voteSums": [
+      {
+        "number": 1,
+        "name": "余俊宏",
+        "votes": 62
+      },
+      {
+        "number": 2,
+        "name": "曾健基",
+        "votes": 76
+      },
+      {
+        "number": 3,
+        "name": "吳軍",
+        "votes": 714
+      },
+      {
+        "number": 4,
+        "name": "林清發",
+        "votes": 388
+      },
+      {
+        "number": 5,
+        "name": "吳建德",
+        "votes": 1060
+      }
+    ],
+    "knownTownVotes": 28,
+    "missingTown": "北區",
+    "note": "Mirror totals match all five candidates, but missing precinct original remains unknown; invalid votes and ballots remain unknown by town."
+  },
+  "leads": [
+    {
+      "description": "2007-04-15 线西乡长补选",
+      "source": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/出版品/97/0970000221009701709b.pdf#page=126",
+      "secondary": "https://wikis.tw/線西鄉",
+      "publication": "https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407",
+      "status": "occurrence supported; official poll date and full return not retrieved; not added"
+    },
+    {
+      "description": "2003年线西乡长补选",
+      "source": "https://www.mingtong.com.tw/hsienhsi/27.htm",
+      "status": "secondary date and name conflict; not added"
+    },
+    {
+      "description": "2007年仁爱乡长补选",
+      "status": "official investigation describes May 2007; polling date and full return not verified; inauguration not treated as polling date"
+    }
+  ]
+}
