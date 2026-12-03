@@ -48,3 +48,16 @@
 .by-election-results input[type=search]{width:100%;margin:10px 0;padding:9px;border:1px solid #dce6dd;border-radius:8px}
 .by-election-mode .export-menu{display:revert!important}
 @media(max-width:600px){.by-election-map-stage .by-election-map-legend{position:static;max-width:none;margin:8px;flex-direction:row}.by-election-map-toolbar{inset:8px 8px auto}.by-election-return{flex-wrap:wrap}.by-election-label-index ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Use ordinary canvas, tooltip, zoom and candidate dialog presentation. */
+.by-election-map-stage.canvas:not(.atlas-mode){height:auto;min-height:0;position:relative;overflow:hidden;background:#fff}
+.by-election-map-stage>svg{position:static;display:block;width:100%;height:auto;touch-action:none}
+.by-election-map-stage .canvas-info{z-index:2;top:14px;left:16px;pointer-events:none}
+.by-election-map-toolbar{inset:44px 12px auto 16px;z-index:3}
+.by-election-navigation.zoom-controls{position:static;margin-left:auto;flex-direction:row;pointer-events:auto}
+.by-election-map-stage .tooltip{z-index:5;pointer-events:none}
+.by-election-map-stage .canvas-bottom{position:relative;inset:auto;display:flex;justify-content:space-between;padding:0 16px 12px}
+.by-election-map-stage path.label-region-highlighted{stroke:#235443!important;stroke-width:2.5!important;filter:brightness(1.12)}
+.by-election-label-index li.number-key-highlighted button{background:#d6ede0;color:#174f3b}
+.by-election-result.number-key-highlighted{background:#f2f8f4}
+.by-election-result h3>button{font-size:inherit;font-weight:inherit;padding:0;background:transparent;border:0;text-align:left}
