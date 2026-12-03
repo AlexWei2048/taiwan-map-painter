@@ -3,7 +3,7 @@
   "county": "高雄市",
   "status": "partial-evidence",
   "checkedOn": "2026-12-03",
-  "notes": "市级总计来自市府统计表，不可拆填至各选区；候选名单为同期登记报道，未取得正式候选人清册，不证明最终参选名单及号次；当选名单来自开票报道，异体字及缺字待官方公告核验。名单顺序并非号次。未获得逐人票数、各区投票统计，不得升级完整度。市府PDF截图访问失败，按可读文本记录。 2026-12-03取得中选会第333次会议资格审定文本与议会官方补选当选人历史名录；正式姓名可交叉核定46人，另1人待核字形。候选人部分资料接入主数据，不将资格审定名单冒充最终完整票表。 本轮补录第5选区第18人蘇峻照（资格审定文本可读，字形原图待核），47名登记名录均有记录。 2026-12-03：逐区登记报道补齐47名性别、26名明确推荐政党；其余21名不将未获推荐或其他政党合并项视为无党籍。官方当选名录核定18名当选，余29名登记人未当选；最终正式号次、得票及区级统计仍缺。",
+  "notes": "市级总计来自市府统计表，不可拆填至各选区；候选名单为同期登记报道，未取得正式候选人清册，不证明最终参选名单及号次；当选名单来自开票报道，异体字及缺字待官方公告核验。名单顺序并非号次。未获得逐人票数、各区投票统计，不得升级完整度。市府PDF截图访问失败，按可读文本记录。 2026-12-03取得中选会第333次会议资格审定文本与议会官方补选当选人历史名录；正式姓名可交叉核定46人，另1人待核字形。候选人部分资料接入主数据，不将资格审定名单冒充最终完整票表。 本轮补录第5选区第18人蘇峻照（资格审定文本可读，字形原图待核），47名登记名录均有记录。 2026-12-03：逐区登记报道补齐47名性别、26名明确推荐政党；其余21名不将未获推荐或其他政党合并项视为无党籍。官方当选名录核定18名当选，余29名登记人未当选；最终正式号次、得票及区级统计仍缺。 2026-12-03：第5選區三名當選人無黨籍補錄，兩名有同期明確報道，一名依全市當選政黨席次完整對賬，仍待正式推薦清冊。當選人18名政黨已知，全部47名候選人政黨已知29名（其中登記階段明確26名）。",
   "sources": {
     "cityStatistics": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221667/158fe76d-9471-474b-926e-011b14c301f7.pdf#page=39",
     "registration": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
@@ -11,7 +11,11 @@
     "council": "https://www.kcc.gov.tw/News_Content.aspx?n=47&s=598",
     "officialWinnerReference": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
     "qualificationReview": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
-    "officialCouncilRoster": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+    "officialCouncilRoster": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+    "independentWinnerReport": "https://www.epochtimes.com/b5/news414_14288.htm",
+    "independentWinnerCrosscheck": "https://www.fhl.net/nbg/netopics/netopics1021593.html",
+    "winnerPartySummary": "https://news.tvbs.com.tw/life/484671",
+    "winnerPartySummaryCrosscheck": "https://www.epochtimes.com/b5/news414_14350.htm"
   },
   "citywide": {
     "eligibleVoters": 980178,
@@ -185,6 +189,24 @@
         "explicitPartyCount": 8,
         "winnerStatusCount": 18,
         "sourceStatus": "secondary-registration-and-official-winner-roster",
+        "finalTicketPending": true
+      },
+      "winnerPartyCrosscheck": {
+        "sourceStatus": "secondary-contemporaneous-and-winner-total-reconciled",
+        "directlyReported": [
+          "蔡武男",
+          "朱挺珊"
+        ],
+        "reconciled": [
+          "李順進"
+        ],
+        "party": "無黨籍",
+        "sources": [
+          "https://www.epochtimes.com/b5/news414_14288.htm",
+          "https://www.fhl.net/nbg/netopics/netopics1021593.html",
+          "https://news.tvbs.com.tw/life/484671",
+          "https://www.epochtimes.com/b5/news414_14350.htm"
+        ],
         "finalTicketPending": true
       }
     },

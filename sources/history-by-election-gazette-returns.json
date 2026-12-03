@@ -12706,11 +12706,11 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 7,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2004-07-18同期報道及全市當選政黨席次核對，補入第五選區3名無黨籍當選人；來源：https://www.epochtimes.com/b5/news414_14288.htm；https://www.fhl.net/nbg/netopics/netopics1021593.html；https://news.tvbs.com.tw/life/484671；https://www.epochtimes.com/b5/news414_14350.htm。不補推票數。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 18,
-        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。另1名姓名原文转录不一致，暂不录入。 另1名候选人官方资格审定文本作蘇峻照，暂录此字形，原图待核；名录覆盖指资格审定人数，不等同最终票表。 2026-12-03：同期完整登记报道逐区列出女性姓名且与男女总人数相符，47人性别据此录入；推荐政党仅录报道明确标注者，其余可能为未获推荐或其他政党，保留未知。议会官方补选当选名录和同期完整当选名单一致，未列入18名当选者的登记人标记未当选；不表示已获得最终正式票表。郭建盟同期登记及开票报道均列台联党，文化记忆库回顾文案称民进党，保留冲突来源，待正式公报。",
+        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。另1名姓名原文转录不一致，暂不录入。 另1名候选人官方资格审定文本作蘇峻照，暂录此字形，原图待核；名录覆盖指资格审定人数，不等同最终票表。 2026-12-03：同期完整登记报道逐区列出女性姓名且与男女总人数相符，47人性别据此录入；推荐政党仅录报道明确标注者，其余可能为未获推荐或其他政党，保留未知。议会官方补选当选名录和同期完整当选名单一致，未列入18名当选者的登记人标记未当选；不表示已获得最终正式票表。郭建盟同期登记及开票报道均列台联党，文化记忆库回顾文案称民进党，保留冲突来源，待正式公报。 2026-12-03：蔡武男、朱挺珊由同期報道明確核為無黨籍；李順進以全部18席當選名單及6/6/3/3政黨席次對賬核為無黨籍，屬次級資料交叉核對，當屆正式推薦清冊待核。",
         "rows": [
           {
             "number": null,
@@ -12730,13 +12730,17 @@
             "number": null,
             "name": "蔡武男",
             "gender": "男",
-            "party": null,
+            "party": "無黨籍",
             "votes": null,
             "elected": true,
             "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "genderSourceStatus": "secondary-registration-count-reconciled"
+            "genderSourceStatus": "secondary-registration-count-reconciled",
+            "partySource": "https://www.epochtimes.com/b5/news414_14288.htm",
+            "partySourceStatus": "secondary-contemporaneous-explicit",
+            "partyCrosscheck": "https://www.fhl.net/nbg/netopics/netopics1021593.html",
+            "partySourceNote": "2004-07-18同期報道明確為無黨籍參選，另一同期評論交叉核對；正式清冊仍待核。"
           },
           {
             "number": null,
@@ -12786,13 +12790,17 @@
             "number": null,
             "name": "李順進",
             "gender": "男",
-            "party": null,
+            "party": "無黨籍",
             "votes": null,
             "elected": true,
             "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "genderSourceStatus": "secondary-registration-count-reconciled"
+            "genderSourceStatus": "secondary-registration-count-reconciled",
+            "partySource": "https://news.tvbs.com.tw/life/484671",
+            "partySourceStatus": "secondary-winner-party-total-reconciled",
+            "partyCrosscheck": "https://www.epochtimes.com/b5/news414_14350.htm",
+            "partySourceNote": "同期完整18名當選人與政黨席次6/6/3/3相互核對：其餘15名已有明確國民黨6、民進黨6、台聯3；另兩名無黨籍蔡武男、朱挺珊有同期直接報道，因此第三名無黨籍為李順進。當屆正式推薦清冊仍待核。"
           },
           {
             "number": null,
@@ -12866,13 +12874,17 @@
             "number": null,
             "name": "朱挺珊",
             "gender": "女",
-            "party": null,
+            "party": "無黨籍",
             "votes": null,
             "elected": true,
             "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "genderSourceStatus": "secondary-registration-count-reconciled"
+            "genderSourceStatus": "secondary-registration-count-reconciled",
+            "partySource": "https://www.epochtimes.com/b5/news414_14288.htm",
+            "partySourceStatus": "secondary-contemporaneous-explicit",
+            "partyCrosscheck": "https://www.fhl.net/nbg/netopics/netopics1021593.html",
+            "partySourceNote": "2004-07-18同期報道明確為無黨籍參選，另一同期評論交叉核對；正式清冊仍待核。"
           },
           {
             "number": null,
