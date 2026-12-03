@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 91,
+    "supplemental": 94,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,38 +46,38 @@
     }
   },
   "total": {
-    "known": 138,
+    "known": 141,
     "tickets": {
-      "checked": 113,
-      "expected": 138
+      "checked": 116,
+      "expected": 141
     },
     "turnout": {
-      "checked": 104,
-      "expected": 138
+      "checked": 107,
+      "expected": 141
     },
     "town": {
       "checked": 39,
       "expected": 75
     },
-    "sourceReviewPending": 7,
+    "sourceReviewPending": 9,
     "townRecords": 241,
     "number": {
-      "checked": 374,
-      "expected": 381
+      "checked": 382,
+      "expected": 389
     },
     "gender": {
-      "checked": 376,
-      "expected": 381
+      "checked": 383,
+      "expected": 389
     },
     "incumbent": {
-      "checked": 381,
-      "expected": 381
+      "checked": 389,
+      "expected": 389
     },
     "party": {
-      "checked": 372,
-      "expected": 381
+      "checked": 380,
+      "expected": 389
     },
-    "pendingTasks": 67
+    "pendingTasks": 70
   },
   "offices": {
     "legislative": {
@@ -183,38 +183,38 @@
       "pendingTasks": 24
     },
     "township": {
-      "known": 63,
+      "known": 66,
       "tickets": {
-        "checked": 59,
-        "expected": 63
+        "checked": 62,
+        "expected": 66
       },
       "turnout": {
-        "checked": 57,
-        "expected": 63
+        "checked": 60,
+        "expected": 66
       },
       "town": {
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 2,
+      "sourceReviewPending": 4,
       "townRecords": 0,
       "number": {
-        "checked": 198,
-        "expected": 198
+        "checked": 206,
+        "expected": 206
       },
       "gender": {
-        "checked": 196,
-        "expected": 198
+        "checked": 203,
+        "expected": 206
       },
       "incumbent": {
-        "checked": 198,
-        "expected": 198
+        "checked": 206,
+        "expected": 206
       },
       "party": {
-        "checked": 191,
-        "expected": 198
+        "checked": 199,
+        "expected": 206
       },
-      "pendingTasks": 13
+      "pendingTasks": 16
     }
   },
   "records": [
@@ -674,6 +674,41 @@
       }
     },
     {
+      "id": "by:township:2023-09-16:金门县:烏坵鄉",
+      "office": "township",
+      "year": 2023,
+      "date": "2023-09-16",
+      "county": "金门县",
+      "district": "烏坵鄉",
+      "source": "https://web.cec.gov.tw/api/file/16cd5fc5-81d2-40d6-90b8-bcfec4834407.pdf",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://web.cec.gov.tw/api/file/16cd5fc5-81d2-40d6-90b8-bcfec4834407.pdf",
+      "turnoutSource": "https://web.cec.gov.tw/api/file/16cd5fc5-81d2-40d6-90b8-bcfec4834407.pdf",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 2,
+        "expected": 2
+      },
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 2,
+        "expected": 2
+      }
+    },
+    {
       "id": "by:township:2023-08-05:彰化县:北斗鎮",
       "office": "township",
       "year": 2023,
@@ -1059,6 +1094,41 @@
       }
     },
     {
+      "id": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-05-16",
+      "county": "苗栗县",
+      "district": "銅鑼鄉",
+      "source": "https://web.cec.gov.tw/mlec/article/51761",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=316884",
+      "turnoutSource": "https://www.cna.com.tw/news/aloc/202005160197.aspx",
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 2,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
+      }
+    },
+    {
       "id": "by:township:2020-04-18:花莲县:壽豐鄉",
       "office": "township",
       "year": 2020,
@@ -1126,6 +1196,41 @@
       "party": {
         "checked": 6,
         "expected": 6
+      }
+    },
+    {
+      "id": "by:township:2020-03-21:苗栗县:南庄鄉",
+      "office": "township",
+      "year": 2020,
+      "date": "2020-03-21",
+      "county": "苗栗县",
+      "district": "南庄鄉",
+      "source": "https://web.cec.gov.tw/mlec/article/30577",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=300710",
+      "turnoutSource": "https://www.cna.com.tw/news/aloc/202003210230.aspx",
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "core",
+      "tickets": "verified",
+      "turnout": "verified",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 3,
+        "expected": 3
       }
     },
     {
@@ -5301,6 +5406,26 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=2"
     },
     {
+      "id": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "office": "township",
+      "date": "2020-05-16",
+      "county": "苗栗县",
+      "district": "銅鑼鄉",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=316884"
+    },
+    {
+      "id": "by:township:2020-03-21:苗栗县:南庄鄉",
+      "office": "township",
+      "date": "2020-03-21",
+      "county": "苗栗县",
+      "district": "南庄鄉",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=300710"
+    },
+    {
       "id": "by:township:2011-10-01:彰化县:花壇鄉",
       "office": "township",
       "date": "2011-10-01",
@@ -5609,6 +5734,16 @@
       "field": "town",
       "priority": 3,
       "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選"
+    },
+    {
+      "id": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "office": "township",
+      "date": "2020-05-16",
+      "county": "苗栗县",
+      "district": "銅鑼鄉",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=316884"
     },
     {
       "id": "by:township:2011-10-01:彰化县:花壇鄉",
