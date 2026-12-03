@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 110,
+    "supplemental": 111,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,24 +46,24 @@
     }
   },
   "total": {
-    "known": 157,
+    "known": 158,
     "tickets": {
       "checked": 124,
-      "expected": 157
+      "expected": 158
     },
     "turnout": {
       "checked": 113,
-      "expected": 157
+      "expected": 158
     },
     "town": {
       "checked": 40,
-      "expected": 77
+      "expected": 78
     },
     "sourceReviewPending": 14,
     "partialRoster": {
-      "contests": 18,
-      "candidates": 66,
-      "knownWinners": 31,
+      "contests": 19,
+      "candidates": 68,
+      "knownWinners": 32,
       "completeRosters": 7
     },
     "partialTurnoutContests": 3,
@@ -84,7 +84,7 @@
       "checked": 394,
       "expected": 411
     },
-    "pendingTasks": 91
+    "pendingTasks": 92
   },
   "offices": {
     "legislative": {
@@ -129,24 +129,24 @@
       "pendingTasks": 14
     },
     "mayor": {
-      "known": 8,
+      "known": 9,
       "tickets": {
         "checked": 8,
-        "expected": 8
+        "expected": 9
       },
       "turnout": {
         "checked": 5,
-        "expected": 8
+        "expected": 9
       },
       "town": {
         "checked": 1,
-        "expected": 8
+        "expected": 9
       },
       "sourceReviewPending": 4,
       "partialRoster": {
-        "contests": 0,
-        "candidates": 0,
-        "knownWinners": 0,
+        "contests": 1,
+        "candidates": 2,
+        "knownWinners": 1,
         "completeRosters": 0
       },
       "partialTurnoutContests": 2,
@@ -167,7 +167,7 @@
         "checked": 31,
         "expected": 31
       },
-      "pendingTasks": 14
+      "pendingTasks": 15
     },
     "council": {
       "known": 35,
@@ -5808,6 +5808,48 @@
       }
     },
     {
+      "id": "by:mayor:1983-12-03:嘉义市:all",
+      "office": "mayor",
+      "year": 1983,
+      "date": "1983-12-03",
+      "county": "嘉义市",
+      "district": "嘉义市",
+      "source": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=3",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "partialRoster": {
+        "count": 2,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=3"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:council:1983-03-26:花莲县:8",
       "office": "council",
       "year": 1983,
@@ -6188,6 +6230,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4"
+    },
+    {
+      "id": "by:mayor:1983-12-03:嘉义市:all",
+      "office": "mayor",
+      "date": "1983-12-03",
+      "county": "嘉义市",
+      "district": "嘉义市",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=3"
     },
     {
       "id": "by:council:1983-03-26:花莲县:8",
