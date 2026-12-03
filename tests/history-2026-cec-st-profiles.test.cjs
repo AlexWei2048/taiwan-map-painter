@@ -1,0 +1,35 @@
+'use strict';
+const assert=require('node:assert/strict');
+const test=require('node:test');
+const L=require('../history-local.js');
+const C=require('../history-coverage.js');
+const shard=require('../assets/history-2026.json');
+const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+const source='council-town-st-20261204.json';
+const doc=require('../sources/election-2026/results-staging/'+source);
+const fetcher=override=>async p=>({ok:true,json:async()=>p.includes(source)&&override?override:require('../'+p.split('?')[0])});
+const metric=node=>node.metrics.find(x=>x.key==='town_statistics');
+test('official Changhua and Tainan ST tables fill only the 186 missing district-town profiles',async()=>{
+ const o=await C.prepareOptions(shard,'council',{local:L,fetcher:fetcher()});
+ const counts=prefix=>Object.entries(o.councilTown).filter(([id])=>id.startsWith(prefix)).map(([,p])=>p.town_profiles.length);
+ const ch=counts('council:10007:'),tn=counts('council:67000:');
+ assert.deepEqual([ch.length,ch.reduce((a,b)=>a+b,0),tn.length,tn.reduce((a,b)=>a+b,0)],[10,78,13,111]);
+ const all=C.analyze(shard,'council',norm,{...o,county:''});
+ assert.deepEqual([metric(all.all??all).complete,metric(all.all??all).total],[51,221]);
+ assert.match(o.councilTown['council:10007:09'].town_profile_source_url,/10007090000000000\.html$/);
+ assert.equal(o.councilTown['council:67000:06'].geographic_method,'contained_town_scope_identity');
+ const rows=a=>L.councilTownViewData(shard,a,norm).districtRows.map(r=>[r.candidacy_id,r.town,r.votes,r.electorate]);
+ assert.deepEqual(rows(o.councilTown),rows({}));
+ assert.equal(shard.publicationStatus,'provisional');
+});
+test('rejects wrong source or electorate, duplicate districts, normalized duplicate towns, and district subtotal drift',async()=>{
+ const d=structuredClone(doc),s=structuredClone(shard),r=id=>d.records.find(x=>x.contest_id===id);
+ r('council:10007:01').url=r('council:10007:02').url;
+ d.records.push(structuredClone(r('council:10007:02')));
+ r('council:10007:03').towns['里外编造镇']=[0,0,0,0];
+ r('council:10007:09').title=r('council:10007:09').title.replace('平地','山地');
+ s.contests.find(c=>c.contest_id==='council:67000:01').registered_voters++;
+ const a=await L.loadCouncilTownArchive(s,fetcher(d));
+ for(const id of ['10007:01','10007:02','10007:03','10007:09','67000:01'])assert.equal(a['council:'+id],undefined);
+ assert.ok(a['council:10007:04']);assert.ok(a['council:67000:06']);
+});

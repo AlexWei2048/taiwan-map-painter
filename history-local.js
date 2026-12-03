@@ -896,6 +896,50 @@
   }
   return out;
  }
+ // The ST source provides turnout for the exact contest/town intersection.
+ // It never replaces the published candidate detail or certifies the result.
+ function reconcile2026CouncilST(shard,doc){
+  const rootUrl='https://vote.cec.gov.tw/2026-local/';
+  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(shard.year!==2026||shard.publicationStatus!=='provisional'||doc?.year!==2026||doc.schemaVersion!==1||
+    doc.publication!=='provisional'||doc.source_index!==rootUrl+'assets/def/tree-compiled.2026-local.min.json'||
+    JSON.stringify(doc.fields)!==JSON.stringify(fields)||!Array.isArray(doc.records))return {};
+  const scopes={'10007':['彰化县','彰化縣 縣議員選舉',10],'67000':['台南市','臺南市 直轄市議員選舉',13]};
+  const isCounts=v=>Array.isArray(v)&&v.length===4&&v.every(n=>Number.isSafeInteger(n)&&n>=0)&&v[1]<=v[0]&&v[2]+v[3]===v[1];
+  const convert=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
+  const out={},records=new Map(),byContest=new Map();
+  for(const r of doc.records)if(r?.contest_id)records.set(r.contest_id,records.has(r.contest_id)?null:r);
+  for(const row of councilTownViewData(shard,{},convert).districtRows){
+   const rows=byContest.get(row.contest_id)||[];rows.push(row);byContest.set(row.contest_id,rows);
+  }
+  for(const d of shard.contests){
+   const m=/^council:(10007|67000):([0-9]{2})$/.exec(d.contest_id);
+   if(!m||d.election_id!=='2026-council')continue;
+   const [,code,num]=m,[county,title,last]=scopes[code],r=records.get(d.contest_id),rows=byContest.get(d.contest_id);
+   if(!r||!rows?.length||Number(num)<1||Number(num)>last||d.county_name!==county||
+     (code==='67000'&&['06','07','10'].includes(num)))continue;
+   const suffix={regional:'',plains:'(平地原住民)',mountain:'(山地原住民)'}[d.electorate];
+   const url=rootUrl+'zh-TW/ST/'+code+num+'0000000000.html';
+   if(suffix===undefined||r.title!==title+' 第'+Number(num)+'選舉區'+suffix+' 選舉概況'||r.url!==url||
+     !/^[a-f0-9]{64}$/.test(r.sha256||'')||!isCounts(r.district)||fields.some((f,i)=>d[f]!==r.district[i])||
+     d.turnout_source?.kind!=='official_cec_election_overview'||d.turnout_source.url!==rootUrl+'zh-TW/ST/'+code+'000000000000.html'||
+     !r.towns||typeof r.towns!=='object'||Array.isArray(r.towns))continue;
+   const valid=new Map(),profiles=[],used=new Set();
+   for(const row of rows)valid.set(row.town,(valid.get(row.town)||0)+row.votes);
+   const towns=Object.entries(r.towns);
+   if(towns.length!==valid.size)continue;
+   for(const [label,v] of towns){
+    const town=convert(label).trim();
+    if(used.has(town)||!valid.has(town)||!isCounts(v)||valid.get(town)!==v[2])break;
+    used.add(town);
+    profiles.push({town,...Object.fromEntries(fields.map((f,i)=>[f,v[i]])),source_url:url,source_sha256:r.sha256});
+   }
+   if(profiles.length!==valid.size||fields.some(f=>profiles.reduce((n,p)=>n+p[f],0)!==d[f]))continue;
+   out[d.contest_id]={rows:rows.map(r=>({...r,ballot_number:r.number})),town_profiles:profiles,
+    town_profile_source_url:url,geographic_method:'reconciled_snapshot'};
+  }
+  return out;
+ }
  // 2026 uses its already validated official-result snapshot, not a second vote archive.
  function councilTownDetail2026(shard,id){
   if(shard.year!==2026)return {};
@@ -921,12 +965,13 @@
   const request=(async()=>{
    if(shard.year===2026){
     const load2026=async(path,verify)=>{try{const r=await fetcher(path);return r.ok?verify(shard,await r.json()):{}}catch(e){return {}}};
-    const [newTaipei,kaohsiung,tainan]=await Promise.all([
+    const [newTaipei,kaohsiung,tainan,st]=await Promise.all([
      load2026('sources/history-council-town-profiles-2026-new-taipei.json?v=20261203-newtaipei1',reconcile2026CouncilTownProfiles),
      load2026(kaohsiungTownSource+'?v=20261203-kaohsiung1',reconcile2026KaohsiungCouncilTownProfiles),
-     load2026('sources/election-2026/results-staging/tainan-council-overview-20261129.json',reconcile2026TainanCouncilTownIdentity)
+     load2026('sources/election-2026/results-staging/tainan-council-overview-20261129.json',reconcile2026TainanCouncilTownIdentity),
+     load2026('sources/election-2026/results-staging/council-town-st-20261204.json?v=1',reconcile2026CouncilST)
     ]);
-    return {...newTaipei,...kaohsiung,...tainan};
+    return {...st,...newTaipei,...kaohsiung,...tainan};
    }
    if(shard.year===1994){
     const [a,b]=await Promise.all(['sources/history-1994-municipal-council-town.json','sources/history-1994-single-town-council.json'].map(async path=>{

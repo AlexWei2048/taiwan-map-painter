@@ -8,7 +8,7 @@ const C=require('../history-coverage.js');
 const shard=require('../assets/history-2026.json');
 const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
 const expected={'06':['安南区',167946,109640,107737,1903],'07':['永康区',195210,122534,120706,1828],'10':['东区',146574,93382,92073,1309]};
-const fetcher=async href=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.resolve(__dirname,'..',href.split('?')[0]),'utf8'))});
+const fetcher=async href=>({ok:!href.includes('council-town-st-'),json:async()=>JSON.parse(await fs.readFile(path.resolve(__dirname,'..',href.split('?')[0]),'utf8'))});
 const target='council:67000:';
 test('three exact whole-town Tainan districts expose existing district turnout without rewriting votes',async()=>{
  const opts=await C.prepareOptions(shard,'council',{local:L,fetcher}),archive=opts.councilTown;
