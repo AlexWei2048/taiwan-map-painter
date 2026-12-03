@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkedAt": "2026-12-03",
-  "basis": "cc530c221964361c155b79f8641ca014282300b7",
+  "basis": "8b7861e7a36223b0b42cdbbfa0d58b9a8cb2ba1f",
   "scope": "全部场次库存筛查；本轮独立重新打开原件文本复审6场，不把其他场次未标待核当作已独立核验。",
   "summary": {
     "known": 155,
@@ -9,13 +9,15 @@
     "supplemental": 108,
     "completeRoster": 123,
     "sourceReviewPending": 13,
-    "rechecked": 16,
+    "rechecked": 19,
     "officialReturnRechecked": 6,
     "officialMeetingRechecked": 2,
     "officialPrecinctRechecked": 2,
     "officialPreliminaryReleaseRechecked": 1,
-    "officialCrossTermIdentityRechecked": 4,
-    "officialMeetingDateRechecked": 1
+    "officialCrossTermIdentityRechecked": 5,
+    "officialMeetingDateRechecked": 1,
+    "officialMeetingScopeRechecked": 1,
+    "officialPublicationIndexRechecked": 1
   },
   "records": [
     {
@@ -1632,8 +1634,16 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-meeting-scope-rechecked",
+      "next": "正式完整候选人票表",
+      "evidence": {
+        "id": "by:township:2007-11-10:高雄县:鳥松鄉",
+        "type": "official-meeting-scope-rechecked",
+        "note": "正式会议记录确认审定26个投开票所；票表仍缺。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/bf67db6c-1704-4b3f-a307-71c519b27e64.pdf#page=1"
+        ]
+      }
     },
     {
       "id": "by:township:2007-10-20:台中县:清水鎮",
@@ -1781,8 +1791,16 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-publication-index-rechecked",
+      "next": "正式完整候选人票表",
+      "evidence": {
+        "id": "by:council:2007-04-15:彰化县:9",
+        "type": "official-publication-index-rechecked",
+        "note": "原始选举实录书目已确认，未取得内页。",
+        "sources": [
+          "https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407"
+        ]
+      }
     },
     {
       "id": "by:township:2007-03-31:屏东县:滿州鄉",
@@ -1794,8 +1812,17 @@
       "resultSource": null,
       "collection": "incomplete-roster",
       "originalSourceReview": "na",
-      "independentReview": "not-rechecked-this-round",
-      "next": "正式完整候选人票表"
+      "independentReview": "official-cross-term-identity-rechecked",
+      "next": "正式完整候选人票表",
+      "evidence": {
+        "id": "by:township:2007-03-31:屏东县:滿州鄉",
+        "type": "official-cross-term-identity-rechecked",
+        "note": "同期任职记录与跨届官方性别清册核对；不等同当届正式结果核验。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf#page=56",
+          "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=4894&pid=10277"
+        ]
+      }
     },
     {
       "id": "by:township:2007-03-31:苗栗县:苑裡鎮",
@@ -2353,29 +2380,49 @@
   "unconfirmedLeads": [
     {
       "place": "台东县成功镇",
-      "note": "中央社2012年报道确认侯武成辞职后补选当选；次级页称2007-04-22，缺当届官方日期与票表，不新增正式场次。",
+      "note": "中央社2012年报道确认侯武成辞职后补选当选；次级页称2007-04-22，缺当届官方日期与票表，不新增正式场次。 监察机构调查报告明确列为补选；准确投票日及完整票表仍待核。",
       "sources": [
         "https://n.yam.com/Article/20120318311267",
         "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉"
-      ]
+      ],
+      "officialOccurrenceSource": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/49900#page=10"
     },
     {
       "place": "南投县仁爱乡",
-      "note": "政大学位论文第165页引乡志确认张子孝2007-05-25补选就职；投票日及票表未取得，不新增正式场次。",
+      "note": "政大学位论文第165页引乡志确认张子孝2007-05-25补选就职；投票日及票表未取得，不新增正式场次。 监察机构调查报告明确列为补选；准确投票日及完整票表仍待核。",
       "sources": [
         "https://ah.lib.nccu.edu.tw/bitstream/140.119/116001/1/900401.pdf#page=165"
-      ]
+      ],
+      "officialOccurrenceSource": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/49900#page=10"
     },
     {
       "county": "花莲县",
       "district": "寿丰乡",
       "status": "date-conflict",
       "source": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=3",
-      "note": "选举实录索引载2007-01-20；次级报道整理载2006-11-04，政府网站转载报道支持两人参选但原页无法打开。待取得原票表厘清日期；不新增正式场次。",
+      "note": "选举实录索引载2007-01-20；次级报道整理载2006-11-04，政府网站转载报道支持两人参选但原页无法打开。待取得原票表厘清日期；不新增正式场次。 监察机构调查报告明确列为补选；准确投票日及完整票表仍待核。",
       "otherSources": [
         "https://zh.wikipedia.org/wiki/2005%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89",
         "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4876&pid=9880"
-      ]
+      ],
+      "officialOccurrenceSource": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/49900#page=10"
+    },
+    {
+      "place": "彰化县线西乡",
+      "term": 15,
+      "officialOccurrenceSource": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/49900#page=10",
+      "publicationSource": "https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407",
+      "isbn": "978-986-01-5982-0",
+      "note": "确认第15届补选发生；次级日期资料指向2007-04-15，正式当选公告原链接及存档无法访问，尚不新增正式场次。",
+      "status": "official-occurrence-date-pending"
+    },
+    {
+      "place": "彰化县溪州乡",
+      "term": 15,
+      "publicationSource": "https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407",
+      "isbn": "978-986-01-5982-0",
+      "note": "选委会原始实录书目明确为补选；确切投票日与票表未取得。",
+      "status": "official-occurrence-date-pending"
     }
   ],
   "exclusions": [
@@ -2393,6 +2440,19 @@
       "source": "https://srda.sinica.edu.tw/file/2d0dbbcd-06d6-4704-bc24-2d1059902305#page=10",
       "target": "http://tpgis.nccu.edu.tw/",
       "note": "研究成果报告第10页载1992至2004、2008至2012年立法机构民代资料含至2013各地缺额补选，最小单位村里；公开站点本轮无法访问。尚未获得任何原始数值，不计入完整度。"
+    },
+    {
+      "source": "https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407",
+      "isbn": "978-986-01-5982-0",
+      "publicationDate": "2008-11",
+      "publisher": "彰化县选举委员会",
+      "target": "彰化縣議會第16屆議員(第9選舉區)補選、彰化縣線西鄉、溪州鄉第15屆鄉長補選、彰化縣第18屆村(里)長補選選舉實錄",
+      "note": "官方送存目录证明出版实录存在，未取得票表；三场目标分别为已收录议员补选及两场尚未纳入的乡长补选。"
+    },
+    {
+      "source": "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/49900#page=10",
+      "target": "2005年底定期选举后15个乡镇长补选名单",
+      "note": "与网站当届场次比对；成功、仁爱、寿丰、线西为待补场次；乌坵需按选委会原公告区分重行选举。报告并非完整补选普查或票表。"
     }
   ]
 }

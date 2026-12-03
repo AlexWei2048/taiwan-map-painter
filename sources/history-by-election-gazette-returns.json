@@ -11224,7 +11224,8 @@
           "鹿港镇"
         ],
         "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
-      }
+      },
+      "source_notes": " 2026-12-03：国家图书馆政府出版品送存目录载彰化县选委会2008年11月出版第16届议员第9选区补选暨线西、溪州乡第15届乡长补选选举实录，ISBN 978-986-01-5982-0，原始书籍内页待取得。https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407"
     }
   },
   "by:council:2008-04-19:屏东县:14": {
@@ -12875,7 +12876,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/0950e718-6033-4c44-a75f-eed5b43ec8c9.pdf#page=2",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "第247次县选委会会议明确2007-11-10完成投票并审定结果；11月16日正式当选公告（高县选一字第0961650365号）列张美瑶、女、中国国民党、5,219票。完整候选人票表及投票统计未取得，不能把当选人票数当有效票总数。公告：https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1；PDF截图访问失败，据官方文本转录。",
+      "source_notes": "第247次县选委会会议明确2007-11-10完成投票并审定结果；11月16日正式当选公告（高县选一字第0961650365号）列张美瑶、女、中国国民党、5,219票。完整候选人票表及投票统计未取得，不能把当选人票数当有效票总数。公告：https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1；PDF截图访问失败，据官方文本转录。 2026-12-03：第246次县选委会会议记录（2007-10-30）第1页明确审定26个投开票所，作为后续查找逐所原始票表的范围依据；不等同实际投票人数。https://web.cec.gov.tw/api/file/bf67db6c-1704-4b3f-a307-71c519b27e64.pdf#page=1",
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
@@ -13234,7 +13235,27 @@
       "source_url": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "屏东县选委会第308次会议审定第15届乡长补选投票日为2007-03-31。同期补选日期汇编 https://chc988.pixnet.net/blog/posts/10024525574 与该日期一致；后续报道确认熊师范补选上任 https://tw.news.yahoo.com/5%E5%B9%B4%E7%B4%A2%E8%B3%84560%E8%90%AC-%E5%89%8D%E6%BB%BF%E5%B7%9E%E9%84%89%E9%95%B7%E8%A2%AB%E8%A8%B4-215005107.html 。当选人、全部票数及投票统计仍待本次正式原件；不混用2009年定期选举。PDF图像访问失败，据可读官方文本。"
+      "source_notes": "屏东县选委会第308次会议审定第15届乡长补选投票日为2007-03-31。同期补选日期汇编 https://chc988.pixnet.net/blog/posts/10024525574 与该日期一致；后续报道确认熊师范补选上任 https://tw.news.yahoo.com/5%E5%B9%B4%E7%B4%A2%E8%B3%84560%E8%90%AC-%E5%89%8D%E6%BB%BF%E5%B7%9E%E9%84%89%E9%95%B7%E8%A2%AB%E8%A8%B4-215005107.html 。当选人、全部票数及投票统计仍待本次正式原件；不混用2009年定期选举。PDF图像访问失败，据可读官方文本。 2026-12-03将已知当选人接入部分名录；县选委会记录补选日，报道明确补选上任、男性身份；历任乡长名录相符，正式推荐及票数待查。 https://news.housefun.com.tw/news/article/147578112429.html 2026-12-03：2007-04-30立法机构网站同期新闻稿明确称熊師範为满州乡长；2009年正式清册核对性别，不引用该届票数或政党。",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "县选委会记录补选日，报道明确补选上任、男性身份；历任乡长名录相符，正式推荐及票数待查。 补充同期任职记录和跨届性别官方依据；当届完整当选公告仍待取得。",
+        "rows": [
+          {
+            "number": null,
+            "name": "熊師範",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
+            "winnerSource": "https://news.housefun.com.tw/news/article/147578112429.html",
+            "genderSource": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf#page=56",
+            "genderSourceStatus": "cross-checked-other-records",
+            "winnerCrosscheck": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=4894&pid=10277"
+          }
+        ]
+      }
     }
   },
   "by:council:2007-12-22:台中市:7": {
