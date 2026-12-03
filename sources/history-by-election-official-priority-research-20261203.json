@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-12-03",
+  "basis": "385b00fddcbd0acae11d8d1ff53a701a852d21e2",
+  "scope": "五场官方目录核心缺口",
+  "records": [
+    {
+      "contestId": "by:mayor:1997-03-15:桃園县:all",
+      "finding": "政大《选举研究》1999年洪永泰论文第6页明确说明使用1997年3月补选全县官方逐投开票所记录，并转录到村里层级；公开论文仅提供汇总统计，不附逐村里数据。表4实际选举结果国民党36.9%、民进党55.3%、新党7.8%，与站内票表四舍五入一致。可向作者所在机构或资料保存单位查询原始数据；未联系。PDF截图访问失败。",
+      "source": "https://jestw.nccu.edu.tw/uploads/paper/tw/1999%20%E6%B4%AA%E6%B0%B8%E6%B3%B0%E3%80%88%E5%82%B3%E7%B5%B1%E8%88%87%E7%8F%BE%E4%BB%A3%EF%BC%9A%E5%85%AB%E5%8D%81%E5%85%AD%E5%B9%B4%E6%A1%83%E5%9C%92%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E9%81%B8%E5%BE%8C%E8%A9%95%E4%BC%B0%E3%80%89.pdf"
+    },
+    {
+      "contestId": "by:mayor:2003-08-02:花蓮县:all",
+      "finding": "同期中央日报与次级整理页均列选举人数256685、投票率55.91%。但中央日报将143511标为有效票，与其逐人票数合计142476不同；次级整理页采用吴国栋26263、总有效142534、无效979、投票143513。两套数据不能混合使用。TVBS 19:45报吴国栋26205、谢深山73711，另篇15:43误将26205写成谢游差额（73710-41508=32202）。2026年地方媒体回顾采用26263，但未注明原表，不独立证明正式结果。",
+      "corroboratedFields": {
+        "electorate": 256685,
+        "reportedTurnoutPercent": 55.91
+      },
+      "alternativeReturn": {
+        "candidateVotes": [
+          26263,
+          749,
+          41508,
+          73710,
+          304
+        ],
+        "electorate": 256685,
+        "ballots": 143513,
+        "valid": 142534,
+        "invalid": 979,
+        "status": "secondary-conflict-pending"
+      },
+      "sources": [
+        "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734",
+        "https://zh.wikipedia.org/wiki/2003年花蓮縣縣長補選",
+        "https://news.tvbs.com.tw/life/406479",
+        "https://news.tvbs.com.tw/life/406513",
+        "https://886.news/archives/356504"
+      ],
+      "notes": "另有县选委会实录索引第25项，确认原始选务实录存在，未取得原件。现行正式票表及完整度不变。"
+    },
+    {
+      "contestId": "by:mayor:2006-04-01:台东县:all",
+      "finding": "继续检索官方统计年报，仅取得此前三个乡的重复资料；无新增乡镇。次级票表待官方核验。",
+      "source": "sources/history-by-election-partial-2006-taitung.json"
+    },
+    {
+      "contestId": "by:mayor:2007-05-12:基隆市:all",
+      "finding": "另一版市府统计年报表3-8明确294184选举人数、5位男性候选人，与已录数据一致。区级表格为2018年定期选举，不能套入2007年补选。",
+      "source": "https://www.klcg.gov.tw/wSite/public/Attachment/022/f1638788726091.pdf#page=31"
+    },
+    {
+      "contestId": "by:council:2024-04-13:台中市:15",
+      "finding": "正式选举实录公开出版目录明确第8页起为候选人得票数一览表，第11页起为政党票数率表，第85页为选举人数确定统计表。ISBN 9786267522110，GPN 1011301095，208页。官方AI语料库有同名条目，但限AI训练使用，未下载或转用于网站；公开全文尚未获得。地方与中央两份公开结果清册一致，仍只含选区级结果。",
+      "sources": [
+        "https://www.govbooks.com.tw/books/144177",
+        "https://taic.moda.gov.tw/datasets/11943314-bcc1-44c5-b053-fd263bba6df6",
+        "https://web.cec.gov.tw/api/file/f61e3cf7-c4ae-41d6-a384-cdeef8aa002f.pdf",
+        "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf"
+      ]
+    }
+  ],
+  "notes": "未获取新增可核验完整票表。本档记录新增证据、待取档案和排除来源，不改正式数据。"
+}
