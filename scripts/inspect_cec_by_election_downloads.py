@@ -86,7 +86,7 @@ except Exception as e:
 # Taitung City official statistical yearbook, administration workbook.
 try:
     city_url='https://www.taitungcity.gov.tw/archive/article/9/M_ihjOaUv_e1hOe5lDExMy4xNTM3NzU5OTE%3D.xls'
-    with urllib.request.urlopen(urllib.request.Request(city_url,headers={'User-Agent':'Mozilla/5.0'}),timeout=35) as resp:
+    with urlopen(Request(city_url,headers={'User-Agent':'Mozilla/5.0'}),timeout=35) as resp:
         city_raw=resp.read(25_000_001)
     if len(city_raw)>25_000_000:raise ValueError('workbook too large')
     (root/'taitung-city-2024-administration.xls').write_bytes(city_raw)
