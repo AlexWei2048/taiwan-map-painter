@@ -37,6 +37,11 @@ on:
       - 'sources/backfill-priority.json'
       - 'sources/backfill-research-ledger.json'
   workflow_dispatch:
+    inputs:
+      refresh_original_sources:
+        description: Fetch missing original-source evidence before replaying the audit
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -54,12 +59,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      # Main pushes replay the reviewed evidence already pinned in the repository.
+      # A requested source-research pass can still fetch evidence before the same checks.
+      - name: Refresh original sources on request
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.refresh_original_sources }}
+        run: |
+          python scripts/fetch_1992_nccu_original_register.py || echo '1992 direct register unavailable; existing coverage remains unchanged'
+          python scripts/fetch_legislative_national_registers.py
+          python scripts/fetch_local_original_registers.py
+          python scripts/collect_local_register_followup.py
       - name: Apply reviewed original-register evidence without replacing later backfills
         run: |
           node scripts/apply_1994_taoyuan_scope_evidence.cjs
           node scripts/apply_1994_taiping_gazette_evidence.cjs
           node scripts/apply_1994_reviewed_town_profiles.cjs
-          node --test tests/history-1994-reviewed-town-profiles.test.cjs tests/history-1994-township-evidence-sync.test.cjs
+          node --test tests/history-completeness-refresh-workflow.test.cjs tests/history-1994-reviewed-town-profiles.test.cjs tests/history-1994-township-evidence-sync.test.cjs
           node scripts/apply_reviewed_rosters_and_electorate.cjs
           node scripts/apply_2002_taipei_adjudication.cjs
           node --test tests/history-reviewed-rosters-electorate.test.cjs tests/history-local-conflict-town-profiles.test.cjs
@@ -67,17 +81,12 @@ jobs:
           node scripts/import_1994_original_return_checks.cjs
           node scripts/adjudicate_penghu_aggregation.cjs
           node --test tests/history-legislative-original-registers.test.cjs
-          python scripts/fetch_1992_nccu_original_register.py || echo '1992 direct register unavailable; existing coverage remains unchanged'
           node scripts/import_legislative_original_rosters.cjs
-          python scripts/fetch_legislative_national_registers.py
           node scripts/import_legislative_national_registers.cjs
           node --test tests/history-local-original-registers.test.cjs tests/history-coverage-aggregate-roster.test.cjs
-          python scripts/fetch_local_original_registers.py
-          python scripts/collect_local_register_followup.py
           node scripts/apply_1998_kinmen_winner_reconciliation.cjs
           node scripts/import_local_original_rosters.cjs
           node scripts/import_1994_township_reviewed_checks.cjs
-          node scripts/import_1994_organization_outcome_checks.cjs
           node scripts/import_1994_organization_outcome_checks.cjs
           node --test tests/history-penghu-aggregation-adjudication.test.cjs
           node --test tests/history-1994-original-returns-integration.test.cjs tests/history-party-coverage.test.cjs tests/history-taipei-adjudication-hsinchu-source.test.cjs
