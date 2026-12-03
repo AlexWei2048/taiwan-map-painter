@@ -184,5 +184,114 @@
     "406": "ea8d6d78f768f439576eeb8d4c7d5ae8438a06b51cd456e21088aaa76fecfc6e",
     "445": "d3e7e32168a79904d70f3d6abed05b839cd2e559385b3d476d66e7641553ce03",
     "446": "ca759eb0e75c24e7d8a116ad4d6fe55e9f67b99d5b87744eaf58c7151031d37b"
+  },
+  "subsequent_after_entry": {
+    "county": "臺中縣",
+    "election_date": "1994-01-29",
+    "supplement_type": "official_gazette_named_candidates_without_returns",
+    "source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
+    "source_locator": "《太平市志》政事篇印刷/PDF第405–406頁，第十二屆太平鄉長敘述及表4-2-3",
+    "corroboration_url": "https://zh.wikipedia.org/wiki/臺中市太平區區長",
+    "validation_note": "官方後修市志明列1994-01-29三名參選人及余振瑩連任結果。並非當屆原始清冊；缺號次、逐人得票、推薦政黨和投票概況，不增加完整票表，不提高核心完整度。",
+    "evidence_tier": "later_official_local_gazette",
+    "winners": [
+      {
+        "town": "太平鄉",
+        "name": "余振瑩",
+        "gender": "男",
+        "incumbent_at_election": true,
+        "incumbent_method": "same_election_incumbent_explicitly_documented",
+        "previous_term_holder": "余振瑩",
+        "votes": null,
+        "ballot_number": null,
+        "party_recommendation": null,
+        "source_url": "https://www.taiping.taichung.gov.tw/981751/981752/981769/1045709",
+        "corroboration_url": "https://zh.wikipedia.org/wiki/臺中市太平區區長",
+        "evidence_notes": "第12屆1994-03-01至1996-08-01，任內改制；任期表支持連任，不代表已取得原始票表。",
+        "gender_source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=406",
+        "gender_source_locator": "表4-2-3：第十一、十二屆鄉長余振瑩，性別欄明列男；同表出生39.05.15，任期79.03.01–83.03.01及83.03.01–85.08.01",
+        "gender_method": "official_local_gazette_explicit_gender_column",
+        "incumbent_source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
+        "incumbent_source_locator": "第405頁當屆投票敘述明載尋求連任的余振瑩勝出，第406頁列任期；並非僅憑前一屆當選推定"
+      }
+    ],
+    "source_sha256": "cfb3dabf7f308d29fb8399a3a4f67ecbfc377b4a4fc08a8ac80f28144cddfd74",
+    "candidate_roster_complete": false,
+    "individual_votes_complete": false,
+    "gazette_named_candidate_count": 3,
+    "gazette_candidate_names": [
+      "余振瑩",
+      "洪皇琳",
+      "謝扶憲"
+    ],
+    "candidate_roster_source": {
+      "source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
+      "source_locator": "第十二屆太平鄉長敘述明列三名參選人，投票日83年1月29日",
+      "report": "reports/1994-taiping-gazette-candidate-evidence-20261202.json"
+    },
+    "prior_roster_evidence": {
+      "source_url": "https://www.taiping.taichung.gov.tw/981751/981752/981769/1045709",
+      "source_locator": "歷任首長表：余振瑩1990年3月至1998年3月任鄉長及改制後市長。",
+      "evidence_tier": "official_term_roster",
+      "validation_note": "歷任首長或履歷證據，非當屆完整選舉結果；現任由相鄰任期推定；未知票數、性別、號次、當屆推薦政黨留空。"
+    },
+    "other_candidates": [
+      {
+        "town": "太平鄉",
+        "name": "洪皇琳",
+        "candidate_stage": "later_official_gazette_election_roster",
+        "elected": false,
+        "votes": null,
+        "ballot_number": null,
+        "party_recommendation": null,
+        "gender": null,
+        "incumbent_at_election": false,
+        "incumbent_method": "same_election_identified_incumbent_is_another_candidate",
+        "incumbent_source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
+        "incumbent_source_locator": "當屆投票敘述明確認定余振瑩為尋求連任的在任鄉長，表4-2-3任期連續覆蓋投票日；非僅依前屆當選或後任履歷推定",
+        "source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
+        "source_locator": "第十二屆太平鄉長三名參選人與余振瑩勝選敘述",
+        "evidence_note": "非當屆原始結果表；姓名與落選、非現任狀態可由當屆敘述確認，號次/票數/性別/推薦政黨均未取得；不將1991國代或後屆參選資料轉填。"
+      },
+      {
+        "town": "太平鄉",
+        "name": "謝扶憲",
+        "candidate_stage": "later_official_gazette_election_roster",
+        "elected": false,
+        "votes": null,
+        "ballot_number": null,
+        "party_recommendation": null,
+        "gender": "男",
+        "incumbent_at_election": false,
+        "incumbent_method": "same_election_identified_incumbent_is_another_candidate",
+        "incumbent_source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
+        "incumbent_source_locator": "當屆投票敘述明確認定余振瑩為尋求連任的在任鄉長，表4-2-3任期連續覆蓋投票日；非僅依前屆當選或後任履歷推定",
+        "source_url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf#page=405",
+        "source_locator": "第十二屆太平鄉長三名參選人與余振瑩勝選敘述",
+        "evidence_note": "非當屆原始結果表；姓名與落選、非現任狀態可由當屆敘述確認。2026-12-03：2002及2010同地同名參選資料均為男，暫以跨屆身份推論補性別；1994當屆性別原件仍缺，其他屆次號次、票數、政黨未轉填。",
+        "gender_source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+        "gender_source_locator": "2002年臺中縣議員第8選舉區（太平市）11號謝扶憲，性別男；2010年太平區頭汴里里長2號同名參選人亦明載男。1994太平市志原始姓名與同一行政區及後兩屆同名選舉記錄交叉核對；非1994年當屆性別原件。",
+        "gender_method": "cross_election_exact_name_same_locality_two_records",
+        "gender_source_record": {
+          "year": 2002,
+          "blob_sha": "12d8a4274254f769cf9446847a3fa30245b8181b",
+          "candidacy_id": "2002-council:台中县:regional:第8选举区:11",
+          "gender": "男",
+          "birth_year": 1956
+        },
+        "gender_corroboration_url": "https://elections.olc.tw/candidates/view/54d9c54f-3e90-49ce-8497-6b30acb5b862",
+        "gender_evidence_tier": "cross_election_identity_inference"
+      }
+    ]
+  },
+  "subsequent_review": {
+    "checked": "2026-12-03",
+    "commit": "f5bee0b0cf0f2ac178633d69da84a92845404464",
+    "scope": "Only 謝扶憲 gender and accompanying provenance; original gazette snapshot remains unchanged",
+    "status": "cross_election_identity_inference_pending_original",
+    "sources": [
+      "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "https://elections.olc.tw/candidates/view/54d9c54f-3e90-49ce-8497-6b30acb5b862"
+    ]
   }
 }
