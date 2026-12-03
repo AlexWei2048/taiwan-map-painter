@@ -64,10 +64,10 @@
  }
  function choose(id,town=''){if(!ctx)return;const changed=id!==ctx.id;ctx.id=id;ctx.town=town;if(changed){ctx.level=null;ctx.candidate='';ctx.party='';resultPage=0;resultParty=''}if(town)ctx.level='town';draw();notify()}
  function openMapResult(c,town=null){
-  if(!ctx)return;const changed=c.id!==ctx.id||ctx.town!==(town?.name||'');if(changed)choose(c.id,town?.name||'');
+  if(!ctx)return;const scopeChanged=c.id!==ctx.id||ctx.town!==(town?.name||'');
   const rows=candidateRows(c,town)||[],p=town?town.turnout:(c.turnout||c.partial_turnout),source=el('span');source.append(official('场次来源',c.source_url));const src=town?(town.ticketSource||c.town_result_source):c.result_source;if(src)source.append(' · ',official('候选人票表',src));
-  const msg=[c.date+' · '+rows.length+' 位候选人 · 按得票数排序',p?'选举人数 '+fmt(p.electorate)+' · 投票人数 '+fmt(p.ballots)+' · 有效票 '+fmt(p.valid)+' · 无效票 '+fmt(p.invalid)+' · 投票率 '+rate(p.reportedTurnoutPercent??(p.electorate>0&&Number.isFinite(p.ballots)?100*p.ballots/p.electorate:null)):'投票统计待补',town?'当地得票；当选依据原选区正式结果。':'',partialTown(town)?partialLabel(town):!c.turnout&&c.partial_turnout?'统计原表待核。':'',c.result_source_status==='secondary-primary-pending'?'票表原件待核。':''].filter(Boolean).join(' · ');
-  History2022View.openByElectionResult({title:region(c)+(town?' · '+n(town.name):'')+' · '+c.date.slice(0,4)+'年 '+labels[c.office]+'补选结果',message:msg,sourceNode:source,rows:rows.map(r=>({number:r.number,name:n(r.name),gender:r.gender,incumbent:r.incumbent,party:partyName(r.party),votes:r.votes,share:r.share,officialWinner:r.elected})),overview:()=>{resultView='overview';draw();notify();pane.querySelector('.by-election-results')?.scrollIntoView({block:'start'})},drilldown:!town&&townRows(c).length?()=>{ctx.level='town';ctx.town='';draw();notify()}:null,back:()=>{if(town)choose(c.id);else{ctx.county='';choose('')}},archive:()=>window.HistoryDiscovery?.openRegion(c.county,{office:c.office,ballot:c.electorate,town:town?.name||''})});
+  const msg=[c.date+' · '+rows.length+' 位候选人 · 按得票数排序',p?'选举人数 '+fmt(p.electorate)+' · 投票人数 '+fmt(p.ballots)+' · 有效票 '+fmt(p.valid)+' · 无效票 '+fmt(p.invalid)+' · 投票率 '+rate(p.reportedTurnoutPercent??(p.electorate>0&&Number.isFinite(p.ballots)?100*p.ballots/p.electorate:null))+' · 有效率 '+rate(p.ballots>0&&Number.isFinite(p.valid)?100*p.valid/p.ballots:null):'投票统计待补',town?'当地得票；当选依据原选区正式结果。':'',partialTown(town)?partialLabel(town):!c.turnout&&c.partial_turnout?'统计原表待核。':'',c.result_source_status==='secondary-primary-pending'?'票表原件待核。':''].filter(Boolean).join(' · ');
+  History2022View.openByElectionResult({title:region(c)+(town?' · '+n(town.name):'')+' · '+c.date.slice(0,4)+'年 '+labels[c.office]+'补选结果',message:msg,sourceNode:source,rows:rows.map(r=>({number:r.number,name:n(r.name),gender:r.gender,incumbent:r.incumbent,party:partyName(r.party),votes:r.votes,share:r.share,officialWinner:r.elected})),overview:()=>{resultView='overview';if(scopeChanged)choose(c.id,town?.name||'');else{draw();notify()}pane.querySelector('.by-election-results')?.scrollIntoView({block:'start'})},drilldown:!town&&townRows(c).length?()=>{ctx.id=c.id;ctx.level='town';ctx.town='';draw();notify()}:null,back:ctx.town||ctx.id||ctx.county?()=>{if(ctx.town)choose(ctx.id);else if(ctx.id&&ctx.level==='town'){ctx.level='district';draw();notify()}else{ctx.county='';choose('')}}:null,archive:()=>window.HistoryDiscovery?.openRegion(c.county,{office:c.office,ballot:c.electorate,town:town?.name||''})});
  }
  const historicYear=d=>d<'2010-12-25'?2008:2012;
  async function areasFor(date){
@@ -324,8 +324,7 @@
    const b=button(caption,action);b.setAttribute('aria-label',aria);b.title=aria;controls.append(b);
   }
   toolbar.append(controls);
-  // Ctrl/command-wheel preserves ordinary scrolling. Pointer drags only
-  // pan a zoomed map and never turn the end of a drag into a region click.
+  // Match ordinary history: scroll-wheel zoom, pointer drag and pinch.
   let drag=null,skipClick=false,pinch=null;const pointers=new Map();
   map.addEventListener('wheel',e=>{
    if(!e.deltaY)return;e.preventDefault();const matrix=map.getScreenCTM();if(!matrix)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());zoom(e.deltaY>0?1.1:1/1.1,p.x,p.y);
