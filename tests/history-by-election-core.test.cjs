@@ -175,3 +175,14 @@ test('early by-election returns retain primary-source follow-up and unresolved t
 test('disputed contemporary tables retain conflicting values and primary-source tasks',()=>{
  const c=manifest.contests.find(x=>x.date==='2011-10-01'&&x.district==='花壇鄉');assert.equal(c.candidates.reduce((s,r)=>s+r.votes,0),18594);assert.equal(c.turnout,null);assert.equal(c.source_conflicts[0].alternative,4131);const report=core.completeness(manifest);for(const id of [c.id,'by:mayor:2003-08-02:花蓮县:all'])assert.ok(report.tasks.some(t=>t.id===id&&t.field==='primary-source'));
 });
+test('2004 Kaohsiung announced council by-election scope is five contests for eighteen seats',()=>{
+ const r=core.contestsFor(manifest,'council',2004).filter(c=>c.county==='高雄市'&&c.date==='2004-07-17');
+ assert.deepEqual(r.map(c=>c.scheduledSeats).sort((a,b)=>a-b),[1,3,3,4,7]);
+ assert.deepEqual(r.filter(c=>c.districtNumber!==null).map(c=>c.districtNumber).sort(),[2,3,4,5]);
+});
+test('2023 Taipei and Nantou by-election files reconcile official town subtotals',()=>{
+ const id=(county,n)=>manifest.contests.find(c=>c.office==='legislative'&&c.date.startsWith('2023')&&c.county===county&&c.districtNumber===n);
+ assert.deepEqual(id('台北市',3).town_results?.map(t=>t.turnout.electorate),[175347,92618]);
+ assert.equal(id('南投县',2).town_results?.length,7);
+ assert.equal(id('南投县',2).town_results?.find(t=>t.name==='名間鄉').turnout.electorate,31284);
+});

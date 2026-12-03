@@ -299,7 +299,43 @@
       "officialTitle": "新竹縣議會第20屆議員第7選舉區缺額補選",
       "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_T2.json",
       "result_source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
+      "town_results": [
+        {
+          "name": "芎林鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "彭信康",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 2178,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "陳星宏",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 4480,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 17371,
+            "ballots": 6721,
+            "valid": 6658,
+            "invalid": 63
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
+      "town_scope_source": "https://web.cec.gov.tw/hccec/article/42827",
+      "source_notes": "当届公告所列选区只覆盖此一个乡镇市区，故该地本类议员的票表和投票概况与选区合计相同；并非新拆分的投开票所数据。"
     },
     {
       "id": "by:council:2024-06-01:台东县:16",
@@ -366,7 +402,61 @@
       "officialTitle": "臺東縣議會第20屆議員第16選舉區缺額補選",
       "source_url": "https://db.cec.gov.tw/static/elections/list/BEL_T2.json",
       "result_source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
+      "town_results": [
+        {
+          "name": "蘭嶼鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "林詩嵐",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 318,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "江鴻亞",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 325,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "希婻・瑪飛淋 Sinan.Mavivo",
+              "gender": "女",
+              "party": "無黨籍",
+              "votes": 352,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "董昌華",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 374,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 3313,
+            "ballots": 1391,
+            "valid": 1369,
+            "invalid": 22
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
+      "town_scope_source": "https://web.cec.gov.tw/ttec/article/42704",
+      "source_notes": "当届公告所列选区只覆盖此一个乡镇市区，故该地本类议员的票表和投票概况与选区合计相同；并非新拆分的投开票所数据。"
     },
     {
       "id": "by:township:2024-04-13:苗栗县:苗栗市",
@@ -680,7 +770,69 @@
       "result_source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
       "winner_source": "https://web.cec.gov.tw/api/file/2ad2e6ba-4a34-4fce-8ed7-9b67d9ad0735.pdf",
-      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf 当届公告所列选区只覆盖此一个乡镇市区，故该地本类议员的票表和投票概况与选区合计相同；并非新拆分的投开票所数据。",
+      "town_results": [
+        {
+          "name": "員山鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "謝萬得",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 988,
+              "elected": false,
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
+              ]
+            },
+            {
+              "number": 2,
+              "name": "藍萬義",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 3763,
+              "elected": false,
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
+              ]
+            },
+            {
+              "number": 3,
+              "name": "黃雯如",
+              "gender": "女",
+              "party": "無黨籍",
+              "votes": 3994,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "劉燦輝",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 58,
+              "elected": false,
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/e421f54e-0628-48ed-927c-8552dd88188c.pdf"
+              ]
+            }
+          ],
+          "turnout": {
+            "electorate": 27547,
+            "ballots": 8872,
+            "valid": 8803,
+            "invalid": 69
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
+      "town_scope_source": "https://web.cec.gov.tw/api/file/13efc882-6b85-4641-a7a6-cf4b935f19cb.pdf#page=1"
     },
     {
       "id": "by:council:2024-04-13:台中市:15",
@@ -957,7 +1109,355 @@
       "result_source": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=1",
       "turnout_source": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=3",
       "officialThemeId": "d53883f5b5b8593f20b22b16890567aa",
-      "officialTitle": "第10屆立法委員南投縣第2選舉區缺額補選"
+      "officialTitle": "第10屆立法委員南投縣第2選舉區缺額補選",
+      "town_results": [
+        {
+          "name": "南投市",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡培慧",
+              "gender": "女",
+              "party": "民主进步党",
+              "votes": 17400,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林明溱",
+              "gender": "男",
+              "party": "中国国民党",
+              "votes": 19016,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "鲁昱君",
+              "gender": "女",
+              "party": "国家公义运动党",
+              "votes": 190,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陈聪鉴",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 596,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 80075,
+            "ballots": 37394,
+            "valid": 37202,
+            "invalid": 192,
+            "issuedNotCast": 1
+          }
+        },
+        {
+          "name": "竹山鎮",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡培慧",
+              "gender": "女",
+              "party": "民主进步党",
+              "votes": 10928,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林明溱",
+              "gender": "男",
+              "party": "中国国民党",
+              "votes": 8364,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "鲁昱君",
+              "gender": "女",
+              "party": "国家公义运动党",
+              "votes": 74,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陈聪鉴",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 280,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 44021,
+            "ballots": 19752,
+            "valid": 19646,
+            "invalid": 106,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "集集鎮",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡培慧",
+              "gender": "女",
+              "party": "民主进步党",
+              "votes": 1911,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林明溱",
+              "gender": "男",
+              "party": "中国国民党",
+              "votes": 2294,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "鲁昱君",
+              "gender": "女",
+              "party": "国家公义运动党",
+              "votes": 24,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陈聪鉴",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 94,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 8812,
+            "ballots": 4356,
+            "valid": 4323,
+            "invalid": 33,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "名間鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡培慧",
+              "gender": "女",
+              "party": "民主进步党",
+              "votes": 7645,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林明溱",
+              "gender": "男",
+              "party": "中国国民党",
+              "votes": 5537,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "鲁昱君",
+              "gender": "女",
+              "party": "国家公义运动党",
+              "votes": 65,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陈聪鉴",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 1344,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 31284,
+            "ballots": 14677,
+            "valid": 14591,
+            "invalid": 86,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "鹿谷鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡培慧",
+              "gender": "女",
+              "party": "民主进步党",
+              "votes": 3244,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林明溱",
+              "gender": "男",
+              "party": "中国国民党",
+              "votes": 3671,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "鲁昱君",
+              "gender": "女",
+              "party": "国家公义运动党",
+              "votes": 20,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陈聪鉴",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 105,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 14708,
+            "ballots": 7077,
+            "valid": 7040,
+            "invalid": 37,
+            "issuedNotCast": 1
+          }
+        },
+        {
+          "name": "水里鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡培慧",
+              "gender": "女",
+              "party": "民主进步党",
+              "votes": 3047,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林明溱",
+              "gender": "男",
+              "party": "中国国民党",
+              "votes": 2995,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "鲁昱君",
+              "gender": "女",
+              "party": "国家公义运动党",
+              "votes": 37,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陈聪鉴",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 89,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 14012,
+            "ballots": 6194,
+            "valid": 6168,
+            "invalid": 26,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "信義鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡培慧",
+              "gender": "女",
+              "party": "民主进步党",
+              "votes": 1043,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林明溱",
+              "gender": "男",
+              "party": "中国国民党",
+              "votes": 1416,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "鲁昱君",
+              "gender": "女",
+              "party": "国家公义运动党",
+              "votes": 11,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陈聪鉴",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 20,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 5500,
+            "ballots": 2514,
+            "valid": 2490,
+            "invalid": 24,
+            "issuedNotCast": 0
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/90ad464c-121c-4827-8ebc-7df3cc055135.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/90ad464c-121c-4827-8ebc-7df3cc055135.pdf",
+      "source_notes": "按中选会投开票所原表的七个行政区小计。信义乡仅为纳入该补选选区的选民。"
     },
     {
       "id": "by:legislative:2023-01-08:台北市:3",
@@ -1020,7 +1520,103 @@
       "turnout_source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1",
       "officialThemeId": "362dd46e41a35dc9bc56093519c24ca7",
       "officialTitle": "第10屆立法委員臺北市第3選舉區缺額補選",
-      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
+      "source_notes": "候选人性别补录依据：https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1 按中选会各村里原表的行政区小计；松山区仅含当届该选区内各里。",
+      "town_results": [
+        {
+          "name": "中山區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "吴怡农",
+              "gender": "男",
+              "party": "民主进步党",
+              "votes": 36896,
+              "elected": false,
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
+              ]
+            },
+            {
+              "number": 2,
+              "name": "王鸿薇",
+              "gender": "女",
+              "party": "中国国民党",
+              "votes": 36052,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "萧赫麟",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 354,
+              "elected": false,
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
+              ]
+            }
+          ],
+          "turnout": {
+            "electorate": 175347,
+            "ballots": 73530,
+            "valid": 73302,
+            "invalid": 228,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "松山區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "吴怡农",
+              "gender": "男",
+              "party": "民主进步党",
+              "votes": 17843,
+              "elected": false,
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
+              ]
+            },
+            {
+              "number": 2,
+              "name": "王鸿薇",
+              "gender": "女",
+              "party": "中国国民党",
+              "votes": 24467,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "萧赫麟",
+              "gender": "男",
+              "party": "无党籍",
+              "votes": 188,
+              "elected": false,
+              "incumbent": false,
+              "gender_sources": [
+                "https://web.cec.gov.tw/api/file/88b2824a-305a-4af8-8bc5-b3bf34b1f6b6.pdf#page=1"
+              ]
+            }
+          ],
+          "turnout": {
+            "electorate": 92618,
+            "ballots": 42625,
+            "valid": 42498,
+            "invalid": 127,
+            "issuedNotCast": 1
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf"
     },
     {
       "id": "by:legislative:2022-01-09:台中市:2",
@@ -1094,7 +1690,301 @@
       "result_source": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf",
       "winner_source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf",
-      "source_notes": "第1号按选委会结果清册录入；中选会会议附件及投开票所得票表使用不同字形，票数皆337。"
+      "source_notes": "第1号按选委会结果清册录入；中选会会议附件及投开票所得票表使用不同字形，票数皆337。 按中选会投开票所原表的五个行政区小计；仅包括当届该选区范围。",
+      "town_results": [
+        {
+          "name": "沙鹿區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "張煥春",
+              "gender": "男",
+              "party": "台灣股票黨",
+              "votes": 87,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林金連",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 156,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "李昇翰",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 173,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林靜儀",
+              "gender": "女",
+              "party": "民主進步黨",
+              "votes": 22025,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "顏寬恒",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 21194,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 73747,
+            "ballots": 43986,
+            "valid": 43635,
+            "invalid": 351,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "龍井區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "張煥春",
+              "gender": "男",
+              "party": "台灣股票黨",
+              "votes": 66,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林金連",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 130,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "李昇翰",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 117,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林靜儀",
+              "gender": "女",
+              "party": "民主進步黨",
+              "votes": 18041,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "顏寬恒",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 17417,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 62196,
+            "ballots": 36030,
+            "valid": 35771,
+            "invalid": 259,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "大肚區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "張煥春",
+              "gender": "男",
+              "party": "台灣股票黨",
+              "votes": 54,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林金連",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 96,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "李昇翰",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 110,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林靜儀",
+              "gender": "女",
+              "party": "民主進步黨",
+              "votes": 13618,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "顏寬恒",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 13136,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 45394,
+            "ballots": 27197,
+            "valid": 27014,
+            "invalid": 183,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "烏日區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "張煥春",
+              "gender": "男",
+              "party": "台灣股票黨",
+              "votes": 62,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林金連",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 148,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "李昇翰",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 124,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林靜儀",
+              "gender": "女",
+              "party": "民主進步黨",
+              "votes": 19078,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "顏寬恒",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 15133,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 61395,
+            "ballots": 34770,
+            "valid": 34545,
+            "invalid": 225,
+            "issuedNotCast": 0
+          }
+        },
+        {
+          "name": "霧峰區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "張煥春",
+              "gender": "男",
+              "party": "台灣股票黨",
+              "votes": 68,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林金連",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 103,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "李昇翰",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 93,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "林靜儀",
+              "gender": "女",
+              "party": "民主進步黨",
+              "votes": 15990,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "顏寬恒",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 14032,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 53253,
+            "ballots": 30463,
+            "valid": 30286,
+            "invalid": 177,
+            "issuedNotCast": 1
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/6c58cafe-9622-4d33-a1c6-793a61bc19d2.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/6c58cafe-9622-4d33-a1c6-793a61bc19d2.pdf"
     },
     {
       "id": "by:council:2020-09-05:澎湖县:3",
@@ -1147,7 +2037,52 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
+      "town_results": [
+        {
+          "name": "白沙鄉",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "吳龍河",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 643,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "陳定國",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 801,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "宋昀芝",
+              "gender": "女",
+              "party": "無黨籍",
+              "votes": 1881,
+              "elected": true,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 8393,
+            "ballots": 3376,
+            "valid": 3325,
+            "invalid": 51
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
+      "town_scope_source": "https://web.cec.gov.tw/api/file/e75aee20-d0ce-479b-9027-608dc033ad21.pdf#page=1",
+      "source_notes": "当届公告所列选区只覆盖此一个乡镇市区，故该地本类议员的票表和投票概况与选区合计相同；并非新拆分的投开票所数据。"
     },
     {
       "id": "by:council:2020-09-05:新竹县:4",
@@ -1227,7 +2162,79 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
+      "town_results": [
+        {
+          "name": "關西鎮",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "徐瑜新",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 3587,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "李常棟",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 678,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "吳發勝",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1291,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "陳玉蟾",
+              "gender": "女",
+              "party": "時代力量",
+              "votes": 366,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 5,
+              "name": "彭兆銘",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 951,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 6,
+              "name": "黃源慶",
+              "gender": "男",
+              "party": "民主進步黨",
+              "votes": 2768,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 23127,
+            "ballots": 9726,
+            "valid": 9641,
+            "invalid": 85
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
+      "town_scope_source": "https://web.cec.gov.tw/api/file/e75aee20-d0ce-479b-9027-608dc033ad21.pdf#page=1",
+      "source_notes": "当届公告所列选区只覆盖此一个乡镇市区，故该地本类议员的票表和投票概况与选区合计相同；并非新拆分的投开票所数据。"
     },
     {
       "id": "by:township:2020-08-22:屏东县:恆春鎮",
@@ -6646,7 +7653,52 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf",
+      "town_results": [
+        {
+          "name": "觀音區",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "吳宗憲",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 9303,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "戴兆華",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 1823,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "郭裕信",
+              "gender": "男",
+              "party": "民主進步黨",
+              "votes": 7169,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 48612,
+            "ballots": 18494,
+            "valid": 18295,
+            "invalid": 199
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf",
+      "town_scope_source": "https://web.cec.gov.tw/api/file/ccaf40fb-06e8-49a6-80f2-28f723c1e150.pdf#page=1",
+      "source_notes": "当届公告所列选区只覆盖此一个乡镇市区，故该地本类议员的票表和投票概况与选区合计相同；并非新拆分的投开票所数据。"
     },
     {
       "id": "by:township:2015-09-19:屏东县:琉球鄉",
@@ -6770,7 +7822,61 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf",
+      "town_results": [
+        {
+          "name": "頭城鎮",
+          "code": null,
+          "candidates": [
+            {
+              "number": 1,
+              "name": "蔡文益",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 5929,
+              "elected": true,
+              "incumbent": false
+            },
+            {
+              "number": 2,
+              "name": "林正芳",
+              "gender": "男",
+              "party": "時代力量",
+              "votes": 1227,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 3,
+              "name": "楊惠民",
+              "gender": "男",
+              "party": "無黨籍",
+              "votes": 245,
+              "elected": false,
+              "incumbent": false
+            },
+            {
+              "number": 4,
+              "name": "蔣家鈴",
+              "gender": "女",
+              "party": "無黨籍",
+              "votes": 2913,
+              "elected": false,
+              "incumbent": false
+            }
+          ],
+          "turnout": {
+            "electorate": 24196,
+            "ballots": 10449,
+            "valid": 10314,
+            "invalid": 135
+          }
+        }
+      ],
+      "town_result_source": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf",
+      "town_turnout_source": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf",
+      "town_scope_source": "https://web.cec.gov.tw/api/file/17ced392-2cce-49e6-a480-b9c6b01116b0.pdf#page=1",
+      "source_notes": "当届公告所列选区只覆盖此一个乡镇市区，故该地本类议员的票表和投票概况与选区合计相同；并非新拆分的投开票所数据。"
     },
     {
       "id": "by:township:2015-03-28:彰化县:永靖鄉",
@@ -9932,6 +11038,7 @@
       "electorate": "regional",
       "source_url": "https://web.cec.gov.tw/central/article/13930",
       "catalogSourceType": "supplemental-official-return",
+      "source_notes": "中国时报同期报道列全六人票数，采用整份报道；号次据历史整理页，公视及联合报确认顾金土当选、民进党提名李成济及国民党未提名。黄健彰4130票与整理页4131票冲突，保留原件待核；不根据报道四舍五入投票率推算投票统计。顾金土性别据政大2009年同人候选人资料，李成济、黄健彰据2012年同乡官方补选清册。https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選；https://news.pts.org.tw/article/192413；https://paper.udn.com/udnpaper/PID0001/210945/web/；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A88A8%3E%3A8%3F888888iii%28%28；https://web.cec.gov.tw/api/file/2674af52-5ecb-4e3e-bf95-13863ebb76f9.pdf",
       "status": "district-results",
       "seats": 1,
       "candidates": [
@@ -10003,7 +11110,6 @@
       ],
       "turnout": null,
       "geometry": null,
-      "source_notes": "中国时报同期报道列全六人票数，采用整份报道；号次据历史整理页，公视及联合报确认顾金土当选、民进党提名李成济及国民党未提名。黄健彰4130票与整理页4131票冲突，保留原件待核；不根据报道四舍五入投票率推算投票统计。顾金土性别据政大2009年同人候选人资料，李成济、黄健彰据2012年同乡官方补选清册。https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選；https://news.pts.org.tw/article/192413；https://paper.udn.com/udnpaper/PID0001/210945/web/；https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A88A8%3E%3A8%3F888888iii%28%28；https://web.cec.gov.tw/api/file/2674af52-5ecb-4e3e-bf95-13863ebb76f9.pdf",
       "result_source": "https://tw.news.yahoo.com/兩大家族延長賽-花壇鄉長補選-無黨籍勝出-213000196.html",
       "result_source_status": "secondary-primary-pending",
       "source_conflicts": [
@@ -15028,6 +16134,48 @@
       "town_turnout_source": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf"
     },
     {
+      "id": "by:council:2004-07-17:高雄市:indigenous",
+      "office": "council",
+      "nature": "by-election",
+      "term": 6,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "districtNumber": null,
+      "catalogSourceType": "supplemental-official-return",
+      "district": "少数民族（合设）",
+      "electorate": "indigenous",
+      "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+      "scheduledSeats": 1,
+      "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+      "source_notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。",
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:5",
+      "office": "council",
+      "nature": "by-election",
+      "term": 6,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "districtNumber": 5,
+      "catalogSourceType": "supplemental-official-return",
+      "district": "第5选区",
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+      "scheduledSeats": 7,
+      "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。",
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null
+    },
+    {
       "id": "by:council:2004-07-17:高雄市:4",
       "office": "council",
       "nature": "by-election",
@@ -15036,9 +16184,54 @@
       "county": "高雄市",
       "district": "第4选区",
       "districtNumber": 4,
-      "electorate": "unknown",
-      "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=15",
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 3,
+      "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+      "source_notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。",
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:3",
+      "office": "council",
+      "nature": "by-election",
+      "term": 6,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "districtNumber": 3,
+      "catalogSourceType": "supplemental-official-return",
+      "district": "第3选区",
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+      "scheduledSeats": 4,
+      "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+      "source_notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。",
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:2",
+      "office": "council",
+      "nature": "by-election",
+      "term": 6,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "districtNumber": 2,
+      "catalogSourceType": "supplemental-official-return",
+      "district": "第2选区",
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+      "scheduledSeats": 3,
+      "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+      "source_notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
@@ -15895,5 +17088,5 @@
       "count": 10
     }
   },
-  "supplementalCatalogCount": 74
+  "supplementalCatalogCount": 78
 }

@@ -150,3 +150,15 @@ test('Older returns retain source links and distinguish cross-checked votes from
  const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
  assert.match(await readFile(await csv.path(),'utf8'),/票数交叉核对，官方原表待核/);
 });
+test('New official town returns open with the right regional vote table',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const id='by:legislative:2023-03-04:南投县:2';
+ await page.goto(base+'#/history/legislative/2023?nature=by-election&byContest='+encodeURIComponent(id));
+ await page.locator('#byElectionTown').selectOption('名間鄉');
+ const table=page.locator('#byElectionResult');
+ await table.filter({hasText:'名间乡'}).waitFor();
+ assert.match(await table.textContent(),/31,284/);
+ assert.match(await table.textContent(),/7,645/);
+ assert.doesNotMatch(await table.textContent(),/198,412/);
+});

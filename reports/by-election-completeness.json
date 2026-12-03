@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 74,
+    "supplemental": 78,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,21 +46,21 @@
     }
   },
   "total": {
-    "known": 121,
+    "known": 125,
     "tickets": {
       "checked": 104,
-      "expected": 121
+      "expected": 125
     },
     "turnout": {
       "checked": 95,
-      "expected": 121
+      "expected": 125
     },
     "town": {
-      "checked": 27,
-      "expected": 71
+      "checked": 37,
+      "expected": 75
     },
     "sourceReviewPending": 7,
-    "townRecords": 212,
+    "townRecords": 233,
     "number": {
       "checked": 344,
       "expected": 351
@@ -77,7 +77,7 @@
       "checked": 348,
       "expected": 351
     },
-    "pendingTasks": 69
+    "pendingTasks": 63
   },
   "offices": {
     "legislative": {
@@ -91,11 +91,11 @@
         "expected": 34
       },
       "town": {
-        "checked": 26,
+        "checked": 29,
         "expected": 34
       },
       "sourceReviewPending": 1,
-      "townRecords": 174,
+      "townRecords": 188,
       "number": {
         "checked": 101,
         "expected": 108
@@ -112,7 +112,7 @@
         "checked": 106,
         "expected": 108
       },
-      "pendingTasks": 17
+      "pendingTasks": 14
     },
     "mayor": {
       "known": 8,
@@ -149,21 +149,21 @@
       "pendingTasks": 16
     },
     "council": {
-      "known": 29,
+      "known": 33,
       "tickets": {
         "checked": 13,
-        "expected": 29
+        "expected": 33
       },
       "turnout": {
         "checked": 13,
-        "expected": 29
+        "expected": 33
       },
       "town": {
-        "checked": 0,
-        "expected": 29
+        "checked": 7,
+        "expected": 33
       },
       "sourceReviewPending": 0,
-      "townRecords": 0,
+      "townRecords": 7,
       "number": {
         "checked": 44,
         "expected": 44
@@ -180,7 +180,7 @@
         "checked": 44,
         "expected": 44
       },
-      "pendingTasks": 29
+      "pendingTasks": 26
     },
     "township": {
       "known": 50,
@@ -369,13 +369,13 @@
       "catalogSourceType": "official-index",
       "resultSource": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 1,
       "number": {
         "checked": 4,
         "expected": 4
@@ -404,13 +404,13 @@
       "catalogSourceType": "official-index",
       "resultSource": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 1,
       "number": {
         "checked": 2,
         "expected": 2
@@ -474,13 +474,13 @@
       "catalogSourceType": "official-index",
       "resultSource": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 1,
       "number": {
         "checked": 4,
         "expected": 4
@@ -719,13 +719,13 @@
       "catalogSourceType": "official-index",
       "resultSource": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=1",
       "turnoutSource": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=3",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/90ad464c-121c-4827-8ebc-7df3cc055135.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 7,
       "number": {
         "checked": 4,
         "expected": 4
@@ -754,13 +754,13 @@
       "catalogSourceType": "official-index",
       "resultSource": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1",
       "turnoutSource": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 2,
       "number": {
         "checked": 3,
         "expected": 3
@@ -789,13 +789,13 @@
       "catalogSourceType": "official-index",
       "resultSource": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/6c58cafe-9622-4d33-a1c6-793a61bc19d2.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 5,
       "number": {
         "checked": 5,
         "expected": 5
@@ -824,13 +824,13 @@
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 1,
       "number": {
         "checked": 6,
         "expected": 6
@@ -859,13 +859,13 @@
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 1,
       "number": {
         "checked": 3,
         "expected": 3
@@ -1734,13 +1734,13 @@
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 1,
       "number": {
         "checked": 3,
         "expected": 3
@@ -1804,13 +1804,13 @@
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf",
-      "townSource": null,
+      "townSource": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 1,
       "number": {
         "checked": 4,
         "expected": 4
@@ -3614,13 +3614,153 @@
       }
     },
     {
+      "id": "by:council:2004-07-17:高雄市:2",
+      "office": "council",
+      "year": 2004,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "第2选区",
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:3",
+      "office": "council",
+      "year": 2004,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "第3选区",
+      "source": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:council:2004-07-17:高雄市:4",
       "office": "council",
       "year": 2004,
       "date": "2004-07-17",
       "county": "高雄市",
       "district": "第4选区",
-      "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=15",
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:5",
+      "office": "council",
+      "year": 2004,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "第5选区",
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "pending",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:indigenous",
+      "office": "council",
+      "year": 2004,
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "catalogSourceType": "supplemental-official-return",
       "resultSource": null,
       "turnoutSource": null,
@@ -4476,6 +4616,26 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17"
     },
     {
+      "id": "by:council:2004-07-17:高雄市:2",
+      "office": "council",
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "第2选区",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19"
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:3",
+      "office": "council",
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "第3选区",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13"
+    },
+    {
       "id": "by:council:2004-07-17:高雄市:4",
       "office": "council",
       "date": "2004-07-17",
@@ -4483,7 +4643,27 @@
       "district": "第4选区",
       "field": "tickets",
       "priority": 1,
-      "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=15"
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19"
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:5",
+      "office": "council",
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "第5选区",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19"
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:indigenous",
+      "office": "council",
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19"
     },
     {
       "id": "by:council:2000-04-08:台东县:10",
@@ -4786,26 +4966,6 @@
       "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選"
     },
     {
-      "id": "by:council:2024-06-01:台东县:16",
-      "office": "council",
-      "date": "2024-06-01",
-      "county": "台东县",
-      "district": "第16选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/911a3648-bbb8-44e3-987e-366cccc120fc.pdf"
-    },
-    {
-      "id": "by:council:2024-06-01:新竹县:7",
-      "office": "council",
-      "date": "2024-06-01",
-      "county": "新竹县",
-      "district": "第7选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/3c136e88-b127-4ca9-a4c9-6fce223b5f42.pdf"
-    },
-    {
       "id": "by:council:2024-04-13:台中市:15",
       "office": "council",
       "date": "2024-04-13",
@@ -4814,66 +4974,6 @@
       "field": "town",
       "priority": 3,
       "source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf"
-    },
-    {
-      "id": "by:council:2024-04-13:宜兰县:4",
-      "office": "council",
-      "date": "2024-04-13",
-      "county": "宜兰县",
-      "district": "第4选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/d5e6a347-bdc8-48cd-bd78-724b08768a8f.pdf"
-    },
-    {
-      "id": "by:legislative:2023-03-04:南投县:2",
-      "office": "legislative",
-      "date": "2023-03-04",
-      "county": "南投县",
-      "district": "第2选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/4c109bd0-e9c4-4318-b024-d9a07d92c584.pdf#page=1"
-    },
-    {
-      "id": "by:legislative:2023-01-08:台北市:3",
-      "office": "legislative",
-      "date": "2023-01-08",
-      "county": "台北市",
-      "district": "第3选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf#page=1"
-    },
-    {
-      "id": "by:legislative:2022-01-09:台中市:2",
-      "office": "legislative",
-      "date": "2022-01-09",
-      "county": "台中市",
-      "district": "第2选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/a62db449-682f-4cab-9b3c-d9d2cf5e286b.pdf"
-    },
-    {
-      "id": "by:council:2020-09-05:新竹县:4",
-      "office": "council",
-      "date": "2020-09-05",
-      "county": "新竹县",
-      "district": "第4选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/e1570c85-9018-4843-af65-1efc42fe650e.pdf"
-    },
-    {
-      "id": "by:council:2020-09-05:澎湖县:3",
-      "office": "council",
-      "date": "2020-09-05",
-      "county": "澎湖县",
-      "district": "第3选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/94eb9fe4-0fb2-40c9-b589-a11244f430a6.pdf"
     },
     {
       "id": "by:council:2019-10-26:花莲县:8",
@@ -4904,26 +5004,6 @@
       "field": "town",
       "priority": 3,
       "source": "https://web.cec.gov.tw/api/file/bfd7a04b-e0bc-4005-9797-a3f41eb6dedd.pdf"
-    },
-    {
-      "id": "by:council:2015-11-14:桃園市:12",
-      "office": "council",
-      "date": "2015-11-14",
-      "county": "桃園市",
-      "district": "第12选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/351b1b2e-df1d-49e6-bea2-1f04474dd35d.pdf"
-    },
-    {
-      "id": "by:council:2015-09-05:宜兰县:2",
-      "office": "council",
-      "date": "2015-09-05",
-      "county": "宜兰县",
-      "district": "第2选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/dfe97542-3749-4ff3-a85d-112adb9a2af5.pdf"
     },
     {
       "id": "by:council:2012-11-24:台东县:11",
