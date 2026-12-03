@@ -19638,6 +19638,55 @@
       }
     },
     {
+      "id": "by:township:2006-11-04:花莲县:壽豐鄉",
+      "office": "township",
+      "nature": "by-election",
+      "term": 15,
+      "date": "2006-11-04",
+      "county": "花莲县",
+      "district": "壽豐鄉",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=3",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 1,
+      "status": "district-results",
+      "seats": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "葉鯤璟",
+          "gender": "男",
+          "party": "政党资料缺失",
+          "votes": 3414,
+          "elected": false,
+          "incumbent": false
+        },
+        {
+          "number": 2,
+          "name": "邱美淑",
+          "gender": "女",
+          "party": "中國國民黨",
+          "votes": 4131,
+          "elected": true,
+          "incumbent": false
+        }
+      ],
+      "turnout": {
+        "electorate": 15323,
+        "ballots": 7642,
+        "valid": 7545,
+        "invalid": 97
+      },
+      "geometry": null,
+      "result_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+      "result_source_status": "secondary-primary-pending",
+      "candidate_source": "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4876&pid=9880",
+      "turnout_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+      "winner_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+      "source_notes": "第15届寿丰乡长补选：地方选委会选举实录索引第30项确认补选档案存在，但合并列示寿丰乡长与两场村里长补选日期为2007-01-20，和2006-09-28同期报道所载预定2006-11-04投票及二手结果表所载实际2006-11-04日期冲突。暂以同期报道及二手结果表日期入库，同一场不重复收录；投票日待正式公告核验。两名候选人由同期登记报道确认，号次、票数、投票概况及邱美淑当选、推荐政党据二手结果表暂录，叶鲲璟当届推荐政党留缺。所引官方逐投开票所旧档链接及其存档无法打开：https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf；索引PDF文本可读、截图不可访问。两名得票合计7545，有效加无效7642，均对账。不得视为原始票表已核。"
+    },
+    {
       "id": "by:mayor:2006-04-01:台东县:all",
       "office": "mayor",
       "nature": "by-election",
@@ -21692,5 +21741,5 @@
       "count": 10
     }
   },
-  "supplementalCatalogCount": 108
+  "supplementalCatalogCount": 109
 }
