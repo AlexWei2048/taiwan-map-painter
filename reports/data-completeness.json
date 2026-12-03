@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "371b60e6bbff8fd564fbf638c3c003545f57b2c7",
+  "revision": "fd609f61cef617ca38703c3beaf17f5ffaaf1d04",
   "counts": {
     "unverified": 5,
     "conflict": 5,
@@ -27448,7 +27448,7 @@
     "total": {
       "known": 121,
       "tickets": {
-        "checked": 94,
+        "checked": 97,
         "expected": 121
       },
       "turnout": {
@@ -27460,25 +27460,29 @@
         "expected": 71
       },
       "townRecords": 212,
+      "number": {
+        "checked": 317,
+        "expected": 324
+      },
       "gender": {
         "checked": 284,
-        "expected": 317
+        "expected": 324
       },
       "incumbent": {
         "checked": 58,
-        "expected": 317
+        "expected": 324
       },
       "party": {
         "checked": 294,
-        "expected": 317
+        "expected": 324
       },
-      "pendingTasks": 142
+      "pendingTasks": 157
     },
     "offices": {
       "legislative": {
         "known": 34,
         "tickets": {
-          "checked": 29,
+          "checked": 32,
           "expected": 34
         },
         "turnout": {
@@ -27490,19 +27494,23 @@
           "expected": 34
         },
         "townRecords": 174,
+        "number": {
+          "checked": 98,
+          "expected": 105
+        },
         "gender": {
           "checked": 69,
-          "expected": 98
+          "expected": 105
         },
         "incumbent": {
           "checked": 55,
-          "expected": 98
+          "expected": 105
         },
         "party": {
           "checked": 98,
-          "expected": 98
+          "expected": 105
         },
-        "pendingTasks": 26
+        "pendingTasks": 41
       },
       "mayor": {
         "known": 8,
@@ -27519,6 +27527,10 @@
           "expected": 8
         },
         "townRecords": 38,
+        "number": {
+          "checked": 16,
+          "expected": 16
+        },
         "gender": {
           "checked": 16,
           "expected": 16
@@ -27548,6 +27560,10 @@
           "expected": 29
         },
         "townRecords": 0,
+        "number": {
+          "checked": 44,
+          "expected": 44
+        },
         "gender": {
           "checked": 41,
           "expected": 44
@@ -27577,6 +27593,10 @@
           "expected": 0
         },
         "townRecords": 0,
+        "number": {
+          "checked": 159,
+          "expected": 159
+        },
         "gender": {
           "checked": 158,
           "expected": 159
@@ -27592,6 +27612,6 @@
         "pendingTasks": 63
       }
     },
-    "taskCount": 142
+    "taskCount": 157
   }
 }
