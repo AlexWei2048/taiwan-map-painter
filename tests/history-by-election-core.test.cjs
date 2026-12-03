@@ -163,9 +163,9 @@ test('Guangfu recommendation differs from party membership',()=>{
 });
 
 
-test('early by-election returns retain primary-source follow-up and unresolved turnout',()=>{
+test('early by-election returns retain primary-source follow-up and verified Hsinchu turnout',()=>{
  const h=manifest.contests.find(c=>c.date==='1984-06-23'&&c.county==='新竹市');
- assert.equal(h.turnout,null);assert.equal(h.candidates.reduce((n,r)=>n+r.votes,0),114617);
+ assert.deepEqual(h.turnout,{electorate:172962,ballots:116254,valid:114617,invalid:1637});assert.match(h.turnout_source,/dep-auditing\.hccg\.gov\.tw/);assert.equal(h.candidates.reduce((n,r)=>n+r.votes,0),114617);
  const p=manifest.contests.find(c=>c.date==='1993-02-27');assert.equal(p.candidates.reduce((n,r)=>n+r.votes,0),40384);
  const l=manifest.contests.find(c=>c.date==='1995-03-12');assert.equal(l.turnout.valid,74158);
  const report=core.completeness(manifest);for(const c of [h,p,l])assert.ok(report.tasks.some(t=>t.id===c.id&&t.field==='primary-source'));
@@ -256,7 +256,7 @@ test('2007 Taichung County township returns and 2012 Shoufeng ballot recommendat
  assert.match(w.source_notes,/初步/);
  assert.ok(w.candidates.every(r=>r.gender==='男'));
  assert.deepEqual(s.candidates.map(r=>[r.number,r.name,r.gender,r.votes,r.elected]),[[1,'吳富貴','男',6944,false],[2,'劉八郎','男',4359,false],[3,'羅永珍','女',9941,true]]);
- assert.equal(s.candidates[1].party,'政党资料缺失');
+ assert.equal(s.candidates[1].party,'無黨籍');assert.equal(s.candidates[1].party_source_status,'official-return-contemporaneous-cross-check');assert.ok(s.candidates[1].party_sources.some(u=>u.includes('epochtimes.com')));
  assert.deepEqual(s.turnout,{electorate:46716,ballots:21564,valid:21244,invalid:320});
  const f=manifest.contests.find(c=>c.id==='by:township:2012-08-11:花莲县:壽豐鄉');
  assert.equal(f.candidates[0].party,'無黨籍');
@@ -268,11 +268,11 @@ test('2007 Taichung County township returns and 2012 Shoufeng ballot recommendat
  }
 });
 
-test('2007 Qingshui township uses the official return and leaves blank recommendation fields unknown',()=>{
+test('2007 Qingshui township retains explicit provenance for representative-party backfill and remaining unknown',()=>{
  const c=manifest.contests.find(r=>r.id==='by:township:2007-10-20:台中县:清水鎮');
  assert.ok(c);
  assert.deepEqual(c.candidates.map(r=>[r.number,r.name,r.votes,r.elected]),[[1,'楊典忠',9598,false],[2,'顏秋月',11600,true],[3,'楊世黨',4270,false]]);
- assert.deepEqual(c.candidates.map(r=>r.party),['民主進步黨','政党资料缺失','政党资料缺失']);
+ assert.deepEqual(c.candidates.map(r=>r.party),['民主進步黨','中國國民黨','政党资料缺失']);assert.equal(c.candidates[1].party_source_status,'official-gazette-representative-party-primary-pending');assert.ok(c.candidates[1].party_sources.some(u=>u.includes('taichung.gov.tw')));
  assert.deepEqual(c.turnout,{electorate:62935,ballots:25774,valid:25468,invalid:306});
 });
 
@@ -293,6 +293,13 @@ test('2003 and 2007 Taichung plains indigenous council by-elections preserve ver
 
 test('Council by-election filters preserve unknown and separate minority constituencies',()=>{const manifest={contests:[{office:'council',date:'2024-04-13',id:'a',electorate:'regional'},{office:'council',date:'2024-06-01',id:'b',electorate:'mountain'},{office:'council',date:'2024-06-01',id:'c',electorate:'unknown'}]};const B=require('../history-by-election-core.js');assert.equal(B.contestsFor(manifest,'council',2024).length,3);assert.deepEqual(B.contestsFor(manifest,'council',2024,'mountain').map(c=>c.id),['b']);assert.deepEqual(B.contestsFor(manifest,'council',2024,'unknown').map(c=>c.id),['c']);});
 
-test('Same-term district identity backfills retain catalog-only results and rebuild evidence',()=>{const source=require('../sources/history-by-election-gazette-returns.json');const proof=require('../sources/history-by-election-electorate-crosscheck-20261203.json');assert.equal(proof.updates.length,9);for(const e of proof.updates){const c=manifest.contests.find(r=>r.id===e.id);assert.equal(c.electorate,e.electorate);assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);assert.equal(c.geometry,null);assert.equal(source[e.id].catalog.electorate,c.electorate);assert.equal(c.electorateEvidence.regularContestId,e.regularContestId)}assert.equal(manifest.contests.filter(c=>c.office==='council'&&c.electorate==='unknown').length,6);});
+test('Same-term district identity backfills preserve independently verified returns and rebuild evidence',()=>{const source=require('../sources/history-by-election-gazette-returns.json');const proof=require('../sources/history-by-election-electorate-crosscheck-20261203.json');assert.equal(proof.updates.length,9);for(const e of proof.updates){const c=manifest.contests.find(r=>r.id===e.id);assert.equal(c.electorate,e.electorate);if(e.id==='by:council:2008-04-19:屏东县:14'){assert.equal(c.status,'district-results');assert.deepEqual(c.candidates.map(x=>[x.name,x.votes,x.elected]),[['李冀香',1162,true]]);assert.deepEqual(c.turnout,{electorate:3519,ballots:1208,valid:1162,invalid:46});assert.equal(c.town_results??null,null);}else{assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);}assert.equal(c.geometry,null);assert.equal(source[e.id].catalog.electorate,c.electorate);assert.equal(c.electorateEvidence.regularContestId,e.regularContestId)}assert.equal(manifest.contests.filter(c=>c.office==='council'&&c.electorate==='unknown').length,6);});
 
 test('Partial candidate evidence is visible metadata without becoming complete vote returns',()=>{const proof=require('../sources/history-by-election-partial-candidates-20261203.json'),source=require('../sources/history-by-election-gazette-returns.json');let count=0;for(const [id,p] of Object.entries(proof.records)){const c=manifest.contests.find(x=>x.id===id);assert.equal(c.status,'catalog-only');assert.equal(core.candidateRows(c),null);assert.deepEqual(c.partial_candidate_returns,p);assert.deepEqual(source[id].catalog.partial_candidate_returns,p);count+=p.rows.length}assert.equal(count,9);assert.deepEqual(core.validate(manifest),[]);const bad=structuredClone(manifest);bad.contests.find(c=>c.partial_candidate_returns).partial_candidate_returns.rows[0].votes=-1;assert.ok(core.validate(bad).length>0)});
+
+
+test('2011 Wangan and Yuanlin returns preserve evidence and unknown turnout',()=>{
+ const w=manifest.contests.find(c=>c.id==='by:township:2011-03-05:澎湖县:望安鄉');
+ assert.deepEqual(w.candidates.map(r=>r.votes),[834,135,232,902]);assert.equal(w.candidates.find(r=>r.elected).number,4);assert.deepEqual(w.turnout,{electorate:3932,ballots:2135,valid:2103,invalid:32});
+ const y=manifest.contests.find(c=>c.id==='by:township:2011-09-10:彰化县:員林鎮');assert.deepEqual(y.candidates.map(r=>r.votes),[559,14864,3441,19383]);assert.equal(y.turnout,null);assert.equal(y.result_source_status,'secondary-primary-pending');assert.match(y.source_notes,/约41%/);assert.ok(core.completeness(manifest).tasks.some(x=>x.id===y.id&&x.field==='primary-source'));
+});
