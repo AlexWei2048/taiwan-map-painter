@@ -3,13 +3,15 @@
   "county": "高雄市",
   "status": "partial-evidence",
   "checkedOn": "2026-12-03",
-  "notes": "市级总计来自市府统计表，不可拆填至各选区；候选名单为同期登记报道，未取得正式候选人清册，不证明最终参选名单及号次；当选名单来自开票报道，异体字及缺字待官方公告核验。名单顺序并非号次。未获得逐人票数、各区投票统计，不得升级完整度。市府PDF截图访问失败，按可读文本记录。",
+  "notes": "市级总计来自市府统计表，不可拆填至各选区；候选名单为同期登记报道，未取得正式候选人清册，不证明最终参选名单及号次；当选名单来自开票报道，异体字及缺字待官方公告核验。名单顺序并非号次。未获得逐人票数、各区投票统计，不得升级完整度。市府PDF截图访问失败，按可读文本记录。 2026-12-03取得中选会第333次会议资格审定文本与议会官方补选当选人历史名录；正式姓名可交叉核定46人，另1人待核字形。候选人部分资料接入主数据，不将资格审定名单冒充最终完整票表。",
   "sources": {
     "cityStatistics": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221667/158fe76d-9471-474b-926e-011b14c301f7.pdf#page=39",
     "registration": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
     "reportedWinners": "https://news.tvbs.com.tw/life/484671",
     "council": "https://www.kcc.gov.tw/News_Content.aspx?n=47&s=598",
-    "officialWinnerReference": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11"
+    "officialWinnerReference": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+    "qualificationReview": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+    "officialCouncilRoster": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
   },
   "citywide": {
     "eligibleVoters": 980178,
@@ -32,7 +34,7 @@
         "陳德良",
         "藍健菖",
         "林美玲",
-        "周鍾○",
+        "周鍾㴴",
         "楊林宏",
         "陳玫娟",
         "孫健萍",
@@ -40,11 +42,15 @@
       ],
       "reportedWinners": [
         "陳玫娟",
-        "周鍾湛",
+        "周鍾㴴",
         "藍健菖"
       ],
       "completeTickets": false,
-      "completeTurnout": false
+      "completeTurnout": false,
+      "verifiedNames": 9,
+      "verifiedWinners": 3,
+      "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
     },
     {
       "contestId": "by:council:2004-07-17:高雄市:3",
@@ -68,7 +74,11 @@
         "林武忠"
       ],
       "completeTickets": false,
-      "completeTurnout": false
+      "completeTurnout": false,
+      "verifiedNames": 7,
+      "verifiedWinners": 4,
+      "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
     },
     {
       "contestId": "by:council:2004-07-17:高雄市:4",
@@ -92,7 +102,11 @@
         "陳玲俐"
       ],
       "completeTickets": false,
-      "completeTurnout": false
+      "completeTurnout": false,
+      "verifiedNames": 8,
+      "verifiedWinners": 3,
+      "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
     },
     {
       "contestId": "by:council:2004-07-17:高雄市:5",
@@ -108,7 +122,6 @@
         "鄭光峰",
         "李順進",
         "陳文人",
-        "蘇○照",
         "周嵩祿",
         "林景元",
         "王友蘭",
@@ -130,7 +143,16 @@
         "蔡武男"
       ],
       "completeTickets": false,
-      "completeTurnout": false
+      "completeTurnout": false,
+      "verifiedNames": 17,
+      "verifiedWinners": 7,
+      "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+      "unresolvedName": {
+        "raw": "蘇○照",
+        "alternateText": "蘇峻照",
+        "reason": "可读转录与同期登记报道缺字，原图不可访问，待核字形"
+      }
     },
     {
       "contestId": "by:council:2004-07-17:高雄市:indigenous",
@@ -146,10 +168,14 @@
         "高玉生"
       ],
       "reportedWinners": [
-        "俄鄧殷艾"
+        "俄鄧‧殷艾"
       ],
       "completeTickets": false,
-      "completeTurnout": false
+      "completeTurnout": false,
+      "verifiedNames": 5,
+      "verifiedWinners": 1,
+      "rosterQualificationSource": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+      "winnerRosterSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
     }
   ]
 }

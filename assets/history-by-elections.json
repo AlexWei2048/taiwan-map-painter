@@ -19135,7 +19135,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。",
+      "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。 2026-12-03补录论文表4-2明确的选举人数67148及官方会议确认的投票率40.01%；发出票数26865另记于部分统计说明，论文表格与正文相差20票，保留选委会已核票数，不倒推无效票。",
       "geometry": null,
       "status": "district-results",
       "seats": 1,
@@ -19161,7 +19161,20 @@
       ],
       "turnout": null,
       "result_source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
-      "winner_source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5"
+      "winner_source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
+      "partial_turnout": {
+        "electorate": 67148,
+        "ballots": null,
+        "valid": null,
+        "invalid": null,
+        "reportedTurnoutPercent": 40.01,
+        "status": "secondary-conflict-pending",
+        "sources": [
+          "https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=135",
+          "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5"
+        ],
+        "notes": "论文表4-2引用镇民政课数据，选举人数67148、发出票数26865；官方会议核实投票率40.01%及两人12803、13442票。论文表列第二人13422、正文13442，发出票数不等同实际投票数，故不填实际投票及无效票。"
+      }
     },
     {
       "id": "by:council:2007-04-15:彰化县:9",
@@ -19594,12 +19607,65 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 1,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 5,
+        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。",
+        "rows": [
+          {
+            "number": null,
+            "name": "古浪‧沙薩克",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "俄鄧‧殷艾",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "林國權",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "張正信",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "高玉生",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          }
+        ]
+      }
     },
     {
       "id": "by:council:2004-07-17:高雄市:5",
@@ -19615,12 +19681,179 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 7,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": 18,
+        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。另1名姓名原文转录不一致，暂不录入。",
+        "rows": [
+          {
+            "number": null,
+            "name": "陳信瑜",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "蔡武男",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "王育彬",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "趙麗文",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "鄭光峰",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "李順進",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "陳文人",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "周嵩祿",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "林景元",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "王友蘭",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "朱挺珊",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "簡吉輝",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "林國正",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "陳麗娜",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "蔡媽福",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "顏瑞興",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "魏耀乾",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          }
+        ]
+      }
     },
     {
       "id": "by:council:2004-07-17:高雄市:4",
@@ -19636,12 +19869,94 @@
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 3,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 8,
+        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。",
+        "rows": [
+          {
+            "number": null,
+            "name": "陳銘瑞",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "陳恣意",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "蕭永達",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "陳玲俐",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "郭建盟",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "莊啟旺",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "李志宏",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          },
+          {
+            "number": null,
+            "name": "陳伯宇",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11"
+          }
+        ]
+      }
     },
     {
       "id": "by:council:2004-07-17:高雄市:3",
@@ -19657,12 +19972,86 @@
       "source_url": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
       "scheduledSeats": 4,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 7,
+        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。",
+        "rows": [
+          {
+            "number": null,
+            "name": "黃淑美",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "陳英燦",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "林武忠",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "韓芙英",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          },
+          {
+            "number": null,
+            "name": "黃柏霖",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "曾俊傑",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          },
+          {
+            "number": null,
+            "name": "黃文成",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          }
+        ]
+      }
     },
     {
       "id": "by:council:2004-07-17:高雄市:2",
@@ -19678,12 +20067,103 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 3,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。",
+      "source_notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 9,
+        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。",
+        "rows": [
+          {
+            "number": null,
+            "name": "蕭雅娟",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          },
+          {
+            "number": null,
+            "name": "陳德良",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          },
+          {
+            "number": null,
+            "name": "藍健菖",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "林美玲",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          },
+          {
+            "number": null,
+            "name": "周鍾㴴",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "楊林宏",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          },
+          {
+            "number": null,
+            "name": "陳玫娟",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+            "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4"
+          },
+          {
+            "number": null,
+            "name": "孫健萍",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          },
+          {
+            "number": null,
+            "name": "謝天助",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+          }
+        ]
+      }
     },
     {
       "id": "by:council:2003-12-27:台中市:7",
