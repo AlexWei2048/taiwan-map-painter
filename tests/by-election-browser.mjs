@@ -147,10 +147,11 @@ test('Older returns retain source links and distinguish cross-checked votes from
  await result.locator('a[href*="electionsarchive.com"]').waitFor();
  assert.match(await result.textContent(),/42,578/);
  assert.ok((await result.textContent()).includes('63.01%'));
- assert.match(await result.textContent(),/投票统计待补/);
+ assert.match(await result.textContent(),/官方原表待核/);
+ assert.match(await result.textContent(),/178,426/);
  assert.match(await result.textContent(),/官方完整票表/);
  const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
- assert.match(await readFile(await csv.path(),'utf8'),/次级票表，官方原表待核/);
+ assert.match(await readFile(await csv.path(),'utf8'),/投票统计原表待核/);
 });
 test('New official town returns open with the right regional vote table',{timeout:70000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());

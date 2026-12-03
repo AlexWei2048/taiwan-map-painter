@@ -160,8 +160,8 @@
  for(const d of document.querySelectorAll('dialog[id]'))init(d.id,...(widths[d.id]||[840,650]));
  window.IslandWindows={restore:dialog=>controllers.get(dialog)?.restore()};
  // The index is an in-flow panel by default; dragging detaches it without touching the map data.
- const index=document.getElementById('mapNumberKey'),heading=index?.querySelector('.map-number-key-heading');
- if(index&&heading){
+ function attachIndex(index){const heading=index?.querySelector('.map-number-key-heading');
+ if(index&&heading&&!index.dataset.indexWindowAttached){index.dataset.indexWindowAttached='true';
   const tools=document.createElement('div');tools.className='index-window-controls';
   const button=(label,symbol)=>{const b=document.createElement('button');b.type='button';b.className='floating-window-command';b.title=label;b.setAttribute('aria-label',label);b.textContent=symbol;tools.append(b);return b};
   const mini=button('最小化行政区索引','−'),expand=button('放大行政区索引','□'),dock=button('恢复索引原位','↩');heading.append(tools);
@@ -178,6 +178,7 @@
    const stop=m=>{if(m.pointerId!==e.pointerId)return;target.removeEventListener('pointermove',moving);target.removeEventListener('pointerup',stop);target.removeEventListener('pointercancel',stop);target.removeEventListener('lostpointercapture',stop);drag=null};
    target.addEventListener('pointermove',moving);target.addEventListener('pointerup',stop);target.addEventListener('pointercancel',stop);target.addEventListener('lostpointercapture',stop)
   }
-  heading.addEventListener('pointerdown',e=>start(e,false));handle.addEventListener('pointerdown',e=>start(e,true));handle.addEventListener('keydown',e=>{const k={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}[e.key];if(!k)return;e.preventDefault();const r=frame||current();draw({...r,w:r.w+k[0],h:r.h+k[1]})});window.addEventListener('resize',()=>{if(frame)draw(frame)});
- }
+  heading.addEventListener('pointerdown',e=>start(e,false));handle.addEventListener('pointerdown',e=>start(e,true));handle.addEventListener('keydown',e=>{const k={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}[e.key];if(!k)return;e.preventDefault();const r=frame||current();draw({...r,w:r.w+k[0],h:r.h+k[1]})});const onResize=()=>{if(frame&&index.isConnected)draw(frame)};window.addEventListener('resize',onResize);return ()=>window.removeEventListener('resize',onResize);
+ }}
+ window.IslandWindows.attachIndex=attachIndex;attachIndex(document.getElementById('mapNumberKey'));
 })();

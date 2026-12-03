@@ -15,7 +15,7 @@
  const picker=$('historyByFilters'),pane=el('section','', 'history-result-section by-election-pane');
  pane.id='byElectionPane';pane.hidden=true;pane.setAttribute('aria-labelledby','byElectionTitle');
  $('mapWithKey').before(pane);
- let resultView='candidates',searchText='',currentTitle='', ctx=null, request=0, drawToken=0, graph=null, graphNotes=[], graphLegend=[], fitViewBox='', mapFit=null, nameLayer=null, mapResize=null, byAppearance=null;
+ let indexCleanup=null;let resultView='candidates',searchText='',currentTitle='', ctx=null, request=0, drawToken=0, graph=null, graphNotes=[], graphLegend=[], fitViewBox='', mapFit=null, nameLayer=null, mapResize=null, byAppearance=null;
  const geoCache=new Map();
  function el(tag,text='',className=''){const node=document.createElement(tag);if(text)node.textContent=text;if(className)node.className=className;return node}
  function svg(tag,attrs={},text){const node=document.createElementNS(NS,tag);for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);if(text)node.textContent=text;return node}
@@ -58,7 +58,7 @@
   }
  }
  function close(){
-  if(!ctx)return;request++;drawToken++;ctx=null;graph=null;byAppearance=null;mapResize?.disconnect();picker.hidden=true;pane.hidden=true;
+  if(!ctx)return;indexCleanup?.();indexCleanup=null;request++;drawToken++;ctx=null;graph=null;byAppearance=null;mapResize?.disconnect();picker.hidden=true;pane.hidden=true;
   picker.replaceChildren();pane.replaceChildren();document.body.classList.remove('by-election-mode');
   $('historyNature').value='regular';syncBorderControls();
  }
@@ -326,19 +326,19 @@
   toolbar.append(controls);
   // Ctrl/command-wheel preserves ordinary scrolling. Pointer drags only
   // pan a zoomed map and never turn the end of a drag into a region click.
-  let drag=null,skipClick=false;
+  let drag=null,skipClick=false,pinch=null;const pointers=new Map();
   map.addEventListener('wheel',e=>{
    if(!e.deltaY)return;e.preventDefault();const matrix=map.getScreenCTM();if(!matrix)return;const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());zoom(e.deltaY>0?1.1:1/1.1,p.x,p.y);
   },{passive:false});
-  map.addEventListener('pointerdown',e=>{if(e.button!==0)return;drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};skipClick=false});
+  map.addEventListener('pointerdown',e=>{if(e.button!==0)return;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pointers.size===2){const [a,b]=[...pointers.values()],matrix=map.getScreenCTM()?.inverse();if(matrix){const distance=Math.hypot(a.x-b.x,a.y-b.y);if(distance>0){pinch={initial:{...v},matrix,distance,center:new DOMPoint((a.x+b.x)/2,(a.y+b.y)/2).matrixTransform(matrix)};drag=null;skipClick=true;for(const id of pointers.keys())map.setPointerCapture(id);return}}}drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};skipClick=false});
   map.addEventListener('pointermove',e=>{
-   if(!drag||e.pointerId!==drag.id)return;
+   if(pointers.has(e.pointerId))pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pinch&&pointers.size>=2){const [a,b]=[...pointers.values()],point=new DOMPoint((a.x+b.x)/2,(a.y+b.y)/2).matrixTransform(pinch.matrix);const next=pinchView(pinch.initial,{x:0,y:0,w,h},pinch.distance,Math.hypot(a.x-b.x,a.y-b.y),pinch.center,point);if(next){v=next;render()}return}if(!drag||e.pointerId!==drag.id)return;
    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
    if(!drag.moved&&Math.hypot(dx,dy)<5)return;
    if(!drag.moved){drag.moved=true;map.setPointerCapture(e.pointerId)}
    const units=v.w/map.getBoundingClientRect().width;v.x-=dx*units;v.y-=dy*units;drag.x=e.clientX;drag.y=e.clientY;render();
   });
-  const end=e=>{if(drag?.id===e.pointerId){skipClick=drag.moved;drag=null}};
+  const end=e=>{pointers.delete(e.pointerId);if(pinch){if(pointers.size<2)pinch=null;skipClick=true;drag=null;return}if(drag?.id===e.pointerId){skipClick=drag.moved;drag=null}};
   map.addEventListener('pointerup',end);map.addEventListener('pointercancel',end);map.addEventListener('pointerleave',e=>{if(drag&&!drag.moved)end(e)});
   map.addEventListener('click',e=>{if(skipClick){e.stopImmediatePropagation();skipClick=false}},true);
   render();return current();
@@ -458,13 +458,9 @@
    const info=el('div','','canvas-info');info.append(el('span','','tiny-dot'),el('span','补选结果 · 点击区域查看候选人与得票'));const tip=el('div','','tooltip');tip.hidden=true;const footer=el('div','','canvas-bottom');footer.append(el('span',mapCaption.textContent),el('span','滚轮缩放 · 拖动平移'));body.append(info,toolbar,map,tip,key,footer);
    host.replaceChildren(body,description);
    if(overflow.length){
-    const details=el('details','','by-election-label-index map-number-key'),hint=el('summary','行政区索引表（'+overflow.length+'）');details.open=true;
-    const links=el('ul');
-    for(const q of overflow){
-     const li=el('li'),link=button((q.number?q.number+'  ':'')+q.label,q.action);li.dataset.byIndexKey=q.path?.dataset.byRegion||'';for(const [event,active] of [['pointerenter',true],['pointerleave',false],['focus',true],['blur',false]])link.addEventListener(event,()=>q.path?.classList.toggle('by-election-highlighted',active));
-     li.append(link);links.append(li)
-    }
-    details.append(hint,links);host.append(details);
+    indexCleanup?.();const index=el('aside','','map-number-key'),heading=el('div','','map-number-key-heading'),count=el('span',overflow.length+'项'),scroll=el('div','','map-number-key-scroll'),table=el('table'),tbody=el('tbody');heading.append(el('h3','行政区索引表'),count);table.append(tbody);scroll.append(table);index.append(heading,scroll);host.append(index);
+    for(const q of overflow){const row=el('tr'),number=el('td',q.number||'—','number-key-number'),label=el('td',q.label);row.dataset.byIndexKey=q.path?.dataset.byRegion||'';row.tabIndex=0;row.setAttribute('role','button');row.setAttribute('aria-label',q.label);row.onclick=q.action;row.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();q.action?.()}};for(const [event,active] of [['pointerenter',true],['pointerleave',false],['focus',true],['blur',false]])row.addEventListener(event,()=>q.path?.classList.toggle('label-region-highlighted',active));row.append(number,label);tbody.append(row)}
+    indexCleanup=window.IslandWindows?.attachIndex?.(index)||null;
    }
    graph=map;nameLayer=names;
    const hasShape=shapes.some(z=>z.f);
@@ -491,7 +487,7 @@
  }
  function draw(){
   if(!ctx?.data)return;
-  const token=++drawToken;graph=null;byAppearance=null;mapResize?.disconnect();picker.replaceChildren();pane.replaceChildren();
+  indexCleanup?.();indexCleanup=null;const token=++drawToken;graph=null;byAppearance=null;mapResize?.disconnect();picker.replaceChildren();pane.replaceChildren();
   const year=ctx.year,all=core.contestsFor(ctx.data,ctx.office,year),batch=visibleBatch(),selected=batch.find(c=>c.id===ctx.id);
   const town=townRows(selected).find(t=>t.name===ctx.town);
   const years=core.years(ctx.data,ctx.office),yearValues=years.map(y=>[String(y),y+'年']);
@@ -511,7 +507,7 @@
   openCoverage.setAttribute('aria-haspopup','dialog');openCoverage.id='byElectionCoverageOpen';
   pane.append(heading);
   if(!batch.length){pane.append(coverage,openCoverage,el('p','当前年份未收录可确认的补选场次。','data-help'));return}
-  const host=el('div','','by-election-map');host.append(el('p','正在核对历史底图…','data-help'));pane.append(host);
+  const host=el('div','','by-election-map map-view-with-keys');host.id='byElectionMapWithKey';host.append(el('p','正在核对历史底图…','data-help'));pane.append(host);
   drawMap(host,batch,selected,town,token);
   const results=el('section','','history-result-section by-election-results'),head=el('div','','history-result-heading'),switcher=el('div','','history-view-switch');head.append(el('h2','结果与统计'),switcher);results.append(head,coverage);pane.append(results);
   const panel=el('div');results.append(panel);const scope=selected?[selected]:batch;

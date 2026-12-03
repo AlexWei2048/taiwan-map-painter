@@ -61,3 +61,7 @@
 .by-election-label-index li.number-key-highlighted button{background:#d6ede0;color:#174f3b}
 .by-election-result.number-key-highlighted{background:#f2f8f4}
 .by-election-result h3>button{font-size:inherit;font-weight:inherit;padding:0;background:transparent;border:0;text-align:left}
+
+#byElectionMapWithKey{display:block}
+#byElectionMapWithKey>.map-number-key{margin-top:12px}
+#byElectionMapWithKey>.map-number-key .map-number-key-heading{cursor:move;touch-action:none}
