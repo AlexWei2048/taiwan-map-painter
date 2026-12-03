@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-03",
+  "base": "dee4710d6912374c65879af5afd410249cc79750",
+  "scope": "by-election only",
+  "changed": [
+    {
+      "id": "by:council:2007-04-15:彰化县:9",
+      "field": "partial_candidate_returns.rows[0].elected",
+      "old": null,
+      "new": true,
+      "evidenceStatus": "secondary-reported-official-succession-crosscheck",
+      "sources": [
+        "https://tw.news.yahoo.com/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E6%B0%913%E6%90%B61-2%E6%96%B0%E4%BA%BA%E5%A4%BE%E6%93%8A-215008151.html",
+        "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28"
+      ]
+    }
+  ],
+  "unverifiedVoteLeads": [
+    {
+      "id": "by:council:2004-07-17:高雄市:indigenous",
+      "name": "俄鄧‧殷艾",
+      "reportedVotes": 567,
+      "source": "https://zh.wikipedia.org/wiki/%E4%BF%84%E9%84%A7%C2%B7%E6%AE%B7%E8%89%BE",
+      "accepted": false
+    }
+  ],
+  "townReconciliation": {
+    "id": "by:council:2024-04-13:台中市:15",
+    "missing": [
+      {
+        "name": "北區",
+        "electorate": 434
+      }
+    ],
+    "residual": [
+      {
+        "name": "余俊宏",
+        "officialVotes": 62,
+        "mirrorSum": 62
+      },
+      {
+        "name": "曾健基",
+        "officialVotes": 76,
+        "mirrorSum": 76
+      },
+      {
+        "name": "吳軍",
+        "officialVotes": 714,
+        "mirrorSum": 714
+      },
+      {
+        "name": "林清發",
+        "officialVotes": 388,
+        "mirrorSum": 388
+      },
+      {
+        "name": "吳建德",
+        "officialVotes": 1060,
+        "mirrorSum": 1060
+      }
+    ],
+    "eligibleTotal": 10851,
+    "accepted": false,
+    "reason": "可能存在镜像区域归属错误且无投票人数、有效票及无效票原表"
+  },
+  "closedTasks": 0,
+  "limitations": "未取得2004高雄市完整票表，2007-2008年乡镇补选原始表未恢复；PDF截图请求未成功，未据不可核实表格补填。"
+}

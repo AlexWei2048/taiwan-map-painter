@@ -68,13 +68,13 @@
     "by:council:2007-04-15:彰化县:9#tickets": {
       "date": "2026-12-03",
       "state": "pending",
-      "findings": "县议会沿革检索摘要载2007-04-26陈荣妹接任张新男遗缺，2007-06-28相关报道确认其平地少数民族议员身份，2009年正式公报履历列第16届议员。沿革用语为递补遗缺，未取得本次补选原始当选公告，因此仅保存候选人/继任者线索，不标记正式当选；2009年号次、政党和票数不移用。",
+      "findings": "2026-12-03：2018年中国时报报道明确陈荣妹在张新男第16届议员当选无效后经补选当选；县议会沿革确认2007-04-26由其接任，官方措辞为递补。结合本场补选目录及选举实录书目，部分名录标记报道支持的当选身份，注明仍待当届正式公告核实；不填票数、号次或当届推荐政党。",
       "sources": [
+        "https://tw.news.yahoo.com/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E6%B0%913%E6%90%B61-2%E6%96%B0%E4%BA%BA%E5%A4%BE%E6%93%8A-215008151.html",
         "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
-        "https://www.cahr.org.tw/?p=20452",
-        "https://web.cec.gov.tw/api/file/46a7eb6d-0549-41eb-82d6-f39816425da3.pdf#page=1"
+        "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17"
       ],
-      "acceptance": "仍缺完整候选人票表和正式当选结果，不关闭任务。"
+      "acceptance": "当选身份获独立报道与官方接任记录支持；完整票表与正式公告仍缺，不关闭。"
     },
     "by:council:2000-04-08:台东县:10#tickets": {
       "date": "2026-12-03",
@@ -96,6 +96,28 @@
         "https://web.cec.gov.tw/cycec/article/15378"
       ],
       "acceptance": "仍缺完整候选人票表和正式当选结果，不关闭任务。"
+    },
+    "by:council:2004-07-17:高雄市:indigenous#tickets": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "维基人物条目称俄鄧‧殷艾获567票，镜像内容并非独立来源；同期开票报道及议会官方名录只确认当选，未取得独立票数。不填正式票数字段。第335次会议公告日期已在此前资料存档，不重复计入新成果。",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%BF%84%E9%84%A7%C2%B7%E6%AE%B7%E8%89%BE",
+        "https://news.tvbs.com.tw/life/484671",
+        "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11"
+      ],
+      "acceptance": "取得正式或独立可信逐人票数，完成全区票表对账。"
+    },
+    "by:council:2024-04-13:台中市:15#town": {
+      "date": "2026-12-03",
+      "state": "pending",
+      "findings": "29区官方选举人数合计10851；其中北区434人无候选人票表，其他28区镜像逐人票数合计恰好等于全区5名候选人正式票数。差额为0不能排除镜像地区归属问题，不能据此填北区0票；另发现选委会正式选举实录208页附光碟，尚未取得内页。",
+      "sources": [
+        "https://www.govbooks.com.tw/books/144177",
+        "https://taic.moda.gov.tw/datasets/11943314-bcc1-44c5-b053-fd263bba6df6",
+        "https://web.cec.gov.tw/tcec/article/42249"
+      ],
+      "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。"
     }
   }
 }
