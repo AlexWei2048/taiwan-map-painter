@@ -1,0 +1,51 @@
+{
+  "contestId": "by:mayor:2006-04-01:台东县:all",
+  "date": "2006-04-01",
+  "status": "partial-town-turnout-evidence",
+  "checkedAt": "2026-12-03",
+  "townCountExpected": 16,
+  "townCountWithStatistics": 3,
+  "notes": "三乡投票统计原表，非完整乡镇票表；无各候选人分乡镇票数，其余13乡镇市仍缺。不得把小计当县级总数，亦不得推算剩余乡镇。东河原图核验，海端、大武截图未能获取，采用可读官方PDF文字。",
+  "towns": [
+    {
+      "town": "東河鄉",
+      "electorate": 8342,
+      "ballots": 3014,
+      "valid": 2979,
+      "invalid": 35,
+      "source": "https://www.donghe.gov.tw/home/attachments/article/569/108%E5%B9%B4%E6%9D%B1%E6%B2%B3%E9%84%89%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B11.pdf#page=44",
+      "table": "3-7",
+      "verification": "pdf-image-and-text",
+      "sourceNote": "PDF原图第44页，纸本46页；选委会来源；不采用另页当选人姓名异写。"
+    },
+    {
+      "town": "海端鄉",
+      "electorate": 3217,
+      "ballots": 1103,
+      "valid": 1090,
+      "invalid": 13,
+      "source": "https://www.haiduau.gov.tw/home/attachments/article/2192/113%E5%B9%B4%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%B5%B7%E7%AB%AF%E9%84%89%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD2024%E5%B9%B4%E7%AC%AC23%E6%9C%9FOK.pdf#page=77",
+      "table": "3-6",
+      "verification": "official-pdf-text-image-unavailable",
+      "sourceNote": "纸本70—71页；原表印投票率34.00%，按原表票数与选举人数计算34.29%；保留原文差异，姓名异写不覆盖正式县级当选结果。",
+      "reportedTurnoutPercent": 34
+    },
+    {
+      "town": "大武鄉",
+      "electorate": 5809,
+      "ballots": 1904,
+      "valid": 1893,
+      "invalid": 11,
+      "source": "https://dwuu.gov.tw/wp-content/uploads/2024/10/%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%A4%A7%E6%AD%A6%E9%84%89112%E5%B9%B4%E5%BA%A6%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=53",
+      "table": "3-7",
+      "verification": "official-pdf-text-image-unavailable",
+      "sourceNote": "纸本48页，来源县选委会；统计年报封面年份与包含113年数据的排版并存，不影响本行明确投票日期；姓名异写不覆盖正式县级当选结果。"
+    }
+  ],
+  "subtotal": {
+    "electorate": 17368,
+    "ballots": 6021,
+    "valid": 5962,
+    "invalid": 59
+  }
+}
