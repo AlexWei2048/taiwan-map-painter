@@ -66,7 +66,7 @@ jobs:
   compatibility:
     needs: test
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 18
     strategy:
       fail-fast: false
       matrix:
@@ -77,7 +77,14 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright@1.56.1
-      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Install native Firefox dependencies
+        if: matrix.engine == 'firefox'
+        run: npx playwright install --with-deps firefox
+      # The Playwright Noble image already has the matching WebKit and OS
+      # libraries; the Ubuntu package mirror previously exhausted the job budget.
+      - name: Pull pinned WebKit test environment
+        if: matrix.engine == 'webkit'
+        run: docker pull mcr.microsoft.com/playwright:v1.56.1-noble@sha256:f1e7e01021efd65dd1a2c56064be399f3e4de00fd021ac561325f2bfbb2b837a
       - name: Desktop and mobile cross-browser core workflows
         env:
           BROWSER_ENGINE: ${{ matrix.engine }}
@@ -89,7 +96,14 @@ jobs:
           for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
           curl -fsS http://127.0.0.1:8765/ >/dev/null
           mkdir -p artifacts/browser-compat
-          node --test tests/browser-compat.mjs | tee artifacts/browser-compat/results.tap
+          if [[ "$BROWSER_ENGINE" == webkit ]]; then
+            docker run --rm --init --network host --user "$(id -u):$(id -g)" \
+              --env HOME=/tmp --env BROWSER_ENGINE --volume "$GITHUB_WORKSPACE:/work:ro" --workdir /work \
+              mcr.microsoft.com/playwright:v1.56.1-noble@sha256:f1e7e01021efd65dd1a2c56064be399f3e4de00fd021ac561325f2bfbb2b837a \
+              node --test tests/browser-compat.mjs | tee artifacts/browser-compat/results.tap
+          else
+            node --test tests/browser-compat.mjs | tee artifacts/browser-compat/results.tap
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
