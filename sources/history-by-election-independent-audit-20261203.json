@@ -90,6 +90,71 @@
     {
       "description": "2007年仁爱乡长补选",
       "status": "official investigation describes May 2007; polling date and full return not verified; inauguration not treated as polling date"
+    },
+    {
+      "description": "2006年台东县第15届成功镇长缺额补选",
+      "office": "township",
+      "county": "台东县",
+      "district": "成功镇",
+      "year": 2006,
+      "term": 15,
+      "source": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/出版品/97/0970000141009701309b.pdf#page=252",
+      "sourceStatus": "official-text-checked-image-unavailable",
+      "secondary": "https://n.yam.com/Article/20120318311267",
+      "dateConflict": {
+        "secondaryClaim": "2007-04-22",
+        "source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+        "officialFinding": "2006-12-26已出版本次政治献金收支结算表；官方年度明确为95年，故不能采用2007年日期。"
+      },
+      "candidate": {
+        "name": "侯武成",
+        "gender": "男",
+        "genderSource": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf#page=57",
+        "elected": true,
+        "party": null,
+        "number": null,
+        "votes": null
+      },
+      "status": "occurrence and year confirmed; winning candidate corroborated; exact polling date, full candidate roster, formal party nomination, votes and turnout pending; not added to dated catalog",
+      "note": "政治献金仅1名申报者不等于同额竞选。2006年官方监察资料与中央社回顾交叉确认。"
+    },
+    {
+      "description": "2006-12-23金门县第7届乌坵乡长重行选举",
+      "office": "township",
+      "county": "金门县",
+      "district": "乌坵乡",
+      "date": "2006-12-23",
+      "term": 7,
+      "nature": "re-election",
+      "source": "https://web.cec.gov.tw/kmec/article/16466",
+      "resultSource": "https://www.kmdn.gov.tw/1117/1271/1272/137545/h",
+      "sourceStatus": "official result attachment not retrieved; contemporaneous county newspaper quotes election commission figures",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "李毅強",
+          "gender": null,
+          "party": null,
+          "votes": 26,
+          "elected": false
+        },
+        {
+          "number": 2,
+          "name": "陳興坵",
+          "gender": null,
+          "party": null,
+          "votes": 65,
+          "elected": true
+        }
+      ],
+      "turnout": {
+        "electorate": 355,
+        "ballots": 92,
+        "valid": 91,
+        "invalid": 1
+      },
+      "status": "separate re-election evidence; excluded from by-election catalog and completeness denominator",
+      "note": "原当选无效导致重行选举；不作为缺额补选。91+1=92，26+65=91；投票率25.92%。性别、政党及原件待核。"
     }
   ]
 }
