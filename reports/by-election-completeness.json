@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 97,
+    "supplemental": 101,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,38 +46,38 @@
     }
   },
   "total": {
-    "known": 144,
+    "known": 148,
     "tickets": {
-      "checked": 116,
-      "expected": 144
+      "checked": 117,
+      "expected": 148
     },
     "turnout": {
       "checked": 107,
-      "expected": 144
+      "expected": 148
     },
     "town": {
       "checked": 39,
       "expected": 75
     },
-    "sourceReviewPending": 9,
+    "sourceReviewPending": 10,
     "townRecords": 241,
     "number": {
-      "checked": 382,
-      "expected": 389
+      "checked": 386,
+      "expected": 393
     },
     "gender": {
-      "checked": 383,
-      "expected": 389
+      "checked": 384,
+      "expected": 393
     },
     "incumbent": {
-      "checked": 389,
-      "expected": 389
+      "checked": 393,
+      "expected": 393
     },
     "party": {
       "checked": 380,
-      "expected": 389
+      "expected": 393
     },
-    "pendingTasks": 73
+    "pendingTasks": 80
   },
   "offices": {
     "legislative": {
@@ -183,38 +183,38 @@
       "pendingTasks": 24
     },
     "township": {
-      "known": 69,
+      "known": 73,
       "tickets": {
-        "checked": 62,
-        "expected": 69
+        "checked": 63,
+        "expected": 73
       },
       "turnout": {
         "checked": 60,
-        "expected": 69
+        "expected": 73
       },
       "town": {
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 4,
+      "sourceReviewPending": 5,
       "townRecords": 0,
       "number": {
-        "checked": 206,
-        "expected": 206
+        "checked": 210,
+        "expected": 210
       },
       "gender": {
-        "checked": 203,
-        "expected": 206
+        "checked": 204,
+        "expected": 210
       },
       "incumbent": {
-        "checked": 206,
-        "expected": 206
+        "checked": 210,
+        "expected": 210
       },
       "party": {
         "checked": 199,
-        "expected": 206
+        "expected": 210
       },
-      "pendingTasks": 19
+      "pendingTasks": 26
     }
   },
   "records": [
@@ -3754,6 +3754,76 @@
       }
     },
     {
+      "id": "by:township:2008-05-11:台北县:烏來鄉",
+      "office": "township",
+      "year": 2008,
+      "date": "2008-05-11",
+      "county": "台北县",
+      "district": "烏來鄉",
+      "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2008-05-11:台北县:瑞芳鎮",
+      "office": "township",
+      "year": 2008,
+      "date": "2008-05-11",
+      "county": "台北县",
+      "district": "瑞芳鎮",
+      "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://rueifang.com/xuite-153262515/",
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "partial",
+      "tickets": "verified",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 4,
+        "expected": 4
+      },
+      "gender": {
+        "checked": 1,
+        "expected": 4
+      },
+      "incumbent": {
+        "checked": 4,
+        "expected": 4
+      },
+      "party": {
+        "checked": 0,
+        "expected": 4
+      }
+    },
+    {
       "id": "by:council:2008-04-19:屏东县:14",
       "office": "council",
       "year": 2008,
@@ -3856,6 +3926,76 @@
       "party": {
         "checked": 1,
         "expected": 3
+      }
+    },
+    {
+      "id": "by:township:2007-07-22:台北县:林口鄉",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-07-22",
+      "county": "台北县",
+      "district": "林口鄉",
+      "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2007-07-08:台北县:鶯歌鎮",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-07-08",
+      "county": "台北县",
+      "district": "鶯歌鎮",
+      "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
       }
     },
     {
@@ -5261,6 +5401,16 @@
   ],
   "tasks": [
     {
+      "id": "by:township:2008-05-11:台北县:烏來鄉",
+      "office": "township",
+      "date": "2008-05-11",
+      "county": "台北县",
+      "district": "烏來鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+    },
+    {
       "id": "by:council:2008-04-19:屏东县:14",
       "office": "council",
       "date": "2008-04-19",
@@ -5279,6 +5429,26 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/0950e718-6033-4c44-a75f-eed5b43ec8c9.pdf#page=2"
+    },
+    {
+      "id": "by:township:2007-07-22:台北县:林口鄉",
+      "office": "township",
+      "date": "2007-07-22",
+      "county": "台北县",
+      "district": "林口鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1"
+    },
+    {
+      "id": "by:township:2007-07-08:台北县:鶯歌鎮",
+      "office": "township",
+      "date": "2007-07-08",
+      "county": "台北县",
+      "district": "鶯歌鎮",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1"
     },
     {
       "id": "by:township:2007-04-22:桃園县:蘆竹鄉",
@@ -5601,6 +5771,26 @@
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
     },
     {
+      "id": "by:township:2008-05-11:台北县:瑞芳鎮",
+      "office": "township",
+      "date": "2008-05-11",
+      "county": "台北县",
+      "district": "瑞芳鎮",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://rueifang.com/xuite-153262515/"
+    },
+    {
+      "id": "by:township:2008-05-11:台北县:瑞芳鎮",
+      "office": "township",
+      "date": "2008-05-11",
+      "county": "台北县",
+      "district": "瑞芳鎮",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://rueifang.com/xuite-153262515/"
+    },
+    {
       "id": "by:mayor:2006-04-01:台东县:all",
       "office": "mayor",
       "date": "2006-04-01",
@@ -5899,6 +6089,26 @@
       "field": "gender",
       "priority": 4,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
+    },
+    {
+      "id": "by:township:2008-05-11:台北县:瑞芳鎮",
+      "office": "township",
+      "date": "2008-05-11",
+      "county": "台北县",
+      "district": "瑞芳鎮",
+      "field": "party",
+      "priority": 4,
+      "source": "https://rueifang.com/xuite-153262515/"
+    },
+    {
+      "id": "by:township:2008-05-11:台北县:瑞芳鎮",
+      "office": "township",
+      "date": "2008-05-11",
+      "county": "台北县",
+      "district": "瑞芳鎮",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://rueifang.com/xuite-153262515/"
     },
     {
       "id": "by:township:2007-10-20:台中县:清水鎮",
