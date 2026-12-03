@@ -20740,27 +20740,49 @@
         {
           "number": 3,
           "name": "陳國棟",
-          "gender": null,
+          "gender": "男",
           "party": "中國國民黨",
           "votes": 7968,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
+            "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
+            "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=40",
+            "https://zh.wikipedia.org/wiki/1998年中華民國縣市議員選舉選舉區投票結果列表"
+          ],
+          "gender_source_status": "official-roster-aggregate-reconciled",
+          "gender_source_note": "同届官方候选人性别汇总3男1女与完整四人名录及已确认的唯一女性交叉确定，尚未见逐人公报。"
         },
         {
           "number": 4,
           "name": "陳鈨雄",
-          "gender": null,
+          "gender": "男",
           "party": "無黨籍",
           "votes": 5910,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
+            "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
+            "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=40",
+            "https://zh.wikipedia.org/wiki/1998年中華民國縣市議員選舉選舉區投票結果列表"
+          ],
+          "gender_source_status": "official-roster-aggregate-reconciled",
+          "gender_source_note": "同届官方候选人性别汇总3男1女与完整四人名录及已确认的唯一女性交叉确定，尚未见逐人公报。"
         }
       ],
-      "turnout": null,
+      "turnout": {
+        "electorate": 172962,
+        "ballots": 116254,
+        "valid": 114617,
+        "invalid": 1637
+      },
       "geometry": null,
       "result_source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
-      "source_notes": "候选人票数及号次暂取历史资料整理页，官方历届选举概况确认施性忠当选、选举人数172962、投票人数116259、投票率67.21%：https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1。转载候选人有效票合计114617，无效票1634，两者之和116251，与官方投票人数差8；转载另列领取未投票5张，仍不能完整对账。投票概况保留未完成，不以差额倒推无效票；政党栏沿用历史资料所列身份，正式推荐口径及完整原表待核。 同期以后省府主席拜访报道明确称先生，身份为前新竹市长。 https://news.tnn.tw/news.html?c=1&id=80529",
-      "result_source_status": "secondary-primary-pending"
+      "source_notes": "候选人票数及号次暂取历史资料整理页，官方历届选举概况确认施性忠当选、选举人数172962、投票人数116259、投票率67.21%：https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1。转载候选人有效票合计114617，无效票1634，两者之和116251，与官方投票人数差8；转载另列领取未投票5张，仍不能完整对账。投票概况保留未完成，不以差额倒推无效票；政党栏沿用历史资料所列身份，正式推荐口径及完整原表待核。 同期以后省府主席拜访报道明确称先生，身份为前新竹市长。 https://news.tnn.tw/news.html?c=1&id=80529 2026-12-03新增核验：新竹市政府101年统计要览表3-8（印刷页136–137）及106年统计年报表3-8均注明资料来源为新竹市选委会，载选举人数172962、实际投票116254、有效114617、无效1637、已领未投5（101年表）。四名候选人票数相加等于有效票，且有效+无效=投票；旧选委会简表116259比详细表实际投票多5，恰为已领未投数。依据详细表优先采用实际投票数，投票率仍67.21%。同表确认候选人共4名、男3女1；唯一女性柯秀莲此前已独立核实，且四人名录与总有效票对账，因此其余两位性别可由封闭名录与官方性别总数交叉确定（非姓名推测、非逐人公报核验）。逐人正式推荐政党及当届票表仍待核。两份统计年报可读文本相符，原页截图访问失败。来源：https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67；https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
+      "result_source_status": "secondary-primary-pending",
+      "turnout_source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67"
     },
     {
       "id": "by:council:1983-03-26:花莲县:8",

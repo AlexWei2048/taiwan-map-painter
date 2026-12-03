@@ -52,7 +52,7 @@
       "expected": 153
     },
     "turnout": {
-      "checked": 109,
+      "checked": 110,
       "expected": 153
     },
     "town": {
@@ -66,7 +66,7 @@
       "expected": 400
     },
     "gender": {
-      "checked": 392,
+      "checked": 394,
       "expected": 400
     },
     "incumbent": {
@@ -77,7 +77,7 @@
       "checked": 384,
       "expected": 400
     },
-    "pendingTasks": 88
+    "pendingTasks": 86
   },
   "offices": {
     "legislative": {
@@ -121,7 +121,7 @@
         "expected": 8
       },
       "turnout": {
-        "checked": 4,
+        "checked": 5,
         "expected": 8
       },
       "town": {
@@ -135,7 +135,7 @@
         "expected": 31
       },
       "gender": {
-        "checked": 29,
+        "checked": 31,
         "expected": 31
       },
       "incumbent": {
@@ -146,7 +146,7 @@
         "checked": 31,
         "expected": 31
       },
-      "pendingTasks": 16
+      "pendingTasks": 14
     },
     "council": {
       "known": 35,
@@ -5478,12 +5478,12 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=3",
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
-      "turnoutSource": null,
+      "turnoutSource": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
       "townSource": null,
       "sourceReview": "pending",
-      "status": "partial",
+      "status": "core",
       "tickets": "verified",
-      "turnout": "pending",
+      "turnout": "verified",
       "town": "pending",
       "towns": 0,
       "number": {
@@ -5491,7 +5491,7 @@
         "expected": 4
       },
       "gender": {
-        "checked": 2,
+        "checked": 4,
         "expected": 4
       },
       "incumbent": {
@@ -6116,16 +6116,6 @@
       "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選"
     },
     {
-      "id": "by:mayor:1984-06-23:新竹市:all",
-      "office": "mayor",
-      "date": "1984-06-23",
-      "county": "新竹市",
-      "district": "新竹市",
-      "field": "turnout",
-      "priority": 2,
-      "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選"
-    },
-    {
       "id": "by:council:2024-04-13:台中市:15",
       "office": "council",
       "date": "2024-04-13",
@@ -6444,16 +6434,6 @@
       "field": "gender",
       "priority": 4,
       "source": "https://zh.wikipedia.org/wiki/花蓮縣立法委員選舉區"
-    },
-    {
-      "id": "by:mayor:1984-06-23:新竹市:all",
-      "office": "mayor",
-      "date": "1984-06-23",
-      "county": "新竹市",
-      "district": "新竹市",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選"
     }
   ]
 }
