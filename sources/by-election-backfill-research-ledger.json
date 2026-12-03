@@ -3,13 +3,12 @@
   "nature": "by-election",
   "tasks": {
     "by:township:2011-09-17:南投县:集集鎮#turnout": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "state": "pending",
-      "findings": "官方会议明确投票率59.32%，9月9日选举人数公告及结果清册确实存在；公告页面仅取得标题。未获得精确选举人数、投票人数、有效票及无效票原表，不能由59.32%倒推。",
+      "findings": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。",
       "sources": [
-        "https://web.cec.gov.tw/ntec/article/52224",
         "https://web.cec.gov.tw/ntec/article/2514",
-        "https://web.cec.gov.tw/ntec/article/2513"
+        "https://web.cec.gov.tw/ntec/article/52224"
       ],
       "acceptance": "仍需满足原任务验收条件，未关闭。"
     },
@@ -118,6 +117,17 @@
         "https://web.cec.gov.tw/tcec/article/42249"
       ],
       "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。"
+    },
+    "by:township:2011-09-17:南投县:集集鎮#primary-source": {
+      "date": "2026-12-04",
+      "state": "pending",
+      "findings": "正式名单核实三人姓名及号次；正式当选公告核实严鸿邦2079票及当选，另两人正式票表仍待补。",
+      "sources": [
+        "https://web.cec.gov.tw/ntec/article/2492",
+        "https://web.cec.gov.tw/ntec/article/4086",
+        "https://web.cec.gov.tw/ntec/article/52224"
+      ],
+      "acceptance": "仍需独立官方全票表，未关闭。"
     }
   }
 }

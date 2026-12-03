@@ -334,3 +334,23 @@ test('2008 Pingtung council return is preserved by the gazette rebuild source',(
  assert.equal(source.candidates[0].votes,1162);
  assert.deepEqual(source.turnout,{electorate:3519,ballots:1208,valid:1162,invalid:46});
 });
+
+test('2011 Jiji by-election has official electorate and reported rate, not inferred ballot counts',()=>{
+ const id='by:township:2011-09-17:南投县:集集鎮';
+ const c=manifest.contests.find(r=>r.id===id);
+ const source=require('../sources/history-by-election-gazette-returns.json')[id];
+ assert.equal(c.turnout,null);
+ assert.deepEqual(c.partial_turnout,source.partial_turnout);
+ assert.equal(c.partial_turnout.electorate,9473);
+ assert.equal(c.partial_turnout.reportedTurnoutPercent,59.32);
+ assert.deepEqual(['ballots','valid','invalid'].map(k=>c.partial_turnout[k]),[null,null,null]);
+ assert.deepEqual(c.candidate_roster_evidence,source.candidate_roster_evidence);
+ assert.deepEqual(c.candidate_roster_evidence.rows,[[1,'嚴鴻邦'],[2,'陳榮森'],[3,'蔡鋒河']]);
+ const report=core.completeness(manifest), measured=report.records.find(r=>r.id===id);
+ assert.equal(measured.turnout,'pending');
+ assert.equal(measured.partialTurnout,true);
+ assert.equal(measured.turnoutSource,'https://web.cec.gov.tw/ntec/article/2514');
+ assert.ok(report.tasks.some(t=>t.id===id&&t.field==='primary-source'));
+ const invalid=structuredClone(c);invalid.partial_turnout.ballots=5619;
+ assert.ok(core.validate({...manifest,contests:[invalid]}).length);
+});

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "nature": "by-election",
   "catalogCoverage": {
     "legislative": "partial",
@@ -13903,7 +13903,39 @@
       "geometry": null,
       "result_source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
       "winner_source": "https://web.cec.gov.tw/ntec/article/4086",
-      "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。同期抽签报道确认三人号次，选前报道确认国民党未提名、三人均未获政党推荐。其余两人票数暂取维基百科，尚未独立核对官方全票表；不将投票统计或未确认性别补为推测值。来源：https://news.tnn.tw/news.html?c=1&id=31736；https://www.5ch.com.tw/news.php?act=view&id=32467 2022年同镇代表候选人登记册交叉核对补录：https://web.cec.gov.tw/api/file/3088c8fd-7b47-4598-8257-f9ec9d9c1fcb.pdf#page=5 2026-12-03南投县选委会第258次会议纪录（2011-09-20）明确本次镇长补选投票率59.32%，并确认9月9日公告选举人数、选举结果清册已审议通过。精确人数公告网页尚未取得附件数值；不以四舍五入投票率倒推四项整数。https://web.cec.gov.tw/ntec/article/52224；https://web.cec.gov.tw/ntec/article/2514。"
+      "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。投選一字第1003150145號公告核实全三人姓名及号次；当届选前报道确认三人均未获政党推荐。陈荣森性别保留既有2022年同镇同人公告证据；蔡锋河性别未获直接证据。其余两人既有票数来自次级资料，待核官方全票表。2011年9月9日正式公告确认选举人数9,473，第258次会议确认投票率59.32%，两者分开留源，不推算三项缺失票数。",
+      "partial_turnout": {
+        "electorate": 9473,
+        "ballots": null,
+        "valid": null,
+        "invalid": null,
+        "reportedTurnoutPercent": 59.32,
+        "status": "official-electorate-rate-only",
+        "sources": [
+          "https://web.cec.gov.tw/ntec/article/2514",
+          "https://web.cec.gov.tw/ntec/article/52224"
+        ],
+        "notes": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。"
+      },
+      "turnout_source": "https://web.cec.gov.tw/ntec/article/2514",
+      "candidate_roster_evidence": {
+        "source": "https://web.cec.gov.tw/ntec/article/2492",
+        "documentNumber": "投選一字第1003150145號",
+        "rows": [
+          [
+            1,
+            "嚴鴻邦"
+          ],
+          [
+            2,
+            "陳榮森"
+          ],
+          [
+            3,
+            "蔡鋒河"
+          ]
+        ]
+      }
     },
     {
       "id": "by:township:2011-09-10:彰化县:員林鎮",

@@ -148,7 +148,8 @@
   const source=el('p','','data-help');source.append(official('官方场次来源',c.source_url));
   const ticketSource=town?(town.ticketSource||c.town_result_source):c.result_source,profileSource=town?(town.profileSource||c.town_turnout_source):c.turnout_source;
   if(ticketSource)source.append(' · ',official((partialTown(town)||!town&&c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(ticketSource))?'候选人票表（次级资料，原表待核）':'候选人票表',ticketSource));
-  if(profileSource)source.append(' · ',official(partialTown(town)&&town.sourceStatus!=='official-statistics-only'?'官方选举人数统计':'投开票概况',profileSource));
+  if(profileSource)source.append(' · ',official((partialTown(town)&&town.sourceStatus!=='official-statistics-only'||!town&&c.partial_turnout?.status==='official-electorate-rate-only')?'官方选举人数统计':'投开票概况',profileSource));
+  if(c.candidate_roster_evidence)source.append(' · ',official('当届候选人名单',c.candidate_roster_evidence.source));
   if(c.winner_source)source.append(' · ',official('当选公告',c.winner_source));
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
   if(c.electorateEvidence){const e=c.electorateEvidence;source.append(' · ',official(e.byElectionSource?'补选选区类型公告':'同届选区类型依据',e.byElectionSource||e.source));if(!e.byElectionSource)source.append('（同届定期选举选区匹配）')}
@@ -175,7 +176,7 @@
    const provisional=!town&&!c.turnout?c.partial_turnout:null;
    const rows=candidateRows(c,town),t=town?town.turnout:(c.turnout||provisional);
    const crossChecked=c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(c.result_source||'');
-   const fields=['补选',labels[c.office],c.date,n(c.county),n(c.district),town?n(town.name):'',partialTown(town)?partialLabel(town):provisional?'次级资料，投票统计原表待核；报道投票率'+rate(provisional.reportedTurnoutPercent)+'；'+provisional.notes:c.status==='catalog-only'?'已确认场次，票表待补':crossChecked?'次级票表，官方原表待核':t?'已核对':'票表已核，投票统计待补'];
+   const fields=['补选',labels[c.office],c.date,n(c.county),n(c.district),town?n(town.name):'',partialTown(town)?partialLabel(town):provisional?(provisional.status==='official-electorate-rate-only'?'官方选举人数及投票率；投开票张数待核；投票率':'次级资料，投票统计原表待核；报道投票率')+rate(provisional.reportedTurnoutPercent)+'；'+provisional.notes:c.status==='catalog-only'?'已确认场次，票表待补':crossChecked?'次级票表，官方原表待核':t?'已核对':'票表已核，投票统计待补'];
    if(!rows){const partial=!town&&c.partial_candidate_returns;if(partial)for(const r of partial.rows)headed.push([...fields,r.number,n(r.name),r.party?partyName(r.party):'',r.gender,'',r.votes,'',r.elected===true?'是':'',t?.electorate,t?.ballots,t?.valid,t?.invalid,[r.source,r.partySource,r.winnerSource].filter(Boolean).join('；')]);else headed.push([...fields,'','','','','','','','',t?.electorate,t?.ballots,t?.valid,t?.invalid,town?.profileSource||c.source_url])}
    else for(const r of rows)headed.push([...fields,r.number,n(r.name),partyName(r.party),r.gender??'',r.incumbent===true?'是':r.incumbent===false?'否':'',r.votes,Number.isFinite(r.share)?r.share.toFixed(4):'',r.elected?'是':'否',t?.electorate,t?.ballots,t?.valid,t?.invalid,(town?(partialTown(town)?[town.ticketSource,town.profileSource].filter(Boolean).join('；'):c.town_result_source):provisional?[c.result_source,...provisional.sources].filter(Boolean).join('；'):c.result_source)||c.source_url]);
   }

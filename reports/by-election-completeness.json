@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "catalog": {
     "universe": "unknown",
     "sources": [
@@ -66,7 +66,7 @@
       "knownWinners": 34,
       "completeRosters": 8
     },
-    "partialTurnoutContests": 3,
+    "partialTurnoutContests": 4,
     "townRecords": 248,
     "number": {
       "checked": 404,
@@ -231,7 +231,7 @@
         "knownWinners": 13,
         "completeRosters": 2
       },
-      "partialTurnoutContests": 1,
+      "partialTurnoutContests": 2,
       "townRecords": 0,
       "number": {
         "checked": 222,
@@ -2853,13 +2853,14 @@
       "source": "https://web.cec.gov.tw/ntec/article/52224",
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
-      "turnoutSource": null,
+      "turnoutSource": "https://web.cec.gov.tw/ntec/article/2514",
       "townSource": null,
       "sourceReview": "pending",
       "status": "partial",
       "tickets": "verified",
       "turnout": "pending",
       "town": "na",
+      "partialTurnout": true,
       "towns": 0,
       "number": {
         "checked": 3,

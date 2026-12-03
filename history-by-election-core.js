@@ -39,14 +39,25 @@
    }
    if(c.partial_turnout!==undefined){
     const p=c.partial_turnout;
-    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending"].includes(p.status)||
+    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only"].includes(p.status)||
       !isCount(p.electorate)||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
       !Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
+    }else if(p.status==="official-electorate-rate-only"){
+     if(!p.electorate||["ballots","valid","invalid"].some(k=>p[k]!==null)||
+       p.sources.length!==2||new Set(p.sources).size!==2||p.sources.some(u=>!/^https:\/\/web\.cec\.gov\.tw\//.test(u))||
+       p.sources[0]!==c.turnout_source)issue("官方部分统计必须区分原公告和已公布投票率，不得推算票数");
     }else if(!["ballots","valid","invalid"].every(k=>isCount(p[k]))||p.ballots>p.electorate||p.valid+p.invalid!==p.ballots||
        c.candidates.reduce((sum,r)=>sum+r.votes,0)!==p.valid||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.011)issue("次级投票统计无法对账");
+   }
+   if(c.candidate_roster_evidence!==undefined){
+    const proof=c.candidate_roster_evidence;
+    if(!proof||typeof proof.source!=="string"||!/^https:\/\/web\.cec\.gov\.tw\//.test(proof.source)||
+      !proof.documentNumber||!Array.isArray(proof.rows)||proof.rows.length!==c.candidates.length||
+      new Set(proof.rows.map(r=>r?.[0])).size!==c.candidates.length||
+      !proof.rows.every(r=>Array.isArray(r)&&r.length===2&&c.candidates.some(x=>x.number===r[0]&&x.name===r[1])))issue("官方候选人名册无法与现有姓名和号次对应");
    }
    if(c.partial_town_results!==undefined){
     const names=new Map(c.candidates.map(r=>[r.number,r.name])),seen=new Set(),summed=new Map();
