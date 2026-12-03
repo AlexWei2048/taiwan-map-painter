@@ -6,11 +6,11 @@ const p=read('reports/1994-taiping-gazette-candidate-evidence-20261202.json');
 const a=read('sources/history-1994-township.json'),r=read('assets/history-local-1994.json'),q=read('reports/1994-township-backfill-queue.json'),e=read('reports/coverage-evidence-v2.json'),c=read('assets/history-local-1994-council.json');
 test('Taiping later official gazette restores three named candidates without claiming a complete vote return',()=>{
  assert.deepEqual(a.partial_counties,r.partialTownshipReturns);
- const x=a.partial_counties.find(x=>x.county===p.county&&x.winners?.some(w=>w.town===p.town));assert.deepEqual(x,p.after_entry);
+ const x=a.partial_counties.find(x=>x.county===p.county&&x.winners?.some(w=>w.town===p.town));assert.deepEqual(x,p.subsequent_after_entry??p.after_entry);
  assert.equal(x.winners[0].gender,'男');assert.equal(x.winners[0].incumbent_at_election,true);
  assert.equal(x.gazette_named_candidate_count,3);assert.equal(x.candidate_roster_complete,false);assert.equal(x.individual_votes_complete,false);
  assert.deepEqual(x.other_candidates.map(c=>c.name),['洪皇琳','謝扶憲']);
- for(const candidate of x.other_candidates){assert.equal(candidate.elected,false);assert.equal(candidate.incumbent_at_election,false);for(const f of ['votes','ballot_number','party_recommendation','gender'])assert.equal(candidate[f],null)}
+ for(const candidate of x.other_candidates){assert.equal(candidate.elected,false);assert.equal(candidate.incumbent_at_election,false);for(const f of ['votes','ballot_number','party_recommendation'])assert.equal(candidate[f],null);assert.equal(candidate.gender,candidate.name==='謝扶憲'&&p.subsequent_after_entry?'男':null)}
  assert.equal(r.contests.filter(c=>c.election_id==='1994-township').length,96);
  const task=q.tasks.find(t=>t.county===p.county&&t.town===p.town);assert(task.known.includes('other_candidate_record'));assert.equal(task.status,'missing_complete_candidate_returns');
 });
