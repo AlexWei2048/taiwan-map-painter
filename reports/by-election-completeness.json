@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 109,
+    "supplemental": 110,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 156,
+    "known": 157,
     "tickets": {
       "checked": 124,
-      "expected": 156
+      "expected": 157
     },
     "turnout": {
       "checked": 113,
-      "expected": 156
+      "expected": 157
     },
     "town": {
       "checked": 40,
@@ -61,9 +61,9 @@
     },
     "sourceReviewPending": 14,
     "partialRoster": {
-      "contests": 17,
-      "candidates": 65,
-      "knownWinners": 30,
+      "contests": 18,
+      "candidates": 66,
+      "knownWinners": 31,
       "completeRosters": 7
     },
     "partialTurnoutContests": 3,
@@ -84,7 +84,7 @@
       "checked": 394,
       "expected": 411
     },
-    "pendingTasks": 90
+    "pendingTasks": 91
   },
   "offices": {
     "legislative": {
@@ -211,14 +211,14 @@
       "pendingTasks": 27
     },
     "township": {
-      "known": 79,
+      "known": 80,
       "tickets": {
         "checked": 67,
-        "expected": 79
+        "expected": 80
       },
       "turnout": {
         "checked": 62,
-        "expected": 79
+        "expected": 80
       },
       "town": {
         "checked": 0,
@@ -226,9 +226,9 @@
       },
       "sourceReviewPending": 8,
       "partialRoster": {
-        "contests": 11,
-        "candidates": 17,
-        "knownWinners": 11,
+        "contests": 12,
+        "candidates": 18,
+        "knownWinners": 12,
         "completeRosters": 2
       },
       "partialTurnoutContests": 1,
@@ -249,7 +249,7 @@
         "checked": 207,
         "expected": 222
       },
-      "pendingTasks": 35
+      "pendingTasks": 36
     }
   },
   "records": [
@@ -3971,6 +3971,48 @@
       }
     },
     {
+      "id": "by:township:2008-01-26:云林县:斗六市",
+      "office": "township",
+      "year": 2008,
+      "date": "2008-01-26",
+      "county": "云林县",
+      "district": "斗六市",
+      "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:council:2007-12-22:台中市:7",
       "office": "council",
       "year": 2007,
@@ -5846,6 +5888,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+    },
+    {
+      "id": "by:township:2008-01-26:云林县:斗六市",
+      "office": "township",
+      "date": "2008-01-26",
+      "county": "云林县",
+      "district": "斗六市",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1"
     },
     {
       "id": "by:township:2007-11-10:高雄县:鳥松鄉",

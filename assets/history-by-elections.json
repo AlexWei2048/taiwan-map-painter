@@ -18678,6 +18678,44 @@
       "source_notes": "2026-12-03：屏东县选举实录印刷页227、230—231分别记录号次及姓名、投票概况、全体候选人结果；中选会第377次会议明确仅1名候选人及当选得票1162，屏东县选委会第327次会议确认选举人数3519、投票1208、投票率34.33%。行政院公报中选一字第0973100151号公告姓名李冀香、女、国民党推荐、得票1162；选举实录印刷页227候选人名单与该公报姓名一致。其他页可读文本出现多个异体/识别误字，采用正式公告姓名；PDF原页截图访问失败。原有选区范围依据保留。狮子乡及枋山乡分别得票与投票统计尚未取得，不填写乡镇拆分。来源：https://web.cec.gov.tw/api/file/cf582128-072d-4545-b6fc-cf52bd3ee4d7.pdf#page=3；https://web.cec.gov.tw/api/file/9b319637-116a-4c92-ad6c-ba62114d19d7.pdf#page=2；https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
     },
     {
+      "id": "by:township:2008-01-26:云林县:斗六市",
+      "office": "township",
+      "nature": "by-election",
+      "term": 8,
+      "date": "2008-01-26",
+      "county": "云林县",
+      "district": "斗六市",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 1,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "县选委会2007-11-30监察小组会议确认投票日及张和平辞职姓名，2008-01-14第355次会议确认公报政见稿等已审查。2008-01-26同期新闻检索摘要记张和平10392票最高并宣布当选，市长历任资料确认补选回任；新闻聚合页正文当前分页漂移，未取得正式清册，票数仅留作待核线索。高孟定参选及落选、民进党提名见人物条目，其6407票仅见二次资料且表格误标2007年；缺少官方候选人名录，暂不加入候选人行。PDF截图失败，以官方可读文本核定日期。",
+        "rows": [
+          {
+            "number": null,
+            "name": "張和平",
+            "gender": null,
+            "party": "中國國民黨",
+            "votes": null,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1",
+            "winnerSource": "https://zh.wikipedia.org/wiki/斗六市",
+            "partySource": "https://www.epochtimes.com/b5/news391_38248.htm"
+          }
+        ]
+      },
+      "source_notes": "投票日及辞职姓名来源：https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1；选务审查：https://web.cec.gov.tw/api/file/daceacaa-8a7d-48ef-b445-0cbd23734171.pdf#page=4；同期新闻检索摘要（10392票待正式清册）：https://www.epochtimes.com/b5/news391_38248.htm；历任资料：https://zh.wikipedia.org/wiki/斗六市；高孟定资料：https://zh.wikipedia.org/wiki/高孟定；二次资料6407票待核：https://zh.100ke.info/zh-tw/%E9%AB%98%E5%AD%9F%E5%AE%9A。仅部分候选人资料，不能计为完整票表；未取得官方当选公告及原始票表。",
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null
+    },
+    {
       "id": "by:council:2007-12-22:台中市:7",
       "office": "council",
       "nature": "by-election",
@@ -21951,5 +21989,5 @@
       "count": 10
     }
   },
-  "supplementalCatalogCount": 109
+  "supplementalCatalogCount": 110
 }
