@@ -148,7 +148,7 @@ test('Older returns retain source links and distinguish cross-checked votes from
  assert.match(await result.textContent(),/投票统计待补/);
  assert.match(await result.textContent(),/官方完整票表/);
  const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
- assert.match(await readFile(await csv.path(),'utf8'),/票数交叉核对，官方原表待核/);
+ assert.match(await readFile(await csv.path(),'utf8'),/次级票表，官方原表待核/);
 });
 test('New official town returns open with the right regional vote table',{timeout:70000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
