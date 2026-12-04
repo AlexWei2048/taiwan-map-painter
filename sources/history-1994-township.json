@@ -5370,7 +5370,26 @@
         {
           "town": "仁德鄉",
           "name": "鍾和邦",
-          "incumbent_at_election": false
+          "incumbent_at_election": false,
+          "gender": "男",
+          "gender_source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "gender_source_locator": "仁德區公所歷任區長名錄列鍾和邦為1994–1998年第十二屆鄉長；1998同鄉現任候選人鐘和邦，姓氏異體字。 1998原始候選人資料明列男性。",
+          "gender_method": "cross_election_name_variant_same_township",
+          "gender_evidence_tier": "cross_election_identity_inference",
+          "gender_source_records": [
+            {
+              "year": 1998,
+              "candidacy_id": "1998-township:台南县:regional:仁德乡:1",
+              "candidate_name_official": "鐘和邦",
+              "gender": "男",
+              "birth_year": 1940
+            }
+          ],
+          "gender_corroboration_url": "https://web.tainan.gov.tw/tnrende/cp.aspx?n=47588",
+          "birth_year": 1940,
+          "birth_year_source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "birth_year_source_locator": "1998同一人候選人資料；仁德區公所歷任區長名錄列鍾和邦為1994–1998年第十二屆鄉長；1998同鄉現任候選人鐘和邦，姓氏異體字。",
+          "birth_year_method": "cross_record_identity_year_only"
         }
       ]
     },
@@ -10439,14 +10458,32 @@
         {
           "town": "大雅鄉",
           "name": "蔡栢林",
-          "gender": null,
+          "gender": "男",
           "incumbent_at_election": false,
           "incumbent_method": "historical_successive_term_roster_inference",
           "previous_term_holder": "張瑞琛",
           "votes": null,
           "ballot_number": null,
           "party_recommendation": null,
-          "source_url": "https://dayawiki.kyoikuportal.com/wiki/%E5%A4%A7%E9%9B%85%E5%8D%80"
+          "source_url": "https://dayawiki.kyoikuportal.com/wiki/%E5%A4%A7%E9%9B%85%E5%8D%80",
+          "gender_source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "gender_source_locator": "既有歷任名錄列蔡栢林為1994–1998鄉長；大雅國際青年商會沿革記載1996年蔡柏林鄉長；1998同鄉現任候選人蔡柏林，栢/柏異體字。 1998原始候選人資料明列男性。",
+          "gender_method": "cross_election_name_variant_same_township",
+          "gender_evidence_tier": "cross_election_identity_inference",
+          "gender_source_records": [
+            {
+              "year": 1998,
+              "candidacy_id": "1998-township:台中县:regional:大雅乡:1",
+              "candidate_name_official": "蔡柏林",
+              "gender": "男",
+              "birth_year": 1955
+            }
+          ],
+          "gender_corroboration_url": "https://www.taiwanjc.org.tw/area/147",
+          "birth_year": 1955,
+          "birth_year_source_url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "birth_year_source_locator": "1998同一人候選人資料；既有歷任名錄列蔡栢林為1994–1998鄉長；大雅國際青年商會沿革記載1996年蔡柏林鄉長；1998同鄉現任候選人蔡柏林，栢/柏異體字。",
+          "birth_year_method": "cross_record_identity_year_only"
         }
       ]
     },
