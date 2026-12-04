@@ -32,40 +32,41 @@
     if(!response.ok)throw Error('历史高雄市里界资料缺失：地图第'+i+'部分');
     const rows=await response.json();if(!Array.isArray(rows))throw Error('历史里界格式错误：第'+i+'部分');
     return rows.filter(v=>v.county==='高雄市'&&SPLIT_REGIONS.includes(v.town));
-   })).then(parts=>{
+   })).then(async parts=>{
     const list=parts.flat(),front=list.filter(v=>v.town==='前镇区'),sanmin=list.filter(v=>v.town==='三民区');
     const names=new Set(front.map(f=>f.name));
     const missing=QIANZHEN_NORTH8.filter(n=>!names.has(n+'里'));
     if(missing.length||sanmin.length<75)throw Error('历史高雄市选区的村里边界不完整：'+missing.join('、'));
-    return list;
+    const response=await fetcher('assets/history-legislative-dali-villages.json?v=20261204-boundary1',{cache:'default'});if(!response.ok)throw Error('历史大里里界资料载入失败');const doc=await response.json(),dali=doc.villages||[];if(dali.length!==2||!['东湖里','西湖里'].every(name=>dali.some(v=>v.county==='台中市'&&v.town==='大里区'&&v.name===name&&v.d)))throw Error('历史大里里界资料核验失败');return [...list,...dali];
    }).catch(err=>{kaohsiungVillagesLoad=null;throw err});
   }
   return kaohsiungVillagesLoad;
  }
  function kaohsiungSplitFragment(year,county,district,towns,villages){
-  if(!HISTORICAL_KAOHSIUNG_YEARS.has(Number(year))||county!=='高雄市'||!Array.isArray(villages)||!villages.length)return null;
+  if(!HISTORICAL_KAOHSIUNG_YEARS.has(Number(year))||!['高雄市','台中县','台中市'].includes(county)||!Array.isArray(villages)||!villages.length)return null;
   const old=Number(year)===2008;
-  const splits=[
+  const splits=county==='高雄市'?[
    {town:'前镇区',north:old?4:7,south:old?5:9,names:QIANZHEN_NORTH8},
    {town:'三民区',north:old?2:5,south:old?3:6,names:SANMIN_WEST41}
-  ];
+  ]:[{town:old?'大里市':'大里区',modernTown:'大里区',modernCounty:'台中市',north:2,south:old?3:7,names:['东湖','西湖']}];
+  // Dali: Donghu and Xihu in district 2, remaining 25 villages in district 3/7. See historical Dali village asset for official sources.
   const matches=splits.filter(s=>s.north===district||s.south===district);
   if(!matches.length)return null;
-  return matches.map(s=>{
+  return matches.filter(s=>!s.modernTown||villages.some(v=>v.county===s.modernCounty&&v.town===s.modernTown)).map(s=>{
    const source=towns.find(f=>f.county===county&&f.name===s.town);
-   if(!source)throw Error(year+' 高雄市 '+s.town+'底图缺失');
-   const local=villages.filter(v=>v.townId===(source.sourceId||source.id)||v.county===county&&v.town===s.town);
+   if(!source)throw Error(year+' '+county+' '+s.town+'底图缺失');
+   const local=villages.filter(v=>v.townId===(source.sourceId||source.id)||v.county===(s.modernCounty||county)&&v.town===(s.modernTown||s.town));
    const names=new Set(s.names.map(n=>n+'里'));
    const chosen=local.filter(v=>names.has(v.name));
    const missing=[...names].filter(n=>!chosen.some(v=>v.name===n));
    // 2008's 港北里 merged into 博爱里 in 2010: use the post-merger
    // 博爱 polygon; its election-district membership did not change.
-   if(missing.length)throw Error(year+' 高雄市'+s.town+'历史村里缺少图形：'+missing.join('、'));
+   if(missing.length)throw Error(year+' '+county+s.town+'历史村里缺少图形：'+missing.join('、'));
    const north=s.north===district,paths=north?chosen.map(v=>v.d):[source.d,...chosen.map(v=>v.d)];
    const boxes=north?chosen.map(v=>v.box):[source.box];
    const box=boxes.reduce((b,v)=>[Math.min(b[0],v[0]),Math.min(b[1],v[1]),Math.max(b[2],v[2]),Math.max(b[3],v[3])],[Infinity,Infinity,-Infinity,-Infinity]);
-   return{town:s.town,source,box,d:paths.join(' '),fillRule:north?'nonzero':'evenodd',
-    note:year+'年高雄市'+s.town+'依中选会公告的村里归属还原；底图采用现存里界轮廓'};
+   return{town:s.town,source,box,d:paths.join(' '),fillRule:north?'nonzero':'evenodd',...(north?{}:{complementOf:{d:chosen.map(v=>v.d).join(' '),name:s.town+'已核实的另一选区部分'}}),
+    note:year+'年'+county+s.town+'依当届村里归属还原；底图采用现存里界轮廓'};
   });
  }
  const multiMember=(year,electorate)=>electorate==='regional'&&Number(year)<2008;
@@ -238,7 +239,7 @@
     sourceTownIds,d:mergePaths(parts.map(f=>f.d)),box,center:[(box[0]+box[2])/2,(box[1]+box[3])/2],fillRule,
     historicalBoundarySourceYear:referenceYear,historicalBoundaryQuality:boundaryQuality,historicalBoundaryMissingTowns:missingTowns,
     historicalBoundarySourceTowns:[...townNames],historicalBoundaryNote:notes.join('；'),boundaryApproximate:true,
-    ...(splits.length?{historicalVillageSplit:true,townFragments:Object.fromEntries(splits.map(s=>[s.town,{d:s.d,box:s.box,fillRule:s.fillRule,name:s.town}]))}:{})});
+    ...(splits.length?{historicalVillageSplit:true,townFragments:Object.fromEntries(splits.map(s=>[s.town,{d:s.d,box:s.box,fillRule:s.fillRule,name:s.town,...(s.complementOf?{complementOf:s.complementOf}:{})}]))}:{})});
   }
   return features;
  }

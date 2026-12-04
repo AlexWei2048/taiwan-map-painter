@@ -49,7 +49,11 @@
  function fragment(town,district,{partial=false,verified=false,approximate=false}={}){
   if(!partial)return town;
   if(!verified)return {...town,unresolvedHistorical:true,historicalBoundaryNote:'当届部分里归属或边界尚未核实；保留乡镇位置示意，不对整个乡镇填色。'};
-  const clipped=intersection(town,district);
+  // Complementary constituency = township minus the verified clipped other half.
+  // Avoid a second XOR/intersection of nearly coincident projected edges.
+  let clipped;
+  if(district?.complementOf){const other=intersection(town,district.complementOf);if(other&&other.coverage>0&&other.coverage<0.999999)clipped={d:town.d+' '+other.d,box:town.box,center:town.center,fillRule:'evenodd',coverage:1-other.coverage};}
+  else clipped=intersection(town,district);
   if(!clipped||clipped.coverage>=0.999999)return {...town,unresolvedHistorical:true,historicalBoundaryNote:'当届部分里图形未能可靠裁切；不以整乡镇替代选区边界。'};
   return {...town,...clipped,partialTown:true,unresolvedHistorical:false,historicalBoundaryNote:approximate?'按已核实的当届里别归属裁切；里界轮廓为沿革对应的近似图形。':'按选区边界裁切，仅显示该乡镇市区属于本选区的部分里。'};
  }

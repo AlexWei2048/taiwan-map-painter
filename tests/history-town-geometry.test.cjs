@@ -22,3 +22,9 @@ test('unverified partial geometry stays neutral and whole-town substitution is r
  const split={d:'M0,0L5,0L5,10L0,10Z'};
  assert.equal(G.fragment(t,split,{partial:true,verified:true}).coverage,0.5);
 });
+
+test('verified complementary fragments use the clipped other half and preserve the full town area',()=>{
+ const town={name:'甲乡',d:'M0,0L10,0L10,10L0,10Z',box:[0,0,10,10],center:[5,5]},other={d:'M0,0L5,0L5,10L0,10Z'};
+ const a=G.fragment(town,other,{partial:true,verified:true}),b=G.fragment(town,{complementOf:other},{partial:true,verified:true});
+ assert.equal(b.unresolvedHistorical,false);assert.equal(b.fillRule,'evenodd');assert.equal(a.coverage+b.coverage,1);assert.equal(G.intersection(a,b),null);
+});
