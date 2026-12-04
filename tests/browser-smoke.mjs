@@ -4422,6 +4422,9 @@ test('New Taipei 2026 council town statistics appear with source and provisional
  await page.locator('#historyCoverageMatrix').getByRole('button',{name:/^新北市.*2026/}).click();
  const metric=page.locator('#historyCoverageDetail .coverage-v2-metric').filter({hasText:'分乡镇市区投票统计'});
  assert.match(await metric.textContent(),/13\/13/);
+ const checked=page.locator('#historyCoverageDetail tr').filter({hasText:'选区范围文字、应选席次与妇女保障名额'});
+ assert.match(await checked.textContent(),/13 个选区.*13 个选区.*已核实/);
+ assert.match(await checked.getByRole('link',{name:'依据'}).getAttribute('href'),/^https:\/\/gazette\.nat\.gov\.tw\//);
 });
 
 test('Kaohsiung 2026 council town turnout preserves provisional status and source scope',{timeout:70000},async t=>{
