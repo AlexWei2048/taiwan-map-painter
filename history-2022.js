@@ -436,7 +436,7 @@
    const voteRows=partyAggregate?aggregateMapPartyVotes(entries):ranked;
    const leaders=HistoryCore.voteLeaders(voteRows),leading=leaders.length===1?leaders[0]:null;
    const voteTie=leaders.length>1&&(voteMetric()?candidateScope!=='candidate':leadingMode&&(metric==='party'||metric==='candidate'));
-   const chosen=leadingMode?(voteTie?leaders:[leading].filter(Boolean)):winners;
+   const chosen=leadingMode?[leading].filter(Boolean):winners;
    const winnerParties=new Map();
    for(const winner of chosen){if(leadingMode&&winnerParties.has(winner.party))continue;winnerParties.set(winner.party,(winnerParties.get(winner.party)||0)+1);partySeats.set(winner.party,(partySeats.get(winner.party)||0)+1)}
    const dominant=[...winnerParties].sort((a,b)=>b[1]-a[1]);
@@ -453,7 +453,7 @@
   const panelSeats=new Map();
   if(allCouncil()&&!county&&!councilTownView())for(const r of rows.filter(r=>r.elected)){const key=r.electorate+'|'+r.county;if(!panelSeats.has(key))panelSeats.set(key,new Map());const counts=panelSeats.get(key);counts.set(r.party,(counts.get(r.party)||0)+1)}
   const countyVoteRegions=oldRegionalCountyVote()?countyVoteSummary(rows):new Map();
-  if(oldRegionalCountyVote()){if(!allLegislative())partySeats.clear();for(const r of countyVoteRegions.values())for(const party of new Set(r.voteLeaders.map(v=>v.party)))partySeats.set(party,(partySeats.get(party)||0)+1)}
+  if(oldRegionalCountyVote()){if(!allLegislative())partySeats.clear();for(const r of countyVoteRegions.values())if(r.top)partySeats.set(r.top.party,(partySeats.get(r.top.party)||0)+1)}
   const result={rows,regions,partySeats,countySeats,panelSeats,countyVoteRegions,areas:groups.size,range:{min,max}};
   if(metric==='seats')result.seatRange=seatRange(result);
   return result
@@ -531,11 +531,11 @@
    const locals=[...result.regions.values()].filter(r=>r.top?.party),party=locals[0]?.top.party;
    return party?[{party,name:'',count:locals.length}]:[];
   }
-  if(!detailedLegend(result)){if(voteMetric()){const counts=new Map();for(const r of result.regions.values())for(const party of new Set(r.voteTie?r.voteLeaders.map(v=>v.party):[r.top?.party].filter(Boolean)))counts.set(party,(counts.get(party)||0)+1);return [...counts].map(([party,count])=>({party,name:'',count}))}return [...result.partySeats].map(([party,count])=>({party,name:'',count}))}
+  if(!detailedLegend(result)){if(voteMetric()){const counts=new Map();for(const r of result.regions.values())if(r.top?.party&&!r.voteTie)counts.set(r.top.party,(counts.get(r.top.party)||0)+1);return [...counts].map(([party,count])=>({party,name:'',count}))}return [...result.partySeats].map(([party,count])=>({party,name:'',count}))}
   const entries=new Map(),keyFor=r=>[r.party,r.number,r.name].join('|');
   if(!voteMetric())for(const candidate of result.rows){if(!candidate.name)continue;const key=keyFor(candidate);if(!entries.has(key))entries.set(key,{party:candidate.party,name:candidate.name,number:candidate.number,count:0});}
   for(const region of result.regions.values()){
-   const candidates=region.voteTie?region.voteLeaders:[voteMetric()?region.top:region.leaders[0]||region.top];
+   const candidates=region.voteTie?[]:[voteMetric()?region.top:region.leaders[0]||region.top];
    for(const candidate of candidates){if(!candidate?.name)continue;const key=keyFor(candidate);if(!entries.has(key))entries.set(key,{party:candidate.party,name:candidate.name,number:candidate.number,count:0});entries.get(key).count++;}
   }
   return [...entries.values()];
@@ -543,7 +543,7 @@
  function gradientParties(result){
   if(metric==='seats')return selectedParty?[{party:selectedParty,name:''}]:[];
   if(!voteMetric())return [];
-  if(detailedLegend(result))return legendEntries(result);
+  if(detailedLegend(result)){const entries=legendEntries(result),keys=new Set(entries.map(e=>[e.party,e.number,e.name].join('|')));for(const r of result.regions.values())if(r.voteTie)for(const v of r.voteLeaders){const key=[v.party,v.number,v.name].join('|');if(!keys.has(key)){keys.add(key);entries.push({party:v.party,name:v.name,number:v.number,count:0})}}return entries;}
   return [...new Set([...result.regions.values()].flatMap(r=>r.voteTie?r.voteLeaders.map(v=>v.party):[r.top?.party]).filter(Boolean))].map(party=>({party,name:''}));
  }
  const historyLegendFont=()=>state.legend.fontSize*(isNationwide()?1.4:1)*(identityPanelsActive()?2:1);

@@ -1148,7 +1148,7 @@ test('2022 history has separate vote-share and vote-count gradients with full wi
  assert.match(history,/const stops=metric==='votes'\|\|metric==='seats'\?\[0,\.5,1\]:\[0,\.25,\.5,\.75,1\]/);
  assert.match(history,/'data-history-vote-tick'/);
  assert.match(history,/'data-history-rate-tick'/);
- assert.match(history,/metric==='votes'\?r\.top\?\.votes\|\|0:r\.share/);
+ assert.match(history,/metric==='votes'\?\(r\.top\?\.votes\?\?r\.voteLeaders\?\.\[0\]\?\.votes\?\?0\):r\.share/);
  assert.match(history,/metric==='votes'\?region\.top\?\.votes\|\|0:region\.share/);
  assert.doesNotMatch(history,/referenceVotes|referenceExact|中位数换算|historyVoteUnit/);
  assert.match(history,/metrics\.push\(\['share','得票率'\],\['votes','得票数'\]\)/);
