@@ -300,7 +300,8 @@ test('Mobile opens the newly verified 2007 Yuanli ballot table without invented 
  const body=await result.textContent();
  for(const n of ['8,727','6,058','4,200'])assert.ok(body.includes(n));
  await result.locator('a[href*="e266f9c2-"]').first().waitFor();
- assert.match(body,/投票统计待补/);
+ assert.match(body,/有效票按当届完整候选人票数加总/);
+ assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,5),['—','—','18,985','—','53.94%']);
 });
 
 test('Mobile Manzhou by-election shows both official candidate counts and complete turnout',{timeout:70000},async t=>{
@@ -425,5 +426,30 @@ test('Hsinchu 1984 uses the archived candidate register and excludes uncast ball
  await result.locator('a[href*="id=165709"]').filter({hasText:'候选人票表'}).first().waitFor();
  assert.doesNotMatch(await result.innerText(),/候选人票表（次级资料/);
  assert.match(await result.locator('thead').innerText(),/党籍（非正式推荐）/);
+ assert.deepEqual(errors,[]);
+});
+
+test('1982 council incorporation figures are city summaries without district shading or invented CSV votes',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ for(const [county,values,csvValues] of [['新竹市',['165,315','87,046','85,434','1,612','52.65%'],['165315','87046','85434','1612']],['嘉义市',['145,607','—','—','—','65.50%'],['145607','','','']]]){
+  const id='by:council:1982-09-18:'+county+':city-summary';
+  await page.goto(base+'#/history/council/1982?nature=by-election&byContest='+encodeURIComponent(id));
+  const result=page.locator('#byElectionResult');
+  await result.getByText('增额补选 · 全市投票统计（不代表单一选区）',{exact:false}).first().waitFor();
+  assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,5),values);
+  assert.equal(await result.locator('tbody tr').count(),county==='新竹市'?7:8);
+  assert.equal(await result.locator('tbody img[alt=当选]').count(),county==='新竹市'?7:8);
+  assert.match(await result.textContent(),/已核完整当选名单（候选人票表待补）/);
+  await result.locator('a[href*="application.php?act=getimg"]').waitFor();
+  assert.equal(await page.locator('path[data-by-region='+JSON.stringify(id)+']').count(),0);
+  {
+   const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
+   const csv=(await readFile(await download.path(),'utf8')).trim().split('\n').slice(1).map(l=>[...l.matchAll(/"((?:[^"]|"")*)"/g)].map(m=>m[1]));
+   assert.equal(csv.length,county==='新竹市'?7:8);
+   for(const row of csv){assert.equal(row[7],'');assert.equal(row[12],'');assert.equal(row[14],'是');assert.deepEqual(row.slice(15,19),csvValues);assert.match(row[19],/application\.php.*getimg/);}
+  }
+ }
  assert.deepEqual(errors,[]);
 });

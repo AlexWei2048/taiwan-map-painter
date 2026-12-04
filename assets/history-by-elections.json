@@ -25724,6 +25724,296 @@
       "geometry": null
     },
     {
+      "id": "by:council:1982-09-18:新竹市:city-summary",
+      "office": "council",
+      "nature": "by-election",
+      "term": 1,
+      "date": "1982-09-18",
+      "county": "新竹市",
+      "district": "全市统计（分区待核）",
+      "districtNumber": null,
+      "electorate": "unknown",
+      "source_url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 7,
+      "subtype": "incorporation-supplementary",
+      "source_notes": "1982年升格后的第1届议会增额补选，与一般缺额补选及定期选举不同。统计仅为全市合计，不代表单一选区；候选人票表与历史选区范围待补。新竹市101年及108年统计年报数据吻合，已领未投10张不计入实投。 另据1982-10-08议会宣誓原件核实全部当选人；逐人票数、号次、推荐政党、性别和未当选候选人仍待独立原表。",
+      "citywide_summary": {
+        "electorate": 165315,
+        "ballots": 87046,
+        "valid": 85434,
+        "invalid": 1612,
+        "reportedTurnoutPercent": 52.65,
+        "scope": "citywide-only",
+        "sources": [
+          {
+            "source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F202009291400520.pdf&filedisplay=108%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&flag=doc#page=170",
+            "locator": "第108年统计年报表3-9，印刷页162–163（PDF 170–171），第1届补足差额选举；数据来源为新竹市选委会"
+          },
+          {
+            "source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=69",
+            "locator": "第101年统计年报表3-9，印刷页138–139（PDF 69–70），第1届补足差额选举"
+          }
+        ],
+        "candidateCounts": {
+          "candidates": 12,
+          "maleCandidates": 11,
+          "femaleCandidates": 1,
+          "elected": 7,
+          "maleElected": 6,
+          "femaleElected": 1
+        }
+      },
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null,
+      "winner_roster_evidence": {
+        "state": "full-winner-list-only",
+        "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+        "catalog": "https://htcc.digital.th.gov.tw/query.php?act=display&view=a0e6dd791dbb376a6c9ce6bf9bb7fb2a",
+        "archiveCode": "015z-01-01-020100-0199",
+        "page": 366,
+        "locator": "第1届第2次临时会，印刷第366页，第十二项宣誓第1款「補足差額選舉所選出議員」",
+        "sha256": "bd8018e2ec47732939bbcbd9a28d72a69d1f4bff4996904d9ac09c97963bb529",
+        "oathDate": "1982-10-08",
+        "names": [
+          "呂仁觀",
+          "鄭成光",
+          "洪金塗",
+          "魏秀珍",
+          "吳敬法",
+          "陳憲聰",
+          "方應臣"
+        ]
+      },
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": 12,
+        "notes": "原议事录的宣誓人共7人，与应补席数相符。依宣誓人栏确认当选；未收录一般出席名单。顺序不是号次或票数排名。",
+        "rows": [
+          {
+            "number": null,
+            "name": "呂仁觀",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "鄭成光",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "洪金塗",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "魏秀珍",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "吳敬法",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "陳憲聰",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "方應臣",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "by:council:1982-09-18:嘉义市:city-summary",
+      "office": "council",
+      "nature": "by-election",
+      "term": 1,
+      "date": "1982-09-18",
+      "county": "嘉义市",
+      "district": "全市统计（分区待核）",
+      "districtNumber": null,
+      "electorate": "unknown",
+      "source_url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 8,
+      "subtype": "incorporation-supplementary",
+      "source_notes": "1982年升格后的第1届议会增额补选，与一般缺额补选及定期选举不同。统计仅为全市合计，不代表单一选区；候选人票表与历史选区范围待补。市议会公布的65.5%仅为保留一位小数的投票率，不从中反推实投、有效或无效票。整届22人含14名转任议员，并非本场8名当选人。 另据1982-10-08议会宣誓原件核实全部当选人；逐人票数、号次、推荐政党、性别和未当选候选人仍待独立原表。",
+      "citywide_summary": {
+        "electorate": 145607,
+        "ballots": null,
+        "valid": null,
+        "invalid": null,
+        "reportedTurnoutPercent": 65.5,
+        "scope": "citywide-only",
+        "sources": [
+          {
+            "source": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=14",
+            "locator": "历届议员一览表第一届，第二段为增额补选选举人数和投票率"
+          },
+          {
+            "source": "https://journal.th.gov.tw/intro.php?council=cycc",
+            "locator": "嘉义市议会沿革第一段，确认补选日期及8席"
+          }
+        ],
+        "candidateCounts": null
+      },
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null,
+      "winner_roster_evidence": {
+        "state": "full-winner-list-only",
+        "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+        "catalog": "https://cycc.digital.th.gov.tw/query.php?act=display&view=c00be64d6ec52a7417a68dc679bae091",
+        "archiveCode": "021z-01-01-020100-0036",
+        "page": 3,
+        "locator": "第1届补足差额当选议员宣誓就职典礼临时会，印刷第3页单列「宣誓人」",
+        "sha256": "10dbe8c1dfff4afe71f981250cb4081ec4264aecfbebf6203359fa096f5febb5",
+        "oathDate": "1982-10-08",
+        "names": [
+          "張東坤",
+          "張榮藏",
+          "吳陳滿",
+          "鄭俊亨",
+          "蕭清玉",
+          "戴建三",
+          "呂博文",
+          "楊崇山"
+        ]
+      },
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "原议事录的宣誓人共8人，与应补席数相符。依宣誓人栏确认当选；未收录一般出席名单。顺序不是号次或票数排名。",
+        "rows": [
+          {
+            "number": null,
+            "name": "張東坤",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "張榮藏",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "吳陳滿",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "鄭俊亨",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "蕭清玉",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "戴建三",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "呂博文",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "楊崇山",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          }
+        ]
+      }
+    },
+    {
       "id": "by:council:1982-06-12:南投县:6",
       "office": "council",
       "nature": "by-election",
@@ -25768,5 +26058,5 @@
       "count": 10
     }
   },
-  "supplementalCatalogCount": 116
+  "supplementalCatalogCount": 118
 }

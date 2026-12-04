@@ -591,7 +591,7 @@
   function entry(rows,county){
    const tickets=rows.filter(r=>r.tickets==='verified'),town=rows.filter(r=>r.town!=='na'),candidates=tickets.reduce((n,r)=>n+r.number.expected,0);
    const measure=k=>tickets.reduce((n,r)=>n+r[k].checked,0);
-   const partialEvidence=rows.some(r=>r.partialRoster?.count>0||r.partialTurnout),missing=tickets.length===0&&!partialEvidence,coreGap=tickets.length<rows.length||['number','party','gender','incumbent'].some(k=>measure(k)<candidates);
+   const partialEvidence=rows.some(r=>r.partialRoster?.count>0||r.partialTurnout||r.citywideSummary),missing=tickets.length===0&&!partialEvidence,coreGap=tickets.length<rows.length||['number','party','gender','incumbent'].some(k=>measure(k)<candidates);
    const otherGap=rows.some(r=>r.turnout!=='verified'||r.town==='pending');
    const conflicts=rows.filter(r=>{const c=originals.get(r.id);return Array.isArray(c?.source_conflicts)&&c.source_conflicts.length>0});
    const verified=rows.some(r=>r.tickets==='verified'||r.turnout==='verified'||r.town==='verified'),sourcePending=rows.some(r=>r.sourceReview==='pending');
@@ -599,6 +599,8 @@
    const metrics=[metric('coverage','已确认补选场次',rows.length,null),metric('coverage','已收录完整票表候选人',candidates,null),metric('core','选区候选人票表',tickets.length,rows.length)];
    if(candidates>0)for(const [f,label] of [['number','候选人号次'],['party','候选人政党'],['gender','候选人性别'],['incumbent','选举时现任（补缺席位）']])metrics.push(metric('identity',label,measure(f),candidates));
    metrics.push(metric('statistics','投票概况',rows.filter(r=>r.turnout==='verified').length,rows.length));
+   const citywide=rows.filter(r=>r.citywideSummary);
+   if(citywide.length)metrics.push(metric('statistics','全市四项统计（另计，不替代选区统计）',citywide.filter(r=>r.citywideSummary.complete).length,citywide.length));
    if(town.length)metrics.push(metric('geography','分乡镇市区完整明细',town.filter(r=>r.town==='verified').length,town.length));
    return {county,byElection:true,byRecords:rows,contests:rows.length,candidates,townRows:rows.reduce((n,r)=>n+r.towns,0),metrics,
     status:conflicts.length?'conflict':missing?'missing':coreGap||otherGap?'partial':sourcePending?'partial_verified':verified?'core':'unknown',
@@ -669,12 +671,12 @@
   for(const r of entry.byRecords){
    const row=element('tr'),reg=element('td'),source=element('td'),url=root.SiteRouting.format({mode:'history',office:r.office,year:r.year,nature:'by-election',byContest:r.id});
    reg.append(link(r.district===r.county?r.county:r.county+' · '+r.district,url));
-   for(const [name,ref] of [[r.catalogSourceType==='official-index'?'官方目录':'场次来源',r.source],['票表',r.resultSource],['部分名录',r.partialRoster?.source],['投票概况',r.turnoutSource],['乡镇明细',r.townSource]]){
+   for(const [name,ref] of [[r.catalogSourceType==='official-index'?'官方目录':'场次来源',r.source],['票表',r.resultSource],[r.partialRoster?.winnerListVerified?'当选名单':'部分名录',r.partialRoster?.source],['投票概况',r.turnoutSource],['全市统计',r.citywideSummary?.source],['乡镇明细',r.townSource]]){
     if(typeof ref!=='string'||!/^https:\/\/(?:[^/]+\.)?(?:gov\.tw|electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw|stat\.nuk\.edu\.tw|tw\.news\.yahoo\.com|rueifang\.com)\//.test(ref))continue;
     if(source.childNodes.length)source.append(' · ');const a=link(name,ref);a.target='_blank';a.rel='noopener noreferrer';source.append(a);
    }
    const gaps=[['号次',r.number],['政党',r.party],['性别',r.gender],['现任',r.incumbent]].filter(([,v])=>v.checked<v.expected).map(([k,v])=>k+' '+(v.expected-v.checked)+'条');
-   const state=element('td',(r.tickets==='pending'&&(r.partialRoster||r.partialTurnout)?'部分资料已收录，完整票表待补':stage[r.status])+(r.partialRoster?'；已录名录 '+r.partialRoster.count+(r.partialRoster.expected!=null?'/'+r.partialRoster.expected:'')+' 人':'')+(r.partialTurnout?'；部分投票统计已收录':'')+(r.sourceReview==='pending'?'；官方原表待核':''));state.dataset.byCoverageStatus=r.tickets==='pending'&&(r.partialRoster||r.partialTurnout)?'partial':r.status;
+   const state=element('td',(r.tickets==='pending'&&(r.partialRoster||r.partialTurnout||r.citywideSummary)?'部分资料已收录，完整票表待补':stage[r.status])+(r.partialRoster?'；已录名录 '+r.partialRoster.count+(r.partialRoster.expected!=null?'/'+r.partialRoster.expected:'')+' 人':'')+(r.citywideSummary?(r.citywideSummary.complete?'；全市四项投票数据已核':'；全市选民数及公布投票率已核'):r.partialTurnout?'；部分投票统计已收录':'')+(r.sourceReview==='pending'?'；官方原表待核':''));state.dataset.byCoverageStatus=r.tickets==='pending'&&(r.partialRoster||r.partialTurnout||r.citywideSummary)?'partial':r.status;
    row.append(element('td',r.date),reg,state,element('td',r.town==='verified'?'已对账':r.town==='na'?'不适用（本级即乡镇）':'待补'),element('td',r.tickets==='pending'?(r.partialRoster?'已录名录，完整票表待核':'票表未收录，暂不评价'):gaps.join('；')||'无缺项'),source);body.append(row);
   }
   const wrap=element('div',undefined,'discovery-table-wrap');wrap.append(table);detail.append(element('h5','补选场次及核验来源'),wrap,link('查看补选核查报告与待补清单','reports/by-election-completeness.json'));
@@ -691,7 +693,7 @@
  }
 
  const matchStatus=(s,v)=>!v||v==='gaps'?(!v||['core','partial','missing','conflict','unknown','partial_verified','error'].includes(s)):s===v;
- const matrixMatches=(entry,value)=>value==='gaps'&&entry.directoryUnknown?false:matchStatus(entry.status,value)||entry.byElection&&value==='missing'&&entry.byRecords?.some(r=>r.tickets==='pending'&&!r.partialRoster&&!r.partialTurnout);
+ const matrixMatches=(entry,value)=>value==='gaps'&&entry.directoryUnknown?false:matchStatus(entry.status,value)||entry.byElection&&value==='missing'&&entry.byRecords?.some(r=>r.tickets==='pending'&&!r.partialRoster&&!r.partialTurnout&&!r.citywideSummary);
  function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;draw(office,ys,results);}
  const years=office=>office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
  async function load(office,year){

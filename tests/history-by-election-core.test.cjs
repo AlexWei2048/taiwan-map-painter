@@ -314,7 +314,7 @@ test('2003 and 2007 Taichung plains indigenous council by-elections preserve ver
 
 test('Council by-election filters preserve unknown and separate minority constituencies',()=>{const manifest={contests:[{office:'council',date:'2024-04-13',id:'a',electorate:'regional'},{office:'council',date:'2024-06-01',id:'b',electorate:'mountain'},{office:'council',date:'2024-06-01',id:'c',electorate:'unknown'}]};const B=require('../history-by-election-core.js');assert.equal(B.contestsFor(manifest,'council',2024).length,3);assert.deepEqual(B.contestsFor(manifest,'council',2024,'mountain').map(c=>c.id),['b']);assert.deepEqual(B.contestsFor(manifest,'council',2024,'unknown').map(c=>c.id),['c']);});
 
-test('Same-term district identity backfills preserve independently verified returns and rebuild evidence',()=>{const source=require('../sources/history-by-election-gazette-returns.json');const proof=require('../sources/history-by-election-electorate-crosscheck-20261203.json');assert.equal(proof.updates.length,9);for(const e of proof.updates){const c=manifest.contests.find(r=>r.id===e.id);assert.equal(c.electorate,e.electorate);if(e.id==='by:council:2008-04-19:屏东县:14'){assert.equal(c.status,'district-results');assert.deepEqual(c.candidates.map(x=>[x.name,x.votes,x.elected]),[['李冀香',1162,true]]);assert.deepEqual(c.turnout,{electorate:3519,ballots:1208,valid:1162,invalid:46});assert.equal(c.town_results??null,null);}else{assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);}assert.equal(c.geometry,null);assert.equal(source[e.id].catalog.electorate,c.electorate);assert.equal(c.electorateEvidence.regularContestId,e.regularContestId)}assert.equal(manifest.contests.filter(c=>c.office==='council'&&c.electorate==='unknown').length,6);});
+test('Same-term district identity backfills preserve independently verified returns and rebuild evidence',()=>{const source=require('../sources/history-by-election-gazette-returns.json');const proof=require('../sources/history-by-election-electorate-crosscheck-20261203.json');assert.equal(proof.updates.length,9);for(const e of proof.updates){const c=manifest.contests.find(r=>r.id===e.id);assert.equal(c.electorate,e.electorate);if(e.id==='by:council:2008-04-19:屏东县:14'){assert.equal(c.status,'district-results');assert.deepEqual(c.candidates.map(x=>[x.name,x.votes,x.elected]),[['李冀香',1162,true]]);assert.deepEqual(c.turnout,{electorate:3519,ballots:1208,valid:1162,invalid:46});assert.equal(c.town_results??null,null);}else{assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);}assert.equal(c.geometry,null);assert.equal(source[e.id].catalog.electorate,c.electorate);assert.equal(c.electorateEvidence.regularContestId,e.regularContestId)}assert.equal(manifest.contests.filter(c=>c.office==='council'&&c.electorate==='unknown'&&!c.citywide_summary).length,6);});
 
 test('Partial candidate evidence is visible metadata without becoming complete vote returns',()=>{const proof=require('../sources/history-by-election-partial-candidates-20261203.json'),source=require('../sources/history-by-election-gazette-returns.json');let count=0;for(const [id,p] of Object.entries(proof.records)){const c=manifest.contests.find(x=>x.id===id);assert.equal(c.status,'catalog-only');assert.equal(core.candidateRows(c),null);if(id==='by:township:2007-11-10:高雄县:鳥松鄉'){
  const previous=p.rows[0],verified=c.partial_candidate_returns.rows.find(r=>r.elected);
@@ -487,7 +487,7 @@ test('2007 Taoyuan minutes scope the two original rosters and official partial t
    assert.equal(c.candidates.find(x=>x.elected).number,winner);
    assert.equal(c.result_source,'https://web.cec.gov.tw/tyec/article/'+number);
    assert.deepEqual([c.partial_turnout.electorate,c.partial_turnout.reportedTurnoutPercent],[electorate,rate]);
-   assert.deepEqual([c.partial_turnout.ballots,c.partial_turnout.valid,c.partial_turnout.invalid],[null,votes.reduce((a,b)=>a+b,0),null]);
+   assert.deepEqual([c.partial_turnout.ballots,c.partial_turnout.valid,c.partial_turnout.invalid],[null,votes.reduce((n,x)=>n+x,0),null]);
    assert.deepEqual(c.candidates,source[c.id].candidates);
    assert.deepEqual(c.partial_turnout,source[c.id].partial_turnout);
    assert.equal(report.records.find(r=>r.id===c.id).tickets,'verified');
@@ -639,8 +639,31 @@ test('Parallel candidate identity evidence survives rebuilding all four 2007 rou
  assert.deepEqual([...expected],[]);
 });
 
- test('derived valid ballots preserve unknown totals and reject altered evidence',()=>{
- const rows=manifest.contests.filter(c=>c.partial_turnout?.status==='partial-derived-valid-from-candidate-totals');assert.ok(rows.length>=4);
- for(const c of rows){assert.equal(c.partial_turnout.valid,c.candidates.reduce((sum,r)=>sum+r.votes,0));assert.equal(c.partial_turnout.ballots,null);assert.equal(c.partial_turnout.invalid,null);
+test('1982 incorporation supplementary elections retain city aggregates, not substitute district or candidate results',()=>{
+ const h=manifest.contests.find(c=>c.id==='by:council:1982-09-18:新竹市:city-summary'),j=manifest.contests.find(c=>c.id==='by:council:1982-09-18:嘉义市:city-summary');
+ const report=core.completeness(manifest),rebuild=require('../sources/history-by-election-gazette-returns.json');
+ assert.deepEqual(report.offices.council.citywideSummaries,{complete:1,partial:1});
+ for(const [c,want] of [[h,[165315,87046,85434,1612,52.65,7]],[j,[145607,null,null,null,65.5,8]]]){
+  const s=c.citywide_summary;
+  assert.deepEqual([s.electorate,s.ballots,s.valid,s.invalid,s.reportedTurnoutPercent,c.scheduledSeats],want);
+  assert.deepEqual(s,rebuild[c.id].catalog.citywide_summary);
+  assert.equal(core.candidateRows(c),null);assert.equal(c.geometry,null);assert.equal(c.turnout,null);assert.equal(c.electorate,'unknown');
+  const r=report.records.find(r=>r.id===c.id);assert.equal(r.partialRoster.knownWinners,c.scheduledSeats);assert.equal(r.partialRoster.winnerListVerified,true);assert.equal(r.partialRoster.complete,false);
+  assert.deepEqual(c.winner_roster_evidence,rebuild[c.id].catalog.winner_roster_evidence);
+  const bad=structuredClone(c);bad.partial_candidate_returns.rows[0].votes=10;assert.match(core.validate({...manifest,contests:[bad]}).join(),/部分候选人字段或官方来源无效/);
+  assert.deepEqual(report.tasks.filter(r=>r.id===c.id).map(t=>t.field),['tickets']);
+ }
+ const scope=require('../history-coverage.js').byElectionMatrix(report,manifest,'council').results.find(x=>x.counties.some(c=>c.byRecords.some(r=>r.id===h.id)));
+ assert.equal(scope.counties.find(c=>c.byRecords.some(r=>r.id===h.id)).status,'partial');
+ assert.deepEqual(scope.counties.find(c=>c.byRecords.some(r=>r.id===j.id)).metrics.find(x=>x.label.startsWith('全市四项')).complete,0);
+ for(const [c,field,value] of [[h,'valid',85435],[j,'ballots',95373],[h,'scope','district']]){
+  const copy=structuredClone(c);copy.citywide_summary[field]=value;
+  assert.match(core.validate({...manifest,contests:[copy]}).join(),/全市统计无法对账/);
+ }
+});
+
+test('derived valid ballots preserve unknown totals and reject altered evidence',()=>{
+ const rebuilt=require('../sources/history-by-election-gazette-returns.json'),rows=manifest.contests.filter(c=>c.partial_turnout?.status==='partial-derived-valid-from-candidate-totals');assert.ok(rows.length>=4);
+ for(const c of rows){assert.deepEqual(c.partial_turnout,rebuilt[c.id].partial_turnout);assert.equal(c.partial_turnout.valid,c.candidates.reduce((sum,r)=>sum+r.votes,0));assert.equal(c.partial_turnout.ballots,null);assert.equal(c.partial_turnout.invalid,null);
  for(const mutate of [p=>p.valid++,p=>p.ballots=p.valid,p=>p.validSource.values[0]++,p=>p.validSource.source='https://example.com/']){const bad=structuredClone(manifest);mutate(bad.contests.find(r=>r.id===c.id).partial_turnout);assert.ok(core.validate(bad).some(e=>e.startsWith(c.id+':')));}}
  });
