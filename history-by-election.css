@@ -67,3 +67,13 @@
 #byElectionMapWithKey>.map-number-key .map-number-key-heading{cursor:move;touch-action:none}
 
 .by-election-results .history-search-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.by-election-results .history-search-tools input{flex:1;min-width:140px;margin:0}.by-election-results .history-search-tools select{width:auto;max-width:100%}.by-election-results .history-pager{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:10px}.by-election-results .history-pager[hidden]{display:none}
+
+/* Use the regular history legend artwork, reserving its own footer space so
+   neither the legend nor callout labels cover the election map. */
+.by-election-map-stage .regular-history-legend{position:relative;inset:auto;display:flex;justify-content:flex-end;max-width:none;width:auto;margin:0 14px 10px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;pointer-events:auto}
+.by-election-map-stage .regular-history-legend[hidden]{display:none}
+.by-election-map-stage .regular-history-legend>svg{display:block;max-width:100%;height:auto;flex:none;font-family:inherit}
+.by-election-map-stage .regular-history-legend [data-by-legend-party]{cursor:pointer}
+.by-election-map-stage .regular-history-legend [data-by-legend-party]:focus-visible{outline:2px solid #26775d;outline-offset:2px}
+.by-election-map-stage [data-map-leader-layer]{pointer-events:none}
+@media(max-width:600px){.by-election-map-stage .regular-history-legend{justify-content:center;margin:0 8px 8px}}
