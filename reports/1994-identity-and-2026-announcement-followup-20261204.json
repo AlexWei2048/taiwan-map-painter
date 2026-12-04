@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "base": "94693231592372057ce1965cdeec12664732be38",
+  "status": "research_followup_no_field_promotion",
+  "previous_backfill": {
+    "audit": "success",
+    "deployment": "success",
+    "manifest_hash": "f4f812c19df9f897b67d1fde87091ced2bf5d4b4",
+    "regression": "previous run failed two stale manifest assertions; manifests now updated, fresh regression not verified"
+  },
+  "checks": [
+    {
+      "topic": "1994 council missing gender cross-election exact-name search",
+      "years": [
+        1998,
+        2002,
+        2005,
+        2009,
+        2010,
+        2014,
+        2018
+      ],
+      "rejected": [
+        {
+          "name": "吳寶玉",
+          "original": "基隆市",
+          "later": "桃园县/桃园市"
+        },
+        {
+          "name": "李賜福",
+          "original": "基隆市",
+          "later": "苗栗县"
+        },
+        {
+          "name": "陳茂松",
+          "original": "基隆市",
+          "later": "嘉义市"
+        },
+        {
+          "name": "張明雄",
+          "original": "彰化县",
+          "later": "南投县"
+        },
+        {
+          "name": "陳光輝",
+          "original": "基隆市",
+          "later": "彰化县"
+        }
+      ],
+      "decision": "No same-county exact-name match among missing-gender rows; do not infer identity or gender from cross-county homonyms."
+    },
+    {
+      "topic": "1994 Yilan council single-town exclusion",
+      "source": "sources/history-1994-yilan-council-register-20261202.json",
+      "districts": [
+        {
+          "number": 7,
+          "scope": "三星鄉及大同鄉之非山地原住民"
+        },
+        {
+          "number": 8,
+          "scope": "蘇澳鎮及南澳鄉之非山地原住民"
+        }
+      ],
+      "decision": "Do not assign entire contest votes to one township."
+    },
+    {
+      "topic": "1994 Yanshui mayor",
+      "name": "邱廖芸華",
+      "source": "https://publications.culture.tainan.gov.tw/index.php?did=1210&inter=publication",
+      "finding": "1997 municipal cultural publication confirms name and office; does not explicitly establish gender or 1994 nomination.",
+      "decision": "Retain missing fields."
+    },
+    {
+      "topic": "2026 township winners",
+      "source": "https://www.cna.com.tw/news/aipl/202611305002.aspx",
+      "finding": "Search index exposes secondary aggregate figures but article could not be opened for complete candidate-level verification.",
+      "decision": "Do not mark formal result verified; obtain actual election commission announcement."
+    }
+  ],
+  "new_verified_fields": 0
+}
