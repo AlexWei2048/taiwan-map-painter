@@ -42,3 +42,10 @@
 ## 省议员数据完整度界面（2026-12-05）
 - 在现有完整度对话框加入独立「台湾省议员」类别和1994年选项。全省汇总24个法定选区、176人、79席；县市只统计区域21区，少数民族跨县市选区不重复计数。全省标记部分缺失，区域各县市核心完整，范围外不适用。补选筛选暂不提供此类别，历史补选目录仍须核查。
 - 公开主地图选择器仍未开放省议员。新增完整度专项测试，待 CI 与部署验证。
+
+
+## 1996与2005代表资料进一步核查（2026-12-05）
+- 1996平地、山地两区原始候选人、票数、政党代码、当选标记逐项与转换表核对，共12人、6席；新档 `national-assembly-1996-minority-raw-reconciled.json` 保留原始blob、性别统计冲突与地理明细缺口。平地官方票表索引已定位，完整页面及政大原表待取。
+- 2005名单票增加独立校验：12名单、25县市、368乡镇、4416条乡镇名单票、300席；核算错误数：0。详见 `reports/history-expansion-national-assembly-2005-audit.json`。测试加入 `tests/history-national-assembly-source.test.cjs`。
+- 1996旧制不分区与侨选公报已定位（https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf），需逐页核名册与最终公告；2005候选名单藏品已定位（https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2006.002.1472&a=132）。1989省议员新竹市志第867—871页已定位（https://tcmb.culture.tw/zh-tw/detail?id=167269&indexCode=Culture_Object）。未读取原件全文，不计为已补齐。
+- 此提交仅增加资料核验，不开放新的历史类别或声称已完成前端部署。

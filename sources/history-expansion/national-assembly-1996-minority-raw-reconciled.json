@@ -1,0 +1,215 @@
+{
+  "office": "national-assembly",
+  "year": 1996,
+  "date": "1996-03-23",
+  "status": "source-reconciled-not-published",
+  "ballots": [
+    {
+      "ballot": "plains",
+      "stats": {
+        "registered_voters": 111125,
+        "ballots_cast": 67313,
+        "valid_votes": 65145,
+        "invalid_votes": 2168,
+        "seats": 3
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "廖國棟",
+          "party": "中國國民黨",
+          "gender": "男",
+          "incumbent": true,
+          "elected": true,
+          "official_marker": "*",
+          "votes": 23108
+        },
+        {
+          "number": 2,
+          "name": "胡大衛",
+          "party": "民主進步黨",
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "official_marker": "",
+          "votes": 2878
+        },
+        {
+          "number": 3,
+          "name": "林忠信",
+          "party": "中國國民黨",
+          "gender": "男",
+          "incumbent": true,
+          "elected": false,
+          "official_marker": "",
+          "votes": 7474
+        },
+        {
+          "number": 4,
+          "name": "張政治",
+          "party": "中國國民黨",
+          "gender": "男",
+          "incumbent": true,
+          "elected": true,
+          "official_marker": "*",
+          "votes": 11871
+        },
+        {
+          "number": 5,
+          "name": "李金利",
+          "party": "新黨",
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "official_marker": "",
+          "votes": 4760
+        },
+        {
+          "number": 6,
+          "name": "謝中光",
+          "party": "無",
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "official_marker": "",
+          "votes": 1441
+        },
+        {
+          "number": 7,
+          "name": "楊仁煌",
+          "party": "中國國民黨",
+          "gender": "男",
+          "incumbent": true,
+          "elected": true,
+          "official_marker": "*",
+          "votes": 13613
+        }
+      ],
+      "source": {
+        "repository": "MISNUK/CECDataSet",
+        "path": "data/1996_第03屆平地原住民國大代表選舉/RawData/",
+        "blobs": {
+          "elcand": "9b9666a3d1b095fc6467c999ed589f3e5a9cf4dc",
+          "elctks": "3ef1c6e2a214e7f4e5f5a263fcca90f268ebca60",
+          "elprof": "bfa5910941ed5caf98ef4884bea1f2cafc574528",
+          "elpaty": "7a321e24aa8d1adc7658bae86d17287442a86a44"
+        },
+        "officialTickets": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=N&dataType=tickets&deptCode=000&legisId=N2&liCode=0000&prvCode=00&subjectId=N0&themeId=2449614ae0c26398233485752f847558&typeId=ELC"
+      },
+      "audit": {
+        "rawDerivedCandidateAgreement": true,
+        "profileGender": {
+          "male": 7,
+          "female": 0,
+          "electedMale": 3,
+          "electedFemale": 0
+        },
+        "countedGender": {
+          "male": 7,
+          "female": 0,
+          "electedMale": 3,
+          "electedFemale": 0
+        },
+        "genderProfileConflict": false,
+        "geographicBreakdown": "missing",
+        "directNccuReview": "pending"
+      }
+    },
+    {
+      "ballot": "mountain",
+      "stats": {
+        "registered_voters": 121903,
+        "ballots_cast": 82281,
+        "valid_votes": 78789,
+        "invalid_votes": 3492,
+        "seats": 3
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林益陸",
+          "party": "中國國民黨",
+          "gender": "男",
+          "incumbent": true,
+          "elected": true,
+          "official_marker": "*",
+          "votes": 19973
+        },
+        {
+          "number": 2,
+          "name": "吳文明",
+          "party": "中國台灣原住民黨",
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "official_marker": "",
+          "votes": 7458
+        },
+        {
+          "number": 3,
+          "name": "華阿水",
+          "party": "新黨",
+          "gender": "男",
+          "incumbent": false,
+          "elected": false,
+          "official_marker": "",
+          "votes": 10849
+        },
+        {
+          "number": 4,
+          "name": "李繼生",
+          "party": "中國國民黨",
+          "gender": "男",
+          "incumbent": true,
+          "elected": true,
+          "official_marker": "*",
+          "votes": 17489
+        },
+        {
+          "number": 5,
+          "name": "馮寶成",
+          "party": "中國國民黨",
+          "gender": "女",
+          "incumbent": true,
+          "elected": true,
+          "official_marker": "*",
+          "votes": 23020
+        }
+      ],
+      "source": {
+        "repository": "MISNUK/CECDataSet",
+        "path": "data/1996_第03屆山地原住民國大代表選舉/RawData/",
+        "blobs": {
+          "elcand": "33c32c125fe9ae976300d04bdbf5f760af662d27",
+          "elctks": "da57e9661059a813c8ba56d1fd19d850620d16b5",
+          "elprof": "ce540da3f0233bb116c5e86403cbb29e24506dbf",
+          "elpaty": "7a321e24aa8d1adc7658bae86d17287442a86a44"
+        },
+        "officialTickets": null
+      },
+      "audit": {
+        "rawDerivedCandidateAgreement": true,
+        "profileGender": {
+          "male": 5,
+          "female": 0,
+          "electedMale": 3,
+          "electedFemale": 0
+        },
+        "countedGender": {
+          "male": 4,
+          "female": 1,
+          "electedMale": 2,
+          "electedFemale": 1
+        },
+        "genderProfileConflict": true,
+        "geographicBreakdown": "missing",
+        "directNccuReview": "pending"
+      }
+    }
+  ],
+  "notes": [
+    "原始候选人表与投票统计性别人数如有冲突，保留两套统计；不以姓名推断性别。",
+    "平地官方票表搜索索引支持姓名、票数、政党、性别与现任资料；官方完整网页打开失败，政大原始表待查。",
+    "未取得分县市、乡镇票或历史边界，不生成地图。"
+  ]
+}

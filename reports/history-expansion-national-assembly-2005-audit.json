@@ -1,0 +1,102 @@
+{
+  "office": "national-assembly",
+  "year": 2005,
+  "status": "arithmetic-verified-not-published",
+  "source": {
+    "repository": "MISNUK/CECDataSet",
+    "folder": "data/2005_94年任務型國大代表選舉/",
+    "blobs": {
+      "VoteRecords": "f63784a966fd8923bb4db0d97c0ba8e6cba679c5",
+      "VoteRegionProfile": "aae65e025c56cf8464b9e9947e2d0333623816a7",
+      "elcand": "3c05680c3d72289ec9c8b2caddee7ae91ec2d97e",
+      "elretks": "d3471766f6b06b813046b2775a4a552b0adbb5dd"
+    },
+    "prioritySource": "https://db.cec.gov.tw/ElecTable",
+    "directReview": "pending"
+  },
+  "counts": {
+    "lists": 12,
+    "counties": 25,
+    "towns": 368,
+    "townVoteRows": 4416,
+    "seats": 300
+  },
+  "national": {
+    "county": "全國",
+    "town": "",
+    "valid_votes": 3875598,
+    "invalid_votes": 37740,
+    "ballots_cast": 3913338,
+    "eligible_voters": 16750867,
+    "votes": [
+      {
+        "number": 1,
+        "votes": 273147
+      },
+      {
+        "number": 2,
+        "votes": 11500
+      },
+      {
+        "number": 3,
+        "votes": 41940
+      },
+      {
+        "number": 4,
+        "votes": 25162
+      },
+      {
+        "number": 5,
+        "votes": 236716
+      },
+      {
+        "number": 6,
+        "votes": 34253
+      },
+      {
+        "number": 7,
+        "votes": 15516
+      },
+      {
+        "number": 8,
+        "votes": 1647791
+      },
+      {
+        "number": 9,
+        "votes": 8609
+      },
+      {
+        "number": 10,
+        "votes": 1508384
+      },
+      {
+        "number": 11,
+        "votes": 65081
+      },
+      {
+        "number": 12,
+        "votes": 7499
+      }
+    ],
+    "seats": 300
+  },
+  "errors": [],
+  "checks": [
+    "unique reporting units",
+    "all list IDs in every reporting unit",
+    "valid plus invalid equals ballots",
+    "town to county to total reconciliation",
+    "largest remainder seat allocation",
+    "mutated town vote rejected"
+  ],
+  "remaining": [
+    "official individual nomination/election notices",
+    "direct source review",
+    "frontend integration",
+    "browser regression"
+  ],
+  "sourceDiscovery": [
+    "https://db.cec.gov.tw/ElecTable/Election?type=NationalAssembly",
+    "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2006.002.1472&a=132"
+  ]
+}
