@@ -77,3 +77,16 @@
 .by-election-map-stage .regular-history-legend [data-by-legend-party]:focus-visible{outline:2px solid #26775d;outline-offset:2px}
 .by-election-map-stage [data-map-leader-layer]{pointer-events:none}
 @media(max-width:600px){.by-election-map-stage .regular-history-legend{justify-content:center;margin:0 8px 8px}}
+
+/* Separate overlapping election types without adding an extra control. */
+.by-election-panels{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;min-width:0}
+.by-election-panels.split{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.by-election-panel{min-width:0}.by-election-panel>h3{font-size:15px;margin:0 0 8px;color:#294a3a}
+.by-election-panel-map{min-width:0}.by-election-panel-map>.map-number-key{margin-top:10px}
+.by-election-map-stage.by-legend-side{display:grid;grid-template-columns:minmax(0,1fr) 320px;align-items:center}
+.by-election-map-stage.by-legend-side>svg{grid-column:1;grid-row:1}
+.by-election-map-stage.by-legend-side>.regular-history-legend{grid-column:2;grid-row:1;justify-content:center;margin:12px 10px}
+.by-election-map-stage.by-legend-side>.canvas-bottom{grid-column:1/-1}
+.by-election-map-stage.by-legend-side>.by-election-map-toolbar{right:332px}
+.by-election-panel-map [hidden]{display:none!important}
+#historyByFilters [hidden]{display:none!important}
