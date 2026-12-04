@@ -20,14 +20,15 @@
     const selected=P.candidateVoteResult(cs,{estimates:r.estimates},candidateId);
     return selected?{status:'winner',...selected,record:r}:{status:'missing',message:'请指定候选人并填写其得票数或得票率'}
    }
-   const leading=P.voteResult(cs,{estimates:r.estimates},mode==='partyTop');
+   const leading=P.voteResult(cs,{estimates:r.estimates},mode==='partyTop',true);
+   if(leading?.status==='tie')return {...leading,record:r};
    if(!leading)return{status:'missing',message:'尚未录入可比较的得票数据，或存在并列最高票'};
    return{status:'winner',...leading,value:leading.marginShare??0,record:r};
   }
   const votesMode=mode.endsWith('Votes')||mode==='votes',key=votesMode?'votes':'share';
   if(mode.startsWith('candidate')){const row=rows.find(x=>x.candidate.id===candidateId);if(!row||row[key]===null)return{status:'missing',message:'尚未填写该候选人的'+(votesMode?'票数':'得票率')};return{status:'winner',...row,value:row[key],record:r}}
-  if(mode.startsWith('party')){if(!r.completeVotes&&!r.completeShares)return{status:'missing',message:'请填写该乡镇全部候选人的同一种得票指标'};if(votesMode&&!r.completeVotes)return{status:'missing',message:'仅有得票率，不能生成票数'};const groups=new Map();for(const row of rows){const old=groups.get(row.party)||{party:row.party,value:0,candidate:row.candidate};old.value+=row[key]??0;groups.set(row.party,old)}const ranked=[...groups.values()].sort((a,b)=>b.value-a.value);if(ranked[1]?.value===ranked[0]?.value)return{status:'tie',message:'政党得票并列最高'};return{status:'winner',...ranked[0],record:r}}
-  let lead;if(allowLeader&&r.leaderId)lead=rows.find(x=>x.candidate.id===r.leaderId);else{if(!r.completeVotes&&!r.completeShares)return{status:'missing',message:'尚未完成乡镇得票预测'};const metric=r.completeVotes?'votes':'share',ranked=[...rows].sort((a,b)=>b[metric]-a[metric]);if(ranked[1]?.[metric]===ranked[0]?.[metric])return{status:'tie',message:'候选人并列最高'};lead=ranked[0]}
+  if(mode.startsWith('party')){if(!r.completeVotes&&!r.completeShares)return{status:'missing',message:'请填写该乡镇全部候选人的同一种得票指标'};if(votesMode&&!r.completeVotes)return{status:'missing',message:'仅有得票率，不能生成票数'};const groups=new Map();for(const row of rows){const old=groups.get(row.party)||{party:row.party,value:0,candidate:row.candidate};old.value+=row[key]??0;groups.set(row.party,old)}const ranked=[...groups.values()].sort((a,b)=>b.value-a.value);if(ranked[1]?.value===ranked[0]?.value)return{status:'tie',message:'最高票并列',leaders:ranked.filter(x=>x.value===ranked[0].value)};return{status:'winner',...ranked[0],record:r}}
+  let lead;if(allowLeader&&r.leaderId)lead=rows.find(x=>x.candidate.id===r.leaderId);else{if(!r.completeVotes&&!r.completeShares)return{status:'missing',message:'尚未完成乡镇得票预测'};const metric=r.completeVotes?'votes':'share',ranked=[...rows].sort((a,b)=>b[metric]-a[metric]);if(ranked[1]?.[metric]===ranked[0]?.[metric])return{status:'tie',message:'最高票并列',leaders:ranked.filter(x=>x[metric]===ranked[0][metric])};lead=ranked[0]}
   const solid=['composition','leader'].includes(mode);if(!solid&&lead[key]===null)return{status:'missing',message:'已标记胜出者，尚缺'+(votesMode?'票数':'得票率')};return{status:'winner',...lead,value:solid?1:lead[key],record:r};
  }
  function aggregate(cs,records,townIds){if(!townIds.length)throw Error('没有可汇总的乡镇范围');const sums=Object.fromEntries(cs.map(c=>[c.id,0]));for(const townId of townIds){const r=validate(cs,{...records[townId],leaderId:''});if(!r.completeVotes)throw Error('每个乡镇市区都需要全部候选人的完整票数；得票率不能直接相加');for(const c of cs)sums[c.id]+=r.estimates[c.id].votes}const total=Object.values(sums).reduce((a,b)=>a+b,0);if(!Number.isSafeInteger(total))throw Error('汇总票数超出安全范围');return{totalVotes:total,estimates:Object.fromEntries(cs.map(c=>[c.id,{votes:sums[c.id],share:total?sums[c.id]/total*100:0}]))}}

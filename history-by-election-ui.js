@@ -347,7 +347,7 @@
   let y=header;
   for(const [i,e] of rows.entries()){
    const row=svg('g',e.party?{'data-by-legend-party':e.party,tabindex:0,'aria-label':e.label+'，聚焦关联地图区域'}:{});
-   if(e.color){const chip=svg('rect',{x:18,y:y+3,width:font,height:font,rx:3,fill:e.color,stroke:e.party?'none':'#9eaaa2'});row.append(chip);if(e.hatch){for(let k=3;k<font;k+=4)row.append(svg('path',{d:`M${18+k},${y+3}l-${k},${k} M${18+font},${y+3+k}l-${font-k},${font-k}`,stroke:'#9da8a4','stroke-width':.8}));}}
+   if(e.color||e.tieColors){const chip=svg('rect',{x:18,y:y+3,width:font,height:font,rx:3,fill:e.tieColors?voteTieLegendFill(row,e.tieColors):e.color,stroke:e.party?'none':'#9eaaa2'});row.append(chip);if(e.hatch){for(let k=3;k<font;k+=4)row.append(svg('path',{d:`M${18+k},${y+3}l-${k},${k} M${18+font},${y+3+k}l-${font-k},${font-k}`,stroke:'#9da8a4','stroke-width':.8}));}}
    if(e.party){const logo=party(e.party).logo;if(logo)appendCircularPartyLogo(row,logo,g.logoX,y,g.logoSize);}
    appendLegendLines(row,svg('text',{x:e.x,y:y+font+1,'font-size':font,fill:'#426052'}),e.lines,e.x,font*1.4);
    if(e.seatColumns){row.append(svg('text',{x:width-14-font*4.1,y:y+font+1,'text-anchor':'end','font-size':font*.94,fill:'#426052'},e.count+'席'),svg('text',{x:width-14,y:y+font+1,'text-anchor':'end','font-size':font*.94,fill:'#426052'},e.share==='得票率暂无资料'?'—':e.share));}
@@ -450,8 +450,8 @@
      const base=findTown(areas,selected.county,tr.name);
      const feature=base&&(local==='legislative'||local==='council'&&selected.electorate==='regional'?HistoryTownGeometry.intersection(base,f):base);
      if(!feature)continue;
-     const rank=partialTown(tr)?null:candidateRows(selected,tr),top=rank?.length&&rank[0].votes>0&&(!rank[1]||rank[0].votes>rank[1].votes)?party(rank[0].party):null;
-     townShapes.push({tr,feature,top});
+     const rank=partialTown(tr)?[]:candidateRows(selected,tr)||[],leaders=rank[0]?.votes>0?HistoryCore.voteLeaders(rank):[],top=leaders.length===1?party(leaders[0].party):null;
+     townShapes.push({tr,feature,top,leaders});
     }
    }
    const focus=townShapes.find(z=>z.tr===town),offshore=selected&&['金门县','澎湖县','连江县'].includes(n(selected.county));
@@ -528,12 +528,15 @@
      });
     }
    }else shown=1;
-   for(const {tr,feature,top} of showTown){
-    const action=()=>openMapResult(selected,tr),aria=n(tr.name)+(partialTown(tr)?' · 仅部分资料，暂不按得票填色':top?' · '+top.name+'得票领先':' · 无唯一领先者');
-    const r=partialTown(tr)?null:chosenRow(candidateRows(selected,tr));const path=drawShape(locations,feature,partialTown(tr)?hatch:metric==='party'?top?.color||pending:r?shade(r):neutral,aria+(r?' · '+n(r.name)+' '+fmt(r.votes)+'票 '+rate(r.share):''),tr.name,action,'town');
-    path.dataset.byParties=JSON.stringify(metric==='party'?(top?[top.name]:[]):r?[partyName(r.party)]:[]);
+   const voteTies=[];
+   for(const {tr,feature,top,leaders} of showTown){
+    const tied=!ctx.party&&!ctx.candidate&&leaders.length>1,tieColors=tied?leaders.map(r=>{const p=party(r.party);return {id:p.name,color:p.color}}):[];
+    if(tied)voteTies.push(tieColors);
+    const action=()=>openMapResult(selected,tr),aria=n(tr.name)+(partialTown(tr)?' · 仅部分资料，暂不按得票填色':tied?' · 最高票并列：'+leaders.map(r=>n(r.name)+'（'+partyName(r.party)+'）').join('、')+' · 各 '+fmt(leaders[0].votes)+'票':top?' · '+top.name+'得票领先':' · 无唯一领先者');
+    const r=partialTown(tr)?null:chosenRow(candidateRows(selected,tr));const path=drawShape(locations,feature,partialTown(tr)?hatch:tied?localTiePatternFill(defs,tieColors):metric==='party'?top?.color||pending:r?shade(r):neutral,aria+(r?' · '+n(r.name)+' '+fmt(r.votes)+'票 '+rate(r.share):''),tr.name,action,'town');
+    path.dataset.byParties=JSON.stringify(tied?leaders.map(r=>partyName(r.party)):metric==='party'?(top?[top.name]:[]):r?[partyName(r.party)]:[]);
     named.push({f:feature,label:n(tr.name),action,path});
-    addLegend(metric==='party'?top:r&&Number.isFinite(metricValue(r))?party(r.party):null,metric==='party'?(candidateRows(selected,tr)||[])[0]:r);
+    if(tied){for(const leader of leaders)addLegend(party(leader.party),leader,0)}else addLegend(metric==='party'?top:r&&Number.isFinite(metricValue(r))?party(r.party):null,metric==='party'?(candidateRows(selected,tr)||[])[0]:r);
    }
    insetFrames(frames,insets,t);
    const area={left:8,right:scene.width-42,top:44,bottom:scene.height-37};
@@ -558,6 +561,7 @@
    const unit=metric!=='party'&&(ctx.party||ctx.candidate)?areaUnit+'有数据':showTown.length||metric!=='party'?areaUnit+'领先':'席';
    graphLegend=[...legend].map(([key,e])=>{const entry={...e,count:legendCounts.get(key)};const share=HistoryCore.resultLegendShare(voteRows,entry);return {...entry,share,label:HistoryCore.resultLegendLabel(entry,share,unit)}});
    graphLegend=HistoryCore.seatLegendOrder(graphLegend);
+   if(voteTies.length)graphLegend.push({label:'最高票并列（政党色交错）',tieColors:voteTies[0]});
    const seatInfo=local==='council'&&metric==='party'&&!showTown.length&&latest.some(c=>c.seats>1)?{expected:latest.every(c=>Number.isSafeInteger(c.seats)&&c.seats>0)?latest.reduce((n,c)=>n+c.seats,0):null}:null;
    if(!selected||shown<latest.length||selected&&ctx.level==='town'&&!focus||selected&&!focus&&county&&f&&!countyWideLabel(selected,f,county))graphLegend.push({label:!selected?'无补选记录':ctx.level==='town'?'非本次补选范围／暂无乡镇得票':'非本次补选范围',color:neutral});
    if(shown<latest.length)graphLegend.push({label:'边界待核实',color:'#817561'});

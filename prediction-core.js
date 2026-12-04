@@ -15,7 +15,7 @@ function tallyVotes(values){
  return{total:count?total:null,count,complete:count>0&&count===values.length};
 }
 
-function voteResult(candidates,record,byParty=false){
+function voteResult(candidates,record,byParty=false,includeTies=false){
  if(!record)return null;
  const rows=candidates.map(candidate=>{const e=record.estimates?.[candidate.id]||{};return{candidate,votes:number(e.votes),share:number(e.share,true)}});
  const entered=rows.filter(r=>r.votes!==null||r.share!==null);
@@ -36,7 +36,8 @@ function voteResult(candidates,record,byParty=false){
   if(allVotes)group.votes+=row.votes;
  }
  const ranked=[...groups.values()].sort((a,b)=>b.share-a.share);
- if(!ranked[0]||ranked[0].share<=0||ranked.length>1&&Math.abs(ranked[0].share-ranked[1].share)<1e-8)return null;
+ if(!ranked[0]||ranked[0].share<=0)return null;
+ if(ranked.length>1&&Math.abs(ranked[0].share-ranked[1].share)<1e-8)return includeTies?{status:'tie',leaders:ranked.filter(r=>Math.abs(r.share-ranked[0].share)<1e-8),partial:entered.length<candidates.length,message:'最高票并列',value:0}:null;
  const runnerUp=ranked[1]||null;
  const marginShare=runnerUp?Math.max(0,ranked[0].share-runnerUp.share):null;
  const marginVotes=runnerUp&&ranked[0].votes!==null&&runnerUp.votes!==null?ranked[0].votes-runnerUp.votes:null;

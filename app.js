@@ -168,7 +168,7 @@ function noTownshipElection(f){
  return !ids.has(f.county+'/'+f.id);
 }
 
-let fillColor=f=>{if(noTownshipElection(f))return NO_TOWNSHIP_ELECTION_COLOR;if(freeCountyOverview())return freeCountyColor(f.county);if(councilCountyOverview()&&state.fillMode==='prediction')return councilCountyFill(f.county);if(townshipCountyOverview()&&state.fillMode==='prediction')return townshipCountyFill(f.county||f.name);if(state.fillMode==='prediction'&&typeof predictionFill==='function')return predictionFill(f);if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.color||UNPAINTED_MAP_COLOR;const r=regionResult(f);if(r.status==='tie')return'#aebdb4';if(r.status!=='winner')return'#edf1e9';const p=paletteById(r.leader.partyId),d=gradientDomain();return p?ElectionCore.shade(p.color,r.value,d.min,d.max):'#edf1e9'};
+let fillColor=f=>{if(noTownshipElection(f))return NO_TOWNSHIP_ELECTION_COLOR;if(freeCountyOverview())return freeCountyColor(f.county);if(councilCountyOverview()&&state.fillMode==='prediction')return councilCountyFill(f.county);if(townshipCountyOverview()&&state.fillMode==='prediction')return townshipCountyFill(f.county||f.name);if(state.fillMode==='prediction'&&typeof predictionFill==='function')return predictionFill(f);if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.color||UNPAINTED_MAP_COLOR;const r=regionResult(f);if(r.status==='tie')return seatTiePatternFill(freeVoteTieColors(r.leaders));if(r.status!=='winner')return'#edf1e9';const p=paletteById(r.leader.partyId),d=gradientDomain();return p?ElectionCore.shade(p.color,r.value,d.min,d.max):'#edf1e9'};
 function counts(){if(freeCountyOverview())return freeOverviewCounts('');if(state.fillMode==='prediction'&&typeof predictionPartyCounts==='function')return predictionPartyCounts();const c={};currentItems().filter(f=>!noTownshipElection(f)).forEach(f=>{const r=state.fillMode==='gradient'?regionResult(f):null,id=r?.status==='winner'?r.leader.partyId:state.fillMode==='solid'?featureFillId(f):null;if(id)c[id]=(c[id]||0)+1});return c}
 function syncCountyChoices(){
  const el=$('county');if(!el||!data?.counties)return;
@@ -251,6 +251,25 @@ function seatTiePatternFill(parties){
  defs.append(pattern);seatTiePatternIds.set(key,id);
  return 'url(#'+id+')';
 }
+// Self-contained stripes for separate SVGs (side legends and by-election maps).
+// Same party co-leaders keep their party color, rather than acquiring a fictitious second color.
+function localTiePatternFill(defs,parties,band=8){
+ const sorted=[...new Map((parties||[]).filter(p=>p?.color).map(p=>[String(p.id||p.name||p.color),p])).values()].sort((a,b)=>String(a.id||a.name||a.color).localeCompare(String(b.id||b.name||b.color),'zh'));
+ if(!sorted.length)return '#edf1e9';
+ if(sorted.length===1)return sorted[0].color;
+ const key=sorted.map(p=>String(p.id||p.name||p.color)+'='+p.color).join('|')+'@'+band;
+ const existing=[...defs.children].find(n=>n.getAttribute('data-vote-tie-key')===key);
+ if(existing)return 'url(#'+existing.id+')';
+ const id='vote-tie-'+(++seatTieSequence),period=band*sorted.length;
+ const pattern=svgEl('pattern',{id,patternUnits:'userSpaceOnUse',width:period,height:period,patternTransform:'rotate(45)','data-vote-tie-key':key,'data-vote-tie-count':sorted.length});
+ sorted.forEach((p,i)=>pattern.append(svgEl('rect',{x:i*band,y:0,width:band+.08,height:period,fill:p.color})));
+ defs.append(pattern);return 'url(#'+id+')';
+}
+function voteTieLegendFill(root,parties){
+ const defs=svgEl('defs');root.append(defs);return localTiePatternFill(defs,parties,3);
+}
+function predictionTieColors(leaders){return (leaders||[]).map(r=>{const p=predictionParty(r.party||r.candidate?.party);return {id:p.id,color:p.color}})}
+function freeVoteTieColors(leaders){return (leaders||[]).map(r=>({id:r.partyId,color:paletteById(r.partyId)?.color}));}
 function seatTieLeaderColors(counts,colorOf){
  const entries=counts instanceof Map?[...counts]:Object.entries(counts||{});
  const max=Math.max(0,...entries.map(([,seats])=>Number(seats)||0));
@@ -1796,13 +1815,13 @@ function mapPartyKeys(f){
  if(freeCountyOverview()){
   const c=freeOverviewCounts(f.county),max=Math.max(0,...Object.values(c));return max?ids(Object.fromEntries(Object.entries(c).filter(([,n])=>n===max))):[];
  }
- if(state.fillMode==='gradient'){const r=regionResult(f);return r.status==='winner'?['party:'+r.leader.partyId]:[]}
+ if(state.fillMode==='gradient'){const r=regionResult(f);return r.status==='winner'?['party:'+r.leader.partyId]:r.status==='tie'?r.leaders.map(x=>'party:'+x.partyId):[]}
  if(state.fillMode!=='prediction'){const id=featureFillId(f);return id?['party:'+id]:[]}
  if(typeof predictionSummary!=='function')return [];
  if(councilCountyOverview()&&typeof councilCountySeatCounts==='function')return ids(councilCountySeatCounts(f.county));
- if(typeof localPredictionActive==='function'&&localPredictionActive()){const r=localMapResult(f);return r.status==='winner'?candidate(r.party,r.candidate):[]}
+ if(typeof localPredictionActive==='function'&&localPredictionActive()){const r=localMapResult(f);return r.status==='winner'?candidate(r.party,r.candidate):r.status==='tie'?(r.leaders||[]).flatMap(x=>candidate(x.party,x.candidate)):[]}
  const d=predictionDistrictFor(f);if(!d)return [];
- if(predictionUsesVoteDisplay()){const r=predictionDisplayResult(d);return r?candidate(r.party,r.candidate):[]}
+ if(predictionUsesVoteDisplay()){const tie=predictionDistrictVoteTie(d);if(tie)return tie.leaders.flatMap(x=>candidate(x.party,x.candidate));const r=predictionDisplayResult(d);return r?candidate(r.party,r.candidate):[]}
  const r=predictionSummary(d);if(!['complete','partial'].includes(r.status))return [];
  return r.parties.map(p=>'party:'+predictionParty(p.name).id).concat((r.winners||[]).map(w=>'candidate:'+(typeof w==='string'?w:w.id)).filter(k=>k!=='candidate:undefined'));
 }
@@ -1811,8 +1830,8 @@ function modernMapStatus(f){
  if(noTownshipElection(f))return 'no-election';
  if(state.fillMode==='solid')return mapPartyKeys(f).length?'result':'unpainted';
  if(state.fillMode==='prediction'){
+  if(typeof predictionMapResult==='function'&&predictionUsesVoteDisplay()&&predictionMapResult(f).status==='tie'||typeof localPredictionActive==='function'&&localPredictionActive()&&localMapResult(f).status==='tie')return 'tie';
   if(mapPartyKeys(f).length)return 'result';
-  if(typeof localPredictionActive==='function'&&localPredictionActive()&&localMapResult(f).status==='tie')return 'tie';
   return 'unpredicted';
  }
  const r=regionResult(f);return r.status==='winner'?'result':r.status==='tie'?'tie':'missing';
@@ -3082,7 +3101,8 @@ function legendMetrics(entries=legendEntries()){
  const noElection=currentItems().some(noTownshipElection);
  const statusRows=state.workspaceMode==='history'?[]:state.fillMode==='solid'&&currentItems().some(f=>modernMapStatus(f)==='unpainted')?['unpainted']:state.fillMode==='prediction'&&!gradient&&currentItems().some(f=>modernMapStatus(f)==='unpredicted')?['unpredicted']:[];
  const statuses=gradient?currentItems().filter(f=>!noTownshipElection(f)).map(f=>state.fillMode==='prediction'?(typeof predictionMapResult==='function'?predictionMapResult(f):{status:typeof predictionDisplayResult==='function'&&predictionDisplayResult(predictionDistrictFor(f))?'winner':'missing'}):regionResult(f)):[],tie=statuses.some(r=>r?.status==='tie'),missing=statuses.some(r=>!['winner','tie'].includes(r?.status)),showGradientHint=gradient&&state.fillMode!=='prediction',footerHeight=statusRows.length*font*1.9+(noElection?font*1.9:0)+(tie?font*1.7:0)+(missing?font*1.7:0)+(showGradientHint?font*1.4:0);
- return{font,width,labelX,geometry,rows,titleLines,captionLines,headingBaseline,headerHeight,gradient,tie,missing,noElection,statusRows,showGradientHint,footerHeight,height:headerHeight+rows.reduce((n,r)=>n+r.height,0)+footerHeight};
+ const tieResult=statuses.find(r=>r?.status==='tie');const tieColors=tieResult?(state.fillMode==='prediction'?predictionTieColors(tieResult.leaders):freeVoteTieColors(tieResult.leaders)):[];
+ return{font,width,labelX,geometry,rows,titleLines,captionLines,headingBaseline,headerHeight,gradient,tie,tieColors,missing,noElection,statusRows,showGradientHint,footerHeight,height:headerHeight+rows.reduce((n,r)=>n+r.height,0)+footerHeight};
 }
 
 function decorationClear(rect){
@@ -3160,7 +3180,7 @@ function drawLegend(group,spec,interactive=false){
   const label=svgEl('text',{x:x+18+m.font+10,y:rowY+m.font,'font-size':m.font*.85,fill:'#65717b'});
   label.textContent='无乡镇市区长选举';row.append(label);group.append(row);rowY+=m.font*1.9;
  }
- if(m.gradient){for(const [show,color,label]of [[m.tie,'#aebdb4','并列最高'],[m.missing,'#edf1e9',state.fillMode==='prediction'?'尚无可用预测':'缺少可用数据']]){if(!show)continue;group.append(svgEl('rect',{x:x+18,y:rowY+2,width:m.font*.8,height:m.font*.8,rx:2,fill:color,stroke:'#b5c3b8','stroke-width':.5}));const t=svgEl('text',{x:x+18+m.font*.8+9,y:rowY+m.font*.8,'font-size':m.font*.8,fill:'#718376'});t.textContent=label;group.append(t);rowY+=m.font*1.7}if(m.showGradientHint){const t=svgEl('text',{x:x+18,y:rowY+m.font*.75,'font-size':m.font*.72,fill:'#8a9a8e'});t.textContent='浅色 → 深色：数值由低到高';group.append(t)}}
+ if(m.gradient){for(const [show,color,label]of [[m.tie,m.tie?voteTieLegendFill(group,m.tieColors):'none','最高票并列'],[m.missing,'#edf1e9',state.fillMode==='prediction'?'尚无可用预测':'缺少可用数据']]){if(!show)continue;group.append(svgEl('rect',{x:x+18,y:rowY+2,width:m.font*.8,height:m.font*.8,rx:2,fill:color,stroke:'#b5c3b8','stroke-width':.5}));const t=svgEl('text',{x:x+18+m.font*.8+9,y:rowY+m.font*.8,'font-size':m.font*.8,fill:'#718376'});t.textContent=label;group.append(t);rowY+=m.font*1.7}if(m.showGradientHint){const t=svgEl('text',{x:x+18,y:rowY+m.font*.75,'font-size':m.font*.72,fill:'#8a9a8e'});t.textContent='浅色 → 深色：数值由低到高';group.append(t)}}
 }
 function syncElectionControls(){
  $('solidMode').classList.toggle('active',state.fillMode==='solid');$('gradientMode').classList.toggle('active',state.fillMode==='gradient');$('solidMode').setAttribute('aria-pressed',state.fillMode==='solid');$('gradientMode').setAttribute('aria-pressed',state.fillMode==='gradient');$('gradientControls').hidden=state.fillMode!=='gradient';if(typeof syncPredictionControls==='function')syncPredictionControls();syncElectorateControls();
