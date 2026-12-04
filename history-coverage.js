@@ -152,6 +152,32 @@
   return evaluateV2(snapshot,office,norm,options,{year:snapshot.year,office,all,counties:[...buckets.values()]},contestById,members,legislativeProfile);
  }
 
+ // The August order establishes textual scope and quotas, not map polygons or vote results.
+ const districtNoticeFile='reports/2026-council-district-notice.json';
+ const districtNoticeGazette='https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032154/ch02/type3/gov15/num2/Eg.htm';
+ const districtNoticeText=(value,norm)=>norm(String(value??'').normalize('NFKC')).replace(/\s+/g,'').replace(/臺/g,'台').replace(/巿/g,'市').replace(/坵/g,'丘');
+ const byDistrictId=(a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0;
+ function districtNoticeChecks(report,norm){
+  if(report?.schemaVersion!==1||report.year!==2026||report.office!=='council'||report.documentNumber!=='中選務字第1153150253號'||report.documentDate!=='2026-08-20'||report.gazette!==districtNoticeGazette||!(/^[a-f0-9]{64}$/).test(report.htmlSha256||'')||!Array.isArray(report.counties)||report.counties.length!==22)return [];
+  const inScope=new Set(),counties=new Set(),checks=[];
+  for(const bucket of report.counties){
+   const name=districtNoticeText(bucket?.county,norm),rows=bucket?.districts;
+   if(!name||counties.has(name)||!Array.isArray(rows)||!rows.length)return [];
+   counties.add(name);
+   for(const row of rows){
+    if(!Array.isArray(row)||row.length!==6)return [];
+    const [id,el,scope,seats,quota,shared]=row;
+    if(!/^council:[0-9]{5}:[0-9]{2}$/.test(id||'')||inScope.has(id)||!['regional','plains','mountain'].includes(el)||typeof scope!=='string'||!scope.trim()||!valid(seats)||!seats||!valid(quota)||!Array.isArray(shared)||shared.length===1)return [];
+    if(shared.length&&(el==='regional'||!shared.includes(id)||new Set(shared).size!==shared.length||shared.some(x=>!rows.some(r=>r?.[0]===x&&r[1]===el&&r[4]===quota&&Array.isArray(r[5])&&r[5].join('|')===shared.join('|')))))return [];
+    if(quota>(shared.length?rows.filter(r=>shared.includes(r[0])).reduce((n,r)=>n+r[3],0):seats))return [];
+    inScope.add(id);
+   }
+   checks.push({year:2026,office:'council',county:name,kind:'council_district_notice',label:'选区范围文字、应选席次与妇女保障名额',report:districtNoticeFile,source:districtNoticeGazette,
+    note:'2026年8月20日当届公告，仅验证选区范围文字及法定名额，不验证边界图形或投开票结果；共享保障席次按组核验。',
+    expected:rows.map(([id,el,scope,seats,quota,shared])=>[id,el,districtNoticeText(scope,norm),seats,quota,quota>0?[...shared].sort():[]]).sort(byDistrictId)});
+  }
+  return inScope.size===221?checks:[];
+ }
  // Coverage v2: independent expected roster, observed fields, geography and source evidence.
  // Counts from the snapshot itself are never treated as an independent expected roster.
  // Only unambiguous whole-town scopes are used as expected geography. A village-level
@@ -338,6 +364,7 @@
    }else add(all,'nominee_roster','不分区名单核查','core',false);
   }
   const {entries,checks}=cycleEvidence(snapshot,office,norm,countyKey,contestById,options.evidence);
+  if(year===2026&&office==='council')checks.push(...districtNoticeChecks(options.councilDistrictNotice,norm));
   const byEvidence=new Map(entries.map(e=>[e.county==='全部地区'?e.county:countyKey(norm(e.county),year),e]));
   // Evidence rows may identify a wholly missing county, not only records already present.
   for(const [key,e] of byEvidence)if(key!=='全部地区'&&!bs.has(key)&&valid(e.expectedContests)&&e.expectedContests>0){
@@ -350,6 +377,14 @@
   function checkValue(e){
    const [kind,arg]=e.kind.split(':');
    const county=e.county==='全部地区'?null:countyKey(norm(e.county),year);
+   if(kind==='council_district_notice'){
+    if(office!=='council'||year!==2026||county===null)return null;
+    return [...contestById.values()].filter(d=>countyKey(norm(d.county_name),year)===county).map(d=>{
+     const group=d.reserved_seats_group,q=group?.reserved??d.reserved_seats;
+     const ids=group&&q>0?(group.county===d.county_name&&group.electorate===d.electorate&&d.reserved_seats===null&&Array.isArray(group.contestIds)?[...group.contestIds].sort():null):[];
+     return [d.contest_id,d.electorate,districtNoticeText((d.scope_names||[]).join('、'),norm),d.seats,q??null,ids];
+    }).sort(byDistrictId);
+   }
    if(kind==='council_town_profiles'||kind==='council_town_candidate_votes'){
     const d=contestById.get(e.contest_id),a=options.councilTown?.[e.contest_id];
     if(office!=='council'||!d||!a||county!==null&&countyKey(norm(d.county_name),year)!==county)return null;
@@ -475,6 +510,9 @@
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
+  if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
+   try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
+  }
   if(office==='legislative'&&services.party){options.partyModel=services.party.build(snapshot.year,snapshot);options.nominationCount=services.party.nominationCount?.(snapshot.year)}
   return options;
  }
@@ -665,7 +703,7 @@
    const fmt=v=>v==null?'未读取':Array.isArray(v)?v.map(n=>typeof n==='boolean'?(n?'当选':'未当选'):n==null?'—':n.toLocaleString('zh-CN')).join(' / '):typeof v==='number'?v.toLocaleString('zh-CN'):String(v);
    const table=element('table',undefined,'history-candidate-table'),thead=element('thead'),tr=element('tr'),tbody=element('tbody');
    for(const title of ['核验事项','外部依据','当前数据','结论'])tr.append(element('th',title));thead.append(tr);table.append(thead,tbody);
-   const shown=(r,v)=>['candidate_records','town_candidate_votes','council_town_candidate_votes','council_town_profiles','ballot_town_profiles'].includes(r.kind)&&Array.isArray(v)?v.length.toLocaleString('zh-CN')+(['council_town_profiles','ballot_town_profiles'].includes(r.kind)?' 份乡镇统计':' 条逐人记录'):fmt(v);
+   const shown=(r,v)=>r.kind==='council_district_notice'&&Array.isArray(v)?v.length.toLocaleString('zh-CN')+' 个选区':['candidate_records','town_candidate_votes','council_town_candidate_votes','council_town_profiles','ballot_town_profiles'].includes(r.kind)&&Array.isArray(v)?v.length.toLocaleString('zh-CN')+(['council_town_profiles','ballot_town_profiles'].includes(r.kind)?' 份乡镇统计':' 条逐人记录'):fmt(v);
    for(const r of records){const row=element('tr'),name=element('td',(county==='全部地区'&&r.county!=='全部地区'?r.county+' · ':'')+r.label),src=element('td',shown(r,r.expected)),state=element('td',r.passed?'已核实':r.actual==null?'待核实':'待对账');
     for(const url of String(r.source||'').split('；').filter(Boolean)){const a=element('a','依据');a.href=url;a.target='_blank';a.rel='noopener noreferrer';src.append(element('span',' '),a)}
     if(r.note)name.title=r.note;state.dataset.verified=String(r.passed);row.append(name,src,element('td',shown(r,r.actual)),state);tbody.append(row)}

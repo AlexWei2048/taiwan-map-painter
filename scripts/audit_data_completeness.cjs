@@ -101,6 +101,13 @@ console.log('AGGREGATE_COVERAGE '+JSON.stringify({before:aggregateBefore,after:a
 // times (expected/actual, county/all areas).
 for(const table of Object.values(matrix.offices))for(const cell of [...table.all,...table.rows.flatMap(row=>row.years)]){
  cell.verificationChecks=(cell.verificationChecks||[]).map(c=>{
+  if(c.kind==='council_district_notice'&&Array.isArray(c.expected)){
+   const actual=Array.isArray(c.actual)?new Map(c.actual.map(r=>[r[0],r])):null;
+   const expected=new Map(c.expected.map(r=>[r[0],r]));
+   const short={...c,expected:c.expected.length+' 个选区',actual:actual?actual.size+' 个选区':c.actual};
+   if(!c.passed&&actual)short.recordDifferences=[...new Set([...expected.keys(),...actual.keys()])].filter(id=>JSON.stringify(expected.get(id))!==JSON.stringify(actual.get(id))).map(id=>({expected:expected.get(id)||null,actual:actual.get(id)||null}));
+   return short;
+  }
   if(c.kind!=='candidate_records'||!Array.isArray(c.expected))return c;
   const short={...c,expectedRecords:c.expected.length,actualRecords:Array.isArray(c.actual)?c.actual.length:null,expected:c.expected.length+' 条逐人记录',actual:Array.isArray(c.actual)?c.actual.length+' 条逐人记录':null};
   if(!c.passed&&Array.isArray(c.actual)){const actual=new Map(c.actual.map(row=>[row[0],row]));short.recordDifferences=c.expected.filter(row=>JSON.stringify(row)!==JSON.stringify(actual.get(row[0]))).map(row=>({expected:row,actual:actual.get(row[0])||null}));short.extraRecords=c.actual.filter(row=>!c.expected.some(e=>e[0]===row[0]));}
