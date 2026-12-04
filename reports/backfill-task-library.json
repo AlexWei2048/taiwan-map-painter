@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "1248b548ee6fc71d2b850b6995c12fcdf9472674",
+  "revision": "a7ce0aaf5b1cc6049efe29a754ff7086ed9a9f03",
   "taskCount": 4699,
   "byPriority": {
     "P0": 480,
@@ -10490,7 +10490,25 @@
         "1994年1月候选人数及883/884席总数存在来源冲突。"
       ],
       "priority": "P0",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf#page=6",
+            "locator": "114年统计年鉴 表16-5，印刷页366，83年1月29日县市议员选举",
+            "observed": {
+              "electorate": 10874671,
+              "candidates": 1868,
+              "elected": 883,
+              "turnoutPercent": 73.09
+            },
+            "access": "PDF文本可读，页面截图失败"
+          }
+        ],
+        "decision": "中选会历届概述884席，统计年鉴883席；仓库183个完整选区867席与金门部分结果16席合计883席，1807名完整候选人与金门参选62人合计1869，与年鉴1868人亦不一致。保留两组冲突，不覆盖原始票表、不猜测差异归属。",
+        "acceptance": "取得当届正式县市分项统计与候选人名录，逐县对账候选人数、当选人数及统计范围后再关闭。"
+      },
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
@@ -11916,7 +11934,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -12034,7 +12064,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -12248,7 +12290,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -12556,7 +12610,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -13078,7 +13144,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -14368,7 +14446,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -14462,7 +14552,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -15498,7 +15600,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -15780,7 +15894,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -16296,7 +16422,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -16532,7 +16670,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -16580,7 +16730,19 @@
         "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -16674,7 +16836,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -17682,7 +17856,19 @@
         "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -17892,7 +18078,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -18060,7 +18258,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -18340,7 +18550,19 @@
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -18836,7 +19058,19 @@
         "参照名录待当届公告核定；已有证据：unverified_winner_lead；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-04",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/606/8/1",
+            "locator": "《苗栗文献》第九期（1994），第27页，乡镇市长当选人得票数统计表",
+            "access": "目录检索命中，未取得可读原页"
+          }
+        ],
+        "decision": "县级共享检索线索，并非该乡镇独立原始票表；仅当选人统计表可能提供当选票数，不能证明落选人票数或完整名录。保留现有数据与缺项。",
+        "acceptance": "取得第27页原件核对当选人及票数，再查完整候选人票表和投票统计。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
