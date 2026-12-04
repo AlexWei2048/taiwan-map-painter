@@ -554,7 +554,8 @@
    if(shown<latest.length)description.append(' '+(latest.length-shown)+' 场选区范围待核实，点位仅为位置示意。');
    const mapCaption=el('p',insets.length?'金门、马祖及澎湖采用移位示意，非实际相对位置':shiftedInFocus?'离岛地图单独显示':'','by-election-map-caption');
    if(selected&&townShapes.length&&townShapes.length<townRows(selected).length)description.append(' 有些乡镇市区仅有票表，尚未匹配边界。');
-   const unit=metric!=='party'&&(ctx.party||ctx.candidate)?'个地区有数据':showTown.length||metric!=='party'?'个地区领先':'席';
+   const areaUnit=HistoryCore.leadingAreaUnit(showTown.length||local==='township'?'town':local==='mayor'?'county':'district');
+   const unit=metric!=='party'&&(ctx.party||ctx.candidate)?areaUnit+'有数据':showTown.length||metric!=='party'?areaUnit+'领先':'席';
    graphLegend=[...legend].map(([key,e])=>{const entry={...e,count:legendCounts.get(key)};const share=HistoryCore.resultLegendShare(voteRows,entry);return {...entry,share,label:HistoryCore.resultLegendLabel(entry,share,unit)}});
    graphLegend=HistoryCore.seatLegendOrder(graphLegend);
    const seatInfo=local==='council'&&metric==='party'&&!showTown.length&&latest.some(c=>c.seats>1)?{expected:latest.every(c=>Number.isSafeInteger(c.seats)&&c.seats>0)?latest.reduce((n,c)=>n+c.seats,0):null}:null;

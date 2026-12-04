@@ -127,7 +127,8 @@ function predictionLegendPresentation(entries){
   }
   if(candidateId){const c=groups.flatMap(g=>g.candidates).find(c=>c.id===candidateId);if(c)label=candidateDisplayName(c)+'｜'+predictionParty(c.party).name;}
   const share=PredictionCore.legendVoteShare(groups,c=>candidateId?c.id===candidateId:predictionParty(c.party).id===p.id);
-  const suffix=leading?(p.legendSuffix||'').replace(/（(\d+)[^）]*）/,(m,count)=>'（'+count+(state.predictionDisplay==='candidateVote'?'个地区有数据':'个地区领先')+'）'):(p.legendSuffix||'').replace(/（(\d+)县市）/,'（$1席）');
+  const areaUnit=local||state.predictionOffice==='township'?'个乡镇市区':state.predictionOffice==='mayor'?'个县市':'个选区';
+  const suffix=leading?(p.legendSuffix||'').replace(/（(\d+)[^）]*）/,(m,count)=>'（'+count+areaUnit+(state.predictionDisplay==='candidateVote'?'有数据':'领先')+'）'):(p.legendSuffix||'').replace(/（(\d+)县市）/,'（$1席）');
   out.set(p.id,label+suffix+'（'+(share===null?'得票率暂无资料':share.toFixed(2)+'%')+'）');
  }
  return out;
