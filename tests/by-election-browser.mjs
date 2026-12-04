@@ -335,3 +335,17 @@ test('Mobile Taoyuan shows official partial figures and restores legacy Luzhu da
  assert.match(body,/2007-04-21/);
  assert.equal(await page.locator('#byElectionContest').inputValue(),before.replace('04-22','04-21'));
 });
+
+
+test('desktop workspace uses the available viewport and enlarges the fitted by-election map without mobile overflow',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ for(const viewport of [{width:1920,height:1080},{width:2560,height:1440},{width:390,height:844}]){
+  const page=await browser.newPage({viewport});try{
+   await page.goto(base+'#/history/legislative/2023?nature=by-election');
+   const map=page.locator('#byElectionPane [aria-label="补选地图"]').first();await map.waitFor({timeout:60000});
+   const sizes=await page.evaluate(()=>{const rect=q=>{const r=document.querySelector(q).getBoundingClientRect();return {left:r.left,right:r.right,width:r.width,height:r.height}};return {view:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,workspace:rect('.workspace'),sidebar:rect('.sidebar'),stage:rect('#byElectionPane .by-election-map-stage'),map:rect('#byElectionPane [aria-label="补选地图"]')}});
+   assert.ok(sizes.scroll<=sizes.view+2,JSON.stringify(sizes));
+   if(viewport.width>=1100){assert.ok(sizes.workspace.left<=2&&sizes.workspace.right>=sizes.view-2,JSON.stringify(sizes));assert.ok(sizes.stage.width>=sizes.view-sizes.sidebar.width-80,JSON.stringify(sizes));assert.ok(sizes.map.height>=850,JSON.stringify(sizes));}
+  }finally{await page.close();}
+ }
+});

@@ -360,7 +360,10 @@
  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
  function fitScene(items,insets,local,width){
   const [x0,y0,x1,y1]=bounds([...items,...insets]),dx=Math.max(.01,x1-x0),dy=Math.max(.01,y1-y0);
-  const mobile=width<580,height=local?clamp(Math.round(width*.64),mobile?340:480,720):clamp(Math.round(width*.79),375,760);
+  const mobile=width<580,desktop=window.innerWidth>=1100;
+  // Use the additional desktop width to enlarge the actual fitted map, not just its frame.
+  const localMax=desktop?clamp(window.innerHeight-150,720,860):720,annualMax=desktop?clamp(window.innerHeight-150,760,1040):760;
+  const height=local?clamp(Math.round(width*.64),mobile?340:480,localMax):clamp(Math.round(width*.79),375,annualMax);
   const lane=mobile?Math.min(72,width*.22):local?112:128;
   const scale=Math.min((width-2*lane)/dx,(height-102)/dy);
   return {width,height,t:{scale,tx:width/2-(x0+x1)/2*scale,ty:(height-16)/2-(y0+y1)/2*scale}};

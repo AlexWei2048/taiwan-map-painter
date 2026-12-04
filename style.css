@@ -1351,3 +1351,10 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 /* Keep the backup action reachable without squeezing its explanatory text. */
 @media(max-width:700px){.sidebar .sidebar-save-note{flex-wrap:wrap;align-items:center}.sidebar-save-note p{flex:1;min-width:0}.sidebar-save-note #managePlans{min-height:44px;max-width:100%;white-space:normal}.sidebar-save-note .site-plan-name{overflow-wrap:anywhere}}
 @media(max-width:1000px){.save-status-action{display:none}}
+
+/* Desktop map workspace: spend viewport width on the map rather than outer gutters.
+   Dense multi-panel maps and the embedded comparison retain their own dimensions. */
+@media(min-width:1100px){
+ body:not(.comparison-embedded) .canvas:not(.atlas-mode):not(.history-combined-mode):not(.council-overview-mode):not(.council-seats-mode):not(.by-election-map-stage),
+ body:not(.comparison-embedded) #mapWithKey.has-number-key>.canvas:not(.atlas-mode):not(.history-combined-mode):not(.council-overview-mode):not(.council-seats-mode):not(.by-election-map-stage){height:clamp(540px,calc(100dvh - 164px),1080px)}
+}
