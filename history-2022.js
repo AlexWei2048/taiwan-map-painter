@@ -590,7 +590,7 @@
  function historyLegendLayout(result){
   const dock=typeof dockedLegendSize==='function'?dockedLegendSize():null,font=dock?.font||historyLegendFont(),geometry=legendRowGeometry(font),width=dock?.width||Math.max(identityPanelsActive()?560:detailedLegend(result)?480:isNationwide()?350:300,geometry.labelX+font*8+18);
   const localLeaders=areaLeading()&&(!voteMetric()||candidateScope!=='candidate');
-  const title=presidentialMode?yearLabel()+' 台湾地区领导人选举 · '+(localLeaders?(legendAreaLevel()==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'候选人得票'):mayorTownView()?yearLabel()+' 县市长选举 · '+(localLeaders?'乡镇市区最高票候选人':'乡镇市区得票'):yearLabel()+' '+officeTitle()+'选举结果';
+  const title=dock&&!legislativeMode&&kind==='council'&&metric==='party'&&!areaLeading()?'政党席次与得票':presidentialMode?yearLabel()+' 台湾地区领导人选举 · '+(localLeaders?(legendAreaLevel()==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'候选人得票'):mayorTownView()?yearLabel()+' 县市长选举 · '+(localLeaders?'乡镇市区最高票候选人':'乡镇市区得票'):yearLabel()+' '+officeTitle()+'选举结果';
   const combinedSeats=typeof combinedSeatLegend==='function'?combinedSeatLegend(result):null;
   const titleLines=legendTextLines(title+(combinedSeats?.complete?' · 全台席次':voteMetric()?' · '+(candidateScope==='party'?'领先政党':candidateScope==='candidate'?'指定'+(legislativeBallot==='party'?'政党':'候选人'):'最高票'+(legislativeBallot==='party'?'政党':'候选人'))+(metric==='votes'?'得票数':'得票率'):legislativeLeaderChoice()?' · '+(metric==='candidate'?'最高票候选人':metric==='elected'?'当选席次':'领先政党'):''),width-36,font+1),headingBaseline=Math.max(27,font+11);
   const seatMode=typeof metric!=='undefined'&&['party','elected'].includes(metric)&&!oldRegionalCountyVote()&&!areaLeading()&&!allLegislative()&&(kind==='council'||typeof legislativeMode!=='undefined'&&legislativeMode&&legislativeBallot==='regional');
@@ -740,7 +740,8 @@
    const attrs={'data-party-keys':JSON.stringify(historyPartyKeys(f)),'data-map-status':status,fill:fillColor(f),'aria-label':f.county+(f.name===f.county?'':' · '+f.name)+'，'+regionDetail(f)+(['missing','unresolved'].includes(status)?' · '+MAP_STATUS_STYLES[status].label:'')};
    for(const [name,value] of Object.entries(attrs))if(path.getAttribute(name)!==String(value))path.setAttribute(name,value);
   }
-  el('scopeTitle').textContent=(county||'全台')+' · '+yearLabel()+' '+officeTitle()+' · '+metricLabel()+(publicationLabel()?' · '+publicationLabel():'');
+  const scopeChoice=id=>el(id)?.closest('[hidden]')?'':el(id)?.selectedOptions?.[0]?.textContent||'';
+  el('scopeTitle').textContent=[yearLabel()+' '+officeTitle(),county||'全台',scopeChoice('historyElectorate'),scopeChoice('historyScale'),metricLabel(),publicationLabel()].filter(Boolean).join(' · ');
   drawLegend(result);
   syncOverviewFocus();
   positionMapNumberTable();
