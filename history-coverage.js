@@ -90,8 +90,42 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
    coverageNotes:[province?'区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。':'本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。',...(province?['少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；全省尚缺完整分县市、乡镇票数及投票统计；当届选区范围仍待核实。']:[]),'区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。',...(showTaipeiEvidence?['台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。','台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。']:[]),...(province||yilan?['宜兰县区域4名候选人和12乡镇48条候选人票与县选委会原表逐项一致。该原件未刊投票概况或现任身份。']:[]),...errors.slice(0,5)],
    verificationReports:['reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json','reports/history-expansion-provincial-council-1994-nccu-party-audit.json',...(showTaipeiEvidence?['reports/history-expansion-provincial-council-1994-taipei-original-audit.json','reports/history-expansion-provincial-council-1994-nccu-total-conflict.json']:[]),...(province||yilan?['reports/history-expansion-provincial-council-1994-yilan-original-audit.json']:[])]};
  }
- return {office:'provincial-council',year:1994,all:entry('全部地区',snapshot.contests,true),counties:snapshot.contests.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county_name),1994),[c]))};
+ const out={office:'provincial-council',year:1994,all:entry('全部地区',snapshot.contests,true),counties:snapshot.contests.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county_name),1994),[c]))};
+ return options.kaohsiungOriginal?applyKaohsiungProvincial1994(snapshot,out,options.kaohsiungOriginal,normalize):out;
 }
+const kaohsiungProvincial1994Path='reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json';
+function applyKaohsiungProvincial1994(snapshot,out,archive,normalize=defaultNorm){
+ const county=out.counties.find(c=>c.county===countyKey(normalize('高雄縣'),1994));
+ const regional=snapshot.contests.find(c=>c.electorate==='regional'&&normalize(c.county_name)===normalize('高雄縣'));
+ const towns=regional&&new Set(snapshot.townProfiles.filter(t=>t.contest_id===regional.contest_id).map(t=>normalize(t.town)));
+ const source=archive.sources?.countyOriginal;
+ if(!county||towns?.size!==27||archive.office!=='provincial-council'||archive.electionDate!=='1994-12-03'||archive.county!=='高雄縣'||source?.url!=='https://web.cec.gov.tw/api/file/246c4ebe-120f-4c39-a43d-4ce7c8b563b4.pdf'||!/^[a-f0-9]{64}$/.test(source.sha256)||archive.minority.length!==2)throw Error('高雄县1994少数民族原表范围或来源错误');
+ const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=n=>Number.isSafeInteger(n)&&n>=0,keys=[...Object.keys(fields),'received_not_cast'];
+ const check=s=>s&&keys.every(f=>safe(s[f]))&&s.valid_votes+s.invalid_votes===s.ballots_cast&&s.ballots_cast+s.received_not_cast<=s.registered_voters;
+ for(const [i,g] of archive.minority.entries()){
+  const code=['plains-south','mountain'][i],p=9+i*2,contest=snapshot.contests.find(c=>c.contest_id==='provincial-council:1994:'+['plains','mountain'][i]+':'+code);
+  const cs=contest&&snapshot.candidacies.filter(c=>c.contest_id===contest.contest_id);
+  if(g.districtCode!==code||g.scope!=='kaohsiung-county-only'||!contest||g.pdfPages.join()!==[p,p+1].join()||g.candidates.length!==[3,5][i]||cs.length!==g.candidates.length||g.towns.length!==27||!check(g.countyStatistics)||Object.keys(fields).some(f=>g.countyStatistics[f]>contest[f])||Object.hasOwn(g,'seats'))throw Error('高雄县1994少数民族票种或县合计错误');
+  const seen=new Set();
+  for(const [j,t] of g.towns.entries()){
+   const town=normalize(t.town);
+   if(!towns.has(town)||seen.has(town)||t.sourcePage!==p+Number(j>=13)||!check(t.statistics)||t.votes.length!==cs.length||!t.votes.every(safe)||sum(t.votes,x=>x)!==t.statistics.valid_votes)throw Error('高雄县1994少数民族乡镇原表不符');
+   seen.add(town);
+  }
+  if(keys.some(f=>sum(g.towns,t=>t.statistics[f])!==g.countyStatistics[f]))throw Error('高雄县1994少数民族县级统计不闭合');
+  for(const [j,c] of g.candidates.entries()){
+   const ref=cs.find(r=>Number(r.ballot_number)===c.number);
+   if(c.number!==j+1||!ref||normalize(c.name)!==normalize(ref.candidate_name)||!safe(c.countyVotes)||c.countyVotes>ref.votes||sum(g.towns,t=>t.votes[j])!==c.countyVotes||Object.hasOwn(c,'elected'))throw Error('高雄县1994少数民族候选人原表不符');
+  }
+ }
+ const rows=sum(archive.minority,g=>g.towns.length),votes=sum(archive.minority,g=>sum(g.towns,t=>t.votes.length)),note='原高雄县平地少数民族南区、山地各27乡镇计216笔候选人得票及54组投票统计已核入档。实投分别384、4,009；山地桃源乡另1张已领未投不算实投。只涵盖原高雄县，不代表全省或当时高雄市，不重复分配席次。';
+ for(const e of [county,out.all]){
+  e.coverageNotes.push(note);e.verificationReports.push(kaohsiungProvincial1994Path);
+  e.metrics.push({group:'geography',label:'原高雄县少数民族乡镇候选人票',complete:votes,total:votes},{group:'statistics',label:'原高雄县少数民族乡镇投票统计（按票种）',complete:rows,total:rows});
+ }
+ return out;
+}
+
  function provincialCouncil1989Coverage(snapshot,aggregate,normalize=defaultNorm){
  const year=1989,office='provincial-council',cs=snapshot.contests||[],sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),metrics=(group,label,complete,total)=>({group,label,complete,total}),fieldsList=Object.keys(fields);
  const p=aggregate.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -999,7 +1033,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
      if(year===1996){const [regional,minority,lists,o]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official'].map(read));return earlyAssemblyOfficialCoverage({year,regional,minority,lists},o,norm);}
      return analyze(await root.HistoryNationalAssembly.load(year),office,norm);
     }
-    if(office==='provincial-council')return analyze(await root.HistoryProvincialCouncil.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
+    if(office==='provincial-council'){const [snapshot,proof]=await Promise.all([root.HistoryProvincialCouncil.load(year),fetch(kaohsiungProvincial1994Path,{cache:'no-cache'})]);if(!proof.ok)throw Error('高雄县1994少数民族原表读取失败');return analyze(snapshot,office,typeof simplify==='function'?simplify:defaultNorm,{kaohsiungOriginal:await proof.json()});}
     if(office==='governor')return analyze(await root.HistoryGovernor.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
     const [shard,turnout]=office==='legislative'?
      await Promise.all([root.HistoryLegislative.load(year),root.HistoryLegislativeTurnout.load(year)]):
