@@ -6,6 +6,14 @@
  const n=s=>simplify(String(s??'')).replaceAll('臺','台');
  const region=c=>[n(c.county),n(c.district)].filter((v,i,a)=>i===0||v!==a[0]).join(' · ');
  const contestText=c=>c.date+' · '+region(c);
+ // Map labels describe the contest, not its containing county. Full names remain in tooltips and tables.
+ function contestMapLabel(c){
+  const district=n(c.district).trim(),county=n(c.county).trim();
+  if(c.districtNumber!=null&&String(c.districtNumber).trim()&&Number(c.districtNumber)>0&&['council','legislative'].includes(c.office))return '第'+c.districtNumber+'选区';
+  if(district&&district!==county&&county&&district.startsWith(county))return district.slice(county.length).replace(/^[\s·、：:／/－-]+/,'').trim()||district;
+  // A county-wide contest may have the county itself as its official constituency name.
+  return district||(c.office==='mayor'?county:'选区待核');
+ }
  const fmt=v=>v===null||v===undefined?'—':Number(v).toLocaleString('zh-CN');
  const rate=v=>Number.isFinite(v)?v.toFixed(2)+'%':'—';
  const neutral='#f3f5f1',pending='#dce1df',NS='http://www.w3.org/2000/svg';
@@ -304,7 +312,7 @@
    }if(!found&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
   }
   function outside(q,forceNumber=false){
-   const anchor=mapLabelAnchor(q.f,t);if(!anchor)return false;
+   const anchor=q.anchor||mapLabelAnchor(q.f,t);if(!anchor)return false;
    const number=(!q.useName||forceNumber)?nums.get(q):null,label=number||q.label,w=number?font*(number.length*.68+1):size(q)[0],h=font*1.25+4;
    const inset=insets.find(v=>n(v.county)===n(q.f.county||q.f.name)),box=inset?project(inset.box):mainBox;
    const preferLeft=anchor.x-box[0]<box[2]-anchor.x;
@@ -480,13 +488,7 @@
    if(candidateLegend&&metric==='party')for(const r of voteRows)addLegend(party(r.party),r,0);
    let shown=0;
    for(const feature of frame)drawShape(locations,feature,neutral,n(feature.name),null,null,focus?'town':'county');
-   if(!selected){
-    for(const feature of frame){
-     const island=insets.find(q=>q.county===n(feature.county||feature.name));
-     // Annual overview labels only actual contest areas; offshore frames retain their names.
-     if(island)named.push({f:feature,label:n(feature.name),island});
-    }
-   }
+   // Background counties (including offshore insets) are geometry only, never map labels.
    if(!focus)for(const {c,f} of [...shapes].sort((a,b)=>Number(!!b.f?.coverageOnly)-Number(!!a.f?.coverageOnly))){
     const action=()=>openMapResult(c);
     if(!f){
@@ -494,7 +496,8 @@
      if(loc){
       const [x,y]=geometryLabel(loc),marker=svg('circle',{cx:x*t.scale+t.tx,cy:y*t.scale+t.ty,r:5,fill:'#817561',stroke:'#fff','stroke-width':1.2,tabindex:0,role:'button','aria-label':contestText(c)+'，仅标位置，边界待核实'});
       marker.setAttribute('pointer-events','all');marker.onclick=action;marker.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action()}};
-      marker.append(svg('title',{},contestText(c)+' · 仅位置示意'));badges.append(marker);
+      marker.append(svg('title',{},contestText(c)+' · 仅位置示意'));badges.append(marker);marker.dataset.byRegion=c.id;
+      if(!showTown.length)named.push({f:loc,label:contestMapLabel(c),indexLabel:region(c)+'（边界待核）',useName:true,external:true,anchor:{x:x*t.scale+t.tx,y:y*t.scale+t.ty},action,path:marker});
      }
      continue;
     }
@@ -514,16 +517,10 @@
     if(f.coverageOnly){path.setAttribute('stroke-dasharray','4 3');}
     if(f.scopeNames?.length)path.querySelector('title').textContent+=' · '+f.scopeNames.map(n).join('、');
     const countyFeature=frame.find(g=>n(g.county||g.name)===n(c.county));
-    if(!showTown.length&&countyWideLabel(c,f,countyFeature)){
-     // Reuse the county's existing label and bind it to the colored result.
-     // Selected views have no background labels, so create just one name.
-     const label=named.find(q=>q.f===countyFeature);
-     if(label)Object.assign(label,{action,path});
-     else named.push({f:countyFeature,label:n(c.county),action,path});
-    }else if(!selected&&local==='township'){
-     const island=insets.some(q=>n(q.county)===n(c.county));named.push({f,label:n(c.district),indexLabel:region(c),useName:true,external:!island,action,path});
-    }else if((selected&&!showTown.length)||(!selected&&local!=='mayor'&&local!=='township')){
-     if(selected||local==='legislative'||local==='council')named.push({f,label:selected?(c.districtNumber?'第'+c.districtNumber+'区':n(c.district)):(n(c.county)+(c.districtNumber?'第'+c.districtNumber+'区':'')),indexLabel:region(c),useName:!selected,external:!selected,action,path});
+    if(!showTown.length){
+     const countyWide=local==='mayor'||countyWideLabel(c,f,countyFeature);
+     const island=insets.some(q=>n(q.county)===n(c.county));
+     named.push({f,label:contestMapLabel(c),indexLabel:region(c),useName:true,external:!selected&&!countyWide&&!island,action,path});
     }
     if(local==='council'&&metric==='party'&&!singleSeat&&!showTown.length){
      const [gx,gy]=geometryLabel(f),x=gx*t.scale+t.tx,y=gy*t.scale+t.ty+13;
