@@ -1397,3 +1397,18 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 @media(max-width:1099px){.map-data-rail,.map-rail-toggle{display:none!important}}
 
 #mapRailLegend{display:block;width:100%;height:auto;min-width:0;font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif}.map-rail-scope{margin:-4px 0 10px;color:#607b6b;font-size:11px;line-height:1.5}.map-rail-legend [data-by-legend-party]{cursor:pointer}.map-rail-legend [data-by-legend-party]:focus-visible{outline:2px solid #26775d;outline-offset:2px}
+
+/* One live set of overview metrics, compact on the rail and expanded in detail view. */
+.map-data-rail .history-overview-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.map-data-rail .history-overview-card{min-height:0;padding:9px 10px;gap:3px;border-radius:8px;box-shadow:none;background:#f5f8f5}
+.map-data-rail .history-overview-card>strong{font-size:clamp(15px,1.15vw,21px);white-space:normal;overflow-wrap:anywhere;margin:0}
+.map-data-rail .history-overview-card>span:not(.map-stat-track){font-size:11px;line-height:1.35}
+.map-data-rail .history-overview-card>small{font-size:10px;line-height:1.35}
+.map-stat-track{display:block!important;height:6px;border-radius:999px;background:#dfe8e1;overflow:hidden;min-width:40px;margin-top:4px}
+.map-stat-fill{display:block;height:100%;border-radius:inherit;background:#267657}
+.map-share-cell{min-width:76px;display:grid;gap:3px;font-variant-numeric:tabular-nums}
+.map-share-cell .map-stat-track{margin:0}
+.map-data-rail .history-overview-placeholder{grid-column:1/-1}
+#mapRailLegend [data-history-party-filter]{cursor:pointer}
+#mapRailLegend [data-history-party-filter]:focus-visible{outline:2px solid #267657;outline-offset:2px}
+.map-rail-contest.number-key-highlighted{background:#dcefe2;border-color:#80b69a;box-shadow:inset 3px 0 #267657}

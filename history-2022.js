@@ -564,7 +564,7 @@
    const stops=metric==='votes'||metric==='seats'?[0,.5,1]:[0,.25,.5,.75,1];
    for(const [index,entry] of gradients.entries()){
     const party=entry.party;
-    const group=svg('g',{'data-history-gradient-party':party,'data-history-gradient-candidate':entry.name||'','data-party-link':partyLinkKey(party,entry.name),'tabindex':0,'aria-label':legendLabel(entry)+'，聚焦关联地图区域'});
+    const group=svg('g',{'data-history-gradient-party':party,'data-history-gradient-candidate':entry.name||'','data-history-party-filter':party,'data-party-link':partyLinkKey(party,entry.name),'tabindex':0,'aria-label':legendLabel(entry)+'，聚焦关联地图区域'});
     group.append(svg('rect',{x:bx,y:rowY+3,width:font,height:font,rx:3,fill:ticketMapColor(party,entry.name)}));
     const label=svg('text',{x:bx+font*1.35,y:rowY+font,'font-size':font*.88,'font-weight':600,fill:'#426052'});
     appendLegendLines(group,label,entry.lines,bx+font*1.35,font*1.2);
@@ -593,7 +593,7 @@
   }
   for(const entry of entries){
    const {party,count}=entry,p=predictionParty(party),logo=logoFor(p);
-   const group=svg('g',{'data-party-link':partyLinkKey(party,entry.name),'tabindex':0,'aria-label':legendLabel(entry)+'，聚焦关联地图区域'});
+   const group=svg('g',{'data-history-party-filter':party,'data-party-link':partyLinkKey(party,entry.name),'tabindex':0,'aria-label':legendLabel(entry)+'，聚焦关联地图区域'});
    group.append(svg('rect',{x:x+18,y:rowY+3,width:font,height:font,rx:3,fill:ticketMapColor(party,entry.name)}));
    if(logo)appendCircularPartyLogo(group,logo,x+geometry.logoX,rowY,geometry.logoSize);
    const label=svg('text',{x:x+geometry.labelX,y:rowY+font+1,'font-size':font,fill:'#426052','data-history-legend-candidate':entry.name||''});appendLegendLines(group,label,entry.lines,x+geometry.labelX,font*1.4);root.append(group);rowY+=entry.height;
