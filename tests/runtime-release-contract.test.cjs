@@ -116,9 +116,9 @@ test('2026 publication labels reflect loaded snapshots and leave other election 
  assert.equal(C.official2026Label({year:2026,status:'published',resultStatus:'certified'}),'');
  assert.equal(C.official2026Label({year:2022,publicationStatus:'certified'}),'');
  const provisional={year:2026,publicationStatus:'provisional'},certified={year:2026,publicationStatus:'certified'};
- assert.equal(C.official2026Label(provisional),'开票结果（尚待正式公告）');
+ assert.equal(C.official2026Label(provisional),'开票统计（非完整正式票表）');
  assert.equal(C.official2026Label(certified),'正式公告结果');
- assert.match(W.exportStem({...provisional,office:'mayor'}),/开票结果（尚待正式公告）$/);
+ assert.match(W.exportStem({...provisional,office:'mayor'}),/开票统计（非完整正式票表）$/);
  assert.match(W.exportStem({...certified,office:'council'}),/正式公告结果$/);
  assert.doesNotMatch(W.exportStem({year:2022,office:'mayor',publicationStatus:'certified'}),/正式公告结果/);
 });

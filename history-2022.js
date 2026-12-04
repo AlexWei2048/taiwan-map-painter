@@ -165,7 +165,7 @@
    const pending=(async()=>{
     const [bytes,notices]=await Promise.all([
      fetchOfficial2026(manifest.file+'?v='+manifest.sha256,'reload','arrayBuffer',60000),
-     fetchOfficial2026('assets/history-2026-winner-notices.json?v=20261204-winner-notices2','no-store','json',8000).catch(()=>null)
+     fetchOfficial2026('assets/history-2026-winner-notices.json?v=20261204-central-winners1','no-store','json',8000).catch(()=>null)
     ]);
     let shard=await HistoryCore.decodeOfficial2026(bytes,manifest,candidateDatabase,window.crypto);
     if(notices)try{shard=HistoryCore.attach2026WinnerNotices(shard,notices)}catch(error){console.warn('2026正式当选公告尚未通过核对',error.message)}
@@ -1352,7 +1352,10 @@
    note.textContent=snapshotData?.publicationStatus==='certified'?'2026年正式公告结果。':'2026年官方开票结果。';
    if(coverage){
     note.append(' 当选人及其得票已凭正式公告核对 '+coverage.count+'/'+coverage.total+' 个选区；公告未列的票数仍沿用开票统计。');
-    if(!county&&coverage.notices.length>4)note.append(' 选择县市可查看各地公告。');
+    const articles=new Set(coverage.notices.map(n=>n.articleUrl));
+    if(!county&&articles.size===1){
+     const a=document.createElement('a');a.href=coverage.notices[0].articleUrl;a.target='_blank';a.rel='noopener noreferrer';a.textContent='中选会公告';note.append(' ',a);
+    }else if(!county&&coverage.notices.length>4)note.append(' 选择县市可查看各地公告。');
     else for(const n of coverage.notices){
      const a=document.createElement('a');a.href=n.articleUrl;a.target='_blank';a.rel='noopener noreferrer';a.textContent=n.county+'公告';note.append(' ',a);
     }
@@ -1500,7 +1503,7 @@
     content.replaceChildren();
     const note=document.createElement('p');
     note.textContent=item.geographic_method==='contained_town_scope_identity'?'本选区得票全部归于同一乡镇市区；仅统计本选区，不代表该乡镇全部选举票。':item.geographic_method==='single_town_scope_identity_from_existing_returns'?'该选区仅含一个乡镇市区，得票直接沿用已收录的选区结果；来源证据与原选区相同。':'乡镇明细已与各候选人的选区总票及选区有效票核对。';
-    if(year===1994)note.append(' 1994年仅部分选区有明细。');if(year===2026&&snap.publicationStatus!=='certified')note.append(' 2026年开票结果，尚待正式公告。');
+    if(year===1994)note.append(' 1994年仅部分选区有明细。');if(year===2026&&snap.publicationStatus!=='certified')note.append(' 2026年分乡镇数据采用开票统计；正式当选公告不包含乡镇明细。');
     note.append(' 各乡镇市区按当地得票数从高到低排序，得票率以当地本选区有效票为分母；当选标记依据整个选区的选举结果，不代表当地得票排名。');
     if(item.source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 数据来源';note.append(link)}
     content.append(note);
@@ -1554,10 +1557,10 @@
    const notice=summary?.notices.find(n=>n.winners.some(w=>w.contestId===noticeContest?.contest_id));
    const winner=notice?.winners.find(w=>w.contestId===noticeContest?.contest_id);
    if(winner){
-    const message=el('historyDialogMessage'),a=document.createElement('a');a.href=notice.pdfUrl+'#page='+winner.page;a.target='_blank';a.rel='noopener noreferrer';a.textContent=notice.noticePdfUrl?'正式当选名单附件':'正式当选公告';
+    const message=el('historyDialogMessage'),a=document.createElement('a');a.href=notice.pdfUrl+'#page='+winner.page;a.target='_blank';a.rel='noopener noreferrer';const sharedCecDocument=notice.articleUrl.includes('/central/article/');a.textContent=notice.noticePdfUrl&&!sharedCecDocument?'正式当选名单附件':'正式当选公告';
     message.append(' · 当选人及其得票已经正式公告核对：',a);
     if(notice.noticePdfUrl){
-     const cover=a.cloneNode();cover.href=notice.noticePdfUrl+'#page=1';cover.textContent='用印公告';message.append('、',cover);
+     const cover=a.cloneNode();cover.href=notice.noticePdfUrl+'#page='+(sharedCecDocument?winner.page:1);cover.textContent='用印公告';message.append('、',cover);
     }
     message.append('；其他票数以开票统计为准。');
    }

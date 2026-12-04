@@ -109,10 +109,28 @@ test('checked-in signed notices attach to the current main vote snapshot without
  assert.equal(after.contests,snapshot.contests);
  assert.equal(after.candidacies,snapshot.candidacies);
  assert.equal(after.publicationStatus,'provisional');
- assert.equal(archive.winnerNotices.length,17);
- const detached=archive.winnerNotices.find(n=>n.county==='新北市');
+ assert.equal(archive.winnerNotices.length,61);
+ const central=archive.winnerNotices.filter(n=>n.documentNumber==='中選務字第1153150417號');
+ assert.equal(central.length,44);
+ assert.equal(central.filter(n=>n.office==='mayor').flatMap(n=>n.winners).length,22);
+ assert.equal(central.filter(n=>n.office==='council').flatMap(n=>n.winners).length,919);
+ for(const [office,count] of [['mayor',22],['council',221]]){
+  const summary=Core.official2026WinnerNoticeSummary(after,office,'');
+  assert.equal(summary.count,count);
+  assert.equal(summary.total,count);
+ }
+ const divergent=structuredClone(archive);
+ divergent.winnerNotices.find(n=>n.documentNumber==='中選務字第1153150417號').sha256='b'.repeat(64);
+ assert.throws(()=>Core.attach2026WinnerNotices(snapshot,divergent),/当选公告来源/);
+ const duplicate=structuredClone(archive);
+ duplicate.winnerNotices.push(duplicate.winnerNotices.at(-1));
+ assert.throws(()=>Core.attach2026WinnerNotices(snapshot,duplicate),/当选公告来源/);
+ const hualien=Core.official2026WinnerNoticeSummary(after,'mayor','花莲县');
+ assert.equal(hualien.notices[0].winners[0].votes,63013);
+ assert.equal(hualien.notices[0].winners[0].page,2);
+ const detached=archive.winnerNotices.find(n=>n.office==='township'&&n.county==='新北市');
  const forged=structuredClone(archive);
- delete forged.winnerNotices.find(n=>n.county==='新北市').noticeSha256;
+ delete forged.winnerNotices.find(n=>n.office==='township'&&n.county==='新北市').noticeSha256;
  assert.throws(()=>Core.attach2026WinnerNotices(snapshot,forged),/当选公告来源/);
  assert.notEqual(detached.noticePdfUrl,detached.pdfUrl);
  const shifted=structuredClone(archive);

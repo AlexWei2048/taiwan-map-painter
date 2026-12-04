@@ -495,7 +495,7 @@
    if(b.status==='unknown'&&has)b.coverageNotes.push('已有记录；当届完整名录或来源核验不足，不能据现存字段认定100%收录。');
    if(!verified&&has)b.coverageNotes.push('选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。');
    if(ev.referenceOnly)b.coverageNotes.push('参考名录人数仅用于查找线索，不作为确定缺档或完整收录的依据。');
-   if(b.sourceState==='provisional')b.coverageNotes.push('开票结果尚待正式公告，不认定为最终完整收录。');
+   if(b.sourceState==='provisional')b.coverageNotes.push('开票统计不等同于完整正式票表；当选公告只核对公告范围内的当选者及得票。');
    if(ev.boundaryVerified!==true&&has)b.coverageNotes.push('历史边界尚无完整核验凭据。');
   }
   const applicable=result.counties.filter(b=>b.status!=='na');
