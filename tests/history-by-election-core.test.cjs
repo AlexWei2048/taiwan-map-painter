@@ -446,3 +446,33 @@ test('Pingtung 310 and 311 verify all 2007 Manzhou ballots and the actual announ
  assert.deepEqual(g.candidates,row.candidates);
  assert.deepEqual(g.turnout,row.turnout);
 });
+
+test('2007 Taoyuan minutes scope the two original rosters and official partial turnout',()=>{
+ const old='by:township:2007-04-22:桃園县:蘆竹鄉';
+ assert.ok(!manifest.contests.some(c=>c.id===old),'wrong date must not create a duplicate contest');
+ const cases=[
+   ['2007-02-10:桃園县:觀音鄉',41134,53.24,[8328,467,2632,10189],4,'11430'],
+   ['2007-04-21:桃園县:蘆竹鄉',86772,34.27,[7504,10973,10934],2,'11448']
+ ];
+ const report=core.completeness(manifest),source=require('../sources/history-by-election-gazette-returns.json');
+ for(const [id,electorate,rate,votes,winner,number] of cases){
+   const c=manifest.contests.find(x=>x.id==='by:township:'+id);
+   assert.equal(c.status,'district-results');assert.equal(c.turnout,null);
+   assert.deepEqual(c.candidates.map(x=>x.votes),votes);
+   assert.equal(c.candidates.find(x=>x.elected).number,winner);
+   assert.equal(c.result_source,'https://web.cec.gov.tw/tyec/article/'+number);
+   assert.deepEqual([c.partial_turnout.electorate,c.partial_turnout.reportedTurnoutPercent],[electorate,rate]);
+   assert.deepEqual([c.partial_turnout.ballots,c.partial_turnout.valid,c.partial_turnout.invalid],[null,null,null]);
+   assert.deepEqual(c.candidates,source[c.id].candidates);
+   assert.deepEqual(c.partial_turnout,source[c.id].partial_turnout);
+   assert.equal(report.records.find(r=>r.id===c.id).tickets,'verified');
+   assert.equal(report.records.find(r=>r.id===c.id).turnout,'pending');
+   const bad=structuredClone(manifest);const p=bad.contests.find(r=>r.id===c.id).partial_turnout;
+   p.sourceSections.rate=p.sourceSections.electorate;
+   assert.ok(core.validate(bad).some(x=>x.includes(c.id)&&x.includes('官方部分统计')));
+ }
+ const l=manifest.contests.find(x=>x.id.endsWith('2007-04-21:桃園县:蘆竹鄉'));
+ assert.equal(l.date_correction.priorDate,'2007-04-22');
+ assert.equal(l.candidates.find(c=>c.elected).party,'中國國民黨');
+ assert.deepEqual(l.candidates.map(c=>c.gender),[null,'女','男']);
+});

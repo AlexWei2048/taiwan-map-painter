@@ -48,7 +48,7 @@
   "total": {
     "known": 160,
     "tickets": {
-      "checked": 126,
+      "checked": 128,
       "expected": 160
     },
     "turnout": {
@@ -61,30 +61,30 @@
     },
     "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 22,
-      "candidates": 73,
-      "knownWinners": 32,
+      "contests": 20,
+      "candidates": 70,
+      "knownWinners": 30,
       "completeRosters": 8
     },
-    "partialTurnoutContests": 4,
+    "partialTurnoutContests": 6,
     "townRecords": 248,
     "number": {
-      "checked": 409,
-      "expected": 416
+      "checked": 416,
+      "expected": 423
     },
     "gender": {
-      "checked": 408,
-      "expected": 416
+      "checked": 411,
+      "expected": 423
     },
     "incumbent": {
-      "checked": 416,
-      "expected": 416
+      "checked": 423,
+      "expected": 423
     },
     "party": {
-      "checked": 394,
-      "expected": 416
+      "checked": 395,
+      "expected": 423
     },
-    "pendingTasks": 92
+    "pendingTasks": 96
   },
   "offices": {
     "legislative": {
@@ -213,7 +213,7 @@
     "township": {
       "known": 81,
       "tickets": {
-        "checked": 69,
+        "checked": 71,
         "expected": 81
       },
       "turnout": {
@@ -226,30 +226,30 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 12,
-        "candidates": 19,
-        "knownWinners": 11,
+        "contests": 10,
+        "candidates": 16,
+        "knownWinners": 9,
         "completeRosters": 2
       },
-      "partialTurnoutContests": 2,
+      "partialTurnoutContests": 4,
       "townRecords": 0,
       "number": {
-        "checked": 227,
-        "expected": 227
+        "checked": 234,
+        "expected": 234
       },
       "gender": {
-        "checked": 221,
-        "expected": 227
+        "checked": 224,
+        "expected": 234
       },
       "incumbent": {
-        "checked": 227,
-        "expected": 227
+        "checked": 234,
+        "expected": 234
       },
       "party": {
-        "checked": 207,
-        "expected": 227
+        "checked": 208,
+        "expected": 234
       },
-      "pendingTasks": 35
+      "pendingTasks": 39
     }
   },
   "records": [
@@ -4280,45 +4280,39 @@
       }
     },
     {
-      "id": "by:township:2007-04-22:桃園县:蘆竹鄉",
+      "id": "by:township:2007-04-21:桃園县:蘆竹鄉",
       "office": "township",
       "year": 2007,
-      "date": "2007-04-22",
+      "date": "2007-04-21",
       "county": "桃園县",
       "district": "蘆竹鄉",
       "source": "https://web.cec.gov.tw/tyec/article/48111",
       "catalogSourceType": "supplemental-official-return",
-      "resultSource": null,
-      "turnoutSource": null,
+      "resultSource": "https://web.cec.gov.tw/tyec/article/11448",
+      "turnoutSource": "https://web.cec.gov.tw/tyec/article/11448",
       "townSource": null,
       "sourceReview": "na",
-      "status": "missing",
-      "tickets": "pending",
+      "status": "partial",
+      "tickets": "verified",
       "turnout": "pending",
       "town": "na",
-      "partialRoster": {
-        "count": 2,
-        "expected": null,
-        "complete": false,
-        "knownWinners": 1,
-        "source": "https://web.cec.gov.tw/tyec/article/48111"
-      },
+      "partialTurnout": true,
       "towns": 0,
       "number": {
-        "checked": 0,
-        "expected": 0
+        "checked": 3,
+        "expected": 3
       },
       "gender": {
-        "checked": 0,
-        "expected": 0
+        "checked": 2,
+        "expected": 3
       },
       "incumbent": {
-        "checked": 0,
-        "expected": 0
+        "checked": 3,
+        "expected": 3
       },
       "party": {
-        "checked": 0,
-        "expected": 0
+        "checked": 1,
+        "expected": 3
       }
     },
     {
@@ -4513,37 +4507,31 @@
       "district": "觀音鄉",
       "source": "https://web.cec.gov.tw/tyec/article/641",
       "catalogSourceType": "supplemental-official-return",
-      "resultSource": null,
-      "turnoutSource": null,
+      "resultSource": "https://web.cec.gov.tw/tyec/article/11430",
+      "turnoutSource": "https://web.cec.gov.tw/tyec/article/11430",
       "townSource": null,
       "sourceReview": "na",
-      "status": "missing",
-      "tickets": "pending",
+      "status": "partial",
+      "tickets": "verified",
       "turnout": "pending",
       "town": "na",
-      "partialRoster": {
-        "count": 1,
-        "expected": null,
-        "complete": false,
-        "knownWinners": 1,
-        "source": "https://web.cec.gov.tw/tyec/article/641"
-      },
+      "partialTurnout": true,
       "towns": 0,
       "number": {
-        "checked": 0,
-        "expected": 0
+        "checked": 4,
+        "expected": 4
       },
       "gender": {
-        "checked": 0,
-        "expected": 0
+        "checked": 1,
+        "expected": 4
       },
       "incumbent": {
-        "checked": 0,
-        "expected": 0
+        "checked": 4,
+        "expected": 4
       },
       "party": {
         "checked": 0,
-        "expected": 0
+        "expected": 4
       }
     },
     {
@@ -6064,16 +6052,6 @@
       "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1"
     },
     {
-      "id": "by:township:2007-04-22:桃園县:蘆竹鄉",
-      "office": "township",
-      "date": "2007-04-22",
-      "county": "桃園县",
-      "district": "蘆竹鄉",
-      "field": "tickets",
-      "priority": 1,
-      "source": "https://web.cec.gov.tw/tyec/article/48111"
-    },
-    {
       "id": "by:council:2007-04-15:彰化县:9",
       "office": "council",
       "date": "2007-04-15",
@@ -6082,16 +6060,6 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17"
-    },
-    {
-      "id": "by:township:2007-02-10:桃園县:觀音鄉",
-      "office": "township",
-      "date": "2007-02-10",
-      "county": "桃園县",
-      "district": "觀音鄉",
-      "field": "tickets",
-      "priority": 1,
-      "source": "https://web.cec.gov.tw/tyec/article/641"
     },
     {
       "id": "by:council:2004-07-17:高雄市:2",
@@ -6424,6 +6392,16 @@
       "source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1"
     },
     {
+      "id": "by:township:2007-04-21:桃園县:蘆竹鄉",
+      "office": "township",
+      "date": "2007-04-21",
+      "county": "桃園县",
+      "district": "蘆竹鄉",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://web.cec.gov.tw/tyec/article/11448"
+    },
+    {
       "id": "by:township:2007-04-21:苗栗县:頭份鎮",
       "office": "township",
       "date": "2007-04-21",
@@ -6442,6 +6420,16 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10"
+    },
+    {
+      "id": "by:township:2007-02-10:桃園县:觀音鄉",
+      "office": "township",
+      "date": "2007-02-10",
+      "county": "桃園县",
+      "district": "觀音鄉",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://web.cec.gov.tw/tyec/article/11430"
     },
     {
       "id": "by:township:2006-11-04:花莲县:壽豐鄉",
@@ -6804,6 +6792,26 @@
       "source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1"
     },
     {
+      "id": "by:township:2007-04-21:桃園县:蘆竹鄉",
+      "office": "township",
+      "date": "2007-04-21",
+      "county": "桃園县",
+      "district": "蘆竹鄉",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/tyec/article/11448"
+    },
+    {
+      "id": "by:township:2007-04-21:桃園县:蘆竹鄉",
+      "office": "township",
+      "date": "2007-04-21",
+      "county": "桃園县",
+      "district": "蘆竹鄉",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/tyec/article/11448"
+    },
+    {
       "id": "by:township:2007-04-21:苗栗县:頭份鎮",
       "office": "township",
       "date": "2007-04-21",
@@ -6862,6 +6870,26 @@
       "field": "party",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf"
+    },
+    {
+      "id": "by:township:2007-02-10:桃園县:觀音鄉",
+      "office": "township",
+      "date": "2007-02-10",
+      "county": "桃園县",
+      "district": "觀音鄉",
+      "field": "party",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/tyec/article/11430"
+    },
+    {
+      "id": "by:township:2007-02-10:桃園县:觀音鄉",
+      "office": "township",
+      "date": "2007-02-10",
+      "county": "桃園县",
+      "district": "觀音鄉",
+      "field": "gender",
+      "priority": 4,
+      "source": "https://web.cec.gov.tw/tyec/article/11430"
     },
     {
       "id": "by:township:2006-11-04:花莲县:壽豐鄉",

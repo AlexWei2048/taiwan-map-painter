@@ -314,3 +314,24 @@ test('Mobile Manzhou by-election shows both official candidate counts and comple
  for(const n of ['2,456','2,101','6,888','4,602','4,557','66.81%'])assert.ok(body.includes(n),n);
  await result.locator('a[href*="01b928b4-"]').first().waitFor();
 });
+
+test('Mobile Taoyuan shows official partial figures and restores legacy Luzhu date links',{timeout:85000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const show=async (id,votes,electorate,rate,source)=>{
+  await page.goto(base+'#/history/township/2007?byContest='+encodeURIComponent(id)+'&nature=by-election');
+  const result=page.locator('#byElectionResult');
+  await result.locator('a[href$="/'+source+'"]').first().waitFor();
+  await result.locator('img[alt="当选"]').waitFor();
+  const body=await result.textContent();
+  for(const v of [...votes,electorate,rate])assert.ok(body.includes(v),v);
+  const stats=result.locator('.by-election-stats div');
+  assert.equal(await stats.filter({hasText:'投票人数'}).locator('dd').textContent(),'—');
+  return body;
+ };
+ await show('by:township:2007-02-10:桃園县:觀音鄉',['8,328','467','2,632','10,189'],'41,134','53.24%','11430');
+ const before='by:township:2007-04-22:桃園县:蘆竹鄉';
+ const body=await show(before,['7,504','10,973','10,934'],'86,772','34.27%','11448');
+ assert.match(body,/2007-04-21/);
+ assert.equal(await page.locator('#byElectionContest').inputValue(),before.replace('04-22','04-21'));
+});

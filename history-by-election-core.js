@@ -46,8 +46,13 @@
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
     }else if(p.status==="official-electorate-rate-only"){
+     const sections=p.sourceSections;
+     const sameOfficialMinutes=p.sources.length===1&&p.sources[0]===c.result_source&&
+       typeof sections?.electorate==="string"&&typeof sections?.rate==="string"&&
+       !!sections.electorate.trim()&&!!sections.rate.trim()&&sections.electorate.trim()!==sections.rate.trim();
+     const twoOfficialDocuments=p.sources.length===2&&new Set(p.sources).size===2;
      if(!p.electorate||["ballots","valid","invalid"].some(k=>p[k]!==null)||
-       p.sources.length!==2||new Set(p.sources).size!==2||p.sources.some(u=>!/^https:\/\/web\.cec\.gov\.tw\//.test(u))||
+       (!sameOfficialMinutes&&!twoOfficialDocuments)||p.sources.some(u=>!/^https:\/\/web\.cec\.gov\.tw\//.test(u))||
        p.sources[0]!==c.turnout_source)issue("官方部分统计必须区分原公告和已公布投票率，不得推算票数");
     }else if(!["ballots","valid","invalid"].every(k=>isCount(p[k]))||p.ballots>p.electorate||p.valid+p.invalid!==p.ballots||
        c.candidates.reduce((sum,r)=>sum+r.votes,0)!==p.valid||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.011)issue("次级投票统计无法对账");

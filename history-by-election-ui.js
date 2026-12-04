@@ -52,7 +52,8 @@
    const [dataset]=await Promise.all([window.HistoryLoader.loadByElectionData(),mapPromise]);
    if(token!==request||!valid())return;
    ctx.data=dataset;ctx.year=ctx.year||core.years(dataset,ctx.office)[0]||null;
-   const batch=core.contestsFor(dataset,ctx.office,ctx.year),selected=batch.find(c=>c.id===ctx.id);
+   const lookup=ctx.id==='by:township:2007-04-22:桃園县:蘆竹鄉'?'by:township:2007-04-21:桃園县:蘆竹鄉':ctx.id;
+   const batch=core.contestsFor(dataset,ctx.office,ctx.year),selected=batch.find(c=>c.id===lookup);
    ctx.id=selected?.id||'';if(selected&&ctx.office==='council'&&ctx.electorate!=='all'&&ctx.electorate!==(selected.electorate||'unknown'))ctx.electorate=selected.electorate||'unknown';if(selected&&ctx.county&&ctx.county!==n(selected.county))ctx.county=n(selected.county);if(ctx.county&&!batch.some(c=>n(c.county)===ctx.county))ctx.county='';ctx.town=townRows(selected).find(t=>n(t.name)===n(ctx.town))?.name||'';
    draw();
   }catch(error){
