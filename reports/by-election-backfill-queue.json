@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 90,
+  "taskCount": 87,
   "affectedContests": 60,
   "byOffice": {
-    "township": 41,
+    "township": 38,
     "council": 28,
     "legislative": 14,
     "mayor": 7
@@ -28,7 +28,7 @@
     "2003": 3,
     "2004": 5,
     "2006": 2,
-    "2007": 21,
+    "2007": 18,
     "2008": 8,
     "2011": 5,
     "2016": 1,
@@ -41,7 +41,7 @@
     "primary-source": 10,
     "turnout": 10,
     "town": 13,
-    "gender": 9,
+    "gender": 6,
     "party": 11,
     "number": 3
   },
@@ -49,7 +49,7 @@
     "1": 34,
     "2": 20,
     "3": 13,
-    "4": 23
+    "4": 20
   },
   "catalog": {
     "universe": "unknown",
@@ -121,7 +121,7 @@
       "expected": 423
     },
     "gender": {
-      "checked": 411,
+      "checked": 417,
       "expected": 423
     },
     "incumbent": {
@@ -132,7 +132,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 90
+    "pendingTasks": 87
   },
   "offices": {
     "legislative": {
@@ -286,7 +286,7 @@
         "expected": 234
       },
       "gender": {
-        "checked": 224,
+        "checked": 230,
         "expected": 234
       },
       "incumbent": {
@@ -297,7 +297,7 @@
         "checked": 208,
         "expected": 234
       },
-      "pendingTasks": 41
+      "pendingTasks": 38
     }
   },
   "records": [
@@ -1729,22 +1729,6 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
-      "taskId": "by:township:2007-04-21:桃園县:蘆竹鄉#gender",
-      "nature": "by-election",
-      "contestId": "by:township:2007-04-21:桃園县:蘆竹鄉",
-      "year": 2007,
-      "date": "2007-04-21",
-      "office": "township",
-      "county": "桃園县",
-      "district": "蘆竹鄉",
-      "field": "gender",
-      "priority": 4,
-      "missingCount": 1,
-      "source": "https://web.cec.gov.tw/tyec/article/11448",
-      "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
-    },
-    {
       "taskId": "by:township:2007-04-21:苗栗县:頭份鎮#party",
       "nature": "by-election",
       "contestId": "by:township:2007-04-21:苗栗县:頭份鎮",
@@ -1777,22 +1761,6 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
-      "taskId": "by:township:2007-03-31:屏东县:滿州鄉#gender",
-      "nature": "by-election",
-      "contestId": "by:township:2007-03-31:屏东县:滿州鄉",
-      "year": 2007,
-      "date": "2007-03-31",
-      "office": "township",
-      "county": "屏东县",
-      "district": "滿州鄉",
-      "field": "gender",
-      "priority": 4,
-      "missingCount": 1,
-      "source": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
-      "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
-    },
-    {
       "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#party",
       "nature": "by-election",
       "contestId": "by:township:2007-03-31:苗栗县:苑裡鎮",
@@ -1804,22 +1772,6 @@
       "field": "party",
       "priority": 4,
       "missingCount": 3,
-      "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
-      "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
-    },
-    {
-      "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#gender",
-      "nature": "by-election",
-      "contestId": "by:township:2007-03-31:苗栗县:苑裡鎮",
-      "year": 2007,
-      "date": "2007-03-31",
-      "office": "township",
-      "county": "苗栗县",
-      "district": "苑裡鎮",
-      "field": "gender",
-      "priority": 4,
-      "missingCount": 2,
       "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
       "research": null,
       "acceptance": "取得当届候选人字段直接证据并重审"
@@ -1867,9 +1819,21 @@
       "district": "觀音鄉",
       "field": "gender",
       "priority": 4,
-      "missingCount": 3,
+      "missingCount": 1,
       "source": "https://web.cec.gov.tw/tyec/article/11430",
-      "research": null,
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "吳宗憲、陳奕欽性别据同地区跨届正式名录或可交叉核对的历届候选人记录确认为男，已补入候选人记录；并非当届公报核验，不移用政党。仍缺邱煜植，保持任务开放。",
+        "sources": [
+          "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/107%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82/%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC12%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+          "https://zh.wikipedia.org/wiki/2002年中華民國縣市議員選舉選舉區投票結果列表",
+          "https://web.cec.gov.tw/api/file/28540fce-7e83-41fe-8323-b409cef94a28.pdf#page=13",
+          "https://gazette.tycg.gov.tw/TYBulletin/Home/ViewMain/81",
+          "https://votetw.com/data/election/20141101V1E1?%E6%9D%91%E9%87%8C=0011&%E7%9C%81%E5%B8%82=68&%E9%84%89%E9%8E%AE%E5%B8%82%E5%8D%80=120"
+        ],
+        "acceptance": "取得剩余候选人明确性别资料并重审。"
+      },
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
@@ -2126,6 +2090,52 @@
           "https://web.cec.gov.tw/tyec/article/48111"
         ],
         "acceptance": "全部候选人、号次、票数及当选从同届选委会审定纪要核对通过，缺投票统计和属性另列。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2007-03-31:屏东县:滿州鄉#gender",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "潘坤福性别据同地区跨届正式名录或可交叉核对的历届候选人记录确认为男，已补入候选人记录；并非当届公报核验，不移用政党。本场全部候选人性别字段已有值。",
+        "sources": [
+          "https://vote.cec.gov.tw/2026-local/zh-TW/T5/10013042400000000.html",
+          "https://votetw.com/data/candidate/%E6%BD%98%E5%9D%A4%E7%A6%8F"
+        ],
+        "acceptance": "已逐人核对性别来源；仍保留当届正式推荐及其他独立任务。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#gender",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "洪木貴、葉益男性别据同地区跨届正式名录或可交叉核对的历届候选人记录确认为男，已补入候选人记录；并非当届公报核验，不移用政党。本场全部候选人性别字段已有值。",
+        "sources": [
+          "https://votetw.com/data/candidate/%E5%BC%B5%E5%A4%AA%E9%99%BD",
+          "https://www.mcc.gov.tw/iframimgtxt_list.php?menu=2621&typeid=2621",
+          "https://govtw.org/candidate/%E6%B4%AA%E6%9C%A8%E8%B2%B4",
+          "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=03&cityCode=005&dataLevel=D&dataType=tickets&deptCode=000&legisId=T1&liCode=0000&prvCode=10&subjectId=T2&themeId=6ca2d0e461edce590d76d0270575165c&typeId=ELC",
+          "https://zh.wikipedia.org/wiki/2009年中華民國縣市議員選舉選舉區投票結果列表"
+        ],
+        "acceptance": "已逐人核对性别来源；仍保留当届正式推荐及其他独立任务。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2007-04-21:桃園县:蘆竹鄉#gender",
+      "research": {
+        "date": "2026-12-04",
+        "state": "resolved",
+        "findings": "林丕章性别据同地区跨届正式名录或可交叉核对的历届候选人记录确认为男，已补入候选人记录；并非当届公报核验，不移用政党。本场全部候选人性别字段已有值。",
+        "sources": [
+          "https://votetw.com/data/candidate/%E6%9E%97%E4%B8%95%E7%AB%A0",
+          "https://zh.wikipedia.org/wiki/2002年中華民國縣市議員選舉選舉區投票結果列表",
+          "https://n.yam.com/Article/20180803806738"
+        ],
+        "acceptance": "已逐人核对性别来源；仍保留当届正式推荐及其他独立任务。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
