@@ -49,8 +49,9 @@
   function settled(){saveSplit();wrapper.dispatchEvent(new Event('island-map-split-settled'))}
   function finish(){
    if(pointer===null)return;
+   const id=pointer;pointer=null;
    if(frame){cancelAnimationFrame(frame);flush()}
-   const id=pointer;pointer=null;wrapper.classList.remove('map-rail-resizing');
+   wrapper.classList.remove('map-rail-resizing');
    if(handle.hasPointerCapture(id))handle.releasePointerCapture(id);
    settled();
   }
