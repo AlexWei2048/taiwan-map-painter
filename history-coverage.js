@@ -185,7 +185,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
   const seats=sum(ds,seat),direct=early?[]:ds.flatMap(d=>d.candidates),towns=early?[]:ds.flatMap(d=>d.towns),extra=all&&!early?[...minor.flatMap(b=>b.candidates),...lists.flatMap(g=>g.candidates)]:[],conflict=all&&!early&&minor.some(b=>b.audit?.genderProfileConflict),records=direct.length+extra.length;
   const metrics=[metric('coverage','区域选区席次分布',ds.length,all?56:ds.length),metric('core','区域席次汇总',seats,seats),metric('identity','区域当选人姓名',early?0:direct.filter(x=>x.elected).length,seats),metric('core','区域候选人完整票表',early?0:ds.filter(d=>d.candidates.length&&d.candidates.every(c=>valid(c.votes))).length,ds.length),metric('statistics','区域选区投票统计',early?0:ds.filter(d=>Object.keys(fields).every(f=>valid(d[f]))).length,ds.length),metric('geography','区域乡镇投票数据',towns.length,early?null:towns.length),metric('geography','当届原始选区边界',0,ds.length)];
   if(all)metrics.push(metric('core','少数民族及旧制不分区／侨选席次',otherSeats,106),metric('identity','少数民族当选人姓名',early?0:minor.flatMap(b=>b.candidates).filter(c=>c.elected).length,6),metric('identity','不分区／侨选当选人姓名',early?0:lists.flatMap(g=>g.candidates).filter(c=>c.elected).length,100),metric('coverage','不分区／侨选提名记录',early?0:sum(lists,g=>g.candidates.length),early?null:159),metric('geography','少数民族分地区票表',0,null));
-  return {county,status:conflict?'conflict':early?'partial':all?'partial':'core',dataStatus:early||all?'partial':'complete',verificationStatus:conflict?'conflict':early?'unverified':'partial',sourceState:conflict?'conflict':early?'partial_verified':'archive_checked',rosterVerified:false,rosterCountVerified:false,contests:ds.length+(all?4:0),candidates:records,countyRows:direct.length,townRows:sum(towns,t=>t.votes.length),towns:towns.length,metrics,verificationReports:reports,
+  return {county,status:conflict?'conflict':early?'partial':all?'partial':'core',dataStatus:early||all?'partial':'complete',verificationStatus:conflict?'conflict':early?'unverified':'partial',sourceState:conflict?'conflict':early?'partial_verified':'archive_checked',rosterVerified:false,rosterCountVerified:false,contests:ds.length+(all?4:0),candidates:records,countyRows:direct.length,townRows:sum(towns,t=>t.votes.length),towns:towns.length,metrics,verificationReports:[...reports],
   coverageNotes:[early?'1991年席次来自二手选区统计，不能视为候选人名录或票数。逐人结果、投票统计、选区原件与乡镇资料待补。':'1996年区域档案逐级对账通过，仍待政大原表独立复核和历史边界核查。',...(all?[early?'区域219席、少数民族6席、不分区80席、侨选20席。':'区域228席、少数民族6席、不分区80席、侨选20席。1996年不分区及侨选为旧制，个人无独立名单票；159人提名公报文本及100名二手当选记录尚待最终原件核验。',...(conflict?['山地选区候选人性别原表与统计性别汇总存在冲突，保留两者。']:[])]:[]),'目前仅显示档案收录／核验完整度，未开放地图。']};
  }
  const counties=[...new Set(regional.map(key))].map(county=>entry(county,regional.filter(d=>key(d)===county)));
@@ -222,6 +222,53 @@ function earlyAssemblyOfficialCoverage(snapshot,archive,normalize=defaultNorm){
    e.metrics.push(metric('core','宜兰官方候选人及乡镇票逐项核对',cs.length+rows,cs.length+rows));
    e.coverageNotes.push('宜兰1996年两区8人、48条乡镇票按姓名与现有档案完全相同；按官方清册采用张庆文性别为男（旧转换档女值保留作校勘）。罗东镇原表号次与姓名对调，按县级正式号次关联，不改变候选人票。');
   }
+ }
+ return out;
+}
+ const taipeiAssembly1991Path='sources/history-expansion/national-assembly-taipei-1991-official.json';
+function earlyAssemblyTaipei1991Coverage(snapshot,archive,out,normalize=defaultNorm){
+ const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),key=countyKey(normalize('臺北縣'),1991);
+ const safe=n=>Number.isSafeInteger(n)&&n>=0,statFields=[...Object.keys(fields),'received_not_cast'];
+ const validProfile=p=>p&&statFields.every(f=>safe(p[f]))&&p.valid_votes+p.invalid_votes===p.ballots_cast&&p.ballots_cast+p.received_not_cast<=p.registered_voters;
+ const taipei=out.counties.find(c=>c.county===key);
+ const counts=(list,sel)=>list.filter(sel).length;
+ const shape=(g,expected)=>{
+  if(!validProfile(g.statistics)||g.candidates.length!==expected||!g.towns.length)throw Error('台北县1991选区档案或投票统计不符');
+  if(g.candidates.some((c,i)=>c.number!==i+1||!c.name||!['男','女'].includes(c.gender)||!c.printedParty||!safe(c.votes)))throw Error('台北县1991候选人不符');
+  if(new Set(g.towns.map(t=>t.town)).size!==g.towns.length)throw Error('台北县1991乡镇重复');
+  for(const t of g.towns){
+   if(!t.town||!validProfile(t.statistics)||t.votes.length!==expected||!t.votes.every(safe)||sum(t.votes,n=>n)!==t.statistics.valid_votes)throw Error('台北县1991乡镇统计或票数不符');
+  }
+  if(statFields.some(f=>sum(g.towns,t=>t.statistics[f])!==g.statistics[f])||g.candidates.some((c,i)=>sum(g.towns,t=>t.votes[i])!==c.votes))throw Error('台北县1991选区与乡镇逐项对账不符');
+ };
+ if(Number(snapshot.year)!==1991||out.year!==1991||archive.office!=='national-assembly'||archive.nature!=='regular'||archive.electionDate!=='1991-12-21'||key!==countyKey(normalize(archive.county),1991)||!taipei||taipei.candidates||archive.districts.length!==7||archive.minorityLocalBreakdowns.length!==2)throw Error('台北县1991档案范围或重复不符');
+ const ds=archive.districts,ms=archive.minorityLocalBreakdowns;
+ for(const [i,d] of ds.entries()){
+  const ref=snapshot.districts.find(x=>countyKey(normalize(x.county),1991)===key&&x.number===d.number);
+  shape(d,[8,11,10,9,13,8,5][i]);
+  if(d.number!==i+1||!ref||d.seats!==sum(ref.partySeats,n=>n)||d.seats!==counts(d.candidates,c=>c.elected)||d.candidates.some(c=>typeof c.elected!=='boolean'||c.recommendedParty!==null||c.incumbent!==null)||ref.partySeats.some((n,j)=>n!==counts(d.candidates,c=>c.elected&&c.printedParty===snapshot.parties[j])))throw Error('台北县1991选区候选人、席次与已有资料不符');
+ }
+ const areaTowns=ds.flatMap(d=>d.towns),townSet=new Set(areaTowns.map(t=>t.town));
+ if(areaTowns.length!==29||townSet.size!==29||!validProfile(archive.countyRegionalStatistics)||statFields.some(f=>sum(ds,d=>d.statistics[f])!==archive.countyRegionalStatistics[f]))throw Error('台北县1991区域县级对账不符');
+ for(const [i,g] of ms.entries()){
+  shape(g,4+i);
+  if(g.ballot!==['plains','mountain'][i]||g.scope!=='taipei-county-only'||g.towns.length!==29||g.towns.some(t=>!townSet.has(t.town))||Object.hasOwn(g,'seats')||g.candidates.some(c=>Object.hasOwn(c,'elected')))throw Error('台北县1991少数民族地方统计范围不符');
+ }
+ const metric=(group,label,complete,total)=>({group,label,complete,total});
+ const candidates=64,townRows=sum(areaTowns,t=>t.votes.length),seats=sum(ds,d=>d.seats),minorTownRows=sum(ms,g=>sum(g.towns,t=>t.votes.length));
+ const countyNote='1991年台北县已按县选委会原表核实7个区域选区、64位候选人、31席和29个乡镇的225条候选人票。区域有效票1,262,475张，实投1,293,625张，27张已领未投未计入实投。';
+ const minorNote='两类少数民族另录台北县内各29个乡镇、合计261条候选人票及投票统计；不计作本县法定席次或全区结果。';
+ taipei.status='core';taipei.dataStatus='partial';taipei.verificationStatus='partial';taipei.sourceState='archive_checked';taipei.rosterVerified=true;taipei.rosterCountVerified=true;
+ taipei.coverageNotes=taipei.coverageNotes.filter(n=>!n.startsWith('1991年席次来自'));
+ for(const e of [taipei,out.all]){
+  const county=e===taipei;
+  e.candidates+=candidates;e.countyRows+=candidates;e.towns+=29;e.townRows+=townRows;
+  e.verificationReports.push(taipeiAssembly1991Path);
+  e.coverageNotes.push(countyNote,minorNote,'原件字段为党籍，不当作正式推荐；现任和测绘边界尚待核查。');
+  const inc={'区域当选人姓名':seats,'区域候选人完整票表':7,'区域选区投票统计':7,'区域乡镇投票数据':29};
+  for(const m of e.metrics)if(Object.hasOwn(inc,m.label)){m.complete+=inc[m.label];if(county&&m.label==='区域乡镇投票数据')m.total=29;}
+  if(county)e.metrics.push(metric('identity','原表党籍',64,64),metric('identity','原表性别',64,64),metric('identity','正式推荐政党',0,64),metric('identity','选举时现任',0,64),metric('statistics','少数民族乡镇投票统计（仅台北县）',58,58),metric('geography','少数民族乡镇候选人票（仅台北县）',minorTownRows,minorTownRows));
+  else {const m=e.metrics.find(x=>x.label==='少数民族分地区票表');if(m)m.complete+=58;}
  }
  return out;
 }
@@ -797,7 +844,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={earlyAssemblyTaipei1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -906,7 +953,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(year===1989&&office==='mayor'){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
-     if(year===1991){const [d,o]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official'].map(read));return earlyAssemblyOfficialCoverage(d,o,norm);}
+     if(year===1991){const [d,o,t]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official'].map(read));return earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm);}
      if(year===1996){const [regional,minority,lists,o]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official'].map(read));return earlyAssemblyOfficialCoverage({year,regional,minority,lists},o,norm);}
      return analyze(await root.HistoryNationalAssembly.load(year),office,norm);
     }
