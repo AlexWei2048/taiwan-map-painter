@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 114,
+    "supplemental": 115,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 161,
+    "known": 162,
     "tickets": {
       "checked": 128,
-      "expected": 161
+      "expected": 162
     },
     "turnout": {
       "checked": 116,
-      "expected": 161
+      "expected": 162
     },
     "town": {
       "checked": 40,
@@ -61,9 +61,9 @@
     },
     "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 21,
-      "candidates": 76,
-      "knownWinners": 31,
+      "contests": 22,
+      "candidates": 78,
+      "knownWinners": 32,
       "completeRosters": 10
     },
     "partialTurnoutContests": 6,
@@ -84,7 +84,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 97
+    "pendingTasks": 98
   },
   "offices": {
     "legislative": {
@@ -211,14 +211,14 @@
       "pendingTasks": 28
     },
     "township": {
-      "known": 82,
+      "known": 83,
       "tickets": {
         "checked": 71,
-        "expected": 82
+        "expected": 83
       },
       "turnout": {
         "checked": 65,
-        "expected": 82
+        "expected": 83
       },
       "town": {
         "checked": 0,
@@ -226,9 +226,9 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 11,
-        "candidates": 18,
-        "knownWinners": 10,
+        "contests": 12,
+        "candidates": 20,
+        "knownWinners": 11,
         "completeRosters": 3
       },
       "partialTurnoutContests": 4,
@@ -249,7 +249,7 @@
         "checked": 208,
         "expected": 234
       },
-      "pendingTasks": 40
+      "pendingTasks": 41
     }
   },
   "records": [
@@ -4014,6 +4014,48 @@
       }
     },
     {
+      "id": "by:township:2008-01-19:彰化县:溪州鄉",
+      "office": "township",
+      "year": 2008,
+      "date": "2008-01-19",
+      "county": "彰化县",
+      "district": "溪州鄉",
+      "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "partialRoster": {
+        "count": 2,
+        "expected": 3,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:council:2007-12-22:台中市:7",
       "office": "council",
       "year": 2007,
@@ -6062,6 +6104,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1"
+    },
+    {
+      "id": "by:township:2008-01-19:彰化县:溪州鄉",
+      "office": "township",
+      "date": "2008-01-19",
+      "county": "彰化县",
+      "district": "溪州鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html"
     },
     {
       "id": "by:township:2007-11-10:高雄县:鳥松鄉",

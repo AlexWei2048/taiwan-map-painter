@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 97,
-  "affectedContests": 63,
+  "taskCount": 98,
+  "affectedContests": 64,
   "byOffice": {
-    "township": 40,
+    "township": 41,
     "council": 28,
     "legislative": 14,
     "mayor": 15
@@ -29,7 +29,7 @@
     "2004": 5,
     "2006": 5,
     "2007": 22,
-    "2008": 7,
+    "2008": 8,
     "2011": 5,
     "2016": 1,
     "2019": 1,
@@ -37,7 +37,7 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 33,
+    "tickets": 34,
     "primary-source": 12,
     "turnout": 12,
     "town": 17,
@@ -46,7 +46,7 @@
     "number": 3
   },
   "byPriority": {
-    "1": 33,
+    "1": 34,
     "2": 24,
     "3": 17,
     "4": 23
@@ -85,7 +85,7 @@
         "count": 10
       }
     ],
-    "supplemental": 114,
+    "supplemental": 115,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -94,14 +94,14 @@
     }
   },
   "total": {
-    "known": 161,
+    "known": 162,
     "tickets": {
       "checked": 128,
-      "expected": 161
+      "expected": 162
     },
     "turnout": {
       "checked": 116,
-      "expected": 161
+      "expected": 162
     },
     "town": {
       "checked": 40,
@@ -109,9 +109,9 @@
     },
     "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 21,
-      "candidates": 76,
-      "knownWinners": 31,
+      "contests": 22,
+      "candidates": 78,
+      "knownWinners": 32,
       "completeRosters": 10
     },
     "partialTurnoutContests": 6,
@@ -132,7 +132,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 97
+    "pendingTasks": 98
   },
   "offices": {
     "legislative": {
@@ -259,14 +259,14 @@
       "pendingTasks": 28
     },
     "township": {
-      "known": 82,
+      "known": 83,
       "tickets": {
         "checked": 71,
-        "expected": 82
+        "expected": 83
       },
       "turnout": {
         "checked": 65,
-        "expected": 82
+        "expected": 83
       },
       "town": {
         "checked": 0,
@@ -274,9 +274,9 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 11,
-        "candidates": 18,
-        "knownWinners": 10,
+        "contests": 12,
+        "candidates": 20,
+        "knownWinners": 11,
         "completeRosters": 3
       },
       "partialTurnoutContests": 4,
@@ -297,7 +297,7 @@
         "checked": 208,
         "expected": 234
       },
-      "pendingTasks": 40
+      "pendingTasks": 41
     }
   },
   "records": [
@@ -331,6 +331,34 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1",
       "research": null,
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+    },
+    {
+      "taskId": "by:township:2008-01-19:彰化县:溪州鄉#tickets",
+      "nature": "by-election",
+      "contestId": "by:township:2008-01-19:彰化县:溪州鄉",
+      "year": 2008,
+      "date": "2008-01-19",
+      "office": "township",
+      "county": "彰化县",
+      "district": "溪州鄉",
+      "field": "tickets",
+      "priority": 1,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "彰化县选委会第254次会议总干事报告称2008-01-19投开票完竣，呂炉山得5,331票当选；讨论第1案审定通过。第252次确认林連堂等3人登记及审定、溪州乡设25个投开票所；会议正文只点出林連堂姓名。未核第3人姓名、落选票、所有号次/当届推荐或投票概况；同日南安里不属本站乡镇市区长补选。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/9c7e19e2-1cbb-4c2b-bfbd-1dd2a0dc7e91.html",
+          "https://web.cec.gov.tw/api/file/12f69b95-a3ed-4860-bd76-610824773204.html",
+          "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html",
+          "https://web.cec.gov.tw/api/file/3f0e06b9-341a-43ad-99c6-b45b2715054f.html",
+          "https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407"
+        ],
+        "acceptance": "候选人2/3姓名以及正式当选票获同届证据；查阅实录或正式开票表以核第3人、全数和投票概况，不据竞选报道补齐。"
+      },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {

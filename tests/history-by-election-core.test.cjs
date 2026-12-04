@@ -509,3 +509,16 @@ test('Changhua mentions two distinct by-election offices, and only winner votes 
   assert.ok(a.tasks.some(t=>t.id===ids[i]&&t.field==='tickets'));
  }
 });
+
+test('Xizhou 2008 actually voted and the proven winner is partial data, not a complete table',()=>{
+ const id='by:township:2008-01-19:彰化县:溪州鄉';
+ const c=manifest.contests.find(x=>x.id===id);
+ const source=require('../sources/history-by-election-gazette-returns.json')[id].catalog;
+ assert.equal(c.date,'2008-01-19');assert.equal(c.term,15);assert.equal(c.status,'catalog-only');
+ assert.equal(c.scheduledSeats,1);assert.equal(c.candidates,null);assert.equal(c.turnout,null);
+ assert.equal(c.partial_candidate_returns.rosterComplete,false);
+ assert.equal(c.partial_candidate_returns.expectedCandidates,3);
+ assert.deepEqual(c.partial_candidate_returns.rows.map(x=>[x.name,x.number,x.votes,x.elected]),[['呂炉山',null,5331,true],['林連堂',null,null,false]]);
+ assert.deepEqual(c.partial_candidate_returns,source.partial_candidate_returns);
+ assert.equal(c.partial_candidate_returns.verifiedWinnerVoteEvidence.meeting,254);
+});

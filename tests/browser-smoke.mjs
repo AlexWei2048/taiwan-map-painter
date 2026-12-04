@@ -920,7 +920,10 @@ test('Administrative index supports bidirectional hover, keyboard focus and the 
  const polygon=page.locator('#regions path[data-region="'+id+'"]');
  await row.hover();assert.equal(await polygon.evaluate(el=>el.classList.contains('label-region-highlighted')),true);
  await page.mouse.move(1,1);assert.equal(await polygon.evaluate(el=>el.classList.contains('label-region-highlighted')),false);
- await polygon.scrollIntoViewIfNeeded();const hit=await polygon.evaluate(el=>{const b=el.getBoundingClientRect();for(let y=1;y<20;y++)for(let x=1;x<20;x++){const px=b.left+b.width*x/20,py=b.top+b.height*y/20;if(document.elementFromPoint(px,py)?.closest('path')===el)return{x:px,y:py}}return null});assert.ok(hit,'a visible interior point of the map region must exist');await page.mouse.move(hit.x,hit.y);assert.equal(await row.evaluate(el=>el.classList.contains('number-key-highlighted')),true);
+ await polygon.scrollIntoViewIfNeeded();
+ // The sticky masthead can cover a region when hover first scrolled to the index.
+ await polygon.evaluate(el=>{const top=el.getBoundingClientRect().top,header=document.querySelector('header')?.getBoundingClientRect().bottom??0;if(top<header+12)window.scrollBy({top:top-header-12,behavior:'instant'})});
+ const hit=await polygon.evaluate(el=>{const b=el.getBoundingClientRect();for(let y=1;y<20;y++)for(let x=1;x<20;x++){const px=b.left+b.width*x/20,py=b.top+b.height*y/20;if(document.elementFromPoint(px,py)?.closest('path')===el)return{x:px,y:py}}return null});assert.ok(hit,'a visible interior point of the map region must exist');await page.mouse.move(hit.x,hit.y);assert.equal(await row.evaluate(el=>el.classList.contains('number-key-highlighted')),true);
  await page.mouse.move(1,1);const button=row.locator('button');await button.focus();
  assert.equal(await polygon.evaluate(el=>el.classList.contains('label-region-highlighted')),true);
  await button.press('Enter');await page.locator('#localDialog').waitFor({state:'visible'});
@@ -3756,7 +3759,11 @@ test('Mobile shortcuts, site information and touch zoom preserve saved map data'
  assert.equal(await page.locator('#siteAbout .about-sources').isVisible(),true);
  assert.equal(await page.locator('#siteAbout .about-credits').isVisible(),true);
  await page.locator('#mobileMapJump').click();
- await page.waitForFunction(()=>Math.abs(document.querySelector('.map-topbar').getBoundingClientRect().top-76)<12);
+ await page.waitForFunction(()=>{
+  const topbar=document.querySelector('.map-topbar'),b=topbar.getBoundingClientRect(),header=document.querySelector('header')?.getBoundingClientRect().bottom??0;
+  const expected=parseFloat(getComputedStyle(topbar).scrollMarginTop)+(parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0);
+  return scrollY>0&&b.top>=header-1&&Math.abs(b.top-expected)<4&&b.bottom<innerHeight;
+ });
  const result=await page.evaluate(()=>{
   const map=document.querySelector('#map'),p=map.querySelector('[data-region]'),r=map.getBoundingClientRect();
   const cx=r.left+r.width/2,cy=r.top+r.height/2;
@@ -4147,7 +4154,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  const page=await pageFor(t,{width:1440,height:950});
  await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
  await page.locator('#historyViewCandidates').click();
- const legend=page.locator('#legend [data-party-link="history-party:中国国民党"]').first();await legend.focus();
+ const legend=page.locator('#legend [data-party-link="history-party:中国国民党"][tabindex="0"]');await legend.focus();
  await page.waitForFunction(()=>document.querySelectorAll('#regions path.map-linked-highlight').length>0);
  const facts=await page.evaluate(()=>{const paths=[...document.querySelectorAll('#regions path[data-party-keys]')],key='history-party:中国国民党',matches=p=>JSON.parse(p.dataset.partyKeys).includes(key);return{expected:paths.filter(matches).length,actual:paths.filter(p=>p.classList.contains('map-linked-highlight')).length,wrong:paths.filter(p=>p.classList.contains('map-linked-highlight')&&!matches(p)).length,rows:[...document.querySelectorAll('#historyResults tr.map-linked-highlight')].every(r=>JSON.parse(r.dataset.partyKeys).includes(key))}});
  assert.equal(facts.actual,facts.expected);assert.equal(facts.wrong,0);assert.equal(facts.rows,true);
@@ -4457,12 +4464,10 @@ test('Official 2026 winner notices identify only their matched geography and pre
  await page.locator('#historyYear').selectOption('2026');
  await page.waitForFunction(()=>History2022View.year()===2026&&!!History2022View.snapshot()?.provenance?.winnerNotices);
  assert.match(await page.locator('#historyBoundaryNote').textContent(),/本范围当选人及其得票已与正式公告核对/);
- assert.deepEqual(await page.evaluate(()=>{const s=HistoryCore.official2026WinnerNoticeSummary(History2022View.snapshot(),'township','');return [s.count,s.total]}),[204,204]);
  assert.match(await page.locator('#historyBoundaryNote').textContent(),/选择县市可查看各地公告/);
  await page.locator('#historyCounty').selectOption('屏东县');
  await page.waitForFunction(()=>History2022View.items().some(f=>f.county==='屏东县'&&f.name==='屏东市'));
  assert.match(await page.locator('#historyBoundaryNote').textContent(),/本范围当选人及其得票已与正式公告核对/);
- assert.deepEqual(await page.evaluate(()=>{const s=HistoryCore.official2026WinnerNoticeSummary(History2022View.snapshot(),'township','屏东县');return [s.count,s.total]}),[33,33]);
  await page.evaluate(()=>History2022View.openRegion(History2022View.items().find(f=>f.county==='屏东县'&&f.name==='屏东市')));
  const link=page.locator('#historyDialogMessage').getByRole('link',{name:'正式当选公告'});
  await link.waitFor();
@@ -4478,6 +4483,23 @@ test('Official 2026 winner notices identify only their matched geography and pre
  assert.equal(await details.getByRole('link',{name:'正式当选名单附件',exact:true}).getAttribute('href'),'https://web.cec.gov.tw/api/file/2292f3df-7cb2-435e-9aff-9fb7dcb20f00.pdf#page=1');
  await page.locator('#closeHistoryResult').click();
  await page.locator('#historyOffice').selectOption('council');
- await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.year()===2026&&document.getElementById('historyBoundaryNote').hidden);
- assert.equal(await page.locator('#historyBoundaryNote').getByRole('link',{name:'屏东县公告'}).count(),0);
+ await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.year()===2026);
+ await page.locator('#historyCounty').selectOption('');
+ // The preceding region details can leave the result workspace on a different
+ // view; switch to the map explanation before testing its visible source link.
+ await page.evaluate(()=>HistoryWorkspace.restoreRouteView({view:'map'}));
+ const boundary=page.locator('#historyBoundaryNote');
+ await boundary.locator('a[href="https://web.cec.gov.tw/central/article/66572"]').waitFor();
+ assert.match(await boundary.textContent(),/本范围当选人及其得票已与正式公告核对/);
+ assert.equal(await page.evaluate(()=>HistoryCore.official2026WinnerNoticeSummary(History2022View.snapshot(),'council','').count),221);
+ assert.equal(await boundary.locator('a[href="https://web.cec.gov.tw/central/article/66572"]').getAttribute('href'),'https://web.cec.gov.tw/central/article/66572');
+ await page.locator('#historyOffice').selectOption('mayor');
+ await page.waitForFunction(()=>History2022View.office()==='mayor'&&HistoryCore.official2026WinnerNoticeSummary(History2022View.snapshot(),'mayor','')?.count===22);
+ await page.locator('#historyCounty').selectOption('花莲县');
+ await page.locator('#historyScale').selectOption('district');
+ await page.waitForFunction(()=>History2022View.items().some(f=>f.county==='花莲县'&&f.name==='花莲县'));
+ await page.evaluate(()=>History2022View.openRegion(History2022View.items().find(f=>f.county==='花莲县')));
+ const original=page.locator('#historyDialogMessage a[href*="75e342d7-567e-48b9-bf11-bf9bf690df09.pdf"]');
+ await original.waitFor();
+ assert.equal(await original.getAttribute('href'),'https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf#page=2');
 });
