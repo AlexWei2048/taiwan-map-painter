@@ -1,15 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": "ce332a15084bc06b8becb26878e1f8cf5b97951a",
-  "taskCount": 4699,
+  "revision": "c01312de18225920805e3b39f8a202a94597d81d",
+  "taskCount": 4771,
   "byPriority": {
     "P0": 480,
     "P1": 377,
     "P2": 34,
-    "P3": 2906,
+    "P3": 2978,
     "P4": 902
   },
   "byYear": {
+    "1990": 72,
     "1992": 116,
     "1994": 1830,
     "1995": 78,
@@ -36,14 +37,14 @@
   "byOffice": {
     "legislative": 782,
     "council": 1932,
-    "township": 789,
+    "township": 861,
     "mayor": 630,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 6,
     "missing": 1379,
-    "unverified": 3066,
+    "unverified": 3138,
     "partial": 248
   },
   "records": [
@@ -20978,6 +20979,1734 @@
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "011b802a1ed91fad8e1867ec",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "0158a8d188c66ffcb20e11f4",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "05e014946371d8f84a521d4c",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "113322691b9c6a818f10975d",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "129a54f459e2dc9482d1706a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1966ac5c4ce2ba40f2c89a86",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "19f154f1a62889b7335e3185",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1ad882cf03991526b06dd962",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1b13a8234cb431bf28d95043",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1d9b7206849e40d1adffa72b",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1f303bc38f543271e264c252",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "265181fc18d6e0de48d8d4fa",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "29432368939e9b1a3c3482b0",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "297ff2a7592a6590b1599277",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "2bcd734083742c4f53db8390",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "2f61c2aeed7df08d65365311",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "3085e9507dc06d380dbca7c6",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "322602f11cfbcfcc7bf6a9e8",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "41b86f949cda53f8d11bd87f",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "46ac94a02cb0be1ab59c3b30",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "4be0694f8608c1ee74395b6e",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "4d02e20b982bc7567ee2a585",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "4e1bf0339e8f603d540fa815",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "516fa10da2f0b477d3087de1",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "535b86f2693764626dda97cf",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "5387dda661b87b11d986373a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "53be7c7c1137707de06d10f1",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "59abfe28a954dcdb3dbfec83",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "664acc890e3c6795821ec57e",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "70a2e9d849b030a5febf7b8f",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "719d920e5bbda1c5c716975d",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "72b4a0590c92bb9f4d2d05b6",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "73bed443423264a77f0921ea",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "771d8130bb3ff29df4b27abe",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "774158b28eeb60aab23f44a4",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "775315ba31334cd04aab9708",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "7825d2b36d55899640e9fdb9",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "7cd5fc8abf2ab49b62e577b3",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "7f134e307139094b6aad36c6",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8738484c8faf7a5017a17f82",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "87c0a84b3f40dc8a371a0ec3",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8dd781bf51464917f8a29d79",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "90142283391a1705ead9b7c6",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "9122c4c321ad7de9b1338941",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "92e7c00d077be24342b8cc57",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "9620c22175d32ff57ee04981",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "979addf0016342d268e1071c",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "9bdd664593b307a16809774a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "a4fe09da0142cd430d387d65",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "a66423f63072770a3a364637",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "a976abc8edf4d60909ddec50",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "aec3c2310e4ce0a7bce14027",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "b207de76c8fad5e95a53e0f7",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "b3f0e3beb31c2ffedc167cf8",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "b6cb96c26f02b5f03963c62a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "b7bf2ddb7afa93d3d9bd79e6",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "bd47aba5df3f7ec913c79980",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "bed8886a339aa92d6205141b",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "c10b1b4fbc6ef4ad967729f8",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "c32f81ebb00998dbcd957202",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "cdc153dd2a3654a66738b7df",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "cf1e9b997508f1c087040731",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "d01fba4b8bb0b83876f3d2e7",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "d25e28fae57721281108b982",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "dadf6aa1d1228aa23c2f9076",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e045c0b47350733bb52c99bd",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e5bd4b0b70a240fc36485f01",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e74737a34ef0603cd780599a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "ed55edf9a644a69183bde428",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "ee576c99856c97873e75e97a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "f9ffa7a845cd37dc5cbd4743",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "fc1c8b6eced376aae8f3618b",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
       "taskId": "05d50881070cc634604c7833",

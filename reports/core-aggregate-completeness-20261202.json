@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "ce332a15084bc06b8becb26878e1f8cf5b97951a",
+  "revision": "c01312de18225920805e3b39f8a202a94597d81d",
   "scope": "所有县市",
   "before": {
     "core": 28,
     "conflict": 4,
     "partial_verified": 12,
-    "partial": 1
+    "partial": 2
   },
   "after": {
     "core": 40,
     "conflict": 4,
-    "partial": 1
+    "partial": 2
   },
   "rows": [
     {
@@ -522,6 +522,133 @@
       "conflicts": [],
       "geographicConflicts": [],
       "countyBlockers": []
+    },
+    {
+      "office": "township",
+      "year": 1990,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "group": "coverage",
+          "label": "已录县域（其他地区范围待核）",
+          "complete": 1,
+          "total": null
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "可读姓名",
+          "complete": 74,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "原表党籍（含明确“无”，不等于推荐）",
+          "complete": 74,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "正式推荐政党",
+          "complete": 0,
+          "total": 78
+        },
+        {
+          "group": "identity",
+          "label": "现任身份",
+          "complete": 0,
+          "total": 78
+        },
+        {
+          "group": "statistics",
+          "label": "独立原表四项投票统计",
+          "complete": 0,
+          "total": 29
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "新北市／台北县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "桃园市／桃园县",
+          "status": "unknown"
+        },
+        {
+          "county": "原台中县",
+          "status": "unknown"
+        },
+        {
+          "county": "原台南县",
+          "status": "unknown"
+        },
+        {
+          "county": "原高雄县",
+          "status": "unknown"
+        },
+        {
+          "county": "新竹县",
+          "status": "unknown"
+        },
+        {
+          "county": "苗栗县",
+          "status": "unknown"
+        },
+        {
+          "county": "彰化县",
+          "status": "unknown"
+        },
+        {
+          "county": "南投县",
+          "status": "unknown"
+        },
+        {
+          "county": "云林县",
+          "status": "unknown"
+        },
+        {
+          "county": "嘉义县",
+          "status": "unknown"
+        },
+        {
+          "county": "屏东县",
+          "status": "unknown"
+        },
+        {
+          "county": "宜兰县",
+          "status": "unknown"
+        },
+        {
+          "county": "花莲县",
+          "status": "unknown"
+        },
+        {
+          "county": "台东县",
+          "status": "unknown"
+        },
+        {
+          "county": "澎湖县",
+          "status": "unknown"
+        },
+        {
+          "county": "金门县",
+          "status": "unknown"
+        },
+        {
+          "county": "连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "township",
