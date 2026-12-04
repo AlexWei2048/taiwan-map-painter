@@ -4602,3 +4602,33 @@ test('History assembly 2005 shares county and town maps, list results and export
  await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.snapshot().office==='president');
  assert.equal(await page.locator('#historyYear').inputValue(),'2024');
 });
+
+
+test('History provincial council 1994 regional geography, legal seats and minority tables stay separate',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.locator('#categoryHistory').click();
+ await page.locator('#historyOffice').selectOption('provincial-council');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'provincial-council',year:1994}),{},{timeout:30000});
+ assert.equal(await page.locator('#historyYear').inputValue(),'1994');
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.evaluate(()=>History2022View.items().length),21);
+ assert.match(await page.locator('#scopeTitle').textContent(),/台湾省议员/);
+ assert.match(await page.locator('#historyBoundaryNote').textContent(),/180票/);
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.filter(a=>a.elected_official).length),79);
+ await page.locator('#historyLegislativeSummary details summary').click();
+ assert.equal(await page.locator('#historyLegislativeSummary details tbody tr').count(),10);
+ await page.locator('#historyViewCandidates').click();
+ assert.match(await page.locator('#historyResults').textContent(),/候选人|楊泰順|杨泰顺/);
+ await page.locator('#historyViewOverview').click();
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===8153974);
+ await page.locator('#historyOverviewScope').selectOption('county');
+ await page.locator('#historyOverviewCounty').selectOption('台北县');
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===1526644);
+ await page.locator('#historyOverviewScope').selectOption('town');
+ await page.locator('#historyOverviewContest').selectOption('板桥市');
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===History2022View.snapshot().townProfiles.find(x=>x.county==='台北县'&&x.town==='板桥市').valid_votes);
+ const csv=await download(page,'#historyExportCsv');assert.match(csv,/台湾省议员/);assert.match(csv,/所属法定选区当选/);
+ await page.locator('#historyOffice').selectOption('national-assembly');
+ await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}),{},{timeout:30000});
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().office),'national-assembly');
+});
