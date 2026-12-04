@@ -1397,7 +1397,7 @@ test('2022 township and mayor maps navigate by county with actual numeric result
  }
 
  const compactLegend=await page.locator('#legend').textContent();
- assert.match(compactLegend,/乡镇市区最高票候选人.*唯一最高票地区数（共 12 个）/);
+ assert.match(compactLegend,/乡镇市区最高票候选人.*共\s*12个乡镇市区领先/);
  assert.doesNotMatch(compactLegend,/按得票率着色|按得票数着色|按实际当选人统计/);
  assert.match(await exportSvg(page),/data-history-gradient-party="中国国民党"/);
  await page.locator('#historyCandidateScope').selectOption('candidate');assert.equal(await page.locator('#historyCandidate').isVisible(),true);
@@ -1839,8 +1839,8 @@ test('Presidential history loads real 2024 and 1996 shards, navigates historical
  assert.equal(await page.locator('#historyCounty option').count(),26);
  await page.locator('#historyScale').selectOption('town');
  await page.locator('#historyCounty').selectOption({label:'台南市'});
- await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('个地区'));
- assert.ok((await page.evaluate(()=>History2022View.items().map(f=>f.name))).includes('中区、西区（合并）'));
+ await page.waitForFunction(()=>History2022View.items().some(f=>f.name==='中区、西区（合并）'));
+ assert.match(await page.locator('#historySummary').textContent(),/6个乡镇市区 · 24条候选人记录/);
  await page.locator('#historyMetric').selectOption('share');
  const normalized=await page.evaluate(()=>HistoryWorkspace.selection());
  assert.equal(normalized.year,1996);
@@ -1869,7 +1869,8 @@ test('Presidential history loads real 2024 and 1996 shards, navigates historical
  assert.equal(historicalTable.repeat,false);
  await page.locator('#historyOffice').selectOption('mayor');
  await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022&&
-  document.querySelector('#historySummary').textContent.includes('个地区'));
+  History2022View.items().length===22);
+ assert.match(await page.locator('#historySummary').textContent(),/22个县市/);
  assert.deepEqual(await page.locator('#historyYear option').allTextContents(),['1993/1994','1997/1998','2001/2002','2005/2006','2009/2010','2014','2018','2022',...(await page.evaluate(()=>window.HISTORY_2026_RESULTS_AVAILABLE===true)?['2026']:[])]);
  assert.equal(await page.locator('#historyYear').inputValue(),'2022');
 });
@@ -3443,7 +3444,9 @@ test('Fixed election choices are hidden and restored when choices become availab
  await page.locator('#historyYear').selectOption('1992');
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===1992);
  await page.locator('#historyElectorate').selectOption('party');
- await page.locator('#historyScale').waitFor({state:'hidden'});
+ await page.waitForFunction(()=>document.querySelector('#historyScale').value==='county');
+ assert.equal(await page.locator('#historyScale').isVisible(),true,'1992 derived party votes have selectable geographic scales');
+ assert.ok((await page.locator('#historyScale option').evaluateAll(options=>options.map(o=>o.value))).includes('town'));
  await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>!document.querySelector('#historyScale').hasAttribute('data-election-fixed-choice')&&!document.querySelector('#historyMetric').hasAttribute('data-election-fixed-choice'));
  assert.equal(await page.locator('#historyScale').isVisible(),true);

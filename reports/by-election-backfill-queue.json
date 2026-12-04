@@ -314,7 +314,16 @@
       "priority": 1,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
-      "research": null,
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "第283次会议第2页确认4人登记且资格通过，载陳金明及5处投票所；第3页审定張金榮1,443票唯一当选。已据一席结果标明陳金明未当选，不填其票数、性别、号次或推荐；公开四页没有结果或登记所列附件。下一步查2008-04-25投票所设置公告所列5站对应原表及候选人公告。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=2",
+          "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+        ],
+        "acceptance": "取得完整本届正式候选人名录及逐人结果原表、投票统计并通过对账。"
+      },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {
@@ -1082,7 +1091,16 @@
       "priority": 2,
       "missingCount": null,
       "source": "https://rueifang.com/xuite-153262515/",
-      "research": null,
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "第283次会议第2页指出设置46处投票所，2008-04-25依法公告；仅作正式原件检索范围，不将所数当作投票统计。公开纪要未附资料，暂不更改已知票数。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=2",
+          "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+        ],
+        "acceptance": "取得完整本届正式候选人名录及逐人结果原表、投票统计并通过对账。"
+      },
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
     {
