@@ -90,3 +90,17 @@
 .by-election-map-stage.by-legend-side>.by-election-map-toolbar{right:332px}
 .by-election-panel-map [hidden]{display:none!important}
 #historyByFilters [hidden]{display:none!important}
+
+/* Map controls occupy their own row, never cover cartography or inset labels. */
+.by-election-map-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:10px 12px;border-bottom:1px solid #e8eee8;min-width:0}
+.by-election-map-stage .by-election-map-header .canvas-info{position:static;inset:auto;display:flex;align-items:center;gap:5px;font-size:12px;line-height:1.4;max-width:100%;color:#52675a}
+.by-election-map-stage .by-election-map-toolbar{position:static;inset:auto;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px;pointer-events:auto;margin-left:auto}
+.by-election-map-stage .by-election-navigation.zoom-controls{display:flex;flex-direction:row;position:static;inset:auto;gap:4px}
+.by-election-map-stage .by-election-map-toolbar .by-election-navigation button{min-width:34px;min-height:34px}
+.by-election-map-stage.by-legend-side>.by-election-map-header{grid-column:1/-1;grid-row:1}
+.by-election-map-stage.by-legend-side>svg{grid-row:2}
+.by-election-map-stage.by-legend-side>.regular-history-legend{grid-row:2}
+.by-election-map-stage.by-legend-side>.canvas-bottom{grid-row:3}
+.by-election-map-stage [data-by-contest-marker]:hover,.by-election-map-stage [data-by-contest-marker]:focus-visible{stroke:#a65a17;stroke-width:3;outline:none}
+.by-election-panel>h3{font-size:17px}
+.by-election-map-stage .canvas-bottom{flex-wrap:wrap;gap:6px;font-size:11px}
