@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-04",
+  "basis": "2113cd395053297330326a1421d62dac9f4f5980",
+  "id": "by:township:2020-03-21:苗栗县:南庄鄉",
+  "sources": {
+    "meeting": "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4",
+    "registration": "https://web.cec.gov.tw/api/file/0a290a52-7cc0-45da-b57a-b280ef58923c.pdf#page=2",
+    "party": "https://www.cna.com.tw/news/aloc/202002180365.aspx",
+    "turnout": "https://www.cna.com.tw/news/aloc/202003210230.aspx",
+    "winner": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=300743"
+  },
+  "checked": {
+    "candidateRoster": {
+      "status": "official-text-confirmed",
+      "names": [
+        "黃順源",
+        "羅春蓮",
+        "徐沐蘭"
+      ]
+    },
+    "numberAndVotes": {
+      "status": "official-text-confirmed",
+      "rows": [
+        [
+          1,
+          1501
+        ],
+        [
+          2,
+          2233
+        ],
+        [
+          3,
+          605
+        ]
+      ]
+    },
+    "party": {
+      "status": "contemporaneous-report-citing-election-commission",
+      "values": [
+        "無黨籍",
+        "無黨籍",
+        "無黨籍"
+      ],
+      "formalNominationRegisterPending": true
+    },
+    "winner": {
+      "status": "official-government-confirmed",
+      "number": 2
+    },
+    "turnout": {
+      "reportedElectorate": 8305,
+      "reportedIssued": 4380,
+      "officialRate": 52.74,
+      "validFromOfficialCandidateVotes": 4339,
+      "actualBallotsAndInvalidPending": true
+    }
+  },
+  "blockers": [
+    "正式选举结果清册和投开票统计表附件未取得",
+    "第376次会议PDF可读文字已核，截图工具访问失败",
+    "领票人数不能无条件当成实际投票人数"
+  ],
+  "decision": "保留已有数值与来源待核状态；新增三名候选人政党交叉核验来源，不将新闻报道冒充原始清册。"
+}
