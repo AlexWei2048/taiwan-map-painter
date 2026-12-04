@@ -57,3 +57,15 @@
  const controls=get('historyControls');if(controls)new MutationObserver(sync).observe(controls,{childList:true,subtree:true});
  sync();
 })();
+
+/* Keep the current metric discoverable even when its optional settings are folded. */
+(()=>{
+ const advanced=document.getElementById('historyAdvancedSettings'),metric=document.getElementById('historyMetric'),summary=document.getElementById('historyAdvancedSummary');
+ if(!advanced||!metric||!summary)return;
+ const sync=()=>{const label=metric.selectedOptions[0]?.textContent||'';summary.textContent=label.length>13?label.slice(0,13)+'…':label;summary.title=label;if(document.body.classList.contains('comparison-embedded'))advanced.open=true;};
+ document.addEventListener('change',sync);
+ window.addEventListener('site-route-change',sync);
+ new MutationObserver(sync).observe(metric,{childList:true,subtree:true,characterData:true});
+ new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});
+ sync();
+})();
