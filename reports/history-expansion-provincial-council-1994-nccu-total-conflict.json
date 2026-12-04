@@ -25,5 +25,14 @@
     "First seven county totals in NCCU indexed table compared; only Taipei County differs among these seven. Province-wide difference has same magnitude and party category. Remaining county rows not visible in indexed excerpt; do not assert unique candidate cause.",
     "Do not distribute the 180 votes or change ballots until original candidate and township tables reconcile.",
     "Secondary source https://www.taiwan-database.net/LL-M11.htm gives provincial valid 8278011, invalid 202030; existing raw-derived snapshot and other source retain 8277831."
-  ]
+  ],
+  "fullPartyAggregateAudit": "reports/history-expansion-provincial-council-1994-nccu-party-audit.json",
+  "fullPartyAggregateAuditResult": {
+    "matched": 22,
+    "unmatched": [
+      "台北县",
+      "regional",
+      "all"
+    ]
+  }
 }
