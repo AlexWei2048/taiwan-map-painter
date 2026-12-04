@@ -1,10 +1,10 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const app=fs.readFileSync('app.js','utf8'),source=app.slice(app.indexOf('const seatTiePatternIds='),app.indexOf('function bounds(items){'));
-function node(tag,attrs={}){return{tag,attrs,children:[],append(...xs){this.children.push(...xs)},replaceChildren(){this.children=[]}}}
+function node(tag,attrs={}){return{tag,attrs,id:attrs.id,getAttribute(k){return this.attrs[k]},children:[],append(...xs){this.children.push(...xs)},replaceChildren(){this.children=[]}}}
 function setup(){
  const svg=node('svg'),registry=new Map();svg.prepend=c=>{svg.children.unshift(c);registry.set(c.attrs.id,c)};
- const api=new Function('document','svgEl','$',source+';return {seatTiePatternFill,seatTieLeaderColors,resetSeatTiePatterns}')(
+ const api=new Function('document','svgEl','$',source+';return {seatTiePatternFill,seatTieLeaderColors,resetSeatTiePatterns,localTiePatternFill}')(
  {getElementById:id=>registry.get(id)||null},node,id=>id==='map'?svg:null);
  return{api,svg,registry};
 }
@@ -34,3 +34,8 @@ test('SVG export carries co-leader pattern definitions',()=>{
  assert.ok(fs.readFileSync('prediction-ui.js','utf8').includes('seatTiePatternFill(s.leadingParties.map('));
  assert.ok(fs.readFileSync('town-prediction-ui.js','utf8').includes('seatTiePatternFill(leaders.map('));
 });
+
+ test('independent SVG legends and supplement maps carry their own vote tie patterns',()=>{
+ const {api}=setup(),defs=node('defs'),parties=[{id:'blue',color:'#000099'},{id:'green',color:'#1b9431'},{id:'aqua',color:'#28c8c8'}];
+ const fill=api.localTiePatternFill(defs,parties,3);assert.ok(fill.startsWith('url(#vote-tie-'));assert.equal(defs.children[0].attrs.patternTransform,'rotate(45)');assert.equal(defs.children[0].children.length,3);assert.equal(api.localTiePatternFill(defs,[...parties].reverse(),3),fill);assert.equal(api.localTiePatternFill(defs,[parties[0],parties[0]],3),'#000099');
+ });

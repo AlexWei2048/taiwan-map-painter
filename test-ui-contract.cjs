@@ -713,7 +713,7 @@ test('Export recovers every label omitted by collision-free main map placement, 
  assert.equal(missing.length,1);
  assert.equal(missing[0].value,'第6选区');
  assert.match(app,/oldLabels=state\.labels/);
- assert.match(app,/state\.labels=true;try\{view=null;baseView=null;render\(\);return exportSvg\(\)\}finally/);
+ assert.match(app,/state\.labels=true;const oldLegendExport=window\.IslandLegendExporting;window\.IslandLegendExporting=true;try\{view=null;baseView=null;render\(\);return exportSvg\(\)\}finally\{window\.IslandLegendExporting=oldLegendExport/);
 });
 
 test('Automatic export detail maps show each possible label without overlaps and retain coverage for unplaceable areas',()=>{
@@ -891,12 +891,13 @@ test('Missing election results never crash gradient map legends',()=>{
  const mapStart=town.indexOf('function predictionMapResult(f){');
  const mapEnd=town.indexOf('\nfunction localDisplayOptions()',mapStart);
  assert.ok(mapStart>=0&&mapEnd>mapStart);
- const makeResult=(isLocal,localResult,displayResult)=>new Function('localPredictionActive','localMapResult','predictionDisplayResult','predictionDistrictFor',
-  town.slice(mapStart,mapEnd)+';return predictionMapResult')(()=>isLocal,()=>localResult,()=>displayResult,()=>null);
+ const makeResult=(isLocal,localResult,displayResult,tie=null)=>new Function('localPredictionActive','localMapResult','predictionDisplayResult','predictionDistrictFor','predictionDistrictVoteTie',
+  town.slice(mapStart,mapEnd)+';return predictionMapResult')(()=>isLocal,()=>localResult,()=>displayResult,()=>null,()=>tie);
  const region={id:'not-yet-predicted'};
  assert.equal(makeResult(false,null,null)(region).status,'missing');
  assert.equal(makeResult(true,null,null)(region).status,'missing');
  assert.equal(makeResult(false,null,{status:'winner'})(region).status,'winner');
+ assert.equal(makeResult(false,null,null,{status:'tie',leaders:[{party:'甲党'},{party:'乙党'}]})(region).status,'tie');
  const start=app.indexOf('function legendRowGeometry(font){'),end=app.indexOf('\nfunction legendBox(',start);
  assert.ok(start>=0&&end>start);
  const legendCode='const noTownshipElection=()=>false;'+app.slice(start,end)+';return legendMetrics';
@@ -1130,7 +1131,7 @@ test('Historical map legend has no subtitle and export images omit provenance pa
  assert.doesNotMatch(history,/root\.append\(caption\)/);
  assert.match(history,/let rowY=y\+headerHeight/);
  assert.match(history,/y1:y\+headerHeight-9.*y2:y\+headerHeight-9/);
- assert.match(history,/const height=headerHeight\+18\+entries\.reduce/);
+ assert.match(history,/const height=headerHeight\+18\+noteHeight\+entries\.reduce/);
  assert.match(history,/headerHeight=Math\.max\(52,/);
  assert.doesNotMatch(app,/data-export-history-metadata/);
  assert.doesNotMatch(app,/appendHistoryExportMetadata/);
