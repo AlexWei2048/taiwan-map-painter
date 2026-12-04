@@ -600,3 +600,16 @@ test('The 2008 Douliu dispatch is attributed without claiming an official return
  const wrongSum=structuredClone(c);wrongSum.partial_candidate_returns.reportedResults.reportedVoteSum+=1;
  assert.ok(core.validate({...manifest,contests:[wrongSum]}).length);
 });
+
+test('2000 Linxi council and court evidence adds a contest without inventing tickets',()=>{
+ const key='by:township:2000-03-18:彰化县:線西鄉';
+ const c=manifest.contests.find(row=>row.id===key),p=c.partial_candidate_returns;
+ assert.equal(c.term,13);assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);assert.equal(c.turnout,null);
+ assert.equal(p.rosterComplete,false);assert.equal(p.expectedCandidates,null);
+ assert.deepEqual(p.rows.map(r=>[r.name,r.elected,r.number,r.votes,r.party,r.gender]),[['黃漢鉛',true,null,null,null,null]]);
+ const evidence=require('../sources/history-by-election-gazette-returns.json')[key].catalog;
+ assert.deepEqual(evidence.catalogVerification,c.catalogVerification);
+ assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);
+ assert.ok(core.validate({...manifest,contests:[{...c,id:'unrelated',source_url:c.source_url}]}).some(e=>e.includes('缺少官方来源')));
+ assert.ok(core.completeness(manifest).tasks.some(t=>t.id===key&&t.priority===1));
+});
