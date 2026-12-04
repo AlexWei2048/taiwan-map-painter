@@ -1,0 +1,43 @@
+{
+  "status": "partial-source-staging-not-published",
+  "cutoff": "1987-07-15",
+  "source": "https://www.taiwan-database.net/LL-M11.htm",
+  "elections": [
+    {
+      "office": "provincial-council",
+      "date": "1989-12-02",
+      "registered_voters": 9964303,
+      "ballots_cast": 7561562,
+      "valid_votes": 7301076,
+      "invalid_votes": 260486,
+      "seats": 77,
+      "missing": [
+        "candidate tables",
+        "district profiles",
+        "town vote breakdown",
+        "original source cross-check"
+      ],
+      "originalLead": "https://tcmb.culture.tw/zh-tw/detail?id=167269&indexCode=Culture_Object"
+    },
+    {
+      "office": "national-assembly",
+      "date": "1991-12-21",
+      "registered_voters": 13083106,
+      "ballots_cast": 8938622,
+      "valid_votes": 8758879,
+      "invalid_votes": 179743,
+      "seats": 325,
+      "missing": [
+        "candidate tables",
+        "district profiles",
+        "town vote breakdown",
+        "party list elected rosters",
+        "original source cross-check"
+      ],
+      "originalLead": "https://npl.ly.gov.tw/do/www/cmIntroduction?id=11"
+    }
+  ],
+  "notes": [
+    "Only whole-election totals from a secondary source; do not treat as candidate-level coverage."
+  ]
+}

@@ -49,3 +49,8 @@
 - 2005名单票增加独立校验：12名单、25县市、368乡镇、4416条乡镇名单票、300席；核算错误数：0。详见 `reports/history-expansion-national-assembly-2005-audit.json`。测试加入 `tests/history-national-assembly-source.test.cjs`。
 - 1996旧制不分区与侨选公报已定位（https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf），需逐页核名册与最终公告；2005候选名单藏品已定位（https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2006.002.1472&a=132）。1989省议员新竹市志第867—871页已定位（https://tcmb.culture.tw/zh-tw/detail?id=167269&indexCode=Culture_Object）。未读取原件全文，不计为已补齐。
 - 此提交仅增加资料核验，不开放新的历史类别或声称已完成前端部署。
+
+
+## 省议员政大汇总差异与早期届次暂存（2026-12-05）
+- 新定位政大1994省议员政党得票统计索引：全省有效票比当前快照多180票，台北县区域有效票及无党籍合计亦各多180票；其余索引可见的6县一致。记录 `reports/history-expansion-provincial-council-1994-nccu-total-conflict.json`。原件全文及候选人逐项差异仍待查，不调整票数、不宣称冲突已经解决。
+- 1989省议员、1991代表的全域投票概况与总席次已按次级来源暂存于 `early-election-aggregate-staging.json`，两届有效票加无效票均等于投票数；候选人、选区和乡镇明细仍缺，不纳入公开结果。
