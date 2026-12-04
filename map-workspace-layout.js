@@ -116,7 +116,7 @@
   if(notes.length)node.append(create('p','map-rail-metric-note',notes.join('；')+'。'));
   return extra;
  }
- function updateOverview(data,title,options){scope.textContent=title||'';cards.dataset.hasOverview=String(!!data?.length);more.hidden=!decorateMetrics(cards,options);if(more.hidden){summary.classList.remove('map-rail-all-metrics');more.setAttribute('aria-expanded','false');more.textContent='展开全部指标'}refresh()}
+ function updateOverview(data,title,options){scope.textContent=(title||'').replace('选举概况','');cards.dataset.hasOverview=String(!!data?.length);more.hidden=!decorateMetrics(cards,options);if(more.hidden){summary.classList.remove('map-rail-all-metrics');more.setAttribute('aria-expanded','false');more.textContent='展开全部指标'}refresh()}
  // A legend party is a shortcut to the existing exact-party filter, never a second filter state.
  function filterFromLegend(e){const row=e.target.closest?.('[data-history-party-filter]');if(!row||!legend.contains(row)||e.type==='keydown'&&!['Enter',' '].includes(e.key))return;const party=row.dataset.historyPartyFilter,select=$('historyResultParty');if(!select||![...select.options].some(o=>o.value===party))return;e.preventDefault();const old=select.value;if(window.HistoryWorkspace?.selection().view!=='candidates')$('historyViewCandidates')?.click();setHistoryParty(old===party?'':party)}
  map.addEventListener('dblclick',e=>{if(e.target.closest?.('[data-region],#legend,[data-label]'))return;const fitButton=$('fit');if(fitButton){e.preventDefault();fitButton.click()}});
