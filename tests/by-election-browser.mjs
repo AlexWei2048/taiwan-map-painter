@@ -146,21 +146,21 @@ test('County-wide 1998 by-election maps use their county outline and retain miss
 });
 
 
-test('Older returns retain source links and distinguish cross-checked votes from missing turnout',{timeout:60000},async t=>{
+test('Older returns retain official source links and verified turnout',{timeout:60000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage();
  await page.goto(base+'#/history/mayor/1997?nature=by-election&byContest='+encodeURIComponent('by:mayor:1997-03-15:桃園县:all'));
  await page.locator('#byElectionResult a[href*="ws.tycg.gov.tw"]').first().waitFor();
  await page.goto(base+'#/history/mayor/2006?nature=by-election&byContest='+encodeURIComponent('by:mayor:2006-04-01:台东县:all'));
  const result=page.locator('#byElectionResult');
- await result.locator('a[href*="electionsarchive.com"]').waitFor();
+ await result.locator('a[href*="BEL_C2.json"]').waitFor();
  assert.match(await result.textContent(),/42,578/);
  assert.ok((await result.textContent()).includes('63.01%'));
- assert.match(await result.textContent(),/官方原表待核/);
+ assert.doesNotMatch(await result.textContent(),/官方原表待核/);
  assert.match(await result.textContent(),/178,426/);
- assert.match(await result.textContent(),/官方完整票表/);
+ assert.match(await result.textContent(),/68,110/);
  const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
- assert.match(await readFile(await csv.path(),'utf8'),/投票统计原表待核/);
+ assert.match(await readFile(await csv.path(),'utf8'),/已核对/);
 });
 test('New official town returns open with the right regional vote table',{timeout:70000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
@@ -244,7 +244,7 @@ test('Mobile Taichung County selects 2007 township shapes and shows only documen
  }
 });
 
-test('Official catalog events retain labeled provisional statistics and missing values',{timeout:70000},async t=>{
+test('Official catalog events display verified county and town returns',{timeout:70000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:844}});
  const route=(year,id)=>base+'#/history/mayor/'+year+'?nature=by-election&byContest='+encodeURIComponent(id);
@@ -252,21 +252,21 @@ test('Official catalog events retain labeled provisional statistics and missing 
  const result=page.locator('#byElectionResult');
  await result.locator('.by-election-stats').waitFor();
  let stats=await result.locator('.by-election-stats dd').allTextContents();
- assert.deepEqual(stats,['256,685','—','—','—','55.91%','—']);
- assert.match(await result.textContent(),/官方原表待核/);
+ assert.deepEqual(stats.slice(0,5),['256,685','143,511','142,476','1,035','55.91%']);
+ assert.doesNotMatch(await result.textContent(),/官方原表待核/);
  await page.goto(route(2006,'by:mayor:2006-04-01:台东县:all'));
  await result.filter({hasText:'台东县'}).locator('.by-election-stats').waitFor();
  stats=await result.locator('.by-election-stats dd').allTextContents();
  assert.deepEqual(stats.slice(0,5),['178,426','68,110','67,575','535','38.17%']);
  const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
  const exported=await readFile(await csv.path(),'utf8');
- assert.match(exported,/投票统计原表待核/);
+ assert.match(exported,/已核对/);
  assert.match(exported,/"178426","68110","67575","535"/);
  await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('東河鄉');
  await result.filter({hasText:'东河乡'}).locator('.by-election-stats').waitFor();
  assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),['8,342','3,014','2,979','35']);
- assert.equal(await result.locator('table').count(),0);
+ assert.ok(await result.locator('table tbody tr').count()>0);
 });
 
  test('By-election uses the shared export dialog and regular result statistics for Kaohsiung',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.equal(await page.locator('.export-menu').isVisible(),true);assert.equal(await page.locator('#byElectionLevel').inputValue(),'town');await page.locator('#byElectionMetric').selectOption('share');await page.locator('#byElectionParty').selectOption({label:'民主进步党'});await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.ok(await page.locator('#byElectionPane .by-election-map-legend').textContent().then(s=>s.includes('100%')));await page.locator('#byElectionPane').getByRole('button',{name:'选举概况',exact:true}).click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),8);assert.equal(await page.locator('#byElectionPane .history-chart-card').count(),3);assert.match(await page.locator('#byElectionPane').textContent(),/政党得票与席次统计/);await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg:enabled').waitFor();assert.equal(await page.locator('#previewWinnerTable').isVisible(),true);await page.locator('#closeExportPreview').click()});

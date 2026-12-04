@@ -1,0 +1,598 @@
+{
+  "checkedAt": "2026-12-04",
+  "sourceCatalog": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+  "method": "用户从中选会下载的六份一页PDF，直接读原图逐项转录；原件SHA-256、印刷页码及原始空白政党保留。直接PDF下载地址未取得，source字段为官方目录而非PDF直链。",
+  "records": {
+    "by:mayor:2003-08-02:花蓮县:all": {
+      "files": [
+        {
+          "filename": "92年花蓮縣縣長補選-候選人得票數.pdf",
+          "sha256": "e6a17e98ad2f8c96cad9c28e22e641be143288b13552553d1369ff39759a4f82",
+          "pdfPage": 1,
+          "printedPage": 157
+        },
+        {
+          "filename": "92年花蓮縣縣長補選-缺額補選概況.pdf",
+          "sha256": "3ede723a63de3836ad3d8bb4f8aeb95f617453e1136f2f10e30bba5c6f70b98e",
+          "pdfPage": 1,
+          "printedPage": 156
+        },
+        {
+          "filename": "92年花蓮縣縣長補選-各投開票所一覽表.pdf",
+          "sha256": "70679e509186550957e7446b691c064de4b65fb3da64ad8993e4ca44fd4bf958",
+          "pdfPage": 1,
+          "printedPage": 257
+        }
+      ],
+      "rawCandidateRows": [
+        [
+          1,
+          "吳國棟",
+          "男",
+          "",
+          26205,
+          false
+        ],
+        [
+          2,
+          "齊淑英",
+          "女",
+          "綠黨",
+          749,
+          false
+        ],
+        [
+          3,
+          "游盈隆",
+          "男",
+          "民主進步黨",
+          41508,
+          false
+        ],
+        [
+          4,
+          "謝深山",
+          "男",
+          "中國國民黨",
+          73710,
+          true
+        ],
+        [
+          5,
+          "許家琛",
+          "男",
+          "",
+          304,
+          false
+        ]
+      ],
+      "rawCandidateColumns": [
+        "number",
+        "name",
+        "gender",
+        "recommendedParty",
+        "votes",
+        "elected"
+      ],
+      "townColumns": [
+        "name",
+        "candidate1",
+        "candidate2",
+        "candidate3",
+        "candidate4",
+        "candidate5",
+        "valid",
+        "invalid",
+        "ballots",
+        "electorate"
+      ],
+      "townRows": [
+        [
+          "花蓮市",
+          7414,
+          302,
+          14065,
+          23007,
+          84,
+          44872,
+          257,
+          45129,
+          76431
+        ],
+        [
+          "新城鄉",
+          1297,
+          53,
+          2428,
+          4889,
+          19,
+          8686,
+          84,
+          8770,
+          15586
+        ],
+        [
+          "秀林鄉",
+          1202,
+          11,
+          1220,
+          3565,
+          9,
+          6007,
+          66,
+          6073,
+          10207
+        ],
+        [
+          "吉安鄉",
+          6994,
+          178,
+          10162,
+          15437,
+          64,
+          32835,
+          233,
+          33068,
+          57299
+        ],
+        [
+          "壽豐鄉",
+          1493,
+          40,
+          2804,
+          4744,
+          18,
+          9099,
+          53,
+          9152,
+          15534
+        ],
+        [
+          "鳳林鎮",
+          1646,
+          27,
+          1652,
+          2664,
+          14,
+          6003,
+          47,
+          6050,
+          10635
+        ],
+        [
+          "光復鄉",
+          897,
+          27,
+          1678,
+          3554,
+          16,
+          6172,
+          32,
+          6204,
+          12081
+        ],
+        [
+          "豐濱鄉",
+          384,
+          6,
+          493,
+          1201,
+          6,
+          2090,
+          16,
+          2106,
+          4697
+        ],
+        [
+          "萬榮鄉",
+          504,
+          3,
+          436,
+          1556,
+          6,
+          2505,
+          21,
+          2526,
+          4912
+        ],
+        [
+          "瑞穗鄉",
+          841,
+          15,
+          1750,
+          2854,
+          15,
+          5475,
+          39,
+          5514,
+          10925
+        ],
+        [
+          "玉里鎮",
+          1773,
+          61,
+          3335,
+          6233,
+          36,
+          11438,
+          143,
+          11581,
+          23320
+        ],
+        [
+          "富里鄉",
+          1623,
+          20,
+          1214,
+          2092,
+          13,
+          4962,
+          31,
+          4993,
+          10283
+        ],
+        [
+          "卓溪鄉",
+          137,
+          6,
+          271,
+          1914,
+          4,
+          2332,
+          13,
+          2345,
+          4775
+        ]
+      ],
+      "turnout": {
+        "electorate": 256685,
+        "ballots": 143511,
+        "valid": 142476,
+        "invalid": 1035
+      },
+      "reportedTurnoutPercent": 55.91,
+      "previousEvidence": {
+        "result_source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734",
+        "source_notes": "2003年8月3日中央日报（高雄大学统计新闻网留存）列出全部五人号次与票数。采用整份同期报道票表；TVBS亦报吴国栋26205票，另一整理页为26263票；同日报报道的有效票143511与五人合计142476不符，整理页亦为不同口径，故投票概况不填。谢深山当选由花莲县政府历任县长名录确认；第316次会议要求国亲联合推荐仅择一政党，暂按整理页国民党收录，正式公报待核。绿党及其余政党据同期报道、整理页。官方原表与冲突仍待核。https://news.tvbs.com.tw/life/406479；https://zh.wikipedia.org/wiki/2003年花蓮縣縣長補選；https://www.hl.gov.tw/cp.aspx?n=32742；https://web.cec.gov.tw/api/file/2d3cd323-44fa-43a8-97bc-acac9232654c.pdf#page=5",
+        "partial_turnout": {
+          "electorate": 256685,
+          "ballots": null,
+          "valid": null,
+          "invalid": null,
+          "reportedTurnoutPercent": 55.91,
+          "status": "secondary-conflict-pending",
+          "sources": [
+            "https://mil.news.sina.com.cn/2003-08-02/141342.html",
+            "https://zh.wikipedia.org/wiki/2003年花蓮縣縣長補選",
+            "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734"
+          ],
+          "notes": "选举人数由投票当日引用选委会公告的报道与两份历史资料交叉核对；投票率为报道值。候选人票数及投票总数存在冲突，其余三字段不填写。"
+        },
+        "source_conflicts": [
+          {
+            "candidate": "吳國棟",
+            "selected": 26205,
+            "alternative": 26263,
+            "source": "https://zh.wikipedia.org/wiki/2003年花蓮縣縣長補選"
+          }
+        ]
+      }
+    },
+    "by:mayor:2006-04-01:台东县:all": {
+      "files": [
+        {
+          "filename": "95年臺東縣縣長補選-候選人得票數.pdf",
+          "sha256": "0480fb330c2296f8f94c4c24f3a1a40b385779e28199519be6e2585df0ad514f",
+          "pdfPage": 1,
+          "printedPage": 45
+        },
+        {
+          "filename": "95年臺東縣縣長補選-缺額補選概況.pdf",
+          "sha256": "9992d71f3f457d27b5f3648b97536ea0c8e6e76ff9cce9a2fe5548597942fd5b",
+          "pdfPage": 1,
+          "printedPage": 44
+        },
+        {
+          "filename": "95年臺東縣縣長補選-各投開票所一覽表.pdf",
+          "sha256": "927bc7b142ef94bcd20eeb506fbabe2e5bd3995787192ef64c6fcc211b83d5c2",
+          "pdfPage": 1,
+          "printedPage": null
+        }
+      ],
+      "rawCandidateRows": [
+        [
+          1,
+          "羅法尼耀學海",
+          "男",
+          "",
+          976,
+          false
+        ],
+        [
+          2,
+          "賴坤成",
+          "男",
+          "",
+          4793,
+          false
+        ],
+        [
+          3,
+          "鄺麗貞",
+          "女",
+          "中國國民黨",
+          42578,
+          true
+        ],
+        [
+          4,
+          "劉櫂豪",
+          "男",
+          "",
+          19228,
+          false
+        ]
+      ],
+      "rawCandidateColumns": [
+        "number",
+        "name",
+        "gender",
+        "recommendedParty",
+        "votes",
+        "elected"
+      ],
+      "townColumns": [
+        "name",
+        "candidate1",
+        "candidate2",
+        "candidate3",
+        "candidate4",
+        "valid",
+        "invalid",
+        "ballots",
+        "electorate"
+      ],
+      "townRows": [
+        [
+          "臺東市",
+          209,
+          3103,
+          18135,
+          10335,
+          31782,
+          238,
+          32020,
+          79676
+        ],
+        [
+          "成功鎮",
+          242,
+          200,
+          3349,
+          925,
+          4716,
+          42,
+          4758,
+          13246
+        ],
+        [
+          "關山鎮",
+          16,
+          208,
+          1856,
+          734,
+          2814,
+          24,
+          2838,
+          7752
+        ],
+        [
+          "卑南鄉",
+          40,
+          316,
+          3464,
+          1827,
+          5647,
+          49,
+          5696,
+          14878
+        ],
+        [
+          "鹿野鄉",
+          27,
+          150,
+          1498,
+          913,
+          2588,
+          18,
+          2606,
+          7290
+        ],
+        [
+          "池上鄉",
+          24,
+          162,
+          1653,
+          809,
+          2648,
+          18,
+          2666,
+          7713
+        ],
+        [
+          "東河鄉",
+          71,
+          129,
+          2046,
+          733,
+          2979,
+          35,
+          3014,
+          8342
+        ],
+        [
+          "長濱鄉",
+          61,
+          146,
+          1843,
+          645,
+          2695,
+          26,
+          2721,
+          7479
+        ],
+        [
+          "太麻里鄉",
+          58,
+          157,
+          2726,
+          890,
+          3831,
+          22,
+          3853,
+          9717
+        ],
+        [
+          "大武鄉",
+          28,
+          41,
+          1409,
+          415,
+          1893,
+          11,
+          1904,
+          5809
+        ],
+        [
+          "綠島鄉",
+          8,
+          18,
+          603,
+          214,
+          843,
+          3,
+          846,
+          2362
+        ],
+        [
+          "海端鄉",
+          24,
+          12,
+          931,
+          123,
+          1090,
+          13,
+          1103,
+          3217
+        ],
+        [
+          "延平鄉",
+          13,
+          26,
+          811,
+          172,
+          1022,
+          9,
+          1031,
+          2776
+        ],
+        [
+          "金峰鄉",
+          26,
+          46,
+          914,
+          196,
+          1182,
+          5,
+          1187,
+          2456
+        ],
+        [
+          "達仁鄉",
+          64,
+          43,
+          916,
+          133,
+          1156,
+          1,
+          1157,
+          3044
+        ],
+        [
+          "蘭嶼鄉",
+          65,
+          36,
+          424,
+          164,
+          689,
+          21,
+          710,
+          2669
+        ]
+      ],
+      "turnout": {
+        "electorate": 178426,
+        "ballots": 68110,
+        "valid": 67575,
+        "invalid": 535
+      },
+      "reportedTurnoutPercent": 38.17,
+      "previousEvidence": {
+        "result_source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county",
+        "source_notes": "四名候选人的得票数由 Elections Archive、VoteTW 与维基百科交叉核对，号次由后两者相互核对；中选会第356次会议确认鄺麗貞当选。尚未取得官方完整票表；县级投票统计待原表复核。得票率按四人有效票合计67,575计算。 其他届次选举数据库同名核对，次级来源补录：https://votetw.com/data/candidate?page=241 其他届次选举数据库同名核对，次级来源补录：https://votetw.com/data/candidate/%E5%8A%89%E6%AB%82%E8%B1%AA 两篇回顾报道及参选人赖坤成陈述具体区分重点支持和正式提名，均指刘櫂豪以无党籍参选；另有转述文章称民进党提名，故按明确区分正式提名的证据暂录无党籍，原始登记册待核。 另据东河乡2019年统计年报表3-7、海端乡2024年统计要览表3-6及大武乡2023年统计年报表3-7，补存三个乡的选举人数、投票人数、有效票和无效票，逐项算术核对，详见 sources/history-by-election-partial-2006-taitung.json。海端、大武原图获取失败，采用官方可读文字；海端原载投票率34.00%与票数计算34.29%不同。没有逐人分乡镇票数，县级及完整分乡镇统计状态不变。 中央社2022-02-22明确记载民进党当届未提名、两人同时参选；正式推荐原件仍待核。",
+        "partial_turnout": {
+          "electorate": 178426,
+          "ballots": 68110,
+          "valid": 67575,
+          "invalid": 535,
+          "reportedTurnoutPercent": 38.17,
+          "status": "secondary-primary-pending",
+          "sources": [
+            "https://zh.wikipedia.org/wiki/2006年臺東縣縣長補選",
+            "https://news.tvbs.com.tw/politics/369267",
+            "https://www.cna.com.tw/news/aloc/202202220047.aspx"
+          ],
+          "notes": "四项票数为次级资料，逐人总票与有效票、有效加无效与投票数均一致；TVBS同期引选委会与中央社独立确认投票率38.17%。仍待官方四字段原表。"
+        },
+        "partial_town_results": [
+          {
+            "name": "東河鄉",
+            "sourceStatus": "official-statistics-only",
+            "candidates": null,
+            "turnout": {
+              "electorate": 8342,
+              "ballots": 3014,
+              "valid": 2979,
+              "invalid": 35
+            },
+            "profileSource": "https://www.donghe.gov.tw/home/attachments/article/569/108%E5%B9%B4%E6%9D%B1%E6%B2%B3%E9%84%89%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B11.pdf#page=44"
+          },
+          {
+            "name": "海端鄉",
+            "sourceStatus": "official-statistics-only",
+            "candidates": null,
+            "turnout": {
+              "electorate": 3217,
+              "ballots": 1103,
+              "valid": 1090,
+              "invalid": 13
+            },
+            "profileSource": "https://www.haiduau.gov.tw/home/attachments/article/2192/113%E5%B9%B4%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%B5%B7%E7%AB%AF%E9%84%89%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD2024%E5%B9%B4%E7%AC%AC23%E6%9C%9FOK.pdf#page=77"
+          },
+          {
+            "name": "大武鄉",
+            "sourceStatus": "official-statistics-only",
+            "candidates": null,
+            "turnout": {
+              "electorate": 5809,
+              "ballots": 1904,
+              "valid": 1893,
+              "invalid": 11
+            },
+            "profileSource": "https://dwuu.gov.tw/wp-content/uploads/2024/10/%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%A4%A7%E6%AD%A6%E9%84%89112%E5%B9%B4%E5%BA%A6%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=53"
+          }
+        ]
+      }
+    }
+  }
+}

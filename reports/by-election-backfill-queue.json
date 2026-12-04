@@ -3,13 +3,13 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 98,
-  "affectedContests": 64,
+  "taskCount": 92,
+  "affectedContests": 62,
   "byOffice": {
     "township": 41,
     "council": 28,
     "legislative": 14,
-    "mayor": 15
+    "mayor": 9
   },
   "byYear": {
     "1982": 1,
@@ -25,9 +25,9 @@
     "1998": 7,
     "1999": 7,
     "2000": 2,
-    "2003": 6,
+    "2003": 3,
     "2004": 5,
-    "2006": 5,
+    "2006": 2,
     "2007": 22,
     "2008": 8,
     "2011": 5,
@@ -38,17 +38,17 @@
   },
   "byField": {
     "tickets": 34,
-    "primary-source": 12,
-    "turnout": 12,
-    "town": 17,
+    "primary-source": 10,
+    "turnout": 10,
+    "town": 15,
     "gender": 9,
     "party": 11,
     "number": 3
   },
   "byPriority": {
     "1": 34,
-    "2": 24,
-    "3": 17,
+    "2": 20,
+    "3": 15,
     "4": 23
   },
   "catalog": {
@@ -100,22 +100,22 @@
       "expected": 162
     },
     "turnout": {
-      "checked": 116,
+      "checked": 118,
       "expected": 162
     },
     "town": {
-      "checked": 40,
+      "checked": 42,
       "expected": 79
     },
-    "sourceReviewPending": 12,
+    "sourceReviewPending": 10,
     "partialRoster": {
       "contests": 22,
       "candidates": 78,
       "knownWinners": 32,
       "completeRosters": 10
     },
-    "partialTurnoutContests": 6,
-    "townRecords": 248,
+    "partialTurnoutContests": 4,
+    "townRecords": 277,
     "number": {
       "checked": 416,
       "expected": 423
@@ -132,7 +132,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 98
+    "pendingTasks": 92
   },
   "offices": {
     "legislative": {
@@ -183,22 +183,22 @@
         "expected": 9
       },
       "turnout": {
-        "checked": 5,
+        "checked": 7,
         "expected": 9
       },
       "town": {
-        "checked": 1,
+        "checked": 3,
         "expected": 9
       },
-      "sourceReviewPending": 4,
+      "sourceReviewPending": 2,
       "partialRoster": {
         "contests": 1,
         "candidates": 2,
         "knownWinners": 1,
         "completeRosters": 0
       },
-      "partialTurnoutContests": 2,
-      "townRecords": 38,
+      "partialTurnoutContests": 0,
+      "townRecords": 67,
       "number": {
         "checked": 31,
         "expected": 31
@@ -215,7 +215,7 @@
         "checked": 31,
         "expected": 31
       },
-      "pendingTasks": 15
+      "pendingTasks": 9
     },
     "council": {
       "known": 36,
@@ -1202,38 +1202,6 @@
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
     {
-      "taskId": "by:mayor:2006-04-01:台东县:all#primary-source",
-      "nature": "by-election",
-      "contestId": "by:mayor:2006-04-01:台东县:all",
-      "year": 2006,
-      "date": "2006-04-01",
-      "office": "mayor",
-      "county": "台东县",
-      "district": "台东县",
-      "field": "primary-source",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county",
-      "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
-    },
-    {
-      "taskId": "by:mayor:2006-04-01:台东县:all#turnout",
-      "nature": "by-election",
-      "contestId": "by:mayor:2006-04-01:台东县:all",
-      "year": 2006,
-      "date": "2006-04-01",
-      "office": "mayor",
-      "county": "台东县",
-      "district": "台东县",
-      "field": "turnout",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county",
-      "research": null,
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
-    },
-    {
       "taskId": "by:council:2003-12-27:台中市:7#primary-source",
       "nature": "by-election",
       "contestId": "by:council:2003-12-27:台中市:7",
@@ -1248,38 +1216,6 @@
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
       "research": null,
       "acceptance": "取得独立可靠原件并核实已有结果"
-    },
-    {
-      "taskId": "by:mayor:2003-08-02:花蓮县:all#primary-source",
-      "nature": "by-election",
-      "contestId": "by:mayor:2003-08-02:花蓮县:all",
-      "year": 2003,
-      "date": "2003-08-02",
-      "office": "mayor",
-      "county": "花蓮县",
-      "district": "花蓮县",
-      "field": "primary-source",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734",
-      "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
-    },
-    {
-      "taskId": "by:mayor:2003-08-02:花蓮县:all#turnout",
-      "nature": "by-election",
-      "contestId": "by:mayor:2003-08-02:花蓮县:all",
-      "year": 2003,
-      "date": "2003-08-02",
-      "office": "mayor",
-      "county": "花蓮县",
-      "district": "花蓮县",
-      "field": "turnout",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734",
-      "research": null,
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
       "taskId": "by:legislative:1998-01-24:基隆市:all#turnout",
@@ -1518,22 +1454,6 @@
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
-      "taskId": "by:mayor:2006-04-01:台东县:all#town",
-      "nature": "by-election",
-      "contestId": "by:mayor:2006-04-01:台东县:all",
-      "year": 2006,
-      "date": "2006-04-01",
-      "office": "mayor",
-      "county": "台东县",
-      "district": "台东县",
-      "field": "town",
-      "priority": 3,
-      "missingCount": null,
-      "source": "https://electionsarchive.com/tw/2006-04-01-local-by-election-taitung-county",
-      "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
-    },
-    {
       "taskId": "by:council:2003-12-27:台中市:7#town",
       "nature": "by-election",
       "contestId": "by:council:2003-12-27:台中市:7",
@@ -1546,22 +1466,6 @@
       "priority": 3,
       "missingCount": null,
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
-      "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
-    },
-    {
-      "taskId": "by:mayor:2003-08-02:花蓮县:all#town",
-      "nature": "by-election",
-      "contestId": "by:mayor:2003-08-02:花蓮县:all",
-      "year": 2003,
-      "date": "2003-08-02",
-      "office": "mayor",
-      "county": "花蓮县",
-      "district": "花蓮县",
-      "field": "town",
-      "priority": 3,
-      "missingCount": null,
-      "source": "https://stat.nuk.edu.tw/prost/news/join.asp?ID=734",
       "research": null,
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },

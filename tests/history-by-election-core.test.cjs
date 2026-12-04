@@ -103,16 +103,20 @@ test('official archived candidate counts survive missing ballot numbers and turn
 });
 
 
-test('2006 Taitung roster uses valid votes and preserves unresolved fields',()=>{
- const c=manifest.contests.find(x=>x.id==='by:mayor:2006-04-01:台东县:all');
- const rows=core.candidateRows(c);
- assert.deepEqual(rows.map(r=>r.votes),[42578,19228,4793,976]);
- assert.equal(rows[0].elected,true);assert.equal(c.turnout,null);
- assert.equal(c.candidates.find(r=>r.number===4).party,'無黨籍');
- assert.equal(c.candidates.find(r=>r.number===4).party_source_status,'cross-checked-conflict-pending');
- assert.ok(Math.abs(rows.reduce((s,r)=>s+r.share,0)-100)<1e-8);
- const h=manifest.contests.find(x=>x.id==='by:mayor:2003-08-02:花蓮县:all');
- assert.equal(h.status,'district-results');assert.equal(h.turnout,null);assert.equal(h.result_source_status,'secondary-primary-pending');assert.equal(h.candidates.reduce((s,r)=>s+r.votes,0),142476);assert.equal(h.source_conflicts[0].alternative,26263);
+test('2003 Hualien and 2006 Taitung official PDF returns reconcile all towns and close core gaps',()=>{
+ const proof=require('../sources/history-by-election-mayor-2003-2006-official-returns.json');
+ const source=require('../sources/history-by-election-gazette-returns.json');
+ const report=core.completeness(manifest);
+ for(const [id,e] of Object.entries(proof.records)){
+  const c=manifest.contests.find(x=>x.id===id);
+  assert.deepEqual(c.turnout,e.turnout);
+  assert.deepEqual(c.candidates.map(r=>[r.number,r.name,r.gender,r.party,r.votes,r.elected]),e.rawCandidateRows.map(([n,name,sex,party,v,w])=>[n,name,sex,party||'無黨籍',v,w]));
+  assert.deepEqual(c.town_results.map(t=>[t.name,...t.candidates.map(r=>r.votes),t.turnout.valid,t.turnout.invalid,t.turnout.ballots,t.turnout.electorate]),e.townRows);
+  assert.deepEqual(c.town_results,source[id].town_results);
+  assert.equal(c.partial_turnout,undefined);assert.equal(c.partial_town_results,undefined);assert.equal(c.source_conflicts,undefined);
+  assert.equal(report.records.find(r=>r.id===id).status,'core');assert.ok(!report.tasks.some(t=>t.id===id));
+ }
+ assert.equal(report.records.filter(r=>r.catalogSourceType==='official-index'&&r.status==='core').length,47);
 });
 
 
@@ -172,10 +176,10 @@ test('early by-election returns retain primary-source follow-up and verified Hsi
 });
 
 
-test('2003 Hualien remains pending while the 2011 Huatan source conflict is resolved',()=>{
+test('2003 Hualien and 2011 Huatan source conflicts are resolved',()=>{
  const h=manifest.contests.find(x=>x.id==='by:mayor:2003-08-02:花蓮县:all');
- const report=core.completeness(manifest);assert.ok(report.tasks.some(t=>t.id===h.id&&t.field==='primary-source'));
- assert.ok(h.source_conflicts?.length);
+ const report=core.completeness(manifest);assert.ok(!report.tasks.some(t=>t.id===h.id&&t.field==='primary-source'));
+ assert.equal(h.source_conflicts,undefined);
  const c=manifest.contests.find(x=>x.date==='2011-10-01'&&x.district==='花壇鄉');
  assert.equal(c.candidates.find(r=>r.number===6).votes,4130);
  assert.equal(c.candidates.find(r=>r.number===5).gender,'男');
