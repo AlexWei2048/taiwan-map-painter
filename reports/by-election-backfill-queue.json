@@ -3,16 +3,16 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 88,
-  "affectedContests": 61,
+  "taskCount": 90,
+  "affectedContests": 63,
   "byOffice": {
     "township": 39,
-    "council": 28,
+    "council": 30,
     "legislative": 14,
     "mayor": 7
   },
   "byYear": {
-    "1982": 1,
+    "1982": 3,
     "1983": 2,
     "1984": 2,
     "1987": 1,
@@ -37,7 +37,7 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 35,
+    "tickets": 37,
     "primary-source": 9,
     "turnout": 10,
     "town": 13,
@@ -46,7 +46,7 @@
     "number": 3
   },
   "byPriority": {
-    "1": 35,
+    "1": 37,
     "2": 19,
     "3": 13,
     "4": 21
@@ -85,7 +85,7 @@
         "count": 10
       }
     ],
-    "supplemental": 116,
+    "supplemental": 118,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -94,18 +94,18 @@
     }
   },
   "total": {
-    "known": 163,
+    "known": 165,
     "tickets": {
       "checked": 128,
-      "expected": 163
+      "expected": 165
     },
     "turnout": {
       "checked": 118,
-      "expected": 163
+      "expected": 165
     },
     "town": {
       "checked": 44,
-      "expected": 79
+      "expected": 81
     },
     "sourceReviewPending": 9,
     "partialRoster": {
@@ -114,7 +114,11 @@
       "knownWinners": 33,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 4,
+    "partialTurnoutContests": 5,
+    "citywideSummaries": {
+      "complete": 1,
+      "partial": 1
+    },
     "townRecords": 297,
     "number": {
       "checked": 416,
@@ -132,7 +136,7 @@
       "checked": 391,
       "expected": 423
     },
-    "pendingTasks": 88
+    "pendingTasks": 90
   },
   "offices": {
     "legislative": {
@@ -157,6 +161,10 @@
         "completeRosters": 0
       },
       "partialTurnoutContests": 0,
+      "citywideSummaries": {
+        "complete": 0,
+        "partial": 0
+      },
       "townRecords": 188,
       "number": {
         "checked": 101,
@@ -198,6 +206,10 @@
         "completeRosters": 0
       },
       "partialTurnoutContests": 0,
+      "citywideSummaries": {
+        "complete": 0,
+        "partial": 0
+      },
       "townRecords": 87,
       "number": {
         "checked": 31,
@@ -218,18 +230,18 @@
       "pendingTasks": 7
     },
     "council": {
-      "known": 36,
+      "known": 38,
       "tickets": {
         "checked": 16,
-        "expected": 36
+        "expected": 38
       },
       "turnout": {
         "checked": 16,
-        "expected": 36
+        "expected": 38
       },
       "town": {
         "checked": 10,
-        "expected": 36
+        "expected": 38
       },
       "sourceReviewPending": 1,
       "partialRoster": {
@@ -238,7 +250,11 @@
         "knownWinners": 19,
         "completeRosters": 7
       },
-      "partialTurnoutContests": 0,
+      "partialTurnoutContests": 1,
+      "citywideSummaries": {
+        "complete": 1,
+        "partial": 1
+      },
       "townRecords": 22,
       "number": {
         "checked": 50,
@@ -256,7 +272,7 @@
         "checked": 50,
         "expected": 50
       },
-      "pendingTasks": 28
+      "pendingTasks": 30
     },
     "township": {
       "known": 84,
@@ -280,6 +296,10 @@
         "completeRosters": 4
       },
       "partialTurnoutContests": 4,
+      "citywideSummaries": {
+        "complete": 0,
+        "partial": 0
+      },
       "townRecords": 0,
       "number": {
         "checked": 234,
@@ -1006,6 +1026,58 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=2",
       "research": null,
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+    },
+    {
+      "taskId": "by:council:1982-09-18:嘉义市:city-summary#tickets",
+      "nature": "by-election",
+      "contestId": "by:council:1982-09-18:嘉义市:city-summary",
+      "year": 1982,
+      "date": "1982-09-18",
+      "office": "council",
+      "county": "嘉义市",
+      "district": "全市统计（分区待核）",
+      "field": "tickets",
+      "priority": 1,
+      "missingCount": null,
+      "source": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "1982年升格后的第1届议会增额补选，与一般缺额补选及定期选举不同。统计仅为全市合计，不代表单一选区；候选人票表与历史选区范围待补。市议会公布的65.5%仅为保留一位小数的投票率，不从中反推实投、有效或无效票。整届22人含14名转任议员，并非本场8名当选人。",
+        "sources": [
+          "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+          "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=14",
+          "https://journal.th.gov.tw/intro.php?council=cycc"
+        ],
+        "acceptance": "须取得当届候选人票表及选区划分；不以整届名册替代，不反推票数。"
+      },
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+    },
+    {
+      "taskId": "by:council:1982-09-18:新竹市:city-summary#tickets",
+      "nature": "by-election",
+      "contestId": "by:council:1982-09-18:新竹市:city-summary",
+      "year": 1982,
+      "date": "1982-09-18",
+      "office": "council",
+      "county": "新竹市",
+      "district": "全市统计（分区待核）",
+      "field": "tickets",
+      "priority": 1,
+      "missingCount": null,
+      "source": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "1982年升格后的第1届议会增额补选，与一般缺额补选及定期选举不同。统计仅为全市合计，不代表单一选区；候选人票表与历史选区范围待补。新竹市101年及108年统计年报数据吻合，已领未投10张不计入实投。",
+        "sources": [
+          "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+          "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F202009291400520.pdf&filedisplay=108%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&flag=doc#page=170",
+          "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=69"
+        ],
+        "acceptance": "须取得当届候选人票表及选区划分；不以整届名册替代，不反推票数。"
+      },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {
