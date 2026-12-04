@@ -711,3 +711,21 @@ test('public scope includes cutoff and excludes earlier contests and tasks witho
  assert.ok(report.records.every(core.inScope));assert.ok(report.tasks.every(core.inScope));
  assert.equal(report.total.known,active.contests.length);
 });
+
+test('Taichung 2024 station 21 belongs to North, not Beitun, without promoting unknown turnout',()=>{
+ const archive=require('../assets/history-by-elections.json');
+ const evidence=require('../sources/history-by-election-partial-2024-taichung-15.json');
+ const c=archive.contests.find(c=>c.id===evidence.contestId), p=c.partial_town_results;
+ const source=require('../sources/history-by-election-gazette-returns.json')[c.id];
+ assert.deepEqual(source.partial_town_results,p);
+ assert.equal(evidence.geographyRepair.pollingStation,21);
+ assert.equal(new Set(evidence.geographyRepair.villages).size,36);
+ assert.deepEqual(p.filter(r=>['北區','北屯區'].includes(r.name)).map(r=>[r.name,r.turnout.electorate,r.turnout.valid,...r.candidates.map(c=>c.votes)]),
+   [['北屯區',1008,139,5,10,47,30,47],['北區',434,52,0,0,11,11,30]]);
+ assert.equal(p.length,29);
+ assert.ok(p.every(r=>r.candidates.length===5&&r.turnout.ballots===null&&r.turnout.invalid===null));
+ assert.deepEqual(c.candidates.map(r=>p.reduce((n,t)=>n+t.candidates.find(x=>x.number===r.number).votes,0)),c.candidates.map(r=>r.votes));
+ assert.equal(c.town_results,undefined);
+ const audit=require('../history-by-election-core.js').completeness(archive);
+ assert.equal(audit.records.find(r=>r.id===c.id).town,'pending');
+});
