@@ -50,7 +50,7 @@
  }
  function matrixEntry(result,county,year,office){
   if(result?.error)return {status:'error'};
-  if(result?.byElection)return county==='全部地区'||county==='所有县市'?result.all:result.counties.find(c=>c.county===rowKey(county))||{status:'unknown',byElection:true,directoryUnknown:true,dataStatus:'unknown',verificationStatus:'unverified',reason:'当前目录未确认该县市该年份有无补选，不等于未举行；不计为缺档或已知场次。'};
+  if(result?.byElection)return county==='全部地区'||county==='所有县市'?result.all:result.counties.find(c=>c.county===rowKey(county))||{status:'na',byElection:true,directoryUnknown:true,dataStatus:'na',verificationStatus:'na',reason:'当前补选目录及已收录补充资料中无该县市该年份此类补选场次，故本表不适用，不计为数据缺口。历史目录尚未穷尽；若发现新场次，将纳入核查。'};
   if(county==='全部地区'||county==='所有县市')return result?.all||{status:'unknown'};
   county=rowKey(county);
   const existing=result?.counties?.find(x=>x.county===county);
@@ -608,7 +608,7 @@
   if(president){president.hidden=isBy;president.disabled=isBy}
   if(isBy&&select.value==='president')select.value='mayor';
   const dataHelp=dialog.querySelector(':scope > p.data-help');
-  if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市列出所选类别的所有已收录补选年份。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示不适用，不计为缺档；历史目录整体覆盖仍待核。':dataHelp.dataset.regularText;}
+  if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市列出所选类别的所有已收录补选年份。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示“不适用”，不计入数据缺口；历史目录整体覆盖另行核查。':dataHelp.dataset.regularText;}
   const next=isBy?'by-election':'regular';
   if(coverageMode!==next){coverageMode=next;statusFilter.replaceChildren(...regularStatusOptions.map(([v,t])=>new Option(t,v)));}
   return isBy;
@@ -617,7 +617,7 @@
    if(!byReport||!byMatrix)return;
    const {years:ys,results}=byMatrix;
    const selected=byReport.records.filter(r=>r.office===select.value);
-   status.textContent='已确认 '+selected.length+' 场（所有已收录年份）；无已知场次的单元格不计为缺档；历史目录应有总量待核。点击单元格查看详情。';
+   status.textContent='已确认 '+selected.length+' 场（所有已收录年份）；无已知场次的单元格显示“不适用”；历史目录应有总量另行核查。点击单元格查看详情。';
    detail.replaceChildren();draw(select.value,ys,results,true);
   }
   function appendByElectionDetails(entry){
@@ -741,7 +741,7 @@
   const body=element('tbody');
   for(const county of names){
    const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?'所有县市':county));
-   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待正式公告'}[cell.verificationStatus]||caption);b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
+   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待正式公告'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }
   table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p',isBy?'没有符合筛选条件的补选记录。':'没有符合筛选条件的记录。'));
