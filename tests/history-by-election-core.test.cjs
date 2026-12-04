@@ -375,3 +375,19 @@ test('2011 Jiji by-election has official electorate and reported rate, not infer
  const invalid=structuredClone(c);invalid.partial_turnout.ballots=5619;
  assert.ok(core.validate({...manifest,contests:[invalid]}).length);
 });
+
+test('1997 Zhuqi school evidence verifies post-election officeholding without inventing a by-election result',()=>{
+ const key='by:township:1997-01-25:嘉义县:竹崎鄉';
+ const c=manifest.contests.find(x=>x.id===key), archived=require('../sources/history-by-election-gazette-returns.json')[key].catalog;
+ assert.deepEqual(c.partial_candidate_returns,archived.partial_candidate_returns);
+ assert.equal(c.source_notes,archived.source_notes);
+ assert.doesNotMatch(c.source_notes,/确认[^。]*当选人游吉焜/);
+ assert.match(c.source_notes,/不作为当选人/);
+ const [r]=c.partial_candidate_returns.rows;
+ assert.deepEqual([r.name,r.elected,r.number,r.party,r.votes],['陳吉焜',null,null,null,null]);
+ const e=r.postElectionOfficeholding;
+ assert.deepEqual([e.name,e.observedDate,e.office,e.page],['陳吉焜','1997-04-13','township',2]);
+ assert.match(e.source,/^https:\/\/www\.jcps\.cyc\.edu\.tw\/.+#page=2$/);
+ assert.match(e.sha256,/^[a-f0-9]{64}$/);
+ assert.ok(core.completeness(manifest).tasks.some(t=>t.id===key&&t.field==='tickets'));
+});
