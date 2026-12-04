@@ -818,6 +818,7 @@
    }else if(state.office==='national-assembly')electorate.value='party';else electorate.value='regional';
   }
   if(el('historyViewCandidates'))el('historyViewCandidates').textContent=state.office==='national-assembly'?'名单票结果':'候选人结果';
+  if(el('historyCandidatesPanel'))el('historyCandidatesPanel').setAttribute('aria-label',state.office==='national-assembly'?'名单票结果':'候选人结果');
   const searchLabel=doc.querySelector('label[for="historySearch"]');if(searchLabel)searchLabel.textContent=state.office==='national-assembly'?'搜索地区或政党、联盟':'搜索候选人、地区或政党';
   const panels={map:'historyMapPanel',candidates:'historyCandidatesPanel',overview:'historyOverviewPanel',trends:'historyTrendsPanel'};
   for(const [view,id] of Object.entries(panels)){const node=el(id);if(node)node.hidden=state.view!==view||view==='trends'&&root.HistoryObservation&&root.HistoryObservation.tab()!=='trends'}
@@ -848,7 +849,7 @@
   const target=normalizeSelection({...state,...initialSelection});state=target;active=true;
   root.History2022View?.activate?.();
   if(el('historyYear'))el('historyYear').value=String(target.year);
-  const controls=[['historyOffice',target.office],['historyElectorate',target.electorate],['historyCounty',target.county],['historyScale',target.office==='legislative'?target.level:target.level==='town'?'town':'district'],['historyMetric',target.metric]];
+  const controls=[['historyOffice',target.office],['historyElectorate',target.electorate],['historyCounty',target.county],['historyScale',['legislative','national-assembly'].includes(target.office)?target.level:target.level==='town'?'town':'district'],['historyMetric',target.metric]];
   for(const [id,value] of controls){const node=el(id);if(node&&node.value!==value){node.value=value;node.dispatchEvent(new Event('change',{bubbles:true}))}}
   render();return{...state};
  }

@@ -1090,7 +1090,9 @@
   switchMode();render();
   if(!snapshotData)snapshot().then(success=>{if(active&&success)render()})
  }
+ function syncAssemblyExportLabels(forceRegular=false){const list=!forceRegular&&assemblyMode(),check=el('exportWinnerTable'),scope=el('exportCandidateScope');if(check?.nextSibling?.nodeType===3)check.nextSibling.textContent=list?'添加名单票表格':'添加候选人表格';if(scope){const label=scope.parentNode.firstChild;if(label?.nodeType===3)label.textContent=list?'名单票表格范围':'候选人范围';scope.options[0].textContent=list?'显示当前范围汇总':'仅显示当选人';scope.options[1].textContent=list?'显示全部地区明细':'显示全部候选人';}}
  function deactivate(){
+  syncAssemblyExportLabels(true);
   if(el('historyResultDialog').open)el('historyResultDialog').close();routeDetail=null;
   loadingPresidentialId++;active=false;document.body.classList.remove('history-mode');
   if(savedMapScope){state=clone(savedMapScope);savedMapScope=null;}currentResult=null;resultTableCache=null;historyReferenceCache=null;districtTableKey='';el('headerExportPredictions').hidden=false;
@@ -1485,6 +1487,7 @@
   syncHistoryOptions(el('historyTownFocus'),[['全部乡镇市区',''],...names.map(n=>[n,n])]);el('historyTownFocus').value=townFocus;
  }
  function syncHistoryControls(){
+  syncAssemblyExportLabels();
   if(el('historyWorkspaceTitle'))el('historyWorkspaceTitle').textContent='结果与统计';
   if(el('historyBoundaryNote')){
   el('historyBoundaryNote').hidden=!presidentialMode&&!legislativeMode&&localYear===2022&&!councilTownView();
@@ -1568,6 +1571,7 @@
   }}
   if(el('historyElectorateBox'))el('historyElectorateBox').hidden=assemblyMode()||kind!=='council'&&!legislativeMode;if(el('historyElectorate'))el('historyElectorate').value=electorate;
   if(el('historyLegislativeNote')){el('historyLegislativeNote').hidden=legislativeMode?(legislativeBallot==='all'&&legislativeYear>=2008&&!legislativeTownView()):!(kind==='council'&&db.council.some(r=>r.electorate==='indigenous'));el('historyLegislativeNote').textContent=!legislativeMode?'少数民族议员按当届制度显示；早期未分别设置平地、山地少数民族议员席次的选区显示为“少数民族（合设）”，不推定其分类。':legislativeBallot==='minority'?'平地、山地少数民族分别显示；地方得票不等同于正式当选席次。':allLegislative()?(legislativeYear<2008?'旧制不分区及侨选没有独立政党票：各党推荐候选人得票汇总用于分配名单席次。地图仅显示区域、平地少数民族和山地少数民族三类实际选票；总席次仍含名单席次。':(legislativeTownView()?'各图按实际票种统计；得票领先政党为同党候选人得票合计，当地领先不代表当选。':'区域显示选区当选结果，其余三图显示各地区最高票政党或候选人。')):HistoryLegislative.note(legislativeYear,legislativeBallot)||(legislativeYear>=2008&&legislativeBallot==='party'?'可按县市及全台368个乡镇市区查看原始政党票得票。得票数字精准对应当届行政区；历史地图边界采用可匹配的现有轮廓。':'2008年起不分区采用独立政党票；区域选举为单一选区一席。')}
+  if(assemblyMode()&&el('historyLegislativeNote')){el('historyLegislativeNote').hidden=true;el('historyLegislativeNote').textContent='名单票独立统计；300席仅全域分配。';}
   if(assemblyMode()&&el('historyLegislativeMapHint')){el('historyLegislativeMapHint').hidden=false;el('historyLegislativeMapHint').textContent='按当地名单票着色，点击县市或乡镇查看12组名单的实际得票。';}
   if(el('historyTownBoundaryBox')){el('historyTownBoundaryBox').hidden=!(state.level==='counties'||legislativeMode&&(legislativeBallot==='regional'||allLegislative())&&!regionalLegislativeTownView()||kind==='council'||mayorTownView());el('historyTownBoundaries').checked=state.showTownBoundaries!==false;}
   const legislativeBadges=legislativeMode&&legislativeBallot==='regional'&&legislativeYear<2008&&!legislativeTownView();
