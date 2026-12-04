@@ -24230,7 +24230,28 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "winner_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
-      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 其他届次同市选举数据库补录：https://votetw.com/data/candidate/%E4%BD%95%E8%81%96%E9%9A%86 1994省议员同人选举资料补录：https://votetw.com/data/candidate/%E6%9D%9C%E5%8D%B4 1998年底同市民代选举资料补录：https://votetw.com/data/candidate/%E5%BE%90%E5%B0%91%E8%90%8D 回顾报道明确1998补选代表国民党，历史民代名录交叉核对；正式推荐书仍待查。 https://m.cnyes.com/news/print/861936 https://www.taiwan-database.net/LL-M05.htm 另据1998年中选会第237次会议确认三名登记候选人；政大1995年基隆民代票表及1994年省议员票表直接列明李彌、程惠卿性别。两人其他届次政党不能替代当届推荐，仍待核。会议：https://web.cec.gov.tw/api/file/6ee6906d-53d9-40b7-ae63-e6ec40089422.pdf#page=9 。"
+      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 其他届次同市选举数据库补录：https://votetw.com/data/candidate/%E4%BD%95%E8%81%96%E9%9A%86 1994省议员同人选举资料补录：https://votetw.com/data/candidate/%E6%9D%9C%E5%8D%B4 1998年底同市民代选举资料补录：https://votetw.com/data/candidate/%E5%BE%90%E5%B0%91%E8%90%8D 回顾报道明确1998补选代表国民党，历史民代名录交叉核对；正式推荐书仍待查。 https://m.cnyes.com/news/print/861936 https://www.taiwan-database.net/LL-M05.htm 另据1998年中选会第237次会议确认三名登记候选人；政大1995年基隆民代票表及1994年省议员票表直接列明李彌、程惠卿性别。两人其他届次政党不能替代当届推荐，仍待核。会议：https://web.cec.gov.tw/api/file/6ee6906d-53d9-40b7-ae63-e6ec40089422.pdf#page=9 。 2026-12-04 复核中选会审定议事录可读文本，将完整候选人票数精确加总为部分有效票统计133919；原PDF截图服务不可用，其他投票概况仍待核。",
+      "partial_turnout": {
+        "status": "partial-derived-valid-from-candidate-totals",
+        "electorate": null,
+        "ballots": null,
+        "valid": 133919,
+        "invalid": null,
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
+        ],
+        "notes": "中选会审定议事录明确列出本场全部候选人票数；有效票为这些票数的精确加总，并非单独选举概况原表。选举人数、实际投票人数、无效票仍待原表；不作推算。",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
+          "values": [
+            55167,
+            45179,
+            33573
+          ],
+          "scope": "same election and official approved candidate returns"
+        }
+      }
     },
     {
       "id": "by:legislative:1998-01-24:新竹县:all",
@@ -24287,7 +24308,27 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "winner_source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
-      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。候选人姓名采用审定结果原文「陳濬全」。 补选史料列两人政党；第三届民代名录确认范振宗政党。陈濬全推荐政党为次级资料补录，原票数保留。 https://zh.wikipedia.org/wiki/新竹縣立法委員選舉區 https://www.ly.gov.tw/Pages/List.aspx?nodeid=858 其他届次官方同县候选人资料表补录：https://web.cec.gov.tw/api/file/4490ac9f-0c22-4a18-b352-22d1290b5575.pdf#page=3"
+      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。候选人姓名采用审定结果原文「陳濬全」。 补选史料列两人政党；第三届民代名录确认范振宗政党。陈濬全推荐政党为次级资料补录，原票数保留。 https://zh.wikipedia.org/wiki/新竹縣立法委員選舉區 https://www.ly.gov.tw/Pages/List.aspx?nodeid=858 其他届次官方同县候选人资料表补录：https://web.cec.gov.tw/api/file/4490ac9f-0c22-4a18-b352-22d1290b5575.pdf#page=3 2026-12-04 复核中选会审定议事录可读文本，将完整候选人票数精确加总为部分有效票统计180532；原PDF截图服务不可用，其他投票概况仍待核。",
+      "partial_turnout": {
+        "status": "partial-derived-valid-from-candidate-totals",
+        "electorate": null,
+        "ballots": null,
+        "valid": 180532,
+        "invalid": null,
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
+        ],
+        "notes": "中选会审定议事录明确列出本场全部候选人票数；有效票为这些票数的精确加总，并非单独选举概况原表。选举人数、实际投票人数、无效票仍待原表；不作推算。",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
+          "values": [
+            96302,
+            84230
+          ],
+          "scope": "same election and official approved candidate returns"
+        }
+      }
     },
     {
       "id": "by:legislative:1997-11-29:嘉义市:all",
@@ -24341,7 +24382,27 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
       "winner_source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
-      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 补选史料明确两党对决；性别由中选会同一选区其他届次候选人记录核对。号次仍待查。 https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選 https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC"
+      "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 补选史料明确两党对决；性别由中选会同一选区其他届次候选人记录核对。号次仍待查。 https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選 https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC 2026-12-04 复核中选会审定议事录可读文本，将完整候选人票数精确加总为部分有效票统计114417；原PDF截图服务不可用，其他投票概况仍待核。",
+      "partial_turnout": {
+        "status": "partial-derived-valid-from-candidate-totals",
+        "electorate": null,
+        "ballots": null,
+        "valid": 114417,
+        "invalid": null,
+        "sources": [
+          "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+        ],
+        "notes": "中选会审定议事录明确列出本场全部候选人票数；有效票为这些票数的精确加总，并非单独选举概况原表。选举人数、实际投票人数、无效票仍待原表；不作推算。",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+          "values": [
+            63801,
+            50616
+          ],
+          "scope": "same election and official approved candidate returns"
+        }
+      }
     },
     {
       "id": "by:mayor:1997-03-15:桃園县:all",
