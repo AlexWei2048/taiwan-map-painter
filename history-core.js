@@ -534,7 +534,9 @@
   }
   if(!total)return [];
   if(other)segments.push({entry:null,votes:other});
-  return segments.filter(s=>s.votes>0).map(s=>({...s,share:100*s.votes/total})).sort((a,b)=>compareChartParties(a.entry?.party,b.entry?.party)||b.votes-a.votes);
+  return segments.filter(s=>s.votes>0).map(s=>({...s,share:100*s.votes/total}))
+   // The unlisted-vote remainder is not a party; keep it after the ordered parties.
+   .sort((a,b)=>Number(!a.entry)-Number(!b.entry)||compareChartParties(a.entry?.party,b.entry?.party)||b.votes-a.votes);
  }
  function resultLegendLabel(entry,share,unit=''){
   const name=entry.name?entry.name+'｜'+entry.party:entry.party;
