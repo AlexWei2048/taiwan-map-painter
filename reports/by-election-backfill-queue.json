@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
-  "sourceUpdated": "2026-12-04",
-  "taskCount": 89,
+  "sourceUpdated": "2026-12-05",
+  "taskCount": 90,
   "affectedContests": 63,
   "byOffice": {
     "township": 39,
     "council": 30,
-    "legislative": 13,
+    "legislative": 14,
     "mayor": 7
   },
   "byYear": {
@@ -22,7 +22,7 @@
     "1995": 4,
     "1996": 2,
     "1997": 5,
-    "1998": 6,
+    "1998": 7,
     "1999": 7,
     "2000": 3,
     "2003": 3,
@@ -42,14 +42,14 @@
     "turnout": 10,
     "town": 13,
     "gender": 6,
-    "party": 11,
+    "party": 12,
     "number": 3
   },
   "byPriority": {
     "1": 37,
     "2": 19,
     "3": 13,
-    "4": 20
+    "4": 21
   },
   "catalog": {
     "universe": "unknown",
@@ -109,9 +109,9 @@
     },
     "sourceReviewPending": 9,
     "partialRoster": {
-      "contests": 25,
-      "candidates": 99,
-      "knownWinners": 48,
+      "contests": 26,
+      "candidates": 100,
+      "knownWinners": 49,
       "completeRosters": 11
     },
     "partialTurnoutContests": 9,
@@ -133,10 +133,10 @@
       "expected": 423
     },
     "party": {
-      "checked": 393,
+      "checked": 391,
       "expected": 423
     },
-    "pendingTasks": 89
+    "pendingTasks": 90
   },
   "offices": {
     "legislative": {
@@ -179,10 +179,10 @@
         "expected": 108
       },
       "party": {
-        "checked": 108,
+        "checked": 106,
         "expected": 108
       },
-      "pendingTasks": 13
+      "pendingTasks": 14
     },
     "mayor": {
       "known": 9,
@@ -245,9 +245,9 @@
       },
       "sourceReviewPending": 1,
       "partialRoster": {
-        "contests": 10,
-        "candidates": 70,
-        "knownWinners": 34,
+        "contests": 11,
+        "candidates": 71,
+        "knownWinners": 35,
         "completeRosters": 7
       },
       "partialTurnoutContests": 1,
@@ -1025,7 +1025,18 @@
       "priority": 1,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=2",
-      "research": null,
+      "research": {
+        "date": "2026-12-05",
+        "state": "pending",
+        "findings": "花莲县议会第10届第3次定期大会原件第6页明确第8选区补选新当选者为田定芳；第7页县长致词称田定芳先生，独立宣誓栏再次列明姓名；同乡教会沿革载「田定芳弟兄」。典礼于1983-05-06举行，投票日仍为选委会大事纪记载的1983-03-26。未见完整票表、号次、正式推荐、投票统计或选区范围；居住地不等于选区范围。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=2",
+          "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-10-03/024c-10-03-0028.jpg",
+          "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-10-03/024c-10-03-0029.jpg",
+          "https://www.pct.org.tw/ChurchHistory.aspx?strOrgNo=C18006"
+        ],
+        "acceptance": "需取得当届所有候选人及票表和选区原件，保留其余字段缺口。"
+      },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {
@@ -1981,6 +1992,32 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
+      "taskId": "by:legislative:1998-01-24:基隆市:all#party",
+      "nature": "by-election",
+      "contestId": "by:legislative:1998-01-24:基隆市:all",
+      "year": 1998,
+      "date": "1998-01-24",
+      "office": "legislative",
+      "county": "基隆市",
+      "district": "基隆市",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
+      "research": {
+        "date": "2026-12-05",
+        "state": "pending",
+        "findings": "补选专条明确记载程惠卿获民进党提名、李彌获新党提名；同期民进党中常会辅选决议及中央社新闻索引、相邻届次票表相符。现按次级交叉资料填入政党字段，并保留原件待核；不视为当届正式推荐书核验。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/1998年基隆市選舉區立法委員缺額補選",
+          "https://www.dpp.org.tw/content_print/media/3821",
+          "https://groups.google.com/g/cna.today/c/sgoWI2S5pRk"
+        ],
+        "acceptance": "字段已暂补，待取得当届正式推荐清册后才能关闭证据任务。"
+      },
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
       "taskId": "by:legislative:1998-01-24:新竹县:all#number",
       "nature": "by-election",
       "contestId": "by:legislative:1998-01-24:新竹县:all",
@@ -2231,21 +2268,6 @@
           "https://n.yam.com/Article/20180803806738"
         ],
         "acceptance": "已逐人核对性别来源；仍保留当届正式推荐及其他独立任务。"
-      },
-      "state": "not_in_current_audit_needs_acceptance"
-    },
-    {
-      "taskId": "by:legislative:1998-01-24:基隆市:all#party",
-      "research": {
-        "date": "2026-12-05",
-        "state": "pending",
-        "findings": "补选专条明确记载程惠卿获民进党提名、李彌获新党提名；同期民进党中常会辅选决议及中央社新闻索引、相邻届次票表相符。现按次级交叉资料填入政党字段，并保留原件待核；不视为当届正式推荐书核验。",
-        "sources": [
-          "https://zh.wikipedia.org/wiki/1998年基隆市選舉區立法委員缺額補選",
-          "https://www.dpp.org.tw/content_print/media/3821",
-          "https://groups.google.com/g/cna.today/c/sgoWI2S5pRk"
-        ],
-        "acceptance": "字段已暂补，待取得当届正式推荐清册后才能关闭证据任务。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
