@@ -1,5 +1,5 @@
 'use strict';
-/* 1994 governor: data validation and shared geometry adapter. Not yet enabled in the public election selector. */
+/* 1994 governor: data validation and shared geometry adapter. Integration branch: reuse historical map and legal contest data. */
 (function(root){
 const api=(function createGovernorAPI(root){
  'use strict';
