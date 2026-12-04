@@ -163,8 +163,12 @@
   if(history2026Snapshot)return history2026Snapshot;
   if(!history2026Pending){
    const pending=(async()=>{
-    const bytes=await fetchOfficial2026(manifest.file+'?v='+manifest.sha256,'reload','arrayBuffer',60000);
-    const shard=await HistoryCore.decodeOfficial2026(bytes,manifest,candidateDatabase,window.crypto);
+    const [bytes,notices]=await Promise.all([
+     fetchOfficial2026(manifest.file+'?v='+manifest.sha256,'reload','arrayBuffer',60000),
+     fetchOfficial2026('assets/history-2026-winner-notices.json?v=20261204-winner-notices1','no-store','json',8000).catch(()=>null)
+    ]);
+    let shard=await HistoryCore.decodeOfficial2026(bytes,manifest,candidateDatabase,window.crypto);
+    if(notices)try{shard=HistoryCore.attach2026WinnerNotices(shard,notices)}catch(error){console.warn('2026正式当选公告尚未通过核对',error.message)}
     if(history2026Manifest?.sha256!==manifest.sha256)throw Error('正式结果版本已更新，请重新载入');
     history2026Snapshot=shard;return shard;
    })();
@@ -1340,7 +1344,17 @@
   if(legislativeMode)el('historyBoundaryNote').textContent=legislativePartyTownView()?'政党票票数均为当届乡镇市区的实际统计值，完整对账至县市与全区；2008及2012年的行政区名称遵循当届，轮廓采用对应现行乡镇市区图形，并不保证还原每一处历史边界。':legislativeYear===1992?(legislativeBallot==='regional'?'1992年区域选区主要按政大当届乡镇归属显示，轮廓采用现行底图近似。金门选区范围依据当届选举公报，马祖乡镇归属依据当年报纸，图形仍为近似边界。':'1992年少数民族民代地方票数来自政大逐乡镇档案。行政区名称沿用资料库，部分名称为后来升格后的用法。'):legislativeYear<2008?'1995—2004年区域选区按当届选区归属重建，使用现行乡镇市区轮廓近似绘制；县市内部分界或旧村里界线可能不精确，点选选区可查看具体说明。':legislativeYear>=2008&&legislativeYear<2020?
    '2008—2016年立法机构区域选区依当届归属显示；2020年调整的台中、台南、高雄、新竹县、屏东按当届乡镇市区选区资料重建。村里内部划分缺少可核历史界线时仅近似展示。':
    '历史选区按当届县市、乡镇市区归属重建；底图几何使用现行行政区近似，无法精确还原的旧里界不作推算。';
-  else if(localYear===2026)el('historyBoundaryNote').textContent='2026年'+(snapshotData?.publicationStatus==='certified'?'正式公告结果':'官方开票结果（尚未正式公告）')+'；预测与官方结果分开保存。未核实的乡镇得票不推算。';
+  else if(localYear===2026){
+   const note=el('historyBoundaryNote'),coverage=HistoryCore.official2026WinnerNoticeSummary(snapshotData,kind,county);
+   note.textContent=snapshotData?.publicationStatus==='certified'?'2026年正式公告结果。':'2026年官方开票结果。';
+   if(coverage){
+    note.append(' 当选人及其得票已凭正式公告核对 '+coverage.count+'/'+coverage.total+' 个选区；公告未列的票数仍沿用开票统计。');
+    for(const n of coverage.notices){
+     const a=document.createElement('a');a.href=n.articleUrl;a.target='_blank';a.rel='noopener noreferrer';a.textContent=n.county+'公告';note.append(' ',a);
+    }
+   }else if(snapshotData?.publicationStatus!=='certified')note.append(' 尚未核对该范围的正式当选公告。');
+   note.append(' 预测数据单独保存，未核实的乡镇得票不推算。');
+  }
   else if(!presidentialMode&&localGeometry){
    const cycle=snapshotData?.cycleYears&&yearLabel().includes('/')?'按选举批次合并显示，各地实际投票日期见选区结果。':'按实际投票年显示。';
    const scope=partialTownship()?snapshotData.elections.find(e=>e.office==='township'):null;
@@ -1528,6 +1542,18 @@
    '应选 '+district.seats+' 席 · 妇保 '+(sharedWomenText(district.womenReservedGroup)||(district.womenReserved==null?'暂无资料':district.womenReserved+' 席'))+' · 有效票 '+rows.reduce((n,r)=>n+r.votes,0).toLocaleString('zh-CN'):
    (legislativeMode?(partyBallotDialog?'本地区政党得票与得票率':legislativeBallot==='regional'&&legislativeYear<2008&&!regionalLegislativeTownView()?'本届多席选区的当选者与得票':'本地区候选人得票及选举结果'):mayorTownView()?'本地区得票':presidentialMode?'当地候选人得票与全台当选标记':actualYear+'年得票与当选结果');
   if(rows.length)el('historyDialogMessage').append(' · '+rows.length+(partyBallotDialog?' 个政党':' 位候选人')+' · 按得票数排序');
+  if(actualYear==='2026'&&!presidentialMode&&!legislativeMode&&!councilTownView()){
+   const noticeContest=contest||snapshotData?.contests.find(c=>c.election_id==='2026-'+kind&&c.county_name===f.county&&(
+    kind==='mayor'&&!mayorTownView()||kind==='township'&&c.district_name===f.name||
+    kind==='council'&&c.contest_id===district?.id));
+   const summary=HistoryCore.official2026WinnerNoticeSummary(snapshotData,kind,f.county);
+   const notice=summary?.notices.find(n=>n.winners.some(w=>w.contestId===noticeContest?.contest_id));
+   const winner=notice?.winners.find(w=>w.contestId===noticeContest?.contest_id);
+   if(winner){
+    const a=document.createElement('a');a.href=notice.pdfUrl+'#page='+winner.page;a.target='_blank';a.rel='noopener noreferrer';a.textContent='正式当选公告';
+    el('historyDialogMessage').append(' · 当选人及其得票已经正式公告核对：',a,'；其他票数以开票统计为准。');
+   }
+  }
   if(snapshotData?.cycleYears||partialTownship()){
    if(contest?.election_date)el('historyDialogMessage').append(' · 投票日期 '+contest.election_date);
    if(contest?.source_url)appendContestSource(contest);

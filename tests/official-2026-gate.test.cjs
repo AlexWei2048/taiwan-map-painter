@@ -84,3 +84,34 @@ test('2026 partial official town electorates do not invent turnout',()=>{
  assert.equal(Core.validateOfficial2026(snapshot,manifest,directory),snapshot);
  snapshot.townProfiles[0].station_count=23;assert.throws(()=>Core.validateOfficial2026(snapshot,manifest,directory),/乡镇部分统计/);
  });
+
+test('signed winner notices are scoped to their actual county, office and candidate',()=>{
+ const {snapshot,manifest,directory}=fixture();
+ const winner=snapshot.candidacies.find(w=>w.candidate_id==='township1');winner.gender='女';
+ const notice={office:'township',county:'甲县',date:'2026-12-04',documentNumber:'甲選一字第11531503021號',articleUrl:'https://web.cec.gov.tw/ptec/article/66566',pdfUrl:'https://web.cec.gov.tw/api/file/6dbd220d-4331-457b-9f6d-81779e4915a5.pdf',sha256:'a'.repeat(64),winners:[{contestId:'township',candidateId:'township1',name:'候选人1',gender:'女',party:'甲党',votes:60,page:1}]};
+ snapshot.provenance={winnerNotices:[notice]};
+ assert.equal(Core.validateOfficial2026(snapshot,manifest,directory),snapshot);
+ assert.equal(snapshot.publicationStatus,'provisional');
+ assert.deepEqual(Core.official2026WinnerNoticeSummary(snapshot,'township','甲县'),{notices:[notice],count:1,total:1});
+ assert.equal(Core.official2026WinnerNoticeSummary(snapshot,'township','乙县'),null);
+ assert.equal(Core.official2026WinnerNoticeSummary(snapshot,'mayor','甲县'),null);
+ for(const mutate of [n=>{n.office='mayor'},n=>{n.county='丙县'},n=>{n.date='2026-11-28'},n=>{n.winners[0].votes++},n=>{n.winners[0].candidateId='township2'},n=>{n.winners[0].name='其他人'},n=>{n.winners[0].page=0},n=>{n.pdfUrl='https://example.invalid/test.pdf'},n=>{n.winners.push(n.winners[0])}]){
+  const copy=structuredClone(snapshot);mutate(copy.provenance.winnerNotices[0]);assert.throws(()=>Core.validateOfficial2026(copy,manifest,directory),/当选公告/);
+ }
+});
+
+test('checked-in signed notices attach to the current main vote snapshot without changing it',()=>{
+ const snapshot=require('../assets/history-2026.json');
+ const archive=require('../assets/history-2026-winner-notices.json');
+ const after=Core.attach2026WinnerNotices(snapshot,archive);
+ assert.equal(snapshot.provenance.winnerNotices,undefined);
+ assert.equal(after.rows,snapshot.rows);
+ assert.equal(after.contests,snapshot.contests);
+ assert.equal(after.candidacies,snapshot.candidacies);
+ assert.equal(after.publicationStatus,'provisional');
+ for(const [county,count] of [['屏东县',33],['台东县',16],['桃园市',1],['',50]]){
+  const summary=Core.official2026WinnerNoticeSummary(after,'township',county);
+  assert.equal(summary.count,count);
+  assert.equal(summary.total,county?count:204);
+ }
+});

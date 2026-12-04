@@ -333,6 +333,45 @@
   if(snapshot?.year!==2026)return '';
   return snapshot.publicationStatus==='certified'?'正式公告结果':snapshot.publicationStatus==='provisional'?'开票结果（尚待正式公告）':'';
  }
+ function official2026WinnerNoticeSummary(snapshot,office,county){
+  if(snapshot?.year!==2026||!Array.isArray(snapshot.provenance?.winnerNotices))return null;
+  const officeRows=snapshot.contests.filter(c=>c.election_id==='2026-'+office&&(!county||c.county_name===county));
+  const notices=snapshot.provenance.winnerNotices.filter(n=>n.office===office&&(!county||n.county===county));
+  return notices.length?{notices,count:new Set(notices.flatMap(n=>n.winners.map(w=>w.contestId))).size,total:officeRows.length}:null;
+ }
+ function winnerNoticeName(name){
+  return String(name??'').normalize('NFKC').replace(/\s/g,'').replace(/[‧.]/g,'·')
+   .replace(/’/g,"'").replace(/啓/g,'啟').replace(/吴/g,'吳');
+ }
+ function validateWinnerNotices2026(winnerNotices,contests,results,winners,fail){
+  if(!Array.isArray(winnerNotices))fail('当选公告格式错误');
+  const notes=new Set(),coveredContests=new Map(),certifiedWinners=new Set();
+  for(const n of winnerNotices){
+   if(!n||!['mayor','council','township'].includes(n.office)||typeof n.county!=='string'||!n.county||
+     !/^2026-12-(?:0[4-9]|[12][0-9]|3[01])$/.test(n.date)||typeof n.documentNumber!=='string'||!/字第115\d+號$/.test(n.documentNumber)||
+     !/^https:\/\/web\.cec\.gov\.tw\/[a-z]+\/article\/\d+$/.test(n.articleUrl)||
+     !/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]{36}\.pdf$/i.test(n.pdfUrl)||!/^[0-9a-f]{64}$/i.test(n.sha256)||
+     notes.has(n.documentNumber)||!Array.isArray(n.winners)||!n.winners.length)fail('当选公告来源无效');
+   notes.add(n.documentNumber);
+   for(const w of n.winners){
+    const c=contests.get(w?.contestId),r=results.get(w?.candidateId);
+    if(!c||c.election_id!=='2026-'+n.office||c.county_name!==n.county||!r?.elected_official||r.contest_id!==c.contest_id||
+      certifiedWinners.has(w.candidateId)||!Number.isSafeInteger(w.page)||w.page<1||r.votes!==w.votes||
+      !['男','女'].includes(w.gender)||r.gender!==w.gender||r.party_name!==w.party||
+      typeof w.name!=='string'||!w.name||winnerNoticeName(w.name)!==winnerNoticeName(r.candidate_name_official||r.candidate_name))fail('当选公告与候选人、票数或范围不一致');
+    certifiedWinners.add(w.candidateId);coveredContests.set(c.contest_id,(coveredContests.get(c.contest_id)||0)+1);
+   }
+  }
+  for(const [id,count] of coveredContests)if(winners.get(id)!==count)fail('当选公告未覆盖该选区全部当选人');
+ }
+ function attach2026WinnerNotices(snapshot,archive){
+  const fail=message=>{throw Error('2026结果校验失败：'+message)};
+  if(snapshot?.year!==2026||archive?.schemaVersion!==1||archive.year!==2026)fail('当选公告年份或版本错误');
+  const contests=new Map(snapshot.contests.map(c=>[c.contest_id,c])),results=new Map(snapshot.candidacies.map(c=>[c.candidate_id,c])),winners=new Map();
+  for(const c of snapshot.candidacies)if(c.elected_official)winners.set(c.contest_id,(winners.get(c.contest_id)||0)+1);
+  validateWinnerNotices2026(archive.winnerNotices,contests,results,winners,fail);
+  return {...snapshot,provenance:{...snapshot.provenance,winnerNotices:archive.winnerNotices}};
+ }
  function official2026Manifest(manifest,directory){
   return manifest?.schemaVersion===1&&manifest.year===2026&&manifest.status==='published'&&
    manifest.file==='assets/history-2026.json'&&['provisional','certified'].includes(manifest.resultStatus)&&
@@ -370,6 +409,7 @@
    if(c.ballots_cast!=null&&(c.ballots_cast<total||c.registered_voters!=null&&c.ballots_cast>c.registered_voters||c.invalid_votes!=null&&c.ballots_cast!==total+c.invalid_votes))fail('投票统计未对账');
    if(c.registered_voters!=null&&total>c.registered_voters)fail('有效票超过选举人数');
   }
+  if(shard.provenance?.winnerNotices!==undefined)validateWinnerNotices2026(shard.provenance.winnerNotices,contests,results,winners,fail);
   if(shard.countyElectorateProfiles!==undefined){
    if(!Array.isArray(shard.countyElectorateProfiles))fail('县市选举人数格式错误');
    const seen=new Set();
@@ -439,6 +479,6 @@
   if(hex!==manifest.sha256.toLowerCase())throw Error('2026正式结果文件校验值不一致，请重新载入');
   return validateOfficial2026(JSON.parse(new TextDecoder().decode(bytes)),manifest,directory);
  }
- const api={voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
