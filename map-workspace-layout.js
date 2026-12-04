@@ -54,6 +54,8 @@
   bindToggle(button);sync();return sync;
  }
  const syncAll=()=>{refresh();window.dispatchEvent(new Event('island-map-rail-change'))};
+ let lastLegendWidth=0,legendResizeFrame=0;
+ if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>{const width=rail.hidden?0:Math.round(rail.getBoundingClientRect().width);if(width===lastLegendWidth)return;lastLegendWidth=width;cancelAnimationFrame(legendResizeFrame);legendResizeFrame=requestAnimationFrame(()=>{if(window.History2022View?.active()&&!document.body.classList.contains('by-election-mode'))window.History2022View.refreshLegend?.();else if(typeof renderLegend==='function'&&!document.body.classList.contains('by-election-mode')&&typeof data!=='undefined'&&data)renderLegend()})}).observe(rail);
  wide.addEventListener('change',syncAll);desktop.addEventListener('change',syncAll);
  new MutationObserver(refresh).observe(document.body,{attributes:true,attributeFilter:['class']});
  if(index)new MutationObserver(refresh).observe(index,{attributes:true,attributeFilter:['hidden']});

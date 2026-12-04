@@ -2736,7 +2736,7 @@ function exportSvg(){
  }finally{exportNumberRows=null;exportLabelExpected=null}
 }
 
-function preparedExportSvg(){if(globalThis.HistoryByElection?.active())return globalThis.HistoryByElection.exportSource();const oldFilter=exportPanelFilter,oldLegend=state.legend.show,oldCouncilView=state.councilViewScope,oldLabels=state.labels,oldView=view&&{...view},oldBase=baseView&&{...baseView},oldScope=renderedMapScope;state.councilViewScope='all';exportPanelFilter=effectiveCouncilExportScope();if(exportPanelFilter==='all')exportPanelFilter='';state.legend.show=true;state.labels=true;try{view=null;baseView=null;render();return exportSvg()}finally{exportPanelFilter=oldFilter;state.legend.show=oldLegend;state.councilViewScope=oldCouncilView;state.labels=oldLabels;view=oldView;baseView=oldBase;renderedMapScope=oldScope;render()}}
+function preparedExportSvg(){if(globalThis.HistoryByElection?.active())return globalThis.HistoryByElection.exportSource();const oldFilter=exportPanelFilter,oldLegend=state.legend.show,oldCouncilView=state.councilViewScope,oldLabels=state.labels,oldView=view&&{...view},oldBase=baseView&&{...baseView},oldScope=renderedMapScope;state.councilViewScope='all';exportPanelFilter=effectiveCouncilExportScope();if(exportPanelFilter==='all')exportPanelFilter='';state.legend.show=true;state.labels=true;const oldLegendExport=window.IslandLegendExporting;window.IslandLegendExporting=true;try{view=null;baseView=null;render();return exportSvg()}finally{window.IslandLegendExporting=oldLegendExport;exportPanelFilter=oldFilter;state.legend.show=oldLegend;state.councilViewScope=oldCouncilView;state.labels=oldLabels;view=oldView;baseView=oldBase;renderedMapScope=oldScope;render()}}
 // Comparison frames share the real atlas renderer but never modify saved plans.
 if(comparisonEmbedded){
  const panel=$('historyControls');
@@ -3052,8 +3052,22 @@ function appendSeatLegendChart(root,entries,{x,y,width,height,font,expected,colo
  else g.append(txt('过半门槛待核',{x:cx,y:barY-font*.45,'text-anchor':'middle','font-size':font*.8,fill:'#68786e'}));
  root.append(g);
 }
+// Lay out side legends in CSS pixels instead of shrinking map-sized typography.
+function dockedLegendSize(){
+ if(typeof document==='undefined'||typeof window==='undefined'||!window.IslandMapLayout?.expanded()||document.body.classList.contains('comparison-embedded')||window.IslandLegendExporting)return null;
+ const rail=document.querySelector('#mapDataRail'),width=rail?.getBoundingClientRect().width;
+ return {width:width>100?Math.round(width):Math.round(Math.max(320,Math.min(400,window.innerWidth*.21))),font:Math.max(15,Math.min(22,Number(state.legend.fontSize)||12))};
+}
+function appendVoteLegendBar(root,segments,{x,y,width,font,color,label,attrs=()=>({}),caption='得票率'}){
+ if(!segments.length)return;
+ const group=svgEl('g',{'data-vote-composition':'','aria-label':caption+'，按已收录有效票计算'});
+ const text=svgEl('text',{x,y:y-font*.45,'font-size':font*.85,fill:'#526c60','font-weight':600});text.textContent=caption+(segments.some(s=>!s.entry)?'（灰色：其他得票）':'');group.append(text);
+ let pos=x;
+ for(const s of segments){const w=width*s.share/100,e=s.entry,seg=svgEl('rect',{x:pos,y,width:w,height:font*.86,fill:e?color(e):'#b4bcb8',stroke:'#fff','stroke-width':.5,'data-vote-share':s.share,'data-vote-count':s.votes,...(e?attrs(e):{})});const title=svgEl('title',{});title.textContent=(e?label(e):'其他候选人／政党')+'：'+s.share.toFixed(2)+'%';seg.append(title);group.append(seg);pos+=w;}
+ root.append(group);
+}
 function legendMetrics(entries=legendEntries()){
- const wide=isNationwide(),panelScale=identityPanelsActive()?2:1,font=state.legend.fontSize*(wide?1.4:1)*panelScale,width=Math.max((wide?350:280)*panelScale,legendRowGeometry(font).labelX+font*8+18),geometry=legendRowGeometry(font),labelX=geometry.labelX,gradient=state.fillMode==='gradient'||state.fillMode==='prediction'&&predictionUsesGradient();
+ const wide=isNationwide(),panelScale=identityPanelsActive()?2:1,dock=typeof dockedLegendSize==='function'?dockedLegendSize():null,font=dock?.font||state.legend.fontSize*(wide?1.4:1)*panelScale,width=dock?.width||Math.max((wide?350:280)*panelScale,legendRowGeometry(font).labelX+font*8+18),geometry=legendRowGeometry(font),labelX=geometry.labelX,gradient=state.fillMode==='gradient'||state.fillMode==='prediction'&&predictionUsesGradient();
  const totals=state.fillMode==='prediction'?counts():{};
  const predictionLabels=state.fillMode==='prediction'&&typeof predictionLegendPresentation==='function'?predictionLegendPresentation(entries):null;
  const rows=entries.map(p=>{const predictionLabel=Object.hasOwn(p,'legendSuffix')?p.name+p.legendSuffix:p.name+'（'+(totals[p.id]||0)+(typeof predictionLegendCountUnit==='function'?predictionLegendCountUnit():predictionUsesVoteDisplay()?'区':'席')+'）',lines=legendTextLines(state.fillMode==='prediction'?(predictionLabels?.get(p.id)||predictionLabel):p.name,width-labelX-18,font);return{p,lines,height:Math.max(geometry.rowHeight,lines.length*font*1.4+10)+(gradient?font*3.4:0)}});

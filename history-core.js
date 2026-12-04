@@ -522,6 +522,20 @@
   const parts=[...groups].filter(([,g])=>g.total>0).map(([key,g])=>(ballotLabels?(ballotLabels[key]||key)+' ':'')+(ballotLabels&&!g.participated?'—':(100*g.votes/g.total).toFixed(2)+'%'));
   return parts.length?parts.join('／'):'得票率暂无资料';
  }
+ // Assign each recorded valid vote once. Keep unlisted parties in the denominator.
+ function voteLegendComposition(rows,entries){
+  const segments=entries.map(e=>({entry:e,votes:0}));let total=0,other=0;
+  for(const r of rows||[]){
+   if(!Number.isFinite(r.votes)||r.votes<0)continue;
+   total+=r.votes;
+   const match=e=>e.party===r.party&&(!e.name||e.name===r.name&&(e.number==null||String(e.number)===String(r.number)));
+   const segment=segments.find(s=>s.entry.name&&match(s.entry))||segments.find(s=>!s.entry.name&&match(s.entry));
+   if(segment)segment.votes+=r.votes;else other+=r.votes;
+  }
+  if(!total)return [];
+  if(other)segments.push({entry:null,votes:other});
+  return segments.filter(s=>s.votes>0).map(s=>({...s,share:100*s.votes/total}));
+ }
  function resultLegendLabel(entry,share,unit=''){
   const name=entry.name?entry.name+'｜'+entry.party:entry.party;
   return name+(unit&&entry.count>0?'（'+entry.count+unit+'）':'')+'（'+share+'）';
@@ -561,6 +575,6 @@ function parliamentOrder(parties){
   const complete=Number.isSafeInteger(expected)&&expected>0&&known===expected;
   return {known,complete,majority:complete?Math.floor(expected/2)+1:null};
  }
- const api={parliamentPoints,parliamentOrder,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={voteLegendComposition,parliamentPoints,parliamentOrder,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);

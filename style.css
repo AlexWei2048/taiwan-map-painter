@@ -1387,7 +1387,7 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
  body:not(.comparison-embedded) .map-wheel-desktop{display:inline}
  body:not(.comparison-embedded) .map-wheel-mobile{display:none}
  body:not(.comparison-embedded) #mapWithKey.map-rail-open,
- body:not(.comparison-embedded) .by-election-map-layout.map-rail-open{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,19vw,340px);grid-template-rows:auto 1fr;align-items:start;gap:8px 14px}
+ body:not(.comparison-embedded) .by-election-map-layout.map-rail-open{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,21vw,400px);grid-template-rows:auto 1fr;align-items:start;gap:8px 14px}
  body:not(.comparison-embedded) #mapWithKey.map-rail-open>.canvas,
  body:not(.comparison-embedded) .by-election-map-layout.map-rail-open>.by-election-map{grid-column:1;grid-row:2;min-width:0}
  body:not(.comparison-embedded) .map-rail-open>.map-data-rail{grid-column:2;grid-row:2}
@@ -1443,3 +1443,12 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 .map-data-rail .history-overview-card.map-rail-separate{display:none!important}
 .map-data-rail .map-rail-more[hidden]{display:none!important}
 .map-data-rail .map-rail-more{margin-top:5px!important}
+
+/* Keep the rail legible at desktop zoom; SVG uses its own width. */
+.map-data-rail h3{font-size:16px}
+.map-rail-scope{font-size:13px;line-height:1.5}
+.map-data-rail .history-overview-card>span:not(.map-stat-track){font-size:13px}
+.map-data-rail .history-overview-card>small,.map-data-rail .map-rail-metric-note{font-size:12px}
+.map-data-rail .history-overview-card.map-rail-rate>strong{font-size:15px}
+.map-data-rail .map-rail-summary>button,.map-data-rail .map-rail-more{font-size:14px;min-height:34px}
+.map-rail-legend .regular-history-legend>svg{max-width:none}
