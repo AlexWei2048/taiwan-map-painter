@@ -4530,3 +4530,34 @@ test('Official 2026 winner notices identify only their matched geography and pre
  await original.waitFor();
  assert.equal(await original.getAttribute('href'),'https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf#page=2');
 });
+
+test('Governor 1994 uses shared map, single legal seat, overview and archive cutoff',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.locator('#categoryHistory').click();
+ await page.locator('#historyOffice').selectOption('governor');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'governor',year:1994}),{},{timeout:30000});
+ assert.equal(await page.locator('#historyYear').inputValue(),'1994');
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.evaluate(()=>History2022View.items().length),21);
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().contests.length),1);
+ assert.match(await page.locator('#scopeTitle').textContent(),/台湾省长/);
+ assert.doesNotMatch(await page.locator('#historyCounty option').allTextContents().then(x=>x.join('|')),/金门|连江|^台北市$/);
+ await page.locator('#historyViewCandidates').click();
+ assert.match(await page.locator('#historyResults').textContent(),/宋楚瑜/);
+ assert.doesNotMatch(await page.locator('#historyResults thead').textContent(),/正\/副/);
+ await page.locator('#historyViewOverview').click();
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===8405930);
+ await page.locator('#historyOverviewScope').selectOption('county');
+ await page.locator('#historyOverviewCounty').selectOption('台北县');
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===1564031);
+ await page.locator('#historyOverviewScope').selectOption('town');
+ await page.locator('#historyOverviewContest').selectOption('板桥市');
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===256392);
+ await page.locator('#historyCoverageOpen').click();
+ await page.waitForFunction(()=>document.querySelector('#historyCoverageMatrix [data-coverage-status="core"]'));
+ assert.equal(await page.locator('#historyCoverageOffice').inputValue(),'governor');
+ await page.locator('#historyCoverageDialog button[type=submit]').click();
+ await page.locator('#historyOffice').selectOption('president');
+ await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.snapshot().office==='president');
+ assert.equal(await page.locator('#historyYear').inputValue(),'2024');
+});

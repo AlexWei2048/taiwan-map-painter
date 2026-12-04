@@ -785,7 +785,7 @@
  }
  let trendLoading=null;
  function syncTrends(){
-  if(state.office==='governor'){root.HistoryTrendsUI?.close();const panel=el('historyTrendsPanel');if(state.view==='trends'&&panel){const note=doc.createElement('p');note.className='data-help';note.textContent='台湾省长仅举行过1994年一次直接选举，不适用跨届趋势。请查看选举结果及概况。';panel.replaceChildren(note);}return}
+  if(state.office==='governor'){root.HistoryTrendsUI?.close();const panel=el('historyTrendsPanel');if(state.view==='trends'&&panel&&!root.HistoryObservation){const note=doc.createElement('p');note.className='data-help';note.textContent='台湾省长仅举行过1994年一次直接选举，不适用跨届趋势。请查看选举结果及概况。';panel.replaceChildren(note);}return}
   if(state.view!=='trends'||root.HistoryObservation&&root.HistoryObservation.tab()!=='trends'){root.HistoryTrendsUI?.close();return}
   if(root.HistoryTrendsUI){el('historyTrendModuleStatus')?.remove();root.HistoryTrendsUI.open(state);return}
   if(trendLoading)return;
