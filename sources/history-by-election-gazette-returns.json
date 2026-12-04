@@ -16810,7 +16810,7 @@
       "source_url": "https://web.cec.gov.tw/tyec/article/48111",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "补选实际投开票为2007-04-21，不是县志原载2007-04-22。第231次会议多段确认4月21日，4月24日仅为原议程所列当选公告日。按第231次会议提案（一）初次开票票数收录；第232次会议记重验时两人各减1票、9张有争议，不影响当选且原告撤诉，未见重行公告，不混用两个版本。执行业务报告载正式选举人数86,772、公布投票率34.27%。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。"
+      "source_notes": "补选实际投开票为2007-04-21，不是县志原载2007-04-22。第231次会议多段确认4月21日，4月24日仅为原议程所列当选公告日。按第231次会议提案（一）初次开票票数收录；第232次会议记重验时两人各减1票、9张有争议，不影响当选且原告撤诉，未见重行公告，不混用两个版本。执行业务报告载正式选举人数86,772、公布投票率34.27%。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：林丕章，2002及2005桃园县蘆竹乡议员同人资料明确列男，地方人物履历交叉确认。 仅补性别，非当届推荐证据。 2026-12-04 将已核全体候选人票数之和29411录入部分有效票统计，保留计算依据和原有缺项。"
     },
     "status": "district-results",
     "seats": 1,
@@ -16856,12 +16856,12 @@
     "result_source": "https://web.cec.gov.tw/tyec/article/11448",
     "candidate_source": "https://web.cec.gov.tw/tyec/article/11448",
     "turnout_source": "https://web.cec.gov.tw/tyec/article/11448",
-    "source_notes": "补选实际投开票为2007-04-21，不是县志原载2007-04-22。第231次会议多段确认4月21日，4月24日仅为原议程所列当选公告日。按第231次会议提案（一）初次开票票数收录；第232次会议记重验时两人各减1票、9张有争议，不影响当选且原告撤诉，未见重行公告，不混用两个版本。执行业务报告载正式选举人数86,772、公布投票率34.27%。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：林丕章，2002及2005桃园县蘆竹乡议员同人资料明确列男，地方人物履历交叉确认。 仅补性别，非当届推荐证据。",
+    "source_notes": "补选实际投开票为2007-04-21，不是县志原载2007-04-22。第231次会议多段确认4月21日，4月24日仅为原议程所列当选公告日。按第231次会议提案（一）初次开票票数收录；第232次会议记重验时两人各减1票、9张有争议，不影响当选且原告撤诉，未见重行公告，不混用两个版本。执行业务报告载正式选举人数86,772、公布投票率34.27%。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：林丕章，2002及2005桃园县蘆竹乡议员同人资料明确列男，地方人物履历交叉确认。 仅补性别，非当届推荐证据。 2026-12-04 将已核全体候选人票数之和29411录入部分有效票统计，保留计算依据和原有缺项。",
     "partial_turnout": {
-      "status": "official-electorate-rate-only",
+      "status": "partial-derived-valid-from-candidate-totals",
       "electorate": 86772,
       "ballots": null,
-      "valid": null,
+      "valid": 29411,
       "invalid": null,
       "reportedTurnoutPercent": 34.27,
       "sources": [
@@ -16871,7 +16871,17 @@
         "electorate": "第二組工作報告第1項",
         "rate": "第一組工作報告第1項"
       },
-      "notes": "同一份县选委会会议原件分段明载选举人数和已公布投票率；完整票券统计未取得。"
+      "notes": "同一份县选委会会议原件分段明载选举人数和已公布投票率；完整票券统计未取得。；既有第231次会议初次开票三人票数加总，非重验后数值；第232次会议争议保留。 有效票为候选人票数精确加总29411，非单独投票概况原表核实；投票人数、无效票仍空，不从投票率反推。",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://web.cec.gov.tw/tyec/article/11448",
+        "values": [
+          7504,
+          10973,
+          10934
+        ],
+        "scope": "same election and existing count version"
+      }
     },
     "official_return_evidence": {
       "priorContestId": "by:township:2007-04-22:桃園县:蘆竹鄉",
@@ -16931,7 +16941,7 @@
       "source_url": "https://web.cec.gov.tw/tyec/article/641",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "第229次会议提案（一）列全部四名候选人、号次、票数和当选人；第一组报告投票率53.24%，第二组工作报告正式公告选举人数41,134，取代第228次会议初统41,144（未作为正式数据入库）。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。"
+      "source_notes": "第229次会议提案（一）列全部四名候选人、号次、票数和当选人；第一组报告投票率53.24%，第二组工作报告正式公告选举人数41,134，取代第228次会议初统41,144（未作为正式数据入库）。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：吳宗憲，2018观音区官方公报列男及当地三届县议员经历，2002同乡县议员票表互证；公报可读文本已核，截图未取得。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：陳奕欽，2018官方当选公告及2014同地资料列男；2005县政府公报确认观音乡蓝埔村村长同名。官方PDF可读文本已核，截图未取得。 仅补性别，非当届推荐证据。 2026-12-04 将已核全体候选人票数之和21616录入部分有效票统计，保留计算依据和原有缺项。"
     },
     "status": "district-results",
     "seats": 1,
@@ -16989,12 +16999,12 @@
     "result_source": "https://web.cec.gov.tw/tyec/article/11430",
     "candidate_source": "https://web.cec.gov.tw/tyec/article/11430",
     "turnout_source": "https://web.cec.gov.tw/tyec/article/11430",
-    "source_notes": "第229次会议提案（一）列全部四名候选人、号次、票数和当选人；第一组报告投票率53.24%，第二组工作报告正式公告选举人数41,134，取代第228次会议初统41,144（未作为正式数据入库）。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：吳宗憲，2018观音区官方公报列男及当地三届县议员经历，2002同乡县议员票表互证；公报可读文本已核，截图未取得。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：陳奕欽，2018官方当选公告及2014同地资料列男；2005县政府公报确认观音乡蓝埔村村长同名。官方PDF可读文本已核，截图未取得。 仅补性别，非当届推荐证据。",
+    "source_notes": "第229次会议提案（一）列全部四名候选人、号次、票数和当选人；第一组报告投票率53.24%，第二组工作报告正式公告选举人数41,134，取代第228次会议初统41,144（未作为正式数据入库）。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：吳宗憲，2018观音区官方公报列男及当地三届县议员经历，2002同乡县议员票表互证；公报可读文本已核，截图未取得。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：陳奕欽，2018官方当选公告及2014同地资料列男；2005县政府公报确认观音乡蓝埔村村长同名。官方PDF可读文本已核，截图未取得。 仅补性别，非当届推荐证据。 2026-12-04 将已核全体候选人票数之和21616录入部分有效票统计，保留计算依据和原有缺项。",
     "partial_turnout": {
-      "status": "official-electorate-rate-only",
+      "status": "partial-derived-valid-from-candidate-totals",
       "electorate": 41134,
       "ballots": null,
-      "valid": null,
+      "valid": 21616,
       "invalid": null,
       "reportedTurnoutPercent": 53.24,
       "sources": [
@@ -17004,7 +17014,18 @@
         "electorate": "第二組工作報告第1項",
         "rate": "第一組工作報告第2項"
       },
-      "notes": "同一份县选委会会议原件分段明载选举人数和已公布投票率；完整票券统计未取得。"
+      "notes": "同一份县选委会会议原件分段明载选举人数和已公布投票率；完整票券统计未取得。；既有第229次会议提案（一）四人正式票数加总。 有效票为候选人票数精确加总21616，非单独投票概况原表核实；投票人数、无效票仍空，不从投票率反推。",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://web.cec.gov.tw/tyec/article/11430",
+        "values": [
+          8328,
+          467,
+          2632,
+          10189
+        ],
+        "scope": "same election and existing count version"
+      }
     },
     "official_return_evidence": {
       "contestId": "by:township:2007-02-10:桃園县:觀音鄉",
@@ -17327,7 +17348,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。"
+      "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。 2026-12-03补录论文表4-2明确的选举人数67148及官方会议确认的投票率40.01%；发出票数26865另记于部分统计说明，论文表格与正文相差20票，保留选委会已核票数，不倒推无效票。 2026-12-04 将已核全体候选人票数之和26245录入部分有效票统计，保留计算依据和原有缺项。"
     },
     "status": "district-results",
     "seats": 1,
@@ -17354,19 +17375,28 @@
     "turnout": null,
     "result_source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
     "winner_source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
-    "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。 2026-12-03补录论文表4-2明确的选举人数67148及官方会议确认的投票率40.01%；发出票数26865另记于部分统计说明，论文表格与正文相差20票，保留选委会已核票数，不倒推无效票。",
+    "source_notes": "苗栗县选委会第249次会议第4页（PDF第5页）原图核对：1号張淑芬12803票、2号陳永賢13442票当选，投票率40.01%，当选名单审定通过；两人性别由采用镇民政课数据的研究论文第110页交叉核验（https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=136）。两人个人党籍或派系不等同当届正式推荐，保留待核；选举人数、投票人数及无效票尚未取得，不由四舍五入的投票率倒推。 2026-12-03补录论文表4-2明确的选举人数67148及官方会议确认的投票率40.01%；发出票数26865另记于部分统计说明，论文表格与正文相差20票，保留选委会已核票数，不倒推无效票。 2026-12-04 将已核全体候选人票数之和26245录入部分有效票统计，保留计算依据和原有缺项。",
     "partial_turnout": {
       "electorate": 67148,
       "ballots": null,
-      "valid": null,
+      "valid": 26245,
       "invalid": null,
       "reportedTurnoutPercent": 40.01,
-      "status": "secondary-conflict-pending",
+      "status": "partial-derived-valid-from-candidate-totals",
       "sources": [
         "https://cloud.hakka.gov.tw/Attachment/1/91218903671.pdf#page=135",
         "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5"
       ],
-      "notes": "论文表4-2引用镇民政课数据，选举人数67148、发出票数26865；官方会议核实投票率40.01%及两人12803、13442票。论文表列第二人13422、正文13442，发出票数不等同实际投票数，故不填实际投票及无效票。"
+      "notes": "论文表4-2引用镇民政课数据，选举人数67148、发出票数26865；官方会议核实投票率40.01%及两人12803、13442票。论文表列第二人13422、正文13442，发出票数不等同实际投票数，故不填实际投票及无效票。；第249次会议PDF第4、5页两处正式票数一致；论文表与正文差20票，按会议票数加总。 有效票为候选人票数精确加总26245，非单独投票概况原表核实；投票人数、无效票仍空，不从投票率反推。",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
+        "values": [
+          12803,
+          13442
+        ],
+        "scope": "same election and existing count version"
+      }
     }
   },
   "by:township:2007-03-31:苗栗县:苑裡鎮": {
@@ -17383,7 +17413,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "苗栗县选委会第248次会议工作报告与第二案（PDF第7及10页、印刷第6及9页）均列三名候选人正式票数、号次、当选人林月珠及官方公布投票率53.94%。第249次会议确认2007-04-06苗县选一字第0960900360号公告当选名单。总有效票18,985是三位候选人票数加总；选举人数、投票人数、无效票及推荐政党原件仍缺，不能从四舍五入的投票率反推。林月珠性别沿用此前身份核验，另外两人性别待同人原件核实。"
+      "source_notes": "苗栗县选委会第248次会议工作报告与第二案（PDF第7及10页、印刷第6及9页）均列三名候选人正式票数、号次、当选人林月珠及官方公布投票率53.94%。第249次会议确认2007-04-06苗县选一字第0960900360号公告当选名单。总有效票18,985是三位候选人票数加总；选举人数、投票人数、无效票及推荐政党原件仍缺，不能从四舍五入的投票率反推。林月珠性别沿用此前身份核验，另外两人性别待同人原件核实。 2026-12-04 性别补核：葉益男，中选会苑里镇所属议员选区结果与2009年名录一致列男。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：洪木貴，1998及2002年同选区议员原始数据的转载列男、出生年一致；县议会名录确认苑里镇归属，2005同镇镇长参选记录互证。 仅补性别，非当届推荐证据。 2026-12-04 将已核全体候选人票数之和18985录入部分有效票统计，保留计算依据和原有缺项。"
     },
     "status": "district-results",
     "seats": 1,
@@ -17430,7 +17460,7 @@
     "turnout": null,
     "result_source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
     "candidate_source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=7",
-    "source_notes": "苗栗县选委会第248次会议工作报告与第二案（PDF第7及10页、印刷第6及9页）均列三名候选人正式票数、号次、当选人林月珠及官方公布投票率53.94%。第249次会议确认2007-04-06苗县选一字第0960900360号公告当选名单。总有效票18,985是三位候选人票数加总；选举人数、投票人数、无效票及推荐政党原件仍缺，不能从四舍五入的投票率反推。林月珠性别沿用此前身份核验，另外两人性别待同人原件核实。 2026-12-04 性别补核：葉益男，中选会苑里镇所属议员选区结果与2009年名录一致列男。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：洪木貴，1998及2002年同选区议员原始数据的转载列男、出生年一致；县议会名录确认苑里镇归属，2005同镇镇长参选记录互证。 仅补性别，非当届推荐证据。",
+    "source_notes": "苗栗县选委会第248次会议工作报告与第二案（PDF第7及10页、印刷第6及9页）均列三名候选人正式票数、号次、当选人林月珠及官方公布投票率53.94%。第249次会议确认2007-04-06苗县选一字第0960900360号公告当选名单。总有效票18,985是三位候选人票数加总；选举人数、投票人数、无效票及推荐政党原件仍缺，不能从四舍五入的投票率反推。林月珠性别沿用此前身份核验，另外两人性别待同人原件核实。 2026-12-04 性别补核：葉益男，中选会苑里镇所属议员选区结果与2009年名录一致列男。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：洪木貴，1998及2002年同选区议员原始数据的转载列男、出生年一致；县议会名录确认苑里镇归属，2005同镇镇长参选记录互证。 仅补性别，非当届推荐证据。 2026-12-04 将已核全体候选人票数之和18985录入部分有效票统计，保留计算依据和原有缺项。",
     "official_return_evidence": {
       "meeting": 248,
       "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
@@ -17442,6 +17472,28 @@
       "winnerNoticeNumber": "0960900360",
       "executedNoticeReference": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=3",
       "limitation": "第二案及工作报告为县选委会直接记载；选举结果清册及当选名单列为附件但未附在公开11页PDF。"
+    },
+    "partial_turnout": {
+      "electorate": null,
+      "ballots": null,
+      "invalid": null,
+      "reportedTurnoutPercent": 53.94,
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10"
+      ],
+      "valid": 18985,
+      "status": "partial-derived-valid-from-candidate-totals",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+        "values": [
+          4200,
+          8727,
+          6058
+        ],
+        "scope": "same election and existing count version"
+      },
+      "notes": "既有第248次会议PDF第7及10页同届正式三人票数加总；第249次确认当选公告。 有效票为候选人票数精确加总18985，非单独投票概况原表核实；投票人数、无效票仍空，不从投票率反推。"
     }
   },
   "by:township:2007-03-31:屏东县:滿州鄉": {
@@ -18422,6 +18474,290 @@
         "voteDateSourceSha256": "7a7ae8ab822d4ccf2144448b9b5dd016e8afd06b859544a6bff584736f8f7394",
         "termSourceSha256": "0e54fbecb6115716fd495da65b80649fc643666541cb4441c8a269ff31a9ac45",
         "assumedCandidateCount": false
+      }
+    }
+  },
+  "by:council:1982-09-18:新竹市:city-summary": {
+    "catalog": {
+      "id": "by:council:1982-09-18:新竹市:city-summary",
+      "office": "council",
+      "nature": "by-election",
+      "term": 1,
+      "date": "1982-09-18",
+      "county": "新竹市",
+      "district": "全市统计（分区待核）",
+      "districtNumber": null,
+      "electorate": "unknown",
+      "source_url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 7,
+      "subtype": "incorporation-supplementary",
+      "source_notes": "1982年升格后的第1届议会增额补选，与一般缺额补选及定期选举不同。统计仅为全市合计，不代表单一选区；候选人票表与历史选区范围待补。新竹市101年及108年统计年报数据吻合，已领未投10张不计入实投。 另据1982-10-08议会宣誓原件核实全部当选人；逐人票数、号次、推荐政党、性别和未当选候选人仍待独立原表。",
+      "citywide_summary": {
+        "electorate": 165315,
+        "ballots": 87046,
+        "valid": 85434,
+        "invalid": 1612,
+        "reportedTurnoutPercent": 52.65,
+        "scope": "citywide-only",
+        "sources": [
+          {
+            "source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F202009291400520.pdf&filedisplay=108%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&flag=doc#page=170",
+            "locator": "第108年统计年报表3-9，印刷页162–163（PDF 170–171），第1届补足差额选举；数据来源为新竹市选委会"
+          },
+          {
+            "source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=69",
+            "locator": "第101年统计年报表3-9，印刷页138–139（PDF 69–70），第1届补足差额选举"
+          }
+        ],
+        "candidateCounts": {
+          "candidates": 12,
+          "maleCandidates": 11,
+          "femaleCandidates": 1,
+          "elected": 7,
+          "maleElected": 6,
+          "femaleElected": 1
+        }
+      },
+      "winner_roster_evidence": {
+        "state": "full-winner-list-only",
+        "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+        "catalog": "https://htcc.digital.th.gov.tw/query.php?act=display&view=a0e6dd791dbb376a6c9ce6bf9bb7fb2a",
+        "archiveCode": "015z-01-01-020100-0199",
+        "page": 366,
+        "locator": "第1届第2次临时会，印刷第366页，第十二项宣誓第1款「補足差額選舉所選出議員」",
+        "sha256": "bd8018e2ec47732939bbcbd9a28d72a69d1f4bff4996904d9ac09c97963bb529",
+        "oathDate": "1982-10-08",
+        "names": [
+          "呂仁觀",
+          "鄭成光",
+          "洪金塗",
+          "魏秀珍",
+          "吳敬法",
+          "陳憲聰",
+          "方應臣"
+        ]
+      },
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": 12,
+        "notes": "原议事录的宣誓人共7人，与应补席数相符。依宣誓人栏确认当选；未收录一般出席名单。顺序不是号次或票数排名。",
+        "rows": [
+          {
+            "number": null,
+            "name": "呂仁觀",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "鄭成光",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "洪金塗",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "魏秀珍",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "吳敬法",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "陳憲聰",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          },
+          {
+            "number": null,
+            "name": "方應臣",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg",
+            "winnerSource": "https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg"
+          }
+        ]
+      }
+    }
+  },
+  "by:council:1982-09-18:嘉义市:city-summary": {
+    "catalog": {
+      "id": "by:council:1982-09-18:嘉义市:city-summary",
+      "office": "council",
+      "nature": "by-election",
+      "term": 1,
+      "date": "1982-09-18",
+      "county": "嘉义市",
+      "district": "全市统计（分区待核）",
+      "districtNumber": null,
+      "electorate": "unknown",
+      "source_url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 8,
+      "subtype": "incorporation-supplementary",
+      "source_notes": "1982年升格后的第1届议会增额补选，与一般缺额补选及定期选举不同。统计仅为全市合计，不代表单一选区；候选人票表与历史选区范围待补。市议会公布的65.5%仅为保留一位小数的投票率，不从中反推实投、有效或无效票。整届22人含14名转任议员，并非本场8名当选人。 另据1982-10-08议会宣誓原件核实全部当选人；逐人票数、号次、推荐政党、性别和未当选候选人仍待独立原表。",
+      "citywide_summary": {
+        "electorate": 145607,
+        "ballots": null,
+        "valid": null,
+        "invalid": null,
+        "reportedTurnoutPercent": 65.5,
+        "scope": "citywide-only",
+        "sources": [
+          {
+            "source": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=14",
+            "locator": "历届议员一览表第一届，第二段为增额补选选举人数和投票率"
+          },
+          {
+            "source": "https://journal.th.gov.tw/intro.php?council=cycc",
+            "locator": "嘉义市议会沿革第一段，确认补选日期及8席"
+          }
+        ],
+        "candidateCounts": null
+      },
+      "winner_roster_evidence": {
+        "state": "full-winner-list-only",
+        "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+        "catalog": "https://cycc.digital.th.gov.tw/query.php?act=display&view=c00be64d6ec52a7417a68dc679bae091",
+        "archiveCode": "021z-01-01-020100-0036",
+        "page": 3,
+        "locator": "第1届补足差额当选议员宣誓就职典礼临时会，印刷第3页单列「宣誓人」",
+        "sha256": "10dbe8c1dfff4afe71f981250cb4081ec4264aecfbebf6203359fa096f5febb5",
+        "oathDate": "1982-10-08",
+        "names": [
+          "張東坤",
+          "張榮藏",
+          "吳陳滿",
+          "鄭俊亨",
+          "蕭清玉",
+          "戴建三",
+          "呂博文",
+          "楊崇山"
+        ]
+      },
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "原议事录的宣誓人共8人，与应补席数相符。依宣誓人栏确认当选；未收录一般出席名单。顺序不是号次或票数排名。",
+        "rows": [
+          {
+            "number": null,
+            "name": "張東坤",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "張榮藏",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "吳陳滿",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "鄭俊亨",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "蕭清玉",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "戴建三",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "呂博文",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          },
+          {
+            "number": null,
+            "name": "楊崇山",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg",
+            "winnerSource": "https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg"
+          }
+        ]
       }
     }
   }

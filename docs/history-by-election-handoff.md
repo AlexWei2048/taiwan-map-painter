@@ -453,3 +453,14 @@
 - [新竹市政府《新竹市志》卷六《选举志下》](https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object)第1359–1361页复刻当届选务实录：第1360页四人号次、姓名、性别、党籍、票数及当选均与现有票数一致。第1351页与结果清册同写4号陳鈨雄；[国图大事记](https://tm.ncl.edu.tw/article?u=017_012_0000289455)写陳阮雄，以当届清册及抽签段为准。
 - 概况表选举人数172,962，116,259包含已领未投5张；实际投票116,254＝114,617有效＋1,637无效，与既有详细表一致。第1361页明确省选委会1984-06-30以七三省选三字第248号公告；未将市志叙述伪称直接公开的公告单件。
 - 票表和逐人性别升级为当届清册复刻核实，不重复录票、不改变投票统计。原表列「黨籍」，只作当届党籍显示，正式推荐另排任务，不用该栏提高推荐完整率。原件链接、印刷页码、SHA-256、四行对账见重建源。
+
+## 1982 年新竹、嘉义议员增额补选（2026-12-04）
+
+- [内政统计年报第72页](https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72)确认两市升格后于1982-09-18同日增额补选。新竹7席、嘉义8席均为补足差额，不是定期改选、重选或一般缺额补选。
+- 新竹市选委会数字见[108年统计年报表3-9](https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F202009291400520.pdf&filedisplay=108%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf&flag=doc#page=170)印刷页162–163；[101年年报同表](https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=69)印刷页138–139复核：165315名选民，实投87046（其中85434有效、1612无效），52.65%；12人参选、7人当选。10张已领未投排除。
+- [嘉义市议会第一届](https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=14)公布145607名选民、65.5%投票率及8席，实际投票张数不由百分比反推。整届22人包含14名转任议员，不能用来代替当届8人名单。
+- 两条均是全市统计，不假定单个选区、不套现行地图；两市正式候选人票表、旧选区边界及嘉义实投/有效/无效票继续查原始清册。
+
+- 新竹市当选名单：1982-10-08 [议会典礼档案015z-01-01-020100-0199](https://htcc.digital.th.gov.tw/query.php?act=display&view=a0e6dd791dbb376a6c9ce6bf9bb7fb2a)；[印刷第366页原图](https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg)。「宣誓人」逐字读出：呂仁觀、鄭成光、洪金塗、魏秀珍、吳敬法、陳憲聰、方應臣。此栏不同于出席名单；不是票表或号次。
+
+- 嘉义市当选名单：1982-10-08 [议会典礼档案021z-01-01-020100-0036](https://cycc.digital.th.gov.tw/query.php?act=display&view=c00be64d6ec52a7417a68dc679bae091)；[印刷第3页原图](https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg)。「宣誓人」逐字读出：張東坤、張榮藏、吳陳滿、鄭俊亨、蕭清玉、戴建三、呂博文、楊崇山。此栏不同于出席名单；不是票表或号次。
