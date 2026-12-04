@@ -185,7 +185,45 @@ function applyTaipei1989Bulletin(snapshot,out,b,normalize){
  }else throw Error('不支持的台北县1989公报选举类别');
  return out;
 }
- function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null){
+const kaohsiungMayor1989Path='sources/history-expansion/mayor-kaohsiung-1989-official.json';
+function adjudicateKaohsiungMayor1989(snapshot,b){
+ const region=snapshot.contests.find(c=>c.county==='高雄縣'),src=b.sources,proof=src?.townReturns,r=b.countySourceRuling,stats=b.countyStatistics;
+ const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=n=>Number.isSafeInteger(n)&&n>=0,keys=[...Object.keys(fields),'received_not_cast'];
+ const ok=x=>x&&keys.every(f=>safe(x[f]))&&x.valid_votes+x.invalid_votes===x.ballots_cast&&x.ballots_cast+x.received_not_cast<=x.registered_voters;
+ if(!region||region.candidates.length!==3||b.office!=='mayor'||b.date!=='1989-12-02'||b.county!=='高雄縣'||b.nature!=='regular'||b.scope!=='former-kaohsiung-county-only'||src?.roster?.pdfPage!==1||src.roster.printedPage!==313||src.roster.url!=='https://web.cec.gov.tw/api/file/7e022d25-1e04-4059-865e-162727e62489.pdf'||proof?.url!=='https://web.cec.gov.tw/api/file/85779386-78a9-47b7-8600-dbe003e677c9.pdf'||proof.pdfPages?.join()!=='1,2'||proof.printedPages?.join()!=='323,324'||[src.roster,proof].some(v=>!(/^[a-f0-9]{64}$/).test(v.sha256)))throw Error('高雄县1989县长原件范围错误');
+ if(!ok(stats)||r?.status!=='adjudicated'||r.pdfPage!==1||r.asPrinted!==146181||r.applied!==stats.ballots_cast||r.applied!==r.received-stats.received_not_cast||r.applied!==546181||stats.received_not_cast!==60||region.sourceVoteSum!==stats.valid_votes||b.towns?.length!==27||b.candidates?.length!==3)throw Error('高雄县1989县长总计裁定错误');
+ const towns=new Set(),names=['鳳山市','林園鄉','大寮鄉','大樹鄉','仁武鄉','大社鄉','鳥松鄉','岡山鎮','橋頭鄉','燕巢鄉','田寮鄉','阿蓮鄉','路竹鄉','湖內鄉','茄萣鄉','彌陀鄉','永安鄉','梓官鄉','旗山鎮','美濃鎮','六龜鄉','甲仙鄉','杉林鄉','內門鄉','茂林鄉','桃源鄉','三民鄉'];
+ for(const [i,t] of b.towns.entries()){
+  if(t.name!==names[i]||towns.has(t.name)||t.pdfPage!==1+Number(i>=10)||!ok(t.statistics)||t.votes?.length!==3||!t.votes.every(safe)||sum(t.votes,x=>x)!==t.statistics.valid_votes)throw Error('高雄县1989县长乡镇票表错误');
+  towns.add(t.name);
+ }
+ if(keys.some(f=>sum(b.towns,t=>t.statistics[f])!==stats[f]))throw Error('高雄县1989县长乡镇汇总不闭合');
+ const aliases={蔡明曜:'蔡明耀',余陳月英:'余陳月瑛'},expected=['蔡明耀','陳義秋','余陳月瑛'],matched=new Set();
+ const candidates=b.candidates.map((c,i)=>{
+  const ref=region.candidates.find(x=>x.name===c.secondaryName);
+  if(!ref||matched.has(ref)||c.name!==expected[i]||c.number!==i+1||(aliases[ref.name]??ref.name)!==c.name||c.votes!==ref.votes||c.votes!==sum(b.towns,t=>t.votes[i])||c.gender!==['男','男','女'][i]||c.nomination!==[null,'中國國民黨','民主進步黨'][i]||c.partyFieldBlank!==(i===0)||c.elected!==(i===2)||['number','gender','party','elected'].some(f=>ref[f]!=null&&ref[f]!==({number:c.number,gender:c.gender,party:c.nomination,elected:c.elected})[f]))throw Error('高雄县1989县长原件候选人错误');
+  matched.add(ref);
+  return {...ref,name:c.name,number:c.number,gender:c.gender,party:c.nomination,elected:c.elected};
+ });
+ const variants=(snapshot.conflicts||[]).filter(f=>f.county==='高雄縣'&&aliases[f.candidate]===f.otherName&&b.candidates.some(c=>c.secondaryName===f.candidate&&c.votes===f.votes));
+ if(variants.length!==2||new Set(variants.map(v=>v.candidate)).size!==2||Object.keys(fields).some(f=>region[f]!=null&&region[f]!==stats[f]))throw Error('高雄县1989县长既有异文或统计不符');
+ return {...snapshot,contests:snapshot.contests.map(c=>c===region?{...c,...stats,candidates}:c),conflicts:snapshot.conflicts.filter(x=>!variants.includes(x))};
+}
+function applyKaohsiungMayor1989Coverage(out,proof,normalize){
+ const county=out.counties.find(c=>c.county===countyKey(normalize('高雄縣'),1989));
+ if(!county)throw Error('高雄县1989县长完整度缺项');
+ for(const e of [county,out.all]){
+  if(e===county){if(e.status!=='conflict'){e.status='partial_verified';e.verificationStatus='partial';e.sourceState='archive_checked';}e.coverageNotes=e.coverageNotes.filter(n=>!['完整候选人名录及官方票表待核。','现有票表来自二手资料，票数合计不等同正式有效票；不根据得票高低擅自补当选标记。'].includes(n));}
+  e.towns=proof.towns.length;e.townRows=proof.towns.reduce((n,t)=>n+t.votes.length,0);
+  e.metrics.find(m=>m.label==='分乡镇票表').complete=e.towns;
+  if(e===county)e.metrics.find(m=>m.label==='分乡镇票表').total=e.towns;
+  e.metrics.push({group:'core',label:'原高雄县县长原件候选人票与当选',complete:proof.candidates.length,total:proof.candidates.length},{group:'statistics',label:'原高雄县县长乡镇四项投票统计',complete:e.towns,total:e.towns});
+  e.coverageNotes.push('原高雄县县长3名候选人票及当选由原清册核实，补齐27乡镇81笔得票及27组投票统计；蔡明耀、余陈月瑛两条原库姓名异文已裁定。县总计栏原印146,181，27乡合计、有效加无效、发出减已领未投均为546,181实投，保留原印差异。现任身份未补；不包含原高雄市。');
+  e.verificationReports.push(kaohsiungMayor1989Path);
+ }
+ return out;
+}
+ function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
  if(office==='provincial-council'){
   const p=snapshot.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -194,6 +232,7 @@ function applyTaipei1989Bulletin(snapshot,out,b,normalize){
   return {office,year,counties,all:{county:'全部地区',status:'partial',dataStatus:'partial',verificationStatus:'unverified',sourceState:'unverified',contests:0,candidates:0,towns:0,townRows:0,metrics:[metric('coverage','当届选区名录',0,null),metric('core','全省应选席次汇总',77,77),metric('identity','当选人名录',0,77),metric('statistics','全省四项投票统计',1,1),metric('geography','乡镇市区得票资料',0,null)],coverageNotes:['全省整体四项统计及77席取自二手历史统计；逐选区及逐人票表均待补，原始来源待核。','仅档案完整度，历史地图尚未开放。'],verificationReports:['sources/history-expansion/early-election-aggregate-staging.json']}};
  }
  if(office!=='mayor'||snapshot.year!==1989||snapshot.contests?.length!==21||new Set(snapshot.contests.map(c=>normalize(c.county))).size!==21)throw Error('1989县市长档案范围不符');
+ if(kaohsiungOriginal)snapshot=adjudicateKaohsiungMayor1989(snapshot,kaohsiungOriginal);
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
@@ -202,6 +241,7 @@ function applyTaipei1989Bulletin(snapshot,out,b,normalize){
  const counties=snapshot.contests.map(c=>entry(countyKey(normalize(c.county),year),[c]));
  for(const county of ['台北市','原高雄市','金门县','连江县'])counties.push({county,status:'na',dataStatus:'na',verificationStatus:'na',reason:'不在已确认的1989年21县市长定期选举范围内。'});
  const out={office,year,all:entry('全部地区',snapshot.contests,true),counties};
+ if(kaohsiungOriginal)applyKaohsiungMayor1989Coverage(out,kaohsiungOriginal,normalize);
  return taipeiBulletin?applyTaipei1989Bulletin(snapshot,out,taipeiBulletin,normalize):out;
 }
 const yilanProvincialPath='sources/history-expansion/provincial-council-yilan-1989-1998-official.json';
@@ -1108,7 +1148,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(!cache.has(key)){
    const p=(async()=>{
     if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t);}
-    if(year===1989&&office==='mayor'){const [r,t]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json());}
+    if(year===1989&&office==='mayor'){const [r,t,k]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json());}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official'].map(read));return earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm);}

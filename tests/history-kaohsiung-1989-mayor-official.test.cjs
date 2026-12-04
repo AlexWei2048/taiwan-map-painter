@@ -1,0 +1,38 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+const d=require('../sources/history-expansion/mayor-1989-secondary-staging.json'),t=require('../sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json'),proof=require('../sources/history-expansion/mayor-kaohsiung-1989-official.json');
+const report='sources/history-expansion/mayor-kaohsiung-1989-official.json',metric=(r,label)=>r.metrics.find(m=>m.label===label),run=a=>C.earlyLocalCoverage(d,'mayor',norm,t,a);
+test('1989 Kaohsiung County mayor fixes two identity variants and verifies 27 original town returns without enlarging the scope',()=>{
+ const before=run(),after=run(proof),county=after.counties.find(c=>c.county==='原高雄县');
+ assert.deepEqual([county.status,county.candidates,county.towns,county.townRows],['partial_verified',3,27,81]);
+ assert.equal(metric(county,'县市完整投票统计').complete,1);
+ assert.equal(metric(county,'正式当选人').complete,1);
+ assert.equal(metric(county,'推荐政党').complete,2);
+ assert.equal(metric(county,'号次').complete,3);
+ assert.equal(metric(county,'性别').complete,3);
+ assert.equal(metric(county,'现任身份').complete,0);
+ assert.deepEqual([metric(county,'分乡镇票表').complete,metric(county,'分乡镇票表').total],[27,27]);
+ assert.deepEqual([after.all.candidates,after.all.contests],[before.all.candidates,before.all.contests]);
+ assert.equal(after.all.verificationReports.includes(report),true);
+ assert.equal(after.counties.filter(c=>c.verificationReports?.includes(report)).length,1);
+ assert.equal(C.matrixEntry(after,'原高雄市',1989,'mayor').status,'na');
+ const taipei=after.counties.find(c=>c.county==='新北市／台北县');
+ assert.equal(metric(taipei,'正式当选人').complete,0);
+ assert.equal(metric(taipei,'号次').complete,6);
+ assert.ok(after.all.coverageNotes.some(n=>n.includes('146,181')&&n.includes('546,181')));
+ assert.equal(proof.towns.at(-1).name,'三民鄉');
+ assert.deepEqual(proof.candidates.map(c=>[c.name,c.secondaryName]),[['蔡明耀','蔡明曜'],['陳義秋','陳義秋'],['余陳月瑛','余陳月英']]);
+ assert.equal(proof.candidates[0].nomination,null);
+ assert.equal(d.contests.find(c=>c.county==='高雄縣').candidates[2].elected,null);
+});
+test('1989 Kaohsiung mayor proof guards literal print artifact, independent axes of reconciliation, and historical boundaries',()=>{
+ const rejected=(mutate,exp)=>{const x=structuredClone(proof);mutate(x);assert.throws(()=>run(x),exp)};
+ rejected(x=>x.countySourceRuling.asPrinted=546181,/总计裁定/);
+ rejected(x=>x.countySourceRuling.received=546181,/总计裁定/);
+ rejected(x=>x.towns[26].name='三民區',/乡镇票表/);
+ rejected(x=>x.towns[0].statistics.invalid_votes++,/乡镇票表/);
+ rejected(x=>x.towns[0].statistics.registered_voters++,/汇总不闭合/);
+ rejected(x=>{x.towns[0].votes[0]++;x.towns[0].votes[1]--;},/候选人错误/);
+ rejected(x=>x.candidates[0].secondaryName='蔡明耀',/候选人错误/);
+ rejected(x=>x.candidates[2].elected=false,/候选人错误/);
+});

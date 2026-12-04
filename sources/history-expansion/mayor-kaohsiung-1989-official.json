@@ -1,0 +1,78 @@
+{
+  "office": "mayor",
+  "date": "1989-12-02",
+  "county": "高雄縣",
+  "nature": "regular",
+  "scope": "former-kaohsiung-county-only",
+  "sources": {
+    "index": "https://web.cec.gov.tw/khec/article/12044",
+    "roster": {
+      "url": "https://web.cec.gov.tw/api/file/7e022d25-1e04-4059-865e-162727e62489.pdf",
+      "sha256": "bb21344b55b2d646fa0b9782e6242757c9ef528dc0d3c1c7de3c67d8f18d4d9c",
+      "pdfPage": 1,
+      "printedPage": 313
+    },
+    "townReturns": {
+      "url": "https://web.cec.gov.tw/api/file/85779386-78a9-47b7-8600-dbe003e677c9.pdf",
+      "sha256": "a762c8937cc271c8287f9c985533a8bf1e52f51082a17a5ad50ff121316705f6",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "printedPages": [
+        323,
+        324
+      ]
+    }
+  },
+  "candidates": [
+    {"number":1,"name":"蔡明耀","secondaryName":"蔡明曜","gender":"男","nomination":null,"partyFieldBlank":true,"votes":21359,"elected":false},
+    {"number":2,"name":"陳義秋","secondaryName":"陳義秋","gender":"男","nomination":"中國國民黨","partyFieldBlank":false,"votes":211690,"elected":false},
+    {"number":3,"name":"余陳月瑛","secondaryName":"余陳月英","gender":"女","nomination":"民主進步黨","partyFieldBlank":false,"votes":299713,"elected":true}
+  ],
+  "countyStatistics": {
+    "registered_voters": 688734,
+    "ballots_cast": 546181,
+    "valid_votes": 532762,
+    "invalid_votes": 13419,
+    "received_not_cast": 60
+  },
+  "countySourceRuling": {
+    "applied": 546181,
+    "asPrinted": 146181,
+    "received": 546241,
+    "pdfPage": 1,
+    "status": "adjudicated",
+    "basis": "县总计栏原印146181；27乡镇逐栏合计、县级有效票加无效票、县级发出票减已领未投，三者皆546181。保留印刷原值；不以发出数当实投。"
+  },
+  "towns": [
+    {"name":"鳳山市","pdfPage":1,"votes":[7236,56719,62821],"statistics":{"registered_voters":169869,"ballots_cast":129942,"valid_votes":126776,"invalid_votes":3166,"received_not_cast":11}},
+    {"name":"林園鄉","pdfPage":1,"votes":[817,8865,19050],"statistics":{"registered_voters":35726,"ballots_cast":29507,"valid_votes":28732,"invalid_votes":775,"received_not_cast":6}},
+    {"name":"大寮鄉","pdfPage":1,"votes":[1062,20137,23285],"statistics":{"registered_voters":56502,"ballots_cast":45473,"valid_votes":44484,"invalid_votes":989,"received_not_cast":16}},
+    {"name":"大樹鄉","pdfPage":1,"votes":[599,7447,14352],"statistics":{"registered_voters":27719,"ballots_cast":22878,"valid_votes":22398,"invalid_votes":480,"received_not_cast":3}},
+    {"name":"仁武鄉","pdfPage":1,"votes":[440,5861,9509],"statistics":{"registered_voters":20551,"ballots_cast":16254,"valid_votes":15810,"invalid_votes":444,"received_not_cast":0}},
+    {"name":"大社鄉","pdfPage":1,"votes":[671,3743,8170],"statistics":{"registered_voters":15851,"ballots_cast":12903,"valid_votes":12584,"invalid_votes":319,"received_not_cast":0}},
+    {"name":"鳥松鄉","pdfPage":1,"votes":[341,5368,7710],"statistics":{"registered_voters":17276,"ballots_cast":13696,"valid_votes":13419,"invalid_votes":277,"received_not_cast":0}},
+    {"name":"岡山鎮","pdfPage":1,"votes":[883,19842,20841],"statistics":{"registered_voters":52433,"ballots_cast":42517,"valid_votes":41566,"invalid_votes":951,"received_not_cast":2}},
+    {"name":"橋頭鄉","pdfPage":1,"votes":[366,5265,12866],"statistics":{"registered_voters":22789,"ballots_cast":18989,"valid_votes":18497,"invalid_votes":492,"received_not_cast":1}},
+    {"name":"燕巢鄉","pdfPage":1,"votes":[971,7859,8152],"statistics":{"registered_voters":21290,"ballots_cast":17560,"valid_votes":16982,"invalid_votes":578,"received_not_cast":1}},
+    {"name":"田寮鄉","pdfPage":2,"votes":[314,1575,3601],"statistics":{"registered_voters":7630,"ballots_cast":5641,"valid_votes":5490,"invalid_votes":151,"received_not_cast":0}},
+    {"name":"阿蓮鄉","pdfPage":2,"votes":[572,3820,9766],"statistics":{"registered_voters":17827,"ballots_cast":14498,"valid_votes":14158,"invalid_votes":340,"received_not_cast":1}},
+    {"name":"路竹鄉","pdfPage":2,"votes":[1025,9622,15221],"statistics":{"registered_voters":31097,"ballots_cast":26418,"valid_votes":25868,"invalid_votes":550,"received_not_cast":2}},
+    {"name":"湖內鄉","pdfPage":2,"votes":[275,4158,8288],"statistics":{"registered_voters":15912,"ballots_cast":13059,"valid_votes":12721,"invalid_votes":338,"received_not_cast":2}},
+    {"name":"茄萣鄉","pdfPage":2,"votes":[1407,6205,7357],"statistics":{"registered_voters":20215,"ballots_cast":15532,"valid_votes":14969,"invalid_votes":563,"received_not_cast":0}},
+    {"name":"彌陀鄉","pdfPage":2,"votes":[511,4243,6169],"statistics":{"registered_voters":13150,"ballots_cast":11205,"valid_votes":10923,"invalid_votes":282,"received_not_cast":3}},
+    {"name":"永安鄉","pdfPage":2,"votes":[280,1639,3787],"statistics":{"registered_voters":7156,"ballots_cast":5839,"valid_votes":5706,"invalid_votes":133,"received_not_cast":0}},
+    {"name":"梓官鄉","pdfPage":2,"votes":[474,6979,10405],"statistics":{"registered_voters":22185,"ballots_cast":18315,"valid_votes":17858,"invalid_votes":457,"received_not_cast":3}},
+    {"name":"旗山鎮","pdfPage":2,"votes":[1076,9340,14308],"statistics":{"registered_voters":32426,"ballots_cast":25338,"valid_votes":24724,"invalid_votes":614,"received_not_cast":0}},
+    {"name":"美濃鎮","pdfPage":2,"votes":[893,9455,16332],"statistics":{"registered_voters":35176,"ballots_cast":27271,"valid_votes":26680,"invalid_votes":591,"received_not_cast":0}},
+    {"name":"六龜鄉","pdfPage":2,"votes":[223,3033,4841],"statistics":{"registered_voters":12308,"ballots_cast":8380,"valid_votes":8097,"invalid_votes":283,"received_not_cast":0}},
+    {"name":"甲仙鄉","pdfPage":2,"votes":[77,2098,2348],"statistics":{"registered_voters":6175,"ballots_cast":4638,"valid_votes":4523,"invalid_votes":115,"received_not_cast":0}},
+    {"name":"杉林鄉","pdfPage":2,"votes":[245,2130,4251],"statistics":{"registered_voters":9708,"ballots_cast":6826,"valid_votes":6626,"invalid_votes":200,"received_not_cast":0}},
+    {"name":"內門鄉","pdfPage":2,"votes":[509,4345,4992],"statistics":{"registered_voters":12610,"ballots_cast":10067,"valid_votes":9846,"invalid_votes":221,"received_not_cast":0}},
+    {"name":"茂林鄉","pdfPage":2,"votes":[20,523,116],"statistics":{"registered_voters":1033,"ballots_cast":676,"valid_votes":659,"invalid_votes":17,"received_not_cast":0}},
+    {"name":"桃源鄉","pdfPage":2,"votes":[45,763,925],"statistics":{"registered_voters":2669,"ballots_cast":1781,"valid_votes":1733,"invalid_votes":48,"received_not_cast":9}},
+    {"name":"三民鄉","pdfPage":2,"votes":[27,656,250],"statistics":{"registered_voters":1451,"ballots_cast":978,"valid_votes":933,"invalid_votes":45,"received_not_cast":0}}
+  ],
+  "limits": "县名及乡镇使用选举当届口径；三民乡不是当时高雄市辖区。现任身份不以旧届当选推定；清册第1号党栏空白不作无党籍结论。"
+}
