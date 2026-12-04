@@ -126,6 +126,40 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  for(const county of ['台北市','原高雄市','金门县','连江县'])counties.push({county,status:'na',dataStatus:'na',verificationStatus:'na',reason:'不在已确认的1989年21县市长定期选举范围内。'});
  return {office,year,all:entry('全部地区',snapshot.contests,true),counties};
 }
+const yilanProvincialPath='sources/history-expansion/provincial-council-yilan-1989-1998-official.json';
+function validateYilanProvincialArchive(snapshot){
+ if(snapshot.office!=='provincial-council'||snapshot.cutoff!=='1987-07-15'||!Array.isArray(snapshot.records)||snapshot.records.length!==2)throw Error('宜兰省议员档案格式错误');
+ const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),dates=new Set(),expected={'1989-12-02':['regular',6,2],'1998-01-24':['by-election',2,1]};
+ for(const r of snapshot.records){
+  const e=expected[r.date];if(!e||dates.has(r.date)||r.nature!==e[0]||r.county!=='宜蘭縣'||r.candidates.length!==e[1]||r.seats!==e[2]||r.towns.length!==12||new Set(r.towns).size!==12||r.townVotes.length!==12||new Set(r.townVotes.map(t=>t.town)).size!==12||!r.townVotes.every(t=>r.towns.includes(t.town)))throw Error('宜兰省议员范围错误');dates.add(r.date);
+  const ids=new Set(r.candidates.map(c=>c.number));if(ids.size!==e[1]||r.candidates.some(c=>!valid(c.number)||!c.name||!c.party||!c.gender||!valid(c.votes)||typeof c.elected!=='boolean')||r.candidates.filter(c=>c.elected).length!==r.seats||sum(r.candidates,c=>c.votes)!==r.statistics.valid_votes)throw Error('宜兰省议员候选人票或席次错误');
+  for(const t of r.townVotes)if(t.votes.length!==ids.size||new Set(t.votes.map(v=>v.number)).size!==ids.size||t.votes.some(v=>!ids.has(v.number)||!valid(v.votes))||sum(t.votes,v=>v.votes)!==t.valid_votes)throw Error('宜兰省议员乡镇票错误');
+  for(const c of r.candidates)if(sum(r.townVotes,t=>t.votes.find(v=>v.number===c.number).votes)!==c.votes)throw Error('宜兰省议员逐人合计错误');
+ }
+ return snapshot.records;
+}
+function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,normalize=defaultNorm){
+ const out=provincialCouncil1989Coverage(snapshot,aggregate,normalize),r=validateYilanProvincialArchive(official).find(r=>r.nature==='regular'),c=snapshot.contests.find(c=>normalize(c.county)===normalize(r.county)&&c.electorate==='regional');
+ if(!c||c.sourceSeats!==r.seats||c.candidates.length!==r.candidates.length||c.statistics.valid_votes!==r.statistics.valid_votes||r.candidates.some(v=>!c.candidates.some(x=>x.number===v.number&&normalize(x.name)===normalize(v.name)&&x.votes===v.votes&&x.elected===v.elected)))throw Error('宜兰1989官方票表与既有选区不符');
+ const county=out.counties.find(x=>x.county===countyKey(normalize(r.county),1989));if(!county)throw Error('宜兰县完整度缺项');
+ for(const e of [out.all,county]){
+  e.towns=r.towns.length;e.townRows=r.townVotes.reduce((n,t)=>n+t.votes.length,0);
+  const m=e.metrics.find(m=>m.label==='分乡镇完整得票');m.complete=e.towns;m.total=e===county?e.towns:null;
+  e.metrics.push({group:'identity',label:'官方推荐政党及性别已核',complete:r.candidates.length,total:e.candidates},{group:'core',label:'官方候选人票及当选已核',complete:r.candidates.length,total:e.candidates});
+  e.coverageNotes.push('宜兰县官方清册确认6人推荐政党、性别、当选及12乡镇72条票；与既有县级票表完全一致。县级既有投票统计仍为二手来源，乡镇投票统计与现任身份待补。');
+  e.verificationReports.push(yilanProvincialPath);
+ }
+ return out;
+}
+function provincialCouncilByElectionCoverage(snapshot,normalize=defaultNorm){
+ const records=validateYilanProvincialArchive(snapshot).filter(r=>r.nature==='by-election').map(r=>({...r,id:[r.date,r.county,r.district].join('|'),office:'provincial-council',year:Number(r.date.slice(0,4)),tickets:'verified',town:'verified',sourceReview:'pending',archiveOnly:true}));
+ const metric=(group,label,complete,total)=>({group,label,complete,total});
+ function entry(rows,county){const cs=rows.flatMap(r=>r.candidates),towns=rows.flatMap(r=>r.townVotes);
+  return {county,byElection:true,assemblyArchive:true,provincialArchive:true,byRecords:rows,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'archive_checked',contests:rows.length,candidates:cs.length,townRows:towns.reduce((n,t)=>n+t.votes.length,0),towns:towns.length,metrics:[metric('coverage','已发现补选场次',rows.length,null),metric('core','官方候选人票表',rows.length,rows.length),metric('core','法定当选标记',cs.filter(c=>c.elected).length,rows.reduce((n,r)=>n+r.seats,0)),metric('identity','候选人号次、推荐政党及性别',cs.length,cs.length),metric('identity','当届现任身份',cs.filter(c=>c.incumbent!=null).length,cs.length),metric('statistics','完整投票统计',rows.filter(r=>Object.keys(fields).every(f=>valid(r.statistics[f]))).length,rows.length),metric('geography','乡镇候选人得票',towns.length,towns.length)],coverageNotes:['宜兰县1998年1月24日补选官方清册候选人票及12乡镇票逐项闭合；截图尚未取得，现任及投票人数、选举人数、无效票和乡镇投票统计待补。','仅已发现场次，不代表省议员补选目录完整；地图尚未开放。'],verificationReports:[yilanProvincialPath]};
+ }
+ const years=[...new Set(records.map(r=>r.year))].sort((a,b)=>a-b);
+ return {records,years,results:years.map(year=>{const rs=records.filter(r=>r.year===year);return {byElection:true,all:entry(rs,'全部地区'),counties:[...new Set(rs.map(r=>countyKey(normalize(r.county),year)))].map(county=>entry(rs.filter(r=>countyKey(normalize(r.county),year)===county),county))}})};
+}
 function assemblyByElectionCoverage(snapshot,normalize=defaultNorm){
  if(snapshot.office!=='national-assembly'||snapshot.nature!=='by-election'||!Array.isArray(snapshot.records))throw Error('代表补选档案格式错误');
  const metric=(group,label,complete,total)=>({group,label,complete,total}),sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),ids=new Set();
@@ -729,7 +763,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -765,8 +799,8 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
  const link=(label,href)=>{const a=element('a',label);a.href=href;return a};
  function syncNature(){
   const isBy=nature?.value==='by-election';
-  for(const office of ['president','governor','provincial-council']){const opt=select.querySelector('option[value="'+office+'"]');if(opt){opt.hidden=isBy;opt.disabled=isBy}}
-  if(isBy&&['president','governor','provincial-council'].includes(select.value))select.value='mayor';
+  for(const office of ['president','governor']){const opt=select.querySelector('option[value="'+office+'"]');if(opt){opt.hidden=isBy;opt.disabled=isBy}}
+  if(isBy&&['president','governor'].includes(select.value))select.value='mayor';
   const dataHelp=dialog.querySelector(':scope > p.data-help');
   if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市列出所选类别的所有已收录补选年份。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示“不适用”，不计入数据缺口；历史目录整体覆盖另行核查。':dataHelp.dataset.regularText;}
   const next=isBy?'by-election':'regular';
@@ -777,7 +811,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
    if(!byReport||!byMatrix)return;
    const {years:ys,results}=byMatrix;
    const selected=byReport.records.filter(r=>r.office===select.value);
-   status.textContent=(select.value==='national-assembly'?'已发现 ':'已确认 ')+selected.length+' 场（所有已收录年份）；无已知场次的单元格显示“不适用”；历史目录应有总量另行核查。点击单元格查看详情。';
+   status.textContent=(['national-assembly','provincial-council'].includes(select.value)?'已发现 ':'已确认 ')+selected.length+' 场（所有已收录年份）；无已知场次的单元格显示“不适用”；历史目录应有总量另行核查。点击单元格查看详情。';
    detail.replaceChildren();draw(select.value,ys,results,true);
   }
   function appendByElectionDetails(entry){
@@ -794,7 +828,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
       const wrap=element('div',undefined,'discovery-table-wrap');wrap.append(t);detail.append(wrap);}
      else detail.append(element('p','完整候选人票表待补。','data-help'));
      const sources=element('p');for(const [i,url] of r.sources.entries()){if(!/^https:\/\//.test(url))continue;const a=link('来源 '+(i+1),url);a.target='_blank';a.rel='noopener noreferrer';sources.append(a,'　');}detail.append(sources);
-     detail.append(element('p',r.verification.startsWith('official-votes-and-winners')?'官方得票及当选审定文本已核；其他字段仍待核。':r.candidates.length?'候选人资格有原始依据；得票与统计为次级来源。':'场次及范围为次级来源。','data-help'));
+     detail.append(element('p',entry.provincialArchive?'官方候选人及乡镇得票已核；投票概况及现任身份待核。':r.verification.startsWith('official-votes-and-winners')?'官方得票及当选审定文本已核；其他字段仍待核。':r.candidates.length?'候选人资格有原始依据；得票与统计为次级来源。':'场次及范围为次级来源。','data-help'));
     }return;
    }
    const table=element('table',undefined,'history-candidate-table'),head=element('thead'),tr=element('tr'),body=element('tbody');
@@ -818,6 +852,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
   lastMatrix=null;byReport=null;byMatrix=null;host.replaceChildren();detail.replaceChildren();
   status.textContent='正在检查补选档案…';
   try{
+   if(select.value==='provincial-council'){const response=await fetch(yilanProvincialPath,{cache:'no-cache'});if(!response.ok)throw Error('省议员补选档案读取失败');const archive=provincialCouncilByElectionCoverage(await response.json(),typeof simplify==='function'?simplify:defaultNorm);if(token!==request)return;byReport={records:archive.records};byMatrix=archive;drawByElection();return;}
    if(select.value==='national-assembly'){const response=await fetch('sources/history-expansion/national-assembly-by-elections-staging.json',{cache:'no-cache'});if(!response.ok)throw Error('代表补选档案读取失败');const archive=assemblyByElectionCoverage(await response.json(),typeof simplify==='function'?simplify:defaultNorm);if(token!==request)return;byReport={records:archive.records};byMatrix=archive;drawByElection();return;}
    const manifest=await root.HistoryLoader.loadByElectionData({refresh:reload});if(token!==request)return;
    byReport=root.HistoryByElectionCore.completeness(manifest);byMatrix=byElectionMatrix(byReport,manifest,select.value);
@@ -833,7 +868,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
-    if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging'].map(read));return provincialCouncil1989Coverage(d,p,typeof simplify==='function'?simplify:defaultNorm);}
+    if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm);}
     if(year===1989&&office==='mayor'){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
