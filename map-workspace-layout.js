@@ -8,6 +8,75 @@
  const root=$('mapWithKey'),index=$('mapNumberKey'),map=$('map'),legend=$('legend'),rail=create('aside','map-data-rail'),summary=create('section','map-rail-summary'),scope=create('p','map-rail-scope'),cards=$('historyOverviewCards'),cardHome=document.createComment('overview cards home'),detail=create('button','small-action','查看详细结果 ↓'),more=create('button','small-action map-rail-more','展开全部指标'),filterNotice=create('div','map-filter-notice'),clear=create('button','small-action','取消筛选');
  const legendSvg=document.createElementNS('http://www.w3.org/2000/svg','svg');legendSvg.id='mapRailLegend';legendSvg.setAttribute('role','group');legendSvg.setAttribute('aria-label','地图图例');
  rail.id='mapDataRail';rail.setAttribute('aria-label','地图数据栏');cards.before(cardHome);summary.append(create('h3','','选举概况'),scope,more,detail);rail.append(summary,filterNotice,legendSvg);root.append(rail);
+
+ // The split is a presentation preference only, independent of saved election plans.
+ const splitKey='island-map-rail-share-v1',splitters=new WeakMap();
+ let railShare=null;
+ try{const saved=localStorage.getItem(splitKey),value=Number(saved);if(saved!==null&&Number.isFinite(value)&&value>=0&&value<=1)railShare=value}catch{}
+ function splitBounds(wrapper){
+  const width=wrapper.clientWidth,available=Math.max(0,width-14);
+  const min=Math.min(280,width*.42),max=Math.max(min,Math.min(width*.65,available-380));
+  return {width,available,min,max};
+ }
+ function updateSplit(wrapper){
+  const entry=splitters.get(wrapper);if(!entry)return;
+  const {handle,side}=entry,open=wrapper.classList.contains('map-rail-open')&&allowed()&&!side.hidden;
+  handle.hidden=!open;
+  if(railShare===null)wrapper.style.removeProperty('--map-rail-width');
+  else wrapper.style.setProperty('--map-rail-width',(railShare*100)+'%');
+  if(!open){entry.finish();return}
+  const {width,available,min,max}=splitBounds(wrapper);if(!width)return;
+  const asMapPercent=right=>Math.round((available-right)/Math.max(1,available)*100);
+  const actual=side.getBoundingClientRect().width;
+  handle.setAttribute('aria-valuemin',String(asMapPercent(max)));
+  handle.setAttribute('aria-valuemax',String(asMapPercent(min)));
+  handle.setAttribute('aria-valuenow',String(asMapPercent(Math.min(max,Math.max(min,actual)))));
+  handle.setAttribute('aria-valuetext','地图 '+asMapPercent(actual)+'%，数据栏 '+Math.round(actual/Math.max(1,available)*100)+'%');
+ }
+ function saveSplit(){try{if(railShare===null)localStorage.removeItem(splitKey);else localStorage.setItem(splitKey,String(railShare))}catch{}}
+ function setRailWidth(wrapper,pixels){
+  const {width,min,max}=splitBounds(wrapper);if(!width)return;
+  railShare=Math.min(max,Math.max(min,pixels))/width;updateSplit(wrapper);
+ }
+ function mountSplitter(wrapper,side,mapId){
+  const handle=create('div','map-rail-splitter');handle.hidden=true;handle.tabIndex=0;
+  handle.setAttribute('role','separator');handle.setAttribute('aria-orientation','vertical');
+  handle.setAttribute('aria-label','调整地图与数据栏宽度');handle.setAttribute('aria-controls',mapId+' '+side.id);
+  handle.title='左右拖动调整宽度；双击恢复默认；也可使用方向键';
+  side.before(handle);
+  let pointer=null,frame=0,target=null,startX=0,startWidth=0;
+  const flush=()=>{frame=0;if(target!==null){setRailWidth(wrapper,target);target=null}};
+  function settled(){saveSplit();wrapper.dispatchEvent(new Event('island-map-split-settled'))}
+  function finish(){
+   if(pointer===null)return;
+   if(frame){cancelAnimationFrame(frame);flush()}
+   const id=pointer;pointer=null;wrapper.classList.remove('map-rail-resizing');
+   if(handle.hasPointerCapture(id))handle.releasePointerCapture(id);
+   settled();
+  }
+  handle.addEventListener('pointerdown',e=>{
+   if(e.button!==0||pointer!==null||handle.hidden)return;
+   e.preventDefault();handle.focus({preventScroll:true});pointer=e.pointerId;startX=e.clientX;startWidth=side.getBoundingClientRect().width;
+   handle.setPointerCapture(pointer);wrapper.classList.add('map-rail-resizing');
+  });
+  handle.addEventListener('pointermove',e=>{if(e.pointerId!==pointer)return;target=startWidth+startX-e.clientX;if(!frame)frame=requestAnimationFrame(flush)});
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])handle.addEventListener(event,e=>{if(e.pointerId===pointer)finish()});
+  function reset(){railShare=null;updateSplit(wrapper);settled()}
+  handle.addEventListener('dblclick',e=>{e.preventDefault();reset()});
+  handle.addEventListener('keydown',e=>{
+   if(handle.hidden)return;
+   const {min,max}=splitBounds(wrapper),current=side.getBoundingClientRect().width,step=e.shiftKey?80:24;
+   let next;
+   if(e.key==='ArrowLeft')next=current+step;else if(e.key==='ArrowRight')next=current-step;
+   else if(e.key==='Home')next=max;else if(e.key==='End')next=min;
+   else if(e.key==='Enter'){e.preventDefault();reset();return}else return;
+   e.preventDefault();setRailWidth(wrapper,next);settled();
+  });
+  splitters.set(wrapper,{handle,side,finish});updateSplit(wrapper);
+ }
+ window.addEventListener('resize',()=>{for(const wrapper of document.querySelectorAll('.map-rail-open'))updateSplit(wrapper)});
+
+ mountSplitter(root,rail,'canvas');
  const toggle=create('button','button quiet map-rail-toggle');toggle.type='button';toggle.setAttribute('aria-controls',rail.id);root.prepend(toggle);
  detail.type='button';detail.onclick=()=>{if(window.HistoryWorkspace?.selection().view!=='overview')$('historyViewOverview')?.click();$('historyResultSection')?.scrollIntoView({block:'start',behavior:'instant'})};
  more.type='button';more.setAttribute('aria-expanded','false');more.onclick=()=>{const open=summary.classList.toggle('map-rail-all-metrics');more.setAttribute('aria-expanded',String(open));more.textContent=open?'收起次要指标':'展开全部指标'};
@@ -22,7 +91,7 @@
  function configure(button,open,available){button.hidden=!available;button.textContent=open?'收起数据栏 ›':'‹ 展开数据栏';button.setAttribute('aria-expanded',String(open))}
  function refresh(){
   const historical=document.body.classList.contains('history-mode')&&!document.body.classList.contains('by-election-mode'),hasIndex=!!index&&!index.hidden,hasSummary=historical&&cards.dataset.hasOverview==='true'&&!$('canvas').classList.contains('history-loading'),frame=legend?.firstElementChild,box=frame?.localName==='rect'?['x','y','width','height'].map(k=>Number(frame.getAttribute(k))):null,hasLegend=!!box&&box.every(Number.isFinite)&&box[2]>0&&box[3]>0,available=allowed()&&(hasIndex||hasSummary||hasLegend)&&!document.body.classList.contains('analysis-mode')&&!document.body.classList.contains('by-election-mode'),open=available&&expanded();
-  summary.hidden=!hasSummary;const dock=open&&hasSummary;if(dock&&cards.parentElement!==summary)summary.insertBefore(cards,more);else if(!dock&&cards.parentElement!==cardHome.parentElement)cardHome.after(cards);configure(toggle,open,available);rail.hidden=!open;root.classList.toggle('map-rail-open',open);
+  summary.hidden=!hasSummary;const dock=open&&hasSummary;if(dock&&cards.parentElement!==summary)summary.insertBefore(cards,more);else if(!dock&&cards.parentElement!==cardHome.parentElement)cardHome.after(cards);configure(toggle,open,available);rail.hidden=!open;root.classList.toggle('map-rail-open',open);updateSplit(root);
   const parent=open?rail:root;if(index&&index.parentElement!==parent)parent.append(index);
   // Move the original legend group rather than duplicating SVG ids, party links or listeners.
   // Export explicitly clones #legend by id, so its native coordinates stay intact.
@@ -50,12 +119,15 @@
  map.addEventListener('dblclick',e=>{if(e.target.closest?.('[data-region],#legend,[data-label]'))return;const fitButton=$('fit');if(fitButton){e.preventDefault();fitButton.click()}});
  legend.addEventListener('click',filterFromLegend);legend.addEventListener('keydown',filterFromLegend);
  function attachBy(wrapper,side,button){
-  const sync=()=>{const open=expanded();wrapper.classList.toggle('map-rail-open',open);side.hidden=!open;configure(button,open,allowed())};
+  mountSplitter(wrapper,side,'byElectionMapWithKey');
+  const sync=()=>{const open=expanded();wrapper.classList.toggle('map-rail-open',open);side.hidden=!open;configure(button,open,allowed());updateSplit(wrapper)};
   bindToggle(button);sync();return sync;
  }
  const syncAll=()=>{refresh();window.dispatchEvent(new Event('island-map-rail-change'))};
  let lastLegendWidth=0,legendResizeFrame=0;
- if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>{const width=rail.hidden?0:Math.round(rail.getBoundingClientRect().width);if(width===lastLegendWidth)return;lastLegendWidth=width;cancelAnimationFrame(legendResizeFrame);legendResizeFrame=requestAnimationFrame(()=>{if(window.History2022View?.active()&&!document.body.classList.contains('by-election-mode'))window.History2022View.refreshLegend?.();else if(typeof renderLegend==='function'&&!document.body.classList.contains('by-election-mode')&&typeof data!=='undefined'&&data)renderLegend()})}).observe(rail);
+ function refreshRailLegend(){if(root.classList.contains('map-rail-resizing'))return;const width=rail.hidden?0:Math.round(rail.getBoundingClientRect().width);if(width===lastLegendWidth)return;lastLegendWidth=width;cancelAnimationFrame(legendResizeFrame);legendResizeFrame=requestAnimationFrame(()=>{if(window.History2022View?.active()&&!document.body.classList.contains('by-election-mode'))window.History2022View.refreshLegend?.();else if(typeof renderLegend==='function'&&!document.body.classList.contains('by-election-mode')&&typeof data!=='undefined'&&data)renderLegend()})}
+ if(typeof ResizeObserver!=='undefined')new ResizeObserver(refreshRailLegend).observe(rail);
+ root.addEventListener('island-map-split-settled',refreshRailLegend);
  wide.addEventListener('change',syncAll);desktop.addEventListener('change',syncAll);
  new MutationObserver(refresh).observe(document.body,{attributes:true,attributeFilter:['class']});
  if(index)new MutationObserver(refresh).observe(index,{attributes:true,attributeFilter:['hidden']});

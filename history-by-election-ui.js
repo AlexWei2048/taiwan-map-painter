@@ -611,7 +611,13 @@
   syncPartyFocus();renderedPanels=panels;graph=panels.length===work.length?panels[0]?.map||null:null;
   byAppearance=panels[0]?.appearance||null;syncBorderControls();mapAppearance();
   if(typeof ResizeObserver!=='undefined'){
-   mapResize?.disconnect();mapResize=new ResizeObserver(()=>{if(token!==drawToken||!host.isConnected)return;if(Math.abs(host.clientWidth-width)>10){mapResize.disconnect();drawMap(host,batch,selected,town,token);}});mapResize.observe(host);
+   mapResize?.disconnect();
+   const resize=()=>{if(token!==drawToken||!host.isConnected)return;
+    const layout=host.parentElement;
+    if(layout.classList.contains('map-rail-resizing')){layout.addEventListener('island-map-split-settled',resize,{once:true});return}
+    if(Math.abs(host.clientWidth-width)>10){mapResize.disconnect();drawMap(host,batch,selected,town,token);}
+   };
+   mapResize=new ResizeObserver(resize);mapResize.observe(host);
   }
  }
  function syncPartyFocus(){for(const row of pane.querySelectorAll('[data-by-legend-party]')){row.setAttribute('role','button');row.setAttribute('aria-pressed',String(!!resultParty&&row.dataset.byLegendParty===resultParty))}for(const p of pane.querySelectorAll('[data-by-parties]')){const keys=JSON.parse(p.dataset.byParties);p.classList.toggle('party-filter-muted',!!resultParty&&keys.length>0&&!keys.includes(resultParty));p.classList.toggle('party-filter-selected',!!resultParty&&keys.includes(resultParty))}const notice=pane.querySelector('.map-filter-notice');if(notice){notice.hidden=!resultParty;notice.querySelector('span').textContent=resultParty?'候选人筛选：'+resultParty:''}}
