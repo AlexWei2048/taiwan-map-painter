@@ -153,7 +153,7 @@ test('Older returns retain official source links and verified turnout',{timeout:
  await page.locator('#byElectionResult a[href*="ws.tycg.gov.tw"]').first().waitFor();
  await page.goto(base+'#/history/mayor/2006?nature=by-election&byContest='+encodeURIComponent('by:mayor:2006-04-01:台东县:all'));
  const result=page.locator('#byElectionResult');
- await result.locator('a[href*="BEL_C2.json"]').waitFor();
+ await result.getByRole('link',{name:'候选人票表',exact:true}).waitFor();
  assert.match(await result.textContent(),/42,578/);
  assert.ok((await result.textContent()).includes('63.01%'));
  assert.doesNotMatch(await result.textContent(),/官方原表待核/);
@@ -374,4 +374,15 @@ test('Mobile Xizhou shows the audited 2008 date and winning votes without invent
  assert.match(await result.textContent(),/5,331/);
  assert.match(await result.textContent(),/候选人票表待补/);
  assert.deepEqual(await result.locator('tbody tr').evaluateAll(rows=>rows.map(r=>r.cells[5].textContent)),['5,331','—']);
+});
+
+
+test('Official Taoyuan and Keelung town returns open from the result view',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage();
+ for(const [year,id,town,display,stats] of [[1997,'by:mayor:1997-03-15:桃園县:all','桃園市','桃园市',['179,139','100,815','99,432','1,383']],[2007,'by:mayor:2007-05-12:基隆市:all','中正區','中正区',['44,556','19,872','19,697','175']]]){
+  await page.goto(base+'#/history/mayor/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption(town);
+  const result=page.locator('#byElectionResult').filter({hasText:display});await result.locator('.by-election-stats').waitFor();
+  assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),stats);assert.ok(await result.locator('tbody tr').count()>0);
+ }
 });

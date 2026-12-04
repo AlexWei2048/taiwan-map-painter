@@ -1,0 +1,405 @@
+{
+  "checkedAt": "2026-12-04",
+  "sourceCatalog": "https://db.cec.gov.tw/static/elections/list/BEL_C2.json",
+  "method": "用户从中选会下载的六份一页PDF，直接读原图、逐行转录并对账；SHA-256按上传文件字节计算；原始空白政党保留。未取得独立PDF下载直链，分区票表链接使用官方目录。",
+  "records": {
+    "by:mayor:1997-03-15:桃園县:all": {
+      "files": [
+        {
+          "filename": "86年桃園縣縣長補選-候選人得票數.pdf",
+          "sha256": "cfbf674195db5cff090c173e76ab677121f20915fa8a45163e48cc8e3d5a93fc",
+          "pdfPage": 1,
+          "printedDate": "1997-03-15"
+        },
+        {
+          "filename": "86年桃園縣縣長補選-缺額補選概況.pdf",
+          "sha256": "83013cb2b635a5cb569c3d19b2ee77c9508496e387021ec82c6270f31c64cef5",
+          "pdfPage": 1,
+          "printedDate": "1997-03-15"
+        },
+        {
+          "filename": "86年桃園縣縣長補選-各投開票所一覽表.pdf",
+          "sha256": "e912693291feb7c231643bb3be08d003b573bfb09a407342638525d4fd96076b",
+          "pdfPage": 1,
+          "printedDate": "1997-03-15"
+        }
+      ],
+      "rawCandidateRows": [
+        [
+          1,
+          "賴來焜",
+          "男",
+          "新黨",
+          45526,
+          false
+        ],
+        [
+          2,
+          "方力脩",
+          "男",
+          "中國國民黨",
+          216325,
+          false
+        ],
+        [
+          3,
+          "呂秀蓮",
+          "女",
+          "民主進步黨",
+          324074,
+          true
+        ]
+      ],
+      "rawCandidateColumns": [
+        "number",
+        "name",
+        "gender",
+        "recommendedParty",
+        "votes",
+        "elected"
+      ],
+      "townColumns": [
+        "name",
+        "candidate1",
+        "candidate2",
+        "candidate3",
+        "valid",
+        "invalid",
+        "ballots",
+        "electorate"
+      ],
+      "townRows": [
+        [
+          "桃園市",
+          8041,
+          29538,
+          61853,
+          99432,
+          1383,
+          100815,
+          179139
+        ],
+        [
+          "龜山鄉",
+          3148,
+          14842,
+          18070,
+          36060,
+          539,
+          36599,
+          69767
+        ],
+        [
+          "八德市",
+          5123,
+          24557,
+          25864,
+          55544,
+          935,
+          56479,
+          97709
+        ],
+        [
+          "蘆竹鄉",
+          1735,
+          7866,
+          17695,
+          27296,
+          406,
+          27702,
+          47436
+        ],
+        [
+          "大園鄉",
+          1223,
+          9064,
+          15870,
+          26157,
+          380,
+          26537,
+          45744
+        ],
+        [
+          "大溪鎮",
+          2115,
+          12745,
+          18142,
+          33002,
+          482,
+          33484,
+          54274
+        ],
+        [
+          "復興鄉",
+          111,
+          2158,
+          1397,
+          3666,
+          36,
+          3702,
+          7714
+        ],
+        [
+          "中壢市",
+          11465,
+          49021,
+          58108,
+          118594,
+          1659,
+          120253,
+          199522
+        ],
+        [
+          "平鎮市",
+          5447,
+          25621,
+          34387,
+          65455,
+          1082,
+          66537,
+          109911
+        ],
+        [
+          "楊梅鎮",
+          2593,
+          14874,
+          25948,
+          43415,
+          712,
+          44127,
+          73110
+        ],
+        [
+          "龍潭鄉",
+          3447,
+          14260,
+          17413,
+          35120,
+          513,
+          35633,
+          59968
+        ],
+        [
+          "新屋鄉",
+          538,
+          6122,
+          14529,
+          21189,
+          214,
+          21403,
+          33497
+        ],
+        [
+          "觀音鄉",
+          540,
+          5657,
+          14798,
+          20995,
+          263,
+          21258,
+          33789
+        ]
+      ],
+      "turnout": {
+        "electorate": 1011580,
+        "ballots": 594529,
+        "valid": 585925,
+        "invalid": 8604
+      },
+      "reportedTurnoutPercent": 58.77,
+      "issuedButNotCast": 2,
+      "previousEvidence": {
+        "result_source": "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Zyw5pa56Ieq5rK75b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY4My9kZWVjNTMxYi0wMjg2LTQ1ZTItOThlNC1iMDI3MGZjY2UyYzMucGRm#page=212",
+        "turnout_source": "https://ws.tycg.gov.tw/Download.ashx?n=MDAzLTk15bm06KGM5pS%2F57WE57mULnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjIvMTI0MDI1Ny8wMDMtOTXlubTooYzmlL%2FntYTnuZQucGRm#page=17",
+        "source_notes": "候选人票数与推荐政党见桃园县志地方自治志表5-2；选举人和投票统计见桃园县统计年报表3-8。"
+      }
+    },
+    "by:mayor:2007-05-12:基隆市:all": {
+      "files": [
+        {
+          "filename": "96年基隆市市長補選-候選人得票數.pdf",
+          "sha256": "13dc8c836c52f4af340350ca8e6580b323bd2e465889e5bfb9ee1b3a2cbbd039",
+          "pdfPage": 1,
+          "printedPage": 33,
+          "printedDate": "2007-05-12"
+        },
+        {
+          "filename": "96年基隆市市長補選-缺額補選概況.pdf",
+          "sha256": "1be6ad2dfb75bcc5fd510340dc46f0c53291bf87564a3c85cec0fcdd8f4c3220",
+          "pdfPage": 1,
+          "printedPage": 32,
+          "printedDate": "2007-05-13"
+        },
+        {
+          "filename": "96年基隆市市長補選-各投開票所一覽表.pdf",
+          "sha256": "1e3856838d13a4b1c4370300288130d20d0365f1d17a4301a685098e6546abe3",
+          "pdfPage": 1,
+          "printedPage": 247,
+          "printedDate": "2007-05-12"
+        }
+      ],
+      "rawCandidateRows": [
+        [
+          1,
+          "張通賢",
+          "男",
+          "",
+          1105,
+          false
+        ],
+        [
+          2,
+          "劉文雄",
+          "男",
+          "",
+          33956,
+          false
+        ],
+        [
+          3,
+          "張通榮",
+          "男",
+          "中國國民黨",
+          56115,
+          true
+        ],
+        [
+          4,
+          "張潮鐘",
+          "男",
+          "",
+          206,
+          false
+        ],
+        [
+          5,
+          "施世明",
+          "男",
+          "民主進步黨",
+          26908,
+          false
+        ]
+      ],
+      "rawCandidateColumns": [
+        "number",
+        "name",
+        "gender",
+        "recommendedParty",
+        "votes",
+        "elected"
+      ],
+      "townColumns": [
+        "name",
+        "candidate1",
+        "candidate2",
+        "candidate3",
+        "candidate4",
+        "candidate5",
+        "valid",
+        "invalid",
+        "ballots",
+        "electorate"
+      ],
+      "townRows": [
+        [
+          "中正區",
+          159,
+          5195,
+          11371,
+          24,
+          2948,
+          19697,
+          175,
+          19872,
+          44556
+        ],
+        [
+          "信義區",
+          114,
+          5158,
+          8139,
+          27,
+          2870,
+          16308,
+          125,
+          16433,
+          39200
+        ],
+        [
+          "仁愛區",
+          147,
+          4620,
+          7387,
+          23,
+          4320,
+          16497,
+          136,
+          16633,
+          38098
+        ],
+        [
+          "中山區",
+          142,
+          4374,
+          6954,
+          35,
+          5508,
+          17013,
+          171,
+          17184,
+          40341
+        ],
+        [
+          "安樂區",
+          210,
+          6995,
+          10584,
+          31,
+          5662,
+          23482,
+          187,
+          23669,
+          62690
+        ],
+        [
+          "暖暖區",
+          158,
+          3913,
+          4736,
+          29,
+          1932,
+          10768,
+          96,
+          10864,
+          28165
+        ],
+        [
+          "七堵區",
+          175,
+          3701,
+          6944,
+          37,
+          3668,
+          14525,
+          122,
+          14647,
+          41134
+        ]
+      ],
+      "turnout": {
+        "electorate": 294184,
+        "ballots": 119302,
+        "valid": 118290,
+        "invalid": 1012
+      },
+      "reportedTurnoutPercent": 40.55,
+      "issuedButNotCast": 0,
+      "previousEvidence": {
+        "result_source": "https://web.cec.gov.tw/api/file/452aaf75-8bb5-49c8-a55e-9d28f1a08fc0.pdf#page=2",
+        "turnout_source": "https://www.klcg.gov.tw/wSite/public/Attachment/022/f1638788728150.pdf#page=32",
+        "source_notes": "选委会第217次会议列全部候选人票数；投票概况采用基隆市统计年报表3-8。刘文雄以个人身分登记参选，按登记而非党籍计。"
+      },
+      "dateNote": "概况表页首印为96年5月13日，候选人结果清册及分区开票表均印5月12日，与中选会目录日期一致；统计数字完全相同，保留5月12日为实际投票日，原印日期另记。"
+    }
+  }
+}

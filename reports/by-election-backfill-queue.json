@@ -3,13 +3,13 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 92,
-  "affectedContests": 62,
+  "taskCount": 90,
+  "affectedContests": 60,
   "byOffice": {
     "township": 41,
     "council": 28,
     "legislative": 14,
-    "mayor": 9
+    "mayor": 7
   },
   "byYear": {
     "1982": 1,
@@ -21,14 +21,14 @@
     "1993": 5,
     "1995": 4,
     "1996": 2,
-    "1997": 6,
+    "1997": 5,
     "1998": 7,
     "1999": 7,
     "2000": 2,
     "2003": 3,
     "2004": 5,
     "2006": 2,
-    "2007": 22,
+    "2007": 21,
     "2008": 8,
     "2011": 5,
     "2016": 1,
@@ -40,7 +40,7 @@
     "tickets": 34,
     "primary-source": 10,
     "turnout": 10,
-    "town": 15,
+    "town": 13,
     "gender": 9,
     "party": 11,
     "number": 3
@@ -48,7 +48,7 @@
   "byPriority": {
     "1": 34,
     "2": 20,
-    "3": 15,
+    "3": 13,
     "4": 23
   },
   "catalog": {
@@ -104,7 +104,7 @@
       "expected": 162
     },
     "town": {
-      "checked": 42,
+      "checked": 44,
       "expected": 79
     },
     "sourceReviewPending": 10,
@@ -115,7 +115,7 @@
       "completeRosters": 10
     },
     "partialTurnoutContests": 4,
-    "townRecords": 277,
+    "townRecords": 297,
     "number": {
       "checked": 416,
       "expected": 423
@@ -132,7 +132,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 92
+    "pendingTasks": 90
   },
   "offices": {
     "legislative": {
@@ -187,7 +187,7 @@
         "expected": 9
       },
       "town": {
-        "checked": 3,
+        "checked": 5,
         "expected": 9
       },
       "sourceReviewPending": 2,
@@ -198,7 +198,7 @@
         "completeRosters": 0
       },
       "partialTurnoutContests": 0,
-      "townRecords": 67,
+      "townRecords": 87,
       "number": {
         "checked": 31,
         "expected": 31
@@ -215,7 +215,7 @@
         "checked": 31,
         "expected": 31
       },
-      "pendingTasks": 9
+      "pendingTasks": 7
     },
     "council": {
       "known": 36,
@@ -1438,22 +1438,6 @@
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
-      "taskId": "by:mayor:2007-05-12:基隆市:all#town",
-      "nature": "by-election",
-      "contestId": "by:mayor:2007-05-12:基隆市:all",
-      "year": 2007,
-      "date": "2007-05-12",
-      "office": "mayor",
-      "county": "基隆市",
-      "district": "基隆市",
-      "field": "town",
-      "priority": 3,
-      "missingCount": null,
-      "source": "https://web.cec.gov.tw/api/file/452aaf75-8bb5-49c8-a55e-9d28f1a08fc0.pdf#page=2",
-      "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
-    },
-    {
       "taskId": "by:council:2003-12-27:台中市:7#town",
       "nature": "by-election",
       "contestId": "by:council:2003-12-27:台中市:7",
@@ -1530,22 +1514,6 @@
       "priority": 3,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
-      "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
-    },
-    {
-      "taskId": "by:mayor:1997-03-15:桃園县:all#town",
-      "nature": "by-election",
-      "contestId": "by:mayor:1997-03-15:桃園县:all",
-      "year": 1997,
-      "date": "1997-03-15",
-      "office": "mayor",
-      "county": "桃園县",
-      "district": "桃園县",
-      "field": "town",
-      "priority": 3,
-      "missingCount": null,
-      "source": "https://ws.tycg.gov.tw/Download.ashx?n=5paw5L%2Bu5qGD5ZyS57ij5b%2BX4pSA4pSA5Zyw5pa56Ieq5rK75b%2BXLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTExL3JlbGZpbGUvMTQ2MzAvMTA2NDY4My9kZWVjNTMxYi0wMjg2LTQ1ZTItOThlNC1iMDI3MGZjY2UyYzMucGRm#page=212",
       "research": null,
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },

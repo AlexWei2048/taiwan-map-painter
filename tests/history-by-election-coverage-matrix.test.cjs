@@ -4,3 +4,15 @@ test('2023 Taipei original returns are core complete without claiming catalog co
 test('partial evidence is not a wholly missing archive',()=>{const report=B.completeness(manifest);for(const office of ['legislative','mayor','council','township']){const m=C.byElectionMatrix(report,manifest,office);for(const y of m.results)for(const c of [y.all,...y.counties]){if(c.byRecords.every(r=>r.tickets==='pending')&&c.byRecords.some(r=>r.partialRoster?.count>0||r.partialTurnout)&&c.status!=='conflict'){assert.equal(c.status,'partial');assert.equal(c.dataStatus,'partial');assert.equal(c.verificationStatus,'partial');}}}});
 
 test('no recorded by-election is not applicable in the result matrix, without certifying historical non-occurrence',()=>{const report=B.completeness(manifest);let empty=0,known=0;for(const office of ['legislative','mayor','council','township']){const m=C.byElectionMatrix(report,manifest,office);for(let i=0;i<m.years.length;i++){const y=m.years[i],r=m.results[i];for(const county of C.countyRows(m.results)){const c=C.matrixEntry(r,county,y,office);if(r.counties.some(x=>x.county===county)){known++;assert.notEqual(c.status,'na');assert.ok(c.byRecords.length);}else{empty++;assert.equal(c.status,'na');assert.equal(c.dataStatus,'na');assert.equal(c.verificationStatus,'na');assert.equal(c.directoryUnknown,true);assert.ok(c.reason.includes('历史目录尚未穷尽'));assert.ok(!c.byRecords);}}assert.equal(r.all.metrics.find(x=>x.label==='已确认补选场次').total,null);}}assert.ok(empty>0&&known>0);assert.equal(C.matrixEntry({error:true},'台北市',2023,'legislative').status,'error');});
+
+
+test('All four user-supplied official mayor by-election returns are verified in the matrix',()=>{
+ const report=B.completeness(manifest),m=C.byElectionMatrix(report,manifest,'mayor');
+ for(const [id,count,proof] of [['by:mayor:1997-03-15:桃園县:all',13,'sources/history-by-election-mayor-1997-2007-official-returns.json'],['by:mayor:2007-05-12:基隆市:all',7,'sources/history-by-election-mayor-1997-2007-official-returns.json'],['by:mayor:2003-08-02:花蓮县:all',13,'sources/history-by-election-mayor-2003-2006-official-returns.json'],['by:mayor:2006-04-01:台东县:all',16,'sources/history-by-election-mayor-2003-2006-official-returns.json']]){
+  const r=m.results[m.years.indexOf(Number(id.split(':')[2].slice(0,4)))];
+  const c=r.counties.find(x=>x.byRecords.some(y=>y.id===id));assert.ok(c,id);
+  assert.equal(c.status,'core');assert.equal(c.dataStatus,'core_complete');assert.equal(c.verificationStatus,'contest_verified');assert.equal(c.sourceState,'verified');assert.equal(c.rosterVerified,true);assert.ok(c.verificationReports.includes(proof));
+  assert.equal(c.byRecords.find(x=>x.id===id).towns,count);
+  const metric=c.metrics.find(x=>x.label==='分乡镇市区完整明细');assert.equal(metric.complete,metric.total);
+ }
+});

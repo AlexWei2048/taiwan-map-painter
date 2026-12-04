@@ -526,3 +526,19 @@ test('Xizhou 2008 actually voted and the proven winner is partial data, not a co
  assert.deepEqual(c.partial_candidate_returns,source.partial_candidate_returns);
  assert.equal(c.partial_candidate_returns.verifiedWinnerVoteEvidence.meeting,254);
 });
+
+
+test('1997 Taoyuan and 2007 Keelung official PDF returns reconcile all towns',()=>{
+ const proof=require('../sources/history-by-election-mayor-1997-2007-official-returns.json'),source=require('../sources/history-by-election-gazette-returns.json'),report=core.completeness(manifest);
+ for(const [id,e] of Object.entries(proof.records)){
+  const c=manifest.contests.find(x=>x.id===id);
+  assert.deepEqual(c.turnout,e.turnout);
+  assert.deepEqual(c.candidates.map(r=>[r.number,r.name,r.gender,r.party,r.votes,r.elected]),e.rawCandidateRows.map(([n,name,sex,party,v,w])=>[n,name,sex,party||'無黨籍',v,w]));
+  assert.deepEqual(c.town_results.map(t=>[t.name,...t.candidates.map(r=>r.votes),t.turnout.valid,t.turnout.invalid,t.turnout.ballots,t.turnout.electorate]),e.townRows);
+  assert.deepEqual(c.town_results,source[id].town_results);assert.deepEqual(c.original_core_audit,source[id].original_core_audit);
+  assert.equal(report.records.find(r=>r.id===id).town,'verified');assert.ok(!report.tasks.some(t=>t.id===id));
+ }
+ const official=report.records.filter(r=>r.catalogSourceType==='official-index');
+ assert.equal(official.length,47);assert.ok(official.every(r=>r.status==='core'));
+ assert.deepEqual(official.filter(r=>r.town==='pending').map(r=>r.id),['by:council:2024-04-13:台中市:15']);
+});
