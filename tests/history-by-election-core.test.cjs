@@ -487,7 +487,7 @@ test('2007 Taoyuan minutes scope the two original rosters and official partial t
    assert.equal(c.candidates.find(x=>x.elected).number,winner);
    assert.equal(c.result_source,'https://web.cec.gov.tw/tyec/article/'+number);
    assert.deepEqual([c.partial_turnout.electorate,c.partial_turnout.reportedTurnoutPercent],[electorate,rate]);
-   assert.deepEqual([c.partial_turnout.ballots,c.partial_turnout.valid,c.partial_turnout.invalid],[null,null,null]);
+   assert.deepEqual([c.partial_turnout.ballots,c.partial_turnout.valid,c.partial_turnout.invalid],[null,votes.reduce((a,b)=>a+b,0),null]);
    assert.deepEqual(c.candidates,source[c.id].candidates);
    assert.deepEqual(c.partial_turnout,source[c.id].partial_turnout);
    assert.equal(report.records.find(r=>r.id===c.id).tickets,'verified');
@@ -638,3 +638,9 @@ test('Parallel candidate identity evidence survives rebuilding all four 2007 rou
  }
  assert.deepEqual([...expected],[]);
 });
+
+ test('derived valid ballots preserve unknown totals and reject altered evidence',()=>{
+ const rows=manifest.contests.filter(c=>c.partial_turnout?.status==='partial-derived-valid-from-candidate-totals');assert.ok(rows.length>=4);
+ for(const c of rows){assert.equal(c.partial_turnout.valid,c.candidates.reduce((sum,r)=>sum+r.votes,0));assert.equal(c.partial_turnout.ballots,null);assert.equal(c.partial_turnout.invalid,null);
+ for(const mutate of [p=>p.valid++,p=>p.ballots=p.valid,p=>p.validSource.values[0]++,p=>p.validSource.source='https://example.com/']){const bad=structuredClone(manifest);mutate(bad.contests.find(r=>r.id===c.id).partial_turnout);assert.ok(core.validate(bad).some(e=>e.startsWith(c.id+':')));}}
+ });

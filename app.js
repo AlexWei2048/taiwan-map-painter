@@ -5,7 +5,13 @@ const $=s=>document.getElementById(s),NS='http://www.w3.org/2000/svg',KEY='islan
 const simplify=OpenCC.Converter({from:'t',to:'cn'});
 const mainlandTerms=value=>{const text=String(value??'').replaceAll('平地原住民族','平地少数民族').replaceAll('山地原住民族','山地少数民族').replaceAll('原住民族','少数民族').replaceAll('平地原住民','平地少数民族').replaceAll('山地原住民','山地少数民族').replaceAll('原住民','少数民族').replaceAll('立委','立法机构民代').replaceAll('115年','2026年');return typeof XinhuaWording!=='undefined'?XinhuaWording.normalize(text):text};
 const isIndependentParty=name=>{const s=simplify(String(name??'')).trim().replace(/^[“「](.*)[”」]$/,'$1').replace(/\s+/g,'');return /^(?:无党籍|無黨籍|无党派|無黨派)(?:(?:[（(](?:连署|連署|未经政党推荐|未經政黨推薦)[）)])|(?:及|或)(?:未经政党推荐|未經政黨推薦))?$/.test(s)||/^(?:连署|連署|未经政党推荐|未經政黨推薦|NONP)$/i.test(s)};
-const partyMatch=name=>isIndependentParty(name)?PARTY_PRESETS.find(p=>p.id==='gray'):PARTY_PRESETS.find(p=>[p.name,...p.aliases].includes(simplify(String(name??'').replace(/^[“「](.*)[”」]$/,'$1'))));
+// Presets are static. Normalize once per distinct input, not once per preset per render.
+const partyPresetIndex=new Map();
+for(const p of PARTY_PRESETS)for(const name of [p.name,...p.aliases])if(!partyPresetIndex.has(name))partyPresetIndex.set(name,p);
+const partyMatchCache=new Map();
+const partyMatch=name=>{const key=String(name??'');if(partyMatchCache.has(key))return partyMatchCache.get(key);
+ const result=isIndependentParty(key)?PARTY_PRESETS.find(p=>p.id==='gray'):partyPresetIndex.get(simplify(key.replace(/^[“「](.*)[”」]$/,'$1')));
+ if(partyMatchCache.size>=4096)partyMatchCache.clear();partyMatchCache.set(key,result);return result;};
 function standardIndependentColors(palette){for(const p of palette)if(isIndependentParty(p.name))p.color='#000000';return palette}
 const DEFAULT_PARTY_IDS=['blue','green','aqua','npp','tsp','pfp','np','topep','gpt','tsu','lpt','sdp','jrp','red','gray'];
 const presetPalette=()=>DEFAULT_PARTY_IDS.map(id=>{const {name,color}=PARTY_PRESETS.find(p=>p.id===id);return{id,name,color}});

@@ -50,14 +50,14 @@
  }
  const route=()=>ctx&&({mode:'history',office:ctx.office,year:ctx.year,nature:'by-election',electorate:ctx.office==='council'?ctx.electorate:undefined,byContest:ctx.id||undefined,byTown:ctx.town||undefined,level:ctx.level||undefined,metric:ctx.metric,candidate:ctx.candidate||undefined,party:ctx.party||undefined,county:ctx.county||undefined,view:resultView});
  const notify=()=>window.dispatchEvent(new Event('site-route-change'));
- async function open(r,valid=()=>true){
+ async function open(r,valid=()=>true,refresh=false){
   const token=++request;
   ctx={office:r.office,electorate:r.office==='council'&&Object.hasOwn(electorateLabels,r.electorate)?r.electorate:'all',year:Number(r.year)||null,id:r.byContest||'',town:r.byTown||'',level:r.byTown?'town':r.level||null,metric:['party','share','votes'].includes(r.metric)?r.metric:'party',candidate:r.candidate||'',party:r.party||'',county:r.county||'',data:null};resultView=r.view==='overview'?'overview':'candidates';searchText='';resultParty='';resultPage=0;
   $('historyOffice').value=r.office;$('historyNature').value='by-election';
   $('historyNatureBox').hidden=false;picker.hidden=false;pane.hidden=false;document.body.classList.add('by-election-mode');
   picker.replaceChildren();pane.replaceChildren(el('p','正在载入补选资料…','data-help'));graph=null;
   try{
-   const [dataset]=await Promise.all([window.HistoryLoader.loadByElectionData(),mapPromise]);
+   const [dataset]=await Promise.all([window.HistoryLoader.loadByElectionData({refresh}),refresh&&!data?startMapLoad():mapPromise]);
    if(token!==request||!valid())return;
    ctx.data=dataset;ctx.year=ctx.year||core.years(dataset,ctx.office)[0]||null;
    const lookup=ctx.id==='by:township:2007-04-22:桃園县:蘆竹鄉'?'by:township:2007-04-21:桃園县:蘆竹鄉':ctx.id;
@@ -66,7 +66,9 @@
    draw();
   }catch(error){
    if(token!==request||!valid())return;
-   pane.replaceChildren(el('p','补选资料暂时未能载入。','data-help'),button('重试',()=>open(r)));
+   console.error('补选资料载入失败',error);
+   const message=el('p','补选资料暂时未能载入，请重试。','data-help');message.setAttribute('role','alert');
+   pane.replaceChildren(message,button('重试',()=>open(r,valid,true)));
   }
  }
  function close(){railCleanup?.();railCleanup=null;

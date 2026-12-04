@@ -57,12 +57,21 @@
    }
    if(c.partial_turnout!==undefined){
     const p=c.partial_turnout;
-    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only"].includes(p.status)||
-      !isCount(p.electorate)||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
+    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals"].includes(p.status)||
+      !(isCount(p.electorate)||(p.status==="partial-derived-valid-from-candidate-totals"&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
       !Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
+    }else if(p.status==="partial-derived-valid-from-candidate-totals"){
+     const proof=p.validSource,sections=p.sourceSections,counts=c.candidates.map(r=>r.votes);
+     if(p.ballots!==null||p.invalid!==null||!isCount(p.valid)||p.valid!==counts.reduce((a,b)=>a+b,0)||
+       (p.electorate!==null&&(p.electorate<=0||p.valid>p.electorate))||
+       proof?.method!=="sum_complete_candidate_votes"||proof.source!==c.result_source||!p.sources.includes(proof.source)||
+       !/^https:\/\/web\.cec\.gov\.tw\//.test(proof.source)||!Array.isArray(proof.values)||
+       proof.values.length!==counts.length||proof.values.some((v,i)=>v!==counts[i])||
+       (sections&&(typeof sections.electorate!=="string"||typeof sections.rate!=="string"||!sections.electorate.trim()||!sections.rate.trim()||sections.electorate===sections.rate)))
+       issue("官方部分统计：候选人有效票加总或来源无法核对");
     }else if(p.status==="official-electorate-rate-only"){
      const sections=p.sourceSections;
      const sameOfficialMinutes=p.sources.length===1&&p.sources[0]===c.result_source&&

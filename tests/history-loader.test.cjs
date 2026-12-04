@@ -119,3 +119,5 @@ test('legislative candidate metadata can retry after a download failure',async()
  assert.equal(await loader.loadLegislativeCandidates(),data);
  assert.equal(attempts,2);
 });
+
+test('by-election data starts before core finishes and concurrent visitors share one request',async()=>{const {createHistoryLoader}=require('../history-loader.js');let ready=false,requests=0,early=false;const data={contests:[]};const loader=createHistoryLoader({loadStyle:async()=>{},loadScript:async p=>{if(p==='history-by-election-core.js'){await Promise.resolve();ready=true}},getView:()=>({activate(){}}),getByElectionCore:()=>({completeness(){},validate:()=>[]}),fetchByElection:async()=>{requests++;early=!ready;return {ok:true,json:async()=>data}}});await Promise.all([loader.loadByElections(),loader.loadByElectionData(),loader.loadByElectionData()]);assert.equal(requests,1);assert.equal(early,true);});
