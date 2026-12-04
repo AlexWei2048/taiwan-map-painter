@@ -38,18 +38,18 @@
   },
   "byField": {
     "tickets": 35,
-    "primary-source": 10,
+    "primary-source": 9,
     "turnout": 10,
     "town": 13,
     "gender": 6,
-    "party": 11,
+    "party": 12,
     "number": 3
   },
   "byPriority": {
     "1": 35,
-    "2": 20,
+    "2": 19,
     "3": 13,
-    "4": 20
+    "4": 21
   },
   "catalog": {
     "universe": "unknown",
@@ -107,7 +107,7 @@
       "checked": 44,
       "expected": 79
     },
-    "sourceReviewPending": 10,
+    "sourceReviewPending": 9,
     "partialRoster": {
       "contests": 23,
       "candidates": 84,
@@ -129,7 +129,7 @@
       "expected": 423
     },
     "party": {
-      "checked": 395,
+      "checked": 391,
       "expected": 423
     },
     "pendingTasks": 88
@@ -190,7 +190,7 @@
         "checked": 5,
         "expected": 9
       },
-      "sourceReviewPending": 2,
+      "sourceReviewPending": 1,
       "partialRoster": {
         "contests": 1,
         "candidates": 2,
@@ -212,7 +212,7 @@
         "expected": 31
       },
       "party": {
-        "checked": 31,
+        "checked": 27,
         "expected": 31
       },
       "pendingTasks": 7
@@ -1400,22 +1400,6 @@
       "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
-      "taskId": "by:mayor:1984-06-23:新竹市:all#primary-source",
-      "nature": "by-election",
-      "contestId": "by:mayor:1984-06-23:新竹市:all",
-      "year": 1984,
-      "date": "1984-06-23",
-      "office": "mayor",
-      "county": "新竹市",
-      "district": "新竹市",
-      "field": "primary-source",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
-      "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
-    },
-    {
       "taskId": "by:council:2024-04-13:台中市:15#town",
       "nature": "by-election",
       "contestId": "by:council:2024-04-13:台中市:15",
@@ -1629,7 +1613,7 @@
       "field": "town",
       "priority": 3,
       "missingCount": null,
-      "source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
       "research": null,
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
@@ -1983,6 +1967,31 @@
       "missingCount": 1,
       "source": "https://zh.wikipedia.org/wiki/花蓮縣立法委員選舉區",
       "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:mayor:1984-06-23:新竹市:all#party",
+      "nature": "by-election",
+      "contestId": "by:mayor:1984-06-23:新竹市:all",
+      "year": 1984,
+      "date": "1984-06-23",
+      "office": "mayor",
+      "county": "新竹市",
+      "district": "新竹市",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 4,
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "新竹市志第1360页结果清册明确列黨籍而非正式推荐。票表、性别、号次及当选已核，保留党籍显示但不当作正式推荐。",
+        "sources": [
+          "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
+          "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/410f2f0d-1b6b-43b4-bc32-dd11587990f7/b4614821-e055-41f2-ae3e-a74897d98660.jpg"
+        ],
+        "acceptance": "找到同届正式推荐名单、推荐书或明确记载正式推荐关系的原公报，区分政党成员与正式推荐。"
+      },
       "acceptance": "取得当届候选人字段直接证据并重审"
     }
   ],

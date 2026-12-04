@@ -411,3 +411,19 @@ test('Douliu preliminary report and verified nonwinners are distinct from missin
  assert.match(await rows().filter({hasText:'陈金明'}).textContent(),/未当选/);
  const wulai=await downloadRows();assert.deepEqual(wulai.map(r=>[r[8],r[12],r[14]]),[['张金荣','1443','是'],['陈金明','','否']]);
 });
+
+test('Hsinchu 1984 uses the archived candidate register and excludes uncast ballots',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id='by:mayor:1984-06-23:新竹市:all';
+ await page.goto(base+'#/history/mayor/1984?nature=by-election&byContest='+encodeURIComponent(id));
+ const result=page.locator('#byElectionResult');
+ await result.getByText('施性忠',{exact:true}).waitFor();
+ assert.deepEqual(await result.locator('.by-election-stats dd').allTextContents().then(a=>a.slice(0,4)),['172,962','116,254','114,617','1,637']);
+ assert.match(await result.locator('tbody tr').filter({hasText:'施性忠'}).textContent(),/64,301/);
+ await result.locator('a[href*="id=165709"]').filter({hasText:'候选人票表'}).first().waitFor();
+ assert.doesNotMatch(await result.innerText(),/候选人票表（次级资料/);
+ assert.match(await result.locator('thead').innerText(),/党籍（非正式推荐）/);
+ assert.deepEqual(errors,[]);
+});

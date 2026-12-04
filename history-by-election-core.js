@@ -11,6 +11,16 @@
  const isLinxiCouncilRecord=(c,url)=>c.id==="by:township:2000-03-18:彰化县:線西鄉"&&c.catalogSourceType==="supplemental-official-return"&&c.status==="catalog-only"&&url==="https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28";
  // The preserved election-night dispatch is attribution, not an official return.
  const isDouliuDispatch=(c,r)=>c.id==="by:township:2008-01-26:云林县:斗六市"&&c.status==="catalog-only"&&c.partial_candidate_returns?.reportedResults?.source==="https://www.epochtimes.com/b5/8/1/26/n1991637.htm"&&r.source===c.partial_candidate_returns.reportedResults.source&&r.voteSourceStatus==="contemporaneous-media-primary-pending";
+ // The city gazetteer reprints the whole official Hsinchu result table.
+ function hsinchuRegisterReprint(c){
+  const e=c.official_return_evidence,u="https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",t=e?.originalTurnout;
+  if(c.id!=="by:mayor:1984-06-23:新竹市:all"||c.result_source!==u||e?.source!==u||!Array.isArray(e?.scans)||!Array.isArray(e.candidateRows)||!Array.isArray(c.candidates)||e.candidateRows.length!==c.candidates.length)return false;
+  const ref=e.scans.find(x=>x.page===1360);
+  return ref?.url==="https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/410f2f0d-1b6b-43b4-bc32-dd11587990f7/b4614821-e055-41f2-ae3e-a74897d98660.jpg"&&ref.sha256==="d152a600b194ea9fc4750011973bf858d901ae895d3a11da29d250e82f3ef051"&&
+   t?.electorate===c.turnout?.electorate&&t?.valid===c.turnout?.valid&&t?.invalid===c.turnout?.invalid&&isCount(t?.issuedButUncast)&&t.participatingIncludingUncast-t.issuedButUncast===c.turnout?.ballots&&
+   e.partyColumnAsPrinted==='黨籍'&&c.candidates.every((r,i)=>{const x=e.candidateRows[i];return Array.isArray(x)&&x[0]===r.number&&x[1]===r.name&&x[2]===r.gender&&x[3]===r.party_membership_as_printed&&
+    (x[3]==='無'?'無黨籍':x[3])===r.party&&x[4]===r.votes&&x[5]===r.elected&&r.party_source_status==='historical-membership-only'});
+ }
  function validate(manifest){
   const errors=[],ids=new Set();
   if(manifest?.schemaVersion!==1||manifest?.nature!=="by-election"||!Array.isArray(manifest?.contests))return ["不兼容的补选数据"];
@@ -27,6 +37,7 @@
     if(!p||!Array.isArray(p.rows)||!p.rows.length||typeof p.rosterComplete!=="boolean"||!p.notes||p.expectedCandidates!==null&&(!isCount(p.expectedCandidates)||p.expectedCandidates<p.rows.length)||p.rosterComplete&&p.expectedCandidates!==p.rows.length)issue("部分候选人名录无效");else for(const r of p.rows){if(!r.name||names.has(r.name)||r.number!==null&&(!isCount(r.number)||r.number===0||nums.has(r.number))||r.votes!==null&&!isCount(r.votes)||![null,true,false].includes(r.elected)||![null,"男","女"].includes(r.gender)||r.party!==null&&typeof r.party!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(r.source||"")&&!isXindianArchive(c,r.source)&&!isLinxiCouncilRecord(c,r.source)&&!isDouliuDispatch(c,r)))issue("部分候选人字段或官方来源无效");names.add(r.name);if(r.number!==null)nums.add(r.number)}}continue}
    if(c.status!=="district-results"){issue("未知结果状态");continue}
    if(!Array.isArray(c.candidates)||!c.candidates.length){issue("缺少候选人票表");continue}
+   if(c.result_source_status==="official-election-register-reprint"&&!hsinchuRegisterReprint(c))issue("官方票表复刻证据无法对账");
    const nums=new Set(),unnumberedNames=new Set();
    for(const r of c.candidates){
     const missingNumber=r.number===null&&c.catalogSourceType==='supplemental-official-return'&&!c.town_results;
@@ -134,18 +145,18 @@
  }
  function recordCoverage(c){
   const rows=c.candidates||[],valid=c.status==='district-results';
-  const field=(key,check)=>({checked:rows.filter(r=>check(r[key])).length,expected:rows.length});
+  const field=(key,check)=>({checked:rows.filter(r=>check(r[key],r)).length,expected:rows.length});
   const tickets=valid?'verified':'pending',turnout=c.turnout?'verified':'pending';
   const town=c.office==='township'?'na':c.town_results?.length?'verified':'pending';
   return {id:c.id,office:c.office,year:year(c),date:c.date,county:c.county,district:c.district,
    source:c.source_url,catalogSourceType:c.catalogSourceType||'official-index',resultSource:c.result_source||null,turnoutSource:c.turnout_source||null,townSource:c.town_result_source||null,
-   sourceReview:valid&&(c.result_source_status==='secondary-primary-pending'||!/^https:\/\/(?:[^/]+\.)?gov\.tw\//.test(c.result_source||''))?'pending':'na',
+   sourceReview:valid&&(c.result_source_status==='secondary-primary-pending'||(!/^https:\/\/(?:[^/]+\.)?gov\.tw\//.test(c.result_source||'')&&!hsinchuRegisterReprint(c)))?'pending':'na',
    status:tickets==='pending'?'missing':turnout==='pending'?'partial':'core',tickets,turnout,town,
    ...(c.partial_candidate_returns?.rows?.length?{partialRoster:{count:c.partial_candidate_returns.rows.length,expected:c.partial_candidate_returns.expectedCandidates,complete:!!c.partial_candidate_returns.rosterComplete,knownWinners:c.partial_candidate_returns.rows.filter(r=>r.elected===true).length,source:c.partial_candidate_returns.rows[0]?.source||null}}:{}),
    ...(c.partial_turnout?{partialTurnout:true}:{}),
    towns:c.town_results?.length||0,number:field('number',v=>isCount(v)&&v>0),gender:field('gender',v=>v==='男'||v==='女'),
    incumbent:field('incumbent',v=>typeof v==='boolean'),
-   party:field('party',v=>!!v&&v!=='政党资料缺失')};
+   party:field('party',(v,r)=>!!v&&v!=='政党资料缺失'&&r.party_source_status!=='historical-membership-only')};
  }
  function coverageStats(records){
   const measure=k=>({checked:records.filter(r=>r[k]==='verified').length,expected:records.filter(r=>r[k]!=='na').length});

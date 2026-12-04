@@ -172,7 +172,17 @@ test('early by-election returns retain primary-source follow-up and verified Hsi
  assert.deepEqual(h.turnout,{electorate:172962,ballots:116254,valid:114617,invalid:1637});assert.match(h.turnout_source,/dep-auditing\.hccg\.gov\.tw/);assert.equal(h.candidates.reduce((n,r)=>n+r.votes,0),114617);
  const p=manifest.contests.find(c=>c.date==='1993-02-27');assert.equal(p.candidates.reduce((n,r)=>n+r.votes,0),40384);
  const l=manifest.contests.find(c=>c.date==='1995-03-12');assert.equal(l.turnout.valid,74158);
- const report=core.completeness(manifest);for(const c of [h,p,l])assert.ok(report.tasks.some(t=>t.id===c.id&&t.field==='primary-source'));
+ const report=core.completeness(manifest);for(const c of [p,l])assert.ok(report.tasks.some(t=>t.id===c.id&&t.field==='primary-source'));
+ assert.equal(report.records.find(r=>r.id===h.id).sourceReview,'na');
+ assert.equal(report.records.find(r=>r.id===h.id).party.checked,0);
+ assert.ok(report.tasks.some(t=>t.id===h.id&&t.field==='party'));
+ assert.ok(!report.tasks.some(t=>t.id===h.id&&t.field==='primary-source'));
+ const evidence=h.official_return_evidence,source=require('../sources/history-by-election-gazette-returns.json')[h.id];
+ assert.deepEqual(evidence,source.official_return_evidence);
+ assert.deepEqual(h.candidates,source.candidates);
+ assert.deepEqual(evidence.winnerNotice,{date:'1984-06-30',documentNumber:'七三省選三字第二四八號'});
+ const bad=structuredClone(h);bad.official_return_evidence.scans.find(s=>s.page===1360).sha256='wrong';
+ assert.ok(core.validate({...manifest,contests:[bad]}).some(v=>v.includes('官方票表复刻证据无法对账')));
 });
 
 

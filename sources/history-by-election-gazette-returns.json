@@ -11768,11 +11768,14 @@
         "elected": false,
         "incumbent": false,
         "gender_sources": [
+          "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
           "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=40",
           "https://zh.wikipedia.org/wiki/1998年中華民國縣市議員選舉選舉區投票結果列表"
         ],
-        "gender_source_status": "cross-checked-other-records",
-        "gender_source_note": "1998新竹市第5选区统计表列F，整理页列女；跨届核对，PDF截图不可读。"
+        "gender_source_status": "official-election-register-reprint",
+        "gender_source_note": "当届结果清册第1360页直接载性别；原交叉来源保留。",
+        "party_source_status": "historical-membership-only",
+        "party_membership_as_printed": "中國國民黨"
       },
       {
         "number": 2,
@@ -11783,8 +11786,13 @@
         "elected": true,
         "incumbent": false,
         "gender_sources": [
+          "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
           "https://news.tnn.tw/news.html?c=1&id=80529"
-        ]
+        ],
+        "gender_source_status": "official-election-register-reprint",
+        "gender_source_note": "当届结果清册第1360页直接载性别；原交叉来源保留。",
+        "party_source_status": "historical-membership-only",
+        "party_membership_as_printed": "無"
       },
       {
         "number": 3,
@@ -11795,13 +11803,16 @@
         "elected": false,
         "incumbent": false,
         "gender_sources": [
+          "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
           "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
           "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
           "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=40",
           "https://zh.wikipedia.org/wiki/1998年中華民國縣市議員選舉選舉區投票結果列表"
         ],
-        "gender_source_status": "official-roster-aggregate-reconciled",
-        "gender_source_note": "同届官方候选人性别汇总3男1女与完整四人名录及已确认的唯一女性交叉确定，尚未见逐人公报。"
+        "gender_source_status": "official-election-register-reprint",
+        "gender_source_note": "当届结果清册第1360页直接载性别；原交叉来源保留。",
+        "party_source_status": "historical-membership-only",
+        "party_membership_as_printed": "中國國民黨"
       },
       {
         "number": 4,
@@ -11812,13 +11823,16 @@
         "elected": false,
         "incumbent": false,
         "gender_sources": [
+          "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
           "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
           "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
           "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=40",
           "https://zh.wikipedia.org/wiki/1998年中華民國縣市議員選舉選舉區投票結果列表"
         ],
-        "gender_source_status": "official-roster-aggregate-reconciled",
-        "gender_source_note": "同届官方候选人性别汇总3男1女与完整四人名录及已确认的唯一女性交叉确定，尚未见逐人公报。"
+        "gender_source_status": "official-election-register-reprint",
+        "gender_source_note": "当届结果清册第1360页直接载性别；原交叉来源保留。",
+        "party_source_status": "historical-membership-only",
+        "party_membership_as_printed": "無"
       }
     ],
     "turnout": {
@@ -11827,10 +11841,97 @@
       "valid": 114617,
       "invalid": 1637
     },
-    "result_source": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
-    "source_notes": "候选人票数及号次暂取历史资料整理页，官方历届选举概况确认施性忠当选、选举人数172962、投票人数116259、投票率67.21%：https://web.cec.gov.tw/old_upload/18/1018/attach/93/20100709090854.pdf#page=1。转载候选人有效票合计114617，无效票1634，两者之和116251，与官方投票人数差8；转载另列领取未投票5张，仍不能完整对账。投票概况保留未完成，不以差额倒推无效票；政党栏沿用历史资料所列身份，正式推荐口径及完整原表待核。 同期以后省府主席拜访报道明确称先生，身份为前新竹市长。 https://news.tnn.tw/news.html?c=1&id=80529 2026-12-03新增核验：新竹市政府101年统计要览表3-8（印刷页136–137）及106年统计年报表3-8均注明资料来源为新竹市选委会，载选举人数172962、实际投票116254、有效114617、无效1637、已领未投5（101年表）。四名候选人票数相加等于有效票，且有效+无效=投票；旧选委会简表116259比详细表实际投票多5，恰为已领未投数。依据详细表优先采用实际投票数，投票率仍67.21%。同表确认候选人共4名、男3女1；唯一女性柯秀莲此前已独立核实，且四人名录与总有效票对账，因此其余两位性别可由封闭名录与官方性别总数交叉确定（非姓名推测、非逐人公报核验）。逐人正式推荐政党及当届票表仍待核。两份统计年报可读文本相符，原页截图访问失败。来源：https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67；https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201810051707290.pdf&filedisplay=%E5%B9%B4%E5%A0%B11%28%E5%90%AB%E7%89%88%E6%AC%8A%E9%A0%81%29.pdf&flag=doc#page=168",
-    "result_source_status": "secondary-primary-pending",
-    "turnout_source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67"
+    "result_source": "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
+    "source_notes": "新竹市政府《新竹市志》卷六第1359–1361页复刻当届选举概况和结果清册，逐人核对4名候选人的号次、姓名原字、性别、票数和当选。第1351页抽签段与第1360页清册均为4号陳鈨雄；国图大事记的陳阮雄为异体记录，沿用清册。清册政党栏原名「黨籍」，显示原载党籍，不等于正式推荐，推荐仍待原件。概况表116,259包含已领未投5张，实际投票116,254；原有四项投票统计及四人票数均不改。第1361页载省选委会1984-06-30以七三省選三字第二四八號公告。",
+    "result_source_status": "official-election-register-reprint",
+    "turnout_source": "https://dep-auditing.hccg.gov.tw/uploaddowndoc?file=StatisticalYearbook%2F201604011041260.pdf&filedisplay=101yearbook2.pdf&flag=doc#page=67",
+    "candidate_source": "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
+    "winner_source": "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
+    "official_return_evidence": {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=165709&indexCode=Culture_Object",
+      "publication": "新竹市政府《新竹市志》卷六《選舉志下》",
+      "scans": [
+        {
+          "page": 1351,
+          "kind": "抽签号次及公报名册表起页",
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/498cabf8-6683-4212-af00-640581845fd0/ffe36bf2-08f0-40dc-8766-f2e0ed81dc7c.jpg",
+          "sha256": "b3ce8f44a81efb75e2b7043123d17656eed8c8f3b18fb2f961d1d1cf39a51225"
+        },
+        {
+          "page": 1359,
+          "kind": "原选举概况表复刻",
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/5f705f66-7e0c-4e51-a0e6-490066cd1d50/82e18d77-6942-4f4a-86a5-8b5730980e6c.jpg",
+          "sha256": "c14c439f2a5f165aab7fa30d52003ca71b0b84bdb3209d8385d862551832eeeb"
+        },
+        {
+          "page": 1360,
+          "kind": "原选举结果清册复刻",
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/410f2f0d-1b6b-43b4-bc32-dd11587990f7/b4614821-e055-41f2-ae3e-a74897d98660.jpg",
+          "sha256": "d152a600b194ea9fc4750011973bf858d901ae895d3a11da29d250e82f3ef051"
+        },
+        {
+          "page": 1361,
+          "kind": "省选委会当选公告文号",
+          "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/d657b106-e74e-4990-9737-229389b9265e/c091115c-fad0-4a9d-9dd7-d663c263e495.jpg",
+          "sha256": "6a827bdb52c3f08e3567fdbef7b63909ef41479514cb5d6fce43f893db92a116"
+        }
+      ],
+      "originalElectionRecord": "《第八屆省議員暨第十屆（新竹、嘉義市第二屆）縣市長選舉選務實錄》；结果清册原第1037页",
+      "originalTurnout": {
+        "electorate": 172962,
+        "participatingIncludingUncast": 116259,
+        "valid": 114617,
+        "invalid": 1637,
+        "issuedButUncast": 5,
+        "publicationTurnoutPercent": 67.21
+      },
+      "candidateRows": [
+        [
+          1,
+          "柯秀蓮",
+          "女",
+          "中國國民黨",
+          36438,
+          false
+        ],
+        [
+          2,
+          "施性忠",
+          "男",
+          "無",
+          64301,
+          true
+        ],
+        [
+          3,
+          "陳國棟",
+          "男",
+          "中國國民黨",
+          7968,
+          false
+        ],
+        [
+          4,
+          "陳鈨雄",
+          "男",
+          "無",
+          5910,
+          false
+        ]
+      ],
+      "partyColumnAsPrinted": "黨籍",
+      "winnerNotice": {
+        "date": "1984-06-30",
+        "documentNumber": "七三省選三字第二四八號"
+      },
+      "chronologyAlternate": {
+        "source": "https://tm.ncl.edu.tw/article?u=017_012_0000289455",
+        "nameVariantForBallot4": "陳阮雄",
+        "resolution": "结果清册及抽签段均为陳鈨雄，以当届清册原字为准"
+      },
+      "legacyResultSource": "https://zh.wikipedia.org/wiki/1984年新竹市市長補選",
+      "scope": "新竹市合计；印刷黨籍不当作正式推荐；市志复刻同届选务实录，未找到原公告单件。"
+    }
   },
   "by:mayor:1993-02-27:澎湖县:all": {
     "catalog": {
