@@ -191,7 +191,33 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
  const counties=[...new Set(regional.map(key))].map(county=>entry(county,regional.filter(d=>key(d)===county)));
  return {office:'national-assembly',year,all:entry('全部地区',regional,true),counties};
 }
- function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
+ const yilanAssemblyPath='sources/history-expansion/national-assembly-yilan-1991-1996-official.json';
+function earlyAssemblyOfficialCoverage(snapshot,archive,normalize=defaultNorm){
+ const out=earlyAssemblyCoverage(snapshot,normalize),early=Number(snapshot.year)===1991,source=early?archive.archive1991:archive.audit1996,county=out.counties.find(c=>c.county===countyKey(normalize('宜蘭縣'),Number(snapshot.year)));
+ if(!county||source.office!=='national-assembly'||source.year!==Number(snapshot.year)||source.districts.length!==2)throw Error('宜兰代表原始档案范围不符');
+ const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),ds=source.districts,cs=ds.flatMap(d=>d.candidates),towns=ds.flatMap(d=>d.towns),rows=sum(towns,t=>t.votes.length),matched=ds.filter(d=>d.audit.allMatch).length;
+ if(cs.length!==(early?11:8)||towns.length!==12||rows!==(early?66:48)||sum(ds,d=>d.seats)!==5)throw Error('宜兰代表原始档案计数错误');
+ for(const d of ds){if(d.candidates.filter(c=>c.elected).length!==d.seats||d.towns.length!==6||new Set(d.towns.map(t=>t.town)).size!==6||new Set(d.candidates.map(c=>c.number)).size!==d.candidates.length)throw Error('宜兰代表选区或席次错误');
+  for(const c of d.candidates){const found=d.audit.candidateReconciliation.find(v=>v.number===c.number);if(!found||!valid(c.votes)||sum(d.towns,t=>{const v=t.votes.find(v=>v.number===c.number);if(!v||!valid(v.votes))throw Error('宜兰代表乡镇票错误');return v.votes;})-c.votes!==found.difference)throw Error('宜兰代表逐人票对账错误');}
+ }
+ if(early){for(const d of ds){const old=snapshot.districts.find(x=>normalize(x.county)===normalize('宜蘭縣')&&x.number===d.number);if(!old||sum(old.partySeats,x=>x)!==d.seats)throw Error('宜兰代表既有席次不符');}}
+ const metric=(group,label,complete,total)=>({group,label,complete,total});
+ for(const e of [out.all,county]){
+  e.verificationReports.push(yilanAssemblyPath);
+  if(early){e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';e.candidates+=cs.length;e.townRows+=rows;e.towns+=towns.length;
+   const counts={'区域当选人姓名':5,'区域候选人完整票表':2,'区域乡镇投票数据':12};
+   for(const m of e.metrics)if(Object.hasOwn(counts,m.label)){m.complete=counts[m.label];if(m.label==='区域乡镇投票数据'&&e===county)m.total=12;}
+   e.metrics.push(metric('core','宜兰官方乡镇票与选区总票一致',matched,2),metric('identity','宜兰官方候选人性别',cs.length,cs.length));
+   e.coverageNotes.push('宜兰县1991年两区11名候选人、5席、12乡镇66条票已收录；第二选区完全对账，第一选区吴焕辉乡镇合计较选区总票少100票，保留原数。原表未填推荐政党的4人保持缺值；无投票统计和现任字段。');
+  }else{
+   e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';
+   e.metrics.push(metric('core','宜兰官方候选人及乡镇票逐项核对',cs.length+rows,cs.length+rows));
+   e.coverageNotes.push('宜兰1996年两区8人、48条乡镇票按姓名与现有档案完全相同；官方第一页图像确认张庆文性别为男，转换档为女，原始转换档保留待正式修正。罗东镇文本号次与姓名对调，按县级正式号次关联，不改变候选人票。');
+  }
+ }
+ return out;
+}
+function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  const provider=options.nationalAssemblyProvider||root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null);
  if(!provider)throw Error('代表名单票校验组件未载入');
  const errors=provider.validate(snapshot),metric=(group,label,complete,total)=>({group,label,complete,total});
@@ -763,7 +789,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={earlyAssemblyOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -872,8 +898,8 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
     if(year===1989&&office==='mayor'){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
-     if(year===1991)return analyze(await read('national-assembly-1991-seat-distribution-staging'),office,norm);
-     if(year===1996){const [regional,minority,lists]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging'].map(read));return analyze({year,regional,minority,lists},office,norm);}
+     if(year===1991){const [d,o]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official'].map(read));return earlyAssemblyOfficialCoverage(d,o,norm);}
+     if(year===1996){const [regional,minority,lists,o]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official'].map(read));return earlyAssemblyOfficialCoverage({year,regional,minority,lists},o,norm);}
      return analyze(await root.HistoryNationalAssembly.load(year),office,norm);
     }
     if(office==='provincial-council')return analyze(await root.HistoryProvincialCouncil.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
