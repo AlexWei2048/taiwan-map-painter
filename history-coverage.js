@@ -552,14 +552,16 @@
    const otherGap=rows.some(r=>r.turnout!=='verified'||r.town==='pending');
    const conflicts=rows.filter(r=>{const c=originals.get(r.id);return Array.isArray(c?.source_conflicts)&&c.source_conflicts.length>0});
    const verified=rows.some(r=>r.tickets==='verified'||r.turnout==='verified'||r.town==='verified'),sourcePending=rows.some(r=>r.sourceReview==='pending');
+   const originalChecked=rows.length>0&&rows.every(r=>{const a=originals.get(r.id)?.original_core_audit;return typeof a?.report==='string'&&a.report.startsWith('sources/')&&!r.partialRoster&&r.tickets==='verified'&&r.turnout==='verified'&&r.town!=='pending'&&r.sourceReview!=='pending'});
    const metrics=[metric('coverage','已确认补选场次',rows.length,null),metric('coverage','已收录完整票表候选人',candidates,null),metric('core','选区候选人票表',tickets.length,rows.length)];
    if(candidates>0)for(const [f,label] of [['number','候选人号次'],['party','候选人政党'],['gender','候选人性别'],['incumbent','选举时现任（补缺席位）']])metrics.push(metric('identity',label,measure(f),candidates));
    metrics.push(metric('statistics','投票概况',rows.filter(r=>r.turnout==='verified').length,rows.length));
    if(town.length)metrics.push(metric('geography','分乡镇市区完整明细',town.filter(r=>r.town==='verified').length,town.length));
    return {county,byElection:true,byRecords:rows,contests:rows.length,candidates,townRows:rows.reduce((n,r)=>n+r.towns,0),metrics,
-    status:conflicts.length?'conflict':missing?'missing':coreGap||otherGap?'partial':verified?'partial_verified':'unknown',
-    dataStatus:missing?'missing':coreGap||otherGap?'partial':'unknown',verificationStatus:conflicts.length?'conflict':verified?'partial':'unverified',
-    sourceState:conflicts.length?'conflict':sourcePending?'partial_verified':verified?'archive_checked':'unverified',rosterVerified:false,
+    status:conflicts.length?'conflict':missing?'missing':coreGap||otherGap?'partial':sourcePending?'partial_verified':verified?'core':'unknown',
+    dataStatus:missing?'missing':coreGap||otherGap?'partial':'core_complete',verificationStatus:conflicts.length?'conflict':originalChecked&&!coreGap&&!otherGap?'contest_verified':verified?'partial':'unverified',
+    sourceState:conflicts.length?'conflict':sourcePending?'partial_verified':originalChecked?'verified':verified?'archive_checked':'unverified',rosterVerified:originalChecked&&!conflicts.length,
+    verificationReports:[...new Set(rows.map(r=>originals.get(r.id)?.original_core_audit?.report).filter(Boolean))],
     coverageNotes:['已确认 '+rows.length+' 场；完整历史目录应有总量待核，不显示为100%。','字段比例仅针对已收录候选人；同年同区多次补选逐场保留。','补选现任仅指本次补缺席位；乡镇市区长本级结果不重复计入分乡镇明细。',...(rows.some(r=>r.partialRoster)?['另有 '+rows.filter(r=>r.partialRoster).length+' 场部分名录，已收录 '+rows.reduce((n,r)=>n+(r.partialRoster?.count||0),0)+' 人，其中确认当选 '+rows.reduce((n,r)=>n+(r.partialRoster?.knownWinners||0),0)+' 人；不计入完整票表。']:[]),...(rows.some(r=>r.partialTurnout)?['另有 '+rows.filter(r=>r.partialTurnout).length+' 场已收录部分投票统计，仍待完整原表。']:[]),...(sourcePending?['部分票表仍需官方原表核验。']:[]),...(conflicts.length?['存在已记录的来源差异，不覆盖原票数。']:[])]};
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
@@ -672,8 +674,8 @@
    detail.append(element('p',entry.status==='unknown'?(entry.byElection?'目录尚未确认，不等于未举行。':'尚无对应记录或明确覆盖声明。'):entry.status==='error'?'资料读取失败，不作为缺档统计。':entry.status==='na'?(entry.reason||'当届未举行此类选举。'):'已确认应有选举结果，但当前未收录。'));return;
   }
   const sourceLabels={verified:'已核验',partial_verified:'部分数据已核验',archive_checked:'档案对账通过，外部待核',provisional:'开票结果（待正式公告）',conflict:'来源冲突',unverified:'尚待完整核验'};
-  const dataLabels={complete:'已确认齐全',partial:'有数据缺项',missing:'缺档',unknown:'应有范围待核',conflict:'内部对账冲突',na:'不适用',error:'读取失败'};
-  const verificationLabels={verified:'全部适用证据通过',partial:'部分已核验',unverified:'待核验',conflict:'存在来源／名录冲突',provisional:'待正式公告',na:'不适用',error:'读取失败'};
+  const dataLabels={complete:'已确认齐全',core_complete:'已收录场次核心齐全，目录待核',partial:'有数据缺项',missing:'缺档',unknown:'应有范围待核',conflict:'内部对账冲突',na:'不适用',error:'读取失败'};
+  const verificationLabels={verified:'全部适用证据通过',contest_verified:'已收录场次原表已核，目录及边界另核',partial:'部分已核验',unverified:'待核验',conflict:'存在来源／名录冲突',provisional:'待正式公告',na:'不适用',error:'读取失败'};
   const axes=element('div',undefined,'coverage-v2-grid');
   for(const [label,value] of [['数据收录完整度',dataLabels[entry.dataStatus]],['数据核验完整度',verificationLabels[entry.verificationStatus]]]){
    const panel=element('section',undefined,'coverage-v2-panel');panel.append(element('h5',label),element('strong',value||'待核实'));axes.append(panel);
