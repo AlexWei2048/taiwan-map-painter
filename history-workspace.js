@@ -15,7 +15,7 @@
  const VIEWS=new Set(['map','candidates','overview','trends']);
  const ELECTORATES=new Set(['all','regional','minority']);
  const mainBallot=id=>['plains','mountain','indigenous'].includes(id)?'minority':id;
- const METRICS={mayor:new Set(['party','share','votes']),president:new Set(['party','share','votes']),legislative:new Set(['party','seats','share','votes']),council:new Set(['party','seats','share','votes']),township:new Set(['party','share','votes'])};
+ const METRICS={mayor:new Set(['party','share','votes']),president:new Set(['party','share','votes']),legislative:new Set(['party','candidate','seats','share','votes']),council:new Set(['party','seats','share','votes']),township:new Set(['party','share','votes'])};
  const labels={regional:'区域议员',plains:'平地少数民族议员',mountain:'山地少数民族议员',indigenous:'少数民族（合设）'};
  const legislativeBallotLabel=(year,electorate)=>{
   const key=String(electorate||'').replace(/^legislative:\d{4}:/,'');
@@ -34,7 +34,7 @@
   const available=(years||yearsForOffice(office)).map(Number).filter(Number.isFinite);
   const requested=(root.HistoryLocal||Local).cycleYear(Number(input.year),office);
   const year=available.includes(requested)?requested:(office==='president'||office==='legislative'?2024:2022);
-  const requestedElectorate=['all','regional','minority','party'].includes(mainBallot(input.electorate))?mainBallot(input.electorate):office==='legislative'?'all':'regional';
+  const requestedElectorate=office==='legislative'&&year<2008&&mainBallot(input.electorate)==='party'?'all':['all','regional','minority','party'].includes(mainBallot(input.electorate))?mainBallot(input.electorate):office==='legislative'?'all':'regional';
   const allowedLevels=levelOptions(office,year,requestedElectorate).map(item=>item[0]);
   const defaultLevel=allowedLevels[0];
   const level=allowedLevels.includes(input.level)?input.level:defaultLevel;
@@ -314,7 +314,7 @@
   return{...selection,county,level:'town'};
  }
  function exportStem(selection={}){
-  const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'},metrics={party:selection.office==='legislative'?((selection.electorate||'regional')==='regional'?'当选席次':'领先政党'):selection.office==='council'&&selection.level!=='town'?'当选席次':selection.office==='president'||selection.level==='town'?(selection.level==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'当选政党',seats:'指定政党席次',vote:'得票率',share:'得票率',votes:'得票数'};
+  const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'},metrics={party:selection.office==='legislative'?((selection.electorate||'regional')==='regional'?'当选席次':'领先政党'):selection.office==='council'&&selection.level!=='town'?'当选席次':selection.office==='president'||selection.level==='town'?(selection.level==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'当选政党',candidate:'最高票候选人所属政党',seats:'指定政党席次',vote:'得票率',share:'得票率',votes:'得票数'};
   return[displayYear(selection.year||2022,selection.office,'_'),offices[selection.office]||'历史选举',selection.level==='town'&&['president','council','legislative'].includes(selection.office)?'乡镇市区':selection.office==='president'?'县市':null,selection.county||'全台',metrics[selection.metric]||selection.metric||'结果',Core.official2026Label({year:Number(selection.year),publicationStatus:selection.publicationStatus})].filter(Boolean).join('-').replace(/[\\/:*?"<>|]/g,'_');
  }
  function historyCsv(result={contests:[],candidacies:[]},selection={}){
