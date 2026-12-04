@@ -348,7 +348,13 @@
  const winnerNoticePrintVariants={
   'township:10007:10007050:001':['黃永欽','黄永欽'],
   'township:10007:10007100:001':['涂俊任','凃俊任'],
-  'township:10007:10007220:003':['許豐麟','許豊麟']
+  'township:10007:10007220:003':['許豐麟','許豊麟'],
+  'council:67000:07:005':['黄肇輝','黃肇輝'],
+  'council:67000:13:002':['施余興望 Tjakumay Tagaw','施余興望（Tjakumay Tagaw）'],
+  'council:10005:08:002':['黃茹君 Haking Yuma’','黃茹君\nHaking Yumaʼ'],
+  'council:10009:07:001':['呂佶娜 Aniu‧Wuhsin','呂佶娜'],
+  'council:10015:06:002':['蔡依靜 Lamen‧Panay','蔡依靜\nLamenǸPanay'],
+  'council:10014:14:001':['章正輝 Lemaljiz‧Kusaza','章正輝\nLemal jiz•Kusaza']
  };
  function winnerNoticeMatchesName(w,r){
   if(typeof w.name!=='string'||!w.name)return false;
@@ -362,7 +368,7 @@
  }
  function validateWinnerNotices2026(winnerNotices,contests,results,winners,fail){
   if(!Array.isArray(winnerNotices))fail('当选公告格式错误');
-  const notes=new Set(),coveredContests=new Map(),certifiedWinners=new Set();
+  const notes=new Set(),documents=new Map(),coveredContests=new Map(),certifiedWinners=new Set();
   for(const n of winnerNotices){
    if(!n||!['mayor','council','township'].includes(n.office)||typeof n.county!=='string'||!n.county||
      !/^2026-12-(?:0[4-9]|[12][0-9]|3[01])$/.test(n.date)||typeof n.documentNumber!=='string'||!/字第115\d+號$/.test(n.documentNumber)||
@@ -370,8 +376,13 @@
      !/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]{36}\.pdf$/i.test(n.pdfUrl)||!/^[0-9a-f]{64}$/i.test(n.sha256)||
     ((n.noticePdfUrl!==undefined||n.noticeSha256!==undefined)&&
      (!/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]{36}\.pdf$/i.test(n.noticePdfUrl)||!/^[0-9a-f]{64}$/i.test(n.noticeSha256)||n.noticePdfUrl===n.pdfUrl))||
-     notes.has(n.documentNumber)||!Array.isArray(n.winners)||!n.winners.length)fail('当选公告来源无效');
-   notes.add(n.documentNumber);
+     !Array.isArray(n.winners)||!n.winners.length)fail('当选公告来源无效');
+   const scope=JSON.stringify([n.documentNumber,n.office,n.county]);
+   const fingerprint=JSON.stringify([n.date,n.articleUrl,n.pdfUrl,n.sha256,n.noticePdfUrl,n.noticeSha256]);
+   const earlier=documents.get(n.documentNumber);
+   const central=/^https:\/\/web\.cec\.gov\.tw\/central\/article\/\d+$/.test(n.articleUrl)&&n.office!=='township';
+   if(notes.has(scope)||(earlier&&(earlier.fingerprint!==fingerprint||!earlier.central||!central)))fail('当选公告来源重复或不一致');
+   notes.add(scope);documents.set(n.documentNumber,{fingerprint,central});
    for(const w of n.winners){
     const c=contests.get(w?.contestId),r=results.get(w?.candidateId);
     if(!c||c.election_id!=='2026-'+n.office||c.county_name!==n.county||!r?.elected_official||r.contest_id!==c.contest_id||
