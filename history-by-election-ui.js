@@ -70,9 +70,15 @@
   const msg=[c.date+' · '+(partial?'已收录 '+rows.length+' 位候选人资料，完整票表待补':rows.length+' 位候选人 · 按得票数排序'),p?'选举人数 '+fmt(p.electorate)+' · 投票人数 '+fmt(p.ballots)+' · 有效票 '+fmt(p.valid)+' · 无效票 '+fmt(p.invalid)+' · 投票率 '+rate(p.reportedTurnoutPercent??(p.electorate>0&&Number.isFinite(p.ballots)?100*p.ballots/p.electorate:null))+' · 有效率 '+rate(p.ballots>0&&Number.isFinite(p.valid)?100*p.valid/p.ballots:null):'投票统计待补',town?'当地得票；当选依据原选区正式结果。':'',partialTown(town)?partialLabel(town):!c.turnout&&c.partial_turnout?'统计原表待核。':'',c.result_source_status==='secondary-primary-pending'?'票表原件待核。':''].filter(Boolean).join(' · ');
   History2022View.openByElectionResult({title:region(c)+(town?' · '+n(town.name):'')+' · '+c.date.slice(0,4)+'年 '+labels[c.office]+'补选结果',message:msg,sourceNode:source,rows:rows.map(r=>({number:r.number,name:n(r.name),gender:r.gender,incumbent:r.incumbent,party:r.party?partyName(r.party):'—',votes:r.votes,share:r.share,officialWinner:r.elected})),overview:()=>{resultView='overview';if(scopeChanged)choose(c.id,town?.name||'');else{draw();notify()}pane.querySelector('.by-election-results')?.scrollIntoView({block:'start'})},drilldown:!town&&townRows(c).length?()=>{ctx.id=c.id;ctx.level='town';ctx.town='';draw();notify()}:null,back:ctx.town||ctx.id||ctx.county?()=>{if(ctx.town)choose(ctx.id);else if(ctx.id&&ctx.level==='town'){ctx.level='district';draw();notify()}else{ctx.county='';choose('')}}:null,archive:()=>window.HistoryDiscovery?.openRegion(c.county,{office:c.office,ballot:c.electorate,town:town?.name||''})});
  }
+ // Geographic scope copied from the matching regular-election archive, not from later district numbers.
+ // Sources: assets/history-local-{1998,2002,2005,2009,2014,2018}.json;
+ // the two 1994 matches use assets/history-local-1994-council.json.
+ const councilScopes={"by:council:2020-09-05:新竹县:4":{"year":2018,"towns":["关西镇"],"electorate":"regional"},"by:council:2020-09-05:澎湖县:3":{"year":2018,"towns":["白沙乡"],"electorate":"regional"},"by:council:2019-10-26:花莲县:8":{"year":2018,"towns":["吉安乡","寿丰乡","新城乡","秀林乡","花莲市"],"electorate":"mountain"},"by:council:2016-06-25:屏东县:9":{"year":2014,"towns":["三地门乡","九如乡","盐埔乡","里港乡","高树乡"],"electorate":"mountain"},"by:council:2016-01-16:台东县:12":{"year":2014,"towns":["关山镇","池上乡","海端乡","鹿野乡"],"electorate":"mountain"},"by:council:2015-11-14:桃園市:12":{"year":2014,"towns":["观音区"],"electorate":"regional"},"by:council:2015-09-05:宜兰县:2":{"year":2014,"towns":["头城镇"],"electorate":"regional"},"by:council:2012-11-24:台东县:11":{"year":2009,"towns":["关山镇","池上乡","海端乡","鹿野乡"],"electorate":"mountain"},"by:council:2011-10-08:屏东县:15":{"year":2009,"towns":["恒春镇","满州乡","牡丹乡","车城乡"],"electorate":"mountain"},"by:council:2008-04-19:屏东县:14":{"year":2005,"towns":["枋山乡","狮子乡"],"electorate":"mountain"},"by:council:2007-12-22:台中市:7":{"year":2005,"towns":["东区","中区","北区","北屯区","南区","南屯区","西区","西屯区"],"electorate":"plains"},"by:council:2007-04-15:彰化县:9":{"year":2005,"towns":["二林镇","二水乡","伸港乡","北斗镇","员林镇","和美镇","埔心乡","埔盐乡","埤头乡","大城乡","大村乡","彰化市","永靖乡","溪州乡","溪湖镇","田中镇","田尾乡","社头乡","福兴乡","秀水乡","竹塘乡","线西乡","芬园乡","花坛乡","芳苑乡","鹿港镇"],"electorate":"plains"},"by:council:2004-07-17:高雄市:2":{"year":2002,"towns":["左营区","楠梓区"],"electorate":"regional"},"by:council:2004-07-17:高雄市:3":{"year":2002,"towns":["三民区"],"electorate":"regional"},"by:council:2004-07-17:高雄市:4":{"year":2002,"towns":["前金区","新兴区","苓雅区"],"electorate":"regional"},"by:council:2004-07-17:高雄市:5":{"year":2002,"towns":["前镇区","小港区"],"electorate":"regional"},"by:council:2004-07-17:高雄市:indigenous":{"year":2002,"towns":["三民区","前金区","前镇区","小港区","左营区","新兴区","旗津区","楠梓区","盐埕区","苓雅区","鼓山区"],"electorate":"indigenous"},"by:council:2003-12-27:台中市:7":{"year":2002,"towns":["东区","中区","北区","北屯区","南区","南屯区","西区","西屯区"],"electorate":"plains"},"by:council:2000-11-19:高雄市:indigenous":{"year":1998,"towns":["三民区","前金区","前镇区","小港区","左营区","新兴区","旗津区","楠梓区","盐埕区","苓雅区","鼓山区"],"electorate":"indigenous"},"by:council:2000-04-08:台东县:10":{"year":1998,"towns":["东河乡","卑南乡","延平乡","成功镇","长滨乡"],"electorate":"mountain"},"by:council:1999-09-26:屏东县:5":{"year":1998,"towns":["佳冬乡","南州乡","崁顶乡","林边乡"],"electorate":"regional"},"by:council:1999-09-26:屏东县:7":{"year":1998,"towns":["琉球乡"],"electorate":"regional"},"by:council:1999-09-26:屏东县:8":{"year":1998,"towns":["万丹乡","万峦乡","三地门乡","东港镇","九如乡","佳冬乡","内埔乡","南州乡","屏东市","崁顶乡","恒春镇","新园乡","新埤乡","春日乡","来义乡","枋寮乡","枋山乡","林边乡","泰武乡","满州乡","潮州镇","牡丹乡","狮子乡","玛家乡","琉球乡","盐埔乡","竹田乡","车城乡","里港乡","长治乡","雾台乡","高树乡","麟洛乡"],"electorate":"plains"},"by:council:1999-09-26:屏东县:9":{"year":1998,"towns":["三地门乡","九如乡","盐埔乡","里港乡","高树乡"],"electorate":"mountain"},"by:council:1999-06-26:台东县:2":{"year":1998,"towns":["卑南乡","延平乡"],"electorate":"regional"},"by:council:1999-04-17:台南县:8":{"year":1998,"towns":["南化乡","左镇乡","楠西乡","玉井乡"],"electorate":"regional"},"by:council:1997-01-19:屏东县:16":{"year":1994,"towns":["雾台乡"],"electorate":"mountain"},"by:council:1995-09-23:台东县:13":{"year":1994,"towns":["达仁乡","大武乡"],"electorate":"mountain"}};
+ // CEC notice 1003150007, 2011-01-05: https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf
+ const transitionalScopes={'台南市':['安平区','南区','东区'],'高雄市':['仁武区','鸟松区','大寮区','林园区']};
  const historicYear=d=>d<'2010-12-25'?2008:2012;
  async function areasFor(date){
-  if(date>='2012-01-14')return data;
+  if(date>='2014-12-25')return data;
   const y=historicYear(date);
   return cached('areas:'+y,()=>HistoryPresidential.load(y).then(r=>HistoryPresidential.geometry(r,data,n,HistoryCore.mergePaths)));
  }
@@ -81,13 +87,25 @@
   if(!geoCache.has(key))geoCache.set(key,Promise.resolve().then(fn).catch(e=>{geoCache.delete(key);throw e}));
   return geoCache.get(key);
  }
- async function regional(c){
+ const townKey=s=>HistoryPresidential.baseTown(n(s)).replace(/^乌丘$/,'乌坵');
+ function findTown(areas,county,name){
+  const matches=areas.towns.filter(t=>n(t.county)===n(county)&&townKey(t.name)===townKey(name));
+  return matches.length===1?matches[0]:null;
+ }
+ function scopeShape(c,areas,names,coverageOnly=false){
+  const towns=names.map(name=>findTown(areas,c.county,name));
+  if(!towns.length||towns.some(t=>!t)||new Set(towns.map(t=>t.id)).size!==towns.length)return null;
+  const box=bounds(towns),d=HistoryCore.mergePaths(towns.map(t=>t.d));
+  return {d,box,name:c.district,county:c.county,coverageOnly,scopeNames:names};
+ }
+ async function regional(c,county){
   if(c.electorate!=='regional')return null;
-  const ordinary={7:historicYear(c.date),8:2012,9:2016,10:2020,11:2024}[c.term];
-  if(!ordinary)return null;
-  // The first post-merger by-elections pre-date the next general election.
-  // Avoid attributing later district boundaries to those transitional contests.
-  if(c.term===7&&c.date>='2010-12-25')return null;
+  // Before 2008 these recorded county-wide contests have no numbered district.
+  if(c.term<=6&&c.districtNumber==null&&n(c.district)===n(c.county))return county;
+  if(c.term===7&&c.date==='2011-03-05'&&c.districtNumber===4&&transitionalScopes[n(c.county)])
+   return scopeShape(c,await areasFor(c.date),transitionalScopes[n(c.county)]);
+  const ordinary={7:2008,8:2012,9:2016,10:2020,11:2024}[c.term];
+  if(!ordinary||c.term===7&&c.date>='2010-12-25')return null;
   const fs=await cached('leg:'+ordinary,async()=>{
    const [shard,modern,villages]=await Promise.all([HistoryLegislative.load(ordinary),HistoryLegislative.loadMap(),HistoryLegislative.loadKaohsiungVillages(ordinary)]);
    const geo=HistoryLegislative.scopeGeometry(shard,data,n,HistoryCore.mergePaths,HistoryPresidential.modernCounty,HistoryPresidential.baseTown);
@@ -98,8 +116,10 @@
  async function shapeFor(c,countyShapes){
   const county=countyShapes.find(f=>n(f.county||f.name)===n(c.county));
   if(c.office==='mayor')return county;
-  if(c.office==='township')return (await areasFor(c.date)).towns.find(f=>n(f.county)===n(c.county)&&n(f.name)===n(c.district));
-  if(c.office==='legislative')return regional(c);
+  if(c.office==='township')return findTown(await areasFor(c.date),c.county,c.district);
+  if(c.office==='legislative')return regional(c,county);
+  const historic=councilScopes[c.id];
+  if(historic)return scopeShape(c,await areasFor(c.date),historic.towns,historic.electorate!=='regional');
   if(c.geometry?.type==='council-town-coverage'&&c.geometry.year===2022){
    const doc=await cached('council-2022',async()=>{
     const res=await fetch('assets/history-council-districts-2022.json');
@@ -107,10 +127,7 @@
    });
    const row=doc.rows.find(r=>n(r.county)===n(c.county)&&r.number===c.districtNumber&&HistoryCore.identity(r.electorate)===c.electorate);
    if(!row?.scopeTowns?.length)return null;
-   const towns=row.scopeTowns.map(t=>data.towns.find(f=>n(f.county)===n(c.county)&&n(f.name)===n(t)));
-   if(towns.some(t=>!t)||new Set(towns.map(f=>f.id)).size!==towns.length)return null;
-   const box=bounds(towns),d=HistoryCore.mergePaths(towns.map(t=>t.d));
-   return {d,box,name:c.district,county:c.county,coverageOnly:c.electorate!=='regional'};
+   return scopeShape(c,await areasFor(c.date),row.scopeTowns,c.electorate!=='regional');
   }
   return null;
  }
@@ -152,6 +169,8 @@
   if(c.candidate_roster_evidence)source.append(' · ',official('当届候选人名单',c.candidate_roster_evidence.source));
   if(c.winner_source)source.append(' · ',official('当选公告',c.winner_source));
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
+  const scope=councilScopes[c.id];if(scope)source.append(' · ',el('span',scope.year+'年定期选举对应范围：'+scope.towns.map(n).join('、')));
+  if(c.office==='legislative'&&c.date==='2011-03-05'&&transitionalScopes[n(c.county)])source.append(' · ',official('当届选区范围','https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf'));
   if(c.electorateEvidence){const e=c.electorateEvidence;source.append(' · ',official(e.byElectionSource?'补选选区类型公告':'同届选区类型依据',e.byElectionSource||e.source));if(!e.byElectionSource)source.append('（同届定期选举选区匹配）')}
   if(c.town_scope_source)source.append(' · ',official('单一乡镇范围依据',c.town_scope_source));
   result.append(source);
@@ -364,7 +383,7 @@
    const townShapes=[];
    if(selected&&f&&ctx.level!=='district'&&selected.town_results&&['mayor','legislative','council'].includes(local)){
     for(const tr of selected.town_results){
-     const base=areas.towns.find(t=>n(t.county)===n(selected.county)&&HistoryPresidential.baseTown(n(t.name))===HistoryPresidential.baseTown(n(tr.name)));
+     const base=findTown(areas,selected.county,tr.name);
      const feature=base&&(local==='legislative'||local==='council'&&selected.electorate==='regional'?HistoryTownGeometry.intersection(base,f):base);
      if(!feature)continue;
      const rank=candidateRows(selected,tr),top=rank?.length&&rank[0].votes>0&&(!rank[1]||rank[0].votes>rank[1].votes)?party(rank[0].party):null;
@@ -407,16 +426,18 @@
     }
     shown++;
     const winners=(c.candidates||[]).filter(r=>r.elected),w=winners.length===1?party(winners[0].party):null;
-    const row=chosenRow(candidateRows(c)),fill=metric!=='party'?(f.coverageOnly?neutral:shade(row)):local==='council'||f.coverageOnly?neutral:w?.color||pending;
+    const row=chosenRow(candidateRows(c)),fill=metric!=='party'?(f.coverageOnly?neutral:shade(row)):local==='council'||f.coverageOnly?(c.status==='catalog-only'?pending:'#d6e5dc'):w?.color||pending;
     if(!showTown.length&&(local!=='council'||metric!=='party'))addLegend(metric==='party'?w:row?party(row.party):null);
     // A town map represents local leading candidates, not a blanket county
     // winner fill behind missing or unmatched township data.
     const path=drawShape(locations,f,showTown.length?neutral:fill,contestText(c)+(w?' · '+w.name:c.status==='catalog-only'?' · 票表待补':'')+(row?' · '+(ctx.party||n(row.name))+' '+fmt(row.votes)+'票 '+rate(row.share):''),c.id,action,local==='mayor'?'county':local==='township'?'town':'district');
+    if(f.coverageOnly){path.setAttribute('stroke-dasharray','4 3');path.setAttribute('fill-opacity','.48');}
+    if(f.scopeNames?.length)path.querySelector('title').textContent+=' · '+f.scopeNames.map(n).join('、');
     if(!selected&&local==='mayor'){
      const label=named.find(q=>n(q.f.county||q.f.name)===n(c.county));if(label)Object.assign(label,{action,path});
     }
     if((selected&&!showTown.length)||(!selected&&local!=='mayor'&&local!=='township')){
-     if(selected||local==='legislative')named.push({f,label:c.districtNumber?'第'+c.districtNumber+'区':n(c.district),action,path});
+     if(selected||local==='legislative'||local==='council')named.push({f,label:c.districtNumber?'第'+c.districtNumber+'区':n(c.district),action,path});
     }
     if(local==='council'&&metric==='party'){
      const [gx,gy]=geometryLabel(f),x=gx*t.scale+t.tx,y=gy*t.scale+t.ty+13;
@@ -448,13 +469,15 @@
      : '同一选区同年多次补选时，地图只显示最后一场；下方场次表保留全部。灰色不代表未举行。','data-help');
    if(partialTown(town))description.append(' 当前乡镇仅有部分资料，地图保留整个补选选区范围，不作分区填色。');
    else if(town&&!focus)description.append(' 所选乡镇市区历史边界待核实，地图保留选区范围。');
-   if(local==='council')description.append(' 少数民族选区仅示意涵盖的行政区；每枚标记代表一席已核对的补选结果。');
+   if(local==='council')description.append(' 按当届选区范围绘制；少数民族选区仅示意涵盖行政区（虚线），每枚党徽代表一席补选结果。');
    if(shown<latest.length)description.append(' '+(latest.length-shown)+' 场选区范围待核实，点位仅为位置示意。');
    const mapCaption=el('p',insets.length?'金门、马祖及澎湖采用移位示意，非实际相对位置':shiftedInFocus?'离岛地图单独显示':'','by-election-map-caption');
    if(selected&&townShapes.length&&townShapes.length<selected.town_results.length)description.append(' 有些乡镇市区仅有票表，尚未匹配边界。');
    graphLegend=[...legend].map(([label,color])=>({label:label+'（'+legendCounts.get(label)+(showTown.length||metric!=='party'?'个地区':'席')+'）',color}));
    if(!selected||shown<latest.length||shapes.some(z=>z.f?.coverageOnly)||showTown.length<townShapes.length||selected&&ctx.level==='town'&&!townShapes.length)graphLegend.push({label:'无补选场次／未纳入当前着色范围',color:neutral});
-   if(shown<latest.length||shapes.some(z=>z.f?.coverageOnly))graphLegend.push({label:'选区范围待核实（位置示意）',color:'#817561'});
+   if(shown<latest.length)graphLegend.push({label:'选区范围待核实（位置示意）',color:'#817561'});
+   if(shapes.some(z=>z.f?.coverageOnly))graphLegend.push({label:'少数民族选区涵盖范围（非排他地域）',color:'#d6e5dc'});
+   if(local==='council'&&metric==='party'&&shapes.some(z=>z.f&&!z.f.coverageOnly))graphLegend.push({label:'议员补选选区（党徽表示当选席次）',color:'#d6e5dc'});
    if(latest.some(c=>c.status==='catalog-only'))graphLegend.push({label:'场次已确认，票表待补',color:pending});
    const key=el('ul','','by-election-map-legend');key.setAttribute('aria-label','地图图例');
    for(const {label,color} of graphLegend){const li=el('li'),chip=el('span');chip.style.background=metric==='party'?color:'linear-gradient(90deg,#fff,'+color+')';li.append(chip,document.createTextNode(label));key.append(li)}
