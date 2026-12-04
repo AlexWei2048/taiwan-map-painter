@@ -3043,9 +3043,12 @@ test('Published-only 2026 results can load in history, switch offices and return
  await page.locator('#historyYear').selectOption('2026');
  await page.waitForFunction(()=>History2022View.year()===2026&&History2022View.snapshot()?.year===2026);
  assert.equal(await page.evaluate(()=>window.HISTORY_2026_RESULT_VERSION),revisedHash);
- assert.match(await page.locator('#scopeTitle').textContent(),/开票结果（尚待正式公告）/);
- assert.match(await page.evaluate(()=>exportMapTitle()),/开票结果（尚待正式公告）/);
- assert.match(await page.evaluate(()=>exportFilename()),/开票结果（尚待正式公告）/);
+ assert.match(await page.locator('#scopeTitle').textContent(),/2026/);
+ assert.doesNotMatch(await page.locator('#scopeTitle').textContent(),/尚待正式公告/);
+ assert.match(await page.evaluate(()=>exportMapTitle()),/2026/);
+ assert.doesNotMatch(await page.evaluate(()=>exportMapTitle()),/尚待正式公告|正式公告结果/);
+ assert.match(await page.evaluate(()=>exportFilename()),/2026/);
+ assert.doesNotMatch(await page.evaluate(()=>exportFilename()),/尚待正式公告/);
  assert.equal(await page.evaluate(()=>History2022View.exportMetadata().some(line=>line.includes('taiwanvotes.tw'))),false);
  assert.ok(await page.locator('#regions path[data-region]').count()>0);
  assert.equal(await page.locator('#historyYear').inputValue(),'2026');
@@ -3078,8 +3081,10 @@ test('Published-only 2026 results can load in history, switch offices and return
  })}));
  await page.evaluate(()=>History2022View.check2026Availability());
  assert.equal(await page.evaluate(()=>History2022View.publicationCheckStatus()),'published');
- assert.equal(await page.evaluate(()=>History2022View.publicationLabel()),'开票结果（尚待正式公告）');
- assert.match(await page.evaluate(()=>exportMapTitle()),/开票结果（尚待正式公告）/);
+ assert.equal(await page.evaluate(()=>History2022View.publicationLabel()),'');
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().publicationStatus),'provisional');
+ assert.match(await page.evaluate(()=>exportMapTitle()),/2026/);
+ assert.doesNotMatch(await page.evaluate(()=>exportMapTitle()),/尚待正式公告|正式公告结果/);
  await page.locator('#historyYear').selectOption('2022');
  await page.waitForFunction(()=>History2022View.year()===2022&&History2022View.snapshot()?.year===2022);
  assert.deepEqual(errors,[],'Switching historic snapshots raises no JS exceptions');
@@ -4408,7 +4413,7 @@ test('Export downloads the displayed preview and uses its dimensions for PNG and
  assert.match(pdf.toString('latin1'),new RegExp(`/Width ${width*3} /Height ${height*3}\\b`));
 });
 
-test('New Taipei 2026 council town statistics appear with source and provisional status',{timeout:70000},async t=>{
+test('New Taipei 2026 council town statistics preserve source and internal verification state',{timeout:70000},async t=>{
  const page=await pageFor(t,{width:390,height:844},false);
  await page.goto(base+'#/history/council/2026?county='+encodeURIComponent('新北市'));
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2026&&window.History2022View?.snapshot()?.councilTownArchive2026?.['council:65000:01']);
@@ -4417,7 +4422,9 @@ test('New Taipei 2026 council town statistics appear with source and provisional
  assert.equal(p.ballots_cast,5722);
  assert.equal(p.invalid_votes,111);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().councilTownArchive2026['council:65000:01'].town_profiles.find(x=>x.registered_voters===8826).source_url),'https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf#page=3');
- assert.match(await page.locator('#scopeTitle').textContent(),/尚待正式公告/);
+ assert.match(await page.locator('#scopeTitle').textContent(),/2026/);
+ assert.doesNotMatch(await page.locator('#scopeTitle').textContent(),/尚待正式公告/);
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().publicationStatus),'provisional');
  await page.locator('#historyCoverageOpen').click();
  await page.locator('#historyCoverageMatrix').getByRole('button',{name:/^新北市.*2026/}).click();
  const metric=page.locator('#historyCoverageDetail .coverage-v2-metric').filter({hasText:'分乡镇市区投票统计'});
@@ -4427,14 +4434,16 @@ test('New Taipei 2026 council town statistics appear with source and provisional
  assert.match(await checked.getByRole('link',{name:'依据'}).getAttribute('href'),/^https:\/\/gazette\.nat\.gov\.tw\//);
 });
 
-test('Kaohsiung 2026 council town turnout preserves provisional status and source scope',{timeout:70000},async t=>{
+test('Kaohsiung 2026 council town turnout preserves verification state and source scope',{timeout:70000},async t=>{
  const page=await pageFor(t,{width:390,height:844},false);
  await page.goto(base+'#/history/council/2026?county='+encodeURIComponent('高雄市'));
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2026&&window.History2022View?.snapshot()?.councilTownArchive2026?.['council:64000:02']);
  const p=await page.evaluate(()=>History2022View.snapshot().councilTownArchive2026['council:64000:02'].town_profiles.find(x=>x.valid_votes===15615));
  assert.deepEqual([p.registered_voters,p.ballots_cast,p.valid_votes,p.invalid_votes],[24844,16011,15615,396]);
  assert.equal(p.source_url,'https://web.cec.gov.tw/api/file/0f411348-fe8f-4064-a5c8-128941bbebdf.pdf#page=4');
- assert.match(await page.locator('#scopeTitle').textContent(),/尚待正式公告/);
+ assert.match(await page.locator('#scopeTitle').textContent(),/2026/);
+ assert.doesNotMatch(await page.locator('#scopeTitle').textContent(),/尚待正式公告/);
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().publicationStatus),'provisional');
  await page.locator('#historyCoverageOpen').click();
  await page.locator('#historyCoverageMatrix').getByRole('button',{name:/^高雄市.*2026/}).click();
  const metric=page.locator('#historyCoverageDetail .coverage-v2-metric').filter({hasText:'分乡镇市区投票统计'});
@@ -4447,11 +4456,13 @@ test('Official 2026 winner notices identify only their matched geography and pre
  await page.locator('#historyOffice').selectOption('township');
  await page.locator('#historyYear').selectOption('2026');
  await page.waitForFunction(()=>History2022View.year()===2026&&!!History2022View.snapshot()?.provenance?.winnerNotices);
- assert.match(await page.locator('#historyBoundaryNote').textContent(),/204\/204/);
+ assert.match(await page.locator('#historyBoundaryNote').textContent(),/本范围当选人及其得票已与正式公告核对/);
+ assert.deepEqual(await page.evaluate(()=>{const s=HistoryCore.official2026WinnerNoticeSummary(History2022View.snapshot(),'township','');return [s.count,s.total]}),[204,204]);
  assert.match(await page.locator('#historyBoundaryNote').textContent(),/选择县市可查看各地公告/);
  await page.locator('#historyCounty').selectOption('屏东县');
  await page.waitForFunction(()=>History2022View.items().some(f=>f.county==='屏东县'&&f.name==='屏东市'));
- assert.match(await page.locator('#historyBoundaryNote').textContent(),/33\/33/);
+ assert.match(await page.locator('#historyBoundaryNote').textContent(),/本范围当选人及其得票已与正式公告核对/);
+ assert.deepEqual(await page.evaluate(()=>{const s=HistoryCore.official2026WinnerNoticeSummary(History2022View.snapshot(),'township','屏东县');return [s.count,s.total]}),[33,33]);
  await page.evaluate(()=>History2022View.openRegion(History2022View.items().find(f=>f.county==='屏东县'&&f.name==='屏东市')));
  const link=page.locator('#historyDialogMessage').getByRole('link',{name:'正式当选公告'});
  await link.waitFor();
@@ -4467,6 +4478,6 @@ test('Official 2026 winner notices identify only their matched geography and pre
  assert.equal(await details.getByRole('link',{name:'正式当选名单附件',exact:true}).getAttribute('href'),'https://web.cec.gov.tw/api/file/2292f3df-7cb2-435e-9aff-9fb7dcb20f00.pdf#page=1');
  await page.locator('#closeHistoryResult').click();
  await page.locator('#historyOffice').selectOption('council');
- await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.year()===2026&&document.getElementById('historyBoundaryNote').textContent.includes('尚未核对'));
+ await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.year()===2026&&document.getElementById('historyBoundaryNote').hidden);
  assert.equal(await page.locator('#historyBoundaryNote').getByRole('link',{name:'屏东县公告'}).count(),0);
 });
