@@ -16,7 +16,7 @@
  const picker=$('historyByFilters'),pane=el('section','', 'history-result-section by-election-pane');
  pane.id='byElectionPane';pane.hidden=true;pane.setAttribute('aria-labelledby','byElectionTitle');
  $('mapWithKey').before(pane);
- let indexCleanup=null;let resultView='candidates',searchText='',resultParty='',resultPage=0,currentTitle='', ctx=null, request=0, drawToken=0, graph=null, graphNotes=[], graphLegend=[], graphLegendNode=null, fitViewBox='', mapFit=null, nameLayer=null, mapResize=null, byAppearance=null;
+ let indexCleanup=null,railCleanup=null;let resultView='candidates',searchText='',resultParty='',resultPage=0,currentTitle='', ctx=null, request=0, drawToken=0, graph=null, graphNotes=[], graphLegend=[], graphLegendNode=null, fitViewBox='', mapFit=null, nameLayer=null, mapResize=null, byAppearance=null;
  let renderedPanels=[],panelCleanups=[];
  const geoCache=new Map();
  function el(tag,text='',className=''){const node=document.createElement(tag);if(text)node.textContent=text;if(className)node.className=className;return node}
@@ -61,7 +61,7 @@
    pane.replaceChildren(el('p','补选资料暂时未能载入。','data-help'),button('重试',()=>open(r)));
   }
  }
- function close(){
+ function close(){railCleanup?.();railCleanup=null;
   if(!ctx)return;if($('historyResultDialog')?.open)$('historyResultDialog').close();indexCleanup?.();indexCleanup=null;panelCleanups.splice(0).forEach(fn=>fn());renderedPanels=[];request++;drawToken++;ctx=null;graph=null;byAppearance=null;mapResize?.disconnect();picker.hidden=true;pane.hidden=true;
   picker.replaceChildren();pane.replaceChildren();document.body.classList.remove('by-election-mode');
   $('historyNature').value='regular';syncBorderControls();
@@ -609,7 +609,7 @@
  }
  function draw(){
   if(!ctx?.data)return;
-  indexCleanup?.();indexCleanup=null;panelCleanups.splice(0).forEach(fn=>fn());renderedPanels=[];const token=++drawToken;graph=null;byAppearance=null;mapResize?.disconnect();picker.replaceChildren();pane.replaceChildren();
+  railCleanup?.();railCleanup=null;indexCleanup?.();indexCleanup=null;panelCleanups.splice(0).forEach(fn=>fn());renderedPanels=[];const token=++drawToken;graph=null;byAppearance=null;mapResize?.disconnect();picker.replaceChildren();pane.replaceChildren();
   const year=ctx.year,yearBatch=core.contestsFor(ctx.data,ctx.office,year);if(ctx.electorate!=='all'&&!yearBatch.some(c=>(c.electorate||'unknown')===ctx.electorate))ctx.electorate='all';const all=core.contestsFor(ctx.data,ctx.office,year,ctx.electorate),batch=visibleBatch(),selected=batch.find(c=>c.id===ctx.id);
   const town=townRows(selected).find(t=>t.name===ctx.town);
   const years=core.years(ctx.data,ctx.office),yearValues=years.map(y=>[String(y),y+'年']);
@@ -638,7 +638,7 @@
   const list=el('section','','map-rail-contests');list.append(el('h3','补选场次'));for(const c of scoped){const b=button(contestText(c),()=>choose(c.id));b.classList.add('map-rail-contest');if(c.id===ctx.id)b.setAttribute('aria-current','true');const winners=(c.candidates||[]).filter(r=>r.elected);if(winners.length)b.append(el('small',winners.map(r=>n(r.name)+' · '+partyName(r.party)).join('；')));list.append(b)}
   const jump=button('查看详细结果 ↓',()=>pane.querySelector('.by-election-results')?.scrollIntoView({block:'start',behavior:'instant'}));quick.append(jump);
   side.append(quick,el('div','','map-rail-legend'),list,el('div','','map-rail-index'));layout.append(railToggle,host,side);pane.append(layout);
-  const syncRail=window.IslandMapLayout?.attachBy(layout,side,railToggle);if(!syncRail){side.hidden=true;railToggle.hidden=true}else{const sync=()=>{if(!layout.isConnected){window.removeEventListener('island-map-rail-change',sync);return}syncRail()};window.addEventListener('island-map-rail-change',sync)}
+  const syncRail=window.IslandMapLayout?.attachBy(layout,side,railToggle);if(!syncRail){side.hidden=true;railToggle.hidden=true}else{const sync=()=>{if(!layout.isConnected){window.removeEventListener('island-map-rail-change',sync);return}syncRail()};window.addEventListener('island-map-rail-change',sync);railCleanup=()=>window.removeEventListener('island-map-rail-change',sync)}
   drawMap(host,batch,selected,town,token);
   const results=el('section','','history-result-section by-election-results'),head=el('div','','history-result-heading'),switcher=el('div','','history-view-switch');head.append(el('h2','结果与统计'),switcher);results.append(head,coverage);pane.append(results);
   const panel=el('div','','history-view-panel');results.append(panel);const scope=selected?[selected]:batch;

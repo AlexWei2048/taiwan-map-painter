@@ -1395,3 +1395,5 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
  body:not(.comparison-embedded) .sidebar{overscroll-behavior-y:auto}
 }
 @media(max-width:1099px){.map-data-rail,.map-rail-toggle{display:none!important}}
+
+#mapRailLegend{display:block;width:100%;height:auto;min-width:0;font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif}.map-rail-scope{margin:-4px 0 10px;color:#607b6b;font-size:11px;line-height:1.5}.map-rail-legend [data-by-legend-party]{cursor:pointer}.map-rail-legend [data-by-legend-party]:focus-visible{outline:2px solid #26775d;outline-offset:2px}
