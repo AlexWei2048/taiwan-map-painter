@@ -1428,3 +1428,5 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 #legend [aria-pressed="true"]>rect:first-child,[data-by-legend-party][aria-pressed="true"]>rect:first-child{stroke:#174d39;stroke-width:2;vector-effect:non-scaling-stroke}
 .map-topbar,#byElectionTitle{scroll-margin-top:88px}
 @media(min-width:1600px) and (min-height:850px){body:not(.comparison-embedded) .map-rail-open>.map-data-rail{position:sticky;top:84px;max-height:calc(100dvh - 96px);overflow-y:auto;overscroll-behavior-y:auto;scrollbar-width:thin;scrollbar-gutter:stable}}
+
+[data-legend-composition]{cursor:pointer}[data-legend-composition][aria-pressed="true"]{stroke:#173f32;stroke-width:2;vector-effect:non-scaling-stroke}#byElectionPane:has(.by-election-map-layout.map-rail-open) .by-scope-turnout-duplicate{display:none}

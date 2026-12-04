@@ -22,7 +22,7 @@
  function configure(button,open,available){button.hidden=!available;button.textContent=open?'收起数据栏 ›':'‹ 展开数据栏';button.setAttribute('aria-expanded',String(open))}
  function refresh(){
   const historical=document.body.classList.contains('history-mode')&&!document.body.classList.contains('by-election-mode'),hasIndex=!!index&&!index.hidden,hasSummary=historical&&cards.dataset.hasOverview==='true'&&!$('canvas').classList.contains('history-loading'),frame=legend?.firstElementChild,box=frame?.localName==='rect'?['x','y','width','height'].map(k=>Number(frame.getAttribute(k))):null,hasLegend=!!box&&box.every(Number.isFinite)&&box[2]>0&&box[3]>0,available=allowed()&&(hasIndex||hasSummary||hasLegend)&&!document.body.classList.contains('analysis-mode')&&!document.body.classList.contains('by-election-mode'),open=available&&expanded();
-  summary.hidden=!hasSummary;const dock=open&&hasSummary;if(dock&&cards.parentElement!==summary)summary.insertBefore(cards,detail);else if(!dock&&cards.parentElement!==cardHome.parentElement)cardHome.after(cards);configure(toggle,open,available);rail.hidden=!open;root.classList.toggle('map-rail-open',open);
+  summary.hidden=!hasSummary;const dock=open&&hasSummary;if(dock&&cards.parentElement!==summary)summary.insertBefore(cards,more);else if(!dock&&cards.parentElement!==cardHome.parentElement)cardHome.after(cards);configure(toggle,open,available);rail.hidden=!open;root.classList.toggle('map-rail-open',open);
   const parent=open?rail:root;if(index&&index.parentElement!==parent)parent.append(index);
   // Move the original legend group rather than duplicating SVG ids, party links or listeners.
   // Export explicitly clones #legend by id, so its native coordinates stay intact.
@@ -36,6 +36,7 @@
  function updateOverview(data,title){scope.textContent=title||'';cards.dataset.hasOverview=String(!!data?.length);decorateMetrics(cards);refresh()}
  // A legend party is a shortcut to the existing exact-party filter, never a second filter state.
  function filterFromLegend(e){const row=e.target.closest?.('[data-history-party-filter]');if(!row||!legend.contains(row)||e.type==='keydown'&&!['Enter',' '].includes(e.key))return;const party=row.dataset.historyPartyFilter,select=$('historyResultParty');if(!select||![...select.options].some(o=>o.value===party))return;e.preventDefault();const old=select.value;if(window.HistoryWorkspace?.selection().view!=='candidates')$('historyViewCandidates')?.click();setHistoryParty(old===party?'':party)}
+ map.addEventListener('dblclick',e=>{if(e.target.closest?.('[data-region],#legend,[data-label]'))return;const fitButton=$('fit');if(fitButton){e.preventDefault();fitButton.click()}});
  legend.addEventListener('click',filterFromLegend);legend.addEventListener('keydown',filterFromLegend);
  function attachBy(wrapper,side,button){
   const sync=()=>{const open=expanded();wrapper.classList.toggle('map-rail-open',open);side.hidden=!open;configure(button,open,allowed())};

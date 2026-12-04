@@ -515,18 +515,20 @@
   const font=historyLegendFont(),geometry=legendRowGeometry(font),width=Math.max(identityPanelsActive()?560:detailedLegend()?480:isNationwide()?350:300,geometry.labelX+font*8+18);
   const localLeaders=areaLeading()&&(!voteMetric()||candidateScope==='top');
   const title=presidentialMode?yearLabel()+' 台湾地区领导人选举 · '+(localLeaders?'各地区最高票候选人':'候选人得票'):mayorTownView()?yearLabel()+' 县市长选举 · '+(localLeaders?'乡镇市区最高票候选人':'乡镇市区得票'):yearLabel()+' '+officeTitle()+'选举结果';
-  const titleLines=legendTextLines(title,width-36,font+1),headingBaseline=Math.max(27,font+11),headerHeight=Math.max(52,headingBaseline+(titleLines.length-1)*(font+1)*1.3+22);
+  const titleLines=legendTextLines(title,width-36,font+1),headingBaseline=Math.max(27,font+11);
   const entries=legendEntries(result).sort((a,b)=>b.count-a.count).map(entry=>{
    const text=allLegislative()?legendLabel(entry):legendLabel(entry)+'（'+entry.count+(voteMetric()||areaLeading()?'个地区':'席')+'）';
    const lines=legendTextLines(text,width-geometry.labelX-18,font);
    return {...entry,lines,height:Math.max(geometry.rowHeight,lines.length*font*1.4+10)};
   });
   const gradients=gradientParties(result).map(entry=>{const lines=legendTextLines(legendLabel(entry),width-36-font*1.35,font*.88);return {...entry,lines,extra:Math.max(0,lines.length-1)*font*1.2}});
+  const composition=!!entries.length&&!gradients.length&&!allLegislative()&&entries.every(e=>Number.isFinite(e.count)&&e.count>=0)&&entries.reduce((n,e)=>n+e.count,0)>0;
+  const headerHeight=Math.max(52,headingBaseline+(titleLines.length-1)*(font+1)*1.3+22)+(composition?font*.8+10:0);
   const statuses=historicalStatusRows().map(status=>({status,text:status==='vote-tie'?'最高票并列（无唯一领先者）':MAP_STATUS_STYLES[status].label}));
   if(kind==='township'&&!partialTownship()&&(historyItems()||[]).some(noElection))statuses.unshift({status:'no-election',text:'无乡镇市区长选举'});
   for(const row of statuses){row.lines=legendTextLines(row.text,width-46-font,font*.9);row.height=Math.max(font*1.85,row.lines.length*font*1.25+8)}
   const height=headerHeight+18+entries.reduce((n,e)=>n+e.height,0)+statuses.reduce((n,e)=>n+e.height,0)+(gradients.length?gradients.reduce((n,e)=>n+font*4.3+e.extra,0)+font*2.3:0);
-  return {font,width,geometry,titleLines,headingBaseline,headerHeight,entries,gradients,statuses,height};
+  return {font,width,geometry,titleLines,headingBaseline,headerHeight,entries,gradients,statuses,height,composition};
  }
  function legendHeight(result){return historyLegendLayout(result).height}
  const partyLinkKey=(party,name='')=>name?'history-candidate:'+party+'|'+name:'history-party:'+party;
@@ -548,7 +550,7 @@
  }
  function drawLegend(result){
   const root=el('legend');if(!root)return;root.replaceChildren();delete root.dataset.historyBox;if(!state.legend.show)return;
-  const {entries,gradients,statuses,font,width,height,geometry,titleLines,headingBaseline,headerHeight}=historyLegendLayout(result);if(!entries.length&&!gradients.length&&!statuses.length)return;
+  const {entries,gradients,statuses,font,width,height,geometry,titleLines,headingBaseline,headerHeight,composition}=historyLegendLayout(result);if(!entries.length&&!gradients.length&&!statuses.length)return;
   const spec=sceneSpec(),x=spec.width-width-25,y=spec.height-furnitureFooterHeight()+20;
   const svg=(tag,attrs)=>{const node=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs||{}))node.setAttribute(k,v);return node};
   root.dataset.historyBox=[x,y,width,height].join(',');
@@ -558,6 +560,7 @@
   appendLegendLines(root,heading,titleLines,x+18,(font+1)*1.3);
   const unit=metric==='seats'?'席':metric==='votes'?'票':'%';
   root.append(svg('line',{x1:x+18,y1:y+headerHeight-9,x2:x+width-18,y2:y+headerHeight-9,stroke:'#e5ece6'}));
+  if(composition){let sx=x+18;const bw=width-36,sy=y+headerHeight-16-font*.8;for(const entry of entries){const w=bw*entry.count/count;if(w<=0)continue;const segment=svg('rect',{x:sx,y:sy,width:w,height:font*.8,fill:ticketMapColor(entry.party,entry.name),stroke:'#fff','stroke-width':.8,'data-legend-composition':entry.count,'data-history-party-filter':entry.party,'data-party-link':partyLinkKey(entry.party,entry.name)});const tip=svg('title',{});tip.textContent=legendLabel(entry)+'：'+entry.count+(voteMetric()||areaLeading()?'个地区':'席');segment.append(tip);root.append(segment);sx+=w}}
   let rowY=y+headerHeight;
   if(gradients.length){
    const bx=x+18,bw=width-36,range=metric==='seats'?result.seatRange:result.range;

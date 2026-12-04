@@ -767,8 +767,9 @@
   const full=fullSelectionData();
   const scoped=indexed&&Number(indexed.snapshot?.year)===state.year?memo(workspaceMemo,JSON.stringify(['scope',state.year,state.office,state.electorate,overviewScope,overviewCounty,overviewArea]),()=>overviewRegionData(indexed,{
    year:state.year,office:state.office,electorate:state.electorate,scope:overviewScope,county:overviewCounty,area:overviewArea})):null;
-  currentResult=scoped?.result||(['district','town'].includes(overviewScope)?null:full?.result)||null;
-  currentOverview=scoped?.overview||(['district','town'].includes(overviewScope)?null:full?.overview)||null;
+  const focused=['district','town'].includes(overviewScope),useScoped=state.view==='overview'||focused;
+  currentResult=(useScoped?scoped?.result:full?.result)||(!focused?full?.result:null)||null;
+  currentOverview=(useScoped?scoped?.overview:full?.overview)||(!focused?full?.overview:null)||null;
   renderOverviewScope(scoped);
    const electorateBox=el('historyElectorateBox');if(electorateBox)electorateBox.hidden=!['council','legislative'].includes(state.office);
   const electorate=el('historyElectorate');if(electorate){
