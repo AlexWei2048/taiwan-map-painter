@@ -44,3 +44,6 @@ test('Wuqiu variants identify the same township and do not create false gaps',()
  assert.equal(analyze(evidence,r,p,s).dataStatus,'complete');
  assert.equal(A.scanCouncilTownCoverage(s,{d:{rows:r}},'fixture').issues.length,0);
 });
+
+test('reference counts are not proven shortages; authoritative strict subsets are missing rather than conflicts',()=>{let b=analyze({...evidence,referenceOnly:true,expectedCandidates:2});assert.equal(b.dataStatus,'unknown');assert.notEqual(b.status,'partial');b=analyze({...evidence,expectedCandidates:2,candidateIds:['x','y']});assert.equal(b.status,'partial');assert.equal(b.dataStatus,'partial');assert.equal(b.verificationStatus,'partial');assert.notEqual(b.sourceState,'conflict');b=analyze({...evidence,expectedCandidates:2,candidateIds:['y','z']});assert.equal(b.status,'conflict');assert.equal(b.verificationStatus,'conflict');});
+test('unverified geographic scope and provisional results cannot be marked fully recorded',()=>{const b=analyze(evidence,[rows[0]],[profiles[0]]);assert.equal(b.dataStatus,'partial');assert.notEqual(b.status,'recorded');assert.notEqual(b.verificationStatus,'verified');assert.notEqual(analyze(evidence,rows,profiles,{...snapshot,publicationStatus:'provisional'}).status,'recorded');});
