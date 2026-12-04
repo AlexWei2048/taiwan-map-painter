@@ -92,7 +92,7 @@
     const p=c.partial_turnout;
     if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals"].includes(p.status)||
       !(isCount(p.electorate)||(p.status==="partial-derived-valid-from-candidate-totals"&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
-      !Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100||
+      (!(p.status==="partial-derived-valid-from-candidate-totals"&&p.electorate===null&&p.reportedTurnoutPercent===null)&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
