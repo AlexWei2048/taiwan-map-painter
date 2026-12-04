@@ -1814,7 +1814,7 @@
   const result=currentResult;
   if(!state.exportSettings.winnerTable||!result||(metric==='seats'&&state.exportSettings.candidateScope!=='all')||(historyOverview()&&kind==='mayor'))return [];
   const showAll=state.exportSettings.candidateScope==='all';
-  if(governorMode()&&!showAll){const winner=snapshotData.national.candidate_totals.find(r=>r.elected);const party=predictionParty(winner.party);return [{historical:true,presidentialTicket:false,estimated:false,district:'台湾省',voteBasis:'province',number:winner.number,name:winner.name,gender:winner.gender,incumbent:winner.incumbent?'现任':'',party:winner.party,color:party.color,logo:logoFor(party),votes:winner.votes.toLocaleString('zh-CN'),share:(100*winner.votes/snapshotData.national.valid_votes).toFixed(2)+'%',elected:true,allCandidates:false}]}
+  if(governorMode()&&!showAll){const winner=snapshotData.national.candidate_totals.find(r=>r.elected);const party=predictionParty(winner.party);return [{historical:true,presidentialTicket:false,estimated:false,district:'台湾省（当时辖区）',voteBasis:'province',number:winner.number,name:winner.name,gender:winner.gender,incumbent:winner.incumbent?'现任':'',party:winner.party,color:party.color,logo:logoFor(party),votes:winner.votes.toLocaleString('zh-CN'),share:(100*winner.votes/snapshotData.national.valid_votes).toFixed(2)+'%',elected:true,allCandidates:false}]}
   // A town-level mayor map shows local vote distributions; the office is
   // elected county-wide. Use the county-wide result for elected-only tables
   // instead of misleadingly showing one township's tally as the winner total.

@@ -733,7 +733,7 @@
   return cache.get(key);
  }
  function showDetail(entry,year,county,office){
-  detail.replaceChildren(element('h4',(entry.byElection?year+'年补选':root.HistoryLocal.yearLabel(year,office))+' · '+(office==='governor'&&county==='全部地区'?'台湾省':countyLabel(county,year))+' · '+labels[entry.status]));
+  detail.replaceChildren(element('h4',(entry.byElection?year+'年补选':root.HistoryLocal.yearLabel(year,office))+' · '+(office==='governor'&&county==='全部地区'?'台湾省（当时辖区）':countyLabel(county,year))+' · '+labels[entry.status]));
   if(['error','na','missing','unknown'].includes(entry.status)&&!entry.contests&&!entry.countyRows&&!entry.townRows&&!entry.metrics?.length){
    detail.append(element('p',entry.status==='unknown'?(entry.reason||(entry.byElection?'目录尚未确认，不等于未举行。':'尚无对应记录或明确覆盖声明。')):entry.status==='error'?'资料读取失败，不作为缺档统计。':entry.status==='na'?(entry.reason||'当届未举行此类选举。'):'已确认应有选举结果，但当前未收录。'));return;
   }
@@ -802,7 +802,7 @@
   for(const y of ys)row.append(element('th',yearLabel(y)));head.append(row);table.append(head);
   const body=element('tbody');
   for(const county of names){
-   const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(office==='governor'?'台湾省':'所有县市'):county));
+   const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(office==='governor'?'台湾省（当时辖区）':'所有县市'):county));
    ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }

@@ -366,10 +366,10 @@
   const rows=[headers];
   for(const item of ordered){
    const contest=contests.get(item.contest_id)||{};
-   const county=contest.county_name||contest.county_name_official||'';
+   const county=selection.office==='governor'?'台湾省（当时辖区）':contest.county_name||contest.county_name_official||'';
    const district=contest.district_name||contest.district_name_official||'';
    const actualYear=result.index?.snapshot?.cycleYears?contest.election_date?.slice(0,4):null;
-   rows.push([actualYear||selection.year||2022,offices[selection.office]||selection.office,county,district===county?'':district,
+   rows.push([actualYear||selection.year||2022,offices[selection.office]||selection.office,county,selection.office==='governor'||district===county?'':district,
     ...(council?[identities[contest.electorate]||'区域']:[]),item.candidate_name||item.candidate_name_official||'',
     ...(presidential?[item.deputy_name||'',item.gender||'',item.deputy_gender||'',item.incumbent_at_election===true?'现任':'']:[item.gender||'',item.incumbent_at_election===true?'现任':'']),
     item.party_name||item.party_name_official||'',item.ballot_number,item.votes,csvPercent(item.vote_share),item.elected_official?'是':'']);
