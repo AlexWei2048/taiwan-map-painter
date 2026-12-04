@@ -328,10 +328,10 @@
   return rings.join('');
  }
  // A publication checksum detects stale/corrupt data; it is not a source signature.
- // Label the actual verified snapshot, never the newest manifest alone.
+ // Ordinary published results need no extra title suffix. Only an independently certified snapshot receives the certification label.
  function official2026Label(snapshot){
   if(snapshot?.year!==2026)return '';
-  return snapshot.publicationStatus==='certified'?'正式公告结果':snapshot.publicationStatus==='provisional'?'开票结果（尚待正式公告）':'';
+  return snapshot.publicationStatus==='certified'?'正式公告结果':'';
  }
  function official2026WinnerNoticeSummary(snapshot,office,county){
   if(snapshot?.year!==2026||!Array.isArray(snapshot.provenance?.winnerNotices))return null;

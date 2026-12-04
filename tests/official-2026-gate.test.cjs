@@ -125,3 +125,12 @@ test('checked-in signed notices attach to the current main vote snapshot without
   assert.equal(summary.total,county?count:204);
  }
 });
+
+ test('Published 2026 results omit obsolete pending-announcement title suffix without upgrading verification',()=>{
+ const {snapshot,manifest}=fixture();
+ assert.equal(Core.official2026Label(snapshot),'');
+ assert.equal(snapshot.publicationStatus,'provisional');
+ assert.equal(manifest.resultStatus,'provisional');
+ assert.equal(Core.official2026Label({...snapshot,publicationStatus:'certified'}),'正式公告结果');
+ assert.equal(Core.official2026Label({...snapshot,year:2022}),'');
+ });

@@ -495,7 +495,7 @@
    if(b.status==='unknown'&&has)b.coverageNotes.push('已有记录；当届完整名录或来源核验不足，不能据现存字段认定100%收录。');
    if(!verified&&has)b.coverageNotes.push('选区／候选人总数及身份匹配尚未独立确认；字段比例仅针对已存记录。');
    if(ev.referenceOnly)b.coverageNotes.push('参考名录人数仅用于查找线索，不作为确定缺档或完整收录的依据。');
-   if(b.sourceState==='provisional')b.coverageNotes.push('开票结果尚待正式公告，不认定为最终完整收录。');
+   if(b.sourceState==='provisional')b.coverageNotes.push('本站仍需逐项核对正式公告及原始票表；数据收录和来源核验分别统计。');
    if(ev.boundaryVerified!==true&&has)b.coverageNotes.push('历史边界尚无完整核验凭据。');
   }
   const applicable=result.counties.filter(b=>b.status!=='na');
@@ -675,9 +675,9 @@
   if(['error','na','missing','unknown'].includes(entry.status)&&!entry.contests&&!entry.countyRows&&!entry.townRows&&!entry.metrics?.length){
    detail.append(element('p',entry.status==='unknown'?(entry.reason||(entry.byElection?'目录尚未确认，不等于未举行。':'尚无对应记录或明确覆盖声明。')):entry.status==='error'?'资料读取失败，不作为缺档统计。':entry.status==='na'?(entry.reason||'当届未举行此类选举。'):'已确认应有选举结果，但当前未收录。'));return;
   }
-  const sourceLabels={verified:'已核验',partial_verified:'部分数据已核验',archive_checked:'档案对账通过，外部待核',provisional:'开票结果（待正式公告）',conflict:'来源冲突',unverified:'尚待完整核验'};
+  const sourceLabels={verified:'已核验',partial_verified:'部分数据已核验',archive_checked:'档案对账通过，外部待核',provisional:'正式资料待完整核验',conflict:'来源冲突',unverified:'尚待完整核验'};
   const dataLabels={complete:'已确认齐全',core_complete:'已收录场次核心齐全，目录待核',partial:'有数据缺项',missing:'缺档',unknown:'应有范围待核',conflict:'内部对账冲突',na:'不适用',error:'读取失败'};
-  const verificationLabels={verified:'全部适用证据通过',contest_verified:'已收录场次原表已核，目录及边界另核',partial:'部分已核验',unverified:'待核验',conflict:'存在来源／名录冲突',provisional:'待正式公告',na:'不适用',error:'读取失败'};
+  const verificationLabels={verified:'全部适用证据通过',contest_verified:'已收录场次原表已核，目录及边界另核',partial:'部分已核验',unverified:'待核验',conflict:'存在来源／名录冲突',provisional:'待完整核验',na:'不适用',error:'读取失败'};
   const axes=element('div',undefined,'coverage-v2-grid');
   for(const [label,value] of [['数据收录完整度',dataLabels[entry.dataStatus]],['数据核验完整度',verificationLabels[entry.verificationStatus]]]){
    const panel=element('section',undefined,'coverage-v2-panel');panel.append(element('h5',label),element('strong',value||'待核实'));axes.append(panel);
@@ -741,7 +741,7 @@
   const body=element('tbody');
   for(const county of names){
    const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?'所有县市':county));
-   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待正式公告'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
+   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }
   table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p',isBy?'没有符合筛选条件的补选记录。':'没有符合筛选条件的记录。'));

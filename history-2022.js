@@ -1349,15 +1349,15 @@
    '历史选区按当届县市、乡镇市区归属重建；底图几何使用现行行政区近似，无法精确还原的旧里界不作推算。';
   else if(localYear===2026){
    const note=el('historyBoundaryNote'),coverage=HistoryCore.official2026WinnerNoticeSummary(snapshotData,kind,county);
-   note.textContent=snapshotData?.publicationStatus==='certified'?'2026年正式公告结果。':'2026年官方开票结果。';
+   note.textContent='';
    if(coverage){
-    note.append(' 当选人及其得票已凭正式公告核对 '+coverage.count+'/'+coverage.total+' 个选区；公告未列的票数仍沿用开票统计。');
+    note.append(coverage.count===coverage.total?'本范围当选人及其得票已与正式公告核对。':'当选人及其得票已与正式公告核对 '+coverage.count+'/'+coverage.total+' 个选区。');
     if(!county&&coverage.notices.length>4)note.append(' 选择县市可查看各地公告。');
     else for(const n of coverage.notices){
      const a=document.createElement('a');a.href=n.articleUrl;a.target='_blank';a.rel='noopener noreferrer';a.textContent=n.county+'公告';note.append(' ',a);
     }
-   }else if(snapshotData?.publicationStatus!=='certified')note.append(' 尚未核对该范围的正式当选公告。');
-   note.append(' 预测数据单独保存，未核实的乡镇得票不推算。');
+   }
+   note.hidden=!coverage;
   }
   else if(!presidentialMode&&localGeometry){
    const cycle=snapshotData?.cycleYears&&yearLabel().includes('/')?'按选举批次合并显示，各地实际投票日期见选区结果。':'按实际投票年显示。';
@@ -1500,7 +1500,7 @@
     content.replaceChildren();
     const note=document.createElement('p');
     note.textContent=item.geographic_method==='contained_town_scope_identity'?'本选区得票全部归于同一乡镇市区；仅统计本选区，不代表该乡镇全部选举票。':item.geographic_method==='single_town_scope_identity_from_existing_returns'?'该选区仅含一个乡镇市区，得票直接沿用已收录的选区结果；来源证据与原选区相同。':'乡镇明细已与各候选人的选区总票及选区有效票核对。';
-    if(year===1994)note.append(' 1994年仅部分选区有明细。');if(year===2026&&snap.publicationStatus!=='certified')note.append(' 2026年开票结果，尚待正式公告。');
+    if(year===1994)note.append(' 1994年仅部分选区有明细。');
     note.append(' 各乡镇市区按当地得票数从高到低排序，得票率以当地本选区有效票为分母；当选标记依据整个选区的选举结果，不代表当地得票排名。');
     if(item.source_url?.startsWith('https://')){const link=document.createElement('a');link.href=item.source_url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=' 数据来源';note.append(link)}
     content.append(note);
@@ -1743,12 +1743,12 @@
  function exportMetadata(){
   const office=presidentialMode?'president':kind;
   const election=snapshotData?.elections?.find(item=>item.office===office&&(!legislativeMode||item.electorate===legislativeBallot))||snapshotData?.elections?.[0];
-  const source=publicationLabel()?mainlandTerms(election?.source_name||'台湾地区选举事务主管机构及地方选委会公开选举结果'):partialTownship()?'地方选举委员会原始清册、地方志、统计年报及同期报纸':
+  const source=snapshotData?.year===2026?mainlandTerms(election?.source_name||'台湾地区选举事务主管机构及地方选委会公开选举结果'):partialTownship()?'地方选举委员会原始清册、地方志、统计年报及同期报纸':
    archivedCouncil()?'选举事务主管机构公开资料、地方选务档案转录':
    mainlandTerms(election?.source_name||'台湾地区选举事务主管机构公开资料')+(legislativeMode&&legislativeYear===1992?'（政治大学选举研究数据库）':'（经 taiwanvotes.tw 整理）');
   const metadata=['资料来源：'+source,'行政区边界版本：'+(snapshotData?.cycleYears?yearLabel():election?.boundary_version||yearLabel()),'历史数据架构版本：'+(snapshotData?.schemaVersion||2)];
-  if(publicationLabel()){
-   metadata.push('发布阶段：'+publicationLabel());
+  if(snapshotData?.year===2026){
+   if(publicationLabel())metadata.push('发布阶段：'+publicationLabel());
    const dates=[...new Set((snapshotData?.provenance?.sourceLinks||[]).map(item=>item.sourceDate).filter(day=>/^\d{4}-\d{2}-\d{2}$/.test(day||'')))].sort();
    if(dates.length)metadata.push('原始资料日期：'+(dates.length===1?dates[0]:dates[0]+' 至 '+dates.at(-1)));
   }
