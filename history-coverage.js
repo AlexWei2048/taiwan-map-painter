@@ -277,6 +277,43 @@ function earlyAssemblyTaipei1991Coverage(snapshot,archive,out,normalize=defaultN
  }
  return out;
 }
+ const kaohsiungAssembly1991Path='sources/history-expansion/national-assembly-kaohsiung-1991-official.json';
+function earlyAssemblyKaohsiung1991Coverage(snapshot,archive,out,normalize=defaultNorm){
+ const sum=(xs,f)=>xs.reduce((s,x)=>s+f(x),0),key=countyKey(normalize('高雄縣'),1991);
+ const county=out.counties.find(c=>c.county===key),ds=archive.districts;
+ if(Number(snapshot.year)!==1991||out.year!==1991||archive.electionDate!=='1991-12-21'||archive.county!=='高雄縣'||archive.office!=='national-assembly'||archive.nature!=='regular'||!county||county.candidates||!Array.isArray(ds)||ds.length!==4)throw Error('高雄县1991区域档案范围或重复错误');
+ const sourceURLs=[archive.sources.candidateRoster,archive.sources.townReturns,...archive.sources.candidateBulletins];
+ if(sourceURLs.length!==4||sourceURLs.some((s,i)=>!s.url.startsWith(i<2?'https://web.cec.gov.tw/api/file/':'https://bulletin.cec.gov.tw/')||!/^[0-9a-f]{64}$/.test(s.sha256))||new Set(sourceURLs.map(s=>s.url)).size!==4)throw Error('高雄县1991官方来源错误');
+ const statFields=[...Object.keys(fields),'received_not_cast'];
+ const safe=n=>Number.isSafeInteger(n)&&n>=0;
+ const profile=p=>p&&statFields.every(f=>safe(p[f]))&&p.valid_votes+p.invalid_votes===p.ballots_cast&&p.ballots_cast+p.received_not_cast<=p.registered_voters;
+ const seen=new Set(),nomination=c=>c.printedParty===null?c.recommendedParty===null&&c.bulletinPartyText==='':typeof c.printedParty==='string'&&c.printedParty===c.recommendedParty&&c.bulletinPartyText===c.recommendedParty+'推薦';
+ for(const [i,d] of ds.entries()){
+  const ref=snapshot.districts.find(x=>x.county===archive.county&&x.number===d.number),n=[6,7,8,4][i],validCandidate=(c,j)=>c.number===j+1&&c.name&&['男','女'].includes(c.gender)&&safe(c.votes)&&typeof c.elected==='boolean'&&c.incumbent===null&&nomination(c);
+  if(d.number!==i+1||!ref||d.seats!==sum(ref.partySeats,n=>n)||d.seats!==d.candidates.filter(c=>c.elected).length||d.candidates.length!==n||!d.candidates.every(validCandidate)||ref.partySeats.some((n,j)=>n!==d.candidates.filter(c=>c.elected&&(c.printedParty??'無黨籍')===snapshot.parties[j]).length))throw Error('高雄县1991候选人或席次错误');
+  if(d.towns.length!==[1,6,11,9][i]||!profile(d.statistics))throw Error('高雄县1991乡镇数或选区统计错误');
+  for(const t of d.towns){
+   if(!t.town||seen.has(t.town)||!profile(t.statistics)||t.votes.length!==n||!t.votes.every(safe)||sum(t.votes,v=>v)!==t.statistics.valid_votes)throw Error('高雄县1991乡镇票或投票统计错误');
+   seen.add(t.town);
+  }
+  if(statFields.some(f=>sum(d.towns,t=>t.statistics[f])!==d.statistics[f])||d.candidates.some((c,j)=>sum(d.towns,t=>t.votes[j])!==c.votes))throw Error('高雄县1991区域与乡镇对账错误');
+ }
+ if(!profile(archive.countyRegionalStatistics)||statFields.some(f=>sum(ds,d=>d.statistics[f])!==archive.countyRegionalStatistics[f]))throw Error('高雄县1991县级区域对账错误');
+ const ms=archive.minorityCountyRosterOnly;
+ if(ms.length!==2||ms.some((g,i)=>g.ballot!==['plains','mountain'][i]||g.scope!=='kaohsiung-county-only'||g.sourcePage!==3||g.rows.length!==4+i||g.rows.some((r,j)=>r.length!==3||r[0]!==j+1||!r[1]||!safe(r[2]))||Object.hasOwn(g,'seats')))throw Error('高雄县1991少数民族县内票范围错误');
+ if(ms[1].nameVariant?.status!=='source-variant-kept'||ms[1].nameVariant.printedRoster!==ms[1].rows[3][1]||ms[1].nameVariant.printedRoster===ms[1].nameVariant.printedBulletin)throw Error('高雄县1991原件姓名异文遗漏');
+ const cs=ds.flatMap(d=>d.candidates),townRows=sum(ds,d=>sum(d.towns,t=>t.votes.length)),nominations=cs.filter(c=>c.recommendedParty!==null).length;
+ county.status='core';county.dataStatus='partial';county.verificationStatus='partial';county.sourceState='archive_checked';county.rosterVerified=true;county.rosterCountVerified=true;
+ county.coverageNotes=county.coverageNotes.filter(n=>!n.startsWith('1991年席次来自'));
+ for(const e of [county,out.all]){
+  e.candidates+=cs.length;e.countyRows+=cs.length;e.townRows+=townRows;e.towns+=seen.size;e.verificationReports.push(kaohsiungAssembly1991Path);
+  e.coverageNotes.push('1991年原高雄县（不含当时高雄市）4个区域选区、25名候选人、12席、27乡镇172条候选人票已与原件对账；有效512,774，实投521,617；26张已领未投不计入。',nominations+'人公报明载正式推荐。两类少数民族另附县内逐人票，不包含分乡、投票统计或全区当选；山地4号在结果清册与选举公报姓名用字不同，保留两原件，不改变区域结果。');
+  const inc={'区域当选人姓名':12,'区域候选人完整票表':4,'区域选区投票统计':4,'区域乡镇投票数据':seen.size};
+  for(const m of e.metrics)if(Object.hasOwn(inc,m.label)){m.complete+=inc[m.label];if(e===county&&m.label==='区域乡镇投票数据')m.total=seen.size;}
+  if(e===county)e.metrics.push({group:'identity',label:'正式推荐政党',complete:nominations,total:cs.length},{group:'identity',label:'官方候选人性别',complete:cs.length,total:cs.length},{group:'identity',label:'选举时现任',complete:0,total:cs.length});
+ }
+ return out;
+}
 function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  const provider=options.nationalAssemblyProvider||root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null);
  if(!provider)throw Error('代表名单票校验组件未载入');
@@ -849,7 +886,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={earlyAssemblyTaipei1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -958,7 +995,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(year===1989&&office==='mayor'){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
-     if(year===1991){const [d,o,t]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official'].map(read));return earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm);}
+     if(year===1991){const [d,o,t,k]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official'].map(read));return earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm);}
      if(year===1996){const [regional,minority,lists,o]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official'].map(read));return earlyAssemblyOfficialCoverage({year,regional,minority,lists},o,norm);}
      return analyze(await root.HistoryNationalAssembly.load(year),office,norm);
     }
