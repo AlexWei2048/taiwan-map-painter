@@ -1,14 +1,16 @@
 {
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "contestId": "by:council:2024-04-13:台中市:15",
   "officialThemeId": "d9d06f1896abfb172e8a2b716b07097e",
   "status": "partial-town-evidence",
-  "notes": "28个行政区镜像候选人票数逐人合计与官方结果清册完全一致；北区未出现镜像记录，虽然其余地区票数已覆盖全区，仍保留缺项，不能直接当成北区零票。29区选举人数来自35所官方统计表。无效票及投票人数未获取，不能提升为完整town_results。",
+  "notes": "TaiwanVotes的原始35组投开票所记录中一组以北屯区标示，但其36个里与北区区公所完整名册逐项相同，且官方设置表原图印刷第2页列第0021所为北区全区。逐人票由北屯区移回北区，并非新增选区级票数或取得原始票表。29区均有候选人票；投票人数、无效票与正式分区票表仍待核。",
   "sources": {
-    "votes": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261130151021",
+    "votes": "https://www.taiwanvotes.tw/data/csv/縣市議員_2024臺中市議員第15選區補選_臺中市.csv?v=20261204022701",
     "electorate": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf",
     "officialResult": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
-    "auditRun": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47057479853"
+    "auditRun": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47057479853",
+    "officialPrecinctAssignment": "https://web.cec.gov.tw/api/file/1bb4e72d-7cb6-461d-8122-64cf88a180c4.pdf#page=3",
+    "officialNorthVillages": "https://www.north.taichung.gov.tw/834169/834180/834184/834192/946607/post"
   },
   "checks": {
     "candidateTotalsMatch": true,
@@ -18,7 +20,8 @@
     "missingMirrorTowns": [
       "北區"
     ],
-    "validTotal": 2300
+    "validTotal": 2300,
+    "townsWithCandidateVotesAfterRepair": 29
   },
   "towns": [
     {
@@ -615,20 +618,20 @@
         {
           "number": 3,
           "name": "吳軍",
-          "votes": 58
+          "votes": 47
         },
         {
           "number": 4,
           "name": "林清發",
-          "votes": 41
+          "votes": 30
         },
         {
           "number": 5,
           "name": "吳建德",
-          "votes": 77
+          "votes": 47
         }
       ],
-      "valid": 191,
+      "valid": 139,
       "ballots": null,
       "invalid": null,
       "sourceStatus": "mirror-votes-official-electorate"
@@ -641,33 +644,33 @@
         {
           "number": 1,
           "name": "余俊宏",
-          "votes": null
+          "votes": 0
         },
         {
           "number": 2,
           "name": "曾健基",
-          "votes": null
+          "votes": 0
         },
         {
           "number": 3,
           "name": "吳軍",
-          "votes": null
+          "votes": 11
         },
         {
           "number": 4,
           "name": "林清發",
-          "votes": null
+          "votes": 11
         },
         {
           "number": 5,
           "name": "吳建德",
-          "votes": null
+          "votes": 30
         }
       ],
-      "valid": null,
+      "valid": 52,
       "ballots": null,
       "invalid": null,
-      "sourceStatus": "electorate-only"
+      "sourceStatus": "mirror-votes-official-electorate"
     },
     {
       "name": "中區",
@@ -1065,5 +1068,62 @@
       "invalid": null,
       "sourceStatus": "mirror-votes-official-electorate"
     }
-  ]
+  ],
+  "geographyRepair": {
+    "pollingStation": 21,
+    "officialElectorate": 434,
+    "scopeLabel": "全區",
+    "printedPage": 2,
+    "pdfPage": 3,
+    "mirrorDistrict": "北屯區",
+    "officialDistrict": "北區",
+    "villages": [
+      "光大里",
+      "文莊里",
+      "五常里",
+      "新興里",
+      "新北里",
+      "樂英里",
+      "錦村里",
+      "建成里",
+      "錦洲里",
+      "金華里",
+      "金龍里",
+      "邱厝里",
+      "建興里",
+      "頂厝里",
+      "賴厝里",
+      "賴村里",
+      "育德里",
+      "淡溝里",
+      "中達里",
+      "錦祥里",
+      "健行里",
+      "明德里",
+      "長青里",
+      "賴明里",
+      "賴興里",
+      "中正里",
+      "六合里",
+      "大湖里",
+      "錦平里",
+      "建德里",
+      "崇德里",
+      "賴旺里",
+      "明新里",
+      "立人里",
+      "梅川里",
+      "賴福里"
+    ],
+    "candidateVotes": {
+      "1": 0,
+      "2": 0,
+      "3": 11,
+      "4": 11,
+      "5": 30
+    },
+    "mirrorCSV_SHA256": "8d7941a8a56804c99f06acd2bcb52a4fb2fe13cd8a4d95231955d25e440a0382",
+    "electoratePDF_SHA256": "988799fa7395a377987f3f2da7c68dcad36d715f0569ff56ca516f6370143c73",
+    "officialPrecinctPDF_SHA256": "ee339823fd370446ec7692c363a438de24535e3c02bf0ec9b0efe80493f3290d"
+  }
 }
