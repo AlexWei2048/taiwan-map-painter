@@ -266,7 +266,7 @@
   for(const panel of renderedPanels){panel.names.setAttribute('display',$('showLabels').checked?'inline':'none');
   for(const path of panel.map.querySelectorAll('[data-by-boundary]')){
    const [color,width]=byTiers[path.dataset.byBoundary];
-   const active=path.hasAttribute('data-by-region');path.setAttribute('stroke',state[color]);path.setAttribute('stroke-width',active?Math.max(1.6,Number(state[width])||0):Math.min(.85,Number(state[width])||0));path.setAttribute('stroke-opacity',active?'1':'.65');
+   const active=path.hasAttribute('data-by-region'),customWidth=Number(state[width])!==Number(BOUNDARY_PRESET[width]);path.setAttribute('stroke',state[color]);path.setAttribute('stroke-width',customWidth?state[width]:active?Math.max(1.6,Number(state[width])||0):Math.min(.85,Number(state[width])||0));path.setAttribute('stroke-opacity',active?'1':'.65');
   }}
  }
  $('showLabels').addEventListener('change',mapAppearance);
@@ -294,16 +294,18 @@
   const offshore=new Set(insets.map(q=>n(q.county))),main=frame.filter(f=>!offshore.has(n(f.county||f.name)));
   const land=frame.map(f=>project(f.box)),frames=insets.map(q=>project(q.box)),mainBox=project(bounds(main.length?main:frame));
   const size=q=>[(Array.from(q.label).length+.7)*font,font*1.4+4],extent=q=>(q.f.box[2]-q.f.box[0])*(q.f.box[3]-q.f.box[1]);
-  const numbered=items.filter(q=>q.external&&!q.island&&!q.useName).sort((a,b)=>String(a.f.county||'').localeCompare(String(b.f.county||''),'zh-CN')||a.label.localeCompare(b.label,'zh-CN',{numeric:true}));
+  const numbered=items.filter(q=>q.external&&!q.island&&q.action).sort((a,b)=>String(a.f.county||'').localeCompare(String(b.f.county||''),'zh-CN')||a.label.localeCompare(b.label,'zh-CN',{numeric:true}));
   const nums=new Map(numbered.map((q,i)=>[q,String(i+1)])),ordered=[...items].sort((a,b)=>Number(!!b.external)-Number(!!a.external)||extent(b)-extent(a));
   for(const q of ordered.filter(q=>q.island&&!q.external)){
-   const [w,h]=size(q),box=project(q.island.box),x=q.island.label[0]*t.scale+t.tx,y=box[3]+h/2+5,rect=[x-w/2,y-h/2,x+w/2,y+h/2];
-   if(rect[0]<area.left||rect[2]>area.right||rect[1]<area.top||rect[3]>area.bottom||[...placed,...frames,...land].some(b=>leaderOverlap(b,rect)))continue;
-   placed.push(rect);texts.append(bindMapLabel(mapText(x,y,q.label,font,{'data-placement':'inset-bottom'}),q));
+   const [w,h]=size(q),box=project(q.island.box),x=q.island.label[0]*t.scale+t.tx;
+   let found=false;for(const y of [box[3]+h/2+5,box[1]-h/2-5]){const rect=[x-w/2,y-h/2,x+w/2,y+h/2];
+    if(rect[0]<area.left||rect[2]>area.right||rect[1]<area.top||rect[3]>area.bottom||[...placed,...frames,...land].some(b=>leaderOverlap(b,rect)))continue;
+    placed.push(rect);texts.append(bindMapLabel(mapText(x,y,q.label,font,{'data-placement':'inset-bottom'}),q));found=true;break;
+   }if(!found&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
   }
-  function outside(q){
+  function outside(q,forceNumber=false){
    const anchor=mapLabelAnchor(q.f,t);if(!anchor)return false;
-   const number=nums.get(q),label=number||q.label,w=number?font*(number.length*.68+1):size(q)[0],h=font*1.25+4;
+   const number=(!q.useName||forceNumber)?nums.get(q):null,label=number||q.label,w=number?font*(number.length*.68+1):size(q)[0],h=font*1.25+4;
    const inset=insets.find(v=>n(v.county)===n(q.f.county||q.f.name)),box=inset?project(inset.box):mainBox;
    const preferLeft=anchor.x-box[0]<box[2]-anchor.x;
    for(const left of [preferLeft,!preferLeft]){
@@ -323,7 +325,7 @@
     }
    }return false;
   }
-  for(const q of ordered.filter(q=>q.external))if(!outside(q)&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
+  for(const q of ordered.filter(q=>q.external))if(!outside(q)&&!(q.useName&&nums.has(q)&&outside(q,true))&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
   for(const q of ordered.filter(q=>!q.external&&!q.island)){
    const [w,h]=size(q),p=townInsideLabelFit(q.f,t,w+4,h+3,placed,area,null);
    if(p&&mapLeaderRectIsClear(p.rect,routes)){placed.push(p.rect);texts.append(bindMapLabel(mapText(p.x,p.y,q.label,font,{'data-placement':'inside'}),q));}
