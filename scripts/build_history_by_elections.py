@@ -32,9 +32,20 @@ def url(r,kind,level):
     p,c=r['prv_code'],r['city_code']
     if level in ('N','C'):p,c='00','000'
     return f"{CEC}/static/elections/data/{kind}/BEL/{r['subject_id']}/{r['legislator_type_id']}/{r['theme_id']}/{level}/{p}_{c}_00_000_0000.json"
+def official_party(r):
+    """A blank field in an actual CEC candidate row means no party recommendation.
+    A missing column is different from a present, blank column.
+    Do not use this rule for supplemental records without a CEC candidate row.
+    """
+    if 'party_name' not in r:
+        return '政党资料缺失'
+    party = r['party_name']
+    if party is None or (isinstance(party, str) and not party.strip()):
+        return '無黨籍'
+    return party
 def votes(r):
     return {'number':r['cand_no'],'name':r['cand_name'],'gender':{'1':'男','2':'女'}.get(r['cand_sex']),
-            'party':r['party_name'] or '政党资料缺失','votes':r['ticket_num'],'elected':r['is_victor']=='*','incumbent':flags(r['is_current'])}
+            'party':official_party(r),'votes':r['ticket_num'],'elected':r['is_victor']=='*','incumbent':flags(r['is_current'])}
 def totals(r):
     return {k:r[col] for k,col in dict(electorate='votable_population',ballots='vote_ticket',valid='valid_ticket',invalid='invalid_ticket').items()}
 def valid(c,t):

@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/workflows/cec-by-election-catalog-audit.yml'
       - 'scripts/audit_cec_by_election_catalog.py'
+      - 'scripts/build_history_by_elections.py'
+      - 'tests/test_cec_by_election_party.py'
       - 'scripts/inspect_cec_by_election_downloads.py'
 permissions:
   contents: read
@@ -15,6 +17,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+      - name: Check CEC candidate party normalization
+        run: python3 tests/test_cec_by_election_party.py
       - name: Compare live official indexes and tables
         run: python3 scripts/audit_cec_by_election_catalog.py --output /tmp/cec-audit/report.json --cache /tmp/cec-audit/raw
       - name: Inspect additional official download index and Taichung mirror
