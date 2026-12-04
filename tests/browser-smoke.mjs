@@ -16,7 +16,7 @@ async function pageFor(t,viewport,legacyPrediction=true){
  page.on('pageerror',error=>errors.push(error.stack||error.message));
  t.after(()=>assert.deepEqual(errors,[],'No application exceptions'));
  await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor();assert.equal(await page.locator('#loadError').isVisible(),false);
- if(legacyPrediction)await page.evaluate(()=>{state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties';syncInputs();render()});
+ if(legacyPrediction)await page.evaluate(async()=>{state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties';syncInputs();render();await ensureCandidateDatabase();syncInputs();render()});
  return page;
 }
 async function openHistoryMapSettings(page){
@@ -910,7 +910,16 @@ test('Nationwide administrative labels keep mainland references outside island f
  const svg=await exportSvg(page);assert.equal((svg.match(/data-placement="inset-bottom"/g)||[]).length,3);
 });
 test('Offshore township maps omit inset frames and identify all townships with interior or nearby labels',async t=>{
- const page=await pageFor(t);await page.locator('#predictionScale').selectOption('overlay');
+ const page=await pageFor(t,undefined,false);
+ let release;const pending=new Promise(resolve=>{release=resolve});
+ await page.route(/\/assets\/election-2026\.js(\?|$)/,async route=>{await pending;await route.continue()});
+ try{
+  await page.evaluate(()=>{state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties';syncInputs();render()});
+  await page.locator('#predictionScale').selectOption('overlay');
+  assert.equal(await page.evaluate(()=>candidateDatabase===null),true,'can choose a local scale before its roster loads');
+ }finally{release()}
+ await page.waitForFunction(()=>candidateDatabase&&directoryDistrictById.size>0);
+
  for(const county of ['金门县','连江县','澎湖县']){
   await page.locator('#county').selectOption({value:county});
   await assertAdministrativeKey(page);
@@ -2998,6 +3007,9 @@ test('Published-only 2026 results can load in history, switch offices and return
  await page.evaluate(()=>History2022View.check2026Availability());
  assert.equal(await page.evaluate(()=>History2022View.publicationCheckStatus()),'awaiting');
  assert.equal(await page.locator('#historyYear').inputValue(),'2022');
+ assert.equal(await page.evaluate(()=>candidateDatabase===null),true,'an unpublished archive does not load the roster');
+ // Only the test fixture generator needs the reference roster at this point.
+ await page.evaluate(()=>ensureCandidateDatabase().then(()=>undefined));
  const fake=await page.evaluate(()=>{
   const ds=candidateDatabase.districts,cs=candidateDatabase.candidates,byDistrict=new Map(ds.map(d=>[d.id,d]));
   const elections=['mayor','council','township'].map(office=>({
@@ -4132,6 +4144,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
  test('Copying verified historical county colors protects manual fills and preserves prediction records with one undo',async t=>{
  const page=await pageFor(t,{width:1440,height:950},false);
+ await page.evaluate(()=>ensureCandidateDatabase().then(()=>undefined));
  const before=await page.evaluate(()=>{
   const contest=candidateDatabase.districts.find(d=>d.type==='mayor'&&d.county==='台北市');
   state.predictions[contest.id]={winners:[directoryCandidates(contest)[0].id],estimates:{},method:'manual'};

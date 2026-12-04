@@ -133,6 +133,7 @@
   const pending=(async()=>{
    try{
     const manifest=await fetchOfficial2026('assets/history-2026-availability.json?v=20261116-polling-gate','no-store','json',15000);
+    if(manifest?.schemaVersion===1&&manifest.year===2026&&manifest.status==='published'&&manifest.file==='assets/history-2026.json'&&!candidateDatabase)await ensureCandidateDatabase();
     if(!HistoryCore.official2026Manifest(manifest,candidateDatabase)){
      if(manifest?.schemaVersion===1&&manifest.year===2026&&manifest.status==='awaiting_results'&&!history2026Manifest){history2026CheckStatus='awaiting';return false}
      throw Error('2026发布清单无效或已发布版本暂不可用');

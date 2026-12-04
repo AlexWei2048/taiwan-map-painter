@@ -78,7 +78,7 @@
   picker.replaceChildren();pane.replaceChildren();document.body.classList.remove('by-election-mode');
   $('historyNature').value='regular';syncBorderControls();
  }
- function choose(id,town=''){if(!ctx)return;const changed=id!==ctx.id;ctx.id=id;ctx.town=town;if(changed){ctx.level=null;ctx.candidate='';ctx.party='';resultPage=0;resultParty=''}if(town)ctx.level='town';draw();notify()}
+ function choose(id,town=''){if(!ctx)return;const changed=id!==ctx.id;ctx.id=id;ctx.town=town;if(changed){ctx.level=null;ctx.candidate='';ctx.party='';resultPage=0;resultParty=''}if(town)ctx.level='town';draw();window.dispatchEvent(new Event('site-route-commit'))}
  function openMapResult(c,town=null){
   if(!ctx)return;const scopeChanged=c.id!==ctx.id||ctx.town!==(town?.name||'');
   const partial=!town&&c.partial_candidate_returns,rows=candidateRows(c,town)||partial?.rows||[],p=town?town.turnout:(c.turnout||c.partial_turnout),source=el('span');source.append(official('场次来源',c.source_url));const src=town?(town.ticketSource||c.town_result_source):c.result_source;if(src)source.append(' · ',official('候选人票表',src));if(c.source_conflicts?.length)source.append(' · ',el('strong','存在来源票数差异，待核实'));
