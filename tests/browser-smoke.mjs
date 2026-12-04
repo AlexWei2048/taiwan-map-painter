@@ -4437,3 +4437,24 @@ test('Kaohsiung 2026 council town turnout preserves provisional status and sourc
  const metric=page.locator('#historyCoverageDetail .coverage-v2-metric').filter({hasText:'分乡镇市区投票统计'});
  assert.match(await metric.textContent(),/15\/15/);
 });
+
+test('Official 2026 winner notices identify only their matched geography and preserve provisional ballot totals',async t=>{
+ const page=await pageFor(t);
+ await page.locator('#categoryHistory').click();
+ await page.locator('#historyOffice').selectOption('township');
+ await page.locator('#historyYear').selectOption('2026');
+ await page.waitForFunction(()=>History2022View.year()===2026&&!!History2022View.snapshot()?.provenance?.winnerNotices);
+ assert.match(await page.locator('#historyBoundaryNote').textContent(),/50\/204/);
+ await page.locator('#historyCounty').selectOption('屏东县');
+ await page.waitForFunction(()=>History2022View.items().some(f=>f.county==='屏东县'&&f.name==='屏东市'));
+ assert.match(await page.locator('#historyBoundaryNote').textContent(),/33\/33/);
+ await page.evaluate(()=>History2022View.openRegion(History2022View.items().find(f=>f.county==='屏东县'&&f.name==='屏东市')));
+ const link=page.locator('#historyDialogMessage').getByRole('link',{name:'正式当选公告'});
+ await link.waitFor();
+ assert.equal(await link.getAttribute('href'),'https://web.cec.gov.tw/api/file/6dbd220d-4331-457b-9f6d-81779e4915a5.pdf#page=1');
+ assert.match(await page.locator('#historyDialogMessage').textContent(),/其他票数以开票统计为准/);
+ await page.locator('#closeHistoryResult').click();
+ await page.locator('#historyOffice').selectOption('council');
+ await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.year()===2026&&document.getElementById('historyBoundaryNote').textContent.includes('尚未核对'));
+ assert.equal(await page.locator('#historyBoundaryNote').getByRole('link',{name:'屏东县公告'}).count(),0);
+});
