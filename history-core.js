@@ -515,11 +515,11 @@
   for(const r of rows||[]){
    if(!Number.isFinite(r.votes)||r.votes<0)continue;
    const key=ballotLabels?(r.electorate||''):'';
-   if(!groups.has(key))groups.set(key,{total:0,votes:0});
+   if(!groups.has(key))groups.set(key,{total:0,votes:0,participated:false});
    const g=groups.get(key);g.total+=r.votes;
-   if(r.party===entry.party&&(!entry.name||r.name===entry.name&&(entry.number==null||String(r.number)===String(entry.number))))g.votes+=r.votes;
+   if(r.party===entry.party&&(!entry.name||r.name===entry.name&&(entry.number==null||String(r.number)===String(entry.number)))){g.votes+=r.votes;g.participated=true;}
   }
-  const parts=[...groups].filter(([,g])=>g.total>0).map(([key,g])=>(ballotLabels?(ballotLabels[key]||key)+' ':'')+(100*g.votes/g.total).toFixed(2)+'%');
+  const parts=[...groups].filter(([,g])=>g.total>0).map(([key,g])=>(ballotLabels?(ballotLabels[key]||key)+' ':'')+(ballotLabels&&!g.participated?'—':(100*g.votes/g.total).toFixed(2)+'%'));
   return parts.length?parts.join('／'):'得票率暂无资料';
  }
  function resultLegendLabel(entry,share,unit=''){
