@@ -809,7 +809,7 @@ test('Administrative lookup is outside canvas and exports every entry',()=>{
  assert.ok(canvasStart>=0&&key>canvasStart&&end>key,
   'Initial document contains the index, which the renderer moves into normal flow');
  const css=read('style.css');
- assert.match(css,/(?:#mapWithKey|:is\(#mapWithKey,#byElectionMapWithKey\))>\.map-number-key\{[^}]*position:relative/);
+ assert.match(css,/(?:#mapWithKey|:is\(#mapWithKey,#byElectionMapWithKey,\.map-data-rail,\.map-rail-index\))>\.map-number-key\{[^}]*position:relative/);
  const start=app.indexOf('function positionMapNumberTable(){'),finish=app.indexOf("\nif(typeof window",start);
  assert.ok(start>=0&&finish>start);
  const calls=[];const layout={append(panel){calls.push('append');panel.parentElement=this}};
