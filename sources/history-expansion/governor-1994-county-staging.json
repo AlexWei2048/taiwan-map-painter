@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "office": "governor",
+  "year": 1994,
+  "date": "1994-12-03",
+  "nature": "regular",
+  "scope": "台湾省（1994年行政区划）",
+  "status": "staging",
+  "sourceReview": "pending-nccu-original",
+  "sources": [
+    {
+      "url": "https://votetw.com/data/election/19941201F1F1",
+      "scope": "county vote and turnout, candidate profiles; discard erroneous county elected flags and population fields"
+    },
+    {
+      "url": "https://www.taiwan-database.net/LL-M11.htm",
+      "scope": "province totals and all five candidates independently match"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/ceclist.asp?t=DP",
+      "scope": "priority source index located; original tables pending direct extraction"
+    }
+  ],
+  "national": {
+    "eligible_voters": 11184258,
+    "ballots_cast": 8517124,
+    "valid_votes": 8405930,
+    "invalid_votes": 111194,
+    "seats": 1
+  },
+  "candidacies": [
+    {
+      "number": 1,
+      "name": "蔡正治",
+      "party": "无党籍",
+      "gender": "男",
+      "incumbent_at_election": false,
+      "elected": false,
+      "votes": 37256
+    },
+    {
+      "number": 2,
+      "name": "朱高正",
+      "party": "新党",
+      "gender": "男",
+      "incumbent_at_election": false,
+      "elected": false,
+      "votes": 362377
+    },
+    {
+      "number": 3,
+      "name": "宋楚瑜",
+      "party": "中国国民党",
+      "gender": "男",
+      "incumbent_at_election": true,
+      "elected": true,
+      "votes": 4726012
+    },
+    {
+      "number": 4,
+      "name": "吴梓",
+      "party": "无党籍",
+      "gender": "男",
+      "incumbent_at_election": false,
+      "elected": false,
+      "votes": 25398
+    },
+    {
+      "number": 5,
+      "name": "陈定南",
+      "party": "民主进步党",
+      "gender": "男",
+      "incumbent_at_election": false,
+      "elected": false,
+      "votes": 3254887
+    }
+  ],
+  "counties": [
+    {
+      "county": "宜兰县",
+      "eligible_voters": 310481,
+      "ballots_cast": 241417,
+      "valid_votes": 239463,
+      "invalid_votes": 1954,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 455
+        },
+        {
+          "number": 2,
+          "votes": 3609
+        },
+        {
+          "number": 3,
+          "votes": 97561
+        },
+        {
+          "number": 4,
+          "votes": 245
+        },
+        {
+          "number": 5,
+          "votes": 137593
+        }
+      ]
+    },
+    {
+      "county": "花莲县",
+      "eligible_voters": 243630,
+      "ballots_cast": 150533,
+      "valid_votes": 147846,
+      "invalid_votes": 2687,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 721
+        },
+        {
+          "number": 2,
+          "votes": 6031
+        },
+        {
+          "number": 3,
+          "votes": 102946
+        },
+        {
+          "number": 4,
+          "votes": 385
+        },
+        {
+          "number": 5,
+          "votes": 37763
+        }
+      ]
+    },
+    {
+      "county": "南投县",
+      "eligible_voters": 367402,
+      "ballots_cast": 281761,
+      "valid_votes": 277874,
+      "invalid_votes": 3887,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 2373
+        },
+        {
+          "number": 2,
+          "votes": 9477
+        },
+        {
+          "number": 3,
+          "votes": 156942
+        },
+        {
+          "number": 4,
+          "votes": 1379
+        },
+        {
+          "number": 5,
+          "votes": 107703
+        }
+      ]
+    },
+    {
+      "county": "屏东县",
+      "eligible_voters": 614781,
+      "ballots_cast": 454524,
+      "valid_votes": 448330,
+      "invalid_votes": 6194,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 3552
+        },
+        {
+          "number": 2,
+          "votes": 8827
+        },
+        {
+          "number": 3,
+          "votes": 245501
+        },
+        {
+          "number": 4,
+          "votes": 2171
+        },
+        {
+          "number": 5,
+          "votes": 188279
+        }
+      ]
+    },
+    {
+      "county": "苗栗县",
+      "eligible_voters": 372225,
+      "ballots_cast": 295036,
+      "valid_votes": 290954,
+      "invalid_votes": 4082,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1737
+        },
+        {
+          "number": 2,
+          "votes": 10211
+        },
+        {
+          "number": 3,
+          "votes": 187617
+        },
+        {
+          "number": 4,
+          "votes": 742
+        },
+        {
+          "number": 5,
+          "votes": 90647
+        }
+      ]
+    },
+    {
+      "county": "桃园县",
+      "eligible_voters": 941329,
+      "ballots_cast": 732383,
+      "valid_votes": 721574,
+      "invalid_votes": 10809,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 2110
+        },
+        {
+          "number": 2,
+          "votes": 46686
+        },
+        {
+          "number": 3,
+          "votes": 409077
+        },
+        {
+          "number": 4,
+          "votes": 1576
+        },
+        {
+          "number": 5,
+          "votes": 262125
+        }
+      ]
+    },
+    {
+      "county": "高雄县",
+      "eligible_voters": 781129,
+      "ballots_cast": 615966,
+      "valid_votes": 608550,
+      "invalid_votes": 7416,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1849
+        },
+        {
+          "number": 2,
+          "votes": 17331
+        },
+        {
+          "number": 3,
+          "votes": 336338
+        },
+        {
+          "number": 4,
+          "votes": 1332
+        },
+        {
+          "number": 5,
+          "votes": 251700
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "eligible_voters": 247734,
+      "ballots_cast": 184439,
+      "valid_votes": 182549,
+      "invalid_votes": 1890,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 819
+        },
+        {
+          "number": 2,
+          "votes": 12133
+        },
+        {
+          "number": 3,
+          "votes": 109182
+        },
+        {
+          "number": 4,
+          "votes": 327
+        },
+        {
+          "number": 5,
+          "votes": 60088
+        }
+      ]
+    },
+    {
+      "county": "云林县",
+      "eligible_voters": 516572,
+      "ballots_cast": 365470,
+      "valid_votes": 360517,
+      "invalid_votes": 4953,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1391
+        },
+        {
+          "number": 2,
+          "votes": 17079
+        },
+        {
+          "number": 3,
+          "votes": 194756
+        },
+        {
+          "number": 4,
+          "votes": 1538
+        },
+        {
+          "number": 5,
+          "votes": 145753
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "eligible_voters": 222224,
+      "ballots_cast": 159830,
+      "valid_votes": 157739,
+      "invalid_votes": 2091,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 572
+        },
+        {
+          "number": 2,
+          "votes": 11123
+        },
+        {
+          "number": 3,
+          "votes": 93382
+        },
+        {
+          "number": 4,
+          "votes": 237
+        },
+        {
+          "number": 5,
+          "votes": 52425
+        }
+      ]
+    },
+    {
+      "county": "新竹县",
+      "eligible_voters": 262520,
+      "ballots_cast": 208780,
+      "valid_votes": 205702,
+      "invalid_votes": 3078,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 615
+        },
+        {
+          "number": 2,
+          "votes": 8304
+        },
+        {
+          "number": 3,
+          "votes": 135458
+        },
+        {
+          "number": 4,
+          "votes": 1133
+        },
+        {
+          "number": 5,
+          "votes": 60192
+        }
+      ]
+    },
+    {
+      "county": "嘉义市",
+      "eligible_voters": 171785,
+      "ballots_cast": 126264,
+      "valid_votes": 125008,
+      "invalid_votes": 1256,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 563
+        },
+        {
+          "number": 2,
+          "votes": 4642
+        },
+        {
+          "number": 3,
+          "votes": 66481
+        },
+        {
+          "number": 4,
+          "votes": 158
+        },
+        {
+          "number": 5,
+          "votes": 53164
+        }
+      ]
+    },
+    {
+      "county": "嘉义县",
+      "eligible_voters": 394284,
+      "ballots_cast": 301940,
+      "valid_votes": 297336,
+      "invalid_votes": 4604,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1157
+        },
+        {
+          "number": 2,
+          "votes": 8644
+        },
+        {
+          "number": 3,
+          "votes": 156654
+        },
+        {
+          "number": 4,
+          "votes": 3305
+        },
+        {
+          "number": 5,
+          "votes": 127576
+        }
+      ]
+    },
+    {
+      "county": "彰化县",
+      "eligible_voters": 825654,
+      "ballots_cast": 667222,
+      "valid_votes": 656590,
+      "invalid_votes": 10632,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 3477
+        },
+        {
+          "number": 2,
+          "votes": 15161
+        },
+        {
+          "number": 3,
+          "votes": 397805
+        },
+        {
+          "number": 4,
+          "votes": 1879
+        },
+        {
+          "number": 5,
+          "votes": 238268
+        }
+      ]
+    },
+    {
+      "county": "台中市",
+      "eligible_voters": 531713,
+      "ballots_cast": 399042,
+      "valid_votes": 394439,
+      "invalid_votes": 4603,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1343
+        },
+        {
+          "number": 2,
+          "votes": 22692
+        },
+        {
+          "number": 3,
+          "votes": 222275
+        },
+        {
+          "number": 4,
+          "votes": 782
+        },
+        {
+          "number": 5,
+          "votes": 147347
+        }
+      ]
+    },
+    {
+      "county": "台中县",
+      "eligible_voters": 866514,
+      "ballots_cast": 698216,
+      "valid_votes": 687670,
+      "invalid_votes": 10546,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 5483
+        },
+        {
+          "number": 2,
+          "votes": 24898
+        },
+        {
+          "number": 3,
+          "votes": 416406
+        },
+        {
+          "number": 4,
+          "votes": 2560
+        },
+        {
+          "number": 5,
+          "votes": 238323
+        }
+      ]
+    },
+    {
+      "county": "台北县",
+      "eligible_voters": 2087813,
+      "ballots_cast": 1581603,
+      "valid_votes": 1564031,
+      "invalid_votes": 17572,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 4355
+        },
+        {
+          "number": 2,
+          "votes": 106487
+        },
+        {
+          "number": 3,
+          "votes": 846705
+        },
+        {
+          "number": 4,
+          "votes": 2270
+        },
+        {
+          "number": 5,
+          "votes": 604214
+        }
+      ]
+    },
+    {
+      "county": "台东县",
+      "eligible_voters": 175468,
+      "ballots_cast": 106609,
+      "valid_votes": 104461,
+      "invalid_votes": 2148,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1360
+        },
+        {
+          "number": 2,
+          "votes": 3100
+        },
+        {
+          "number": 3,
+          "votes": 70444
+        },
+        {
+          "number": 4,
+          "votes": 901
+        },
+        {
+          "number": 5,
+          "votes": 28656
+        }
+      ]
+    },
+    {
+      "county": "台南市",
+      "eligible_voters": 460259,
+      "ballots_cast": 358108,
+      "valid_votes": 353764,
+      "invalid_votes": 4344,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1562
+        },
+        {
+          "number": 2,
+          "votes": 12342
+        },
+        {
+          "number": 3,
+          "votes": 181266
+        },
+        {
+          "number": 4,
+          "votes": 1126
+        },
+        {
+          "number": 5,
+          "votes": 157468
+        }
+      ]
+    },
+    {
+      "county": "台南县",
+      "eligible_voters": 726309,
+      "ballots_cast": 547576,
+      "valid_votes": 541626,
+      "invalid_votes": 5950,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 1553
+        },
+        {
+          "number": 2,
+          "votes": 12664
+        },
+        {
+          "number": 3,
+          "votes": 274612
+        },
+        {
+          "number": 4,
+          "votes": 1285
+        },
+        {
+          "number": 5,
+          "votes": 251512
+        }
+      ]
+    },
+    {
+      "county": "澎湖县",
+      "eligible_voters": 64432,
+      "ballots_cast": 40405,
+      "valid_votes": 39907,
+      "invalid_votes": 498,
+      "votes": [
+        {
+          "number": 1,
+          "votes": 209
+        },
+        {
+          "number": 2,
+          "votes": 936
+        },
+        {
+          "number": 3,
+          "votes": 24604
+        },
+        {
+          "number": 4,
+          "votes": 67
+        },
+        {
+          "number": 5,
+          "votes": 14091
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "countyCount": 21,
+    "candidateCount": 5,
+    "countyCandidateRows": 105,
+    "townshipRows": 0,
+    "townshipStatus": "missing",
+    "countyArithmetic": "verified",
+    "provinceCrosscheck": "verified",
+    "publication": "not integrated; no UI route yet"
+  },
+  "notes": [
+    "按1994年实际省辖范围，不含当时台北市、高雄市及金门、连江。",
+    "各县市只是汇总地区，不是独立选举区；当选标记仅以全省法定结果为准。",
+    "不以县市票数分摊乡镇。",
+    "现任按来源标记，宋楚瑜为原任官派省主席；政大原表待核。"
+  ]
+}
