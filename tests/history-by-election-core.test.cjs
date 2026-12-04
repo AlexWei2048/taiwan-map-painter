@@ -583,3 +583,20 @@ test('Wulai 2008 official single-seat outcome verifies a registered candidate di
  assert.equal(c.turnout,null);
  assert.ok(core.completeness(manifest).tasks.some(r=>r.id===id&&r.field==='tickets'));
 });
+
+test('The 2008 Douliu dispatch is attributed without claiming an official return',()=>{
+ const id='by:township:2008-01-26:云林县:斗六市',c=manifest.contests.find(r=>r.id===id),p=c.partial_candidate_returns;
+ assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);assert.equal(c.turnout,null);assert.equal(c.partial_turnout,undefined);
+ assert.equal(p.rosterComplete,false);assert.equal(p.expectedCandidates,4);
+ assert.deepEqual(p.rows.map(r=>[r.number,r.name,r.votes,r.party,r.elected]),[[null,'張和平',10392,'中國國民黨',true],[null,'高孟定',6407,'民主進步黨',false],[null,'周秀月',3971,'中國國民黨',false],[null,'陳慶興',2959,'無黨籍',false]]);
+ assert.equal(p.reportedResults.reportedElectorate,76886);
+ assert.equal(p.rows.reduce((n,r)=>n+r.votes,0),p.reportedResults.reportedVoteSum);
+ assert.deepEqual(p,require('../sources/history-by-election-gazette-returns.json')[id].catalog.partial_candidate_returns);
+ const a=core.completeness(manifest),record=a.records.find(r=>r.id===id);
+ assert.equal(record.tickets,'pending');assert.equal(record.turnout,'pending');
+ assert.ok(a.tasks.some(t=>t.id===id&&t.field==='tickets'));
+ const bad=structuredClone(c);bad.partial_candidate_returns.rows[1].source='https://example.org/';
+ assert.ok(core.validate({...manifest,contests:[bad]}).length);
+ const wrongSum=structuredClone(c);wrongSum.partial_candidate_returns.reportedResults.reportedVoteSum+=1;
+ assert.ok(core.validate({...manifest,contests:[wrongSum]}).length);
+});

@@ -19024,8 +19024,8 @@
       "scheduledSeats": 1,
       "partial_candidate_returns": {
         "rosterComplete": false,
-        "expectedCandidates": null,
-        "notes": "县选委会2007-11-30监察小组会议确认投票日及张和平辞职姓名，2008-01-14第355次会议确认公报政见稿等已审查。2008-01-26同期新闻检索摘要记张和平10392票最高并宣布当选，市长历任资料确认补选回任；新闻聚合页正文当前分页漂移，未取得正式清册，票数仅留作待核线索。高孟定参选及落选、民进党提名见人物条目，其6407票仅见二次资料且表格误标2007年；缺少官方候选人名录，暂不加入候选人行。PDF截图失败，以官方可读文本核定日期。 2026-12-03重新读取2008-01-26当晚19:07同期新闻索引完整条目，明确10392票为初步开票报道，非正式清册；部分候选人票数暂录，保留待核，不作得票率或地图统计。2011中选会云林县第17届议员递补公告明确同名同地区张和平为男，跨届身份核对。",
+        "expectedCandidates": 4,
+        "notes": "中央社投票当日报道列四人开票数字及参选政党，选举人数报道为76,886。四人报道票数合计23,729，这不是已核实的官方有效票总数。报道明确以云林县选委会正式公告为准；官方候选人号次、正式推荐、投票人数、有效票和无效票仍待原表。张和平性别由其他场次官方公告交叉核实。",
         "rows": [
           {
             "number": null,
@@ -19036,15 +19036,60 @@
             "elected": true,
             "source": "https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1",
             "winnerSource": "https://zh.wikipedia.org/wiki/斗六市",
-            "partySource": "https://www.epochtimes.com/b5/news391_38248.htm",
+            "partySource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
             "genderSource": "https://web.cec.gov.tw/central/article/6945",
             "genderSourceStatus": "cross-checked-other-records",
-            "voteSource": "https://www.epochtimes.com/b5/news391_38248.htm",
+            "voteSource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "voteSourceStatus": "contemporaneous-media-primary-pending"
+          },
+          {
+            "number": null,
+            "name": "高孟定",
+            "gender": null,
+            "party": "民主進步黨",
+            "votes": 6407,
+            "elected": false,
+            "source": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "partySource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "voteSource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "voteSourceStatus": "contemporaneous-media-primary-pending"
+          },
+          {
+            "number": null,
+            "name": "周秀月",
+            "gender": null,
+            "party": "中國國民黨",
+            "votes": 3971,
+            "elected": false,
+            "source": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "partySource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "voteSource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "voteSourceStatus": "contemporaneous-media-primary-pending"
+          },
+          {
+            "number": null,
+            "name": "陳慶興",
+            "gender": null,
+            "party": "無黨籍",
+            "votes": 2959,
+            "elected": false,
+            "source": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "partySource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+            "voteSource": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
             "voteSourceStatus": "contemporaneous-media-primary-pending"
           }
-        ]
+        ],
+        "reportedResults": {
+          "author": "葉子綱",
+          "agency": "中央社",
+          "date": "2008-01-26",
+          "source": "https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+          "archiveSource": "https://web.archive.org/web/20250322013558/https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+          "reportedElectorate": 76886,
+          "reportedVoteSum": 23729
+        }
       },
-      "source_notes": "投票日及辞职姓名来源：https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1；选务审查：https://web.cec.gov.tw/api/file/daceacaa-8a7d-48ef-b445-0cbd23734171.pdf#page=4；同期新闻检索摘要（10392票待正式清册）：https://www.epochtimes.com/b5/news391_38248.htm；历任资料：https://zh.wikipedia.org/wiki/斗六市；高孟定资料：https://zh.wikipedia.org/wiki/高孟定；二次资料6407票待核：https://zh.100ke.info/zh-tw/%E9%AB%98%E5%AD%9F%E5%AE%9A。仅部分候选人资料，不能计为完整票表；未取得官方当选公告及原始票表。 2026-12-03：同期新闻索引完整可读条目明确张和平10392票（初步开票报道），以部分票数保存，正式票表仍待核；性别据中选会2011递补公告 https://web.cec.gov.tw/central/article/6945 。 2026-12-04：云林县选委会第356次会议（2008-01-28）第2页确认审定当选名单及结果清册，并同意提前至1月29日公告；公开PDF未附名单或票表，不能证明实际公告日期或将报道票数标为正式。第357次仅确认前次会议记录。 https://web.cec.gov.tw/api/file/82bdd506-2d02-4e53-9f7e-ba842b0b0d7b.pdf#page=2",
+      "source_notes": "2008-01-26投票日据县选委会监察小组会议，候选人公报审查见第355次会议。中央社投票当日报道列四人开票数字及参选政党，选举人数报道为76,886。四人报道票数合计23,729，这不是已核实的官方有效票总数。报道明确以云林县选委会正式公告为准；官方候选人号次、正式推荐、投票人数、有效票和无效票仍待原表。张和平性别由其他场次官方公告交叉核实。 第356次会议（2008-01-28）第2页审定当选名单和结果清册、同意提前至1月29日公告；公开纪要不附清册。第357次仅确认前次纪要，未找到实际公告。同期报道：https://www.epochtimes.com/b5/8/1/26/n1991637.htm；原刊存档：https://web.archive.org/web/20250322013558/https://www.epochtimes.com/b5/8/1/26/n1991637.htm；审定：https://web.cec.gov.tw/api/file/82bdd506-2d02-4e53-9f7e-ba842b0b0d7b.pdf#page=2。",
       "status": "catalog-only",
       "seats": null,
       "candidates": null,

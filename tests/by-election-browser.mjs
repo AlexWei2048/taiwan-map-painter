@@ -386,3 +386,28 @@ test('Official Taoyuan and Keelung town returns open from the result view',{time
   assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),stats);assert.ok(await result.locator('tbody tr').count()>0);
  }
 });
+
+test('Douliu preliminary report and verified nonwinners are distinct from missing data in results and CSV',{timeout:85000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const route=(year,id)=>base+'#/history/township/'+year+'?nature=by-election&byContest='+encodeURIComponent(id);
+ const result=page.locator('#byElectionResult');
+ const rows=()=>result.locator('tbody tr');
+ const downloadRows=async()=>{
+  const [f]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
+  return (await readFile(await f.path(),'utf8')).trim().split('\n').slice(1).map(l=>[...l.matchAll(/"((?:[^"]|"")*)"/g)].map(m=>m[1]));
+ };
+ await page.goto(route(2008,'by:township:2008-01-26:云林县:斗六市'));
+ await result.getByText('陈庆兴',{exact:true}).waitFor();
+ assert.match(await result.textContent(),/得票数（报道）/);
+ assert.match(await result.textContent(),/76,886.*23,729/);
+ assert.deepEqual(await rows().evaluateAll(rs=>rs.map(r=>[r.cells[1].textContent.trim(),r.cells[5].textContent.trim(),r.cells[6].textContent.trim()])),[['张和平','10,392','—'],['高孟定','6,407','—'],['周秀月','3,971','—'],['陈庆兴','2,959','—']]);
+ assert.equal(await result.locator('.by-election-stats').count(),0);
+ assert.equal(await result.locator('a[href*="n1991637.htm"]').count(),2);
+ const csv=await downloadRows();
+ assert.deepEqual(csv.map(r=>[r[6],r[8],r[12],r[14],r[15],r[17]]),[['同期新闻初步开票，正式票表待补','张和平','10392','是','',''],['同期新闻初步开票，正式票表待补','高孟定','6407','否','',''],['同期新闻初步开票，正式票表待补','周秀月','3971','否','',''],['同期新闻初步开票，正式票表待补','陈庆兴','2959','否','','']]);
+ await page.goto(route(2008,'by:township:2008-05-11:台北县:烏來鄉'));
+ await result.getByText('陈金明',{exact:true}).waitFor();
+ assert.match(await rows().filter({hasText:'陈金明'}).textContent(),/未当选/);
+ const wulai=await downloadRows();assert.deepEqual(wulai.map(r=>[r[8],r[12],r[14]]),[['张金荣','1443','是'],['陈金明','','否']]);
+});
