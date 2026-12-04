@@ -713,6 +713,7 @@
   const context=overviewContextKey();
   if(renderedOverview===currentOverview&&renderedOverviewContext===context&&rootNode.childElementCount)return;
   renderedOverview=currentOverview;renderedOverviewContext=context;
+  root.IslandMapLayout?.updateOverview(currentOverview?overviewCards(currentOverview):[]);
   rootNode.replaceChildren();
   if(!currentOverview){
    const note=doc.createElement('p');note.className='history-overview-placeholder';

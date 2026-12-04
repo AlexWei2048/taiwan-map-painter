@@ -603,7 +603,7 @@ let mapNumberTableCache=null;
 function renderMapNumberTable(){
  const panel=$('mapNumberKey'),layout=$('mapWithKey'),body=$('mapNumberKeyRows');
  if(!panel||!layout||!body)return;
- if(panel.parentElement!==layout)layout.append(panel);
+ const indexParent=window.IslandMapLayout?.indexParent()||layout;if(panel.parentElement!==indexParent)indexParent.append(panel);
  const rows=state.labels?mapNumberSorted(mapNumberRows):[],nameCounts=mapNumberNameCounts(rows);
  panel.hidden=!rows.length;layout.classList.toggle('has-number-key',!!rows.length);
  const mode=state.workspaceMode,previous=mapNumberTableCache;
@@ -646,7 +646,7 @@ function positionMapNumberTable(){
  const panel=$('mapNumberKey'),layout=$('mapWithKey');
  if(!panel||!layout)return;
  // Keep the interactive index in normal flow so zoom never obscures the map.
- if(panel.parentElement!==layout)layout.append(panel);
+ const indexParent=window.IslandMapLayout?.indexParent()||layout;if(panel.parentElement!==indexParent)indexParent.append(panel);
  if(!panel.classList.contains('index-window-floating'))panel.removeAttribute('style');
  panel.classList.remove('map-number-key--compact');
 }
@@ -2050,7 +2050,7 @@ function zoomedView(current,base,factor,anchor=[.5,.5]){
 function zoom(factor,anchor){const next=zoomedView(view,baseView,factor,anchor);if(!next)return;view=next;applyView();if(state.labels&&['council','legislative'].includes(state.level))scheduleNavigationLabels()}
 $('county').onchange=()=>{state.county=$('county').value;state.villageTown='';syncVillageControls();render();persist()};for(const [id,level]of [['townLevel','towns'],['countyLevel','counties'],['councilLevel','council'],['legislativeLevel','legislative']])$(id).onclick=()=>{if(state.level===level)return;state.level=level;if(state.fillMode==='prediction'&&state.predictionOffice==='mayor'&&state.predictionScale==='town'&&['towns','counties'].includes(level))state.predictionScale='district';if(typeof predictionLevelChanged==='function')predictionLevelChanged(level);syncInputs();render();persist();toast('各地图图层的填色和数据分别保存')};$('showLabels').onchange=()=>{state.labels=$('showLabels').checked;render();persist()};$('search').oninput=renderList;for(const [id,key]of [['mapTitle','title'],['legendTitle','legendTitle']]){let editing=false;$(id).onfocus=()=>editing=false;$(id).oninput=()=>{if(!editing){pushHistory();editing=true}state[key]=simplify($(id).value);if(key==='legendTitle')renderLegend();persist()};}$('eraser').onclick=()=>{erase=!erase;renderPalette();updateBrush()};$('undo').onclick=()=>restore('undo');$('redo').onclick=()=>restore('redo');$('zoomIn').onclick=()=>zoom(.8);$('zoomOut').onclick=()=>zoom(1.25);$('fit').onclick=fit;
 $('map').addEventListener('wheel',e=>{
- if(!view||!paintedView||!e.deltaY)return;e.preventDefault();
+ if(!view||!paintedView||!e.deltaY)return;if(window.IslandMapLayout?.pageScrollWheel()&&!e.ctrlKey&&!e.metaKey)return;e.preventDefault();
  // The CTM reflects the last painted view, not the pending animation frame.
  // Use its relative anchor so consecutive wheel events can share one SVG write.
  const matrix=$('map').getScreenCTM();if(!matrix)return;
