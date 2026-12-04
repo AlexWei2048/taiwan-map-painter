@@ -263,8 +263,7 @@
    {label:'有效票',value:value(overview.validVotes),group:'ballots',detail:'各类别候选人有效票合计'},
    {label:'无效票',value:value(overview.invalidVotes),group:'ballots',detail:'各类别无效票合计'},
    {label:'有效率',value:percent(rate(overview.validVotes,overview.ballotsCast,overview.invalidVotes),overview.ballotsCast),group:'ballots',detail:'各类别合计有效票／合计投票人数'},
-   {label:'候选人数',value:value(overview.candidateCount),group:'people',detail:'本范围候选人'},
-   {label:'当选人数',value:value(overview.electedCount),group:'people',detail:'当选人数'}
+   ...(overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:'候选人数',value:value(overview.candidateCount),group:'people',detail:'本范围候选人'},{label:'当选人数',value:value(overview.electedCount),group:'people',detail:'当选人数'}])
   ];
  }
  const summaryFormat=n=>Number.isFinite(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
@@ -306,8 +305,8 @@
   }
   const candidates=Number.isFinite(overview.candidateCount)?overview.candidateCount:null;
   const elected=Number.isFinite(overview.electedCount)?overview.electedCount:null;
-  result.push({type:'candidates',title:'候选与当选对比',eyebrow:'参选结果',
-   candidates,elected,percent:portion(elected,candidates)});
+  if(overview.peopleComparison!==false)result.push({type:'candidates',title:'候选与当选对比',eyebrow:'参选结果',
+   candidates,elected,percent:portion(elected,candidates),candidateLabel:overview.peopleMetrics?.[0]?.label,electedLabel:overview.peopleMetrics?.[1]?.label});
   return result;
  }
  function drilldownSelection(selection={},county){
@@ -536,7 +535,7 @@
     [county,district].filter(Boolean).join(' · ');
    description.textContent='当前统计范围：'+fullArea+
     (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':'')+
-    (scoped?.overview?.turnoutSource?' · 投票统计来自已核验的选举概况':'')+
+    (scoped?.overview?.turnoutSource?' · 投票统计来自已核验的选举概况':'')+(scoped?.overview?.peopleNote?' · '+scoped.overview.peopleNote:'')+
     (scoped?.tallyBasis==='certified_recount'?' · 本区投票统计和候选人分区得票均采用重计后数据。':
     overviewScope==='town'&&['president','mayor'].includes(state.office)?
      (Number.isInteger(scoped?.overview?.registeredVoters)?
@@ -632,7 +631,7 @@
     const town=state.level==='town'&&!!state.county,area=town?(el('historyTownFocus')?.value||(!el('historyFocus')?.value?.startsWith('district:')?el('historyFocus')?.value||'':'')):'';
     const data=root.HistoryLegislativeData?.localResult(indexed,{year:state.year,electorate:state.electorate,scope:town?'town':state.county?'county':'all',county:state.county,area,focus:el('historyFocus')?.value||''});
     const result=data?.result||null;
-    return {result,overview:(town||['all','minority'].includes(state.electorate))&&data?.overview?data.overview:result?root.HistoryCore.overview(result):null};
+    return {result,overview:data?.overview||null};
    }
    const countyId=state.county?[...indexed.contestsById.values()].find(contest=>contest.county_name===state.county)?.county_id:'';
    const result=root.HistoryCore.filter(indexed,{year:state.year,office:state.office,electorate:state.electorate,countyId});
@@ -689,7 +688,7 @@
     const candidates=model.candidates,elected=model.elected;
     const known=Number.isFinite(candidates)&&candidates>0&&Number.isFinite(elected)&&elected>=0&&elected<=candidates;
     if(known){
-     for(const [label,count,width,kind] of [['候选人数',candidates,100,'all'],['当选人数',elected,model.percent,'elected']]){
+     for(const [label,count,width,kind] of [[model.candidateLabel||'候选人数',candidates,100,'all'],[model.electedLabel||'当选人数',elected,model.percent,'elected']]){
       const row=make('div','history-chart-compare');
       const labelRow=make('div','history-chart-compare-label');
       labelRow.append(make('span','',label),make('strong','',fmt(count)));
@@ -744,7 +743,7 @@
    note.textContent='整届合计含区域与少数民族选举，不代表当前票种的投票数据。';
    rootNode.append(note);
   }
-  root.IslandMapLayout?.updateOverview(overviewCards(currentOverview),el('historyOverviewTitle')?.textContent,{separateBallots:state.office==='legislative'&&['all','minority'].includes(state.electorate)});
+  root.IslandMapLayout?.updateOverview(overviewCards(currentOverview),el('historyOverviewTitle')?.textContent,{separateBallots:state.office==='legislative'&&['all','minority'].includes(state.electorate),peopleNote:currentOverview.peopleNote});
   renderOverviewCharts();
   const note=el('historyOverviewNote');
   if(note){note.hidden=!(currentOverview.turnoutGroups?.length>1);note.textContent=state.electorate==='minority'?'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。 平地、山地及少数民族（合设）按当届实际票种统计。':'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。';}

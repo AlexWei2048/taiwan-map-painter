@@ -1427,7 +1427,7 @@
   el('historyCounty').value=county;el('historyScaleBox').hidden=false;
   if(legislativeMode){
    const ballot=el('historyElectorate');syncHistoryOptions(ballot,HistoryLegislative.ballots(legislativeYear).map(item=>[item.label,item.value]));ballot.value=legislativeBallot;
-   const levels=HistoryLegislative.levels(legislativeYear,legislativeBallot),scaleSelect=el('historyScale');syncHistoryOptions(scaleSelect,levels.map(([value,label])=>[legislativeYear>=2008&&legislativeBallot==='party'&&value==='town'&&!county?'乡镇市区（全台368个）':label,value]));if(!levels.some(([value])=>value===scale))scale=levels[0][0];scaleSelect.value=scale;scaleSelect.disabled=levels.length===1;
+   const levels=HistoryLegislative.levels(legislativeYear,legislativeBallot),scaleSelect=el('historyScale');syncHistoryOptions(scaleSelect,levels.map(([value,label])=>[label,value]));if(!levels.some(([value])=>value===scale))scale=levels[0][0];scaleSelect.value=scale;scaleSelect.disabled=levels.length===1;
    const focusBox=el('historyFocusBox'),focusSelect=el('historyFocus'),focusLabel=el('historyFocusLabel');
    if(focusBox&&focusSelect){
     const eligible=!allLegislative()&&!!county&&['district','town'].includes(scale);
@@ -1447,7 +1447,7 @@
     focusSelect.value=legislativeFocus;
    }
    if(el('historyLegislativeMapHint')){el('historyLegislativeMapHint').hidden=false;el('historyLegislativeMapHint').textContent=
-    legislativePartyTownView()?(county?'各乡镇市区以当届实际政党票分别上色；可切换领先政党或指定政党的得票数、得票率，点击乡镇查看各党完整结果。':'全台368个乡镇市区直接按各地真实政党票上色，点击任一乡镇即可查看当地各党得票。2008年按当年行政区统计，不按现行县市比例推算。'):
+    legislativePartyTownView()?(county?'各乡镇市区以当届实际政党票分别上色；可切换领先政党或指定政党的得票数、得票率，点击乡镇查看各党完整结果。':'各乡镇市区直接按当地真实政党票上色，点击任一乡镇即可查看当地各党得票。2008年按当年行政区统计，不按现行县市比例推算。'):
     regionalLegislativeTownView()?'按原选区分别统计乡镇市区得票；跨选区乡镇按已核实的选区边界裁切，缺少当届里界时不填色。':legislativeBallot==='regional'?(!county?(scale==='district'?(legislativeYear<2008?'全部地区的选举区地图按当届选区范围显示逐席当选党徽，点击选区可查看详细结果。':'全部地区的单席选举区按各区当选政党分别填色，点击选区查看详细结果。'):(legislativeYear<2008?'全台按各县市区域民代当选席次最多的政党填色；并列最多使用多党斜纹。点击县市进入后，各多席选区逐席显示党徽。':'全台单席选区按当选政党填色，点击选区进入县市查看完整结果。')):scale==='county'?(legislativeYear<2008?'县市图在各多席选区显示当选党徽，点击选区可查看候选人、得票率与当选结果。':'县市图显示当届选区和选区号；点击选区查看完整候选人、得票率与当选结果。'):'选举区图聚焦本区候选人及法定当选席次。'):
     !county?'':scale==='county'?'县市得票分布；选择乡镇市区层级可继续下钻。':'点击乡镇市区查看得票分布。';el('historyLegislativeMapHint').hidden=allLegislative()||!el('historyLegislativeMapHint').textContent;}
 

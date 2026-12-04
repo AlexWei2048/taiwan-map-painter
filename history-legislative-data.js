@@ -4,6 +4,7 @@
  'use strict';
  const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
  const Turnout=typeof module!=='undefined'&&module.exports?require('./history-legislative-turnout.js'):root.HistoryLegislativeTurnout;
+ const Party=typeof module!=='undefined'&&module.exports?require('./history-legislative-party.js'):root.HistoryLegislativeParty;
  const legislativeTownRows=s=>s.legislativeTownRows||(root.HistoryLegislative||(typeof module!=='undefined'&&module.exports?require('./history-legislative.js'):null))?.townRows(s)||[];
  const BALLOT_LABELS={regional:'区域民代',plains:'平地少数民族民代',mountain:'山地少数民族民代',party:'不分区政党票'};
  const accept=(id,ballot)=>ballot==='all'||id===ballot||ballot==='minority'&&['plains','mountain','indigenous'].includes(id);
@@ -27,6 +28,22 @@
   areas.sort((a,b)=>a.label.localeCompare(b.label,'zh',{numeric:true}));
   return{counties,areas};
  }
+ // Party-vote rows represent parties, not individual list nominees.
+ // List and indigenous seats are assigned in the all-area constituency,
+ // never separately to counties or towns.
+ function partyPeople(indexed,year,overview,local=false){
+  const rows=(indexed.snapshot.rows||[]).filter(r=>r.electorate==='party'&&r.level==='national'&&r.party&&!/^(无党籍|無黨籍)/.test(r.party));
+  const parties=new Set(rows.map(r=>Core.partyIdentity(r.party))).size||null;
+  const nominees=Party?.nominationCount(year)??null,official=Party?.VERIFIED?.[year];
+  const seats=official?Object.values(official).reduce((n,v)=>n+v,0):null;
+  const old=year<2008,prefix=local?'全台':'',kind=old?'名单（含侨选）':'名单';
+  return {...overview,candidateCount:local?null:nominees,electedCount:local?null:seats,partyCount:parties,
+   peopleMetrics:[{label:prefix+kind+'提名人数',value:nominees,detail:'正式政党名单提名人数，不是政党票记录条数'},
+    {label:prefix+kind+'当选人数',value:seats,detail:'按当届正式名单席次统计，不按地方得票分配'},
+    {label:old?'参与名单席次计算政党数':'参选政党数',value:parties,detail:'全台政党名单计票记录中的不同政党'}],
+   peopleNote:local?'名单提名及当选人数均为全台统计；本地区仅统计得票。':old?'旧制名单含不分区及侨选，没有独立政党票。':'名单人数按正式提名及分配席次统计。',
+   peopleComparison:!local};
+ }
  function localResult(indexed,selection={}){
   if(indexed?.snapshot?.office!=='legislative')return null;
   const s=indexed.snapshot,year=Number(selection.year||s.year),electorate=selection.electorate||'regional',
@@ -35,12 +52,22 @@
    const ids=electorate==='minority'?['plains','mountain']:['regional','party','plains','mountain'],parts=ids.map(id=>localResult(indexed,{...selection,electorate:id,scope:scope==='town'||electorate==='minority'?scope:county?'county':'all',area:scope==='town'||electorate==='minority'?area:''})).filter(Boolean);
    if(!parts.length)return null;
    const result={index:indexed,selection:{year,office:'legislative',electorate,countyId:county||''},contests:parts.flatMap(p=>p.result.contests),candidacies:parts.flatMap(p=>p.result.candidacies),summaries:parts.flatMap(p=>p.result.summaries)};
-   const groups=parts.flatMap(p=>p.overview.turnoutGroups||[]),overview={...Core.overview(result),registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,turnoutGroups:groups,electedCount:county?(electorate==='minority'?null:parts.find(p=>p.result.selection.electorate==='regional')?.overview.electedCount??null):parts.filter(p=>p.result.selection.electorate!=='party').reduce((n,p)=>n+(p.overview.electedCount||0),0)};
+   const groups=parts.flatMap(p=>p.overview.turnoutGroups||[]),national=!county&&scope!=='town',regional=parts.find(p=>p.result.selection.electorate==='regional')?.overview;
+   const sumPeople=key=>parts.length===ids.length&&parts.every(p=>Number.isFinite(p.overview[key]))?parts.reduce((n,p)=>n+p.overview[key],0):null;
+   const candidateCount=national?sumPeople('candidateCount'):regional?.candidateCount??null;
+   const electedCount=national?sumPeople('electedCount'):regional?.electedCount??null;
+   const overview={...Core.overview(result),registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,turnoutGroups:groups,candidateCount,electedCount};
+   if(!national){overview.peopleMetrics=regional?[
+    {label:scope==='town'?'涉及区域候选人数':'区域候选人数',value:candidateCount,detail:'仅区域民代；不含全台名单及少数民族选区'},
+    ...(scope==='town'?[]:[{label:'区域当选人数',value:electedCount,detail:'仅本县市区域选区正式当选人'}])]:parts.flatMap(p=>p.overview.peopleMetrics||[]);
+    overview.peopleNote=regional?'人数仅统计区域民代；名单及少数民族席次不按县市分配。':'少数民族席次按全台选区产生，本地区仅统计得票。';
+    overview.peopleComparison=!!regional&&scope!=='town';
+   }
    return{result,overview,scope:scope==='town'||electorate==='minority'?scope:county?'county':'all',county,area:scope==='town'||electorate==='minority'?area:''};
   }
   if(scope==='all'||scope==='national'){
    const result=Core.filter(indexed,{year,office:'legislative',electorate});
-   const overview=Turnout.enrich(Core.overview(result),{year,electorate,scope:'all'});if(electorate==='party')overview.electedCount=null;
+   let overview=Turnout.enrich(Core.overview(result),{year,electorate,scope:'all'});if(electorate==='party')overview=partyPeople(indexed,year,overview);
    return{result,overview,scope:'all',county:'',area:''};
   }
   if(!county)return null;
@@ -94,7 +121,20 @@
   }
   const result={index:indexed,selection:{year,office:'legislative',electorate,countyId:county},
    contests,candidacies,summaries};
-  return{result,overview:{...(scope==='town'&&electorate==='regional'&&(contests.length>1||area.startsWith('town:')||selection.focus?.startsWith('district:'))?Core.overview(result):Turnout.enrich(Core.overview(result),{year,electorate,scope,county,area})),...(scope==='town'&&!rows.length?{validVotes:null,registeredVoters:null,ballotsCast:null,invalidVotes:null,turnout:null}:{}),electedCount:null,incumbentCount:null},
+  let overview={...(scope==='town'&&electorate==='regional'&&(contests.length>1||area.startsWith('town:')||selection.focus?.startsWith('district:'))?Core.overview(result):Turnout.enrich(Core.overview(result),{year,electorate,scope,county,area})),...(scope==='town'&&!rows.length?{validVotes:null,registeredVoters:null,ballotsCast:null,invalidVotes:null,turnout:null}:{}),electedCount:null,incumbentCount:null};
+  if(electorate==='party')overview=partyPeople(indexed,year,overview,true);
+  else if(['plains','mountain','indigenous'].includes(electorate)){
+   const official=Core.filter(indexed,{year,office:'legislative',electorate}),o=Core.overview(official),valid=official.candidacies.length>0;
+   const name=electorate==='plains'?'平地':electorate==='mountain'?'山地':'合设';
+   overview={...overview,candidateCount:null,electedCount:null,peopleMetrics:[
+    {label:'全台'+name+'候选人数',value:valid?o.candidateCount:null,detail:'全台少数民族选区候选人'},
+    {label:'全台'+name+'当选人数',value:valid&&official.candidacies.every(c=>typeof c.elected_official==='boolean')?o.electedCount:null,detail:'全台少数民族选区正式当选人'}],
+    peopleNote:'少数民族民代由全台选区选出，本地区仅统计得票。',peopleComparison:false};
+  }else if(scope==='town'){
+   const ids=new Set(rows.map(r=>[r.county,r.district,r.number,r.name].join('|')));
+   overview={...overview,candidateCount:rows.length?ids.size:null,electedCount:null,peopleMetrics:[{label:'涉及候选人数',value:rows.length?ids.size:null,detail:'按原区域选区和候选人去重'}],peopleNote:'乡镇市区得票不单独产生当选席次。',peopleComparison:false};
+  }
+  return{result,overview,
    scope,county,area,geographicVoteOnly:true};
  }
  function exportCsv(snapshot,selection={}){

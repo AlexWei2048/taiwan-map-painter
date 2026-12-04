@@ -177,3 +177,18 @@ test('1992 regional township votes reconcile with corrected official returns and
  assert.deepEqual(Data.regionChoices(indexed,{year:1992,electorate:'regional',scope:'town',county:'金门县'}).areas,[]);
  assert.match(Data.exportCsv(s,{year:1992,electorate:'regional',level:'town',county:'台北市'}),/松山区/);
 });
+
+ test('2024 party-list overview counts real nominees and official nationwide seats, not party rows',()=>{
+ const indexed=Core.index(shard(2024));
+ const all=Data.localResult(indexed,{year:2024,electorate:'party',scope:'all'}).overview;
+ assert.equal(all.candidateCount,177);assert.equal(all.electedCount,34);assert.equal(all.partyCount,16);
+ const local=Data.localResult(indexed,{year:2024,electorate:'party',scope:'county',county:'台北市'}).overview;
+ assert.equal(local.candidateCount,null);assert.equal(local.electedCount,null);assert.equal(local.peopleMetrics[0].value,177);assert.equal(local.peopleMetrics[1].value,34);assert.equal(local.peopleComparison,false);
+ const combined=Data.localResult(indexed,{year:2024,electorate:'all',scope:'all'}).overview;
+ assert.equal(combined.electedCount,113);
+ const minority=Data.localResult(indexed,{year:2024,electorate:'plains',scope:'county',county:'台北市'}).overview;
+ assert.equal(minority.electedCount,null);assert.equal(minority.peopleMetrics[1].value,3);
+ const Workspace=require('../history-workspace.js');
+ assert.deepEqual(Workspace.overviewCards(all).filter(c=>c.group==='people').map(c=>c.value),['177','34','16']);
+ assert.ok(!Workspace.overviewCharts(local,{office:'legislative',year:2024}).some(c=>c.type==='candidates'));
+ });
