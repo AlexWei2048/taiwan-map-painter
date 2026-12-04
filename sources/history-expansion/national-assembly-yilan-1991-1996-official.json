@@ -6,7 +6,7 @@
     "date": "1991-12-21",
     "status": "source-staging-not-public",
     "source": "https://web.cec.gov.tw/api/file/4bd560da-e3d2-4a5b-b3fa-29e3f598b1c8.pdf",
-    "sourceAccess": "Official three-page text; all screenshot attempts failed",
+    "sourceAccess": "Official PDF images visually checked on pages 1–3",
     "districts": [
       {
         "county": "宜蘭縣",
@@ -532,17 +532,18 @@
     ],
     "notes": [
       "Blank recommended-party cells are preserved as null, not inferred independent.",
-      "District 1 candidate 5 township sum is 100 below printed district total. No invented adjustment; retain both source values until image/independent source verification.",
+      "PDF images agree with the official printed values: district 1 number 5 has 24,421 in the roster (p. 1) but 24,321 across the six printed township values (pp. 1–2). Retain both until an independent detailed original is available; do not distribute 100 votes.",
       "District 2 is fully reconciled. No turnout statistics or incumbent data supplied.",
       "Two districts, eleven candidates, five elected seats, twelve townships, 66 township candidate rows."
-    ]
+    ],
+    "sha256": "f66cb196fef6f416350af47f3c2b5af842510280c2bf90187766aa781bd71314"
   },
   "audit1996": {
     "office": "national-assembly",
     "year": 1996,
     "date": "1996-03-23",
     "source": "https://web.cec.gov.tw/api/file/72188b9e-7eac-4e18-bc46-c499271fae92.pdf",
-    "sourceAccess": "Page 1 screenshot confirms candidate roster; page 2 text only",
+    "sourceAccess": "Official PDF images visually checked on both pages",
     "comparisonPath": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
     "districts": [
       {
@@ -956,13 +957,19 @@
         "number": 1,
         "field": "gender",
         "official": "男",
-        "existing": "女"
+        "existing": "女",
+        "name": "張慶文",
+        "contestCode": "03|002|01",
+        "status": "adjudicated",
+        "appliedSource": "https://web.cec.gov.tw/api/file/72188b9e-7eac-4e18-bc46-c499271fae92.pdf#page=1",
+        "evidence": "District 1 candidate no. 1: name, nomination, 4,768 votes, and non-election match the raw archive. The official result roster explicitly records 男."
       }
     ],
     "notes": [
-      "罗东镇原始文本把林束梅与黄义联号次对调；按姓名匹配县级名册，原始文本顺序另记为 3 林束梅 3474、4 黄义联 12721。未改正式候选人号码。",
+      "罗东镇原件PDF第2页把林束梅与黄义联的号次对调；按县级正式号次与姓名、乡镇及选区票合计关联，保留原表为3林束梅3474、4黄义联12721的证据，不改两人正式号次和得票。",
       "苏澳镇陈金德原始文本为9,387，与现有票表一致。",
-      "张庆文性别原始第一页图像明确为男；仓库既有转换档为女。保留核验报告，不直接修改原始转换档。"
-    ]
+      "张庆文性别按县级正式清册校正为男。原始转换档保留既有女值，实际使用时应用本核验裁定，以保留证据与可追溯性。"
+    ],
+    "sha256": "f8c039c915c671739a28c2cf40b404799cc1c95a64bc636fde75c94f6ca0657e"
   }
 }

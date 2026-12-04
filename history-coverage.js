@@ -82,13 +82,13 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  function entry(county,contests,province=false){
   const ids=new Set(contests.map(c=>c.contest_id)),candidates=snapshot.candidacies.filter(c=>ids.has(c.contest_id)),towns=snapshot.townProfiles.filter(p=>ids.has(p.contest_id)),rows=snapshot.rows.filter(r=>ids.has(r.contest_id)),seats=contests.reduce((n,c)=>n+c.seats,0),minority=contests.filter(c=>c.electorate!=='regional').length;
-  const taipei=county===countyKey('台北县',1994),showTaipeiEvidence=province||taipei;
+  const taipei=county===countyKey('台北县',1994),yilan=county===countyKey(normalize('宜蘭縣'),1994),showTaipeiEvidence=province||taipei;
   const status=errors.length?'conflict':province?'partial':'core';
-  return {county,status,dataStatus:errors.length?'conflict':province?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:taipei&&!errors.length,
+  return {county,status,dataStatus:errors.length?'conflict':province?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:(taipei||yilan)&&!errors.length,
    contests:contests.length,candidates:candidates.length,countyRows:rows.filter(r=>r.level==='district').length,townRows:rows.filter(r=>r.level==='town').length,towns:towns.length,
    metrics:[metric('coverage','法定选区',contests.length,province?24:1),metric('coverage','已存候选人名录',candidates.length,province?176:candidates.length),metric('core','法定当选席次',candidates.filter(c=>c.elected_official).length,seats),metric('statistics','选区投票概况',contests.filter(c=>Object.keys(fields).every(f=>valid(c[f]))).length,contests.length),...['号次','推荐政党','性别','现任','当选标记'].map(label=>metric('identity','候选人'+label,errors.length?0:candidates.length,candidates.length)),metric('geography','选区范围及乡镇候选人得票',contests.length-minority,contests.length),metric('geography','区域乡镇市区得票及投票统计',towns.length,province?336:towns.length)],
-   coverageNotes:[province?'区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。':'本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。',...(province?['少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；全省尚缺完整分县市、乡镇票数及投票统计；当届选区范围仍待核实。']:[]),'区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界和其他县市的逐人原表仍待分别核实。旧台南市中区、西区原始统计各自保留。',...(showTaipeiEvidence?['台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。','台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。']:[]),...errors.slice(0,5)],
-   verificationReports:['reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json','reports/history-expansion-provincial-council-1994-nccu-party-audit.json',...(showTaipeiEvidence?['reports/history-expansion-provincial-council-1994-taipei-original-audit.json','reports/history-expansion-provincial-council-1994-nccu-total-conflict.json']:[])]};
+   coverageNotes:[province?'区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。':'本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。',...(province?['少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；全省尚缺完整分县市、乡镇票数及投票统计；当届选区范围仍待核实。']:[]),'区域票经中选会及政大资料镜像交叉核对；政大独立政党汇总表的其余20县市及两类少数民族汇总均一致；平地北／南分区仍需独立原表。历史边界及尚未取得原表的县市仍待核实。旧台南市中区、西区原始统计各自保留。',...(showTaipeiEvidence?['台北县22位候选人票数及29个乡镇的四项投票统计已与县选委会原表核对。采用原件：有效票1,526,644、无党籍38,913票；政大汇总两项各多180票，差异保留在核验记录，不加回票数。','台北县平地少数民族北区及山地各29乡镇的票数和投票统计已收录在原表核验记录；仅为两法定选区在台北县的部分，不代表全省完整。']:[]),...(province||yilan?['宜兰县区域4名候选人和12乡镇48条候选人票与县选委会原表逐项一致。该原件未刊投票概况或现任身份。']:[]),...errors.slice(0,5)],
+   verificationReports:['reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json','reports/history-expansion-provincial-council-1994-nccu-party-audit.json',...(showTaipeiEvidence?['reports/history-expansion-provincial-council-1994-taipei-original-audit.json','reports/history-expansion-provincial-council-1994-nccu-total-conflict.json']:[]),...(province||yilan?['reports/history-expansion-provincial-council-1994-yilan-original-audit.json']:[])]};
  }
  return {office:'provincial-council',year:1994,all:entry('全部地区',snapshot.contests,true),counties:snapshot.contests.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county_name),1994),[c]))};
 }
@@ -192,8 +192,17 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
  return {office:'national-assembly',year,all:entry('全部地区',regional,true),counties};
 }
  const yilanAssemblyPath='sources/history-expansion/national-assembly-yilan-1991-1996-official.json';
+function adjudicateYilanAssembly1996(regional,source){
+ if(regional.year!==1996||source.date!=='1996-03-23'||!Array.isArray(source.differences)||source.differences.length!==1)throw Error('宜兰代表正式裁定范围不符');
+ const patch=source.differences[0],review=source.districts.find(d=>d.number===patch.district),official=review?.candidates.find(c=>c.number===patch.number);
+ const raw=regional.districts.find(d=>d.code===patch.contestCode&&d.county==='宜蘭縣');
+ const row=raw?.candidates.find(c=>c.number===patch.number);
+ if(patch.status!=='adjudicated'||patch.field!=='gender'||patch.appliedSource!==source.source+'#page=1'||!official||!row||row.gender!==patch.existing||row.name!==patch.name||row.name!==official.name||row.votes!==official.votes||row.party!==official.party||row.elected!==official.elected||official.gender!==patch.official||official.gender!=='男')throw Error('宜兰代表候选人性别裁定与来源不符');
+ return {...regional,districts:regional.districts.map(d=>d===raw?{...d,candidates:d.candidates.map(c=>c===row?{...c,gender:official.gender,genderSource:patch.appliedSource,genderSourceVariant:row.gender}:c)}:d)};
+}
 function earlyAssemblyOfficialCoverage(snapshot,archive,normalize=defaultNorm){
- const out=earlyAssemblyCoverage(snapshot,normalize),early=Number(snapshot.year)===1991,source=early?archive.archive1991:archive.audit1996,county=out.counties.find(c=>c.county===countyKey(normalize('宜蘭縣'),Number(snapshot.year)));
+ const early=Number(snapshot.year)===1991,source=early?archive.archive1991:archive.audit1996;
+ const out=earlyAssemblyCoverage(early?snapshot:{...snapshot,regional:adjudicateYilanAssembly1996(snapshot.regional,source)},normalize),county=out.counties.find(c=>c.county===countyKey(normalize('宜蘭縣'),Number(snapshot.year)));
  if(!county||source.office!=='national-assembly'||source.year!==Number(snapshot.year)||source.districts.length!==2)throw Error('宜兰代表原始档案范围不符');
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),ds=source.districts,cs=ds.flatMap(d=>d.candidates),towns=ds.flatMap(d=>d.towns),rows=sum(towns,t=>t.votes.length),matched=ds.filter(d=>d.audit.allMatch).length;
  if(cs.length!==(early?11:8)||towns.length!==12||rows!==(early?66:48)||sum(ds,d=>d.seats)!==5)throw Error('宜兰代表原始档案计数错误');
@@ -210,9 +219,8 @@ function earlyAssemblyOfficialCoverage(snapshot,archive,normalize=defaultNorm){
    e.metrics.push(metric('core','宜兰官方乡镇票与选区总票一致',matched,2),metric('identity','宜兰官方候选人性别',cs.length,cs.length));
    e.coverageNotes.push('宜兰县1991年两区11名候选人、5席、12乡镇66条票已收录；第二选区完全对账，第一选区吴焕辉乡镇合计较选区总票少100票，保留原数。原表未填推荐政党的4人保持缺值；无投票统计和现任字段。');
   }else{
-   e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';
    e.metrics.push(metric('core','宜兰官方候选人及乡镇票逐项核对',cs.length+rows,cs.length+rows));
-   e.coverageNotes.push('宜兰1996年两区8人、48条乡镇票按姓名与现有档案完全相同；官方第一页图像确认张庆文性别为男，转换档为女，原始转换档保留待正式修正。罗东镇文本号次与姓名对调，按县级正式号次关联，不改变候选人票。');
+   e.coverageNotes.push('宜兰1996年两区8人、48条乡镇票按姓名与现有档案完全相同；按官方清册采用张庆文性别为男（旧转换档女值保留作校勘）。罗东镇原表号次与姓名对调，按县级正式号次关联，不改变候选人票。');
   }
  }
  return out;
@@ -789,7 +797,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={earlyAssemblyOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
