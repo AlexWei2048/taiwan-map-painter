@@ -1,0 +1,63 @@
+{
+  "office": "provincial-council",
+  "date": "1989-12-02",
+  "county": "高雄縣",
+  "sources": {
+    "original": {
+      "index": "https://web.cec.gov.tw/khec/article/11979",
+      "url": "https://web.cec.gov.tw/api/file/6cfa801d-164c-438b-b9ba-48bb68ade9a0.pdf",
+      "sha256": "2b1ab36f7bb87ad0f482fc456ee6d3d46ba721caf7b213d66b1c330554aded7f"
+    },
+    "genderIdentity": {
+      "laterOfficialRoll": "https://web.cec.gov.tw/api/file/8c2807f7-f86d-4bcb-8697-453c4bade344.pdf#page=1",
+      "laterBallotNumber": 8,
+      "officialBiography": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=720"
+    }
+  },
+  "regional": {
+    "pdfPage": 1,
+    "printedPage": 311,
+    "verifiedCandidates": [
+      {"number":1,"name":"林仙保","votes":69686,"elected":true,"genderAsPrinted":"男","gender":"男"},
+      {"number":2,"name":"林源山","votes":63851,"elected":true,"genderAsPrinted":"男","gender":"男"},
+      {"number":3,"name":"余玲雅","votes":151934,"elected":true,"genderAsPrinted":"男","gender":"女"},
+      {"number":4,"name":"吳大清","votes":63293,"elected":true,"genderAsPrinted":"男","gender":"男"},
+      {"number":5,"name":"鍾德珍","votes":62920,"elected":true,"genderAsPrinted":"男","gender":"男"},
+      {"number":6,"name":"陳景星","votes":60777,"elected":false,"genderAsPrinted":"男","gender":"男"},
+      {"number":7,"name":"趙良燕","votes":53742,"elected":false,"genderAsPrinted":"女","gender":"女"}
+    ],
+    "genderRuling": {
+      "number": 3,
+      "name": "余玲雅",
+      "status": "adjudicated",
+      "basis": "1989年原表明印男，1998年同县官方清册第8号以同姓名及同出生资料确认同一人且载女，立法机构履历亦载女及三届省议员经历；采用女，保留1989年原文男。不沿用1998年其他字段。"
+    }
+  },
+  "minority": {
+    "pdfPage": 2,
+    "printedPage": 312,
+    "scope": "kaohsiung-county-only",
+    "districts": [
+      {
+        "district": "平地山胞（南區）",
+        "countyVoteSum": 244,
+        "candidates": [
+          {"number":1,"name":"盧英治","countyVotes":67,"gender":"男"},
+          {"number":2,"name":"陳建年","countyVotes":177,"gender":"男"}
+        ]
+      },
+      {
+        "district": "山地山胞",
+        "countyVoteSum": 3307,
+        "candidates": [
+          {"number":1,"name":"翁文德","countyVotes":676,"gender":"男"},
+          {"number":2,"name":"黃修榮","countyVotes":153,"gender":"男"},
+          {"number":3,"name":"林春德","countyVotes":932,"gender":"男"},
+          {"number":4,"name":"林振忠","countyVotes":354,"gender":"男"},
+          {"number":5,"name":"曾華德","countyVotes":1192,"gender":"男"}
+        ]
+      }
+    ]
+  },
+  "limits": "县内候选人票不等同跨县市法定选区票；不据此推断当选、席次、分乡镇票或投票统计。已有区域推荐、票数及当选不重复录入运行汇总；全省原有差异不由本县局部表裁定。"
+}

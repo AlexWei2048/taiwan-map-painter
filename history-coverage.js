@@ -137,7 +137,7 @@ function applyKaohsiungProvincial1994(snapshot,out,archive,normalize=defaultNorm
   const candidates=contests.flatMap(c=>c.candidates),seats=sum(contests,c=>c.sourceSeats),v=variants.filter(x=>contests.some(c=>c.district===x.district)),conflict=v.length>0||all&&diff.length>0;
   return {county,status:conflict?'conflict':'partial_verified',dataStatus:'partial',verificationStatus:conflict?'conflict':'partial',sourceState:conflict?'conflict':'archive_checked',contests:contests.length,candidates:candidates.length,townRows:0,towns:0,
    metrics:[metrics('coverage','已存选区票表',contests.length,all?24:1),metrics('coverage','已存候选人',candidates.length,null),metrics('core','选区内部有效票对账',contests.length,contests.length),metrics('core','表列当选人',candidates.filter(c=>c.elected===true).length,seats),metrics('identity','候选人号次',candidates.filter(c=>c.number!=null).length,candidates.length),metrics('identity','表列政党（不等同正式推荐）',candidates.filter(c=>c.party_as_listed&&!c.original_party_field_blank).length,candidates.length),metrics('identity','明确标注推荐',candidates.filter(c=>c.nomination_mark==='推薦').length,candidates.length),metrics('identity','候选人性别',candidates.filter(c=>c.gender!=null).length,candidates.length),metrics('identity','当届现任身份',candidates.filter(c=>c.incumbent!=null).length,candidates.length),metrics('statistics','选区四项投票统计',contests.length,contests.length),metrics('geography','分乡镇完整得票',0,null)],
-   coverageNotes:['二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。','少数民族跨县市选区只计入全省，不重复分配县市。性别、现任和分乡镇票仍待补。',...v.map(x=>normalize(x.district)+' · '+normalize(x.candidate)+'：'+x.tableVotes+'／'+x.alternateVotes+'票（来源异文，待原件裁定）'),...(all?diff.map(x=>fields[x.field]+'：选区汇总 '+x.archive.toLocaleString('zh-CN')+'，另一来源 '+x.reference.toLocaleString('zh-CN')+'，差 '+(x.archive-x.reference)):[])],
+   coverageNotes:['二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。','少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。',...v.map(x=>normalize(x.district)+' · '+normalize(x.candidate)+'：'+x.tableVotes+'／'+x.alternateVotes+'票（来源异文，待原件裁定）'),...(all?diff.map(x=>fields[x.field]+'：选区汇总 '+x.archive.toLocaleString('zh-CN')+'，另一来源 '+x.reference.toLocaleString('zh-CN')+'，差 '+(x.archive-x.reference)):[])],
    verificationReports:['sources/history-expansion/provincial-council-1989-secondary-staging.json','sources/history-expansion/early-election-aggregate-staging.json']};
  }
  return {office,year,all:entry('全部地区',cs,true),counties:cs.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county),year),[c]))};
@@ -172,18 +172,55 @@ function validateYilanProvincialArchive(snapshot){
  }
  return snapshot.records;
 }
-function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,normalize=defaultNorm){
+const kaohsiungProvincial1989Path='sources/history-expansion/provincial-council-kaohsiung-1989-official.json';
+function applyKaohsiungProvincial1989(snapshot,out,archive,normalize){
+ const county=out.counties.find(x=>x.county===countyKey(normalize('高雄縣'),1989)),regional=snapshot.contests.find(c=>c.electorate==='regional'&&c.county==='高雄縣');
+ const {regional:r,minority:m,sources}=archive,orig=sources?.original,id=sources?.genderIdentity,ruling=r?.genderRuling;
+ const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=n=>Number.isSafeInteger(n)&&n>=0,gender=g=>g==='男'||g==='女';
+ if(!county||!regional||archive.office!=='provincial-council'||archive.date!=='1989-12-02'||archive.county!=='高雄縣'||orig?.url!=='https://web.cec.gov.tw/api/file/6cfa801d-164c-438b-b9ba-48bb68ade9a0.pdf'||!/^[a-f0-9]{64}$/.test(orig.sha256)||r?.pdfPage!==1||r.printedPage!==311||r.verifiedCandidates?.length!==regional.candidates.length||regional.candidates.length!==7||m?.scope!=='kaohsiung-county-only'||m.pdfPage!==2||m.printedPage!==312||m.districts?.length!==2)throw Error('高雄县1989省议员原表范围错误');
+ if(id?.laterOfficialRoll!=='https://web.cec.gov.tw/api/file/8c2807f7-f86d-4bcb-8697-453c4bade344.pdf#page=1'||id.laterBallotNumber!==8||id.officialBiography!=='https://www.ly.gov.tw/Pages/List.aspx?nodeid=720'||ruling?.number!==3||ruling.name!=='余玲雅'||ruling.status!=='adjudicated'||!ruling.basis)throw Error('高雄县1989性别裁定证据错误');
+ const regionalMatches=(ref,row)=>ref&&normalize(ref.name)===normalize(row.name)&&ref.votes===row.votes&&ref.elected===row.elected&&(ref.gender==null||ref.gender===row.gender);
+ for(const [i,row] of r.verifiedCandidates.entries()){
+  const ref=regional.candidates.find(c=>c.number===row.number);
+  if(row.number!==i+1||!regionalMatches(ref,row)||!gender(row.gender)||!gender(row.genderAsPrinted)||(i===2?(row.name!==ruling.name||row.genderAsPrinted!=='男'||row.gender!=='女'):row.genderAsPrinted!==row.gender))throw Error('高雄县1989区域候选人对账错误');
+ }
+ const newGender=r.verifiedCandidates.filter(v=>regional.candidates.find(c=>c.number===v.number).gender==null).length;
+ let newMinorityGender=0,cells=0;
+ for(const [i,g] of m.districts.entries()){
+  const ref=snapshot.contests.find(c=>c.electorate!=='regional'&&c.district===g.district);
+  if(g.district!==['平地山胞（南區）','山地山胞'][i]||!ref||g.candidates?.length!==ref.candidates.length||g.candidates.length!==[2,5][i]||Object.hasOwn(g,'seats')||Object.hasOwn(g,'statistics')||sum(g.candidates,c=>c.countyVotes)!==g.countyVoteSum)throw Error('高雄县1989少数民族县内票范围错误');
+  for(const [j,row] of g.candidates.entries()){
+   const c=ref.candidates.find(c=>c.number===row.number);
+   if(row.number!==j+1||!c||normalize(c.name)!==normalize(row.name)||!safe(row.countyVotes)||row.countyVotes>c.votes||Object.hasOwn(row,'elected')||row.gender!=='男'||(c.gender!=null&&c.gender!==row.gender))throw Error('高雄县1989少数民族县内票对账错误');
+   cells++;
+   newMinorityGender+=Number(c.gender==null);
+  }
+ }
+ for(const e of [county,out.all]){
+  const m=e.metrics.find(m=>m.label==='候选人性别');
+  m.complete+=newGender+(e===county?0:newMinorityGender);
+  const official=e.metrics.find(m=>m.label==='官方候选人票及当选已核');
+  if(official)official.complete+=r.verifiedCandidates.length;
+  else e.metrics.push({group:'core',label:'官方候选人票及当选已核',complete:r.verifiedCandidates.length,total:e.candidates});
+  e.metrics.push({group:'core',label:'原高雄县少数民族县内候选人票',complete:cells,total:cells});
+  e.coverageNotes.push('原高雄县区域7人得票与当选均与清册一致，补入性别；余玲雅原印男，同县后续原件及立法机构履历核对为女，保留异文。另新增平地南区2人、山地5人的本县局部票，不能替代法定选区票或乡镇数据，不改变统计、席次及当选。');
+  e.verificationReports.push(kaohsiungProvincial1989Path);
+ }
+ return out;
+}
+function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,normalize=defaultNorm,kaohsiungOriginal=null){
  const out=provincialCouncil1989Coverage(snapshot,aggregate,normalize),r=validateYilanProvincialArchive(official).find(r=>r.nature==='regular'),c=snapshot.contests.find(c=>normalize(c.county)===normalize(r.county)&&c.electorate==='regional');
  if(!c||c.sourceSeats!==r.seats||c.candidates.length!==r.candidates.length||c.statistics.valid_votes!==r.statistics.valid_votes||r.candidates.some(v=>!c.candidates.some(x=>x.number===v.number&&normalize(x.name)===normalize(v.name)&&x.votes===v.votes&&x.elected===v.elected)))throw Error('宜兰1989官方票表与既有选区不符');
  const county=out.counties.find(x=>x.county===countyKey(normalize(r.county),1989));if(!county)throw Error('宜兰县完整度缺项');
  for(const e of [out.all,county]){
   e.towns=r.towns.length;e.townRows=r.townVotes.reduce((n,t)=>n+t.votes.length,0);
   const m=e.metrics.find(m=>m.label==='分乡镇完整得票');m.complete=e.towns;m.total=e===county?e.towns:null;
+  e.metrics.find(m=>m.label==='候选人性别').complete+=r.candidates.filter(v=>v.gender!=null&&c.candidates.find(x=>x.number===v.number).gender==null).length;
   e.metrics.push({group:'identity',label:'官方推荐政党及性别已核',complete:r.candidates.length,total:e.candidates},{group:'core',label:'官方候选人票及当选已核',complete:r.candidates.length,total:e.candidates});
   e.coverageNotes.push('宜兰县官方清册确认6人推荐政党、性别、当选及12乡镇72条票；与既有县级票表完全一致。县级既有投票统计仍为二手来源，乡镇投票统计与现任身份待补。');
   e.verificationReports.push(yilanProvincialPath);
  }
- return out;
+ return kaohsiungOriginal?applyKaohsiungProvincial1989(snapshot,out,kaohsiungOriginal,normalize):out;
 }
 function provincialCouncilByElectionCoverage(snapshot,normalize=defaultNorm){
  const records=validateYilanProvincialArchive(snapshot).filter(r=>r.nature==='by-election').map(r=>({...r,id:[r.date,r.county,r.district].join('|'),office:'provincial-council',year:Number(r.date.slice(0,4)),tickets:'verified',town:'verified',sourceReview:'pending',archiveOnly:true}));
@@ -1025,7 +1062,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
-    if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm);}
+    if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k);}
     if(year===1989&&office==='mayor'){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
