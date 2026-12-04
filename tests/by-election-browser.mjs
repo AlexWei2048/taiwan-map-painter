@@ -20,6 +20,9 @@ test('The public archive can browse, map, export and restore by-elections withou
  assert.match(await page.locator('#byElectionResult').textContent(),/671,804/);
  await page.locator('#byElectionResult img[alt="当选"][src="assets/elected-mark.png"]').waitFor();
  assert.match(await page.locator('#byElectionResult').textContent(),/有效率/);
+ assert.equal(await page.locator('#byElectionLevel').inputValue(),'district','selected contest opens at district level');
+ assert.equal(await page.locator('#byElectionTown').count(),0,'town filter is only shown after switching map level');
+ await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('鹽埕區');
  assert.match(await page.locator('#byElectionResult').textContent(),/7,113/);
  await page.locator('#byElectionResult img[alt="原选区当选"]').waitFor();
@@ -85,6 +88,7 @@ test('By-election maps use readable labels, fitted town focus and standard map c
  for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
   const page=await browser.newPage({viewport});t.after(()=>page.close());
   await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent(contest));
+  await page.locator('#byElectionLevel').selectOption('town');
   const map=page.locator('[aria-label="补选地图"]');
   await map.locator('path[data-by-region="杉林區"]').waitFor();
   assert.ok(await map.locator('text[data-label]').count()>5,'county overview retains town names');
@@ -163,6 +167,7 @@ test('New official town returns open with the right regional vote table',{timeou
  const page=await browser.newPage({viewport:{width:390,height:844}});
  const id='by:legislative:2023-03-04:南投县:2';
  await page.goto(base+'#/history/legislative/2023?nature=by-election&byContest='+encodeURIComponent(id));
+ await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('名間鄉');
  const table=page.locator('#byElectionResult');
  await table.filter({hasText:'名间乡'}).waitFor();
@@ -181,6 +186,7 @@ test('Taitung historical council returns show scoped turnout and original source
   const day=year===2012?'11-24':'01-16';
   const id='by:council:'+year+'-'+day+':台东县:'+district;
   await page.goto(base+'#/history/council/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  await page.locator('#byElectionLevel').selectOption('town');
   await page.locator('#byElectionTown').selectOption(town);
   const table=page.locator('#byElectionResult');
   await table.locator('a[href$="'+pdf+'"]').first().waitFor();
@@ -256,15 +262,16 @@ test('Official catalog events retain labeled provisional statistics and missing 
  const exported=await readFile(await csv.path(),'utf8');
  assert.match(exported,/投票统计原表待核/);
  assert.match(exported,/"178426","68110","67575","535"/);
+ await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('東河鄉');
  await result.filter({hasText:'东河乡'}).locator('.by-election-stats').waitFor();
  assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,4),['8,342','3,014','2,979','35']);
  assert.equal(await result.locator('table').count(),0);
 });
 
- test('By-election uses the shared export dialog and regular result statistics for Kaohsiung',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.equal(await page.locator('.export-menu').isVisible(),true);assert.equal(await page.locator('#byElectionLevel').inputValue(),'town');await page.locator('#byElectionMetric').selectOption('share');await page.locator('#byElectionParty').selectOption({label:'民主进步党'});await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.ok(await page.locator('#byElectionPane .by-election-map-legend').textContent().then(s=>s.includes('100%')));await page.locator('#byElectionPane').getByRole('button',{name:'选举概况',exact:true}).click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),8);assert.equal(await page.locator('#byElectionPane .history-chart-card').count(),3);assert.match(await page.locator('#byElectionPane').textContent(),/政党得票与席次统计/);await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg:enabled').waitFor();assert.equal(await page.locator('#previewWinnerTable').isVisible(),true);await page.locator('#closeExportPreview').click()});
+ test('By-election uses the shared export dialog and regular result statistics for Kaohsiung',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.equal(await page.locator('.export-menu').isVisible(),true);assert.equal(await page.locator('#byElectionLevel').inputValue(),'town');await page.locator('#byElectionMetric').selectOption('share');await page.locator('#byElectionParty').selectOption({label:'民主进步党'});await page.locator('#byElectionPane [data-by-region="杉林區"]').waitFor();assert.ok(await page.locator('#byElectionPane .by-election-map-legend').textContent().then(s=>s.includes('100%')));await page.locator('#byElectionPane').getByRole('button',{name:'选举概况',exact:true}).click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),8);assert.equal(await page.locator('#byElectionPane .history-chart-card').count(),3);assert.match(await page.locator('#byElectionPane').textContent(),/政党得票与席次统计/);await page.locator('.export-menu > summary').click();await page.locator('#previewExport').click();await page.locator('#previewExportSvg:enabled').waitFor();assert.equal(await page.locator('#previewWinnerTable').isVisible(),true);await page.locator('#closeExportPreview').click()});
 
-test('By-election map uses shared result dialog, hover tooltip and ordinary wheel zoom',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));const map=page.locator('[aria-label="补选地图"]'),town=map.locator('[data-by-region="杉林區"]');await town.waitFor();const before=await map.getAttribute('viewBox');await town.hover();assert.equal(await page.locator('#byElectionPane .tooltip').isVisible(),true);await page.mouse.wheel(0,-120);assert.notEqual(await map.getAttribute('viewBox'),before);await page.locator('#byElectionPane').getByRole('button',{name:'适合画布',exact:true}).click();await town.click();await page.locator('#historyResultDialog').waitFor();assert.equal(await page.locator('#byElectionTown').inputValue(),'');assert.match(await page.locator('#historyDialogTitle').textContent(),/杉林区.*补选/);assert.ok(await page.locator('#historyDialogRows tr').count()>0);await page.locator('#historyDialogOverview').click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),8);});
+test('By-election map uses shared result dialog, hover tooltip and ordinary wheel zoom',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}});await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionLevel').selectOption('town');const map=page.locator('[aria-label="补选地图"]'),town=map.locator('[data-by-region="杉林區"]');await town.waitFor();const before=await map.getAttribute('viewBox');await town.hover();assert.equal(await page.locator('#byElectionPane .tooltip').isVisible(),true);await page.mouse.wheel(0,-120);assert.notEqual(await map.getAttribute('viewBox'),before);await page.locator('#byElectionPane').getByRole('button',{name:'适合画布',exact:true}).click();await town.click();await page.locator('#historyResultDialog').waitFor();assert.equal(await page.locator('#byElectionTown').inputValue(),'');assert.match(await page.locator('#historyDialogTitle').textContent(),/杉林区.*补选/);assert.ok(await page.locator('#historyDialogRows tr').count()>0);await page.locator('#historyDialogOverview').click();assert.equal(await page.locator('#byElectionPane .history-overview-card').count(),8);});
 
 test('No recorded by-election is not applicable and candidate party filtering follows regular history',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage();await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));await page.locator('#byElectionResultParty').selectOption({label:'民主进步党'});assert.equal(await page.locator('#byElectionResult tbody tr').count(),1);await page.locator('#byElectionCoverageOpen').click();const cell=page.locator('#historyCoverageMatrix button[aria-label="台北市 2020 不适用"]');await cell.click();assert.match(await page.locator('#historyCoverageDetail').textContent(),/不纳入完整度统计/);});
 
