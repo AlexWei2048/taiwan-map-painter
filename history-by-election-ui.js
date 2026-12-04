@@ -57,7 +57,8 @@
   $('historyNatureBox').hidden=false;picker.hidden=false;pane.hidden=false;document.body.classList.add('by-election-mode');
   picker.replaceChildren();pane.replaceChildren(el('p','正在载入补选资料…','data-help'));graph=null;
   try{
-   const [dataset]=await Promise.all([window.HistoryLoader.loadByElectionData({refresh}),refresh&&!data?startMapLoad():mapPromise]);
+   // Election returns are usable independently of map downloads and map initialization.
+   const dataset=await window.HistoryLoader.loadByElectionData({refresh});
    if(token!==request||!valid())return;
    ctx.data=dataset;ctx.year=ctx.year||core.years(dataset,ctx.office)[0]||null;
    const lookup=ctx.id==='by:township:2007-04-22:桃園县:蘆竹鄉'?'by:township:2007-04-21:桃園县:蘆竹鄉':ctx.id;
@@ -67,8 +68,9 @@
   }catch(error){
    if(token!==request||!valid())return;
    console.error('补选资料载入失败',error);
-   const message=el('p','补选资料暂时未能载入，请重试。','data-help');message.setAttribute('role','alert');
-   pane.replaceChildren(message,button('重试',()=>open(r,valid,true)));
+   const message=el('p',ctx?.data?'补选页面显示出现问题，请重试。':'补选资料暂时未能载入，请重试。','data-help');message.setAttribute('role','alert');
+   const details=el('details','','data-help');details.append(el('summary','查看错误详情'),el('p',error?.message||String(error)));
+   pane.replaceChildren(message,details,button('重试',()=>open(r,valid,true)));
   }
  }
  function close(){railCleanup?.();railCleanup=null;
@@ -683,7 +685,19 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   const notice=el('div','','map-filter-notice');notice.hidden=true;notice.setAttribute('role','status');notice.append(el('span'),button('取消筛选',()=>{if(resultView!=='candidates')pane.querySelector('[data-view="candidates"]')?.click();const f=$('byElectionResultParty');if(f){f.value='';f.dispatchEvent(new Event('change',{bubbles:true}))}}));side.append(quick,notice,el('div','','map-rail-legend'),list,el('div','','map-rail-index'));layout.append(railToggle,host,side);pane.append(layout);
   const dockCards=()=>{const mount=pane.querySelector('.by-overview-cards-home'),parent=side.hidden&&mount?mount:quick;if(quickCards.parentElement!==parent){if(parent===quick)quick.insertBefore(quickCards,more);else parent.append(quickCards)}};
   const syncRail=window.IslandMapLayout?.attachBy(layout,side,railToggle);if(!syncRail){side.hidden=true;railToggle.hidden=true}else{const sync=()=>{if(!layout.isConnected){window.removeEventListener('island-map-rail-change',sync);return}syncRail();dockCards()};window.addEventListener('island-map-rail-change',sync);railCleanup=()=>window.removeEventListener('island-map-rail-change',sync)}
-  drawMap(host,batch,selected,town,token);
+  // A failed map must never clear the independently loaded election tables.
+  const renderMap=async(retry=false)=>{
+   try{
+    if(!data)await (retry?startMapLoad():mapPromise);
+    if(token!==drawToken||!host.isConnected)return;
+    await drawMap(host,batch,selected,town,token);
+   }catch(error){
+    if(token!==drawToken||!host.isConnected)return;
+    console.error('补选底图载入失败',error);
+    host.replaceChildren(el('p','底图暂时未能载入，候选人结果及选举统计仍可查看。','data-help'),button('重试底图',()=>renderMap(true)));
+   }
+  };
+  void renderMap();
   const results=el('section','','history-result-section by-election-results'),head=el('div','','history-result-heading'),switcher=el('div','','history-view-switch');head.append(el('h2','结果与统计'),switcher,button('↑ 返回地图',()=>window.IslandMapLayout?.backToMap()));results.append(head,coverage);pane.append(results);
   const panel=el('div','','history-view-panel');results.append(panel);const scope=selected?[selected]:batch;
   const renderPanel=()=>{panel.replaceChildren();for(const b of switcher.querySelectorAll('[data-view]')){const active=b.dataset.view===resultView;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))}if(resultView==='overview'){panel.append(buildOverview(scope,town));dockCards();return}dockCards();
