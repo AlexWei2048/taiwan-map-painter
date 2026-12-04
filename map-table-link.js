@@ -5,6 +5,8 @@
  const target=e=>e?.closest?.(selector)||null;
  const keys=node=>{try{return JSON.parse(node?.dataset.partyKeys||'[]')}catch{return []}};
  const matches=(nodes,key)=>nodes.filter(node=>keys(node).includes(key));
+ function syncLocked(){const party=document.body.classList.contains('history-mode')&&!document.body.classList.contains('by-election-mode')?document.getElementById('historyResultParty')?.value||'':'';const key='history-party:'+party;for(const path of document.querySelectorAll('#regions path[data-party-keys]')){const k=keys(path);path.classList.toggle('party-filter-muted',!!party&&k.length>0&&!k.includes(key));path.classList.toggle('party-filter-selected',!!party&&k.includes(key))}}
+ window.addEventListener('island-party-filter-change',syncLocked);
  function draw(){
   for(const node of marked)node.classList.remove('map-linked-highlight');marked=[];
   for(const node of partyMarked)node.classList.remove('party-linked-highlight');partyMarked=[];
@@ -39,7 +41,7 @@
     if(first){row.tabIndex=0;seen.add(key)}else row.removeAttribute('tabindex');
    }
   }
-  draw();
+  syncLocked();draw();
  }
  let queued=false;
  function queue(){if(queued)return;queued=true;queueMicrotask(()=>{queued=false;prepareRows()})}

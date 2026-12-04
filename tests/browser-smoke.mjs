@@ -3902,7 +3902,7 @@ test('Party-list trend displays only the nine specified parties plus others and 
  const first=chart.locator('[data-trend-series] circle').first(),original=await first.getAttribute('cy');
  await chart.scrollIntoViewIfNeeded();
  const pos=await chart.evaluate(g=>{const p=new DOMPoint(350,160).matrixTransform(g.getScreenCTM());return {x:p.x,y:p.y}});
- await page.mouse.move(pos.x,pos.y);await page.mouse.wheel(0,-300);
+ await page.mouse.move(pos.x,pos.y);await page.keyboard.down('Control');await page.mouse.wheel(0,-300);await page.keyboard.up('Control');
  await page.waitForFunction(()=>{const g=document.querySelector('#trendCharts svg[data-trend-zoom]');return Number(g?.getAttribute('data-trend-y-max'))-Number(g?.getAttribute('data-trend-y-min'))<59});
  assert.notEqual(await first.getAttribute('cy'),original);
  const before=await chart.evaluate(g=>[Number(g.getAttribute('data-trend-y-min')),Number(g.getAttribute('data-trend-y-max'))]);
@@ -3968,7 +3968,7 @@ test('All vote-count lines share checkbox legends, integer headroom, zoom, pan, 
  await page.mouse.move(pos.x,pos.y);await page.mouse.down();await page.mouse.move(pos.x,pos.y+30,{steps:5});await page.mouse.up();
  const after=await range();assert.ok(after[0]>before[0]);assert.ok(Math.abs(after[1]-after[0]-before[1]+before[0])<1e-6);
  await page.mouse.dblclick(pos.x,pos.y);assert.deepEqual(await range(),[0,initial]);
- await page.mouse.wheel(0,-300);
+ await page.keyboard.down('Control');await page.mouse.wheel(0,-300);await page.keyboard.up('Control');
  assert.ok((await range())[1]-(await range())[0]<initial);
  await card.locator('[data-trend-zoom-action="reset"]').click();assert.deepEqual(await range(),[0,initial]);
  const rate=page.locator('#trendCharts svg[data-trend-zoom="percent"]').first();

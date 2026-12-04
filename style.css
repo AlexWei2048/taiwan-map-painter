@@ -1414,3 +1414,17 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 .map-rail-contest.number-key-highlighted{background:#dcefe2;border-color:#80b69a;box-shadow:inset 3px 0 #267657}
 
 .history-share-cell .map-stat-track{height:4px;max-width:110px;margin:3px 0 0 auto;min-width:40px}.map-share-cell .map-stat-track{height:4px}.by-election-pane:has(.by-election-map-layout.map-rail-open) .by-scope-turnout-duplicate{display:none}#legend [data-history-party-filter]{cursor:pointer}
+
+/* Compact map-side information and persistent, non-destructive party focus. */
+.map-data-rail .map-rail-summary:not(.map-rail-all-metrics) .history-overview-card:not(.map-rail-primary){display:none}
+.map-data-rail .map-rail-summary:not(.map-rail-all-metrics) .history-overview-card>small{display:none}
+.map-rail-more{margin-top:8px!important;font-size:12px}
+.map-filter-notice{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;padding:9px 10px;border:1px solid #c9ded0;background:#f3f8f3;border-radius:9px;font-size:12px;overflow-wrap:anywhere}
+.map-filter-notice button{font-size:11px}
+#regions path.party-filter-muted,[data-by-parties].party-filter-muted{opacity:.26}
+#regions path.party-filter-selected,[data-by-parties].party-filter-selected{stroke-width:2!important}
+#regions path.party-filter-muted:hover,#regions path.party-filter-muted:focus,[data-by-parties].party-filter-muted:hover,[data-by-parties].party-filter-muted:focus{opacity:1}
+#legend [aria-pressed="true"] text,[data-by-legend-party][aria-pressed="true"] text{font-weight:750;fill:#174d39}
+#legend [aria-pressed="true"]>rect:first-child,[data-by-legend-party][aria-pressed="true"]>rect:first-child{stroke:#174d39;stroke-width:2;vector-effect:non-scaling-stroke}
+.map-topbar,#byElectionTitle{scroll-margin-top:88px}
+@media(min-width:1600px) and (min-height:850px){body:not(.comparison-embedded) .map-rail-open>.map-data-rail{position:sticky;top:84px;max-height:calc(100dvh - 96px);overflow-y:auto;overscroll-behavior-y:auto;scrollbar-width:thin;scrollbar-gutter:stable}}

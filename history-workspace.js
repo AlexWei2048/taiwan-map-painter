@@ -415,18 +415,18 @@
  // not wiped by the ensuing sidebar/map render.
  function sidebarScopeKey(){
   return[overviewContextKey(),state.county||'',
-   el('historyScale')?.value||'',el('historyFocus')?.value||''].join('|');
+   el('historyScale')?.value||'',el('historyFocus')?.value||'',el('historyTownFocus')?.value||''].join('|');
  }
  function sidebarOverviewTarget(){
   const county=state.county||'',scale=el('historyScale')?.value||'',
-   focus=el('historyFocus')?.value||'';
+   focus=el('historyFocus')?.value||'',townFocus=el('historyTownFocus')?.value||'';
   if(!county||scale==='national')return{scope:'all',county:'',area:''};
   const level=(state.office==='council'||state.office==='legislative'&&state.electorate==='regional')&&scale!=='town'?
    'district':'town';
   // A map showing all wards/districts of one county represents the county
   // aggregate. Choose an individual constituency only when the sidebar
   // explicitly selected its focus; never silently pick the first one.
-  if(state.office==='legislative'&&focus&&
+  if(state.office==='legislative'&&(focus||townFocus)&&
      (scale==='district'&&level==='district'||scale==='town'&&level==='town')){
    const choices=overviewRegionChoices(indexed,{
     year:state.year,office:state.office,electorate:state.electorate,county,scope:level}).areas;
@@ -434,7 +434,7 @@
    if(level==='district'){
     const number=Core.districtNumber(focus);
     chosen=choices.find(item=>Core.districtNumber(item.label)===number);
-   }else chosen=choices.find(item=>item.value===focus||item.label===focus);
+   }else chosen=choices.find(item=>item.value===(townFocus||focus)||item.label===(townFocus||focus));
    if(chosen)return{scope:level,county,area:chosen.value};
   }
   return{scope:'county',county,area:''};
@@ -765,10 +765,10 @@
   chooseOverviewOnMapChange();
   syncOverviewControls();
   const full=fullSelectionData();
-  const scoped=state.view==='overview'&&indexed?memo(workspaceMemo,JSON.stringify(['scope',state.year,state.office,state.electorate,overviewScope,overviewCounty,overviewArea]),()=>overviewRegionData(indexed,{
+  const scoped=indexed&&Number(indexed.snapshot?.year)===state.year?memo(workspaceMemo,JSON.stringify(['scope',state.year,state.office,state.electorate,overviewScope,overviewCounty,overviewArea]),()=>overviewRegionData(indexed,{
    year:state.year,office:state.office,electorate:state.electorate,scope:overviewScope,county:overviewCounty,area:overviewArea})):null;
-  currentResult=scoped?.result||full?.result||null;
-  currentOverview=scoped?.overview||full?.overview||null;
+  currentResult=scoped?.result||(['district','town'].includes(overviewScope)?null:full?.result)||null;
+  currentOverview=scoped?.overview||(['district','town'].includes(overviewScope)?null:full?.overview)||null;
   renderOverviewScope(scoped);
    const electorateBox=el('historyElectorateBox');if(electorateBox)electorateBox.hidden=!['council','legislative'].includes(state.office);
   const electorate=el('historyElectorate');if(electorate){

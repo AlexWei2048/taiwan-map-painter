@@ -156,7 +156,7 @@ function card(title,description,graph,exportTitle=title,context={}){
  if(graph?.hasAttribute('data-trend-line-chart')){
   const filters=node('div','trend-line-controls');filters.append(node('span','', '政党／曲线'));
   for(const [text,action] of [['全部显示','show'],['主要政党','major'],['全部隐藏','hide']]){const b=node('button','button quiet',text);b.type='button';b.dataset.trendSeriesAction=action;b.onclick=()=>graph.dispatchEvent(new Event('trend-'+action+'-all'));filters.append(b)}
-  filters.append(node('span','data-help','勾选图例显示曲线；电脑可滚轮缩放、拖动平移，手机可用纵轴按钮与按届次查看数据。'));c.append(filters);
+  filters.append(node('span','data-help','勾选图例显示曲线；Ctrl/⌘＋滚轮缩放，拖动平移；也可使用纵轴按钮或按届次查看数据。'));c.append(filters);
  }
  c.prepend(h);if(description)c.append(node('p','data-help',description));if(graph){c.append(graph);if(graph.hasAttribute('data-trend-line-chart')){const inspector=trendPointInspector(graph);if(inspector)c.append(inspector)}}return c
 }
@@ -274,7 +274,7 @@ function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=fals
   function setDomain(next){if(Math.abs(next[0]-domain[0])<1e-8&&Math.abs(next[1]-domain[1])<1e-8)return false;domain=next;drawAxis();for(const update of plotUpdates)update();return true}
   const zoom=(scale,anchor=.5)=>setDomain(T.percentZoomRange(domain,scale,anchor,ceiling));
   g.addEventListener('wheel',e=>{
-   if(!e.deltaY||e.ctrlKey||e.metaKey)return;
+   if(!e.deltaY||!e.ctrlKey&&!e.metaKey)return;
    const matrix=g.getScreenCTM();if(!matrix)return;const point=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
    if(point.x<l||point.x>r||point.y<top||point.y>bottom)return;
    const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?240:1);
