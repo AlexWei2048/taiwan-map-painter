@@ -3,12 +3,12 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 90,
+  "taskCount": 89,
   "affectedContests": 63,
   "byOffice": {
     "township": 39,
     "council": 30,
-    "legislative": 14,
+    "legislative": 13,
     "mayor": 7
   },
   "byYear": {
@@ -22,7 +22,7 @@
     "1995": 4,
     "1996": 2,
     "1997": 5,
-    "1998": 7,
+    "1998": 6,
     "1999": 7,
     "2000": 3,
     "2003": 3,
@@ -42,14 +42,14 @@
     "turnout": 10,
     "town": 13,
     "gender": 6,
-    "party": 12,
+    "party": 11,
     "number": 3
   },
   "byPriority": {
     "1": 37,
     "2": 19,
     "3": 13,
-    "4": 21
+    "4": 20
   },
   "catalog": {
     "universe": "unknown",
@@ -114,7 +114,7 @@
       "knownWinners": 48,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 6,
+    "partialTurnoutContests": 9,
     "citywideSummaries": {
       "complete": 1,
       "partial": 1
@@ -133,10 +133,10 @@
       "expected": 423
     },
     "party": {
-      "checked": 391,
+      "checked": 393,
       "expected": 423
     },
-    "pendingTasks": 90
+    "pendingTasks": 89
   },
   "offices": {
     "legislative": {
@@ -160,7 +160,7 @@
         "knownWinners": 1,
         "completeRosters": 0
       },
-      "partialTurnoutContests": 0,
+      "partialTurnoutContests": 3,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
@@ -179,10 +179,10 @@
         "expected": 108
       },
       "party": {
-        "checked": 106,
+        "checked": 108,
         "expected": 108
       },
-      "pendingTasks": 14
+      "pendingTasks": 13
     },
     "mayor": {
       "known": 9,
@@ -1981,32 +1981,6 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
-      "taskId": "by:legislative:1998-01-24:基隆市:all#party",
-      "nature": "by-election",
-      "contestId": "by:legislative:1998-01-24:基隆市:all",
-      "year": 1998,
-      "date": "1998-01-24",
-      "office": "legislative",
-      "county": "基隆市",
-      "district": "基隆市",
-      "field": "party",
-      "priority": 4,
-      "missingCount": 2,
-      "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
-      "research": {
-        "date": "2026-12-03",
-        "state": "pending",
-        "findings": "当次补选次级整理表列程惠卿民进党、李彌新党，与其他届次政党一致，但未找到当次正式推荐文件或独立同期证据，暂不改变候选人政党字段。第237次会议确认登记，第238次会议原文确认三人票数及当选。",
-        "sources": [
-          "https://zh.wikipedia.org/wiki/基隆市立法委員選舉區",
-          "https://web.cec.gov.tw/api/file/6ee6906d-53d9-40b7-ae63-e6ec40089422.pdf#page=9",
-          "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6"
-        ],
-        "acceptance": "仍需满足原任务验收条件，未关闭。"
-      },
-      "acceptance": "取得当届候选人字段直接证据并重审"
-    },
-    {
       "taskId": "by:legislative:1998-01-24:新竹县:all#number",
       "nature": "by-election",
       "contestId": "by:legislative:1998-01-24:新竹县:all",
@@ -2257,6 +2231,21 @@
           "https://n.yam.com/Article/20180803806738"
         ],
         "acceptance": "已逐人核对性别来源；仍保留当届正式推荐及其他独立任务。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:1998-01-24:基隆市:all#party",
+      "research": {
+        "date": "2026-12-05",
+        "state": "pending",
+        "findings": "补选专条明确记载程惠卿获民进党提名、李彌获新党提名；同期民进党中常会辅选决议及中央社新闻索引、相邻届次票表相符。现按次级交叉资料填入政党字段，并保留原件待核；不视为当届正式推荐书核验。",
+        "sources": [
+          "https://zh.wikipedia.org/wiki/1998年基隆市選舉區立法委員缺額補選",
+          "https://www.dpp.org.tw/content_print/media/3821",
+          "https://groups.google.com/g/cna.today/c/sgoWI2S5pRk"
+        ],
+        "acceptance": "字段已暂补，待取得当届正式推荐清册后才能关闭证据任务。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
