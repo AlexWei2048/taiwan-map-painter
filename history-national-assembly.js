@@ -1,5 +1,5 @@
 'use strict';
-/* 2005 task-based assembly: list votes only, one legal seat allocation. Not registered in public UI. */
+/* 2005 task-based assembly: list votes only, one legal seat allocation. Shared historical workbench adapter. */
 (function(root){
  const OFFICE='national-assembly',YEARS=Object.freeze([2005]),URL='assets/history-national-assembly-2005.json?v=20261205-schema2';
  function validate(d){
@@ -30,5 +30,29 @@
  async function load(year=2005,fetcher=root.fetch){if(Number(year)!==2005)throw Error('不支持的代表选举年份');if(!pending)pending=(async()=>{const r=await fetcher(URL,{cache:'default'});if(!r.ok)throw Error('代表选举资料 HTTP '+r.status);const d=await r.json();const errors=validate(d);if(errors.length)throw Error(errors[0]);return d;})().catch(e=>{pending=null;throw e});return pending;}
  function geometry(d,map,normalize=x=>x,mergePaths=a=>a.join(' '),shared=root.HistoryPresidential){const errors=validate(d);if(errors.length)throw Error(errors[0]);if(!shared?.geometry)throw Error('历史地图组件尚未载入');const g=shared.geometry({year:2005,contests:d.counties.map(c=>({county_name:normalize(c.county)})),rows:d.towns.map(t=>({level:'town',county:normalize(t.county),town:normalize(t.town)}))},map,normalize,mergePaths);if(g.counties.length!==25||g.towns.length!==368||g.missing.length||g.merges.length||new Set(g.towns.map(t=>t.sourceId)).size!==368)throw Error('2005名单票地图范围不完整');const rename=f=>({...f,id:String(f.id).replace(/^president:/,OFFICE+':'),historicalOffice:OFFICE,electorate:'party-list'});return {...g,counties:g.counties.map(rename),towns:g.towns.map(rename)};}
  function csv(d,scope='all',county='',town='',normalize=x=>x){const r=result(d,scope,county,town,normalize);if(!r)return null;const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';return '\uFEFF'+[['年份','选举类别','名单号次','政党或联盟','地区','得票数','得票率','全部地区席次'],...r.lists.map(l=>[2005,'“国大代表”名单票',l.number,normalize(l.name),scope==='all'?'全部地区（含金门、马祖）':[normalize(county),scope==='town'?normalize(town):''].filter(Boolean).join(' '),l.votes,l.vote_share.toFixed(4)+'%',l.nationalSeats])].map(a=>a.map(quote).join(',')).join('\r\n');}
- const api={OFFICE,YEARS,validate,result,load,geometry,csv,clearPending:()=>{pending=null}};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryNationalAssembly=api;
+ function mapRows(d){
+  const errors=validate(d);if(errors.length)throw Error(errors[0]);
+  const rows=[];for(const [level,profiles] of [['national',[d.national]],['county',d.counties],['town',d.towns]])for(const p of profiles)for(const v of p.votes){const l=d.lists.find(x=>x.number===v.number);rows.push({type:OFFICE,electorate:'party',level,county:level==='national'?'全部地区（含金门、马祖）':p.county,town:p.town||'',district:'',number:String(l.number),name:l.name,party:l.name,votes:v.votes,elected:false,gender:null,incumbent:null});}return rows;
+ }
+ function workspaceSnapshot(d){
+  const rows=mapRows(d);
+  // Do not invent local legal contests or personal candidacies for list votes.
+  return {...d,elections:[{election_id:'2005-national-assembly-party-list',office:OFFICE,year:2005,electorate:'party',election_date:d.electionDate,source_name:'中选会资料及当选公告'}],contests:[],candidacies:[],rows};
+ }
+ function choices(d,county='',normalize=x=>x){
+  return {counties:d.counties.map(c=>normalize(c.county)),areas:d.towns.filter(t=>normalize(t.county)===county).map(t=>({value:normalize(t.town),label:normalize(t.town)})).sort((x,y)=>x.label.localeCompare(y.label,'zh'))};
+ }
+ function workspaceResult(d,selection={},normalize=x=>x){
+  const scope=['all','county','town'].includes(selection.scope)?selection.scope:'all',county=selection.county||'',area=selection.area||'',r=result(d,scope,county,area,normalize);if(!r)return null;
+  const p=r.statistics,group={electorate:'party',registeredVoters:p.registered_voters,ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null};
+  return {result:{selection:{office:OFFICE,year:2005,electorate:'party'},contests:[],candidacies:[],summaries:[],lists:r.lists},overview:{...group,turnoutGroups:[group],candidateCount:null,electedCount:null,peopleComparison:false,peopleMetrics:[{label:'参选政党及联盟',value:12,detail:'全域名单数'},{label:'全域分配席次',value:300,detail:'非当地席次'}],peopleNote:'12组政党及联盟名单、300席仅在全部地区分配；县市及乡镇为报告范围。'},scope,county,area};
+ }
+ function exportSelection(d,selection={},normalize=x=>x){
+  const scope=selection.scope||'',county=selection.county||'',area=selection.area||selection.focus||'';
+  const profiles=scope==='all'?[d.national]:scope==='county'?d.counties.filter(p=>normalize(p.county)===county):scope==='town'?d.towns.filter(p=>normalize(p.county)===county&&normalize(p.town)===area):(selection.level==='town'?d.towns:d.counties).filter(p=>(!county||normalize(p.county)===county)&&(!area||normalize(p.town)===area));
+  const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"',table=[['年份','选举类别','县市','乡镇市区','名单号次','政党或联盟','得票数','得票率','全部地区席次']];
+  for(const p of profiles){for(const l of d.lists.map(l=>({...l,localVotes:p.votes.find(v=>v.number===l.number).votes})).sort((a,b)=>b.localVotes-a.localVotes||a.number-b.number))table.push([2005,'“国大代表”名单票',p===d.national?'全部地区（含金门、马祖）':normalize(p.county),normalize(p.town||''),l.number,normalize(l.name),l.localVotes,p.valid_votes?(l.localVotes/p.valid_votes*100).toFixed(4)+'%':'—',l.seats]);}
+  return '\uFEFF'+table.map(row=>row.map(quote).join(',')).join('\r\n');
+ }
+ const api={OFFICE,YEARS,validate,result,load,geometry,csv,mapRows,workspaceSnapshot,choices,workspaceResult,exportSelection,clearPending:()=>{pending=null}};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryNationalAssembly=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

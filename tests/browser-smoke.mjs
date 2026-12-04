@@ -4561,3 +4561,44 @@ test('Governor 1994 uses shared map, single legal seat, overview and archive cut
  await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.snapshot().office==='president');
  assert.equal(await page.locator('#historyYear').inputValue(),'2024');
 });
+
+
+test('History assembly 2005 shares county and town maps, list results and exports without local seats',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.locator('#categoryHistory').click();
+ await page.locator('#historyOffice').selectOption('national-assembly');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'national-assembly',year:2005}),{},{timeout:30000});
+ assert.equal(await page.locator('#historyYear').inputValue(),'2005');
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.evaluate(()=>History2022View.items().length),25);
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().office),'national-assembly');
+ assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),0);
+ assert.match(await page.locator('#scopeTitle').textContent(),/国大代表/);
+ await page.waitForFunction(()=>[...document.querySelectorAll('#regions path[data-region]')].filter(p=>p.dataset.mapStatus==='result').length>=25);
+ await page.locator('#historyViewCandidates').click();
+ assert.match(await page.locator('#historyResults thead').textContent(),/政党或联盟/);
+ assert.doesNotMatch(await page.locator('#historyResults thead').textContent(),/候选人|性别|现任|当选/);
+ await page.locator('#historyViewOverview').click();
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===3875598);
+ await page.locator('#historyOverviewScope').selectOption('county');
+ await page.locator('#historyOverviewCounty').selectOption('台北市');
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===History2022View.snapshot().counties.find(x=>simplify(x.county)==='台北市').valid_votes);
+ await page.locator('#historyOverviewScope').selectOption('town');
+ const town=await page.locator('#historyOverviewContest').inputValue();
+ await page.waitForFunction(town=>HistoryWorkspace.overview()?.validVotes===History2022View.snapshot().towns.find(x=>simplify(x.county)==='台北市'&&simplify(x.town)===town).valid_votes,town);
+ await page.locator('#historyViewOverview').click();
+ await openHistoryMapSettings(page);
+ await page.locator('#historyMetric').selectOption('share');
+ await page.waitForFunction(()=>History2022View.routeSelection().metric==='share');
+ const csv=await download(page,'#historyExportCsv');
+ assert.match(csv,/名单号次/);assert.match(csv,/全部地区席次/);assert.doesNotMatch(csv,/候选人姓名/);
+ await page.evaluate(()=>History2022View.openRegion(History2022View.items()[0]));
+ assert.match(await page.locator('#historyDialogMessage').textContent(),/不分配当地席次/);
+ assert.equal(await page.locator('#historyDialogRows tr').count(),12);
+ await page.locator('#closeHistoryResult').click();
+ const svg=await exportSvg(page);
+ assert.match(svg,/名单号次/);assert.match(svg,/全部地区席次/);assert.doesNotMatch(svg,/data-export-elected-mark/);
+ await page.locator('#historyOffice').selectOption('president');
+ await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.snapshot().office==='president');
+ assert.equal(await page.locator('#historyYear').inputValue(),'2024');
+});
