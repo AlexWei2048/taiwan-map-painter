@@ -509,6 +509,23 @@
   if(hex!==manifest.sha256.toLowerCase())throw Error('2026正式结果文件校验值不一致，请重新载入');
   return validateOfficial2026(JSON.parse(new TextDecoder().decode(bytes)),manifest,directory);
  }
- const api={voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ // Vote share is always based on votes, never the count of leading areas or seats.
+ function resultLegendShare(rows,entry,{ballotLabels=null}={}){
+  const groups=new Map();
+  for(const r of rows||[]){
+   if(!Number.isFinite(r.votes)||r.votes<0)continue;
+   const key=ballotLabels?(r.electorate||''):'';
+   if(!groups.has(key))groups.set(key,{total:0,votes:0});
+   const g=groups.get(key);g.total+=r.votes;
+   if(r.party===entry.party&&(!entry.name||r.name===entry.name&&(entry.number==null||String(r.number)===String(entry.number))))g.votes+=r.votes;
+  }
+  const parts=[...groups].filter(([,g])=>g.total>0).map(([key,g])=>(ballotLabels?(ballotLabels[key]||key)+' ':'')+(100*g.votes/g.total).toFixed(2)+'%');
+  return parts.length?parts.join('／'):'得票率暂无资料';
+ }
+ function resultLegendLabel(entry,share,unit=''){
+  const name=entry.name?entry.name+'｜'+entry.party:entry.party;
+  return name+(unit&&entry.count>0?'（'+entry.count+unit+'）':'')+'（'+share+'）';
+ }
+ const api={resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);

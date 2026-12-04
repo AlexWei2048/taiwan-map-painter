@@ -46,3 +46,5 @@ test('map and contest dialog entry paths share the renderer',()=>{
  assert.ok(map.includes('appendDialogCandidateRow(body'));assert.ok(contest.includes('appendDialogCandidateRow(body'));
  assert.ok(src.includes("content.append(renderTownCandidateTable(rows,town,el('historyDialogRows').closest('table')))"));
 });
+
+test('constituency names are kept in dialog title and not appended to candidate names',()=>{const map=src.slice(src.indexOf(' function openHistoryRegion('),src.indexOf(' function openContestById('));assert.match(map,/titleScope\.push\(districts\[0\]\)/);assert.match(map,/name:displayedCandidateName\(r\),/);assert.doesNotMatch(map,/name:displayedCandidateName\(r\)\+/)});

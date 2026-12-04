@@ -1,0 +1,6 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),C=require('../history-core.js');
+const rows=[{party:'甲党',name:'甲',number:1,votes:90},{party:'乙党',name:'乙',number:2,votes:10},{party:'甲党',name:'甲',number:1,votes:1},{party:'乙党',name:'乙',number:2,votes:19}];
+test('vote share is weighted by actual votes, not the number of leading areas',()=>{assert.equal(C.resultLegendShare(rows,{party:'甲党'}),'75.83%');assert.equal(C.resultLegendLabel({party:'甲党',count:1},'75.83%','个地区领先'),'甲党（1个地区领先）（75.83%）')});
+test('candidate shares remain separate for independent candidates and unknown totals stay unknown',()=>{const r=[{party:'无党籍',name:'甲',number:1,votes:70},{party:'无党籍',name:'乙',number:2,votes:30}];assert.equal(C.resultLegendShare(r,{party:'无党籍',name:'甲',number:1}),'70.00%');assert.equal(C.resultLegendLabel({party:'无党籍',name:'乙',count:0},'30.00%','席'),'乙｜无党籍（30.00%）');assert.equal(C.resultLegendShare([],{party:'无党籍'}),'得票率暂无资料')});
+test('combined legislative ballot percentages have separate denominators',()=>{const r=[{party:'甲党',electorate:'regional',votes:30},{party:'乙党',electorate:'regional',votes:70},{party:'甲党',electorate:'party',votes:50},{party:'乙党',electorate:'party',votes:50}];assert.equal(C.resultLegendShare(r,{party:'甲党'},{ballotLabels:{regional:'区域',party:'政党票'}}),'区域 30.00%／政党票 50.00%')});
