@@ -511,6 +511,28 @@
  }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  // The dated announcement checkpoint is deliberately separate from the large evidence archive.
+  // Compare against effective candidate records in analyze(); do not promote provisional publication.
+  if(office==='mayor'&&Number(snapshot.year)===2026&&services.fetcher){
+   const report='reports/2026-12-04-formal-announcement-verification.json';
+   try{
+    const response=await services.fetcher(report,{cache:'no-cache'});
+    if(response.ok){
+     const r=await response.json();
+     if(r.date==='2026-12-04'&&typeof r.secondarySource==='string'&&Array.isArray(r.verified)){
+      const previous=options.evidence?.verifiedChecks||[],seen=new Set(previous.map(e=>JSON.stringify([e.year,e.office,e.county,e.kind]))),add=[];
+      for(const x of r.verified){
+       if(x.passed!==true||typeof x.county!=='string'||typeof x.name!=='string'||x.elected!==true)continue;
+       const base={year:2026,office:'mayor',county:x.county,electorate:'regional',source:r.secondarySource,report};
+       const checks=[{...base,kind:'candidate_elected:'+x.name,expected:true,label:x.name+'：12月4日公告转述当选身份核对'}];
+       if(Number.isSafeInteger(x.votes)&&x.votes>=0)checks.push({...base,kind:'candidate_votes:'+x.name,expected:x.votes,label:x.name+'：12月4日公告转述得票核对'});
+       for(const c of checks){const key=JSON.stringify([c.year,c.office,c.county,c.kind]);if(!seen.has(key)){seen.add(key);add.push(c)}}
+      }
+      options.evidence={...options.evidence,verifiedChecks:[...previous,...add]};
+     }
+    }
+   }catch{/* unavailable supplementary evidence must not be counted */}
+  }
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
    try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
