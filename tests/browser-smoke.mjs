@@ -920,7 +920,7 @@ test('Administrative index supports bidirectional hover, keyboard focus and the 
  const polygon=page.locator('#regions path[data-region="'+id+'"]');
  await row.hover();assert.equal(await polygon.evaluate(el=>el.classList.contains('label-region-highlighted')),true);
  await page.mouse.move(1,1);assert.equal(await polygon.evaluate(el=>el.classList.contains('label-region-highlighted')),false);
- await polygon.hover({force:true});assert.equal(await row.evaluate(el=>el.classList.contains('number-key-highlighted')),true);
+ await polygon.scrollIntoViewIfNeeded();const hit=await polygon.evaluate(el=>{const b=el.getBoundingClientRect();for(let y=1;y<20;y++)for(let x=1;x<20;x++){const px=b.left+b.width*x/20,py=b.top+b.height*y/20;if(document.elementFromPoint(px,py)?.closest('path')===el)return{x:px,y:py}}return null});assert.ok(hit,'a visible interior point of the map region must exist');await page.mouse.move(hit.x,hit.y);assert.equal(await row.evaluate(el=>el.classList.contains('number-key-highlighted')),true);
  await page.mouse.move(1,1);const button=row.locator('button');await button.focus();
  assert.equal(await polygon.evaluate(el=>el.classList.contains('label-region-highlighted')),true);
  await button.press('Enter');await page.locator('#localDialog').waitFor({state:'visible'});

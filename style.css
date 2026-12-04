@@ -1412,3 +1412,5 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 #mapRailLegend [data-history-party-filter]{cursor:pointer}
 #mapRailLegend [data-history-party-filter]:focus-visible{outline:2px solid #267657;outline-offset:2px}
 .map-rail-contest.number-key-highlighted{background:#dcefe2;border-color:#80b69a;box-shadow:inset 3px 0 #267657}
+
+.history-share-cell .map-stat-track{height:4px;max-width:110px;margin:3px 0 0 auto;min-width:40px}.map-share-cell .map-stat-track{height:4px}.by-election-pane:has(.by-election-map-layout.map-rail-open) .by-scope-turnout-duplicate{display:none}#legend [data-history-party-filter]{cursor:pointer}

@@ -802,7 +802,7 @@
    }
    const party=document.createElement('td');appendHistoryParty(party,r.party);const name=party.querySelector('.history-party-inline>span');if(name&&r.party)name.replaceWith(partyArchiveAction(r));tr.append(party);
    tr.append(createHistoryElement('td','history-number',r.votes.toLocaleString('zh-CN')));
-   tr.append(createHistoryElement('td','history-number',r._share.toFixed(2)+'%'));
+   const rateCell=createHistoryElement('td','history-number history-share-cell',r._share.toFixed(2)+'%'),rateBar=window.IslandMapLayout?.rateBar(r._share,predictionParty(r.party).color);if(rateBar)rateCell.append(rateBar);tr.append(rateCell);
    if(!partyBallot){const mark=document.createElement('td');if(r.electorate!=='party')appendResultMark(mark,r);tr.append(mark)}
    body.append(tr);
   }
@@ -874,7 +874,7 @@
    if(logo){const img=document.createElement('img');img.src=logo;img.alt='';img.loading='lazy';partyCell.append(img)}
    const partyName=partyArchiveAction(r);partyCell.append(partyName);tr.append(partyCell);
    const votes=document.createElement('td');votes.className='history-number';votes.textContent=r.votes.toLocaleString('zh-CN');tr.append(votes);
-   const rate=document.createElement('td');rate.className='history-number';rate.textContent=(r._share||0).toFixed(2)+'%';tr.append(rate);
+   const rate=document.createElement('td');rate.className='history-number';rate.textContent=(r._share||0).toFixed(2)+'%';rate.classList.add('history-share-cell');const shareBar=window.IslandMapLayout?.rateBar(r._share,party.color);if(shareBar)rate.append(shareBar);tr.append(rate);
    const status=document.createElement('td');appendResultMark(status,r);tr.append(status);
    appendMobileCandidateDetails(tr,[['号次',values[2]],['性别',values[4]],['选举时现任',values[5]],['得票率',rate.textContent]]);
    body.append(tr)

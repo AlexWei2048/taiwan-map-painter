@@ -23,12 +23,12 @@
   if(sideLegend){legendSvg.setAttribute('viewBox',box.join(' '));legendSvg.setAttribute('width',box[2]);legendSvg.setAttribute('height',box[3]);}
   const legendParent=sideLegend?legendSvg:map;if(legend&&legend.parentElement!==legendParent)legendParent.append(legend);
  }
- function rateBar(value){const rate=Number(value);if(value==null||!Number.isFinite(rate)||rate<0||rate>100)return null;const track=create('span','map-stat-track'),fill=create('span','map-stat-fill');track.setAttribute('aria-hidden','true');fill.style.width=rate+'%';track.append(fill);return track}
+ function rateBar(value,color){const rate=Number(value);if(value==null||!Number.isFinite(rate)||rate<0||rate>100)return null;const track=create('div','map-stat-track'),fill=create('div','map-stat-fill');track.setAttribute('aria-hidden','true');fill.style.width=rate+'%';if(color)fill.style.backgroundColor=color;track.append(fill);return track}
  function decorateMetrics(node){for(const card of node.querySelectorAll('.history-overview-card')){const value=card.querySelector('strong')?.textContent||'';if(!/^\d+(?:\.\d+)?%$/.test(value)||card.querySelector('.map-stat-track'))continue;const bar=rateBar(parseFloat(value));if(bar)card.append(bar)}}
  function updateOverview(data,title){scope.textContent=title||'';cards.dataset.hasOverview=String(!!data?.length);decorateMetrics(cards);refresh()}
  // A legend party is a shortcut to the existing exact-party filter, never a second filter state.
- function filterFromLegend(e){const row=e.target.closest?.('[data-history-party-filter]');if(!row||!legendSvg.contains(row)||e.type==='keydown'&&!['Enter',' '].includes(e.key))return;const party=row.dataset.historyPartyFilter,select=$('historyResultParty');if(!select||![...select.options].some(o=>o.value===party))return;e.preventDefault();$('historyViewCandidates')?.click();const filter=$('historyResultParty');filter.value=filter.value===party?'':party;filter.dispatchEvent(new Event('change',{bubbles:true}));$('historyResultSection')?.scrollIntoView({block:'start',behavior:'instant'})}
- legendSvg.addEventListener('click',filterFromLegend);legendSvg.addEventListener('keydown',filterFromLegend);
+ function filterFromLegend(e){const row=e.target.closest?.('[data-history-party-filter]');if(!row||!legend.contains(row)||e.type==='keydown'&&!['Enter',' '].includes(e.key))return;const party=row.dataset.historyPartyFilter,select=$('historyResultParty');if(!select||![...select.options].some(o=>o.value===party))return;e.preventDefault();$('historyViewCandidates')?.click();const filter=$('historyResultParty');filter.value=filter.value===party?'':party;filter.dispatchEvent(new Event('change',{bubbles:true}));$('historyResultSection')?.scrollIntoView({block:'start',behavior:'instant'})}
+ legend.addEventListener('click',filterFromLegend);legend.addEventListener('keydown',filterFromLegend);
  function attachBy(wrapper,side,button){
   const sync=()=>{const open=expanded();wrapper.classList.toggle('map-rail-open',open);side.hidden=!open;configure(button,open,allowed())};
   bindToggle(button);sync();return sync;
