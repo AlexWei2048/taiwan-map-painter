@@ -511,7 +511,7 @@
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
-   try{const response=await services.fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
+   try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
   }
   if(office==='legislative'&&services.party){options.partyModel=services.party.build(snapshot.year,snapshot);options.nominationCount=services.party.nominationCount?.(snapshot.year)}
   return options;
