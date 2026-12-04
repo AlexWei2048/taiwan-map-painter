@@ -6,7 +6,7 @@
     "by:township:2007-07-22:台北县:林口鄉": {
       "rosterComplete": true,
       "expectedCandidates": 3,
-      "notes": "官方候选人名册原图核对；公所历任首长资料确认蔡宗一补选就任。未取得完整得票表。 2026-12-03跨届正式清册核对性别，逐人来源见genderSource；仅同名同地区且身份相符的候选人录入，不转填其他届次政党、号次或票数。原PDF截图访问失败，采用可读文本。 2026-12-03复核：当届官方完整候选人名录与已证实的唯一当选人相结合，其他两名候选人标记未当选；票数、投票统计仍待原表。",
+      "notes": "官方候选人名册原图核对；公所历任首长资料确认蔡宗一补选就任。未取得完整得票表。 2026-12-03跨届正式清册核对性别，逐人来源见genderSource；仅同名同地区且身份相符的候选人录入，不转填其他届次政党、号次或票数。原PDF截图访问失败，采用可读文本。 2026-12-03复核：当届官方完整候选人名录与已证实的唯一当选人相结合，其他两名候选人标记未当选；票数、投票统计仍待原表。 台北县选委会第271次会议第3页，第三案第2、3点确认当届林口补选蔡宗一以8,844票当选，已依法公告当选名单。另两人票数及整场投票统计未在公开纪要中刊出，保持缺档。",
       "rows": [
         {
           "number": 1,
@@ -38,20 +38,32 @@
           "name": "蔡宗一",
           "gender": "男",
           "party": null,
-          "votes": null,
+          "votes": 8844,
           "elected": true,
           "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
-          "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "winnerSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
           "genderSource": "https://web.cec.gov.tw/api/file/a83030d2-cf74-45e6-96a2-c3f5cdbe1a46.pdf#page=2",
           "genderCrosscheck": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
-          "genderSourceStatus": "cross-checked-other-records"
+          "genderSourceStatus": "cross-checked-other-records",
+          "winnerCrosscheck": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "voteSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3"
         }
-      ]
+      ],
+      "verifiedWinnerVoteEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+        "sha256": "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0",
+        "meeting": 271,
+        "locator": "第3页，第三案说明2、3；该会追认两场已核定当选名录",
+        "scope": "已核选委会纪要所列当选人得票；公开会议PDF未附完整票表或投票统计。",
+        "name": "蔡宗一",
+        "votes": 8844,
+        "date": "2007-07-22"
+      }
     },
     "by:township:2007-07-08:台北县:鶯歌鎮": {
       "rosterComplete": true,
       "expectedCandidates": 3,
-      "notes": "官方候选人名单确认3人；同期报道确认苏有仁当选及游盛政获国民党提名。未取得完整得票表。 2026-12-03跨届正式清册核对性别，逐人来源见genderSource；仅同名同地区且身份相符的候选人录入，不转填其他届次政党、号次或票数。原PDF截图访问失败，采用可读文本。 2026-12-03复核：当届官方完整候选人名录与已证实的唯一当选人相结合，其他两名候选人标记未当选；票数、投票统计仍待原表。 2026-12-03补核：2018-09-27《中国时报》回顾明确苏有仁2007年补选再当选，并指出其离开国民党提名体系后历次县议员、镇长、市议员选举均以无党籍参选；与2007年TVBS报道的参选及当选身份交叉核对。暂录无党籍，正式推荐清册待核；不补推得票。来源：https://reader.turnnewsapp.com/ctl/20180927/b20aa15/q1rmxziwmtgwoti3x0exnv8y0/share。",
+      "notes": "官方候选人名单确认3人；同期报道确认苏有仁当选及游盛政获国民党提名。未取得完整得票表。 2026-12-03跨届正式清册核对性别，逐人来源见genderSource；仅同名同地区且身份相符的候选人录入，不转填其他届次政党、号次或票数。原PDF截图访问失败，采用可读文本。 2026-12-03复核：当届官方完整候选人名录与已证实的唯一当选人相结合，其他两名候选人标记未当选；票数、投票统计仍待原表。 2026-12-03补核：2018-09-27《中国时报》回顾明确苏有仁2007年补选再当选，并指出其离开国民党提名体系后历次县议员、镇长、市议员选举均以无党籍参选；与2007年TVBS报道的参选及当选身份交叉核对。暂录无党籍，正式推荐清册待核；不补推得票。来源：https://reader.turnnewsapp.com/ctl/20180927/b20aa15/q1rmxziwmtgwoti3x0exnv8y0/share。 台北县选委会第271次会议第3页，第三案第2、3点确认当届莺歌补选蘇有仁以13,663票当选，已依法公告当选名单。另两人票数及整场投票统计未在公开纪要中刊出，保持缺档。",
       "rows": [
         {
           "number": 1,
@@ -82,17 +94,29 @@
           "name": "蘇有仁",
           "gender": "男",
           "party": "無黨籍",
-          "votes": null,
+          "votes": 13663,
           "elected": true,
           "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
-          "winnerSource": "https://news.tvbs.com.tw/politics/318679",
+          "winnerSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
           "genderSource": "https://eebulletin.cec.gov.tw/103/03%E6%96%B0%E5%8C%97%E5%B8%82/%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC07%E9%81%B8%E8%88%89%E5%8D%80%28%E6%A8%B9%E6%9E%97%E5%8D%80%E3%80%81%20%E9%B6%AF%E6%AD%8C%E5%8D%80%E3%80%81%E5%9C%9F%E5%9F%8E%E5%8D%80%E3%80%81%E4%B8%89%E5%B3%BD%E5%8D%80%29.pdf#page=2",
           "genderSourceStatus": "cross-checked-other-records",
           "partySource": "https://reader.turnnewsapp.com/ctl/20180927/b20aa15/q1rmxziwmtgwoti3x0exnv8y0/share",
           "partyCrosscheck": "https://news.tvbs.com.tw/politics/318679",
-          "partySourceStatus": "secondary-primary-pending"
+          "partySourceStatus": "secondary-primary-pending",
+          "winnerCrosscheck": "https://news.tvbs.com.tw/politics/318679",
+          "voteSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3"
         }
-      ]
+      ],
+      "verifiedWinnerVoteEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+        "sha256": "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0",
+        "meeting": 271,
+        "locator": "第3页，第三案说明2、3；该会追认两场已核定当选名录",
+        "scope": "已核选委会纪要所列当选人得票；公开会议PDF未附完整票表或投票统计。",
+        "name": "蘇有仁",
+        "votes": 13663,
+        "date": "2007-07-08"
+      }
     },
     "by:township:2008-05-11:台北县:烏來鄉": {
       "rosterComplete": false,

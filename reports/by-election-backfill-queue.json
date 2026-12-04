@@ -362,7 +362,26 @@
       "priority": 1,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
-      "research": null,
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "台北县选委会第271次会议第3页，第三案第2、3点确认当届林口补选蔡宗一以8,844票当选，已依法公告当选名单。另两人票数及整场投票统计未在公开纪要中刊出，保持缺档。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+          "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1"
+        ],
+        "acceptance": "缺两名落选人得票及全场统计，不关闭票表任务。",
+        "verifiedWinnerVoteEvidence": {
+          "source": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+          "sha256": "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0",
+          "meeting": 271,
+          "locator": "第3页，第三案说明2、3；该会追认两场已核定当选名录",
+          "scope": "已核选委会纪要所列当选人得票；公开会议PDF未附完整票表或投票统计。",
+          "name": "蔡宗一",
+          "votes": 8844,
+          "date": "2007-07-22"
+        }
+      },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {
@@ -378,7 +397,26 @@
       "priority": 1,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
-      "research": null,
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "台北县选委会第271次会议第3页，第三案第2、3点确认当届莺歌补选蘇有仁以13,663票当选，已依法公告当选名单。另两人票数及整场投票统计未在公开纪要中刊出，保持缺档。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+          "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1"
+        ],
+        "acceptance": "缺两名落选人得票及全场统计，不关闭票表任务。",
+        "verifiedWinnerVoteEvidence": {
+          "source": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+          "sha256": "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0",
+          "meeting": 271,
+          "locator": "第3页，第三案说明2、3；该会追认两场已核定当选名录",
+          "scope": "已核选委会纪要所列当选人得票；公开会议PDF未附完整票表或投票统计。",
+          "name": "蘇有仁",
+          "votes": 13663,
+          "date": "2007-07-08"
+        }
+      },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {

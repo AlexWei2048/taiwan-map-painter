@@ -476,3 +476,22 @@ test('2007 Taoyuan minutes scope the two original rosters and official partial t
  assert.equal(l.candidates.find(c=>c.elected).party,'中國國民黨');
  assert.deepEqual(l.candidates.map(c=>c.gender),[null,'女','男']);
 });
+
+test('Taipei County meeting 271 supplies only two by-election winners and their official ballots',()=>{
+ const a=core.completeness(manifest);
+ const copy=require('../sources/history-by-election-gazette-returns.json');
+ for(const [sub,name,votes] of [['2007-07-08:台北县:鶯歌鎮','蘇有仁',13663],['2007-07-22:台北县:林口鄉','蔡宗一',8844]]){
+  const id='by:township:'+sub,c=manifest.contests.find(x=>x.id===id);
+  assert.equal(c.status,'catalog-only');
+  assert.equal(c.turnout,null);
+  const p=c.partial_candidate_returns;
+  assert.ok(p.rosterComplete);
+  assert.equal(p.rows.length,3);
+  const w=p.rows.find(x=>x.elected===true);
+  assert.deepEqual([w.name,w.votes],[name,votes]);
+  assert.ok(p.rows.filter(x=>x!==w).every(x=>x.votes===null&&x.elected===false));
+  assert.match(w.voteSource,/0793a8a9-.+#page=3$/);
+  assert.deepEqual(p,copy[id].catalog.partial_candidate_returns);
+  assert.ok(a.tasks.some(x=>x.id===id&&x.field==='tickets'));
+ }
+});
