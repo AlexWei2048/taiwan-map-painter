@@ -2,7 +2,7 @@
 (function(root){
  'use strict';
  const fields={registered_voters:'选举人数',ballots_cast:'投票人数',valid_votes:'有效票',invalid_votes:'无效票'};
- const officeNames={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长','provincial-council':'台湾省议员',legislative:'立法机构民代'};
+ const officeNames={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',legislative:'立法机构民代'};
  const labels={recorded:'完整收录',core:'核心完整',partial:'部分缺失',missing:'缺档',conflict:'数据冲突',unknown:'待核实',partial_verified:'部分已核实',na:'不适用',error:'读取失败'};
  const valid=v=>Number.isSafeInteger(v)&&v>=0;
  // Exact aliases confirmed in the original council town archives. Never infer a missing vote.
@@ -82,16 +82,32 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  function entry(county,contests,province=false){
   const ids=new Set(contests.map(c=>c.contest_id)),candidates=snapshot.candidacies.filter(c=>ids.has(c.contest_id)),towns=snapshot.townProfiles.filter(p=>ids.has(p.contest_id)),rows=snapshot.rows.filter(r=>ids.has(r.contest_id)),seats=contests.reduce((n,c)=>n+c.seats,0),minority=contests.filter(c=>c.electorate!=='regional').length;
-  const status=errors.length?'conflict':province?'partial':'core';
-  return {county,status,dataStatus:errors.length?'conflict':province?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:false,
+  const externalConflict=province||county===countyKey('台北县',1994);
+  const status=errors.length||externalConflict?'conflict':province?'partial':'core';
+  return {county,status,dataStatus:errors.length?'conflict':province?'partial':'complete',verificationStatus:errors.length||externalConflict?'conflict':'partial',sourceState:errors.length||externalConflict?'conflict':'archive_checked',rosterVerified:false,
    contests:contests.length,candidates:candidates.length,countyRows:rows.filter(r=>r.level==='district').length,townRows:rows.filter(r=>r.level==='town').length,towns:towns.length,
    metrics:[metric('coverage','法定选区',contests.length,province?24:1),metric('coverage','已存候选人名录',candidates.length,province?176:candidates.length),metric('core','法定当选席次',candidates.filter(c=>c.elected_official).length,seats),metric('statistics','选区投票概况',contests.filter(c=>Object.keys(fields).every(f=>valid(c[f]))).length,contests.length),...['号次','推荐政党','性别','现任','当选标记'].map(label=>metric('identity','候选人'+label,errors.length?0:candidates.length,candidates.length)),metric('geography','选区范围及乡镇候选人得票',contests.length-minority,contests.length),metric('geography','区域乡镇市区得票及投票统计',towns.length,province?336:towns.length)],
-   coverageNotes:[province?'区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。':'本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。',...(province?['少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；尚缺分县市、乡镇票数及投票统计、当届选区范围与独立原表复核。应有地方统计组数待核，不编造分母。']:[]),'区域票经中选会及政大资料镜像交叉核对；当届原始测绘边界和直接原表尚待核实。旧台南市中区、西区原始统计各自保留。',...errors.slice(0,5)],
-   verificationReports:['reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json']};
+   coverageNotes:[province?'区域21区166人75席，平地少数民族北／南2区5人2席，山地少数民族1区5人2席；三类法定选区分别统计。':'本县市仅统计区域议员选区；少数民族跨县市选区仅计入全省，不按县市重复分配。',...(province?['少数民族三个选区的候选人票数、当选名单、选区级投票统计已收录；尚缺分县市、乡镇票数及投票统计、当届选区范围与独立原表复核。应有地方统计组数待核，不编造分母。']:[]),'区域票经中选会及政大资料镜像交叉核对；当届原始测绘边界和直接原表尚待核实。旧台南市中区、西区原始统计各自保留。',...(externalConflict?['政大汇总表与当前候选人明细存在180票差异：台北县区域无党籍及有效票各多180票，全省有效票亦多180票。原始逐人票表待核，未擅改票数。']:[]),...errors.slice(0,5)],
+   verificationReports:['reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json',...(externalConflict?['reports/history-expansion-provincial-council-1994-nccu-total-conflict.json']:[])]};
  }
  return {office:'provincial-council',year:1994,all:entry('全部地区',snapshot.contests,true),counties:snapshot.contests.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county_name),1994),[c]))};
 }
+ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
+ const provider=options.nationalAssemblyProvider||root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null);
+ if(!provider)throw Error('代表名单票校验组件未载入');
+ const errors=provider.validate(snapshot),metric=(group,label,complete,total)=>({group,label,complete,total});
+ function entry(county,profiles,all=false){
+  const towns=all?snapshot.towns:snapshot.towns.filter(t=>normalize(t.county)===normalize(profiles[0].county)),n=towns.length;
+  return {county,status:errors.length?'conflict':all?'partial':'core',dataStatus:errors.length?'conflict':all?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:false,rosterCountVerified:all&&!errors.length,
+   contests:all?1:0,candidates:all?12:0,countyRows:profiles.length*12,townRows:n*12,towns:n,
+   metrics:[...(all?[metric('coverage','法定名单席次分配范围',1,1),metric('coverage','政党及联盟名单',12,12),metric('core','名单分配席次',300,300),metric('identity','正式公告当选人名录',snapshot.lists.reduce((n,l)=>n+l.members.length,0),300),metric('identity','完整提名名录及提名顺序',0,null)]:[]),metric('geography','县市名单票',profiles.length,all?25:1),metric('geography','乡镇市区名单票',n,all?368:n),metric('statistics','县市投票统计',profiles.length,all?25:1),metric('statistics','乡镇市区投票统计',n,all?368:n)],
+   coverageNotes:[all?'2005年为全域唯一名单席次分配范围，12组名单、300席。公告后递补另存，不改变选举当选人。完整提名名录及提名顺序尚未取得，部分姓名尚待原件逐字复核。':'本县市为名单票的报告范围，不分配县市或乡镇当选席次。','逐级票数与投票统计及名单席次算术核对通过；当届原始测绘边界及部分原始资料仍待核。当前仅开放数据完整度，地图工作台尚未接入。',...errors.slice(0,5)],
+   verificationReports:['reports/history-expansion-national-assembly-2005-audit.json']};
+ }
+ return {office:'national-assembly',year:2005,all:entry('全部地区',snapshot.counties,true),counties:snapshot.counties.map(p=>entry(countyKey(normalize(p.county),2005),[p]))};
+}
  function analyze(snapshot,office,normalize=defaultNorm,options={}){
+  if(office==='national-assembly')return nationalAssemblyCoverage(snapshot,normalize,options);
   if(office==='provincial-council')return provincialCouncilCoverage(snapshot,normalize,options);
   if(office==='governor')return governorCoverage(snapshot,normalize,options);
   const norm=v=>normalize(defaultNorm(v)),buckets=new Map(),ids=new Set((snapshot.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
@@ -647,7 +663,7 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -683,8 +699,8 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  const link=(label,href)=>{const a=element('a',label);a.href=href;return a};
  function syncNature(){
   const isBy=nature?.value==='by-election';
-  for(const office of ['president','governor','provincial-council']){const opt=select.querySelector('option[value="'+office+'"]');if(opt){opt.hidden=isBy;opt.disabled=isBy}}
-  if(isBy&&['president','governor','provincial-council'].includes(select.value))select.value='mayor';
+  for(const office of ['president','governor','provincial-council','national-assembly']){const opt=select.querySelector('option[value="'+office+'"]');if(opt){opt.hidden=isBy;opt.disabled=isBy}}
+  if(isBy&&['president','governor','provincial-council','national-assembly'].includes(select.value))select.value='mayor';
   const dataHelp=dialog.querySelector(':scope > p.data-help');
   if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市列出所选类别的所有已收录补选年份。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示“不适用”，不计入数据缺口；历史目录整体覆盖另行核查。':dataHelp.dataset.regularText;}
   const next=isBy?'by-election':'regular';
@@ -730,11 +746,12 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  const matchStatus=(s,v)=>!v||v==='gaps'?(!v||['core','partial','missing','conflict','unknown','partial_verified','error'].includes(s)):s===v;
  const matrixMatches=(entry,value)=>value==='gaps'&&entry.directoryUnknown?false:matchStatus(entry.status,value)||entry.byElection&&value==='missing'&&entry.byRecords?.some(r=>r.tickets==='pending'&&!r.partialRoster&&!r.partialTurnout&&!r.citywideSummary);
  function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;draw(office,ys,results);}
- const years=office=>office==='provincial-council'?root.HistoryProvincialCouncil.YEARS:office==='governor'?root.HistoryGovernor.YEARS:office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
+ const years=office=>office==='national-assembly'?root.HistoryNationalAssembly.YEARS:office==='provincial-council'?root.HistoryProvincialCouncil.YEARS:office==='governor'?root.HistoryGovernor.YEARS:office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
  async function load(office,year){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
+    if(office==='national-assembly')return analyze(await root.HistoryNationalAssembly.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
     if(office==='provincial-council')return analyze(await root.HistoryProvincialCouncil.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
     if(office==='governor')return analyze(await root.HistoryGovernor.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
     const [shard,turnout]=office==='legislative'?
