@@ -183,6 +183,7 @@ function baseSvg(title,width,height){
  g.append(svg('rect',{x:0,y:0,width,height,fill:'#fff'}),svg('title',{},title),svg('text',{x:18,y:22,'font-weight':700,'font-size':15},title));return g
 }
 function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=false,integer=false,compact=false,tall=false,grouped=false,axisMax=null,seatDetail=false,onPoint=null,hiddenSeries=hiddenTrendSeries}={}){
+ if(stack)series=[...series].sort((a,b)=>C.compareChartParties(a.name,b.name));
  const zoomable=!stack;
  const width=Math.max(compact?520:tall?620:700,rows.length*(compact?72:rows.some(r=>r.scopeLabel)?79:65)+100),l=compact?52:64,r=width-20,top=48,bottom=compact?280:tall?550:seatDetail?458:270;
  const showScope=!grouped||new Set(rows.map(r=>r.scopeLabel||'')).size>1;
@@ -239,7 +240,8 @@ function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=fals
   const labelColor=fill=>{const m=/^#([0-9a-f]{6})$/i.exec(fill||'');if(!m)return'#fff';const c=m[1].match(/../g).map(v=>parseInt(v,16));return(c[0]*.299+c[1]*.587+c[2]*.114)>150?'#17352b':'#fff'};
   rows.forEach((row,i)=>{
    let acc=0;const annotations=[];
-   for(const s of series){
+   // Vertical stacks are drawn from the bottom up; keep visual order green to blue from top to bottom.
+   for(const s of [...series].reverse()){
     const v=s.get(row);if(!Number.isFinite(v)||v<=0)continue;
     const h=v/max*(bottom-top),middle=y(acc+v/2),p=svg('rect',{x:x(i)-barWidth/2,y:y(acc+v),width:barWidth,height:h,fill:s.color,stroke:'#fff','stroke-width':seatDetail?.18:.5,...(seatDetail?{'data-trend-seat-segment':s.name,'data-trend-seat-count':v,'data-trend-seat-year':row.year}:{})});
     addPoint(p,row,s,v);g.append(p);
