@@ -1,13 +1,13 @@
 /* Responsive map-side data; never create a second copy of live index controls. */
 (()=>{'use strict';
  const $=id=>document.getElementById(id),wide=matchMedia('(min-width: 1600px)'),desktop=matchMedia('(min-width: 1100px)');
- let preference=null;
+ let preference=null,allParties=false;
  const allowed=()=>desktop.matches&&!document.body.classList.contains('comparison-embedded');
  const expanded=()=>allowed()&&(preference??wide.matches);
  const create=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
- const root=$('mapWithKey'),index=$('mapNumberKey'),map=$('map'),legend=$('legend'),rail=create('aside','map-data-rail'),summary=create('section','map-rail-summary'),scope=create('p','map-rail-scope'),cards=$('historyOverviewCards'),cardHome=document.createComment('overview cards home'),detail=create('button','small-action','查看详细结果 ↓'),more=create('button','small-action map-rail-more','展开全部指标'),filterNotice=create('div','map-filter-notice'),clear=create('button','small-action','取消筛选');
+ const root=$('mapWithKey'),index=$('mapNumberKey'),map=$('map'),legend=$('legend'),rail=create('aside','map-data-rail'),summary=create('section','map-rail-summary'),scope=create('p','map-rail-scope'),cards=$('historyOverviewCards'),cardHome=document.createComment('overview cards home'),detail=create('button','small-action map-rail-detail','查看详细结果 ↓'),more=create('button','small-action map-rail-more','展开全部指标'),partyMore=create('button','small-action map-rail-party-more','展开全部政党'),filterNotice=create('div','map-filter-notice'),clear=create('button','small-action','取消筛选');
  const legendSvg=document.createElementNS('http://www.w3.org/2000/svg','svg');legendSvg.id='mapRailLegend';legendSvg.setAttribute('role','group');legendSvg.setAttribute('aria-label','地图图例');
- rail.id='mapDataRail';rail.setAttribute('aria-label','地图数据栏');cards.before(cardHome);summary.append(create('h3','','选举概况'),scope,more,detail);rail.append(summary,filterNotice,legendSvg);root.append(rail);
+ rail.id='mapDataRail';rail.setAttribute('aria-label','地图数据栏');cards.before(cardHome);summary.append(create('h3','','选举概况'),scope,detail,more);partyMore.type='button';partyMore.hidden=true;partyMore.setAttribute('aria-controls','mapRailLegend');partyMore.setAttribute('aria-expanded','false');rail.append(summary,filterNotice,legendSvg,partyMore);root.append(rail);
 
  // The split is a presentation preference only, independent of saved election plans.
  const splitKey='island-map-rail-share-v1',splitters=new WeakMap();
@@ -81,6 +81,7 @@
  const toggle=create('button','button quiet map-rail-toggle');toggle.type='button';toggle.setAttribute('aria-controls',rail.id);root.prepend(toggle);
  detail.type='button';detail.onclick=()=>{if(window.HistoryWorkspace?.selection().view!=='overview')$('historyViewOverview')?.click();$('historyResultSection')?.scrollIntoView({block:'start',behavior:'instant'})};
  more.type='button';more.setAttribute('aria-expanded','false');more.onclick=()=>{const open=summary.classList.toggle('map-rail-all-metrics');more.setAttribute('aria-expanded',String(open));more.textContent=open?'收起次要指标':'展开全部指标'};
+ partyMore.onclick=()=>{allParties=!allParties;window.History2022View?.refreshLegend?.();refresh()};
  const filterLabel=create('span');filterNotice.setAttribute('role','status');filterNotice.hidden=true;clear.type='button';clear.onclick=()=>setHistoryParty('');filterNotice.append(filterLabel,clear);
  function setHistoryParty(party){const filter=$('historyResultParty');if(!filter||![...filter.options].some(o=>o.value===party))return;filter.value=party;filter.dispatchEvent(new Event('change',{bubbles:true}));syncHistoryParty()}
  function syncHistoryParty(){const party=document.body.classList.contains('history-mode')&&!document.body.classList.contains('by-election-mode')?$('historyResultParty')?.value||'':'';filterNotice.hidden=!party;filterLabel.textContent=party?'候选人筛选：'+party:'';for(const row of legend.querySelectorAll('[data-history-party-filter]')){row.setAttribute('role','button');row.setAttribute('aria-pressed',String(!!party&&row.dataset.historyPartyFilter===party))}window.dispatchEvent(new CustomEvent('island-party-filter-change',{detail:party}));}
@@ -92,11 +93,12 @@
  function configure(button,open,available){button.hidden=!available;button.textContent=open?'收起数据栏 ›':'‹ 展开数据栏';button.setAttribute('aria-expanded',String(open))}
  function refresh(){
   const historical=document.body.classList.contains('history-mode')&&!document.body.classList.contains('by-election-mode'),hasIndex=!!index&&!index.hidden,hasSummary=historical&&cards.dataset.hasOverview==='true'&&!$('canvas').classList.contains('history-loading'),frame=legend?.firstElementChild,box=frame?.localName==='rect'?['x','y','width','height'].map(k=>Number(frame.getAttribute(k))):null,hasLegend=!!box&&box.every(Number.isFinite)&&box[2]>0&&box[3]>0,available=allowed()&&(hasIndex||hasSummary||hasLegend)&&!document.body.classList.contains('analysis-mode')&&!document.body.classList.contains('by-election-mode'),open=available&&expanded();
-  summary.hidden=!hasSummary;const dock=open&&hasSummary;if(dock&&cards.parentElement!==summary)summary.insertBefore(cards,more);else if(!dock&&cards.parentElement!==cardHome.parentElement)cardHome.after(cards);configure(toggle,open,available);rail.hidden=!open;root.classList.toggle('map-rail-open',open);updateSplit(root);
+  summary.hidden=!hasSummary;const dock=open&&hasSummary;if(dock&&cards.parentElement!==summary)summary.insertBefore(cards,detail);else if(!dock&&cards.parentElement!==cardHome.parentElement)cardHome.after(cards);configure(toggle,open,available);rail.hidden=!open;root.classList.toggle('map-rail-open',open);updateSplit(root);
   const parent=open?rail:root;if(index&&index.parentElement!==parent)parent.append(index);
   // Move the original legend group rather than duplicating SVG ids, party links or listeners.
   // Export explicitly clones #legend by id, so its native coordinates stay intact.
   const sideLegend=open&&hasLegend;legendSvg.toggleAttribute('hidden',!sideLegend);
+  const omitted=Number(legend.dataset.partyCollapseCount)||0;partyMore.hidden=!(sideLegend&&historical&&omitted>0);partyMore.setAttribute('aria-expanded',String(allParties));partyMore.textContent=allParties?'收起次要政党':'展开其余 '+omitted+' 个政党';
   if(sideLegend){legendSvg.setAttribute('viewBox',box.join(' '));legendSvg.setAttribute('width',box[2]);legendSvg.setAttribute('height',box[3]);legendSvg.style.aspectRatio=box[2]+' / '+box[3];}
   const legendParent=sideLegend?legendSvg:map;if(legend&&legend.parentElement!==legendParent)legendParent.append(legend);
   syncHistoryParty();
@@ -134,6 +136,6 @@
  if(index)new MutationObserver(refresh).observe(index,{attributes:true,attributeFilter:['hidden']});
  new MutationObserver(refresh).observe($('canvas'),{attributes:true,attributeFilter:['class']});
  if(legend)new MutationObserver(refresh).observe(legend,{childList:true,subtree:true});
- window.IslandMapLayout={expanded,allowed,refresh,updateOverview,decorateMetrics,rateBar,backToMap,attachBy,indexParent:()=>root.classList.contains('map-rail-open')?rail:root,pageScrollWheel:()=>allowed()};
+ window.IslandMapLayout={expanded,allowed,refresh,updateOverview,decorateMetrics,rateBar,backToMap,attachBy,showAllParties:()=>allParties,indexParent:()=>root.classList.contains('map-rail-open')?rail:root,pageScrollWheel:()=>allowed()};
  refresh();
 })();
