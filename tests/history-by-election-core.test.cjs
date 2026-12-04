@@ -306,7 +306,14 @@ test('Council by-election filters preserve unknown and separate minority constit
 
 test('Same-term district identity backfills preserve independently verified returns and rebuild evidence',()=>{const source=require('../sources/history-by-election-gazette-returns.json');const proof=require('../sources/history-by-election-electorate-crosscheck-20261203.json');assert.equal(proof.updates.length,9);for(const e of proof.updates){const c=manifest.contests.find(r=>r.id===e.id);assert.equal(c.electorate,e.electorate);if(e.id==='by:council:2008-04-19:屏东县:14'){assert.equal(c.status,'district-results');assert.deepEqual(c.candidates.map(x=>[x.name,x.votes,x.elected]),[['李冀香',1162,true]]);assert.deepEqual(c.turnout,{electorate:3519,ballots:1208,valid:1162,invalid:46});assert.equal(c.town_results??null,null);}else{assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);}assert.equal(c.geometry,null);assert.equal(source[e.id].catalog.electorate,c.electorate);assert.equal(c.electorateEvidence.regularContestId,e.regularContestId)}assert.equal(manifest.contests.filter(c=>c.office==='council'&&c.electorate==='unknown').length,6);});
 
-test('Partial candidate evidence is visible metadata without becoming complete vote returns',()=>{const proof=require('../sources/history-by-election-partial-candidates-20261203.json'),source=require('../sources/history-by-election-gazette-returns.json');let count=0;for(const [id,p] of Object.entries(proof.records)){const c=manifest.contests.find(x=>x.id===id);assert.equal(c.status,'catalog-only');assert.equal(core.candidateRows(c),null);assert.deepEqual(c.partial_candidate_returns,p);assert.deepEqual(source[id].catalog.partial_candidate_returns,p);count+=p.rows.length}assert.equal(count,9);assert.deepEqual(core.validate(manifest),[]);const bad=structuredClone(manifest);bad.contests.find(c=>c.partial_candidate_returns).partial_candidate_returns.rows[0].votes=-1;assert.ok(core.validate(bad).length>0)});
+test('Partial candidate evidence is visible metadata without becoming complete vote returns',()=>{const proof=require('../sources/history-by-election-partial-candidates-20261203.json'),source=require('../sources/history-by-election-gazette-returns.json');let count=0;for(const [id,p] of Object.entries(proof.records)){const c=manifest.contests.find(x=>x.id===id);assert.equal(c.status,'catalog-only');assert.equal(core.candidateRows(c),null);if(id==='by:township:2007-11-10:高雄县:鳥松鄉'){
+ const previous=p.rows[0],verified=c.partial_candidate_returns.rows.find(r=>r.elected);
+ for(const field of ['name','votes','elected','gender','party'])assert.equal(verified[field],previous[field]);
+ assert.equal(verified.voteSource,previous.source);
+ assert.deepEqual(c.partial_candidate_returns,source[id].catalog.partial_candidate_returns);
+ }else{
+ assert.deepEqual(c.partial_candidate_returns,p);assert.deepEqual(source[id].catalog.partial_candidate_returns,p);
+ }count+=p.rows.length}assert.equal(count,9);assert.deepEqual(core.validate(manifest),[]);const bad=structuredClone(manifest);bad.contests.find(c=>c.partial_candidate_returns).partial_candidate_returns.rows[0].votes=-1;assert.ok(core.validate(bad).length>0)});
 
 
 test('2011 Wangan keeps its exact returns; Changhua Huatan and Yuanlin match the original result book',()=>{
@@ -541,4 +548,21 @@ test('1997 Taoyuan and 2007 Keelung official PDF returns reconcile all towns',()
  const official=report.records.filter(r=>r.catalogSourceType==='official-index');
  assert.equal(official.length,47);assert.ok(official.every(r=>r.status==='core'));
  assert.deepEqual(official.filter(r=>r.town==='pending').map(r=>r.id),['by:council:2024-04-13:台中市:15']);
+});
+
+test('Niaosong 2007 roster enumerates three official numbers without inventing ballots or recommendation',()=>{
+ const id='by:township:2007-11-10:高雄县:鳥松鄉',c=manifest.contests.find(x=>x.id===id),p=c.partial_candidate_returns;
+ const original=require('../sources/history-by-election-gazette-returns.json')[id].catalog;
+ assert.equal(c.status,'catalog-only');
+ assert.equal(c.candidates,null);
+ assert.equal(c.turnout,null);
+ assert.equal(p.rosterComplete,true);
+ assert.equal(p.expectedCandidates,3);
+ assert.deepEqual(p.rows.map(r=>[r.number,r.name,r.party,r.votes,r.elected]),[[1,'張美瑤','中國國民黨',5219,true],[2,'王慧玲',null,null,false],[3,'陳金川',null,null,false]]);
+ assert.ok(p.rows.every(r=>r.source===p.rosterEvidence.source));
+ assert.notEqual(p.rows[0].voteSource,p.rosterEvidence.source);
+ assert.deepEqual(p,original.partial_candidate_returns);
+ const audit=core.completeness(manifest),record=audit.records.find(r=>r.id===id);
+ assert.equal(record.partialRoster.complete,true);
+ assert.ok(audit.tasks.some(t=>t.id===id&&t.field==='tickets'));
 });

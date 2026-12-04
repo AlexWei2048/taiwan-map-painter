@@ -16643,22 +16643,55 @@
       "source_url": "https://web.cec.gov.tw/api/file/0950e718-6033-4c44-a75f-eed5b43ec8c9.pdf#page=2",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "第247次县选委会会议明确2007-11-10完成投票并审定结果；11月16日正式当选公告（高县选一字第0961650365号）列张美瑶、女、中国国民党、5,219票。完整候选人票表及投票统计未取得，不能把当选人票数当有效票总数。公告：https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1；PDF截图访问失败，据官方文本转录。 2026-12-03：第246次县选委会会议记录（2007-10-30）第1页明确审定26个投开票所，作为后续查找逐所原始票表的范围依据；不等同实际投票人数。https://web.cec.gov.tw/api/file/bf67db6c-1704-4b3f-a307-71c519b27e64.pdf#page=1",
+      "source_notes": "第247次县选委会会议明确2007-11-10完成投票并审定结果；11月16日正式当选公告（高县选一字第0961650365号）列张美瑶、女、中国国民党、5,219票。完整候选人票表及投票统计未取得，不能把当选人票数当有效票总数。公告：https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1；PDF截图访问失败，据官方文本转录。 2026-12-03：第246次县选委会会议记录（2007-10-30）第1页明确审定26个投开票所，作为后续查找逐所原始票表的范围依据；不等同实际投票人数。https://web.cec.gov.tw/api/file/bf67db6c-1704-4b3f-a307-71c519b27e64.pdf#page=1 2026-12-04：高县选一字第0961650315号公告原件确认三人名录和号次；第0961650365号当选公告确认1号張美瑤当选及其得票、性别、推荐政党。王慧玲性别由同届县议员官方名录和同期报道交叉核实，不移用其其他场次的推荐政党。另两人票数和全乡投开票统计未取得。 名录：https://web.cec.gov.tw/api/file/0a7f7b9f-8566-4c9f-b523-e2d046dcc0e7.pdf#page=1。",
       "partial_candidate_returns": {
-        "rosterComplete": false,
-        "expectedCandidates": null,
-        "notes": "高县选一字第0961650365号当选公告明确张美瑶为女性、中国国民党推荐、5219票当选。未取得完整候选人及票表。",
+        "rosterComplete": true,
+        "expectedCandidates": 3,
+        "notes": "高县选一字第0961650315号公告原件确认三人名录和号次；第0961650365号当选公告确认1号張美瑤当选及其得票、性别、推荐政党。王慧玲性别由同届县议员官方名录和同期报道交叉核实，不移用其其他场次的推荐政党。另两人票数和全乡投开票统计未取得。",
         "rows": [
           {
-            "number": null,
+            "number": 1,
             "name": "張美瑤",
             "gender": "女",
             "party": "中國國民黨",
             "votes": 5219,
             "elected": true,
-            "source": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1"
+            "source": "https://web.cec.gov.tw/api/file/0a7f7b9f-8566-4c9f-b523-e2d046dcc0e7.pdf#page=1",
+            "winnerSource": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1",
+            "voteSource": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1",
+            "genderSource": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1",
+            "partySource": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1"
+          },
+          {
+            "number": 2,
+            "name": "王慧玲",
+            "gender": "女",
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "source": "https://web.cec.gov.tw/api/file/0a7f7b9f-8566-4c9f-b523-e2d046dcc0e7.pdf#page=1",
+            "genderSource": "https://web.cec.gov.tw/api/file/3f9b3833-8b30-4f84-b602-fa4fc4747bb1.pdf#page=2",
+            "genderSourceStatus": "cross-checked-other-records",
+            "identitySource": "https://www.epochtimes.com/b5/news391_39146.htm",
+            "winnerSource": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1"
+          },
+          {
+            "number": 3,
+            "name": "陳金川",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "source": "https://web.cec.gov.tw/api/file/0a7f7b9f-8566-4c9f-b523-e2d046dcc0e7.pdf#page=1",
+            "winnerSource": "https://web.cec.gov.tw/api/file/40fa50b2-1975-463e-8d80-d6e18ceb1ccd.pdf#page=1"
           }
-        ]
+        ],
+        "rosterEvidence": {
+          "date": "2007-10-30",
+          "document": "高縣選一字第0961650315號",
+          "source": "https://web.cec.gov.tw/api/file/0a7f7b9f-8566-4c9f-b523-e2d046dcc0e7.pdf#page=1",
+          "documentSha256": "38e69a7d8500ba6db962bf9d2fd5cb85aee10b18434b67cd619f9b7bce198b67"
+        }
       }
     }
   },
@@ -17901,7 +17934,7 @@
           }
         ]
       },
-      "source_notes": "投票日及辞职姓名来源：https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1；选务审查：https://web.cec.gov.tw/api/file/daceacaa-8a7d-48ef-b445-0cbd23734171.pdf#page=4；同期新闻检索摘要（10392票待正式清册）：https://www.epochtimes.com/b5/news391_38248.htm；历任资料：https://zh.wikipedia.org/wiki/斗六市；高孟定资料：https://zh.wikipedia.org/wiki/高孟定；二次资料6407票待核：https://zh.100ke.info/zh-tw/%E9%AB%98%E5%AD%9F%E5%AE%9A。仅部分候选人资料，不能计为完整票表；未取得官方当选公告及原始票表。 2026-12-03：同期新闻索引完整可读条目明确张和平10392票（初步开票报道），以部分票数保存，正式票表仍待核；性别据中选会2011递补公告 https://web.cec.gov.tw/central/article/6945 。"
+      "source_notes": "投票日及辞职姓名来源：https://web.cec.gov.tw/api/file/6deeb555-2f45-4630-a9f6-b93f199ca32e.pdf#page=1；选务审查：https://web.cec.gov.tw/api/file/daceacaa-8a7d-48ef-b445-0cbd23734171.pdf#page=4；同期新闻检索摘要（10392票待正式清册）：https://www.epochtimes.com/b5/news391_38248.htm；历任资料：https://zh.wikipedia.org/wiki/斗六市；高孟定资料：https://zh.wikipedia.org/wiki/高孟定；二次资料6407票待核：https://zh.100ke.info/zh-tw/%E9%AB%98%E5%AD%9F%E5%AE%9A。仅部分候选人资料，不能计为完整票表；未取得官方当选公告及原始票表。 2026-12-03：同期新闻索引完整可读条目明确张和平10392票（初步开票报道），以部分票数保存，正式票表仍待核；性别据中选会2011递补公告 https://web.cec.gov.tw/central/article/6945 。 2026-12-04：云林县选委会第356次会议（2008-01-28）第2页确认审定当选名单及结果清册，并同意提前至1月29日公告；公开PDF未附名单或票表，不能证明实际公告日期或将报道票数标为正式。第357次仅确认前次会议记录。 https://web.cec.gov.tw/api/file/82bdd506-2d02-4e53-9f7e-ba842b0b0d7b.pdf#page=2"
     }
   },
   "by:mayor:1983-12-03:嘉义市:all": {
