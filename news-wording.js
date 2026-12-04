@@ -51,7 +51,8 @@
    .replace(/金门县|金門縣/g,'金门')
    .replace(/连江县|連江縣/g,'马祖')
    .replace(/(?:台湾|台灣|臺灣)离岛/g,'福建外岛')
-   .replace(/(?:台湾|臺灣)省(?!政府)/g,'台湾地区')
+   // Preserve the explicitly named historical provincial office and 1994 electoral scope, not a present-day territorial label.
+   .replace(/(?:台湾|臺灣)省(?!政府|[长長]|[议議][员員]|（当时辖区）)/g,'台湾地区')
    .replace(/全台|全臺/g,'全部地区');
   // Government/leadership nomenclature (49–53), no invented official titles.
   s=s.replace(/中华民国|中華民國/g,'台湾地区')

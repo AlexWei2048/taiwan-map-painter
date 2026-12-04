@@ -2,7 +2,7 @@
 (function(root){
  'use strict';
  const fields={registered_voters:'选举人数',ballots_cast:'投票人数',valid_votes:'有效票',invalid_votes:'无效票'};
- const officeNames={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'};
+ const officeNames={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长',legislative:'立法机构民代'};
  const labels={recorded:'完整收录',core:'核心完整',partial:'部分缺失',missing:'缺档',conflict:'数据冲突',unknown:'待核实',partial_verified:'部分已核实',na:'不适用',error:'读取失败'};
  const valid=v=>Number.isSafeInteger(v)&&v>=0;
  // Exact aliases confirmed in the original council town archives. Never infer a missing vote.
@@ -39,6 +39,7 @@
   if(!order.has(name)||!Number.isInteger(year))return null;
   if((formerCounties.includes(name)||name.startsWith('原')&&mergedCities.includes(name.slice(1)))&&year>=2010)return {status:'na',reason:'当届已完成县市合并。'};
   if(mergedCities.includes(name)&&year<2010)return {status:'na',reason:'当届尚未合并，原县、市分别列示。'};
+  if(office==='governor'&&['台北市','原高雄市','金门县','连江县'].includes(name))return {status:'na',reason:'不属于1994年台湾省长选举辖区。'};
   if(office==='township'){
    // The four merger counties did not hold the 2009 township chief election.
    if(year===2009&&['新北市／台北县','原台中县','原台南县','原高雄县'].includes(name))return {status:'na',reason:'当届因县市改制未举行乡镇市长选举。'};
@@ -57,7 +58,25 @@
   if(existing&&existing.status!=='unknown')return existing;
   return applicability(county,year,office)||existing||{status:'unknown'};
  }
+ // Province-wide contest and geographic reporting groups use distinct denominators.
+ function governorCoverage(snapshot,normalize=defaultNorm,options={}){
+  const validation=options.governorValidation||root.HistoryGovernor?.validate||(typeof module!=='undefined'&&module.exports?require('./history-governor.js').validate:null);
+  if(!validation)throw Error('省长选举校验组件未载入');
+  const errors=validation(snapshot),status=errors.length?'conflict':'core';
+  const metric=(group,label,complete,total)=>({group,label,complete,total});
+  function entry(county,profiles,province=false){
+   const towns=province?snapshot.townProfiles:snapshot.townProfiles.filter(p=>normalize(p.county)===normalize(profiles[0].county));
+   const n=towns.length,rows=province?snapshot.rows:snapshot.rows.filter(r=>normalize(r.county)===normalize(profiles[0].county));
+   return {county,status,dataStatus:errors.length?'conflict':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:province&&!errors.length,
+    contests:province?1:0,candidates:province?5:0,countyRows:rows.filter(r=>r.level==='county').length,townRows:rows.filter(r=>r.level==='town').length,towns:n,
+    metrics:[...(province?[metric('coverage','全省法定选区',1,1),metric('coverage','全省候选人',5,5),metric('core','法定当选席次',1,1),...['号次','推荐政党','性别','现任','当选标记'].map(label=>metric('identity','候选人'+label,5,5))]:[]),
+      metric('geography','县市得票资料',profiles.length,province?21:1),metric('geography','乡镇市区得票资料',n,province?336:n),metric('statistics','县市投票概况',profiles.length,province?21:1),metric('statistics','乡镇市区投票概况',n,province?336:n)],
+    coverageNotes:[...(province?['全省唯一法定选区与一名当选人；不重复累计21县市为21场选举。']:['本县市是统计范围，不另设候选人或法定当选席次。']),'中选会与政大资料镜像交叉核对；三个被省略的零票由中选会镜像确认。','政大原网页独立核查及当届历史测绘边界仍待核实。台南市旧中区与西区票数分别保留，地图合并显示。',...errors.slice(0,5)]};
+  }
+  return {office:'governor',year:1994,all:entry('全部地区',snapshot.countyProfiles,true),counties:snapshot.countyProfiles.map(p=>entry(countyKey(normalize(p.county),1994),[p]))};
+ }
  function analyze(snapshot,office,normalize=defaultNorm,options={}){
+  if(office==='governor')return governorCoverage(snapshot,normalize,options);
   const norm=v=>normalize(defaultNorm(v)),buckets=new Map(),ids=new Set((snapshot.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
   const create=county=>({county,contests:0,candidates:0,countyRows:0,townRows:0,towns:0,missingVotes:0,missingWinners:0,missingNumber:0,missingGender:0,missingParty:0,missingIncumbent:0,unreconciled:0,missingFields:Object.fromEntries(Object.keys(fields).map(f=>[f,0])),partialArchives:0,townProfileGaps:0,coverageNotes:[],declared:false,notApplicable:false});
   const all=create('全部地区'),get=county=>{county=countyKey(norm(county),Number(snapshot.year));if(!county||aggregateName(county))return null;if(!buckets.has(county))buckets.set(county,create(county));return buckets.get(county)};
@@ -611,7 +630,7 @@
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -647,9 +666,8 @@
  const link=(label,href)=>{const a=element('a',label);a.href=href;return a};
  function syncNature(){
   const isBy=nature?.value==='by-election';
-  const president=select.querySelector('option[value="president"]');
-  if(president){president.hidden=isBy;president.disabled=isBy}
-  if(isBy&&select.value==='president')select.value='mayor';
+  for(const office of ['president','governor']){const opt=select.querySelector('option[value="'+office+'"]');if(opt){opt.hidden=isBy;opt.disabled=isBy}}
+  if(isBy&&['president','governor'].includes(select.value))select.value='mayor';
   const dataHelp=dialog.querySelector(':scope > p.data-help');
   if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市列出所选类别的所有已收录补选年份。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示“不适用”，不计入数据缺口；历史目录整体覆盖另行核查。':dataHelp.dataset.regularText;}
   const next=isBy?'by-election':'regular';
@@ -695,11 +713,12 @@
  const matchStatus=(s,v)=>!v||v==='gaps'?(!v||['core','partial','missing','conflict','unknown','partial_verified','error'].includes(s)):s===v;
  const matrixMatches=(entry,value)=>value==='gaps'&&entry.directoryUnknown?false:matchStatus(entry.status,value)||entry.byElection&&value==='missing'&&entry.byRecords?.some(r=>r.tickets==='pending'&&!r.partialRoster&&!r.partialTurnout&&!r.citywideSummary);
  function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;draw(office,ys,results);}
- const years=office=>office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
+ const years=office=>office==='governor'?root.HistoryGovernor.YEARS:office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
  async function load(office,year){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
+    if(office==='governor')return analyze(await root.HistoryGovernor.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
     const [shard,turnout]=office==='legislative'?
      await Promise.all([root.HistoryLegislative.load(year),root.HistoryLegislativeTurnout.load(year)]):
      [office==='president'?await root.HistoryPresidential.load(year):
@@ -714,7 +733,7 @@
   return cache.get(key);
  }
  function showDetail(entry,year,county,office){
-  detail.replaceChildren(element('h4',(entry.byElection?year+'年补选':root.HistoryLocal.yearLabel(year,office))+' · '+countyLabel(county,year)+' · '+labels[entry.status]));
+  detail.replaceChildren(element('h4',(entry.byElection?year+'年补选':root.HistoryLocal.yearLabel(year,office))+' · '+(office==='governor'&&county==='全部地区'?'台湾省（当时辖区）':countyLabel(county,year))+' · '+labels[entry.status]));
   if(['error','na','missing','unknown'].includes(entry.status)&&!entry.contests&&!entry.countyRows&&!entry.townRows&&!entry.metrics?.length){
    detail.append(element('p',entry.status==='unknown'?(entry.reason||(entry.byElection?'目录尚未确认，不等于未举行。':'尚无对应记录或明确覆盖声明。')):entry.status==='error'?'资料读取失败，不作为缺档统计。':entry.status==='na'?(entry.reason||'当届未举行此类选举。'):'已确认应有选举结果，但当前未收录。'));return;
   }
@@ -783,7 +802,7 @@
   for(const y of ys)row.append(element('th',yearLabel(y)));head.append(row);table.append(head);
   const body=element('tbody');
   for(const county of names){
-   const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?'所有县市':county));
+   const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(office==='governor'?'台湾省（当时辖区）':'所有县市'):county));
    ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }
