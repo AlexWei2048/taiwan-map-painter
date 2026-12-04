@@ -45,7 +45,7 @@ reports.push(extra(await json('sources/history-1994-township.json'),await json('
 const C=require('../history-coverage.js');
 const By=require('../history-by-election-core.js');
 let byElection=null,byElectionError=null;
-try{byElection=By.completeness(await json('assets/history-by-elections.json'))}catch(e){byElectionError=String(e);console.warn('Independent by-election audit unavailable: '+byElectionError)}
+try{byElection=By.completeness(By.activeManifest(await json('assets/history-by-elections.json')))}catch(e){byElectionError=String(e);console.warn('Independent by-election audit unavailable: '+byElectionError)}
 const Geo=require('./audit_data_completeness_geography.cjs'),geoParts=[];
 const geoEvidence=await json('reports/historical-electorate-source-reconciliation-20261201.json');
 const evidence=await json('reports/coverage-evidence-v2.json');

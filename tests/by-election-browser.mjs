@@ -422,64 +422,11 @@ test('Douliu preliminary report and verified nonwinners are distinct from missin
  const wulai=await downloadRows();assert.deepEqual(wulai.map(r=>[r[8],r[12],r[14]]),[['张金荣','1443','是'],['陈金明','','否']]);
 });
 
-test('Hsinchu 1984 uses the archived candidate register and excludes uncast ballots',{timeout:70000},async t=>{
+test('pre-cutoff by-election routes cannot display archived results',{timeout:75000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
- const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];
- page.on('pageerror',e=>errors.push(e.message));
- const id='by:mayor:1984-06-23:新竹市:all';
- await page.goto(base+'#/history/mayor/1984?nature=by-election&byContest='+encodeURIComponent(id));
- const result=page.locator('#byElectionResult');
- await result.getByText('施性忠',{exact:true}).waitFor();
- assert.deepEqual(await result.locator('.by-election-stats dd').allTextContents().then(a=>a.slice(0,4)),['172,962','116,254','114,617','1,637']);
- assert.match(await result.locator('tbody tr').filter({hasText:'施性忠'}).textContent(),/64,301/);
- await result.locator('a[href*="id=165709"]').filter({hasText:'候选人票表'}).first().waitFor();
- assert.doesNotMatch(await result.innerText(),/候选人票表（次级资料/);
- assert.match(await result.locator('thead').innerText(),/党籍（非正式推荐）/);
- assert.deepEqual(errors,[]);
-});
-
-test('1982 council incorporation figures are city summaries without district shading or invented CSV votes',{timeout:90000},async t=>{
- const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
- const page=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true}),errors=[];
- page.on('pageerror',e=>errors.push(e.message));
- for(const [county,values,csvValues] of [['新竹市',['165,315','87,046','85,434','1,612','52.65%'],['165315','87046','85434','1612']],['嘉义市',['145,607','—','—','—','65.50%'],['145607','','','']]]){
-  const id='by:council:1982-09-18:'+county+':city-summary';
-  await page.goto(base+'#/history/council/1982?nature=by-election&byContest='+encodeURIComponent(id));
-  const result=page.locator('#byElectionResult');
-  await result.getByText('增额补选 · 全市投票统计（不代表单一选区）',{exact:false}).first().waitFor();
-  assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,5),values);
-  assert.equal(await result.locator('tbody tr').count(),county==='新竹市'?7:8);
-  assert.equal(await result.locator('tbody img[alt=当选]').count(),county==='新竹市'?7:8);
-  assert.match(await result.textContent(),/已核完整当选名单（候选人票表待补）/);
-  await result.locator('a[href*="application.php?act=getimg"]').waitFor();
-  assert.equal(await page.locator('path[data-by-region='+JSON.stringify(id)+']').count(),0);
-  {
-   const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
-   const csv=(await readFile(await download.path(),'utf8')).trim().split('\n').slice(1).map(l=>[...l.matchAll(/"((?:[^"]|"")*)"/g)].map(m=>m[1]));
-   assert.equal(csv.length,county==='新竹市'?7:8);
-   for(const row of csv){assert.equal(row[7],'');assert.equal(row[12],'');assert.equal(row[14],'是');assert.deepEqual(row.slice(15,19),csvValues);assert.match(row[19],/application\.php.*getimg/);}
-  }
- }
- assert.deepEqual(errors,[]);
-});
-
-test('1983 Hualien district-eight oath verifies Tian without inventing ballots or a historical map shape',{timeout:75000},async t=>{
- const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
- const page=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true}),errors=[];
- page.on('pageerror',e=>errors.push(e.message));
- const id='by:council:1983-03-26:花莲县:8';
- await page.goto(base+'#/history/council/1983?nature=by-election&byContest='+encodeURIComponent(id));
- const result=page.locator('#byElectionResult');
- const row=result.locator('tbody tr').filter({hasText:'田定芳'});
- await row.getByRole('img',{name:'当选'}).waitFor();
- assert.deepEqual((await row.locator('td').allTextContents()).slice(0,7),['—','田定芳','男','—','—','—','—']);
- await result.locator('a[href*="024c-10-03-0028.jpg"]').waitFor();
- await result.locator('a[href*="024c-10-03-0029.jpg"]').waitFor();
- assert.match(await result.textContent(),/候选人票表待补/);
- assert.equal(await result.locator('.by-election-stats').count(),0);
- assert.equal(await page.locator('path[data-by-region='+JSON.stringify(id)+']').count(),0);
- const [file]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
- const csv=[...(await readFile(await file.path(),'utf8')).trim().split('\n')[1].matchAll(/"((?:[^"]|"")*)"/g)].map(m=>m[1]);
- assert.deepEqual(csv.slice(7,19),['','田定芳','','男','','','','是','','','','']);
- assert.deepEqual(errors,[]);
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ await page.goto(base+'#/history/mayor/1984?nature=by-election&byContest='+encodeURIComponent('by:mayor:1984-06-23:新竹市:all'));
+ await page.waitForFunction(()=>!!window.HistoryLoader&&!!window.HistoryByElectionCore);
+ const scope=await page.evaluate(async()=>{const data=await window.HistoryLoader.loadByElectionData();return {dates:data.contests.map(c=>c.date),years:window.HistoryByElectionCore.years(data,'mayor')}});
+ assert.ok(scope.dates.length);assert.ok(scope.dates.every(d=>d>='1987-07-15'));assert.ok(scope.years.every(y=>y>=1987));
 });

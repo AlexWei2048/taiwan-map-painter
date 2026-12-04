@@ -65,7 +65,7 @@ test('coverage does not classify an empty year as not held or make candidate ide
 });
 test('checked-in by-election audit is identical to the shared live calculation',()=>{
  const audit=require('../reports/by-election-completeness.json');
- assert.deepEqual(audit,core.completeness(manifest));
+ assert.deepEqual(audit,core.completeness(core.activeManifest(manifest)));
 });
 test('traditional and simplified county names select identical official supplements',()=>{
  const report=core.completeness(manifest);
@@ -697,4 +697,17 @@ test('historical derived-only turnout accepts explicit unknown electorate and ra
   assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);
   for(const changed of [{...p,valid:p.valid+1},{...p,reportedTurnoutPercent:101},{...p,electorate:1},{...p,validSource:{...p.validSource,scope:'wrong'}},{...p,ballots:p.valid}])assert.ok(core.validate({...manifest,contests:[{...c,partial_turnout:changed}]}).length);
  }
+});
+
+test('public scope includes cutoff and excludes earlier contests and tasks without altering archive',()=>{
+ const active=core.activeManifest(manifest);
+ assert.equal(core.scopeStart,'1987-07-15');
+ assert.equal(core.inScope({date:'1987-07-14'}),false);
+ assert.equal(core.inScope({date:'1987-07-15'}),true);
+ assert.equal(core.inScope({date:'1987-07-16'}),true);
+ assert.ok(manifest.contests.some(c=>!core.inScope(c)));
+ assert.ok(active.contests.every(core.inScope));
+ const report=core.completeness(active);
+ assert.ok(report.records.every(core.inScope));assert.ok(report.tasks.every(core.inScope));
+ assert.equal(report.total.known,active.contests.length);
 });

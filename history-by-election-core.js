@@ -1,5 +1,11 @@
 'use strict';
 (function(root,factory){const api=factory();if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryByElectionCore=api;})(typeof globalThis!=='undefined'?globalThis:this,function factory(){
+ // Public collection begins on Taiwan's 1987-07-15 martial-law lifting date.
+ const scopeStart='1987-07-15';
+ const inScope=c=>typeof c?.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(c.date)&&c.date>=scopeStart;
+ function activeManifest(manifest){
+  return {...manifest,contests:manifest.contests.filter(inScope)};
+ }
  const offices=["legislative","mayor","council","township"];
  const isCount=v=>Number.isSafeInteger(v)&&v>=0;
  const year=c=>Number(c.date.slice(0,4));
@@ -245,5 +251,5 @@
   const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||r.sourceReview==='pending'||['number','gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};
  }
- return {offices,validate,years,contestsFor,latestForMap,candidateRows,coverage,mapStatus,completeness,coverageSelection};
+ return {scopeStart,inScope,activeManifest,offices,validate,years,contestsFor,latestForMap,candidateRows,coverage,mapStatus,completeness,coverageSelection};
 });

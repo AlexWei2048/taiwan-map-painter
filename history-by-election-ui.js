@@ -60,7 +60,7 @@
    // Election returns are usable independently of map downloads and map initialization.
    const dataset=await window.HistoryLoader.loadByElectionData({refresh});
    if(token!==request||!valid())return;
-   ctx.data=dataset;ctx.year=ctx.year||core.years(dataset,ctx.office)[0]||null;
+   ctx.data=dataset;const availableYears=core.years(dataset,ctx.office);ctx.year=availableYears.includes(ctx.year)?ctx.year:(availableYears[0]||null);
    const lookup=ctx.id==='by:township:2007-04-22:桃園县:蘆竹鄉'?'by:township:2007-04-21:桃園县:蘆竹鄉':ctx.id;
    const batch=core.contestsFor(dataset,ctx.office,ctx.year),selected=batch.find(c=>c.id===lookup);
    ctx.id=selected?.id||'';if(selected&&ctx.office==='council'&&ctx.electorate!=='all'&&ctx.electorate!==(selected.electorate||'unknown'))ctx.electorate=selected.electorate||'unknown';if(selected&&ctx.county&&ctx.county!==n(selected.county))ctx.county=n(selected.county);if(ctx.county&&!batch.some(c=>n(c.county)===ctx.county))ctx.county='';ctx.town=townRows(selected).find(t=>n(t.name)===n(ctx.town))?.name||'';

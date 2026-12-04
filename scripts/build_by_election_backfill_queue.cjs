@@ -28,7 +28,8 @@ function csv(data){
  return '\ufeff'+columns.map(q).join(',')+'\n'+data.records.map(t=>columns.map(k=>q(typeof t[k]==='object'&&t[k]!==null?JSON.stringify(t[k]):t[k])).join(',')).join('\n')+'\n';
 }
 if(require.main===module){
- const audit=require('../history-by-election-core.js').completeness(read('assets/history-by-elections.json'));
+ const core=require('../history-by-election-core.js');
+ const audit=core.completeness(core.activeManifest(read('assets/history-by-elections.json')));
  const queue=buildQueue(audit,read('sources/by-election-backfill-research-ledger.json').tasks);
  const outputs={'reports/by-election-completeness.json':JSON.stringify(audit,null,2)+'\n','reports/by-election-backfill-queue.json':JSON.stringify(queue,null,2)+'\n','reports/by-election-backfill-queue.csv':csv(queue)};
  for(const [p,c] of Object.entries(outputs))fs.writeFileSync(path.join(root,p),c);
