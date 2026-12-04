@@ -75,7 +75,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=Promise.all([loadByElectionCore(),(async()=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261205-derived-only-turnout1-hualien83oath1',{cache:refresh?'reload':'no-cache'});
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261205-derived-only-turnout1-hualien83oath1-taichung21a',{cache:refresh?'reload':'no-cache'});
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      return r.json();
     })()]).then(([core,manifest])=>{const errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return core.activeManifest(manifest)});
