@@ -57,7 +57,7 @@ const api=(function createGovernorAPI(root){
   if(!shared?.geometry)throw Error('历史地图组件尚未载入');
   const g=shared.geometry({...shard,contests:shard.countyProfiles.map(x=>({county_name:normalize(x.county)})),rows:shard.rows.map(x=>({...x,county:normalize(x.county),town:normalize(x.town)}))},map,normalize,mergePaths);
   const rename=f=>({...f,id:String(f.id).replace(/^president:/,'governor:'),historicalOffice:OFFICE});
-  if(g.counties.length!==21||g.counties.some(x=>EXCLUDED.has(normalize(x.county)))||g.missing?.length)throw Error('省长选举历史地图范围不完整');
+  if(g.counties.length!==21||g.towns.length!==335||g.counties.some(x=>EXCLUDED.has(normalize(x.county)))||g.missing?.length||g.merges?.length!==1)throw Error('省长选举历史地图范围不完整');
   return {...g,counties:g.counties.map(rename),towns:g.towns.map(rename)};
  }
  return {OFFICE,YEARS,validate,load,geometry,clearPending:()=>{pending=null}};
