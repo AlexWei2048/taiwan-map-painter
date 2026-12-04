@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 90,
-  "affectedContests": 60,
+  "taskCount": 91,
+  "affectedContests": 61,
   "byOffice": {
-    "township": 41,
+    "township": 42,
     "council": 28,
     "legislative": 14,
     "mayor": 7
@@ -24,7 +24,7 @@
     "1997": 5,
     "1998": 7,
     "1999": 7,
-    "2000": 2,
+    "2000": 3,
     "2003": 3,
     "2004": 5,
     "2006": 2,
@@ -37,7 +37,7 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 34,
+    "tickets": 35,
     "primary-source": 10,
     "turnout": 10,
     "town": 13,
@@ -46,7 +46,7 @@
     "number": 3
   },
   "byPriority": {
-    "1": 34,
+    "1": 35,
     "2": 20,
     "3": 13,
     "4": 23
@@ -85,7 +85,7 @@
         "count": 10
       }
     ],
-    "supplemental": 115,
+    "supplemental": 116,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -94,14 +94,14 @@
     }
   },
   "total": {
-    "known": 162,
+    "known": 163,
     "tickets": {
       "checked": 128,
-      "expected": 162
+      "expected": 163
     },
     "turnout": {
       "checked": 118,
-      "expected": 162
+      "expected": 163
     },
     "town": {
       "checked": 44,
@@ -109,9 +109,9 @@
     },
     "sourceReviewPending": 10,
     "partialRoster": {
-      "contests": 22,
-      "candidates": 83,
-      "knownWinners": 32,
+      "contests": 23,
+      "candidates": 84,
+      "knownWinners": 33,
       "completeRosters": 11
     },
     "partialTurnoutContests": 4,
@@ -132,7 +132,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 90
+    "pendingTasks": 91
   },
   "offices": {
     "legislative": {
@@ -259,14 +259,14 @@
       "pendingTasks": 28
     },
     "township": {
-      "known": 83,
+      "known": 84,
       "tickets": {
         "checked": 71,
-        "expected": 83
+        "expected": 84
       },
       "turnout": {
         "checked": 65,
-        "expected": 83
+        "expected": 84
       },
       "town": {
         "checked": 0,
@@ -274,9 +274,9 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 12,
-        "candidates": 25,
-        "knownWinners": 11,
+        "contests": 13,
+        "candidates": 26,
+        "knownWinners": 12,
         "completeRosters": 4
       },
       "partialTurnoutContests": 4,
@@ -297,7 +297,7 @@
         "checked": 208,
         "expected": 234
       },
-      "pendingTasks": 41
+      "pendingTasks": 42
     }
   },
   "records": [
@@ -661,6 +661,33 @@
           "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3A8%3E%3A9%3C888888iii%28%28"
         ],
         "acceptance": "仍缺完整候选人票表和正式当选结果，不关闭任务。"
+      },
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+    },
+    {
+      "taskId": "by:township:2000-03-18:彰化县:線西鄉#tickets",
+      "nature": "by-election",
+      "contestId": "by:township:2000-03-18:彰化县:線西鄉",
+      "year": 2000,
+      "date": "2000-03-18",
+      "office": "township",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "field": "tickets",
+      "priority": 1,
+      "missingCount": null,
+      "source": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "彰化县议会第14届沿革明载黃漢鉛当选线西乡补选乡长、2000-04-01就职；彰化地方法院89年度国字第1号确认前任黃正義死亡、黃漢鉛补选接任。2000-11-02同期报道回述同年3月18日实际投开票，乡公所民政课历任表旁证为第13届。未见正式清册，不将前期留言当作号次、正式推荐或完整名录，不采用报道对局部无效票的说法。",
+        "sources": [
+          "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+          "https://laws.gov.taipei/law/Judge/JudgeContent/I%2C89%2C%E5%9C%8B%2C1%2C001",
+          "https://www.mingtong.com.tw/hsienhsi/news/2000/11/1102.htm",
+          "https://www.mingtong.com.tw/hsienhsi/27.htm"
+        ],
+        "acceptance": "取得同届结果或候选人清册，核全部姓名、正式推荐、号次、票数及投票统计。"
       },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
