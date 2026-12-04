@@ -434,14 +434,14 @@ test('Miaoli 248 official minutes close only the 2007 Yuanli candidate result ga
  const row=manifest.contests.find(x=>x.id===key);
  assert.deepEqual(row.candidates.map(c=>[c.number,c.name,c.votes,c.elected]),[[1,'洪木貴',4200,false],[2,'林月珠',8727,true],[3,'葉益男',6058,false]]);
  assert.ok(row.candidates.every(c=>c.party==='政党资料缺失'));
- assert.deepEqual(row.candidates.map(c=>c.gender),[null,'女',null]);
+ assert.deepEqual(row.candidates.map(c=>c.gender),['男','女','男']);
  assert.equal(row.turnout,null);
  assert.equal(row.official_return_evidence.reportedTurnoutPercent,53.94);
  assert.equal(row.official_return_evidence.candidateVotesSum,18985);
  assert.match(row.result_source,/e266f9c2-.+#page=10$/);
  const summary=core.completeness(manifest);
  assert.equal(summary.records.find(x=>x.id===key).tickets,'verified');
- assert.deepEqual(summary.tasks.filter(t=>t.id===key).map(t=>t.field).sort(),['gender','party','turnout']);
+ assert.deepEqual(summary.tasks.filter(t=>t.id===key).map(t=>t.field).sort(),['party','turnout']);
  const g=require('../sources/history-by-election-gazette-returns.json')[key];
  assert.deepEqual(row.candidates,g.candidates);
  assert.deepEqual(row.official_return_evidence,g.official_return_evidence);
@@ -451,12 +451,12 @@ test('Pingtung 310 and 311 verify all 2007 Manzhou ballots and the actual announ
  const k='by:township:2007-03-31:屏东县:滿州鄉', row=manifest.contests.find(x=>x.id===k);
  assert.deepEqual(row.candidates.map(x=>[x.number,x.name,x.votes,x.elected]),[[1,'熊師範',2456,true],[2,'潘坤福',2101,false]]);
  assert.deepEqual(row.turnout,{electorate:6888,ballots:4602,valid:4557,invalid:45});
- assert.deepEqual(row.candidates.map(x=>[x.gender,x.party]),[['男','政党资料缺失'],[null,'政党资料缺失']]);
+ assert.deepEqual(row.candidates.map(x=>[x.gender,x.party]),[['男','政党资料缺失'],['男','政党资料缺失']]);
  assert.equal(row.official_return_evidence.winnerNoticeDate,'2007-04-04');
  assert.match(row.official_return_evidence.determinationSource,/01b928b4-.+#page=5$/);
  assert.match(row.official_return_evidence.executedNoticeReference,/c52fec29-.+#page=2$/);
  const c=core.completeness(manifest);
- assert.deepEqual(c.tasks.filter(x=>x.id===k).map(x=>x.field).sort(),['gender','party']);
+ assert.deepEqual(c.tasks.filter(x=>x.id===k).map(x=>x.field).sort(),['party']);
  const g=require('../sources/history-by-election-gazette-returns.json')[k];
  assert.deepEqual(g.candidates,row.candidates);
  assert.deepEqual(g.turnout,row.turnout);
@@ -489,7 +489,7 @@ test('2007 Taoyuan minutes scope the two original rosters and official partial t
  const l=manifest.contests.find(x=>x.id.endsWith('2007-04-21:桃園县:蘆竹鄉'));
  assert.equal(l.date_correction.priorDate,'2007-04-22');
  assert.equal(l.candidates.find(c=>c.elected).party,'中國國民黨');
- assert.deepEqual(l.candidates.map(c=>c.gender),[null,'女','男']);
+ assert.deepEqual(l.candidates.map(c=>c.gender),['男','女','男']);
 });
 
 test('Taipei County meeting 271 supplies only two by-election winners and their official ballots',()=>{
@@ -599,4 +599,32 @@ test('The 2008 Douliu dispatch is attributed without claiming an official return
  assert.ok(core.validate({...manifest,contests:[bad]}).length);
  const wrongSum=structuredClone(c);wrongSum.partial_candidate_returns.reportedResults.reportedVoteSum+=1;
  assert.ok(core.validate({...manifest,contests:[wrongSum]}).length);
+});
+
+test('2000 Linxi council and court evidence adds a contest without inventing tickets',()=>{
+ const key='by:township:2000-03-18:彰化县:線西鄉';
+ const c=manifest.contests.find(row=>row.id===key),p=c.partial_candidate_returns;
+ assert.equal(c.term,13);assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);assert.equal(c.turnout,null);
+ assert.equal(p.rosterComplete,false);assert.equal(p.expectedCandidates,null);
+ assert.deepEqual(p.rows.map(r=>[r.name,r.elected,r.number,r.votes,r.party,r.gender]),[['黃漢鉛',true,null,null,null,null]]);
+ const evidence=require('../sources/history-by-election-gazette-returns.json')[key].catalog;
+ assert.deepEqual(evidence.catalogVerification,c.catalogVerification);
+ assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);
+ assert.ok(core.validate({...manifest,contests:[{...c,id:'unrelated',source_url:c.source_url}]}).some(e=>e.includes('缺少官方来源')));
+ assert.ok(core.completeness(manifest).tasks.some(t=>t.id===key&&t.priority===1));
+});
+
+test('Parallel candidate identity evidence survives rebuilding all four 2007 rounds',()=>{
+ const source=require('../sources/history-by-election-gazette-returns.json');
+ const expected=new Set(['林丕章','潘坤福','洪木貴','葉益男','吳宗憲','陳奕欽']);
+ for(const contest of manifest.contests){
+  for(const row of contest.candidates||[]){
+   if(!expected.has(row.name)||row.gender_source_status!=='cross-election-identity')continue;
+   assert.equal(row.gender,'男');
+   assert.ok(row.gender_sources.length>=2&&row.gender_sources.every(url=>url.startsWith('https://')));
+   assert.deepEqual(source[contest.id].candidates.find(c=>c.number===row.number),row);
+   expected.delete(row.name);
+  }
+ }
+ assert.deepEqual([...expected],[]);
 });
