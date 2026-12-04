@@ -34,11 +34,19 @@ test('The public archive can browse, map, export and restore by-elections withou
  await page.locator('#byElectionYear').selectOption('2023');
  assert.equal(await page.locator('#byElectionContest option').count(),3);
  const nantou=await page.locator('#byElectionContest option').filter({hasText:'南投县'}).getAttribute('value');
- await page.locator('#byElectionContest').selectOption(nantou);
+ // Reproduce a fast bookmark or reload before the generic route debounce finishes.
+ const immediateRoute=await page.locator('#byElectionContest').evaluate((picker,contest)=>{
+  picker.value=contest;picker.dispatchEvent(new Event('change',{bubbles:true}));
+  return window.SiteRouting.parse(location.hash);
+ },nantou);
+ assert.equal(immediateRoute.office,'legislative');
+ assert.equal(immediateRoute.year,2023);
+ assert.equal(immediateRoute.nature,'by-election');
+ assert.equal(immediateRoute.byContest,nantou,'a selected contest is immediately shareable');
  await page.locator('#byElectionPane svg path[data-by-region]').first().waitFor({timeout:60000});
  const [csv]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
  assert.match(await readFile(await csv.path(),'utf8'),/"补选".*"南投县".*"蔡培慧".*"45218"/);
- await page.waitForFunction(()=>location.hash.includes('nature=by-election')&&location.hash.includes('byContest='));
+ await page.waitForFunction(id=>window.SiteRouting.parse(location.hash)?.byContest===id,nantou);
  await page.reload();
  await page.locator('#byElectionTitle').filter({hasText:'南投县'}).waitFor();
  assert.equal(await page.locator('#byElectionContest').inputValue(),nantou);
@@ -124,7 +132,7 @@ test('By-election maps use readable labels, fitted town focus and standard map c
  }
 });
 
-test('County-wide 1998 by-election maps use their county outline and retain missing turnout',{timeout:45000},async t=>{
+test('County-wide 1998 by-election maps use their outline and distinguish derived valid votes from missing turnout',{timeout:45000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage();
  await page.goto(base+'#/history/legislative/1998?nature=by-election');
@@ -136,7 +144,8 @@ test('County-wide 1998 by-election maps use their county outline and retain miss
  assert.match(await page.locator('#historyDialogRows').textContent(),/55,167/);assert.equal(await page.locator('#byElectionContest').inputValue(),'');await page.locator('#closeHistoryResult').click();const keelung=await page.locator('#byElectionContest option').filter({hasText:'基隆市'}).getAttribute('value');await page.locator('#byElectionContest').selectOption(keelung);
  const result=page.locator('#byElectionResult');
  assert.match(await result.textContent(),/55,167/);
- assert.match(await result.textContent(),/投票统计待补/);
+ assert.match(await result.textContent(),/有效票按当届完整候选人票数加总/);
+ assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,5),['—','—','133,919','—','—']);
  assert.match(await result.locator('tbody tr').first().locator('td').first().textContent(),/—/);
  await result.locator('img[alt="当选"]').waitFor();
  await page.locator('#byElectionCoverageOpen').click();
@@ -451,5 +460,26 @@ test('1982 council incorporation figures are city summaries without district sha
    for(const row of csv){assert.equal(row[7],'');assert.equal(row[12],'');assert.equal(row[14],'是');assert.deepEqual(row.slice(15,19),csvValues);assert.match(row[19],/application\.php.*getimg/);}
   }
  }
+ assert.deepEqual(errors,[]);
+});
+
+test('1983 Hualien district-eight oath verifies Tian without inventing ballots or a historical map shape',{timeout:75000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id='by:council:1983-03-26:花莲县:8';
+ await page.goto(base+'#/history/council/1983?nature=by-election&byContest='+encodeURIComponent(id));
+ const result=page.locator('#byElectionResult');
+ const row=result.locator('tbody tr').filter({hasText:'田定芳'});
+ await row.getByRole('img',{name:'当选'}).waitFor();
+ assert.deepEqual((await row.locator('td').allTextContents()).slice(0,7),['—','田定芳','男','—','—','—','—']);
+ await result.locator('a[href*="024c-10-03-0028.jpg"]').waitFor();
+ await result.locator('a[href*="024c-10-03-0029.jpg"]').waitFor();
+ assert.match(await result.textContent(),/候选人票表待补/);
+ assert.equal(await result.locator('.by-election-stats').count(),0);
+ assert.equal(await page.locator('path[data-by-region='+JSON.stringify(id)+']').count(),0);
+ const [file]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出结果 CSV'}).click()]);
+ const csv=[...(await readFile(await file.path(),'utf8')).trim().split('\n')[1].matchAll(/"((?:[^"]|"")*)"/g)].map(m=>m[1]);
+ assert.deepEqual(csv.slice(7,19),['','田定芳','','男','','','','是','','','','']);
  assert.deepEqual(errors,[]);
 });

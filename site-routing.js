@@ -146,6 +146,8 @@
  const originalPersist=persist;persist=function(){originalPersist();schedule()};
  root.addEventListener('historyselectionchange',schedule);
  root.addEventListener('site-route-change',schedule);
+ // Contest and town selections must be shareable even before a fast reload.
+ root.addEventListener('site-route-commit',()=>{clearTimeout(timer);write(false)});
  root.addEventListener('popstate',navigation);
  root.addEventListener('hashchange',navigation);
  document.addEventListener('change',schedule);
