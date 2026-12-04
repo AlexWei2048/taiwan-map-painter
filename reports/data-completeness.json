@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "a7ce0aaf5b1cc6049efe29a754ff7086ed9a9f03",
+  "revision": "63a42c37534d313e11886000d5bb75141d080f70",
   "counts": {
     "unverified": 5,
     "conflict": 6,
@@ -27470,7 +27470,7 @@
           "count": 10
         }
       ],
-      "supplemental": 116,
+      "supplemental": 118,
       "coverage": {
         "legislative": "partial",
         "mayor": "partial",
@@ -27479,27 +27479,31 @@
       }
     },
     "total": {
-      "known": 163,
+      "known": 165,
       "tickets": {
         "checked": 128,
-        "expected": 163
+        "expected": 165
       },
       "turnout": {
         "checked": 118,
-        "expected": 163
+        "expected": 165
       },
       "town": {
         "checked": 44,
-        "expected": 79
+        "expected": 81
       },
       "sourceReviewPending": 9,
       "partialRoster": {
-        "contests": 23,
-        "candidates": 84,
-        "knownWinners": 33,
+        "contests": 25,
+        "candidates": 99,
+        "knownWinners": 48,
         "completeRosters": 11
       },
-      "partialTurnoutContests": 5,
+      "partialTurnoutContests": 6,
+      "citywideSummaries": {
+        "complete": 1,
+        "partial": 1
+      },
       "townRecords": 297,
       "number": {
         "checked": 416,
@@ -27517,7 +27521,7 @@
         "checked": 391,
         "expected": 423
       },
-      "pendingTasks": 88
+      "pendingTasks": 90
     },
     "offices": {
       "legislative": {
@@ -27542,6 +27546,10 @@
           "completeRosters": 0
         },
         "partialTurnoutContests": 0,
+        "citywideSummaries": {
+          "complete": 0,
+          "partial": 0
+        },
         "townRecords": 188,
         "number": {
           "checked": 101,
@@ -27583,6 +27591,10 @@
           "completeRosters": 0
         },
         "partialTurnoutContests": 0,
+        "citywideSummaries": {
+          "complete": 0,
+          "partial": 0
+        },
         "townRecords": 87,
         "number": {
           "checked": 31,
@@ -27603,27 +27615,31 @@
         "pendingTasks": 7
       },
       "council": {
-        "known": 36,
+        "known": 38,
         "tickets": {
           "checked": 16,
-          "expected": 36
+          "expected": 38
         },
         "turnout": {
           "checked": 16,
-          "expected": 36
+          "expected": 38
         },
         "town": {
           "checked": 10,
-          "expected": 36
+          "expected": 38
         },
         "sourceReviewPending": 1,
         "partialRoster": {
-          "contests": 8,
-          "candidates": 55,
-          "knownWinners": 19,
+          "contests": 10,
+          "candidates": 70,
+          "knownWinners": 34,
           "completeRosters": 7
         },
-        "partialTurnoutContests": 0,
+        "partialTurnoutContests": 1,
+        "citywideSummaries": {
+          "complete": 1,
+          "partial": 1
+        },
         "townRecords": 22,
         "number": {
           "checked": 50,
@@ -27641,7 +27657,7 @@
           "checked": 50,
           "expected": 50
         },
-        "pendingTasks": 28
+        "pendingTasks": 30
       },
       "township": {
         "known": 84,
@@ -27665,6 +27681,10 @@
           "completeRosters": 4
         },
         "partialTurnoutContests": 5,
+        "citywideSummaries": {
+          "complete": 0,
+          "partial": 0
+        },
         "townRecords": 0,
         "number": {
           "checked": 234,
@@ -27685,6 +27705,6 @@
         "pendingTasks": 39
       }
     },
-    "taskCount": 88
+    "taskCount": 90
   }
 }
