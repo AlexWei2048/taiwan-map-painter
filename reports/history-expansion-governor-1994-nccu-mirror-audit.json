@@ -16,7 +16,9 @@
     "townProfiles": 336,
     "countyProfiles": 21
   },
-  "errors": [
+  "errors": [],
+  "verified": true,
+  "zeroVoteOmissions": [
     {
       "type": "town-vote",
       "k": "宜兰县大同乡",
@@ -36,5 +38,5 @@
       "cec": 0
     }
   ],
-  "verified": false
+  "verificationScope": "All 1677 explicit township candidate votes agree; three zero votes are omitted by NCCU-derived mirror, independently confirmed as zero by original CEC mirror. All 336 township and 21 county profiles and national candidate metadata agree. NCCU primary website not retrieved."
 }
