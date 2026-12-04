@@ -56,7 +56,37 @@ const api=(function createAPI(root){
   return pending;
  }
  function levels(electorate='regional'){return electorate==='regional'?[['district','选举区'],['county','县市'],['town','乡镇市区']]:[]}
- return {OFFICE,YEARS,validate,load,levels,clearPending:()=>{pending=null}};
+function geometry(d,map,normalize=x=>x,mergePaths=a=>a.join(' '),shared=root.HistoryPresidential,electorate='regional'){
+ if(electorate!=='regional')throw Error('少数民族选区边界尚未核实，不提供地图');
+ const errors=validate(d);if(errors.length)throw Error(errors[0]);
+ if(!shared?.geometry)throw Error('历史地图组件尚未载入');
+ const contests=d.contests.filter(c=>c.electorate==='regional'), rows=d.rows.filter(r=>r.electorate==='regional').map(r=>({...r,county:normalize(r.county),town:normalize(r.town)}));
+ const byCounty=new Map(contests.map(c=>[normalize(c.county_name),c]));
+ const g=shared.geometry({...d,contests:contests.map(c=>({...c,county_name:normalize(c.county_name)})),rows},map,normalize,mergePaths);
+ if(g.counties.length!==21||g.towns.length!==335||g.missing?.length||g.merges?.length!==1||new Set(g.counties.map(f=>f.county)).size!==21||g.counties.some(f=>!byCounty.has(f.county))||new Set(g.towns.map(f=>f.sourceId)).size!==335||g.towns.some(f=>!byCounty.has(f.county)))throw Error('省议员历史地图范围不完整');
+ const rename=(f,level)=>({...f,id:String(f.id).replace(/^president:/,OFFICE+':'),historicalOffice:OFFICE,electorate:'regional',level,contestId:byCounty.get(f.county).contest_id});
+ const counties=g.counties.map(f=>rename(f,'county')),towns=g.towns.map(f=>rename(f,'town'));
+ return {...g,counties,towns,districts:counties.map(f=>({...f,id:f.id+':district',level:'district',districtName:f.county}))};
+}
+function townResult(d,county,town,normalize=x=>x){
+ const merged=normalize(county)==='台南市'&&normalize(town)==='中区、西区（合并）';
+ const names=merged?['中区','西区']:[normalize(town)];
+ const c=d.contests.find(c=>c.electorate==='regional'&&normalize(c.county_name)===normalize(county));
+ if(!c)return null;
+ const profiles=d.townProfiles.filter(p=>p.contest_id===c.contest_id&&names.includes(normalize(p.town)));
+ if(profiles.length!==names.length)return null;
+ const stats=Object.fromEntries(fields.map(f=>[f,sum(profiles,p=>p[f])]));
+ const votes=new Map();
+ for(const r of d.rows)if(r.level==='town'&&r.contest_id===c.contest_id&&names.includes(normalize(r.town)))votes.set(r.candidacy_id,(votes.get(r.candidacy_id)||0)+r.votes);
+ const candidates=d.candidacies.filter(a=>a.contest_id===c.contest_id).map(a=>({...a,contest_votes:a.votes,contest_vote_share:a.vote_share,votes:votes.get(a.candidacy_id),vote_share:stats.valid_votes?votes.get(a.candidacy_id)/stats.valid_votes*100:0})).sort((a,b)=>b.votes-a.votes||Number(a.ballot_number)-Number(b.ballot_number));
+ if(candidates.some(a=>!safe(a.votes))||sum(candidates,a=>a.votes)!==stats.valid_votes)throw Error('乡镇得票不完整');
+ return {county:normalize(county),town:normalize(town),contestId:c.contest_id,statistics:stats,candidates,legalSeats:c.seats,seatScope:'contest',merged,localSeatAllocation:null};
+}
+function coverage(d){
+ const errors=validate(d);if(errors.length)throw Error(errors[0]);
+ return ['regional','plains','mountain'].map(electorate=>{const cs=d.contests.filter(c=>c.electorate===electorate),ids=new Set(cs.map(c=>c.contest_id));return {electorate,contests:cs.length,candidates:d.candidacies.filter(a=>ids.has(a.contest_id)).length,seats:sum(cs,c=>c.seats),townProfiles:d.townProfiles.filter(p=>ids.has(p.contest_id)).length,validVotes:sum(cs,c=>c.valid_votes),status:electorate==='regional'?'core':'partial',missing:electorate==='regional'?[]:['分县市及乡镇得票与投票统计','当届少数民族选区边界','独立来源复核']};});
+}
+ return {OFFICE,YEARS,validate,load,levels,geometry,townResult,coverage,clearPending:()=>{pending=null}};
 })(root);
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryProvincialCouncil=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
