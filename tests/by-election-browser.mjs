@@ -120,12 +120,14 @@ test('By-election maps use readable labels, fitted town focus and standard map c
  }
 });
 
-test('Verified older votes show up even when the historical boundary and turnout are pending',{timeout:45000},async t=>{
+test('County-wide 1998 by-election maps use their county outline and retain missing turnout',{timeout:45000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage();
  await page.goto(base+'#/history/legislative/1998?nature=by-election');
- const point=page.locator('circle[role="button"]').filter({has:page.locator('title',{hasText:'基隆市'})});
- await point.click();
+ const region=page.locator('path[role="button"][data-by-region="by:legislative:1998-01-24:基隆市:all"]');
+ await region.waitFor({state:'visible'});
+ assert.ok((await region.getAttribute('d')).startsWith('M'),'county-wide contest uses an actual outline, not a dot');
+ await region.press('Enter');
  await page.locator('#historyResultDialog').waitFor();
  assert.match(await page.locator('#historyDialogRows').textContent(),/55,167/);assert.equal(await page.locator('#byElectionContest').inputValue(),'');await page.locator('#closeHistoryResult').click();const keelung=await page.locator('#byElectionContest option').filter({hasText:'基隆市'}).getAttribute('value');await page.locator('#byElectionContest').selectOption(keelung);
  const result=page.locator('#byElectionResult');
