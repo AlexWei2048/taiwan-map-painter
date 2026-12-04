@@ -199,6 +199,16 @@
     "conflictingSource": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
     "note": "公所大事记1994-01-30记载第六届镇长当选，1994-03-04记载其以镇长身份受访；历任表记载1993-03-01到任，与大事记时间冲突。未取得1994-01-29投票日前的任免文件，现任字段暂不填。"
   },
-  "matrixUpdate": "证据已逐项对账；覆盖证据文件及完整度矩阵尚待同步及审计重跑。",
-  "checkedDataBlob": "5736d2fffcc2af85baf5009214656539c20d9fd9"
+  "matrixUpdate": "已通过 history-coverage.js 的 prepareOptions 接入在线完整度矩阵与审计程序的共同计算流程，缓存版本已更新。针对实际2026县市长数据与原覆盖证据执行 analyze：28项通过、0冲突、0无法读取，22县市均显示字段级核验记录；整体仍为暂定计票，核心完整状态不升级。静态 data-completeness.matrix.json（约11MB）尚未重新生成，原历史缺口统计保持不变。",
+  "checkedDataBlob": "5736d2fffcc2af85baf5009214656539c20d9fd9",
+  "matrixVerification": {
+    "codeCommit": "74cce8f10ca10232d80f9d889ed53dc02371dcbc",
+    "cacheCommit": "88c45a18f2c2d4ee5463f05f3df6d88c90bb118f",
+    "passed": 28,
+    "conflicts": 0,
+    "unread": 0,
+    "counties": 22,
+    "publicationStatus": "provisional",
+    "staticAuditRegenerated": false
+  }
 }
