@@ -11581,30 +11581,81 @@
         ],
         "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
       },
-      "source_notes": "2026-12-03：国家图书馆政府出版品送存目录载彰化县选委会2008年11月出版第16届议员第9选区补选暨线西、溪州乡第15届乡长补选选举实录，ISBN 978-986-01-5982-0，原始书籍内页待取得。https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407 2026-12-03补充：县议会沿革检索摘要载2007-04-26陈荣妹接任张新男遗缺，2007-06-28相关报道确认其平地少数民族议员身份，2009年正式公报履历列第16届议员。沿革用语为递补遗缺，未取得本次补选原始当选公告，因此仅保存候选人/继任者线索，不标记正式当选；2009年号次、政党和票数不移用。 来源：https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28；https://www.cahr.org.tw/?p=20452；https://web.cec.gov.tw/api/file/46a7eb6d-0549-41eb-82d6-f39816425da3.pdf#page=1 2026-12-03：2018年中国时报报道明确陈荣妹在张新男第16届议员当选无效后经补选当选；县议会沿革确认2007-04-26由其接任，官方措辞为递补。结合本场补选目录及选举实录书目，部分名录标记报道支持的当选身份，注明仍待当届正式公告核实；不填票数、号次或当届推荐政党。 https://tw.news.yahoo.com/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E6%B0%913%E6%90%B61-2%E6%96%B0%E4%BA%BA%E5%A4%BE%E6%93%8A-215008151.html",
+      "source_notes": "彰化县选委会第243次会议总干事报告列全部5名候选人；第244次会议总干事报告记2007-04-15实际投票，陳榮妹获283票当选、公布投票率60.79%，讨论第2案通过。县选委会审查通过并函报省选委会审定；县议会沿革使用「递补」措辞，择取同届选务实证认定为实际投票补选，省级公告原张仍待取。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。",
       "partial_candidate_returns": {
-        "rosterComplete": false,
-        "expectedCandidates": null,
-        "notes": "县议会沿革检索摘要载2007-04-26陈荣妹接任张新男遗缺，2007-06-28相关报道确认其平地少数民族议员身份，2009年正式公报履历列第16届议员。沿革用语为递补遗缺，未取得本次补选原始当选公告，因此仅保存候选人/继任者线索，不标记正式当选；2009年号次、政党和票数不移用。 2026-12-03：2018年中国时报报道明确陈荣妹在张新男第16届议员当选无效后经补选当选；县议会沿革确认2007-04-26由其接任，官方措辞为递补。结合本场补选目录及选举实录书目，部分名录标记报道支持的当选身份，注明仍待当届正式公告核实；不填票数、号次或当届推荐政党。",
+        "rosterComplete": true,
+        "expectedCandidates": 5,
+        "notes": "彰化县选委会第243次会议总干事报告列全部5名候选人；第244次会议总干事报告记2007-04-15实际投票，陳榮妹获283票当选、公布投票率60.79%，讨论第2案通过。县选委会审查通过并函报省选委会审定；县议会沿革使用「递补」措辞，择取同届选务实证认定为实际投票补选，省级公告原张仍待取。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。",
         "rows": [
           {
             "number": null,
             "name": "陳榮妹",
             "gender": "女",
             "party": null,
-            "votes": null,
+            "votes": 283,
             "elected": true,
-            "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17",
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
             "identitySources": [
               "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
               "https://www.cahr.org.tw/?p=20452",
               "https://web.cec.gov.tw/api/file/46a7eb6d-0549-41eb-82d6-f39816425da3.pdf#page=1"
             ],
-            "winnerSource": "https://tw.news.yahoo.com/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E6%B0%913%E6%90%B61-2%E6%96%B0%E4%BA%BA%E5%A4%BE%E6%93%8A-215008151.html",
+            "winnerSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
             "winnerCrosscheck": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
-            "winnerSourceStatus": "secondary-reported-official-succession-crosscheck"
+            "winnerSourceStatus": "county-commission-meeting",
+            "voteSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+            "genderSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html"
+          },
+          {
+            "number": null,
+            "name": "林清和",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+          },
+          {
+            "number": null,
+            "name": "卡照‧撒都",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+          },
+          {
+            "number": null,
+            "name": "林信美",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+          },
+          {
+            "number": null,
+            "name": "高明亮",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
           }
-        ]
+        ],
+        "verifiedWinnerVoteEvidence": {
+          "meeting": 244,
+          "source": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+          "sourceSha256": "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+          "locator": "捌 一（一）（二）及玖 第2案",
+          "recordedTurnoutPercent": 60.79,
+          "qualificationMeeting": 243,
+          "qualificationSource": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+          "qualificationSha256": "793546086a73adf04004f5ba68e0a4ebebfa94231fc44db97b18c7ffb4c5120a",
+          "qualificationLocator": "捌 一（一）及玖 第一、二案",
+          "winnerVote": 283,
+          "earlierResearch": "2026-12-03：国家图书馆政府出版品送存目录载彰化县选委会2008年11月出版第16届议员第9选区补选暨线西、溪州乡第15届乡长补选选举实录，ISBN 978-986-01-5982-0，原始书籍内页待取得。https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407 2026-12-03补充：县议会沿革检索摘要载2007-04-26陈荣妹接任张新男遗缺，2007-06-28相关报道确认其平地少数民族议员身份，2009年正式公报履历列第16届议员。沿革用语为递补遗缺，未取得本次补选原始当选公告，因此仅保存候选人/继任者线索，不标记正式当选；2009年号次、政党和票数不移用。 来源：https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28；https://www.cahr.org.tw/?p=20452；https://web.cec.gov.tw/api/file/46a7eb6d-0549-41eb-82d6-f39816425da3.pdf#page=1 2026-12-03：2018年中国时报报道明确陈荣妹在张新男第16届议员当选无效后经补选当选；县议会沿革确认2007-04-26由其接任，官方措辞为递补。结合本场补选目录及选举实录书目，部分名录标记报道支持的当选身份，注明仍待当届正式公告核实；不填票数、号次或当届推荐政党。 https://tw.news.yahoo.com/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E6%B0%913%E6%90%B61-2%E6%96%B0%E4%BA%BA%E5%A4%BE%E6%93%8A-215008151.html"
+        }
       }
     }
   },
@@ -15529,6 +15580,64 @@
             "genderSourceStatus": "same-term-regular-election-crosscheck"
           }
         ]
+      }
+    }
+  },
+  "by:township:2007-04-15:彰化县:線西鄉": {
+    "catalog": {
+      "id": "by:township:2007-04-15:彰化县:線西鄉",
+      "office": "township",
+      "nature": "by-election",
+      "term": 15,
+      "date": "2007-04-15",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 1,
+      "source_notes": "彰化县选委会第243次会议总干事报告列全部2名候选人；第244次会议总干事报告记2007-04-15实际投票，蔡麗娟获4,520票当选、公布投票率57.46%，讨论第1案通过。这是线西乡第15届乡长补选，县选委会审定通过；正式当选公告旧网址仅作待查线索。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。",
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 2,
+        "notes": "彰化县选委会第243次会议总干事报告列全部2名候选人；第244次会议总干事报告记2007-04-15实际投票，蔡麗娟获4,520票当选、公布投票率57.46%，讨论第1案通过。这是线西乡第15届乡长补选，县选委会审定通过；正式当选公告旧网址仅作待查线索。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。",
+        "rows": [
+          {
+            "number": null,
+            "name": "蔡麗娟",
+            "gender": "女",
+            "party": null,
+            "votes": 4520,
+            "elected": true,
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+            "winnerSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+            "voteSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+            "genderSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+            "winnerSourceStatus": "county-commission-meeting"
+          },
+          {
+            "number": null,
+            "name": "黃寶川",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+          }
+        ],
+        "verifiedWinnerVoteEvidence": {
+          "meeting": 244,
+          "source": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+          "sourceSha256": "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+          "locator": "捌 一（一）（二）及玖 第1案",
+          "recordedTurnoutPercent": 57.46,
+          "qualificationMeeting": 243,
+          "qualificationSource": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+          "qualificationSha256": "793546086a73adf04004f5ba68e0a4ebebfa94231fc44db97b18c7ffb4c5120a",
+          "qualificationLocator": "捌 一（一）及玖 第一、二案",
+          "winnerVote": 4520
+        }
       }
     }
   }

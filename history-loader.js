@@ -76,7 +76,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=loadByElectionCore().then(async core=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261204-zhuqi-evidence1-yuanli1-manzhou1-taoyuan1-taipei271');
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261204-zhuqi-evidence1-yuanli1-manzhou1-taoyuan1-taipei271-changhua244');
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      const manifest=await r.json(),errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return manifest
     });

@@ -495,3 +495,17 @@ test('Taipei County meeting 271 supplies only two by-election winners and their 
   assert.ok(a.tasks.some(x=>x.id===id&&x.field==='tickets'));
  }
 });
+
+test('Changhua mentions two distinct by-election offices, and only winner votes are verified',()=>{
+ const ids=['by:council:2007-04-15:彰化县:9','by:township:2007-04-15:彰化县:線西鄉'];
+ const expected=[[5,'陳榮妹',283,60.79],[2,'蔡麗娟',4520,57.46]],a=core.completeness(manifest);
+ const raw=require('../sources/history-by-election-gazette-returns.json');
+ for(let i=0;i<ids.length;i++){
+  const c=manifest.contests.find(x=>x.id===ids[i]),p=c.partial_candidate_returns,w=p.rows.find(x=>x.elected);
+  assert.equal(c.status,'catalog-only');assert.equal(c.turnout,null);assert.ok(p.rosterComplete);
+  assert.deepEqual([p.expectedCandidates,w.name,w.votes,p.verifiedWinnerVoteEvidence.recordedTurnoutPercent],expected[i]);
+  assert.ok(p.rows.filter(r=>!r.elected).every(r=>r.votes===null&&r.number===null));
+  assert.deepEqual(p,raw[ids[i]].catalog.partial_candidate_returns);
+  assert.ok(a.tasks.some(t=>t.id===ids[i]&&t.field==='tickets'));
+ }
+});

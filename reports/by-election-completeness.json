@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 113,
+    "supplemental": 114,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 160,
+    "known": 161,
     "tickets": {
       "checked": 128,
-      "expected": 160
+      "expected": 161
     },
     "turnout": {
       "checked": 116,
-      "expected": 160
+      "expected": 161
     },
     "town": {
       "checked": 40,
@@ -61,10 +61,10 @@
     },
     "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 20,
-      "candidates": 70,
-      "knownWinners": 30,
-      "completeRosters": 8
+      "contests": 21,
+      "candidates": 76,
+      "knownWinners": 31,
+      "completeRosters": 10
     },
     "partialTurnoutContests": 6,
     "townRecords": 248,
@@ -84,7 +84,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 96
+    "pendingTasks": 97
   },
   "offices": {
     "legislative": {
@@ -186,9 +186,9 @@
       "sourceReviewPending": 1,
       "partialRoster": {
         "contests": 8,
-        "candidates": 51,
+        "candidates": 55,
         "knownWinners": 19,
-        "completeRosters": 6
+        "completeRosters": 7
       },
       "partialTurnoutContests": 0,
       "townRecords": 22,
@@ -211,14 +211,14 @@
       "pendingTasks": 28
     },
     "township": {
-      "known": 81,
+      "known": 82,
       "tickets": {
         "checked": 71,
-        "expected": 81
+        "expected": 82
       },
       "turnout": {
         "checked": 65,
-        "expected": 81
+        "expected": 82
       },
       "town": {
         "checked": 0,
@@ -226,10 +226,10 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 10,
-        "candidates": 16,
-        "knownWinners": 9,
-        "completeRosters": 2
+        "contests": 11,
+        "candidates": 18,
+        "knownWinners": 10,
+        "completeRosters": 3
       },
       "partialTurnoutContests": 4,
       "townRecords": 0,
@@ -249,7 +249,7 @@
         "checked": 208,
         "expected": 234
       },
-      "pendingTasks": 39
+      "pendingTasks": 40
     }
   },
   "records": [
@@ -4369,11 +4369,53 @@
       "turnout": "pending",
       "town": "pending",
       "partialRoster": {
-        "count": 1,
-        "expected": null,
-        "complete": false,
+        "count": 5,
+        "expected": 5,
+        "complete": true,
         "knownWinners": 1,
-        "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17"
+        "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
+      "id": "by:township:2007-04-15:彰化县:線西鄉",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-04-15",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "source": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "partialRoster": {
+        "count": 2,
+        "expected": 2,
+        "complete": true,
+        "knownWinners": 1,
+        "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
       },
       "towns": 0,
       "number": {
@@ -6060,6 +6102,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17"
+    },
+    {
+      "id": "by:township:2007-04-15:彰化县:線西鄉",
+      "office": "township",
+      "date": "2007-04-15",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html"
     },
     {
       "id": "by:council:2004-07-17:高雄市:2",
