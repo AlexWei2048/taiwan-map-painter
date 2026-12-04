@@ -534,7 +534,7 @@
   }
   if(!total)return [];
   if(other)segments.push({entry:null,votes:other});
-  return segments.filter(s=>s.votes>0).map(s=>({...s,share:100*s.votes/total}));
+  return segments.filter(s=>s.votes>0).map(s=>({...s,share:100*s.votes/total})).sort((a,b)=>compareChartParties(a.entry?.party,b.entry?.party)||b.votes-a.votes);
  }
  function resultLegendLabel(entry,share,unit=''){
   const name=entry.name?entry.name+'｜'+entry.party:entry.party;
@@ -555,15 +555,31 @@ function parliamentPoints(total){
  }
  return pts.sort((a,b)=>b.angle-a.angle||a.r-b.r);
 }
-// Display order only: not a claim about legislative voting alliances.
-// Use conservative historical party-family grouping; ambiguous parties and
-// independents remain in the middle rather than assigning a current ideology.
+// Shared display order for political composition charts; never changes electoral data.
+function partyChartRank(value){
+ const p=String(value??'').trim().replace(/[“”"'「」『』]/g,'').replaceAll('臺','台').replaceAll('灣','湾').replaceAll('國','国').replaceAll('黨','党').replaceAll('團','团').replaceAll('結','结').replaceAll('聯','联').replaceAll('親','亲').replaceAll('進','进').replaceAll('無','无').replaceAll('綠','绿').replaceAll('時','时').replaceAll('眾','众').replaceAll('會','会').replaceAll('動','动').replaceAll('獨','独').replaceAll('邊','边').replaceAll('聯','联').replaceAll('署','署').replaceAll('連','连').replaceAll('歐','欧').replaceAll('參','参').replaceAll('灣','湾').replace(/\s+/g,'').toLowerCase();
+ // Display convention only, not a claim of a permanent coalition or ideology.
+ const groups=[
+  [0,['民主进步党','民进党','dpp','green']],
+  [10,['台湾团结联盟','台联党','台联','tsu','台湾团结联盟（台联党）','台湾团结联盟(台联党)']],
+  [11,['台湾基进','基进党','台湾基进党','tsp']],
+  [12,['时代力量','npp','tnpp']],
+  [13,['社会民主党','社民党','sdp']],
+  [14,['台湾绿党','绿党','gpt','绿色本土清新党']],
+  [15,['一边一国行动党','tapa','台湾独立党','tip','建国党','twip','自由台湾党','ftp']],
+  [30,['无','无党籍','无党派','连署','nonp','gray','未经政党推荐','无党籍及未经政党推荐','无党籍（连署）','无党籍(连署)']],
+  [40,['台湾民众党','民众党','tpp','aqua']],
+  [41,['亲民党','pfp']],
+  [42,['新党','np']],
+  [50,['中国国民党','国民党','kmt','blue']]
+ ];
+ for(const [rank,aliases] of groups)if(aliases.includes(p))return rank;
+ if(/^无党籍(?:（|\()/.test(p))return 30;
+ return 25;
+}
+function compareChartParties(a,b){return partyChartRank(a)-partyChartRank(b)||String(a??'').localeCompare(String(b??''),'zh-CN')}
 function parliamentOrder(parties){
- const normalize=p=>String(p).replace(/[“”「」『』]/g,'').replaceAll('臺','台').replaceAll('灣','湾').replaceAll('國','国').replaceAll('黨','党').replaceAll('團','团').replaceAll('聯','联').replaceAll('親','亲').replaceAll('進','进').replaceAll('無','无').replaceAll('基進','基进');
- const green=new Set(['台湾团结联盟','台湾基进','基进党']);
- const blue=new Set(['亲民党','新党']);
- const rank=p=>{const n=normalize(p);return n==='民主进步党'?0:green.has(n)?1:blue.has(n)?3:n==='中国国民党'?4:2};
- return [...parties].sort((a,b)=>rank(a[0])-rank(b[0])||b[1]-a[1]||a[0].localeCompare(b[0],'zh'));
+ return [...parties].sort((a,b)=>compareChartParties(a[0],b[0])||b[1]-a[1]);
 }
 
  function seatLegendOrder(entries){
@@ -595,6 +611,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   if(level==='district')return '个选区';
   return '个县市';
  }
- const api={allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
