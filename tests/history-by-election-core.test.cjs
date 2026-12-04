@@ -667,3 +667,26 @@ test('derived valid ballots preserve unknown totals and reject altered evidence'
  for(const c of rows){assert.deepEqual(c.partial_turnout,rebuilt[c.id].partial_turnout);assert.equal(c.partial_turnout.valid,c.candidates.reduce((sum,r)=>sum+r.votes,0));assert.equal(c.partial_turnout.ballots,null);assert.equal(c.partial_turnout.invalid,null);
  for(const mutate of [p=>p.valid++,p=>p.ballots=p.valid,p=>p.validSource.values[0]++,p=>p.validSource.source='https://example.com/']){const bad=structuredClone(manifest);mutate(bad.contests.find(r=>r.id===c.id).partial_turnout);assert.ok(core.validate(bad).some(e=>e.startsWith(c.id+':')));}}
  });
+
+test('1983 Hualien district-eight oath records only the directly proven winner and sex',()=>{
+ const id='by:council:1983-03-26:花莲县:8',c=manifest.contests.find(x=>x.id===id),g=require('../sources/history-by-election-gazette-returns.json')[id].catalog;
+ assert.deepEqual(c.official_induction_evidence,g.official_induction_evidence);
+ assert.equal(c.official_induction_evidence.oathDate,'1983-05-06');
+ assert.equal(c.date,'1983-03-26');
+ assert.equal(c.geometry,null);assert.equal(c.turnout,null);assert.equal(core.candidateRows(c),null);
+ assert.deepEqual(c.partial_candidate_returns.rows.map(r=>[r.name,r.gender,r.elected,r.number,r.party,r.votes]),[['田定芳','男',true,null,null,null]]);
+ assert.deepEqual(core.completeness(manifest).tasks.filter(t=>t.id===id).map(t=>t.field),['tickets']);
+ for(const alter of [x=>x.partial_candidate_returns.rows[0].votes=1,x=>x.official_induction_evidence.oathDate='1983-03-26',x=>x.official_induction_evidence.scans[0].sha256='unverified']){
+  const x=structuredClone(c);alter(x);assert.match(core.validate({...manifest,contests:[x]}).join(),/当届宣誓记录无法对账/);
+ }
+});
+test('parallel 1997–98 official candidate sums need no invented turnout percentage',()=>{
+ const r=core.completeness(manifest),g=require('../sources/history-by-election-gazette-returns.json');
+ const rows=manifest.contests.filter(c=>c.partial_turnout?.validSource?.scope==='same election and official approved candidate returns');
+ assert.deepEqual(rows.map(x=>x.partial_turnout.valid),[133919,180532,114417]);
+ for(const c of rows){
+  assert.equal(c.partial_turnout.reportedTurnoutPercent??null,null);
+  assert.deepEqual(c.partial_turnout,g[c.id].partial_turnout);
+  assert.equal(r.records.find(x=>x.id===c.id).turnout,'pending');
+ }
+});
