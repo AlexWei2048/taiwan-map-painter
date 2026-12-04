@@ -1,18 +1,26 @@
 'use strict';
-const candidateDatabase=window.ELECTION_2026_DATA;
+let candidateDatabase=window.ELECTION_2026_DATA||null,candidateDataPending=null;
+let directoryInitialized=false;
 let directoryPage=0;
 const DIRECTORY_PAGE_SIZE=6;
 const directoryOfficeName={mayor:'县市长',council:'议员',township:'乡镇市区长'};
-const candidateById=new Map((candidateDatabase?.candidates||[]).map(c=>[c.id,c]));
-const directoryDistrictById=new Map((candidateDatabase?.districts||[]).map(d=>[d.id,d]));
+const candidateById=new Map(),directoryDistrictById=new Map();
 // The official roster is loaded once per page; index its fixed geography.
 const directoryRegionIndex=new Map();
-for(const d of candidateDatabase?.districts||[]){
+function indexCandidateDatabase(){
+ candidateById.clear();directoryDistrictById.clear();directoryRegionIndex.clear();directoryOrderedCache=null;
+ for(const c of candidateDatabase.candidates)candidateById.set(c.id,c);
+ for(const d of candidateDatabase.districts){
+  if(d.type==='council'&&!d.mapRegionId){const parts=d.id.split(':');d.mapRegionId=parts[1]+'-'+parts[2];d.mapLayer='council'}
+  directoryDistrictById.set(d.id,d);
+ }
+ for(const d of candidateDatabase.districts){
  if(!directoryRegionIndex.has(d.type))directoryRegionIndex.set(d.type,new Map());
  const counties=directoryRegionIndex.get(d.type);
  if(!counties.has(d.county))counties.set(d.county,new Map());
  const regions=counties.get(d.county);
  if(!regions.has(d.mapRegionId))regions.set(d.mapRegionId,d);
+ }
 }
 function directoryDistrictForRegion(type,f){return directoryRegionIndex.get(type)?.get(f.county)?.get(f.id)}
 const directorySearchIndex=new WeakMap();
@@ -26,6 +34,7 @@ function directoryCandidates(d){return d.candidateIds.map(id=>candidateById.get(
 function candidateDisplayName(c){return c.nameSimplified||c.name}
 function directoryIncumbencyLabel(c){return c.incumbent===true?'现任':c.incumbentStatus==='acting'?'代理':''}
 function orderedDistricts(){
+ if(!candidateDatabase)return [];
  if(!directoryOrderedCache){const rank=new Map(COUNTY_ORDER.map((name,i)=>[name,i]));directoryOrderedCache=[...candidateDatabase.districts].sort((a,b)=>(rank.get(a.county)??-1)-(rank.get(b.county)??-1))}
  return directoryOrderedCache.slice();
 }
@@ -72,7 +81,10 @@ function loadCandidateRoster(){const d=directoryDistrictById.get($('loadCandidat
 function downloadDirectoryCSV(){const rows=[['选举类别','县市','选区','范围','应选席次','妇保席次','妇保说明','候选人数','号次','姓名','原文姓名','性别','政党','是否现任','号次来源','资料日期']];for(const d of directoryFilteredDistricts())for(const c of directoryVisibleCandidates(d))rows.push([directoryOfficeName[d.type],d.county,d.name,d.scope,d.seats,d.womenReservedLabel,d.womenReservedNote,directoryCandidates(d).length,c.number,candidateDisplayName(c),c.officialName||c.nameOriginal,c.gender,c.party,directoryIncumbencyLabel(c),c.numberSource||'',candidateDatabase.asOf]);download(new Blob(['\uFEFF'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),'2026选区与候选人_'+($('directoryCounty').value||'全台')+'.csv')}
 function renderDirectorySources(){const root=$('directorySources');root.replaceChildren();const audit=candidateDatabase.finalRosterAudit;if(audit?.counts){const counts=Object.values(audit.counts),total=counts.reduce((n,c)=>n+c.total,0),final=counts.reduce((n,c)=>n+c.finalRoster,0),numbered=counts.reduce((n,c)=>n+c.officialNumber,0);root.append(dirText('p',`官方核验层级：${total}名候选人中，${final}名已核对正式名单或公报，${numbered}名号次有直接官方证据。`));if(audit.secondaryCrosscheck)root.append(dirText('p',`曾对照第三方名单${audit.secondaryCrosscheck.total}条登记记录。正式候选人按选委会公告核对。`));}else root.append(dirText('p','号次已填写不等于全部取得官方凭据。'));root.append(dirText('p',`资料核对日期：${candidateDatabase.asOf}。以“2026登記參選人.xlsx”和六份选委会登记汇总表为底表，统一列示候选人数，未列正式名单者已从参选名单剔除，资格更新依据保留于下方来源记录。号次逐人匹配 2026 年页面，部分来自参考站；悬停号次可查看来源，未确认者统一为“待补”。`));const incumbency=candidateDatabase.incumbencyAudit;if(incumbency){const verified=Object.values(incumbency.counts).reduce((sum,n)=>sum+n,0);const para=dirText('p',`截至 ${incumbency.checkedAt}，在同一地区、同类职务的公开任职名录中确认 ${verified} 名现任候选人，代理职务另有标记。`);const link=dirText('a','内政部地方公职人员资料 ↗');link.href=incumbency.directorySource;link.target='_blank';link.rel='noopener';para.append(link);root.append(para)}root.append(dirText('p','姓名保留原文可在悬停时查看，简体显示保护人名中的“乾”等字形。少数民族议员及立法机构民代可按平地、山地身份切换地图；同一身份的全台立法机构民代选区在不同县市视图共用同一选区数据。'));if(candidateDatabase.qualificationCoverage?.length){const coverage=document.createElement('details');coverage.append(dirText('summary','各县市资格核查进度'));const list=document.createElement('ul');for(const row of candidateDatabase.qualificationCoverage)list.append(dirText('li',row.county+'：'+row.mayorCouncilStatus+'；乡镇市区长：'+row.townshipStatus));coverage.append(list);root.append(coverage)}const pending=candidateDatabase.qualificationCoverage?.filter(x=>x.unidentifiedIneligibleCount);for(const q of pending||[])root.append(dirText('p',q.county+'资格核查记录：另有'+q.unidentifiedIneligibleCount+'名乡镇市长登记者不符资格，但公开资料尚不足以可靠确认姓名，未猜测删除。'));const ul=document.createElement('ul');for(const source of candidateDatabase.publicSources||[]){const li=document.createElement('li'),a=dirText('a',source.title);a.href=source.url;a.target='_blank';a.rel='noopener';li.append(a);ul.append(li)}root.append(ul);if(candidateDatabase.excluded?.length){const details=document.createElement('details');details.append(dirText('summary',`已排除记录（${candidateDatabase.excluded.length} 名）`));const list=document.createElement('ul');for(const e of candidateDatabase.excluded){const li=dirText('li',`${e.county} · ${e.name}：${e.status||'资格不符'}`);if(e.url){const a=dirText('a',' 查看依据');a.href=e.url;a.target='_blank';a.rel='noopener';li.append(a)}list.append(li)}details.append(list);root.append(details)}root.append(dirText('p','尚未投票，不预填得票数或得票率。目录为资料查询，填色方案与自行录入的投票数据继续独立保存在当前浏览器。'))}
 $('openElectionDirectory').onclick=()=>{if(state.county){$('directoryCounty').value=state.county;populateDirectoryDistricts()}$('electionDirectory').scrollIntoView({behavior:'smooth',block:'start'})};
-if(candidateDatabase){for(const county of COUNTY_ORDER)$('directoryCounty').add(new Option(county,county));$('directoryStatus').textContent=candidateDirectoryStatus(candidateDatabase);for(const id of ['directoryOffice','directoryCounty'])$(id).onchange=populateDirectoryDistricts;for(const id of ['directoryDistrict','directorySearch'])$(id)[id==='directorySearch'?'oninput':'onchange']=()=>{directoryPage=0;renderCandidateDirectory()};$('directoryPrev').onclick=()=>{directoryPage--;renderCandidateDirectory();$('electionDirectory').scrollIntoView({behavior:'smooth'})};$('directoryNext').onclick=()=>{directoryPage++;renderCandidateDirectory();$('electionDirectory').scrollIntoView({behavior:'smooth'})};$('downloadCandidateData').onclick=downloadDirectoryCSV;$('loadCandidateRoster').onclick=loadCandidateRoster;populateDirectoryDistricts();renderDirectorySources()}else{$('directoryStatus').textContent='选举资料未能载入，请刷新重试。'}
+function initializeCandidateDirectory(){
+ if(!candidateDatabase||directoryInitialized)return;
+ indexCandidateDatabase();directoryInitialized=true;
+ for(const county of COUNTY_ORDER)$('directoryCounty').add(new Option(county,county));$('directoryStatus').textContent=candidateDirectoryStatus(candidateDatabase);for(const id of ['directoryOffice','directoryCounty'])$(id).onchange=populateDirectoryDistricts;for(const id of ['directoryDistrict','directorySearch'])$(id)[id==='directorySearch'?'oninput':'onchange']=()=>{directoryPage=0;renderCandidateDirectory()};$('directoryPrev').onclick=()=>{directoryPage--;renderCandidateDirectory();$('electionDirectory').scrollIntoView({behavior:'smooth'})};$('directoryNext').onclick=()=>{directoryPage++;renderCandidateDirectory();$('electionDirectory').scrollIntoView({behavior:'smooth'})};$('downloadCandidateData').onclick=downloadDirectoryCSV;$('loadCandidateRoster').onclick=loadCandidateRoster;populateDirectoryDistricts();renderDirectorySources();
 
 // Keep source evidence in the collapsed directory notes; no obsolete filter or download controls.
 if(candidateDatabase?.ballotNumberAudit){
@@ -87,3 +99,24 @@ if(candidateDatabase?.ballotNumberAudit){
 if(candidateDatabase?.ballotNumberAudit?.nameDiscrepancies){const details=document.createElement('details');details.append(dirText('summary','两处姓名用字差异及号次处理'));for(const row of candidateDatabase.ballotNumberAudit.nameDiscrepancies)details.append(dirText('p',row.county+' · '+row.district+'：登记“'+row.registrationName+'”，抽签表“'+row.drawName+'”（'+row.drawNumber+'号）。'+row.status));$('directorySources').prepend(details)}
 
 if(candidateDatabase?.ballotNumberAudit?.sourceConflicts?.length){const details=document.createElement('details');details.append(dirText('summary','维基与官方号次不一致的6名候选人'));for(const row of candidateDatabase.ballotNumberAudit.sourceConflicts)details.append(dirText('p',row.county+' · '+row.district+' · '+row.name+'：维基'+row.wiki+'号，官方'+row.officialNumber+'号；采用官方号次。'));$('directorySources').prepend(details)}
+
+}
+function ensureCandidateDatabase(){
+ if(candidateDatabase&&directoryInitialized)return Promise.resolve(candidateDatabase);
+ if(!candidateDataPending){
+  candidateDataPending=(async()=>{
+   if(!window.ELECTION_2026_DATA)await new Promise((resolve,reject)=>{
+    const script=document.createElement('script');script.src=document.getElementById('candidateDataAsset')?.dataset.src||'assets/election-2026.js';
+    script.async=true;script.onload=resolve;script.onerror=()=>{script.remove();reject(Error('2026候选人资料未能载入，请重试'))};document.head.append(script);
+   });
+   const value=window.ELECTION_2026_DATA;
+   if(!value||!Array.isArray(value.districts)||!Array.isArray(value.candidates)||!value.districts.length||!value.candidates.length)throw Error('2026候选人资料不完整');
+   candidateDatabase=value;initializeCandidateDirectory();
+   if(typeof ensurePredictionParties==='function')ensurePredictionParties();
+   return candidateDatabase;
+  })().catch(error=>{candidateDataPending=null;throw error});
+ }
+ return candidateDataPending;
+}
+if(candidateDatabase)initializeCandidateDirectory();
+else $('directoryStatus').textContent='打开候选人查询时载入资料。';

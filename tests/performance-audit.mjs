@@ -42,6 +42,8 @@ try{
     await page.goto(base,{waitUntil:'domcontentloaded'});
     await page.locator('#regions path[data-region]').first().waitFor({timeout:60000});
    });
+   metrics.candidateDataAtFirstMap=await page.evaluate(()=>performance.getEntriesByType('resource').some(r=>new URL(r.name).pathname.endsWith('/assets/election-2026.js')));
+   if(metrics.candidateDataAtFirstMap)throw Error('free canvas downloaded the prediction roster before it was requested');
    metrics.resourcesAtFirstMap=await page.evaluate(()=>performance.getEntriesByType('resource').map(r=>({path:new URL(r.name).pathname,transferBytes:r.transferSize,durationMs:Math.round(r.duration)})).filter(r=>r.path.includes('/assets/')||r.path.endsWith('.js')));
    metrics.ms.denseTownMap=await measured(page,async()=>{
     await page.locator('#categoryFuture').click();
@@ -57,6 +59,8 @@ try{
     await page.waitForFunction(previous=>document.querySelector('#map').getAttribute('viewBox')!==previous,original);
    });
    await page.locator('#fit').click();
+   metrics.ms.firstPrediction=await measured(page,async()=>{await page.evaluate(()=>enterPrediction('mayor'));await page.waitForFunction(()=>window.ELECTION_2026_DATA&&state.workspaceMode==='prediction'&&document.querySelector('#predictionRegion')?.options.length>0,{},{timeout:60000})});
+   await page.evaluate(()=>$('workspaceFree').click());
    metrics.ms.firstHistory=await measured(page,async()=>{
     await page.locator('#categoryHistory').click();
     await waitHistory(page,2022);

@@ -211,7 +211,7 @@ function setBrush(id){state.selected=id;erase=false;renderPalette();renderLegend
 function updateBrush(){if(freeNationwideDistrictMap()){$('brushName').textContent='全台'+(state.level==='council'?'议员':'区域民代')+'选区 · 点击进入县市后填色';return}if(state.fillMode==='prediction'){$('brushName').textContent='2026 用户预测 · 点击选区选择预测当选者';return}if(state.fillMode==='gradient'){$('brushName').textContent=erase?'橡皮擦 · 点击区域清除投票数据':'点击区域，录入或编辑投票数据';$('eraser').classList.toggle('active',erase);$('eraser').setAttribute('aria-pressed',erase);return;}const p=paletteById(state.selected);$('brushName').textContent=erase?'橡皮擦 · 点击区域恢复未填色':`${p?.name||'画笔'} · 点击区域填色`;$('eraser').classList.toggle('active',erase);$('eraser').setAttribute('aria-pressed',erase)}
 function renderPalette(){standardIndependentColors(state.palette);const root=$('palette');root.replaceChildren();const c=counts();state.palette.forEach((p,index)=>{const row=document.createElement('div');row.dataset.party=p.id;row.className='palette-row'+(!erase&&state.selected===p.id?' selected':'');const sw=document.createElement('button');sw.className='swatch';sw.style.background=p.color;sw.setAttribute('aria-label',`选择${p.name}画笔`);sw.setAttribute('aria-pressed',!erase&&state.selected===p.id);sw.onclick=()=>setBrush(p.id);const input=document.createElement('input');input.className='palette-name';input.value=mainlandTerms(p.name);input.maxLength=40;input.setAttribute('aria-label',`修改${p.name}图例名称`);input.onfocus=()=>{input.dataset.before=input.value;delete input.dataset.history};input.oninput=()=>{if(!input.dataset.history){pushHistory();input.dataset.history='1'}p.name=simplify(input.value)||'未命名';if(isIndependentParty(p.name)){p.color='#000000';sw.style.background=p.color;color.value=p.color;color.disabled=true;recolor()}else color.disabled=false;renderLegend();updateBrush();persist()};input.onchange=()=>{const name=simplify(input.value.trim())||'未命名';if(p.name!==name){pushHistory();p.name=name;persist();renderLegend();renderList();updateBrush()}};const count=document.createElement('span');count.className='palette-count';count.textContent=c[p.id]||'0';const edit=document.createElement('label');edit.className='color-edit';edit.title='修改颜色';const color=document.createElement('input');color.type='color';color.value=p.color;color.disabled=isIndependentParty(p.name);if(color.disabled)edit.title='无党籍统一使用 #000000';color.setAttribute('aria-label',`修改${p.name}颜色`);color.onchange=()=>{if(isIndependentParty(p.name)){p.color='#000000';color.value=p.color;return}if(p.color!==color.value){pushHistory();p.color=color.value;recolor();renderPalette();renderLegend();renderList();persist()}};edit.append(color);const del=document.createElement('button');del.className='remove-color';del.textContent='×';del.title='删除类别（可撤销）';del.setAttribute('aria-label',`删除${p.name}类别`);del.onclick=()=>{if(LEVELS.some(level=>Object.values(state.elections[level]).some(r=>r.rows.some(row=>row.partyId===p.id)))||(typeof predictionPaletteInUse==='function'&&predictionPaletteInUse(p)))return toast('此类别已用于投票数据，可在图例编辑中隐藏；删除前请先修改关联数据');if(state.palette.length===1)return toast('至少保留一个颜色类别');pushHistory();state.palette=state.palette.filter(x=>x.id!==p.id);for(const level of LEVELS)for(const k in state.fills[level])if(state.fills[level][k]===p.id)delete state.fills[level][k];if(state.selected===p.id)state.selected=state.palette[0].id;renderPalette();recolor();renderLegend();renderList();updateProgress();updateBrush();persist()};const logo=logoFor(p);if(logo){const img=document.createElement('img');img.className='party-logo';img.src=logo;img.alt=p.name+'党徽';row.append(img)}row.append(sw,input,count,edit);const order=document.createElement('div');order.className='party-order';for(const [direction,label]of [[-1,'上移'],[1,'下移']]){const b=document.createElement('button');b.className='move-party';b.type='button';b.textContent=direction<0?'↑':'↓';b.dataset.direction=direction;b.title=label+p.name;b.setAttribute('aria-label',label+'画笔：'+p.name);b.disabled=index+direction<0||index+direction>=state.palette.length;b.onclick=()=>moveParty(p.id,direction);order.append(b)}row.append(order,del);root.append(row)});updateBrush()}
 let legendLayoutKey='';
-function renderLegend(){const spec=sceneSpec();drawLegend($('legend'),spec,true);positionMapNumberTable();const reserve=legendBox(spec),key=[spec.width,spec.height,reserve.height,state.county,state.level,state.legend.show].join('/');if(data&&view&&key!==legendLayoutKey){legendLayoutKey=key;if(!identityPanelsActive()){const t=geometryLayout(currentItems(),state.labels);$('regions').setAttribute('transform',transformOf(t));$('borders').setAttribute('transform',transformOf(t));$('districtBorders').setAttribute('transform',transformOf(t));$('townBorders').setAttribute('transform',transformOf(t));refreshMapView();renderMapFurniture()}}}
+function renderLegend(layoutAlreadyFresh=false){const spec=sceneSpec();drawLegend($('legend'),spec,true);positionMapNumberTable();const reserve=legendBox(spec),key=[spec.width,spec.height,reserve.height,state.county,state.level,state.legend.show].join('/');if(data&&view&&key!==legendLayoutKey){legendLayoutKey=key;if(!layoutAlreadyFresh&&!identityPanelsActive()){const t=geometryLayout(currentItems(),state.labels);$('regions').setAttribute('transform',transformOf(t));$('borders').setAttribute('transform',transformOf(t));$('districtBorders').setAttribute('transform',transformOf(t));$('townBorders').setAttribute('transform',transformOf(t));refreshMapView();renderMapFurniture()}}}
 
 function updateProgress(){syncCountyChoices();const items=currentItems();$('scopeTitle').textContent=(state.level==='villages'&&state.villageTown?(data.towns.find(f=>f.id===state.villageTown)?.name||''):state.county||'全台')+levelLabel(state.level)+(state.fillMode==='prediction'?' · 用户预测':'');if(state.workspaceMode==='free'&&state.level==='counties')$('scopeTitle').textContent='县市地图 · '+(state.county||'全部地区');if(state.fillMode==='prediction')$('scopeTitle').textContent=(state.county||'全台')+' · 2026 '+({mayor:'县市长',council:'议员',township:'乡镇市区长'})[state.predictionOffice]+'预测';$('progress').textContent='';$('regionCount').textContent=items.length;$('islandNote').textContent='离岛采用移位示意，非实际相对位置';syncElectionControls()}
 function renderList(){const root=$('regionList');root.replaceChildren();const q=simplify($('search').value.trim()),items=currentItems().filter(f=>(f.county+(f.town||'')+f.name).includes(q));if(!items.length){root.innerHTML='<p class="empty-search">没有找到匹配的区域</p>';return}items.slice(0,300).forEach(f=>{const b=document.createElement('button');b.className='region-item';const dot=document.createElement('span');dot.className='region-dot';dot.style.background=fillColor(f);const t=document.createElement('span');t.textContent=f.name;const sub=document.createElement('small');sub.textContent=state.level!=='counties'?f.county+(f.town?' · '+f.town:''):'';b.append(dot,t,sub);b.title=state.workspaceMode==='history'?`查看${f.name}的2022年结果`:`点击为${f.county}${f.name}填色`;b.onclick=()=>paint(f);root.append(b)});if(items.length>300){const more=document.createElement('p');more.className='data-help';more.textContent='显示前 300 个结果，请筛选县市、乡镇或输入名称查找。';root.append(more)}}
@@ -2001,7 +2001,13 @@ function syncBoundaryTree(live,next){
  }
  for(let i=fresh.length;i<existing.length;i++)existing[i].remove();
 }
+let predictionDataRenderPending=null;
 function render(){
+ if(data&&state.workspaceMode==='prediction'&&typeof ensureCandidateDatabase==='function'&&!candidateDatabase){
+  $('progress').textContent='正在载入2026候选人资料…';
+  if(!predictionDataRenderPending)predictionDataRenderPending=ensureCandidateDatabase().then(()=>{predictionDataRenderPending=null;if(state.workspaceMode==='prediction'){syncInputs();render()}}).catch(error=>{predictionDataRenderPending=null;showMapLoadError(error,'渲染')});
+  return;
+ }
  syncCouncilExportScopeVisibility();
  if(!data)return;$('tooltip').hidden=true;resetSeatTiePatterns();ensureMapDetails();syncMapLayerStatus();$('canvas').classList.toggle('nationwide-mode',isNationwide());$('canvas').classList.toggle('county-mode',state.level==='counties'||mayorTownBoundaryOverlay());
  $('canvas').classList.toggle('council-overview-mode',councilCountyOverview());
@@ -2034,7 +2040,7 @@ function render(){
    regionGroup.append(regions);districtGroup.append(districts);borderGroup.append(counties);
   }
  }else{
-  const transform=transformOf(geometryLayout(currentItems(),state.labels));
+  const transform=transformOf(geometryLayout(items,state.labels));
   for(const group of [regionGroup,borderGroup,districtGroup,townGroup])group.setAttribute('transform',transform);
   renderTownBorders(townGroup);
   // The nationwide free-paint township overview uses county fill polygons, but
@@ -2061,7 +2067,7 @@ function render(){
   if(!historicalCountySeats&&!historicalCountyMap&&state.level!=='counties'&&!mayorTownBoundaryOverlay()&&!(state.level==='villages'&&state.villageTown))appendSharedBorders(borderGroup,'counties');
  }
  syncBoundaryTree(liveBorders,borderGroup);syncBoundaryTree(liveDistricts,districtGroup);syncBoundaryTree(liveTowns,townGroup);
- refreshMapView();renderPalette();renderLegend();renderList();updateProgress();updateHistory();applyBorders();renderMapFurniture();
+ refreshMapView();renderPalette();renderLegend(true);renderList();updateProgress();updateHistory();applyBorders();renderMapFurniture();
  if(typeof renderPredictionDecorations==='function')renderPredictionDecorations();
  const paths=[...regionGroup.querySelectorAll('[data-region]')];
  const keyboardPath=paths.find(path=>path.dataset.region===mapKeyboardRegion)||paths[0];
@@ -2861,6 +2867,7 @@ async function ensureExportMapReady(){
   if(typeof History2022View!=='undefined'&&History2022View.active()&&!History2022View.routeReady(History2022View.routeSelection()))throw Error('历史资料尚未载入完成，请稍后重新导出');
  };
  if(!data)await mapPromise;
+ if(state.workspaceMode==='prediction'&&typeof ensureCandidateDatabase==='function')await ensureCandidateDatabase();
  verify();
  if(!data)throw Error('地图尚未载入完成，请稍后重试');
  if(typeof localPredictionActive==='function'&&localPredictionActive()&&state.predictionOffice==='council'){
@@ -2918,6 +2925,7 @@ function startMapLoad(){
  }):fetchMapJson('assets/map-base.json?v=20261031-split-v25','基础地图');
  mapPromise=download.then(async d=>{
   await mapScriptsReady;
+  if(typeof ensureCandidateDatabase==='function'&&(state.workspaceMode==='prediction'||Object.keys(state.predictions||{}).length||Object.keys(state.localPredictions||{}).length))await ensureCandidateDatabase();
   if(sequence!==mapLoadSequence)return d;
   try{finishMapInitialization(d)}catch(error){showMapLoadError(error,'渲染');throw error}
   return d;
@@ -3196,8 +3204,14 @@ function syncElectionControls(){
  $('gradientGroup').value=state.gradient.groupBy;$('gradientMetric').value=state.gradient.metric;$('gradientMin').value=state.gradient.min;$('gradientMax').value=state.gradient.max===null?(state.gradient.metric==='share'?100:''):state.gradient.max;$('gradientUnit').textContent=state.gradient.metric==='share'?'%':'票';
  $('mapVersionNote').textContent='';$('mapVersionNote').hidden=true;
  if(state.level==='villages')$('mapVersionNote').textContent='7,731 个村里图形 · taiwan-atlas 1.0.2 快照，非实时行政区划；放大或筛选乡镇查看名称。';syncVillageControls();$('electionScopeNote').hidden=true;
- if(!data)return;const select=$('dataRegion'),previous=select.value;select.replaceChildren();for(const f of currentItems()){const o=document.createElement('option');o.value=f.id;o.textContent=f.county+(f.name===f.county?'':' · '+(f.town||'')+f.name);select.append(o)}if(currentItems().some(f=>f.id===previous))select.value=previous;
- const usable=currentItems().filter(f=>regionResult(f).status==='winner').length;$('dataCoverage').textContent=state.fillMode==='gradient'?`当前视图 ${usable} / ${currentItems().length} 个区域有可用渐变数据`:'';
+ if(!data)return;
+ if(state.fillMode!=='gradient'){$('dataCoverage').textContent='';return}
+ const select=$('dataRegion'),previous=select.value,items=currentItems();
+ const options=items.map(f=>[String(f.id),f.county+(f.name===f.county?'':' · '+(f.town||'')+f.name)]);
+ if(select.options.length!==options.length||options.some(([id,label],i)=>select.options[i].value!==id||select.options[i].textContent!==label)){
+  select.replaceChildren(...options.map(([id,label])=>new Option(label,id)));if(options.some(([id])=>id===previous))select.value=previous;
+ }
+ const usable=items.filter(f=>regionResult(f).status==='winner').length;$('dataCoverage').textContent=`当前视图 ${usable} / ${items.length} 个区域有可用渐变数据`;
 }
 let editRegionId='',editRegionLevel='',voteDraft=[];
 function draftRecord(){
@@ -3210,6 +3224,7 @@ function previewVoteDraft(){try{const record=draftRecord(),valid=ElectionCore.va
 function renderVoteRows(){const body=$('voteRows');body.replaceChildren();voteDraft.forEach((r,i)=>{const tr=document.createElement('tr');for(const key of ['name','partyId','votes','share']){const td=document.createElement('td'),input=key==='partyId'?document.createElement('select'):document.createElement('input');if(key==='partyId'){for(const p of state.palette){const o=document.createElement('option');o.value=p.id;o.textContent=p.name;input.append(o)}}else{input.type=['votes','share'].includes(key)?'number':'text';if(key==='name')input.maxLength=80;if(['votes','share'].includes(key)){input.min='0';input.step=key==='votes'?'1':'0.01';if(key==='share')input.max='100';input.inputMode=key==='votes'?'numeric':'decimal';input.onfocus=()=>{if(input.value==='0')input.select()}}}input.value=r[key]??(['votes','share'].includes(key)?'0':'');input.setAttribute('aria-label',`第${i+1}条${{name:'候选人',partyId:'政党',votes:'得票数',share:'得票率'}[key]}`);input.oninput=()=>{r[key]=input.value;previewVoteDraft()};td.append(input);tr.append(td)}const td=document.createElement('td'),remove=document.createElement('button');remove.type='button';remove.textContent='删除';remove.setAttribute('aria-label',`删除第${i+1}条数据`);remove.onclick=()=>{voteDraft.splice(i,1);renderVoteRows();previewVoteDraft()};td.append(remove);tr.append(td);body.append(tr)});}
 function openVoteEditor(f){
  editRegionId=f.id;editRegionLevel=state.level;$('dataRegion').value=f.id;const record=state.elections[state.level][f.id];voteDraft=clone(record?.rows||[{name:'',partyId:state.selected,votes:null,share:null}]);$('voteDialogTitle').textContent=f.county+(f.name===f.county?'':' · '+(f.town||'')+f.name);$('voteError').textContent='';renderVoteRows();previewVoteDraft();if(typeof syncCandidateRosterButton==='function')syncCandidateRosterButton(f);$('voteDialog').showModal();
+ if(typeof ensureCandidateDatabase==='function'&&!candidateDatabase)ensureCandidateDatabase().then(()=>{if($('voteDialog').open&&editRegionId===f.id)syncCandidateRosterButton(f)}).catch(error=>console.warn(error.message));
 }
 function afterElectionEdit(){recolor();renderPalette();renderLegend();renderList();updateProgress();updateBrush();persist()}
 $('editVoteData').onclick=()=>{const f=currentItems().find(f=>f.id===$('dataRegion').value)||currentItems()[0];if(f)openVoteEditor(f)};
