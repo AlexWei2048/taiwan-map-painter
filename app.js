@@ -280,7 +280,7 @@ const isNationwide=()=>!state.county&&!mayorTownBoundaryOverlay()&&['towns','cou
 function councilVisibleIdentity(){return exportPanelFilter||(state.level==='council'&&state.workspaceMode==='prediction'&&state.fillMode==='prediction'?state.councilViewScope:'all')}
 function panelIdentities(){if(historicalCombinedMap())return History2022View.combinedIdentities().filter(id=>!exportPanelFilter||exportPanelFilter===id);if(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.kind()==='council')return [...ELECTORATE_ORDER,'indigenous'].filter(id=>(!exportPanelFilter||exportPanelFilter===id)&&currentItems().some(f=>featureElectorate(f)===id));const order=legislativeFourPanelsActive()?LEGISLATIVE_FREE_ORDER:ELECTORATE_ORDER,selected=state.level==='council'?councilVisibleIdentity():'all';return selected&&selected!=='all'?[selected]:order}
 function furnitureFooterHeight(){return Math.max(126,state.legend.show?legendMetrics(legendReserveEntries()).height+48:0)}
-function sceneSpec(){if(freeNationwideDistrictMap())return{width:1400,height:1700+furnitureFooterHeight(),pad:140,font:15};if(historicalCombinedMap()){const n=panelIdentities().length,base=state.county?{width:n===4?2000:1600,height:n===4?1630:1450,pad:80,font:26}:{width:3200,height:2650,pad:110,font:30};return{...base,height:base.height+furnitureFooterHeight()}}const panels=identityPanelsActive()?panelIdentities().length:0,base=panels===1?(state.county?{width:1200,height:900,pad:140,font:15}:{width:1800,height:2400,pad:250,font:10}):panels===4?(state.county?{width:2800,height:1500,pad:130,font:26}:{width:3200,height:2300,pad:180,font:28}):identityPanelsActive()?(state.county?{width:2400,height:1050,pad:120,font:26}:{width:3000,height:2100,pad:180,font:28}):isNationwide()?{width:1800,height:2400,pad:250,font:10}:{width:1200,height:900,pad:140,font:15};const n=data&&state.level==='villages'?currentItems().length:0;const townCount=directTownNameLabels()&&data?.towns?data.towns.reduce((count,f)=>count+(f.county===state.county),0):0;const calloutRoom=townCount>=35?180:townCount>=27?125:directTownNameLabels()?60:0;const mapHeight=Math.max(base.height+calloutRoom,n&&n<=120?n*8+220:0);return{...base,height:mapHeight+furnitureFooterHeight()}}
+function sceneSpec(){if(freeNationwideDistrictMap())return{width:1400,height:1700+furnitureFooterHeight(),pad:140,font:15};if(historicalCombinedMap()){const n=panelIdentities().length,base=state.county?{width:n===4?2000:1600,height:n===4?1630:1450,pad:80,font:32}:{width:3200,height:2650,pad:110,font:40};return{...base,height:base.height+furnitureFooterHeight()}}const panels=identityPanelsActive()?panelIdentities().length:0,base=panels===1?(state.county?{width:1200,height:900,pad:140,font:15}:{width:1800,height:2400,pad:250,font:10}):panels===4?(state.county?{width:2800,height:1500,pad:130,font:26}:{width:3200,height:2300,pad:180,font:28}):identityPanelsActive()?(state.county?{width:2400,height:1050,pad:120,font:26}:{width:3000,height:2100,pad:180,font:28}):isNationwide()?{width:1800,height:2400,pad:250,font:10}:{width:1200,height:900,pad:140,font:15};const n=data&&state.level==='villages'?currentItems().length:0;const townCount=directTownNameLabels()&&data?.towns?data.towns.reduce((count,f)=>count+(f.county===state.county),0):0;const calloutRoom=townCount>=35?180:townCount>=27?125:directTownNameLabels()?60:0;const mapHeight=Math.max(base.height+calloutRoom,n&&n<=120?n*8+220:0);return{...base,height:mapHeight+furnitureFooterHeight()}}
 function mapKeyRailWidth(spec){
  // The free nationwide map keeps its legend in the footer and its index below.
  if(typeof freeNationwideDistrictMap==='function'&&freeNationwideDistrictMap())return 160;
@@ -344,7 +344,7 @@ function identityPanelBounds(){
 function identityPanelLayouts(){
  if(!identityPanelsActive()||!data)return[];
  if(historicalCombinedMap()){
-  const ids=panelIdentities(),spec=sceneSpec(),a=contentArea(spec),gap=32,head=60;
+  const ids=panelIdentities(),spec=sceneSpec(),a=contentArea(spec),gap=32,head=76;
   const left=a.left,right=a.right,top=a.top,bottom=a.bottom,split=ids.length>1&&ids[0]==='regional',cut=split?left+(right-left)*.64:right;
   const smallCount=ids.length-1,smallHeight=split?(bottom-top-(smallCount-1)*gap)/smallCount:0;
   const b=identityPanelBounds();for(const q of activeInsetDefinitions()){b[0]=Math.min(b[0],q.box[0]);b[1]=Math.min(b[1],q.box[1]);b[2]=Math.max(b[2],q.box[2]);b[3]=Math.max(b[3],q.box[3])}
@@ -914,7 +914,7 @@ function countyInsideName(f,t,name,font,used,area,reserve){
  const center=f.center||f.labelAnchor||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2];
  const cx=center[0]*t.scale+t.tx,cy=center[1]*t.scale+t.ty;
  const samples=[-.5,-.375,-.25,-.125,0,.125,.25,.375,.5];
- for(const ratio of [1]){
+ for(const ratio of [1,.85,.72]){
   const size=font*ratio,width=Array.from(name).length*size*1.1+12,height=size*1.7+8;
   let best=null;
   const consider=p=>{
@@ -998,7 +998,7 @@ function countyMayorLabelLayout(items,t,font,area,reserve){
   else regular.push(f);
  }
  for(const f of offshore){
-  const name=shownLabel(f),pos=countyIslandName(f,t,name,font);
+  const name=shownLabel(f),pos=[1,.85,.72].map(r=>countyIslandName(f,t,name,font*r)).find(Boolean);
   if(pos&&!used.some(r=>leaderOverlap(r,pos.rect))&&!(reserve&&leaderOverlap(pos.rect,[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]))){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false})}
   else missing.push(f);
  }
@@ -1011,7 +1011,8 @@ function countyMayorLabelLayout(items,t,font,area,reserve){
  const order=historicalLegislativeNationalRegional()?['台北市','基隆市','新竹市','嘉义市']:['基隆市','台北市','新竹市','嘉义市'];
  cities.sort((a,b)=>order.indexOf(a.name)-order.indexOf(b.name));
  for(const f of [...cities,...missing]){
-  const name=shownLabel(f),pos=countyCityCallout(f,t,name,font,used,area,reserve,items,leaders);
+  const name=shownLabel(f);let pos=null;
+  for(const ratio of [1,.85,.72]){pos=countyCityCallout(f,t,name,font*ratio,used,area,reserve,items,leaders);if(pos)break}
   if(pos){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false});leaders.push(pos.leaderPoints)}
  }
  return labels;
@@ -1503,9 +1504,11 @@ function overviewCountyLabelFeatures(items){
 function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=false,omitLeaderLines=false){
  const overview=state.level==='towns'&&!state.county&&!(typeof mayorTownBoundaryOverlay==='function'&&mayorTownBoundaryOverlay());
  const rendered=overview?overviewCountyLabelFeatures(items):items;
- if(typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof councilCountyOverview==='function'&&councilCountyOverview())font=19;
- if(overview){font=19;interactive=interactive&&(typeof History2022View!=='undefined'&&History2022View.overview()||typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof townshipCountyOverview==='function'&&townshipCountyOverview())}
+ if((typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof councilCountyOverview==='function'&&councilCountyOverview())&&!historicalCombinedMap())font=Math.max(font,25);
+ if(overview){font=Math.max(font,historicalCombinedMap()?40:25);interactive=interactive&&(typeof History2022View!=='undefined'&&History2022View.overview()||typeof freeCountyOverview==='function'&&freeCountyOverview()||typeof townshipCountyOverview==='function'&&townshipCountyOverview())}
  const zoomRatio=interactive&&view&&items.some(f=>districtMapNumber(f))?Math.min(1,view.w/sceneSpec().width):1;
+ if(countyNamesOnly)font=Math.max(font,historicalCombinedMap()?40:25);
+ else if(!historicalCombinedMap()&&state.level!=='villages')font=Math.max(font*1.18,isNationwide()?13:18);
  font*=zoomRatio;
  group.replaceChildren();
  // Paint EVERY leader behind all labels, using identical county/town
@@ -1540,9 +1543,9 @@ function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=fals
   }
   const label=svgEl('text',{x:q.x,y:q.y,'font-size':q.font,'data-label':q.f.id,
    'data-placement':q.leaderAnchor?'outside':q.districtNumber?'district-number':q.island?(q.insetBottom?'inset-bottom':q.islandTownBottom?'island-town-bottom':'below-island'):'inside','data-callout-lane':q.calloutLane||'','text-anchor':'middle','dominant-baseline':'middle',
-   'font-weight':q.numeric||q.districtNumber?700:500,fill:'#2c493b',stroke:'#ffffffed',
+   'font-weight':q.numeric||q.districtNumber?700:650,fill:'#203d30',stroke:'#fff',
    'stroke-width':q.numeric?3:2.4,'paint-order':'stroke','stroke-linejoin':'round'});
-  label.style.strokeWidth=(q.numeric?2.6:2.4)*zoomRatio;
+  label.style.strokeWidth=Math.max(q.numeric?2.6:2.4,q.font*.14);
   // CSS resets SVG text-anchor; enforce the measured centre for this overview.
   label.style.textAnchor='middle';
   // Callout labels retain the same typography as the labels placed inside districts.
@@ -1597,7 +1600,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
      w=Array.from(el.textContent||'').length*font*1.04+12,h=font*1.7+8;
     return[x-w/2,y-h/2,x+w/2,y+h/2];
    });
-   const labelScale=typeof freeNationwideDistrictMap==='function'&&freeNationwideDistrictMap()?1.15:1;
+   const labelScale=typeof freeNationwideDistrictMap==='function'&&freeNationwideDistrictMap()?1.35:1.2;
    const routes=[...group.querySelectorAll('[data-leader-points]')].map(el=>JSON.parse(el.getAttribute('data-leader-points'))),area=transform.area||contentArea(sceneSpec()),
     reserve=state.legend.show?legendBox(sceneSpec()):null,
     layer=group.querySelector('[data-map-leader-layer]')||group;
@@ -1687,7 +1690,7 @@ function completeCountyLabelsWithLeaders(group,names,transform,interactive){
     const label=svgEl('text',{x:pos.x,y:pos.y,'font-size':pos.font,'font-weight':600,
      'text-anchor':'middle','dominant-baseline':'middle','data-label':countyFeature.id,
      'data-history-county-name':labelName,'data-placement':pos.leaderAnchor?'outside':pos.insetBottom?'inset-bottom':'inside',
-     fill:'#294c39',stroke:'#fff','stroke-width':2.6,'paint-order':'stroke'});
+     fill:'#294c39',stroke:'#fff','stroke-width':Math.max(2.6,pos.font*.14),'paint-order':'stroke'});
     label.textContent=labelName;
     if(interactive){label.style.cursor='pointer';label.style.pointerEvents='auto';label.setAttribute('tabindex','0');
      label.onclick=()=>{const select=document.getElementById('historyCounty');
@@ -1762,7 +1765,7 @@ function insetDefinitions(){return[
  ]}
 function activeInsetDefinitions(){if(offshoreTownMap()||state.county==='金门县')return[];const town=state.level==='villages'&&state.villageTown?data.towns.find(f=>f.id===state.villageTown):null,county=state.county||town?.county||'';return insetDefinitions().filter(q=>{if(town?.name==='乌坵乡')return q.town==='乌坵乡';if(town&&q.town==='乌坵乡')return false;return !county||q.county===county||data.towns.some(f=>f.name===q.town&&f.county===county)})}
 function appendInsetFrames(group,t,spec,prefix=''){for(const q of activeInsetDefinitions()){const b=q.box,g=svgEl('g',{'data-inset':prefix+q.name});const p=q.d?svgEl('path',{d:q.d,transform:transformOf(t),fill:'none',stroke:'#a3b5a8','stroke-width':.75,'vector-effect':'non-scaling-stroke'}):svgEl('rect',{x:b[0]*t.scale+t.tx,y:b[1]*t.scale+t.ty,width:(b[2]-b[0])*t.scale,height:(b[3]-b[1])*t.scale,rx:3,fill:'none',stroke:'#a3b5a8','stroke-width':.75,'vector-effect':'non-scaling-stroke'});g.append(p);group.append(g)}}
-function drawInsetFrames(group,t,spec){group.replaceChildren();if(identityPanelsActive()){for(const panel of identityPanelLayouts()){const {area}=panel;group.append(svgEl('rect',{x:area.left,y:area.top-52,width:area.right-area.left,height:area.bottom-area.top+52,rx:16,fill:'#fbfdfb',stroke:'#d7e2d9','stroke-width':1.4}));const title=svgEl('text',{x:(area.left+area.right)/2,y:area.top-18,'text-anchor':'middle','font-size':30,'font-weight':600,fill:'#294a3a'});title.textContent=panel.label;group.append(title);const note=svgEl('text',{x:(area.left+area.right)/2,y:area.top+13,'text-anchor':'middle','font-size':16,fill:'#74877a'});note.textContent=panel.items.length?panel.items.length+(panel.mapLevel==='county'?' 个县市':panel.townLevel?' 个乡镇市区':' 个选区'):mapLoadState[state.level==='council'?'议员选区':'立法机构民代选区']==='loading'?'正在载入地图…':'当前范围没有此类选区';group.append(note);appendInsetFrames(group,panel.t,spec,panel.identity+'-')}return}appendInsetFrames(group,t,spec)}
+function drawInsetFrames(group,t,spec){group.replaceChildren();if(identityPanelsActive()){for(const panel of identityPanelLayouts()){const {area}=panel;group.append(svgEl('rect',{x:area.left,y:area.top-64,width:area.right-area.left,height:area.bottom-area.top+64,rx:16,fill:'#fbfdfb',stroke:'#d7e2d9','stroke-width':1.4}));const title=svgEl('text',{x:(area.left+area.right)/2,y:area.top-24,'text-anchor':'middle','font-size':historicalCombinedMap()?40:34,'font-weight':700,fill:'#294a3a'});title.textContent=panel.label;group.append(title);const note=svgEl('text',{x:(area.left+area.right)/2,y:area.top+14,'text-anchor':'middle','font-size':historicalCombinedMap()?24:20,fill:'#52675a'});note.textContent=panel.items.length?panel.items.length+(panel.mapLevel==='county'?' 个县市':panel.townLevel?' 个乡镇市区':' 个选区'):mapLoadState[state.level==='council'?'议员选区':'立法机构民代选区']==='loading'?'正在载入地图…':'当前范围没有此类选区';group.append(note);appendInsetFrames(group,panel.t,spec,panel.identity+'-')}return}appendInsetFrames(group,t,spec)}
 function drawMapFurniture(group,t,spec){group.replaceChildren();const wide=isNationwide(),area=contentArea(spec),footerTop=spec.height-furnitureFooterHeight(),unit=wide?1.3:1,nx=spec.width-mapKeyRailWidth(spec)-30,ny=historicalCombinedMap()?45:wide?125:110,okNorth=decorationClear([nx-20,ny-12,nx+20,ny+57]),cx=okNorth?nx:spec.width-mapKeyRailWidth(spec)-25,cy=okNorth?ny:85;
  const north=svgEl('g',{'data-decoration':'north-arrow',transform:`translate(${cx},${cy}) scale(${unit})`});north.append(svgEl('path',{d:'M0,8L-10,42L0,34L10,42Z',fill:'#365d49'}));north.append(svgEl('path',{d:'M0,8L0,34L10,42Z',fill:'#fff',stroke:'#365d49','stroke-width':.8}));const n=svgEl('text',{x:0,y:0,'font-size':13,'font-weight':600,'text-anchor':'middle',fill:'#365d49'});n.textContent='N';north.append(n);group.append(north);
  const pixelsPerKm=t.scale*10000/6371.0088,target=Math.min(wide?220:140,area.right-area.left-120),km=[.01,.02,.05,.1,.2,.5,1,2,5,10,20,50,100,200].reduce((a,b)=>Math.abs(b*pixelsPerKm-target)<Math.abs(a*pixelsPerKm-target)?b:a),length=km*pixelsPerKm,sx=area.left+70,sy=footerTop-8,okScale=decorationClear([sx-15,sy-30,sx+length+72,sy+32]),x=okScale?sx:area.left+20,y=okScale?sy:footerTop+15,font=wide?15:10,bar=svgEl('g',{'data-decoration':'scale-bar','data-distance-km':km,'data-length':length});
