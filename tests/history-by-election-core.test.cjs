@@ -667,3 +667,14 @@ test('derived valid ballots preserve unknown totals and reject altered evidence'
  for(const c of rows){assert.deepEqual(c.partial_turnout,rebuilt[c.id].partial_turnout);assert.equal(c.partial_turnout.valid,c.candidates.reduce((sum,r)=>sum+r.votes,0));assert.equal(c.partial_turnout.ballots,null);assert.equal(c.partial_turnout.invalid,null);
  for(const mutate of [p=>p.valid++,p=>p.ballots=p.valid,p=>p.validSource.values[0]++,p=>p.validSource.source='https://example.com/']){const bad=structuredClone(manifest);mutate(bad.contests.find(r=>r.id===c.id).partial_turnout);assert.ok(core.validate(bad).some(e=>e.startsWith(c.id+':')));}}
  });
+
+// Derived valid votes may be known independently of electorate and turnout rate.
+test('historical derived-only turnout accepts explicit unknown electorate and rate, rejects false totals',()=>{
+ for(const id of ["by:legislative:1998-01-24:基隆市:all","by:legislative:1998-01-24:新竹县:all","by:legislative:1997-11-29:嘉义市:all"]){
+  const c=manifest.contests.find(x=>x.id===id),p=c.partial_turnout;
+  assert.equal(p.electorate,null);assert.equal(p.reportedTurnoutPercent,null);
+  assert.equal(p.valid,c.candidates.reduce((sum,r)=>sum+r.votes,0));
+  assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);
+  for(const changed of [{...p,valid:p.valid+1},{...p,reportedTurnoutPercent:101},{...p,electorate:1},{...p,validSource:{...p.validSource,scope:'wrong'}},{...p,ballots:p.valid}])assert.ok(core.validate({...manifest,contests:[{...c,partial_turnout:changed}]}).length);
+ }
+});
