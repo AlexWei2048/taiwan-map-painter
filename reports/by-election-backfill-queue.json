@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 89,
+  "taskCount": 91,
   "affectedContests": 62,
   "byOffice": {
-    "township": 32,
+    "township": 34,
     "council": 28,
     "legislative": 14,
     "mayor": 15
@@ -28,7 +28,7 @@
     "2003": 6,
     "2004": 5,
     "2006": 5,
-    "2007": 14,
+    "2007": 16,
     "2008": 7,
     "2011": 5,
     "2016": 1,
@@ -37,19 +37,19 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 36,
+    "tickets": 35,
     "primary-source": 12,
-    "turnout": 9,
+    "turnout": 10,
     "town": 17,
-    "gender": 5,
-    "party": 7,
+    "gender": 6,
+    "party": 8,
     "number": 3
   },
   "byPriority": {
-    "1": 36,
-    "2": 21,
+    "1": 35,
+    "2": 22,
     "3": 17,
-    "4": 15
+    "4": 17
   },
   "catalog": {
     "universe": "unknown",
@@ -96,7 +96,7 @@
   "total": {
     "known": 160,
     "tickets": {
-      "checked": 124,
+      "checked": 125,
       "expected": 160
     },
     "turnout": {
@@ -109,30 +109,30 @@
     },
     "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 24,
-      "candidates": 75,
-      "knownWinners": 34,
+      "contests": 23,
+      "candidates": 74,
+      "knownWinners": 33,
       "completeRosters": 8
     },
     "partialTurnoutContests": 4,
     "townRecords": 248,
     "number": {
-      "checked": 404,
-      "expected": 411
+      "checked": 407,
+      "expected": 414
     },
     "gender": {
-      "checked": 406,
-      "expected": 411
+      "checked": 407,
+      "expected": 414
     },
     "incumbent": {
-      "checked": 411,
-      "expected": 411
+      "checked": 414,
+      "expected": 414
     },
     "party": {
       "checked": 394,
-      "expected": 411
+      "expected": 414
     },
-    "pendingTasks": 89
+    "pendingTasks": 91
   },
   "offices": {
     "legislative": {
@@ -261,7 +261,7 @@
     "township": {
       "known": 81,
       "tickets": {
-        "checked": 67,
+        "checked": 68,
         "expected": 81
       },
       "turnout": {
@@ -274,30 +274,30 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 14,
-        "candidates": 21,
-        "knownWinners": 13,
+        "contests": 13,
+        "candidates": 20,
+        "knownWinners": 12,
         "completeRosters": 2
       },
       "partialTurnoutContests": 2,
       "townRecords": 0,
       "number": {
-        "checked": 222,
-        "expected": 222
+        "checked": 225,
+        "expected": 225
       },
       "gender": {
-        "checked": 219,
-        "expected": 222
+        "checked": 220,
+        "expected": 225
       },
       "incumbent": {
-        "checked": 222,
-        "expected": 222
+        "checked": 225,
+        "expected": 225
       },
       "party": {
         "checked": 207,
-        "expected": 222
+        "expected": 225
       },
-      "pendingTasks": 32
+      "pendingTasks": 34
     }
   },
   "records": [
@@ -436,22 +436,6 @@
       "priority": 1,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
-      "research": null,
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
-    },
-    {
-      "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#tickets",
-      "nature": "by-election",
-      "contestId": "by:township:2007-03-31:苗栗县:苑裡鎮",
-      "year": 2007,
-      "date": "2007-03-31",
-      "office": "township",
-      "county": "苗栗县",
-      "district": "苑裡鎮",
-      "field": "tickets",
-      "priority": 1,
-      "missingCount": null,
-      "source": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7",
       "research": null,
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
@@ -1081,6 +1065,31 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
       "research": null,
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+    },
+    {
+      "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#turnout",
+      "nature": "by-election",
+      "contestId": "by:township:2007-03-31:苗栗县:苑裡鎮",
+      "year": 2007,
+      "date": "2007-03-31",
+      "office": "township",
+      "county": "苗栗县",
+      "district": "苑裡鎮",
+      "field": "turnout",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+      "research": {
+        "date": "2026-12-04",
+        "state": "pending",
+        "findings": "会议报告列53.94%，三人票和18,985；公开议事录只列选举结果清册为附件，实际未附，不反推选举人数、投票人数或无效票。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+          "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=7"
+        ],
+        "acceptance": "仍需原表。"
+      },
       "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
@@ -1714,6 +1723,38 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
+      "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#party",
+      "nature": "by-election",
+      "contestId": "by:township:2007-03-31:苗栗县:苑裡鎮",
+      "year": 2007,
+      "date": "2007-03-31",
+      "office": "township",
+      "county": "苗栗县",
+      "district": "苑裡鎮",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 3,
+      "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#gender",
+      "nature": "by-election",
+      "contestId": "by:township:2007-03-31:苗栗县:苑裡鎮",
+      "year": 2007,
+      "date": "2007-03-31",
+      "office": "township",
+      "county": "苗栗县",
+      "district": "苑裡鎮",
+      "field": "gender",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
       "taskId": "by:township:2007-03-17:台中县:霧峰鄉#party",
       "nature": "by-election",
       "contestId": "by:township:2007-03-17:台中县:霧峰鄉",
@@ -1925,6 +1966,21 @@
           "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=208"
         ],
         "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#tickets",
+      "research": {
+        "date": "2026-12-04",
+        "state": "verified",
+        "findings": "第248次会议PDF7/10两处一致：1洪木贵4200、2林月珠8727当选、3叶益男6058，轮候原清册不影响票表核验。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+          "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=7",
+          "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=3"
+        ],
+        "acceptance": "三名正式候选人、号次、票数、当选已核对；继续独立追查投票统计、性别和推荐。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }

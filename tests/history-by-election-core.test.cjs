@@ -413,3 +413,21 @@ test('Chiayi notices distinguish announcement dates from the actual by-election 
   assert.deepEqual(entry,data[id].catalog.retrospectiveNotice);
  }
 });
+
+test('Miaoli 248 official minutes close only the 2007 Yuanli candidate result gap',()=>{
+ const key='by:township:2007-03-31:苗栗县:苑裡鎮';
+ const row=manifest.contests.find(x=>x.id===key);
+ assert.deepEqual(row.candidates.map(c=>[c.number,c.name,c.votes,c.elected]),[[1,'洪木貴',4200,false],[2,'林月珠',8727,true],[3,'葉益男',6058,false]]);
+ assert.ok(row.candidates.every(c=>c.party==='政党资料缺失'));
+ assert.deepEqual(row.candidates.map(c=>c.gender),[null,'女',null]);
+ assert.equal(row.turnout,null);
+ assert.equal(row.official_return_evidence.reportedTurnoutPercent,53.94);
+ assert.equal(row.official_return_evidence.candidateVotesSum,18985);
+ assert.match(row.result_source,/e266f9c2-.+#page=10$/);
+ const summary=core.completeness(manifest);
+ assert.equal(summary.records.find(x=>x.id===key).tickets,'verified');
+ assert.deepEqual(summary.tasks.filter(t=>t.id===key).map(t=>t.field).sort(),['gender','party','turnout']);
+ const g=require('../sources/history-by-election-gazette-returns.json')[key];
+ assert.deepEqual(row.candidates,g.candidates);
+ assert.deepEqual(row.official_return_evidence,g.official_return_evidence);
+});

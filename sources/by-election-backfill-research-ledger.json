@@ -193,6 +193,27 @@
         "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=208"
       ],
       "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+    },
+    "by:township:2007-03-31:苗栗县:苑裡鎮#tickets": {
+      "date": "2026-12-04",
+      "state": "verified",
+      "findings": "第248次会议PDF7/10两处一致：1洪木贵4200、2林月珠8727当选、3叶益男6058，轮候原清册不影响票表核验。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+        "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=7",
+        "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=3"
+      ],
+      "acceptance": "三名正式候选人、号次、票数、当选已核对；继续独立追查投票统计、性别和推荐。"
+    },
+    "by:township:2007-03-31:苗栗县:苑裡鎮#turnout": {
+      "date": "2026-12-04",
+      "state": "pending",
+      "findings": "会议报告列53.94%，三人票和18,985；公开议事录只列选举结果清册为附件，实际未附，不反推选举人数、投票人数或无效票。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
+        "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=7"
+      ],
+      "acceptance": "仍需原表。"
     }
   }
 }
