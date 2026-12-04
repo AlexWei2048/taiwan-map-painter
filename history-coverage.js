@@ -142,7 +142,50 @@ function applyKaohsiungProvincial1994(snapshot,out,archive,normalize=defaultNorm
  }
  return {office,year,all:entry('全部地区',cs,true),counties:cs.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county),year),[c]))};
 }
- function earlyLocalCoverage(snapshot,office,normalize=defaultNorm){
+const taipei1989BulletinPath='sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json';
+function applyTaipei1989Bulletin(snapshot,out,b,normalize){
+ const county=out.counties.find(c=>c.county===countyKey(normalize('臺北縣'),1989)),regional=snapshot.contests.find(c=>c.county==='臺北縣'),p=b.source;
+ if(!county||!regional||b.date!=='1989-12-02'||b.county!=='臺北縣'||b.nature!=='regular'||p?.kind!=='pre-election-bulletin'||p.pdfPage!==1||p.url!=='https://web.cec.gov.tw/api/file/0664419f-e979-411d-9a39-8060e79dee2c.pdf'||!(/^[a-f0-9]{64}$/).test(p.sha256))throw Error('台北县1989公报范围错误');
+ const metric=(row,label)=>row.metrics.find(m=>m.label===label),identity=(label,complete,total)=>({group:'identity',label,complete,total});
+ const matches=(rows,records,count,mayor)=>{
+  if(rows?.length!==count||records?.length!==count)throw Error('台北县1989公报名录数量错误');
+  return rows.map((r,j)=>{
+   const ref=mayor?records.find(c=>normalize(c.name)===normalize(r.name)):records.find(c=>c.number===r.number);
+   if(!ref||r.number!==j+1||!r.name||normalize(r.name)!==normalize(ref.name)||!['男','女'].includes(r.gender)||Object.keys(r).some(k=>!['number','name','gender','partyAsPrinted','nomination'].includes(k))||
+     (r.partyAsPrinted!==null&&(typeof r.partyAsPrinted!=='string'||!r.partyAsPrinted))||(r.nomination!==null&&(r.nomination!==r.partyAsPrinted||r.nomination==='無'))||
+     (ref.gender!=null&&ref.gender!==r.gender))throw Error('台北县1989公报候选人范围错误');
+   if(mayor?(ref.number!=null&&ref.number!==r.number)||(ref.party!=null&&ref.party!==r.nomination&&!(ref.party==='無'&&r.partyAsPrinted==='無')):
+     (ref.nomination_mark==='推薦'?ref.party_as_listed:null)!==r.nomination)throw Error('台北县1989公报号次或推荐有异');
+   return {ref,r};
+  });
+ };
+ if(out.office==='mayor'){
+  const a=matches(b.mayor,regional.candidates,6,true);
+  if(new Set(a.map(x=>x.ref)).size!==a.length||a.filter(x=>x.r.nomination).length!==3||a.filter(x=>x.r.partyAsPrinted==='無').length!==3)throw Error('台北县1989县长公报名录不符');
+  for(const e of [county,out.all]){
+   metric(e,'号次').complete+=a.filter(x=>x.ref.number==null).length;
+   metric(e,'性别').complete+=a.filter(x=>x.ref.gender==null).length;
+   metric(e,'推荐政党').complete+=a.filter(x=>x.r.nomination&&x.ref.party==null).length;
+   e.metrics.push(identity('原台北县县长公报名录',a.length,a.length));
+   if(e===county){e.status='partial_verified';e.verificationStatus='partial';e.sourceState='archive_checked';e.coverageNotes=e.coverageNotes.filter(n=>n!=='完整候选人名录及官方票表待核。');}
+   e.coverageNotes.push('原台北县公报核实县长6人号次及性别，3人明确推荐，另外3人原表为「无」。已有票数未由公报核实；当选、投票统计与现任待另查。');
+   e.verificationReports.push(taipei1989BulletinPath);
+  }
+ }else if(out.office==='provincial-council'){
+  const north=snapshot.contests.find(c=>c.district==='平地山胞（北區）'&&c.county===null);
+  const a=matches(b.provincialCouncil?.regional,regional.candidates,19,false),n=matches(b.provincialCouncil?.plainsNorth,north?.candidates,2,false);
+  if(a.filter(x=>x.r.nomination).length!==15||n.filter(x=>x.r.nomination).length!==1)throw Error('台北县1989省议员公报名录不符');
+  for(const e of [county,out.all]){
+   const records=e===county?a:[...a,...n];
+   metric(e,'候选人性别').complete+=records.filter(x=>x.ref.gender==null).length;
+   e.metrics.push(identity('原台北县公报候选人名录',records.length,records.length));
+   e.coverageNotes.push(e===county?'原台北县省议员公报核实19名区域候选人性别及15条既有正式推荐。空栏与「无」分别保留；公报不核结果或县级统计。':'原台北县省议员公报核实19名区域及2名北区平地少数民族候选人性别、16条既有明确推荐；少数民族北区不重复计入原台北县区域范围。未变更票数、席次、当选或分乡数据。');
+   e.verificationReports.push(taipei1989BulletinPath);
+  }
+ }else throw Error('不支持的台北县1989公报选举类别');
+ return out;
+}
+ function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
  if(office==='provincial-council'){
   const p=snapshot.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -158,7 +201,8 @@ function applyKaohsiungProvincial1994(snapshot,out,archive,normalize=defaultNorm
  }
  const counties=snapshot.contests.map(c=>entry(countyKey(normalize(c.county),year),[c]));
  for(const county of ['台北市','原高雄市','金门县','连江县'])counties.push({county,status:'na',dataStatus:'na',verificationStatus:'na',reason:'不在已确认的1989年21县市长定期选举范围内。'});
- return {office,year,all:entry('全部地区',snapshot.contests,true),counties};
+ const out={office,year,all:entry('全部地区',snapshot.contests,true),counties};
+ return taipeiBulletin?applyTaipei1989Bulletin(snapshot,out,taipeiBulletin,normalize):out;
 }
 const yilanProvincialPath='sources/history-expansion/provincial-council-yilan-1989-1998-official.json';
 function validateYilanProvincialArchive(snapshot){
@@ -208,7 +252,7 @@ function applyKaohsiungProvincial1989(snapshot,out,archive,normalize){
  }
  return out;
 }
-function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,normalize=defaultNorm,kaohsiungOriginal=null){
+function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,normalize=defaultNorm,kaohsiungOriginal=null,taipeiBulletin=null){
  const out=provincialCouncil1989Coverage(snapshot,aggregate,normalize),r=validateYilanProvincialArchive(official).find(r=>r.nature==='regular'),c=snapshot.contests.find(c=>normalize(c.county)===normalize(r.county)&&c.electorate==='regional');
  if(!c||c.sourceSeats!==r.seats||c.candidates.length!==r.candidates.length||c.statistics.valid_votes!==r.statistics.valid_votes||r.candidates.some(v=>!c.candidates.some(x=>x.number===v.number&&normalize(x.name)===normalize(v.name)&&x.votes===v.votes&&x.elected===v.elected)))throw Error('宜兰1989官方票表与既有选区不符');
  const county=out.counties.find(x=>x.county===countyKey(normalize(r.county),1989));if(!county)throw Error('宜兰县完整度缺项');
@@ -220,7 +264,8 @@ function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,norma
   e.coverageNotes.push('宜兰县官方清册确认6人推荐政党、性别、当选及12乡镇72条票；与既有县级票表完全一致。县级既有投票统计仍为二手来源，乡镇投票统计与现任身份待补。');
   e.verificationReports.push(yilanProvincialPath);
  }
- return kaohsiungOriginal?applyKaohsiungProvincial1989(snapshot,out,kaohsiungOriginal,normalize):out;
+ if(kaohsiungOriginal)applyKaohsiungProvincial1989(snapshot,out,kaohsiungOriginal,normalize);
+ return taipeiBulletin?applyTaipei1989Bulletin(snapshot,out,taipeiBulletin,normalize):out;
 }
 function provincialCouncilByElectionCoverage(snapshot,normalize=defaultNorm){
  const records=validateYilanProvincialArchive(snapshot).filter(r=>r.nature==='by-election').map(r=>({...r,id:[r.date,r.county,r.district].join('|'),office:'provincial-council',year:Number(r.date.slice(0,4)),tickets:'verified',town:'verified',sourceReview:'pending',archiveOnly:true}));
@@ -1062,8 +1107,8 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
-    if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k);}
-    if(year===1989&&office==='mayor'){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
+    if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t);}
+    if(year===1989&&office==='mayor'){const [r,t]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json());}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official'].map(read));return earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm);}
