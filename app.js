@@ -3036,7 +3036,8 @@ function appendLegendLines(group,node,lines,x,lineHeight){
 function legendMetrics(entries=legendEntries()){
  const wide=isNationwide(),panelScale=identityPanelsActive()?2:1,font=state.legend.fontSize*(wide?1.4:1)*panelScale,width=Math.max((wide?350:280)*panelScale,legendRowGeometry(font).labelX+font*8+18),geometry=legendRowGeometry(font),labelX=geometry.labelX,gradient=state.fillMode==='gradient'||state.fillMode==='prediction'&&predictionUsesGradient();
  const totals=state.fillMode==='prediction'?counts():{};
- const rows=entries.map(p=>{const predictionLabel=Object.hasOwn(p,'legendSuffix')?p.name+p.legendSuffix:p.name+'（'+(totals[p.id]||0)+(typeof predictionLegendCountUnit==='function'?predictionLegendCountUnit():predictionUsesVoteDisplay()?'区':'席')+'）',lines=legendTextLines(state.fillMode==='prediction'?predictionLabel:p.name,width-labelX-18,font);return{p,lines,height:Math.max(geometry.rowHeight,lines.length*font*1.4+10)+(gradient?font*3.4:0)}});
+ const predictionLabels=state.fillMode==='prediction'&&typeof predictionLegendPresentation==='function'?predictionLegendPresentation(entries):null;
+ const rows=entries.map(p=>{const predictionLabel=Object.hasOwn(p,'legendSuffix')?p.name+p.legendSuffix:p.name+'（'+(totals[p.id]||0)+(typeof predictionLegendCountUnit==='function'?predictionLegendCountUnit():predictionUsesVoteDisplay()?'区':'席')+'）',lines=legendTextLines(state.fillMode==='prediction'?(predictionLabels?.get(p.id)||predictionLabel):p.name,width-labelX-18,font);return{p,lines,height:Math.max(geometry.rowHeight,lines.length*font*1.4+10)+(gradient?font*3.4:0)}});
  const titleLines=legendTextLines(state.legendTitle||'图例',width-36,font+1);
  // Prediction legends show only the count of currently displayed electoral areas.
  // Keep the candidates, party emblems and color-bin labels, but omit explanatory prose.

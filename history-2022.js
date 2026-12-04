@@ -463,9 +463,9 @@
   if(presidentialMode)return true;
   if(!result?.rows?.length)return kind==='mayor'&&!!county&&!legislativeMode;
   if(legislativeMode&&legislativeBallot!=='regional'&&!allLegislative())return false;
+  if(!legislativeMode&&kind==='mayor')return new Set(result.rows.map(r=>r.county)).size===1;
   const identities=new Set(result.rows.map(r=>[r.county,r.electorate||'',r.district||'',kind==='township'?r.town:''].join('|')));
   if(identities.size!==1)return false;
-  if(!legislativeMode&&kind==='mayor')return true;
   if(kind==='township'&&!legislativeMode)return true;
   const winners=new Set(result.rows.filter(r=>r.elected).map(r=>[r.number,r.name].join('|')));
   return winners.size===1;

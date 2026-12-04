@@ -98,6 +98,40 @@ function predictionCandidateLegendEntries(){
  const unit=state.predictionOffice==='mayor'?(typeof localPredictionActive==='function'&&localPredictionActive()?mayorLegendUnit():'席'):predictionUsesVoteDisplay()?fallbackUnit:state.county?'席':fallbackUnit;
  return legendVisiblePalette().filter(p=>used[p.id]).map(p=>({...p,legendSuffix:'（'+used[p.id]+unit+'）'}));
 }
+// Presentation is separate from map colors and the existing winner/seat counts.
+function predictionLegendPresentation(entries){
+ const out=new Map();if(!entries.length)return out;
+ const local=typeof localPredictionActive==='function'&&localPredictionActive(),groups=[],seen=new Set();
+ try{
+  if(local){
+   for(const f of localPredictionItems()){
+    const d=directoryDistrictById.get(f.parentDistrictId),key=d?.id+'|'+f.townId;if(!d||seen.has(key))continue;seen.add(key);
+    groups.push({district:d,candidates:directoryCandidates(d),record:localRecord(d,f),feature:f});
+   }
+  }else{
+   const districts=councilCountyOverview()||townshipCountyOverview()?predictionDistricts():currentItems().map(predictionDistrictFor).filter(Boolean);
+   for(const d of districts){if(seen.has(d.id))continue;seen.add(d.id);groups.push({district:d,candidates:directoryCandidates(d),record:state.predictions[d.id]});}
+  }
+ }catch{/* No denominator is safer than a synthetic percentage. */}
+ const singleRace=new Set(groups.map(g=>g.district.id)).size===1&&groups[0]?.district.seats===1;
+ const leading=local||predictionUsesVoteDisplay();
+ for(const p of entries){
+  let candidateId=p.candidateId||'',label=p.name;
+  if(singleRace&&!candidateId){
+   const candidates=new Map();
+   for(const g of groups){
+    const chosen=local?[localMapResult(g.feature)?.candidate]:predictionUsesVoteDisplay()?[predictionDisplayResult(g.district)?.candidate]:predictionSummary(g.district).winners||[];
+    for(const c of chosen)if(c&&predictionParty(c.party).id===p.id)candidates.set(c.id,c);
+   }
+   if(candidates.size===1)candidateId=[...candidates.keys()][0];
+  }
+  if(candidateId){const c=groups.flatMap(g=>g.candidates).find(c=>c.id===candidateId);if(c)label=candidateDisplayName(c)+'｜'+predictionParty(c.party).name;}
+  const share=PredictionCore.legendVoteShare(groups,c=>candidateId?c.id===candidateId:predictionParty(c.party).id===p.id);
+  const suffix=leading?(p.legendSuffix||'').replace(/（(\d+)[^）]*）/,(m,count)=>'（'+count+(state.predictionDisplay==='candidateVote'?'个地区有数据':'个地区领先')+'）'):(p.legendSuffix||'').replace(/（(\d+)县市）/,'（$1席）');
+  out.set(p.id,label+suffix+'（'+(share===null?'得票率暂无资料':share.toFixed(2)+'%')+'）');
+ }
+ return out;
+}
 function predictionDistrictLabel(d){return (d.county===d.name?d.county:shortDirectoryName(d))+(d.type==='council'?' · '+DistrictCore.identityName(d):'')}
 function councilPredictionPickerModel(districts,countyOrder,requestedCounty,selectedId){
  const available=new Set(districts.map(d=>d.county));
