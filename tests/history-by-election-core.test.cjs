@@ -311,6 +311,10 @@ test('Partial candidate evidence is visible metadata without becoming complete v
  for(const field of ['name','votes','elected','gender','party'])assert.equal(verified[field],previous[field]);
  assert.equal(verified.voteSource,previous.source);
  assert.deepEqual(c.partial_candidate_returns,source[id].catalog.partial_candidate_returns);
+ }else if(id==='by:township:2008-05-11:台北县:烏來鄉'){
+ const current=c.partial_candidate_returns;
+ assert.deepEqual(current,source[id].catalog.partial_candidate_returns);
+ assert.deepEqual(current.rows.map(r=>[r.name,r.number,r.gender,r.party,r.votes]),p.rows.map(r=>[r.name,r.number,r.gender,r.party,r.votes]));
  }else{
  assert.deepEqual(c.partial_candidate_returns,p);assert.deepEqual(source[id].catalog.partial_candidate_returns,p);
  }count+=p.rows.length}assert.equal(count,9);assert.deepEqual(core.validate(manifest),[]);const bad=structuredClone(manifest);bad.contests.find(c=>c.partial_candidate_returns).partial_candidate_returns.rows[0].votes=-1;assert.ok(core.validate(bad).length>0)});
@@ -565,4 +569,17 @@ test('Niaosong 2007 roster enumerates three official numbers without inventing b
  const audit=core.completeness(manifest),record=audit.records.find(r=>r.id===id);
  assert.equal(record.partialRoster.complete,true);
  assert.ok(audit.tasks.some(t=>t.id===id&&t.field==='tickets'));
+});
+
+test('Wulai 2008 official single-seat outcome verifies a registered candidate did not win without inventing votes',()=>{
+ const id='by:township:2008-05-11:台北县:烏來鄉',c=manifest.contests.find(r=>r.id===id),p=c.partial_candidate_returns;
+ assert.equal(c.status,'catalog-only');
+ assert.equal(c.scheduledSeats,1);
+ assert.equal(p.rosterComplete,false);
+ assert.equal(p.expectedCandidates,4);
+ assert.deepEqual(p.rows.map(r=>[r.name,r.votes,r.elected]),[['張金榮',1443,true],['陳金明',null,false]]);
+ assert.match(p.rows[1].source,/5a5a2412-.+#page=2$/);
+ assert.match(p.rows[1].winnerSource,/5a5a2412-.+#page=3$/);
+ assert.equal(c.turnout,null);
+ assert.ok(core.completeness(manifest).tasks.some(r=>r.id===id&&r.field==='tickets'));
 });
