@@ -343,6 +343,23 @@
   return String(name??'').normalize('NFKC').replace(/\s/g,'').replace(/[‧.]/g,'·')
    .replace(/’/g,"'").replace(/啓/g,'啟').replace(/吴/g,'吳');
  }
+ // These spellings are printed in the Changhua signed notice and differ from
+ // the checked-in election-night strings. Do not accept other loose name matches.
+ const winnerNoticePrintVariants={
+  'township:10007:10007050:001':['黃永欽','黄永欽'],
+  'township:10007:10007100:001':['涂俊任','凃俊任'],
+  'township:10007:10007220:003':['許豐麟','許豊麟']
+ };
+ function winnerNoticeMatchesName(w,r){
+  if(typeof w.name!=='string'||!w.name)return false;
+  const opening=r.candidate_name_official||r.candidate_name;
+  if(w.openingNameAsStored!==undefined){
+   const v=winnerNoticePrintVariants[w.candidateId];
+   if(!v||v[0]!==w.name||v[1]!==w.openingNameAsStored)return false;
+   return [v[0],v[1]].includes(opening);
+  }
+  return winnerNoticeName(w.name)===winnerNoticeName(opening);
+ }
  function validateWinnerNotices2026(winnerNotices,contests,results,winners,fail){
   if(!Array.isArray(winnerNotices))fail('当选公告格式错误');
   const notes=new Set(),coveredContests=new Map(),certifiedWinners=new Set();
@@ -351,6 +368,8 @@
      !/^2026-12-(?:0[4-9]|[12][0-9]|3[01])$/.test(n.date)||typeof n.documentNumber!=='string'||!/字第115\d+號$/.test(n.documentNumber)||
      !/^https:\/\/web\.cec\.gov\.tw\/[a-z]+\/article\/\d+$/.test(n.articleUrl)||
      !/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]{36}\.pdf$/i.test(n.pdfUrl)||!/^[0-9a-f]{64}$/i.test(n.sha256)||
+    ((n.noticePdfUrl!==undefined||n.noticeSha256!==undefined)&&
+     (!/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]{36}\.pdf$/i.test(n.noticePdfUrl)||!/^[0-9a-f]{64}$/i.test(n.noticeSha256)||n.noticePdfUrl===n.pdfUrl))||
      notes.has(n.documentNumber)||!Array.isArray(n.winners)||!n.winners.length)fail('当选公告来源无效');
    notes.add(n.documentNumber);
    for(const w of n.winners){
@@ -358,7 +377,7 @@
     if(!c||c.election_id!=='2026-'+n.office||c.county_name!==n.county||!r?.elected_official||r.contest_id!==c.contest_id||
       certifiedWinners.has(w.candidateId)||!Number.isSafeInteger(w.page)||w.page<1||r.votes!==w.votes||
       !['男','女'].includes(w.gender)||r.gender!==w.gender||r.party_name!==w.party||
-      typeof w.name!=='string'||!w.name||winnerNoticeName(w.name)!==winnerNoticeName(r.candidate_name_official||r.candidate_name))fail('当选公告与候选人、票数或范围不一致');
+      !winnerNoticeMatchesName(w,r))fail('当选公告与候选人、票数或范围不一致');
     certifiedWinners.add(w.candidateId);coveredContests.set(c.contest_id,(coveredContests.get(c.contest_id)||0)+1);
    }
   }
