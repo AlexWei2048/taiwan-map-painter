@@ -39,7 +39,7 @@
   if(!order.has(name)||!Number.isInteger(year))return null;
   if((formerCounties.includes(name)||name.startsWith('原')&&mergedCities.includes(name.slice(1)))&&year>=2010)return {status:'na',reason:'当届已完成县市合并。'};
   if(mergedCities.includes(name)&&year<2010)return {status:'na',reason:'当届尚未合并，原县、市分别列示。'};
-  if(['governor','provincial-council'].includes(office)&&['台北市','原高雄市','金门县','连江县'].includes(name))return {status:'na',reason:'不属于1994年台湾省选举辖区。'};
+  if(['governor','provincial-council'].includes(office)&&['台北市','原高雄市','金门县','连江县'].includes(name))return {status:'na',reason:'不属于当届台湾省选举辖区。'};
   if(office==='township'){
    // The four merger counties did not hold the 2009 township chief election.
    if(year===2009&&['新北市／台北县','原台中县','原台南县','原高雄县'].includes(name))return {status:'na',reason:'当届因县市改制未举行乡镇市长选举。'};
@@ -91,6 +91,22 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
    verificationReports:['reports/history-expansion-provincial-council-1994-regional-nccu-mirror-audit.json',...(externalConflict?['reports/history-expansion-provincial-council-1994-nccu-total-conflict.json']:[])]};
  }
  return {office:'provincial-council',year:1994,all:entry('全部地区',snapshot.contests,true),counties:snapshot.contests.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county_name),1994),[c]))};
+}
+ function provincialCouncil1989Coverage(snapshot,aggregate,normalize=defaultNorm){
+ const year=1989,office='provincial-council',cs=snapshot.contests||[],sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),metrics=(group,label,complete,total)=>({group,label,complete,total}),fieldsList=Object.keys(fields);
+ const p=aggregate.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
+ if(!p||snapshot.year!==year||snapshot.office!==office||cs.length!==24||cs.filter(c=>c.electorate==='regional').length!==21||new Set(cs.map(c=>c.district)).size!==24)throw Error('1989省议员资料范围错误');
+ for(const c of cs){if(!c.candidates.length||!fieldsList.every(f=>valid(c.statistics[f]))||c.statistics.valid_votes+c.statistics.invalid_votes!==c.statistics.ballots_cast||c.statistics.ballots_cast>c.statistics.registered_voters||c.candidates.some(r=>!valid(r.votes)||!r.name||!Number.isSafeInteger(r.number))||new Set(c.candidates.map(r=>r.number)).size!==c.candidates.length||sum(c.candidates,r=>r.votes)!==c.statistics.valid_votes||c.candidates.filter(r=>r.elected===true).length!==c.sourceSeats)throw Error('1989省议员选区对账错误：'+c.district);}
+ const variants=snapshot.reportedSourceVariants||[],diff=fieldsList.map(f=>({field:f,archive:sum(cs,c=>c.statistics[f]),reference:p[f]})).filter(x=>x.archive!==x.reference);
+ if(sum(cs,c=>c.sourceSeats)!==p.seats)throw Error('1989省议员席次合计不符');
+ function entry(county,contests,all=false){
+  const candidates=contests.flatMap(c=>c.candidates),seats=sum(contests,c=>c.sourceSeats),v=variants.filter(x=>contests.some(c=>c.district===x.district)),conflict=v.length>0||all&&diff.length>0;
+  return {county,status:conflict?'conflict':'partial_verified',dataStatus:'partial',verificationStatus:conflict?'conflict':'partial',sourceState:conflict?'conflict':'archive_checked',contests:contests.length,candidates:candidates.length,townRows:0,towns:0,
+   metrics:[metrics('coverage','已存选区票表',contests.length,all?24:1),metrics('coverage','已存候选人',candidates.length,null),metrics('core','选区内部有效票对账',contests.length,contests.length),metrics('core','表列当选人',candidates.filter(c=>c.elected===true).length,seats),metrics('identity','候选人号次',candidates.filter(c=>c.number!=null).length,candidates.length),metrics('identity','表列政党（不等同正式推荐）',candidates.filter(c=>c.party_as_listed&&!c.original_party_field_blank).length,candidates.length),metrics('identity','明确标注推荐',candidates.filter(c=>c.nomination_mark==='推薦').length,candidates.length),metrics('identity','候选人性别',candidates.filter(c=>c.gender!=null).length,candidates.length),metrics('identity','当届现任身份',candidates.filter(c=>c.incumbent!=null).length,candidates.length),metrics('statistics','选区四项投票统计',contests.length,contests.length),metrics('geography','分乡镇完整得票',0,null)],
+   coverageNotes:['二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。','少数民族跨县市选区只计入全省，不重复分配县市。性别、现任和分乡镇票仍待补。',...v.map(x=>normalize(x.district)+' · '+normalize(x.candidate)+'：'+x.tableVotes+'／'+x.alternateVotes+'票（来源异文，待原件裁定）'),...(all?diff.map(x=>fields[x.field]+'：选区汇总 '+x.archive.toLocaleString('zh-CN')+'，另一来源 '+x.reference.toLocaleString('zh-CN')+'，差 '+(x.archive-x.reference)):[])],
+   verificationReports:['sources/history-expansion/provincial-council-1989-secondary-staging.json','sources/history-expansion/early-election-aggregate-staging.json']};
+ }
+ return {office,year,all:entry('全部地区',cs,true),counties:cs.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county),year),[c]))};
 }
  function earlyLocalCoverage(snapshot,office,normalize=defaultNorm){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
@@ -713,7 +729,7 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -817,7 +833,8 @@ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
-    if(year===1989&&['mayor','provincial-council'].includes(office)){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
+    if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging'].map(read));return provincialCouncil1989Coverage(d,p,typeof simplify==='function'?simplify:defaultNorm);}
+    if(year===1989&&office==='mayor'){const name=office==='mayor'?'mayor-1989-secondary-staging':'early-election-aggregate-staging',r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm);}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991)return analyze(await read('national-assembly-1991-seat-distribution-staging'),office,norm);
