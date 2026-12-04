@@ -1,0 +1,135 @@
+{
+  "checkedAt": "2026-12-04",
+  "basis": "fb8be4917ba7b90450e6cedfbaae46d2e82d20bc",
+  "id": "by:legislative:2023-01-08:台北市:3",
+  "source": "用户提供的中选会原始 XLS（第10届台北市第3选区缺额补选）",
+  "sourceCatalog": "https://db.cec.gov.tw/ElecTable/ByElection?type=Legislator",
+  "files": [
+    {
+      "filename": "表1-第10屆立法委員臺北市第3選舉區缺額補選概況.xls",
+      "sha256": "eff8c17283d8ad7a7a692597d0030907ae2b501ac764ed5d0652012896555ee2"
+    },
+    {
+      "filename": "表2-第10屆立法委員臺北市第3選舉區缺額補選得票數一覽表.xls",
+      "sha256": "94676c801a1f28277d87ed84d1119171e822b57483559b55a27d1c6ac4e8c362"
+    },
+    {
+      "filename": "表8-第10屆立法委員臺北市第3選舉區缺額補選各投開票所得票數一覽表.xls",
+      "sha256": "70ca0a2a3804bf0690aae677eacc6cbe8ebfeba00cb49def83365fc121bfb9de"
+    },
+    {
+      "filename": "第10屆立法委員臺北市第3選舉區缺額補選各村里得票數一覽表.xls",
+      "sha256": "7f029b314482d7e3fdbc0878f50b09dcd81358734c22980b8966a6ff058b625e"
+    }
+  ],
+  "overview": {
+    "population": 400390,
+    "electorate": 267965,
+    "candidates": 3,
+    "maleCandidates": 2,
+    "femaleCandidates": 1,
+    "elected": 1,
+    "electedMale": 0,
+    "electedFemale": 1,
+    "ballots": 116155,
+    "valid": 115800,
+    "invalid": 355,
+    "issuedNotCast": 1
+  },
+  "candidateOrder": [
+    {
+      "number": 1,
+      "name": "吳怡農",
+      "party": "民主進步黨"
+    },
+    {
+      "number": 2,
+      "name": "王鴻薇",
+      "party": "中國國民黨"
+    },
+    {
+      "number": 3,
+      "name": "蕭赫麟",
+      "party": "無"
+    }
+  ],
+  "columns": [
+    "votes1",
+    "votes2",
+    "votes3",
+    "valid",
+    "invalid",
+    "ballots",
+    "issuedNotCast",
+    "issued",
+    "unused",
+    "electorate"
+  ],
+  "districtRows": [
+    {
+      "name": "總計",
+      "values": [
+        54739,
+        60519,
+        542,
+        115800,
+        355,
+        116155,
+        1,
+        116156,
+        151809,
+        267965
+      ],
+      "villages": 62,
+      "precincts": 233
+    },
+    {
+      "name": "中山區",
+      "values": [
+        36896,
+        36052,
+        354,
+        73302,
+        228,
+        73530,
+        0,
+        73530,
+        101817,
+        175347
+      ],
+      "villages": 42,
+      "precincts": 149
+    },
+    {
+      "name": "松山區",
+      "values": [
+        17843,
+        24467,
+        188,
+        42498,
+        127,
+        42625,
+        1,
+        42626,
+        49992,
+        92618
+      ],
+      "villages": 20,
+      "precincts": 84
+    }
+  ],
+  "validation": {
+    "precinctRows": 233,
+    "villageRows": 62,
+    "administrativeDistrictRows": 2,
+    "allRowAccountingPass": true,
+    "precinctToVillageAllTenColumnsMatch": true,
+    "villageToDistrictAllTenColumnsMatch": true,
+    "districtToTotalAllTenColumnsMatch": true,
+    "overviewMatches": true,
+    "existingArchiveMatches": true,
+    "existingGazetteMatches": true,
+    "coreFieldsAdded": 0
+  },
+  "notes": "松山区仅含当届选区内20里，非全区。村里、投开票所仅用于源表交叉核验，未改变网站现有地图层级；本次归档汇总证据，不含原始 XLS 文件及逐里逐所明细。表1仅证明性别合计，个人性别与当选身份沿用已核实的独立来源。现有完整度状态 core 不变。"
+}
