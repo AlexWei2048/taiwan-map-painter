@@ -109,7 +109,17 @@ test('checked-in signed notices attach to the current main vote snapshot without
  assert.equal(after.contests,snapshot.contests);
  assert.equal(after.candidacies,snapshot.candidacies);
  assert.equal(after.publicationStatus,'provisional');
- for(const [county,count] of [['屏东县',33],['台东县',16],['桃园市',1],['',50]]){
+ assert.equal(archive.winnerNotices.length,17);
+ const detached=archive.winnerNotices.find(n=>n.county==='新北市');
+ const forged=structuredClone(archive);
+ delete forged.winnerNotices.find(n=>n.county==='新北市').noticeSha256;
+ assert.throws(()=>Core.attach2026WinnerNotices(snapshot,forged),/当选公告来源/);
+ assert.notEqual(detached.noticePdfUrl,detached.pdfUrl);
+ const shifted=structuredClone(archive);
+ const changed=shifted.winnerNotices.flatMap(n=>n.winners).find(w=>w.openingNameAsStored);
+ changed.name='其他人';
+ assert.throws(()=>Core.attach2026WinnerNotices(snapshot,shifted),/当选公告与候选人/);
+ for(const [county,count] of [['屏东县',33],['台东县',16],['桃园市',1],['新北市',1],['台中市',1],['',204]]){
   const summary=Core.official2026WinnerNoticeSummary(after,'township',county);
   assert.equal(summary.count,count);
   assert.equal(summary.total,county?count:204);

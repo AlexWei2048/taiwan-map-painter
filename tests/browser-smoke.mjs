@@ -4444,7 +4444,8 @@ test('Official 2026 winner notices identify only their matched geography and pre
  await page.locator('#historyOffice').selectOption('township');
  await page.locator('#historyYear').selectOption('2026');
  await page.waitForFunction(()=>History2022View.year()===2026&&!!History2022View.snapshot()?.provenance?.winnerNotices);
- assert.match(await page.locator('#historyBoundaryNote').textContent(),/50\/204/);
+ assert.match(await page.locator('#historyBoundaryNote').textContent(),/204\/204/);
+ assert.match(await page.locator('#historyBoundaryNote').textContent(),/选择县市可查看各地公告/);
  await page.locator('#historyCounty').selectOption('屏东县');
  await page.waitForFunction(()=>History2022View.items().some(f=>f.county==='屏东县'&&f.name==='屏东市'));
  assert.match(await page.locator('#historyBoundaryNote').textContent(),/33\/33/);
@@ -4453,6 +4454,14 @@ test('Official 2026 winner notices identify only their matched geography and pre
  await link.waitFor();
  assert.equal(await link.getAttribute('href'),'https://web.cec.gov.tw/api/file/6dbd220d-4331-457b-9f6d-81779e4915a5.pdf#page=1');
  assert.match(await page.locator('#historyDialogMessage').textContent(),/其他票数以开票统计为准/);
+ await page.locator('#closeHistoryResult').click();
+ await page.locator('#historyCounty').selectOption('新北市');
+ await page.waitForFunction(()=>History2022View.items().some(f=>f.county==='新北市'&&f.name==='乌来区'));
+ await page.evaluate(()=>History2022View.openRegion(History2022View.items().find(f=>f.county==='新北市'&&f.name==='乌来区')));
+ const details=page.locator('#historyDialogMessage');
+ await details.getByRole('link',{name:'用印公告',exact:true}).waitFor();
+ assert.equal(await details.getByRole('link',{name:'用印公告',exact:true}).getAttribute('href'),'https://web.cec.gov.tw/api/file/9d48443f-d5fe-4491-a480-638d2af8df80.pdf#page=1');
+ assert.equal(await details.getByRole('link',{name:'正式当选名单附件',exact:true}).getAttribute('href'),'https://web.cec.gov.tw/api/file/2292f3df-7cb2-435e-9aff-9fb7dcb20f00.pdf#page=1');
  await page.locator('#closeHistoryResult').click();
  await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.year()===2026&&document.getElementById('historyBoundaryNote').textContent.includes('尚未核对'));

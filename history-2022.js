@@ -165,7 +165,7 @@
    const pending=(async()=>{
     const [bytes,notices]=await Promise.all([
      fetchOfficial2026(manifest.file+'?v='+manifest.sha256,'reload','arrayBuffer',60000),
-     fetchOfficial2026('assets/history-2026-winner-notices.json?v=20261204-winner-notices1','no-store','json',8000).catch(()=>null)
+     fetchOfficial2026('assets/history-2026-winner-notices.json?v=20261204-winner-notices2','no-store','json',8000).catch(()=>null)
     ]);
     let shard=await HistoryCore.decodeOfficial2026(bytes,manifest,candidateDatabase,window.crypto);
     if(notices)try{shard=HistoryCore.attach2026WinnerNotices(shard,notices)}catch(error){console.warn('2026正式当选公告尚未通过核对',error.message)}
@@ -1349,7 +1349,8 @@
    note.textContent=snapshotData?.publicationStatus==='certified'?'2026年正式公告结果。':'2026年官方开票结果。';
    if(coverage){
     note.append(' 当选人及其得票已凭正式公告核对 '+coverage.count+'/'+coverage.total+' 个选区；公告未列的票数仍沿用开票统计。');
-    for(const n of coverage.notices){
+    if(!county&&coverage.notices.length>4)note.append(' 选择县市可查看各地公告。');
+    else for(const n of coverage.notices){
      const a=document.createElement('a');a.href=n.articleUrl;a.target='_blank';a.rel='noopener noreferrer';a.textContent=n.county+'公告';note.append(' ',a);
     }
    }else if(snapshotData?.publicationStatus!=='certified')note.append(' 尚未核对该范围的正式当选公告。');
@@ -1550,8 +1551,12 @@
    const notice=summary?.notices.find(n=>n.winners.some(w=>w.contestId===noticeContest?.contest_id));
    const winner=notice?.winners.find(w=>w.contestId===noticeContest?.contest_id);
    if(winner){
-    const a=document.createElement('a');a.href=notice.pdfUrl+'#page='+winner.page;a.target='_blank';a.rel='noopener noreferrer';a.textContent='正式当选公告';
-    el('historyDialogMessage').append(' · 当选人及其得票已经正式公告核对：',a,'；其他票数以开票统计为准。');
+    const message=el('historyDialogMessage'),a=document.createElement('a');a.href=notice.pdfUrl+'#page='+winner.page;a.target='_blank';a.rel='noopener noreferrer';a.textContent=notice.noticePdfUrl?'正式当选名单附件':'正式当选公告';
+    message.append(' · 当选人及其得票已经正式公告核对：',a);
+    if(notice.noticePdfUrl){
+     const cover=a.cloneNode();cover.href=notice.noticePdfUrl+'#page=1';cover.textContent='用印公告';message.append('、',cover);
+    }
+    message.append('；其他票数以开票统计为准。');
    }
   }
   if(snapshotData?.cycleYears||partialTownship()){
