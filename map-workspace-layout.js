@@ -97,7 +97,7 @@
   // Move the original legend group rather than duplicating SVG ids, party links or listeners.
   // Export explicitly clones #legend by id, so its native coordinates stay intact.
   const sideLegend=open&&hasLegend;legendSvg.toggleAttribute('hidden',!sideLegend);
-  if(sideLegend){legendSvg.setAttribute('viewBox',box.join(' '));legendSvg.setAttribute('width',box[2]);legendSvg.setAttribute('height',box[3]);}
+  if(sideLegend){legendSvg.setAttribute('viewBox',box.join(' '));legendSvg.setAttribute('width',box[2]);legendSvg.setAttribute('height',box[3]);legendSvg.style.aspectRatio=box[2]+' / '+box[3];}
   const legendParent=sideLegend?legendSvg:map;if(legend&&legend.parentElement!==legendParent)legendParent.append(legend);
   syncHistoryParty();
  }
@@ -126,7 +126,7 @@
  }
  const syncAll=()=>{refresh();window.dispatchEvent(new Event('island-map-rail-change'))};
  let lastLegendWidth=0,legendResizeFrame=0;
- function refreshRailLegend(){if(root.classList.contains('map-rail-resizing'))return;const width=rail.hidden?0:Math.round(rail.getBoundingClientRect().width);if(width===lastLegendWidth)return;lastLegendWidth=width;cancelAnimationFrame(legendResizeFrame);legendResizeFrame=requestAnimationFrame(()=>{if(window.History2022View?.active()&&!document.body.classList.contains('by-election-mode'))window.History2022View.refreshLegend?.();else if(typeof renderLegend==='function'&&!document.body.classList.contains('by-election-mode')&&typeof data!=='undefined'&&data)renderLegend()})}
+ function refreshRailLegend(){if(root.classList.contains('map-rail-resizing'))return;const width=rail.hidden?0:rail.clientWidth;if(width===lastLegendWidth)return;lastLegendWidth=width;cancelAnimationFrame(legendResizeFrame);legendResizeFrame=requestAnimationFrame(()=>{if(window.History2022View?.active()&&!document.body.classList.contains('by-election-mode'))window.History2022View.refreshLegend?.();else if(typeof renderLegend==='function'&&!document.body.classList.contains('by-election-mode')&&typeof data!=='undefined'&&data)renderLegend()})}
  if(typeof ResizeObserver!=='undefined')new ResizeObserver(refreshRailLegend).observe(rail);
  root.addEventListener('island-map-split-settled',refreshRailLegend);
  wide.addEventListener('change',syncAll);desktop.addEventListener('change',syncAll);

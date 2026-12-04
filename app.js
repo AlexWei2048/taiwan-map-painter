@@ -3074,8 +3074,8 @@ function appendSeatLegendChart(root,entries,{x,y,width,height,font,expected,colo
 // Lay out side legends in CSS pixels instead of shrinking map-sized typography.
 function dockedLegendSize(){
  if(typeof document==='undefined'||typeof window==='undefined'||!window.IslandMapLayout?.expanded()||document.body.classList.contains('comparison-embedded')||window.IslandLegendExporting)return null;
- const rail=document.querySelector('#mapDataRail'),width=rail?.getBoundingClientRect().width;
- return {width:width>100?Math.round(width):Math.round(Math.max(320,Math.min(400,window.innerWidth*.21))),font:Math.max(15,Math.min(22,Number(state.legend.fontSize)||12))};
+ const rail=document.querySelector('#mapDataRail'),width=rail?.clientWidth;
+ return {width:width>100?width:Math.round(Math.max(420,Math.min(460,window.innerWidth*.24))),font:Math.max(16,Math.min(22,Number(state.legend.fontSize)||12))};
 }
 function appendVoteLegendBar(root,segments,{x,y,width,font,color,label,attrs=()=>({}),caption='得票率'}){
  if(!segments.length)return;

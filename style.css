@@ -1458,7 +1458,7 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 @media(min-width:1100px){
  body:not(.comparison-embedded) #mapWithKey.map-rail-open,
  body:not(.comparison-embedded) .by-election-map-layout.map-rail-open{
-  grid-template-columns:minmax(0,1fr) 14px clamp(min(280px,42%),var(--map-rail-width,clamp(320px,21vw,400px)),max(min(280px,42%),min(65%,calc(100% - 394px))));
+  grid-template-columns:minmax(0,1fr) 14px clamp(min(280px,42%),var(--map-rail-width,clamp(420px,24vw,460px)),max(min(280px,42%),min(65%,calc(100% - 394px))));
   column-gap:0;
  }
  body:not(.comparison-embedded) .map-rail-open>.map-data-rail{grid-column:3}
@@ -1474,3 +1474,16 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
  .map-data-rail .history-overview-card.map-rail-rate{flex-wrap:wrap}
  .map-data-rail .map-rail-summary{overflow-wrap:anywhere}
 }
+
+/* Docked result cards must never flex-shrink in a height-limited sticky rail.
+   Preserve the SVG aspect ratio and let the rail itself scroll vertically. */
+.map-data-rail{gap:14px;align-items:stretch}
+.map-data-rail>:not(.index-window-floating){flex-shrink:0;min-width:0;max-width:100%}
+.map-data-rail>.map-rail-summary,.map-data-rail>.map-rail-contests{width:100%;padding:15px 16px;border-radius:12px}
+.map-data-rail>.map-rail-summary>h3,.map-data-rail>.map-rail-contests>h3{font-size:18px;line-height:1.4}
+.map-data-rail>#mapRailLegend:not([hidden]){display:block;flex:0 0 auto;align-self:stretch;width:100%;max-width:none;height:auto;max-height:none;margin:0;overflow:visible}
+.map-data-rail>#mapRailLegend[hidden]{display:none!important}
+.map-data-rail>.map-rail-legend{width:100%;min-width:0;flex:0 0 auto}
+.map-data-rail .map-rail-legend .regular-history-legend>svg{flex:0 0 auto;width:100%;max-width:none;height:auto;max-height:none}
+.map-data-rail .map-rail-summary>button{min-height:38px}
+.map-data-rail .map-rail-scope{color:#526c60}
