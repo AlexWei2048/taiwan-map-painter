@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 115,
+    "supplemental": 116,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 162,
+    "known": 163,
     "tickets": {
       "checked": 128,
-      "expected": 162
+      "expected": 163
     },
     "turnout": {
       "checked": 118,
-      "expected": 162
+      "expected": 163
     },
     "town": {
       "checked": 44,
@@ -61,9 +61,9 @@
     },
     "sourceReviewPending": 10,
     "partialRoster": {
-      "contests": 22,
-      "candidates": 83,
-      "knownWinners": 32,
+      "contests": 23,
+      "candidates": 84,
+      "knownWinners": 33,
       "completeRosters": 11
     },
     "partialTurnoutContests": 4,
@@ -84,7 +84,7 @@
       "checked": 395,
       "expected": 423
     },
-    "pendingTasks": 87
+    "pendingTasks": 88
   },
   "offices": {
     "legislative": {
@@ -211,14 +211,14 @@
       "pendingTasks": 28
     },
     "township": {
-      "known": 83,
+      "known": 84,
       "tickets": {
         "checked": 71,
-        "expected": 83
+        "expected": 84
       },
       "turnout": {
         "checked": 65,
-        "expected": 83
+        "expected": 84
       },
       "town": {
         "checked": 0,
@@ -226,9 +226,9 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 12,
-        "candidates": 25,
-        "knownWinners": 11,
+        "contests": 13,
+        "candidates": 26,
+        "knownWinners": 12,
         "completeRosters": 4
       },
       "partialTurnoutContests": 4,
@@ -249,7 +249,7 @@
         "checked": 208,
         "expected": 234
       },
-      "pendingTasks": 38
+      "pendingTasks": 39
     }
   },
   "records": [
@@ -5088,6 +5088,48 @@
       }
     },
     {
+      "id": "by:township:2000-03-18:彰化县:線西鄉",
+      "office": "township",
+      "year": 2000,
+      "date": "2000-03-18",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "source": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": null,
+        "complete": false,
+        "knownWinners": 1,
+        "source": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28"
+      },
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:mayor:1999-11-06:云林县:all",
       "office": "mayor",
       "year": 1999,
@@ -6232,6 +6274,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11"
+    },
+    {
+      "id": "by:township:2000-03-18:彰化县:線西鄉",
+      "office": "township",
+      "date": "2000-03-18",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28"
     },
     {
       "id": "by:council:1999-09-26:屏东县:5",

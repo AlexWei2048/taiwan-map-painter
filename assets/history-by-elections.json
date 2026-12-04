@@ -24890,6 +24890,56 @@
       }
     },
     {
+      "id": "by:township:2000-03-18:彰化县:線西鄉",
+      "office": "township",
+      "nature": "by-election",
+      "term": 13,
+      "date": "2000-03-18",
+      "county": "彰化县",
+      "district": "線西鄉",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 1,
+      "source_notes": "彰化县议会第14届沿革明载黃漢鉛当选线西乡补选乡长、2000-04-01就职；彰化地方法院89年度国字第1号确认前任黃正義死亡、黃漢鉛补选接任。2000-11-02同期报道回述同年3月18日实际投开票，乡公所民政课历任表旁证为第13届。未见正式清册，不将前期留言当作号次、正式推荐或完整名录，不采用报道对局部无效票的说法。",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "彰化县议会第14届沿革明载黃漢鉛当选线西乡补选乡长、2000-04-01就职；彰化地方法院89年度国字第1号确认前任黃正義死亡、黃漢鉛补选接任。2000-11-02同期报道回述同年3月18日实际投开票，乡公所民政课历任表旁证为第13届。未见正式清册，不将前期留言当作号次、正式推荐或完整名录，不采用报道对局部无效票的说法。",
+        "rows": [
+          {
+            "number": null,
+            "name": "黃漢鉛",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "source": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+            "winnerSource": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28"
+          }
+        ]
+      },
+      "catalogVerification": {
+        "winnerSource": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+        "winnerLocator": "彰化縣議會沿革第十四屆中「八十九年四月一日就職」段",
+        "courtSource": "https://laws.gov.taipei/law/Judge/JudgeContent/I%2C89%2C%E5%9C%8B%2C1%2C001",
+        "courtLocator": "彰化地方法院89年度國字第1號，理由一（二）中前任死亡及補選接任",
+        "voteDateSource": "https://www.mingtong.com.tw/hsienhsi/news/2000/11/1102.htm",
+        "voteDateLocator": "2000-11-02报道第三段明确记三月十八日投开票",
+        "termSource": "https://www.mingtong.com.tw/hsienhsi/27.htm",
+        "termLocator": "線西鄉公所民政課提供的歷任鄉長表，第十三屆補選行",
+        "voteDateSourceSha256": "7a7ae8ab822d4ccf2144448b9b5dd016e8afd06b859544a6bff584736f8f7394",
+        "termSourceSha256": "0e54fbecb6115716fd495da65b80649fc643666541cb4441c8a269ff31a9ac45",
+        "assumedCandidateCount": false
+      },
+      "status": "catalog-only",
+      "seats": null,
+      "candidates": null,
+      "turnout": null,
+      "geometry": null
+    },
+    {
       "id": "by:township:1997-01-25:嘉义县:竹崎鄉",
       "office": "township",
       "nature": "by-election",
@@ -25565,5 +25615,5 @@
       "count": 10
     }
   },
-  "supplementalCatalogCount": 115
+  "supplementalCatalogCount": 116
 }

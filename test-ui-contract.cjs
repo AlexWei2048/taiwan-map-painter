@@ -634,10 +634,10 @@ test('Electoral districts display their own numbers without numeric lookup entri
  const el=(tag,attrs)=>({tag,attrs:attrs||{},style:{},children:[],setAttribute(key,v){this.attrs[key]=v},append(...items){this.children.push(...items)}});
  const $=()=>null;
  const logic=new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap',
-  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames',
+  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames','historicalCombinedMap','isNationwide',
   src+';return {labelLayout,drawLabels,mapNumberDisplayName,getRows:()=>mapNumberRows,resetRows:()=>{mapNumberRows=[]}}')(
   state,data,()=> 'regional',f=>f.name,()=>true,(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],
-  ()=>({left:0,right:1200,top:0,bottom:700}),()=>({height:900}),()=>({}),el,()=>{},$,()=>false,{},()=>[]);
+  ()=>({left:0,right:1200,top:0,bottom:700}),()=>({width:1200,height:900}),()=>({}),el,()=>{},$,()=>false,{},()=>[],()=>false,()=>false);
  const fifth={id:'c5',name:'第5选区',number:5,county:'台北市',box:[0,0,100,100],center:[50,50]};
  const eighth={id:'c8',name:'第8选区',number:'第8選舉區',county:'台北市',box:[120,0,220,100],center:[170,50]};
  const g={children:[],replaceChildren(){this.children=[]},append(node){this.children.push(node)}};
@@ -653,8 +653,8 @@ test('Electoral districts display their own numbers without numeric lookup entri
  assert.deepEqual(logic.getRows(),[]);
  state.level='towns';logic.resetRows();
  const county={id:'county',name:'基隆市',county:'基隆市',box:[0,0,100,100],center:[50,50]};
- const narrowA={id:'tiny-a',name:'狭小区域甲',county:'台北市',box:[0,0,26,27],center:[13,13]};
- const narrowB={id:'tiny-b',name:'狭小区域乙',county:'台北市',box:[35,0,61,27],center:[48,13]};
+ const narrowA={id:'tiny-a',name:'狭小区域甲',county:'台北市',box:[130,12,170,52],center:[150,32]};
+ const narrowB={id:'tiny-b',name:'狭小区域乙',county:'台北市',box:[190,12,230,52],center:[210,32]};
  logic.drawLabels(g,[county,narrowA,narrowB],{scale:1,tx:0,ty:0,area:{left:0,right:1200,top:0,bottom:700}},14);
  const admins=Object.fromEntries(g.children.flatMap(n=>n.children.filter(child=>child.attrs?.['data-label']).map(child=>[child.attrs['data-label'],child])));
  assert.equal(admins.county.textContent,'基隆市');
@@ -1131,7 +1131,7 @@ test('Historical map legend has no subtitle and export images omit provenance pa
  assert.doesNotMatch(history,/root\.append\(caption\)/);
  assert.match(history,/let rowY=y\+headerHeight/);
  assert.match(history,/y1:y\+headerHeight-9.*y2:y\+headerHeight-9/);
- assert.match(history,/const height=headerHeight\+18\+noteHeight\+entries\.reduce/);
+ assert.match(history,/const height=headerHeight\+18\+noteHeight\+columnHeaderHeight\+visibleEntries\.reduce/);
  assert.match(history,/headerHeight=Math\.max\(52,/);
  assert.doesNotMatch(app,/data-export-history-metadata/);
  assert.doesNotMatch(app,/appendHistoryExportMetadata/);
