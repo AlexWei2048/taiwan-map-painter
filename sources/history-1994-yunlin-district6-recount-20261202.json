@@ -5,7 +5,7 @@
   "county": "雲林縣",
   "districtNumber": 6,
   "electionDate": "1994-01-29",
-  "sourceMethod": "Court judgment reproduces first proclamation; CEC later meeting minutes record the subsequent recounts and disposition. Only original votes used for checks; later stages stored separately.",
+  "sourceMethod": "Court judgment records the original proclamation; CEC meeting minutes distinguish the final judicial tie and the separately proclaimed drawing winner. The original return and revised outcome are not interchangeable.",
   "original": {
     "proclaimed": "1994-02-05",
     "proclamation": "83省選一字第248號",
@@ -65,6 +65,12 @@
       "type": "cec_meeting_233",
       "outcome": "維持第231次決議所發函辦理",
       "sourceIndex": 3
+    },
+    {
+      "date": "1998-02-13",
+      "type": "final_reproclamation_after_drawing",
+      "outcome": "許振明經末席同票抽籤當選，由臺灣省選舉委員會重行公告。抽籤實際日期未見原件。",
+      "sourceIndex": 4
     }
   ],
   "sources": [
@@ -83,6 +89,16 @@
     {
       "url": "https://web.cec.gov.tw/api/file/50fc1045-b9f0-422c-98e3-3f8799a81add.pdf#page=6",
       "locator": "第233次會議第五案，印刷108–114頁，PDF6頁已讀圖，其餘文字"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/30a0f6ad-1863-466e-8fff-f3e0745b9688.pdf#page=12",
+      "locator": "第278次会議，印刷146頁（PDF12，第（一）項續）；原頁影像及文字交叉核對",
+      "sha256": "b59d3c96d63d06885e4aa9f17809b3443e049213f4c6833aa131e531684138bc"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/772b855a-57c9-4ea4-b4be-384987d38650.pdf#page=5",
+      "locator": "第五頁說明（二）續；官方再次確認87年2月13日重行公告，未重新列名",
+      "sha256": "c0b3ae7b132a0926bc6aad92cdc2560df499581530053a5e4a55eb85d216474f"
     }
   ],
   "currentArchive": {
@@ -93,10 +109,31 @@
     "candidateVoteSum": 60935,
     "match": true
   },
-  "limitations": "Final drawing/re-proclamation and complete amended district return not obtained. Original vote/election status retained and flagged as unresolved version conflict. Do not infer final winner or district valid/invalid/turnout totals from just the two candidates. Not a complete independent candidate roster.",
+  "limitations": "The CEC minutes confirm the winner after drawing and date of the re-proclamation; the original re-proclamation sheet, exact drawing date, full amended candidate return and amended turnout are not in hand. Keep the complete original archive and annotate its basis; do not blend revised votes or status with the original denominator or treat re-proclamation as a new election.",
   "pending": [
-    "1997年最終抽籤紀錄與重行公告",
+    "1998年2月13日省選委會重行公告原件及抽籤日期",
     "第6選區完整修訂候選人及投票統計",
     "其餘8位候選人獨立原件核驗"
-  ]
+  ],
+  "finalReproclamation": {
+    "proclaimed": "1998-02-13",
+    "office": "council",
+    "electionYear": 1994,
+    "contestId": "1994-council-counties:云林县:regional:第6选举区",
+    "basis": "court-tie-followed-by-drawing",
+    "winner": {
+      "name": "許振明",
+      "number": 4,
+      "recountVotes": 6448
+    },
+    "other": {
+      "name": "徐忠徹",
+      "number": 10,
+      "recountVotes": 6448
+    },
+    "winnerSourceIndex": 4,
+    "dateCorroborationSourceIndex": 5,
+    "originalNoticeObtained": false,
+    "completeAmendedReturnObtained": false
+  }
 }
