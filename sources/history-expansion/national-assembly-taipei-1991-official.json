@@ -47,7 +47,46 @@
         "regional": 1,
         "minority": 2
       }
-    }
+    },
+    "candidateBulletin": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/62b8f8f4-be93-4322-b2ad-f11203047c9d.pdf",
+        "index": "https://web.cec.gov.tw/tpcec/article/11926",
+        "sha256": "c6a0109aac0f90d0ef67701003f94469602b8d33df1cf9738bb01c137f4b1edf",
+        "pdfPage": 1,
+        "regionalDistricts": [
+          1,
+          4
+        ],
+        "minorityBallots": [
+          "plains",
+          "mountain"
+        ]
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/33a96371-179f-4a69-b626-f99504c994da.pdf",
+        "index": "https://web.cec.gov.tw/tpcec/article/11926",
+        "sha256": "849e70ee143ef84264da6b1b156a6859e300a449caff40f90edbff07d54eba51",
+        "pdfPage": 1,
+        "regionalDistricts": [
+          2,
+          3
+        ],
+        "minorityBallots": []
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/3fabc504-2240-4156-88f5-de43f343a88a.pdf",
+        "index": "https://web.cec.gov.tw/tpcec/article/11926",
+        "sha256": "caf3a404cb6f78013bde244444462b877235676821c8e02fc75acf64624798f0",
+        "pdfPage": 1,
+        "regionalDistricts": [
+          5,
+          6,
+          7
+        ],
+        "minorityBallots": []
+      }
+    ]
   },
   "districts": [
     {
@@ -73,80 +112,88 @@
           "name": "簡德源",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 26480,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 2,
           "name": "許順龍",
           "gender": "男",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 3806,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 3,
           "name": "王文諒",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "recommendedParty": null,
+          "recommendedParty": "全國民主非政黨聯盟",
           "incumbent": null,
           "votes": 8923,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         },
         {
           "number": 4,
           "name": "洪見文",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 24203,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 5,
           "name": "黃明聰",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 26456,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 6,
           "name": "簡省三",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 29430,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 7,
           "name": "張清芳",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 17866,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 8,
           "name": "洪瑞隆",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 10649,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         }
       ],
       "towns": [
@@ -256,111 +303,122 @@
           "name": "游春龍",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 17680,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 2,
           "name": "潘金宗",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 7215,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 3,
           "name": "蕭芳萬",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "recommendedParty": null,
+          "recommendedParty": "全國民主非政黨聯盟",
           "incumbent": null,
           "votes": 18567,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         },
         {
           "number": 4,
           "name": "林鴻池",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 42532,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 5,
           "name": "蔡憲浩",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 12897,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 6,
           "name": "廖榮清",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 25546,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 7,
           "name": "游麗珠",
           "gender": "女",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 5951,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 8,
           "name": "李文忠",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 23590,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 9,
           "name": "洪茂坤",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 4569,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 10,
           "name": "江惠貞",
           "gender": "女",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 15539,
           "elected": true,
-          "winnerNote": "保障名額當選"
+          "winnerNote": "保障名額當選",
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 11,
           "name": "張馥堂",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 24154,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         }
       ],
       "towns": [
@@ -412,40 +470,44 @@
           "name": "莊隆昌",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 32721,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 2,
           "name": "黃榮椿",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 28254,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 3,
           "name": "張忠源",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "recommendedParty": null,
+          "recommendedParty": "全國民主非政黨聯盟",
           "incumbent": null,
           "votes": 1174,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         },
         {
           "number": 4,
           "name": "林鴻志",
           "gender": "男",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 9606,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 5,
@@ -455,58 +517,64 @@
           "recommendedParty": null,
           "incumbent": null,
           "votes": 2455,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": ""
         },
         {
           "number": 6,
           "name": "李先仁",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 37449,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 7,
           "name": "陳悅",
           "gender": "女",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 21251,
           "elected": true,
-          "winnerNote": "保障名額當選"
+          "winnerNote": "保障名額當選",
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 8,
           "name": "陳茂男",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 30787,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 9,
           "name": "吳碧寬",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 23313,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 10,
           "name": "朱俊曉",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 32022,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         }
       ],
       "towns": [
@@ -602,60 +670,66 @@
           "name": "陳信銘",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 11886,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 2,
           "name": "蔡正欽",
           "gender": "男",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 3802,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 3,
           "name": "康國鋒",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 36592,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 4,
           "name": "陳林讓",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 25514,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 5,
           "name": "張孟育",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 25479,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 6,
           "name": "林阿仁",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 33400,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 7,
@@ -665,27 +739,30 @@
           "recommendedParty": null,
           "incumbent": null,
           "votes": 3065,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": ""
         },
         {
           "number": 8,
           "name": "丁小川",
           "gender": "男",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 4943,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 9,
           "name": "王必榮",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 34816,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         }
       ],
       "towns": [
@@ -798,110 +875,121 @@
           "name": "張慶忠",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 29928,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 2,
           "name": "陳柏仁",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "recommendedParty": null,
+          "recommendedParty": "全國民主非政黨聯盟",
           "incumbent": null,
           "votes": 576,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         },
         {
           "number": 3,
           "name": "周大業",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 33101,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 4,
           "name": "賴勁麟",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 33435,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 5,
           "name": "華明燦",
           "gender": "男",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 8299,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 6,
           "name": "劉秀寶",
           "gender": "女",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 4195,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 7,
           "name": "陳明雄",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 39259,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 8,
           "name": "游克明",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 22536,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 9,
           "name": "呂學圖",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 48777,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 10,
           "name": "朱建亮",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "recommendedParty": null,
+          "recommendedParty": "全國民主非政黨聯盟",
           "incumbent": null,
           "votes": 540,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         },
         {
           "number": 11,
           "name": "吳長新",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "recommendedParty": null,
+          "recommendedParty": "全國民主非政黨聯盟",
           "incumbent": null,
           "votes": 6144,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         },
         {
           "number": 12,
@@ -911,17 +999,19 @@
           "recommendedParty": null,
           "incumbent": null,
           "votes": 1676,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": ""
         },
         {
           "number": 13,
           "name": "林長勳",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 38102,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         }
       ],
       "towns": [
@@ -1000,20 +1090,22 @@
           "name": "傅崐成",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 47097,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 2,
           "name": "羅明才",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 22402,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 3,
@@ -1023,57 +1115,63 @@
           "recommendedParty": null,
           "incumbent": null,
           "votes": 2194,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": ""
         },
         {
           "number": 4,
           "name": "李碧華",
           "gender": "女",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 2972,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 5,
           "name": "陳忠作",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 20001,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 6,
           "name": "劉啟群",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 17352,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 7,
           "name": "連慶瑤",
           "gender": "男",
           "printedParty": "中國青年黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國青年黨",
           "incumbent": null,
           "votes": 155,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中國青年黨推薦"
         },
         {
           "number": 8,
           "name": "張永村",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "recommendedParty": null,
+          "recommendedParty": "全國民主非政黨聯盟",
           "incumbent": null,
           "votes": 380,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         }
       ],
       "towns": [
@@ -1202,50 +1300,55 @@
           "name": "呂清游",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 33769,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 2,
           "name": "張正修",
           "gender": "男",
           "printedParty": "民主進步黨",
-          "recommendedParty": null,
+          "recommendedParty": "民主進步黨",
           "incumbent": null,
           "votes": 26414,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
         },
         {
           "number": 3,
           "name": "郭素春",
           "gender": "女",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 27148,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 4,
           "name": "曾炳煌",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "recommendedParty": null,
+          "recommendedParty": "中國國民黨",
           "incumbent": null,
           "votes": 49409,
-          "elected": true
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 5,
           "name": "呂金貴",
           "gender": "男",
           "printedParty": "中華社會民主黨",
-          "recommendedParty": null,
+          "recommendedParty": "中華社會民主黨",
           "incumbent": null,
           "votes": 2032,
-          "elected": false
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
         }
       ],
       "towns": [
@@ -1444,28 +1547,36 @@
           "name": "張有德",
           "gender": "男",
           "printedParty": "無",
-          "votes": 146
+          "votes": 146,
+          "recommendedParty": null,
+          "bulletinPartyText": ""
         },
         {
           "number": 2,
           "name": "林榮輝",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "votes": 1046
+          "votes": 1046,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 3,
           "name": "林正二",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "votes": 610
+          "votes": 610,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 4,
           "name": "林忠信",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "votes": 927
+          "votes": 927,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
         }
       ],
       "towns": [
@@ -1956,35 +2067,45 @@
           "name": "江吉明",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "votes": 116
+          "votes": 116,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 2,
           "name": "孔欽海",
           "gender": "男",
           "printedParty": "中華社會民主黨",
-          "votes": 118
+          "votes": 118,
+          "recommendedParty": "中華社會民主黨",
+          "bulletinPartyText": "中華社會民主黨推薦"
         },
         {
           "number": 3,
           "name": "翁文德",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "votes": 546
+          "votes": 546,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
         },
         {
           "number": 4,
           "name": "謝正福",
           "gender": "男",
           "printedParty": "全國民主非政黨聯盟",
-          "votes": 26
+          "votes": 26,
+          "recommendedParty": "全國民主非政黨聯盟",
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
         },
         {
           "number": 5,
           "name": "陳正德",
           "gender": "男",
           "printedParty": "中國國民黨",
-          "votes": 130
+          "votes": 130,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
         }
       ],
       "towns": [
@@ -2488,7 +2609,8 @@
     "县选委会清册、实际投票概况、乡镇开票原表均经图像核对。候选人黨籍按原栏记录；没有据此推断推荐政党或现任身份。原件的「無」为原栏明确写无。",
     "区域七个选区为法定选区。地方少数民族两组只是跨区法定选区在台北县的票数，不增加法定选区、名额或当选人，县内最高票不等于全区当选。",
     "用投票数、有效票、无效票核算，不用发出票（含已领未投）作实投。区域合计27张已领未投，平地2张，山地0张。",
-    "原行政区名及分组以当时选务表为准；本次未取得测绘边界。保留原表第二区江惠贞、第三区陈悦备注「保障名额当选」；不推断法定妇女保障总数。"
+    "原行政区名及分组以当时选务表为准；本次未取得测绘边界。保留原表第二区江惠贞、第三区陈悦备注「保障名额当选」；不推断法定妇女保障总数。",
+    "同届选举公报的「黨籍」栏逐人核对号次和姓名；只有公报明确印有「推薦」才录为正式推荐政党。区域64人中60人、两类少数民族9人中8人有明确推荐。另5位公报该栏为空，结果清册另明确记「無」；保留两份原件各自表述，不补推党名或现任。三份公报均为第1页。"
   ],
   "countyRegionalStatistics": {
     "registered_voters": 1883958,

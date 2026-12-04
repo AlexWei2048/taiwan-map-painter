@@ -242,20 +242,25 @@ function earlyAssemblyTaipei1991Coverage(snapshot,archive,out,normalize=defaultN
   if(statFields.some(f=>sum(g.towns,t=>t.statistics[f])!==g.statistics[f])||g.candidates.some((c,i)=>sum(g.towns,t=>t.votes[i])!==c.votes))throw Error('台北县1991选区与乡镇逐项对账不符');
  };
  if(Number(snapshot.year)!==1991||out.year!==1991||archive.office!=='national-assembly'||archive.nature!=='regular'||archive.electionDate!=='1991-12-21'||key!==countyKey(normalize(archive.county),1991)||!taipei||taipei.candidates||archive.districts.length!==7||archive.minorityLocalBreakdowns.length!==2)throw Error('台北县1991档案范围或重复不符');
+ const bulletins=archive.sources?.candidateBulletin;
+ const bulletinGroups=[[1,4],[2,3],[5,6,7]],ballots=['plains','mountain'];
+ if(!Array.isArray(bulletins)||bulletins.length!==3||bulletins.some((b,i)=>!/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]{36}\.pdf$/.test(b.url)||b.index!=='https://web.cec.gov.tw/tpcec/article/11926'||!/^[0-9a-f]{64}$/.test(b.sha256)||b.pdfPage!==1||JSON.stringify(b.regionalDistricts)!==JSON.stringify(bulletinGroups[i])||JSON.stringify(b.minorityBallots)!==JSON.stringify(i===0?ballots:[]))||new Set(bulletins.map(b=>b.url)).size!==3)throw Error('台北县1991公报来源不符');
+ const recommendationOK=c=>c.printedParty==='無'?c.recommendedParty===null&&c.bulletinPartyText==='':typeof c.recommendedParty==='string'&&c.recommendedParty===c.printedParty&&c.bulletinPartyText===c.recommendedParty+'推薦';
  const ds=archive.districts,ms=archive.minorityLocalBreakdowns;
  for(const [i,d] of ds.entries()){
   const ref=snapshot.districts.find(x=>countyKey(normalize(x.county),1991)===key&&x.number===d.number);
   shape(d,[8,11,10,9,13,8,5][i]);
-  if(d.number!==i+1||!ref||d.seats!==sum(ref.partySeats,n=>n)||d.seats!==counts(d.candidates,c=>c.elected)||d.candidates.some(c=>typeof c.elected!=='boolean'||c.recommendedParty!==null||c.incumbent!==null)||ref.partySeats.some((n,j)=>n!==counts(d.candidates,c=>c.elected&&c.printedParty===snapshot.parties[j])))throw Error('台北县1991选区候选人、席次与已有资料不符');
+  if(d.number!==i+1||!ref||d.seats!==sum(ref.partySeats,n=>n)||d.seats!==counts(d.candidates,c=>c.elected)||d.candidates.some(c=>typeof c.elected!=='boolean'||!recommendationOK(c)||c.incumbent!==null)||ref.partySeats.some((n,j)=>n!==counts(d.candidates,c=>c.elected&&c.printedParty===snapshot.parties[j])))throw Error('台北县1991选区候选人、席次与已有资料不符');
  }
  const areaTowns=ds.flatMap(d=>d.towns),townSet=new Set(areaTowns.map(t=>t.town));
  if(areaTowns.length!==29||townSet.size!==29||!validProfile(archive.countyRegionalStatistics)||statFields.some(f=>sum(ds,d=>d.statistics[f])!==archive.countyRegionalStatistics[f]))throw Error('台北县1991区域县级对账不符');
  for(const [i,g] of ms.entries()){
   shape(g,4+i);
-  if(g.ballot!==['plains','mountain'][i]||g.scope!=='taipei-county-only'||g.towns.length!==29||g.towns.some(t=>!townSet.has(t.town))||Object.hasOwn(g,'seats')||g.candidates.some(c=>Object.hasOwn(c,'elected')))throw Error('台北县1991少数民族地方统计范围不符');
+  if(g.ballot!==['plains','mountain'][i]||g.scope!=='taipei-county-only'||g.towns.length!==29||g.towns.some(t=>!townSet.has(t.town))||Object.hasOwn(g,'seats')||g.candidates.some(c=>Object.hasOwn(c,'elected')||!recommendationOK(c)))throw Error('台北县1991少数民族地方统计范围不符');
  }
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  const candidates=64,townRows=sum(areaTowns,t=>t.votes.length),seats=sum(ds,d=>d.seats),minorTownRows=sum(ms,g=>sum(g.towns,t=>t.votes.length));
+ const regionalRecommended=sum(ds,d=>counts(d.candidates,c=>c.recommendedParty!==null)),minorityRecommended=sum(ms,g=>counts(g.candidates,c=>c.recommendedParty!==null));
  const countyNote='1991年台北县已按县选委会原表核实7个区域选区、64位候选人、31席和29个乡镇的225条候选人票。区域有效票1,262,475张，实投1,293,625张，27张已领未投未计入实投。';
  const minorNote='两类少数民族另录台北县内各29个乡镇、合计261条候选人票及投票统计；不计作本县法定席次或全区结果。';
  taipei.status='core';taipei.dataStatus='partial';taipei.verificationStatus='partial';taipei.sourceState='archive_checked';taipei.rosterVerified=true;taipei.rosterCountVerified=true;
@@ -264,10 +269,10 @@ function earlyAssemblyTaipei1991Coverage(snapshot,archive,out,normalize=defaultN
   const county=e===taipei;
   e.candidates+=candidates;e.countyRows+=candidates;e.towns+=29;e.townRows+=townRows;
   e.verificationReports.push(taipeiAssembly1991Path);
-  e.coverageNotes.push(countyNote,minorNote,'原件字段为党籍，不当作正式推荐；现任和测绘边界尚待核查。');
+  e.coverageNotes.push(countyNote,minorNote,'正式推荐仅采公报明确印有「推薦」的记录：区域 '+regionalRecommended+'/64，两类少数民族 '+minorityRecommended+'/9。公报空栏及清册原党籍独立保留；现任和测绘边界尚待核查。');
   const inc={'区域当选人姓名':seats,'区域候选人完整票表':7,'区域选区投票统计':7,'区域乡镇投票数据':29};
   for(const m of e.metrics)if(Object.hasOwn(inc,m.label)){m.complete+=inc[m.label];if(county&&m.label==='区域乡镇投票数据')m.total=29;}
-  if(county)e.metrics.push(metric('identity','原表党籍',64,64),metric('identity','原表性别',64,64),metric('identity','正式推荐政党',0,64),metric('identity','选举时现任',0,64),metric('statistics','少数民族乡镇投票统计（仅台北县）',58,58),metric('geography','少数民族乡镇候选人票（仅台北县）',minorTownRows,minorTownRows));
+  if(county)e.metrics.push(metric('identity','原表党籍',64,64),metric('identity','原表性别',64,64),metric('identity','正式推荐政党',regionalRecommended,64),metric('identity','少数民族候选人公报正式推荐',minorityRecommended,9),metric('identity','选举时现任',0,64),metric('statistics','少数民族乡镇投票统计（仅台北县）',58,58),metric('geography','少数民族乡镇候选人票（仅台北县）',minorTownRows,minorTownRows));
   else {const m=e.metrics.find(x=>x.label==='少数民族分地区票表');if(m)m.complete+=58;}
  }
  return out;
