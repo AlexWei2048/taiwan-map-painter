@@ -128,6 +128,25 @@
   }
   const fragments=office==='township'?snapshot.partialTownshipReturns:office==='council'?snapshot.partialCouncilReturns:[];
   for(const p of Array.isArray(fragments)?fragments:[]){const b=get(p.county||p.county_name);if(!b)continue;b.partialArchives++;all.partialArchives++}
+  // Partial turnout archives contribute separately, never as full candidate returns.
+  if(office==='township'){
+   const completeKeys=new Set([...contestById.values()].map(c=>countyKey(norm(c.county_name),Number(snapshot.year))+'|'+canonicalTown(norm(c.district_name))));
+   const profiles=new Map(),conflicting=new Set();
+   for(const f of Array.isArray(fragments)?fragments:[]){
+    const b=get(f.county||f.county_name);if(!b||!f.source_url)continue;
+    for(const p of f.profiles||[]){
+     const town=canonicalTown(norm(p.town)),key=b.county+'|'+town,v=Object.keys(fields).map(k=>p[k]);
+     if(!town||completeKeys.has(key)||!completeProfile(v,p.valid_votes))continue;
+     const prev=profiles.get(key);if(prev&&JSON.stringify(prev.values)!==JSON.stringify(v))conflicting.add(key);
+     else if(!prev)profiles.set(key,{county:b.county,town,values:v});
+    }
+   }
+   for(const key of conflicting)profiles.delete(key);
+   for(const x of [all,...buckets.values()]){
+    const rows=[...profiles.values()].filter(p=>x===all||p.county===x.county);
+    if(rows.length){x.partialTurnoutProfileCount=rows.length;x.coverageNotes.push('另有 '+rows.length+' 个乡镇已收录并通过票数加总校验的四项投票统计（选举人数、投票人数、有效票、无效票），不重复计入完整票表。'+(x===all?'':'已补统计：'+rows.map(p=>p.town).join('、')+'。'))}
+   }
+  }
   if(legislative&&Number(snapshot.year)===1992){
    for(const [ballot,g] of Object.entries(snapshot.geographicProfiles||{}))for(const [county,areas] of Object.entries(g.town||{}))for(const [town,p] of Object.entries(areas))if(!Array.isArray(p)||p.some(v=>!valid(v))){const b=get(county);if(b)b.townProfileGaps++;all.townProfileGaps++}
    for(const county of snapshot.regionalTownCoverage?.withoutTownReturns||[]){const b=get(county),note='区域民代乡镇市区得票尚缺原始票表；县级结果完整。';if(b){b.partialArchives++;b.coverageNotes.push(note)}all.partialArchives++;all.coverageNotes.push(county+'：'+note)}
