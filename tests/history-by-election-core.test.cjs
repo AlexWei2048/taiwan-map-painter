@@ -431,3 +431,18 @@ test('Miaoli 248 official minutes close only the 2007 Yuanli candidate result ga
  assert.deepEqual(row.candidates,g.candidates);
  assert.deepEqual(row.official_return_evidence,g.official_return_evidence);
 });
+
+test('Pingtung 310 and 311 verify all 2007 Manzhou ballots and the actual announcement',()=>{
+ const k='by:township:2007-03-31:屏东县:滿州鄉', row=manifest.contests.find(x=>x.id===k);
+ assert.deepEqual(row.candidates.map(x=>[x.number,x.name,x.votes,x.elected]),[[1,'熊師範',2456,true],[2,'潘坤福',2101,false]]);
+ assert.deepEqual(row.turnout,{electorate:6888,ballots:4602,valid:4557,invalid:45});
+ assert.deepEqual(row.candidates.map(x=>[x.gender,x.party]),[['男','政党资料缺失'],[null,'政党资料缺失']]);
+ assert.equal(row.official_return_evidence.winnerNoticeDate,'2007-04-04');
+ assert.match(row.official_return_evidence.determinationSource,/01b928b4-.+#page=5$/);
+ assert.match(row.official_return_evidence.executedNoticeReference,/c52fec29-.+#page=2$/);
+ const c=core.completeness(manifest);
+ assert.deepEqual(c.tasks.filter(x=>x.id===k).map(x=>x.field).sort(),['gender','party']);
+ const g=require('../sources/history-by-election-gazette-returns.json')[k];
+ assert.deepEqual(g.candidates,row.candidates);
+ assert.deepEqual(g.turnout,row.turnout);
+});

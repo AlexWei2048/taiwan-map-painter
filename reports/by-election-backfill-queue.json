@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-04",
-  "taskCount": 91,
+  "taskCount": 92,
   "affectedContests": 62,
   "byOffice": {
-    "township": 34,
+    "township": 35,
     "council": 28,
     "legislative": 14,
     "mayor": 15
@@ -28,7 +28,7 @@
     "2003": 6,
     "2004": 5,
     "2006": 5,
-    "2007": 16,
+    "2007": 17,
     "2008": 7,
     "2011": 5,
     "2016": 1,
@@ -37,19 +37,19 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 35,
+    "tickets": 34,
     "primary-source": 12,
     "turnout": 10,
     "town": 17,
-    "gender": 6,
-    "party": 8,
+    "gender": 7,
+    "party": 9,
     "number": 3
   },
   "byPriority": {
-    "1": 35,
+    "1": 34,
     "2": 22,
     "3": 17,
-    "4": 17
+    "4": 19
   },
   "catalog": {
     "universe": "unknown",
@@ -96,11 +96,11 @@
   "total": {
     "known": 160,
     "tickets": {
-      "checked": 125,
+      "checked": 126,
       "expected": 160
     },
     "turnout": {
-      "checked": 115,
+      "checked": 116,
       "expected": 160
     },
     "town": {
@@ -109,30 +109,30 @@
     },
     "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 23,
-      "candidates": 74,
-      "knownWinners": 33,
+      "contests": 22,
+      "candidates": 73,
+      "knownWinners": 32,
       "completeRosters": 8
     },
     "partialTurnoutContests": 4,
     "townRecords": 248,
     "number": {
-      "checked": 407,
-      "expected": 414
+      "checked": 409,
+      "expected": 416
     },
     "gender": {
-      "checked": 407,
-      "expected": 414
+      "checked": 408,
+      "expected": 416
     },
     "incumbent": {
-      "checked": 414,
-      "expected": 414
+      "checked": 416,
+      "expected": 416
     },
     "party": {
       "checked": 394,
-      "expected": 414
+      "expected": 416
     },
-    "pendingTasks": 91
+    "pendingTasks": 92
   },
   "offices": {
     "legislative": {
@@ -261,11 +261,11 @@
     "township": {
       "known": 81,
       "tickets": {
-        "checked": 68,
+        "checked": 69,
         "expected": 81
       },
       "turnout": {
-        "checked": 64,
+        "checked": 65,
         "expected": 81
       },
       "town": {
@@ -274,30 +274,30 @@
       },
       "sourceReviewPending": 6,
       "partialRoster": {
-        "contests": 13,
-        "candidates": 20,
-        "knownWinners": 12,
+        "contests": 12,
+        "candidates": 19,
+        "knownWinners": 11,
         "completeRosters": 2
       },
       "partialTurnoutContests": 2,
       "townRecords": 0,
       "number": {
-        "checked": 225,
-        "expected": 225
+        "checked": 227,
+        "expected": 227
       },
       "gender": {
-        "checked": 220,
-        "expected": 225
+        "checked": 221,
+        "expected": 227
       },
       "incumbent": {
-        "checked": 225,
-        "expected": 225
+        "checked": 227,
+        "expected": 227
       },
       "party": {
         "checked": 207,
-        "expected": 225
+        "expected": 227
       },
-      "pendingTasks": 34
+      "pendingTasks": 35
     }
   },
   "records": [
@@ -421,22 +421,6 @@
         ],
         "acceptance": "当选身份获独立报道与官方接任记录支持；完整票表与正式公告仍缺，不关闭。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
-    },
-    {
-      "taskId": "by:township:2007-03-31:屏东县:滿州鄉#tickets",
-      "nature": "by-election",
-      "contestId": "by:township:2007-03-31:屏东县:滿州鄉",
-      "year": 2007,
-      "date": "2007-03-31",
-      "office": "township",
-      "county": "屏东县",
-      "district": "滿州鄉",
-      "field": "tickets",
-      "priority": 1,
-      "missingCount": null,
-      "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
-      "research": null,
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {
@@ -1723,6 +1707,38 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
+      "taskId": "by:township:2007-03-31:屏东县:滿州鄉#party",
+      "nature": "by-election",
+      "contestId": "by:township:2007-03-31:屏东县:滿州鄉",
+      "year": 2007,
+      "date": "2007-03-31",
+      "office": "township",
+      "county": "屏东县",
+      "district": "滿州鄉",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:township:2007-03-31:屏东县:滿州鄉#gender",
+      "nature": "by-election",
+      "contestId": "by:township:2007-03-31:屏东县:滿州鄉",
+      "year": 2007,
+      "date": "2007-03-31",
+      "office": "township",
+      "county": "屏东县",
+      "district": "滿州鄉",
+      "field": "gender",
+      "priority": 4,
+      "missingCount": 1,
+      "source": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
       "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#party",
       "nature": "by-election",
       "contestId": "by:township:2007-03-31:苗栗县:苑裡鎮",
@@ -1981,6 +1997,21 @@
           "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=3"
         ],
         "acceptance": "三名正式候选人、号次、票数、当选已核对；继续独立追查投票统计、性别和推荐。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2007-03-31:屏东县:滿州鄉#tickets",
+      "research": {
+        "date": "2026-12-04",
+        "state": "verified",
+        "findings": "屏东县选委会第310次会议PDF第1页正式报告：选举人数6,888，投票4,602，有效4,557，无效45；1号熊师范2,456票，2号潘坤福2,101票。第5页审定熊师范当选，第311次会议PDF第2页确认2007-04-04实际公告并制作证书。熊师范性别沿用同人原档，潘坤福性别及两人当届正式推荐待公报。会议所列原统计表及当选公告附件未随公开PDF提供；不使用2009定期选举票。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
+          "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=5",
+          "https://web.cec.gov.tw/api/file/c52fec29-5183-44d9-b1ea-178a1ec7a244.pdf#page=2"
+        ],
+        "acceptance": "两位候选人及四项投票统计与本届选委会原始会议纪要完全对账；性别和政党另列缺口。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }

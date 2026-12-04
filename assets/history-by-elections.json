@@ -19862,31 +19862,49 @@
       "source_url": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "屏东县选委会第308次会议审定第15届乡长补选投票日为2007-03-31。同期补选日期汇编 https://chc988.pixnet.net/blog/posts/10024525574 与该日期一致；后续报道确认熊师范补选上任 https://tw.news.yahoo.com/5%E5%B9%B4%E7%B4%A2%E8%B3%84560%E8%90%AC-%E5%89%8D%E6%BB%BF%E5%B7%9E%E9%84%89%E9%95%B7%E8%A2%AB%E8%A8%B4-215005107.html 。当选人、全部票数及投票统计仍待本次正式原件；不混用2009年定期选举。PDF图像访问失败，据可读官方文本。 2026-12-03将已知当选人接入部分名录；县选委会记录补选日，报道明确补选上任、男性身份；历任乡长名录相符，正式推荐及票数待查。 https://news.housefun.com.tw/news/article/147578112429.html 2026-12-03：2007-04-30立法机构网站同期新闻稿明确称熊師範为满州乡长；2009年正式清册核对性别，不引用该届票数或政党。",
-      "status": "catalog-only",
-      "seats": null,
-      "candidates": null,
-      "turnout": null,
+      "source_notes": "屏东县选委会第310次会议PDF第1页正式报告：选举人数6,888，投票4,602，有效4,557，无效45；1号熊师范2,456票，2号潘坤福2,101票。第5页审定熊师范当选，第311次会议PDF第2页确认2007-04-04实际公告并制作证书。熊师范性别沿用同人原档，潘坤福性别及两人当届正式推荐待公报。会议所列原统计表及当选公告附件未随公开PDF提供；不使用2009定期选举票。",
+      "status": "district-results",
+      "seats": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "熊師範",
+          "gender": "男",
+          "party": "政党资料缺失",
+          "incumbent": false,
+          "votes": 2456,
+          "elected": true,
+          "genderSource": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf#page=56",
+          "genderSourceStatus": "cross-checked-other-records"
+        },
+        {
+          "number": 2,
+          "name": "潘坤福",
+          "gender": null,
+          "party": "政党资料缺失",
+          "incumbent": false,
+          "votes": 2101,
+          "elected": false
+        }
+      ],
+      "turnout": {
+        "electorate": 6888,
+        "ballots": 4602,
+        "valid": 4557,
+        "invalid": 45
+      },
       "geometry": null,
-      "partial_candidate_returns": {
-        "rosterComplete": false,
-        "expectedCandidates": null,
-        "notes": "县选委会记录补选日，报道明确补选上任、男性身份；历任乡长名录相符，正式推荐及票数待查。 补充同期任职记录和跨届性别官方依据；当届完整当选公告仍待取得。",
-        "rows": [
-          {
-            "number": null,
-            "name": "熊師範",
-            "gender": "男",
-            "party": null,
-            "votes": null,
-            "elected": true,
-            "source": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
-            "winnerSource": "https://news.housefun.com.tw/news/article/147578112429.html",
-            "genderSource": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf#page=56",
-            "genderSourceStatus": "cross-checked-other-records",
-            "winnerCrosscheck": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=4894&pid=10277"
-          }
-        ]
+      "result_source": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
+      "turnout_source": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
+      "official_return_evidence": {
+        "meeting": 310,
+        "source": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
+        "determinationSource": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=5",
+        "sourceSha256": "6c4b23a3ba30ebb635599ebfa423564fe9daa4984ae099dff17b2d6c15166c2d",
+        "reportedTurnoutPercent": 66.81,
+        "winnerNoticeDate": "2007-04-04",
+        "executedNoticeReference": "https://web.cec.gov.tw/api/file/c52fec29-5183-44d9-b1ea-178a1ec7a244.pdf#page=2",
+        "noticeReferenceSha256": "52dde16539014455e5493a54e042743f8f900365b0dbb1cb856f7a6b662e5481"
       }
     },
     {

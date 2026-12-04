@@ -302,3 +302,15 @@ test('Mobile opens the newly verified 2007 Yuanli ballot table without invented 
  await result.locator('a[href*="e266f9c2-"]').first().waitFor();
  assert.match(body,/投票统计待补/);
 });
+
+test('Mobile Manzhou by-election shows both official candidate counts and complete turnout',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const id='by:township:2007-03-31:屏东县:滿州鄉';
+ await page.goto(base+'#/history/township/2007?nature=by-election&byContest='+encodeURIComponent(id));
+ const result=page.locator('#byElectionResult');
+ await result.locator('img[alt="当选"]').waitFor();
+ const body=await result.textContent();
+ for(const n of ['2,456','2,101','6,888','4,602','4,557','66.81%'])assert.ok(body.includes(n),n);
+ await result.locator('a[href*="01b928b4-"]').first().waitFor();
+});
