@@ -910,7 +910,16 @@ test('Nationwide administrative labels keep mainland references outside island f
  const svg=await exportSvg(page);assert.equal((svg.match(/data-placement="inset-bottom"/g)||[]).length,3);
 });
 test('Offshore township maps omit inset frames and identify all townships with interior or nearby labels',async t=>{
- const page=await pageFor(t);await page.locator('#predictionScale').selectOption('overlay');
+ const page=await pageFor(t,undefined,false);
+ let release;const pending=new Promise(resolve=>{release=resolve});
+ await page.route(/\/assets\/election-2026\.js(\?|$)/,async route=>{await pending;await route.continue()});
+ try{
+  await page.evaluate(()=>{state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties';syncInputs();render()});
+  await page.locator('#predictionScale').selectOption('overlay');
+  assert.equal(await page.evaluate(()=>candidateDatabase===null),true,'can choose a local scale before its roster loads');
+ }finally{release()}
+ await page.waitForFunction(()=>candidateDatabase&&directoryDistrictById.size>0);
+
  for(const county of ['金门县','连江县','澎湖县']){
   await page.locator('#county').selectOption({value:county});
   await assertAdministrativeKey(page);
