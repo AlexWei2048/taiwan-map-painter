@@ -41,6 +41,17 @@
    n.maleCandidates+n.femaleCandidates===n.candidates&&n.maleElected+n.femaleElected===n.elected&&n.elected===c.scheduledSeats&&
    n.maleElected<=n.maleCandidates&&n.femaleElected<=n.femaleCandidates;
  }
+ // Exact oath record confirms the district-eight winner, not votes or the boundary.
+ function verifiedHualienInduction(c,r){
+  const e=c.official_induction_evidence,p=c.partial_candidate_returns,s=e?.scans;
+  if(c.id!=="by:council:1983-03-26:花莲县:8"||c.districtNumber!==8||c.status!=="catalog-only"||c.catalogSourceType!=="supplemental-official-return"||
+    c.seats!==null||c.electorate!=="unknown"||c.geometry!==null||e?.archiveCode!=="024c-10-03-020100-0012"||e.authority!=="花蓮縣議會"||e.oathDate!=="1983-05-06"||
+    e.districtNumber!==8||e.name!=="田定芳"||!Array.isArray(s)||s.length!==2||p?.rosterComplete!==false||p.expectedCandidates!==null||p.rows?.length!==1)return false;
+  return s[0]?.page===6&&s[0].source==="https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-10-03/024c-10-03-0028.jpg"&&s[0].sha256==="20946b11b81637848e7528255bb526267ad06177c9e50aa358121df1eb0027d1"&&
+    s[1]?.page===7&&s[1].source==="https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-10-03/024c-10-03-0029.jpg"&&s[1].sha256==="2b117ad87ac5e473f098d54c8cc13c3e301f044cf048823d80b89b614949229e"&&
+    r?.name===e.name&&r.source===s[0].source&&r.winnerSource===s[1].source&&r.genderSource===s[1].source&&r.gender==="男"&&r.elected===true&&
+    [r.number,r.votes,r.party].every(v=>v===null);
+ }
  // The preserved election-night dispatch is attribution, not an official return.
  const isDouliuDispatch=(c,r)=>c.id==="by:township:2008-01-26:云林县:斗六市"&&c.status==="catalog-only"&&c.partial_candidate_returns?.reportedResults?.source==="https://www.epochtimes.com/b5/8/1/26/n1991637.htm"&&r.source===c.partial_candidate_returns.reportedResults.source&&r.voteSourceStatus==="contemporaneous-media-primary-pending";
  // The city gazetteer reprints the whole official Hsinchu result table.
@@ -64,10 +75,11 @@
    // Exact official municipal archive exception for the 2003 Taichung result release.
    if(typeof c.source_url!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(c.source_url)&&!(c.catalogSourceType==="supplemental-official-return"&&c.source_url==="https://www.taichung.gov.tw/8868/8872/9962/920806")&&!isXindianArchive(c,c.source_url)&&!isLinxiCouncilRecord(c,c.source_url)&&!citywideSummary(c)))issue("缺少官方来源");
    if((c.citywide_summary!==undefined||c.subtype==='incorporation-supplementary')&&!citywideSummary(c))issue("增额补选全市统计无法对账");
+   if(c.official_induction_evidence!==undefined&&!verifiedHualienInduction(c,c.partial_candidate_returns?.rows?.[0]))issue("当届宣誓记录无法对账");
    if(c.status==="catalog-only"){if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");const p=c.partial_candidate_returns;if(p!==undefined){const nums=new Set(),names=new Set();
     const reported=p?.reportedResults;
     if(reported&&(!Array.isArray(p.rows)||p.rosterComplete||p.rows.length!==p.expectedCandidates||!isCount(reported.reportedElectorate)||!isCount(reported.reportedVoteSum)||reported.reportedVoteSum>reported.reportedElectorate||!p.rows.every(r=>isCount(r.votes)&&r.voteSource===reported.source&&r.voteSourceStatus==="contemporaneous-media-primary-pending")||p.rows.reduce((sum,r)=>sum+r.votes,0)!==reported.reportedVoteSum||!p.rows.some(r=>isDouliuDispatch(c,r))))issue("同期报道字段无效");
-    if(!p||!Array.isArray(p.rows)||!p.rows.length||typeof p.rosterComplete!=="boolean"||!p.notes||p.expectedCandidates!==null&&(!isCount(p.expectedCandidates)||p.expectedCandidates<p.rows.length)||p.rosterComplete&&p.expectedCandidates!==p.rows.length)issue("部分候选人名录无效");else for(const r of p.rows){if(!r.name||names.has(r.name)||r.number!==null&&(!isCount(r.number)||r.number===0||nums.has(r.number))||r.votes!==null&&!isCount(r.votes)||![null,true,false].includes(r.elected)||![null,"男","女"].includes(r.gender)||r.party!==null&&typeof r.party!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(r.source||"")&&!isXindianArchive(c,r.source)&&!isLinxiCouncilRecord(c,r.source)&&!isDouliuDispatch(c,r)&&!incorporationWinnerList(c)))issue("部分候选人字段或官方来源无效");names.add(r.name);if(r.number!==null)nums.add(r.number)}}continue}
+    if(!p||!Array.isArray(p.rows)||!p.rows.length||typeof p.rosterComplete!=="boolean"||!p.notes||p.expectedCandidates!==null&&(!isCount(p.expectedCandidates)||p.expectedCandidates<p.rows.length)||p.rosterComplete&&p.expectedCandidates!==p.rows.length)issue("部分候选人名录无效");else for(const r of p.rows){if(!r.name||names.has(r.name)||r.number!==null&&(!isCount(r.number)||r.number===0||nums.has(r.number))||r.votes!==null&&!isCount(r.votes)||![null,true,false].includes(r.elected)||![null,"男","女"].includes(r.gender)||r.party!==null&&typeof r.party!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(r.source||"")&&!isXindianArchive(c,r.source)&&!isLinxiCouncilRecord(c,r.source)&&!isDouliuDispatch(c,r)&&!incorporationWinnerList(c)&&!verifiedHualienInduction(c,r)))issue("部分候选人字段或官方来源无效");names.add(r.name);if(r.number!==null)nums.add(r.number)}}continue}
    if(c.status!=="district-results"){issue("未知结果状态");continue}
    if(!Array.isArray(c.candidates)||!c.candidates.length){issue("缺少候选人票表");continue}
    if(c.result_source_status==="official-election-register-reprint"&&!hsinchuRegisterReprint(c))issue("官方票表复刻证据无法对账");
@@ -89,10 +101,10 @@
     }
    }
    if(c.partial_turnout!==undefined){
-    const p=c.partial_turnout;
+    const p=c.partial_turnout,derived=p?.status==="partial-derived-valid-from-candidate-totals";
     if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals"].includes(p.status)||
-      !(isCount(p.electorate)||(p.status==="partial-derived-valid-from-candidate-totals"&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
-      !Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100||
+      !(isCount(p.electorate)||derived&&p.electorate===null)||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
+      (!(derived&&p.reportedTurnoutPercent==null)&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
@@ -100,7 +112,7 @@
      const proof=p.validSource,sections=p.sourceSections,counts=c.candidates.map(r=>r.votes);
      if(p.ballots!==null||p.invalid!==null||!isCount(p.valid)||p.valid!==counts.reduce((a,b)=>a+b,0)||
        (p.electorate!==null&&(p.electorate<=0||p.valid>p.electorate))||
-       proof?.method!=="sum_complete_candidate_votes"||proof.scope!=="same election and existing count version"||proof.source!==c.result_source||!p.sources.includes(proof.source)||
+       proof?.method!=="sum_complete_candidate_votes"||!["same election and existing count version","same election and official approved candidate returns"].includes(proof.scope)||proof.source!==c.result_source||!p.sources.includes(proof.source)||
        !/^https:\/\/web\.cec\.gov\.tw\//.test(proof.source)||!Array.isArray(proof.values)||
        proof.values.length!==counts.length||proof.values.some((v,i)=>v!==counts[i])||
        (sections&&(typeof sections.electorate!=="string"||typeof sections.rate!=="string"||!sections.electorate.trim()||!sections.rate.trim()||sections.electorate===sections.rate)))
@@ -199,7 +211,7 @@
    ...(c.citywide_summary?{citywideSummary:{complete:c.citywide_summary.ballots!==null,source:c.citywide_summary.sources[0].source,scope:c.citywide_summary.scope}}:{}),
    towns:c.town_results?.length||0,number:field('number',v=>isCount(v)&&v>0),gender:field('gender',v=>v==='男'||v==='女'),
    incumbent:field('incumbent',v=>typeof v==='boolean'),
-   party:field('party',(v,r)=>!!v&&v!=='政党资料缺失'&&r.party_source_status!=='historical-membership-only')};
+   party:field('party',(v,r)=>!!v&&v!=='政党资料缺失'&&!['historical-membership-only','secondary-by-election-nomination-crosschecked-primary-pending'].includes(r.party_source_status))};
  }
  function coverageStats(records){
   const measure=k=>({checked:records.filter(r=>r[k]==='verified').length,expected:records.filter(r=>r[k]!=='na').length});
