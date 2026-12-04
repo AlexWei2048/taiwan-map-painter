@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "6cc406b0ef912a5da7260491fe28e3c461271f17",
+  "revision": "6f1db7087f5ce16c3d0a305c361382159bc6c8d0",
   "auditErrors": [],
   "policy": {
     "schemaVersion": 1,
@@ -55,13 +55,13 @@
       "unused_ballots"
     ]
   },
-  "activeCount": 1371,
+  "activeCount": 1372,
   "deferredCount": 0,
   "byYear": {
     "1992": 25,
     "1994": 1341,
     "1996": 1,
-    "1998": 3,
+    "1998": 4,
     "2000": 1
   },
   "columns": [
@@ -454,8 +454,8 @@
       "",
       "conflict",
       "source_conflict",
-      "https://www.president.gov.tw/Page/294/33930；https://web.cec.gov.tw/api/file/b33f1b06-4b9f-4116-ae33-b66189ebccb4.pdf#page=14；https://web.cec.gov.tw/api/file/bf63867b-58d1-42fc-b2f3-d07b74b3db2f.pdf#page=5；https://web.cec.gov.tw/api/file/50fc1045-b9f0-422c-98e3-3f8799a81add.pdf#page=6",
-      "1994年云林县议员第6选区：现存4号许振明6448票未当选、10号徐忠彻6449票当选，为初次公告。1994年底法院确认许6450票、徐6449票；1995年4月21日重行公告许当选。1997年4月30日后案确定二人均6448票，许当选无效。中选会第231、233次会议要求依法重行审定并在末席同票时抽签。尚缺最终抽签及重行公告、全区修订票表；原始结果保留，不冒充最终结果。"
+      "https://www.president.gov.tw/Page/294/33930；https://web.cec.gov.tw/api/file/b33f1b06-4b9f-4116-ae33-b66189ebccb4.pdf#page=14；https://web.cec.gov.tw/api/file/bf63867b-58d1-42fc-b2f3-d07b74b3db2f.pdf#page=5；https://web.cec.gov.tw/api/file/50fc1045-b9f0-422c-98e3-3f8799a81add.pdf#page=6；https://web.cec.gov.tw/api/file/30a0f6ad-1863-466e-8fff-f3e0745b9688.pdf#page=12；https://web.cec.gov.tw/api/file/772b855a-57c9-4ea4-b4be-384987d38650.pdf#page=5",
+      "1994年云林县议员第6选区：表格是初次开票公告，并非最终结果。后续司法重验两人均为6448票；许振明抽签取得末席，1998-02-13由省选委会重新公告当选。全区修订票表和票券统计仍未取得。中选会第278次会议确认当选人与重行公告日；公告原张与抽签日仍待取得。"
     ],
     [
       1994,
@@ -19258,6 +19258,20 @@
       "council_town_statistics",
       "assets/history-council-town-1998.json + validated turnout supplements",
       "已有可对账字段：valid_votes=5 (town_profile)、ballots_cast=7 (town_profile)、invalid_votes=2 (town_profile)；待补字段：registered_voters；仍需完整原始统计表核验"
+    ],
+    [
+      1998,
+      "township",
+      "",
+      "evidence",
+      "新竹县",
+      "",
+      "declared-source-conflict",
+      "",
+      "conflict",
+      "source_conflict",
+      "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>:8<888888iii((；https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=6；https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf#page=13；https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8#page=45",
+      "1998年新竹县尖石乡：现表保留初次开票票数与当选标记。二审判决重验1号曾效忠1422票、2号谢应隆931票、3号江瑞乾1423票，原当选无效。中选会第250次会议要求重行审定公告；县志第13届列江瑞乾。重行公告日期、原件及全乡修订票券统计待查，不混写两版票数。"
     ],
     [
       2000,

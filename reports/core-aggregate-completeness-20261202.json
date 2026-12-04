@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": "6cc406b0ef912a5da7260491fe28e3c461271f17",
+  "revision": "6f1db7087f5ce16c3d0a305c361382159bc6c8d0",
   "scope": "所有县市",
   "before": {
     "core": 28,
-    "conflict": 3,
-    "partial_verified": 13,
+    "conflict": 4,
+    "partial_verified": 12,
     "partial": 1
   },
   "after": {
-    "core": 41,
-    "conflict": 3,
+    "core": 40,
+    "conflict": 4,
     "partial": 1
   },
   "rows": [
@@ -662,18 +662,40 @@
       "office": "township",
       "year": 1998,
       "scope": "所有县市",
-      "before": "partial_verified",
-      "status": "core",
-      "rosterVerified": true,
-      "composedCountyRoster": true,
-      "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
-      "conflictNote": "所有适用县市的独立候选人及选区名录均按实际投票年份精确核验，合并后逐项匹配全区名录；不代替投票统计、历史边界或全国票种的独立核验。",
-      "coverageGaps": [],
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "key": "contest_coverage",
+          "label": "选区覆盖",
+          "group": "coverage",
+          "complete": 319,
+          "total": null,
+          "reference": false
+        },
+        {
+          "key": "candidate_coverage",
+          "label": "候选人／政党记录覆盖",
+          "group": "coverage",
+          "complete": 827,
+          "total": null,
+          "reference": false
+        }
+      ],
       "coreGaps": [],
       "otherGaps": [],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "新竹县",
+          "status": "conflict"
+        }
+      ]
     },
     {
       "office": "township",
