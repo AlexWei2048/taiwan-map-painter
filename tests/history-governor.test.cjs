@@ -1,0 +1,8 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict');
+const api=require('../history-governor.js'),d=require('../assets/history-governor-1994.json');
+const copy=()=>JSON.parse(JSON.stringify(d));
+test('governor snapshot reconciles province, county and township; only one legal seat',()=>{assert.deepEqual(api.validate(d),[]);assert.equal(d.contests.length,1);assert.equal(d.contests[0].seats,1);assert.equal(d.countyProfiles.length,21);assert.equal(d.townProfiles.length,336)});
+test('reject modified local vote, false local winner and artificial second contest',()=>{const a=copy();a.rows[0].votes++;assert.ok(api.validate(a).length);const b=copy();b.rows[0].elected=!b.rows[0].elected;assert.ok(api.validate(b).length);const c=copy();c.contests.push({...c.contests[0]});assert.ok(api.validate(c).length)});
+test('governor shares geometry without creating real county contests',()=>{const shared={geometry(input){assert.equal(input.contests.length,21);assert.equal(d.contests.length,1);return{counties:input.contests.map(x=>({id:'president:1994:'+x.county_name,county:x.county_name})),towns:[],missing:[]}}};const g=api.geometry(d,{},x=>x,undefined,shared);assert.ok(g.counties.every(x=>x.id.startsWith('governor:1994:')));assert.equal(d.contests.length,1)});
+test('invalid year and failed loads are rejected; valid load is cached',async()=>{api.clearPending();await assert.rejects(api.load(1996,async()=>({ok:true,json:async()=>d})));await assert.rejects(api.load(1994,async()=>({ok:false,status:503})));let calls=0;const fetcher=async()=>{calls++;return{ok:true,json:async()=>d}};assert.equal(await api.load(1994,fetcher),d);assert.equal(await api.load(1994,fetcher),d);assert.equal(calls,1);api.clearPending()});
