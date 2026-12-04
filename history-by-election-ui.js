@@ -532,7 +532,7 @@
     ? '乡镇市区地图显示当地得票领先，不代表当选。'
     : selected
      ? '只对已匹配的场次范围着色。乡镇市区按当地得票领先显示，不代表当选。'
-     : '同一选区同年多次补选时，地图只显示最后一场；下方场次表保留全部。灰色不代表未举行。','data-help');
+     : '同一选区同年多次补选时，地图只显示最后一场；下方场次表保留全部。“无补选记录”仅指当前目录未收录，不代表实际未举行。','data-help');
    if(partialTown(town)&&focus)description.append(' 当前乡镇仅有部分资料，使用斜线标明，不作得票填色。');
    else if(showTown.some(z=>partialTown(z.tr)))description.append(' 斜线表示仅收录部分乡镇资料，不作得票填色。');
    else if(town&&!focus)description.append(' 所选乡镇市区历史边界待核实，地图保留选区范围。');
@@ -542,9 +542,9 @@
    const mapCaption=el('p',insets.length?'金门、马祖及澎湖采用移位示意，非实际相对位置':shiftedInFocus?'离岛地图单独显示':'','by-election-map-caption');
    if(selected&&townShapes.length&&townShapes.length<townRows(selected).length)description.append(' 有些乡镇市区仅有票表，尚未匹配边界。');
    graphLegend=[...legend].map(([label,color])=>({party:label,label:label+'（'+legendCounts.get(label)+(showTown.length||metric!=='party'?'个地区':'席')+'）',color})).sort((a,b)=>legendCounts.get(b.party)-legendCounts.get(a.party)||a.party.localeCompare(b.party,'zh-CN'));
-   if(!selected||shown<latest.length||selected&&ctx.level==='town'&&!focus||selected&&!focus&&county&&f&&!countyWideLabel(selected,f,county))graphLegend.push({label:'未纳入当前着色范围',color:neutral});
-   if(shown<latest.length)graphLegend.push({label:'历史边界未能匹配',color:'#817561'});
-   if(latest.some(c=>c.status==='catalog-only')||showTown.some(z=>partialTown(z.tr)))graphLegend.push({label:'票表缺失或仅部分收录',color:'#f0f1f2',hatch:true});
+   if(!selected||shown<latest.length||selected&&ctx.level==='town'&&!focus||selected&&!focus&&county&&f&&!countyWideLabel(selected,f,county))graphLegend.push({label:!selected?'无补选记录':ctx.level==='town'?'非本次补选范围／暂无乡镇得票':'非本次补选范围',color:neutral});
+   if(shown<latest.length)graphLegend.push({label:'边界待核实',color:'#817561'});
+   if(latest.some(c=>c.status==='catalog-only')||showTown.some(z=>partialTown(z.tr)))graphLegend.push({label:showTown.some(z=>partialTown(z.tr))?'票表待补／部分收录':'票表待补',color:'#f0f1f2',hatch:true});
    const key=el('div','','by-election-map-legend regular-history-legend');
    if(graphLegend.length&&state.legend.show!==false){
     graphLegendNode=buildByLegend(graphLegend,ctx.year+'年 '+labels[local]+'补选结果'+(panelType?' · '+electorateLabels[panelType]:''),metric,maxValue,Math.max(245,Math.min(wideLegend?300:340,scene.width-24)));
