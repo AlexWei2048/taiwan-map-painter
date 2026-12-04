@@ -391,3 +391,25 @@ test('1997 Zhuqi school evidence verifies post-election officeholding without in
  assert.match(e.sha256,/^[a-f0-9]{64}$/);
  assert.ok(core.completeness(manifest).tasks.some(t=>t.id===key&&t.field==='tickets'));
 });
+
+test('Chiayi notices distinguish announcement dates from the actual by-election dates',()=>{
+ const data=require('../sources/history-by-election-gazette-returns.json');
+ const cases=[
+  ['1993-02-20','六腳鄉','1992-12-01','楊再興'],
+  ['1996-09-22','水上鄉','1996-07-05','鄭來居'],
+  ['1996-09-22','溪口鄉','1996-07-05','劉邦詩'],
+  ['1997-01-25','竹崎鄉','1996-11-20','游吉焜'],
+  ['2011-03-19','大埔鄉','2011-02-01','黃國明']
+ ];
+ for(const [date,district,notice,winnerAsPrinted] of cases){
+  const id='by:township:'+date+':嘉义县:'+district, c=manifest.contests.find(x=>x.id===id);
+  assert.equal(c.date,date);
+  const entry=c.retrospectiveNotice;
+  assert.equal(entry.announcementDate,notice);
+  assert.ok(notice<date);
+  assert.equal(entry.winnerAsPrinted,winnerAsPrinted);
+  assert.equal(entry.seats,1);
+  assert.match(entry.source,/\/cycec\/article\/15378$/);
+  assert.deepEqual(entry,data[id].catalog.retrospectiveNotice);
+ }
+});
