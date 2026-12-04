@@ -85,7 +85,7 @@
   return {result,overview,scope,county,area,townVotesVerified:scope==='town',noElection:false};
  }
  function governorCsv(s,selection={},normalize=String){
-  const scope=selection.scope||'',county=selection.county||'',area=selection.area||'';
+  const scope=selection.scope||'',county=selection.county||'',area=selection.area||selection.townFocus||'';
   if(scope==='all')return historyCsv({contests:s.contests,candidacies:s.candidacies},{...selection,office:'governor',year:1994});
   const level=scope==='town'||!scope&&selection.level==='town'?'town':'county';
   const rows=s.rows.filter(r=>r.level===level&&(!county||normalize(r.county)===county)&&(!area||level!=='town'||normalize(r.town)===area||county==='台南市'&&area==='中区、西区（合并）'&&['中区','西区'].includes(normalize(r.town))));
@@ -859,7 +859,7 @@
   const mayorDistricts=state.office==='mayor'&&state.year===2018&&
    (state.view==='overview'?overviewScope==='town':state.view==='map'&&state.level==='town');
   const councilTowns=state.office==='council'&&(state.view==='overview'?overviewScope==='town':state.level==='town');
-  const content=state.office==='governor'?governorCsv(indexed.snapshot,state.view==='overview'?{...state,scope:overviewScope,county:overviewScope==='all'?'':overviewCounty,area:overviewArea}:state,csvSimplify):councilTowns?councilTownCsv(indexed?.snapshot||{},state.view==='overview'?{...state,county:overviewCounty,area:overviewArea}:{...state,focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''}):mayorDistricts?mayorTownCsv(indexed.snapshot,state.view==='overview'?
+  const content=state.office==='governor'?governorCsv(indexed.snapshot,state.view==='overview'?{...state,scope:overviewScope,county:overviewScope==='all'?'':overviewCounty,area:overviewArea}:{...state,townFocus:el('historyTownFocus')?.value||''},csvSimplify):councilTowns?councilTownCsv(indexed?.snapshot||{},state.view==='overview'?{...state,county:overviewCounty,area:overviewArea}:{...state,focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''}):mayorDistricts?mayorTownCsv(indexed.snapshot,state.view==='overview'?
    {...state,county:overviewCounty,area:overviewArea}:state):
    state.office==='legislative'?root.HistoryLegislativeData?.exportCsv(indexed?.snapshot||{},{...state,...(state.view==='overview'&&overviewScope==='town'?{level:'town',county:overviewCounty,focus:overviewArea}:{focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''})}):
    state.office==='president'&&state.level==='town'?presidentialTownCsv(indexed?.snapshot||{},state):historyCsv(currentResult,state);

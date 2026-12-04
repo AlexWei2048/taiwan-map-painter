@@ -2788,7 +2788,7 @@ if(comparisonEmbedded){
    const requested=window.SiteRouting?.parse(location.hash);if(requested?.mode==='history'&&!v.routeReady(requested))return null;
    const text=id=>{const e=$(id);return e?.selectedOptions?.[0]?.textContent||''};
    const scope=[r.county||'全部地区（含金门、马祖）',r.focus?text('historyFocus'):'',r.townFocus?text('historyTownFocus'):''].filter(Boolean).join(' · ');
-   return {route:r,title:v.yearLabel()+'年 '+({president:'台湾地区领导人',governor:'台湾省长',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[r.office])+(r.electorate? ' · '+text('historyElectorate'):'' )+(v.publicationLabel()?' · '+v.publicationLabel():''),scope,level:text('historyScale'),focus:text('historyFocus'),town:text('historyTownFocus'),metric:text('historyMetric'),boundary:$('historyBoundaryNote')?.hidden?'':$('historyBoundaryNote')?.textContent||'',warning:'',rows:v.comparisonRows()};
+   return {route:r,title:v.yearLabel()+'年 '+({president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[r.office])+(r.electorate? ' · '+text('historyElectorate'):'' )+(v.publicationLabel()?' · '+v.publicationLabel():''),scope,level:text('historyScale'),focus:text('historyFocus'),town:text('historyTownFocus'),metric:text('historyMetric'),boundary:$('historyBoundaryNote')?.hidden?'':$('historyBoundaryNote')?.textContent||'',warning:'',rows:v.comparisonRows()};
   },
   exportMap:async()=>{
    await ensureExportMapReady();if(!window.IslandComparisonCard.snapshot())throw Error('地图仍在载入');
@@ -2797,7 +2797,7 @@ if(comparisonEmbedded){
  };
 }
 function exportElectionType(){
- if(typeof History2022View!=='undefined'&&History2022View.active())return History2022View.yearLabel()+' '+({mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长',legislative:'立法机构民代'}[History2022View.office()]);
+ if(typeof History2022View!=='undefined'&&History2022View.active())return History2022View.yearLabel()+' '+({mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长'}[History2022View.office()]);
  if(state.workspaceMode==='prediction')return '2026 '+directoryOfficeName[state.predictionOffice];
  return {counties:'县市地图',towns:'乡镇市区地图',council:'议员选区',legislative:'立法机构区域民代',villages:'村里地图'}[state.level]||'行政区地图';
 }
