@@ -71,7 +71,9 @@ test('initial document defers history-only resources until the history tab is op
  assert.match(html,/id="categoryHistory"[^>]*>岛屿图鉴/);
  assert.match(html,/id="workspacePrediction"[^>]*>未来预测/);
  assert.match(html,/rel="preload" as="fetch" href="assets\/map-base\.json/);
- assert.ok([...html.matchAll(/<script\b[^>]*src="[^"]+"[^>]*>/g)].every(([tag])=>/\bdefer\b/.test(tag)));
+ assert.ok([...html.matchAll(/<script\b[^>]*\ssrc="[^"]+"[^>]*>/g)].every(([tag])=>/\bdefer\b/.test(tag)));
+ assert.match(html,/<script type="application\/json" id="candidateDataAsset" data-src="assets\/election-2026\.js\?v=/);
+ assert.doesNotMatch(html,/<script\b[^>]*\ssrc="assets\/election-2026\.js/);
  assert.doesNotMatch(html,/<script[^>]+src="(?:history-(?:workspace|core|presidential|legislative|local|2022)|assets\/party-logos-archive)\.js/);
  assert.doesNotMatch(html,/<link[^>]+href="history-legislative\.css/);
  assert.doesNotMatch(html,/src="history-access\.js/);
