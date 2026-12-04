@@ -744,7 +744,7 @@
    note.textContent='整届合计含区域与少数民族选举，不代表当前票种的投票数据。';
    rootNode.append(note);
   }
-  root.IslandMapLayout?.updateOverview(overviewCards(currentOverview),el('historyOverviewTitle')?.textContent);
+  root.IslandMapLayout?.updateOverview(overviewCards(currentOverview),el('historyOverviewTitle')?.textContent,{separateBallots:state.office==='legislative'&&['all','minority'].includes(state.electorate)});
   renderOverviewCharts();
   const note=el('historyOverviewNote');
   if(note){note.hidden=!(currentOverview.turnoutGroups?.length>1);note.textContent=state.electorate==='minority'?'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。 平地、山地及少数民族（合设）按当届实际票种统计。':'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。';}

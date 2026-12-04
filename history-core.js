@@ -526,6 +526,41 @@
   const name=entry.name?entry.name+'｜'+entry.party:entry.party;
   return name+(unit&&entry.count>0?'（'+entry.count+unit+'）':'')+'（'+share+'）';
  }
- const api={resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+function parliamentPoints(total){
+ if(!Number.isSafeInteger(total)||total<=0)return [];
+ const rows=Math.max(1,Math.ceil(Math.sqrt(total/5))),inner=rows===1?1:0.36,step=(1-inner)/Math.max(1,rows-1);
+ const radii=Array.from({length:rows},(_,i)=>inner+i*step);
+ const weights=radii.map(r=>Math.PI*r),sum=weights.reduce((a,b)=>a+b,0);
+ const ideal=weights.map(w=>w/sum*total),counts=ideal.map(Math.floor);
+ let remainder=total-counts.reduce((a,b)=>a+b,0);
+ for(const i of ideal.map((v,i)=>i).sort((a,b)=>(ideal[b]-counts[b])-(ideal[a]-counts[a])))if(remainder-->0)counts[i]++;
+ const pts=[];
+ for(let i=0;i<rows;i++)for(let j=0;j<counts[i];j++){
+  const angle=counts[i]===1?Math.PI/2:Math.PI-(j+.5)/counts[i]*Math.PI,r=radii[i];
+  pts.push({x:r*Math.cos(angle),y:-r*Math.sin(angle),angle,r,row:i});
+ }
+ return pts.sort((a,b)=>b.angle-a.angle||a.r-b.r);
+}
+// Display order only: not a claim about legislative voting alliances.
+// Use conservative historical party-family grouping; ambiguous parties and
+// independents remain in the middle rather than assigning a current ideology.
+function parliamentOrder(parties){
+ const normalize=p=>String(p).replace(/[“”「」『』]/g,'').replaceAll('臺','台').replaceAll('灣','湾').replaceAll('國','国').replaceAll('黨','党').replaceAll('團','团').replaceAll('聯','联').replaceAll('親','亲').replaceAll('進','进').replaceAll('無','无').replaceAll('基進','基进');
+ const green=new Set(['台湾团结联盟','台湾基进','基进党']);
+ const blue=new Set(['亲民党','新党']);
+ const rank=p=>{const n=normalize(p);return n==='民主进步党'?0:green.has(n)?1:blue.has(n)?3:n==='中国国民党'?4:2};
+ return [...parties].sort((a,b)=>rank(a[0])-rank(b[0])||b[1]-a[1]||a[0].localeCompare(b[0],'zh'));
+}
+
+ function seatLegendOrder(entries){
+  const rate=e=>typeof e.share==='string'&&/^\d+(?:\.\d+)?%$/.test(e.share)?parseFloat(e.share):-1;
+  return [...entries].sort((a,b)=>b.count-a.count||rate(b)-rate(a)||String(a.party).localeCompare(String(b.party),'zh-CN')||String(a.name||'').localeCompare(String(b.name||''),'zh-CN'));
+ }
+ function seatLegendSummary(entries,expected){
+  const known=entries.reduce((n,e)=>n+(Number.isSafeInteger(e.count)&&e.count>0?e.count:0),0);
+  const complete=Number.isSafeInteger(expected)&&expected>0&&known===expected;
+  return {known,complete,majority:complete?Math.floor(expected/2)+1:null};
+ }
+ const api={parliamentPoints,parliamentOrder,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);

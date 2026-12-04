@@ -3033,6 +3033,25 @@ function legendTextLines(value,width,font){
 function appendLegendLines(group,node,lines,x,lineHeight){
  lines.forEach((line,i)=>{const t=svgEl('tspan',{x,dy:i?lineHeight:0});t.textContent=line;node.append(t)});group.append(node);
 }
+// Reuse historical-trend seat positions, including one dot per actual seat.
+function appendSeatLegendChart(root,entries,{x,y,width,height,font,expected,color,partyAttrs=()=>({})}){
+ const summary=HistoryCore.seatLegendSummary(entries,expected),total=summary.known;
+ if(!total)return;
+ const byParty=new Map();for(const e of entries)if(e.count>0)byParty.set(e.party,(byParty.get(e.party)||0)+e.count);
+ const parties=HistoryCore.parliamentOrder([...byParty]),points=HistoryCore.parliamentPoints(total),radius=Math.min(width*.40,height-font*3.1),cx=x+width/2,cy=y+radius+6;
+ const g=svgEl('g',{'data-compact-seat-chart':'','data-seat-total':total,role:'group','aria-label':(summary.complete?'总席次 ':'已收录席次 ')+total+(summary.complete?'，过半 '+summary.majority+'席':'，过半门槛待核')});
+ const txt=(v,attrs)=>{const t=svgEl('text',attrs);t.textContent=v;return t};
+ const rows=Math.max(1,...points.map(p=>p.row+1)),outer=points.filter(p=>p.row===rows-1).length;
+ const dot=Math.min(font*.66,Math.max(.65,Math.min(radius*.64/Math.max(1,rows-1),Math.PI*radius/Math.max(1,outer))*.38));
+ let i=0;
+ for(const [party,count] of parties){const part=svgEl('g',{'data-seat-party':party,...partyAttrs(party)});const title=svgEl('title',{});title.textContent=party+' '+count+'席';part.append(title);for(let j=0;j<count;j++){const p=points[i++];part.append(svgEl('circle',{cx:cx+p.x*radius,cy:cy+p.y*radius,r:dot,fill:color(party),'data-seat-dot':'1'}))}g.append(part)}
+ g.append(txt((summary.complete?'':'已收录 ')+total+'席',{x:cx,y:cy-font*.1,'text-anchor':'middle','font-size':font*1.03,'font-weight':700,fill:'#294a3a'}));
+ const barX=x+width*.12,barW=width*.76,barY=y+height-font*1.1,barH=font*.65;let cumulative=0;
+ for(const [party,count] of parties){const seg=svgEl('rect',{x:barX+barW*cumulative/total,y:barY,width:barW*count/total,height:barH,fill:color(party),'data-legend-composition':count,...partyAttrs(party)});g.append(seg);cumulative+=count}
+ if(summary.complete){const mx=barX+barW*summary.majority/total;g.append(svgEl('line',{x1:mx,x2:mx,y1:barY-font*.25,y2:barY+barH+font*.25,stroke:'#9a4938','stroke-width':1.5,'data-majority-seats':summary.majority}),txt('过半 '+summary.majority+'席',{x:mx,y:barY-font*.45,'text-anchor':summary.majority===total?'end':'middle','font-size':font*.82,'font-weight':600,fill:'#9a4938'}))}
+ else g.append(txt('过半门槛待核',{x:cx,y:barY-font*.45,'text-anchor':'middle','font-size':font*.8,fill:'#68786e'}));
+ root.append(g);
+}
 function legendMetrics(entries=legendEntries()){
  const wide=isNationwide(),panelScale=identityPanelsActive()?2:1,font=state.legend.fontSize*(wide?1.4:1)*panelScale,width=Math.max((wide?350:280)*panelScale,legendRowGeometry(font).labelX+font*8+18),geometry=legendRowGeometry(font),labelX=geometry.labelX,gradient=state.fillMode==='gradient'||state.fillMode==='prediction'&&predictionUsesGradient();
  const totals=state.fillMode==='prediction'?counts():{};

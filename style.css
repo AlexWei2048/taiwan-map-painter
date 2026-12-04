@@ -1430,3 +1430,16 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 @media(min-width:1600px) and (min-height:850px){body:not(.comparison-embedded) .map-rail-open>.map-data-rail{position:sticky;top:84px;max-height:calc(100dvh - 96px);overflow-y:auto;overscroll-behavior-y:auto;scrollbar-width:thin;scrollbar-gutter:stable}}
 
 [data-legend-composition]{cursor:pointer}[data-legend-composition][aria-pressed="true"]{stroke:#173f32;stroke-width:2;vector-effect:non-scaling-stroke}#byElectionPane:has(.by-election-map-layout.map-rail-open) .by-scope-turnout-duplicate{display:none}
+
+/* Compact overview: people are primary; rates are secondary and ballot-specific. */
+.map-rail-metric-note{display:none}
+.map-data-rail .map-rail-metric-note{display:block;grid-column:1/-1;margin:1px 0 3px;color:#64766b;font-size:11px;line-height:1.45}
+.map-data-rail .history-overview-card[data-group="people"]{order:-2;padding:10px 11px;background:#f3f7f3}
+.map-data-rail .history-overview-card[data-group="people"]>strong{font-size:clamp(19px,1.35vw,25px);font-variant-numeric:tabular-nums}
+.map-data-rail .history-overview-card.map-rail-rate{order:-1;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:6px 4px;background:transparent;border:0;box-shadow:none;gap:6px;min-width:0}
+.map-data-rail .history-overview-card.map-rail-rate>strong{font-size:13px;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.map-data-rail .history-overview-card.map-rail-rate>.map-stat-track,.map-data-rail .history-overview-card.map-rail-rate>small{display:none!important}
+.map-data-rail .history-overview-card.map-rail-missing>strong{color:#89978d;font-weight:500}
+.map-data-rail .history-overview-card.map-rail-separate{display:none!important}
+.map-data-rail .map-rail-more[hidden]{display:none!important}
+.map-data-rail .map-rail-more{margin-top:5px!important}
