@@ -92,6 +92,24 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  }
  return {office:'provincial-council',year:1994,all:entry('全部地区',snapshot.contests,true),counties:snapshot.contests.filter(c=>c.electorate==='regional').map(c=>entry(countyKey(normalize(c.county_name),1994),[c]))};
 }
+ function earlyAssemblyCoverage(snapshot,normalize=defaultNorm){
+ const year=Number(snapshot.year),metric=(group,label,complete,total)=>({group,label,complete,total}),sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),key=d=>countyKey(normalize(d.county),year);
+ if(![1991,1996].includes(year))throw Error('不支持的代表选举年份');
+ const early=year===1991,regional=early?snapshot.districts:snapshot.regional.districts,minor=early?snapshot.nonRegional.filter(x=>['plains','mountain'].includes(x.ballot)):snapshot.minority.ballots,lists=early?snapshot.nonRegional.filter(x=>['national','overseas'].includes(x.ballot)):snapshot.lists.groups;
+ if(regional.length!==56||minor.length!==2||lists.length!==(early?2:7))throw Error('代表选举档案范围不符');
+ const seat=d=>early?sum(d.partySeats,x=>x):d.seats,minorSeat=b=>early?sum(b.partySeats,x=>x):b.stats.seats,listSeat=g=>early?sum(g.partySeats,x=>x):g.seats,regionalSeats=sum(regional,seat),otherSeats=sum(minor,minorSeat)+sum(lists,listSeat);
+ if(regionalSeats!==(early?219:228)||otherSeats!==106)throw Error('代表选举席次不符');
+ const reportBase='sources/history-expansion/national-assembly-',reports=early?[reportBase+'1991-seat-distribution-staging.json']:[reportBase+'1996-regional-raw-reconciled.json',reportBase+'1996-minority-raw-reconciled.json',reportBase+'1996-list-roster-staging.json'];
+ function entry(county,ds,all=false){
+  const seats=sum(ds,seat),direct=early?[]:ds.flatMap(d=>d.candidates),towns=early?[]:ds.flatMap(d=>d.towns),extra=all&&!early?[...minor.flatMap(b=>b.candidates),...lists.flatMap(g=>g.candidates)]:[],conflict=all&&!early&&minor.some(b=>b.audit?.genderProfileConflict),records=direct.length+extra.length;
+  const metrics=[metric('coverage','区域选区席次分布',ds.length,all?56:ds.length),metric('core','区域席次汇总',seats,seats),metric('identity','区域当选人姓名',early?0:direct.filter(x=>x.elected).length,seats),metric('core','区域候选人完整票表',early?0:ds.filter(d=>d.candidates.length&&d.candidates.every(c=>valid(c.votes))).length,ds.length),metric('statistics','区域选区投票统计',early?0:ds.filter(d=>Object.keys(fields).every(f=>valid(d[f]))).length,ds.length),metric('geography','区域乡镇投票数据',towns.length,early?null:towns.length),metric('geography','当届原始选区边界',0,ds.length)];
+  if(all)metrics.push(metric('core','少数民族及旧制不分区／侨选席次',otherSeats,106),metric('identity','少数民族当选人姓名',early?0:minor.flatMap(b=>b.candidates).filter(c=>c.elected).length,6),metric('identity','不分区／侨选当选人姓名',early?0:lists.flatMap(g=>g.candidates).filter(c=>c.elected).length,100),metric('coverage','不分区／侨选提名记录',early?0:sum(lists,g=>g.candidates.length),early?null:159),metric('geography','少数民族分地区票表',0,null));
+  return {county,status:conflict?'conflict':early?'partial':all?'partial':'core',dataStatus:early||all?'partial':'complete',verificationStatus:conflict?'conflict':early?'unverified':'partial',sourceState:conflict?'conflict':early?'partial_verified':'archive_checked',rosterVerified:false,rosterCountVerified:false,contests:ds.length+(all?4:0),candidates:records,countyRows:direct.length,townRows:sum(towns,t=>t.votes.length),towns:towns.length,metrics,verificationReports:reports,
+  coverageNotes:[early?'1991年席次来自二手选区统计，不能视为候选人名录或票数。逐人结果、投票统计、选区原件与乡镇资料待补。':'1996年区域档案逐级对账通过，仍待政大原表独立复核和历史边界核查。',...(all?[early?'区域219席、少数民族6席、不分区80席、侨选20席。':'区域228席、少数民族6席、不分区80席、侨选20席。1996年不分区及侨选为旧制，个人无独立名单票；159人提名公报文本及100名二手当选记录尚待最终原件核验。',...(conflict?['山地选区候选人性别原表与统计性别汇总存在冲突，保留两者。']:[])]:[]),'目前仅显示档案收录／核验完整度，未开放地图。']};
+ }
+ const counties=[...new Set(regional.map(key))].map(county=>entry(county,regional.filter(d=>key(d)===county)));
+ return {office:'national-assembly',year,all:entry('全部地区',regional,true),counties};
+}
  function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  const provider=options.nationalAssemblyProvider||root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null);
  if(!provider)throw Error('代表名单票校验组件未载入');
@@ -107,7 +125,7 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  return {office:'national-assembly',year:2005,all:entry('全部地区',snapshot.counties,true),counties:snapshot.counties.map(p=>entry(countyKey(normalize(p.county),2005),[p]))};
 }
  function analyze(snapshot,office,normalize=defaultNorm,options={}){
-  if(office==='national-assembly')return nationalAssemblyCoverage(snapshot,normalize,options);
+  if(office==='national-assembly')return Number(snapshot.year)===2005?nationalAssemblyCoverage(snapshot,normalize,options):earlyAssemblyCoverage(snapshot,normalize);
   if(office==='provincial-council')return provincialCouncilCoverage(snapshot,normalize,options);
   if(office==='governor')return governorCoverage(snapshot,normalize,options);
   const norm=v=>normalize(defaultNorm(v)),buckets=new Map(),ids=new Set((snapshot.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
@@ -663,7 +681,7 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -746,12 +764,17 @@ function provincialCouncilCoverage(snapshot,normalize=defaultNorm,options={}){
  const matchStatus=(s,v)=>!v||v==='gaps'?(!v||['core','partial','missing','conflict','unknown','partial_verified','error'].includes(s)):s===v;
  const matrixMatches=(entry,value)=>value==='gaps'&&entry.directoryUnknown?false:matchStatus(entry.status,value)||entry.byElection&&value==='missing'&&entry.byRecords?.some(r=>r.tickets==='pending'&&!r.partialRoster&&!r.partialTurnout&&!r.citywideSummary);
  function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;draw(office,ys,results);}
- const years=office=>office==='national-assembly'?root.HistoryNationalAssembly.YEARS:office==='provincial-council'?root.HistoryProvincialCouncil.YEARS:office==='governor'?root.HistoryGovernor.YEARS:office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
+ const years=office=>office==='national-assembly'?[1991,1996,2005]:office==='provincial-council'?root.HistoryProvincialCouncil.YEARS:office==='governor'?root.HistoryGovernor.YEARS:office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
  async function load(office,year){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
-    if(office==='national-assembly')return analyze(await root.HistoryNationalAssembly.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
+    if(office==='national-assembly'){
+     const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
+     if(year===1991)return analyze(await read('national-assembly-1991-seat-distribution-staging'),office,norm);
+     if(year===1996){const [regional,minority,lists]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging'].map(read));return analyze({year,regional,minority,lists},office,norm);}
+     return analyze(await root.HistoryNationalAssembly.load(year),office,norm);
+    }
     if(office==='provincial-council')return analyze(await root.HistoryProvincialCouncil.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
     if(office==='governor')return analyze(await root.HistoryGovernor.load(year),office,typeof simplify==='function'?simplify:defaultNorm);
     const [shard,turnout]=office==='legislative'?
