@@ -90,8 +90,8 @@
     "mutated town vote rejected"
   ],
   "remaining": [
-    "official individual nomination/election notices",
-    "direct source review",
+    "full nomination roster and nomination order",
+    "full image verification of official name transcription",
     "frontend integration",
     "browser regression"
   ],
@@ -104,5 +104,14 @@
     "lists": 12,
     "votesAndSeatsMatch": true,
     "statsMatch": true
+  },
+  "officialRoster": {
+    "file": "sources/history-expansion/national-assembly-2005-official-roster.json",
+    "count": 300,
+    "groups": 12,
+    "preAnnouncementCorrections": 2,
+    "subsequentReplacementEvents": 9,
+    "source": "https://web.cec.gov.tw/api/file/9fa90602-f646-406f-b114-03ffb9a32784.pdf",
+    "transcriptionImageReview": "partial"
   }
 }
