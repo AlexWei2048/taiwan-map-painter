@@ -62,7 +62,7 @@
 (()=>{
  const advanced=document.getElementById('historyAdvancedSettings'),metric=document.getElementById('historyMetric'),summary=document.getElementById('historyAdvancedSummary');
  if(!advanced||!metric||!summary)return;
- const sync=()=>{const label=metric.selectedOptions[0]?.textContent||'';summary.textContent=label.length>13?label.slice(0,13)+'…':label;summary.title=label;if(document.body.classList.contains('comparison-embedded'))advanced.open=true;};
+ const sync=()=>{const label=metric.selectedOptions[0]?.textContent||'';summary.textContent=label;summary.title=label;if(document.body.classList.contains('comparison-embedded'))advanced.open=true;};
  document.addEventListener('change',sync);
  window.addEventListener('site-route-change',sync);
  new MutationObserver(sync).observe(metric,{childList:true,subtree:true,characterData:true});
