@@ -45,6 +45,7 @@
  function kaohsiungSplitFragment(year,county,district,towns,villages){
   if(!HISTORICAL_KAOHSIUNG_YEARS.has(Number(year))||!['高雄市','台中县','台中市'].includes(county)||!Array.isArray(villages)||!villages.length)return null;
   const old=Number(year)===2008;
+  if(county!=='高雄市'&&county!==(old?'台中县':'台中市'))return null;
   const splits=county==='高雄市'?[
    {town:'前镇区',north:old?4:7,south:old?5:9,names:QIANZHEN_NORTH8},
    {town:'三民区',north:old?2:5,south:old?3:6,names:SANMIN_WEST41}
