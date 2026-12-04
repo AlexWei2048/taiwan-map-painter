@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "office": "governor",
+  "year": 1994,
+  "source": "https://github.com/chienjchienj/twCecData",
+  "sourceDescription": "第三方转存的政大选举研究中心资料；非直接取得政大原网页",
+  "sourceBlobs": {
+    "vote": "862c5b1f7d60030995ceb705c541e2dd46c31492",
+    "profile": "b81a2eef8d9d52aa8db02894953fbdb8a454bc2e"
+  },
+  "comparedStagingBlob": "cdf2152dd22c97ece4782aaa55668fa43fb1e1bf",
+  "counts": {
+    "sourceVoteRows": 32796,
+    "sourceProfileRows": 6563,
+    "townVotes": 1677,
+    "townProfiles": 336,
+    "countyProfiles": 21
+  },
+  "errors": [
+    {
+      "type": "town-vote",
+      "k": "宜兰县大同乡",
+      "number": 1,
+      "cec": 0
+    },
+    {
+      "type": "town-vote",
+      "k": "屏东县霧台乡",
+      "number": 1,
+      "cec": 0
+    },
+    {
+      "type": "town-vote",
+      "k": "高雄县茂林乡",
+      "number": 1,
+      "cec": 0
+    }
+  ],
+  "verified": false
+}
