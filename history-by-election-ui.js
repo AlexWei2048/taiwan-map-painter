@@ -113,6 +113,15 @@
   });
   return fs.find(f=>n(f.county)===n(c.county)&&Number(f.number)===(c.districtNumber||1))||null;
  }
+ // A county-wide regional constituency is not a numbered subdistrict.
+ // Match the archived constituency identity, not the number of by-elections
+ // in the current filter (one by-election can occur in a multi-district county).
+ function countyWideLabel(c,f,county){
+  if(!f||!county||c.electorate!=='regional')return false;
+  if(c.office==='mayor')return true;
+  if(c.office!=='legislative'&&c.office!=='council')return false;
+  return (c.office==='legislative'&&c.districtNumber==null&&n(c.district)===n(c.county))||f===county||f.d===county.d;
+ }
  async function shapeFor(c,countyShapes){
   const county=countyShapes.find(f=>n(f.county||f.name)===n(c.county));
   if(c.office==='mayor')return county;
@@ -477,10 +486,14 @@
     path.dataset.byParties=JSON.stringify(metric==='party'?winners.map(r=>partyName(r.party)):row?[partyName(row.party)]:[]);
     if(f.coverageOnly){path.setAttribute('stroke-dasharray','4 3');}
     if(f.scopeNames?.length)path.querySelector('title').textContent+=' · '+f.scopeNames.map(n).join('、');
-    if(!selected&&local==='mayor'){
-     const label=named.find(q=>n(q.f.county||q.f.name)===n(c.county));if(label)Object.assign(label,{action,path});
-    }
-    if((selected&&!showTown.length)||(!selected&&local!=='mayor'&&local!=='township')){
+    const countyFeature=frame.find(g=>n(g.county||g.name)===n(c.county));
+    if(!showTown.length&&countyWideLabel(c,f,countyFeature)){
+     // Reuse the county's existing label and bind it to the colored result.
+     // Selected views have no background labels, so create just one name.
+     const label=named.find(q=>q.f===countyFeature);
+     if(label)Object.assign(label,{action,path});
+     else named.push({f:countyFeature,label:n(c.county),action,path});
+    }else if((selected&&!showTown.length)||(!selected&&local!=='mayor'&&local!=='township')){
      if(selected||local==='legislative'||local==='council')named.push({f,label:c.districtNumber?'第'+c.districtNumber+'区':n(c.district),indexLabel:region(c),external:!selected,action,path});
     }
     if(local==='council'&&metric==='party'&&!singleSeat&&!showTown.length){
