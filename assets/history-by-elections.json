@@ -20298,18 +20298,24 @@
       "source_url": "https://web.cec.gov.tw/tyec/article/48111",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "补选实际投开票为2007-04-21，不是县志原载2007-04-22。第231次会议多段确认4月21日，4月24日仅为原议程所列当选公告日。按第231次会议提案（一）初次开票票数收录；第232次会议记重验时两人各减1票、9张有争议，不影响当选且原告撤诉，未见重行公告，不混用两个版本。执行业务报告载正式选举人数86,772、公布投票率34.27%。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。",
+      "source_notes": "补选实际投开票为2007-04-21，不是县志原载2007-04-22。第231次会议多段确认4月21日，4月24日仅为原议程所列当选公告日。按第231次会议提案（一）初次开票票数收录；第232次会议记重验时两人各减1票、9张有争议，不影响当选且原告撤诉，未见重行公告，不混用两个版本。执行业务报告载正式选举人数86,772、公布投票率34.27%。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：林丕章，2002及2005桃园县蘆竹乡议员同人资料明确列男，地方人物履历交叉确认。 仅补性别，非当届推荐证据。",
       "status": "district-results",
       "seats": 1,
       "candidates": [
         {
           "number": 1,
           "name": "林丕章",
-          "gender": null,
+          "gender": "男",
           "party": "政党资料缺失",
           "incumbent": false,
           "votes": 7504,
-          "elected": false
+          "elected": false,
+          "gender_sources": [
+            "https://votetw.com/data/candidate/%E6%9E%97%E4%B8%95%E7%AB%A0",
+            "https://zh.wikipedia.org/wiki/2002年中華民國縣市議員選舉選舉區投票結果列表",
+            "https://n.yam.com/Article/20180803806738"
+          ],
+          "gender_source_status": "cross-election-identity"
         },
         {
           "number": 2,
@@ -20657,7 +20663,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/f69ea4ce-374d-4126-a1e4-48ad6ca85e29.pdf#page=5",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "屏东县选委会第310次会议PDF第1页正式报告：选举人数6,888，投票4,602，有效4,557，无效45；1号熊师范2,456票，2号潘坤福2,101票。第5页审定熊师范当选，第311次会议PDF第2页确认2007-04-04实际公告并制作证书。熊师范性别沿用同人原档，潘坤福性别及两人当届正式推荐待公报。会议所列原统计表及当选公告附件未随公开PDF提供；不使用2009定期选举票。",
+      "source_notes": "屏东县选委会第310次会议PDF第1页正式报告：选举人数6,888，投票4,602，有效4,557，无效45；1号熊师范2,456票，2号潘坤福2,101票。第5页审定熊师范当选，第311次会议PDF第2页确认2007-04-04实际公告并制作证书。熊师范性别沿用同人原档，潘坤福性别及两人当届正式推荐待公报。会议所列原统计表及当选公告附件未随公开PDF提供；不使用2009定期选举票。 2026-12-04 性别补核：潘坤福，2026满州乡第4选区官方结果列男；VoteTW同一满州乡2002乡长参选及2018议员履历互证。 仅补性别，非当届推荐证据。",
       "status": "district-results",
       "seats": 1,
       "candidates": [
@@ -20675,11 +20681,16 @@
         {
           "number": 2,
           "name": "潘坤福",
-          "gender": null,
+          "gender": "男",
           "party": "政党资料缺失",
           "incumbent": false,
           "votes": 2101,
-          "elected": false
+          "elected": false,
+          "gender_sources": [
+            "https://vote.cec.gov.tw/2026-local/zh-TW/T5/10013042400000000.html",
+            "https://votetw.com/data/candidate/%E6%BD%98%E5%9D%A4%E7%A6%8F"
+          ],
+          "gender_source_status": "cross-election-identity"
         }
       ],
       "turnout": {
@@ -20715,18 +20726,24 @@
       "source_url": "https://web.cec.gov.tw/api/file/aed94a27-7b9b-4f11-aef7-95613f457c6d.pdf#page=7",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "苗栗县选委会第248次会议工作报告与第二案（PDF第7及10页、印刷第6及9页）均列三名候选人正式票数、号次、当选人林月珠及官方公布投票率53.94%。第249次会议确认2007-04-06苗县选一字第0960900360号公告当选名单。总有效票18,985是三位候选人票数加总；选举人数、投票人数、无效票及推荐政党原件仍缺，不能从四舍五入的投票率反推。林月珠性别沿用此前身份核验，另外两人性别待同人原件核实。",
+      "source_notes": "苗栗县选委会第248次会议工作报告与第二案（PDF第7及10页、印刷第6及9页）均列三名候选人正式票数、号次、当选人林月珠及官方公布投票率53.94%。第249次会议确认2007-04-06苗县选一字第0960900360号公告当选名单。总有效票18,985是三位候选人票数加总；选举人数、投票人数、无效票及推荐政党原件仍缺，不能从四舍五入的投票率反推。林月珠性别沿用此前身份核验，另外两人性别待同人原件核实。 2026-12-04 性别补核：葉益男，中选会苑里镇所属议员选区结果与2009年名录一致列男。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：洪木貴，1998及2002年同选区议员原始数据的转载列男、出生年一致；县议会名录确认苑里镇归属，2005同镇镇长参选记录互证。 仅补性别，非当届推荐证据。",
       "status": "district-results",
       "seats": 1,
       "candidates": [
         {
           "number": 1,
           "name": "洪木貴",
-          "gender": null,
+          "gender": "男",
           "party": "政党资料缺失",
           "incumbent": false,
           "votes": 4200,
-          "elected": false
+          "elected": false,
+          "gender_sources": [
+            "https://votetw.com/data/candidate/%E5%BC%B5%E5%A4%AA%E9%99%BD",
+            "https://www.mcc.gov.tw/iframimgtxt_list.php?menu=2621&typeid=2621",
+            "https://govtw.org/candidate/%E6%B4%AA%E6%9C%A8%E8%B2%B4"
+          ],
+          "gender_source_status": "cross-election-identity"
         },
         {
           "number": 2,
@@ -20740,11 +20757,16 @@
         {
           "number": 3,
           "name": "葉益男",
-          "gender": null,
+          "gender": "男",
           "party": "政党资料缺失",
           "incumbent": false,
           "votes": 6058,
-          "elected": false
+          "elected": false,
+          "gender_sources": [
+            "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=03&cityCode=005&dataLevel=D&dataType=tickets&deptCode=000&legisId=T1&liCode=0000&prvCode=10&subjectId=T2&themeId=6ca2d0e461edce590d76d0270575165c&typeId=ELC",
+            "https://zh.wikipedia.org/wiki/2009年中華民國縣市議員選舉選舉區投票結果列表"
+          ],
+          "gender_source_status": "cross-election-identity"
         }
       ],
       "turnout": null,
@@ -20840,18 +20862,23 @@
       "source_url": "https://web.cec.gov.tw/tyec/article/641",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "第229次会议提案（一）列全部四名候选人、号次、票数和当选人；第一组报告投票率53.24%，第二组工作报告正式公告选举人数41,134，取代第228次会议初统41,144（未作为正式数据入库）。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。",
+      "source_notes": "第229次会议提案（一）列全部四名候选人、号次、票数和当选人；第一组报告投票率53.24%，第二组工作报告正式公告选举人数41,134，取代第228次会议初统41,144（未作为正式数据入库）。未见本场投票人数及无效票清册，不从四舍五入的投票率反推；未证实的候选人推荐和身份保留缺口。 2026-12-04 性别补核：吳宗憲，2018观音区官方公报列男及当地三届县议员经历，2002同乡县议员票表互证；公报可读文本已核，截图未取得。 仅补性别，非当届推荐证据。 2026-12-04 性别补核：陳奕欽，2018官方当选公告及2014同地资料列男；2005县政府公报确认观音乡蓝埔村村长同名。官方PDF可读文本已核，截图未取得。 仅补性别，非当届推荐证据。",
       "status": "district-results",
       "seats": 1,
       "candidates": [
         {
           "number": 1,
           "name": "吳宗憲",
-          "gender": null,
+          "gender": "男",
           "party": "政党资料缺失",
           "incumbent": false,
           "votes": 8328,
-          "elected": false
+          "elected": false,
+          "gender_sources": [
+            "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/107%E5%B9%B4/03%E6%A1%83%E5%9C%92%E5%B8%82/%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC12%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+            "https://zh.wikipedia.org/wiki/2002年中華民國縣市議員選舉選舉區投票結果列表"
+          ],
+          "gender_source_status": "cross-election-identity"
         },
         {
           "number": 2,
@@ -20865,11 +20892,17 @@
         {
           "number": 3,
           "name": "陳奕欽",
-          "gender": null,
+          "gender": "男",
           "party": "政党资料缺失",
           "incumbent": false,
           "votes": 2632,
-          "elected": false
+          "elected": false,
+          "gender_sources": [
+            "https://web.cec.gov.tw/api/file/28540fce-7e83-41fe-8323-b409cef94a28.pdf#page=13",
+            "https://gazette.tycg.gov.tw/TYBulletin/Home/ViewMain/81",
+            "https://votetw.com/data/election/20141101V1E1?%E6%9D%91%E9%87%8C=0011&%E7%9C%81%E5%B8%82=68&%E9%84%89%E9%8E%AE%E5%B8%82%E5%8D%80=120"
+          ],
+          "gender_source_status": "cross-election-identity"
         },
         {
           "number": 4,
