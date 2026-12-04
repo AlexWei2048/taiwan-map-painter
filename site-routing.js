@@ -1,7 +1,7 @@
 /* Shareable, static-host-safe routes. Never serialize project data. */
 (function(root){
  'use strict';
- const offices=['president','legislative','governor','national-assembly','mayor','council','township'];
+ const offices=['president','legislative','governor','national-assembly','provincial-council','mayor','council','township'];
  const futureOffices=['mayor','council','township'];
  const layers=['county','town','council','legislative'];
  const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','townFocus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis','nature','byContest','byTown'];
@@ -30,7 +30,7 @@
    }else return null;
    const params=new URLSearchParams(query);
    for(const k of queryKeys(mode)){const v=params.get(k);if(v!==null&&v.length<=1024)r[k]=v}
-   if(mode==='history'&&(['president','governor','national-assembly'].includes(r.office)||r.nature!=='by-election')){delete r.nature;delete r.byContest;delete r.byTown}
+   if(mode==='history'&&(['president','governor','national-assembly','provincial-council'].includes(r.office)||r.nature!=='by-election')){delete r.nature;delete r.byContest;delete r.byTown}
    return r;
   }catch(e){return null}
  }
