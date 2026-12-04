@@ -1,0 +1,1198 @@
+{
+  "office": "provincial-council",
+  "year": 1994,
+  "ballot": "regional",
+  "source": "https://github.com/chienjchienj/twCecData",
+  "sourceDescription": "第三方保存的政大资料镜像（非政大直接网页）",
+  "sourceBlobs": {
+    "votes": "a11476bfa39faa05c446a38050c963c49c0c3e90",
+    "profiles": "33456b878b1ecb325a20c88cb1e365e134b075a5"
+  },
+  "comparedBlob": "94537a6d56ff2282ad6244b3b77f5b87224a8c90",
+  "counts": {
+    "sourceVoteRows": 67770,
+    "sourceProfileRows": 6561,
+    "candidates": 166,
+    "townVotes": 3156,
+    "townProfiles": 336,
+    "countyProfiles": 21,
+    "expectedVotes": 3156,
+    "expectedTowns": 336
+  },
+  "zeroVoteOmissions": [],
+  "conflicts": [
+    {
+      "type": "candidate",
+      "key": "台北县|3",
+      "expected": {
+        "name": "邵松雄",
+        "gender": "男",
+        "party": "無",
+        "votes": 12333,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "邵松雄",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 12333,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台北县|4",
+      "expected": {
+        "name": "董尚中",
+        "gender": "男",
+        "party": "無",
+        "votes": 2795,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "董尚中",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 2795,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台北县|7",
+      "expected": {
+        "name": "陳丁茂",
+        "gender": "男",
+        "party": "無",
+        "votes": 4040,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "陳丁茂",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 4040,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台北县|10",
+      "expected": {
+        "name": "石瓊文",
+        "gender": "男",
+        "party": "無",
+        "votes": 7956,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "石瓊文",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 7956,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台北县|21",
+      "expected": {
+        "name": "蕭正用",
+        "gender": "男",
+        "party": "無",
+        "votes": 11789,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "蕭正用",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 11789,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "宜蘭县|4",
+      "expected": {
+        "name": "廖繼斌",
+        "gender": "男",
+        "party": "無",
+        "votes": 5012,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "廖繼斌",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 5012,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "桃園县|1",
+      "expected": {
+        "name": "呂學琳",
+        "gender": "男",
+        "party": "無",
+        "votes": 9054,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "呂學琳",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 9054,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "桃園县|3",
+      "expected": {
+        "name": "林熺模",
+        "gender": "男",
+        "party": "民主進步黨",
+        "votes": 46246,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "林僖模",
+        "gender": "男",
+        "party": "民主進步黨",
+        "votes": 46246,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "桃園县|4",
+      "expected": {
+        "name": "藍照慶",
+        "gender": "男",
+        "party": "無",
+        "votes": 55965,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "藍照慶",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 55965,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "桃園县|5",
+      "expected": {
+        "name": "鄭金鈴",
+        "gender": "女",
+        "party": "中國國民黨",
+        "votes": 71961,
+        "elected": true,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "鄭金玲",
+        "gender": "女",
+        "party": "中國國民黨",
+        "votes": 71961,
+        "elected": true,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "桃園县|6",
+      "expected": {
+        "name": "黃木添",
+        "gender": "男",
+        "party": "無",
+        "votes": 70769,
+        "elected": true,
+        "incumbent": true
+      },
+      "actual": {
+        "name": "黃木添",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 70769,
+        "elected": true,
+        "incumbent": true
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "桃園县|12",
+      "expected": {
+        "name": "郭義輝",
+        "gender": "男",
+        "party": "無",
+        "votes": 1452,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "郭義輝",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 1452,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "桃園县|14",
+      "expected": {
+        "name": "姜水浪",
+        "gender": "男",
+        "party": "無",
+        "votes": 3436,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "姜水浪",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 3436,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "新竹县|1",
+      "expected": {
+        "name": "李庭堦",
+        "gender": "男",
+        "party": "無",
+        "votes": 1409,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "李庭階",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 1409,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "新竹县|2",
+      "expected": {
+        "name": "萬榮河",
+        "gender": "男",
+        "party": "無",
+        "votes": 2344,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "萬榮河",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 2344,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "苗栗县|2",
+      "expected": {
+        "name": "李森永",
+        "gender": "男",
+        "party": "無",
+        "votes": 21433,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "李森永",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 21433,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "苗栗县|3",
+      "expected": {
+        "name": "顏培元",
+        "gender": "男",
+        "party": "無",
+        "votes": 3630,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "顏培元",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 3630,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "苗栗县|4",
+      "expected": {
+        "name": "陳秀龍",
+        "gender": "男",
+        "party": "無",
+        "votes": 17786,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "陳秀龍",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 17786,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "苗栗县|7",
+      "expected": {
+        "name": "羅幸春",
+        "gender": "男",
+        "party": "無",
+        "votes": 13312,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "羅幸春",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 13312,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "苗栗县|8",
+      "expected": {
+        "name": "葉武生",
+        "gender": "男",
+        "party": "無",
+        "votes": 1785,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "葉武生",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 1785,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台中县|4",
+      "expected": {
+        "name": "顏清標",
+        "gender": "男",
+        "party": "無",
+        "votes": 72150,
+        "elected": true,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "顏清標",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 72150,
+        "elected": true,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台中县|5",
+      "expected": {
+        "name": "林淑滿",
+        "gender": "女",
+        "party": "無",
+        "votes": 5887,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "林淑滿",
+        "gender": "女",
+        "party": "無及未經政黨推薦",
+        "votes": 5887,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台中县|8",
+      "expected": {
+        "name": "林炳耀",
+        "gender": "男",
+        "party": "無",
+        "votes": 15429,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "林炳耀",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 15429,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "彰化县|2",
+      "expected": {
+        "name": "黃俊雄",
+        "gender": "男",
+        "party": "無",
+        "votes": 6583,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "黃俊雄",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 6583,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "彰化县|5",
+      "expected": {
+        "name": "曾嘉香",
+        "gender": "女",
+        "party": "無",
+        "votes": 8661,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "曾嘉香",
+        "gender": "女",
+        "party": "無及未經政黨推薦",
+        "votes": 8661,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "彰化县|8",
+      "expected": {
+        "name": "余勝津",
+        "gender": "男",
+        "party": "無",
+        "votes": 5408,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "余勝津",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 5408,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "彰化县|11",
+      "expected": {
+        "name": "洪木村",
+        "gender": "男",
+        "party": "無",
+        "votes": 48693,
+        "elected": false,
+        "incumbent": true
+      },
+      "actual": {
+        "name": "洪木村",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 48693,
+        "elected": false,
+        "incumbent": true
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "南投县|3",
+      "expected": {
+        "name": "陳啟吉",
+        "gender": "男",
+        "party": "無",
+        "votes": 58303,
+        "elected": true,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "陳啟吉",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 58303,
+        "elected": true,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "南投县|5",
+      "expected": {
+        "name": "鄭光東",
+        "gender": "男",
+        "party": "無",
+        "votes": 13235,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "鄭光東",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 13235,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "雲林县|1",
+      "expected": {
+        "name": "王德顯",
+        "gender": "男",
+        "party": "無",
+        "votes": 1226,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "王德顯",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 1226,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "雲林县|5",
+      "expected": {
+        "name": "曾蔡美佐",
+        "gender": "女",
+        "party": "中國國民黨",
+        "votes": 75018,
+        "elected": true,
+        "incumbent": true
+      },
+      "actual": {
+        "name": "曾蔡美  佐",
+        "gender": "女",
+        "party": "中國國民黨",
+        "votes": 75018,
+        "elected": true,
+        "incumbent": true
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "雲林县|7",
+      "expected": {
+        "name": "鄭東來",
+        "gender": "男",
+        "party": "無",
+        "votes": 13671,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "鄭東來",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 13671,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "嘉義县|1",
+      "expected": {
+        "name": "許能通",
+        "gender": "男",
+        "party": "無",
+        "votes": 11596,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "許能通",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 11596,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "嘉義县|2",
+      "expected": {
+        "name": "侯海熊",
+        "gender": "男",
+        "party": "無",
+        "votes": 49566,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "侯海熊",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 49566,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "嘉義县|4",
+      "expected": {
+        "name": "許登宮",
+        "gender": "男",
+        "party": "無",
+        "votes": 73487,
+        "elected": true,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "許登宮",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 73487,
+        "elected": true,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台南县|1",
+      "expected": {
+        "name": "胡雅棠",
+        "gender": "男",
+        "party": "無",
+        "votes": 4299,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "胡雅棠",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 4299,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台南县|6",
+      "expected": {
+        "name": "陳忠凱",
+        "gender": "男",
+        "party": "無",
+        "votes": 3516,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "陳忠凱",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 3516,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "高雄县|1",
+      "expected": {
+        "name": "黃豐生",
+        "gender": "男",
+        "party": "無",
+        "votes": 1188,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "黃豐生",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 1188,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "高雄县|2",
+      "expected": {
+        "name": "許福森",
+        "gender": "男",
+        "party": "無",
+        "votes": 56578,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "許福森",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 56578,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "高雄县|5",
+      "expected": {
+        "name": "鍾德珍",
+        "gender": "男",
+        "party": "無",
+        "votes": 58429,
+        "elected": false,
+        "incumbent": true
+      },
+      "actual": {
+        "name": "鍾德珍",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 58429,
+        "elected": false,
+        "incumbent": true
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "高雄县|7",
+      "expected": {
+        "name": "李天水",
+        "gender": "男",
+        "party": "無",
+        "votes": 2918,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "李天水",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 2918,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "高雄县|11",
+      "expected": {
+        "name": "趙良燕",
+        "gender": "女",
+        "party": "無",
+        "votes": 47041,
+        "elected": true,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "趙良燕",
+        "gender": "女",
+        "party": "無及未經政黨推薦",
+        "votes": 47041,
+        "elected": true,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "town-profile",
+      "key": "高雄县茂林乡",
+      "expected": [
+        92,
+        65,
+        65,
+        0
+      ],
+      "actual": [
+        92,
+        65,
+        65,
+        null
+      ]
+    },
+    {
+      "type": "candidate",
+      "key": "屏東县|3",
+      "expected": {
+        "name": "林素蓮",
+        "gender": "女",
+        "party": "無",
+        "votes": 3732,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "林素蓮",
+        "gender": "女",
+        "party": "無及未經政黨推薦",
+        "votes": 3732,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "屏東县|5",
+      "expected": {
+        "name": "容滋浩",
+        "gender": "男",
+        "party": "無",
+        "votes": 33585,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "容滋浩",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 33585,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "屏東县|9",
+      "expected": {
+        "name": "李景雯",
+        "gender": "男",
+        "party": "無",
+        "votes": 11526,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "李景雯",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 11526,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "town-profile",
+      "key": "屏東县霧台乡",
+      "expected": [
+        54,
+        28,
+        28,
+        0
+      ],
+      "actual": [
+        54,
+        28,
+        28,
+        null
+      ]
+    },
+    {
+      "type": "candidate",
+      "key": "台東县|3",
+      "expected": {
+        "name": "張義雄",
+        "gender": "男",
+        "party": "無",
+        "votes": 1920,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "張義雄",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 1920,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "基隆市|3",
+      "expected": {
+        "name": "何忠輝",
+        "gender": "男",
+        "party": "無",
+        "votes": 2295,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "何忠輝",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 2295,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "基隆市|4",
+      "expected": {
+        "name": "李堃南",
+        "gender": "男",
+        "party": "無",
+        "votes": 10896,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "李南",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 10896,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "基隆市|8",
+      "expected": {
+        "name": "吳寬曉",
+        "gender": "男",
+        "party": "無",
+        "votes": 965,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "吳寬曉",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 965,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "基隆市|9",
+      "expected": {
+        "name": "杜却",
+        "gender": "男",
+        "party": "中國國民黨",
+        "votes": 21371,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "杜卻",
+        "gender": "男",
+        "party": "中國國民黨",
+        "votes": 21371,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "基隆市|10",
+      "expected": {
+        "name": "楊超敏",
+        "gender": "男",
+        "party": "無",
+        "votes": 1215,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "楊超敏",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 1215,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台中市|8",
+      "expected": {
+        "name": "陳武雄",
+        "gender": "男",
+        "party": "無",
+        "votes": 35303,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "陳武雄",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 35303,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台中市|9",
+      "expected": {
+        "name": "洪獻卿",
+        "gender": "男",
+        "party": "無",
+        "votes": 659,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "洪獻卿",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 659,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "嘉義市|2",
+      "expected": {
+        "name": "吳上明",
+        "gender": "男",
+        "party": "無",
+        "votes": 17856,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "吳上明",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 17856,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "嘉義市|4",
+      "expected": {
+        "name": "羅錦義",
+        "gender": "男",
+        "party": "無",
+        "votes": 5107,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "羅錦義",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 5107,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台南市|3",
+      "expected": {
+        "name": "陳復輝",
+        "gender": "男",
+        "party": "無",
+        "votes": 11108,
+        "elected": false,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "陳復輝",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 11108,
+        "elected": false,
+        "incumbent": false
+      }
+    },
+    {
+      "type": "candidate",
+      "key": "台南市|6",
+      "expected": {
+        "name": "林南生",
+        "gender": "男",
+        "party": "無",
+        "votes": 95818,
+        "elected": true,
+        "incumbent": false
+      },
+      "actual": {
+        "name": "林南生",
+        "gender": "男",
+        "party": "無及未經政黨推薦",
+        "votes": 95818,
+        "elected": true,
+        "incumbent": false
+      }
+    }
+  ],
+  "verified": false
+}
