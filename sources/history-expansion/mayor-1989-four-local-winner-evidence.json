@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "date": "1989-12-02",
+  "office": "mayor",
+  "nature": "regular",
+  "vote_source": "existing county candidate totals for identification only; these four sources do not transcribe candidate votes",
+  "records": [
+    {
+      "county": "花蓮縣",
+      "name": "吳國棟",
+      "existing_votes": 83975,
+      "source": {
+        "kind": "government-officeholder-registry",
+        "url": "https://www.hl.gov.tw/cp.aspx?n=32742",
+        "publisher": "花蓮縣政府",
+        "title": "歷任縣長",
+        "locator": "第十一屆；任期起日1989-12-20，此行非代理",
+        "snapshot_sha256": "19a27b856115662c652bc803ee2d0e418fe88d9884ae309ee63befba3aff6138"
+      }
+    },
+    {
+      "county": "臺東縣",
+      "name": "鄭烈",
+      "existing_votes": 55193,
+      "source": {
+        "kind": "public-broadcaster-explicit-election",
+        "url": "https://www.ner.gov.tw/Program/Episode/26062221212805416/",
+        "publisher": "國立教育廣播電臺",
+        "title": "台東縣民選第10、11屆台東縣長 鄭烈",
+        "locator": "節目簡介列明1989年成功連任",
+        "snapshot_sha256": "3c2e00754effa1a71bd4065c83a024e471684726cbc080d7b09596037328c505"
+      }
+    },
+    {
+      "county": "臺南市",
+      "name": "施治明",
+      "existing_votes": 171630,
+      "source": {
+        "kind": "government-cultural-archive-explicit-election",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=615056&indexCode=Culture_Object",
+        "publisher": "國家文化記憶庫",
+        "title": "施治明拜會市長林文雄",
+        "locator": "原始攝影事件為1989-08-02；說明末段明載1989年當選原臺南市市長",
+        "snapshot_sha256": "55ca3f44b786b9947f73a0d502fc5cedae84d646cb6187d969a7207b3904127a"
+      }
+    },
+    {
+      "county": "新竹市",
+      "name": "童勝男",
+      "existing_votes": 76456,
+      "source": {
+        "kind": "election-commission-statistical-table",
+        "url": "https://web.cec.gov.tw/api/file/2311111e-030d-450f-a4dc-d2b3648201dd.pdf#page=1",
+        "publisher": "新竹市選舉委員會",
+        "title": "新竹市市長選舉歷屆選舉概況統計表",
+        "locator": "PDF第1頁，第三屆，78.12.02，童勝男當選",
+        "snapshot_sha256": "58813b770f867ce5e644bc85ea5fcbd17ba3c43b695d88b2907d34fd60065ef9"
+      },
+      "profile": {
+        "registered_voters": 198937,
+        "ballots_cast": 139340,
+        "published_turnout_percent": "70.04",
+        "valid_votes": null,
+        "invalid_votes": null
+      }
+    }
+  ]
+}
