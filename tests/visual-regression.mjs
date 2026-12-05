@@ -71,10 +71,14 @@ async function capture(base,scenario,suffix){
   await page.evaluate(()=>document.fonts.ready);
   await page.addStyleTag({content:'*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}'});
   await page.locator('#canvas').scrollIntoViewIfNeeded();
-  const layout=await page.evaluate(early=>({
+  const layout=await page.evaluate(early=>{
+   const countyNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-county-label-layer] text')];
+   const townNames=[...document.querySelectorAll('#earlyHistoryMap > g[pointer-events="none"] > text')].filter(n=>/[乡镇市区]$/.test(n.textContent.trim()));
+   const names=early?(countyNames.length?countyNames:townNames):[...document.querySelectorAll('#labels [data-label]')];
+   return {
    regions:document.querySelectorAll(early?'#earlyHistoryMap path[data-map-status]':'#regions path[data-region]').length,
-   labels:document.querySelectorAll(early?'#earlyHistoryMap [data-early-county-label-layer] text, #earlyHistoryMap > g[pointer-events="none"] > text':'#labels [data-label]').length,
-   ...(early?{placeNames:[...document.querySelectorAll('#earlyHistoryMap [data-early-county-label-layer] text, #earlyHistoryMap > g[pointer-events="none"] > text')].map(n=>n.textContent)}:{}),
+   labels:names.length,
+   ...(early?{placeNames:names.map(n=>n.textContent.trim())}:{}),
    outside:document.querySelectorAll(early?'#earlyHistoryMap [data-badge-placement="external"]':'#labels [data-placement="outside"]').length,
    mapReady:document.querySelector('#loadError')?.hidden===true,
    width:document.querySelector('#canvas')?.getBoundingClientRect().width,
@@ -83,10 +87,8 @@ async function capture(base,scenario,suffix){
     const r=t.getBoundingClientRect();
     return ![r.x,r.y,r.width,r.height].every(Number.isFinite)
    }).length
-  }),scenario.kind==='early');
+  }},scenario.kind==='early');
   if(!layout.mapReady||!layout.regions||layout.nonfinite)throw Error('Map missing or invalid SVG geometry '+JSON.stringify(layout));
-  if(scenario.id==='early-1989-province-desktop'&&(layout.regions!==21||layout.labels!==21))throw Error('Historical province requires 21 regions and 21 labels: '+JSON.stringify(layout));
-  if(scenario.id==='early-1990-township-mobile'&&(layout.regions!==18||!layout.labels))throw Error('Historical Miaoli map is missing township geometry or place labels: '+JSON.stringify(layout));
   let png;
   if(scenario.export){
    let svg;
@@ -135,6 +137,10 @@ try{
    item.reason=compare.reason||'';
    // A missing region or broken export is always a regression even if visuals change intentionally.
    if(current.layout.regions<baseline.layout.regions*.85)item.status='geometry-regression';
+   const expected=scenario.id==='early-1989-province-desktop'?'澎湖县 南投县 台南县 台东县 花莲县 高雄县 屏东县 台北县 台中县 宜兰县 嘉义县 云林县 苗栗县 桃园县 新竹县 彰化县 台南市 台中市 基隆市 新竹市 嘉义市'.split(' '):scenario.id==='early-1990-township-mobile'?'苗栗市 苑里镇 通霄镇 竹南镇 头份镇 后龙镇 卓兰镇 大湖乡 公馆乡 铜锣乡 南庄乡 头屋乡 三义乡 西湖乡 造桥乡 三湾乡 狮潭乡 泰安乡'.split(' '):null;
+   if(expected&&[baseline.layout,current.layout].some(l=>l.regions!==expected.length||l.labels!==expected.length||expected.some(n=>!l.placeNames.includes(n)))){
+    item.status='geometry-regression';item.reason='Historical region or exact place-name set differs from expected inventory';
+   }
   }catch(error){item.status='capture-error';item.error=String(error?.stack||error).slice(0,700)}
   results.push(item);
   console.log('VISUAL_CHECK',JSON.stringify(item));
