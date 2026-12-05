@@ -211,5 +211,29 @@
     "原始候选人表与投票统计性别人数如有冲突，保留两套统计；不以姓名推断性别。",
     "平地官方票表搜索索引支持姓名、票数、政党、性别与现任资料；官方完整网页打开失败，政大原始表待查。",
     "未取得分县市、乡镇票或历史边界，不生成地图。"
-  ]
+  ],
+  "genderAdjudication": {
+    "schemaVersion": 1,
+    "status": "adjudicated",
+    "field": "gender",
+    "ballot": "mountain",
+    "number": 5,
+    "name": "馮寶成",
+    "before": "女",
+    "after": "男",
+    "votes": 23020,
+    "elected": true,
+    "source": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/085年/01區域/10新竹市/01新竹市國大代表.pdf#page=1",
+    "sourceSha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+    "nccuSource": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EK8888888888iii%28%28",
+    "nccuSha256": "acb9019b3a9409cabf7d5365cfdb5badf7d53f6222f8435c619e4901ade663ff",
+    "checkedAt": "2026-12-05",
+    "sourcePR": 106,
+    "evidence": "sources/history-expansion/research/1996-assembly-minority-direct-nccu/source-evidence.json",
+    "candidateComparison": "sources/history-expansion/research/1996-assembly-minority-direct-nccu/candidate-comparison.json",
+    "verifiedCandidates": 12,
+    "verifiedElected": 6,
+    "nccuDownlinksWithoutData": 14,
+    "incumbency": "unresolved"
+  }
 }
