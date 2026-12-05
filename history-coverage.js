@@ -2945,6 +2945,44 @@ function appendProvincial1994Direct(out,snapshot,q,adjudications,norm=defaultNor
  return out;
 }
 
+
+const provincialQuotaEvidencePath='sources/history-expansion/research/1989-1994-provincial-quota-evidence/quota-evidence.json',lienchiang1991TownPath='sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/returns.json',lienchiang1991CountyPath='sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json';
+function appendProvincialQuotaEvidence(out,q,raw,norm=defaultNorm){
+ const year=out.year,early=year===1989,rows=q?.rows?.filter(x=>x.year===year),fail=()=>{throw Error('省议员妇保证据与当届席次不符')},sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0),key=x=>countyKey(norm(x),year),source=q?.sources?.['1994-act'];
+ if(out.office!=='provincial-council'||![1989,1994].includes(year)||q.office!==out.office||q.rows.length!==48||rows?.length!==24||raw.contests.length!==24||source?.url!=='https://www.president.gov.tw/Page/294/36622'||source.issue!==5902||source.promulgated!=='1994-07-29'||!/^[a-f0-9]{64}$/.test(source.sha256)||rows.filter(x=>x.ballot==='regional').length!==21)fail();
+ const records=[],seen=new Set();
+ for(const x of rows){
+  const d=raw.contests.find(d=>early?d.district===x.district&&d.electorate===x.ballot:d.contest_id===x.contestId),id=early?x.district:x.contestId,regional=x.ballot==='regional';
+  if(!d||seen.has(id)||(d.seats??d.sourceSeats)!==x.seats||d.electorate!==x.ballot||x.sources.some(k=>!q.sources[k]?.url))fail();seen.add(id);
+  if(early){if(x.quotaExact!==null&&(x.quotaExact!==1||x.quotaMinimum!==1||x.status!=='secondary-explicit-quota-pending-original')||x.quotaMinimum!==null&&x.quotaExact===null&&(x.district!=='臺中市'||x.quotaMinimum!==1||x.status!=='contemporary-study-confirms-use-not-exact-quota'))fail();}
+  else if(x.quotaExact!==null||x.quotaMinimum!==(regional&&x.seats>=4?1:null)||x.status!==(x.quotaMinimum===1?'legal-minimum-confirmed-exact-announcement-pending':'below-statutory-trigger-exact-announcement-pending'))fail();
+  const county=regional?key(d.county_name||d.county):null,e=regional?out.counties.find(e=>e.county===county):null;if(regional&&!e)fail();
+  const known=valid(d.reserved_seats)&&!!d.reserved_seats_source,record={id,county,ballot:x.ballot,district:norm(x.district),seats:x.seats,reserved_seats:known?d.reserved_seats:null,secondary_reported_quota:early?x.quotaExact:null,minimum_reserved_seats:x.quotaMinimum,minimum_basis:x.status,original_notice_pending:!known,sources:x.sources.map(k=>({key:k,...q.sources[k]}))};records.push(record);
+  if(e){e.provincialQuotaEvidence=record;const m=e.metrics.find(m=>m.key==='reserved_seats');if(m&&m.complete<m.total){const suffix=early?x.quotaExact===1?'二手转录1席，原件待核':x.quotaMinimum===1?'同期研究证实实际应用，确数待核':'原表无备注，确数待核':x.quotaMinimum===1?'法定至少1席，确数待核':'低于该条门槛，不推定零';m.label='法定妇女保障名额及适用制度（'+suffix+'）';}
+   addArchiveReview(e,[],year+'年应选'+x.seats+'席；'+(known?'既有正式名额保留。':early&&x.quotaExact===1?'二手转录为1席，尚无公告确数。':x.quotaMinimum===1?'至少一席有依据，法定确数仍待公告。':'无确数，不推零。'),[provincialQuotaEvidencePath]);}
+ }
+ const count=records.filter(r=>r.minimum_reserved_seats===1).length;if(count!==9||early&&records.filter(r=>r.secondary_reported_quota===1).length!==8||!early&&sum(records,r=>r.seats)!==79)fail();
+ if(early){const d=raw.contests.find(d=>d.district==='臺中市');if(![['張溫鷹',42676,true],['廖繼魯',48006,false],['何春木',61965,true]].every(([n,v,w])=>d.candidates.some(c=>c.name===n&&c.votes===v&&c.elected===w)))fail();}
+ const all=out.all;all.provincialQuotaEvidence=records;
+ const status=r=>r.reserved_seats!==null?'既有正式确数':r.secondary_reported_quota!==null?'二手转录，待原件':r.minimum_reserved_seats===1?(early?'同期研究，确数待核':'法定下限，确数待核'):'待核，不推零';
+ addArchiveReview(all,[{group:'statistics',label:'法定妇保证据分级覆盖（不等于正式确数）',complete:24,total:24}],early?'1989年八县二手转录各1席，原台中市同期研究确认张温鹰凭保障当选。九区的证据不等于公告确数，其他15区不推零。':'1994年省县自治法第17条第4项规定应选至少4人须设妇保，九区依法至少各1席；其余15区低于该条门槛，不推定零。16名实际女性当选不等于法定名额。',[provincialQuotaEvidencePath],{title:year+'年省议员妇保法定确数、下限与二手转录',headers:['选区','应选席次','正式确数','二手转录','有证据的下限','证据等级'],rows:records.map(r=>[r.district,r.seats,r.reserved_seats??'待核',r.secondary_reported_quota??'—',r.minimum_reserved_seats??'—',status(r)]),links:[['当届法条',source.url],...(early?[['同期张世贤研究',q.sources['zhang-1989'].url],['二手转录',q.sources['1989-secondary-frozen'].url]]:[['当届公告查找线索',q.sources['1994-announcement-lead'].url]])]});
+ return out;
+}
+function appendLienchiang1991TownReturns(out,q,raw,norm=defaultNorm){
+ const fail=()=>{throw Error('1991连江代表分乡票或统计对账失败')},sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0),r=raw.districts.find(d=>d.county==='連江縣'&&d.ballot==='regional'),e=out.counties.find(e=>e.county===countyKey(norm('連江縣'),1991)),cs=q?.candidates,ts=q?.towns,s=q?.source,st=q?.countyStatistics,keys=Object.keys(fields),diff=q?.verification?.townBallotsDiscrepancy;
+ if(out.office!=='national-assembly'||out.year!==1991||q.date!=='1991-12-21'||q.county!=='連江縣'||q.ballot!=='regional'||!e||!r||r.townReturns!==null||cs?.length!==3||ts?.length!==4||new Set(ts.map(t=>t.town)).size!==4||s?.url!=='https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf'||!/^[a-f0-9]{64}$/.test(s.sha256)||s.candidateReturns.pdfPage!==43||s.registrationAndTurnout.pdfPage!==45||keys.some(k=>st[k]!==r.statistics[k])||st.registered_voters!==3162||st.ballots_cast!==2445||st.valid_votes!==2415||st.invalid_votes!==30)fail();
+ if(cs.some((c,i)=>c.number!==i+1||!r.candidates.some(x=>x.number===c.number&&x.name===c.name&&x.votes===c.votes&&x.elected===c.elected)||sum(ts,t=>t.votesByNumber[i])!==c.votes)||ts.some(t=>t.votesByNumber.length!==3||t.votesByNumber.some(v=>!valid(v))||!valid(t.registered_voters)||!valid(t.publishedBallotsPending)||sum(t.votesByNumber,v=>v)!==t.valid_votes_derived||t.valid_votes_derived>t.registered_voters)||sum(ts,t=>t.registered_voters)!==3162||sum(ts,t=>t.valid_votes_derived)!==2415||sum(ts,t=>t.publishedBallotsPending)!==2475||diff.difference!==30||diff.reportedTownSum!==2475||diff.publishedCounty!==2445||diff.southPublishedStationSum!==1364||diff.southPublishedTownCast!==1365)fail();
+ const record={source:s.url,sha256:s.sha256,scope:'county commission figures as printed in contemporary newspaper; certified return pending',countyStatistics:st,candidates:cs,towns:ts.map(t=>({town:norm(t.town),votes:cs.map((c,i)=>({number:c.number,name:c.name,votes:t.votesByNumber[i]})),registered_voters:t.registered_voters,valid_votes:t.valid_votes_derived,valid_votes_basis:'sum_complete_candidate_votes',ballots_cast:null,invalid_votes:null,published_ballots_pending:t.publishedBallotsPending})),turnoutConflict:diff};
+ e.assembly1991LienchiangReporting=record;out.all.assembly1991LienchiangReporting=record;
+ const m=e.metrics.find(m=>m.label==='区域乡镇投票数据');if(!m)fail();Object.assign(m,{complete:4,total:4,label:'区域乡镇投票数据（同期原报四乡票表）'});
+ e.townRows+=12;e.towns+=4;out.all.townRows+=12;out.all.towns+=4;
+ e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';e.sourceConflictReference=lienchiang1991TownPath;e.sourceConflictNote='四乡实投原报2475、县级2445差30；南竿分所1364、乡计1365差1。';
+ const note='1991连江四乡12票格与县级逐人票完全闭合，4个选民数与县级3162闭合，4个有效票由完整候选票求和。实投原报四乡2475与县级2445差30，南竿分所另差1；不填任何乡实投、无效，不分摊差额，不增加席次。同期报道不是签章清册，独立原件核验保留。';
+ const section={title:'1991年连江代表区域四乡票表及统计',headers:['乡镇','刘秋贵','杨绥生','王慈官','选举人数','有效票（推导）','实投（原报待核）','正式实投','无效票'],rows:record.towns.map(t=>[t.town,...t.votes.map(v=>v.votes),t.registered_voters,t.valid_votes,t.published_ballots_pending,'待核','待核']),links:[['同期逐人票表',s.url+'#page=43'],['同期选民及投票统计',s.url+'#page=45']]};
+ addArchiveReview(e,[{group:'geography',label:'同期分乡候选人票格',complete:12,total:12},{group:'statistics',label:'分乡四项投票统计（有效票推导）',key:'town_turnout',auditField:'town_turnout',auditState:'conflict',complete:8,total:16}],note,[lienchiang1991TownPath,lienchiang1991CountyPath],section);
+ addArchiveReview(out.all,[{group:'geography',label:'连江同期分乡候选人票格',complete:12,total:12}],note,[lienchiang1991TownPath,lienchiang1991CountyPath]);return out;
+}
+
 const assemblyQuotaPaths={1991:'sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json',1996:'sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json'};
 const assemblyQuotaIntegrationPath='reports/history-expansion-assembly-legal-quota-integration.json';
 function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
@@ -3015,6 +3053,7 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
     const known=ds.filter(c=>valid(c.reserved_seats)&&!!c.reserved_seats_source).length;
     add(result.all,'reserved_seats_'+scope,'法定妇女保障名额及适用制度（'+scope+'）',known,ds.length,'statistics','unverified');
    }
+   appendProvincialQuotaEvidence(result,await readPath(provincialQuotaEvidencePath),d,norm);
   }else if(office==='national-assembly'&&year===1996){
    const [r,m,l,p]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-1996-nccu-elected-profile-review'].map(archive));
    for(const e of result.counties){
@@ -3050,6 +3089,7 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
    add(result.all,'nomination_rank','最终提名顺序核验',ns.totals.finalRankVerified,ns.totals.finalCountReference,'identity','unverified');
    add(result.all,'reserved_seats_list','名单妇女保障制度及法定名额',d.lists.filter(g=>valid(g.reserved_seats)&&g.reserved_seats_source).length,d.lists.length,'statistics','unverified');
   }
+  if(office==='national-assembly'&&year===1991)appendLienchiang1991TownReturns(result,await readPath(lienchiang1991TownPath),await readPath(lienchiang1991CountyPath),norm);
   if(office==='national-assembly'&&[1991,1996].includes(year)){const early=year===1991,[q,r,l,m]=await Promise.all([readPath(assemblyQuotaPaths[year]),archive(early?'national-assembly-1991-seat-distribution-staging':'national-assembly-1996-regional-raw-reconciled'),early?null:archive('national-assembly-1996-list-roster-staging'),early?null:archive('national-assembly-1996-minority-raw-reconciled')]);assemblyLegalQuota(result,q,r,l,m,norm);}
   result.all.coverageNotes.push('统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。');
   result.all.verificationReports=[...new Set([...(result.all.verificationReports||[]),'config/election-data-requirements.json'])];
