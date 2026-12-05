@@ -1,0 +1,678 @@
+{
+  "schema_version": 1,
+  "office": "mayor",
+  "nature": "regular",
+  "date": "1989-12-02",
+  "county": "屏東縣",
+  "sources": {
+    "town_returns": {
+      "catalog": "https://web.cec.gov.tw/ptec/article/20118",
+      "url": "https://web.cec.gov.tw/api/file/f1667f04-3ed0-4e3f-adb4-9e4a93e8fad3.pdf",
+      "sha256": "363d1a6076c9b968ebf200fea30353eac158bf761c58b07bffd34043bc1be6f9",
+      "pdf_pages": [
+        1,
+        2
+      ]
+    },
+    "jurisdiction_name": "https://tcmb.culture.tw/zh-tw/detail?id=624926&indexCode=Culture_Object",
+    "winner_history": "https://digitalarchive.cultural.pthg.gov.tw/muse_download/4d981d21ff18abb0bb417b09b89f946e?download=1#page=79",
+    "winner_dated_tenure": "https://www.ey.gov.tw/Page/9277F759E41CCD91/de1cb840-6392-4004-a852-42bfa3809553",
+    "gender": [
+      "https://www.ly.gov.tw/Pages/List.aspx?nodeid=849",
+      "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1005"
+    ]
+  },
+  "candidates": [
+    {
+      "number": 1,
+      "name": "蘇貞昌",
+      "votes": 228481,
+      "gender": "男",
+      "elected": true
+    },
+    {
+      "number": 2,
+      "name": "曾永權",
+      "votes": 192480,
+      "gender": "男",
+      "elected": false
+    }
+  ],
+  "county_statistics": {
+    "registered_voters": 575413,
+    "ballots_cast": 431078,
+    "valid_votes": 420961,
+    "invalid_votes": 10117,
+    "received_not_cast": 86
+  },
+  "county_turnout_printed": "74.92%",
+  "towns": [
+    {
+      "name": "屏東市",
+      "name_as_printed": "屏東市",
+      "votes": [
+        52722,
+        46176
+      ],
+      "statistics": {
+        "registered_voters": 131412,
+        "ballots_cast": 100684,
+        "valid_votes": 98898,
+        "invalid_votes": 1786,
+        "received_not_cast": 17
+      },
+      "uncast_source_cell": "17",
+      "issued": 100701,
+      "unused": 30711,
+      "published_turnout": "76.62%"
+    },
+    {
+      "name": "潮州鎮",
+      "name_as_printed": "潮州鎮",
+      "votes": [
+        13348,
+        10705
+      ],
+      "statistics": {
+        "registered_voters": 34371,
+        "ballots_cast": 24528,
+        "valid_votes": 24053,
+        "invalid_votes": 475,
+        "received_not_cast": 3
+      },
+      "uncast_source_cell": "3",
+      "issued": 24531,
+      "unused": 9840,
+      "published_turnout": "71.36%"
+    },
+    {
+      "name": "東港鎮",
+      "name_as_printed": "東港鎮",
+      "votes": [
+        12122,
+        9068
+      ],
+      "statistics": {
+        "registered_voters": 28576,
+        "ballots_cast": 21734,
+        "valid_votes": 21190,
+        "invalid_votes": 544,
+        "received_not_cast": 2
+      },
+      "uncast_source_cell": "2",
+      "issued": 21736,
+      "unused": 6840,
+      "published_turnout": "76.06%"
+    },
+    {
+      "name": "恆春鎮",
+      "name_as_printed": "恆春鎮",
+      "votes": [
+        6668,
+        6098
+      ],
+      "statistics": {
+        "registered_voters": 20966,
+        "ballots_cast": 13165,
+        "valid_votes": 12766,
+        "invalid_votes": 399,
+        "received_not_cast": 6
+      },
+      "uncast_source_cell": "6",
+      "issued": 13171,
+      "unused": 7795,
+      "published_turnout": "62.79%"
+    },
+    {
+      "name": "萬丹鄉",
+      "name_as_printed": "萬丹鄉",
+      "votes": [
+        15808,
+        8814
+      ],
+      "statistics": {
+        "registered_voters": 31012,
+        "ballots_cast": 25150,
+        "valid_votes": 24622,
+        "invalid_votes": 528,
+        "received_not_cast": 3
+      },
+      "uncast_source_cell": "3",
+      "issued": 25153,
+      "unused": 5859,
+      "published_turnout": "81.10%"
+    },
+    {
+      "name": "長治鄉",
+      "name_as_printed": "長治鄉",
+      "votes": [
+        8845,
+        5213
+      ],
+      "statistics": {
+        "registered_voters": 18206,
+        "ballots_cast": 14439,
+        "valid_votes": 14058,
+        "invalid_votes": 381,
+        "received_not_cast": 2
+      },
+      "uncast_source_cell": "2",
+      "issued": 14441,
+      "unused": 3765,
+      "published_turnout": "79.31%"
+    },
+    {
+      "name": "麟洛鄉",
+      "name_as_printed": "麟洛鄉",
+      "votes": [
+        4151,
+        1901
+      ],
+      "statistics": {
+        "registered_voters": 7434,
+        "ballots_cast": 6167,
+        "valid_votes": 6052,
+        "invalid_votes": 115,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 6167,
+      "unused": 1267,
+      "published_turnout": "82.96%"
+    },
+    {
+      "name": "九如鄉",
+      "name_as_printed": "九如鄉",
+      "votes": [
+        6641,
+        4090
+      ],
+      "statistics": {
+        "registered_voters": 13750,
+        "ballots_cast": 10993,
+        "valid_votes": 10731,
+        "invalid_votes": 262,
+        "received_not_cast": 2
+      },
+      "uncast_source_cell": "2",
+      "issued": 10995,
+      "unused": 2755,
+      "published_turnout": "79.95%"
+    },
+    {
+      "name": "里港鄉",
+      "name_as_printed": "里港鄉",
+      "votes": [
+        7703,
+        5374
+      ],
+      "statistics": {
+        "registered_voters": 17296,
+        "ballots_cast": 13433,
+        "valid_votes": 13077,
+        "invalid_votes": 356,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 13433,
+      "unused": 3863,
+      "published_turnout": "77.67%"
+    },
+    {
+      "name": "鹽埔鄉",
+      "name_as_printed": "鹽埔鄉",
+      "votes": [
+        4015,
+        9874
+      ],
+      "statistics": {
+        "registered_voters": 17792,
+        "ballots_cast": 14222,
+        "valid_votes": 13889,
+        "invalid_votes": 333,
+        "received_not_cast": 4
+      },
+      "uncast_source_cell": "4",
+      "issued": 14226,
+      "unused": 3566,
+      "published_turnout": "79.93%"
+    },
+    {
+      "name": "高樹鄉",
+      "name_as_printed": "高樹鄉",
+      "votes": [
+        9009,
+        5657
+      ],
+      "statistics": {
+        "registered_voters": 21393,
+        "ballots_cast": 15059,
+        "valid_votes": 14666,
+        "invalid_votes": 393,
+        "received_not_cast": 4
+      },
+      "uncast_source_cell": "4",
+      "issued": 15063,
+      "unused": 6330,
+      "published_turnout": "70.39%"
+    },
+    {
+      "name": "萬巒鄉",
+      "name_as_printed": "萬巒鄉",
+      "votes": [
+        7472,
+        4879
+      ],
+      "statistics": {
+        "registered_voters": 16931,
+        "ballots_cast": 12689,
+        "valid_votes": 12351,
+        "invalid_votes": 338,
+        "received_not_cast": 1
+      },
+      "uncast_source_cell": "1",
+      "issued": 12690,
+      "unused": 4241,
+      "published_turnout": "74.95%"
+    },
+    {
+      "name": "內埔鄉",
+      "name_as_printed": "內埔鄉",
+      "votes": [
+        18109,
+        12733
+      ],
+      "statistics": {
+        "registered_voters": 41551,
+        "ballots_cast": 31585,
+        "valid_votes": 30842,
+        "invalid_votes": 743,
+        "received_not_cast": 8
+      },
+      "uncast_source_cell": "8",
+      "issued": 31593,
+      "unused": 9958,
+      "published_turnout": "76.02%"
+    },
+    {
+      "name": "竹田鄉",
+      "name_as_printed": "竹田鄉",
+      "votes": [
+        6417,
+        3893
+      ],
+      "statistics": {
+        "registered_voters": 13406,
+        "ballots_cast": 10554,
+        "valid_votes": 10310,
+        "invalid_votes": 244,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 10554,
+      "unused": 2852,
+      "published_turnout": "78.73%"
+    },
+    {
+      "name": "新埤鄉",
+      "name_as_printed": "新埤鄉",
+      "votes": [
+        2854,
+        2993
+      ],
+      "statistics": {
+        "registered_voters": 8851,
+        "ballots_cast": 6024,
+        "valid_votes": 5847,
+        "invalid_votes": 177,
+        "received_not_cast": 1
+      },
+      "uncast_source_cell": "1",
+      "issued": 6025,
+      "unused": 2826,
+      "published_turnout": "68.06%"
+    },
+    {
+      "name": "枋寮鄉",
+      "name_as_printed": "枋寮鄉",
+      "votes": [
+        8171,
+        6175
+      ],
+      "statistics": {
+        "registered_voters": 20570,
+        "ballots_cast": 14680,
+        "valid_votes": 14346,
+        "invalid_votes": 334,
+        "received_not_cast": 4
+      },
+      "uncast_source_cell": "4",
+      "issued": 14684,
+      "unused": 5886,
+      "published_turnout": "71.37%"
+    },
+    {
+      "name": "新園鄉",
+      "name_as_printed": "新園鄉",
+      "votes": [
+        13256,
+        5797
+      ],
+      "statistics": {
+        "registered_voters": 25053,
+        "ballots_cast": 19481,
+        "valid_votes": 19053,
+        "invalid_votes": 428,
+        "received_not_cast": 12
+      },
+      "uncast_source_cell": "12",
+      "issued": 19493,
+      "unused": 5560,
+      "published_turnout": "77.76%"
+    },
+    {
+      "name": "崁頂鄉",
+      "name_as_printed": "崁頂鄉",
+      "votes": [
+        4021,
+        2927
+      ],
+      "statistics": {
+        "registered_voters": 9105,
+        "ballots_cast": 7166,
+        "valid_votes": 6948,
+        "invalid_votes": 218,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 7166,
+      "unused": 1939,
+      "published_turnout": "78.70%"
+    },
+    {
+      "name": "林邊鄉",
+      "name_as_printed": "林邊鄉",
+      "votes": [
+        6948,
+        4499
+      ],
+      "statistics": {
+        "registered_voters": 14884,
+        "ballots_cast": 11737,
+        "valid_votes": 11447,
+        "invalid_votes": 290,
+        "received_not_cast": 5
+      },
+      "uncast_source_cell": "5",
+      "issued": 11742,
+      "unused": 3142,
+      "published_turnout": "78.86%"
+    },
+    {
+      "name": "南州鄉",
+      "name_as_printed": "南州鄉",
+      "votes": [
+        3739,
+        3292
+      ],
+      "statistics": {
+        "registered_voters": 9224,
+        "ballots_cast": 7182,
+        "valid_votes": 7031,
+        "invalid_votes": 151,
+        "received_not_cast": 1
+      },
+      "uncast_source_cell": "1",
+      "issued": 7183,
+      "unused": 2041,
+      "published_turnout": "77.86%"
+    },
+    {
+      "name": "佳冬鄉",
+      "name_as_printed": "佳冬鄉",
+      "votes": [
+        6769,
+        5636
+      ],
+      "statistics": {
+        "registered_voters": 16933,
+        "ballots_cast": 12681,
+        "valid_votes": 12405,
+        "invalid_votes": 276,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 12681,
+      "unused": 4252,
+      "published_turnout": "74.89%"
+    },
+    {
+      "name": "琉球鄉",
+      "name_as_printed": "琉球鄉",
+      "votes": [
+        1828,
+        3554
+      ],
+      "statistics": {
+        "registered_voters": 8391,
+        "ballots_cast": 5579,
+        "valid_votes": 5382,
+        "invalid_votes": 197,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 5579,
+      "unused": 2812,
+      "published_turnout": "66.49%"
+    },
+    {
+      "name": "車城鄉",
+      "name_as_printed": "車城鄉",
+      "votes": [
+        2524,
+        2709
+      ],
+      "statistics": {
+        "registered_voters": 8695,
+        "ballots_cast": 5414,
+        "valid_votes": 5233,
+        "invalid_votes": 181,
+        "received_not_cast": 2
+      },
+      "uncast_source_cell": "2",
+      "issued": 5416,
+      "unused": 3279,
+      "published_turnout": "62.27%"
+    },
+    {
+      "name": "滿州鄉",
+      "name_as_printed": "滿州鄉",
+      "votes": [
+        1995,
+        1766
+      ],
+      "statistics": {
+        "registered_voters": 6646,
+        "ballots_cast": 3903,
+        "valid_votes": 3761,
+        "invalid_votes": 142,
+        "received_not_cast": 3
+      },
+      "uncast_source_cell": "3",
+      "issued": 3906,
+      "unused": 2740,
+      "published_turnout": "58.73%"
+    },
+    {
+      "name": "枋山鄉",
+      "name_as_printed": "枋山鄉",
+      "votes": [
+        1460,
+        1623
+      ],
+      "statistics": {
+        "registered_voters": 5078,
+        "ballots_cast": 3196,
+        "valid_votes": 3083,
+        "invalid_votes": 113,
+        "received_not_cast": 1
+      },
+      "uncast_source_cell": "1",
+      "issued": 3197,
+      "unused": 1881,
+      "published_turnout": "62.94%"
+    },
+    {
+      "name": "三地鄉",
+      "name_as_printed": "三地門鄉",
+      "votes": [
+        317,
+        2404
+      ],
+      "statistics": {
+        "registered_voters": 4239,
+        "ballots_cast": 2843,
+        "valid_votes": 2721,
+        "invalid_votes": 122,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 2843,
+      "unused": 1396,
+      "published_turnout": "67.07%"
+    },
+    {
+      "name": "霧臺鄉",
+      "name_as_printed": "霧臺鄉",
+      "votes": [
+        101,
+        1484
+      ],
+      "statistics": {
+        "registered_voters": 2202,
+        "ballots_cast": 1622,
+        "valid_votes": 1585,
+        "invalid_votes": 37,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 1622,
+      "unused": 580,
+      "published_turnout": "73.66%"
+    },
+    {
+      "name": "瑪家鄉",
+      "name_as_printed": "瑪家鄉",
+      "votes": [
+        302,
+        2172
+      ],
+      "statistics": {
+        "registered_voters": 3784,
+        "ballots_cast": 2568,
+        "valid_votes": 2474,
+        "invalid_votes": 94,
+        "received_not_cast": 1
+      },
+      "uncast_source_cell": "1",
+      "issued": 2569,
+      "unused": 1215,
+      "published_turnout": "67.86%"
+    },
+    {
+      "name": "泰武鄉",
+      "name_as_printed": "泰武鄉",
+      "votes": [
+        144,
+        2221
+      ],
+      "statistics": {
+        "registered_voters": 2846,
+        "ballots_cast": 2413,
+        "valid_votes": 2365,
+        "invalid_votes": 48,
+        "received_not_cast": 1
+      },
+      "uncast_source_cell": "1",
+      "issued": 2414,
+      "unused": 432,
+      "published_turnout": "84.79%"
+    },
+    {
+      "name": "來義鄉",
+      "name_as_printed": "來義鄉",
+      "votes": [
+        351,
+        3274
+      ],
+      "statistics": {
+        "registered_voters": 4723,
+        "ballots_cast": 3786,
+        "valid_votes": 3625,
+        "invalid_votes": 161,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 3786,
+      "unused": 937,
+      "published_turnout": "80.16%"
+    },
+    {
+      "name": "春日鄉",
+      "name_as_printed": "春日鄉",
+      "votes": [
+        223,
+        1794
+      ],
+      "statistics": {
+        "registered_voters": 3262,
+        "ballots_cast": 2127,
+        "valid_votes": 2017,
+        "invalid_votes": 110,
+        "received_not_cast": 1
+      },
+      "uncast_source_cell": "1",
+      "issued": 2128,
+      "unused": 1134,
+      "published_turnout": "65.21%"
+    },
+    {
+      "name": "獅子鄉",
+      "name_as_printed": "獅子鄉",
+      "votes": [
+        251,
+        1775
+      ],
+      "statistics": {
+        "registered_voters": 3348,
+        "ballots_cast": 2094,
+        "valid_votes": 2026,
+        "invalid_votes": 68,
+        "received_not_cast": 0
+      },
+      "uncast_source_cell": "-",
+      "issued": 2094,
+      "unused": 1254,
+      "published_turnout": "62.54%"
+    },
+    {
+      "name": "牡丹鄉",
+      "name_as_printed": "牡丹鄉",
+      "votes": [
+        197,
+        1910
+      ],
+      "statistics": {
+        "registered_voters": 3483,
+        "ballots_cast": 2180,
+        "valid_votes": 2107,
+        "invalid_votes": 73,
+        "received_not_cast": 2
+      },
+      "uncast_source_cell": "2",
+      "issued": 2182,
+      "unused": 1301,
+      "published_turnout": "62.59%"
+    }
+  ]
+}

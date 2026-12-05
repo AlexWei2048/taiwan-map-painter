@@ -345,7 +345,56 @@ function applyProvincialMayor1989WinnerCoverage(result,proof,normalize){
  all.coverageNotes.push('取得省选委会正式当选公告印411的11个县：新增9名当选人标记及性别，原台北县、宜兰县已由其他原件确认，不重复计数。本页不是21个县市完整名单；苗栗候选人票差、新竹市及原台南县其他姓名异文保留。');
  all.verificationReports.push(provincialMayor1989WinnerPath);
 }
- function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null){
+const pingtungMayor1989Path='sources/history-expansion/mayor-pingtung-1989-official.json';
+function adjudicatePingtungMayor1989(snapshot,a){
+ const region=snapshot.contests.find(c=>c.county==='屏東縣'),stats=a?.county_statistics,s=a?.sources,towns=a?.towns;
+ const fields5=[...Object.keys(fields),'received_not_cast'];
+ const scope='屏東市 潮州鎮 東港鎮 恆春鎮 萬丹鄉 長治鄉 麟洛鄉 九如鄉 里港鄉 鹽埔鄉 高樹鄉 萬巒鄉 內埔鄉 竹田鄉 新埤鄉 枋寮鄉 新園鄉 崁頂鄉 林邊鄉 南州鄉 佳冬鄉 琉球鄉 車城鄉 滿州鄉 枋山鄉 三地門鄉 霧臺鄉 瑪家鄉 泰武鄉 來義鄉 春日鄉 獅子鄉 牡丹鄉'.split(' ');
+ const sum=(rs,f)=>rs.reduce((n,r)=>n+f(r),0),safe=x=>Number.isSafeInteger(x)&&x>=0;
+ const good=p=>p&&fields5.every(f=>safe(p[f]))&&p.valid_votes+p.invalid_votes===p.ballots_cast&&p.ballots_cast+p.received_not_cast<=p.registered_voters;
+ if(!region||region.candidates.length!==2||a?.schema_version!==1||a.county!=='屏東縣'||a.date!=='1989-12-02'||a.office!=='mayor'||a.nature!=='regular'||
+  towns?.length!==33||a.candidates?.length!==2||s?.town_returns?.url!=='https://web.cec.gov.tw/api/file/f1667f04-3ed0-4e3f-adb4-9e4a93e8fad3.pdf'||
+  s.town_returns.sha256!=='363d1a6076c9b968ebf200fea30353eac158bf761c58b07bffd34043bc1be6f9'||s.town_returns.pdf_pages?.join()!=='1,2'||
+  s.jurisdiction_name!=='https://tcmb.culture.tw/zh-tw/detail?id=624926&indexCode=Culture_Object'||
+  s.winner_history!=='https://digitalarchive.cultural.pthg.gov.tw/muse_download/4d981d21ff18abb0bb417b09b89f946e?download=1#page=79'||
+  s.winner_dated_tenure!=='https://www.ey.gov.tw/Page/9277F759E41CCD91/de1cb840-6392-4004-a852-42bfa3809553'||
+  s.gender?.join()!=='https://www.ly.gov.tw/Pages/List.aspx?nodeid=849,https://www.ly.gov.tw/Pages/List.aspx?nodeid=1005')
+    throw Error('屏东县1989县长原件范围错误');
+ if(!good(stats)||fields5.map(k=>stats[k]).join()!=='575413,431078,420961,10117,86'||a.county_turnout_printed!=='74.92%'||
+  towns.some((r,i)=>{
+   const p=r.statistics;return r.name_as_printed!==scope[i]||r.name!==(i===25?'三地鄉':scope[i])||!good(p)||
+    r.votes?.length!==2||!r.votes.every(safe)||sum(r.votes,x=>x)!==p.valid_votes||
+    r.issued!==p.ballots_cast+p.received_not_cast||!safe(r.unused)||r.issued+r.unused!==p.registered_voters||
+    (r.uncast_source_cell==='-'?p.received_not_cast!==0:String(p.received_not_cast)!==r.uncast_source_cell)||
+    (100*p.ballots_cast/p.registered_voters).toFixed(2)+'%'!==r.published_turnout;
+  })||fields5.some(k=>sum(towns,t=>t.statistics[k])!==stats[k])||region.sourceVoteSum!==stats.valid_votes||
+  fields5.some(k=>region[k]!=null&&region[k]!==stats[k]))throw Error('屏东县1989县长县乡投票统计无法对账');
+ const candidates=a.candidates.map((c,i)=>{
+  const ref=region.candidates.find(r=>r.name===c.name);
+  if(!ref||c.name!==['蘇貞昌','曾永權'][i]||c.gender!=='男'||c.number!==i+1||c.votes!==ref.votes||c.votes!==sum(towns,t=>t.votes[i])||c.elected!==(i===0)||
+     (ref.elected!=null&&ref.elected!==c.elected)||(ref.number!=null&&ref.number!==c.number)||(ref.gender!=null&&ref.gender!==c.gender))
+      throw Error('屏东县1989县长逐人数据不符');
+  return {...ref,number:c.number,gender:c.gender,elected:c.elected};
+ });
+ return {...snapshot,contests:snapshot.contests.map(c=>c===region?{...c,...stats,candidates}:c)};
+}
+function applyPingtungMayor1989Coverage(out,a,normalize){
+ const county=out.counties.find(c=>c.county===countyKey(normalize('屏東縣'),1989));
+ if(!county)throw Error('1989屏东县长完整度范围错误');
+ for(const row of [county,out.all]){
+  if(row===county){
+    if(row.status!=='conflict'){row.status='partial_verified';row.verificationStatus='partial';row.sourceState='archive_checked';}
+    row.rosterVerified=true;row.mayorPingtungTownArchive=a;
+    row.coverageNotes=row.coverageNotes.filter(n=>!n.startsWith('完整候选人名录')&&!n.startsWith('现有票表来自二手资料'));
+  }
+  row.towns+=33;row.townRows+=66;
+  const tm=row.metrics.find(m=>m.label==='分乡镇票表');tm.complete=row.towns;if(row===county)tm.total=33;
+  row.metrics.push({group:'statistics',label:'屏东县长分乡镇四项投票统计',complete:33,total:33});
+  row.coverageNotes.push('屏东县官方两页核实既有2人县票及号次，补33乡镇66笔逐人得票与四项概况。全县选民575,413、实投431,078、有效420,961、无效10,117；86张已领未投不入实投。两人性别由官方履历核实，苏贞昌胜选由同届任职的官方记载核实。三地乡按1989名称展示并保留表印三地门乡；不推现任、推荐或当届地图边界。');
+  row.verificationReports.push(pingtungMayor1989Path);
+ }
+}
+ function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null,pingtungOriginal=null){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
  if(office==='provincial-council'){
   const p=snapshot.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -358,6 +407,7 @@ function applyProvincialMayor1989WinnerCoverage(result,proof,normalize){
  if(yilanOriginal)snapshot=adjudicateYilanMayor1989(snapshot,yilanOriginal);
  if(taipeiOriginal)snapshot=adjudicateTaipeiMayor1989(snapshot,taipeiOriginal,taipeiBulletin);
  if(provincialWinners)snapshot=adjudicateProvincialMayor1989Winners(snapshot,provincialWinners);
+ if(pingtungOriginal)snapshot=adjudicatePingtungMayor1989(snapshot,pingtungOriginal);
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
@@ -371,6 +421,7 @@ function applyProvincialMayor1989WinnerCoverage(result,proof,normalize){
  if(taipeiBulletin)applyTaipei1989Bulletin(snapshot,out,taipeiBulletin,normalize);
  if(taipeiOriginal)applyTaipeiMayor1989Coverage(out,taipeiOriginal,taipeiBulletin,normalize);
  if(provincialWinners)applyProvincialMayor1989WinnerCoverage(out,provincialWinners,normalize);
+ if(pingtungOriginal)applyPingtungMayor1989Coverage(out,pingtungOriginal,normalize);
  return out;
 }
 const taipeiTownship1990Path='sources/history-expansion/township-taipei-1990-official.json';
@@ -1511,7 +1562,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t);}
     if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2],sources[3]);}
     if(year===1990&&office==='township'){const [t,y]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return township1990Coverage(t,y,typeof simplify==='function'?simplify:defaultNorm);}
-    if(year===1989&&office==='mayor'){const [r,t,k,y,p,o]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json());}
+    if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json());}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official'].map(read));return earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm);}
@@ -1595,10 +1646,10 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    for(const w of winners)panel.append(element('p',norm(w.county)+' · '+norm(w.name)+' · '+w.gender+' · '+w.votes.toLocaleString('zh-CN')+' 票'));
    detail.append(panel);
   }
-  if(entry.mayorYilanTownArchive||entry.mayorTaipeiTownArchive){
-   const isTaipei=!!entry.mayorTaipeiTownArchive;
-   const {candidates,towns,source,sources,town_partial_statistics:stats,county_statistics:countyStats}=entry.mayorTaipeiTownArchive||entry.mayorYilanTownArchive,panel=element('details',undefined,'region-trend-disclosure');
-   panel.append(element('summary','查看'+(isTaipei?'原台北县长':'宜兰县长')+'候选人及分乡镇得票'));
+  if(entry.mayorYilanTownArchive||entry.mayorTaipeiTownArchive||entry.mayorPingtungTownArchive){
+   const isTaipei=!!entry.mayorTaipeiTownArchive,isPingtung=!!entry.mayorPingtungTownArchive;
+   const {candidates,towns,source,sources,town_partial_statistics:stats,county_statistics:countyStats}=entry.mayorTaipeiTownArchive||entry.mayorPingtungTownArchive||entry.mayorYilanTownArchive,panel=element('details',undefined,'region-trend-disclosure');
+   panel.append(element('summary','查看'+(isTaipei?'原台北县长':isPingtung?'屏东县长':'宜兰县长')+'候选人及分乡镇得票'));
    const fmt=n=>n.toLocaleString('zh-CN');
    const cite=(text,url)=>{const a=link(text,url);a.target='_blank';a.rel='noopener noreferrer';return a;};
    function appendTable(labels,rows){
@@ -1611,7 +1662,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    appendTable(['号次','候选人','性别','推荐政党','全县得票','当选'],candidates.map(c=>{
     const mark=element('span');
     if(c.elected){const image=element('img');image.src='assets/elected-mark.png';image.alt='当选';image.width=18;image.height=18;mark.append(image);}
-    return [String(c.number),c.name,c.gender,c.printed_nomination,fmt(c.votes),mark];
+    return [String(c.number),c.name,c.gender,c.printed_nomination??'未核实',fmt(c.votes),mark];
    }));
    if(isTaipei){
     const returns=sources.town_returns,winner=sources.provincial_winner;
@@ -1620,6 +1671,15 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     appendTable(['范围',...Object.values(fields),'原件'],[['全县',countyStats,sources.profile_page1],...towns.map(t=>[t.name,t.statistics,t.profiles_page===437?sources.profile_page1:sources.profile_page2])]
      .map(([name,s,p])=>[name,...cols.map(k=>fmt(s[k])),cite('印 '+p.printed_page+' 页',p.url+'#page='+p.pdf_page)]));
     panel.append(element('p','已领未投 '+fmt(countyStats.received_not_cast)+' 张，未计入投票人数。','data-help'),cite('查看正式当选公告（印 '+winner.printed_page+' 页）',winner.url+'#page='+winner.pdf_page));
+   }else if(isPingtung){
+    const returns=sources.town_returns,norm=typeof simplify==='function'?simplify:defaultNorm;
+    const text=t=>t.name===t.name_as_printed?norm(t.name):norm(t.name)+'（表印 '+norm(t.name_as_printed)+'）';
+    appendTable(['乡镇市',...candidates.map(c=>c.name),'原件'],towns.map(t=>[text(t),...t.votes.map(fmt),cite('第 1 页',returns.url+'#page=1')]));
+    const cols=Object.keys(fields);
+    appendTable(['范围',...Object.values(fields),'选举人数原件'],[['全县',countyStats],...towns.map(t=>[text(t),t.statistics])]
+     .map(([name,s])=>[name,...cols.map(k=>fmt(s[k])),cite('第 2 页',returns.url+'#page=2')]));
+    panel.append(element('p','已领未投 '+fmt(countyStats.received_not_cast)+' 张，未计入投票人数。','data-help'),
+      cite('查看第十一届任职记载',sources.winner_history));
    }else{
    appendTable(['乡镇市',...candidates.map(c=>c.name),'原件'],towns.map(t=>{
     const pages=element('span');
