@@ -73,7 +73,8 @@ async function capture(base,scenario,suffix){
   await page.locator('#canvas').scrollIntoViewIfNeeded();
   const layout=await page.evaluate(early=>({
    regions:document.querySelectorAll(early?'#earlyHistoryMap path[data-map-status]':'#regions path[data-region]').length,
-   labels:document.querySelectorAll(early?'#earlyHistoryMap [data-early-county-label-layer] text':'#labels [data-label]').length,
+   labels:document.querySelectorAll(early?'#earlyHistoryMap [data-early-county-label-layer] text, #earlyHistoryMap > g[pointer-events="none"] > text':'#labels [data-label]').length,
+   ...(early?{placeNames:[...document.querySelectorAll('#earlyHistoryMap [data-early-county-label-layer] text, #earlyHistoryMap > g[pointer-events="none"] > text')].map(n=>n.textContent)}:{}),
    outside:document.querySelectorAll(early?'#earlyHistoryMap [data-badge-placement="external"]':'#labels [data-placement="outside"]').length,
    mapReady:document.querySelector('#loadError')?.hidden===true,
    width:document.querySelector('#canvas')?.getBoundingClientRect().width,
@@ -84,6 +85,8 @@ async function capture(base,scenario,suffix){
    }).length
   }),scenario.kind==='early');
   if(!layout.mapReady||!layout.regions||layout.nonfinite)throw Error('Map missing or invalid SVG geometry '+JSON.stringify(layout));
+  if(scenario.id==='early-1989-province-desktop'&&(layout.regions!==21||layout.labels!==21))throw Error('Historical province requires 21 regions and 21 labels: '+JSON.stringify(layout));
+  if(scenario.id==='early-1990-township-mobile'&&(layout.regions!==18||!layout.labels))throw Error('Historical Miaoli map is missing township geometry or place labels: '+JSON.stringify(layout));
   let png;
   if(scenario.export){
    let svg;
