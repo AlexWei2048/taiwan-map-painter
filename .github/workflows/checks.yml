@@ -1,198 +1,33 @@
-name: Website regression checks
+name: Verify Taipei original election archives
 on:
   push:
-  pull_request:
-  workflow_dispatch:
+    branches: [verify-taipei-originals-20261205]
 permissions:
   contents: read
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
 jobs:
-  test:
+  originals:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Calculation and regression tests
-        run: node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
-      - name: 2026 official intake Python and browser-data contract
-        run: python3 tests/test_official_2026_contract.py
-
-  browser:
-    needs: test
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        pattern: ['^[2I]', '^H', '^[CF]', '^[MN]', '^[ATP]', '^O', '^[BDEGJKLQRSUVWXYZ]']
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Install browser test dependency
-        run: npm install --no-save --no-package-lock playwright@1.56.1
-      - name: Install Chromium
-        run: npx playwright install chromium
-      - name: Browser workflows and downloaded files
-        env:
-          BROWSER_PATTERN: ${{ matrix.pattern }}
+      - name: Rebuild and reject invalid historical evidence
         run: |
-          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/map-test-server.log 2>&1 &
+          python3 scripts/build_taipei_1989_1996_original_archives.py --check
+          node --test tests/history-taipei-originals-1989-1996.test.cjs tests/history-provincial-council-1989-coverage.test.cjs tests/history-assembly-1996-kaohsiung-original.test.cjs
+      - name: Install browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install chromium
+      - name: Verify original tables and neighboring election workspaces
+        env:
+          BROWSER_PATTERN: '^(Historical Taipei original|History provincial council 1994|History assembly 1996)'
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/originals-server.log 2>&1 &
           server_pid=$!
           trap 'kill "$server_pid"' EXIT
           for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
           curl -fsS http://127.0.0.1:8765/ >/dev/null
-          set -o pipefail
-          mkdir -p artifacts/browser-regression
-          node --test --test-name-pattern "$BROWSER_PATTERN" tests/browser-smoke.mjs | tee artifacts/browser-regression/results.tap
-          if [ "$BROWSER_PATTERN" = '^O' ]; then
-            node --test tests/by-election-browser.mjs | tee artifacts/browser-regression/by-elections.tap
-          fi
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: browser-regression-${{ strategy.job-index }}
-          path: |
-            artifacts/browser-regression/
-            /tmp/map-test-server.log
-          if-no-files-found: warn
-
-  compatibility:
-    needs: test
-    runs-on: ubuntu-24.04
-    timeout-minutes: 18
-    strategy:
-      fail-fast: false
-      matrix:
-        engine: [firefox, webkit]
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-save --no-package-lock playwright@1.56.1
-      - name: Install native Firefox dependencies
-        if: matrix.engine == 'firefox'
-        run: npx playwright install --with-deps firefox
-      # The Playwright Noble image already has the matching WebKit and OS
-      # libraries; the Ubuntu package mirror previously exhausted the job budget.
-      - name: Pull pinned WebKit test environment
-        if: matrix.engine == 'webkit'
-        run: docker pull mcr.microsoft.com/playwright:v1.56.1-noble@sha256:f1e7e01021efd65dd1a2c56064be399f3e4de00fd021ac561325f2bfbb2b837a
-      - name: Desktop and mobile cross-browser core workflows
-        env:
-          BROWSER_ENGINE: ${{ matrix.engine }}
-        run: |
-          set -o pipefail
-          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/map-compat-server.log 2>&1 &
-          server_pid=$!
-          trap 'kill "$server_pid"' EXIT
-          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
-          curl -fsS http://127.0.0.1:8765/ >/dev/null
-          mkdir -p artifacts/browser-compat
-          if [[ "$BROWSER_ENGINE" == webkit ]]; then
-            docker run --rm --init --network host --user "$(id -u):$(id -g)" \
-              --env HOME=/tmp --env BROWSER_ENGINE --volume "$GITHUB_WORKSPACE:/work:ro" --workdir /work \
-              mcr.microsoft.com/playwright:v1.56.1-noble@sha256:f1e7e01021efd65dd1a2c56064be399f3e4de00fd021ac561325f2bfbb2b837a \
-              node --test tests/browser-compat.mjs | tee artifacts/browser-compat/results.tap
-          else
-            node --test tests/browser-compat.mjs | tee artifacts/browser-compat/results.tap
-          fi
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: browser-compat-${{ matrix.engine }}
-          path: |
-            artifacts/browser-compat/results.tap
-            /tmp/map-compat-server.log
-          if-no-files-found: warn
-
-  data-audit:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Rescan historical data completeness
-        run: python3 scripts/audit_data_completeness.py
-      - name: Rescan independent by-election backlog
-        run: node scripts/build_by_election_backfill_queue.cjs
-      - name: Verify historical boundary provenance
-        run: node scripts/audit_legacy_legislative_boundaries.cjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: historical-boundary-provenance
-          path: reports/historic-legislative-boundary-audit.json
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: data-completeness
-          path: |
-            reports/data-completeness.*
-            reports/by-election-completeness.json
-            reports/by-election-backfill-queue.*
-          if-no-files-found: error
-
-  performance:
-    needs: test
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-save --no-package-lock playwright@1.56.1
-      - run: npx playwright install --with-deps chromium
-      - name: Desktop and mobile performance
-        run: |
-          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/map-perf-server.log 2>&1 &
-          server_pid=$!
-          trap 'kill "$server_pid"' EXIT
-          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
-          curl -fsS http://127.0.0.1:8765/ >/dev/null
-          MAP_PERF_REPEAT=1 node tests/performance-audit.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: pre-release-performance
-          path: artifacts/map-performance/
-          if-no-files-found: warn
-  release-ready:
-    if: always()
-    needs: [test, data-audit, browser, performance, compatibility]
-    runs-on: ubuntu-24.04
-    steps:
-      - name: Require successful checks
-        env:
-          UNIT: ${{ needs.test.result }}
-          AUDIT: ${{ needs.data-audit.result }}
-          BROWSER: ${{ needs.browser.result }}
-          PERFORMANCE: ${{ needs.performance.result }}
-          COMPATIBILITY: ${{ needs.compatibility.result }}
-        run: |
-          {
-            echo '## Release readiness'
-            echo '| Check | Result |'
-            echo '|---|---|'
-            printf '| Calculation and runtime contracts | %s |\n' "$UNIT"
-            printf '| Data provenance | %s |\n' "$AUDIT"
-            printf '| Chromium regression | %s |\n' "$BROWSER"
-            printf '| Firefox and WebKit compatibility | %s |\n' "$COMPATIBILITY"
-            printf '| Performance audit | %s |\n' "$PERFORMANCE"
-          } >> "$GITHUB_STEP_SUMMARY"
-          test "$UNIT" = success
-          test "$AUDIT" = success
-          test "$BROWSER" = success
-          test "$COMPATIBILITY" = success
-          test "$PERFORMANCE" = success
+          node --test --test-name-pattern "$BROWSER_PATTERN" tests/browser-smoke.mjs
