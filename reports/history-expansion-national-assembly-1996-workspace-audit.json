@@ -66,7 +66,25 @@
     "source": "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7",
     "printedPage": 52,
     "sourceAccess": "text verified; screenshot failed",
-    "notes": "Old Tainan Central and West belong to separate legal districts. Correct display aliases 區西區 and 區北區; preserve source labels. Merged modern district remains neutral. Actual base-map regression pending."
+    "notes": "Old Tainan Central and West belong to separate legal districts. Correct display aliases 區西區 and 區北區; preserve source labels. Merged modern district remains neutral. Actual base-map regression pending. First actual-map test exposed two truncated names; exact-code aliases corrected with corroborating historic town names, raw values retained.",
+    "aliasCorrections": [
+      {
+        "code": "03|010|01|011|0000",
+        "source": "里山鄉",
+        "display": "阿里山鄉",
+        "validVotes": 1181
+      },
+      {
+        "code": "03|013|01|010|0000",
+        "source": "地門鄉",
+        "display": "三地門鄉",
+        "validVotes": 246
+      }
+    ],
+    "aliasEvidence": [
+      "assets/history-president-1996.json (same-day township records; official base and profile mirror)",
+      "sources/history-expansion/provincial-council-1994-regional-raw-reconciled.json (historical town names)"
+    ]
   },
   "publication": "Not registered in public selector; do not claim live."
 }

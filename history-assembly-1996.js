@@ -4,7 +4,7 @@
 function createAPI(root){
  const OFFICE='national-assembly',YEAR=1996,DATE='1996-03-23',fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=x=>Number.isSafeInteger(x)&&x>=0,unique=a=>new Set(a).size===a.length,clone=x=>JSON.parse(JSON.stringify(x));
  const names=['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-official-evidence'];
- const aliases={'03|021|02|005|0000':'西區','03|021|02|006|0000':'北區'},omitted=new Set(['03|013|01|011|0000:2','03|013|01|011|0000:3','03|013|02|031|0000:6']);
+ const aliases={'03|021|02|005|0000':'西區','03|021|02|006|0000':'北區','03|010|01|011|0000':'阿里山鄉','03|013|01|010|0000':'三地門鄉'},sourceAliases={'03|021|02|005|0000':'區西區','03|021|02|006|0000':'區北區','03|010|01|011|0000':'里山鄉','03|013|01|010|0000':'地門鄉'},omitted=new Set(['03|013|01|011|0000:2','03|013|01|011|0000:3','03|013|02|031|0000:6']);
  const tainanSource='https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7';
  const townName=t=>aliases[t.code]||t.town,stat=p=>Object.fromEntries(fields.map(f=>[f,p[f]])),validStat=p=>p&&fields.every(f=>safe(p[f]))&&p.valid_votes+p.invalid_votes===p.ballots_cast&&p.ballots_cast<=p.registered_voters,roll=(p,a)=>validStat(p)&&a.length>0&&fields.every(f=>sum(a,x=>x[f])===p[f]);
  function validate(b){
@@ -29,7 +29,7 @@ function createAPI(root){
   }
   for(const c of r.counties)if(!roll(c,r.districts.filter(d=>d.countyCode===c.code)))fail('县市逐级统计不符：'+c.code);
   if(nt!==369||nv!==2726||missing.size!==3||[...omitted].some(k=>!missing.has(k))||sum(r.districts,d=>d.candidates.length)!==420||sum(r.districts,d=>d.seats)!==228)fail('区域明细覆盖数不符');
-  for(const [code,alias] of Object.entries(aliases)){const t=r.districts.flatMap(d=>d.towns).find(t=>t.code===code);if(!t||t.town!=='區'+alias)fail('台南市来源地名异文不符');}
+  for(const [code,alias] of Object.entries(aliases)){const t=r.districts.flatMap(d=>d.towns).find(t=>t.code===code);if(!t||t.town!==sourceAliases[code])fail('来源地名异文不符：'+code);}
   if(!r.districts.find(d=>d.code==='03|021|01')?.towns.some(t=>t.town==='中區')||!r.districts.find(d=>d.code==='03|021|02')?.towns.some(t=>townName(t)==='西區'))fail('旧中西区法定范围不符');
   if(m.ballots.length!==2||!m.ballots.some(b=>b.ballot==='plains'&&b.candidates.length===7&&b.stats.seats===3)||!m.ballots.some(b=>b.ballot==='mountain'&&b.candidates.length===5&&b.stats.seats===3&&b.audit?.genderProfileConflict===true))fail('少数民族范围或性别冲突不符');
   for(const b of m.ballots)contest(b.stats,b.candidates);
@@ -60,7 +60,7 @@ function createAPI(root){
     for(const c of d.candidates){const v=t.votes.find(v=>v.number===c.number);rows.push({...lookup.get(c.number),level:'town',town,votes:v?.votes??0,...(!v?{vote_provenance:'zero-confirmed-by-town-and-candidate-rollup',source_cell:'omitted'}:{})});}
    }
   }
-  return {schemaVersion:2,year:YEAR,office:OFFICE,elections,contests,candidacies,rows,townProfiles,listGroups:clone(b.lists.groups),listEvidence:clone(b.evidence),regionalNational:{...b.regional.national},geography:{boundaryBasis:'historical-town-affiliation/current-map-geometry',tainanSource,tainanUnresolved:['中区','西区'],note:'旧中区和西区分属不同法定选区，合并后的中西区不着色、不分配席次；原始票表分别保留。'},sourceStatus:'partial_verified',notes:['区域票、少数民族票及旧制名单分开；不分区与侨选无个人独立名单票。','山地少数民族性别汇总冲突保留；旧制名单最终当选公告待核。']};
+  return {schemaVersion:2,year:YEAR,office:OFFICE,elections,contests,candidacies,rows,townProfiles,listGroups:clone(b.lists.groups),listEvidence:clone(b.evidence),regionalNational:{...b.regional.national},geography:{boundaryBasis:'historical-town-affiliation/current-map-geometry',tainanSource,townAliases:Object.entries(aliases).map(([code,town])=>({code,source:sourceAliases[code],town})),tainanUnresolved:['中区','西区'],note:'旧中区和西区分属不同法定选区，合并后的中西区不着色、不分配席次；原始票表分别保留。'},sourceStatus:'partial_verified',notes:['区域票、少数民族票及旧制名单分开；不分区与侨选无个人独立名单票。','山地少数民族性别汇总冲突保留；旧制名单最终当选公告待核。']};
  }
  function geometry(s,map,normalize=x=>x,mergePaths=a=>a.join(' '),shared=root.HistoryPresidential){
   if(!shared?.geometry||s?.office!==OFFICE||s.year!==YEAR||s.contests.filter(c=>c.electorate==='regional').length!==56)throw Error('1996代表地图适配尚未准备好');
