@@ -1,0 +1,32 @@
+{
+  "status":"research_only",
+  "checked_on":"2026-12-05",
+  "date":"2005-05-14",
+  "office":"national-assembly",
+  "electorate":"party",
+  "baseline":{"main":"8242738f73e8275fcd050636f978facc2db1a906","audit_input":"eee87d3ac462cf37be88c127de11fdc3f671c21c","task_count":6295},
+  "counties":[
+    {
+      "county":"臺北縣",
+      "task_id":"89943e3cebf41e323041deee",
+      "result_return":{"url":"https://web.cec.gov.tw/api/file/b663c32f-7fa5-40aa-9f48-1e76e5a012b4.pdf#page=1","sha256":"c3200fded6fd7097ed462df304651640263c4722beb831828a85355cbf148f84","locator":"p1 county EC's contemporaneous register, all 12 numbers, labels and votes"},
+      "county_approval":{"url":"https://web.cec.gov.tw/api/file/376f3bed-0af3-4ddd-b524-647f30a42275.pdf#page=1","sha256":"5d4284be1fe29439823ec01bb36f8290e8cc160c80d58b2e706ca7b367c846bf","locator":"2005-05-17 local EC meeting No.256, agenda item 1; result approved, no separate turnout figures"},
+      "derived_valid_votes":599235,
+      "prior_research":"PR #147 already corroborated same 12 counts from 2010 retrospective. This is source upgrade, not 12 newly discovered values."
+    },
+    {
+      "county":"苗栗縣",
+      "task_id":"e4a7412eb4e8e23a8563672d",
+      "local_minutes":{"url":"https://web.cec.gov.tw/api/file/f7ec3c08-5df4-43bd-a806-5113d003f9e2.pdf#page=7","sha256":"751315ddc411f73ef098265a3a13d9d4e2fdf1cafd39184c42db20d1e9e69178","locator":"meeting No.237 p7 printed p6 agenda item 1, approved twelve list counts; p4 printed p3 reports 20.54%"},
+      "derived_valid_votes":83420,
+      "reported_turnout_pct":20.54,
+      "prior_research":"Earlier No.236 concerned nominations, not May vote totals. Public No.237 PDF does not show the referenced result-sheet attachments; final seven pages render blank apart from masthead and pagination."
+    }
+  ],
+  "blocked_by_election_followup":{
+    "catalog_id":"by:council:1995-09-23:台东县:13",
+    "finding":"Already cataloged. The 1994 regular historical District 13 (mountain electorate of Daren and Dawu) differs from the modern numbering. Do not apply today's district or turn 1994 candidates into 1995 results. No signed 1995 candidate/results form found in this pass.",
+    "regular_geography_reference":"https://zh.wikipedia.org/wiki/1994年中華民國縣市議員選舉選舉區投票結果列表"
+  },
+  "limits":"County party lists only. Derived valid totals and rounded participation agreement do not separately verify registered voters, ballots cast, invalid votes or town values."
+}
