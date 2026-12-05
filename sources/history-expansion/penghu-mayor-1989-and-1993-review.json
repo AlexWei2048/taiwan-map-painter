@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "county": "澎湖縣",
+  "office": "mayor",
+  "source_tier": "county-gazetteer-citing-county-election-commission",
+  "title": "續修澎湖縣志・卷四政事志",
+  "catalog": "https://penghu.info/OB8D8A4C7101D65799F2",
+  "sources": [
+    {
+      "label": "投票事由、當選及原件書目",
+      "printed_page": 87,
+      "scan_number": 93,
+      "sha256": "f60c0571f9c2a83c6de0121b2c7fcce419690a1cbfdfbb0af2a92d05cd24db86",
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_093.jpg"
+    },
+    {
+      "label": "表2-19 全縣和分鄉鎮投票概況",
+      "printed_page": 88,
+      "scan_number": 94,
+      "sha256": "e451430e61d1f62df2119f9d287fc3dc408b800604696e83f1c6c85f0dbc9014",
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
+    },
+    {
+      "label": "表2-19 選委會來源註",
+      "printed_page": 89,
+      "scan_number": 95,
+      "sha256": "51d666c7854c5259e1bebc621d287710b0752d323969989bb516a2472d25026b",
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_095.jpg"
+    },
+    {
+      "label": "表2-20 全縣和分鄉鎮候選人得票、編號和結果",
+      "printed_page": 90,
+      "scan_number": 96,
+      "sha256": "36b086b3b4e24943e88eb0322235e6a660b1ee918d5590ee3ca24a335feecd0f",
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg"
+    }
+  ],
+  "elections": [
+    {
+      "date": "1989-12-02",
+      "nature": "regular",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "王乾同",
+          "gender": "男",
+          "party_as_printed": "中國國民黨",
+          "elected": true,
+          "county_votes": 34788,
+          "county_votes_literal": "3,4788",
+          "town_votes": [
+            19539,
+            5443,
+            3850,
+            3292,
+            1478,
+            1186
+          ]
+        }
+      ],
+      "county_stats_as_printed": {
+        "registered_voters": 62314,
+        "valid_votes": 34788,
+        "invalid_votes": 5817,
+        "ballots_cast": 40605,
+        "received_not_cast": 2
+      },
+      "county_rate_as_printed": "65.17",
+      "towns": [
+        {
+          "name": "馬公市",
+          "stats_as_printed": {
+            "registered_voters": 33749,
+            "valid_votes": 19539,
+            "invalid_votes": 3392,
+            "ballots_cast": 22931,
+            "received_not_cast": 1
+          },
+          "rate_as_printed": "67.96"
+        },
+        {
+          "name": "湖西鄉",
+          "stats_as_printed": {
+            "registered_voters": 9565,
+            "valid_votes": 5443,
+            "invalid_votes": 851,
+            "ballots_cast": 6294,
+            "received_not_cast": 1
+          },
+          "rate_as_printed": "65.81"
+        },
+        {
+          "name": "白沙鄉",
+          "stats_as_printed": {
+            "registered_voters": 6701,
+            "valid_votes": 3850,
+            "invalid_votes": 519,
+            "ballots_cast": 4369,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "65.20"
+        },
+        {
+          "name": "西嶼鄉",
+          "stats_as_printed": {
+            "registered_voters": 6692,
+            "valid_votes": 3292,
+            "invalid_votes": 848,
+            "ballots_cast": 4140,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "61.86"
+        },
+        {
+          "name": "望安鄉",
+          "stats_as_printed": {
+            "registered_voters": 3130,
+            "valid_votes": 1478,
+            "invalid_votes": 118,
+            "ballots_cast": 1596,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "50.99"
+        },
+        {
+          "name": "七美鄉",
+          "stats_as_printed": {
+            "registered_voters": 2477,
+            "valid_votes": 1186,
+            "invalid_votes": 89,
+            "ballots_cast": 1275,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "51.47"
+        }
+      ],
+      "town_to_county_nonclosure": {}
+    },
+    {
+      "date": "1993-02-27",
+      "nature": "by-election",
+      "candidates": [
+        {
+          "number": 1,
+          "name": "鄭永發",
+          "gender": "男",
+          "party_as_printed": "中國國民黨",
+          "elected": false,
+          "county_votes": 16954,
+          "county_votes_literal": "16,954",
+          "town_votes": [
+            8908,
+            2414,
+            2411,
+            1575,
+            815,
+            831
+          ]
+        },
+        {
+          "number": 2,
+          "name": "高植澎",
+          "gender": "男",
+          "party_as_printed": "民主進步黨",
+          "elected": true,
+          "county_votes": 23430,
+          "county_votes_literal": "23,430",
+          "town_votes": [
+            14292,
+            3842,
+            1790,
+            2526,
+            606,
+            374
+          ]
+        }
+      ],
+      "county_stats_as_printed": {
+        "registered_voters": 63902,
+        "valid_votes": 40384,
+        "invalid_votes": 651,
+        "ballots_cast": 41035,
+        "received_not_cast": 0
+      },
+      "county_rate_as_printed": "64.22",
+      "towns": [
+        {
+          "name": "馬公市",
+          "stats_as_printed": {
+            "registered_voters": 34805,
+            "valid_votes": 23200,
+            "invalid_votes": 460,
+            "ballots_cast": 23660,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "67.98"
+        },
+        {
+          "name": "湖西鄉",
+          "stats_as_printed": {
+            "registered_voters": 10412,
+            "valid_votes": 6256,
+            "invalid_votes": 82,
+            "ballots_cast": 6338,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "60.87"
+        },
+        {
+          "name": "白沙鄉",
+          "stats_as_printed": {
+            "registered_voters": 6837,
+            "valid_votes": 4201,
+            "invalid_votes": 34,
+            "ballots_cast": 4235,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "61.94"
+        },
+        {
+          "name": "西嶼鄉",
+          "stats_as_printed": {
+            "registered_voters": 6620,
+            "valid_votes": 4101,
+            "invalid_votes": 41,
+            "ballots_cast": 4142,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "62.57"
+        },
+        {
+          "name": "望安鄉",
+          "stats_as_printed": {
+            "registered_voters": 2867,
+            "valid_votes": 1421,
+            "invalid_votes": 24,
+            "ballots_cast": 1445,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "50.40"
+        },
+        {
+          "name": "七美鄉",
+          "stats_as_printed": {
+            "registered_voters": 2631,
+            "valid_votes": 1205,
+            "invalid_votes": 10,
+            "ballots_cast": 1215,
+            "received_not_cast": 0
+          },
+          "rate_as_printed": "46.18"
+        }
+      ],
+      "town_to_county_nonclosure": {
+        "registered_voters": {
+          "county_as_printed": 63902,
+          "town_sum": 64172
+        }
+      }
+    }
+  ],
+  "turnout_rate_literals_differing_from_ballots_divided_by_eligible": [
+    [
+      "1989",
+      "合計",
+      "65.17",
+      "65.16"
+    ],
+    [
+      "1989",
+      "馬公市",
+      "67.96",
+      "67.95"
+    ],
+    [
+      "1989",
+      "湖西鄉",
+      "65.81",
+      "65.80"
+    ]
+  ]
+}

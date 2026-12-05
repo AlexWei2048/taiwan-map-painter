@@ -20,7 +20,7 @@
  const indexURL='https://db.cec.gov.tw/ElecTable/ByElection';
  const townRows=c=>c?.town_results||c?.partial_town_results||[];
  const partialTown=t=>!!t?.sourceStatus;
- const partialLabel=t=>t?.sourceStatus==='mirror-votes-official-electorate'?'部分收录：候选人票数来自次级资料，原表待核；投票人数、无效票待补。':t?.sourceStatus==='electorate-only'?'部分收录：仅选举人数已核实，候选人票表及其余投票统计待补。':'部分收录：投票统计来自官方年报，候选人分乡镇票表待补。';
+ const partialLabel=t=>t?.sourceStatus==='gazetteer-votes-electorate-conflict'?'该乡镇票数与统计已按县志对账；全县选举人数仍有差异。':t?.sourceStatus==='mirror-votes-official-electorate'?'部分收录：候选人票数来自次级资料，原表待核；投票人数、无效票待补。':t?.sourceStatus==='electorate-only'?'部分收录：仅选举人数已核实，候选人票表及其余投票统计待补。':'部分收录：投票统计来自官方年报，候选人分乡镇票表待补。';
  const picker=$('historyByFilters'),pane=el('section','', 'history-result-section by-election-pane');
  pane.id='byElectionPane';pane.hidden=true;pane.setAttribute('aria-labelledby','byElectionTitle');
  $('mapWithKey').before(pane);
@@ -189,7 +189,7 @@
   const source=el('p','','data-help');source.append(official('官方场次来源',c.source_url));
   const ticketSource=town?(town.ticketSource||c.town_result_source):c.result_source,profileSource=town?(town.profileSource||c.town_turnout_source):c.turnout_source;
   if(ticketSource)source.append(' · ',official((partialTown(town)||!town&&c.result_source_status==='secondary-primary-pending'||/electionsarchive\.com|zh\.wikipedia\.org|jestw\.nccu\.edu\.tw/.test(ticketSource))?'候选人票表（次级资料，原表待核）':c.result_source_status==='official-election-register-reprint'?'候选人票表（市志复刻）':'候选人票表',ticketSource));
-  if(profileSource)source.append(' · ',official((partialTown(town)&&town.sourceStatus!=='official-statistics-only'||!town&&c.partial_turnout?.status==='official-electorate-rate-only')?'官方选举人数统计':'投开票概况',profileSource));
+  if(profileSource)source.append(' · ',official((town?.sourceStatus==='gazetteer-votes-electorate-conflict'||!town&&c.partial_turnout?.status==='electorate-conflict-ballots-verified')?'县志投开票概况':(partialTown(town)&&town.sourceStatus!=='official-statistics-only'||!town&&c.partial_turnout?.status==='official-electorate-rate-only')?'官方选举人数统计':'投开票概况',profileSource));
   if(c.candidate_roster_evidence)source.append(' · ',official('当届候选人名单',c.candidate_roster_evidence.source));
   if(c.winner_source)source.append(' · ',official(c.result_source_status==='official-election-register-reprint'?'当选公告记录（市志）':'当选公告',c.winner_source));
   if(c.geometry?.source)source.append(' · ',official('当届选区范围',c.geometry.source));
@@ -199,7 +199,7 @@
   if(c.town_scope_source)source.append(' · ',official('单一乡镇范围依据',c.town_scope_source));
   result.append(source);
   if(partialTown(town))result.append(el('p',partialLabel(town),'data-help'));
-  else if(!town&&c.partial_town_results?.length)result.append(el('p','已取得 '+c.partial_town_results.length+' 个乡镇市区的部分资料，可通过乡镇市区选择器查看；完整分区票表仍待核。','data-help'));
+  else if(!town&&c.partial_town_results?.length)result.append(el('p',c.partial_turnout?.status==='electorate-conflict-ballots-verified'?'六乡候选人得票与投票人数、有效票、无效票已对账。可选择乡镇查看；全县选举人数仍待核。':'已取得 '+c.partial_town_results.length+' 个乡镇市区的部分资料，可通过乡镇市区选择器查看；完整分区票表仍待核。','data-help'));
   if(c.source_notes||c.source_conflicts?.length){const detail=el('details','','region-trend-disclosure');detail.append(el('summary','资料来源及核验说明'));if(c.source_notes)detail.append(el('p',c.source_notes,'data-help'));for(const conflict of c.source_conflicts||[]){const note=el('p',n(conflict.candidate)+'：当前收录 '+fmt(conflict.selected)+' 票；其他来源 '+fmt(conflict.alternative)+' 票，仍待原表核验。','data-help');note.append(' · ',official('差异来源',conflict.source));detail.append(note)}result.append(detail)}
   if(c.status==='district-results')result.append(el('p','现任仅指本次补缺席位，不代表候选人未担任其他职务。','data-help'));
   const rows=candidateRows(c,town);

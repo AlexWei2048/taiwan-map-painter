@@ -425,7 +425,42 @@ function applyMayor1989IncumbentCoverage(out,proof,normalize){
  out.all.coverageNotes.push('《选举研究》附录二明确列4人于1989年寻求连任，逐人核对既有县市及姓名；未用当选结果或上届结果推断现任身份，未列名者仍待核。');
  out.all.verificationReports.push(incumbentMayor1989Path);
 }
- function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null,pingtungOriginal=null,incumbentProof=null){
+const penghuMayorChroniclePath='sources/history-expansion/penghu-mayor-1989-and-1993-review.json';
+function adjudicatePenghuMayor1989(snapshot,a){
+ const r=snapshot.contests.find(c=>c.county==='澎湖縣'),e=a?.elections?.find(e=>e.date==='1989-12-02'),c=e?.candidates?.[0],t=e?.towns,s=e?.county_stats_as_printed;
+ const fields5=[...Object.keys(fields),'received_not_cast'],names='馬公市 湖西鄉 白沙鄉 西嶼鄉 望安鄉 七美鄉'.split(' ');
+ const votes=[19539,5443,3850,3292,1478,1186],expected=[62314,40605,34788,5817,2];
+ const sum=(rows,f)=>rows.reduce((n,x)=>n+f(x),0),ok=x=>x&&fields5.every(k=>Number.isSafeInteger(x[k])&&x[k]>=0)&&x.valid_votes+x.invalid_votes===x.ballots_cast&&x.ballots_cast+x.received_not_cast<=x.registered_voters;
+ const bad=()=>{throw Error('1989澎湖县长县志资料无法对账');};
+ if(a?.schema_version!==1||a.office!=='mayor'||a.county!=='澎湖縣'||a.source_tier!=='county-gazetteer-citing-county-election-commission'||
+   a.sources?.map(x=>x.printed_page).join()!=='87,88,89,90'||a.sources[1].sha256!=='e451430e61d1f62df2119f9d287fc3dc408b800604696e83f1c6c85f0dbc9014'||
+   a.sources[3].sha256!=='36b086b3b4e24943e88eb0322235e6a660b1ee918d5590ee3ca24a335feecd0f'||!r||r.candidates.length!==1||e?.nature!=='regular'||
+   e.candidates.length!==1||c.name!=='王乾同'||c.elected!==true||c.number!==1||c.gender!=='男'||c.party_as_printed!=='中國國民黨'||
+   c.county_votes_literal!=='3,4788'||c.county_votes!==34788||c.town_votes?.join()!==votes.join()||r.sourceVoteSum!==34788||!ok(s)||
+   fields5.some((k,i)=>s[k]!==expected[i]||r[k]!=null&&r[k]!==s[k])||t?.length!==6||Object.keys(e.town_to_county_nonclosure??{}).length)bad();
+ const ref=r.candidates[0];
+ if(ref.name!==c.name||ref.votes!==c.county_votes||ref.elected===false||ref.number!=null&&ref.number!==c.number||ref.gender!=null&&ref.gender!==c.gender||
+   t.some((x,i)=>x.name!==names[i]||!ok(x.stats_as_printed)||x.stats_as_printed.valid_votes!==votes[i])||
+   fields5.some(k=>sum(t,x=>x.stats_as_printed[k])!==s[k])||sum(votes,v=>v)!==c.county_votes)bad();
+ const county={...r,...s,candidates:[{...ref,number:c.number,gender:c.gender,elected:true}]};
+ return {...snapshot,contests:snapshot.contests.map(x=>x===r?county:x)};
+}
+function applyPenghuMayor1989Coverage(out,a,normalize){
+ const county=out.counties.find(c=>c.county===countyKey(normalize('澎湖縣'),1989)),e=a.elections.find(e=>e.date==='1989-12-02');
+ if(!county)throw Error('1989澎湖县长完整度范围错误');
+ for(const r of [county,out.all]){
+  if(r===county){
+   r.rosterVerified=true;r.mayorPenghuArchive={source:a.sources,election:e};
+   if(r.status!=='conflict'){r.status='partial_verified';r.verificationStatus='partial';r.sourceState='archive_checked';}
+   r.coverageNotes=r.coverageNotes.filter(n=>!n.startsWith('完整候选人名录')&&!n.startsWith('现有票表来自二手资料'));
+  }
+  r.towns+=6;r.townRows+=6;const m=r.metrics.find(m=>m.label==='分乡镇票表');m.complete=r.towns;if(r===county)m.total=6;
+  r.metrics.push({group:'statistics',label:'澎湖县长分乡镇四项投票统计',complete:6,total:6});
+  r.coverageNotes.push('澎湖县志印87–90载王乾同单独参选并当选，补6乡镇逐人票和投票统计；34,788张县有效票及六乡之和与既有县票相同，不重复录入。表列党籍不作正式推荐。2张已领未投不混入实投；县、马公、湖西公布率分别比实投÷选举人数高0.01个百分点，保留原印。');
+  r.verificationReports.push(penghuMayorChroniclePath);
+ }
+}
+ function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null,pingtungOriginal=null,incumbentProof=null,penghuProof=null){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
  if(office==='provincial-council'){
   const p=snapshot.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -440,6 +475,7 @@ function applyMayor1989IncumbentCoverage(out,proof,normalize){
  if(provincialWinners)snapshot=adjudicateProvincialMayor1989Winners(snapshot,provincialWinners);
  if(pingtungOriginal)snapshot=adjudicatePingtungMayor1989(snapshot,pingtungOriginal);
  if(incumbentProof)snapshot=adjudicateMayor1989Incumbents(snapshot,incumbentProof);
+ if(penghuProof)snapshot=adjudicatePenghuMayor1989(snapshot,penghuProof);
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
@@ -455,6 +491,7 @@ function applyMayor1989IncumbentCoverage(out,proof,normalize){
  if(provincialWinners)applyProvincialMayor1989WinnerCoverage(out,provincialWinners,normalize);
  if(pingtungOriginal)applyPingtungMayor1989Coverage(out,pingtungOriginal,normalize);
  if(incumbentProof)applyMayor1989IncumbentCoverage(out,incumbentProof,normalize);
+ if(penghuProof)applyPenghuMayor1989Coverage(out,penghuProof,normalize);
  return out;
 }
 const taipeiTownship1990Path='sources/history-expansion/township-taipei-1990-official.json';
@@ -1502,7 +1539,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    const measure=k=>tickets.reduce((n,r)=>n+r[k].checked,0);
    const partialEvidence=rows.some(r=>r.partialRoster?.count>0||r.partialTurnout||r.citywideSummary),missing=tickets.length===0&&!partialEvidence,coreGap=tickets.length<rows.length||['number','party','gender','incumbent'].some(k=>measure(k)<candidates);
    const otherGap=rows.some(r=>r.turnout!=='verified'||r.town==='pending');
-   const conflicts=rows.filter(r=>{const c=originals.get(r.id);return Array.isArray(c?.source_conflicts)&&c.source_conflicts.length>0});
+   const electorateConflicts=rows.filter(r=>r.electorateConflict),conflicts=rows.filter(r=>{const c=originals.get(r.id);return r.electorateConflict||(Array.isArray(c?.source_conflicts)&&c.source_conflicts.length>0)});
    const verified=rows.some(r=>r.tickets==='verified'||r.turnout==='verified'||r.town==='verified'),sourcePending=rows.some(r=>r.sourceReview==='pending');
    const originalChecked=rows.length>0&&rows.every(r=>{const a=originals.get(r.id)?.original_core_audit;return typeof a?.report==='string'&&a.report.startsWith('sources/')&&!r.partialRoster&&r.tickets==='verified'&&r.turnout==='verified'&&r.town!=='pending'&&r.sourceReview!=='pending'});
    const metrics=[metric('coverage','已确认补选场次',rows.length,null),metric('coverage','已收录完整票表候选人',candidates,null),metric('core','选区候选人票表',tickets.length,rows.length)];
@@ -1511,12 +1548,13 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    const citywide=rows.filter(r=>r.citywideSummary);
    if(citywide.length)metrics.push(metric('statistics','全市四项统计（另计，不替代选区统计）',citywide.filter(r=>r.citywideSummary.complete).length,citywide.length));
    if(town.length)metrics.push(metric('geography','分乡镇市区完整明细',town.filter(r=>r.town==='verified').length,town.length));
+   if(electorateConflicts.length)metrics.push(metric('geography','有分母冲突但已对账的分乡镇得票笔数',electorateConflicts.reduce((n,r)=>n+r.partialTownVoteRecords,0),null));
    return {county,byElection:true,byRecords:rows,contests:rows.length,candidates,townRows:rows.reduce((n,r)=>n+r.towns,0),metrics,
     status:conflicts.length?'conflict':missing?'missing':coreGap||otherGap?'partial':sourcePending?'partial_verified':verified?'core':'unknown',
-    dataStatus:missing?'missing':coreGap||otherGap?'partial':'core_complete',verificationStatus:conflicts.length?'conflict':originalChecked&&!coreGap&&!otherGap?'contest_verified':verified||partialEvidence?'partial':'unverified',
+    dataStatus:electorateConflicts.length?'conflict':missing?'missing':coreGap||otherGap?'partial':'core_complete',verificationStatus:conflicts.length?'conflict':originalChecked&&!coreGap&&!otherGap?'contest_verified':verified||partialEvidence?'partial':'unverified',
     sourceState:conflicts.length?'conflict':sourcePending||partialEvidence&&!verified?'partial_verified':originalChecked?'verified':verified?'archive_checked':'unverified',rosterVerified:originalChecked&&!conflicts.length,
     verificationReports:[...new Set(rows.map(r=>originals.get(r.id)?.original_core_audit?.report).filter(Boolean))],
-    coverageNotes:['已确认 '+rows.length+' 场；完整历史目录应有总量待核，不显示为100%。','字段比例仅针对已收录候选人；同年同区多次补选逐场保留。','补选现任仅指本次补缺席位；乡镇市区长本级结果不重复计入分乡镇明细。',...(rows.some(r=>r.partialRoster)?['另有 '+rows.filter(r=>r.partialRoster).length+' 场部分名录，已收录 '+rows.reduce((n,r)=>n+(r.partialRoster?.count||0),0)+' 人，其中确认当选 '+rows.reduce((n,r)=>n+(r.partialRoster?.knownWinners||0),0)+' 人；不计入完整票表。']:[]),...(rows.some(r=>r.partialTurnout)?['另有 '+rows.filter(r=>r.partialTurnout).length+' 场已收录部分投票统计，仍待完整原表。']:[]),...(sourcePending?['部分票表仍需官方原表核验。']:[]),...(conflicts.length?['存在已记录的来源差异，不覆盖原票数。']:[])]};
+    coverageNotes:['已确认 '+rows.length+' 场；完整历史目录应有总量待核，不显示为100%。','字段比例仅针对已收录候选人；同年同区多次补选逐场保留。','补选现任仅指本次补缺席位；乡镇市区长本级结果不重复计入分乡镇明细。',...(rows.some(r=>r.partialRoster)?['另有 '+rows.filter(r=>r.partialRoster).length+' 场部分名录，已收录 '+rows.reduce((n,r)=>n+(r.partialRoster?.count||0),0)+' 人，其中确认当选 '+rows.reduce((n,r)=>n+(r.partialRoster?.knownWinners||0),0)+' 人；不计入完整票表。']:[]),...(rows.some(r=>r.partialTurnout)?['另有 '+rows.filter(r=>r.partialTurnout).length+' 场已收录部分投票统计，仍待完整原表。']:[]),...(sourcePending?['部分票表仍需官方原表核验。']:[]),...(conflicts.length?['存在已记录的来源差异，不覆盖原票数。']:[]),...electorateConflicts.map(r=>r.county+' '+r.date+'：县选举人数原印 '+r.electorateConflict.countyAsPrinted.toLocaleString('zh-CN')+'，各乡镇合计 '+r.electorateConflict.townSum.toLocaleString('zh-CN')+'；保留差异，不采用任一总分母。已对账的 '+r.partialTownVoteRecords+' 笔乡镇候选人票单列。')]};
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
@@ -1628,7 +1666,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t,ty]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin','provincial-council-1989-taoyuan-town-secondary'].map(read));return provincialCouncil1989TaoyuanCoverage(provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t),ty,typeof simplify==='function'?simplify:defaultNorm);}
     if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2],sources[3]);}
     if(year===1990&&office==='township'){const [t,y]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return township1990Coverage(t,y,typeof simplify==='function'?simplify:defaultNorm);}
-    if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json());}
+    if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json());}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k,scope,inventory,aggregate]=await Promise.all([...['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official','national-assembly-1991-1996-regional-scope-crosswalk'].map(read),fetch('reports/history-expansion-national-assembly-1991-roster-inventory.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991代表名录清单读取失败');return r.json();}),fetch('reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991全域对账读取失败');return r.json();})]);return assembly1991AggregateCoverage(assembly1991InventoryCoverage(earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm),inventory,scope,norm),aggregate,norm);}
@@ -1702,6 +1740,23 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     appendProfiles(nested,d.towns.map(t=>[t.town,t]));panel.append(nested);
    }
    detail.append(panel);
+  }
+  if(entry.mayorPenghuArchive){
+   const {source,election:e}=entry.mayorPenghuArchive,c=e.candidates[0],panel=element('details',undefined,'region-trend-disclosure');
+   const norm=typeof simplify==='function'?simplify:defaultNorm,fmt=x=>x.toLocaleString('zh-CN');
+   panel.append(element('summary','查看澎湖县长及六乡镇票表'));
+   for(const idx of [0,1,3]){const a=link(['选举与当选记载','分乡镇投票概况','分乡镇候选人得票'][[0,1,3].indexOf(idx)]+'（印'+source[idx].printed_page+'页）',source[idx].url);a.target='_blank';a.rel='noopener noreferrer';panel.append(a,element('span',' '));}
+   panel.append(element('p','1号 '+norm(c.name)+' · 男 · 当选 · 全县 '+fmt(c.county_votes)+' 票。原表列党籍'+norm(c.party_as_printed)+'，不等同正式推荐。','data-help'));
+   const wrap=element('div',undefined,'discovery-table-wrap'),table=element('table',undefined,'history-candidate-table'),thead=element('thead'),head=element('tr'),body=element('tbody');
+   for(const h of ['地区','候选人得票','选举人数','实投','有效票','无效票','原表投票率'])head.append(element('th',h));
+   thead.append(head);
+   const totals={name:'全县',stats_as_printed:e.county_stats_as_printed,rate_as_printed:e.county_rate_as_printed};
+   for(const [i,r] of [totals,...e.towns].entries()){
+    const s=r.stats_as_printed,tr=element('tr');
+    for(const v of [norm(r.name),fmt(i?c.town_votes[i-1]:c.county_votes),fmt(s.registered_voters),fmt(s.ballots_cast),fmt(s.valid_votes),fmt(s.invalid_votes),r.rate_as_printed+'%'])tr.append(element('td',v));
+    body.append(tr);
+   }
+   table.append(thead,body);wrap.append(table);panel.append(wrap);detail.append(panel);
   }
   if(entry.mayorIncumbentProof){
    const {source,incumbents}=entry.mayorIncumbentProof,panel=element('details',undefined,'region-trend-disclosure');

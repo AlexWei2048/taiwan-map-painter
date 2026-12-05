@@ -106,14 +106,21 @@
      if(c.candidates.reduce((n,r)=>n+r.votes,0)!==t.valid)issue("候选人票数合计与有效票不一致");
     }
    }
+   const splitElectorate=c.partial_turnout?.status==="electorate-conflict-ballots-verified";
    if(c.partial_turnout!==undefined){
-    const p=c.partial_turnout;
-    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals"].includes(p.status)||
-      !(isCount(p.electorate)||(p.status==="partial-derived-valid-from-candidate-totals"&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
-      (!(p.status==="partial-derived-valid-from-candidate-totals"&&p.electorate===null&&p.reportedTurnoutPercent===null)&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
+    const p=c.partial_turnout,noDenominator=(splitElectorate||p?.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null&&p.reportedTurnoutPercent===null;
+    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals","electorate-conflict-ballots-verified"].includes(p.status)||
+      !(isCount(p.electorate)||((splitElectorate||p.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
+      (!noDenominator&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
+    }else if(splitElectorate){
+     const e=p.electorateConflict;
+     if(!noDenominator||!["ballots","valid","invalid"].every(k=>isCount(p[k]))||p.valid+p.invalid!==p.ballots||
+       !isCount(e?.countyAsPrinted)||!isCount(e?.townSum)||e.countyAsPrinted===e.townSum||Math.min(e.countyAsPrinted,e.townSum)<p.ballots||
+       p.sources[0]!==c.turnout_source||c.candidates.reduce((n,r)=>n+r.votes,0)!==p.valid||!c.partial_town_results?.length)
+      issue("县乡选举人数冲突或已核实投票统计无法对账");
     }else if(p.status==="partial-derived-valid-from-candidate-totals"){
      const proof=p.validSource,sections=p.sourceSections,counts=c.candidates.map(r=>r.votes);
      if(p.ballots!==null||p.invalid!==null||!isCount(p.valid)||p.valid!==counts.reduce((a,b)=>a+b,0)||
@@ -152,7 +159,8 @@
       if(!tr.name||seen.has(tr.name)||!st||!isCount(st.electorate)||!["ballots","valid","invalid"].every(k=>st[k]===null||isCount(st[k]))||
         (st.ballots!==null&&st.ballots>st.electorate)||(st.valid!==null&&st.valid>st.electorate)||
         (st.ballots!==null&&st.valid!==null&&st.invalid!==null&&st.valid+st.invalid!==st.ballots)||
-        !["mirror-votes-official-electorate","electorate-only","official-statistics-only"].includes(tr.sourceStatus)||
+        !["mirror-votes-official-electorate","electorate-only","official-statistics-only","gazetteer-votes-electorate-conflict"].includes(tr.sourceStatus)||
+        (tr.sourceStatus==="gazetteer-votes-electorate-conflict"&&(!splitElectorate||!Array.isArray(rs)))||
         typeof tr.profileSource!=="string"||!tr.profileSource.startsWith("https://")||
         (rs!==null&&(!Array.isArray(rs)||rs.length!==names.size||new Set(rs.map(r=>r.number)).size!==names.size||
           rs.some(r=>names.get(r.number)!==r.name||!isCount(r.votes)||r.incumbent!==false)||rs.reduce((n,r)=>n+r.votes,0)!==st.valid||typeof tr.ticketSource!=="string"||!tr.ticketSource.startsWith("https://")))){
@@ -161,6 +169,14 @@
       seen.add(tr.name);for(const r of rs||[])summed.set(r.number,(summed.get(r.number)||0)+r.votes);
      }
      if(c.candidates.some(r=>(summed.get(r.number)||0)>r.votes)||(t&&["electorate","ballots","valid","invalid"].some(k=>parts.reduce((n,r)=>n+(r.turnout?.[k]||0),0)>t[k])))issue("部分乡镇票数超过场次总计");
+     if(splitElectorate){
+      const p=c.partial_turnout,sum=k=>parts.reduce((n,r)=>n+(r.turnout?.[k]||0),0);
+      if(parts.some(r=>r.sourceStatus!=="gazetteer-votes-electorate-conflict"||r.profileSource!==p.sources?.[0]||r.ticketSource!==c.town_result_source||
+        !["ballots","valid","invalid"].every(k=>isCount(r.turnout?.[k])))||
+        c.candidates.some(r=>summed.get(r.number)!==r.votes)||["ballots","valid","invalid"].some(k=>sum(k)!==p[k])||sum("electorate")!==p.electorateConflict?.townSum)
+       issue("县乡分母冲突证据或逐人乡镇票无法对账");
+     }
+
     }
    }
    if(c.town_results!==undefined){
@@ -211,9 +227,10 @@
   return {id:c.id,office:c.office,year:year(c),date:c.date,county:c.county,district:c.district,
    source:c.source_url,catalogSourceType:c.catalogSourceType||'official-index',resultSource:c.result_source||null,turnoutSource:c.turnout_source||null,townSource:c.town_result_source||null,
    sourceReview:valid&&(c.result_source_status==='secondary-primary-pending'||(!/^https:\/\/(?:[^/]+\.)?gov\.tw\//.test(c.result_source||'')&&!hsinchuRegisterReprint(c)))?'pending':'na',
-   status:tickets==='pending'?'missing':turnout==='pending'?'partial':'core',tickets,turnout,town,
+   status:c.partial_turnout?.status==='electorate-conflict-ballots-verified'?'conflict':tickets==='pending'?'missing':turnout==='pending'?'partial':'core',tickets,turnout,town,
    ...(c.partial_candidate_returns?.rows?.length?{partialRoster:{count:c.partial_candidate_returns.rows.length,expected:c.partial_candidate_returns.expectedCandidates,complete:!!c.partial_candidate_returns.rosterComplete,...(c.winner_roster_evidence?{winnerListVerified:true}:{}),knownWinners:c.partial_candidate_returns.rows.filter(r=>r.elected===true).length,source:c.partial_candidate_returns.rows[0]?.source||null}}:{}),
    ...(c.partial_turnout||c.citywide_summary?.ballots===null?{partialTurnout:true}:{}),
+   ...(c.partial_turnout?.status==='electorate-conflict-ballots-verified'?{electorateConflict:c.partial_turnout.electorateConflict,partialTownVoteRecords:(c.partial_town_results??[]).reduce((n,r)=>n+(r.candidates??[]).length,0)}:{}),
    ...(c.citywide_summary?{citywideSummary:{complete:c.citywide_summary.ballots!==null,source:c.citywide_summary.sources[0].source,scope:c.citywide_summary.scope}}:{}),
    towns:c.town_results?.length||0,number:field('number',v=>isCount(v)&&v>0),gender:field('gender',v=>v==='男'||v==='女'),
    incumbent:field('incumbent',v=>typeof v==='boolean'),
@@ -226,6 +243,7 @@
    sourceReviewPending:records.filter(r=>r.sourceReview==='pending').length,
    partialRoster:{contests:records.filter(r=>r.partialRoster).length,candidates:records.reduce((n,r)=>n+(r.partialRoster?.count||0),0),knownWinners:records.reduce((n,r)=>n+(r.partialRoster?.knownWinners||0),0),completeRosters:records.filter(r=>r.partialRoster?.complete).length},
    partialTurnoutContests:records.filter(r=>r.partialTurnout).length,
+   ...(records.some(r=>r.electorateConflict)?{electorateConflictContests:records.filter(r=>r.electorateConflict).length,partialTownVoteRecords:records.reduce((n,r)=>n+(r.partialTownVoteRecords??0),0)}:{}),
    citywideSummaries:{complete:records.filter(r=>r.citywideSummary?.complete).length,partial:records.filter(r=>r.citywideSummary&&!r.citywideSummary.complete).length},
    townRecords:records.reduce((n,r)=>n+r.towns,0),number:field('number'),gender:field('gender'),incumbent:field('incumbent'),party:field('party'),
    pendingTasks:records.reduce((n,r)=>n+(r.tickets==='pending'?1:(r.turnout==='pending')+(r.town==='pending')+(r.sourceReview==='pending')+['number','gender','incumbent','party'].filter(k=>r[k].checked<r[k].expected).length),0)};
