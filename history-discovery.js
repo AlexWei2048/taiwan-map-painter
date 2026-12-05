@@ -1,7 +1,7 @@
 /* Read-only history search and regional archive; no prediction writes. */
 (function(root){
 'use strict';
-const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'};
+const offices={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'};
 const counties=['台北市','台北县','新北市','桃园县','桃园市','台中县','台中市','台南县','台南市','高雄县','高雄市','新竹县','新竹市','苗栗县','彰化县','南投县','云林县','嘉义县','嘉义市','屏东县','宜兰县','花莲县','台东县','澎湖县','基隆市','金门县','连江县'];
 const normalized=(v,n=String)=>n(String(v??'').trim().split('乾').join('\uE000')).replaceAll('\uE000','乾').replaceAll('臺','台').replaceAll('縣','县').replaceAll('黨','党').replaceAll('馬祖','连江县').replaceAll('马祖','连江县').replaceAll('連江縣','连江县').replaceAll('金門','金门').replace(/\s+/g,'').toLowerCase();
 const family=new Set(['台中市','台南市','高雄市']);
@@ -32,7 +32,7 @@ function archiveTrendRows(records,county,metric){
 function archiveSections(rows){const m=new Map();for(const row of rows){const k=row.scopeSeries||'';if(!m.has(k))m.set(k,[]);m.get(k).push(row)}return [...m].map(([label,rows])=>({label,rows}))}
 function archiveCSV(records,county,town=''){
  const rows=[['选举类别','票种','届次','县市','乡镇市区','行政区口径','政党','得票数','得票率(%)','正式当选席次','有效票','选举人数','投票人数','无效票','投票率(%)','资料状态']];
- for(const r of [...records].sort((a,b)=>a.office.localeCompare(b.office)||a.y-b.y)){
+ for(const r of [...records].sort((a,b)=>Object.keys(offices).indexOf(a.office)-Object.keys(offices).indexOf(b.office)||a.y-b.y)){
   const e=r.entry,ps=e?.complete?Object.entries(e.parties||{}):[];for(const [p,v] of ps.length?ps:[['',null]])rows.push([offices[r.office],ballotText(r.ballot),r.label||r.y,county,town,partition(county,r.y)||'当届县市',publicParty(p),v?.votes??'',v?.share??'',v?.seats??'',e?.complete?e.valid??'':'',e?.profile?.registered??'',e?.profile?.cast??'',e?.profile?.invalid??'',e?.profile?.turnout??'',e?.complete?'已核实':e?.reason||'缺档或未核实'])
  }
  return rows

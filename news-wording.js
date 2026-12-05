@@ -44,6 +44,9 @@
   s=s.replace(/(?:无党籍|無黨籍)\s*[（(]\s*(?:连署|連署)\s*[）)]/g,'无党籍')
    .replace(/(^|[·｜“"「、，：:\s])(?:连署|連署)(?=$|[｜”"」·：:、，\s])/g,'$1无党籍');
   if(!trigger.test(s))return s;
+  // Exact historical provincial scope labels must survive DOM, SVG and CSV normalization.
+  const provincialScope=/^(?:台湾|台灣|臺灣)省$/.test(s.trim())||/(?:台湾|台灣|臺灣)省(?:[长長]|[议議][员員]|（当时辖区）)/.test(s)||/(?:19\d{2}年|19\d{2}[- ·_])[^\n]*?(?:台湾|台灣|臺灣)省/.test(s);
+  s=s.replace(/(?:台湾|台灣|臺灣)省（当时辖区）/g,'台湾省');
   // Territorial nomenclature (61): Kinmen and Matsu are not "Taiwan offshore islands".
   s=s.replace(/全台\s*[·・]\s*含离岛/g,'全部地区（含金门、马祖）')
    .replace(/(?:台湾|台灣|臺灣)(?:地区)?(?:金门县|金門縣)/g,'金门')
@@ -52,7 +55,7 @@
    .replace(/连江县|連江縣/g,'马祖')
    .replace(/(?:台湾|台灣|臺灣)离岛/g,'福建外岛')
    // Preserve the explicitly named historical provincial office and 1994 electoral scope, not a present-day territorial label.
-   .replace(/(?:台湾|臺灣)省(?!政府|[长長]|[议議][员員]|（当时辖区）)/g,'台湾地区')
+   .replace(/(?:台湾|台灣|臺灣)省(?!政府|[长長]|[议議][员員])/g,provincialScope?'台湾省':'台湾地区')
    .replace(/全台|全臺/g,'全部地区');
   // Government/leadership nomenclature (49–53), no invented official titles.
   s=s.replace(/中华民国|中華民國/g,'台湾地区')

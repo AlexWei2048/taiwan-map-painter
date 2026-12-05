@@ -5,7 +5,7 @@ const Core=typeof module!=='undefined'&&module.exports?require('./history-core.j
 const valid=v=>Number.isSafeInteger(v)&&v>=0;
 const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('黨','党').replaceAll('無','无').replaceAll('連','连');
 const party=v=>/^(无党籍|连署)/.test(norm(v))?'无党籍':Core.partyIdentity(norm(v))||'政党资料缺失';
-const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代'};
+const offices={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'};
 function group(items,key){const m=new Map();for(const x of items){const k=key(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)}return m}
 function select(s,o,ballot='all',county='',n=norm){
  const ids=new Set(s.elections.filter(e=>e.office===o).map(e=>e.election_id)),members=group(s.candidacies,r=>r.contest_id);
@@ -46,7 +46,7 @@ function listCandidateRecords(m){
  return out;
 }
 // A timeline groups written names only; no inferred personal identity.
-function timelineRecords(rows,n=norm){const groups=new Map();for(const r of rows){if(r.ballot==='party'&&!r.listCandidate||!n(r.name))continue;const k=n(r.name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return [...groups].map(([name,records])=>({name,records:[...records].sort((a,b)=>a.year-b.year||String(a.office).localeCompare(String(b.office))||String(a.county).localeCompare(String(b.county))||String(a.district).localeCompare(String(b.district)))}))}
+function timelineRecords(rows,n=norm){const groups=new Map();for(const r of rows){if(r.ballot==='party'&&!r.listCandidate||!n(r.name))continue;const k=n(r.name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return [...groups].map(([name,records])=>({name,records:[...records].sort((a,b)=>a.year-b.year||Object.keys(offices).indexOf(a.office)-Object.keys(offices).indexOf(b.office)||String(a.county).localeCompare(String(b.county))||String(a.district).localeCompare(String(b.district)))}))}
 function evolutionLeader(entry,metric){
  if(!entry?.complete||!['seats','votes'].includes(metric)||metric==='seats'&&!valid(entry.seats))return [];
  const ps=Object.entries(entry.parties||{});if(!ps.length||ps.some(([p,v])=>!p||/缺失|待核|未知/.test(p)||!valid(v[metric])))return [];

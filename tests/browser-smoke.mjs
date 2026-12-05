@@ -1727,7 +1727,7 @@ test('2022 council constituency lists and CSV use 1, 2, 3 numeric ordering',asyn
 
 test('Historical office comes before year, and town-level mayor results mark the county-wide winner',async t=>{
   const page=await pageFor(t);await page.locator('#categoryHistory').click();
-  assert.deepEqual(await page.locator('#historyOffice option').evaluateAll(nodes=>nodes.slice(0,2).map(node=>node.value)),['president','legislative']);
+  assert.deepEqual(await page.locator('#historyOffice option').evaluateAll(nodes=>nodes.map(node=>node.value)),['president','legislative','mayor','council','township','governor','provincial-council','national-assembly']);
   assert.equal(await page.locator('#historyOffice').inputValue(),'mayor','ordering should not silently change the selected 2022 default');
   await page.locator('#historyOffice').selectOption('mayor');
   await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022);
@@ -4550,7 +4550,11 @@ test('Governor 1994 uses shared map, single legal seat, overview and archive cut
  assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().contests.length),1);
- assert.match(await page.locator('#scopeTitle').textContent(),/台湾省长/);
+ assert.match(await page.locator('#scopeTitle').textContent(),/台湾省长.* · 台湾省 · /);
+ assert.doesNotMatch(await page.locator('#scopeTitle').textContent(),/台湾地区|当时辖区/);
+ assert.equal(await page.locator('#historyCounty option').first().textContent(),'台湾省');
+ assert.deepEqual(await page.locator('#insetFrames [data-inset]').evaluateAll(nodes=>nodes.map(e=>e.dataset.inset)),['澎湖']);
+ const provinceSvg=await exportSvg(page);assert.doesNotMatch(provinceSvg,/data-inset="(?:金门|马祖|乌坵)"/);assert.match(provinceSvg,/台湾省长/);
  assert.doesNotMatch(await page.locator('#historyCounty option').allTextContents().then(x=>x.join('|')),/金门|连江|^台北市$/);
  await page.locator('#historyViewCandidates').click();
  assert.match(await page.locator('#historyResults').textContent(),/宋楚瑜/);
@@ -4639,12 +4643,14 @@ test('History provincial council 1994 regional geography, legal seats and minori
  assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
  assert.equal(await page.locator('#historyScale').inputValue(),'county');
- assert.equal(await page.locator('#historyCounty option').first().textContent(),'台湾省（当时辖区）');
+ assert.equal(await page.locator('#historyCounty option').first().textContent(),'台湾省');
  assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);
  assert.equal(await page.locator('#insetFrames [data-inset]').count(),1);
  await assertHistoricalCountyLabels(page,21);
  assert.match(await page.locator('#scopeTitle').textContent(),/当选席次最多政党/);
- assert.match(await page.locator('#scopeTitle').textContent(),/台湾省议员/);
+ assert.match(await page.locator('#scopeTitle').textContent(),/台湾省议员.* · 台湾省 · /);
+ assert.doesNotMatch(await page.locator('#scopeTitle').textContent(),/台湾地区|当时辖区/);
+ assert.deepEqual(await page.locator('#insetFrames [data-inset]').evaluateAll(nodes=>nodes.map(e=>e.dataset.inset)),['澎湖']);
  await page.locator('#historyCounty').selectOption('台北县');
  await page.waitForFunction(()=>History2022View.legislativeScale()==='district'&&document.querySelector('#labels [data-history-seat-card]'));
  assert.equal(await page.locator('#labels [data-history-seat-card]').count(),1);

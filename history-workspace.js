@@ -6,7 +6,7 @@
   const exportedWording=value=>{const raw=String(value??'');const text=protectedHistoricalNames.has(raw)?raw:csvSimplify(raw);return (typeof module!=='undefined'&&module.exports?require('./news-wording.js'):root.XinhuaWording)?.normalize(text)||text};
   const csvPercent=value=>{if(value===null||value===undefined||String(value).trim()==='')return '';const number=Number(String(value).trim().replace(/%$/,''));return Number.isFinite(number)?(Math.round((number+1e-9)*100)/100).toFixed(2)+'%':''};
   const csvCell=value=>{let text=exportedWording(value);if(/^[=+@\t\r-]/.test(text))text="'"+text;return '"'+text.replace(/"/g,'""')+'"'};
- const OFFICES=new Set(['mayor','council','township','president','governor','legislative','national-assembly','provincial-council']);
+ const OFFICES=new Set(["president","legislative","mayor","council","township","governor","provincial-council","national-assembly"]);
  const PRESIDENT_YEARS=[1996,2000,2004,2008,2012,2016,2020,2024];
  const Local=typeof module!=='undefined'&&module.exports?require('./history-local.js'):null;
  const displayYear=(year,office,separator)=> (root.HistoryLocal||Local)?.yearLabel(year,office,separator)||String(year);
@@ -354,7 +354,7 @@
   return{...selection,county,level:'town'};
  }
  function exportStem(selection={}){
-  const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',legislative:'立法机构民代'},metrics={party:selection.office==='provincial-council'?(selection.level==='town'?'领先政党':selection.level==='county'?'当选席次最多政党':'当选席次'):selection.office==='national-assembly'?(Number(selection.year)===1996?(selection.level==='town'?'领先政党':selection.level==='county'?'当选席次最多政党':'当选席次'):'领先名单'):selection.office==='legislative'?((selection.electorate||'regional')==='regional'?'当选席次':'领先政党'):selection.office==='council'&&selection.level!=='town'?'当选席次':['president','governor'].includes(selection.office)||selection.level==='town'?(selection.level==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'当选政党',candidate:'最高票候选人所属政党',elected:'当选席次最多政党',seats:'指定政党席次',vote:'得票率',share:'得票率',votes:'得票数'};
+  const offices={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”'},metrics={party:selection.office==='provincial-council'?(selection.level==='town'?'领先政党':selection.level==='county'?'当选席次最多政党':'当选席次'):selection.office==='national-assembly'?(Number(selection.year)===1996?(selection.level==='town'?'领先政党':selection.level==='county'?'当选席次最多政党':'当选席次'):'领先名单'):selection.office==='legislative'?((selection.electorate||'regional')==='regional'?'当选席次':'领先政党'):selection.office==='council'&&selection.level!=='town'?'当选席次':['president','governor'].includes(selection.office)||selection.level==='town'?(selection.level==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'当选政党',candidate:'最高票候选人所属政党',elected:'当选席次最多政党',seats:'指定政党席次',vote:'得票率',share:'得票率',votes:'得票数'};
   return[displayYear(selection.year||2022,selection.office,'_'),offices[selection.office]||'历史选举',selection.level==='town'&&['president','governor','council','legislative','national-assembly','provincial-council'].includes(selection.office)?'乡镇市区':['president','governor','national-assembly','provincial-council'].includes(selection.office)?'县市':null,selection.county||(['governor','provincial-council'].includes(selection.office)?'台湾省':'全台'),metrics[selection.metric]||selection.metric||'结果',Core.official2026Label({year:Number(selection.year),publicationStatus:selection.publicationStatus})].filter(Boolean).join('-').replace(/[\\/:*?"<>|]/g,'_');
  }
  function historyCsv(result={contests:[],candidacies:[]},selection={}){
@@ -362,7 +362,7 @@
   const extra=presidential?['副领导人候选人','正职性别','副职性别','选举时现任']:['性别','选举时现任'];
   const headers=['年份','选举类别','县市','选区',...(council?['选区类型']:[]),presidential?'正领导人候选人':'候选人',...extra,'政党','号次','得票数','得票率','当选'];
   const contests=new Map((result.contests||[]).map(item=>[item.contest_id,item]));
-  const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',legislative:'立法机构民代'};
+  const offices={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”'};
   const identities={regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'};
   const ordered=[...(result.candidacies||[])].sort((a,b)=>{
    const ca=contests.get(a.contest_id)||{},cb=contests.get(b.contest_id)||{};

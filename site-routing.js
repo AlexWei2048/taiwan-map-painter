@@ -1,7 +1,7 @@
 /* Shareable, static-host-safe routes. Never serialize project data. */
 (function(root){
  'use strict';
- const offices=['president','legislative','governor','national-assembly','provincial-council','mayor','council','township'];
+ const offices=["president","legislative","mayor","council","township","governor","provincial-council","national-assembly"];
  const futureOffices=['mayor','council','township'];
  const layers=['county','town','council','legislative'];
  const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','townFocus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis','nature','byContest','byTown'];

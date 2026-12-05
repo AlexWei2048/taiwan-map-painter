@@ -1288,3 +1288,14 @@ test('Administrative index is limited to selected-county township maps',()=>{
  assert.match(app,/const keyRows=mapAdminIndexAllowed\(\)\?/);
  assert.match(app,/const coverageRows=mapAdminIndexAllowed\(\)\?/);
 });
+
+
+test('Every election-office selector uses the shared public category order while keeping its supported offices',()=>{
+ const markup=require('node:fs').readFileSync('index.html','utf8');
+ const order=["president","legislative","mayor","council","township","governor","provincial-council","national-assembly"];
+ for(const m of markup.matchAll(/<select\b[^>]*>[\s\S]*?<\/select>/g)){
+  const values=[...m[0].matchAll(/<option\b[^>]*value="([^"]+)"/g)].map(q=>q[1]);
+  const known=values.filter(v=>order.includes(v));if(!known.length)continue;
+  assert.deepEqual(known,order.filter(v=>known.includes(v)),m[0].match(/id="([^"]+)"/)?.[1]);
+ }
+});
