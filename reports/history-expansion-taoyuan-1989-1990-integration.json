@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "base": "a0387f99d1e6f9f62f72b5595b44396823c09f0e",
+  "researchPR": 54,
+  "added": {
+    "local_election_four_field_profiles": 3,
+    "local_election_statistics": 12,
+    "provincial_printed_percentages": 132,
+    "provincial_new_scope_percentages": 66,
+    "provincial_existing_cells_crosschecked": 66,
+    "legislative_new_local_ballot_type_profiles": 8
+  },
+  "checks": {
+    "all13BallotRows": true,
+    "localThreeCandidateCounts": true,
+    "mayorCandidateSum": 574198,
+    "existingRateCells": 66,
+    "legislativeRegionalFieldsMatched": 4,
+    "legislativeNineTypeRollup": true
+  },
+  "limitations": [
+    "Legislative 1989 occupation and minority ticket scopes are saved as evidence, not added to a 1992+ workbench or miscounted as distinct people; regional existing vote profile verified, not duplicated.",
+    "Printed percentages are not absolute ballots and not independent primary verification; Fuxing missing, party affiliation versus nomination unresolved.",
+    "No new maps, no new verified candidate totals, no change to standard audit denominators."
+  ],
+  "status": "integration_ci_pending"
+}
