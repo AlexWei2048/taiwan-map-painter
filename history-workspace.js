@@ -27,7 +27,7 @@
   return match?match[1]+'年立法机构民代选举 · '+legislativeBallotLabel(Number(match[1]),match[2]):raw;
  };
  const rate=(valid,cast,invalid)=>Number.isFinite(valid)&&Number.isFinite(cast)&&cast>0?valid/cast*100:Number.isFinite(valid)&&Number.isFinite(invalid)&&valid+invalid>0?valid/(valid+invalid)*100:null;
- const levelOptions=(office,year=2024,electorate='regional',county='')=>office==='provincial-council'?[['district','县市（选区）'],['town','乡镇市区']]:office==='national-assembly'?(Number(year)===1996?(county?[['district','选举区'],['town','乡镇市区']]:[['county','县市'],['town','乡镇市区']]):[['county','县市'],['town','乡镇市区']]):office==='legislative'?((root.HistoryLegislative||(typeof module!=='undefined'&&module.exports?require('./history-legislative.js'):null))?.levels(year,electorate)||[['district','选举区']]):['mayor','president','governor'].includes(office)?[['county','县市'],['town','乡镇市区']]:office==='council'?[['district','选举区'],['county','县市'],['town','乡镇市区']]:[['town','乡镇市区'],['county','县市']];
+ const levelOptions=(office,year=2024,electorate='regional',county='')=>office==='provincial-council'?(county?[['district','县市（选区）'],['town','乡镇市区']]:[['county','县市'],['town','乡镇市区']]):office==='national-assembly'?(Number(year)===1996?(county?[['district','选举区'],['town','乡镇市区']]:[['county','县市'],['town','乡镇市区']]):[['county','县市'],['town','乡镇市区']]):office==='legislative'?((root.HistoryLegislative||(typeof module!=='undefined'&&module.exports?require('./history-legislative.js'):null))?.levels(year,electorate)||[['district','选举区']]):['mayor','president','governor'].includes(office)?[['county','县市'],['town','乡镇市区']]:office==='council'?[['district','选举区'],['county','县市'],['town','乡镇市区']]:[['town','乡镇市区'],['county','县市']];
  const electorateOptions=(office,year=2024)=>office==='national-assembly'?(Number(year)===1996?[['regional','区域代表']]:[['party','名单票']]):office==='legislative'?(root.HistoryLegislative?.ballots(year)||[]).map(item=>[item.value,item.label]):office==='council'?[['all','全部类型'],['regional','区域议员'],['minority','少数民族']]:[['regional','区域选举']];
  function normalizeSelection(input={},years=null){
   const office=OFFICES.has(input.office)?input.office:'mayor';
@@ -354,7 +354,7 @@
   return{...selection,county,level:'town'};
  }
  function exportStem(selection={}){
-  const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',legislative:'立法机构民代'},metrics={party:selection.office==='national-assembly'?(Number(selection.year)===1996?(selection.level==='town'?'领先政党':selection.level==='county'?'当选席次最多政党':'当选席次'):'领先名单'):selection.office==='legislative'?((selection.electorate||'regional')==='regional'?'当选席次':'领先政党'):selection.office==='council'&&selection.level!=='town'?'当选席次':['president','governor'].includes(selection.office)||selection.level==='town'?(selection.level==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'当选政党',candidate:'最高票候选人所属政党',elected:'当选席次最多政党',seats:'指定政党席次',vote:'得票率',share:'得票率',votes:'得票数'};
+  const offices={mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',legislative:'立法机构民代'},metrics={party:selection.office==='provincial-council'?(selection.level==='town'?'领先政党':selection.level==='county'?'当选席次最多政党':'当选席次'):selection.office==='national-assembly'?(Number(selection.year)===1996?(selection.level==='town'?'领先政党':selection.level==='county'?'当选席次最多政党':'当选席次'):'领先名单'):selection.office==='legislative'?((selection.electorate||'regional')==='regional'?'当选席次':'领先政党'):selection.office==='council'&&selection.level!=='town'?'当选席次':['president','governor'].includes(selection.office)||selection.level==='town'?(selection.level==='town'?'各乡镇市区最高票候选人':'各县市最高票候选人'):'当选政党',candidate:'最高票候选人所属政党',elected:'当选席次最多政党',seats:'指定政党席次',vote:'得票率',share:'得票率',votes:'得票数'};
   return[displayYear(selection.year||2022,selection.office,'_'),offices[selection.office]||'历史选举',selection.level==='town'&&['president','governor','council','legislative','national-assembly','provincial-council'].includes(selection.office)?'乡镇市区':['president','governor','national-assembly','provincial-council'].includes(selection.office)?'县市':null,selection.county||(['governor','provincial-council'].includes(selection.office)?'台湾省':'全台'),metrics[selection.metric]||selection.metric||'结果',Core.official2026Label({year:Number(selection.year),publicationStatus:selection.publicationStatus})].filter(Boolean).join('-').replace(/[\\/:*?"<>|]/g,'_');
  }
  function historyCsv(result={contests:[],candidacies:[]},selection={}){
@@ -372,7 +372,7 @@
   const rows=[headers];
   for(const item of ordered){
    const contest=contests.get(item.contest_id)||{};
-   const county=selection.office==='governor'?'台湾省（当时辖区）':contest.county_name||contest.county_name_official||'';
+   const county=selection.office==='governor'?'台湾省':contest.county_name||contest.county_name_official||'';
    const district=contest.district_name||contest.district_name_official||'';
    const actualYear=result.index?.snapshot?.cycleYears?contest.election_date?.slice(0,4):null;
    rows.push([actualYear||selection.year||2022,offices[selection.office]||selection.office,county,selection.office==='governor'||district===county?'':district,
@@ -507,7 +507,7 @@
   const choices=cachedChoices({year:state.year,office:state.office,electorate:state.electorate,county:overviewCounty,towns,scope:overviewScope});
   const scopeSelect=el('historyOverviewScope');
   if(scopeSelect){
-   const opts=[['all',['governor','provincial-council'].includes(state.office)?'台湾省（当时辖区）':'所有县市'],['county','县市'],['district',legislative||assembly96?'选举区':'议员选区'],['town','乡镇市区']]
+   const opts=[['all',['governor','provincial-council'].includes(state.office)?'台湾省':'所有县市'],['county','县市'],['district',legislative||assembly96?'选举区':'议员选区'],['town','乡镇市区']]
     .filter(([value])=>available.includes(value));
    replaceOptionsIfChanged(scopeSelect,opts);
    scopeSelect.value=overviewScope;
@@ -568,10 +568,10 @@
    (['governor','national-assembly','provincial-council'].includes(state.office)?geographicArea:scoped?.result?.contests?.[0]?.district_name||geographicArea)||'':'';
   const identity=scoped?.result?.contests?.length===1&&state.office==='council'?
    labels[scoped.result.contests[0].electorate]||'议员':name;
-  title.textContent=[displayYear(state.year,state.office)+'年',all?(['governor','provincial-council'].includes(state.office)?'台湾省（当时辖区）':'全部地区（含金门、马祖）'):county,district,
+  title.textContent=[displayYear(state.year,state.office)+'年',all?(['governor','provincial-council'].includes(state.office)?'台湾省':'全部地区（含金门、马祖）'):county,district,
    identity].filter(Boolean).join(' · ')+'选举概况'+(Number(indexed?.snapshot?.year)===state.year&&Core.official2026Label(indexed.snapshot)?' · '+Core.official2026Label(indexed.snapshot):'');
   if(description){
-   const fullArea=all?(['governor','provincial-council'].includes(state.office)?'台湾省（当时辖区）':'全部地区（含金门、马祖）'):
+   const fullArea=all?(['governor','provincial-council'].includes(state.office)?'台湾省':'全部地区（含金门、马祖）'):
     [county,district].filter(Boolean).join(' · ');
    description.textContent='当前统计范围：'+fullArea+
     (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':'')+
@@ -654,7 +654,7 @@
   return normalizeSelection({
    ...state,year:el('historyYear')?.value,office,
    electorate:el('historyElectorate')?.value,county:el('historyCounty')?.value,
-   level:office==='provincial-council'?(scale==='town'?'town':'district'):office==='national-assembly'&&Number(el('historyYear')?.value)===1996?(scale==='town'?'town':el('historyCounty')?.value?'district':'county'):office==='legislative'?(scale||'county'):['mayor','president','governor'].includes(office)?(scale==='town'?'town':'county'):office==='council'?(scale==='town'?'town':scale==='county'?'county':'district'):(scale==='county'?'county':'town'),
+   level:office==='provincial-council'?(scale==='town'?'town':el('historyCounty')?.value?'district':'county'):office==='national-assembly'&&Number(el('historyYear')?.value)===1996?(scale==='town'?'town':el('historyCounty')?.value?'district':'county'):office==='legislative'?(scale||'county'):['mayor','president','governor'].includes(office)?(scale==='town'?'town':'county'):office==='council'?(scale==='town'?'town':scale==='county'?'county':'district'):(scale==='county'?'county':'town'),
    metric:el('historyMetric')?.value
   });
  }
