@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "year": 1991,
+  "date": "1991-12-21",
+  "status": "secondary-aggregate-reconciled-electorate-conflict",
+  "sources": {
+    "aggregate": "https://www.taiwan-database.net/LL-M11.htm",
+    "yilan": "https://zh.wikipedia.org/wiki/1991年中華民國國民大會代表選舉投票結果列表",
+    "academic": "https://ntupoli.s3.amazonaws.com/wp-content/uploads/2014/07/finalP01322008.pdf#page=36",
+    "nominationBulletin": "https://web.cec.gov.tw/api/file/2a2a7ab1-5fb9-4752-b579-33107a02831d.pdf#page=1",
+    "officialCandidateCount": "https://ws.moi.gov.tw/001/Upload/400/RelFile/0/31/2022-MOI-web/download/2022%20moi%20ebook-ch.pdf#page=20",
+    "pdfScreenshotsAvailable": false
+  },
+  "regionalInventory": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+  "minoritySource": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+  "yilanSupplement": [
+    {
+      "county": "宜蘭縣",
+      "number": 1,
+      "registered_voters": 141047,
+      "ballots_cast": 92822,
+      "valid_votes": 91770,
+      "invalid_votes": 1052,
+      "publishedTurnout": 65.81,
+      "sourceTier": "secondary",
+      "ballotsCastBasis": "valid_votes + invalid_votes",
+      "officialStatisticsStatus": "pending"
+    },
+    {
+      "county": "宜蘭縣",
+      "number": 2,
+      "registered_voters": 148105,
+      "ballots_cast": 97644,
+      "valid_votes": 96324,
+      "invalid_votes": 1320,
+      "publishedTurnout": 65.93,
+      "sourceTier": "secondary",
+      "ballotsCastBasis": "valid_votes + invalid_votes",
+      "officialStatisticsStatus": "pending"
+    }
+  ],
+  "aggregate": {
+    "directContests": 58,
+    "directRosterRows": 468,
+    "reportedCancelledRows": 1,
+    "candidateVoteSum": 8758879,
+    "stagedDistrictStatistics": {
+      "registered_voters": 13083119,
+      "ballots_cast": 8938622,
+      "valid_votes": 8758879,
+      "invalid_votes": 179743
+    },
+    "externalStatistics": {
+      "registered_voters": 13083106,
+      "ballots_cast": 8938622,
+      "valid_votes": 8758879,
+      "invalid_votes": 179743
+    },
+    "difference": {
+      "registered_voters": 13,
+      "ballots_cast": 0,
+      "valid_votes": 0,
+      "invalid_votes": 0
+    },
+    "officialPublishedCandidates": 627,
+    "officialPublishedSeats": 325,
+    "reportedDirectEligibleCandidates": 467,
+    "notes": "13人选举人数异文不裁定归属；候选人票全域合计闭合但不代表逐票原件核实。"
+  },
+  "nationalList": {
+    "groups": [
+      {
+        "party": "中國國民黨",
+        "nominees": 75,
+        "seats": 60,
+        "ballot": "national",
+        "sourceTier": "academic-secondary"
+      },
+      {
+        "party": "民主進步黨",
+        "nominees": 42,
+        "seats": 20,
+        "ballot": "national",
+        "sourceTier": "academic-secondary"
+      },
+      {
+        "party": "中華社會民主黨",
+        "nominees": 13,
+        "seats": 0,
+        "ballot": "national",
+        "sourceTier": "academic-secondary"
+      },
+      {
+        "party": "全國民主非政黨聯盟",
+        "nominees": 5,
+        "seats": 0,
+        "ballot": "national",
+        "sourceTier": "academic-secondary"
+      },
+      {
+        "party": "中華共和黨",
+        "nominees": 1,
+        "seats": 0,
+        "ballot": "national",
+        "sourceTier": "academic-secondary"
+      }
+    ],
+    "nomineeTotal": 136,
+    "seatTotal": 80,
+    "partialRankEvidence": [
+      {
+        "rank": 1,
+        "party": "中國國民黨",
+        "academicName": "施啟揚",
+        "bulletinTextName": "施啟揚",
+        "candidateName": "施啟揚",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 2,
+        "party": "中國國民黨",
+        "academicName": "馬英九",
+        "bulletinTextName": "馬英九",
+        "candidateName": "馬英九",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 3,
+        "party": "中國國民黨",
+        "academicName": "章孝慈",
+        "bulletinTextName": "章孝慈",
+        "candidateName": "章孝慈",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 4,
+        "party": "中國國民黨",
+        "academicName": "荊知仁",
+        "bulletinTextName": "荊知仁",
+        "candidateName": "荊知仁",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 5,
+        "party": "中國國民黨",
+        "academicName": "蘇俊雄",
+        "bulletinTextName": "蘇俊雄",
+        "candidateName": "蘇俊雄",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 6,
+        "party": "中國國民黨",
+        "academicName": "郎裕憲",
+        "bulletinTextName": "郭裕惠",
+        "candidateName": null,
+        "status": "name-conflict",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 7,
+        "party": "中國國民黨",
+        "academicName": "董翔飛",
+        "bulletinTextName": "董翔飛",
+        "candidateName": "董翔飛",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 8,
+        "party": "中國國民黨",
+        "academicName": "謝瑞智",
+        "bulletinTextName": "謝瑞智",
+        "candidateName": "謝瑞智",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 9,
+        "party": "中國國民黨",
+        "academicName": "楊紫森",
+        "bulletinTextName": "楊崇森",
+        "candidateName": null,
+        "status": "name-conflict",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 10,
+        "party": "中國國民黨",
+        "academicName": "法治斌",
+        "bulletinTextName": "法治斌",
+        "candidateName": "法治斌",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 11,
+        "party": "中國國民黨",
+        "academicName": "蘇永欽",
+        "bulletinTextName": "蘇永欽",
+        "candidateName": "蘇永欽",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 12,
+        "party": "中國國民黨",
+        "academicName": "李念祖",
+        "bulletinTextName": "李念祖",
+        "candidateName": "李念祖",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 13,
+        "party": "中國國民黨",
+        "academicName": "許勝發",
+        "bulletinTextName": "許勝發",
+        "candidateName": "許勝發",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 14,
+        "party": "中國國民黨",
+        "academicName": "陳重光",
+        "bulletinTextName": "陳重光",
+        "candidateName": "陳重光",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 15,
+        "party": "中國國民黨",
+        "academicName": "蘇南成",
+        "bulletinTextName": "蘇南成",
+        "candidateName": "蘇南成",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 16,
+        "party": "中國國民黨",
+        "academicName": "郭哲",
+        "bulletinTextName": "郭哲",
+        "candidateName": "郭哲",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      },
+      {
+        "rank": 17,
+        "party": "中國國民黨",
+        "academicName": "林垂宙",
+        "bulletinTextName": "林垂宙",
+        "candidateName": "林垂宙",
+        "status": "matching-text-unverified-image",
+        "gender": null,
+        "elected": null,
+        "votes": null
+      }
+    ],
+    "overseasNomineeTotal": null,
+    "officialElectionRoster": null,
+    "notes": "学术资料给出五组提名人数与席次，公报文本识别可比较前17名；第6及9名异文，未核图像，不设标准姓名或当选标记；名单没有独立个人得票。"
+  },
+  "limitations": [
+    "宜兰两个选区的统计值是二手来源，不覆盖原始清册或100票分乡差异。",
+    "公布候选人数627与已收录467名有效直接候选人的差额不等于可直接录入的名单人数。",
+    "保留1991原高雄市4页清册与1996当选名单原件线索，截图读取失败。"
+  ],
+  "archiveLeads": [
+    {
+      "year": 1991,
+      "county": "高雄市",
+      "url": "https://web.cec.gov.tw/api/file/df3ca2f7-4aa5-4700-b8ce-568f95b94a2a.pdf",
+      "pages": 4,
+      "status": "located-image-unavailable"
+    },
+    {
+      "year": 1996,
+      "url": "https://web.cec.gov.tw/api/file/48b2c390-733f-404e-be6b-e5365c9b866b.pdf",
+      "pages": 3,
+      "status": "located-image-unavailable"
+    }
+  ]
+}
