@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "county": "嘉義市",
+  "sources": {
+    "chiayi_2014": {
+      "title": "嘉義市第9屆市長、市議會第9屆議員暨第9屆里長選舉選務總報告",
+      "publisher": "嘉義市選舉委員會",
+      "url": "https://web.cec.gov.tw/api/file/b537f0f3-907f-4d01-bf0c-803147b34cbe.pdf",
+      "sha256": "15747b2e263a13108d09d432565e2c8b6cfeab8a23d21d354a8bf31e18bab4d3",
+      "page_map": {
+        "gazette_cover": [41, 31],
+        "gazette_scope_and_quotas": [54, 44],
+        "mayor_totals": [185, 177],
+        "council_totals": [186, 178],
+        "mayor_candidates": [190, 182],
+        "council_candidates_1": [191, 183],
+        "council_candidates_2": [192, 184],
+        "mayor_east": [200, 192],
+        "mayor_west": [202, 194]
+      },
+      "format": "visually checked original tables; do not republish complete book or unrelated personal data"
+    },
+    "chiayi_2022_candidate_statement": {
+      "title": "臺灣省嘉義市議會第11屆議員選舉第1選舉區選舉公報",
+      "publisher": "嘉義市選舉委員會",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/111%E5%B9%B4/22%E5%98%89%E7%BE%A9%E5%B8%82/%E5%98%89%E7%BE%A9%E5%B8%82%E7%AC%AC1%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+      "sha256": "6a367b4e6fb63d2b260b46831a6a5decfc6c1589732e16f3c8cb572ab84eba87",
+      "pdf_page": 1,
+      "source_class": "candidate's retrospective declaration printed in official gazette, not 1989 recommendation register"
+    }
+  },
+  "decisions": {
+    "2014-11-29": {
+      "nature": "regular",
+      "legal_notice": "2014-08-21 中選務字第1033150145號",
+      "council_districts": [
+        {"number": 1, "scope": "東區", "seats": 11, "women_reserved_seats": 2, "reported_women_elected": 3},
+        {"number": 2, "scope": "西區", "seats": 13, "women_reserved_seats": 3, "reported_women_elected": 5}
+      ],
+      "turnout_columns": ["registered_voters","ballots_cast","valid_votes","invalid_votes","issued_not_cast"],
+      "turnout": {
+        "mayor_all": [208099,147658,145302,2356,2],
+        "mayor_east": [95317,65835,64858,977,1],
+        "mayor_west": [112782,81823,80444,1379,1],
+        "council_all": [207725,147486,144568,2918,6],
+        "council_east": [95157,65767,64403,1364,5],
+        "council_west": [112568,81719,80165,1554,1]
+      },
+      "mayor_by_ballot_number_1_to_6": {
+        "east": [274,308,30890,31894,168,1324],
+        "west": [359,478,35218,42804,162,1423]
+      }
+    },
+    "1989-12-02": {
+      "nature":"regular",
+      "office":"mayor",
+      "ballot_number":1,
+      "name":"張榮藏",
+      "existing_party":"無黨籍",
+      "party_nomination_supported":"民主進步黨",
+      "self_report_exact_excerpt":"嘉市第三屆民進黨市長提名人",
+      "corroborated_by_prior_research":"PR #153, 何金銘《選舉研究》表1，印122頁",
+      "status":"corroborated_historical_nomination_original_registration_pending",
+      "explicit_limits":"2022年公報當屆推薦欄無，不套用1989；未取得1989正式推薦清冊。",
+      "gender":"男"
+    }
+  }
+}
