@@ -3690,7 +3690,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   }
   table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p',isBy?'没有符合筛选条件的补选记录。':'没有符合筛选条件的记录。'));
  }
- async function refresh(){
+ async function refresh(targetYear=null){
   const token=++request,office=select.value,ys=[...years(office)],results=new Array(ys.length);
   lastMatrix=null;host.replaceChildren();detail.replaceChildren();status.textContent='正在检查 '+officeNames[office]+' 历届档案…';
   let next=0,finished=0;
@@ -3698,12 +3698,12 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const geoPromise=fetch('reports/data-completeness.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('地理审计报告读取失败');return r.json()}).catch(()=>null);
   await Promise.all(Array.from({length:Math.min(2,ys.length)},worker));
   const geoReport=await geoPromise;
-  if(token!==request)return;lastMatrix={office,ys,results:results.map((r,i)=>applyGeographicReport(r,ys[i],office,geoReport))};filteredDraw();status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
+  if(token!==request)return;lastMatrix={office,ys,results:results.map((r,i)=>applyGeographicReport(r,ys[i],office,geoReport))};filteredDraw();if(targetYear!==null){const i=ys.indexOf(Number(targetYear));if(i>=0)showDetail(matrixEntry(lastMatrix.results[i],'全部地区',ys[i],office),ys[i],'全部地区',office)}status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
  }
- function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor'}={}){
+ function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor',year=null}={}){
   select.value=office;countyFilter.value='';statusFilter.value='';if(nature)nature.value=mode;
   if(!dialog.open)dialog.showModal();
-  if(syncNature())refreshByElection();else refresh();
+  if(syncNature())refreshByElection();else refresh(year);
  }
  api.openDialog=openDialog;
  button.onclick=()=>openDialog();
