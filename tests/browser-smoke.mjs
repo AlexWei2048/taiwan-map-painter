@@ -4803,7 +4803,7 @@ test('Early legislative map and overview switch together, retaining joint and no
 });
 
 
-test('1994 Taiwan governor has a working township map, local data and merged Tainan town filter',async t=>{
+test('T1994 Taiwan governor has a working township map, local data and merged Tainan town filter',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
  await page.locator('#categoryHistory').click();
  await page.waitForFunction(()=>History2022View.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
