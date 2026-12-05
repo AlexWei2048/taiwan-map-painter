@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "county": "臺南市",
+  "geography": "original-city-before-2010-merger",
+  "source": {
+    "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/108/90totalstat.pdf",
+    "sha256": "346c522b72696b3110d734e9db04eab0e6afeaf58ad31281b144ed080a054aa1",
+    "publisher": "臺南市政府主計處",
+    "as_credited": "本市選委會",
+    "title": "民國90年原臺南市統計要覽"
+  },
+  "mayor": {
+    "date": "1989-12-02",
+    "date_as_printed": [
+      78,
+      12,
+      2
+    ],
+    "source_pages": [
+      107,
+      108
+    ],
+    "printed_pages": [
+      94,
+      95
+    ],
+    "candidate_count": 4,
+    "candidate_male_total": 4,
+    "candidate_female_as_printed": "-",
+    "winner": "施治明",
+    "profile": {
+      "registered_voters": 417636,
+      "ballots_cast": 313869,
+      "valid_votes": 302371,
+      "invalid_votes": 11498,
+      "received_not_cast": 6,
+      "published_turnout_percent": "75.15"
+    }
+  },
+  "council": {
+    "date": "1990-01-20",
+    "date_as_printed": [
+      79,
+      2,
+      20
+    ],
+    "source_pages": [
+      109,
+      110
+    ],
+    "printed_pages": [
+      96,
+      97
+    ],
+    "candidate_count": 91,
+    "candidate_male_total": 79,
+    "candidate_female_total": 12,
+    "winners_count": 40,
+    "winners_male_count": 35,
+    "winners_female_count": 5,
+    "profile": {
+      "registered_voters": 418597,
+      "ballots_cast": 304176,
+      "valid_votes": 298328,
+      "invalid_votes": 5848,
+      "received_not_cast": 1,
+      "published_turnout_percent": "72.67"
+    },
+    "seated_share_as_printed": "43.96",
+    "chronicle": {
+      "url": "https://tm.ncl.edu.tw/article?u=017_008_0000275556",
+      "title": "續修臺南市志卷首大事記",
+      "publisher": "國家圖書館臺灣記憶",
+      "date": "1990-01-20",
+      "approximated_turnout_percent": "73.01",
+      "winners_count": 40
+    },
+    "cycle_corroboration_url": "https://web.cec.gov.tw/central/article/18789",
+    "date_resolution": "yearbook_month_misprint_corroborated_by_city_chronicle",
+    "turnout_resolution": "use_city_election_committee_count_denominator_preserve_chronicle_estimate"
+  }
+}
