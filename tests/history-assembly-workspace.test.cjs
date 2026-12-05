@@ -4,3 +4,13 @@ test('assembly shares map workbench without registering false legislative contes
 test('assembly selection, share route and export keep the independent office',()=>{const n=W.normalizeSelection({office:'national-assembly',year:2005,level:'town',metric:'share'});assert.equal(n.office,'national-assembly');assert.equal(n.year,2005);assert.equal(n.electorate,'party');assert.equal(n.level,'town');assert.equal(n.metric,'share');assert.equal(W.normalizeSelection({office:'national-assembly',year:1991,metric:'seats'}).year,2005);const r=R.parse(R.format({...n,mode:'history',county:'台北市'}));assert.equal(r.office,'national-assembly');assert.equal(r.year,2005);const csv=api.exportSelection(d,{level:'town'},norm);assert.equal(csv.split('\r\n').length,4417);assert.ok(csv.includes('名单号次'));assert.ok(!csv.includes('候选人姓名'));assert.equal(api.exportSelection(d,{scope:'all'},norm).split('\r\n').length,13);});
 
 test('year switch does not send a 1996 regional snapshot through the 2005 list provider',()=>{const other={office:'national-assembly',year:1996};assert.deepEqual(api.choices(other,'台北市',norm),{counties:[],areas:[]});assert.equal(api.result(other),null);assert.equal(api.workspaceResult(other),null);assert.equal(api.exportSelection(other),null);assert.equal(api.choices(d,'台北市',norm).areas.length,12);assert.equal(api.workspaceResult(d).overview.validVotes,3875598);});
+
+ test('county-first assembly map normalizes regional geography without changing 2005 list scope',()=>{
+ const selection={office:'national-assembly',year:1996,electorate:'regional'};
+ assert.equal(W.normalizeSelection(selection).level,'county');
+ assert.equal(W.normalizeSelection({...selection,level:'district'}).level,'county');
+ assert.equal(W.normalizeSelection({...selection,county:'台北县',level:'county'}).level,'district');
+ assert.equal(W.normalizeSelection({...selection,county:'台北县',level:'district'}).level,'district');
+ assert.equal(W.normalizeSelection({...selection,level:'town'}).level,'town');
+ assert.equal(W.normalizeSelection({office:'national-assembly',year:2005,county:'台北县'}).level,'county');
+});
