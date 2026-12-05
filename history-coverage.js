@@ -775,6 +775,60 @@ const miaoliEarlyPath='sources/history-expansion/miaoli-1989-1990-primary-record
 const taoyuanEarlyPath='sources/history-expansion/research/1989-1990-taoyuan/evidence.json';
 
 const centralEarlyPath='sources/history-expansion/research/1989-1990-taichung/evidence.json',hualienXiluoPath='sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json',hualienElectedPath='sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json';
+
+const eastGazettePath='sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json',eastTownPath='sources/history-expansion/research/1990-taitung-township-statistics/evidence.json';
+const eastStatKeys=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+function validateEastGazette(h){
+ const bad=()=>{throw Error('花莲县志原件对账失败')};
+ const ps=h?.profiles,r=h?.['1998_regional_legislative_towns'],values=[[226115,137700,132545,5155],[222364,137883,131894,5989],[176965,110744,104831,5913],[181874,119275,116901,2374],[189412,130659,126809,3850]],dates=['1989-12-02','1990-01-20','1989-12-02','1991-12-21','1996-03-23'];
+ if(h?.schema_version!==1||h.source?.sha256!=='b0475148f665214508301b940418d8594486b03bcd980726f415ec87eb4137e2'||ps?.length!==5||ps.some((p,i)=>p.date!==dates[i]||p.office!==['mayor','township','provincial-council','national-assembly','national-assembly'][i]||p.level!=='county'||eastStatKeys.some((k,j)=>p[k]!==values[i][j])||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters||p.pdf_page!==p.printed_page+14||(100*p.ballots_cast/p.registered_voters).toFixed(2)!==p.turnout_pct)||ps[0].winner_name!=='吳國棟'||ps[0].candidate_count!==2||ps[0].male_candidates!==2||ps[1].candidate_count!==31||ps[1].male_candidates!==29||ps[1].female_candidates!==2||ps[1].elected_count!==13||ps[1].male_elected+ps[1].female_elected!==13||h.candidate_status_evidence?.length!==1||h.candidate_status_evidence[0].candidate_name!=='陳清水'||h.candidate_status_evidence[0].incumbent_at_election!==true)bad();
+ const bs=[1,2,3,4,5,6].map(n=>'ballot'+n),rows=r?.rows;
+ if(rows?.length!==13||new Set(rows.map(x=>x.town)).size!==13||rows.some(x=>[...eastStatKeys,...bs].some(k=>!valid(x[k]))||x.valid_votes+x.invalid_votes!==x.ballots_cast||x.ballots_cast>x.registered_voters||bs.reduce((n,k)=>n+x[k],0)!==x.valid_votes)||[...eastStatKeys,...bs].some((k,i)=>rows.reduce((n,x)=>n+x[k],0)!==[192838,107994,106566,1428,32575,20970,16001,27856,3665,5499][i])||h.discrepancies?.length!==4||h.discrepancies[0].printed_bottom_total!==107995||h.discrepancies[0].sum_of_13_town_rows!==107994)bad();
+ return h;
+}
+function appendEastLocal(out,h,t,reference=null,norm=defaultNorm){
+ validateEastGazette(h);
+ const bad=()=>{throw Error('台东六乡原件核验失败')},m=(group,label,complete,total)=>({group,label,complete,total});
+ const xs=t?.rows,expected=[[8914,4372,4266,106],[2809,1304,1253,51],[2063,1286,1276,10],[9269,5436,5333,103],[4685,3238,3145,93],[7204,4483,4156,327]];
+ const towns=['東河鄉','海端鄉','金峰鄉','太麻里鄉','大武鄉','鹿野鄉'],names=['葉隆雄','黃字務','郭福連','程聰明','鍾明祥','李仁生'];
+ if(t?.schema_version!==1||t.county!=='臺東縣'||t.office!=='township'||t.date!=='1990-01-20'||t.level!=='town'||xs?.length!==6||xs.some((x,i)=>x.town!==towns[i]||x.winner_as_printed!==names[i]||eastStatKeys.some((k,j)=>x[k]!==expected[i][j])||x.valid_votes+x.invalid_votes!==x.ballots_cast||x.ballots_cast>x.registered_voters||(100*x.ballots_cast/x.registered_voters).toFixed(2)!==x.turnout_pct_excluding_received_not_cast||x.votes_attributed_to_name!==(i<3?x.valid_votes:null)||x.winner_name_for_import!==(i<5?names[i]:null)||x.winner_gender!==(i<3?'男':null)||x.ballot_number!==null||x.party_name!==null||x.incumbent_at_election!==null||x.candidate_count!==[1,1,1,2,3,1][i]||x.male_candidates!==x.candidate_count||x.female_candidates!==0||x.seat_count_per_contest!==1||x.electorate!==([1,2].includes(i)?'mountain':'regional')||!t.sources?.[x.source_id]?.url)||xs[5].single_candidate_votes_from_closed_tally!==4156||xs[5].old_county_chronicle_winner!=='龔有恆'||t.conflict?.township_yearbook_name!=='李仁生'||t.conflict?.chronicle_name!=='龔有恆'||xs[0].turnout_as_printed!=='49.06'||xs[0].turnout_pct_excluding_received_not_cast!=='49.05')bad();
+ const add=(e,metrics,note,path,section)=>{for(const x of [e,out.all]){x.metrics.push(...metrics);x.coverageNotes.push(note);x.verificationReports=[...new Set([...(x.verificationReports||[]),path])]}e.centralEarlySections=[...(e.centralEarlySections||[]),section]};
+ const gap=(e,field,path,note,status='unverified',district='')=>{e.earlyAuditGaps=[...(e.earlyAuditGaps||[]),{field,source:path,note,status,district}]};
+ const p=h.profiles.find(x=>x.office===out.office),hc=out.counties.find(x=>x.county===countyKey(norm('花蓮縣'),out.year));
+ if(!p||!hc||!['mayor','township'].includes(out.office))bad();
+ const fmt=x=>x.toLocaleString('zh-CN');
+ add(hc,[m('statistics','花莲县县级四项投票统计',4,4)],'花莲县志政事篇印'+p.printed_page+'页：县级选举人数 '+fmt(p.registered_voters)+'、实投 '+fmt(p.ballots_cast)+'、有效 '+fmt(p.valid_votes)+'、无效 '+fmt(p.invalid_votes)+'；不作为分乡镇票表。',eastGazettePath,{title:'花莲县志县级投票统计',headers:['项目','原表数值'],rows:[['选举人数',p.registered_voters],['投票人数',p.ballots_cast],['有效票',p.valid_votes],['无效票',p.invalid_votes],['候选人数',p.candidate_count],['当选人数',p.elected_count]],links:[['县志原表',h.source.url+'#page='+p.pdf_page]]});
+ if(out.office==='mayor'){
+  const c=reference?.contests?.find(x=>x.county==='花蓮縣');if(!c||c.candidates?.length!==2||c.candidates.reduce((n,x)=>n+x.votes,0)!==p.valid_votes||!c.candidates.some(x=>x.name==='陳清水'&&x.votes===48570)||!c.candidates.some(x=>x.name==='吳國棟'&&x.votes===83975))bad();
+  const update=(label)=>{const a=hc.metrics.find(x=>x.label===label),b=out.all.metrics.find(x=>x.label===label);if(!a||!b)bad();if(a.complete===0){a.complete=1;b.complete++}};
+  update('县市完整投票统计');
+  // Only the directly described incumbent is assigned; the other candidate's identity is not inferred.
+  if(c.candidates.find(x=>x.name==='陳清水').incumbent===null)update('现任身份');
+  add(hc,[m('identity','县志明载谋求连任的候选人',1,1)],'县志印47页明确陈清水谋求连任；记录现任=true，不由同党党籍推正式推荐。',eastGazettePath,{title:'1989花莲县长身份佐证',headers:['候选人','当届现任'],rows:[['陈清水','是']],links:[['县志叙述',h.source.url+'#page=61'],['历任县长',h.candidate_status_evidence[0].crosscheck]]});
+  gap(hc,'town_returns',eastGazettePath,'县级统计已补，分乡镇候选票仍待查。');gap(hc,'town_turnout',eastGazettePath,'分乡镇四项统计仍待查。');
+ }else{
+  const td=out.counties.find(x=>x.county===countyKey(norm('臺東縣'),1990)),old=td?.taitung1990Chronicle?.evidence?.township?.towns;
+  if(!td||!old||xs.some(x=>old.find(y=>y.town===x.town)?.source_name!==x.old_county_chronicle_winner))bad();
+  const label='台东县史所列无异文乡镇市长当选人姓名',a=td.metrics.find(x=>x.label===label),b=out.all.metrics.find(x=>x.label===label);
+  if(!a||!b||a.complete!==15)bad();a.complete=14;b.complete=14; // the original implementation shares one metric object
+  td.taitung1990NewConflict=t.conflict;
+  td.coverageNotes=td.coverageNotes.map(n=>n.replace('15条姓名没有发现异文','14条姓名没有发现异文（另有鹿野异文）'));
+  for(const e of [td,out.all]){e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict'}
+  add(td,[m('statistics','台东六乡四项投票统计',24,24),m('identity','单一候选人闭合归属票数及性别',3,3),m('identity','六乡当选姓名双来源一致',5,6)],'东河、海端、金峰三乡仅一名候选人，姓名与县志一致、有效票唯一归属，分别4,266、1,253、1,276票；鹿野县志龚有恆／乡年报李仁生，4,156有效票不归属任一姓名。东河实投率49.05%，原印49.06%保留。大武、鹿野原图未取得。',eastTownPath,{title:'1990台东县六乡原始投票统计',headers:['乡镇','选举人数','投票人数','有效票','无效票','参选人数','当选姓名／异文','已归属候选人得票','性别'],rows:xs.map(x=>[norm(x.town),...eastStatKeys.map(k=>x[k]),x.candidate_count,x.winner_name_for_import?norm(x.winner_name_for_import):'待核（县志：龚有恆；乡年报：李仁生）',x.votes_attributed_to_name,x.winner_gender]),links:xs.map(x=>[norm(x.town),t.sources[x.source_id].url])});
+  gap(td,'source_conflict',eastTownPath,'鹿野乡当选姓名县志龚有恆／乡年报李仁生，待同届正式公告；4,156票不归属姓名。','conflict','鹿野乡');
+  gap(td,'source_conflict',taitung1990ChroniclePath,'兰屿县史谢失明／任内资料谢朱明，待当届当选公告。','conflict','兰屿乡');
+  gap(td,'candidate_results',eastTownPath,'其他乡镇完整候选票表、号次及推荐待查。');gap(td,'town_turnout',eastTownPath,'六乡四项已补；其余十乡镇统计仍待核。');
+  gap(hc,'town_turnout',eastGazettePath,'全县汇总已补，13乡镇个别统计仍待核。');
+ }
+ return out;
+}
+function eastGazetteChecks(h,norm){
+ validateEastGazette(h);
+ const rows=h['1998_regional_legislative_towns'].rows,sort=(a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:(a[1]||0)-(b[1]||0),town=x=>canonicalTown(norm(x.town));
+ const common={year:1998,office:'legislative',county:'花莲县',electorate:'regional',report:eastGazettePath};
+ return [{...common,kind:'regional_town_vote_cells',expected:rows.flatMap(x=>[1,2,3,4,5,6].map(n=>[town(x),n,x['ballot'+n]])).sort(sort),source:h.source.url+'#page=69',label:'花莲县志13乡镇78个区域候选票格',note:'按乡镇与号次核对票数；不核姓名、推荐、现任。'},{...common,kind:'ballot_town_profiles',expected:rows.map(x=>[town(x),...eastStatKeys.map(k=>x[k])]).sort(sort),source:h.source.url+'#page=70',label:'花莲县志13乡镇52个投票统计格',note:'原印总投票107995，13乡镇及同书县表闭合107994；保留原异文，不覆盖现值。'}];
+}
+
 function appendCentralEarly(out,t,h,w,reference=null,norm=defaultNorm){
  const fail=()=>{throw Error('台中／花莲早期档案核验失败')},m=(group,label,complete,total)=>({group,label,complete,total});
  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates'],ex={mayor:[733876,609061,588319,20742,2,2,0],council:[736454,599625,583767,15858,122,99,23],township:[728178,594868,573014,21854,55,54,1]};
@@ -2188,6 +2242,10 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     const cs=ds.flatMap(d=>members.get(d.contest_id)||[]);
     return cs.length?cs.map(c=>[c.candidacy_id,sourceText(c.candidate_name),String(Number(c.ballot_number)),party(c.party_name),c.gender,c.incumbent_at_election,c.elected_official,c.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
    }
+   if(kind==='regional_town_vote_cells'){
+    const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&r.electorate==='regional'&&countyKey(norm(r.county),year)===county);
+    return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
+   }
    if(kind==='town_candidate_votes'){
     const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&(office==='legislative'?!!r.electorate:r.type===office)&&(!e.electorate||r.electorate===e.electorate)&&(county===null||countyKey(norm(r.county),year)===county));
     return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),norm(r.name||r.candidate),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
@@ -2353,6 +2411,12 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
    try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
   }
+  if(office==='legislative'&&Number(snapshot.year)===1998&&services.fetcher){
+   const response=await services.fetcher(eastGazettePath,{cache:'no-cache'});if(!response.ok)throw Error('花莲县志核验档案读取失败');
+   const norm=(root.OpenCC||(typeof module!=='undefined'&&module.exports?require('./assets/opencc.js'):null)).Converter({from:'t',to:'cn'});
+   const checks=eastGazetteChecks(await response.json(),norm),previous=options.evidence?.verifiedChecks||[],keys=new Set(previous.map(e=>JSON.stringify([e.year,e.office,e.county,e.kind])));
+   options.evidence={...options.evidence,verifiedChecks:[...previous,...checks.filter(e=>!keys.has(JSON.stringify([e.year,e.office,e.county,e.kind])))]};
+  }
   if(office==='legislative'&&services.party){options.partyModel=services.party.build(snapshot.year,snapshot);options.nominationCount=services.party.nominationCount?.(snapshot.year)}
   return options;
  }
@@ -2503,15 +2567,16 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
 async function loadEarlyLocalCoverage(office,year,norm=defaultNorm,fetch=root.fetch){
  if(!isEarlyLocalCycle(office,year))throw Error('早期地方选举范围错误');
  const read=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('早期地方选举档案读取失败：'+path);return r.json();};
+ const east=office!=='council'?await Promise.all([read(eastGazettePath),read(eastTownPath)]):null;
  const [central,hl,w]=office==='council'&&year===1989?[null,null,null]:await Promise.all([read(centralEarlyPath),read(hualienXiluoPath),read(hualienElectedPath)]);
  if(year===1989&&office==='council'){const [k,t,p]=await Promise.all([kaohsiungCity1989Path,taipeiCity1989Path,city1989RosterPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1989市议员档案读取失败');return r.json();}));return council1989Coverage(k,t,p);}
 if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath,penghu1990ChroniclePath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,keelung1990WinnersPath,taitung1990ChroniclePath,tainan1990CouncilTermRosterPath,changhuaEarlyPath,miaoliEarlyPath,hsinchuCity1990CouncilPath,chiayiCity1990CouncilPath,hualien1990CouncilPath,nantou1990ResearchPath,yunlin1990ResearchPath,taoyuanEarlyPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return appendCentralEarly(appendTaoyuanEarly(council1990Coverage(sources[0],sources[1],norm,sources[2],sources[3],sources[4],sources[5],sources[6],sources[7],sources[8],sources[9],sources[10],sources[11],sources[12],sources[13],sources[14],sources[15],sources[16]),sources[17],null,norm),central,hl,w,null,norm);}
-if(year===1990&&office==='township'){const [t,y,p,d,c,m,u,v]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path,penghu1990ChroniclePath,taitung1990ChroniclePath,changhuaEarlyPath,miaoliEarlyPath,yunlin1990ResearchPath,taoyuanEarlyPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return appendCentralEarly(appendTaoyuanEarly(township1990Coverage(t,y,norm,p,d,c,m,u),v,null,norm),central,hl,w,null,norm);}
-if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath,mayor1989LocalWinnerPath,mayor1989FinalWinnerPath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,changhuaEarlyPath,miaoliEarlyPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok||!l.ok||!f.ok||!b.ok||!n.ok||!c.ok||!m.ok)throw Error('1989历史档案读取失败');const snapshot=await r.json(),extra=await fetch(taoyuanEarlyPath,{cache:'no-cache'});if(!extra.ok)throw Error('桃园早期档案读取失败');return appendCentralEarly(appendTaoyuanEarly(earlyLocalCoverage(snapshot,office,norm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json(),await l.json(),await f.json(),await b.json(),await n.json(),await c.json(),await m.json()),await extra.json(),snapshot,norm),central,hl,w,snapshot,norm);}
+if(year===1990&&office==='township'){const [t,y,p,d,c,m,u,v]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path,penghu1990ChroniclePath,taitung1990ChroniclePath,changhuaEarlyPath,miaoliEarlyPath,yunlin1990ResearchPath,taoyuanEarlyPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return appendEastLocal(appendCentralEarly(appendTaoyuanEarly(township1990Coverage(t,y,norm,p,d,c,m,u),v,null,norm),central,hl,w,null,norm),east[0],east[1],null,norm);}
+if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath,mayor1989LocalWinnerPath,mayor1989FinalWinnerPath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,changhuaEarlyPath,miaoliEarlyPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok||!l.ok||!f.ok||!b.ok||!n.ok||!c.ok||!m.ok)throw Error('1989历史档案读取失败');const snapshot=await r.json(),extra=await fetch(taoyuanEarlyPath,{cache:'no-cache'});if(!extra.ok)throw Error('桃园早期档案读取失败');return appendEastLocal(appendCentralEarly(appendTaoyuanEarly(earlyLocalCoverage(snapshot,office,norm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json(),await l.json(),await f.json(),await b.json(),await n.json(),await c.json(),await m.json()),await extra.json(),snapshot,norm),central,hl,w,snapshot,norm),east[0],east[1],snapshot,norm);}
  throw Error('早期地方选举范围错误');
 }
 
- const api={appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -2887,7 +2952,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    for(const g of c?e.council.groups:e.township.towns){
     const tr=element('tr'),label=norm(c?g.source_group:g.town);
     const th=element('th',label);th.scope='row';
-    const display=c?g.winners.map(w=>norm(w.name)).join('、'):g.accepted_name?norm(g.accepted_name):'姓名待核（县史：谢失明；1992年任内：谢朱明）';
+    const display=c?g.winners.map(w=>norm(w.name)).join('、'):entry.taitung1990NewConflict&&g.town==='鹿野鄉'?'姓名待核（县史：龚有恆；乡年报：李仁生）':g.accepted_name?norm(g.accepted_name):'姓名待核（县史：谢失明；1992年任内：谢朱明）';
     tr.append(th,element('td',display));body.append(tr);
    }
    table.append(head,body);wrap.append(table);panel.append(wrap);

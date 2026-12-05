@@ -60,7 +60,7 @@ for(const office of ['mayor','council','township','president','legislative',...E
   }
   if(C.isEarlyLocalCycle(office,year)){
    const r=await C.loadEarlyLocalCoverage(office,year,norm,fetcher);
-   const issues=r.counties.flatMap(c=>(c.earlyAuditGaps||[]).map(g=>({year,office,electorate:'',level:'county',county:c.county,district:'',id:g.field,name:'',status:'unverified',fields:g.field,source:g.source,note:g.note})));
+   const issues=r.counties.flatMap(c=>(c.earlyAuditGaps||[]).map(g=>({year,office,electorate:'',level:'county',county:c.county,district:g.district||'',id:g.field,name:'',status:g.status||'unverified',fields:g.field,source:g.source,note:g.note})));
    reports.push({issues,coverage:[]});baselineAll.push({year,...r.all});results.push(r);continue;
   }
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
