@@ -582,48 +582,18 @@ function earlyAssemblyOfficialCoverage(snapshot,archive,normalize=defaultNorm){
  }
  return out;
 }
-const assemblyListEvidencePath='sources/history-expansion/national-assembly-1996-list-official-evidence.json';
+const assemblyListEvidencePath='sources/history-expansion/national-assembly-1996-list-election-evidence.json';
 function earlyAssemblyListOfficialCoverage(snapshot,archive,evidence,normalize=defaultNorm){
  const out=earlyAssemblyOfficialCoverage(snapshot,archive,normalize);
- if(snapshot.year!==1996||evidence?.schemaVersion!==1||evidence.office!=='national-assembly'||evidence.year!==1996||evidence.date!==snapshot.lists.date||evidence.groups?.length!==2||evidence.sources?.length!==4||evidence.replacementEvents?.length!==5)throw Error('1996代表名单核验档案范围不符');
- const meetings=new Set(evidence.sources.map(s=>s.meeting));if([225,227,265,268].some(m=>!meetings.has(m)))throw Error('1996代表名单来源不符');
- const group=(party,ballot)=>{const e=evidence.groups.find(g=>g.party===party&&g.ballot===ballot),g=snapshot.lists.groups.find(g=>g.party===party&&g.ballot===ballot);
-  if(!e||!g||e.officialNominees!==g.candidates.length||e.officialSeats!==g.seats||!Array.isArray(e.checks)||new Set(e.checks.map(c=>c.rank)).size!==e.checks.length)throw Error('1996代表名单组或席次不符');
-  for(const c of e.checks){const row=g.candidates.find(r=>r.rank===c.rank);if(!row||row.name!==c.stagedName||row.elected!==c.originalElected)throw Error('1996代表名单候选人对账不符');}
-  return [e,g];
- };
- const [k,kg]=group('中國國民黨','national'),[p,pg]=group('民主進步黨','overseas');
- if(k.officialWomenQuota!==4||k.officialWomenElected!==7||p.officialWomenQuota!==1||k.checks.length!==18||p.checks.length!==9)throw Error('1996代表名单核验范围不符');
- if(k.checks.some(c=>!c.officialName||c.nameMatch!==(c.officialName===c.stagedName))||k.checks.filter(c=>!c.nameMatch).length!==3)throw Error('1996代表名单姓名异文不符');
- if(p.checks.some(c=>c.gender!==pg.candidates.find(r=>r.rank===c.rank).gender||c.nameDirectlyConfirmed!==(c.rank>=6))||p.checks.filter(c=>c.originalElected).length!==6||[6,8,9].some(rank=>p.checks.find(c=>c.rank===rank).originalElected)||!p.checks.find(c=>c.rank===7).originalElected)throw Error('1996侨选性别及当选记录不符');
- const knownNames=new Set(k.checks.flatMap(c=>[c.stagedName,c.officialName]));
- for(const e of evidence.replacementEvents){if(!meetings.has(e.meeting)||!Array.isArray(e.departed)||!Array.isArray(e.successor)||!e.departed.length||e.departed.length!==e.successor.length||[...e.departed,...e.successor,...(e.skipped||[])].some(n=>!knownNames.has(n)))throw Error('1996代表递补事件不符');}
+ if(snapshot.year!==1996||evidence?.schemaVersion!==1||evidence.office!=='national-assembly'||evidence.year!==1996||evidence.date!==snapshot.lists.date||evidence.scope!=='original-election-results-only'||evidence.groups?.length!==1||evidence.sources?.length!==1||evidence.sources[0].meeting!==225)throw Error('1996代表名单核验档案范围不符');
+ const p=evidence.groups[0],pg=snapshot.lists.groups.find(g=>g.party==='民主進步黨'&&g.ballot==='overseas');
+ if(!pg||p.party!==pg.party||p.ballot!==pg.ballot||p.officialNominees!==pg.candidates.length||p.officialSeats!==pg.seats||p.officialSeats!==6||p.officialWomenQuota!==1||p.checks?.length!==9||new Set(p.checks.map(c=>c.rank)).size!==9)throw Error('1996代表名单组或席次不符');
+ for(const c of p.checks){const row=pg.candidates.find(r=>r.rank===c.rank);if(!row||row.name!==c.stagedName||row.elected!==c.originalElected)throw Error('1996代表名单候选人对账不符');if(c.gender!==row.gender||c.nameDirectlyConfirmed!==(c.rank>=6))throw Error('1996侨选性别及当选记录不符');}
+ if(p.checks.filter(c=>c.originalElected).length!==6||[6,8,9].some(rank=>p.checks.find(c=>c.rank===rank).originalElected)||!p.checks.find(c=>c.rank===7).originalElected)throw Error('1996侨选性别及当选记录不符');
  const all=out.all,metric=(group,label,complete,total)=>({group,label,complete,total});
- all.metrics.push(metric('core','官方会议文本核对名单组席次',2,7),metric('identity','国民党不分区姓名与会议文本一致',15,18),metric('identity','民进党侨选性别顺序已核',9,9));
+ all.metrics.push(metric('core','官方会议文本核对名单组席次',1,7),metric('identity','民进党侨选性别顺序已核',9,9));
  all.verificationReports.push(assemblyListEvidencePath);
- all.coverageNotes.push('第225次会议核对国民党不分区68名提名及43席（妇女保障4席、实际女性7席），民进党侨选9名提名及6席（第7号女性保障当选）。第227、265、268次会议记录5组递补事件；递补不是补选，不改变原始当选标记。国民党不分区18个姓名中3处异文：蔡铃兰／蔡玲兰、高巍和／高魏和、黄文尧／黄文英；截图未取得，原值保留。仅在全域显示这部分核验，不计入县市、候选人数或新增席次。最终当选公告及其余名单仍待核。');
- return out;
-}
-const assemblyReplacementSupplementPath='sources/history-expansion/national-assembly-1996-list-replacement-supplement.json';
-function earlyAssemblyReplacementSupplementCoverage(snapshot,archive,evidence,supplement,normalize=defaultNorm){
- const out=earlyAssemblyListOfficialCoverage(snapshot,archive,evidence,normalize);
- if(supplement?.schemaVersion!==1||supplement.office!=='national-assembly'||supplement.year!==1996||supplement.ballot!=='national'||supplement.groups?.length!==2||supplement.sources?.length!==2||supplement.events?.length!==4)throw Error('1996递补补充档案范围不符');
- const meetings=new Set(supplement.sources.map(s=>s.meeting));if(!meetings.has(239)||!meetings.has(250))throw Error('1996递补会议来源不符');
- const expected={'中國國民黨':[68,43,4],'民主進步黨':[36,25,6]};
- if(new Set(supplement.groups.map(g=>g.party)).size!==2)throw Error('1996递补名单组重复');
- for(const g of supplement.groups){const x=expected[g.party],p=snapshot.lists.groups.find(l=>l.ballot==='national'&&l.party===g.party);
-  if(!x||!p||g.nominees!==x[0]||g.seats!==x[1]||g.checks?.length!==x[2]||p.candidates.length!==g.nominees||p.seats!==g.seats||new Set(g.checks.map(c=>c.rank)).size!==g.checks.length)throw Error('1996递补名单组不符');
-  for(const c of g.checks){const row=p.candidates.find(r=>r.rank===c.rank);if(!row||row.name!==c.stagedName||row.elected!==c.originalElected)throw Error('1996递补候选人不符');}
- }
- const key=e=>JSON.stringify([[...e.departed].sort(),[...e.successor].sort()]),keys=new Set(evidence.replacementEvents.map(key));let added=0,updated=0;
- for(const e of supplement.events){const g=supplement.groups.find(g=>g.party===e.party);
-  if(!g||!meetings.has(e.meeting)||!Array.isArray(e.departed)||!Array.isArray(e.successor)||!e.departed.length||e.departed.length!==e.successor.length||new Set([...e.departed,...e.successor]).size!==e.departed.length+e.successor.length||e.departed.some(n=>!g.checks.some(c=>c.stagedName===n&&c.originalElected))||e.successor.some(n=>!g.checks.some(c=>c.stagedName===n&&!c.originalElected))||!/^\d{4}-\d{2}-\d{2}$/.test(e.announcementDate)||!['reported-announced','approved-for-announcement'].includes(e.status))throw Error('1996递补事件不符');
-  const k=key(e);if(e.supersedesStatusOnly){const old=evidence.replacementEvents.find(a=>key(a)===k&&a.meeting===e.supersedesStatusOnly.meeting&&a.status===e.supersedesStatusOnly.status);if(!old||e.status!=='reported-announced')throw Error('1996递补重复核验不符');updated++;}else{if(keys.has(k))throw Error('1996递补事件重复');keys.add(k);added++;}
- }
- if(added!==3||updated!==1||keys.size!==8)throw Error('1996递补去重计数不符');
- const all=out.all,m=all.metrics.find(m=>m.label==='官方会议文本核对名单组席次');m.complete=3;
- all.verificationReports.push(assemblyReplacementSupplementPath);
- all.coverageNotes.push('第239、250次会议另核民进党不分区36名提名、25席，以及国民党、民进党10名候选人的递补相关记录。新增3组事件、补证郭哲公告日期1组；与既有5组去重后共8组递补事件。此非补选，不改变原始当选结果或新增席次。两份会议文本已核，截图未取得；陈怀深／陈仪深先前转录异文保留，当前可读文本两处均为陈仪深。');
+ all.coverageNotes.push('第225次会议印刷16–17页回述当届民进党侨选6席，第7号女性保障当选，第6、8、9号未当选；9名候选人的性别顺序已核，截图与完整正式当选公告仍待取得。仅计原始选举结果，其余名单仍待核。');
  return out;
 }
  const taipeiAssembly1991Path='sources/history-expansion/national-assembly-taipei-1991-official.json';
@@ -724,7 +694,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   return {county,status:errors.length?'conflict':all?'partial':'core',dataStatus:errors.length?'conflict':all?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:false,rosterCountVerified:all&&!errors.length,
    contests:all?1:0,candidates:all?12:0,countyRows:profiles.length*12,townRows:n*12,towns:n,
    metrics:[...(all?[metric('coverage','法定名单席次分配范围',1,1),metric('coverage','政党及联盟名单',12,12),metric('core','名单分配席次',300,300),metric('identity','正式公告当选人名录',snapshot.lists.reduce((n,l)=>n+l.members.length,0),300),metric('identity','完整提名名录及提名顺序',0,null)]:[]),metric('geography','县市名单票',profiles.length,all?25:1),metric('geography','乡镇市区名单票',n,all?368:n),metric('statistics','县市投票统计',profiles.length,all?25:1),metric('statistics','乡镇市区投票统计',n,all?368:n)],
-   coverageNotes:[all?'2005年为全域唯一名单席次分配范围，12组名单、300席。公告后递补另存，不改变选举当选人。完整提名名录及提名顺序尚未取得，部分姓名尚待原件逐字复核。':'本县市为名单票的报告范围，不分配县市或乡镇当选席次。','逐级票数与投票统计及名单席次算术核对通过；当届原始测绘边界及部分原始资料仍待核。当前仅开放数据完整度，地图工作台尚未接入。',...errors.slice(0,5)],
+   coverageNotes:[all?'2005年为全域唯一名单席次分配范围，12组名单、300席。完整提名名录及提名顺序尚未取得，部分姓名尚待原件逐字复核。':'本县市为名单票的报告范围，不分配县市或乡镇当选席次。','逐级票数与投票统计及名单席次算术核对通过；当届原始测绘边界及部分原始资料仍待核。',...errors.slice(0,5)],
    verificationReports:['reports/history-expansion-national-assembly-2005-audit.json']};
  }
  return {office:'national-assembly',year:2005,all:entry('全部地区',snapshot.counties,true),counties:snapshot.counties.map(p=>entry(countyKey(normalize(p.county),2005),[p]))};
@@ -1287,7 +1257,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
- const api={township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,earlyAssemblyReplacementSupplementCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -1399,7 +1369,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official'].map(read));return earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm);}
-     if(year===1996){const [regional,minority,lists,o,e,s]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-official-evidence','national-assembly-1996-list-replacement-supplement'].map(read));return earlyAssemblyReplacementSupplementCoverage({year,regional,minority,lists},o,e,s,norm);}
+     if(year===1996){const [regional,minority,lists,o,e]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence'].map(read));return earlyAssemblyListOfficialCoverage({year,regional,minority,lists},o,e,norm);}
      return analyze(await root.HistoryNationalAssembly.load(year),office,norm);
     }
     if(office==='provincial-council'){const [snapshot,proof]=await Promise.all([root.HistoryProvincialCouncil.load(year),fetch(kaohsiungProvincial1994Path,{cache:'no-cache'})]);if(!proof.ok)throw Error('高雄县1994少数民族原表读取失败');return analyze(snapshot,office,typeof simplify==='function'?simplify:defaultNorm,{kaohsiungOriginal:await proof.json()});}

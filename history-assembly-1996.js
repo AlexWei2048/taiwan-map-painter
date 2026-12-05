@@ -3,7 +3,7 @@
 (function(root){
 function createAPI(root){
  const OFFICE='national-assembly',YEAR=1996,DATE='1996-03-23',fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=x=>Number.isSafeInteger(x)&&x>=0,unique=a=>new Set(a).size===a.length,clone=x=>JSON.parse(JSON.stringify(x));
- const names=['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-official-evidence'];
+ const names=['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence'];
  const aliases={'03|021|02|005|0000':'西區','03|021|02|006|0000':'北區','03|010|01|011|0000':'阿里山鄉','03|013|01|010|0000':'三地門鄉'},sourceAliases={'03|021|02|005|0000':'區西區','03|021|02|006|0000':'區北區','03|010|01|011|0000':'里山鄉','03|013|01|010|0000':'地門鄉'},omitted=new Set(['03|013|01|011|0000:2','03|013|01|011|0000:3','03|013|02|031|0000:6']);
  const tainanSource='https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7';
  const townName=t=>aliases[t.code]||t.town,stat=p=>Object.fromEntries(fields.map(f=>[f,p[f]])),validStat=p=>p&&fields.every(f=>safe(p[f]))&&p.valid_votes+p.invalid_votes===p.ballots_cast&&p.ballots_cast<=p.registered_voters,roll=(p,a)=>validStat(p)&&a.length>0&&fields.every(f=>sum(a,x=>x[f])===p[f]);
@@ -37,7 +37,7 @@ function createAPI(root){
   for(const g of l.groups)if(g.expectedCandidates!==g.candidates.length||g.candidates.filter(c=>c.elected).length!==g.seats||g.candidates.some((c,i)=>c.rank!==i+1||!c.name||c.votes!==null||typeof c.elected!=='boolean'||c.electedVerification!=='secondary-roster'))fail('旧制名单个人票或席次不符');
   const patch=y.audit1996?.differences?.[0],c=r.districts.find(d=>d.code==='03|002|01')?.candidates.find(c=>c.number===1),o=y.audit1996?.districts?.find(d=>d.number===1)?.candidates?.find(c=>c.number===1);
   if(y.audit1996?.differences?.length!==1||!patch||patch.status!=='adjudicated'||patch.field!=='gender'||patch.name!=='張慶文'||patch.official!=='男'||patch.existing!=='女'||!c||!o||c.name!==patch.name||c.gender!==patch.existing||o.gender!==patch.official||o.name!==c.name||o.votes!==c.votes||o.party!==c.party||o.elected!==c.elected)fail('宜兰性别裁定与原件不符');
-  if(v.groups?.length!==2||v.replacementEvents?.length!==5)fail('名单局部核验证据范围不符');
+  if(v.scope!=='original-election-results-only'||v.groups?.length!==1||v.sources?.length!==1||v.sources[0].meeting!==225)fail('名单局部核验证据范围不符');
   for(const g of v.groups||[]){const orig=l.groups.find(a=>a.party===g.party&&a.ballot===g.ballot);if(!orig||orig.seats!==g.officialSeats||orig.candidates.length!==g.officialNominees||g.checks.some(c=>{const a=orig.candidates.find(a=>a.rank===c.rank);return !a||a.name!==c.stagedName||a.elected!==c.originalElected||(c.gender&&a.gender!==c.gender)}))fail('名单局部核验对账不符');}
   return e;
  }
