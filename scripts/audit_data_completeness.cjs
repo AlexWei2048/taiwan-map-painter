@@ -59,7 +59,7 @@ for(const office of ['mayor','council','township','president','legislative']){
    baselineAll.push({year,...r.all});results.push(r);continue;
   }
   if(office==='council'&&year===1990){
-   const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm,await json('sources/history-expansion/council-kaohsiung-1990-official.json'));
+   const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm,await json('sources/history-expansion/council-kaohsiung-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-official.json'));
    baselineAll.push({year,...r.all});results.push(r);continue;
   }
   if(office==='township'&&year===1990){
