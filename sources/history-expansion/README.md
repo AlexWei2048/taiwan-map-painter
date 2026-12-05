@@ -260,3 +260,7 @@ PR #48 选举结果范围调整版全部回归与发布验收通过；整合主�
 ### 基隆 1990 市议员：市志当选名单
 
 [国家图书馆《重修基隆市志》大事记](https://tm.ncl.edu.tw/article?u=017_085_0000835831) 的1990年1月20日条目，补七个地区分组与平地少数民族一组的28名当选人；全市当选人数和59.07%投票率都与市府年报对上。中正区“謝建政郭民通”连写，参考[议会历届副议长](https://www.kmc.gov.tw/index.php/about-us/psads)及[后来选委会中正区候选人公告资料](https://web.cec.gov.tw/api/file/95793944-58f1-4d17-b65d-c589b2bb5dea.pdf#page=5)区分二人；安乐区原写“社卻”，按[第十二届任内内政部会议记录](https://www.nlma.gov.tw/filesys/file/chinese/committee/cpc/record/370record.pdf#page=28)采用“杜卻”，保留异文。不推定选区编号、正式划界、推荐党籍、当选者个别性别或票数。名单不计入候选人完整票表，不重复入库年报统计。复现：以 `month=1&day=20` 查询国图 `/ajax/today-in-history`，将 JSON 正文交给 `scripts/import_keelung_1990_council_chronicle.py`。
+
+### 台东 1990 县议员、乡镇市长：县史当选名单
+
+[国家图书馆收录《台东县史‧大事篇（下册）》](https://tm.ncl.edu.tw/article?u=017_037_0000408362) 的1990年1月20日条目：14个选区分组30名议员、16地乡镇市长的开票记载。兰屿原写“謝失明”，[1992年同届官方记录](https://www.president.gov.tw/NEWS/22784)称在任乡长“謝朱明”；暂保留两者，正式选举姓名只记15/16。绿岛原写“綠島鎮”，据[官方沿革](https://nchdb.boch.gov.tw/city/TAITUNG/assets/overview/historicalBuilding/20031231000006/)对应綠島鄉；海端黄字务与[乡公所第11届名单](https://www.haiduau.gov.tw/home/attachments/article/1502/%E7%B0%A1%E4%BB%8B.pdf#page=1)相符。保留原括注“國”或空，不作正式推荐或无党籍推断；不补票数、正选名额和地图。复现：以 `month=1&day=20` 查询国图 `/ajax/today-in-history`，把响应 JSON 交给 `scripts/import_taitung_1990_local_chronicle.py`。

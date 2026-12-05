@@ -59,11 +59,11 @@ for(const office of ['mayor','council','township','president','legislative']){
    baselineAll.push({year,...r.all});results.push(r);continue;
   }
   if(office==='council'&&year===1990){
-   const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm,await json('sources/history-expansion/council-kaohsiung-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-official.json'),await json('sources/history-expansion/penghu-1990-review.json'),await json('sources/history-expansion/keelung-1989-1990-profiles-review.json'),await json('sources/history-expansion/tainan-1989-and-1990-yearbook-review.json'),await json('sources/history-expansion/keelung-1990-council-winners-review.json'));
+   const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm,await json('sources/history-expansion/council-kaohsiung-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-official.json'),await json('sources/history-expansion/penghu-1990-review.json'),await json('sources/history-expansion/keelung-1989-1990-profiles-review.json'),await json('sources/history-expansion/tainan-1989-and-1990-yearbook-review.json'),await json('sources/history-expansion/keelung-1990-council-winners-review.json'),await json('sources/history-expansion/taitung-1990-local-winners-review.json'));
    baselineAll.push({year,...r.all});results.push(r);continue;
   }
   if(office==='township'&&year===1990){
-   const r=C.township1990Coverage(await json('sources/history-expansion/township-taipei-1990-official.json'),await json('sources/history-expansion/township-yilan-1990-official.json'),norm,await json('sources/history-expansion/penghu-1990-review.json'));
+   const r=C.township1990Coverage(await json('sources/history-expansion/township-taipei-1990-official.json'),await json('sources/history-expansion/township-yilan-1990-official.json'),norm,await json('sources/history-expansion/penghu-1990-review.json'),await json('sources/history-expansion/taitung-1990-local-winners-review.json'));
    baselineAll.push({year,...r.all});results.push(r);continue;
   }
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
