@@ -14,6 +14,21 @@ function stagedRecords(raw,office,year){
   return c.candidates.filter(p=>text(p.name)).map(p=>({office,year,routeYear:year,ballot:c.electorate,county:c.county||'',district:c.district||c.county||'',name:p.name,party:p.party_as_listed||'',number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:ok?p.votes/total*100:null,elected:null,incumbent:null,gender:null,archiveOnly:true,listedParty:true,sourceStatus:'二手表列记录，未作正式裁定'+(ok?'':'；票数合计待核'),reportedElected:yesno(p.elected_as_listed??p.elected)}));
  });
 }
+// County election commission PDF text is a corroboration, not a reviewed page image.
+// Only the Yilan regional candidates represent the full legal district; the other
+// ballots in that county are local breakdowns and cannot certify national winners.
+function annotateLegislative1989(rows,proof){
+ if(proof?.office!=='legislative'||proof.year!==1989||proof.date!=='1989-12-02'||proof.county!=='宜蘭縣'||proof.source?.verification!=='official-text-extracted; screenshot-unavailable')throw Error('1989宜兰民代文字档案识别错误');
+ const local=rows.filter(r=>r.office==='legislative'&&r.ballot==='regional'&&r.county===proof.county&&r.district===proof.regional?.district),cs=proof.regional?.candidates;
+ if(local.length!==4||cs?.length!==4||new Set(cs.map(c=>c.number)).size!==4)throw Error('1989宜兰民代名录不符');
+ const matches=new Map();
+ for(const c of cs){
+  const r=local.find(x=>x.number===c.number&&x.name===c.name&&x.votes===c.votes&&x.reportedElected===c.elected);
+  if(!r||c.recommendation_blank!==(c.recommended_party===null))throw Error('1989宜兰民代文字核对不符：'+c.name);
+  matches.set(r,c);
+ }
+ return rows.map(r=>{const c=matches.get(r);return c?{...r,sourceStatus:'宜兰县选委会PDF文字与表列姓名、票数及当选一致；原页图像待核，未提升正式状态',officialTextCorroborated:true,recommendationText:c.recommended_party,genderText:c.gender}:r});
+}
 function assemblyLists(s){
  if(s.year===2005){
   return (s.lists||[]).flatMap(g=>(g.members||[]).filter(p=>text(p.name)).map(p=>({office:'national-assembly',year:2005,routeYear:2005,ballot:'party',listCandidate:true,county:'',district:'名单当选公告',name:p.name,party:g.name,number:p.nominationRank??null,votes:null,share:null,elected:true,incumbent:null,gender:p.genderMarker||null,archiveOnly:true,sourceStatus:'正式当选公告；最终提名顺序及原件仍需逐项核验'})));
@@ -80,7 +95,7 @@ async function snapshot(office,year){
 async function records(office,year){
  if(office==='national-assembly'&&year===1991)return load1991();
  if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
- const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');return stagedRecords(await res.json(),office,year)}
+ const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const rows=stagedRecords(await res.json(),office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');return annotateLegislative1989(rows,await p.json())}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
  if(office==='governor')rows=rows.map(r=>({...r,county:'',district:'台湾省',sourceStatus:'全省法定选区'}));
@@ -89,6 +104,6 @@ async function records(office,year){
  if(office==='legislative')rows.push(...core.listCandidateRecords(root.HistoryLegislativeParty.build(year,s)));
  return rows;
 }
-const api={years,stagedRecords,assemblyLists,assemble1991,load1991,records,offices:catalog.offices};
+const api={years,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
