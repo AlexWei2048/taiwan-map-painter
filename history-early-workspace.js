@@ -10,6 +10,29 @@ function overview(rows){const cs=contests(rows),stats={};for(const f of fields){
  const elected=rows.filter(r=>r.elected===true),listed=rows.filter(r=>r.elected===true||r.elected==null&&r.reportedElected===true),parties=new Map();for(const r of listed){const p=r.party||'政党待核',q=parties.get(p)||{party:p,listed:0,confirmed:0};q.listed++;if(r.elected===true)q.confirmed++;parties.set(p,q)}
  const pair=(a,b)=>cs.length>0&&cs.every(c=>safe(c.statistics[a])&&safe(c.statistics[b]))&&stats[b].value>0?100*stats[a].value/stats[b].value:null;
  return {contests:cs.length,candidates:rows.length,confirmed:elected.length,listed:listed.length,statistics:stats,turnout:pair('ballots_cast','registered_voters'),validRate:pair('valid_votes','ballots_cast'),parties:[...parties.values()].sort((a,b)=>b.listed-a.listed||a.party.localeCompare(b.party,'zh-CN'))};}
+// Only closed candidate tallies support quantitative coloring. A known
+// independent valid-vote total takes precedence over rounded row shares.
+function earlyVoteLead(rows,{aggregateParty=false}={}){
+ if(!rows.length||rows.some(r=>!safe(r.votes)||!r.party||/^(政党待核|政党资料缺失|待核|未知|—)$/.test(r.party)||r.selectionOnly))return null;
+ const groups=contests(rows);
+ if(!aggregateParty&&groups.length!==1||new Set(groups.map(g=>g.ballot)).size!==1)return null;
+ for(const g of groups){
+  const total=sum(g.rows,r=>r.votes),valid=g.statistics.valid_votes;
+  if(!total)return null;
+  if(valid!==null){if(total!==valid)return null;}
+  else if(!g.rows.every(r=>finite(r.share)&&r.share>=0&&r.share<=100&&Math.abs(r.share-100*r.votes/total)<=.011)||Math.abs(sum(g.rows,r=>r.share)-100)>.011*g.rows.length)return null;
+ }
+ const counts=new Map();
+ const ranked=aggregateParty?(rows.forEach(r=>counts.set(r.party,(counts.get(r.party)||0)+r.votes)),[...counts].map(([party,votes])=>({party,name:party,votes}))):rows;
+ const max=Math.max(...ranked.map(r=>r.votes)),leaders=ranked.filter(r=>r.votes===max),total=sum(rows,r=>r.votes);
+ return {leaders:[...new Set(leaders.map(r=>r.party))],names:leaders.map(r=>r.name),votes:max,share:100*max/total};
+}
+function earlyVoteRange(metric,values){return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>finite(v)&&v>=0)):100};}
+function earlyVoteTone(color,value,range){
+ if(!/^#[0-9a-f]{6}$/i.test(color)||!finite(value))return color;
+ const amount=Math.max(0,Math.min(1,value/(range.max||1))),rgb=color.slice(1).match(/../g).map(k=>parseInt(k,16));
+ return '#'+rgb.map(k=>Math.round(245-(245-k)*(.15+.85*amount)).toString(16).padStart(2,'0')).join('');
+}
 function seatPresentation(rows,{office,ballot='all',county='',metric='party'}={}){
  const o=overview(rows),leaders=o.parties.filter(p=>p.listed===o.parties[0]?.listed&&p.party!=='政党待核').map(p=>p.party);
  const multi=['legislative','council','national-assembly','provincial-council'].includes(office);
@@ -35,12 +58,12 @@ function countyClick1989(currentCounty,targetCounty,{town=false}={}){
  if(town||!targetCounty)return 'none';
  return currentCounty===targetCounty?'detail':'drilldown';
 }
-const api={contests,overview,seatPresentation,selected1989,countyClick1989};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+const api={contests,overview,seatPresentation,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 const doc=root.document,$=id=>doc.getElementById(id),n=v=>typeof simplify==='function'?simplify(String(v??'')):String(v??''),fmt=v=>safe(v)?v.toLocaleString('zh-CN'):'—',pct=v=>finite(v)?v.toFixed(2)+'%':'—';
 const el=(tag,t,cls)=>{const a=doc.createElement(tag);if(t!==undefined)a.textContent=t;if(cls)a.className=cls;return a},svg=(tag,attrs,t)=>{const a=doc.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs||{}))a.setAttribute(k,String(v));if(t!==undefined)a.textContent=t;return a};
 const partyColorOf=p=>p&&p!=='政党待核'?(typeof partyMatch==='function'?partyMatch(p)?.color:null)||((p==='无党籍'||p==='无')?'#333333':'#87988e'):'#d9dfdc';
 const ballots={regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',occupation:'职业团体',overseas:'侨选',unknown:'选区类型待核',party:'名单'};
-let ctx=null,seq=0,graph=null,fit=null,geo=null,legend=[],saved=new Map(),page=0,drag=null;
+let ctx=null,seq=0,graph=null,fit=null,geo=null,legend=[],voteLegend=null,saved=new Map(),page=0,drag=null;
 const is1989=()=>ctx?.office==='legislative'&&ctx.year===1989;
 const nongeo1989=()=>is1989()&&['occupation','overseas'].includes(ctx.ballot);
 const minority1989=()=>is1989()&&['plains','mountain'].includes(ctx.ballot);
@@ -50,6 +73,8 @@ const notify=()=>root.dispatchEvent(new Event('site-route-change'));
 function hidden(id,value){const a=$(id);if(!a)return;if(!saved.has(a))saved.set(a,a.hidden);a.hidden=value}
 function options(id,values,value){const a=$(id);if(!a)return;a.replaceChildren(...values.map(([v,t])=>new Option(t,v)));a.value=String(value??'');}
 function title(){return ctx.year+'年'+root.HistoryElectionCatalog.offices[ctx.office]+'选举结果'}
+const metricTitle=()=>ctx.metric==='share'?'得票率':ctx.metric==='votes'?'得票数':'当选结果';
+const voteTitle=()=>is1989()?'得票领先政党':'最高票候选人';
 function matchingCounty(r,c){return !c||r.county===c||String(r.county||'').split(/[、，,]/).includes(c)}
 function filtered(){if(minority1989()&&ctx.county)return ctx.level==='town'?[]:(ctx.minorityLocal||[]).filter(r=>r.ballot===ctx.ballot&&r.county===ctx.county);return ctx.rows.filter(r=>matchingCounty(r,ctx.county)&&(ctx.ballot==='all'||r.ballot===ctx.ballot))}
 function sorted(rows){return [...rows].sort((a,b)=>a.county.localeCompare(b.county,'zh-CN')||a.district.localeCompare(b.district,'zh-CN',{numeric:true})||(b.votes??-1)-(a.votes??-1)||(a.number??Infinity)-(b.number??Infinity))}
@@ -62,9 +87,52 @@ function card(label,value,detail,group='participation'){const a=el('article',und
 function overviewHeading(){return ctx.year+'年 · '+(ctx.county||'所有县市')+' · '+root.HistoryElectionCatalog.offices[ctx.office]+(ctx.ballot==='all'?'':' · '+(ballots[ctx.ballot]||ctx.ballot))}
 function partyLogo(p){return p!=='政党待核'&&typeof logoFor==='function'?logoFor({name:p}):''}
 function badge(g,p,x,y,size){const logo=partyLogo(p);if(logo&&typeof appendCircularPartyLogo==='function')appendCircularPartyLogo(g,logo,x-size/2,y-size/2,size);else g.append(svg('circle',{cx:x,cy:y,r:size*.45,fill:partyColorOf(p),stroke:'#fff','stroke-width':size*.06}));}
+// A geographic metric is available only when at least one visible feature
+// has a closed tally. Mixed/non-geographic vote types remain seat displays.
+function voteMapModel(){
+ if(!geo||nongeo1989()||is1989()&&ctx.ballot==='all'||minority1989()&&ctx.level==='town')return null;
+ const town=ctx.level==='town',rs=filtered(),mapRows=minority1989()?(ctx.minorityLocal||[]).filter(r=>r.ballot===ctx.ballot):
+  is1989()?rs.filter(r=>r.ballot==='regional'):rs.filter(r=>ctx.office==='council'||ctx.office==='township'||r.ballot==='regional');
+ if(!is1989()&&new Set(rs.map(r=>r.ballot)).size>1)return null;
+ const fs=(town?geo.towns:geo.counties).filter(f=>(!ctx.county||n(f.county||f.name)===ctx.county)&&f.d&&f.box?.length===4);
+ const values=new Map(),parties=new Set();
+ for(const f of fs){
+  const county=n(f.county||f.name),name=n(f.name);
+  const fr=mapRows.filter(r=>matchingCounty(r,county)&&(!town||root.HistoryEarlySeatMap.townKey(r.county,r.district,n)===root.HistoryEarlySeatMap.townKey(county,name,n)));
+  const v=earlyVoteLead(fr,{aggregateParty:is1989()});if(!v)continue;
+  values.set(f,v);for(const p of v.leaders)parties.add(p);
+ }
+ if(!values.size)return null;
+ const range=earlyVoteRange(ctx.metric,[...values.values()].map(v=>v.votes));
+ return{values,parties:[...parties].sort((a,b)=>a.localeCompare(b,'zh-CN')),range};
+}
+function voteTone(p,value,range){
+ const color=partyColorOf(p);return typeof tone==='function'?tone(color,value,range):earlyVoteTone(color,value,range);
+}
+function voteFill(defs,v,range,width){
+ if(!v)return '#d9dfdc';
+ const value=ctx.metric==='votes'?v.votes:v.share,colors=v.leaders.map(p=>({id:p,color:voteTone(p,value,range)}));
+ return colors.length>1&&typeof localTiePatternFill==='function'?localTiePatternFill(defs,colors,width):colors[0].color;
+}
+function voteTick(v){return ctx.metric==='share'?Math.round(v)+'%':Math.round(v).toLocaleString('zh-CN')+'票'}
+function setVoteLegend(model){
+ voteLegend=model;
+ const ticks=[0,model.range.max/2,model.range.max];
+ legend=model.parties.flatMap(p=>ticks.map(v=>({label:p+' · '+voteTick(v),color:voteTone(p,v,model.range)})));
+ legend.push({label:'灰色：缺少完整可比较票表',color:'#d9dfdc'});
+ const box=$('earlyHistoryLegend');box.replaceChildren(...model.parties.map(p=>{const a=el('span'),sw=el('i');sw.style.background='linear-gradient(90deg,'+voteTone(p,0,model.range)+','+voteTone(p,model.range.max,model.range)+')';a.append(sw,doc.createTextNode(p+' · '+voteTick(0)+'—'+voteTick(model.range.max)));return a}),el('small',voteTitle()+'的'+metricTitle()+'；仅显示票数闭合的已收录地区，灰色不等于零票。共同选区不分摊票数。'));
+}
+function drawVoteLegend(node,model){
+ const w=340,h=82+model.parties.length*51;
+ node.dataset.historyBox=[0,0,w,h].join(',');
+ node.append(svg('rect',{x:0,y:0,width:w,height:h,rx:12,fill:'#fff',stroke:'#dce5df'}),svg('text',{x:16,y:24,'font-size':15,'font-weight':700,fill:'#294a3a'},voteTitle()+' · '+metricTitle()));
+ model.parties.forEach((p,i)=>{const y=42+i*51,id='early-vote-gradient-'+i,defs=svg('defs'),g=svg('linearGradient',{id,x1:'0%',x2:'100%',y1:'0%',y2:'0%'});for(const f of [0,.25,.5,.75,1])g.append(svg('stop',{offset:f*100+'%','stop-color':voteTone(p,model.range.max*f,model.range)}));defs.append(g);node.append(defs,svg('text',{x:16,y:y+10,'font-size':12,fill:'#426052'},p),svg('rect',{x:16,y:y+15,width:308,height:10,rx:2,fill:'url(#'+id+')'}));[0,.5,1].forEach(f=>node.append(svg('text',{x:16+308*f,y:y+39,'font-size':10,'text-anchor':f===0?'start':f===1?'end':'middle',fill:'#526c60'},voteTick(model.range.max*f))))});
+ node.append(svg('rect',{x:16,y:h-28,width:12,height:12,fill:'#d9dfdc'}),svg('text',{x:34,y:h-18,'font-size':11,fill:'#526c60'},'灰色：缺少完整可比较票表'));
+}
 function drawLegend(){
  if(!ctx?.loaded)return;const node=$('legend');if(!node)return;node.replaceChildren();delete node.dataset.historyBox;delete node.dataset.partyCollapseCount;
  if(typeof state!=='undefined'&&!state.legend.show){root.IslandMapLayout?.refresh();return}
+ if(ctx.metric!=='party'&&voteLegend){drawVoteLegend(node,voteLegend);root.IslandMapLayout?.refresh();return}
  if(minority1989()&&ctx.county){const rows=filtered(),v=partyVoteLead(rows),w=340,h=126;node.dataset.historyBox=[0,0,w,h].join(',');node.append(svg('rect',{x:0,y:0,width:w,height:h,rx:12,fill:'#fff',stroke:'#dce5df'}),svg('text',{x:16,y:25,'font-size':16,'font-weight':700,fill:'#294a3a'},ctx.county+' · '+ballots[ctx.ballot]),svg('text',{x:16,y:47,'font-size':12,fill:'#526c60'},ctx.level==='town'?'乡镇市区票表尚未收录':'地方得票结果（原页待核）'));
  if(v){v.leaders.forEach((p,i)=>{badge(node,p,28+i*140,75,21);panelText(node,44+i*140,80,p,13,500)});panelText(node,16,106,'领先政党：'+fmt(v.votes)+'票 · '+pct(v.share),13,600)}
  else panelText(node,16,83,'暂无可用地方票数，不作填色。',13,400);
@@ -86,7 +154,7 @@ function drawLegend(){
  root.IslandMapLayout?.refresh();
 }
 function drawOverview(){const rows=filtered(),o=overview(rows),cs=$('historyOverviewCards'),ch=$('historyOverviewCharts');
- if(minority1989()&&ctx.county){const total=rows.length?sum(rows,r=>r.votes):null;cs.replaceChildren(card('已列候选人票数',fmt(total),rows.length?'原表文字记录，原页待核':'地方票表未收录'),card('候选人数',rows.length?String(rows.length):'—','当选席次属于整个少数民族选区','people'));ch.replaceChildren(rows.length?candidateTable(sorted(rows)):el('p','当前层级地方得票资料尚未收录。','data-help'));$('historyCoverage').textContent='县市、乡镇不是独立的少数民族民代当选选区。';$('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='地方得票资料';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{peopleNote:'地方票数不决定当选席次'});drawLegend();return}
+ if(minority1989()&&ctx.county){const total=rows.length?sum(rows,r=>r.votes):null;cs.replaceChildren(card('已列候选人票数',fmt(total),rows.length?'原表文字记录，原页待核':'地方票表未收录'));ch.replaceChildren(rows.length?candidateTable(sorted(rows)):el('p','当前层级地方得票资料尚未收录。','data-help'));$('historyCoverage').textContent='县市、乡镇不是独立的少数民族民代当选选区。';$('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='地方得票资料';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{peopleNote:'地方票数不决定当选席次'});drawLegend();return}
  if(is1989()&&ctx.ballot==='overseas'){cs.replaceChildren(card('表列获选席次',String(o.listed),'遴选产生，非投票选举','people'),card('侨选地区',String(o.contests),'含侨选不分区','people'));ch.replaceChildren(table(['政党','表列获选席次'],o.parties.map(p=>[p.party,p.listed])),el('p','侨选不适用选举人数、得票数、得票率和投票率；正式遴定公告待核。','data-help'));$('historyCoverage').textContent='侨选名单据二手资料整理，原件待核。';$('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='侨选遴选结果';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{peopleNote:'遴选产生'});drawLegend();return}const names=['选举人数','投票人数','有效票','无效票'];cs.replaceChildren(...fields.map((f,i)=>{const s=o.statistics[f];return card(names[i],fmt(s.value),s.known===s.total&&s.total?'已收录选区合计':s.known?s.known+'/'+s.total+'个已收录选区有数值（部分合计）':'待核实')}),card('投票率',pct(o.turnout)),card('有效率',pct(o.validRate)),card('候选人数',String(o.candidates),'已收录候选人','people'),card('当选人数',String(o.listed),'表列当选；已独立核实 '+o.confirmed+'席','people'));
  ch.replaceChildren(table(['政党','表列当选席次','已核当选席次'],o.parties.map(p=>[p.party,p.listed,p.confirmed])));
  if(ctx.ballot==='all'&&new Set(rows.map(r=>r.ballot)).size>1){cs.replaceChildren(card('候选人数',String(rows.filter(r=>!r.selectionOnly).length),is1989()?'已收录直选候选人':'已收录候选人','people'),card('当选人数',String(o.listed),is1989()?'表列直选及侨选席次':'表列当选；已独立核实 '+o.confirmed+'席','people'));ch.prepend(el('p','各票种分开统计，不将不同票种的选民、实投及有效票相加。','data-help'),table(['票种','选举人数（部分合计）','实投（部分合计）','有效票（部分合计）','无效票（部分合计）','投票率'],[...new Set(rows.map(r=>r.ballot))].map(b=>{const q=overview(rows.filter(r=>r.ballot===b));if(is1989()&&b==='overseas')return ['侨选（遴选）','不适用','不适用','不适用','不适用','不适用'];return [ballots[b]||b,...fields.map(f=>{const s=q.statistics[f];return fmt(s.value)+(s.known&&s.known<s.total?'（'+s.known+'/'+s.total+'区）':'')}),pct(q.turnout)]})))}
@@ -116,12 +184,7 @@ function finish1989Panel(rs){
  const box=$('earlyHistoryLegend');box.replaceChildren(...legend.map(p=>{const a=el('span'),sw=el('i');sw.style.background=p.color;a.append(sw,doc.createTextNode(p.label));return a}),el('small',ctx.ballot==='overseas'?'侨选由遴定产生，颜色仅表示政党席次。':'表列席次；缺少地理明细时不推算地区得票。'));
  $('returnTaiwanMap').hidden=true;$('returnParentMap').hidden=false;
 }
-function partyVoteLead(rows){
- if(!rows.length||rows.some(r=>!safe(r.votes)))return null;
- const counts=new Map();for(const r of rows){if(!r.party)return null;counts.set(r.party,(counts.get(r.party)||0)+r.votes)}
- const ranked=[...counts].sort((a,b)=>b[1]-a[1]),total=sum(ranked,p=>p[1]);if(!total)return null;
- return {leaders:ranked.filter(p=>p[1]===ranked[0][1]).map(p=>p[0]),votes:ranked[0][1],share:100*ranked[0][1]/total};
-}
+function partyVoteLead(rows){return earlyVoteLead(rows,{aggregateParty:true});}
 // 1992 overview layout: a regional map at left, two smaller minority maps
 // stacked at right. Non-geographic ballots live outside this map canvas.
 function open1989Category(ballot,county='',{clearCounty=false}={}){
@@ -194,13 +257,14 @@ function drawLeg1989Geography(){
   if(action==='detail'){$('historySearch').value='';page=0;setView('candidates');return}
   ctx.level='county';selectCounty(county);
  };
- const voteMax=Math.max(1,...fs.map(f=>{if(town)return 0;const county=n(f.county||f.name);return partyVoteLead(mapRows.filter(r=>matchingCounty(r,county)))?.votes||0}));
+ const voteModel=ctx.metric!=='party'?voteMapModel():null;
  for(const f of fs){
-  const county=n(f.county||f.name),name=n(f.name),fr=town?[]:mapRows.filter(r=>matchingCounty(r,county)),d=groupData(fr),v=partyVoteLead(fr);
+  const county=n(f.county||f.name),name=n(f.name),fr=town?[]:mapRows.filter(r=>matchingCounty(r,county)),d=groupData(fr),v=voteModel? voteModel.values.get(f):partyVoteLead(fr);
   let fill='#e3e8e3',leaders=minority||ctx.metric!=='party'?(v?.leaders||[]):d.leaders;
   if(regionalSeat&&local&&fr.length)fill='#f0f3ed';
   else if(regionalSeat&&!local&&allOverview&&fr.length)fill='#f0f3ed';
-  else if(leaders.length){fill=leaders.length>1&&typeof localTiePatternFill==='function'?localTiePatternFill(defs,leaders.map(p=>({id:p,color:partyColorOf(p)})),4/scale):partyColorOf(leaders[0]);if(ctx.metric!=='party'&&v&&leaders.length===1){const amount=ctx.metric==='votes'?v.votes/voteMax:v.share/100;const p=partyColorOf(leaders[0]);if(/^#[0-9a-f]{6}$/i.test(p)){const rgb=p.slice(1).match(/../g).map(k=>parseInt(k,16));fill='#'+rgb.map(k=>Math.round(245-(245-k)*(.15+.85*amount)).toString(16).padStart(2,'0')).join('')}}}
+  else if(ctx.metric!=='party'&&voteModel)fill=voteFill(defs,v,voteModel.range,4/scale);
+  else if(leaders.length)fill=leaders.length>1&&typeof localTiePatternFill==='function'?localTiePatternFill(defs,leaders.map(p=>({id:p,color:partyColorOf(p)})),4/scale):partyColorOf(leaders[0]);
   const detail=fr.length?(minority||ctx.metric!=='party'?(v?v.leaders.join('、')+' · '+fmt(v.votes)+'票 · '+pct(v.share):'地方票数待核'):d.o.parties.map(p=>p.party+' '+p.listed+'席').join('、')):'暂无该地区资料';
   const p=svg('path',{d:f.d,fill,stroke:'#a0b1a6','stroke-width':local?.9:.65,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd',role:'button',tabindex:0,'data-1989-ballot':ctx.ballot,'data-1989-county':county,'aria-label':name+' · '+detail});p.append(svg('title',{},name+' · '+detail));p.style.cursor=town?'default':'pointer';p.onclick=e=>{e?.stopPropagation();pick(county)};p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();pick(county)}};shapeLayer.append(p);
   const center=f.center||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2];labelItems.push({name,cx:center[0]*scale+tx,cy:center[1]*scale+ty,box:f.box.map((v,i)=>v*scale+(i%2?ty:tx))});
@@ -234,10 +298,11 @@ function drawLeg1989Geography(){
  if(minority&&local&&!town&&!rs.length)panelText(cards,30,H-24,'该县市地方票表尚未收录；不使用全区得票填色。',14,400,'#526c60');
  if(minority&&town)panelText(cards,30,local?H-24:H-111,'乡镇市区明细尚未收录；县市票数不分摊到乡镇。',14,400,'#526c60');
  graph.append(svg('path',{d:'M 850 45 l -9 20 9 -5 9 5 Z',fill:'#344c44'}),svg('text',{x:850,y:38,'font-size':12,'text-anchor':'middle',fill:'#344c44'},'N'));
- fit=[0,0,W,H];graph.setAttribute('viewBox',fit.join(' '));legend=overview(rs).parties.map(p=>({label:p.party+'（'+p.listed+'席）',color:partyColorOf(p.party)}));const box=$('earlyHistoryLegend');box.replaceChildren(el('small',minority?'地方地图仅依据实际收录的得票填色；当选席次属于整个少数民族选区。':local?'党徽表示表列当选席次；选区边界未经核实时不绘制。':allOverview?'区域为县市定位图，点击县市查看党徽；其他类别可单独查看。':'县市按席次最多政党填色；并列用斜纹。金门、马祖共同选区只计一席。'));$('returnTaiwanMap').hidden=!local;$('returnParentMap').hidden=!!local||ctx.ballot==='all';
+ fit=[0,0,W,H];graph.setAttribute('viewBox',fit.join(' '));legend=overview(rs).parties.map(p=>({label:p.party+'（'+p.listed+'席）',color:partyColorOf(p.party)}));const box=$('earlyHistoryLegend');box.replaceChildren(el('small',minority?'地方地图仅依据实际收录的得票填色；当选席次属于整个少数民族选区。':local?'党徽表示表列当选席次；选区边界未经核实时不绘制。':allOverview?'区域为县市定位图，点击县市查看党徽；其他类别可单独查看。':'县市按席次最多政党填色；并列用斜纹。金门、马祖共同选区只计一席。'));$('returnTaiwanMap').hidden=!local;$('returnParentMap').hidden=!!local||ctx.ballot==='all';if(voteModel)setVoteLegend(voteModel);
 }
 function drawMap(){
  if(!graph||!geo||!ctx?.loaded)return;
+ voteLegend=null;
  if(nongeo1989()){
   const rs=filtered(),groups=contests(rs).map(c=>({label:c.district,rows:c.rows,ballot:c.ballot})),heading=ballots[ctx.ballot]+'民代 · '+overview(rs).listed+'席';
   graph.replaceChildren();
@@ -251,15 +316,15 @@ function drawMap(){
  const rs=filtered(),mapRows=rs.filter(r=>ctx.office==='council'||ctx.office==='township'||r.ballot==='regional'),townKey=root.HistoryEarlySeatMap.townKey,drawnJoint=new Set(),seatLayer=svg('g',{'data-early-seat-layer':'','pointer-events':'none'}),seatBoxes=[];
  const x=Math.min(...fs.map(f=>f.box[0])),y=Math.min(...fs.map(f=>f.box[1])),x2=Math.max(...fs.map(f=>f.box[2])),y2=Math.max(...fs.map(f=>f.box[3])),pad=Math.max(x2-x,y2-y)*.08;
  fit=[x-pad,y-pad,x2-x+2*pad,y2-y+2*pad];graph.setAttribute('viewBox',fit.join(' '));const defs=svg('defs');graph.append(defs);legend=[];const used=new Set(),labels=svg('g',{'pointer-events':'none'}),placed=[];
+ const voteModel=ctx.metric!=='party'?voteMapModel():null;
  const font=Math.max(fit[2],fit[3])*(town&&ctx.county?0.020:0.016);const showNames=typeof state==='undefined'||state.labels!==false;
  for(const f of fs){const county=n(f.county||f.name),name=n(f.name),fr=mapRows.filter(r=>matchingCounty(r,county)&&(!town||townKey(r.county,r.district,n)===townKey(county,name,n))),d=groupData(fr);
   const presentation=seatPresentation(fr,ctx);if(is1989())presentation.badges=false;let fill='#d9dfdc',ps=d.leaders.filter(p=>p!=='政党待核'),detail=fr.length?d.o.listed+'席（已核 '+d.o.confirmed+'） · '+d.o.parties.map(p=>p.party+' '+p.listed+'席').join('、'):'暂无可匹配的结果';
-  if(fr.length&&ctx.metric!=='party'){
-   const cs=contests(fr);if(cs.length===1&&fr.every(r=>safe(r.votes))&&fr.every(r=>finite(r.share))){const top=[...fr].sort((a,b)=>b.votes-a.votes),lead=top.filter(r=>r.votes===top[0].votes);ps=[...new Set(lead.map(r=>r.party).filter(Boolean))];detail=lead.map(r=>r.name+' '+fmt(r.votes)+'票 '+pct(r.share)).join('、');}
-   else {ps=[];detail='当前地区缺少可直接比较的完整单一选区得票；请查看结果表';}
-  }
+  const v=voteModel?.values.get(f);
+  if(ctx.metric!=='party'){ps=v?.leaders||[];detail=v?v.names.join('、')+' · '+fmt(v.votes)+'票 · '+pct(v.share):'当前地区缺少完整可比较票表';}
   for(const p of ps)used.add(p);
   if(is1989()&&ctx.county&&ctx.metric==='party'&&fr.length)fill='#f0f3ed';else if(presentation.badges&&presentation.seats)fill='#f0f3ed';
+  else if(voteModel)fill=voteFill(defs,v,voteModel.range,Math.max(2,font*.28));
   else if(ps.length===1)fill=partyColorOf(ps[0]);
   else if(ps.length>1)fill=typeof localTiePatternFill==='function'?localTiePatternFill(defs,ps.map(p=>({id:p,color:partyColorOf(p)})),Math.max(2,font*.28)):partyColorOf(ps[0]);
   const a=svg('path',{d:f.d,fill,stroke:'#546f62','stroke-width':'.8','vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd','aria-label':name+' · '+detail,tabindex:0,role:'button'});a.append(svg('title',{},name+' · '+detail));a.style.cursor='pointer';const choose=()=>{if(town){if(fr.length)root.History2022View.openByElectionResult({title:title()+' · '+name,message:detail,rows:fr.map(r=>({number:r.number,name:r.name,gender:r.gender,incumbent:r.incumbent,party:r.party||'待核',votes:r.votes,share:r.share,officialWinner:r.elected===true}))});}else selectCounty(ctx.county===county?'':county)};a.onclick=choose;a.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose()}};graph.append(a);
@@ -271,7 +336,7 @@ function drawMap(){
   const groups=ctx.county?contests(mapRows).map(c=>({label:c.district,rows:c.rows,ballot:c.ballot})):['plains','mountain','occupation','overseas'].map(b=>({label:ballots[b],rows:rs.filter(r=>r.ballot===b),ballot:b}));
   if(groups.length){const panel=seatCards1989(groups,ctx.county?'选区席次':'其他类别',ctx.county?'按当届选区分列，不推测区界':'直选与侨选分开查看',{summary:!ctx.county});
    const scale=fit[3]/Math.max(520,panel.height),px=fit[0]+fit[2]+font,py=fit[1];panel.g.setAttribute('transform','translate('+px+' '+py+') scale('+scale+')');graph.append(panel.g);fit=[fit[0],fit[1],fit[2]+font+panel.w*scale+font,Math.max(fit[3],panel.height*scale)];graph.setAttribute('viewBox',fit.join(' '));}
- }else if(!is1989()&&['legislative','national-assembly','provincial-council'].includes(ctx.office)&&!ctx.county){
+ }else if(ctx.metric==='party'&&!is1989()&&['legislative','national-assembly','provincial-council'].includes(ctx.office)&&!ctx.county){
   const by=new Map();for(const r of rs.filter(r=>r.ballot!=='regional')){if(!by.has(r.ballot))by.set(r.ballot,[]);by.get(r.ballot).push(r)}
   if(by.size){const panel=svg('g',{'data-early-nongeographic-seats':'','pointer-events':'none'}),pw=font*11,px=fit[0]-font*12;let py=fit[1]+font*2;
    for(const [ballot,rows] of by){const o=overview(rows),symbols=o.parties.flatMap(p=>Array.from({length:p.listed},()=>p.party)),cols=8,size=font*.93,step=font*1.15,h=font*2.2+Math.max(1,Math.ceil(symbols.length/cols))*step;panel.append(svg('rect',{x:px,y:py,width:pw,height:h,rx:font*.3,fill:'#fff',stroke:'#bdccc4','stroke-width':font*.05}),svg('text',{x:px+font*.5,y:py+font*1.05,'font-size':font*.88,'font-weight':600,fill:'#294a3a'},(ballots[ballot]||ballot)+' · '+o.listed+'席'));
@@ -281,15 +346,16 @@ function drawMap(){
  }
  const nx=is1989()&&ctx.metric==='party'&&(ctx.ballot==='all'||ctx.county)?x2-pad*.1:fit[0]+fit[2]*.92,ny=fit[1]+fit[3]*.07,sz=Math.min(fit[2],fit[3])*.033;graph.append(svg('path',{d:'M '+nx+' '+ny+' l '+(-sz*.45)+' '+sz+' '+(sz*.45)+' '+(-sz*.25)+' '+(sz*.45)+' '+(sz*.25)+' Z',fill:'#344c44'}),svg('text',{x:nx,y:ny-sz*.2,'font-size':sz*.6,'text-anchor':'middle',fill:'#344c44'},'N'));
  legend=overview(rs).parties.map(p=>({label:p.party+'（'+p.listed+'席）',color:partyColorOf(p.party)}));legend.push({label:'灰色：缺少可用数据或政党待核',color:'#d9dfdc'});const box=$('earlyHistoryLegend');box.replaceChildren(...legend.map(p=>{const a=el('span'),sw=el('i');sw.style.background=p.color;a.append(sw,doc.createTextNode(p.label));return a}),el('small',is1989()?'县市颜色表示席次最多政党；并列用斜纹。金门、马祖为共同选区，席次只计一次。非地域票种不分摊至县市。':'实色：席次最多政党；仅并列时使用斜纹。党徽表示表列席次；非地域票种不分摊到县市；边界依历史行政区归属重建。'));
+ if(voteModel)setVoteLegend(voteModel);
  $('returnTaiwanMap').hidden=!ctx.county;$('returnParentMap').hidden=true;
 }
 function sync(){if(is1989()&&ctx.county&&ctx.ballot==='all')ctx.ballot='regional';if(nongeo1989()){ctx.county='';ctx.metric='party';ctx.level='county'}if(is1989()&&!minority1989())ctx.level='county';const office=ctx.office,years=root.HistoryElectionCatalog.workspaceYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);$('historyOffice').value=office;options('historyYear',years.map(y=>[y,root.HistoryElectionCatalog.label(office,y)]),ctx.year);const counties=[...new Set((geo?.counties||[]).map(f=>n(f.name)))];if(!counties.length)counties.push(...new Set(ctx.rows.flatMap(r=>String(r.county||'').split(/[、，,]/)).filter(Boolean)));options('historyCounty',nongeo1989()?[['','全区']]:[['','所有县市'],...counties.map(c=>[c,c])],ctx.county);
  const bs=[...new Set(ctx.rows.map(r=>r.ballot||'regional'))];hidden('historyElectorateBox',bs.length<=1);options('historyElectorate',[['all','全部票种'],...bs.map(v=>[v,ballots[v]||v])],ctx.ballot);hidden('historyLegislativeNote',true);
- options('historyScale',nongeo1989()?[['county','全区']]:minority1989()?[['county','县市'],['town','乡镇市区']]:ctx.office==='township'?[['town','乡镇市区']]:[['county','县市']],ctx.level);hidden('historyScaleBox',nongeo1989());options('historyMetric',nongeo1989()?[['party',ctx.ballot==='overseas'?'遴选席次':'当选政党／席次']]:[['party',minority1989()?'得票领先政党':'当选政党／席次'],['share','得票率'],['votes','得票数']],ctx.metric);for(const id of ['historyFocusBox','historyTownFocusBox','historyPartyBox','historyCandidateScopeBox','historyCandidateBox','historyTownBoundaryBox','historyLegislativeMapHint','districtReference','historyLegislativeSummary','historyOverviewScopeControls','historyCopyPaint','historyBoundaryNote','historyOverviewNote','historyOpenTrends','regionArchiveOpen'])hidden(id,true);
+ options('historyScale',nongeo1989()?[['county','全区']]:minority1989()?[['county','县市'],['town','乡镇市区']]:ctx.office==='township'?[['town','乡镇市区']]:[['county','县市']],ctx.level);hidden('historyScaleBox',nongeo1989());const canVote=geo?!!voteMapModel():!nongeo1989()&&!(is1989()&&ctx.ballot==='all');if(geo&&!canVote)ctx.metric='party';const baseMetric=ctx.ballot==='overseas'?'遴选席次':minority1989()?'得票领先政党':['mayor','township'].includes(ctx.office)?'当选政党':'当选政党／席次';options('historyMetric',[['party',baseMetric],...(canVote?[['share','得票率'],['votes','得票数']]:[])],ctx.metric);for(const id of ['historyFocusBox','historyTownFocusBox','historyPartyBox','historyCandidateScopeBox','historyCandidateBox','historyTownBoundaryBox','historyLegislativeMapHint','districtReference','historyLegislativeSummary','historyOverviewScopeControls','historyCopyPaint','historyBoundaryNote','historyOverviewNote','historyOpenTrends','regionArchiveOpen'])hidden(id,true);
  const parties=[...new Set(filtered().map(r=>r.party).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-CN')),prior=$('historyResultParty')?.value||'';options('historyResultParty',[['','全部政党'],...parties.map(p=>[p,p])],parties.includes(prior)?prior:'');$('historyResultSection').hidden=false;$('historyControls').hidden=false;$('scopeTitle').textContent=title()+' · '+(ctx.county||'所有县市');$('predictionScopeLabel').textContent='历史选举';$('progress').textContent=filtered().length+(is1989()&&ctx.ballot==='overseas'?'条表列获选记录':'条已收录记录');$('historySummary').textContent='当前范围已有结果；来源与缺项请查看数据完整度。';$('historyLoadStatus').hidden=true;$('historyWorkspaceTitle').textContent='选举结果';$('historyViewCandidates').textContent=is1989()&&ctx.ballot==='overseas'?'获选名单':'候选人结果';$('brushName').textContent='点击地图查询地区结果';$('historyExportCsv').textContent='导出当前结果 CSV';}
 function draw(){if(!ctx?.loaded)return;sync();nav1989();drawMap();setView(ctx.view);}
 function refreshAppearance(){if(ctx?.loaded)drawMap();}
-function close(){if(!ctx)return;seq++;$('legend')?.replaceChildren();root.IslandMapLayout?.updateOverview([],'');ctx=null;geo=null;graph?.remove();graph=null;$('earlyHistoryLegend')?.remove();$('early1989SpecialNav')?.remove();doc.body.classList.remove('early-history-mode');for(const [a,h] of saved)a.hidden=h;saved.clear();$('historySearch').value='';}
+function close(){if(!ctx)return;seq++;voteLegend=null;$('legend')?.replaceChildren();root.IslandMapLayout?.updateOverview([],'');ctx=null;geo=null;graph?.remove();graph=null;$('earlyHistoryLegend')?.remove();$('early1989SpecialNav')?.remove();doc.body.classList.remove('early-history-mode');for(const [a,h] of saved)a.hidden=h;saved.clear();$('historySearch').value='';}
 async function open(r,isCurrent=()=>true){
  close();const token=++seq,office=r.office,year=Number(r.year);ctx={office,year,county:r.county||'',level:office==='township'||office==='legislative'&&year===1989&&['plains','mountain'].includes(r.electorate)&&r.level==='town'?'town':'county',ballot:r.electorate||'all',metric:['party','share','votes'].includes(r.metric)?r.metric:'party',view:r.view||'map',rows:[],loaded:false};page=0;doc.body.classList.add('early-history-mode');graph=svg('svg',{id:'earlyHistoryMap',role:'group','aria-label':year+'年选举结果地图',preserveAspectRatio:'xMidYMid meet'});$('canvas').append(graph);const l=el('div',undefined,'early-history-legend');l.id='earlyHistoryLegend';$('canvas').after(l);$('historyOffice').value=office;options('historyYear',root.HistoryElectionCatalog.workspaceYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true).map(y=>[y,root.HistoryElectionCatalog.label(office,y)]),year);$('scopeTitle').textContent=title();$('historyLoadStatus').hidden=false;$('historyLoadStatus').textContent='正在载入选举资料…';$('historyResultSection').hidden=false;$('historySummary').textContent='正在载入 '+year+' 年资料…';$('historyResults').replaceChildren();$('historyOverviewCards').replaceChildren();$('historyOverviewCharts').replaceChildren();$('legend')?.replaceChildren();root.IslandMapLayout?.updateOverview([],year+'年 · '+root.HistoryElectionCatalog.offices[office]);
  try{const rows=office==='council'||office==='township'?await root.HistoryEarlyLocalArchive.load(office,year):await root.HistoryCandidateArchive.records(office,year);if(token!==seq||!isCurrent())return false;
@@ -303,7 +369,7 @@ async function open(r,isCurrent=()=>true){
 }
 function download(blob,name){const url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download=root.HistoryExport.filename(name);doc.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 function exportCsv(){if(ctx?.loaded)download(new Blob([root.HistoryExport.archiveCsv(filtered(),n)],{type:'text/csv;charset=utf-8'}),title()+'-'+(ctx.county||'所有县市')+'.csv')}
-async function exportMap(format){if(!ctx?.loaded||!graph?.hasAttribute('viewBox'))throw Error('地图尚未载入');const {out,width,height}=root.HistoryExport.decorate(graph,{title:title()+' · '+(ctx.county||'所有县市'),legend,notes:['缺失资料不按零计算；历史行政区边界为重建示意；核验状态见数据完整度。']});const source=new XMLSerializer().serializeToString(out),blob=format==='SVG'?new Blob([source],{type:'image/svg+xml'}):format==='PNG'?await root.HistoryExport.pngBlob(source,width,height,true):await root.HistoryExport.pdfBlob(source,width,height,true);download(blob,title()+'.'+format.toLowerCase())}
+async function exportMap(format){if(!ctx?.loaded||!graph?.hasAttribute('viewBox'))throw Error('地图尚未载入');const {out,width,height}=root.HistoryExport.decorate(graph,{title:title()+' · '+(ctx.county||'所有县市')+' · '+metricTitle(),legend,notes:['缺失资料不按零计算；历史行政区边界为重建示意；核验状态见数据完整度。']});const source=new XMLSerializer().serializeToString(out),blob=format==='SVG'?new Blob([source],{type:'image/svg+xml'}):format==='PNG'?await root.HistoryExport.pngBlob(source,width,height,true):await root.HistoryExport.pdfBlob(source,width,height,true);download(blob,title()+'-'+metricTitle()+'.'+format.toLowerCase())}
 function intercept(id,event,fn){$(id)?.addEventListener(event,e=>{if(!ctx)return;e.stopImmediatePropagation();fn(e)},true)}
 for(const [id,field] of [['historyCounty','county'],['historyElectorate','ballot'],['historyMetric','metric'],['historyScale','level']])intercept(id,'change',e=>{ctx[field]=e.target.value;if(is1989()&&field==='ballot')ctx.view='map';if(is1989()&&['ballot','county'].includes(field)){$('historySearch').value='';if(nongeo1989()){ctx.county='';ctx.metric='party';ctx.level='county'}if(field==='ballot'&&!minority1989())ctx.level='county'}page=0;draw();notify()});
 intercept('historySearch','input',()=>{page=0;drawCandidates()});intercept('historyResultParty','change',()=>{page=0;drawCandidates()});intercept('historyPrev','click',()=>{page=Math.max(0,page-1);drawCandidates()});intercept('historyNext','click',()=>{page++;drawCandidates()});
