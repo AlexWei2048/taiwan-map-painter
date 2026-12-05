@@ -1,0 +1,47 @@
+{
+  "office": "national-assembly",
+  "nature": "by-election",
+  "term": 2,
+  "ballot": "regional",
+  "poll_date": "1993-10-02",
+  "county": "臺中縣",
+  "district_number": 3,
+  "official_winners": 2,
+  "notice_date": "1993-10-09",
+  "sources": [
+    {
+      "type": "official_initial_winner_notice",
+      "issuer": "中央選舉委員會",
+      "document_number": "八十二中選二字第四八六三五號",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48175-ae175dd061a741ff82e7492d591de5f0.html",
+      "pdf_page": 1,
+      "printed_page": 37,
+      "gazette": "司法院公報第35卷第11期",
+      "sha256": "b5092cb603edbbbf1134a59c993c24b6cd8ac9f13e2a14b5d917e1e2e610662d",
+      "verified_fields": ["winner_name", "gender", "nominating_party", "candidate_votes", "elected", "county", "district_number", "term", "nature", "notice_date"]
+    },
+    {
+      "type": "official_registration_amendment",
+      "issuer": "中央選舉委員會",
+      "document_number": "八十二中選二字第四八一四一號",
+      "date": "1993-08-30",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48204-e8df484a5cdc472dbf4bc1bc0b0facd9.html",
+      "pdf_page": 1,
+      "printed_page": 23,
+      "gazette": "司法院公報第35卷第10期",
+      "sha256": "fafb0fa0c1e36804cfafcbffac90131a5f0bbecc47dae47e61ab5e0f54e1df24",
+      "verified_fields": ["county", "district_number", "term", "nature"]
+    },
+    {
+      "type": "official_event_chronology",
+      "issuer": "中央選舉委員會",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6",
+      "pdf_page": 6,
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "verified_fields": ["poll_date", "county", "district_number", "term", "nature"]
+    }
+  ],
+  "primary_source_unknown": ["number_of_candidates", "candidate_numbers", "unelected_candidates", "candidate_vote_shares", "incumbency", "registered_voters", "ballots_cast", "valid_votes", "invalid_votes", "legal_seats", "women_guaranteed_seats", "gazetted_town_scope", "town_returns"],
+  "pending_lead": "中選會會議議事錄第八輯：1993-10-07第一八二次會議、討論第五案、印85–89頁；尚未取得原件。",
+  "scope_guard": "僅補選，勿更改1991定期當選名冊、統計或席次。正式原件不包含非當選人；不以名稱、票數差或二手轉錄補定未核欄。"
+}
