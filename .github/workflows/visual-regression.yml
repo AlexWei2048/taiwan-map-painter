@@ -1,13 +1,15 @@
 name: Map visual regression (desktop, mobile and export)
 on:
   push:
-    branches: [main]
+    branches: [main, qa/history-early-map-regression]
     paths:
       - index.html
       - app.js
       - history-2022.js
       - history-legislative.js
       - history-workspace.js
+      - history-early-workspace.js
+      - history-export-core.js
       - candidate-directory.js
       - '*.css'
       - assets/history-legislative-*.json
@@ -29,6 +31,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install Chinese fonts for reliable map screenshots
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+          fc-cache -f
+          fc-list :lang=zh-cn family | grep -i 'Noto Sans CJK' > /tmp/map-cjk-fonts.txt
+          cat /tmp/map-cjk-fonts.txt
       - name: Install browser and image comparison libraries
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1 pngjs@7.0.0 pixelmatch@7.1.0

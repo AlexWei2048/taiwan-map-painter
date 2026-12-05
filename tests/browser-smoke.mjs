@@ -4888,3 +4888,61 @@ test('Historical 1989 county clicks stay in the selected ballot; map titles cann
  await page.locator('#returnParentMap').click();
  assert.equal(await page.evaluate(()=>HistoryEarlyWorkspace.route().electorate),'all');
 });
+
+
+test('Early historical province and assembly map geometry, badges and fitted SVG export',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),null,{timeout:60000});
+ const openEarly=async(office,year)=>{
+  await page.locator('#historyOffice').selectOption(office);
+  await page.waitForFunction(y=>[...document.querySelector('#historyYear').options].some(o=>Number(o.value)===y),year,{timeout:60000});
+  await page.locator('#historyYear').selectOption(String(year));
+  await page.waitForFunction(({office,year})=>window.HistoryEarlyWorkspace?.ready({office,year})&&document.querySelector('#earlyHistoryMap path[data-map-status]'),{office,year},{timeout:60000});
+ };
+ await openEarly('provincial-council',1989);
+ assert.equal(await page.locator('#earlyHistoryMap path[data-map-status]').count(),21,'Province contains 21 contemporary county/city regions only');
+ const counties=await page.locator('#historyCounty option').evaluateAll(a=>a.map(o=>o.value));
+ for(const outside of ['台北市','高雄市','金门县','连江县'])assert.ok(!counties.includes(outside),outside+' is outside provincial scope');
+ assert.match(await page.locator('#scopeTitle').textContent(),/台湾省/);
+ assert.equal(await page.locator('#earlyHistoryMap [data-decoration="scale-bar"]').count(),1);
+ await page.locator('#historyCounty').selectOption('台北县');
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.county==='台北县'&&document.querySelector('#earlyHistoryMap [data-early-seat-badges]'));
+ assert.equal(await page.locator('#earlyHistoryMap [data-inset]').count(),0,'Local map has no national island frames');
+ const verifyBadges=async()=>{
+  const result=await page.evaluate(()=>{
+   const root=document.querySelector('#earlyHistoryMap'),v=root.viewBox.baseVal,boxes=[...root.querySelectorAll('[data-early-seat-badges] > rect')];
+   const names=[...root.querySelectorAll('[data-early-county-label-layer] text')];
+   const overlap=(a,b)=>a.left<b.right-1&&a.right>b.left+1&&a.top<b.bottom-1&&a.bottom>b.top+1;
+   const rects=boxes.map(r=>r.getBoundingClientRect()),labelRects=names.map(r=>r.getBoundingClientRect());
+   return {badges:boxes.length,clipped:boxes.filter(r=>{const q=r.getBBox();return q.x<v.x-.001||q.y<v.y-.001||q.x+q.width>v.x+v.width+.001||q.y+q.height>v.y+v.height+.001}).length,
+    overlaps:rects.reduce((n,r,i)=>n+rects.slice(0,i).filter(b=>overlap(r,b)).length+labelRects.filter(b=>overlap(r,b)).length,0)};
+  });
+  assert.ok(result.badges>0,'Local multi-seat map contains party badges');
+  assert.equal(result.clipped,0,'All badge frames fit the complete map');
+  assert.equal(result.overlaps,0,'Badge frames do not obscure names or other frames');
+ };
+ await verifyBadges();
+ const fitted=await page.locator('#earlyHistoryMap').getAttribute('viewBox');
+ await page.locator('#zoomIn').evaluate(n=>n.click());
+ const zoomed=await page.locator('#earlyHistoryMap').getAttribute('viewBox');
+ assert.notEqual(zoomed,fitted);
+ const [file]=await Promise.all([page.waitForEvent('download'),page.locator('#exportSvg').evaluate(n=>n.click())]);
+ const svg=await readFile(await file.path(),'utf8');
+ const exported=await page.evaluate(({svg,fitted})=>{
+  const doc=new DOMParser().parseFromString(svg,'image/svg+xml');
+  const map=[...doc.querySelectorAll('svg')].find(n=>n.getAttribute('id')==='earlyHistoryMap')||[...doc.querySelectorAll('svg')].find(n=>n.querySelector('[data-early-seat-badges]')&&n.getAttribute('viewBox')===fitted);
+  return {valid:!doc.querySelector('parsererror'),hasFit:!!map&&map.getAttribute('viewBox')===fitted,badges:doc.querySelectorAll('[data-early-seat-badges]').length,scale:doc.querySelectorAll('[data-decoration="scale-bar"]').length};
+ },{svg,fitted});
+ assert.ok(exported.valid&&exported.hasFit&&exported.badges>0&&exported.scale>0,'SVG uses complete fitted map and includes seats and scale');
+ assert.equal(await page.locator('#earlyHistoryMap').getAttribute('viewBox'),zoomed,'Export does not change live zoom');
+ await openEarly('national-assembly',1991);
+ await page.locator('#historyCounty').selectOption('台北市');
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.county==='台北市'&&document.querySelector('#earlyHistoryMap [data-early-seat-badges]'));
+ await verifyBadges();
+ await openEarly('township',1990);
+ await page.locator('#historyCounty').selectOption('苗栗县');
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.county==='苗栗县'&&document.querySelector('#earlyHistoryMap path[data-map-status]'));
+ assert.ok(await page.locator('#earlyHistoryMap path[data-map-status]').count()>1);
+ assert.equal(await page.locator('#earlyHistoryMap [data-decoration="scale-bar"]').count(),1);
+});

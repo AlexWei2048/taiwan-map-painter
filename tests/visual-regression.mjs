@@ -22,6 +22,10 @@ const scenarios=[
  {id:'free-taitung-mobile',viewport:mobile,kind:'free',layer:'town',county:'台东县'},
  {id:'history-2004-taipei-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市'},
  {id:'history-2024-national-mobile',viewport:mobile,kind:'history',year:2024},
+ {id:'early-1989-province-desktop',viewport:desktop,kind:'early',office:'provincial-council',year:1989},
+ {id:'early-1989-province-taipei-export',viewport:desktop,kind:'early',office:'provincial-council',year:1989,county:'台北县',export:true},
+ {id:'early-1991-assembly-mobile',viewport:mobile,kind:'early',office:'national-assembly',year:1991,county:'台北市'},
+ {id:'early-1990-township-mobile',viewport:mobile,kind:'early',office:'township',year:1990,county:'苗栗县'},
  {id:'canvas-export-svg-desktop',viewport:desktop,kind:'free',layer:'county',export:true},
  {id:'history-2004-export-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市',export:true}
 ];
@@ -44,6 +48,14 @@ async function capture(base,scenario,suffix){
    await page.locator('#categoryFuture').click();
    await page.locator('#'+scenario.layer+'Level').click();
    if(scenario.county)await page.locator('#county').selectOption(scenario.county);
+  }else if(scenario.kind==='early'){
+   await page.locator('#categoryHistory').click();
+   await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),null,{timeout:60000});
+   await page.locator('#historyOffice').selectOption(scenario.office);
+   await page.waitForFunction(y=>[...document.querySelector('#historyYear').options].some(o=>Number(o.value)===y),scenario.year,{timeout:60000});
+   await page.locator('#historyYear').selectOption(String(scenario.year));
+   await page.waitForFunction(({office,year})=>window.HistoryEarlyWorkspace?.ready({office,year})&&document.querySelector('#earlyHistoryMap path[data-map-status]'),scenario,{timeout:60000});
+   if(scenario.county){await page.locator('#historyCounty').selectOption(scenario.county);await page.waitForFunction(c=>window.HistoryEarlyWorkspace?.route()?.county===c&&document.querySelector('#earlyHistoryMap path[data-map-status]'),scenario.county,{timeout:60000});}
   }else if(scenario.kind==='history'){
    await page.locator('#categoryHistory').click();
    await page.locator('#historyOffice').selectOption('legislative');
@@ -54,27 +66,36 @@ async function capture(base,scenario,suffix){
    if(scenario.county)await page.locator('#historyCounty').selectOption(scenario.county);
   }
   if(scenario.kind==='free')await page.waitForFunction(({layer,county})=>state.workspaceMode==='free'&&state.level===({county:'counties',town:'towns',council:'council'}[layer])&&state.county===(county||''),scenario);
-  await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length>0
+  if(scenario.kind!=='early')await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length>0
     &&document.querySelector('#mapLoadingStatus')?.hidden!==false,null,{timeout:60000});
   await page.evaluate(()=>document.fonts.ready);
   await page.addStyleTag({content:'*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}'});
   await page.locator('#canvas').scrollIntoViewIfNeeded();
-  const layout=await page.evaluate(()=>({
-   regions:document.querySelectorAll('#regions path[data-region]').length,
-   labels:document.querySelectorAll('#labels [data-label]').length,
-   outside:document.querySelectorAll('#labels [data-placement="outside"]').length,
+  const layout=await page.evaluate(early=>{
+   const countyNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-county-label-layer] text')];
+   const townNames=[...document.querySelectorAll('#earlyHistoryMap > g[pointer-events="none"] > text')].filter(n=>/[乡镇市区]$/.test(n.textContent.trim()));
+   const names=early?(countyNames.length?countyNames:townNames):[...document.querySelectorAll('#labels [data-label]')];
+   return {
+   regions:document.querySelectorAll(early?'#earlyHistoryMap path[data-map-status]':'#regions path[data-region]').length,
+   labels:names.length,
+   ...(early?{placeNames:names.map(n=>n.textContent.trim())}:{}),
+   outside:document.querySelectorAll(early?'#earlyHistoryMap [data-badge-placement="external"]':'#labels [data-placement="outside"]').length,
    mapReady:document.querySelector('#loadError')?.hidden===true,
    width:document.querySelector('#canvas')?.getBoundingClientRect().width,
    height:document.querySelector('#canvas')?.getBoundingClientRect().height,
-   nonfinite:[...document.querySelectorAll('#labels text')].filter(t=>{
+   nonfinite:[...document.querySelectorAll(early?'#earlyHistoryMap text':'#labels text')].filter(t=>{
     const r=t.getBoundingClientRect();
     return ![r.x,r.y,r.width,r.height].every(Number.isFinite)
    }).length
-  }));
+  }},scenario.kind==='early');
   if(!layout.mapReady||!layout.regions||layout.nonfinite)throw Error('Map missing or invalid SVG geometry '+JSON.stringify(layout));
   let png;
   if(scenario.export){
-   const svg=await page.evaluate(async()=>{await ensureExportMapReady();return preparedExportSvg()});
+   let svg;
+   if(scenario.kind==='early'){
+    const [file]=await Promise.all([page.waitForEvent('download'),page.locator('#exportSvg').evaluate(n=>n.click())]);
+    svg=await fs.readFile(await file.path(),'utf8');
+   }else svg=await page.evaluate(async()=>{await ensureExportMapReady();return preparedExportSvg()});
    const check=svg.match(/<svg[^>]*width="([0-9.]+)"[^>]*height="([0-9.]+)"/);
    if(!check||Number(check[1])<400||Number(check[2])<400)throw Error('Export dimensions invalid');
    const imageData=Buffer.from(svg).toString('base64');
@@ -116,6 +137,10 @@ try{
    item.reason=compare.reason||'';
    // A missing region or broken export is always a regression even if visuals change intentionally.
    if(current.layout.regions<baseline.layout.regions*.85)item.status='geometry-regression';
+   const expected=scenario.id==='early-1989-province-desktop'?'澎湖县 南投县 台南县 台东县 花莲县 高雄县 屏东县 台北县 台中县 宜兰县 嘉义县 云林县 苗栗县 桃园县 新竹县 彰化县 台南市 台中市 基隆市 新竹市 嘉义市'.split(' '):scenario.id==='early-1990-township-mobile'?'苗栗市 苑里镇 通霄镇 竹南镇 头份镇 后龙镇 卓兰镇 大湖乡 公馆乡 铜锣乡 南庄乡 头屋乡 三义乡 西湖乡 造桥乡 三湾乡 狮潭乡 泰安乡'.split(' '):null;
+   if(expected&&[baseline.layout,current.layout].some(l=>l.regions!==expected.length||l.labels!==expected.length||expected.some(n=>!l.placeNames.includes(n)))){
+    item.status='geometry-regression';item.reason='Historical region or exact place-name set differs from expected inventory';
+   }
   }catch(error){item.status='capture-error';item.error=String(error?.stack||error).slice(0,700)}
   results.push(item);
   console.log('VISUAL_CHECK',JSON.stringify(item));
