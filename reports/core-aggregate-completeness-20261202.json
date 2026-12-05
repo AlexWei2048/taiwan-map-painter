@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "d33f82c84a3b07809e411fee48c87944a4cc22e8",
+  "revision": "b2044ba74bd39f5cd35d627849682a8e9d1f42a9",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -36,19 +36,19 @@
         {
           "group": "identity",
           "label": "号次",
-          "complete": 57,
+          "complete": 61,
           "total": 69
         },
         {
           "group": "identity",
           "label": "推荐政党",
-          "complete": 52,
+          "complete": 54,
           "total": 69
         },
         {
           "group": "identity",
           "label": "性别",
-          "complete": 24,
+          "complete": 28,
           "total": 69
         },
         {
@@ -60,7 +60,7 @@
         {
           "group": "statistics",
           "label": "县市完整投票统计",
-          "complete": 10,
+          "complete": 11,
           "total": 21
         },
         {
@@ -78,6 +78,12 @@
         {
           "group": "statistics",
           "label": "彰化县长县级投票统计（两项）",
+          "complete": 2,
+          "total": 4
+        },
+        {
+          "group": "identity",
+          "label": "新竹市志明确推荐",
           "complete": 2,
           "total": 4
         }
