@@ -23,7 +23,9 @@
   return name;
  };
  const countyKey=(name,year)=>mergedCities.includes(name)&&year<2010?'原'+name:rowKey(name);
+ const isJointKinma=name=>/^金门县[、，,]\s*连江县$/.test(defaultNorm(name));
  const countyLabel=(name,year)=>{
+  if(isJointKinma(name))return '金门、马祖（共同选区）';
   if(name==='全部地区'||name==='所有县市')return '所有县市';
   const pair=renamedPairs.find(p=>p[2]===name);
   return pair?(year<pair[3]?pair[0]:pair[1]):name;
@@ -56,6 +58,12 @@
   if(result?.byElection)return county==='全部地区'||county==='所有县市'?result.all:result.counties.find(c=>c.county===rowKey(county))||{status:'na',byElection:true,directoryUnknown:true,dataStatus:'na',verificationStatus:'na',reason:'当前补选目录及已收录补充资料中无该县市该年份此类补选场次，故本表不适用，不计为数据缺口。历史目录尚未穷尽；若发现新场次，将纳入核查。'};
   if(county==='全部地区'||county==='所有县市')return result?.all||{status:'unknown'};
   county=rowKey(county);
+  if(office==='legislative'&&Number(year)===1989){
+   const joint=result?.counties?.find(x=>isJointKinma(x.county));
+   if(joint&&['金门县','连江县'].includes(county))return {status:'na',dataStatus:'na',verificationStatus:'na',reason:'1989年两地共同组成一个区域民代选区，仅设1席；请查看金门、马祖（共同选区），不重复计算县级缺项。'};
+   if(isJointKinma(county))return joint||{status:'unknown'};
+  }
+  if(office==='legislative'&&Number(year)!==1989&&isJointKinma(county))return {status:'na',dataStatus:'na',verificationStatus:'na',reason:'当届不适用1989年金门、马祖共同选区。'};
   const existing=result?.counties?.find(x=>x.county===county);
   if(existing&&existing.status!=='unknown')return existing;
   return applicability(county,year,office)||existing||{status:'unknown'};
@@ -3077,7 +3085,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
     metric('identity','候选人号次',people.filter(c=>valid(c.number)).length,people.length),metric('identity','正式推荐政党',people.filter(c=>typeof c.nomination==='string'&&c.nomination.trim()).length,people.length),
     metric('identity','候选人性别',people.filter(c=>['男','女'].includes(c.gender)).length,people.length),metric('identity','当届现任身份',people.filter(c=>typeof c.incumbent==='boolean').length,people.length),metric('identity','正式当选标记独立核实',0,people.length),
     metric('geography','分乡镇得票及投票统计',0,null)],
-    verificationReports:[legislative1989Audit,legislative1989Path],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；福建省跨县选区不把票数或席次重复分配给金门、连江。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
+    verificationReports:[legislative1989Audit,legislative1989Path],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
   }
   return {office:'legislative',year:1989,all:entry('全部地区',raw.contests,true),counties:[...groups].map(([k,v])=>entry(k,v))};
  }
@@ -3686,7 +3694,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   for(const y of ys)row.append(element('th',yearLabel(y)));head.append(row);table.append(head);
   const body=element('tbody');
   for(const county of names){
-   const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(['governor','provincial-council'].includes(office)?'台湾省':'所有县市'):county));
+   const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(['governor','provincial-council'].includes(office)?'台湾省':'所有县市'):isJointKinma(county)?countyLabel(county,ys[0]):county));
    ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }
