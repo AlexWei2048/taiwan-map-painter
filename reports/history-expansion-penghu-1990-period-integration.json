@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "afea719e532e4113b507a7dabb570ac87d262c39",
+  "sourcePR": 69,
+  "newCandidateRecords": 42,
+  "council": 29,
+  "township": 13,
+  "newCandidateVoteValues": 42,
+  "genderWithoutVariant": 41,
+  "existingWinnersCorroborated": 25,
+  "existingDistricts": 12,
+  "adjudicated": {
+    "countyValidVotes": {
+      "printed": 24868,
+      "accepted": 42785,
+      "basis": "six district statistics and independent periodical candidate sum"
+    },
+    "district6CandidateCount": {
+      "printed": 1,
+      "accepted": 2,
+      "basis": "two candidate records 817+881=1698"
+    }
+  },
+  "unresolved": {
+    "candidate": "呂春茶",
+    "gender": [
+      "男",
+      "女"
+    ]
+  },
+  "source": "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json",
+  "limitations": [
+    "未重新下载原图；保留研究交接图版哈希",
+    "同期刊物不是认证票表；原党籍不自动转换为正式推荐"
+  ],
+  "note": "### 2026-12-05 澎湖1990同期刊物逐人票表\n整合蛋卷 #69：县议员六区29名、乡市长六区13名（共42人）的同期刊物逐人姓名、号次、得票、当选标记；25名当选人与原县志吻合，41名无异文性别，吕春茶保留男／女异文。县议员六区42,785有效票与候选票全部闭合，裁定县级有效票42,785，保留县志原印24,868；七美两名候选人817及881票，与有效票1,698闭合，不沿用原志一名男性候选人。同期刊物非当届选委会认证清册；党籍栏原字保留，正式推荐、当届现任及乡市长四项统计仍待核。网页数据完整度与统一审计共用档案，不重复累计原19+6当选人及12选区，不开放未经核实地图。新增3项回归。见 `sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json`。"
+}
