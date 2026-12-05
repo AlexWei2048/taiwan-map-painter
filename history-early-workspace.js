@@ -29,7 +29,13 @@ const overseas1989=[
  ['侨选不分区','馬克任','左光煊','牟宗燦 高資敏 史振茂']
 ];
 function selected1989(){return overseas1989.flatMap(([district,...groups])=>groups.flatMap((names,i)=>names.split(' ').filter(Boolean).map(name=>({office:'legislative',year:1989,routeYear:1989,ballot:'overseas',county:'',district,name,party:['中國國民黨','中國青年黨','無黨籍'][i],number:null,votes:null,share:null,elected:null,reportedElected:true,listedParty:true,gender:null,incumbent:null,selectionOnly:true,sourceStatus:'二手遴选名单，正式公告待核'}))))}
-const api={contests,overview,seatPresentation,selected1989};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+// County selection is drill-down, not a toggle. Clicking the selected
+// county again opens its results; only explicit navigation may clear it.
+function countyClick1989(currentCounty,targetCounty,{town=false}={}){
+ if(town||!targetCounty)return 'none';
+ return currentCounty===targetCounty?'detail':'drilldown';
+}
+const api={contests,overview,seatPresentation,selected1989,countyClick1989};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 const doc=root.document,$=id=>doc.getElementById(id),n=v=>typeof simplify==='function'?simplify(String(v??'')):String(v??''),fmt=v=>safe(v)?v.toLocaleString('zh-CN'):'—',pct=v=>finite(v)?v.toFixed(2)+'%':'—';
 const el=(tag,t,cls)=>{const a=doc.createElement(tag);if(t!==undefined)a.textContent=t;if(cls)a.className=cls;return a},svg=(tag,attrs,t)=>{const a=doc.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs||{}))a.setAttribute(k,String(v));if(t!==undefined)a.textContent=t;return a};
 const partyColorOf=p=>p&&p!=='政党待核'?(typeof partyMatch==='function'?partyMatch(p)?.color:null)||((p==='无党籍'||p==='无')?'#333333':'#87988e'):'#d9dfdc';
@@ -181,7 +187,10 @@ function drawLeg1989Geography(){
  const defs=svg('defs'),shapeLayer=svg('g',{transform:'translate('+tx+' '+ty+') scale('+scale+')'}),labelLayer=svg('g',{'pointer-events':'none'}),cards=svg('g'),labelItems=[];
  graph.append(defs,shapeLayer,labelLayer,cards);
  const showNames=typeof state==='undefined'||state.labels!==false,regionalSeat=ctx.metric==='party'&&!minority;
- const pick=(county)=>{if(town)return;if(minority||regionalSeat||ctx.metric!=='party'){ctx.level='county';selectCounty(local===county?'':county)}};
+ const pick=(county)=>{const action=countyClick1989(ctx.county,county,{town});if(action==='none')return;
+  if(action==='detail'){$('historySearch').value='';page=0;setView('candidates');return}
+  ctx.level='county';selectCounty(county);
+ };
  const voteMax=Math.max(1,...fs.map(f=>{if(town)return 0;const county=n(f.county||f.name);return partyVoteLead(mapRows.filter(r=>matchingCounty(r,county)))?.votes||0}));
  for(const f of fs){
   const county=n(f.county||f.name),name=n(f.name),fr=town?[]:mapRows.filter(r=>matchingCounty(r,county)),d=groupData(fr),v=partyVoteLead(fr);
@@ -190,7 +199,7 @@ function drawLeg1989Geography(){
   else if(regionalSeat&&!local&&allOverview&&fr.length)fill='#f0f3ed';
   else if(leaders.length){fill=leaders.length>1&&typeof localTiePatternFill==='function'?localTiePatternFill(defs,leaders.map(p=>({id:p,color:partyColorOf(p)})),4/scale):partyColorOf(leaders[0]);if(ctx.metric!=='party'&&v&&leaders.length===1){const amount=ctx.metric==='votes'?v.votes/voteMax:v.share/100;const p=partyColorOf(leaders[0]);if(/^#[0-9a-f]{6}$/i.test(p)){const rgb=p.slice(1).match(/../g).map(k=>parseInt(k,16));fill='#'+rgb.map(k=>Math.round(245-(245-k)*(.15+.85*amount)).toString(16).padStart(2,'0')).join('')}}}
   const detail=fr.length?(minority||ctx.metric!=='party'?(v?v.leaders.join('、')+' · '+fmt(v.votes)+'票 · '+pct(v.share):'地方票数待核'):d.o.parties.map(p=>p.party+' '+p.listed+'席').join('、')):'暂无该地区资料';
-  const p=svg('path',{d:f.d,fill,stroke:'#a0b1a6','stroke-width':local?.9:.65,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd',role:'button',tabindex:0,'aria-label':name+' · '+detail});p.append(svg('title',{},name+' · '+detail));p.style.cursor=town?'default':'pointer';p.onclick=()=>pick(county);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(county)}};shapeLayer.append(p);
+  const p=svg('path',{d:f.d,fill,stroke:'#a0b1a6','stroke-width':local?.9:.65,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd',role:'button',tabindex:0,'aria-label':name+' · '+detail});p.append(svg('title',{},name+' · '+detail));p.style.cursor=town?'default':'pointer';p.onclick=e=>{e?.stopPropagation();pick(county)};p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();pick(county)}};shapeLayer.append(p);
   const center=f.center||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2];labelItems.push({name,cx:center[0]*scale+tx,cy:center[1]*scale+ty,box:f.box.map((v,i)=>v*scale+(i%2?ty:tx))});
  }
  // Match the 1992 county view: one equal-sized emblem per seat, centered in
