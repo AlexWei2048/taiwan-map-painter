@@ -1061,7 +1061,7 @@ function countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders,coastF
  return best;
 }
 function uniformHistoricalCountyLayout(items,t,font,area,reserve){
- // Keep every county name at the scene font; recover difficult names with exterior callouts.
+ // Start at the scene font. If any name cannot fit, retry all labels at a shared smaller size.
  let best=[];
  const mainland=items.filter(q=>!isInsetIslandFeature(q)),cache=new Map();
  const coastFor=(side,ys,margin,fallback)=>{
@@ -1074,7 +1074,7 @@ function uniformHistoricalCountyLayout(items,t,font,area,reserve){
   }
   return Number.isFinite(edge)?edge:fallback;
  };
- for(const size of [font]){
+ for(const size of [font,font*.94,font*.88,font*.76,font*.68,font*.6]){
   const layout=countyMayorLabelLayout(items,t,size,area,reserve,true,coastFor);
   if(layout.length===items.length)return layout;
   const placed=new Set(layout.map(q=>q.f.id)),used=layout.map(q=>q.rect),leaders=layout.filter(q=>q.leaderPoints).map(q=>q.leaderPoints);
