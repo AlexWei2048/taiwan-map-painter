@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "year": 1990,
+  "date": "1990-01-20",
+  "county": "新竹市",
+  "office": "council",
+  "verified_on": "2026-12-05",
+  "baseline_main": "78c19ec128f2775d8ffa95149e2cb2c3a9f267b6",
+  "chronicle_url": "https://tcmb.culture.tw/zh-tw/detail?id=167275&indexCode=Culture_Object",
+  "chronicle": "新竹市政府續修新竹市志中冊卷四（2005）",
+  "source_type": "核读市志转录；未直接取得其所引选务实录影像",
+  "scans": [
+    {
+      "printed_page": 884,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/86596652-254a-4d22-bb3b-aa2c3f2bf521/d9472fa3-979a-4ca3-af6d-e1041c8df519.jpg",
+      "sha256": "d0b130c61e7cf32e1fc6e52c7af8ae04da31f166bd36c88a43aab1ecb1c6264e",
+      "filename_for_reproduction": "167275-07.jpg"
+    },
+    {
+      "printed_page": 891,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/e1d98a3f-ac55-41db-80fa-677607413372/e4a92bc5-bc88-456a-8454-2af2248f45fc.jpg",
+      "sha256": "1b6e387104b5a1fe4f0c25b9db640ad9e4c49ca4e8db6ac167a3c7e9d4d04906",
+      "filename_for_reproduction": "167275-11.jpg"
+    },
+    {
+      "printed_page": 892,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/d502548c-0620-4141-9109-f5666f1dd972/62c7c5cb-d634-449a-8a2d-2320d166800d.jpg",
+      "sha256": "6b1546c45350f736914fdb2765fc01f1cb586a3fe3a7c30b00e0bb3955cc4189",
+      "filename_for_reproduction": "167275-02.jpg"
+    },
+    {
+      "printed_page": 893,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/52c0009a-fdf8-4ee3-9293-308997e1d740/a62c53ab-7aac-4474-be1b-1f13cbdb530c.jpg",
+      "sha256": "4834faa5203948b751a3c4e9c7a947f5c2dc32d2ea71e56afd5b9026a70ad866",
+      "filename_for_reproduction": "167275-01.jpg"
+    },
+    {
+      "printed_page": 894,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/4d12d1a8-de34-4a1e-84ad-28730bb2129d/f5264052-0ca7-4bea-acfe-1b2b71fc8034.jpg",
+      "sha256": "57c80f503426b22a5b40966b7a7639eb4b610f85b2eeb37d7eff1103c2b050e3",
+      "filename_for_reproduction": "167275-05.jpg"
+    }
+  ],
+  "underlying_record": {
+    "title": "七十八年增額立法委員、第九屆省議員、第三屆市長、市議員選舉臺灣省新竹市選務實錄",
+    "issuer": "新竹市選舉委員會",
+    "scope_page": 519,
+    "summary_page": 597,
+    "results_pages_mentioned": "614–620",
+    "elected_pages_mentioned": "614–623"
+  },
+  "variants": [
+    {
+      "field": "registered_voters",
+      "district": 3,
+      "printed_table_p891": 257695,
+      "same_page_prose": 25769,
+      "proposed": 25769,
+      "reason": "除东南西北香山五区合计与官方 199271 完全相符外，正文明确印 25769；257695 高于区人口。百分比列不可用来修票。"
+    },
+    {
+      "field": "registered_voters",
+      "district": null,
+      "printed_p891": 199217,
+      "printed_p892": 199271,
+      "source_official_election_commission": 199271,
+      "proposed": 199271
+    },
+    {
+      "field": "elected",
+      "district": 4,
+      "number": 11,
+      "name": "鄭萬信",
+      "votes": 2263,
+      "results_as_printed_p893": true,
+      "included_in_dedicated_elected_roster_p894": false,
+      "proposed": false,
+      "reason": "表5-5第4选区列齐法定6席；表5-4原印多标一人。既有市议会名册也与表5-5 25人完全一致。两种原值都保存。"
+    },
+    {
+      "field": "candidate_name",
+      "district": 1,
+      "number": 4,
+      "baseline": "張淇淋彡",
+      "resolution": "市志 pp892/894 与既有市议会名录有异体，未将未识别字录为已核。使用区号、票数及名册核对该行作候选对应，保留已知档名不作改名。"
+    },
+    {
+      "field": "turnout",
+      "printed_prose_p892_percent": 62.8,
+      "printed_table_p891_turnout_percent": 69.66,
+      "inference": "62.80是选民占人口，69.66是投票率。"
+    }
+  ],
+  "independent_turnout_and_seats": "https://web.cec.gov.tw/api/file/5405a8b6-a012-4cc9-8d73-6cd3efbad85d.pdf",
+  "limitations": [
+    "只有分选举区统计，不凭当时选区名称生成现代三区拆分或里级得票。",
+    "原党籍有国民党但无「推薦」、明确「無」、及空栏分别保留，不当作已核推荐。",
+    "未见当届明确现任标记，不根据前一届中选或后届职位推断。",
+    "妇保两席由p884公告名额而非女性当选数推导；仅李黃錦燕原表明确标注以保障名额当选。"
+  ]
+}
