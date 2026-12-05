@@ -64,8 +64,26 @@ function createAPI(root){
   if(out.size!==expected.size)throw Error('1996现任裁定人数不符');
   return out;
  }
+ // Preserve registration bulletin fields separately from the result party.
+ function bulletinIdentityReview(regional,proofs){
+  if(!proofs)return new Map();
+  if(proofs.length!==2)throw Error('1996公报名录批次错误');
+  const result=new Map(),expected=['彰化縣','臺南市','臺南縣'];
+  for(const [i,p] of proofs.entries()){
+   if(p.year!==YEAR||p.polling_date!==DATE||p.candidates?.length!==[25,33][i])throw Error('1996公报名录范围错误');
+   for(const x of p.candidates){
+    const key=x.district_code+':'+x.number,d=regional.districts.find(d=>d.code===x.district_code),r=d?.candidates.find(c=>c.number===x.number),src=p.sources[x.bulletin_source_key],printed=x.bulletin_name_raw||x.name,canonical=x.existing_name||x.name,party=x.bulletin_party_raw??null,variant=printed!==canonical;
+    if(!r||result.has(key)||!expected.includes(d.county)||d.county!==(x.county||p.county)||r.name!==canonical||r.gender!==x.gender||r.elected!==x.existing_elected||r.incumbent!==x.existing_incumbent||x.bulletin_pdf_page!==1||!src?.url?.startsWith('https://bulletin.cec.gov.tw/')||!/^[a-f0-9]{64}$/.test(src.sha256)||variant&&!(key==='03|021|02:5'&&printed==='李金憶'&&canonical==='李金億')||party!==null&&party!==r.party||party===null&&r.party!=='無')throw Error('1996公报逐人对应失败：'+key);
+    const nccuParty=x.nccu_party_raw,nccuConflict=nccuParty!==r.party&&!(r.party==='無'&&nccuParty==='無黨籍及未經政黨推薦');
+    if(nccuConflict&&!(key==='03|011|01:2'&&r.name==='徐志仁'&&r.party==='新黨'&&nccuParty==='民主進步黨'))throw Error('1996推荐来源新增异文：'+key);
+    result.set(key,{bulletin_name:printed,bulletin_gender:x.gender,bulletin_party:party,bulletin_name_variant:variant,bulletin_source:src.url,bulletin_evidence_path:incumbentEvidencePaths[i],nccu_party_variant:nccuConflict?nccuParty:null,bulletin_recommendation_verified:party!==null&&!variant&&!nccuConflict});
+   }
+  }
+  if(result.size!==58||[...result.values()].filter(x=>x.bulletin_name_variant).length!==1||[...result.values()].filter(x=>x.nccu_party_variant).length!==1||[...result.values()].filter(x=>x.bulletin_party===null).length!==8)throw Error('1996公报名录统计不符');
+  return result;
+ }
  function workspaceSnapshot(b,normalize=x=>x){
-  requireValid(b);const adjudications=incumbentAdjudications(b.regional,b.incumbentEvidence),n=x=>normalize(String(x??'')),party=x=>x==='無'?'无党籍':n(x),elections=[],contests=[],candidacies=[],rows=[],townProfiles=[];
+  requireValid(b);const adjudications=incumbentAdjudications(b.regional,b.incumbentEvidence),bulletins=bulletinIdentityReview(b.regional,b.incumbentEvidence),n=x=>normalize(String(x??'')),party=x=>x==='無'?'无党籍':n(x),elections=[],contests=[],candidacies=[],rows=[],townProfiles=[];
   for(const electorate of ['regional','plains','mountain'])elections.push({election_id:id(electorate),office:OFFICE,year:YEAR,electorate,election_date:DATE,election_name:'“国大代表”选举',coverage:electorate==='regional'?'core':'partial',source_name:'中选会原始资料镜像；政大直接原表待核'});
   const direct=[...b.regional.districts.map(d=>({...d,electorate:'regional'})),...b.minority.ballots.map(x=>({...x.stats,code:x.ballot,county:'',district:x.ballot==='plains'?'平地少数民族':'山地少数民族',electorate:x.ballot,candidates:x.candidates,towns:[]}))];
   for(const d of direct){
@@ -73,9 +91,9 @@ function createAPI(root){
    contests.push({contest_id,election_id:id(d.electorate),county_id:county?'historical:1996:'+county:null,county_name:county,district_name:district,electorate:d.electorate,seats:d.seats,election_date:DATE,...stat(d),source_code:d.code,geography_status:d.electorate==='regional'?'historical-town-affiliation-approximate':'unverified'});
    const lookup=new Map();
    for(const c of d.candidates){
-    const candidacy_id=contest_id+':'+c.number,corrected=d.code==='03|002|01'&&c.number===1,mountainCorrected=d.electorate==='mountain'&&c.number===b.minority.genderAdjudication.number,gender=corrected?'男':mountainCorrected?b.minority.genderAdjudication.after:c.gender,conflict=incumbentConflict(d),proof=adjudications.get(d.code+':'+c.number),incumbent=proof?true:conflict?null:c.incumbent,incumbentMeta=proof|| (conflict?{incumbent_source_variant:c.incumbent,incumbent_verification:'source-conflict'}:{});
-    candidacies.push({candidacy_id,contest_id,candidate_name:c.name,candidate_name_official:c.name,party_name:party(c.party),party_name_official:c.party,ballot_number:String(c.number),votes:c.votes,vote_share:c.votes/d.valid_votes*100,elected_official:c.elected,official_marker:c.official_marker,gender,incumbent_at_election:incumbent,...incumbentMeta,...(corrected?{gender_source_variant:c.gender,gender_source:b.yilan.audit1996.differences[0].appliedSource}:mountainCorrected?{gender_source_variant:c.gender,gender_source:b.minority.genderAdjudication.source,gender_verification:'original-bulletin-adjudicated'}:{})});
-    const row={type:OFFICE,electorate:d.electorate,county,district,number:String(c.number),name:c.name,party:party(c.party),gender,incumbent,...incumbentMeta,elected:c.elected,candidacy_id,contest_id,...(mountainCorrected?{gender_source_variant:c.gender,gender_source:b.minority.genderAdjudication.source}:{})};lookup.set(c.number,row);rows.push({...row,level:'district',town:'',votes:c.votes});
+    const candidacy_id=contest_id+':'+c.number,corrected=d.code==='03|002|01'&&c.number===1,mountainCorrected=d.electorate==='mountain'&&c.number===b.minority.genderAdjudication.number,gender=corrected?'男':mountainCorrected?b.minority.genderAdjudication.after:c.gender,conflict=incumbentConflict(d),proof=adjudications.get(d.code+':'+c.number),incumbent=proof?true:conflict?null:c.incumbent,incumbentMeta=proof|| (conflict?{incumbent_source_variant:c.incumbent,incumbent_verification:'source-conflict'}:{}),bulletinMeta=bulletins.get(d.code+':'+c.number)||{};
+    candidacies.push({candidacy_id,contest_id,candidate_name:c.name,candidate_name_official:c.name,party_name:party(c.party),party_name_official:c.party,ballot_number:String(c.number),votes:c.votes,vote_share:c.votes/d.valid_votes*100,elected_official:c.elected,official_marker:c.official_marker,gender,incumbent_at_election:incumbent,...incumbentMeta,...bulletinMeta,...(corrected?{gender_source_variant:c.gender,gender_source:b.yilan.audit1996.differences[0].appliedSource}:mountainCorrected?{gender_source_variant:c.gender,gender_source:b.minority.genderAdjudication.source,gender_verification:'original-bulletin-adjudicated'}:{})});
+    const row={type:OFFICE,electorate:d.electorate,county,district,number:String(c.number),name:c.name,party:party(c.party),gender,incumbent,...incumbentMeta,...bulletinMeta,elected:c.elected,candidacy_id,contest_id,...(mountainCorrected?{gender_source_variant:c.gender,gender_source:b.minority.genderAdjudication.source}:{})};lookup.set(c.number,row);rows.push({...row,level:'district',town:'',votes:c.votes});
    }
    for(const t of d.towns){
     const town=n(townName(t));townProfiles.push({office:OFFICE,year:YEAR,electorate:d.electorate,county,district,town,contest_id,source_code:t.code,source_town_name:t.town,...stat(t)});
@@ -107,7 +125,7 @@ function createAPI(root){
  }
  function townResult(s,county,town,normalize=x=>x){const p=s.townProfiles.find(p=>normalize(p.county)===normalize(county)&&normalize(p.town)===normalize(town));if(!p)return null;const c=s.contests.find(c=>c.contest_id===p.contest_id),rs=s.rows.filter(r=>r.contest_id===p.contest_id&&r.level==='town'&&r.town===p.town);if(!c||sum(rs,r=>r.votes)!==p.valid_votes)throw Error('1996乡镇票不完整');return {county:p.county,town:p.town,contestId:c.contest_id,statistics:stat(p),legalSeats:c.seats,localSeatAllocation:null,seatScope:'contest',candidates:rs.map(r=>({...r,share:p.valid_votes?r.votes/p.valid_votes*100:0})).sort((a,b)=>b.votes-a.votes||Number(a.number)-Number(b.number))};}
  let pending=null;
- async function load(fetcher=root.fetch){if(!pending)pending=Promise.all([...names.map(name=>'sources/history-expansion/'+name+'.json'),...incumbentEvidencePaths].map(async path=>{const r=await fetcher(path,{cache:'default'});if(!r.ok)throw Error('1996代表档案 HTTP '+r.status);return r.json();})).then(([regional,minority,lists,yilan,evidence,...incumbentEvidence])=>{const b={regional,minority,lists,yilan,evidence,incumbentEvidence};requireValid(b);incumbentAdjudications(regional,incumbentEvidence);return b;}).catch(e=>{pending=null;throw e;});return pending;}
+ async function load(fetcher=root.fetch){if(!pending)pending=Promise.all([...names.map(name=>'sources/history-expansion/'+name+'.json'),...incumbentEvidencePaths].map(async path=>{const r=await fetcher(path,{cache:'default'});if(!r.ok)throw Error('1996代表档案 HTTP '+r.status);return r.json();})).then(([regional,minority,lists,yilan,evidence,...incumbentEvidence])=>{const b={regional,minority,lists,yilan,evidence,incumbentEvidence};requireValid(b);incumbentAdjudications(regional,incumbentEvidence);bulletinIdentityReview(regional,incumbentEvidence);return b;}).catch(e=>{pending=null;throw e;});return pending;}
  function choices(s,county='',normalize=x=>x,scope='town'){
   const cs=s.contests.filter(c=>c.electorate==='regional'),counties=[...new Set(cs.map(c=>normalize(c.county_name)))];
   const areas=scope==='district'?cs.filter(c=>normalize(c.county_name)===county).map(c=>({value:c.contest_id,label:normalize(c.district_name)})):s.townProfiles.filter(p=>normalize(p.county)===county).map(p=>({value:normalize(p.town),label:normalize(p.town)}));
@@ -132,10 +150,10 @@ function createAPI(root){
   const rows=s.rows.filter(r=>r.electorate==='regional'&&r.level===level&&(!county||normalize(r.county)===county)&&(!contest||r.contest_id===contest.contest_id)&&(!area||level!=='town'||normalize(r.town)===area)&&(!focus||scope||normalize(r.district)===focus.replace(/^district:regional\\|/,'')));
   const key=r=>r.contest_id+'|'+r.town,totals=new Map();for(const r of rows)totals.set(key(r),(totals.get(key(r))||0)+r.votes);
   const q=v=>{let text=String(v??'');if(/^[=+@\\t\\r-]/.test(text))text="'"+text;return '"'+text.replaceAll('"','""')+'"';},out=[['年份','选举类别','县市','法定选区','乡镇市区','号次','候选人','性别','选举时现任','政党','得票数','得票率','所属法定选区当选','来源备注']];
-  for(const r of [...rows].sort((a,b)=>key(a).localeCompare(key(b),'zh',{numeric:true})||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1996,'区域国大代表',normalize(r.county),normalize(r.district),normalize(r.town),r.number,String(r.name).split('乾').map(normalize).join('乾'),r.gender,r.incumbent===null?'待核':r.incumbent?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(key(r))).toFixed(4)+'%',r.elected?'是':'',[r.source_cell==='omitted'?'原格省略；双向对账确认为0':'',r.incumbent_verification==='source-conflict'?'现任来源冲突；原始标记 '+(r.incumbent_source_variant?'是':'否'):r.incumbent_evidence?'现任已逐人裁定；原始标记否；'+r.incumbent_evidence+'；'+r.incumbent_source+(r.incumbent_additional_source?'；'+r.incumbent_additional_source:''):''].filter(Boolean).join('；')]);
+  for(const r of [...rows].sort((a,b)=>key(a).localeCompare(key(b),'zh',{numeric:true})||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1996,'区域国大代表',normalize(r.county),normalize(r.district),normalize(r.town),r.number,String(r.name).split('乾').map(normalize).join('乾'),r.gender,r.incumbent===null?'待核':r.incumbent?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(key(r))).toFixed(4)+'%',r.elected?'是':'',[r.source_cell==='omitted'?'原格省略；双向对账确认为0':'',r.incumbent_verification==='source-conflict'?'现任来源冲突；原始标记 '+(r.incumbent_source_variant?'是':'否'):r.incumbent_evidence?'现任已逐人裁定；原始标记否；'+r.incumbent_evidence+'；'+r.incumbent_source+(r.incumbent_additional_source?'；'+r.incumbent_additional_source:''):'',r.bulletin_source?'公报姓名 '+r.bulletin_name+'；公报性别 '+r.bulletin_gender+'；公报推荐 '+(r.bulletin_party??'原印空白')+(r.bulletin_name_variant?'；姓名异文待核':'')+(r.nccu_party_variant?'；政大推荐异文 '+r.nccu_party_variant:'')+'；'+r.bulletin_source:''].filter(Boolean).join('；')]);
   return '\uFEFF'+out.map(r=>r.map(q).join(',')).join('\r\n');
  }
- return {OFFICE,YEAR,validate,incumbentAdjudications,incumbentEvidencePaths,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
+ return {OFFICE,YEAR,validate,incumbentAdjudications,bulletinIdentityReview,incumbentEvidencePaths,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
 }
  const api=createAPI(root);if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryAssembly1996=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

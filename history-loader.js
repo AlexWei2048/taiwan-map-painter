@@ -38,6 +38,7 @@
  Object.assign(versions,{'history-coverage.js':'20261205-special-by-map1','history-early-seat-map.js':'20261205-special-by-map1'});
  Object.assign(versions,{'history-early-seat-map.js':'20261205-special-by-map2'});
  Object.assign(versions,{'history-assembly-1996.js':'20261205-incumbent-evidence1','history-coverage.js':'20261205-incumbent-evidence1'});
+ Object.assign(versions,{'history-assembly-1996.js':'20261205-assembly-bulletin-review2','history-coverage.js':'20261205-assembly-bulletin-review2'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
