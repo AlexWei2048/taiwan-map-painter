@@ -1,0 +1,116 @@
+{
+  "office": "provincial-council",
+  "cutoff": "1987-07-15",
+  "nature": "by-election",
+  "status": "source-staging-not-public",
+  "records": [
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south",
+      "date": "1996-05-12",
+      "nature": "by-election",
+      "term": 10,
+      "ballotType": "plains",
+      "districtCode": "plains-south",
+      "district": "平地少数民族南区",
+      "districtOfficial": "臺灣省平地原住民南區",
+      "county": null,
+      "seats": 1,
+      "statistics": {
+        "registered_voters": 44337,
+        "ballots_cast": 16507,
+        "valid_votes": null,
+        "invalid_votes": null,
+        "turnout_printed_percent": 37.23
+      },
+      "candidates": [
+        {
+          "name": "林正二",
+          "number": null,
+          "party": null,
+          "gender": null,
+          "incumbent": null,
+          "votes": null,
+          "vote_share": null,
+          "elected": true,
+          "sourcePages": {
+            "cec223": [
+              3
+            ],
+            "cec225": [
+              2
+            ]
+          }
+        },
+        {
+          "name": "鄭玉昌",
+          "number": null,
+          "party": null,
+          "gender": null,
+          "incumbent": null,
+          "votes": null,
+          "vote_share": null,
+          "elected": false,
+          "sourcePages": {
+            "cec223": [
+              2,
+              3
+            ],
+            "cec225": [
+              2
+            ]
+          }
+        }
+      ],
+      "towns": [],
+      "countyStatistics": [],
+      "countiesNotifiedInDecision": [
+        "雲林縣",
+        "嘉義縣",
+        "台南縣",
+        "高雄縣",
+        "屏東縣",
+        "台東縣",
+        "澎湖縣",
+        "嘉義市",
+        "台南市"
+      ],
+      "scopeEvidenceStatus": "1996 official decision notice list corroborates geographic reach but is not a full legal boundary proclamation.",
+      "sourceStatus": "official minutes confirm poll, turnout, winner and both candidate names; not original candidate vote return",
+      "remaining": [
+        "正式當選公告原件及其得票、性别、推荐栏",
+        "完整結果清冊及候选人号次",
+        "县市及乡镇投票统计",
+        "妇保条款及法定选区范围原件",
+        "投票日现任身份"
+      ],
+      "sources": {
+        "cec223": {
+          "url": "https://web.cec.gov.tw/api/file/5ff75b48-7bee-4906-a179-c45319cd7d51.pdf",
+          "sha256": "b94f92cd621315e16eee860d7a86681dce534d444a90eea43c2611031be585cd",
+          "pdfPages": [
+            2,
+            3,
+            4
+          ],
+          "notes": "1996-05-18 会議：p2 报告日期、1名当选、2名候选、选民、实投、投票率；p3 决议审定唯一当选人；p4 公告稿通过并列通函对象。"
+        },
+        "cec225": {
+          "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+          "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+          "pdfPages": [
+            2
+          ],
+          "printedPages": [
+            12
+          ],
+          "notes": "竞选经费查核案明确两名候选人姓名；结合 223 次只有两名候选且唯一当选人，不以漏名推落选。"
+        }
+      },
+      "dedupeNotes": [
+        "1994-12-03 平地南区是定期场次，既有得票不可沿用至 1996。",
+        "宜兰 1998-01-24 原票表已经在来源档与专项审计，不重复。",
+        "补选目录未穷尽，不对覆盖率给出百分比。"
+      ]
+    }
+  ]
+}
