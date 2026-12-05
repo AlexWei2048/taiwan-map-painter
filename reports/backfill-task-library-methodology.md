@@ -19,3 +19,7 @@ sources/backfill-research-ledger.json 按 taskId 持久保存人工检索记录�
 
 ### 1990扩展档案任务补充
 [1990专项任务](history-expansion-1990-task-supplement.json)记录本轮仍待取得的字段，与标准审计生成队列分开；不把名册、单乡统计或不适用格算作完整票表。后续扩展审计纳入时按实际投票日与字段去重。
+
+
+## 统一选举数据规范（2026-12-05）
+见 [统一规范](../docs/election-data-standard.md) 和 [机器规则](../config/election-data-requirements.json)。省长、省议员、代表六个定期届次复用网页专项覆盖接口进入矩阵和任务生成，未明确妇保适用制度列待核。任务统计为范围／字段，不代表人数；既有研究保留。补选扩展专项与1989增额民代仍需后续接入独立队列，不把目录未知视为缺档。

@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 1,
+  "approvedDate": "2026-12-05",
+  "cutoffInclusive": "1987-07-15",
+  "cutoffBasis": "actual_polling_date",
+  "natures": [
+    "regular",
+    "by-election"
+  ],
+  "sourcePriority": [
+    "https://vote.nccu.edu.tw/cec/ceclist.asp",
+    "https://www.taiwanvotes.tw/",
+    "https://db.cec.gov.tw/ElecTable/",
+    "local original election archives",
+    "other independently verifiable archival sources"
+  ],
+  "optionalFields": [
+    "registered_voters_male",
+    "registered_voters_female",
+    "issued_not_cast",
+    "received_not_cast",
+    "issued_ballots",
+    "unused_ballots"
+  ],
+  "excludedGeography": [
+    "village",
+    "precinct_public_layer"
+  ],
+  "statuses": {
+    "recorded": "完整收录",
+    "core": "核心完整",
+    "partial": "部分缺失",
+    "missing": "缺档",
+    "conflict": "数据冲突",
+    "unknown": "待核实",
+    "partial_verified": "部分已核实",
+    "na": "不适用",
+    "error": "读取失败"
+  },
+  "axes": {
+    "collection": [
+      "complete",
+      "core_complete",
+      "partial",
+      "missing",
+      "unknown",
+      "na",
+      "error"
+    ],
+    "verification": [
+      "verified",
+      "partial",
+      "unverified",
+      "conflict",
+      "provisional",
+      "na",
+      "error"
+    ]
+  },
+  "rules": {
+    "president": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official",
+          "deputy_name",
+          "deputy_gender"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "not_applicable",
+        "seatUnit": "one_ticket"
+      }
+    },
+    "mayor": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "not_applicable",
+        "seats": 1
+      }
+    },
+    "council": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule"
+      },
+      "indigenous": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule"
+      },
+      "plains": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule"
+      },
+      "mountain": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule"
+      }
+    },
+    "township": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "not_applicable",
+        "seats": 1,
+        "townIsContest": true
+      },
+      "mountain": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "not_applicable",
+        "seats": 1,
+        "townIsContest": true
+      }
+    },
+    "legislative": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule"
+      },
+      "plains": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule"
+      },
+      "mountain": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule"
+      },
+      "party_before_2008": {
+        "candidateFields": [
+          "candidate_name",
+          "nomination_rank",
+          "party_name",
+          "gender",
+          "elected_official"
+        ],
+        "statisticsFields": [],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "geographicBasis": "derived_from_direct_votes_only",
+        "personalVotes": false,
+        "optionalCandidateFields": [
+          "incumbent_at_election"
+        ]
+      },
+      "party_since_2008": {
+        "candidateFields": [
+          "candidate_name",
+          "nomination_rank",
+          "party_name",
+          "gender",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "listFields": [
+          "party_name",
+          "ballot_number",
+          "votes",
+          "vote_share",
+          "seats"
+        ],
+        "personalVotes": false,
+        "optionalCandidateFields": [
+          "incumbent_at_election"
+        ]
+      },
+      "overseas": {
+        "candidateFields": [
+          "candidate_name",
+          "nomination_rank",
+          "party_name",
+          "gender",
+          "elected_official"
+        ],
+        "statisticsFields": [],
+        "levels": [
+          "all"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "personalVotes": false,
+        "optionalCandidateFields": [
+          "incumbent_at_election"
+        ]
+      },
+      "occupational_1989": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "district"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "nonGeographic": true,
+        "geographicBasis": "documented occupational electorate; no fabricated polygon"
+      }
+    },
+    "governor": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "not_applicable",
+        "seats": 1,
+        "provinceOnly": true,
+        "countyAndTownReportingOnly": true
+      }
+    },
+    "provincial-council": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "provinceOnly": true
+      },
+      "plains": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "provinceOnly": true,
+        "crossCounty": true
+      },
+      "mountain": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "provinceOnly": true,
+        "crossCounty": true
+      }
+    },
+    "national-assembly": {
+      "regional": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "district",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "years": [
+          1991,
+          1996
+        ]
+      },
+      "plains": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "years": [
+          1991,
+          1996
+        ],
+        "crossCounty": true
+      },
+      "mountain": {
+        "candidateFields": [
+          "candidate_name",
+          "ballot_number",
+          "party_name",
+          "gender",
+          "incumbent_at_election",
+          "votes",
+          "vote_share",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "years": [
+          1991,
+          1996
+        ],
+        "crossCounty": true
+      },
+      "national": {
+        "candidateFields": [
+          "candidate_name",
+          "nomination_rank",
+          "party_name",
+          "gender",
+          "elected_official"
+        ],
+        "statisticsFields": [],
+        "levels": [
+          "all"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "years": [
+          1991,
+          1996
+        ],
+        "personalVotes": false,
+        "optionalCandidateFields": [
+          "incumbent_at_election"
+        ]
+      },
+      "overseas": {
+        "candidateFields": [
+          "candidate_name",
+          "nomination_rank",
+          "party_name",
+          "gender",
+          "elected_official"
+        ],
+        "statisticsFields": [],
+        "levels": [
+          "all"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "years": [
+          1991,
+          1996
+        ],
+        "personalVotes": false,
+        "optionalCandidateFields": [
+          "incumbent_at_election"
+        ]
+      },
+      "party": {
+        "candidateFields": [
+          "candidate_name",
+          "nomination_rank",
+          "party_name",
+          "gender",
+          "elected_official"
+        ],
+        "statisticsFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "levels": [
+          "all",
+          "county",
+          "town"
+        ],
+        "requiredContestFields": [
+          "seats",
+          "legal_scope"
+        ],
+        "womenReservedSeats": "historical_rule",
+        "years": [
+          2005
+        ],
+        "listFields": [
+          "party_name",
+          "ballot_number",
+          "votes",
+          "vote_share",
+          "seats"
+        ],
+        "personalVotes": false,
+        "countyAndTownReportingOnly": true,
+        "optionalCandidateFields": [
+          "incumbent_at_election"
+        ]
+      }
+    }
+  },
+  "expandedRegularYears": {
+    "governor": [
+      1994
+    ],
+    "provincial-council": [
+      1989,
+      1994
+    ],
+    "national-assembly": [
+      1991,
+      1996,
+      2005
+    ]
+  },
+  "incumbencyExceptions": [
+    {
+      "office": "governor",
+      "electionDate": "1994-12-03",
+      "candidateName": "宋楚瑜",
+      "incumbent_at_election": true,
+      "preElectionOffice": "台湾省政府主席",
+      "reason": "首次民选省长；按投票前实际担任同一省级行政首长的职务承继口径，项目确认计为现任。不是此前民选省长。",
+      "sources": [
+        "https://news.cctv.cn/program/mnhsj/20050518/100314.shtml",
+        "https://news.cntv.cn/china/20120114/109332_2.shtml"
+      ]
+    }
+  ],
+  "requirements": [
+    "历史制度不明确时待核；不默认零或不适用",
+    "妇女保障名额记录法定应选名额及来源，不能用女性当选人数替代；共享名额仅计一次",
+    "正式推荐、党籍、当选公告、在席名单、递补事件分别保留",
+    "现任以投票日任职为准，原始值与裁定分别保存",
+    "地理范围按当届；地方领先不等于当选；缺乡镇票不按比例分摊",
+    "来源冲突必须有逐项裁定；算术闭合不等于来源已核实",
+    "独立政党名单票、由直接选票推导的党别统计、个人票分开",
+    "零值须来源明确或唯一可复核的闭合证明；未知为null",
+    "补选目录未穷尽则分母未知，定期与补选任务分别统计",
+    "数据来源、页码、原始值、核查日期、方法、状态和裁定须可追溯"
+  ]
+}
