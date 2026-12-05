@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only",
+  "office": "national-assembly",
+  "nature": "by-election",
+  "date": "1999-03-27",
+  "baselineCommit": "b8388212f14e1446e419d7894391d8abec1485d1",
+  "baselinePath": "sources/history-expansion/national-assembly-by-elections-staging.json",
+  "checkedAt": "2026-12-05",
+  "sources": {
+    "kinmenCountyChronicle": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "pdfPages": [
+        164,
+        165,
+        166
+      ],
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "printedPages": [
+        370,
+        371,
+        372
+      ]
+    },
+    "jinchengTownChronicle": {
+      "url": "https://ws.kinmen.gov.tw/001/Upload/336/ebook/ebook_206499//pdf/full.pdf",
+      "pdfPages": [
+        60
+      ],
+      "sha256": "07e9bab3fb954277db9880cde2d50142b537b30a9bda308ca47e7d0436b6006d"
+    },
+    "cecVacancyDecision": {
+      "url": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf",
+      "pdfPages": [
+        3,
+        5,
+        6
+      ],
+      "sha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+      "printedPages": [
+        13,
+        15,
+        16
+      ]
+    },
+    "cec2009CountyWinners": {
+      "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+      "pdfPages": [
+        2
+      ],
+      "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4"
+    },
+    "cec2005AssemblyBulletin": {
+      "url": "https://web.cec.gov.tw/api/file/72500233-eb30-47c6-a013-72cf3802b520.pdf",
+      "pdfPages": [
+        1
+      ],
+      "sha256": "22290956a88f166dbe15149cd7422d9eda279a4eddc2aa6fd2c31ce11bc11776",
+      "printedPages": [
+        1
+      ]
+    },
+    "legislatureQian": {
+      "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1291"
+    },
+    "legislatureLi": {
+      "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=886"
+    },
+    "constitutionalArticle1": {
+      "url": "https://www.president.gov.tw/Page/325",
+      "gazetteIssue": 6167,
+      "effectiveVersion": "1997-07-21",
+      "article": 1,
+      "paragraph": 2
+    }
+  },
+  "candidateDeltas": [
+    {
+      "county": "金門縣",
+      "candidate_name": "李沃士",
+      "field": "gender",
+      "value": "男",
+      "baselineValue": null,
+      "status": "official-cross-election-identity",
+      "evidence": [
+        "cec2009CountyWinners",
+        "kinmenCountyChronicle",
+        "jinchengTownChronicle"
+      ],
+      "note": "县志和镇志核对补选身份；2009 年中选会同县当选人正式名册直接印有性别；不移植号次、现任或政党。"
+    },
+    {
+      "county": "臺南市",
+      "candidate_name": "錢林慧君",
+      "field": "gender",
+      "value": "女",
+      "baselineValue": null,
+      "status": "official-cross-election-identity",
+      "evidence": [
+        "cec2005AssemblyBulletin",
+        "legislatureQian"
+      ],
+      "note": "2005 年原件第 1 页台联名单第 7 行，立法机构履历明确曾任第三届代表；不把 2005 年党名用于 1999 年。"
+    }
+  ],
+  "notApplied": [
+    {
+      "county": "臺南市",
+      "candidate_name": "蔣月琴",
+      "field": "gender",
+      "sourceValue": "女",
+      "status": "identity-link-pending",
+      "evidence": [
+        "cec2005AssemblyBulletin"
+      ],
+      "note": "2005 年公报第 1 页台联名单第 42 行，同名且台南出生；只有同名同地，未找到能明确连到 1999 年补选的资料，不补正式字段。"
+    },
+    {
+      "county": "金門縣",
+      "candidate_name": "王水彰",
+      "field": "party_name",
+      "sourceValue": "國民黨提名",
+      "status": "official-local-history-corroboration-not-the-ballot",
+      "evidence": [
+        "kinmenCountyChronicle"
+      ],
+      "note": "县志 372 页确认提名，不把县志标成当届选举委员会推荐清册。李沃士的「新黨」是 371 页登记叙述，未明确写作正式推荐。"
+    }
+  ],
+  "contestDeltas": [
+    {
+      "county": "金門縣",
+      "district": "金門縣選舉區",
+      "women_reserved_seats": 0,
+      "status": "derived-from-contemporaneous-rule-and-official-county-seat-count",
+      "ruleGroupSeats": 2,
+      "minimumSeatsForFirstReservation": 5,
+      "byElectionSeats": 1,
+      "evidence": [
+        "constitutionalArticle1",
+        "cecVacancyDecision"
+      ],
+      "note": "金门是单一县级组，母届法定 2 席，未达第一席妇保门槛；不是用本次只补选 1 人或男性获胜倒推。台南、宜兰分区属于县市共享组，不套用 0。"
+    }
+  ],
+  "historicalConflict": {
+    "field": "cause_of_vacancy",
+    "county": "金門縣",
+    "alternatives": [
+      {
+        "source": "jinchengTownChronicle",
+        "value": "李炷烽遞補不分區立法委員"
+      },
+      {
+        "source": "cecVacancyDecision",
+        "value": "李炷烽當選第四屆立法委員，1999-02-01 就職並辭去原代表職務"
+      },
+      {
+        "source": "kinmenCountyChronicle",
+        "value": "第 370 頁記 1998-12-05 新黨全國不分區李炷烽當選"
+      }
+    ],
+    "decision": "采用同届中选会决议；立法机构履历佐证类别，县志较早明确记载当选，不能把当选就职写为原名单递补。"
+  },
+  "remaining": {
+    "kinmen": [
+      "当届号码及正式推荐清册",
+      "王水彰性别",
+      "现任",
+      "正式分乡镇票表",
+      "选举人数、投票人数与无效票",
+      "独立有效票汇总表"
+    ],
+    "tainan": [
+      "当届候选人公报及正式推荐",
+      "蔣月琴身份桥接",
+      "其他候选人性别与现任",
+      "县市／分区与乡镇四项原表",
+      "补选共享妇保适用公告"
+    ],
+    "notes": "14,017 为两候选票和；县志没有独立有效票。台南现有汇总数字不升级为官方。"
+  }
+}
