@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "year": 1996,
+  "date": "1996-03-23",
+  "status": "aggregate-profile-conflict-preserve-raw",
+  "source": {
+    "url": "https://vote.nccu.edu.tw/cec/C1996004.PDF",
+    "title": "1996年國大代表選舉當選人資歷統計表",
+    "printedPage": 1,
+    "originalSource": "中央選舉委員會",
+    "screenshotVerified": false
+  },
+  "mirrorSource": {
+    "regional": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+    "minority": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+    "rawRepository": "MISNUK/CECDataSet",
+    "rawBlob": "64d71ed196b6a9d314c141b74f13becf5600fafe",
+    "rawCandidateFlagsCompared": 420,
+    "rawFlags": {
+      "Y": 8,
+      "N": 412
+    }
+  },
+  "counties": [
+    {
+      "county": "臺北縣",
+      "candidates": 59,
+      "mirror": {
+        "seats": 33,
+        "male": 28,
+        "female": 5,
+        "incumbent": 0,
+        "nonIncumbent": 33
+      },
+      "nccu": {
+        "seats": 33,
+        "male": 28,
+        "female": 5,
+        "incumbent": 13,
+        "nonIncumbent": 20
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "宜蘭縣",
+      "candidates": 8,
+      "mirror": {
+        "seats": 5,
+        "male": 3,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 5
+      },
+      "nccu": {
+        "seats": 5,
+        "male": 3,
+        "female": 2,
+        "incumbent": 2,
+        "nonIncumbent": 3
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "桃園縣",
+      "candidates": 28,
+      "mirror": {
+        "seats": 16,
+        "male": 15,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 16
+      },
+      "nccu": {
+        "seats": 16,
+        "male": 15,
+        "female": 1,
+        "incumbent": 2,
+        "nonIncumbent": 14
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "新竹縣",
+      "candidates": 8,
+      "mirror": {
+        "seats": 5,
+        "male": 3,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 5
+      },
+      "nccu": {
+        "seats": 5,
+        "male": 3,
+        "female": 2,
+        "incumbent": 1,
+        "nonIncumbent": 4
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "苗栗縣",
+      "candidates": 13,
+      "mirror": {
+        "seats": 6,
+        "male": 4,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 6
+      },
+      "nccu": {
+        "seats": 6,
+        "male": 4,
+        "female": 2,
+        "incumbent": 2,
+        "nonIncumbent": 4
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "臺中縣",
+      "candidates": 25,
+      "mirror": {
+        "seats": 14,
+        "male": 10,
+        "female": 4,
+        "incumbent": 0,
+        "nonIncumbent": 14
+      },
+      "nccu": {
+        "seats": 14,
+        "male": 10,
+        "female": 4,
+        "incumbent": 2,
+        "nonIncumbent": 12
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "彰化縣",
+      "candidates": 25,
+      "mirror": {
+        "seats": 13,
+        "male": 9,
+        "female": 4,
+        "incumbent": 0,
+        "nonIncumbent": 13
+      },
+      "nccu": {
+        "seats": 13,
+        "male": 9,
+        "female": 4,
+        "incumbent": 2,
+        "nonIncumbent": 11
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "南投縣",
+      "candidates": 11,
+      "mirror": {
+        "seats": 6,
+        "male": 5,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 6
+      },
+      "nccu": {
+        "seats": 6,
+        "male": 5,
+        "female": 1,
+        "incumbent": 2,
+        "nonIncumbent": 4
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "雲林縣",
+      "candidates": 16,
+      "mirror": {
+        "seats": 8,
+        "male": 7,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 8
+      },
+      "nccu": {
+        "seats": 8,
+        "male": 7,
+        "female": 1,
+        "incumbent": 1,
+        "nonIncumbent": 7
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "嘉義縣",
+      "candidates": 10,
+      "mirror": {
+        "seats": 6,
+        "male": 4,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 6
+      },
+      "nccu": {
+        "seats": 6,
+        "male": 4,
+        "female": 2,
+        "incumbent": 1,
+        "nonIncumbent": 5
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "臺南縣",
+      "candidates": 18,
+      "mirror": {
+        "seats": 11,
+        "male": 9,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 11
+      },
+      "nccu": {
+        "seats": 11,
+        "male": 9,
+        "female": 2,
+        "incumbent": 2,
+        "nonIncumbent": 9
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "高雄縣",
+      "candidates": 26,
+      "mirror": {
+        "seats": 12,
+        "male": 10,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 12
+      },
+      "nccu": {
+        "seats": 12,
+        "male": 10,
+        "female": 2,
+        "incumbent": 3,
+        "nonIncumbent": 9
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "屏東縣",
+      "candidates": 16,
+      "mirror": {
+        "seats": 10,
+        "male": 8,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 10
+      },
+      "nccu": {
+        "seats": 10,
+        "male": 8,
+        "female": 2,
+        "incumbent": 1,
+        "nonIncumbent": 9
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "臺東縣",
+      "candidates": 5,
+      "mirror": {
+        "seats": 3,
+        "male": 2,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 3
+      },
+      "nccu": {
+        "seats": 3,
+        "male": 2,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 3
+      },
+      "incumbentConflict": false
+    },
+    {
+      "county": "花蓮縣",
+      "candidates": 7,
+      "mirror": {
+        "seats": 4,
+        "male": 4,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 4
+      },
+      "nccu": {
+        "seats": 4,
+        "male": 4,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 4
+      },
+      "incumbentConflict": false
+    },
+    {
+      "county": "澎湖縣",
+      "candidates": 4,
+      "mirror": {
+        "seats": 2,
+        "male": 2,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 2
+      },
+      "nccu": {
+        "seats": 2,
+        "male": 2,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 2
+      },
+      "incumbentConflict": false
+    },
+    {
+      "county": "基隆市",
+      "candidates": 7,
+      "mirror": {
+        "seats": 4,
+        "male": 3,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 4
+      },
+      "nccu": {
+        "seats": 4,
+        "male": 3,
+        "female": 1,
+        "incumbent": 1,
+        "nonIncumbent": 3
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "新竹市",
+      "candidates": 9,
+      "mirror": {
+        "seats": 4,
+        "male": 4,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 4
+      },
+      "nccu": {
+        "seats": 4,
+        "male": 4,
+        "female": 0,
+        "incumbent": 2,
+        "nonIncumbent": 2
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "臺中市",
+      "candidates": 15,
+      "mirror": {
+        "seats": 9,
+        "male": 8,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 9
+      },
+      "nccu": {
+        "seats": 9,
+        "male": 8,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 9
+      },
+      "incumbentConflict": false
+    },
+    {
+      "county": "嘉義市",
+      "candidates": 7,
+      "mirror": {
+        "seats": 3,
+        "male": 2,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 3
+      },
+      "nccu": {
+        "seats": 3,
+        "male": 2,
+        "female": 1,
+        "incumbent": 0,
+        "nonIncumbent": 3
+      },
+      "incumbentConflict": false
+    },
+    {
+      "county": "臺南市",
+      "candidates": 15,
+      "mirror": {
+        "seats": 8,
+        "male": 6,
+        "female": 2,
+        "incumbent": 0,
+        "nonIncumbent": 8
+      },
+      "nccu": {
+        "seats": 8,
+        "male": 6,
+        "female": 2,
+        "incumbent": 1,
+        "nonIncumbent": 7
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "臺北市",
+      "candidates": 50,
+      "mirror": {
+        "seats": 27,
+        "male": 23,
+        "female": 4,
+        "incumbent": 3,
+        "nonIncumbent": 24
+      },
+      "nccu": {
+        "seats": 27,
+        "male": 23,
+        "female": 4,
+        "incumbent": 3,
+        "nonIncumbent": 24
+      },
+      "incumbentConflict": false
+    },
+    {
+      "county": "高雄市",
+      "candidates": 29,
+      "mirror": {
+        "seats": 15,
+        "male": 12,
+        "female": 3,
+        "incumbent": 1,
+        "nonIncumbent": 14
+      },
+      "nccu": {
+        "seats": 15,
+        "male": 12,
+        "female": 3,
+        "incumbent": 4,
+        "nonIncumbent": 11
+      },
+      "incumbentConflict": true
+    },
+    {
+      "county": "金門縣",
+      "candidates": 5,
+      "mirror": {
+        "seats": 2,
+        "male": 2,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 2
+      },
+      "nccu": {
+        "seats": 2,
+        "male": 2,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 2
+      },
+      "incumbentConflict": false
+    },
+    {
+      "county": "連江縣",
+      "candidates": 4,
+      "mirror": {
+        "seats": 2,
+        "male": 2,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 2
+      },
+      "nccu": {
+        "seats": 2,
+        "male": 2,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 2
+      },
+      "incumbentConflict": false
+    }
+  ],
+  "minority": [
+    {
+      "ballot": "plains",
+      "candidates": 7,
+      "mirror": {
+        "seats": 3,
+        "male": 3,
+        "female": 0,
+        "incumbent": 3,
+        "nonIncumbent": 0
+      },
+      "nccu": {
+        "seats": 3,
+        "male": 3,
+        "female": 0,
+        "incumbent": 3,
+        "nonIncumbent": 0
+      },
+      "genderConflict": false,
+      "incumbentConflict": false
+    },
+    {
+      "ballot": "mountain",
+      "candidates": 5,
+      "mirror": {
+        "seats": 3,
+        "male": 2,
+        "female": 1,
+        "incumbent": 3,
+        "nonIncumbent": 0
+      },
+      "nccu": {
+        "seats": 3,
+        "male": 3,
+        "female": 0,
+        "incumbent": 0,
+        "nonIncumbent": 3
+      },
+      "genderConflict": true,
+      "incumbentConflict": true
+    }
+  ],
+  "totals": {
+    "regionalCounties": 25,
+    "regionalGenderMatchedCounties": 25,
+    "regionalSeats": 228,
+    "regionalIncumbentsMirror": 4,
+    "regionalIncumbentsNccuCountyRows": 45,
+    "regionalIncumbentConflictCounties": 17,
+    "regionalCandidatesInConflict": 323,
+    "minorityCandidatesInConflict": 5
+  },
+  "otherNccuRows": {
+    "taiwanProvince": {
+      "seats": 182,
+      "male": 146,
+      "female": 36,
+      "incumbent": 38,
+      "nonIncumbent": 144
+    },
+    "fujianProvince": {
+      "seats": 4,
+      "male": 4,
+      "female": 0,
+      "incumbent": 1,
+      "nonIncumbent": 3
+    },
+    "nationalList": {
+      "seats": 80,
+      "male": 66,
+      "female": 14,
+      "incumbent": 33,
+      "nonIncumbent": 47
+    },
+    "overseas": {
+      "seats": 20,
+      "male": 16,
+      "female": 4,
+      "incumbent": 20,
+      "nonIncumbent": 18
+    },
+    "total": {
+      "seats": 334,
+      "male": 273,
+      "female": 61,
+      "incumbent": 81,
+      "nonIncumbent": 253
+    }
+  },
+  "notes": [
+    "25县市当选人数及男女合计逐项相符，不代表逐人性别已经独立核验。",
+    "17县市当选人现任人数与镜像冲突；山地少数民族亦有现任和性别冲突。原始标记不改，展示和导出在冲突范围改待核，不分配个人身份。",
+    "政大表福建省现任1与金门、连江各0矛盾，侨选现任20加非现任18超过20席；保留原文文本，不擅自纠错。",
+    "原始CSV420行逐人标记相符，故非转录程序错误；政大PDF截图失败，最终仍需原表及当届逐人公报核实。"
+  ]
+}

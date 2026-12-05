@@ -1201,8 +1201,8 @@
   cell.append(mark);
  }
 
- function incumbentLabel(r){return r.incumbent===true?'现任':''}
- function appendIncumbentTag(cell,value){if(value==='现任')cell.append(createHistoryElement('span','incumbent-tag','现任'));}
+ function incumbentLabel(r){return r.incumbent===true?'现任':assembly1996Mode()&&r.incumbent==null?'待核':''}
+ function appendIncumbentTag(cell,value){if(value==='现任')cell.append(createHistoryElement('span','incumbent-tag','现任'));else if(value==='待核')cell.textContent='待核';}
  let resultPage=0;
  function candidateKey(r){return presidentialMode?[presidentialOffice,presidentialYear,r.number,r.name].join('|'):legislativeMode?(r.electorate==='party'?[legislativeOffice,legislativeYear,'party',r.party].join('|'):['legislative',legislativeYear,r.electorate,r.county,r.district,r.number,r.name].join('|')):[r.county,r.electorate,r.district,kind==='township'?r.town:'',r.number,r.name].join('|')}
  function ensureHistoryGeometry(){
