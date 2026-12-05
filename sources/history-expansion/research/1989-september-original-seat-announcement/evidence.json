@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only",
+  "date": "1989-12-02",
+  "baselineCommit": "9ff62c3a5ed8d747a5ca6b3f4d26752dfed7305b",
+  "checkedOn": "2026-12-05",
+  "source": {
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-30689-9fd6fc4d12e24f9aa73ea032f476cac9.html",
+    "noticeId": "七十八中選一字第二五九九〇號",
+    "noticeDate": "1989-09-20",
+    "reprint": "司法院公報第31卷第11期（1989年11月），印刷页28–35",
+    "sha256": "10935986a0259444f00fd20014cfd2413fa9db82146ab2e6bfcd8ee23ccb9a8a",
+    "transcriptionMethod": "直接逐格读扫描页 2–5；保留未印备注空值。 第 8 页核选期及侨选条。"
+  },
+  "summary": {
+    "legislative": {
+      "districts": 34,
+      "seats": 101,
+      "explicit_quota_cells": 0,
+      "explicit_women_seats": 0
+    },
+    "provincial-council": {
+      "districts": 24,
+      "seats": 77,
+      "explicit_quota_cells": 9,
+      "explicit_women_seats": 9
+    },
+    "council": {
+      "districts": 11,
+      "seats": 94,
+      "explicit_quota_cells": 10,
+      "explicit_women_seats": 11
+    }
+  },
+  "legislativeSharedQuotaGroups": [
+    {
+      "group": "台灣省",
+      "seats": 58,
+      "source_women_reserved_seats": 5,
+      "pdf_page": 2
+    },
+    {
+      "group": "台北市",
+      "seats": 12,
+      "source_women_reserved_seats": 1,
+      "pdf_page": 2
+    },
+    {
+      "group": "高雄市",
+      "seats": 8,
+      "source_women_reserved_seats": 1,
+      "pdf_page": 2
+    }
+  ],
+  "stagingSeatDifferences": {
+    "legislative": [],
+    "provincial-council": []
+  },
+  "sourceConflict": {
+    "original": "立法机构区域妇保备注写在省市总组：台湾省5、台北市1、高雄市1；子区均未印具体名额。",
+    "secondary": "《竞选经费公费补助之研究》表六将台北、高雄各自北区／南区列为1，合计9。",
+    "resolution": "同文号原印对照优先；只记 7 个组级原印名额，子区留空。仍需查后续正式修订和当选实录，不由原印组级判断最终妇保实际应用。"
+  },
+  "blankHandling": "原印备注空白保留 null，不能变成印刷 0；同一名额仅归对应合法组，不复制到子区。省议员实际当选也不用于补入名额。",
+  "relatedPRs": [
+    112,
+    123,
+    124,
+    164,
+    55
+  ],
+  "remaining": [
+    "后续变更公告及正式当选人名册",
+    "无备注的选区其他原始法源",
+    "候选人与各层投票统计非同一档案，不在本批"
+  ],
+  "indirectOverseasSelection": {
+    "seats": 29,
+    "pdfPage": 8,
+    "separateFromDirectElection": true
+  },
+  "auditTaskCountRead": 6300
+}
