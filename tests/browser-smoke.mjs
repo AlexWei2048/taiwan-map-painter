@@ -3059,7 +3059,9 @@ test('Published-only 2026 results can load in history, switch offices and return
  assert.equal(await page.locator('#historyYear option[value="2026"]').count(),1);
  // Same open page: publish a manifest but temporarily return a mismatched file.
  await page.route('**/assets/history-2026.json*',route=>route.fulfill({contentType:'application/json',body:body+' '}));
- await page.locator('#latestElectionLink').click();
+ assert.equal(await page.locator('#latestElectionLink, #historyElectionCatalogOpen').count(),0);
+ await page.locator('#siteSearchOpen').click();
+ await page.locator('#searchLatestElection').click();
  await page.waitForFunction(()=>document.querySelector('#historyLoadStatus').textContent.includes('2026年官方结果载入失败'));
  assert.equal(await page.evaluate(()=>History2022View.snapshot()?.year),2022);
  // The corrected release uses a new digest; retry must fetch the current manifest.
@@ -4078,7 +4080,9 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.locator('#searchRecentList button').first().waitFor();assert.equal(await page.locator('#searchRecentList button').first().textContent(),'2022年台北市长');
  await page.locator('#searchRecentClear').click();assert.equal(await page.locator('#searchRecent').isVisible(),false);
  await page.locator('[data-search-workspace="categoryFuture"]').click();assert.equal(await page.locator('#siteSearchDialog').evaluate(el=>el.open),false);assert.equal(await page.locator('#categoryFuture').getAttribute('aria-selected'),'true');
- await page.locator('#latestElectionLink').click();
+ assert.equal(await page.locator('#latestElectionLink, #historyElectionCatalogOpen').count(),0);
+ await page.locator('#siteSearchOpen').click();
+ await page.locator('#searchLatestElection').click();
  await page.locator('#siteResultsStatus').filter({hasText:'尚未发布'}).waitFor();
  assert.equal(await page.locator('#categoryFuture').getAttribute('aria-selected'),'true');
  await page.locator('#siteResultsPast').click();
