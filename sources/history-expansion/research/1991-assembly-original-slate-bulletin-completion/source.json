@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "office": "national-assembly",
+  "date": "1991-12-21",
+  "status": "original_bulletin_nominations_only",
+  "source": {
+    "publisher": "臺南市選舉委員會",
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/080%E5%B9%B4/02%E5%85%A8%E5%9C%8B%E4%B8%8D%E5%88%86%E5%8D%80%E5%8F%8A%E5%83%91%E5%B1%85%E5%9C%8B%E5%A4%96%E5%9C%8B%E6%B0%91/00%E5%85%A8%E5%9C%8B%E4%B8%8D%E5%88%86%E5%8D%80%E5%8F%8A%E5%83%91%E5%B1%85%E5%9C%8B%E5%A4%96%E5%9C%8B%E6%B0%91%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+    "sha256": "08df962164da9c6acf363c69900745c42380324c83039330dadd2a84b26c8fb5",
+    "pdf_pages": [
+      1,
+      2
+    ],
+    "method": "直接目視核對該屆公報掃描之名次、姓名、性別、分組標題；不依OCR分組，未轉錄無關個資"
+  },
+  "nomination_scope": {
+    "current_batch": 98,
+    "national": {
+      "verified_across_batches": 136,
+      "expected": 136
+    },
+    "overseas": {
+      "verified_in_prior_batch": 24,
+      "expected": 24
+    }
+  },
+  "not_yet_transcribed": {},
+  "election_result": "公報不是正式當選公告；不據黨席數自動標註個人當選、缺額或遞補。無獨立個人票。",
+  "related_research": "https://github.com/AlexWei2048/taiwan-map-painter/pull/165",
+  "prior_text_path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+  "prior_text_name_differences": [
+    {
+      "party": "中國國民黨",
+      "nomination_rank": 38,
+      "name_as_printed": "鄭次雄",
+      "prior_text_name": "郭次雄"
+    },
+    {
+      "party": "中國國民黨",
+      "nomination_rank": 39,
+      "name_as_printed": "溫錦蘭",
+      "prior_text_name": "溫澄錦蘭"
+    },
+    {
+      "party": "中國國民黨",
+      "nomination_rank": 44,
+      "name_as_printed": "劉裕獻",
+      "prior_text_name": "劉裕敬"
+    },
+    {
+      "party": "中國國民黨",
+      "nomination_rank": 45,
+      "name_as_printed": "林恒生",
+      "prior_text_name": "林恆生"
+    },
+    {
+      "party": "中國國民黨",
+      "nomination_rank": 58,
+      "name_as_printed": "焦再娜甫",
+      "prior_text_name": "焦再娜南"
+    },
+    {
+      "party": "民主進步黨",
+      "nomination_rank": 40,
+      "name_as_printed": "謝墻",
+      "prior_text_name": "謝增"
+    }
+  ],
+  "published_nomination_notes": [
+    {
+      "party": "中國國民黨",
+      "nomination_rank": 23,
+      "parenthetical_name_as_printed": "楊森澤布"
+    },
+    {
+      "party": "中國國民黨",
+      "nomination_rank": 34,
+      "parenthetical_name_as_printed": "明光"
+    }
+  ]
+}
