@@ -1,5 +1,5 @@
 {
-  "revision": "566f89624fa7ad4c2787c46eb6323ee6cf97c166",
+  "revision": "6b5b1b165e63bf63e99c9abc77f097b5901bbda1",
   "remaining": [
     {
       "office": "mayor",
@@ -443,9 +443,15 @@
       "office": "council",
       "county": "澎湖县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null
+      "status": "conflict",
+      "coreGaps": [
+        [
+          null,
+          0,
+          6
+        ]
+      ],
+      "rosterVerified": false
     },
     {
       "office": "council",
@@ -779,9 +785,15 @@
       "office": "township",
       "county": "澎湖县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null
+      "status": "partial_verified",
+      "coreGaps": [
+        [
+          null,
+          0,
+          6
+        ]
+      ],
+      "rosterVerified": false
     },
     {
       "office": "township",

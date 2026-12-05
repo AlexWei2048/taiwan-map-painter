@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "566f89624fa7ad4c2787c46eb6323ee6cf97c166",
+  "revision": "6b5b1b165e63bf63e99c9abc77f097b5901bbda1",
   "scope": "所有县市",
   "before": {
-    "conflict": 5,
+    "conflict": 6,
     "core": 28,
-    "partial": 3,
-    "partial_verified": 12
+    "partial_verified": 12,
+    "partial": 2
   },
   "after": {
-    "conflict": 5,
+    "conflict": 6,
     "core": 40,
-    "partial": 3
+    "partial": 2
   },
   "rows": [
     {
@@ -322,8 +322,8 @@
       "office": "council",
       "year": 1990,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
+      "before": "conflict",
+      "status": "conflict",
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -426,7 +426,7 @@
         },
         {
           "county": "澎湖县",
-          "status": "unknown"
+          "status": "conflict"
         },
         {
           "county": "基隆市",
@@ -909,7 +909,7 @@
         },
         {
           "county": "澎湖县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "金门县",

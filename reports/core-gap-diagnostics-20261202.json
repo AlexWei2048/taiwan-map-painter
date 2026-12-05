@@ -1960,14 +1960,33 @@
       "office": "council",
       "county": "澎湖县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null,
+      "status": "conflict",
+      "coreGaps": [
+        [
+          null,
+          0,
+          6
+        ]
+      ],
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "core",
+          "label": "完整候选人票表",
+          "complete": 0,
+          "total": 6
+        },
+        {
+          "group": "statistics",
+          "label": "无冲突的县级四项统计",
+          "complete": 0,
+          "total": 1
+        }
+      ],
       "verificationConflicts": []
     },
     {
@@ -3148,14 +3167,33 @@
       "office": "township",
       "county": "澎湖县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null,
+      "status": "partial_verified",
+      "coreGaps": [
+        [
+          null,
+          0,
+          6
+        ]
+      ],
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "core",
+          "label": "完整候选人票表",
+          "complete": 0,
+          "total": 6
+        },
+        {
+          "group": "statistics",
+          "label": "四项独立投票统计",
+          "complete": 0,
+          "total": 6
+        }
+      ],
       "verificationConflicts": []
     },
     {
