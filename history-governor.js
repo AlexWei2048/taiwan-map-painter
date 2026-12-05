@@ -3,7 +3,7 @@
 (function(root){
 const api=(function createGovernorAPI(root){
  'use strict';
- const OFFICE='governor',YEARS=Object.freeze([1994]),URL='assets/history-governor-1994.json?v=20261205-schema2';
+ const OFFICE='governor',YEARS=Object.freeze([1994]),URL='assets/history-governor-1994.json?v=20261205-town-map-v1';
  const FIELDS=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
  const EXCLUDED=new Set(['台北市','高雄市','金门县','连江县']);
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);

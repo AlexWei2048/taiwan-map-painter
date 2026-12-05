@@ -192,3 +192,27 @@ test('historical legislative election ids are not shown to visitors',()=>{
  const card=Workspace.turnoutCards({turnoutGroups:[{electorate:'plains',registeredVoters:10}]},{office:'legislative',year:2004});
  assert.equal(card[0].title,'平地少数民族民代');
 });
+
+
+test('1994 governor township scope exposes county aggregates and individual township turnout',()=>{
+ const snapshot=require('../assets/history-governor-1994.json');
+ const Core=require('../history-core.js');
+ const indexed=Core.index(snapshot);
+ const all=Workspace.governorRegionData(indexed,{office:'governor',year:1994,scope:'all'});
+ assert.equal(all.overview.registeredVoters,11184258);
+ assert.equal(all.overview.ballotsCast,8517124);
+ const county=Workspace.governorRegionData(indexed,{office:'governor',year:1994,scope:'county',county:'台北县'});
+ const countyTowns=Workspace.governorRegionData(indexed,{office:'governor',year:1994,scope:'town',county:'台北县',area:''});
+ assert.equal(countyTowns.overview.registeredVoters,county.overview.registeredVoters);
+ assert.equal(countyTowns.overview.ballotsCast,county.overview.ballotsCast);
+ const first=snapshot.townProfiles.find(x=>x.county==='台北县');
+ const town=Workspace.governorRegionData(indexed,{office:'governor',year:1994,scope:'town',county:first.county,area:first.town});
+ assert.equal(town.overview.registeredVoters,first.registered_voters);
+ assert.equal(town.overview.ballotsCast,first.ballots_cast);
+ assert.equal(town.overview.validVotes,first.valid_votes);
+ assert.equal(town.overview.invalidVotes,first.invalid_votes);
+ assert.equal(town.townVotesVerified,true);
+ const tainan=Workspace.governorChoices(snapshot,{year:1994,county:'台南市'},x=>x).areas.map(x=>x.value);
+ assert.ok(tainan.includes('中区、西区（合并）'));
+ assert.equal(tainan.includes('中区'),false);assert.equal(tainan.includes('西区'),false);
+});

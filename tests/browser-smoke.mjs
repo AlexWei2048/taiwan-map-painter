@@ -4801,3 +4801,29 @@ test('Early legislative map and overview switch together, retaining joint and no
  assert.equal(await page.locator('#earlyHistoryMap').count(),0);
  assert.match(await page.locator('#legend').textContent(),/1992/);
 });
+
+
+test('1994 Taiwan governor has a working township map, local data and merged Tainan town filter',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>History2022View.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
+ await page.locator('#historyOffice').selectOption('governor');
+ await page.waitForFunction(()=>History2022View.routeReady({office:'governor',year:1994}),{},{timeout:45000});
+ const levels=await page.locator('#historyScale option').evaluateAll(nodes=>nodes.map(n=>({value:n.value,label:n.textContent})));
+ assert.ok(levels.some(x=>x.value==='town'&&x.label.includes('乡镇市区')));
+ await page.locator('#historyScale').selectOption('town');
+ await page.waitForFunction(()=>History2022View.comparisonRows().length===1675&&History2022View.historicTownFeatures().length===335,{},{timeout:45000});
+ assert.equal(await page.locator('#historyBoundaryNote').textContent().then(x=>/336个乡镇市区/.test(x)),true);
+ await page.locator('#historyCounty').selectOption({label:'台北县'});
+ await page.waitForFunction(()=>History2022View.comparisonRows().length===145,{},{timeout:30000});
+ assert.equal(await page.locator('#historyTownFocusBox').isVisible(),true);
+ await page.locator('#historyTownFocus').selectOption({label:'八里乡'});
+ await page.waitForFunction(()=>History2022View.comparisonRows().length===5,{},{timeout:30000});
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.registeredVoters===13234&&HistoryWorkspace.overview()?.ballotsCast===10108,{},{timeout:30000});
+ await page.locator('#historyCounty').selectOption({label:'台南市'});
+ await page.waitForFunction(()=>[...document.querySelectorAll('#historyTownFocus option')].some(o=>o.value==='中区、西区（合并）'));
+ assert.equal(await page.locator('#historyTownFocus option').filter({hasText:'中区、西区（合并）'}).count(),1);
+ await page.locator('#historyTownFocus').selectOption('中区、西区（合并）');
+ await page.waitForFunction(()=>History2022View.comparisonRows().length===5,{},{timeout:30000});
+ await page.waitForFunction(()=>HistoryWorkspace.overview()?.registeredVoters>0,{},{timeout:30000});
+});

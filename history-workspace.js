@@ -77,7 +77,7 @@
   const s=indexed?.snapshot;if(!s||s.office!=='governor'||Number(selection.year)!==1994)return null;
   const scope=['all','county','town'].includes(selection.scope)?selection.scope:'all',county=selection.county||'',area=selection.area||'';
   const p=scope==='all'?s.national:scope==='county'?s.countyProfiles.find(x=>normalize(x.county)===county):null;
-  const towns=scope==='town'?s.townProfiles.filter(x=>normalize(x.county)===county&&(normalize(x.town)===area||county==='台南市'&&area==='中区、西区（合并）'&&['中区','西区'].includes(normalize(x.town)))):[];
+  const towns=scope==='town'?s.townProfiles.filter(x=>normalize(x.county)===county&&(!area||normalize(x.town)===area||county==='台南市'&&area==='中区、西区（合并）'&&['中区','西区'].includes(normalize(x.town)))):[];
   if(!p&&!towns.length)return null;
   const profile=p||Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(f=>[f,towns.reduce((n,t)=>n+t[f],0)]));
   const result=Core.filter(indexed,{year:1994,office:'governor',electorate:'regional'}),base=Core.overview(result);
@@ -578,7 +578,7 @@
     (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':'')+
     (scoped?.overview?.turnoutSource?' · 投票统计来自已核验的选举概况':'')+(scoped?.overview?.peopleNote?' · '+scoped.overview.peopleNote:'')+
     (scoped?.tallyBasis==='certified_recount'?' · 本区投票统计和候选人分区得票均采用重计后数据。':
-    overviewScope==='town'&&['president','mayor'].includes(state.office)?
+    overviewScope==='town'&&['president','mayor','governor'].includes(state.office)?
      (Number.isInteger(scoped?.overview?.registeredVoters)?
       ' · 本区投票人数与选举人数来自中选会原始选举统计':
       ' · 该层级没有完整且可核实的投票统计时保留缺值，不推算选举人数和投票人数'):'');
@@ -671,7 +671,7 @@
    if(state.office==='provincial-council'){const area=el('historyTownFocus')?.value||'';return root.HistoryProvincialCouncil.workspaceResult(indexed,{...state,scope:state.county?(state.level==='town'&&area?'town':'county'):'all',area},csvSimplify,Core);}
    if(state.office==='national-assembly'&&state.year===1996){const town=el('historyTownFocus')?.value||'',focus=el('historyFocus')?.value||'';return root.HistoryAssembly1996.workspaceResult(indexed,{...state,scope:state.county?(state.level==='town'&&town?'town':state.level==='district'&&focus?'district':'county'):'all',area:town||focus},csvSimplify,Core);}
    if(state.office==='national-assembly'){const area=el('historyFocus')?.value||'';return root.HistoryNationalAssembly.workspaceResult(indexed.snapshot,{...state,scope:state.county?(state.level==='town'&&area?'town':'county'):'all',area},csvSimplify);}
-   if(state.office==='governor')return governorRegionData(indexed,{...state,scope:state.county?'county':'all'},csvSimplify);
+   if(state.office==='governor'){const area=el('historyTownFocus')?.value||'';const town=state.level==='town'&&!!state.county&&!!area;return governorRegionData(indexed,{...state,scope:town?'town':state.county?'county':'all',area},csvSimplify);}
    if(state.office==='council'&&state.level==='town')return councilTownResult(indexed,{...state,focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''});
    if(state.office==='legislative'){
     const town=state.level==='town'&&!!state.county,area=town?(el('historyTownFocus')?.value||(!el('historyFocus')?.value?.startsWith('district:')?el('historyFocus')?.value||'':'')):'';
