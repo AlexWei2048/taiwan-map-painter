@@ -2022,6 +2022,10 @@
    if(scope==='town'){if(regionalLegislativeTownView()){townFocus=area.startsWith('town:')?area.slice(5).split('|')[0]:area;if(area.startsWith('town:'))legislativeFocus='district:'+area.slice(5).split('|').slice(1).join('|');}else legislativeFocus=area;}
   }else{
    scale=scope==='town'?'town':'district';
+   if(kind==='council'&&scope==='district'){
+    const c=snapshotData?.contests?.find(c=>c.contest_id===area);
+    if(c)legislativeFocus='district:'+HistoryCore.identity(c.electorate)+'|'+c.district_name;
+   }
    if(scope==='town'&&!legislativeMode){townFocus=area.startsWith('town:')?area.slice(5).split('|')[0]:area;if(area.startsWith('town:'))legislativeFocus='district:'+area.slice(5).split('|').slice(1).join('|');}
   }
   el('historyCounty').value=county;

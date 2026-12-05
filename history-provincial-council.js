@@ -142,7 +142,7 @@ function workspaceResult(indexed,selection={},normalize=x=>x,core=root.HistoryCo
  if(scope!=='town')return {result,overview:{...base,...incumbency,peopleNote:'仅统计区域省议员；少数民族跨县市选区另列。'+(scope==='all'||county==='台北县'?' 台北县有效票与政大汇总差180票，按现有明细显示。':'')},scope,county,area};
  const p=d.townProfiles.find(p=>p.contest_id===c.contest_id&&normalize(p.town)===area);if(!p)return null;
  const group={electorate:'regional',registeredVoters:p.registered_voters,ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null};
- return {result,overview:{...base,...incumbency,...group,turnoutGroups:[group],peopleNote:'候选人及当选席次为所属法定县市选区结果，乡镇不分配席次。'},scope,county,area,townVotesVerified:true};
+ return {result,overview:{...base,...incumbency,...group,turnoutGroups:[group],hidePeopleMetrics:true,peopleComparison:false,peopleNote:'候选人及当选席次为所属法定县市选区结果，乡镇不分配席次。'},scope,county,area,townVotesVerified:true};
 }
 function exportSelection(d,selection={},normalize=x=>x){
  const scope=selection.scope||'',county=selection.county||'',area=selection.area||selection.townFocus||'',level=scope==='town'||!scope&&selection.level==='town'?'town':'district';

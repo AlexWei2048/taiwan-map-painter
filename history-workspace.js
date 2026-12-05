@@ -65,6 +65,34 @@
  // Source-backed geographic scope. Town-level mayor/presidential files have
  // candidate vote totals only; do not manufacture registration or turnout.
  // Governor is one province-wide legal contest. Reporting regions never become contests.
+ // Only use explicit and unique focus; never silently pick the first district.
+ function focusedOverviewTarget(indexed,selection={},controls={}){
+  const county=controls.county||selection.county||'',scale=controls.scale||selection.level||'',
+   focus=controls.focus||'',townFocus=controls.townFocus||'',office=selection.office;
+  if(!county||scale==='national')return{scope:'all',county:'',area:''};
+  const fallback={scope:'county',county,area:''};
+  if(!indexed||(!focus&&!townFocus))return fallback;
+  const level=scale==='town'?'town':scale==='district'&&['council','legislative','national-assembly'].includes(office)?'district':'';
+  if(!level)return fallback;
+  const choices=overviewRegionChoices(indexed,{...selection,county,scope:level,towns:controls.towns||[]}).areas;
+  const districtKey=focus.startsWith('district:')?focus.slice(9):'';
+  let matches=[];
+  if(level==='district'&&focus){
+   matches=choices.filter(a=>{
+    const c=indexed.contestsById?.get(a.value);
+    if(a.value===focus)return true;
+    if(districtKey)return !!c&&Core.identity(c.electorate)+'|'+c.district_name===districtKey;
+    return !!c&&c.district_name===focus||a.label===focus;
+   });
+   if(!matches.length&&office==='legislative'&&Core.districtNumber(focus))matches=choices.filter(a=>Core.districtNumber(a.label)===Core.districtNumber(focus));
+  }else if(level==='town'){
+   const name=townFocus||(!districtKey?focus:'');
+   if(!name)return fallback;
+   matches=choices.filter(a=>a.value===name||a.label===name||
+    a.value.startsWith('town:'+name+'|')&&(!districtKey||a.value.slice(5).split('|').slice(1).join('|')===districtKey));
+  }
+  return matches.length===1?{scope:level,county,area:matches[0].value}:fallback;
+ }
  function governorChoices(snapshot,selection={},normalize=String){
   if(!snapshot||snapshot.office!=='governor'||Number(selection.year)!==1994)return{counties:[],areas:[]};
   const counties=snapshot.countyProfiles.map(p=>normalize(p.county)).sort((a,b)=>Core.compareResultRows({county_name:a},{county_name:b},'mayor'));
@@ -82,7 +110,7 @@
   const profile=p||Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(f=>[f,towns.reduce((n,t)=>n+t[f],0)]));
   const result=Core.filter(indexed,{year:1994,office:'governor',electorate:'regional'}),base=Core.overview(result);
   const group={electorate:'regional',registeredVoters:profile.registered_voters,ballotsCast:profile.ballots_cast,validVotes:profile.valid_votes,invalidVotes:profile.invalid_votes,turnout:profile.registered_voters?profile.ballots_cast/profile.registered_voters*100:null};
-  const overview={...base,...group,turnoutGroups:[group],peopleNote:'全省5名候选人、1名法定当选人；县市及乡镇不是独立选区。',peopleMetrics:[{label:'全省候选人数',value:5,detail:'全省同一场选举'},{label:'全省当选人数',value:1,detail:'全省唯一法定席次'}]};
+  const overview={...base,...group,turnoutGroups:[group],hidePeopleMetrics:scope!=='all',peopleComparison:scope==='all',peopleNote:'全省5名候选人、1名法定当选人；县市及乡镇不是独立选区。',peopleMetrics:[{label:'全省候选人数',value:5,detail:'全省同一场选举'},{label:'全省当选人数',value:1,detail:'全省唯一法定席次'}]};
   return {result,overview,scope,county,area,townVotesVerified:scope==='town',noElection:false};
  }
  function governorCsv(s,selection={},normalize=String){
@@ -165,7 +193,7 @@
    cs.sort((a,b)=>b.votes-a.votes);contests.push(contest);candidacies.push(...cs);summaries.push({contest,candidacies:cs,leader:cs[0]||null,winners:[],validVotes:valid,partySeats:new Map()});
   }
   const result={index:indexed,selection:{year:selection.year,office:'council',electorate,countyId:county},contests,candidacies,summaries};
-  const overview={...Core.overview(result),electedCount:null,electedGender:{},gender:{},incumbentCount:null,candidateCount:new Set(rows.map(r=>r.candidacy_id)).size};
+  const overview={...Core.overview(result),electedCount:null,electedGender:{},gender:{},incumbentCount:null,candidateCount:new Set(rows.map(r=>r.candidacy_id)).size,hidePeopleMetrics:true,peopleComparison:false,peopleNote:'乡镇市区得票不单独产生当选席次。'};
   if(!rows.length)Object.assign(overview,{registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,candidateCount:null});
   return{result,overview,scope:'town',county,area,townVotesVerified:rows.length>0,geographicVoteOnly:true};
  }
@@ -199,7 +227,7 @@
    query.countyId=countyContest.county_id;
   }
   let noElection=false;
-  if(scope==='district'||scope==='town'&&office==='township'){
+  if(scope==='district'||(scope==='town'&&office==='township')){
    if(!all.contests.some(c=>c.contest_id===area&&c.county_name===county)){
     if(office!=='township'||area)return null;
     // A county without a township-head election is a real geographic choice,
@@ -267,7 +295,7 @@
    const group={electorate:'regional',registeredVoters,ballotsCast,
     validVotes,invalidVotes,turnout};
    overview={...overview,registeredVoters,ballotsCast,validVotes,
-    invalidVotes,turnout,turnoutGroups:[group]};
+    invalidVotes,turnout,turnoutGroups:[group],hidePeopleMetrics:true,peopleComparison:false,peopleNote:'乡镇市区仅统计当地投票，正式当选依据原法定选区。'};
   }
   return{result,overview,scope,county,area,townVotesVerified,noElection,tallyBasis};
  }
@@ -304,7 +332,7 @@
    {label:'有效票',value:value(overview.validVotes),group:'ballots',detail:'各类别候选人有效票合计'},
    {label:'无效票',value:value(overview.invalidVotes),group:'ballots',detail:'各类别无效票合计'},
    {label:'有效率',value:percent(rate(overview.validVotes,overview.ballotsCast,overview.invalidVotes),overview.ballotsCast),group:'ballots',detail:'各类别合计有效票／合计投票人数'},
-   ...(overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:'候选人数',value:value(overview.candidateCount),group:'people',detail:'本范围候选人'},{label:'当选人数',value:value(overview.electedCount),group:'people',detail:'当选人数'}])
+   ...(overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:'候选人数',value:value(overview.candidateCount),group:'people',detail:'本范围候选人'},{label:'当选人数',value:value(overview.electedCount),group:'people',detail:'当选人数'}])
   ];
  }
  const summaryFormat=n=>Number.isFinite(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
@@ -346,7 +374,7 @@
   }
   const candidates=Number.isFinite(overview.candidateCount)?overview.candidateCount:null;
   const elected=Number.isFinite(overview.electedCount)?overview.electedCount:null;
-  if(overview.peopleComparison!==false)result.push({type:'candidates',title:'候选与当选对比',eyebrow:'参选结果',
+  if(!overview.hidePeopleMetrics&&overview.peopleComparison!==false)result.push({type:'candidates',title:'候选与当选对比',eyebrow:'参选结果',
    candidates,elected,percent:portion(elected,candidates),candidateLabel:overview.peopleMetrics?.[0]?.label,electedLabel:overview.peopleMetrics?.[1]?.label});
   return result;
  }
@@ -413,7 +441,7 @@
   }
   return '\uFEFF'+output.map(row=>row.map(csvCell).join(',')).join('\r\n');
  }
- const api={governorChoices,governorRegionData,governorCsv,councilTownResult,councilTownCsv,normalizeSelection,yearsForOffice,levelOptions,electorateOptions,legislativeBallotLabel,readableElectionName,turnoutCards,overviewRegionChoices,overviewRegionData,featurePresentation,badgeFallback,candidateRows,overviewCards,overviewCharts,drilldownSelection,exportStem,historyCsv,presidentialTownCsv,mayorTownCsv};
+ const api={focusedOverviewTarget,governorChoices,governorRegionData,governorCsv,councilTownResult,councilTownCsv,normalizeSelection,yearsForOffice,levelOptions,electorateOptions,legislativeBallotLabel,readableElectionName,turnoutCards,overviewRegionChoices,overviewRegionData,featurePresentation,badgeFallback,candidateRows,overviewCards,overviewCharts,drilldownSelection,exportStem,historyCsv,presidentialTownCsv,mayorTownCsv};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 
  const doc=root.document;
@@ -460,24 +488,7 @@
  function sidebarOverviewTarget(){
   const county=state.county||'',scale=el('historyScale')?.value||'',
    focus=el('historyFocus')?.value||'',townFocus=el('historyTownFocus')?.value||'';
-  if(!county||scale==='national')return{scope:'all',county:'',area:''};
-  const level=(state.office==='council'||(state.office==='legislative'||state.office==='national-assembly'&&state.year===1996)&&state.electorate==='regional')&&scale!=='town'?
-   'district':'town';
-  // A map showing all wards/districts of one county represents the county
-  // aggregate. Choose an individual constituency only when the sidebar
-  // explicitly selected its focus; never silently pick the first one.
-  if(state.office==='legislative'&&(focus||townFocus)&&
-     (scale==='district'&&level==='district'||scale==='town'&&level==='town')){
-   const choices=overviewRegionChoices(indexed,{
-    year:state.year,office:state.office,electorate:state.electorate,county,scope:level}).areas;
-   let chosen=null;
-   if(level==='district'){
-    const number=Core.districtNumber(focus);
-    chosen=choices.find(item=>Core.districtNumber(item.label)===number);
-   }else chosen=choices.find(item=>item.value===(townFocus||focus)||item.label===(townFocus||focus));
-   if(chosen)return{scope:level,county,area:chosen.value};
-  }
-  return{scope:'county',county,area:''};
+  return focusedOverviewTarget(indexed,state,{county,scale,focus,townFocus,towns:root.History2022View?.allTowns?.()||[]});
  }
  function chooseOverviewOnMapChange(){
   const key=overviewContextKey(),sidebarKey=sidebarScopeKey();

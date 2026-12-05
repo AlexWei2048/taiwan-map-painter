@@ -141,7 +141,7 @@ function createAPI(root){
   const query={year:1996,office:OFFICE,electorate:'regional',...(scope!=='all'?{countyId:cs[0].county_id}:{}),...(c?{contestId:c.contest_id}:{})},result=core.filter(indexed,query),base=core.overview(result),incumbentPending=result.candidacies.some(c=>c.incumbent_at_election===null),incumbency=incumbentPending?{incumbentCount:null}:{};
   if(!p)return {result,overview:{...base,...incumbency,peopleNote:'仅区域代表；少数民族和旧制名单另列。'+(incumbentPending?'现任字段存在来源冲突，不提供完整现任人数。':'')},scope,county,area};
   const group={electorate:'regional',registeredVoters:p.registered_voters,ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null};
-  return {result,overview:{...base,...incumbency,...group,turnoutGroups:[group],peopleNote:'候选人与当选席次属于原法定选区；乡镇只统计当地票。'+(incumbentPending?'现任字段存在来源冲突。':'')},scope,county,area};
+  return {result,overview:{...base,...incumbency,...group,turnoutGroups:[group],hidePeopleMetrics:true,peopleComparison:false,peopleNote:'候选人与当选席次属于原法定选区；乡镇只统计当地票。'+(incumbentPending?'现任字段存在来源冲突。':'')},scope,county,area};
  }
  function exportSelection(s,selection={},normalize=x=>x){
   const scope=selection.scope||'',county=scope==='all'?'':selection.county||'',area=selection.area||selection.townFocus||'',focus=selection.focus||'',level=scope==='town'||!scope&&selection.level==='town'?'town':'district';

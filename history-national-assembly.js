@@ -48,7 +48,7 @@
  function workspaceResult(d,selection={},normalize=x=>x){
   const scope=['all','county','town'].includes(selection.scope)?selection.scope:'all',county=selection.county||'',area=selection.area||'',r=result(d,scope,county,area,normalize);if(!r)return null;
   const p=r.statistics,group={electorate:'party',registeredVoters:p.registered_voters,ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null};
-  return {result:{selection:{office:OFFICE,year:2005,electorate:'party'},contests:[],candidacies:[],summaries:[],lists:r.lists},overview:{...group,turnoutGroups:[group],candidateCount:null,electedCount:null,peopleComparison:false,peopleMetrics:[{label:'参选政党及联盟',value:12,detail:'全域名单数'},{label:'全域分配席次',value:300,detail:'非当地席次'}],peopleNote:'12组政党及联盟名单、300席仅在全部地区分配；县市及乡镇为报告范围。'},scope,county,area};
+  return {result:{selection:{office:OFFICE,year:2005,electorate:'party'},contests:[],candidacies:[],summaries:[],lists:r.lists},overview:{...group,turnoutGroups:[group],candidateCount:null,electedCount:null,hidePeopleMetrics:scope!=='all',peopleComparison:false,peopleMetrics:[{label:'参选政党及联盟',value:12,detail:'全域名单数'},{label:'全域分配席次',value:300,detail:'非当地席次'}],peopleNote:'12组政党及联盟名单、300席仅在全部地区分配；县市及乡镇为报告范围。'},scope,county,area};
  }
  function exportSelection(d,selection={},normalize=x=>x){
   if(!listSnapshot(d))return null;

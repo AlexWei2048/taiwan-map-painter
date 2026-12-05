@@ -37,7 +37,7 @@
   const nominees=Party?.nominationCount(year)??null,official=Party?.VERIFIED?.[year];
   const seats=official?Object.values(official).reduce((n,v)=>n+v,0):null;
   const old=year<2008,prefix=local?'全台':'',kind=old?'名单（含侨选）':'名单';
-  return {...overview,candidateCount:local?null:nominees,electedCount:local?null:seats,partyCount:parties,
+  return {...overview,candidateCount:local?null:nominees,electedCount:local?null:seats,partyCount:parties,hidePeopleMetrics:local,
    peopleMetrics:[{label:prefix+kind+'提名人数',value:nominees,detail:'正式政党名单提名人数，不是政党票记录条数'},
     {label:prefix+kind+'当选人数',value:seats,detail:'按当届正式名单席次统计，不按地方得票分配'},
     {label:old?'参与名单席次计算政党数':'参选政党数',value:parties,detail:'全台政党名单计票记录中的不同政党'}],
@@ -61,6 +61,7 @@
     {label:scope==='town'?'涉及区域候选人数':'区域候选人数',value:candidateCount,detail:'仅区域民代；不含全台名单及少数民族选区'},
     ...(scope==='town'?[]:[{label:'区域当选人数',value:electedCount,detail:'仅本县市区域选区正式当选人'}])]:parts.flatMap(p=>p.overview.peopleMetrics||[]);
     overview.peopleNote=regional?'人数仅统计区域民代；名单及少数民族席次不按县市分配。':'少数民族席次按全台选区产生，本地区仅统计得票。';
+    overview.hidePeopleMetrics=scope==='town'||!regional;
     overview.peopleComparison=!!regional&&scope!=='town';
    }
    return{result,overview,scope:scope==='town'||electorate==='minority'?scope:county?'county':'all',county,area:scope==='town'||electorate==='minority'?area:''};
@@ -129,10 +130,10 @@
    overview={...overview,candidateCount:null,electedCount:null,peopleMetrics:[
     {label:'全台'+name+'候选人数',value:valid?o.candidateCount:null,detail:'全台少数民族选区候选人'},
     {label:'全台'+name+'当选人数',value:valid&&official.candidacies.every(c=>typeof c.elected_official==='boolean')?o.electedCount:null,detail:'全台少数民族选区正式当选人'}],
-    peopleNote:'少数民族民代由全台选区选出，本地区仅统计得票。',peopleComparison:false};
+    peopleNote:'少数民族民代由全台选区选出，本地区仅统计得票。',hidePeopleMetrics:true,peopleComparison:false};
   }else if(scope==='town'){
    const ids=new Set(rows.map(r=>[r.county,r.district,r.number,r.name].join('|')));
-   overview={...overview,candidateCount:rows.length?ids.size:null,electedCount:null,peopleMetrics:[{label:'涉及候选人数',value:rows.length?ids.size:null,detail:'按原区域选区和候选人去重'}],peopleNote:'乡镇市区得票不单独产生当选席次。',peopleComparison:false};
+   overview={...overview,candidateCount:rows.length?ids.size:null,electedCount:null,peopleMetrics:[{label:'涉及候选人数',value:rows.length?ids.size:null,detail:'按原区域选区和候选人去重'}],peopleNote:'乡镇市区得票不单独产生当选席次。',hidePeopleMetrics:true,peopleComparison:false};
   }
   return{result,overview,
    scope,county,area,geographicVoteOnly:true};

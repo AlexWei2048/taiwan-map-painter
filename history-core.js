@@ -260,7 +260,7 @@
     const invalidVotes=count('invalid_votes');
     const group={electorate:'regional',registeredVoters,ballotsCast,validVotes,invalidVotes,
       turnout:registeredVoters&&ballotsCast!==null?ballotsCast/registeredVoters*100:null};
-    return{...group,turnoutGroups:[group],candidateCount:candidates.length,
+    return{...group,turnoutGroups:[group],hidePeopleMetrics:!!scoped,peopleComparison:!scoped,peopleNote:scoped?'县市仅统计当地投票，正式当选依据全部地区结果。':'',candidateCount:candidates.length,
       electedCount:candidates.filter(c=>c.elected_official===true).length,
       gender:{},electedGender:{},incumbentCount:null};
   }
