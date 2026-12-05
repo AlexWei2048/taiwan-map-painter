@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "county": "澎湖縣",
+  "election_date": "1989-12-02",
+  "nature": "regular",
+  "base_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "sources": {
+    "results_magazine": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_20.jpg",
+      "page": 20,
+      "published": "1989-12-25",
+      "locator": "路與橋第89期，澎湖縣三項公職人員選舉得票統計表。左下有以選委會資料為準的註。",
+      "sha256": "37172ad535e4ddeca1419bbadda441893a885eaa8c0b1448b58944b81255bb6f"
+    },
+    "results_press": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+      "page": 7,
+      "published": "1989-12-03",
+      "locator": "建國日報第7版。同一排版表，不作兩套獨立計票。",
+      "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81"
+    },
+    "results_press_news": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_02.jpg",
+      "page": 2,
+      "published": "1989-12-03",
+      "locator": "建國日報第2版新聞；三位勝者，許素葉票數只報約數。",
+      "sha256": "b9ba09dc9c715f622a933b714b7c27c63c23b42ef8061390d08616087e5e9d0b"
+    },
+    "provincial_profiles": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_12.jpg",
+      "page": 12,
+      "published": "1989-11-25",
+      "locator": "路與橋第88期，增額立委與省議員各兩名；列號次及當時職務。",
+      "sha256": "6367c1ef6cecb1df4e6915731115bd15534b9144b534dd86fdae2d47c4d508df"
+    },
+    "mayor_profile": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_13.jpg",
+      "page": 13,
+      "published": "1989-11-25",
+      "locator": "路與橋第88期，縣長候選人一名、原印現職馬公市長。",
+      "sha256": "6cc64c0b5edead65f231ec015a1205196cfcca8ad86ee11a8950853da48cb561"
+    },
+    "provincial_candidate_roster": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_11.jpg",
+      "page": 11,
+      "published": "1989-11-25",
+      "locator": "路與橋第88期，省及北高議員號次表；澎湖一席。",
+      "sha256": "d3627b5d1dcd2783dbb5c7967b94ef9d7faeb9a9a3b5bf02644b2c1ab8451fbd"
+    },
+    "editorial_gender": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891125_88/rb19891125_15.jpg",
+      "page": 15,
+      "published": "1989-11-25",
+      "locator": "路與橋第88期，右上報導明列兩名省議員候選人皆女性、現任縣議員。選前黨籍與政治推薦分開。",
+      "sha256": "4f3e0fee902a72ad15e716f149ed31da74e35f465cf5e13f4bc5a69a78df38c4"
+    },
+    "winner_profile_conflict": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_15.jpg",
+      "page": 15,
+      "published": "1989-12-25",
+      "locator": "路與橋第89期，新任當選人介紹，許素葉列現任省議員；發行日已在任期開始後，不能作投票日現任證據。",
+      "sha256": "b3f330186d8e91a31fedffd1e6eb02f4bd578ffe81942725774b863920400d35"
+    },
+    "government_incumbent": {
+      "url": "https://penghu.info/OB37759B622851A96E67",
+      "locator": "澎湖知識服務平台「林聯登」條；當地第七、八屆在任。"
+    },
+    "term_later": {
+      "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=960",
+      "locator": "立法院許素葉委員公開經歷；省議會任期為第九、十屆，不是第八屆。"
+    }
+  },
+  "baseline_paths": {
+    "legislative": "sources/history-expansion/legislative-1989-secondary-staging.json",
+    "provincial-council": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+    "mayor": "sources/history-expansion/penghu-mayor-1989-and-1993-review.json"
+  },
+  "county_comparison": [
+    {
+      "office": "mayor",
+      "number": 1,
+      "name": "王乾同",
+      "reported_county_votes": 34788,
+      "baseline_county_votes": 34788,
+      "elected": true,
+      "reported_pre_poll_office": "馬公市長",
+      "proposed_gender": null,
+      "proposed_incumbent": null
+    },
+    {
+      "office": "legislative",
+      "number": 1,
+      "name": "陳癸淼",
+      "reported_county_votes": 19516,
+      "baseline_county_votes": 19516,
+      "elected": true,
+      "reported_pre_poll_office": "國立歷史博物館館長",
+      "proposed_gender": null,
+      "proposed_incumbent": null
+    },
+    {
+      "office": "legislative",
+      "number": 2,
+      "name": "洪條根",
+      "reported_county_votes": 6210,
+      "baseline_county_votes": 6210,
+      "elected": false,
+      "reported_pre_poll_office": "律師、縣選委會監察小組召集人",
+      "proposed_gender": null,
+      "proposed_incumbent": null
+    },
+    {
+      "office": "provincial-council",
+      "number": 1,
+      "name": "許素葉",
+      "reported_county_votes": 25647,
+      "baseline_county_votes": 25657,
+      "elected": true,
+      "reported_pre_poll_office": "澎湖縣第十一屆縣議員",
+      "proposed_gender": "女",
+      "proposed_incumbent": false
+    },
+    {
+      "office": "provincial-council",
+      "number": 2,
+      "name": "許麗音",
+      "reported_county_votes": 13348,
+      "baseline_county_votes": 13348,
+      "elected": false,
+      "reported_pre_poll_office": "澎湖縣第十一屆縣議員",
+      "proposed_gender": "女",
+      "proposed_incumbent": false
+    }
+  ],
+  "town_aggregates": [
+    {
+      "town": "西嶼鄉",
+      "printed_precinct_range": [
+        79,
+        90
+      ],
+      "precincts": 12,
+      "candidates": {
+        "mayor_1": 3292,
+        "legislative_1": 1197,
+        "legislative_2": 399,
+        "provincial_1": 2922,
+        "provincial_2": 1071
+      }
+    },
+    {
+      "town": "望安鄉",
+      "printed_precinct_range": [
+        91,
+        99
+      ],
+      "precincts": 9,
+      "candidates": {
+        "mayor_1": 1478,
+        "legislative_1": 798,
+        "legislative_2": 113,
+        "provincial_1": 1243,
+        "provincial_2": 308
+      }
+    },
+    {
+      "town": "七美鄉",
+      "printed_precinct_range": [
+        100,
+        105
+      ],
+      "precincts": 6,
+      "candidates": {
+        "mayor_1": 1186,
+        "legislative_1": 524,
+        "legislative_2": 127,
+        "provincial_1": 799,
+        "provincial_2": 398
+      }
+    }
+  ],
+  "counts": {
+    "printed_precincts": 105,
+    "transcribed_precincts": 27,
+    "new_candidate_precinct_cells": 108,
+    "mayor_precinct_cells_used_only_for_verification": 27,
+    "new_candidate_town_rows": 12,
+    "untranscribed_precincts": 78
+  },
+  "county_discrepancy": {
+    "candidate": "許素葉",
+    "source_value": 25647,
+    "baseline_value": 25657,
+    "reported_candidates_sum": 38995,
+    "baseline_valid_votes": 39005,
+    "status": "unresolved-retain-main-no-imputation"
+  },
+  "scope_note": "79–105 are complete printed blocks for the three towns. Three simultaneous ballots remain distinct. Township aggregates are derived from a contemporary printed tally, not an official precinct roll. No new official turnout counts, vote shares, nomination flags or precinct map layer."
+}
