@@ -1841,6 +1841,62 @@ function addArchiveReview(e,metrics,note,paths,section=null){
  if(section)e.centralEarlySections=[...(e.centralEarlySections||[]),section];
 }
 
+
+const assembly1996NccuTownPath='reports/history-expansion-1996-assembly-nccu-town-verification.json',provincial1989HsinchuPath='sources/history-expansion/provincial-council-1989-hsinchu-city-reporting.json';
+function appendAssembly1996NccuTownReview(out,proof,raw,norm=defaultNorm){
+ const fail=()=>{throw Error('1996代表政大分乡票核验档案不符')};
+ const groups=proof?.districts,missing=proof?.unprinted,ds=raw?.districts,tot=proof?.totals,seen=new Set(),absent=new Set(),key=(code,town,n)=>[code,town,n].join('/');
+ if(out.office!=='national-assembly'||out.year!==1996||proof?.schemaVersion!==1||proof.year!==1996||proof.office!==out.office||groups?.length!==56||ds?.length!==56||new Set(groups.map(g=>g.code)).size!==56||missing?.length!==3||tot?.districts!==56||tot?.towns!==369||tot?.printedCells!==2726||tot?.unprintedCells!==3)fail();
+ for(const x of missing){
+  const d=ds.find(d=>d.code===x.districtCode),t=d?.towns.find(t=>t.code===x.townCode),c=d?.candidates.find(c=>c.number===x.number),k=key(x.districtCode,x.townCode,x.number);
+  if(!t||!c||c.name!==x.name||d.county!=='屏東縣'||x.value!==null||x.status!=='not_printed_in_either_source'||t.votes.some(v=>v.number===x.number)||absent.has(k))fail();absent.add(k);
+ }
+ const counters=new Map();let n=0,nt=0;
+ for(const g of groups){
+  const d=ds.find(d=>d.code===g.code);if(!d||!g.url.startsWith('https://vote.nccu.edu.tw/')||!(/^[a-f0-9]{64}$/).test(g.sha256)||![89,90,91].includes(g.sourcePR)||g.cells?.length!==g.expectedCells)fail();
+  for(const [tc,num,v] of g.cells){
+   const k=key(g.code,tc,num),t=d.towns.find(t=>t.code===tc);
+   if(!t||!Number.isSafeInteger(v)||v<0||!d.candidates.some(c=>c.number===num)||t.votes.find(x=>x.number===num)?.votes!==v||seen.has(k)||absent.has(k))fail();seen.add(k);
+  }
+  for(const t of d.towns)for(const c of d.candidates){const k=key(g.code,t.code,c.number);if(!seen.has(k)&&!absent.has(k))fail();}
+  const missingCount=missing.filter(x=>x.districtCode===g.code).length;
+  if(g.cells.length+missingCount!==d.towns.length*d.candidates.length||g.cells.length!==d.towns.reduce((s,t)=>s+t.votes.length,0))fail();
+  const k=countyKey(norm(d.county),1996),v=counters.get(k)||{groups:[],towns:0,printed:0,missing:0};
+  v.groups.push({g,d,missingCount});v.towns+=d.towns.length;v.printed+=g.cells.length;v.missing+=missingCount;counters.set(k,v);n+=g.cells.length;nt+=d.towns.length;
+ }
+ if(n!==2726||nt!==369||absent.size!==3||seen.size!==2726||counters.size!==25||proof.verifiedTownNameJoins?.length!==3)fail();
+ const metric=(complete,total)=>({group:'geography',label:'政大逐乡候选票刊载值独立核验',complete,total,auditField:'regional_town_printed_vote_verification',auditState:'unverified'});
+ for(const e of out.counties){
+  const v=counters.get(e.county);if(!v)fail();
+  e.nccuTownVoteVerification={districts:v.groups.length,towns:v.towns,printedCells:v.printed,unprintedCells:v.missing};
+  const rows=v.groups.map(({g,d,missingCount})=>[norm(d.district),d.towns.length,g.cells.length,missingCount]);
+  addArchiveReview(e,[metric(v.printed,v.printed+v.missing)],'政大逐乡票与中选会资料镜像按选区、乡镇编码及候选号次对账：'+v.groups.length+'区、'+v.towns+'个报告地区、'+v.printed+'个已刊票格一致。'+(v.missing?'另有'+v.missing+'格双方未刊，独立核验仍待补；不当作原印0。':'')+'不重复增加现有得票；不代表法定范围、投票统计或历史边界已核。',[assembly1996NccuTownPath],{title:'1996年政大逐乡候选票独立核验',headers:['选区','报告地区','一致票格','双方未刊'],rows,links:v.groups.map(({g,d})=>[norm(d.district)+'政大逐乡票',g.url])});
+ }
+ out.all.nccuTownVoteVerification={districts:56,towns:369,printedCells:n,unprintedCells:absent.size};
+ addArchiveReview(out.all,[metric(n,n+absent.size)],'区域56区369个报告地区，政大已刊2726格与中选会资料镜像逐项一致；屏东3格两来源未刊，独立核验保留空值，不按原印零票处理。头份镇、阿里山乡、三地门乡采用投票日名称；既有地名映射另有出处佐证，不能代替历史测绘边界。',[assembly1996NccuTownPath]);
+ return out;
+}
+function appendProvincial1989HsinchuReview(out,proof,raw,norm=defaultNorm){
+ const fail=()=>{throw Error('1989新竹市省议员地方票核验档案不符')};
+ const e=out.counties.find(x=>x.county==='新竹市'),gs=proof?.groups,src=proof?.sources,fs=Object.keys(fields),sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0);
+ if(!e||out.year!==1989||out.office!=='provincial-council'||proof?.schemaVersion!==1||proof.year!==1989||proof.office!==out.office||proof.county!=='新竹市'||proof.pollingDate!=='1989-12-02'||gs?.length!==3||proof.scopeEvidence?.mountain_legal_scope!=='province_wide')fail();
+ const expected=[[85391,3364,45941],[46,8],[26,20,19,13,7]],stats=[[198671,139193,134696,4497],[120,57,54,3],[165,93,85,8]],keys=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ for(const [i,g] of gs.entries()){
+  const d=raw.contests.find(d=>d.district===g.legal_district),rs=g.votes,rsrc=src?.[g.stats_source_key];
+  if(g.ballot!==['regional','plains-north','mountain'][i]||g.reporting_city!=='新竹市'||g.geographic_role!==(i===0?'legal_regional_contest':'county_reporting_only')||!d||rs?.length!==expected[i].length||g.roster?.length!==rs.length||new Set(rs.map(x=>x.number)).size!==rs.length||!rsrc||!(/^[a-f0-9]{64}$/).test(rsrc.sha256)||!rsrc.url.startsWith('https://dcm.s3.hicloud.net.tw/')||keys.some((k,j)=>g.stats[k]!==stats[i][j]||g.stats[k]>d.statistics[k])||g.stats.valid_votes+g.stats.invalid_votes!==g.stats.ballots_cast||g.stats.ballots_cast>g.stats.registered_voters||sum(rs,x=>x.votes)!==g.stats.valid_votes)fail();
+  for(const x of rs){const c=d.candidates.find(c=>c.number===x.number),ro=g.roster.find(c=>c.number===x.number),s=src[x.sourceKey];if(!c||!ro||c.name!==x.name||ro.name!==x.name||ro.gender!==x.gender||!['男','女'].includes(x.gender)||ro.official_polling_day_incumbent_verified!==false||x.votes!==expected[i][x.number-1]||x.votes>c.votes||!s||!(/^[a-f0-9]{64}$/).test(s.sha256)||s.printed_page!==x.printedPage||i===0&&(x.votes!==c.votes||x.printedElected!==c.elected||x.disposition!=='existing_votes_verified')||i!==0&&(x.printedElected!==null||x.disposition!=='new_reporting_vote'))fail();}
+ }
+ const m=(group,label,complete,total)=>({group,label,complete,total}),labels=['区域','平地少数民族北区','山地少数民族'],rows=gs.flatMap((g,i)=>g.votes.map(x=>[labels[i],x.number,norm(x.name),x.gender,x.votes,i===0?'已有票独立核验':'新收录地方票',norm(g.roster.find(c=>c.number===x.number).results_recommendation_as_printed??'原印空白（待核）')]));
+ const note='新竹市志转录当届选务实录：新增两类少数民族市级7个候选票格及8项四项统计；平地北区有效54、山地有效85，候选票与实投、无效闭合。区域3人票数及统计另行核验，10条性别与推荐栏保存原文，未推定正式推荐或现任。山地为全省法定选区，不新增地方席次；同届三行政区票表尚未取得。';
+ const links=['chronicle_868','chronicle_869','chronicle_870','chronicle_871'].map(k=>['市志第'+src[k].printed_page+'页',src[k].url]);
+ for(const v of [out.all,e]){
+  v.hsinchu1989MinorityReporting={voteCells:7,statisticsFields:8,regionalCrosschecks:3,genderEvidence:10};
+  addArchiveReview(v,[m('geography','新竹市少数民族市级地方候选票格',7,7),m('statistics','新竹市少数民族市级投票统计字段',8,8),m('identity','新竹市志原印候选人性别',10,10)],note,[provincial1989HsinchuPath],v===e?{title:'1989年新竹市省议员候选人票（少数民族为地方报告）',headers:['票种','号次','候选人','性别','得票','核验说明','原印推荐栏'],rows,links}:null);
+ }
+ e.centralEarlySections.push({title:'1989年新竹市省议员投票统计',headers:['票种','选举人数','投票人数','有效票','无效票'],rows:gs.map((g,i)=>[labels[i],...keys.map(k=>g.stats[k])]),links});
+ return out;
+}
+
 function appendProvincial1994Adjudications(out,snapshot,norm=defaultNorm){
  const ds=snapshot.identityAdjudications,local=snapshot.localMinorityReporting;
  if(!ds||!local)throw Error('1994省议员正式纠错档案未载入');
@@ -2757,11 +2813,11 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   const config=await readPath('config/election-data-requirements.json');
   if(config.schemaVersion!==1||!config.expandedRegularYears?.[office]?.includes(year))throw Error('不支持的扩展选举规范范围');
   const result=await (async()=>{
-if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t,ty,mi,term,taipei]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin','provincial-council-1989-taoyuan-town-secondary','provincial-council-miaoli-1989-1994-town-review','provincial-council-1989-1994-incumbency-review','provincial-council-taipei-1989-official'].map(read));return appendTaoyuanEarly(provincialTaipei1989OriginalCoverage(provincialTermReview(provincialMiaoliTownReview(provincialCouncil1989TaoyuanCoverage(provincialCouncil1989OfficialCoverage(d,p,o,norm,k,t),ty,norm),mi,d,norm),term,d,norm),taipei,d,norm),await readPath(taoyuanEarlyPath),ty,norm);}
+if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t,ty,mi,term,taipei]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin','provincial-council-1989-taoyuan-town-secondary','provincial-council-miaoli-1989-1994-town-review','provincial-council-1989-1994-incumbency-review','provincial-council-taipei-1989-official'].map(read));return appendProvincial1989HsinchuReview(appendTaoyuanEarly(provincialTaipei1989OriginalCoverage(provincialTermReview(provincialMiaoliTownReview(provincialCouncil1989TaoyuanCoverage(provincialCouncil1989OfficialCoverage(d,p,o,norm,k,t),ty,norm),mi,d,norm),term,d,norm),taipei,d,norm),await readPath(taoyuanEarlyPath),ty,norm),await readPath(provincial1989HsinchuPath),d,norm);}
     if(office==='national-assembly'){
      const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k,scope,inventory,aggregate,listText]=await Promise.all([...['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official','national-assembly-1991-1996-regional-scope-crosswalk'].map(read),fetch('reports/history-expansion-national-assembly-1991-roster-inventory.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991代表名录清单读取失败');return r.json();}),fetch('reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991全域对账读取失败');return r.json();}),read('national-assembly-1991-list-text-review')]);return appendAssembly1991PingtungKaohsiung(appendAssembly1991Tainan(appendAssembly1991West(appendAssembly1991CentralThree(appendAssembly1991Bulletins(assembly1991ListTextCoverage(assembly1991AggregateCoverage(assembly1991InventoryCoverage(earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm),inventory,scope,norm),aggregate,norm),listText),await readPath(assemblyEastBulletinPath),await readPath(assemblyCentralBulletinPath),await Promise.all(assembly1991BulletinStagePaths.map(readPath)),norm),await readPath(assembly1991CentralThreePath),await readPath(assembly1991BulletinStagePaths[2]),norm),await readPath(assembly1991TaichungPath),await readPath(assembly1991TaoyuanChanghuaPath),await Promise.all(assembly1991WestStagePaths.map(readPath)),scope,norm),await readPath(assembly1991TainanPath),await readPath(assembly1991WestStagePaths[0]),scope,norm),await readPath(assembly1991PingtungKaohsiungPath),await Promise.all([readPath(assembly1991WestStagePaths[0]),readPath(assembly1991KaohsiungCityStage)]),norm);}
-     if(year===1996){const [regional,minority,lists,o,e,profile,partyCounts,kaohsiung,taipei]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence','national-assembly-1996-nccu-elected-profile-review','national-assembly-1996-nccu-party-count-review','national-assembly-1996-kaohsiung-county-original-review','national-assembly-taipei-1996-original-review'].map(read));return assemblyTaipei1996OriginalCoverage(assembly1996KaohsiungOriginalCoverage(assembly1996PartyCountCoverage(assembly1996ProfileCoverage(earlyAssemblyListOfficialCoverage({year,regional,minority,lists},o,e,norm),profile,{regional,minority},norm),partyCounts,{regional,minority,lists}),kaohsiung,regional,norm),taipei,{regional,minority},norm);}
+     if(year===1996){const [regional,minority,lists,o,e,profile,partyCounts,kaohsiung,taipei]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence','national-assembly-1996-nccu-elected-profile-review','national-assembly-1996-nccu-party-count-review','national-assembly-1996-kaohsiung-county-original-review','national-assembly-taipei-1996-original-review'].map(read));return appendAssembly1996NccuTownReview(assemblyTaipei1996OriginalCoverage(assembly1996KaohsiungOriginalCoverage(assembly1996PartyCountCoverage(assembly1996ProfileCoverage(earlyAssemblyListOfficialCoverage({year,regional,minority,lists},o,e,norm),profile,{regional,minority},norm),partyCounts,{regional,minority,lists}),kaohsiung,regional,norm),taipei,{regional,minority},norm),await readPath(assembly1996NccuTownPath),regional,norm);}
      const [snapshot,nomination]=await Promise.all([provider('HistoryNationalAssembly','./history-national-assembly.js').load(year,fetcher),read('national-assembly-2005-nomination-text-staging')]);return assembly2005NominationCoverage(analyze(snapshot,office,norm),nomination,snapshot);
     }
 if(office==='provincial-council'){const [snapshot,proof,mi,term]=await Promise.all([provider('HistoryProvincialCouncil','./history-provincial-council.js').load(year,fetcher),fetch(kaohsiungProvincial1994Path,{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json',{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-1989-1994-incumbency-review.json',{cache:'no-cache'})]);if(!proof.ok||!mi.ok||!term.ok)throw Error('高雄县1994少数民族原表读取失败');return appendProvincial1994Adjudications(provincialTermReview(provincialMiaoliTownReview(analyze(snapshot,office,norm,{kaohsiungOriginal:await proof.json()}),await mi.json(),snapshot,norm),await term.json(),snapshot,norm),snapshot,norm);}
