@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "37c70c6fc342df93b0a6411f7a480f93e73ab9b8",
+  "revision": "6ba7b202c252f84364ee86271072ac6a9942f69f",
   "scope": "所有县市",
   "before": {
-    "conflict": 6,
-    "core": 28,
+    "conflict": 10,
+    "core": 29,
     "partial_verified": 12,
-    "partial": 2
+    "partial": 3
   },
   "after": {
-    "conflict": 6,
-    "core": 40,
-    "partial": 2
+    "conflict": 10,
+    "core": 41,
+    "partial": 3
   },
   "rows": [
     {
@@ -1679,6 +1679,676 @@
           "group": "geography",
           "complete": 0,
           "total": 73
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "governor",
+      "year": 1994,
+      "scope": "所有县市",
+      "before": "core",
+      "status": "core",
+      "rosterVerified": true,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": []
+    },
+    {
+      "office": "provincial-council",
+      "year": 1989,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "group": "coverage",
+          "label": "已存候选人",
+          "complete": 157,
+          "total": null
+        }
+      ],
+      "coreGaps": [
+        {
+          "group": "core",
+          "label": "官方候选人票及当选已核",
+          "complete": 13,
+          "total": 157
+        }
+      ],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "表列政党（不等同正式推荐）",
+          "complete": 147,
+          "total": 157
+        },
+        {
+          "group": "identity",
+          "label": "明确标注推荐",
+          "complete": 93,
+          "total": 157
+        },
+        {
+          "group": "identity",
+          "label": "候选人性别",
+          "complete": 41,
+          "total": 157
+        },
+        {
+          "group": "identity",
+          "label": "当届现任身份",
+          "complete": 0,
+          "total": 157
+        },
+        {
+          "group": "identity",
+          "label": "官方推荐政党及性别已核",
+          "complete": 6,
+          "total": 157
+        },
+        {
+          "key": "reserved_seats_regional",
+          "label": "法定妇女保障名额及适用制度（regional）",
+          "complete": 0,
+          "total": 21,
+          "group": "statistics",
+          "auditField": "reserved_seats_regional",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_plains",
+          "label": "法定妇女保障名额及适用制度（plains）",
+          "complete": 0,
+          "total": 2,
+          "group": "statistics",
+          "auditField": "reserved_seats_plains",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_mountain",
+          "label": "法定妇女保障名额及适用制度（mountain）",
+          "complete": 0,
+          "total": 1,
+          "group": "statistics",
+          "auditField": "reserved_seats_mountain",
+          "auditState": "unverified"
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "新北市／台北县",
+          "status": "conflict"
+        },
+        {
+          "county": "桃园市／桃园县",
+          "status": "conflict"
+        },
+        {
+          "county": "原台中市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原台中县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原台南市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原台南县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原高雄县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "新竹县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "苗栗县",
+          "status": "conflict"
+        },
+        {
+          "county": "彰化县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "南投县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "云林县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "嘉义县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "屏东县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "宜兰县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "花莲县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "台东县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "澎湖县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "基隆市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "新竹市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "嘉义市",
+          "status": "partial_verified"
+        }
+      ]
+    },
+    {
+      "office": "provincial-council",
+      "year": 1994,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "候选人现任",
+          "complete": 164,
+          "total": 176
+        },
+        {
+          "group": "geography",
+          "label": "选区范围及乡镇候选人得票",
+          "complete": 21,
+          "total": 24
+        },
+        {
+          "key": "reserved_seats_regional",
+          "label": "法定妇女保障名额及适用制度（regional）",
+          "complete": 0,
+          "total": 21,
+          "group": "statistics",
+          "auditField": "reserved_seats_regional",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_plains",
+          "label": "法定妇女保障名额及适用制度（plains）",
+          "complete": 0,
+          "total": 2,
+          "group": "statistics",
+          "auditField": "reserved_seats_plains",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_mountain",
+          "label": "法定妇女保障名额及适用制度（mountain）",
+          "complete": 0,
+          "total": 1,
+          "group": "statistics",
+          "auditField": "reserved_seats_mountain",
+          "auditState": "unverified"
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "新北市／台北县",
+          "status": "conflict"
+        },
+        {
+          "county": "原台中市",
+          "status": "conflict"
+        },
+        {
+          "county": "原台南市",
+          "status": "conflict"
+        },
+        {
+          "county": "原台南县",
+          "status": "conflict"
+        },
+        {
+          "county": "新竹县",
+          "status": "conflict"
+        },
+        {
+          "county": "屏东县",
+          "status": "conflict"
+        },
+        {
+          "county": "基隆市",
+          "status": "conflict"
+        },
+        {
+          "county": "嘉义市",
+          "status": "conflict"
+        }
+      ]
+    },
+    {
+      "office": "national-assembly",
+      "year": 1991,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "group": "coverage",
+          "label": "不分区／侨选提名记录",
+          "complete": 0,
+          "total": null
+        }
+      ],
+      "coreGaps": [
+        {
+          "group": "core",
+          "label": "区域候选人完整票表",
+          "complete": 13,
+          "total": 56
+        },
+        {
+          "group": "core",
+          "label": "宜兰官方乡镇票与选区总票一致",
+          "complete": 1,
+          "total": 2
+        }
+      ],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "区域当选人姓名",
+          "complete": 48,
+          "total": 219
+        },
+        {
+          "group": "statistics",
+          "label": "区域选区投票统计",
+          "complete": 11,
+          "total": 56
+        },
+        {
+          "group": "geography",
+          "label": "当届原始选区边界",
+          "complete": 0,
+          "total": 56
+        },
+        {
+          "group": "identity",
+          "label": "少数民族当选人姓名",
+          "complete": 0,
+          "total": 6
+        },
+        {
+          "group": "identity",
+          "label": "不分区／侨选当选人姓名",
+          "complete": 0,
+          "total": 100
+        },
+        {
+          "key": "reserved_seats_minority",
+          "label": "少数民族法定妇女保障名额及适用制度",
+          "complete": 0,
+          "total": 2,
+          "group": "statistics",
+          "auditField": "reserved_seats_minority",
+          "auditState": "unverified"
+        },
+        {
+          "key": "nomination_rank",
+          "label": "旧制正式提名名录及排序核验",
+          "complete": 0,
+          "total": 160,
+          "group": "identity",
+          "auditField": "nomination_rank",
+          "auditState": "unverified"
+        },
+        {
+          "key": "nominee_gender",
+          "label": "旧制名单逐人性别核验",
+          "complete": 0,
+          "total": 160,
+          "group": "identity",
+          "auditField": "nominee_gender",
+          "auditState": "unverified"
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "台北市",
+          "status": "partial"
+        },
+        {
+          "county": "桃园市／桃园县",
+          "status": "partial"
+        },
+        {
+          "county": "原台中市",
+          "status": "partial"
+        },
+        {
+          "county": "原台中县",
+          "status": "partial"
+        },
+        {
+          "county": "原台南市",
+          "status": "partial"
+        },
+        {
+          "county": "原台南县",
+          "status": "partial"
+        },
+        {
+          "county": "原高雄市",
+          "status": "partial"
+        },
+        {
+          "county": "新竹县",
+          "status": "partial"
+        },
+        {
+          "county": "苗栗县",
+          "status": "partial"
+        },
+        {
+          "county": "彰化县",
+          "status": "partial"
+        },
+        {
+          "county": "南投县",
+          "status": "partial"
+        },
+        {
+          "county": "云林县",
+          "status": "partial"
+        },
+        {
+          "county": "嘉义县",
+          "status": "partial"
+        },
+        {
+          "county": "屏东县",
+          "status": "partial"
+        },
+        {
+          "county": "宜兰县",
+          "status": "conflict"
+        },
+        {
+          "county": "花莲县",
+          "status": "partial"
+        },
+        {
+          "county": "台东县",
+          "status": "partial"
+        },
+        {
+          "county": "澎湖县",
+          "status": "partial"
+        },
+        {
+          "county": "基隆市",
+          "status": "partial"
+        },
+        {
+          "county": "新竹市",
+          "status": "partial"
+        },
+        {
+          "county": "嘉义市",
+          "status": "partial"
+        },
+        {
+          "county": "金门县",
+          "status": "partial"
+        },
+        {
+          "county": "连江县",
+          "status": "partial"
+        }
+      ]
+    },
+    {
+      "office": "national-assembly",
+      "year": 1996,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [],
+      "coreGaps": [
+        {
+          "group": "core",
+          "label": "官方会议文本核对名单组席次",
+          "complete": 1,
+          "total": 7
+        }
+      ],
+      "otherGaps": [
+        {
+          "group": "geography",
+          "label": "当届原始选区边界",
+          "complete": 0,
+          "total": 56
+        },
+        {
+          "group": "identity",
+          "label": "原台北县当选人明确正式推荐",
+          "complete": 31,
+          "total": 33
+        },
+        {
+          "key": "reserved_seats_plains",
+          "label": "法定妇女保障名额及适用制度（plains）",
+          "complete": 0,
+          "total": 1,
+          "group": "statistics",
+          "auditField": "reserved_seats_plains",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_mountain",
+          "label": "法定妇女保障名额及适用制度（mountain）",
+          "complete": 0,
+          "total": 1,
+          "group": "statistics",
+          "auditField": "reserved_seats_mountain",
+          "auditState": "unverified"
+        },
+        {
+          "key": "nominee_gender",
+          "label": "旧制名单逐人性别（已存值）",
+          "complete": 77,
+          "total": 159,
+          "group": "identity",
+          "auditField": "nominee_gender",
+          "auditState": "partial"
+        },
+        {
+          "key": "reserved_seats_list",
+          "label": "旧制名单妇女保障制度及法定名额（统一字段）",
+          "complete": 0,
+          "total": 7,
+          "group": "statistics",
+          "auditField": "reserved_seats_list",
+          "auditState": "unverified"
+        },
+        {
+          "key": "minority_incumbent",
+          "label": "少数民族候选人现任（无已知来源冲突）",
+          "complete": 7,
+          "total": 12,
+          "group": "identity",
+          "auditField": "minority_incumbent",
+          "auditState": "conflict"
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "新北市／台北县",
+          "status": "conflict"
+        },
+        {
+          "county": "桃园市／桃园县",
+          "status": "conflict"
+        },
+        {
+          "county": "原台中县",
+          "status": "conflict"
+        },
+        {
+          "county": "原台南市",
+          "status": "conflict"
+        },
+        {
+          "county": "原台南县",
+          "status": "conflict"
+        },
+        {
+          "county": "原高雄市",
+          "status": "conflict"
+        },
+        {
+          "county": "原高雄县",
+          "status": "conflict"
+        },
+        {
+          "county": "新竹县",
+          "status": "conflict"
+        },
+        {
+          "county": "苗栗县",
+          "status": "conflict"
+        },
+        {
+          "county": "彰化县",
+          "status": "conflict"
+        },
+        {
+          "county": "南投县",
+          "status": "conflict"
+        },
+        {
+          "county": "云林县",
+          "status": "conflict"
+        },
+        {
+          "county": "嘉义县",
+          "status": "conflict"
+        },
+        {
+          "county": "屏东县",
+          "status": "conflict"
+        },
+        {
+          "county": "宜兰县",
+          "status": "conflict"
+        },
+        {
+          "county": "基隆市",
+          "status": "conflict"
+        },
+        {
+          "county": "新竹市",
+          "status": "conflict"
+        }
+      ]
+    },
+    {
+      "office": "national-assembly",
+      "year": 2005,
+      "scope": "所有县市",
+      "before": "partial",
+      "status": "partial",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "完整提名名录及提名顺序",
+          "complete": 0,
+          "total": 686
+        },
+        {
+          "key": "nominee_gender",
+          "label": "正式当选者性别（明确标记）",
+          "complete": 90,
+          "total": 300,
+          "group": "identity",
+          "auditField": "nominee_gender",
+          "auditState": "unverified"
+        },
+        {
+          "key": "nomination_rank",
+          "label": "最终提名顺序核验",
+          "complete": 0,
+          "total": 686,
+          "group": "identity",
+          "auditField": "nomination_rank",
+          "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_list",
+          "label": "名单妇女保障制度及法定名额",
+          "complete": 0,
+          "total": 12,
+          "group": "statistics",
+          "auditField": "reserved_seats_list",
+          "auditState": "unverified"
         }
       ],
       "conflicts": [],

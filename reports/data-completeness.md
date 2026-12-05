@@ -1,34 +1,48 @@
 # 数据完整性审计
 
-数据基准：`37c70c6fc342df93b0a6411f7a480f93e73ab9b8`。行数为任务记录数，非缺失候选人总数。
+数据基准：`6ba7b202c252f84364ee86271072ac6a9942f69f`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
-- unverified: 5
-- conflict: 6
-- partial: 247
+- unverified: 549
+- conflict: 57
+- partial: 248
 - missing: 1114
 - not_applicable: 6
 
 ## 字段
 
-- incumbent_at_election: 769
-- candidate_results: 224
+- incumbent_at_election: 817
+- candidate_results: 246
+- gender: 151
+- source_verification: 144
 - council_town_returns: 134
-- gender: 133
+- party: 103
+- reserved_seats: 93
 - ballots_cast: 92
 - invalid_votes: 92
-- party: 80
 - registered_voters: 75
+- historical_boundary: 59
+- town_returns: 43
+- source_conflict: 39
+- direct_identity_review: 25
+- turnout: 24
+- elected: 23
+- independent_roster: 22
 - council_town_statistics: 21
-- source_conflict: 6
+- minority_town_returns: 4
+- minority_turnout: 4
 - district_scope: 4
-- historical_boundary: 3
+- reserved_seats_mountain: 3
+- reserved_seats_plains: 3
+- nominee_gender: 3
+- reserved_seats_list: 3
+- nomination_rank: 2
+- reserved_seats_minority: 1
 - regional_town_candidate_transposition: 1
 - local_turnout_residual: 1
 - regional_town_returns: 1
-- turnout: 1
-- reserved_seats: 1
+- minority_incumbent: 1
 
 ## 年度覆盖
 
@@ -215,6 +229,12 @@
 | 2026 | township | regional | 204 | 475 | {} |
 | 2026 | council | town_statistics | 221 | — | {"expectedTownProfiles":1053,"completeTownProfiles":1053,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":1053,"ballots_cast":1053,"valid_votes":1053,"invalid_votes":1053}} |
 | 1994 | township | provisional_roster | 96 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":223} |
+| 1994 | governor | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
+| 1989 | provincial-council | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
+| 1994 | provincial-council | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
+| 1991 | national-assembly | specialized_coverage | — | — | {"countyEntries":25,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
+| 1996 | national-assembly | specialized_coverage | — | — | {"countyEntries":25,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
+| 2005 | national-assembly | specialized_coverage | — | — | {"countyEntries":25,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
 
 ## 扫描错误
 无。
