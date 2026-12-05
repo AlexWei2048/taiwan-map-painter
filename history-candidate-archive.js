@@ -24,7 +24,53 @@ function assemblyLists(s){
   return {office:'national-assembly',year:1996,routeYear:1996,ballot:'party',listCandidate:true,county:'',district:g.ballot==='overseas'?'侨选代表':'不分区代表',name:p.name,party:g.party,number:p.rank??null,votes:null,share:null,elected:proof?yesno(proof.originalElected):null,incumbent:null,gender:proof?.gender||null,archiveOnly:true,sourceStatus:proof?'当届会议文本明确姓名及当选状态；最终公告待核':'旧制提名名录暂存，正式当选待核'};
  }));
 }
-function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
+// The 1991 inventory selects one source per legal district; do not merge duplicate mirrors.
+const inventory1991='reports/history-expansion-national-assembly-1991-roster-inventory.json';
+const minority1991='sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json';
+function source1991(raw){return raw?.archive1991||raw}
+function assemble1991(inventory,files){
+ if(inventory?.office!=='national-assembly'||inventory.year!==1991||!Array.isArray(inventory.districts))throw Error('1991代表名录索引错误');
+ const seen=new Set(),out=[];
+ function add(d,county,ballot,official,path,expected){
+  const key=JSON.stringify([ballot,county,d.number??null]);
+  if(seen.has(key)||!Array.isArray(d.candidates)||d.candidates.length!==expected)throw Error('1991代表重复选区或名录与索引不符：'+key);
+  seen.add(key);
+  const total=d.statistics?.valid_votes;
+  const ok=valid(total)&&total>0&&d.candidates.every(p=>valid(p.votes))&&d.candidates.reduce((n,p)=>n+p.votes,0)===total;
+  for(const p of d.candidates){
+   if(!text(p.name))throw Error('1991代表名录姓名缺失');
+   const cancelled=p.eligibilityStatus==='reported-cancelled-before-voting-unverified';
+   const recommendation=text(p.recommendedParty);
+   const listed=text(p.printedParty||p.reportedParty||p.party);
+   out.push({office:'national-assembly',year:1991,routeYear:1991,ballot,county,district:ballot==='regional'?(d.number==null?county:'第'+d.number+'选区'):ballot==='plains'?'平地少数民族':'山地少数民族',name:p.name,party:recommendation||listed,listedParty:!recommendation&&!!listed,number:valid(p.number)?p.number:null,votes:!cancelled&&valid(p.votes)?p.votes:null,share:!cancelled&&ok?p.votes/total*100:null,elected:official&&!cancelled?yesno(p.elected):null,reportedElected:yesno(p.elected),incumbent:official?yesno(p.incumbent):null,gender:official&&['男','女'].includes(p.gender)?p.gender:null,archiveOnly:true,sourcePath:path,sourceStatus:(official?'当届选委会原件；其余字段按原表保留':'二手票表；正式当选及推荐待核')+(cancelled?'；据报投票前撤销登记，资格待核，未列有效候选票':'')+(!ok?'；完整有效票或票数对账待核':'')});
+  }
+ }
+ for(const x of inventory.districts){
+  const raw=source1991(files[x.sourceFile]);
+  if(raw?.office!=='national-assembly'||!Array.isArray(raw.districts))throw Error('1991代表来源不存在或类别错误：'+x.sourceFile);
+  const date=raw.date||raw.electionDate;if(date!=='1991-12-21')throw Error('1991代表投票日期错误');
+  const ds=raw.districts.filter(d=>(d.ballot||'regional')==='regional'&&(d.county||raw.county)===x.county&&(d.number??null)===(x.number??null));
+  if(ds.length!==1)throw Error('1991代表选区与索引不符：'+x.county+' '+x.number);
+  add(ds[0],x.county,'regional',x.sourceTier==='official-archive',x.sourceFile,x.rosterRows);
+ }
+ const m=source1991(files[minority1991]);
+ if(m?.date!=='1991-12-21'||!Array.isArray(m.districts))throw Error('1991少数民族票表缺失');
+ for(const ballot of ['plains','mountain']){
+  const ds=m.districts.filter(d=>d.ballot===ballot);if(ds.length!==1)throw Error('1991少数民族选区重复或缺失');
+  add(ds[0],'',ballot,false,minority1991,ds[0].candidates.length);
+ }
+ if(out.length!==inventory.totals.regionalRosterRows+inventory.totals.minorityRows)throw Error('1991代表名录总数与索引不符');
+ return out;
+}
+async function load1991(fetcher=root.fetch){
+ const read=async path=>{const res=await fetcher(path,{cache:'no-cache'});if(!res.ok)throw Error('1991代表档案读取失败：'+path);return res.json()};
+ const inventory=await read(inventory1991);
+ const paths=[...new Set([...(inventory.districts||[]).map(d=>d.sourceFile),minority1991])];
+ if(paths.some(p=>typeof p!=='string'||!/^sources\/history-expansion\/national-assembly-[a-z0-9-]+\.json$/.test(p)))throw Error('1991代表来源路径错误');
+ const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
+ return assemble1991(inventory,files);
+}
+function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='national-assembly'?[1991,...base]:Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){
  if(office==='governor')return root.HistoryGovernor.load(year);
  if(office==='provincial-council')return root.HistoryProvincialCouncil.workspaceSnapshot(await root.HistoryProvincialCouncil.load(year),root.simplify||String);
@@ -32,6 +78,7 @@ async function snapshot(office,year){
  return root.HistoryQuery.snapshot(office,year);
 }
 async function records(office,year){
+ if(office==='national-assembly'&&year===1991)return load1991();
  const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');return stagedRecords(await res.json(),office,year)}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
@@ -41,6 +88,6 @@ async function records(office,year){
  if(office==='legislative')rows.push(...core.listCandidateRecords(root.HistoryLegislativeParty.build(year,s)));
  return rows;
 }
-const api={years,stagedRecords,assemblyLists,records,offices:catalog.offices};
+const api={years,stagedRecords,assemblyLists,assemble1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
