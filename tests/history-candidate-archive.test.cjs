@@ -18,7 +18,9 @@ test('1991 inventory chooses one archive per district and preserves unknowns',as
  const r=await A.load1991(async p=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(__dirname,'..',p),'utf8'))}));
  assert.equal(r.length,468);assert.equal(r.filter(x=>x.ballot==='regional').length,459);assert.equal(r.filter(x=>x.ballot!=='regional').length,9);
  assert.equal(r.filter(x=>x.sourceStatus.startsWith('当届选委会原件')).length,100);
- assert(r.filter(x=>x.sourceStatus.startsWith('二手票表')).every(x=>x.elected===null&&x.gender===null&&x.incumbent===null));
+ assert(r.filter(x=>x.sourceStatus.startsWith('二手票表')).every(x=>x.elected===null&&x.incumbent===null));
+ assert.equal(r.filter(x=>x.bulletinSource).length,306);assert.equal(r.filter(x=>x.bulletinNameVariant).length,5);assert.equal(r.filter(x=>x.bulletinSource&&!x.bulletinNameVariant&&x.gender!==null).length,301);assert.equal(r.filter(x=>x.registrationRecommendationVerified).length,265);
+ assert(r.filter(x=>x.bulletinNameVariant).every(x=>x.gender===null));const conflict=r.find(x=>x.name==='許家琛');assert.equal(conflict.party,'無黨籍');assert.equal(conflict.bulletinRecommendation,'中國國民黨');assert.equal(conflict.registrationRecommendationVerified,false);
  const cancelled=r.filter(x=>x.sourceStatus.includes('撤销登记'));assert.equal(cancelled.length,1);assert.equal(cancelled[0].votes,null);assert.equal(cancelled[0].elected,null);
  assert(r.every(x=>x.archiveOnly));assert(!r.some(x=>x.listCandidate));
  assert.equal(new Set(r.map(x=>JSON.stringify([x.ballot,x.county,x.district,x.number]))).size,r.length);

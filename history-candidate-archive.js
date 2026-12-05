@@ -77,13 +77,40 @@ function assemble1991(inventory,files){
  if(out.length!==inventory.totals.regionalRosterRows+inventory.totals.minorityRows)throw Error('1991代表名录总数与索引不符');
  return out;
 }
+// Official pre-election bulletins corroborate registration fields, not final
+// eligibility, polling-day recommendation, votes, incumbency or elected status.
+const bulletins1991=['east-islands','keelung-hsinchu-chiayi','miaoli-nantou-yunlin','taichung','taoyuan-changhua','tainan','pingtung-kaohsiung-city'].map(x=>'sources/history-expansion/research/1991-assembly-'+x+'-bulletins/evidence.json');
+function annotateAssembly1991(rows,proofs){
+ if(proofs.length!==bulletins1991.length)throw Error('1991代表公报批次缺失');
+ const result=rows.map(r=>({...r})),seen=new Set();
+ for(const [i,proof] of proofs.entries()){
+  const sources=proof.official_bulletins||proof.sources;
+  if(proof.schema_version!==1||!Array.isArray(proof.records)||proof.records.length!==[37,40,43,45,54,37,50][i]||!sources)throw Error('1991代表公报档案范围错误');
+  for(const x of proof.records){
+   const county=x.electorate==='regional'?(x.county||x.reporting_county):'',district=x.electorate==='regional'?(x.district_number==null?county:'第'+x.district_number+'选区'):x.electorate==='plains'?'平地少数民族':'山地少数民族';
+   const name=x.name_as_printed||x.candidate_name,existing=x.existing_name||name,g=x.gender_as_printed||x.gender,src=sources[x.bulletin_source],rec=x.formal_recommendation_as_printed??x.recommended_party??null,printed=x.party_as_printed??x.party_raw??null;
+   const matches=result.filter(r=>r.ballot===x.electorate&&r.county===county&&r.district===district&&r.number===x.ballot_number&&r.name===existing);
+   if(x.office!=='national-assembly'||x.election_date!=='1991-12-21'||x.nature!=='regular'||matches.length!==1||!['男','女'].includes(g)||!src||!/^https:\/\//.test(src.url||'')||!(/^[a-f0-9]{64}$/).test(src.sha256||'')||seen.has(matches[0]))throw Error('1991代表公报逐人对应失败：'+name);
+   const r=matches[0];seen.add(r);
+   r.bulletinSourcePath=bulletins1991[i];r.bulletinSource=src.url;r.bulletinName=name;r.bulletinGender=g;r.recommendationAsPrinted=printed;r.bulletinRecommendation=rec;
+   r.bulletinNameVariant=name!==existing;
+   if(r.bulletinNameVariant){r.sourceStatus+='；公报名姓名异文，身份字段暂不合并';continue}
+   if(r.gender&&r.gender!==g)throw Error('1991代表公报性别冲突：'+name);
+   r.gender=g;
+   const conflict=!!x.explicit_endorsement_conflicts_with_secondary_value||!!rec&&rec!==r.party;
+   r.registrationRecommendationVerified=!!rec&&!conflict&&!x.needs_post_bulletin_eligibility_review;
+   r.sourceStatus+='；当届公报登记性别已核'+(conflict?'；推荐与结果表异文，待裁定':r.registrationRecommendationVerified?'；登记推荐与表列党别一致':'；登记推荐原印另存')+(x.needs_post_bulletin_eligibility_review?'；刊后资格待核':'');
+  }
+ }
+ return result;
+}
 async function load1991(fetcher=root.fetch){
  const read=async path=>{const res=await fetcher(path,{cache:'no-cache'});if(!res.ok)throw Error('1991代表档案读取失败：'+path);return res.json()};
  const inventory=await read(inventory1991);
  const paths=[...new Set([...(inventory.districts||[]).map(d=>d.sourceFile),minority1991])];
  if(paths.some(p=>typeof p!=='string'||!/^sources\/history-expansion\/national-assembly-[a-z0-9-]+\.json$/.test(p)))throw Error('1991代表来源路径错误');
  const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
- return assemble1991(inventory,files);
+ return annotateAssembly1991(assemble1991(inventory,files),await Promise.all(bulletins1991.map(read)));
 }
 function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='council'?[1989,1990,...base]:office==='township'?[1990,...base]:office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){
@@ -106,6 +133,6 @@ async function records(office,year){
  if(office==='legislative')rows.push(...core.listCandidateRecords(root.HistoryLegislativeParty.build(year,s)));
  return rows;
 }
-const api={years,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,load1991,records,offices:catalog.offices};
+const api={years,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

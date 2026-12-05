@@ -123,12 +123,12 @@ function render(host,office,year,normalize=norm){
    for(const [k,b] of controls)b.setAttribute('aria-pressed',String(k===key));
    detail.replaceChildren(el('h5',groupDisplayName(g)+' · 候选人档案'),el('p',(g.members.length>1?'共同法定选区：'+groupDisplayName(g)+'；不拆分票数和席次。':'')+'表列'+g.seats+'席，其中'+g.confirmed+'席当选身份已由本查询原件佐证；表列政党不等于正式推荐。','data-help'));
    const w=el('div',undefined,'coverage-scroll'),t=el('table',undefined,'history-candidate-table'),h=el('thead'),r=el('tr'),b=el('tbody');
-   for(const v of ['选区','号次','姓名','政党','性别','现任','得票数','得票率','当选','资料状态'])r.append(el('th',v));h.append(r);t.append(h,b);
+   for(const v of ['选区','号次','姓名','政党','登记公报推荐','性别','现任','得票数','得票率','当选','资料状态'])r.append(el('th',v));h.append(r);t.append(h,b);
    detail.append(root.HistoryExport.archiveControls({title:year+'年'+officeTitle+'-'+groupDisplayName(g),records:g.rows,normalize}));
    const sorted=[...g.rows].sort((a,b)=>a.district.localeCompare(b.district,'zh-CN',{numeric:true})||(b.votes??-1)-(a.votes??-1));
    for(const p of sorted){const tr=el('tr'),mark=el('td');
     if(p.elected===true){const img=el('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;mark.append(img)}else if(p.elected===null)mark.textContent=p.reportedElected===true?'表列当选，待核':'待核';
-    for(const v of [p.district,p.number??'—',p.name,(p.listedParty?'表列：':'')+(p.party||'待核'),p.gender??'—',p.incumbent===true?'是':p.incumbent===false?'':'—',safe(p.votes)?p.votes.toLocaleString('zh-CN'):'—',Number.isFinite(p.share)?p.share.toFixed(2)+'%':'—'])tr.append(el('td',String(v)));tr.append(mark,el('td',p.sourceStatus||'待核'));b.append(tr);
+    for(const v of [p.district,p.number??'—',p.name,(p.listedParty?'表列：':'')+(p.party||'待核'),p.bulletinSource?(p.bulletinNameVariant?'姓名异文，待核':p.bulletinRecommendation?(p.registrationRecommendationVerified?p.bulletinRecommendation:p.bulletinRecommendation+'（待核）'):p.recommendationAsPrinted||'原印空白'):'—',p.gender??'—',p.incumbent===true?'是':p.incumbent===false?'':'—',safe(p.votes)?p.votes.toLocaleString('zh-CN'):'—',Number.isFinite(p.share)?p.share.toFixed(2)+'%':'—'])tr.append(el('td',String(v)));tr.append(mark,el('td',p.sourceStatus||'待核'));b.append(tr);
    }w.append(t);detail.append(w);
   }
   for(const v of [town?'县市 · 乡镇市':'县市／票种','选区数','表列席次','当选已核席次','表列政党席次'])hr.append(el('th',v));head.append(hr);table.append(head,body);
