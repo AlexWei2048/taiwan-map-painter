@@ -666,11 +666,14 @@ test('Electoral districts display their own numbers without numeric lookup entri
  assert.equal(logic.mapNumberDisplayName({name:'中正区',group:'台北市'},[
   {name:'中正区',group:'台北市'},{name:'中正区',group:'基隆市'}]),'台北市 · 中正区');
  state.level='counties';logic.resetRows();
- const island={id:'penghu',name:'澎湖县',county:'澎湖县',box:[20,435,110,565],center:[65,500]};
+ // Approximate the actual land extent, not the surrounding decorative inset.
+ const island={id:'penghu',name:'澎湖县',county:'澎湖县',box:[30,446,93,550],center:[65,500]};
  const islandLabel=logic.labelLayout([island],{scale:1,tx:0,ty:0,area:{left:0,right:1200,top:0,bottom:700}},14)[0];
  assert.equal(islandLabel.text,'澎湖县');
  assert.equal(islandLabel.numeric,false);
- assert.ok(islandLabel.y>=island.box[1]&&islandLabel.y<=island.box[3]);
+ assert.equal(islandLabel.insetBottom,true);
+ assert.ok(islandLabel.rect[1]>island.box[3],'Inset title stays below the island geography');
+ assert.ok(islandLabel.rect[3]<590,'Inset title stays inside the frame');
 });
 test('Export recovers every label omitted by collision-free main map placement, including districts',()=>{
  const src=leaderGeometry+app.slice(app.indexOf('function mapLeaderSegments('),app.indexOf('\nfunction activeInsetDefinitions(){'));
