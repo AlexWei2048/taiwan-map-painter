@@ -31,25 +31,31 @@ const el=(tag,t,cls)=>{const x=document.createElement(tag);if(t!==undefined)x.te
 const svg=(tag,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n};
 function color(p){if(!p)return '#d9dfdc';if(typeof isIndependentParty==='function'&&isIndependentParty(p))return '#000000';return (typeof partyMatch==='function'?partyMatch(p)?.color:null)||'#87988e'}
 function render(host,contests,normalize=norm){
- const rows=model(contests,normalize),lookup=new Map(rows.map(x=>[x.county,x]));
+ const rows=model(contests,normalize),lookup=new Map(rows.map(x=>[x.county,x])),allRecords=records(contests,normalize);
  const section=el('section',undefined,'coverage-v2-panel');section.append(el('h5','1989年县市长当选档案地图'),el('p','当选身份有来源佐证才着色；实色为已核推荐，斜纹为档案表列政党，灰色为推荐待核或不适用。县市边界由网站既有合并前县市归属和现有几何重建，并非1989年历史测绘图。点击地图或县市查看逐人档案。','data-help'));
  const status=el('p',rows.filter(x=>x.winner).length+' / '+rows.length+' 个已收录县市有唯一当选标记；正在读取地图…','data-help'),graph=svg('svg',{role:'group','aria-label':'1989年县市长档案地图',preserveAspectRatio:'xMidYMid meet'});graph.style.cssText='width:100%;height:clamp(300px,55vh,540px);display:block';
  const detail=el('div'),wrap=el('div',undefined,'coverage-scroll'),table=el('table',undefined,'history-candidate-table'),head=el('thead'),hr=el('tr'),body=el('tbody');
  for(const v of ['县市','当选人','档案政党','推荐核验'])hr.append(el('th',v));head.append(hr);table.append(head,body);wrap.append(table);
  let selected='';const controls=new Map(),shapes=new Map();
+ function highlight(county){for(const [k,p] of shapes){p.setAttribute('stroke-width',k===county?'2.5':'.8');p.setAttribute('stroke',k===county?'#182d26':'#546f62');}}
  function choose(county){
-  selected=county;for(const [k,p] of shapes){p.setAttribute('stroke-width',k===county?'2.5':'.8');p.setAttribute('stroke',k===county?'#182d26':'#546f62');}
+  selected=county;highlight(county);
   for(const [k,b] of controls)b.setAttribute('aria-pressed',String(k===county));
   const c=lookup.get(county);detail.replaceChildren();if(!c)return;
   detail.append(el('h5',county+' · 候选人档案'),el('p','票数为现有档案记录，独立原件核验见下方完整度；未确认字段留空。','data-help'));
   const w=el('div',undefined,'coverage-scroll'),t=el('table',undefined,'history-candidate-table'),h=el('thead'),r=el('tr'),b=el('tbody');
-  for(const v of ['号次','候选人','档案政党','性别','得票数','当选'])r.append(el('th',v));h.append(r);t.append(h,b);
+  const selectedRecords=allRecords.filter(r=>r.county===county);
+  const turnout=c.totals,fmt=v=>valid(v)?v.toLocaleString('zh-CN'):'待核',rate=(a,b)=>valid(a)&&valid(b)&&b>0?(100*a/b).toFixed(2)+'%':'待核';
+  detail.append(el('p','选举人数 '+fmt(turnout.registered_voters)+' · 投票人数 '+fmt(turnout.ballots_cast)+' · 有效票 '+fmt(turnout.valid_votes)+' · 无效票 '+fmt(turnout.invalid_votes)+' · 投票率 '+rate(turnout.ballots_cast,turnout.registered_voters)+' · 有效率 '+rate(turnout.valid_votes,turnout.ballots_cast),'data-help'));
+  detail.append(root.HistoryExport.archiveControls({title:'1989年县市长-'+county,records:selectedRecords,normalize}));
+  for(const v of ['号次','姓名','档案政党','性别','现任','得票数','得票率','当选'])r.append(el('th',v));h.append(r);t.append(h,b);
   for(const p of [...c.people].sort((a,b)=>(b.votes??-1)-(a.votes??-1))){const row=el('tr'),mark=el('td');if(p.elected===true){const img=el('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;mark.append(img)}else if(p.elected==null)mark.textContent='待核';
-   for(const v of [p.number??'—',normalize(p.name),p.party?normalize(p.party):'待核',p.gender||'—',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核'])row.append(el('td',String(v)));row.append(mark);b.append(row)}
+   for(const v of [p.number??'—',normalize(p.name),p.party?normalize(p.party):'待核',p.gender||'—',p.incumbent===true?'是':p.incumbent===false?'':'—',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核',c.closed&&valid(p.votes)?(100*p.votes/c.totals.valid_votes).toFixed(2)+'%':'—'])row.append(el('td',String(v)));row.append(mark);b.append(row)}
   w.append(t);detail.append(w);
  }
- for(const c of rows){const tr=el('tr'),td=el('td'),b=el('button',c.county,'button quiet');b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>choose(c.county);controls.set(c.county,b);td.append(b);tr.append(td,el('td',c.winner||'待核'),el('td',c.party||'待核'),el('td',c.partyVerified?'已核':c.party?'表列，待核':'待核'));body.append(tr)}
- section.append(status,graph,wrap,detail);host.append(section);
+ for(const c of rows){const tr=el('tr'),td=el('td'),b=el('button',c.county,'button quiet');b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>choose(c.county);b.onmouseenter=()=>highlight(c.county);b.onmouseleave=()=>highlight(selected);b.onfocus=()=>highlight(c.county);b.onblur=()=>highlight(selected);controls.set(c.county,b);td.append(b);tr.append(td,el('td',c.winner||'待核'),el('td',c.party||'待核'),el('td',c.partyVerified?'已核':c.party?'表列，待核':'待核'));body.append(tr)}
+ const legend=[...new Set(rows.map(r=>r.party).filter(Boolean))].map(p=>({label:p,color:color(p)}));legend.push({label:'灰色：未知／不适用',color:'#d9dfdc'});
+ section.append(status,root.HistoryExport.archiveControls({title:'1989年县市长档案地图',records:allRecords,graph,legend,normalize,notes:['实色：已核推荐；斜纹：表列政党，待核。县市几何按历史行政归属重建。']}),graph,wrap,detail);host.append(section);
  (async()=>{
   if(typeof data==='undefined'||!data?.counties)throw Error('基础地图尚未载入，可先查阅表格。');
   const reference=await root.HistoryPresidential.load(2008);
@@ -65,7 +71,7 @@ function render(host,contests,normalize=norm){
    if(c?.status==='listed-party'){const id='early-mayor-hatch-'+defs.childElementCount,pattern=svg('pattern',{id,width:8,height:8,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'});pattern.append(svg('rect',{width:8,height:8,fill:'#f3f3ef'}),svg('rect',{width:3,height:8,fill:color(c.party)}));defs.append(pattern);fill='url(#'+id+')'}
    const label=key+' · '+(c?[(c.winner||'当选待核'),c.party||'推荐待核',c.partyVerified?'推荐已核':c.party?'表列政党，待核':''].filter(Boolean).join(' · '):'当届未举行此类选举');
    const p=svg('path',{d:f.d,fill,stroke:'#546f62','stroke-width':'.8','vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd','aria-label':label,...(c?{tabindex:0,role:'button'}:{})});const title=svg('title');title.textContent=label;p.append(title);
-   if(c){shapes.set(key,p);p.style.cursor='pointer';p.onclick=()=>choose(key);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(key)}}}
+   if(c){shapes.set(key,p);p.style.cursor='pointer';p.onclick=()=>choose(key);p.onmouseenter=()=>highlight(key);p.onmouseleave=()=>highlight(selected);p.onfocus=()=>highlight(key);p.onblur=()=>highlight(selected);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(key)}}}
    graph.append(p);
   }
   if(selected)choose(selected);

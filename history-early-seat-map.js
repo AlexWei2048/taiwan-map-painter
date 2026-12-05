@@ -73,6 +73,7 @@ const el=(tag,t,cls)=>{const n=document.createElement(tag);if(t!==undefined)n.te
 const svg=(tag,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n};
 function color(p){if(p==='政党待核')return '#9ca3af';if(typeof isIndependentParty==='function'&&isIndependentParty(p))return '#000000';return (typeof partyMatch==='function'?partyMatch(p)?.color:null)||'#87988e'}
 function render(host,office,year,normalize=norm){
+ const officeTitle=({'provincial-council':'台湾省议员',legislative:'立法机构民代',council:'县市议员',township:'乡镇市区长','national-assembly':'“国大代表”'})[office]||office;
  const local=['council','township'].includes(office),town=office==='township',section=el('section',undefined,'coverage-v2-panel'),status=el('p','正在读取逐人档案…','data-help');
  section.append(el('h5',year+'年'+(office==='provincial-council'?'台湾省议员':office==='legislative'?'立法机构民代':office==='council'?'县市议员':town?'乡镇市区长':'“国大代表”')+'席次档案地图'),el('p',local?'仅显示已取得逐人票表的县市或乡镇市；其他地区灰色表示未接入本图（不等于未举行或无席次）。任期名录、局部统计等证据仍见完整度，不自动算作当选。实色为已核当选与推荐，斜纹为表列政党，未知推荐留灰；边界沿用合并前行政区归属重建。':'区域票按当届县市或跨县法定选区汇总，斜纹表示表列席次领先政党（尚未全面核实），只有当选及推荐全部核实才使用实色。并列政党分别显示，不强行判定领先者。少数民族、职业团体等非单一县市票种单列，不分摊县市席次。跨县共同选区共享同一结果，席次只计一次。使用网站既有合并前县市几何重建，不是当届精确选区边界。','data-help'),status);
  host.append(section);
@@ -91,6 +92,7 @@ function render(host,office,year,normalize=norm){
    detail.replaceChildren(el('h5',groupDisplayName(g)+' · 候选人档案'),el('p',(g.members.length>1?'共同法定选区：'+groupDisplayName(g)+'；不拆分票数和席次。':'')+'表列'+g.seats+'席，其中'+g.confirmed+'席当选身份已由本查询原件佐证；表列政党不等于正式推荐。','data-help'));
    const w=el('div',undefined,'coverage-scroll'),t=el('table',undefined,'history-candidate-table'),h=el('thead'),r=el('tr'),b=el('tbody');
    for(const v of ['选区','号次','姓名','政党','性别','现任','得票数','得票率','当选','资料状态'])r.append(el('th',v));h.append(r);t.append(h,b);
+   detail.append(root.HistoryExport.archiveControls({title:year+'年'+officeTitle+'-'+groupDisplayName(g),records:g.rows,normalize}));
    const sorted=[...g.rows].sort((a,b)=>a.district.localeCompare(b.district,'zh-CN',{numeric:true})||(b.votes??-1)-(a.votes??-1));
    for(const p of sorted){const tr=el('tr'),mark=el('td');
     if(p.elected===true){const img=el('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;mark.append(img)}else if(p.elected===null)mark.textContent=p.reportedElected===true?'表列当选，待核':'待核';
@@ -101,7 +103,8 @@ function render(host,office,year,normalize=norm){
   for(const g of [...m.counties,...m.special]){
    const key=g.ballot==='regional'?g.name:g.ballot+'|'+g.name,tr=el('tr'),td=el('td'),b=el('button',groupDisplayName(g),'button quiet'),p=el('td');b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>choose(g,key);b.onmouseenter=()=>highlight(g.name);b.onmouseleave=()=>highlight(selectedKey);controls.set(key,b);td.append(b);p.append(...g.parties.map(badge));tr.append(td,el('td',String(g.districts)),el('td',String(g.seats)),el('td',String(g.confirmed)),p);body.append(tr);
   }
-  wrap.append(table);section.append(summary,graph,wrap,detail);status.textContent='档案已载入；正在核对县市几何…';
+  const legend=[...new Set(m.counties.flatMap(g=>g.leaders))].map(p=>({label:p,color:color(p)}));legend.push({label:'灰色：未接入／不适用／政党待核',color:'#d9dfdc'});
+  wrap.append(table);section.append(summary,root.HistoryExport.archiveControls({title:year+'年'+officeTitle+'档案地图',records,graph,legend,normalize,notes:['实色：已核当选及推荐；斜纹：表列席次领先政党。并列保留。共同选区不重复计席，非地域票种不分摊。历史行政归属重建，非当届精确测绘边界。']}),graph,wrap,detail);status.textContent='档案已载入；正在核对县市几何…';
   if(typeof data==='undefined'||!data?.counties)throw Error('基础地图尚未载入');
   const reference=await root.HistoryPresidential.load(2008),geo=root.HistoryLocal.geometry({year,rows:[],contests:[]},data,reference,normalize,root.HistoryCore.mergePaths,root.HistoryPresidential.modernCounty,root.HistoryPresidential.baseTown);
   if(!section.isConnected)return;

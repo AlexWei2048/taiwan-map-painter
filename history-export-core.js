@@ -77,5 +77,33 @@ function pdfFromJpegs(pages){
  const xref=length;add('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');for(let i=1;i<offsets.length;i++)add(String(offsets[i]).padStart(10,'0')+' 00000 n \n');add('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n');return new Blob(chunks,{type:'application/pdf'});
 }
 async function pdfPages(pages){const result=[];for(const p of pages){const r=await rasterBlob(p.source,p.width,p.height,'image/jpeg',true);result.push({width:p.width,height:p.height,pixelWidth:r.width,pixelHeight:r.height,jpeg:new Uint8Array(await r.blob.arrayBuffer())})}return pdfFromJpegs(result)}
-const api={FONT,SOURCE,pngScale,filename,wrap,decorate,pngBlob,pdfBlob,pdfFromJpeg,pdfPages,pdfFromJpegs};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
+// Archive exports preserve reported versus confirmed values. Unknown numeric fields stay blank.
+function archiveCsv(records,normalize=v=>String(v??'')){
+ const ballot={regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',occupation:'职业团体',party:'名单',overseas:'侨选',unknown:'待核'};
+ const header=['年份','选举类别','地区','票种','选区','号次','姓名','政党','政党核验','性别','现任','得票数','得票率（%）','已核当选','档案表列当选','资料状态'];
+ const number=v=>Number.isSafeInteger(v)&&v>=0?v:'';
+ const yn=v=>v===true?'是':v===false?'否':'';
+ const text=v=>normalize(v??'');
+ const rows=[...records].sort((a,b)=>String(a.county||'').localeCompare(String(b.county||''),'zh-CN')||String(a.district||'').localeCompare(String(b.district||''),'zh-CN',{numeric:true})||String(a.ballot||'').localeCompare(String(b.ballot||''))||(b.votes??-1)-(a.votes??-1)||(a.number??Infinity)-(b.number??Infinity));
+ const office={mayor:'县市长',council:'县市议员',township:'乡镇市区长',legislative:'立法机构民代','provincial-council':'台湾省议员','national-assembly':'“国大代表”'};
+ const out=rows.map(r=>[r.year??'',office[r.office]||r.office,text(r.county),ballot[r.ballot]||text(r.ballot),text(r.district),number(r.number),text(r.name),text(r.party),r.party?(r.listedParty?'表列，待核':'按现有证据收录'):'待核',text(r.gender),yn(r.incumbent),number(r.votes),Number.isFinite(r.share)?r.share.toFixed(6):'',yn(r.elected),yn(r.reportedElected),text(r.sourceStatus||'档案资料，待核')]);
+ const cell=v=>{let s=String(v??'');if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+ return '\ufeff'+[header,...out].map(r=>r.map(cell).join(',')).join('\r\n')+'\r\n';
+}
+function archiveControls({title,records,graph=null,notes=[],legend=[],normalize}){
+ const doc=graph?.ownerDocument||root.document,bar=doc.createElement('div');bar.className='row';bar.style.cssText='display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0';
+ const message=doc.createElement('span');message.className='data-help';message.setAttribute('role','status');
+ const download=(blob,name)=>{const url=URL.createObjectURL(blob),a=doc.createElement('a');a.href=url;a.download=filename(name);doc.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+ function button(label,fn){const b=doc.createElement('button');b.type='button';b.className='button quiet';b.textContent=label;b.onclick=async()=>{b.disabled=true;message.textContent='';try{await fn();message.textContent='已生成下载文件。'}catch(e){message.textContent=e.message||'导出失败'}finally{b.disabled=false}};bar.append(b)}
+ button('导出候选人 CSV',()=>download(new Blob([archiveCsv(records,normalize)],{type:'text/csv;charset=utf-8'}),title+'-候选人档案.csv'));
+ if(graph)for(const format of ['SVG','PNG','PDF'])button('导出 '+format,async()=>{
+  if(!graph.isConnected||!graph.getAttribute('viewBox'))throw Error('地图尚未通过几何核对，请先查阅表格或稍后重试。');
+  const {out,width,height}=decorate(graph,{title,legend,notes:['仅为已收录历史档案，不代表当届完整或全部原件已核。',...notes]});
+  const source=new XMLSerializer().serializeToString(out);
+  const blob=format==='SVG'?new Blob([source],{type:'image/svg+xml'}):format==='PNG'?await pngBlob(source,width,height,true):await pdfBlob(source,width,height,true);
+  download(blob,title+'.'+format.toLowerCase());
+ });
+ bar.append(message);return bar;
+}
+const api={FONT,SOURCE,pngScale,filename,wrap,decorate,pngBlob,pdfBlob,pdfFromJpeg,pdfPages,pdfFromJpegs,archiveCsv,archiveControls};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryExport=api;
 })(typeof window==='undefined'?globalThis:window);
