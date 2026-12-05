@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "1b54eb87cd5755daf3dfd67d82cf963cf632d123",
+  "revision": "d33f82c84a3b07809e411fee48c87944a4cc22e8",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -2346,6 +2346,14 @@
           "label": "原台北县当选人明确正式推荐",
           "complete": 31,
           "total": 33
+        },
+        {
+          "group": "geography",
+          "label": "政大逐乡候选票刊载值独立核验",
+          "complete": 2726,
+          "total": 2729,
+          "auditField": "regional_town_printed_vote_verification",
+          "auditState": "unverified"
         },
         {
           "key": "reserved_seats_plains",
