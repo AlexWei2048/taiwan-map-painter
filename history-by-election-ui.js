@@ -307,7 +307,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
  }
  // Keep legible interior names; never place a district callout or its
  // number on the mapped land. The index remains available on narrow screens.
- function placeNames(layer,items,t,area,font,frame,insets){
+ function placeNames(layer,items,t,area,font,frame,insets,allowIndex=false){
   const placed=[],leaders=svg('g',{'data-map-leader-layer':'true'}),texts=svg('g'),remaining=[],index=[],routes=[];
   const project=b=>[b[0]*t.scale+t.tx,b[1]*t.scale+t.ty,b[2]*t.scale+t.tx,b[3]*t.scale+t.ty];
   const offshore=new Set(insets.map(q=>n(q.county))),main=frame.filter(f=>!offshore.has(n(f.county||f.name)));
@@ -324,7 +324,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   }
   function outside(q,forceNumber=false){
    const anchor=q.anchor||mapLabelAnchor(q.f,t);if(!anchor)return false;
-   const number=(!q.useName||forceNumber)?nums.get(q):null,label=number||q.label,w=number?font*(number.length*.68+1):size(q)[0],h=font*1.25+4;
+   const number=allowIndex&&(!q.useName||forceNumber)?nums.get(q):null,label=number||q.label,w=number?font*(number.length*.68+1):size(q)[0],h=font*1.25+4;
    const inset=insets.find(v=>n(v.county)===n(q.f.county||q.f.name)),box=inset?project(inset.box):mainBox;
    const preferLeft=anchor.x-box[0]<box[2]-anchor.x;
    for(const left of [preferLeft,!preferLeft]){
@@ -344,14 +344,14 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
     }
    }return false;
   }
-  for(const q of ordered.filter(q=>q.external))if(!outside(q)&&!(q.useName&&nums.has(q)&&outside(q,true))&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
+  for(const q of ordered.filter(q=>q.external))if(!outside(q)&&!(allowIndex&&q.useName&&nums.has(q)&&outside(q,true))&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
   for(const q of ordered.filter(q=>!q.external&&!q.island)){
    const [w,h]=size(q),p=townInsideLabelFit(q.f,t,w+4,h+3,placed,area,null);
    if(p&&mapLeaderRectIsClear(p.rect,routes)){placed.push(p.rect);texts.append(bindMapLabel(mapText(p.x,p.y,q.label,font,{'data-placement':'inside'}),q));}
    else remaining.push(q);
   }
   for(const q of remaining)if(!outside(q)&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
-  layer.append(leaders,texts);return index.sort((a,b)=>(Number(a.number)||Infinity)-(Number(b.number)||Infinity));
+  layer.append(leaders,texts);return (allowIndex?index:[]).sort((a,b)=>(Number(a.number)||Infinity)-(Number(b.number)||Infinity));
  }
  // Same row geometry, emblem, type and header as the regular history legend.
  let byGradientSequence=0;
@@ -388,9 +388,9 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   // Use the additional desktop width to enlarge the actual fitted map, not just its frame.
   const localMax=desktop?clamp(window.innerHeight-150,720,860):720,annualMax=desktop?clamp(window.innerHeight-150,760,1040):760;
   const height=local?clamp(Math.round(width*.72),mobile?360:480,localMax):clamp(Math.round(width*.94),420,annualMax);
-  const lane=mobile?Math.min(78,width*.22):local?112:128;
+  const lane=mobile?Math.min(82,width*.24):local?96:128;
   const scale=Math.min((width-2*lane)/dx,(height-102)/dy);
-  return {width,height,t:{scale,tx:width/2-(x0+x1)/2*scale,ty:(height-16)/2-(y0+y1)/2*scale}};
+  return {width,height,t:{scale,tx:width/2-(x0+x1)/2*scale,ty:height/2-(y0+y1)/2*scale}};
  }
  function mapFurniture(furniture,t,w,h,zoom=1){
   const ink='#365d49',back='#ffffffed',x=w-23,y=18;
@@ -555,7 +555,8 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    }
    insetFrames(frames,insets,t);
    const area={left:10,right:scene.width-48,top:48,bottom:scene.height-42};
-   const overflow=placeNames(names,named,t,area,scene.width<580?13:15,frame,insets);
+   const allowIndex=!!(selected||ctx.county)&&!focus&&(showTown.length>0||local==='township');
+   const overflow=placeNames(names,named,t,area,scene.width<580?13:15,frame,insets,allowIndex);
    cartography.append(frames,locations,badges,names);map.append(cartography,furniture);
    fitViewBox=createNavigation(map,toolbar,furniture,t,scene.width,scene.height);mapFit=scene;
    if(selected||ctx.county&&!panelType){const back=el('div','','map-return-navigation by-election-return');back.append(button('← 返回上一级地图',()=>{if(town)choose(selected.id);else if(selected&&ctx.level!=='district'&&townRows(selected).length){ctx.level='district';draw();notify()}else{ctx.county='';choose('')}}),button('↖ 返回所有县市地图',()=>{ctx.county='';choose('')}));toolbar.prepend(back)}

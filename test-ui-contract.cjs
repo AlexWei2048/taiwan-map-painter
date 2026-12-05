@@ -822,7 +822,7 @@ test('Administrative lookup is outside canvas and exports every entry',()=>{
  assert.match(app,/function mapNumberDisplayName\(/);
  const table=app.slice(app.indexOf('function renderMapNumberTable(){'),app.indexOf('\nfunction mapLabelCandidatePoints('));
  assert.doesNotMatch(table,/number-key-group|th\.colSpan/);
- assert.ok(table.includes("state.labels?mapNumberSorted(mapNumberRows):[]"));
+ assert.ok(table.includes("state.labels&&mapAdminIndexAllowed()?mapNumberSorted(mapNumberRows):[]"));
  assert.match(app,/appendNumberTableExport\(root,keyRows,lx,ly,keyColumns\)/);
  assert.match(app,/data-export-legend-below-key/);
  assert.match(app,/actualWidth=coreWidth/);
@@ -1272,4 +1272,16 @@ test('Parliament ballot comparisons survive an incomplete different ballot and d
  const r=calc(sample(false),sample(true),2024,2020,113,null);assert.equal(r.sections[0].total.change,0);assert.equal(r.sections[1].total.change,0);assert.equal(r.sections[2].total.change,null);assert.equal(r.total.change,null);
  const broken=sample(false);broken.candidacies[0].votes=null;const v=calc(broken,sample(false),2024,2020,113,113);assert.equal(v.sections[0].valid,null);assert.equal(v.sections[0].total.elected,73);
  const missing=sample(false);missing.contests.shift();const m=calc(missing,sample(false),2024,2020,112,113);assert.equal(m.sections[0].complete,false);assert.equal(m.sections[0].seatsComplete,false);assert.equal(m.total.elected,null);
+});
+
+
+test('Administrative index is limited to selected-county township maps',()=>{
+ const src=app.slice(app.indexOf('function mapAdminIndexAllowed(){'),app.indexOf('\nfunction mapNumberRecord('));
+ const state={county:'',level:'towns'};
+ const allowed=new Function('state',src+';return mapAdminIndexAllowed')(state);
+ assert.equal(allowed(),false);
+ state.county='台北市';assert.equal(allowed(),true);
+ for(const level of ['counties','council','legislative','villages']){state.level=level;assert.equal(allowed(),false)}
+ assert.match(app,/const keyRows=mapAdminIndexAllowed\(\)\?/);
+ assert.match(app,/const coverageRows=mapAdminIndexAllowed\(\)\?/);
 });
