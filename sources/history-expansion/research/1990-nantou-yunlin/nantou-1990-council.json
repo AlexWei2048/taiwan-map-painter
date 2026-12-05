@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "county": "南投縣",
+  "date": "1990-01-20",
+  "office": "council",
+  "term": 12,
+  "vote_day_source": "https://web.cec.gov.tw/central/article/18789",
+  "archive": {
+    "volume": "018c-12-01",
+    "catalog_url": "https://ntcc.digital.th.gov.tw/query.php?act=opendata",
+    "scan_prefix": "https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-",
+    "oath": {
+      "print_page": 3,
+      "scan": "0010.jpg",
+      "sha256": "30615c22708c127a7f818af490f87fa3aa567b0ca2bf1188ee11b09a457d1ec3",
+      "members_sworn_in_recorded_ceremony": 18
+    },
+    "classification": {
+      "print_page": 7,
+      "scan": "0014.jpg",
+      "sha256": "4e158f97f6402ae112ec63a8ea717a6249164806b099b2d8aa8da611bf538a5a"
+    },
+    "district_roll": {
+      "print_page": 8,
+      "scan": "0015.jpg",
+      "sha256": "b0eafd0fcce84120c9f7180ceb106844e14bf740fa2a3d1ff8492eeb95109b06"
+    }
+  },
+  "aggregate_as_printed": {
+    "members": 37,
+    "male": 29,
+    "female": 8,
+    "newly_elected": 20,
+    "reelected": 17
+  },
+  "districts": [
+    {
+      "number": 1,
+      "places_as_printed": "南投市、名間鄉",
+      "names_as_printed": [
+        "鄭永禧",
+        "許孟映",
+        "賴英芳",
+        "簡端端",
+        "曾芳春",
+        "林俊梧",
+        "張金娥",
+        "莊文斌",
+        "邱憲照"
+      ]
+    },
+    {
+      "number": 2,
+      "places_as_printed": "草屯鎮、中寮鄉",
+      "names_as_printed": [
+        "李洲忠",
+        "賴忠政",
+        "陳耀崇",
+        "李合元",
+        "張文霙",
+        "吳瑞耀",
+        "洪錦華"
+      ]
+    },
+    {
+      "number": 3,
+      "places_as_printed": "集集鎮、水里鄉、魚池鄉、信義鄉",
+      "names_as_printed": [
+        "熊俊平",
+        "賴錦坤",
+        "楊明山",
+        "張玉青",
+        "陳舜岳"
+      ]
+    },
+    {
+      "number": 4,
+      "places_as_printed": "竹山鎮、鹿谷鄉",
+      "names_as_printed": [
+        "陳採鳳",
+        "劉迺倉",
+        "鄭印清",
+        "林漢梁",
+        "林國棟",
+        "許文欽"
+      ]
+    },
+    {
+      "number": 5,
+      "places_as_printed": "埔里鎮、國姓鄉",
+      "names_as_printed": [
+        "余武龍",
+        "吳水來",
+        "莊顏金鶯",
+        "潘注林",
+        "童誌誠",
+        "粘國西",
+        "黃金龍",
+        "蔡煌瑯"
+      ]
+    },
+    {
+      "number": 6,
+      "places_as_printed": "信義鄉",
+      "names_as_printed": [
+        "松秋明"
+      ]
+    },
+    {
+      "number": 7,
+      "places_as_printed": "仁愛鄉",
+      "names_as_printed": [
+        "孔文博"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "printed_page": 9,
+      "scan": "0018.jpg",
+      "name": "余武龍",
+      "printed_sex": "男",
+      "sha256": "bb2905f2025a52e81ba84779e7d2c975cb166fe0ad3d37329441182285700b63"
+    },
+    {
+      "printed_page": 10,
+      "scan": "0019.jpg",
+      "name": "林國棟",
+      "printed_sex": "男",
+      "sha256": "9ab3abbc570a4947333978024e248cca96a4c4b3aa074c19546b77ecc73181e1"
+    },
+    {
+      "printed_page": 11,
+      "scan": "0020.jpg",
+      "name": "鄭永禧",
+      "printed_sex": "女",
+      "sha256": "7446518169a6e44350639a0f3ebd0c352f8c96adf1e14dde25d1107fd1b989c3"
+    },
+    {
+      "printed_page": 11,
+      "scan": "0020.jpg",
+      "name": "許孟映",
+      "printed_sex": "男",
+      "sha256": "7446518169a6e44350639a0f3ebd0c352f8c96adf1e14dde25d1107fd1b989c3"
+    },
+    {
+      "printed_page": 12,
+      "scan": "0021.jpg",
+      "name": "賴英芳",
+      "printed_sex": "男",
+      "sha256": "fe6ffff929f234a970e9fbf08898d310cf79db4a05b336acb7ca22725e8db636"
+    },
+    {
+      "printed_page": 12,
+      "scan": "0021.jpg",
+      "name": "簡端端",
+      "printed_sex": "女",
+      "sha256": "fe6ffff929f234a970e9fbf08898d310cf79db4a05b336acb7ca22725e8db636"
+    },
+    {
+      "printed_page": 13,
+      "scan": "0022.jpg",
+      "name": "曾芳春",
+      "printed_sex": "男",
+      "sha256": "4fa9633ee70864ca537f51692378cbed5d325c12f27e76d2f7738b5044252cff"
+    },
+    {
+      "printed_page": 13,
+      "scan": "0022.jpg",
+      "name": "林俊梧",
+      "printed_sex": "男",
+      "sha256": "4fa9633ee70864ca537f51692378cbed5d325c12f27e76d2f7738b5044252cff"
+    },
+    {
+      "printed_page": 14,
+      "scan": "0023.jpg",
+      "name": "張金娥",
+      "printed_sex": "女",
+      "sha256": "3583404adb80ae959d1809146cc7af0caa6597f17cfd34fed9edf4412f7c88ee"
+    },
+    {
+      "printed_page": 14,
+      "scan": "0023.jpg",
+      "name": "莊文斌",
+      "printed_sex": "男",
+      "sha256": "3583404adb80ae959d1809146cc7af0caa6597f17cfd34fed9edf4412f7c88ee"
+    },
+    {
+      "printed_page": 15,
+      "scan": "0024.jpg",
+      "name": "邱憲照",
+      "printed_sex": "男",
+      "sha256": "cc2e83c1a4cadc0d10c6319c976f68052a6f9eba482b47a2ef6aebe2eef7b1a5"
+    },
+    {
+      "printed_page": 15,
+      "scan": "0024.jpg",
+      "name": "李洲忠",
+      "printed_sex": "男",
+      "sha256": "cc2e83c1a4cadc0d10c6319c976f68052a6f9eba482b47a2ef6aebe2eef7b1a5"
+    },
+    {
+      "printed_page": 16,
+      "scan": "0025.jpg",
+      "name": "賴忠政",
+      "printed_sex": "男",
+      "sha256": "3eb6ec502b3cb3efbfdb896a9f88722925e536a7f7d1e0b5150a59234bcd3265"
+    },
+    {
+      "printed_page": 16,
+      "scan": "0025.jpg",
+      "name": "陳耀崇",
+      "printed_sex": "男",
+      "sha256": "3eb6ec502b3cb3efbfdb896a9f88722925e536a7f7d1e0b5150a59234bcd3265"
+    },
+    {
+      "printed_page": 17,
+      "scan": "0026.jpg",
+      "name": "李合元",
+      "printed_sex": "男",
+      "sha256": "4f8a3565c296e7c88fca4e06055a8ee523718d6cf7001aed91034349df8169e1"
+    },
+    {
+      "printed_page": 17,
+      "scan": "0026.jpg",
+      "name": "張文霙",
+      "printed_sex": "女",
+      "sha256": "4f8a3565c296e7c88fca4e06055a8ee523718d6cf7001aed91034349df8169e1"
+    },
+    {
+      "printed_page": 18,
+      "scan": "0027.jpg",
+      "name": "吳瑞耀",
+      "printed_sex": "男",
+      "sha256": "e8c53a0c5c7132cc725d2cf45c6985287c89c9f2d002d45a1b622cfa0cae9704"
+    },
+    {
+      "printed_page": 18,
+      "scan": "0027.jpg",
+      "name": "洪錦華",
+      "printed_sex": "女",
+      "sha256": "e8c53a0c5c7132cc725d2cf45c6985287c89c9f2d002d45a1b622cfa0cae9704"
+    },
+    {
+      "printed_page": 19,
+      "scan": "0028.jpg",
+      "name": "熊俊平",
+      "printed_sex": "男",
+      "sha256": "89a7caa36d41a77660c6f1fd15f5b9f0d6ca2cc289876e7105e61e1b02100ec1"
+    },
+    {
+      "printed_page": 19,
+      "scan": "0028.jpg",
+      "name": "賴錦坤",
+      "printed_sex": "男",
+      "sha256": "89a7caa36d41a77660c6f1fd15f5b9f0d6ca2cc289876e7105e61e1b02100ec1"
+    },
+    {
+      "printed_page": 20,
+      "scan": "0029.jpg",
+      "name": "楊明山",
+      "printed_sex": "男",
+      "sha256": "4d097d73335bab27dd61b0f6f88eff481dd8716aa92cfac1407178e1a08a0e25"
+    },
+    {
+      "printed_page": 20,
+      "scan": "0029.jpg",
+      "name": "張玉青",
+      "printed_sex": "女",
+      "sha256": "4d097d73335bab27dd61b0f6f88eff481dd8716aa92cfac1407178e1a08a0e25"
+    },
+    {
+      "printed_page": 21,
+      "scan": "0030.jpg",
+      "name": "劉迺倉",
+      "printed_sex": "男",
+      "sha256": "b5bcf95c94c8ff9cb3f2ae32bd1fd4ab3720f9888c882f7e79d968dc03851505"
+    },
+    {
+      "printed_page": 21,
+      "scan": "0030.jpg",
+      "name": "鄭印清",
+      "printed_sex": "男",
+      "sha256": "b5bcf95c94c8ff9cb3f2ae32bd1fd4ab3720f9888c882f7e79d968dc03851505"
+    },
+    {
+      "printed_page": 22,
+      "scan": "0031.jpg",
+      "name": "陳舜岳",
+      "printed_sex": "男",
+      "sha256": "4806aa6953505ed347f7e10b28a26f9854a49a02029cc72566f01e04ee7f3d24"
+    },
+    {
+      "printed_page": 22,
+      "scan": "0031.jpg",
+      "name": "陳採鳳",
+      "printed_sex": "女",
+      "sha256": "4806aa6953505ed347f7e10b28a26f9854a49a02029cc72566f01e04ee7f3d24"
+    },
+    {
+      "printed_page": 23,
+      "scan": "0032.jpg",
+      "name": "林漢梁",
+      "printed_sex": "男",
+      "sha256": "c87d52504848ebe55717fa5321d3fa03626267057ab8f141ddfb62c30af80186"
+    },
+    {
+      "printed_page": 23,
+      "scan": "0032.jpg",
+      "name": "許文欽",
+      "printed_sex": "男",
+      "sha256": "c87d52504848ebe55717fa5321d3fa03626267057ab8f141ddfb62c30af80186"
+    },
+    {
+      "printed_page": 24,
+      "scan": "0033.jpg",
+      "name": "吳水來",
+      "printed_sex": "男",
+      "sha256": "2b0f5dc20f6e6799cbb306ee0a06c9ef728dbf0ddf06e057c745ee38e7c123f1"
+    },
+    {
+      "printed_page": 24,
+      "scan": "0033.jpg",
+      "name": "莊顏金鶯",
+      "printed_sex": "女",
+      "sha256": "2b0f5dc20f6e6799cbb306ee0a06c9ef728dbf0ddf06e057c745ee38e7c123f1"
+    },
+    {
+      "printed_page": 25,
+      "scan": "0034.jpg",
+      "name": "潘注林",
+      "printed_sex": "男",
+      "sha256": "3982fa09a9736b9035c01ccd106550fe62b2167dfec5eb21fb7a811b976ea889"
+    },
+    {
+      "printed_page": 25,
+      "scan": "0034.jpg",
+      "name": "童誌誠",
+      "printed_sex": "男",
+      "sha256": "3982fa09a9736b9035c01ccd106550fe62b2167dfec5eb21fb7a811b976ea889"
+    },
+    {
+      "printed_page": 26,
+      "scan": "0035.jpg",
+      "name": "粘國西",
+      "printed_sex": "男",
+      "sha256": "eb5fa5a48bed3635e102caec0a30456f3af1ad1850acce7b310ae2e0df634157"
+    },
+    {
+      "printed_page": 26,
+      "scan": "0035.jpg",
+      "name": "黃金龍",
+      "printed_sex": "男",
+      "sha256": "eb5fa5a48bed3635e102caec0a30456f3af1ad1850acce7b310ae2e0df634157"
+    },
+    {
+      "printed_page": 27,
+      "scan": "0036.jpg",
+      "name": "蔡煌瑯",
+      "printed_sex": "男",
+      "sha256": "f1973c7963f8c480a4254a0aadc6cb9c49ddb2d2738b0cf92b7ee216d99f50c3"
+    },
+    {
+      "printed_page": 27,
+      "scan": "0036.jpg",
+      "name": "松秋明",
+      "printed_sex": "男",
+      "sha256": "f1973c7963f8c480a4254a0aadc6cb9c49ddb2d2738b0cf92b7ee216d99f50c3"
+    },
+    {
+      "printed_page": 28,
+      "scan": "0037.jpg",
+      "name": "孔文博",
+      "printed_sex": "男",
+      "sha256": "0a45a55ddb806ab0fe16a31fd3f0232171197ef8c95d6a372490d9742aff38b6"
+    }
+  ],
+  "evidence_scope": "term_roster_not_candidate_returns"
+}
