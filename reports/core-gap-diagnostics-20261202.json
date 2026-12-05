@@ -880,13 +880,7 @@
       "county": "新北市／台北县",
       "year": 1990,
       "status": "partial_verified",
-      "coreGaps": [
-        [
-          null,
-          0,
-          152
-        ]
-      ],
+      "coreGaps": [],
       "rosterVerified": null,
       "direct": [],
       "evidence": [],
@@ -894,16 +888,22 @@
       "verificationSummary": null,
       "metrics": [
         {
-          "group": "core",
-          "label": "候选人得票与逐人当选标记",
-          "complete": 0,
-          "total": 152
-        },
-        {
           "group": "geography",
           "label": "分乡镇候选人得票",
           "complete": 0,
           "total": 87
+        },
+        {
+          "group": "identity",
+          "label": "结果册原印党籍（不等于推荐）",
+          "complete": 141,
+          "total": 152
+        },
+        {
+          "group": "identity",
+          "label": "公报明示推荐",
+          "complete": 68,
+          "total": 152
         }
       ],
       "verificationConflicts": []
