@@ -3793,7 +3793,9 @@ test('Mobile shortcuts, site information and touch zoom preserve saved map data'
  await page.waitForFunction(()=>{
   const topbar=document.querySelector('.map-topbar'),b=topbar.getBoundingClientRect(),header=document.querySelector('header')?.getBoundingClientRect().bottom??0;
   const expected=parseFloat(getComputedStyle(topbar).scrollMarginTop)+(parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0);
-  return scrollY>0&&b.top>=header-1&&Math.abs(b.top-expected)<4&&b.bottom<innerHeight;
+  const scrolling=document.scrollingElement,maxY=Math.max(0,scrolling.scrollHeight-scrolling.clientHeight);
+  const reachableTop=Math.max(expected,b.top+scrollY-maxY);
+  return scrollY>0&&b.top>=header-1&&Math.abs(b.top-reachableTop)<4&&b.bottom<innerHeight;
  });
  const result=await page.evaluate(()=>{
   const map=document.querySelector('#map'),p=map.querySelector('[data-region]'),r=map.getBoundingClientRect();
@@ -4691,4 +4693,46 @@ test('Historical Taipei original tables keep local minority votes and official w
  assert.equal(await winners.locator('tbody tr').count(),33);assert.equal(await winners.locator('img[alt="当选"]').count(),33);assert.match(await winners.innerText(),/原印空白／待核/);
  const mountain=detail.locator('details').filter({has:page.getByText('1996山地少数民族代表：仅原台北县地方票',{exact:true})});await mountain.locator('summary').click();
  assert.equal(await mountain.locator('tbody tr').count(),30);assert.equal(await mountain.locator('thead th').count(),10);assert.equal(await mountain.locator('img[alt="当选"]').count(),0);
+});
+
+test('Historical coverage separates Miaoli county returns, term roster, and absent township detail',async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.locator('#historyCoverageOpen').click();
+ for(const [office,year,title,values] of [
+  ['mayor',1989,'查看苗栗县长年报投票统计',/347,892.*260,513.*249,646.*10,867/],
+  ['council',1990,'查看苗栗县议员名册与投票统计',/348,495.*260,018.*有效票、无效票待查/],
+  ['township',1990,'查看苗栗县乡镇市长年报投票统计',/343,902.*257,560.*有效票、无效票待查/]
+ ]){
+  await page.locator('#historyCoverageOffice').selectOption(office);
+  await page.locator('#historyCoverageMatrix button[aria-label^="苗栗县 '+year+' "]').click({timeout:90000});
+  const summary=page.locator('#historyCoverageDetail').getByText(title,{exact:true});
+  await summary.click();const panel=summary.locator('..');assert.match(await panel.textContent(),values);
+  if(office==='council'){
+   assert.equal(await panel.locator('tbody tr').count(),38);
+   assert.equal(await panel.getByRole('cell',{name:'洪木贵',exact:true}).count(),1);
+   assert.match(await panel.textContent(),/不等于正式推荐/);
+  }
+ }
+});
+
+test('Historical coverage distinguishes Hsinchu City 1990 roster from missing candidate results',async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageOffice').selectOption('council');
+ const cell=page.locator('#historyCoverageMatrix button[aria-label^="新竹市 1990 "]');
+ await cell.waitFor({timeout:90000});
+ await cell.click();
+ const detail=page.locator('#historyCoverageDetail');
+ const summary=detail.getByText('查看新竹市第3届议员名册与投票统计',{exact:true});
+ await summary.click();
+ const section=summary.locator('..');
+ assert.match(await section.textContent(),/199,271.*138,803.*69.66%/);
+ assert.match(await section.textContent(),/有效票、无效票仍待查/);
+ assert.equal(await section.locator('tbody tr').count(),25);
+ assert.equal(await section.getByText('張淇淋彡',{exact:true}).count(),1);
+ assert.equal(await section.locator('a[href="https://web.cec.gov.tw/api/file/5405a8b6-a012-4cc9-8d73-6cd3efbad85d.pdf#page=1"]').count(),1);
 });
