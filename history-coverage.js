@@ -1821,14 +1821,14 @@ function provincialTermReview(out,review,snapshot,normalize=defaultNorm){
   let c;
   if(y===1989)c=snapshot.contests.find(d=>d.district===row.district&&d.county===row.county)?.candidates.find(c=>c.number===row.number&&c.name===row.name);
   else{const d=snapshot.contests.find(d=>d.source_code===row.code);c=snapshot.candidacies.find(c=>c.contest_id===d?.contest_id&&Number(c.ballot_number)===row.number&&nm(c.candidate_name)===nm(row.name));}
-  if(!c||(y===1989?c.incumbent:c.incumbent_at_election)!==row.rawIncumbent||active.has(row.name)!==row.incumbencyReference||row.officialPollingDateVerified!==false)throw Error('省议员现任线索未与候选人原档匹配：'+row.name);
+  if(!c||(y===1989?c.incumbent:c.incumbent_verification==='original-bulletin-adjudicated'?c.incumbent_source_variant:c.incumbent_at_election)!==row.rawIncumbent||active.has(row.name)!==row.incumbencyReference||row.officialPollingDateVerified!==false)throw Error('省议员现任线索未与候选人原档匹配：'+row.name);
  }
  const pending=r.rosterMatches.filter(c=>y===1994&&c.conflict);
  if(y===1994&&(pending.length!==12||pending.some(c=>c.rawIncumbent!==false||c.incumbencyReference!==true)||pending.filter(c=>c.priorServiceCorroboration.length).length!==10))throw Error('1994现任冲突数不符');
  for(const e of [out.all,...out.counties]){
-  const rows=e===out.all?r.rosterMatches:r.rosterMatches.filter(c=>c.county&&key(c.county)===e.county),c=rows.filter(r=>r.conflict),present=rows.filter(r=>r.incumbencyReference).length,former=rows.filter(r=>!r.incumbencyReference).length;
+  const rows=e===out.all?r.rosterMatches:r.rosterMatches.filter(c=>c.county&&key(c.county)===e.county),resolved=x=>y===1994&&snapshot.candidacies.some(c=>c.contest_id==='provincial-council:1994:regional:'+x.code&&Number(c.ballot_number)===x.number&&nm(c.candidate_name)===nm(x.name)&&c.incumbent_verification==='original-bulletin-adjudicated'&&c.incumbent_at_election===true),c=rows.filter(r=>r.conflict&&!resolved(r)),present=rows.filter(r=>r.incumbencyReference).length,former=rows.filter(r=>!r.incumbencyReference).length;
   if(y===1989){const women=(e===out.all?r.priorGenderEvidence:r.priorGenderEvidence.filter(c=>c.county&&key(c.county)===e.county)).length;e.coverageNotes.push('上届任期名录及已知异动：现任线索 '+present+' 人、曾任但投票前离任线索 '+former+' 人；上届女性学术身份线索 '+women+' 人。未核当届原件，不将未匹配者标为非现任。');}
-  else {e.coverageNotes.push('1989当选名录与任内异动对照：可能现任 '+present+' 人，其中原始非现任标记冲突 '+c.length+' 人；仅冲突项显示待核，不反推最终身份。');if(c.length){e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';const m=e.metrics.find(m=>m.label==='候选人现任');if(m)m.complete=Math.max(0,m.complete-c.length);}}
+  else {e.coverageNotes.push('1989当选名录与任内异动对照：可能现任 '+present+' 人，其中未裁定的原始非现任标记冲突 '+c.length+' 人；已据当届公报裁定 '+rows.filter(resolved).length+' 人；其余冲突项显示待核，不反推最终身份。');if(c.length){e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';const m=e.metrics.find(m=>m.label==='候选人现任');if(m)m.complete=Math.max(0,m.complete-c.length);}}
   e.verificationReports.push('sources/history-expansion/provincial-council-1989-1994-incumbency-review.json');
  }
  return out;
@@ -1840,6 +1840,22 @@ function addArchiveReview(e,metrics,note,paths,section=null){
  e.metrics.push(...metrics);e.coverageNotes.push(note);e.verificationReports=[...new Set([...(e.verificationReports||[]),...paths])];
  if(section)e.centralEarlySections=[...(e.centralEarlySections||[]),section];
 }
+
+function appendProvincial1994Adjudications(out,snapshot,norm=defaultNorm){
+ const ds=snapshot.identityAdjudications,local=snapshot.localMinorityReporting;
+ if(!ds||!local)throw Error('1994省议员正式纠错档案未载入');
+ const path='assets/history-provincial-council-1994-adjudications.json',m=(group,label,complete,total)=>({group,label,complete,total});
+ for(const e of [out.all,...out.counties]){
+  const xs=ds.filter(x=>e===out.all||snapshot.contests.some(c=>x.id.startsWith(c.contest_id+':')&&countyKey(norm(c.county_name),1994)===e.county));if(!xs.length)continue;
+  addArchiveReview(e,[m('identity','当届公报裁定性别',xs.filter(x=>x.field==='gender').length,xs.filter(x=>x.field==='gender').length),m('identity','当届公报裁定现任',xs.filter(x=>x.field==='incumbent_at_election').length,xs.filter(x=>x.field==='incumbent_at_election').length)].filter(x=>x.total>0),'原镜像保留；正式运行数据采用当届公报裁定 '+xs.length+' 个身份字段，候选人和各层得票记录同步。',[path,...new Set(xs.map(x=>x.evidence))],{title:'1994年省议员当届公报身份纠错',headers:['候选人','字段','原值','裁定值','原件说明'],rows:xs.map(x=>[norm(x.name),x.field==='gender'?'性别':'现任',x.field==='gender'?x.oldValue:'否',x.field==='gender'?x.newValue:'是',norm(x.observation)]),links:[...new Map(xs.map(x=>[x.source,['当届公报第'+x.page+'页',x.source]])).values()]});
+ }
+ const e=out.counties.find(x=>x.county==='新竹市');if(!e)throw Error('1994新竹市档案范围错误');
+ const note='新竹市志当届表3-10及市级汇总：三行政区平地北区6、山地15，共21个候选票格（含1个原印0）；票和分别173、131。表下注引上一届，依据章标题、候选号次及区域票核对当届，保留误引。选举人数、实投、无效票未取得；票和不替代正式有效票或分区席次。';
+ const rows=local.cells.map(x=>[x.ballot==='plains-north'?'平地少数民族北区':'山地少数民族',norm(x.town),x.number,norm(x.name),x.votes,x.zeroStatus==='printed_zero'?'原印0':'原表']);
+ for(const v of [e,out.all])addArchiveReview(v,[m('geography','新竹市少数民族原表分区候选票',21,21)],note,[path,local.sourceEvidence],v===e?{title:'1994年新竹市少数民族候选票（地方报告）',headers:['票种','行政区','号次','候选人','得票','说明'],rows,links:[['市志第874页',local.sources.city_chronicle_874.url],['市志第875页',local.sources.city_chronicle_875.url]]}:null);
+ return out;
+}
+
 function appendAssembly1991Bulletins(out,a,b,stages,norm=defaultNorm){
  const fail=()=>{throw Error('1991代表十县市公报原件核验失败')},hash=x=>typeof x==='string'&&/^[a-f0-9]{64}$/.test(x);
  const ar=a?.records,br=b?.records,as=a?.sources,bs=b?.official_bulletins;
@@ -2748,7 +2764,7 @@ if(year===1989&&office==='provincial-council'){const read=async name=>{const r=a
      if(year===1996){const [regional,minority,lists,o,e,profile,partyCounts,kaohsiung,taipei]=await Promise.all(['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence','national-assembly-1996-nccu-elected-profile-review','national-assembly-1996-nccu-party-count-review','national-assembly-1996-kaohsiung-county-original-review','national-assembly-taipei-1996-original-review'].map(read));return assemblyTaipei1996OriginalCoverage(assembly1996KaohsiungOriginalCoverage(assembly1996PartyCountCoverage(assembly1996ProfileCoverage(earlyAssemblyListOfficialCoverage({year,regional,minority,lists},o,e,norm),profile,{regional,minority},norm),partyCounts,{regional,minority,lists}),kaohsiung,regional,norm),taipei,{regional,minority},norm);}
      const [snapshot,nomination]=await Promise.all([provider('HistoryNationalAssembly','./history-national-assembly.js').load(year,fetcher),read('national-assembly-2005-nomination-text-staging')]);return assembly2005NominationCoverage(analyze(snapshot,office,norm),nomination,snapshot);
     }
-if(office==='provincial-council'){const [snapshot,proof,mi,term]=await Promise.all([provider('HistoryProvincialCouncil','./history-provincial-council.js').load(year,fetcher),fetch(kaohsiungProvincial1994Path,{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json',{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-1989-1994-incumbency-review.json',{cache:'no-cache'})]);if(!proof.ok||!mi.ok||!term.ok)throw Error('高雄县1994少数民族原表读取失败');return provincialTermReview(provincialMiaoliTownReview(analyze(snapshot,office,norm,{kaohsiungOriginal:await proof.json()}),await mi.json(),snapshot,norm),await term.json(),snapshot,norm);}
+if(office==='provincial-council'){const [snapshot,proof,mi,term]=await Promise.all([provider('HistoryProvincialCouncil','./history-provincial-council.js').load(year,fetcher),fetch(kaohsiungProvincial1994Path,{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-miaoli-1989-1994-town-review.json',{cache:'no-cache'}),fetch('sources/history-expansion/provincial-council-1989-1994-incumbency-review.json',{cache:'no-cache'})]);if(!proof.ok||!mi.ok||!term.ok)throw Error('高雄县1994少数民族原表读取失败');return appendProvincial1994Adjudications(provincialTermReview(provincialMiaoliTownReview(analyze(snapshot,office,norm,{kaohsiungOriginal:await proof.json()}),await mi.json(),snapshot,norm),await term.json(),snapshot,norm),snapshot,norm);}
 if(office==='governor')return analyze(await provider('HistoryGovernor','./history-governor.js').load(year,fetcher),office,norm);
    throw Error('扩展选举档案不支持');
   })();
