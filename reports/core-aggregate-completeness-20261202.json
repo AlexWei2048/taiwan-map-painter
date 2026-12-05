@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "50987dd19179c32e6a29b2b4a2cd669b6fc3dca6",
+  "revision": "282e78e6e02241c2708bf8e55238bbf2ce51ec28",
   "scope": "所有县市",
   "before": {
     "core": 28,
@@ -181,12 +181,19 @@
         {
           "group": "coverage",
           "label": "已取得当届原始资料的县域",
-          "complete": 2,
+          "complete": 3,
           "total": null
         }
       ],
       "coreGaps": [],
-      "otherGaps": [],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "原高雄县无冲突的逐人当选状态",
+          "complete": 114,
+          "total": 116
+        }
+      ],
       "conflicts": [],
       "geographicConflicts": [],
       "countyBlockers": [
@@ -224,7 +231,7 @@
         },
         {
           "county": "原高雄县",
-          "status": "unknown"
+          "status": "conflict"
         },
         {
           "county": "新竹县",
