@@ -70,7 +70,7 @@ async function load1991(fetcher=root.fetch){
  const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
  return assemble1991(inventory,files);
 }
-function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='national-assembly'?[1991,...base]:Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
+function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){
  if(office==='governor')return root.HistoryGovernor.load(year);
  if(office==='provincial-council')return root.HistoryProvincialCouncil.workspaceSnapshot(await root.HistoryProvincialCouncil.load(year),root.simplify||String);
@@ -79,6 +79,7 @@ async function snapshot(office,year){
 }
 async function records(office,year){
  if(office==='national-assembly'&&year===1991)return load1991();
+ if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
  const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');return stagedRecords(await res.json(),office,year)}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
