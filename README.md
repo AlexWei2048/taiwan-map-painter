@@ -1013,3 +1013,8 @@ The official result importer supports an optional --town-turnout CSV for county-
 ### 数据补齐任务队列（2026-12-03）
 
 定期选举与补选独立维护，不合并任务数或完整率。定期选举：[任务库CSV](reports/backfill-task-library.csv) / [JSON](reports/backfill-task-library.json)；补选：[任务队列CSV](reports/by-election-backfill-queue.csv) / [JSON](reports/by-election-backfill-queue.json) / [专项完整度](reports/by-election-completeness.json)。补选按实际投票日期和场次区分；未确认历史场次总量不作为缺档或完整率分母。详见[任务库方法](reports/backfill-task-library-methodology.md)。
+
+
+### 2026-12-05 南投、云林1990原始档案整合
+- 整合蛋卷PR #49研究证据：南投37名当届议员姓名、原印性别和7区分组；云林43名当届议员姓名（含正副议长）；口湖乡四项投票统计、公布投票率、当选杨保雄及候选人数汇总。口湖原年报文本再次核对，截图未取得；不作县级统计或完整候选票表。四个1990议员非当批投票地区改为不适用，保留1989/1994任务。
+- 接入数据完整度详情与来源链接，保留原始研究JSON/CSV、哈希、页码及原名，不改地图和候选结果计数。六组结构与数值检查通过，新增4项回归。详见 [专项审计](reports/history-expansion-1990-nantou-yunlin-integration.json)、[扩展任务补充](reports/history-expansion-1990-task-supplement.json)。1990扩展资料单独列账，未重算原有定期选举审计分母。待全站CI验收及部署。

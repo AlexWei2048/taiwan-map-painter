@@ -15,3 +15,7 @@ sources/backfill-research-ledger.json 按 taskId 持久保存人工检索记录�
 - 补选：`reports/by-election-backfill-queue.json` / `reports/by-election-backfill-queue.csv`，由 `node scripts/build_by_election_backfill_queue.cjs` 直接读取补选资产，独立生成专项完整度和队列，按场次ID（含日期）+字段稳定去重，人工研究独立保存在 `sources/by-election-backfill-research-ledger.json`。缺完整票表的场次先排票表任务，后续字段待取得票表再重审；历史目录总量未知，不得算作100%。
 - 两队列的任务粒度、分母及优先级独立，不相加、不互相抵扣、不自动关闭不在当前审计的研究记录。定期选举报告可保留补选独立摘要链接供兼容查看，不参与定期选举统计。任何一类读取失败不得记为另一类缺失。
 - 补选独立刷新工作流 `by-election-backlog.yml` 仅提交补选三份报告；定期选举工作流不提交补选报告。专项隔离测试 `tests/election-queue-isolation.test.cjs` 覆盖任务ID、数量、研究记录、输入混用与不适用层级。
+
+
+### 1990扩展档案任务补充
+[1990专项任务](history-expansion-1990-task-supplement.json)记录本轮仍待取得的字段，与标准审计生成队列分开；不把名册、单乡统计或不适用格算作完整票表。后续扩展审计纳入时按实际投票日与字段去重。

@@ -1,0 +1,62 @@
+{
+  "base_main": "325a51bdf55a5ffe24ba1903f21483fde0fd990d",
+  "prior_branch": "f49e2ffeef66f60daac19051d60ec5ea46db3bae",
+  "research_pr": 49,
+  "research_commit": "539d10b2744749aee5176c27bcb34b3ef1d80001",
+  "date": "2026-12-05",
+  "status": "integrated_ci_pending",
+  "added": {
+    "nantou_term_members": 37,
+    "nantou_member_sex": 37,
+    "nantou_roster_groups": 7,
+    "yunlin_term_members": 43,
+    "kouhu_vote_statistics": 4,
+    "kouhu_winner_name": 1,
+    "kouhu_aggregate_candidate_count": 1,
+    "kouhu_aggregate_male_count": 1,
+    "kouhu_published_turnout": 1
+  },
+  "scope_corrections": [
+    {
+      "county": "臺北市",
+      "not_applicable_to_batch": true,
+      "other_regular_polling_date": "1989-12-02",
+      "reason": "另一屆直轄市議員選舉",
+      "source_url": "https://web.cec.gov.tw/central/article/18801"
+    },
+    {
+      "county": "原高雄市",
+      "not_applicable_to_batch": true,
+      "other_regular_polling_date": "1989-12-02",
+      "reason": "另一屆直轄市議員選舉",
+      "source_url": "https://web.cec.gov.tw/central/article/18801"
+    },
+    {
+      "county": "金門縣",
+      "not_applicable_to_batch": true,
+      "other_regular_polling_date": "1994-01-29",
+      "reason": "當地首屆縣議員選舉",
+      "source_url": "https://web.cec.gov.tw/central/article/18789"
+    },
+    {
+      "county": "連江縣",
+      "not_applicable_to_batch": true,
+      "other_regular_polling_date": "1994-01-29",
+      "reason": "當地首屆縣議員選舉",
+      "source_url": "https://web.cec.gov.tw/central/article/18789"
+    }
+  ],
+  "checks": [
+    "Nantou 7-group counts",
+    "Nantou 37 unique matching names",
+    "Nantou sex 29+8",
+    "Yunlin 43 unique names including two officers",
+    "Kouhu four vote fields and turnout",
+    "four dated scope exclusions"
+  ],
+  "limitations": [
+    "Term rosters not complete candidate returns; no new full contest or candidate count.",
+    "Kouhu official PDF text reconfirmed; screenshot endpoint failed.",
+    "No change to map routes or standard generated audit totals; 1990 scope supplement is separate."
+  ]
+}
