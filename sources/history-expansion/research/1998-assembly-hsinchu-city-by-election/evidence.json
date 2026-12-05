@@ -1,0 +1,45 @@
+{
+  "office": "national-assembly",
+  "nature": "by-election",
+  "ballot": "regional",
+  "term": 3,
+  "poll_date": "1998-04-25",
+  "county": "新竹市",
+  "district_number": null,
+  "seats_to_be_filled": 2,
+  "registered_candidacies_approved": 2,
+  "audit_status": "official_date_seats_and_candidate_approval; contemporary_report_for_results; official_returns_pending",
+  "sources": {
+    "CEC240": {
+      "type": "official_minutes",
+      "url": "https://web.cec.gov.tw/api/file/dcef8c2e-f566-4d38-8a82-ee7c3600f61d.pdf",
+      "pdf_pages": [4, 6],
+      "printed_pages": [24, 26],
+      "sha256": "6d1abd2f4f422c2419aec892609135b62bd5996d55e168c162c665b1f190f6eb"
+    },
+    "CEC241": {
+      "type": "official_minutes",
+      "url": "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf",
+      "pdf_pages": [3, 4],
+      "printed_pages": [33, 34],
+      "sha256": "46681c987e448ec9f0dd2abc010793ce92f8fb47163c2b4d3a6b29f3c83c57a0"
+    },
+    "CEC-chronology": {
+      "type": "official_chronology_actual_poll",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=10",
+      "pdf_page": 10
+    },
+    "CTS19980425": {
+      "type": "contemporaneous_media_result",
+      "url": "https://web.archive.org/web/20240525120045/https://news.cts.com.tw/cts/general/199804/199804250015195.html",
+      "locator": "1998-04-25 21:53 archived original report"
+    }
+  },
+  "unknown_from_original": ["ballot_number", "gender", "official_recommended_party", "incumbency", "official_elected", "official_candidate_votes", "registered_voters", "ballots_cast", "valid_votes", "invalid_votes", "women_guaranteed_seats", "township_returns"],
+  "leads_unverified": {
+    "document": "中選會第242次會議（1998-04-30）第十一輯印第37頁",
+    "old_url_returns_html": "https://web.cec.gov.tw/old_upload/0/1000/attach/51/20091023165235.pdf",
+    "scheduled_notice_date_in_CEC240": "1998-05-02"
+  },
+  "notes": "不將報刊黨籍當正式推薦。報導所列兩人票數之和為34525，但未讀到全區有效票原表，故不填官方統計。不得回寫1996年定期選舉。"
+}
