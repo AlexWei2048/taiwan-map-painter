@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-05",
+  "base_main_commit": "e5f42079f970a52a91062efd31cd152de57eb24e",
+  "scope": "研究交接；保留县辖市本身届次；无逐人票、号次、正式推荐与投票日现任资料。",
+  "sources": {
+    "city_113": {
+      "title": "臺東縣臺東市113年統計年報：3行政組織113.xls",
+      "url": "https://www.taitungcity.gov.tw/archive/article/9/M_ihjOaUv_e1hOe5lDExMy4xNTM3NzU5OTE=.xls",
+      "landing_page": "https://www.taitungcity.gov.tw/article/臺東縣臺東市113年統計年報2025102712",
+      "sha256": "496f1c6814c07fad7bd5529cbd18eb75df30b72333a4e0698e5220e64e16fa69",
+      "format": "government_xls",
+      "table": "3-6"
+    },
+    "guanshan_114": {
+      "title": "關山鎮114年統計年報：3行政組織114.pdf",
+      "url": "https://www.guanshan.gov.tw/files/114年統計年報.zip",
+      "landing_page": "https://www.guanshan.gov.tw/info/acc/統計專區",
+      "archive_sha256": "f55e1f6b7264815842d0598a1113576775680f9c616ba863e6bc166ef08d7d17",
+      "archive_member": "114年統計年報/3行政組織114.pdf",
+      "sha256": "fbfb44d76d5df37109240edd005d7344d783ed4795da87644f2230d3fd4edfee",
+      "format": "government_pdf_image_and_text",
+      "table": "3-6",
+      "printed_page": 63,
+      "pdf_page": 9
+    },
+    "guanshan_113": {
+      "title": "關山鎮113年統計年報：3行政組織113.pdf",
+      "url": "https://www.guanshan.gov.tw/files/113年關山鎮統計年報.zip",
+      "landing_page": "https://www.guanshan.gov.tw/info/acc/統計專區",
+      "archive_sha256": "cf7dc90b31c350e1138ee0fd870357d369a73f44cd9675a3dfb364b86d6fef6a",
+      "archive_member": "3行政組織113.pdf",
+      "sha256": "ee0e51c25edbaf73008ef73ef4edb7346d8ad7322198f27bf50cd77eee0b7111",
+      "format": "same_publisher_government_pdf_text",
+      "table": "3-6",
+      "pdf_page": 9
+    }
+  },
+  "records": [
+    {
+      "research_id": "taitung-city-1990-01-20",
+      "date": "1990-01-20",
+      "nature": "regular",
+      "office": "township",
+      "level": "town",
+      "county": "臺東縣",
+      "town": "臺東市",
+      "local_term": 5,
+      "winner_name": "劉宇",
+      "winner_evidence_status": "corroborated_existing_county_history",
+      "candidate_count": 4,
+      "candidate_count_male": 4,
+      "candidate_count_female": 0,
+      "issued_not_cast": 4,
+      "reported_turnout_percent": 65.51,
+      "turnout_percent_from_cast": 65.5,
+      "source_locators": [
+        {
+          "source": "city_113",
+          "worksheet": "3-6",
+          "row": 10
+        }
+      ],
+      "raw_values": [
+        "第 五 屆 5th Assembly",
+        "79/01/20",
+        68771.0,
+        4.0,
+        4.0,
+        0.0,
+        45048.0,
+        43838.0,
+        1210.0,
+        4.0,
+        "劉      宇",
+        "",
+        "",
+        65.51,
+        25.0
+      ],
+      "registered_voters": 68771,
+      "ballots_cast": 45048,
+      "valid_votes": 43838,
+      "invalid_votes": 1210,
+      "winner_votes": null,
+      "winner_ballot_number": null,
+      "winner_party_recommendation": null,
+      "winner_incumbent_at_election": null
+    },
+    {
+      "research_id": "taitung-city-1994-01-29",
+      "date": "1994-01-29",
+      "nature": "regular",
+      "office": "township",
+      "level": "town",
+      "county": "臺東縣",
+      "town": "臺東市",
+      "local_term": 6,
+      "winner_name": "李輝芳",
+      "winner_evidence_status": "government_yearbook_result_corroborates_provisional_term_roster",
+      "candidate_count": null,
+      "candidate_count_male": null,
+      "candidate_count_female": null,
+      "issued_not_cast": null,
+      "reported_turnout_percent": null,
+      "turnout_percent_from_cast": null,
+      "source_locators": [
+        {
+          "source": "city_113",
+          "worksheet": "3-6",
+          "row": 11
+        }
+      ],
+      "raw_values": [
+        "第 六 屆 6th Assembly",
+        "83/01/29",
+        "…",
+        "…",
+        "…",
+        "…",
+        "…",
+        "…",
+        "…",
+        "…",
+        "李 輝 芳",
+        "",
+        "",
+        "…",
+        "…"
+      ],
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "winner_votes": null,
+      "winner_ballot_number": null,
+      "winner_party_recommendation": null,
+      "winner_incumbent_at_election": null
+    },
+    {
+      "research_id": "guanshan-1990-01-20",
+      "date": "1990-01-20",
+      "nature": "regular",
+      "office": "township",
+      "level": "town",
+      "county": "臺東縣",
+      "town": "關山鎮",
+      "local_term": 11,
+      "winner_name": "王寵懿",
+      "winner_evidence_status": "corroborated_existing_county_history",
+      "candidate_count": 3,
+      "candidate_count_male": 3,
+      "candidate_count_female": 0,
+      "issued_not_cast": 1,
+      "reported_turnout_percent": 61.35,
+      "turnout_percent_from_cast": 62.77,
+      "source_locators": [
+        {
+          "source": "guanshan_114",
+          "table": "3-6",
+          "pdf_page": 9
+        },
+        {
+          "source": "guanshan_113",
+          "table": "3-6",
+          "pdf_page": 9
+        }
+      ],
+      "raw_values": [
+        "79/01/20",
+        "7,676",
+        "4,818",
+        "4,709",
+        "109",
+        "1",
+        "61.35",
+        "3",
+        "3",
+        "-",
+        "王寵懿",
+        "33.33"
+      ],
+      "registered_voters": 7676,
+      "ballots_cast": 4818,
+      "valid_votes": 4709,
+      "invalid_votes": 109,
+      "winner_votes": null,
+      "winner_ballot_number": null,
+      "winner_party_recommendation": null,
+      "winner_incumbent_at_election": null
+    },
+    {
+      "research_id": "guanshan-1994-01-29",
+      "date": "1994-01-29",
+      "nature": "regular",
+      "office": "township",
+      "level": "town",
+      "county": "臺東縣",
+      "town": "關山鎮",
+      "local_term": 12,
+      "winner_name": "許瑞貴",
+      "winner_evidence_status": "government_yearbook_result_corroborates_existing_candidate_name",
+      "candidate_count": 2,
+      "candidate_count_male": 2,
+      "candidate_count_female": 0,
+      "issued_not_cast": 1,
+      "reported_turnout_percent": 61.88,
+      "turnout_percent_from_cast": 61.88,
+      "source_locators": [
+        {
+          "source": "guanshan_114",
+          "table": "3-6",
+          "pdf_page": 9
+        },
+        {
+          "source": "guanshan_113",
+          "table": "3-6",
+          "pdf_page": 9
+        }
+      ],
+      "raw_values": [
+        "83/01/29",
+        "8,044",
+        "4,978",
+        "4,889",
+        "89",
+        "1",
+        "61.88",
+        "2",
+        "2",
+        "-",
+        "許瑞貴",
+        "50.00"
+      ],
+      "registered_voters": 8044,
+      "ballots_cast": 4978,
+      "valid_votes": 4889,
+      "invalid_votes": 89,
+      "winner_votes": null,
+      "winner_ballot_number": null,
+      "winner_party_recommendation": null,
+      "winner_incumbent_at_election": null
+    }
+  ],
+  "checks": {
+    "new_core_statistic_values": 12,
+    "new_full_town_turnout_rows": 3,
+    "named_winners_independently_supported": 4,
+    "new_candidate_roster_entries": 0,
+    "source_conflicts": [
+      {
+        "research_id": "guanshan-1990-01-20",
+        "reported_turnout_percent": 61.35,
+        "calculated_from_cast": 62.77,
+        "note": "两个版本都印61.35；数值恰与有效票/选举人数相符，但不代替实投/选举人。原数与重算并列，不更改票数。"
+      },
+      {
+        "research_id": "taitung-city-1990-01-20",
+        "reported_turnout_percent": 65.51,
+        "calculated_from_cast": 65.5,
+        "note": "印刷值等于计入4张已领未投时的比例（65.51%）；此为算术解释，不认定编表过程；项目比率只用实投。"
+      }
+    ]
+  }
+}

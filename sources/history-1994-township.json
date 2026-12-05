@@ -6991,7 +6991,7 @@
       "source_locator": "中央社明載當選第12、13屆關山鎮長；歷任首長表第11屆王寵懿至1994-02-28，第12屆許瑞貴1994-03-01就任。",
       "corroboration_url": "https://zh.wikipedia.org/wiki/關山鎮",
       "evidence_tier": "term_roster_and_public_record_crosscheck",
-      "validation_note": "非當屆原始開票表；現任依前後屆次推定，未取得逐日任免紀錄。票數、號次、當屆推薦政黨留空。",
+      "validation_note": "非當屆原始開票表；現任依前後屆次推定，未取得逐日任免紀錄。票數、號次、當屆推薦政黨留空。 新增当届官方统计年报当选栏同名佐证；不是原始候选人票表，未改变个人票数、现任或推荐字段。",
       "winners": [
         {
           "town": "關山鎮",
@@ -7004,7 +7004,19 @@
           "ballot_number": null,
           "party_recommendation": null,
           "source_url": "https://www.cna.com.tw/news/aipl/202311160200.aspx",
-          "corroboration_url": "https://zh.wikipedia.org/wiki/關山鎮"
+          "corroboration_url": "https://zh.wikipedia.org/wiki/關山鎮",
+          "independent_yearbook_confirmation": {
+            "source_url": "https://www.guanshan.gov.tw/files/114年統計年報.zip",
+            "source_sha256": "fbfb44d76d5df37109240edd005d7344d783ed4795da87644f2230d3fd4edfee",
+            "source_locator": {
+              "source": "guanshan_114",
+              "table": "3-6",
+              "pdf_page": 9
+            },
+            "verification_scope": "official_yearbook_named_winner_not_original_election_announcement",
+            "date": "1994-01-29",
+            "local_term": 12
+          }
         }
       ]
     },
@@ -7190,7 +7202,7 @@
       "source_locator": "歷任市長表第6屆李輝芳，下一屆1998年3月1日就任；1994-12-19臺東地院83年度國字第2號判決列李輝芳為市公所法定代理人。第5屆劉宇停職與代理日期未確定，未取得當選清冊，僅依第6屆任期推定當選人，不確認投票日現任。",
       "corroboration_url": "https://lawbot.tw/judgment/AAAB_83_%E5%9C%8B_2_19941219_1",
       "evidence_tier": "provisional_term_roster_and_contemporary_judgment",
-      "validation_note": "非當屆原始開票表；當選人及現任按任期名錄推定，未知字段保留空值。第六屆當選尚待原始清冊核實，僅為暫定姓名。",
+      "validation_note": "非當屆原始開票表；當選人及現任按任期名錄推定，未知字段保留空值。第六屆當選尚待原始清冊核實，僅為暫定姓名。 新增当届官方统计年报当选栏同名佐证；不是原始候选人票表，未改变个人票数、现任或推荐字段。",
       "winners": [
         {
           "town": "臺東市",
@@ -7211,7 +7223,19 @@
           "birth_year": 1938,
           "birth_year_source_url": "https://web.cec.gov.tw/api/file/ae5ca3f9-0e0e-45f8-8dc4-60eb1758035a.pdf",
           "birth_year_source_locator": "Taitung election commission member list, ROC 27; former Taitung mayor. PDF text readable; screenshot unavailable.",
-          "birth_year_method": "cross_record_identity_year_only"
+          "birth_year_method": "cross_record_identity_year_only",
+          "independent_yearbook_confirmation": {
+            "source_url": "https://www.taitungcity.gov.tw/archive/article/9/M_ihjOaUv_e1hOe5lDExMy4xNTM3NzU5OTE=.xls",
+            "source_sha256": "496f1c6814c07fad7bd5529cbd18eb75df30b72333a4e0698e5220e64e16fa69",
+            "source_locator": {
+              "source": "city_113",
+              "worksheet": "3-6",
+              "row": 11
+            },
+            "verification_scope": "official_yearbook_named_winner_not_original_election_announcement",
+            "date": "1994-01-29",
+            "local_term": 6
+          }
         }
       ]
     },
@@ -11720,6 +11744,41 @@
         267
       ],
       "validation_note": "選舉人數23,468、投票數17,002、有效16,735、無效267，兩名男性候選人。有效加無效等於投票數；投票率72.45%與原表一致。當選人與既有鄉志資料相符。PDF文字可讀，兩頁截圖均未能取得；不推定個別票數、號次、推薦政黨或現任。"
+    },
+    {
+      "county": "臺東縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://www.guanshan.gov.tw/files/114年統計年報.zip",
+      "source_locator": "114年年报压缩包内 114年統計年報/3行政組織114.pdf；表3-6，印刷63页/PDF9页，83/01/29",
+      "source_sha256": "fbfb44d76d5df37109240edd005d7344d783ed4795da87644f2230d3fd4edfee",
+      "corroboration_sources": [
+        {
+          "url": "https://www.guanshan.gov.tw/files/113年關山鎮統計年報.zip",
+          "sha256": "ee0e51c25edbaf73008ef73ef4edb7346d8ad7322198f27bf50cd77eee0b7111",
+          "locator": "3行政組織113.pdf；表3-6 PDF9页"
+        }
+      ],
+      "profile_totals": [
+        8044,
+        4978,
+        4889,
+        89
+      ],
+      "profiles": [
+        {
+          "town": "關山鎮",
+          "registered_voters": 8044,
+          "ballots_cast": 4978,
+          "valid_votes": 4889,
+          "invalid_votes": 89,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "許瑞貴"
+        }
+      ],
+      "validation_note": "仅补当届投票统计及候选人数，原始逐人候选票表仍缺，不推号次、正式推荐、落选者得票或当届现任。"
     }
   ],
   "reviewed_backfill_notes": [
