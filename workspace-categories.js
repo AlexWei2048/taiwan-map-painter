@@ -121,7 +121,19 @@
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
  const nature=$c('historyNature'),office=$c('historyOffice');
- function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular';window.HistoryElectionCatalog?.syncArchiveOptions($c('historyYear'),office.value,group==='history'&&!window.HistoryByElection?.active())}
+ // Consume the archive selection before normal map/trend change handlers.
+ // Restore the actual numeric year behind the dialog: never claim the old map
+ // is the newly selected archive, and never request a nonexistent snapshot.
+ $c('historyYear')?.addEventListener('change',event=>{
+  const select=event.currentTarget,catalog=window.HistoryElectionCatalog,year=catalog?.archiveChoiceYear(office.value,select.value);
+  if(year==null)return;
+  event.stopImmediatePropagation();
+  const available=catalog.standardOptions(select),prior=String(window.History2022View?.routeSelection()?.year??'');
+  select.value=available.some(o=>o.value===prior)?prior:(available.at(-1)?.value||'');
+  if(group!=='history'||window.HistoryByElection?.active())return;
+  window.HistoryCoverage?.openDialog({office:office.value,nature:'regular',year,singleYear:true});
+ },true);
  nature?.addEventListener('change',()=>{
   if(nature.value==='by-election'){
    const target=office.value;

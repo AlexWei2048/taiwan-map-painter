@@ -10,11 +10,24 @@
  function mapYears(office,published2026=false){return [...(map[office]||[]),...(published2026&&local.includes(office)?[2026]:[])]}
  function coverageYears(office,published2026=false){return [...(archives[office]||[]),...mapYears(office,published2026)].sort((a,b)=>a-b)}
  function archiveMap(office,year){return (archives[office]||[]).includes(year)}
+ // Archive choices open a read-only result dialog, not a standard snapshot.
+ // The sentinel prevents numeric-year consumers from treating them as trend data.
+ function archiveChoices(office){return (archives[office]||[]).map(year=>({year,value:'archive:'+year,label:year+'（档案地图）'}))}
+ function archiveChoiceYear(office,value){return archiveChoices(office).find(x=>x.value===value)?.year??null}
+ function standardOptions(select){return Array.from(select.options).filter(o=>!o.value.startsWith('archive:'))}
+ function syncArchiveOptions(select,office,enabled){
+  if(!select)return;
+  const desired=enabled?archiveChoices(office):[],old=Array.from(select.options).filter(o=>o.value.startsWith('archive:'));
+  if(old.length===desired.length&&old.every((o,i)=>o.value===desired[i].value&&o.textContent===desired[i].label))return;
+  for(const o of old)o.remove();
+  if(desired.length){const group=select.ownerDocument.createElement('optgroup');group.label='早期选举档案';group.dataset.archiveYears='true';for(const x of desired){const o=select.ownerDocument.createElement('option');o.value=x.value;o.textContent=x.label;group.append(o)}select.prepend(group)}
+  for(const g of select.querySelectorAll('optgroup[data-archive-years]'))if(!g.children.length)g.remove();
+ }
  function totals(published2026=false){const standard=Object.keys(offices).reduce((n,o)=>n+mapYears(o,published2026).length,0),archive=Object.values(archives).reduce((n,ys)=>n+ys.length,0);return {standard,archive,total:standard+archive}}
  function entry(office,year,published2026=false){const mapped=mapYears(office,published2026).includes(year);return {office,year,nature:'regular',map:mapped,observation:mapped?(special.includes(office)?'single-cycle':'standard'):'archive',coverage:coverageYears(office,published2026).includes(year)}}
  function byMode(office){return byMap.includes(office)?'map':byArchive.includes(office)?'archive':null}
  function label(office,year){if(office==='mayor'&&[1994,1998,2002,2006,2010].includes(year)||office==='council'&&[2006,2010].includes(year))return (year-1)+'/'+year;return String(year)}
- const api={offices,cutoff,mapYears,coverageYears,entry,byMode,label,archiveMap,totals};
+ const api={offices,cutoff,mapYears,coverageYears,entry,byMode,label,archiveMap,archiveChoices,archiveChoiceYear,standardOptions,syncArchiveOptions,totals};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryElectionCatalog=api;
  const doc=root.document,$=id=>doc.getElementById(id),dialog=$('historyElectionCatalogDialog'),host=$('historyElectionCatalogRows'),select=$('historyElectionCatalogOffice'),nature=$('historyElectionCatalogNature');if(!dialog||!host||!select||!nature)return;

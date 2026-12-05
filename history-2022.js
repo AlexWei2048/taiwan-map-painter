@@ -106,13 +106,15 @@
   const years=window.HistoryElectionCatalog.mapYears(office,history2026Manifest?.status==='published'),select=el('historyYear');
   const requested=HistoryLocal.cycleYear(Number(select.value),office);
   const chosen=years.includes(requested)?requested:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:years.includes(localYear)?localYear:2022);
-  if(select.options.length!==years.length||years.some((year,i)=>Number(select.options[i]?.value)!==year)){
+  const catalog=window.HistoryElectionCatalog,standard=catalog.standardOptions(select);
+  if(standard.length!==years.length||years.some((year,i)=>Number(standard[i]?.value)!==year)){
    select.replaceChildren(...years.map(year=>new Option(HistoryLocal.yearLabel(year,office),String(year))));
   }
-  for(const option of select.options){
+  for(const option of catalog.standardOptions(select)){
    const label=HistoryLocal.yearLabel(Number(option.value),office);
    if(option.textContent!==label)option.textContent=label;
   }
+  catalog.syncArchiveOptions(select,office,window.SiteWorkspaceCategories?.group()==='history'&&!window.HistoryByElection?.active());
   select.value=String(chosen);
   return chosen;
  }

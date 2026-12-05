@@ -639,13 +639,15 @@
   const select=el('historyYear');if(!select)return;
   const office=el('historyOffice')?.value||state.office,years=yearsForOffice(office);
   const current=root.HistoryLocal.cycleYear(Number(select.value),office),preferred=years.includes(current)?current:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:2022);
-  if(select.options.length!==years.length||years.some((y,i)=>Number(select.options[i]?.value)!==y)){
+  const standard=Catalog.standardOptions(select);
+  if(standard.length!==years.length||years.some((y,i)=>Number(standard[i]?.value)!==y)){
    select.replaceChildren(...years.map(y=>new Option(displayYear(y,office),String(y))));
   }
-  for(const option of select.options){
+  for(const option of Catalog.standardOptions(select)){
    const label=displayYear(Number(option.value),office);
    if(option.textContent!==label)option.textContent=label;
   }
+  Catalog.syncArchiveOptions(select,office,root.SiteWorkspaceCategories?.group()==='history'&&!root.HistoryByElection?.active());
   select.value=String(preferred);
  }
  function readSelection(){
