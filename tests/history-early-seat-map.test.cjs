@@ -29,3 +29,9 @@ test('1991 quota groups and non-geographic list totals stay separate from county
  const result=A.assemblySummary(m,quota,{groups:[...l.groups,...l.overseasGroups],officialRosterVerified:false});assert.equal(result.byCounty.size,25);assert.equal(result.lists.length,8);assert.equal(result.lists.reduce((n,g)=>n+g.seats,0),100);assert.equal(m.counties.reduce((n,g)=>n+g.seats,0),219);assert.equal(m.special.reduce((n,g)=>n+g.seats,0),6);
  assert.throws(()=>A.assemblySummary(m,{...quota,regional:quota.regional.slice(1)},{groups:[...l.groups,...l.overseasGroups],officialRosterVerified:false}),/尚未载入/);
 });
+
+test('1998 Yilan provincial by-election town returns close without inventing local seats',()=>{
+ const r=require('../sources/history-expansion/provincial-council-yilan-1989-1998-official.json').records[1],v=A.specialByElectionModel({...r,office:'provincial-council',tickets:'verified',town:'verified'});assert.equal(v.towns.length,12);assert.equal(v.towns.reduce((n,t)=>n+t.valid,0),199292);assert.equal(v.towns.filter(t=>t.leaders[0].number===2).length,10);assert.equal(v.records.filter(c=>c.elected).length,1);assert.throws(()=>A.specialByElectionModel({...r,office:'provincial-council',tickets:'verified',town:'verified',townVotes:r.townVotes.slice(1)}),/范围不符/);
+ const a=require('../sources/history-expansion/national-assembly-by-elections-staging.json').records[0],m=A.specialByElectionModel({...a,office:'national-assembly'});assert(m.locatable);assert.equal(m.towns.length,0);assert.equal(m.records.length,0);
+ const p=A.specialByElectionModel({office:'provincial-council',date:'1996-05-12',county:null,candidates:[],statistics:{}});assert.equal(p.locatable,false);
+});
