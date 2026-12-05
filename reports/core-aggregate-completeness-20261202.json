@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "d9e6e2d116f7b9e85bf9050b4841455d18cdc4a9",
+  "revision": "8266b7382f3f85881f2674a937d8edc90cb08d32",
   "scope": "所有县市",
   "before": {
     "core": 28,
@@ -685,8 +685,8 @@
       "coverageGaps": [
         {
           "group": "coverage",
-          "label": "已录县域（其他地区范围待核）",
-          "complete": 1,
+          "label": "已取得历史结果的县域",
+          "complete": 2,
           "total": null
         }
       ],
@@ -695,32 +695,20 @@
         {
           "group": "identity",
           "label": "可读姓名",
-          "complete": 74,
-          "total": 78
+          "complete": 107,
+          "total": 111
         },
         {
           "group": "identity",
-          "label": "原表党籍（含明确“无”，不等于推荐）",
-          "complete": 74,
-          "total": 78
-        },
-        {
-          "group": "identity",
-          "label": "正式推荐政党",
-          "complete": 0,
-          "total": 78
-        },
-        {
-          "group": "identity",
-          "label": "现任身份",
-          "complete": 0,
-          "total": 78
+          "label": "性别",
+          "complete": 110,
+          "total": 111
         },
         {
           "group": "statistics",
-          "label": "独立原表四项投票统计",
+          "label": "四项独立投票统计",
           "complete": 0,
-          "total": 29
+          "total": 41
         }
       ],
       "conflicts": [],
@@ -776,7 +764,7 @@
         },
         {
           "county": "宜兰县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "花莲县",
