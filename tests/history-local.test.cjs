@@ -87,7 +87,9 @@ test('Historical county mayors and councils use five shared election cycles with
    assert.equal(archive.reduce((sum,c)=>sum+contestants(council,c).length,0),1807);
    assert.equal(archive.reduce((sum,c)=>sum+c.seats,0),867);
    const sourced=council.candidacies.filter(c=>c.contest_id.startsWith('1994-council-counties:')&&typeof c.incumbent_at_election==='boolean');
-   const sourceArchive=require('../assets/history-local-1994-council.json');
+   const rawArchive=require('../assets/history-local-1994-council.json');
+   const sourceArchive=Local.applyHsinchu1994CouncilEvidence(rawArchive);
+   assert.equal(sourceArchive.districts.filter(d=>d.county==='新竹市').flatMap(d=>Object.values(d.incumbent_sources||{})).filter(s=>s.method==='contemporaneous_registration_occupation').length,4);
    const sourceEntries=sourceArchive.districts.flatMap(d=>d.candidates.map(c=>d.incumbent_sources?.[String(c[0])])).filter(s=>typeof s?.value==='boolean');
    assert.ok(sourceEntries.length>=546,'verified incumbency coverage must not regress');
    assert.ok(sourceEntries.filter(s=>s.value).length>=283,'verified incumbents must not regress');
