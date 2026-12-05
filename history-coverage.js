@@ -1198,15 +1198,44 @@ function appendHsinchuCity1990Council(out,r,normalize){
  return {...out,counties:[...out.counties.filter(c=>c.county!==county),row],all:{...out.all,metrics:[...out.all.metrics,...metrics],
   verificationReports:[...out.all.verificationReports,hsinchuCity1990CouncilPath],coverageNotes:[...out.all.coverageNotes,note]}};
 }
-function council1990Coverage(yilan,taipei,normalize=defaultNorm,kaohsiung=null,taipeiResults=null,penghu=null,keelung=null,tainan=null,keelungWinners=null,taitung=null,tainanTermRoster=null,changhua=null,miaoli=null,hsinchuCity=null){
+const chiayiCity1990CouncilPath='sources/history-expansion/chiayi-city-1990-council-review.json';
+function appendChiayiCity1990Council(out,r,normalize){
+ if(!r)return out;
+ const county=countyKey(normalize('嘉義市').replace('義','义'),1990),a=r.archive,m=r.members,alias=r.absent_from_modern_roster;
+ if(r.schema_version!==1||r.county!=='嘉義市'||county!=='嘉义市'||r.office!=='council'||r.date!=='1990-01-20'||r.term!==3||
+    a?.volume!=='021z-03-01'||a.scan_prefix!=='https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-01/021z-03-01-'||
+    a.catalog_url!=='https://cycc.digital.th.gov.tw/query.php?act=opendata'||
+    r.modern_roster_url!=='https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015'||
+    r.voting_day_source!=='https://web.cec.gov.tw/central/article/18789'||r.winner_count_reported!==22||r.women_count_reported!==3||
+    Object.keys(r).some(k=>!['schema_version','date','office','county','term','archive','modern_roster_url','voting_day_source','winner_count_reported','women_count_reported','absent_from_modern_roster','members'].includes(k))||
+    alias?.name!=='呂金山'||alias.printed_page!==9||
+    !Array.isArray(m)||m.length!==22||new Set(m.map(x=>x.name)).size!==22||
+    new Set(m.map(x=>x.metadata_id)).size!==22||new Set(m.map(x=>x.sha256)).size!==22||
+    m.some((x,i)=>!/^\p{Unified_Ideograph}{2,6}$/u.test(x.name)||!['男','女'].includes(x.printed_sex)||
+     x.printed_page!==(i===0?3:i+4)||x.scan!==String(x.printed_page+2).padStart(4,'0')+'.jpg'||
+     !/^\d{8}$/.test(x.metadata_id)||!/^[a-f0-9]{64}$/.test(x.sha256)||
+     Object.keys(x).some(k=>!['name','printed_sex','printed_page','scan','metadata_id','sha256'].includes(k)))||
+    !m.some(x=>x.name==='呂金山'&&x.printed_page===9&&x.printed_sex==='男'&&x.metadata_id==='00580425')||
+    m.filter(x=>x.printed_sex==='女').length!==3||
+    out.counties.some(c=>c.county===county&&c.status!=='unknown'))throw Error('嘉义市1990年议员原始名册验证失败');
+ const metrics=[{group:'identity',label:'嘉义市当届议员原始名册姓名',complete:22,total:22},
+  {group:'identity',label:'嘉义市当届议员原印性别',complete:22,total:22}];
+ const note='1990年1月20日选举；当届议事录22人有逐页名册（男19、女3）。官网正文仅列21名，原件印9页补出吕金山；未将名册当作候选人票表。';
+ const row={county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'archive_checked',
+  rosterVerified:false,contests:0,candidates:0,towns:0,townRows:0,metrics,verificationReports:[chiayiCity1990CouncilPath],
+  coverageNotes:[note],chiayiCity1990Council:r};
+ return {...out,counties:[...out.counties.filter(c=>c.county!==county),row],all:{...out.all,metrics:[...out.all.metrics,...metrics],
+  verificationReports:[...out.all.verificationReports,chiayiCity1990CouncilPath],coverageNotes:[...out.all.coverageNotes,note]}};
+}
+function council1990Coverage(yilan,taipei,normalize=defaultNorm,kaohsiung=null,taipeiResults=null,penghu=null,keelung=null,tainan=null,keelungWinners=null,taitung=null,tainanTermRoster=null,changhua=null,miaoli=null,hsinchuCity=null,chiayiCity=null){
  const r=yilanCouncil1990Coverage(yilan,normalize),t=taipeiCouncil1990Coverage(taipei,normalize);
  if(taipeiResults)attachTaipeiCouncil1990Results(t,taipei,taipeiResults,normalize);
  const k=kaohsiung?kaohsiungCouncil1990Coverage(kaohsiung,normalize):null;
  const metric=(group,label,complete,total)=>({group,label,complete,total});
- return appendHsinchuCity1990Council(appendMiaoliEarly(appendChanghuaEarly(appendTaitung1990Chronicle(appendTainanCouncil1990Profile(appendKeelungCouncil1990Profile(appendPenghu1990Chronicle({...r,counties:[...r.counties,t,...(k?[k]:[])],all:{...r.all,contests:r.all.contests+t.contests+(k?.contests??0),candidates:r.all.candidates+t.candidates+(k?.candidates??0),
+ return appendChiayiCity1990Council(appendHsinchuCity1990Council(appendMiaoliEarly(appendChanghuaEarly(appendTaitung1990Chronicle(appendTainanCouncil1990Profile(appendKeelungCouncil1990Profile(appendPenghu1990Chronicle({...r,counties:[...r.counties,t,...(k?[k]:[])],all:{...r.all,contests:r.all.contests+t.contests+(k?.contests??0),candidates:r.all.candidates+t.candidates+(k?.candidates??0),
   metrics:[metric('coverage','已取得当届原始资料的县域',k?3:2,null),metric('coverage','宜兰县已有逐人结果的选区',9,9),metric('core','宜兰县已录候选人得票',60,60),metric('statistics','原台北县有四项统计的选区',12,12),metric('statistics','原台北县有四项统计的分乡镇组',87,87),...(taipeiResults?[metric('core','原台北县已录候选人得票',t.candidates,152)]:[]),...(k?[metric('core','原高雄县已录候选人得票',116,116),metric('identity','原高雄县无冲突的逐人当选状态',114,116)]:[])],
   verificationReports:[...r.all.verificationReports,...t.verificationReports,...(k?.verificationReports??[])],
-  coverageNotes:[k?(taipeiResults?'收录宜兰县、原台北县和原高雄县候选人票表，原台北县原有分乡镇概况单列；不视为全域齐全，原高雄县两人当选证据有冲突。':'收录宜兰县、原高雄县候选人票表与原台北县投票概况，不视为全域齐全；原高雄县两人当选证据有冲突。'):'收录宜兰县候选人票表与原台北县投票概况；两类证据分别核验，不视为全域结果齐全。','原台北县分乡镇概况不是分乡镇候选人票；其他县市和地图仍待核。' ]}},penghu,'council',normalize),keelung,normalize,keelungWinners),tainan,normalize,tainanTermRoster),taitung,'council',normalize),changhua,'council',normalize),miaoli,'council',normalize),hsinchuCity,normalize);
+  coverageNotes:[k?(taipeiResults?'收录宜兰县、原台北县和原高雄县候选人票表，原台北县原有分乡镇概况单列；不视为全域齐全，原高雄县两人当选证据有冲突。':'收录宜兰县、原高雄县候选人票表与原台北县投票概况，不视为全域齐全；原高雄县两人当选证据有冲突。'):'收录宜兰县候选人票表与原台北县投票概况；两类证据分别核验，不视为全域结果齐全。','原台北县分乡镇概况不是分乡镇候选人票；其他县市和地图仍待核。' ]}},penghu,'council',normalize),keelung,normalize,keelungWinners),tainan,normalize,tainanTermRoster),taitung,'council',normalize),changhua,'council',normalize),miaoli,'council',normalize),hsinchuCity,normalize),chiayiCity,normalize);
 }
 const yilanProvincialPath='sources/history-expansion/provincial-council-yilan-1989-1998-official.json';
 function validateYilanProvincialArchive(snapshot){
@@ -2301,7 +2330,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(!cache.has(key)){
    const p=(async()=>{
     if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t,ty,mi,term,taipei]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin','provincial-council-1989-taoyuan-town-secondary','provincial-council-miaoli-1989-1994-town-review','provincial-council-1989-1994-incumbency-review','provincial-council-taipei-1989-official'].map(read));return provincialTaipei1989OriginalCoverage(provincialTermReview(provincialMiaoliTownReview(provincialCouncil1989TaoyuanCoverage(provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t),ty,typeof simplify==='function'?simplify:defaultNorm),mi,d,typeof simplify==='function'?simplify:defaultNorm),term,d,typeof simplify==='function'?simplify:defaultNorm),taipei,d,typeof simplify==='function'?simplify:defaultNorm);}
-    if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath,penghu1990ChroniclePath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,keelung1990WinnersPath,taitung1990ChroniclePath,tainan1990CouncilTermRosterPath,changhuaEarlyPath,miaoliEarlyPath,hsinchuCity1990CouncilPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2],sources[3],sources[4],sources[5],sources[6],sources[7],sources[8],sources[9],sources[10],sources[11],sources[12]);}
+    if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath,penghu1990ChroniclePath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,keelung1990WinnersPath,taitung1990ChroniclePath,tainan1990CouncilTermRosterPath,changhuaEarlyPath,miaoliEarlyPath,hsinchuCity1990CouncilPath,chiayiCity1990CouncilPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2],sources[3],sources[4],sources[5],sources[6],sources[7],sources[8],sources[9],sources[10],sources[11],sources[12],sources[13]);}
     if(year===1990&&office==='township'){const [t,y,p,d,c,m]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path,penghu1990ChroniclePath,taitung1990ChroniclePath,changhuaEarlyPath,miaoliEarlyPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return township1990Coverage(t,y,typeof simplify==='function'?simplify:defaultNorm,p,d,c,m);}
     if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath,mayor1989LocalWinnerPath,mayor1989FinalWinnerPath,keelungEarlyYearbookPath,tainanEarlyYearbookPath,changhuaEarlyPath,miaoliEarlyPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok||!l.ok||!f.ok||!b.ok||!n.ok||!c.ok||!m.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json(),await l.json(),await f.json(),await b.json(),await n.json(),await c.json(),await m.json());}
     if(office==='national-assembly'){
@@ -2459,6 +2488,18 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     table.append(head,body);wrap.append(table);panel.append(wrap);
    }
    detail.append(panel);
+  }
+  if(entry.chiayiCity1990Council){
+   const r=entry.chiayiCity1990Council,norm=typeof simplify==='function'?simplify:defaultNorm,panel=element('details',undefined,'region-trend-disclosure'),refs=element('p',undefined,'data-help');
+   const add=(parent,label,url)=>{const a=link(label,url);a.target='_blank';a.rel='noopener noreferrer';parent.append(a,' ');};
+   panel.append(element('summary','查看嘉义市第3届议员原始名册'));
+   add(refs,'当届议事录目录',r.archive.catalog_url);add(refs,'议会网页名册',r.modern_roster_url);add(refs,'中选会投票日期',r.voting_day_source);
+   panel.append(refs,element('p','原始名册22人，男19、女3。议会网页只列21名，印9页可核吕金山。此表不是候选人票表，也不标注未核实的推荐或分区。','data-help'));
+   const wrap=element('div',undefined,'coverage-scroll'),table=element('table'),head=element('thead'),h=element('tr'),body=element('tbody');
+   for(const label of ['当届议员','原印性别','个人资料页']){const th=element('th',label);th.scope='col';h.append(th);}head.append(h);
+   for(const x of r.members){const tr=element('tr'),src=element('td');add(src,'印'+x.printed_page+'页',r.archive.scan_prefix+x.scan);
+    tr.append(element('td',norm(x.name)),element('td',x.printed_sex),src);body.append(tr);}
+   table.append(head,body);wrap.append(table);panel.append(wrap);detail.append(panel);
   }
   if(entry.hsinchuCity1990Council){
    const r=entry.hsinchuCity1990Council,fmt=x=>x.toLocaleString('zh-CN'),norm=typeof simplify==='function'?simplify:defaultNorm;
