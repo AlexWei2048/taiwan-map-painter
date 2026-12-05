@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "office": "council",
+  "election_date": "2026-11-28",
+  "status": "research_only",
+  "repo_main": "ed3981522ef9833d0df4a4be1d0e5a465ad61579",
+  "sources": {
+    "notice": "https://web.cec.gov.tw/central/article/63625",
+    "readable_pdf": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+    "readable_pdf_sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+    "stamped_pdf_sha256": "23d3f5670ff786f9360fe31d9c129369f6a88833e90bb03054fa6ae2be327c07",
+    "stamped_pdf": "https://web.cec.gov.tw/api/file/f9b47198-84bf-4b71-9ab5-e46b2f40fbed.pdf"
+  },
+  "comparison_inputs": [
+    "reports/2026-council-district-notice.json",
+    "assets/history-2026.json"
+  ],
+  "summary": {
+    "checked_jurisdictions": 22,
+    "checked_districts": 221,
+    "statutory_seats": 919,
+    "legal_reserved_seats": 162,
+    "groups": 10,
+    "results_asset_status": "provisional",
+    "confirmed_standalone": 186,
+    "shared_members_missing": 5,
+    "confirmed_shared_members": 30
+  },
+  "missing_output_groups": [
+    {
+      "county": "台中市",
+      "electorate": "mountain",
+      "contestIds": [
+        "council:66000:16",
+        "council:66000:17"
+      ],
+      "reserved": 0,
+      "current_member_reserved": [
+        0,
+        0
+      ],
+      "source_pdf_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "county": "高雄市",
+      "electorate": "mountain",
+      "contestIds": [
+        "council:64000:13",
+        "council:64000:14",
+        "council:64000:15"
+      ],
+      "reserved": 0,
+      "current_member_reserved": [
+        0,
+        0,
+        0
+      ],
+      "source_pdf_pages": [
+        6
+      ]
+    }
+  ]
+}
