@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "0d864025e7534db19517bdd2e9d8f9c8257bcb59",
+  "dependsOnPR": 76,
+  "sourcePR": 75,
+  "source": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+  "registeredBulletinRecords": 43,
+  "countyCounts": {
+    "苗栗县": 14,
+    "南投县": 15,
+    "云林县": 14
+  },
+  "regionalDistricts": 6,
+  "gender": 43,
+  "female": 12,
+  "explicitRecommendationAtBulletin": 39,
+  "printedBlank": 4,
+  "exactNameMatches": 42,
+  "conflicts": [
+    {
+      "county": "南投县",
+      "district": 1,
+      "number": 6,
+      "printedName": "朱柯銚",
+      "stagedName": "朱阿銚",
+      "decision": "pending final original returns"
+    }
+  ],
+  "productionResultChanges": 0,
+  "limitations": [
+    "未重取原图",
+    "未裁定姓名",
+    "不以登记资料替代正式票表"
+  ],
+  "remaining": [
+    "正式逐人票表",
+    "投票日现任",
+    "分乡统计及历史边界",
+    "当届最终姓名清册"
+  ]
+}
