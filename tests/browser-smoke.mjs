@@ -4736,3 +4736,16 @@ test('Historical coverage distinguishes Hsinchu City 1990 roster from missing ca
  assert.equal(await section.getByText('張淇淋彡',{exact:true}).count(),1);
  assert.equal(await section.locator('a[href="https://web.cec.gov.tw/api/file/5405a8b6-a012-4cc9-8d73-6cd3efbad85d.pdf#page=1"]').count(),1);
 });
+
+test('Historical coverage links the early Chiayi council member missing from the current council website',async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageOffice').selectOption('council');
+ await page.locator('#historyCoverageMatrix button[aria-label^="嘉义市 1990 "]').click({timeout:90000});
+ const summary=page.locator('#historyCoverageDetail').getByText('查看嘉义市第3届议员原始名册',{exact:true});await summary.click();
+ const p=summary.locator('..');assert.equal(await p.locator('tbody tr').count(),22);assert.match(await p.textContent(),/男19、女3/);
+ const row=p.getByRole('row',{name:/吕金山/});assert.equal(await row.count(),1);assert.match(await row.textContent(),/吕金山.*男.*9页/);
+ assert.equal(await row.locator('a[href$="021z-03-01-0011.jpg"]').count(),1);
+});
