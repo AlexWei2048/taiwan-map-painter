@@ -4603,6 +4603,23 @@ test('History assembly 2005 shares county and town maps, list results and export
  assert.equal(await page.locator('#historyYear').inputValue(),'2024');
 });
 
+async function assertHistoricalCountyLabels(page,count){
+ const labels=await page.evaluate(()=>{
+  const texts=[...document.querySelectorAll('#labels text[data-history-county-name]')];
+  const features=History2022View.items().filter(f=>!isInsetIslandFeature(f));
+  const t=geometryLayout(History2022View.items(),true);
+  const routes=[...document.querySelectorAll('#labels [data-leader-points]')].map(e=>JSON.parse(e.dataset.leaderPoints));
+  let stemsOnLand=0;
+  for(const points of routes)for(let i=2;i<points.length;i++){
+   const p=points[i-1],q=points[i],n=Math.max(1,Math.ceil(Math.hypot(q[0]-p[0],q[1]-p[1])/2));
+   for(let k=0;k<=n;k++){const x=p[0]+(q[0]-p[0])*k/n,y=p[1]+(q[1]-p[1])*k/n;if(features.some(f=>regionContains(f,x,y,t)))stemsOnLand++}
+  }
+  return {count:texts.length,fonts:[...new Set(texts.map(e=>e.getAttribute('font-size')))],stemsOnLand};
+ });
+ assert.equal(labels.count,count,'all counties have labels');
+ assert.equal(labels.fonts.length,1,'same font size for every county');
+ assert.equal(labels.stemsOnLand,0,'leader stems stay off the island after the short exit segment');
+}
 test('History provincial council 1994 regional geography, legal seats and minority tables stay separate',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
  await page.locator('#categoryHistory').click();
@@ -4611,7 +4628,19 @@ test('History provincial council 1994 regional geography, legal seats and minori
  assert.equal(await page.locator('#historyYear').inputValue(),'1994');
  assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
+ assert.equal(await page.locator('#historyScale').inputValue(),'county');
+ assert.equal(await page.locator('#historyCounty option').first().textContent(),'台湾省');
+ assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);
+ assert.equal(await page.locator('#insetFrames [data-inset]').count(),1);
+ await assertHistoricalCountyLabels(page,21);
+ assert.match(await page.locator('#scopeTitle').textContent(),/当选席次最多政党/);
  assert.match(await page.locator('#scopeTitle').textContent(),/台湾省议员/);
+ await page.locator('#historyCounty').selectOption('台北县');
+ await page.waitForFunction(()=>History2022View.legislativeScale()==='district'&&document.querySelector('#labels [data-history-seat-card]'));
+ assert.equal(await page.locator('#labels [data-history-seat-card]').count(),1);
+ assert.equal(await page.evaluate(()=>Number(document.querySelector('#labels [data-history-seat-card]').dataset.seatCount)),await page.evaluate(()=>History2022View.snapshot().candidacies.filter(a=>a.elected_official&&a.electorate==='regional'&&a.county==='台北县').length||History2022View.legislativeSeatRows(History2022View.items()[0]).length));
+ await page.locator('#historyCounty').selectOption('');
+ assert.equal(await page.locator('#historyScale').inputValue(),'county');
  assert.match(await page.locator('#historyBoundaryNote').textContent(),/180票/);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.filter(a=>a.elected_official).length),79);
  await page.locator('#historyLegislativeSummary > details > summary').click();
@@ -4634,7 +4663,7 @@ test('History provincial council 1994 regional geography, legal seats and minori
 
 test('History assembly 1996 separates regional contests, minority and old lists from 2005',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);await page.locator('#categoryHistory').click();await page.locator('#historyOffice').selectOption('national-assembly');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}));await page.locator('#historyYear').selectOption('1996');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:1996}),{},{timeout:30000});
- assert.equal(await page.evaluate(()=>History2022View.items().length),25);assert.equal(await page.locator('#historyScale').inputValue(),'county');assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);assert.match(await page.locator('#scopeTitle').textContent(),/当选席次最多政党/);assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),432);assert.match(await page.locator('#scopeTitle').textContent(),/国大代表/);assert.match(await page.locator('#historyBoundaryNote').textContent(),/中区、西区/);assert.equal(await page.locator('#historyLegislativeSummary > details').count(),2);assert.equal(await page.locator('#historyLegislativeSummary > details').nth(1).locator('tbody > tr').count(),159);
+ assert.equal(await page.evaluate(()=>History2022View.items().length),25);assert.equal(await page.locator('#historyScale').inputValue(),'county');assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);await assertHistoricalCountyLabels(page,25);assert.match(await page.locator('#scopeTitle').textContent(),/当选席次最多政党/);assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),432);assert.match(await page.locator('#scopeTitle').textContent(),/国大代表/);assert.match(await page.locator('#historyBoundaryNote').textContent(),/中区、西区/);assert.equal(await page.locator('#historyLegislativeSummary > details').count(),2);assert.equal(await page.locator('#historyLegislativeSummary > details').nth(1).locator('tbody > tr').count(),159);
  await page.locator('#historyCounty').selectOption('台北县');await page.waitForFunction(()=>History2022View.legislativeScale()==='district'&&document.querySelector('#labels [data-history-seat-card]'));assert.equal(await page.evaluate(()=>[...document.querySelectorAll('#labels [data-history-seat-card]')].reduce((n,g)=>n+Number(g.dataset.seatCount),0)),await page.evaluate(()=>History2022View.legislativeFeatures().filter(f=>f.county==='台北县').reduce((n,f)=>n+History2022View.legislativeSeatRows(f).length,0)));await page.locator('#historyCounty').selectOption('');assert.equal(await page.locator('#historyScale').inputValue(),'county');assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);
  await page.locator('#historyViewCandidates').click();assert.match(await page.locator('#historyResults thead').textContent(),/候选人/);await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===10284454);await page.locator('#historyOverviewScope').selectOption('town');await page.locator('#historyOverviewCounty').selectOption('台南市');await page.locator('#historyOverviewContest').selectOption('中区');await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===25127);const csv=await download(page,'#historyExportCsv');assert.match(csv,/所属法定选区当选/);assert.match(csv,/中区/);await page.locator('#historyYear').selectOption('2005');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}));assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),0);
 });
