@@ -168,6 +168,7 @@ function render(host,office,year,normalize=norm,context={}){
    const w=el('div',undefined,'coverage-scroll'),t=el('table',undefined,'history-candidate-table'),h=el('thead'),r=el('tr'),b=el('tbody');
    for(const v of ['选区','号次','姓名','政党','登记公报推荐','性别','现任','得票数','得票率','当选','资料状态'])r.append(el('th',v));h.append(r);t.append(h,b);
    if(supplementary){const q=supplementary.byCounty.get(g.name);detail.append(el('p',g.ballot!=='regional'?'当届少数民族票种不适用妇女保障名额。':'法定妇保：'+quotaText(q)+(q?.shared_across_districts?'；各分区共享，不分配到单一选区。':''),'data-help'))}
+   if(g.rows.length===1&&g.rows[0].derivedSingleCandidate){const r=g.rows[0];detail.append(el('p','选举人数 '+r.registeredVoters.toLocaleString('zh-CN')+' · 实投 '+r.ballotsCast.toLocaleString('zh-CN')+' · 有效 '+r.validVotes.toLocaleString('zh-CN')+' · 无效 '+r.invalidVotes.toLocaleString('zh-CN')+' · 投票率 '+(100*r.ballotsCast/r.registeredVoters).toFixed(2)+'%。票数为唯一候选人与有效票闭合归属，非原印逐人票。','data-help'));const a=el('a','查看统计原表');a.href=r.source;a.target='_blank';a.rel='noopener noreferrer';detail.append(a)}
    detail.append(root.HistoryExport.archiveControls({title:year+'年'+officeTitle+'-'+groupDisplayName(g),records:g.rows,normalize}));
    const sorted=[...g.rows].sort((a,b)=>a.district.localeCompare(b.district,'zh-CN',{numeric:true})||(b.votes??-1)-(a.votes??-1));
    for(const p of sorted){const tr=el('tr'),mark=el('td');

@@ -12,7 +12,7 @@ function records(result,n=norm){
  function add(county,district,p){
   const unknown=!p.name||p.nameUnclear===true;
   const party=n(p.recommendation||p.listed||'');
-  out.push({office,year,routeYear:year,ballot:p.ballot||'regional',county:countyName(county,n),district:n(district),name:p.name?n(p.name):'姓名待核（'+p.number+'号）',nameUnclear:unknown,number:safe(p.number)?p.number:null,party,listedParty:!p.recommendation&&!!party,votes:safe(p.votes)?p.votes:null,share:Number.isFinite(p.share)?p.share:null,elected:yn(p.elected),reportedElected:yn(p.reportedElected??p.elected),gender:p.gender||null,incumbent:null,sourceStatus:p.note,archiveOnly:true});
+  out.push({office,year,routeYear:year,ballot:p.ballot||'regional',county:countyName(county,n),district:n(district),name:p.name?n(p.name):'姓名待核（'+p.number+'号）',nameUnclear:unknown,number:safe(p.number)?p.number:null,party,listedParty:!p.recommendation&&!!party,votes:safe(p.votes)?p.votes:null,share:Number.isFinite(p.share)?p.share:null,elected:yn(p.elected),reportedElected:yn(p.reportedElected??p.elected),gender:p.gender||null,incumbent:null,sourceStatus:p.note,archiveOnly:true,...(p.derivedSingleCandidate?{derivedSingleCandidate:true,source:p.source,registeredVoters:p.registeredVoters,ballotsCast:p.ballotsCast,validVotes:p.validVotes,invalidVotes:p.invalidVotes}: {})});
  }
  for(const e of result.counties){
   const c=e.county;
@@ -39,12 +39,16 @@ function records(result,n=norm){
   if(office==='township'&&e.archiveTownships)for(const t of e.archiveTownships)for(const p of t.candidates){
    add(c,t.town,{number:p.number,name:p.name,gender:p.gender,recommendation:p.nomination_as_printed,listed:p.affiliation_as_printed,votes:p.votes,elected:p.elected,note:'当届乡镇市长原表；独立有效票、现任及边界待核'});
   }
+  if(office==='township'&&year===1990&&e.taitung1990SingleCandidateReturns){
+   const rs=e.taitung1990SingleCandidateReturns;if(countyName(c,n)!==n('臺東縣')||rs.length!==3||new Set(rs.map(x=>x.town)).size!==3||rs.some(x=>x.candidate_count!==1||x.winner_name_for_import!==x.old_county_chronicle_winner||x.winner_name_for_import!==x.winner_as_printed||!x.winner_name_for_import||!safe(x.valid_votes)||!x.valid_votes||x.votes_attributed_to_name!==x.valid_votes||x.single_candidate_votes_from_closed_tally!==x.valid_votes||x.valid_votes+x.invalid_votes!==x.ballots_cast||x.ballots_cast>x.registered_voters||x.ballot_number!==null||x.party_name!==null||x.incumbent_at_election!==null||!x.source?.startsWith('https://')))throw Error('台东单一候选人票数归属不符');
+   for(const x of rs)add(c,x.town,{name:x.winner_name_for_import,gender:x.winner_gender,ballot:x.electorate,number:null,votes:x.votes_attributed_to_name,share:100,elected:true,derivedSingleCandidate:true,source:x.source,registeredVoters:x.registered_voters,ballotsCast:x.ballots_cast,validVotes:x.valid_votes,invalidVotes:x.invalid_votes,note:'统计年报唯一候选人与县志当选姓名一致；由完整有效票闭合归属，非原印逐人票；号次、推荐和现任待核'});
+  }
   if(e.penghu1990Period)for(const d of e.penghu1990Period.districts)for(const p of d.candidates){
    add(c,office==='council'?'第'+p.district_number+'选区':d.town,{number:p.ballot_number,name:p.candidate_name,gender:p.gender,listed:p.party_affiliation_column_as_printed,votes:p.votes,share:office==='council'&&d.existing_county_chronicle_valid_votes>0?100*p.votes/d.existing_county_chronicle_valid_votes:null,elected:p.period_result_elected_mark,note:'同期刊物与县志当选名录对照；非认证候选人清册，正式推荐待核'});
   }
  }
  const keys=new Set();
- for(const p of out){const k=JSON.stringify([p.county,p.district,p.ballot,p.number]);if(keys.has(k)||!safe(p.votes)||p.number===null)throw Error('早期地方档案重复或票数缺失：'+k);keys.add(k)}
+ for(const p of out){const k=JSON.stringify([p.county,p.district,p.ballot,p.number]);if(keys.has(k)||!safe(p.votes)||p.number===null&&!p.derivedSingleCandidate)throw Error('早期地方档案重复或票数缺失：'+k);keys.add(k)}
  return out;
 }
 const api={records,countyName};

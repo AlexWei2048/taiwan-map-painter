@@ -837,6 +837,8 @@ function appendEastLocal(out,h,t,reference=null,norm=defaultNorm){
   const label='台东县史所列无异文乡镇市长当选人姓名',a=td.metrics.find(x=>x.label===label),b=out.all.metrics.find(x=>x.label===label);
   if(!a||!b||a.complete!==15)bad();a.complete=14;b.complete=14; // the original implementation shares one metric object
   td.taitung1990NewConflict=t.conflict;
+  // Only the three named, independently corroborated single-candidate contests have attributable votes.
+  td.taitung1990SingleCandidateReturns=xs.filter(x=>x.votes_attributed_to_name!==null).map(x=>({...x,source:t.sources[x.source_id].url}));
   td.coverageNotes=td.coverageNotes.map(n=>n.replace('15条姓名没有发现异文','14条姓名没有发现异文（另有鹿野异文）'));
   for(const e of [td,out.all]){e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict'}
   add(td,[m('statistics','台东六乡四项投票统计',24,24),m('identity','单一候选人闭合归属票数及性别',3,3),m('identity','六乡当选姓名双来源一致',5,6)],'东河、海端、金峰三乡仅一名候选人，姓名与县志一致、有效票唯一归属，分别4,266、1,253、1,276票；鹿野县志龚有恆／乡年报李仁生，4,156有效票不归属任一姓名。东河实投率49.05%，原印49.06%保留。大武、鹿野原图未取得。',eastTownPath,{title:'1990台东县六乡原始投票统计',headers:['乡镇','选举人数','投票人数','有效票','无效票','参选人数','当选姓名／异文','已归属候选人得票','性别'],rows:xs.map(x=>[norm(x.town),...eastStatKeys.map(k=>x[k]),x.candidate_count,x.winner_name_for_import?norm(x.winner_name_for_import):'待核（县志：龚有恆；乡年报：李仁生）',x.votes_attributed_to_name,x.winner_gender]),links:xs.map(x=>[norm(x.town),t.sources[x.source_id].url])});
