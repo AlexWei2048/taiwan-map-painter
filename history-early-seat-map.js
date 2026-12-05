@@ -99,12 +99,32 @@ async function loadProvincial(fetcher=root.fetch){
  const [raw,k,y,t,b,h]=await Promise.all(['provincial-council-1989-secondary-staging','provincial-council-kaohsiung-1989-official','provincial-council-yilan-1989-1998-official','provincial-council-taipei-1989-official','taipei-1989-provincial-mayor-bulletin','provincial-council-1989-hsinchu-city-reporting'].map(read));
  return provincialEvidence(raw,k,y,t,b,h);
 }
-const api={provincial,provincialEvidence,model,geographicLookup,groupDisplayName,loadProvincial,townKey};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+// The coverage audit has already checked source and statutory inputs.
+// Match each shared county group to the legal regional result, never a polygon
+// or the individual candidate. List totals stay separate from personal votes.
+function assemblySummary(m,quota,lists,normalize=norm){
+ if(!quota||!lists||quota.year!==1991||quota.regional?.length!==25||lists.groups?.length!==8||lists.officialRosterVerified!==false)throw Error('1991代表配额及名单汇总尚未载入');
+ const byCounty=new Map();
+ for(const q of quota.regional){
+  const raw=q.group_id?.split(':').at(-1),key=normalize(raw),g=m.counties.find(g=>g.name===key);
+  if(!raw||!g||byCounty.has(key)||q.seats!==g.seats||q.districts?.length!==g.districts||q.shared_across_districts!==(g.districts>1)||q.shared_across_districts&&q.districts.some(d=>d.reserved_seats!==null))throw Error('1991县市共享组与席次不符：'+key);
+  byCounty.set(key,q);
+ }
+ if(m.counties.length!==25||sum(m.counties,g=>g.seats)!==219||sum(m.special,g=>g.seats)!==6||sum([...byCounty.values()],q=>q.reserved_seats??q.provisional_reserved_seats)!==19||sum([...byCounty.values()],q=>q.reserved_seats??0)!==6)throw Error('1991区域及少数民族席次汇总不符');
+ const rows=lists.groups.map(g=>{
+  const q=quota.lists.find(q=>q.ballot===g.ballot&&normalize(q.party)===normalize(g.party));
+  if(g.seats>0&&(!q||q.seats!==g.seats)||g.seats===0&&q)throw Error('1991名单配额与政党席次不符');
+  return {...g,party:normalize(g.party),provisionalQuota:q?.provisional_reserved_seats??0};
+ });
+ if(sum(rows,g=>g.seats)!==100||sum(rows,g=>g.nominees)!==160||sum(rows.filter(g=>g.ballot==='national'),g=>g.provisionalQuota)!==8||sum(rows.filter(g=>g.ballot==='overseas'),g=>g.provisionalQuota)!==2)throw Error('1991名单汇总不闭合');
+ return {byCounty,lists:rows};
+}
+const api={provincial,provincialEvidence,model,geographicLookup,groupDisplayName,loadProvincial,townKey,assemblySummary};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryEarlySeatMap=api;
 const el=(tag,t,cls)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(cls)n.className=cls;return n};
 const svg=(tag,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n};
 function color(p){if(p==='政党待核')return '#9ca3af';if(typeof isIndependentParty==='function'&&isIndependentParty(p))return '#000000';return (typeof partyMatch==='function'?partyMatch(p)?.color:null)||'#87988e'}
-function render(host,office,year,normalize=norm){
+function render(host,office,year,normalize=norm,context={}){
  const officeTitle=({'provincial-council':'台湾省议员',legislative:'立法机构民代',council:'县市议员',township:'乡镇市区长','national-assembly':'“国大代表”'})[office]||office;
  const local=['council','township'].includes(office),town=office==='township',section=el('section',undefined,'coverage-v2-panel'),status=el('p','正在读取逐人档案…','data-help');
  section.append(el('h5',year+'年'+(office==='provincial-council'?'台湾省议员':office==='legislative'?'立法机构民代':office==='council'?'县市议员':town?'乡镇市区长':'“国大代表”')+'席次档案地图'),el('p',local?'仅显示已取得逐人票表的县市或乡镇市；其他地区灰色表示未接入本图（不等于未举行或无席次）。任期名录、局部统计等证据仍见完整度，不自动算作当选。实色为已核当选与推荐，斜纹为表列政党，未知推荐留灰；边界沿用合并前行政区归属重建。':'区域票按当届县市或跨县法定选区汇总，斜纹表示表列席次领先政党（尚未全面核实），只有当选及推荐全部核实才使用实色。并列政党分别显示，不强行判定领先者。少数民族、职业团体等非单一县市票种单列，不分摊县市席次。跨县共同选区共享同一结果，席次只计一次。使用网站既有合并前县市几何重建，不是当届精确选区边界。','data-help'),status);
@@ -112,6 +132,8 @@ function render(host,office,year,normalize=norm){
  (async()=>{
   const records=local?await root.HistoryEarlyLocalArchive.load(office,year):office==='provincial-council'?await loadProvincial():office==='legislative'?await root.HistoryCandidateArchive.records(office,year):await root.HistoryCandidateArchive.load1991();
   const m=model(records,office,normalize);if(!section.isConnected)return;
+  const assembly=office==='national-assembly'&&year===1991;let supplementary=null;try{if(assembly)supplementary=assemblySummary(m,context.quota,context.listSummary,normalize)}catch(e){section.append(el('p','名单及妇保汇总暂不可用：'+e.message,'data-help'))}
+  const quotaText=q=>!q?'待核':q.reserved_seats!==null?q.reserved_seats+'名（原件席次＋法条）':q.provisional_reserved_seats+'名（暂算）';
   const lookup=geographicLookup(m),graph=svg('svg',{role:'group','aria-label':year+'年区域席次档案地图',preserveAspectRatio:'xMidYMid meet'});graph.style.cssText='width:100%;height:clamp(300px,55vh,540px);display:block';
   const summary=el('p',lookup.size+(town?'个乡镇市':'个县市')+' · '+m.counties.length+'组'+(local?'已接入档案':'区域档案')+' · '+sum(m.counties,g=>g.districts)+(local?'个已接入选区 · 表列':'个区域选区 · 表列')+sum(m.counties,g=>g.seats)+'席，其中'+sum(m.counties,g=>g.confirmed)+'席当选身份有本查询所用档案佐证。'+(local?'并非全台总数。':'非区域档案另列。'),'data-help');
   const wrap=el('div',undefined,'coverage-scroll'),table=el('table',undefined,'history-candidate-table'),head=el('thead'),hr=el('tr'),body=el('tbody'),detail=el('div'),controls=new Map(),shapes=new Map();
@@ -124,6 +146,7 @@ function render(host,office,year,normalize=norm){
    detail.replaceChildren(el('h5',groupDisplayName(g)+' · 候选人档案'),el('p',(g.members.length>1?'共同法定选区：'+groupDisplayName(g)+'；不拆分票数和席次。':'')+'表列'+g.seats+'席，其中'+g.confirmed+'席当选身份已由本查询原件佐证；表列政党不等于正式推荐。','data-help'));
    const w=el('div',undefined,'coverage-scroll'),t=el('table',undefined,'history-candidate-table'),h=el('thead'),r=el('tr'),b=el('tbody');
    for(const v of ['选区','号次','姓名','政党','登记公报推荐','性别','现任','得票数','得票率','当选','资料状态'])r.append(el('th',v));h.append(r);t.append(h,b);
+   if(supplementary){const q=supplementary.byCounty.get(g.name);detail.append(el('p',g.ballot!=='regional'?'当届少数民族票种不适用妇女保障名额。':'法定妇保：'+quotaText(q)+(q?.shared_across_districts?'；各分区共享，不分配到单一选区。':''),'data-help'))}
    detail.append(root.HistoryExport.archiveControls({title:year+'年'+officeTitle+'-'+groupDisplayName(g),records:g.rows,normalize}));
    const sorted=[...g.rows].sort((a,b)=>a.district.localeCompare(b.district,'zh-CN',{numeric:true})||(b.votes??-1)-(a.votes??-1));
    for(const p of sorted){const tr=el('tr'),mark=el('td');
@@ -131,11 +154,20 @@ function render(host,office,year,normalize=norm){
     for(const v of [p.district,p.number??'—',p.name,(p.listedParty?'表列：':'')+(p.party||'待核'),p.bulletinSource?(p.bulletinNameVariant?'姓名异文，待核':p.bulletinRecommendation?(p.registrationRecommendationVerified?p.bulletinRecommendation:p.bulletinRecommendation+'（待核）'):p.recommendationAsPrinted||'原印空白'):'—',p.gender??'—',p.incumbent===true?'是':p.incumbent===false?'':'—',safe(p.votes)?p.votes.toLocaleString('zh-CN'):'—',Number.isFinite(p.share)?p.share.toFixed(2)+'%':'—'])tr.append(el('td',String(v)));tr.append(mark,el('td',p.sourceStatus||'待核'));b.append(tr);
    }w.append(t);detail.append(w);
   }
-  for(const v of [town?'县市 · 乡镇市':'县市／票种','选区数','表列席次','当选已核席次','表列政党席次'])hr.append(el('th',v));head.append(hr);table.append(head,body);
+  for(const v of [town?'县市 · 乡镇市':'县市／票种','选区数','表列席次','当选已核席次',...(supplementary?['法定妇保（县市组）']:[]),'表列政党席次'])hr.append(el('th',v));head.append(hr);table.append(head,body);
   for(const g of [...m.counties,...m.special]){
-   const key=g.ballot==='regional'?g.name:g.ballot+'|'+g.name,tr=el('tr'),td=el('td'),b=el('button',groupDisplayName(g),'button quiet'),p=el('td');b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>choose(g,key);b.onmouseenter=()=>highlight(g.name);b.onmouseleave=()=>highlight(selectedKey);controls.set(key,b);td.append(b);p.append(...g.parties.map(badge));tr.append(td,el('td',String(g.districts)),el('td',String(g.seats)),el('td',String(g.confirmed)),p);body.append(tr);
+   const key=g.ballot==='regional'?g.name:g.ballot+'|'+g.name,tr=el('tr'),td=el('td'),b=el('button',groupDisplayName(g),'button quiet'),p=el('td');b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>choose(g,key);b.onmouseenter=()=>highlight(g.name);b.onmouseleave=()=>highlight(selectedKey);controls.set(key,b);td.append(b);p.append(...g.parties.map(badge));tr.append(td,el('td',String(g.districts)),el('td',String(g.seats)),el('td',String(g.confirmed)),...(supplementary?[el('td',g.ballot==='regional'?quotaText(supplementary.byCounty.get(g.name)):'不适用')]:[]),p);body.append(tr);
   }
   const legend=[...new Set(m.counties.flatMap(g=>g.leaders))].map(p=>({label:p,color:color(p)}));legend.push({label:'灰色：未接入／不适用／政党待核',color:'#d9dfdc'});
+  if(supplementary){
+   const note=el('p','全域325席：区域219、少数民族6、不分区80、侨选20。区域妇保暂算19名，其中4县17区依据原件席次计算6名；其余13名待独立席次原件。','data-help');
+   const extra=el('section',undefined,'coverage-v2-panel'),w=el('div',undefined,'coverage-scroll'),t=el('table',undefined,'history-candidate-table'),h=el('thead'),r=el('tr'),b=el('tbody');
+   extra.append(el('h5','不分区及侨选政党席次（非地域票种）'),el('p','旧制名单没有独立个人得票，以下为政党提名人数及分配席次参照，不等于已核实的正式名单。当届名单160个提名位置、100席；不分区妇保暂算8名，侨选暂算2名。','data-help'));
+   for(const v of ['票种','政党','提名人数','分配席次','妇保（暂算）','核验状态'])r.append(el('th',v));h.append(r);t.append(h,b);
+   for(const g of supplementary.lists){const tr=el('tr');for(const v of [g.ballot==='national'?'不分区':'侨选',g.party,g.nominees,g.seats,g.provisionalQuota,g.ballot==='national'?'学术资料交叉核对，原件待核':'二手资料，原件待核'])tr.append(el('td',String(v)));b.append(tr)}
+   const link=el('a','查看席次汇总及来源');link.href=context.listSummary.source;link.target='_blank';link.rel='noopener noreferrer';
+   w.append(t);extra.append(w,link);section.append(note,extra);
+  }
   wrap.append(table);section.append(summary,root.HistoryExport.archiveControls({title:year+'年'+officeTitle+'档案地图',records,graph,legend,normalize,notes:['实色：已核当选及推荐；斜纹：表列席次领先政党。并列保留。共同选区不重复计席，非地域票种不分摊。历史行政归属重建，非当届精确测绘边界。']}),graph,wrap,detail);status.textContent='档案已载入；正在核对县市几何…';
   if(typeof data==='undefined'||!data?.counties)throw Error('基础地图尚未载入');
   const reference=await root.HistoryPresidential.load(2008),geo=root.HistoryLocal.geometry({year,rows:[],contests:[]},data,reference,normalize,root.HistoryCore.mergePaths,root.HistoryPresidential.modernCounty,root.HistoryPresidential.baseTown);

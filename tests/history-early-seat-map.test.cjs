@@ -22,3 +22,10 @@ test('ties and unknown party remain distinct',()=>{
  const m=A.model([{...base,name:'甲',number:1,party:'甲党'},{...base,name:'乙',number:2,party:''}],'provincial-council');
  assert.equal(m.counties[0].leaders.length,2);assert(m.counties[0].leaders.includes('政党待核'));assert.equal(m.counties[0].confirmed,0);
 });
+
+test('1991 quota groups and non-geographic list totals stay separate from county candidate seats',async()=>{
+ const rows=await C.load1991(fetcher),m=A.model(rows,'national-assembly');const q=require('../sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json'),l=require('../reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json').nationalList;
+ const quota={year:1991,regional:q.regionalGroups.map(g=>({group_id:g.groupId,seats:g.seats,shared_across_districts:g.sharedCountyGroup,reserved_seats:g.status==='quota-derived-from-official-seat-source'?g.womenReservedSeatsDerived:null,provisional_reserved_seats:g.status==='quota-derived-from-official-seat-source'?null:g.womenReservedSeatsDerived,districts:g.districts.map(d=>({reserved_seats:g.sharedCountyGroup?null:d.independentDistrictQuota}))})),lists:q.lists.groups.map(g=>({ballot:g.ballot,party:g.party,seats:g.electedSeatsReference,provisional_reserved_seats:g.womenReservedSeatsDerived}))};
+ const result=A.assemblySummary(m,quota,{groups:[...l.groups,...l.overseasGroups],officialRosterVerified:false});assert.equal(result.byCounty.size,25);assert.equal(result.lists.length,8);assert.equal(result.lists.reduce((n,g)=>n+g.seats,0),100);assert.equal(m.counties.reduce((n,g)=>n+g.seats,0),219);assert.equal(m.special.reduce((n,g)=>n+g.seats,0),6);
+ assert.throws(()=>A.assemblySummary(m,{...quota,regional:quota.regional.slice(1)},{groups:[...l.groups,...l.overseasGroups],officialRosterVerified:false}),/尚未载入/);
+});
