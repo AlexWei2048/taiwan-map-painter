@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "sourcePRs": [
+    109,
+    110
+  ],
+  "checkedOn": "2026-12-05",
+  "legalSources": [
+    "https://www.president.gov.tw/Page/294/40726",
+    "https://www.president.gov.tw/Page/294/40712"
+  ],
+  "research": [
+    "sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json",
+    "sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json"
+  ],
+  "adjudication": {
+    "1991": {
+      "officialSeatInputGroups": 4,
+      "districts": 17,
+      "knownQuota": 6,
+      "unverifiedSeatInputGroups": 21,
+      "provisionalRegionalQuota": 19,
+      "provisionalListQuota": {
+        "national": 8,
+        "overseas": 2
+      }
+    },
+    "1996": {
+      "groups": 25,
+      "districts": 56,
+      "regionalSeats": 228,
+      "derivedRegionalQuota": 20,
+      "derivedListQuota": {
+        "national": 7,
+        "overseas": 2
+      },
+      "independentListGroups": 2
+    }
+  },
+  "rules": [
+    "县市共享组只计一次",
+    "1991二手席次暂算不计为正式已核",
+    "1996法律配额与原始分配公告核验分开",
+    "少数民族不适用，reserved_seats:null",
+    "不改票数、当选、候选人、地图"
+  ],
+  "limitations": [
+    "沿用研究原件链接及哈希；本轮核对法条网页及实际结构化席次，未重取所有会议PDF或地方原件。"
+  ]
+}

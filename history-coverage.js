@@ -2875,6 +2875,47 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
   return applyExpansionStandard(result,config,readPath,norm);
  }
  // Unknown statutory rules are verification tasks, never guessed zero quotas.
+
+const assemblyQuotaPaths={1991:'sources/history-expansion/research/1991-assembly-women-legal-quota/quota-evidence.json',1996:'sources/history-expansion/research/1996-assembly-women-legal-quota/quota-evidence.json'};
+const assemblyQuotaIntegrationPath='reports/history-expansion-assembly-legal-quota-integration.json';
+function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
+ const year=result.year,early=year===1991,fail=()=>{throw Error('代表法定妇女保障共享组或席次核验失败')},sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0),quota=n=>n<5?0:Math.max(1,Math.floor(n/10)),groups=early?q.regionalGroups:q.regional,source=early?q.source:q.sources?.['constitutional-gazette'],key=c=>countyKey(norm(c),year),confirmed='quota-derived-from-official-seat-source',pending='quota-derived-from-secondary-seat-input-pending-original';
+ if(result.office!=='national-assembly'||![1991,1996].includes(year)||q.year!==year||q.office!==result.office||q.date!==(early?'1991-12-21':'1996-03-23')||source?.issue!==(early?5403:5903)||source.url!==(early?'https://www.president.gov.tw/Page/294/40726':'https://www.president.gov.tw/Page/294/40712')||!/^[a-f0-9]{64}$/.test(source.sha256)||groups?.length!==25||new Set(groups.map(g=>g.groupId)).size!==25||new Set(groups.map(g=>g.countyOfficial)).size!==25||sum(groups,g=>g.districts.length)!==56||sum(groups,g=>g.seats)!==(early?219:228)||regional.districts.length!==56)fail();
+ const rows=[],countryRecords=[];
+ for(const g of groups){
+  const ds=regional.districts.filter(d=>d.county===g.countyOfficial),e=result.counties.find(x=>x.county===key(g.countyOfficial)),n=early?g.womenReservedSeatsDerived:g.womenReservedSeats,known=!early||g.status===confirmed,shared=g.districts.length>1;
+  if(!e||ds.length!==g.districts.length||!ds.length||new Set(g.districts.map(d=>early?d.number:d.code)).size!==ds.length||g.seats!==sum(g.districts,d=>d.seats)||!valid(n)||n!==quota(g.seats)||g.districts.some(d=>!ds.some(x=>early?x.number===d.number&&sum(x.partySeats,z=>z)===d.seats:x.code===d.code&&x.seats===d.seats)||(early?d.independentDistrictQuota:d.womenReservedSeats)!==(shared?null:n))||early&&(g.sharedCountyGroup!==shared||![confirmed,pending].includes(g.status)||known&&(!g.originalSources?.length||g.originalSources.some(s=>!s.url||!/^[a-f0-9]{64}$/.test(s.sha256)))))fail();
+  const record={group_id:g.groupId,county:e.county,seats:g.seats,reserved_seats:known?n:null,provisional_reserved_seats:known?null:n,shared_across_districts:shared,source:source.url,source_status:early?(known?'law-derived-from-official-seat-input':'provisional-secondary-seat-input'):'law-derived-from-reconciled-seat-input',districts:g.districts.map(d=>({id:early?d.number:d.code,seats:d.seats,reserved_seats:known&&!shared?n:null}))};
+  e.assemblyLegalQuota=record;countryRecords.push(record);
+  const old=e.metrics.find(m=>m.key==='reserved_seats');if(!old)fail();Object.assign(old,{label:'法定妇女保障名额及适用制度（县市共享组）',complete:known?1:0,total:1,auditState:'unverified'});
+  e.verificationReports=[...new Set([...e.verificationReports,assemblyQuotaPaths[year],assemblyQuotaIntegrationPath])];
+  const status=known?(early?'原件席次＋法条计算':'已对账席次＋法条计算'):'二手席次暂算，待原件';
+  e.coverageNotes.push('当届县市组 '+g.seats+' 席，法定妇保'+(known?' '+n:'暂算 '+n)+' 名。'+status+'；'+(shared?'各分区共享，不预分给任何一个选区。':'单一选区。'));
+  e.centralEarlySections=[...(e.centralEarlySections||[]),{title:year+'年法定妇女保障名额（县市共享组）',headers:['县市组','应选席次','法定妇保','暂算妇保','依据'],rows:[[e.county,g.seats,known?n:'待核',known?'—':n,status]],links:[['当届法条公报',source.url],...(g.originalSources||[]).map((s,i)=>['当届席次原件 '+(i+1),s.url])]}];
+  rows.push([e.county,g.seats,g.districts.length,known?n:'待核',known?'—':n,status]);
+ }
+ const known=countryRecords.filter(g=>g.reserved_seats!==null),nTotal=sum(known,g=>g.reserved_seats),provisional=sum(countryRecords,g=>g.reserved_seats??g.provisional_reserved_seats);
+ if(known.length!==(early?4:25)||sum(known,g=>g.districts.length)!==(early?17:56)||nTotal!==(early?6:20)||provisional!==(early?19:20))fail();
+ const lists=early?q.lists.groups:q.list.groups,actual=early?regional.nonRegional.filter(x=>['national','overseas'].includes(x.ballot)).flatMap(x=>x.partySeats.map((n,i)=>({ballot:x.ballot,party:regional.parties[i],seats:n})).filter(x=>x.seats>0)):list.groups;
+ if(lists.length!==(early?4:7)||new Set(lists.map(g=>g.ballot+'|'+(g.party||g.partyOfficial))).size!==lists.length||lists.some(g=>!actual.some(x=>x.ballot===g.ballot&&x.party===(early?g.party:g.partyOfficial)&&x.seats===(early?g.electedSeatsReference:g.seats))||(early?g.womenReservedSeatsDerived:g.womenReservedSeats)!==quota(early?g.electedSeatsReference:g.seats)))fail();
+ const listRecords=lists.map(g=>({ballot:g.ballot,party:norm(early?g.party:g.partyOfficial),seats:early?g.electedSeatsReference:g.seats,reserved_seats:early?null:g.womenReservedSeats,provisional_reserved_seats:early?g.womenReservedSeatsDerived:null,source:source.url,source_status:early?g.status:g.evidence.cecReference?'official-meeting-crosschecked':'law-derived-from-existing-allocation'}));
+ const counts=['national','overseas'].map(b=>sum(listRecords.filter(g=>g.ballot===b),g=>g.reserved_seats??g.provisional_reserved_seats));
+ if(counts[0]!==(early?8:7)||counts[1]!==2||(!early&&listRecords.filter(g=>g.source_status==='official-meeting-crosschecked').length!==2))fail();
+ const noQuota=early?q.minority:q.minority;
+ if(early?(noQuota.status!=='na'||noQuota.womenReservedSeats!==null||JSON.stringify(noQuota.ballots)!=='["plains","mountain"]'||noQuota.seatsPerBallot!==3):noQuota.length!==2||noQuota.some(b=>b.status!=='na'||b.womenReservedSeats!==null||!['plains','mountain'].includes(b.ballot)||b.seats!==3)||new Set(noQuota.map(b=>b.ballot)).size!==2)fail();
+ if(early?regional.nonRegional.filter(x=>['plains','mountain'].includes(x.ballot)).some(x=>sum(x.partySeats,z=>z)!==3):minority.ballots.some(x=>x.stats.seats!==3))fail();
+ const all=result.all,metric=all.metrics.find(m=>m.key==='reserved_seats_list');if(!metric)fail();
+ Object.assign(metric,{label:early?'旧制名单妇保配额原始席次输入核验':'旧制名单妇保法定配额（按票种及政党）',complete:early?0:7,total:early?4:7,auditState:'unverified'});
+ all.metrics=all.metrics.filter(m=>!['reserved_seats_minority','reserved_seats_plains','reserved_seats_mountain'].includes(m.key));
+ if(!early){all.metrics.push({key:'reserved_seats_original_notice',auditField:'reserved_seats_original_notice',auditState:'unverified',group:'statistics',label:'区域县市共享组原始法定名额分配公告独立核验',complete:0,total:25},{key:'reserved_seats_list_original',auditField:'reserved_seats_list_original',auditState:'unverified',group:'statistics',label:'旧制名单妇保正式配额独立原件核验',complete:2,total:7});}
+ all.assemblyLegalQuota={year,regional:countryRecords,lists:listRecords,minority:['plains','mountain'].map(ballot=>({ballot,applicability:'na',reserved_seats:null,source:source.url})),summary:{regionalGroups:25,verifiedSeatInputGroups:known.length,regionalReservedKnown:nTotal,regionalProvisionalTotal:provisional,listsProvisional:early,listNational:counts[0],listOverseas:counts[1]}};
+ const links=[['当届法条公报',source.url],...(!early?Object.entries(q.sources).filter(([k])=>['cec225','cec227'].includes(k)).map(([k,s])=>['中选会第'+k.slice(3)+'次会议',s.url]):[])];
+ all.centralEarlySections=[...(all.centralEarlySections||[]),{title:year+'年区域妇保县市共享组（各组只计一次）',headers:['县市','应选席次','选区数','法定妇保','暂算妇保','证据状态'],rows,links},{title:year+'年旧制名单与少数民族妇保',headers:['票种','政党','应选席次','法定妇保','暂算妇保','证据状态'],rows:[...listRecords.map(g=>[g.ballot==='national'?'不分区':'侨选',g.party,g.seats,g.reserved_seats??'待核',g.provisional_reserved_seats??'—',early?'席次暂存，正式原件待核':g.source_status==='official-meeting-crosschecked'?'会议原件核验':'法条及既有席次计算']),['平地少数民族','—',3,'不适用','—','当届法条不适用'],['山地少数民族','—',3,'不适用','—','当届法条不适用']],links}];
+ all.verificationReports=[...new Set([...all.verificationReports,assemblyQuotaPaths[year],assemblyQuotaIntegrationPath])];
+ all.coverageNotes.push(early?'1991年四县17区原件席次支持6名法定妇保；其余21组39区暂算13名，19为全域暂算而非最终已核值。旧制名单不分区8、侨选2暂算，最终分配原件待核。':'1996年25县市56区228席依法计算20个共享妇保名额；旧制名单按票种及党计算不分区7、侨选2，2组会议原件核验，其他配额保留独立原件核验任务。');
+ all.coverageNotes.push('两届平地、山地少数民族不适用该届妇保条款，不填零或计入缺档分母。法定妇保与实际女性当选数、当选标记分别保存。');return result;
+}
+
  async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
   const {office,year}=result;
   const archive=n=>readPath('sources/history-expansion/'+n+'.json');
@@ -2940,6 +2981,7 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
    add(result.all,'nomination_rank','最终提名顺序核验',ns.totals.finalRankVerified,ns.totals.finalCountReference,'identity','unverified');
    add(result.all,'reserved_seats_list','名单妇女保障制度及法定名额',d.lists.filter(g=>valid(g.reserved_seats)&&g.reserved_seats_source).length,d.lists.length,'statistics','unverified');
   }
+  if(office==='national-assembly'&&[1991,1996].includes(year)){const early=year===1991,[q,r,l,m]=await Promise.all([readPath(assemblyQuotaPaths[year]),archive(early?'national-assembly-1991-seat-distribution-staging':'national-assembly-1996-regional-raw-reconciled'),early?null:archive('national-assembly-1996-list-roster-staging'),early?null:archive('national-assembly-1996-minority-raw-reconciled')]);assemblyLegalQuota(result,q,r,l,m,norm);}
   result.all.coverageNotes.push('统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。');
   result.all.verificationReports=[...new Set([...(result.all.verificationReports||[]),'config/election-data-requirements.json'])];
   return result;
