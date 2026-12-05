@@ -1,0 +1,283 @@
+{
+  "status": "research_only",
+  "reviewed_on": "2026-12-05",
+  "regional_legislative_1989": {
+    "date": "1989-12-02",
+    "county": "连江县",
+    "election_scope": "福建省選舉區（金門縣、連江縣）",
+    "shared_district_seats_from_existing_staging": 1,
+    "county_seats": null,
+    "source": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1989_12.pdf#page=5",
+      "type": "contemporary local newspaper scan",
+      "issue_date": "1989-12-03",
+      "printed_page": 2,
+      "pdf_page": 5,
+      "sha256": "d8e4c6dbbaf2dc67c67f852f25d4f145fb0ba76f8f1d497ad9cd7b18a77fc6ca"
+    },
+    "crosscheck_county_gazette": "https://tm.ncl.edu.tw/article?u=017_400_15452007600422",
+    "candidates": [
+      {
+        "number": 1,
+        "name": "陳永財",
+        "town_votes": {
+          "南竿乡": 155,
+          "北竿乡": 13,
+          "莒光乡": 16,
+          "东引乡": 4
+        },
+        "county_votes": 188,
+        "formal_recommendation": null,
+        "gender": null,
+        "incumbent_at_election": null
+      },
+      {
+        "number": 2,
+        "name": "黃武仁",
+        "town_votes": {
+          "南竿乡": 834,
+          "北竿乡": 368,
+          "莒光乡": 126,
+          "东引乡": 283
+        },
+        "county_votes": 1611,
+        "formal_recommendation": null,
+        "gender": null,
+        "incumbent_at_election": null
+      },
+      {
+        "number": 3,
+        "name": "楊成家",
+        "town_votes": {
+          "南竿乡": 60,
+          "北竿乡": 30,
+          "莒光乡": 2,
+          "东引乡": 2
+        },
+        "county_votes": 94,
+        "formal_recommendation": null,
+        "gender": null,
+        "incumbent_at_election": null
+      },
+      {
+        "number": 4,
+        "name": "翁明志",
+        "town_votes": {
+          "南竿乡": 86,
+          "北竿乡": 28,
+          "莒光乡": 12,
+          "东引乡": 46
+        },
+        "county_votes": 172,
+        "formal_recommendation": null,
+        "gender": null,
+        "incumbent_at_election": null
+      }
+    ],
+    "county_wide_statistics": {
+      "registered_voters": 2846,
+      "ballots_cast": 2101,
+      "valid_votes": 2065,
+      "invalid_votes": 36,
+      "derived_fields": [
+        "valid_votes",
+        "invalid_votes"
+      ]
+    },
+    "town_derived_valid_votes": {
+      "南竿乡": 1135,
+      "北竿乡": 439,
+      "莒光乡": 156,
+      "东引乡": 335
+    },
+    "town_other_stats_unknown": [
+      "registered_voters",
+      "ballots_cast",
+      "invalid_votes"
+    ],
+    "note": "Town and county are local slices; winner and seats belong to shared Fujian district. Newspaper percentages use electors as denominator; do not import as valid-vote shares. County annal separately confirms 黃武仁 1611 for Lienchiang and his election."
+  },
+  "mayor_1993": {
+    "date": "1993-11-27",
+    "office": "mayor",
+    "county": "连江县",
+    "source": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf#page=55",
+      "type": "contemporary local newspaper scan",
+      "issue_date": "1993-11-28",
+      "printed_page": 2,
+      "pdf_page": 55,
+      "sha256": "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000"
+    },
+    "candidates": [
+      {
+        "number": 1,
+        "name": "曹常順",
+        "recommendation": "中國國民黨",
+        "winner_reported": true
+      }
+    ],
+    "table_column_order": [
+      "candidate_votes",
+      "valid_votes",
+      "invalid_votes",
+      "registered_voters",
+      "ballots_cast",
+      "unused_ballots"
+    ],
+    "town_rows": {
+      "南竿乡": [
+        [
+          1166
+        ],
+        1166,
+        139,
+        1977,
+        1305,
+        692
+      ],
+      "北竿乡": [
+        [
+          342
+        ],
+        342,
+        103,
+        724,
+        445,
+        279
+      ],
+      "莒光乡": [
+        [
+          208
+        ],
+        208,
+        26,
+        369,
+        234,
+        135
+      ],
+      "东引乡": [
+        [
+          285
+        ],
+        285,
+        16,
+        425,
+        301,
+        124
+      ]
+    },
+    "county_row": [
+      [
+        2001
+      ],
+      2001,
+      284,
+      3515,
+      2285,
+      1230
+    ],
+    "source_conflict": {
+      "town": "南竿乡",
+      "field": "registered_voters",
+      "printed_town_value": 1977,
+      "precinct_sum": 1997,
+      "county_remainder": 1997,
+      "main_value": 1997,
+      "printed_turnout_pct": 65.35,
+      "disposition": "retain 1997, preserve the as-printed 1977 and arithmetic references"
+    }
+  },
+  "mayor_1997": {
+    "date": "1997-11-29",
+    "office": "mayor",
+    "county": "连江县",
+    "source": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1997_11.pdf#page=59",
+      "type": "contemporary local newspaper scan",
+      "issue_date": "1997-11-30",
+      "printed_page": 2,
+      "pdf_page": 59,
+      "sha256": "228e0a021f8969a775235e8ad4674ec60a0e6105bb6db8eb4182e3b8ab980cea"
+    },
+    "candidates": [
+      {
+        "number": 1,
+        "name": "劉立群",
+        "recommendation": "中國國民黨",
+        "winner_reported": true
+      },
+      {
+        "number": 2,
+        "name": "曹原彰",
+        "recommendation": "新黨",
+        "winner_reported": false
+      }
+    ],
+    "table_column_order": [
+      "candidate_votes",
+      "valid_votes",
+      "invalid_votes",
+      "registered_voters",
+      "ballots_cast",
+      "unused_ballots"
+    ],
+    "town_rows": {
+      "南竿乡": [
+        [
+          1380,
+          922
+        ],
+        2302,
+        47,
+        2891,
+        2349,
+        542
+      ],
+      "北竿乡": [
+        [
+          427,
+          241
+        ],
+        668,
+        13,
+        946,
+        681,
+        265
+      ],
+      "莒光乡": [
+        [
+          191,
+          159
+        ],
+        350,
+        8,
+        573,
+        358,
+        215
+      ],
+      "东引乡": [
+        [
+          248,
+          114
+        ],
+        362,
+        6,
+        486,
+        368,
+        118
+      ]
+    },
+    "county_row": [
+      [
+        2246,
+        1436
+      ],
+      3682,
+      74,
+      4896,
+      3756,
+      1140
+    ]
+  }
+}
