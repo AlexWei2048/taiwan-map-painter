@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "68b4e736b89ada41e5bdcc858fed14633a6e1858",
+  "revision": "f97472bd1f360463cff205cecb35205ab10b0d7e",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -2525,6 +2525,24 @@
           "total": 2729,
           "auditField": "regional_town_printed_vote_verification",
           "auditState": "unverified"
+        },
+        {
+          "group": "identity",
+          "label": "本批当届公报名录姓名号次相符",
+          "complete": 57,
+          "total": 58
+        },
+        {
+          "group": "identity",
+          "label": "本批公报登记性别原值相符",
+          "complete": 57,
+          "total": 58
+        },
+        {
+          "group": "identity",
+          "label": "本批公报推荐与结果及政大一致",
+          "complete": 48,
+          "total": 58
         },
         {
           "key": "nominee_gender",
