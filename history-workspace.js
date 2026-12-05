@@ -98,7 +98,7 @@
  function overviewRegionChoices(indexed,selection={}){
   if(selection.office==='national-assembly'&&Number(selection.year)===1996)return indexed?.snapshot?.office==='national-assembly'&&indexed.snapshot.year===1996?(root.HistoryAssembly1996||(typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):null)).choices(indexed.snapshot,selection.county||'',csvSimplify,selection.scope):{counties:[],areas:[]};
   if(selection.office==='provincial-council')return indexed?.snapshot?.office==='provincial-council'?(root.HistoryProvincialCouncil||(typeof module!=='undefined'&&module.exports?require('./history-provincial-council.js'):null)).choices(indexed.snapshot,selection.county||'',csvSimplify):{counties:[],areas:[]};
-  if(selection.office==='national-assembly')return indexed?.snapshot?.office==='national-assembly'?(root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null)).choices(indexed.snapshot,selection.county||'',csvSimplify):{counties:[],areas:[]};
+  if(selection.office==='national-assembly')return indexed?.snapshot?.office==='national-assembly'&&indexed.snapshot.year===2005?(root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null)).choices(indexed.snapshot,selection.county||'',csvSimplify):{counties:[],areas:[]};
   if(selection.office==='governor')return governorChoices(indexed?.snapshot,selection,csvSimplify);
   if(selection.office==='legislative')return root.HistoryLegislativeData?.regionChoices(indexed,selection)||{counties:[],areas:[]};
   const year=Number(selection.year||2022),office=selection.office||'mayor';
@@ -180,7 +180,7 @@
  function overviewRegionData(indexed,selection={}){
   if(selection.office==='national-assembly'&&Number(selection.year)===1996)return (root.HistoryAssembly1996||(typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):null)).workspaceResult(indexed,selection,csvSimplify,Core);
   if(selection.office==='provincial-council')return (root.HistoryProvincialCouncil||(typeof module!=='undefined'&&module.exports?require('./history-provincial-council.js'):null)).workspaceResult(indexed,selection,csvSimplify,Core);
-  if(selection.office==='national-assembly')return indexed?.snapshot?.office==='national-assembly'?(root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null)).workspaceResult(indexed.snapshot,selection,csvSimplify):null;
+  if(selection.office==='national-assembly')return indexed?.snapshot?.office==='national-assembly'&&indexed.snapshot.year===2005?(root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null)).workspaceResult(indexed.snapshot,selection,csvSimplify):null;
   if(selection.office==='governor')return governorRegionData(indexed,selection,csvSimplify);
   if(selection.office==='legislative')return root.HistoryLegislativeData?.localResult(indexed,selection)||null;
   if(!indexed||Number(indexed.snapshot?.year)!==Number(selection.year))return null;

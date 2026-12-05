@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "year": 1996,
+  "ballot": "national",
+  "status": "partial_verified",
+  "scope": "第239、250次会议补充递补证据；不改变投票当日当选标记",
+  "sources": [
+    {
+      "meeting": 239,
+      "url": "https://web.cec.gov.tw/api/file/c7758d63-8790-4ed3-abaa-52b10394df6f.pdf",
+      "printedPages": [
+        19,
+        20
+      ],
+      "access": "text-only; screenshot unavailable"
+    },
+    {
+      "meeting": 250,
+      "url": "https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf",
+      "printedPages": [
+        148,
+        149
+      ],
+      "access": "text-only; screenshot unavailable"
+    }
+  ],
+  "groups": [
+    {
+      "party": "中國國民黨",
+      "nominees": 68,
+      "seats": 43,
+      "checks": [
+        {
+          "rank": 4,
+          "stagedName": "荊知仁",
+          "originalElected": true,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 10,
+          "stagedName": "林澄枝",
+          "originalElected": true,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 46,
+          "stagedName": "郭哲",
+          "originalElected": false,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 47,
+          "stagedName": "陳志明",
+          "originalElected": false,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        }
+      ]
+    },
+    {
+      "party": "民主進步黨",
+      "nominees": 36,
+      "seats": 25,
+      "checks": [
+        {
+          "rank": 11,
+          "stagedName": "陳儀深",
+          "originalElected": true,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 16,
+          "stagedName": "蔡文斌",
+          "originalElected": true,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 17,
+          "stagedName": "張國慶",
+          "originalElected": true,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 26,
+          "stagedName": "余政靖",
+          "originalElected": false,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 27,
+          "stagedName": "李茂全",
+          "originalElected": false,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        },
+        {
+          "rank": 28,
+          "stagedName": "蘇嘉富",
+          "originalElected": false,
+          "evidence": "staged name and membership/replacement context reconciled; not original election announcement"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "meeting": 239,
+      "party": "民主進步黨",
+      "departed": [
+        "蔡文斌"
+      ],
+      "successor": [
+        "余政靖"
+      ],
+      "announcementDate": "1997-01-09",
+      "status": "reported-announced",
+      "reason": "辞职"
+    },
+    {
+      "meeting": 239,
+      "party": "民主進步黨",
+      "departed": [
+        "陳儀深",
+        "張國慶"
+      ],
+      "successor": [
+        "李茂全",
+        "蘇嘉富"
+      ],
+      "effectiveVacancyDate": "1998-02-03",
+      "announcementDate": "1998-03-03",
+      "status": "approved-for-announcement",
+      "reason": "丧失党籍",
+      "pairing": "不推定逐人对应",
+      "nameVariants": [
+        {
+          "stagedName": "陳儀深",
+          "textVariants": [
+            "陳懷深",
+            "陳儀深"
+          ],
+          "status": "unresolved-text-variant"
+        }
+      ]
+    },
+    {
+      "meeting": 250,
+      "party": "中國國民黨",
+      "departed": [
+        "林澄枝"
+      ],
+      "successor": [
+        "郭哲"
+      ],
+      "announcementDate": "1997-02-04",
+      "status": "reported-announced",
+      "supersedesStatusOnly": {
+        "meeting": 227,
+        "status": "approved-subject-to-notification"
+      }
+    },
+    {
+      "meeting": 250,
+      "party": "中國國民黨",
+      "departed": [
+        "荊知仁"
+      ],
+      "successor": [
+        "陳志明"
+      ],
+      "effectiveVacancyDate": "1998-11-10",
+      "announcementDate": "1998-11-30",
+      "status": "approved-for-announcement",
+      "reason": "病逝"
+    }
+  ],
+  "notes": [
+    "本档为既有第225、227、265、268次会议核验档案的补充，不覆盖原档。",
+    "民进党不分区36人提名、25席；国民党68人提名、43席。姓名与暂存名单对账10人，但原件图像未取得，陳懷深／陳儀深暂保留异文。",
+    "三组此前未记录的递补事件，另补强郭哲公告日期；两次获准公告不等同已核实公告原件。四组不是四次新补选，不追加候选人或席次。"
+  ]
+}
