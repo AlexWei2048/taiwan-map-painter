@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "e5f42079f970a52a91062efd31cd152de57eb24e",
+  "sourcePRs": [
+    64,
+    66
+  ],
+  "newCountyStatistics": 8,
+  "newTownStatistics": 24,
+  "confirmedSingleCandidateVotes": [
+    4266,
+    1253,
+    1276
+  ],
+  "incumbent": {
+    "name": "陳清水",
+    "date": "1989-12-02",
+    "value": true
+  },
+  "independentPublicationCrosscheck": {
+    "year": 1998,
+    "towns": 13,
+    "voteCells": 78,
+    "statisticsCells": 52,
+    "printedBallots": 107995,
+    "closedBallots": 107994
+  },
+  "unresolved": [
+    {
+      "county": "台东县",
+      "town": "鹿野乡",
+      "names": [
+        "龔有恆",
+        "李仁生"
+      ],
+      "validVotes": 4156,
+      "attributedVotes": null
+    },
+    {
+      "county": "台东县",
+      "town": "兰屿乡",
+      "names": [
+        "謝失明",
+        "謝朱明"
+      ]
+    }
+  ],
+  "sourceDirs": [
+    "sources/history-expansion/research/1989-1998-hualien-gazette",
+    "sources/history-expansion/research/1990-taitung-township-statistics"
+  ],
+  "note": "### 2026-12-05 花莲县志及台东县六乡原表续接\n整合蛋卷 #64/#66：新增1989花莲县长、1990乡镇市长县级四项统计8值；县志明确陈清水谋求连任。台东东河、海端、金峰、太麻里、大武、鹿野六乡四项统计24值；前三乡一名候选人且当选名与县志一致，分别可归属4,266、1,253、1,276票及男性。鹿野县志龚有恆与乡年报李仁生异文保留，4,156有效票不归个人；兰屿异文也进入独立任务。东河原印49.06%与实投49.05%分开。1998花莲区域民代13乡镇78票格和52统计格加入现行数据独立出版物核验；原印107995与闭合107994并存，不覆写票数。1989省议员、1991/1996区域代表已有四项对账和日期异文保留研究档，不重复入库。县级/分乡数据分别显示，未开放未核地图。大武、鹿野原图未取，其他原件哈希继承研究交接。新增3项回归，详见 `reports/history-expansion-east-1989-1998-integration.json`。"
+}
