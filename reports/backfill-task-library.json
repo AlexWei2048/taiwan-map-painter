@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "ad45e88aed0a981e6a1f74a8b55403c2eeaacf6f",
-  "taskCount": 6004,
+  "revision": "2c3041fc89441cce8c78d0ad2cdf4423762a73df",
+  "taskCount": 6005,
   "byPriority": {
-    "P0": 514,
+    "P0": 515,
     "P1": 377,
     "P2": 121,
     "P3": 4007,
@@ -14,7 +14,7 @@
     "1990": 202,
     "1991": 283,
     "1992": 116,
-    "1994": 2050,
+    "1994": 2051,
     "1995": 78,
     "1996": 275,
     "1998": 286,
@@ -40,14 +40,14 @@
     "provincial-council": 327,
     "national-assembly": 590,
     "legislative": 782,
-    "council": 2055,
+    "council": 2056,
     "township": 876,
     "mayor": 719,
     "governor": 89,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 57,
+    "conflict": 58,
     "missing": 1379,
     "unverified": 4319,
     "partial": 249
@@ -9988,6 +9988,30 @@
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "df3db4b8259acaca276793da",
+      "year": 1994,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "declared-source-conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0033.jpg"
+      ],
+      "notes": [
+        "1994花莲县正式当选名册33人，32人姓名、选区、性别及当选身份与现档相符；第5区印19页曾玉蘭／现档2号曾玉霞异文待当届选委会原票表裁定。不替换姓名、不增席，不据党籍推正式推荐。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "df9506246c283dff4f61575b",
