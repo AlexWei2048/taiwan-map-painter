@@ -43,6 +43,8 @@ test('all councillor identities keep separate turnout cards and never create a c
 test('single-electorate overview produces one explicit card even when turnout is unavailable',()=>{
  const cards=Workspace.turnoutCards({turnout:null,turnoutGroups:[{electorate:'regional',registeredVoters:null,ballotsCast:null,turnout:null}]},{office:'mayor',electorate:'regional'});
  assert.deepEqual(cards,[{electorate:'regional',title:'区域选举',registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,validRate:null}]);
+ const partial=Workspace.turnoutCards({turnoutGroups:[{electorate:'regional',validVotes:100,partial:{validVotes:'1/2区'}}]},{office:'mayor'});
+ assert.deepEqual(partial[0].partial,{validVotes:'1/2区'});
 });
 
 test('historical feature presentation keeps councillor geography neutral and every party visible',()=>{

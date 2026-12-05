@@ -54,7 +54,7 @@
    title:group.title|| (selection.office==='national-assembly'?(Number(selection.year)===1996?'区域代表':'名单票'):selection.office==='legislative'?legislativeBallotLabel(selection.year,group.electorate):
     selection.office==='council'?(labels[group.electorate]||'其他议员'):
     selection.office==='township'?(group.electorate==='mountain'?'山地少数民族区长':group.electorate==='plains'?'平地少数民族乡镇市长':'区域乡镇市长'):'区域选举'),
-   partial:group.partial||null,
+   ...(group.partial&&Object.keys(group.partial).length?{partial:group.partial}:{}),
    registeredVoters:group.registeredVoters??null,
    ballotsCast:group.ballotsCast??null,
    validVotes:group.validVotes??null,
@@ -327,6 +327,7 @@
   const value=n=>countKnown(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
   const percent=(n,denominator)=>denominator===0?'不适用':Number.isFinite(n)&&n>=0&&n<=100?n.toFixed(2)+'%':'暂无资料';
   const detail=(key,fallback)=>overview.partial?.[key]||fallback;
+  const countValue=(key)=>value(overview[key])+(countKnown(overview[key])&&overview.partial?.[key]?'（部分）':'');
   const isSeparated=separateOverviewBallots(overview),acc=overview.accumulated===true,pre=acc?'累计':'';
   const people=overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:pre+'候选人数',value:value(overview.candidateCount),group:'people',detail:acc?'按场次累计，未按人去重':'本范围候选人'},{label:pre+'当选人数',value:value(overview.electedCount),group:'people',detail:acc?'按场次累计的正式当选记录':'当选人数'}];
   if(isSeparated)return[
@@ -335,11 +336,11 @@
   ];
   const turnout=Number.isFinite(overview.turnout)&&overview.turnout>=0&&overview.turnout<=100&&(!countKnown(overview.registeredVoters)||!countKnown(overview.ballotsCast)||overview.ballotsCast<=overview.registeredVoters)?overview.turnout:null;
   return[
-   {label:pre+'选举人数',value:value(overview.registeredVoters),group:'participation',detail:detail('registeredVoters',acc?'按补选场次累计的登记选民记录':'登记选民（互斥选举类别可合计）')},
-   {label:pre+'投票人数',value:value(overview.ballotsCast),group:'participation',detail:detail('ballotsCast',acc?'按补选场次累计的投票记录':'投票记录数')},
-   {label:'投票率',value:percent(turnout,overview.registeredVoters),group:'participation',detail:detail('turnout',acc?'累计投票人数／累计选举人数':'投票人数／选举人数')},
-   {label:pre+'有效票',value:value(overview.validVotes),group:'ballots',detail:detail('validVotes',acc?'按补选场次累计的有效票':'有效票合计')},
-   {label:pre+'无效票',value:value(overview.invalidVotes),group:'ballots',detail:detail('invalidVotes',acc?'按补选场次累计的无效票':'无效票合计')},
+   {label:pre+'选举人数',value:countValue('registeredVoters'),group:'participation',detail:detail('registeredVoters',acc?'按补选场次累计的登记选民记录':'登记选民（互斥选举类别加总）')},
+   {label:pre+'投票人数',value:countValue('ballotsCast'),group:'participation',detail:detail('ballotsCast',acc?'按补选场次累计的投票记录':'投票记录数')},
+   {label:'投票率',value:percent(overview.partial?.turnout?null:turnout,overview.partial?.turnout?null:overview.registeredVoters),group:'participation',detail:detail('turnout',acc?'累计投票人数／累计选举人数':'投票人数／选举人数')},
+   {label:pre+'有效票',value:countValue('validVotes'),group:'ballots',detail:detail('validVotes',acc?'按补选场次累计的有效票':'有效票合计')},
+   {label:pre+'无效票',value:countValue('invalidVotes'),group:'ballots',detail:detail('invalidVotes',acc?'按补选场次累计的无效票':'无效票合计')},
    {label:'有效率',value:percent(overview.partial?.validRate?null:rate(overview.validVotes,overview.ballotsCast,overview.invalidVotes),overview.partial?.validRate?null:overview.ballotsCast),group:'ballots',detail:detail('validRate','有效票／投票人数')},
    ...people
   ];
@@ -783,7 +784,9 @@
   rootNode.replaceChildren();
   if(!currentOverview){
    const note=doc.createElement('p');note.className='history-overview-placeholder';
-   note.textContent='概况数据正在载入。';rootNode.append(note);
+   const ready=Number(indexed?.snapshot?.year)===state.year&&root.History2022View?.routeReady?.({office:state.office,year:state.year});
+   note.textContent=ready?'当前范围暂无可核实的概况资料。':'概况数据正在载入。';rootNode.append(note);
+   if(el('historyOverviewNote'))el('historyOverviewNote').hidden=true;
    el('historyOverviewCharts')?.replaceChildren();root.IslandMapLayout?.updateOverview([],el('historyOverviewTitle')?.textContent);return;
   }
   for(const card of overviewCards(currentOverview)){
