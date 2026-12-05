@@ -21,3 +21,9 @@ test('1996 scoped overview and export distinguish local votes from legal seats',
  for(const town of s.townProfiles){const p=A.workspaceResult(ix,{scope:'town',county:town.county,area:town.town},norm,Core);assert.equal(p.overview.validVotes,town.valid_votes);assert.equal(p.overview.electedCount,s.contests.find(c=>c.contest_id===town.contest_id).seats);}
  const csv=A.exportSelection(s,{scope:'town',county:'台南市',area:'中区'},norm);assert.match(csv,/所属法定选区当选/);assert.match(csv,/中区/);assert.doesNotMatch(csv,/西区|侨选/);const zero=A.exportSelection(s,{scope:'town',county:'屏东县',area:'雾台乡'},norm);assert.equal(zero.split('双向对账确认为0').length-1,2);assert.equal(A.workspaceResult(ix,{scope:'town',county:'台南市',area:'中区、西区（合并）'},norm,Core),null);
 });
+
+test('1996 incumbent adjudications preserve raw mirror and sync each town row',()=>{
+ const proofs=A.incumbentEvidencePaths.map(p=>require('../'+p)),raw={...b,incumbentEvidence:proofs},before=JSON.stringify(raw),s=A.workspaceSnapshot(raw,norm),old=A.workspaceSnapshot(b,norm),ids=new Set(['吳綺美','陳麗伶','劉輝雄','翁興旺']);assert.equal(A.incumbentAdjudications(b.regional,proofs).size,4);
+ for(const x of s.candidacies){const o=old.candidacies.find(c=>c.candidacy_id===x.candidacy_id);assert.equal(x.votes,o.votes);assert.equal(x.elected_official,o.elected_official);if(ids.has(x.candidate_name)){assert.equal(x.incumbent_at_election,true);assert.equal(x.incumbent_source_variant,false);assert(s.rows.filter(r=>r.candidacy_id===x.candidacy_id).every(r=>r.incumbent===true));}else assert.equal(x.incumbent_at_election,o.incumbent_at_election);}
+ assert.equal(s.candidacies.find(c=>c.candidate_name==='陳美子').incumbent_at_election,null);assert.equal(JSON.stringify(raw),before);const bad=structuredClone(proofs);bad[0].candidates.find(c=>c.proposed_incumbent===true).name='錯誤';assert.throws(()=>A.incumbentAdjudications(b.regional,bad),/逐人裁定不符/);
+});
