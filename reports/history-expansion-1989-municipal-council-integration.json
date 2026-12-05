@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "base": "37c70c6fc342df93b0a6411f7a480f93e73ab9b8",
+  "researchPRs": [
+    51,
+    53
+  ],
+  "added": {
+    "kaohsiung_raw_candidates": 94,
+    "kaohsiung_original_sex": 94,
+    "kaohsiung_independent_winners": 43,
+    "kaohsiung_districts": 6,
+    "taipei_official_winner_names_and_sex": 51,
+    "taipei_districts": 5,
+    "taipei_reserved_seats": 6,
+    "taipei_secondary_rows": 100,
+    "beitou_profile_fields": 4
+  },
+  "checks": [
+    "94 raw rows, 43 independent winner names",
+    "raw vote sums and four unresolved differences",
+    "51 Taipei winners, 10 women",
+    "five district quotas and reserved seats",
+    "38 city/district numerator difference",
+    "Beitou ballots and party sums"
+  ],
+  "limitations": [
+    "PDF screenshots unavailable this turn; original research hashes retained.",
+    "100 Taipei rows are secondary, not verified original returns.",
+    "Four Kaohsiung differences and Taipei 38-ballot difference unresolved.",
+    "No new historical map or standard audit denominator changes."
+  ],
+  "status": "integration_ci_pending"
+}

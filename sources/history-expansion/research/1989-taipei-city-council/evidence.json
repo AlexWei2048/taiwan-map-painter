@@ -1,0 +1,1773 @@
+{
+  "schema_version": 1,
+  "state": "research_only",
+  "date": "1989-12-02",
+  "office": "council",
+  "nature": "regular",
+  "jurisdiction": "臺北市",
+  "term": 6,
+  "sources": {
+    "official_city_history": {
+      "url": "https://data.taipei/api/frontstage/tpeod/dataset/resource.download?rid=cb65840f-95c6-42b5-858a-04e52e006c5a#page=292",
+      "printed_page": 278,
+      "pdf_page": 292,
+      "table": "6-2-3",
+      "sha256": "10105b641d31b33fd0a7fd3bcbbd22a06eacaf013317f19293c80bb5f12317b8",
+      "underlying_reference": "臺北市選舉委員會：《臺北市六屆議員選舉實錄》，印854、862–864"
+    },
+    "city_open_data": {
+      "catalog": "https://data.taipei/dataset/detail?id=56b8fc82-d1c1-4ac7-8dd9-90b179b941be",
+      "url": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5800&kind=21&type=0&funid=a05037901&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1",
+      "snapshot_sha256": "cfd44cc9266e746c9f643bead494b87e7580232c04b52967bf1ea7972c14b4c3",
+      "scope": "6 rows: city total and 5 districts, ROC78 / 6th term"
+    },
+    "dgbas": {
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf#page=4",
+      "reference": "統計年鑑表16-3，臺北市第6屆"
+    },
+    "beitou_local_history": {
+      "url": "https://www-ws.gov.taipei/001/Upload/331/relfile/15166/3701/968dc2bc-0aa3-4c59-99bc-4d32d842cdc3.pdf#page=127",
+      "sha256": "590dd70a38a29ee6d393cfcf17350d47ec03ae087ba16111e708f2bd04b7b6ef",
+      "pdf_pages": [
+        127,
+        128
+      ],
+      "printed_pages": [
+        99,
+        100
+      ],
+      "table_and_figure": [
+        "3-8",
+        "3-8"
+      ],
+      "underlying_printed_pages": [
+        855,
+        857
+      ]
+    },
+    "secondary": {
+      "url": "https://zh.wikipedia.org/wiki/1989年中華民國省市議員選舉選舉區投票結果列表",
+      "snapshot_sha256": "06363275dff991f0e45c4925e8ea02d560314ad0b23ca47355c8baabab6fd2b5",
+      "status": "secondary_only_for_votes_ballot_numbers_and_party",
+      "underlying_reference": "臺北市議會第六屆議員選舉實錄（1990），GPN 27122790027，未直接取得逐人原表"
+    }
+  },
+  "city_open_data": {
+    "population": 2699636,
+    "registered": 1753905,
+    "candidates": 100,
+    "candidates_male": 76,
+    "candidates_female": 24,
+    "elected": 51,
+    "elected_male": 41,
+    "elected_female": 10,
+    "city_stat_turnout_numerator": 1215198,
+    "city_stat_turnout_percentage_reported": 69.29,
+    "valid_votes": null,
+    "invalid_votes": null,
+    "actual_ballots_cast": null
+  },
+  "districts": [
+    {
+      "district_no": 1,
+      "historical_admin_areas": [
+        "士林區",
+        "北投區",
+        "大同區"
+      ],
+      "statutory_seats_from_city_history": 12,
+      "statutory_women_reserved_seats_from_city_history": 1,
+      "city_open_data": {
+        "population": 614071,
+        "registered": 393005,
+        "candidates": 19,
+        "candidates_male": 14,
+        "candidates_female": 5,
+        "elected": 12,
+        "elected_male": 9,
+        "elected_female": 3,
+        "city_stat_turnout_numerator": 290493,
+        "city_stat_turnout_percentage_reported": 73.92,
+        "valid_votes": null,
+        "invalid_votes": null,
+        "actual_ballots_cast": null
+      },
+      "official_history_winner_records": [
+        {
+          "name": "吳碧珠",
+          "sex": "女"
+        },
+        {
+          "name": "張秋雄",
+          "sex": "男"
+        },
+        {
+          "name": "郭石吉",
+          "sex": "男"
+        },
+        {
+          "name": "陳政忠",
+          "sex": "男"
+        },
+        {
+          "name": "陳勝宏",
+          "sex": "男"
+        },
+        {
+          "name": "楊烱明",
+          "sex": "男"
+        },
+        {
+          "name": "江碩平",
+          "sex": "男"
+        },
+        {
+          "name": "林瑞圖",
+          "sex": "男"
+        },
+        {
+          "name": "陳雪芬",
+          "sex": "女"
+        },
+        {
+          "name": "賁馨儀",
+          "sex": "女"
+        },
+        {
+          "name": "黃宗文",
+          "sex": "男"
+        },
+        {
+          "name": "鄭貴夏",
+          "sex": "男"
+        }
+      ],
+      "secondary_comparison_only": {
+        "valid_votes": 281987,
+        "invalid_votes": 8500,
+        "actual_ballots_cast": 290487,
+        "official_numerator_minus_provisional_cast": 6
+      }
+    },
+    {
+      "district_no": 2,
+      "historical_admin_areas": [
+        "松山區",
+        "內湖區",
+        "南港區"
+      ],
+      "statutory_seats_from_city_history": 14,
+      "statutory_women_reserved_seats_from_city_history": 2,
+      "city_open_data": {
+        "population": 761683,
+        "registered": 492383,
+        "candidates": 30,
+        "candidates_male": 22,
+        "candidates_female": 8,
+        "elected": 14,
+        "elected_male": 12,
+        "elected_female": 2,
+        "city_stat_turnout_numerator": 350247,
+        "city_stat_turnout_percentage_reported": 71.13,
+        "valid_votes": null,
+        "invalid_votes": null,
+        "actual_ballots_cast": null
+      },
+      "official_history_winner_records": [
+        {
+          "name": "秦慧珠",
+          "sex": "女"
+        },
+        {
+          "name": "周伯倫",
+          "sex": "男"
+        },
+        {
+          "name": "陳世昌",
+          "sex": "男"
+        },
+        {
+          "name": "闕河淵",
+          "sex": "男"
+        },
+        {
+          "name": "陳俊雄",
+          "sex": "男"
+        },
+        {
+          "name": "王昆和",
+          "sex": "男"
+        },
+        {
+          "name": "謝英美",
+          "sex": "女"
+        },
+        {
+          "name": "秦茂松",
+          "sex": "男"
+        },
+        {
+          "name": "卓榮泰",
+          "sex": "男"
+        },
+        {
+          "name": "陳健治",
+          "sex": "男"
+        },
+        {
+          "name": "李逸洋",
+          "sex": "男"
+        },
+        {
+          "name": "洪濬哲",
+          "sex": "男"
+        },
+        {
+          "name": "楊實秋",
+          "sex": "男"
+        },
+        {
+          "name": "李金璋",
+          "sex": "男"
+        }
+      ],
+      "secondary_comparison_only": {
+        "valid_votes": 341152,
+        "invalid_votes": 9075,
+        "actual_ballots_cast": 350227,
+        "official_numerator_minus_provisional_cast": 20
+      }
+    },
+    {
+      "district_no": 3,
+      "historical_admin_areas": [
+        "中山區",
+        "建成區",
+        "延平區"
+      ],
+      "statutory_seats_from_city_history": 7,
+      "statutory_women_reserved_seats_from_city_history": 1,
+      "city_open_data": {
+        "population": 341602,
+        "registered": 223701,
+        "candidates": 14,
+        "candidates_male": 11,
+        "candidates_female": 3,
+        "elected": 7,
+        "elected_male": 5,
+        "elected_female": 2,
+        "city_stat_turnout_numerator": 144309,
+        "city_stat_turnout_percentage_reported": 64.51,
+        "valid_votes": null,
+        "invalid_votes": null,
+        "actual_ballots_cast": null
+      },
+      "official_history_winner_records": [
+        {
+          "name": "潘維剛",
+          "sex": "女"
+        },
+        {
+          "name": "謝明達",
+          "sex": "男"
+        },
+        {
+          "name": "陳振芳",
+          "sex": "男"
+        },
+        {
+          "name": "藍美津",
+          "sex": "女"
+        },
+        {
+          "name": "黃金如",
+          "sex": "男"
+        },
+        {
+          "name": "林晉章",
+          "sex": "男"
+        },
+        {
+          "name": "許木元",
+          "sex": "男"
+        }
+      ],
+      "secondary_comparison_only": {
+        "valid_votes": 139850,
+        "invalid_votes": 4456,
+        "actual_ballots_cast": 144306,
+        "official_numerator_minus_provisional_cast": 3
+      }
+    },
+    {
+      "district_no": 4,
+      "historical_admin_areas": [
+        "大安區",
+        "城中區",
+        "龍山區"
+      ],
+      "statutory_seats_from_city_history": 8,
+      "statutory_women_reserved_seats_from_city_history": 1,
+      "city_open_data": {
+        "population": 439779,
+        "registered": 292761,
+        "candidates": 19,
+        "candidates_male": 14,
+        "candidates_female": 5,
+        "elected": 8,
+        "elected_male": 7,
+        "elected_female": 1,
+        "city_stat_turnout_numerator": 188525,
+        "city_stat_turnout_percentage_reported": 64.4,
+        "valid_votes": null,
+        "invalid_votes": null,
+        "actual_ballots_cast": null
+      },
+      "official_history_winner_records": [
+        {
+          "name": "蔣乃辛",
+          "sex": "男"
+        },
+        {
+          "name": "陳烱松",
+          "sex": "男"
+        },
+        {
+          "name": "周柏雅",
+          "sex": "男"
+        },
+        {
+          "name": "張忠民",
+          "sex": "男"
+        },
+        {
+          "name": "林宏熙",
+          "sex": "男"
+        },
+        {
+          "name": "馮定亞",
+          "sex": "女"
+        },
+        {
+          "name": "林慶隆",
+          "sex": "男"
+        },
+        {
+          "name": "謝有文",
+          "sex": "男"
+        }
+      ],
+      "secondary_comparison_only": {
+        "valid_votes": 183006,
+        "invalid_votes": 5512,
+        "actual_ballots_cast": 188518,
+        "official_numerator_minus_provisional_cast": 7
+      }
+    },
+    {
+      "district_no": 5,
+      "historical_admin_areas": [
+        "古亭區",
+        "雙園區",
+        "木柵區",
+        "景美區"
+      ],
+      "statutory_seats_from_city_history": 10,
+      "statutory_women_reserved_seats_from_city_history": 1,
+      "city_open_data": {
+        "population": 542501,
+        "registered": 352055,
+        "candidates": 18,
+        "candidates_male": 15,
+        "candidates_female": 3,
+        "elected": 10,
+        "elected_male": 8,
+        "elected_female": 2,
+        "city_stat_turnout_numerator": 241624,
+        "city_stat_turnout_percentage_reported": 68.63,
+        "valid_votes": null,
+        "invalid_votes": null,
+        "actual_ballots_cast": null
+      },
+      "official_history_winner_records": [
+        {
+          "name": "張玲",
+          "sex": "女"
+        },
+        {
+          "name": "顏錦福",
+          "sex": "男"
+        },
+        {
+          "name": "張元成",
+          "sex": "男"
+        },
+        {
+          "name": "陳必強",
+          "sex": "男"
+        },
+        {
+          "name": "黃義清",
+          "sex": "男"
+        },
+        {
+          "name": "康水木",
+          "sex": "男"
+        },
+        {
+          "name": "林榮剛",
+          "sex": "男"
+        },
+        {
+          "name": "陳學聖",
+          "sex": "男"
+        },
+        {
+          "name": "李仁人",
+          "sex": "女"
+        },
+        {
+          "name": "邱錦添",
+          "sex": "男"
+        }
+      ],
+      "secondary_comparison_only": {
+        "valid_votes": 233888,
+        "invalid_votes": 7734,
+        "actual_ballots_cast": 241622,
+        "official_numerator_minus_provisional_cast": 2
+      }
+    }
+  ],
+  "candidates_secondary_except_matched_fields": [
+    {
+      "district_no": 1,
+      "candidate_no_reported": 1,
+      "name_as_reported": "林瑞圖",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 13738,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 2,
+      "name_as_reported": "吳碧珠",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 19394,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 3,
+      "name_as_reported": "江碩平",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 18137,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 4,
+      "name_as_reported": "陳勝宏",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 14366,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 5,
+      "name_as_reported": "葉有正",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 12347,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 6,
+      "name_as_reported": "吳英純",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 1461,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 7,
+      "name_as_reported": "楊烱明",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14628,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 8,
+      "name_as_reported": "賁馨儀",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 22916,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 9,
+      "name_as_reported": "蔡茂林",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 12702,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 10,
+      "name_as_reported": "陳雪芬",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 17645,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 11,
+      "name_as_reported": "郭石吉",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 30606,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 12,
+      "name_as_reported": "張秋雄",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 16254,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 13,
+      "name_as_reported": "黃宗文",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 14626,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 14,
+      "name_as_reported": "鄭貴夏",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 15581,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 15,
+      "name_as_reported": "魏憶龍",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 13062,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 16,
+      "name_as_reported": "高惠子",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 13085,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 17,
+      "name_as_reported": "陳耀煌",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 11233,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 18,
+      "name_as_reported": "陳政忠",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 19899,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 1,
+      "candidate_no_reported": 19,
+      "name_as_reported": "楊昭鎦",
+      "party_as_reported": "中國青年黨",
+      "votes_as_reported": 307,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 1,
+      "name_as_reported": "洪濬哲",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 25321,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 2,
+      "name_as_reported": "卓榮泰",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 15578,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 3,
+      "name_as_reported": "周英英",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 12706,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 4,
+      "name_as_reported": "陳光憲",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 12555,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 5,
+      "name_as_reported": "王正德",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 9838,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 6,
+      "name_as_reported": "楊實秋",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14307,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 7,
+      "name_as_reported": "林陽泰",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 3101,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 8,
+      "name_as_reported": "李金璋",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 15595,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 9,
+      "name_as_reported": "林東慶",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 1479,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 10,
+      "name_as_reported": "李逸洋",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 22230,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 11,
+      "name_as_reported": "秦慧珠",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 20205,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 12,
+      "name_as_reported": "曹聖寶",
+      "party_as_reported": "中華共和黨",
+      "votes_as_reported": 323,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 13,
+      "name_as_reported": "周伯倫",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 14390,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 14,
+      "name_as_reported": "秦茂松",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 18511,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 15,
+      "name_as_reported": "陳健治",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 23482,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 16,
+      "name_as_reported": "許耿郎",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 9102,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 17,
+      "name_as_reported": "黃國隆",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 1709,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 18,
+      "name_as_reported": "賴錦珠",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 3639,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 19,
+      "name_as_reported": "魏玉櫻",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 10149,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 20,
+      "name_as_reported": "林旻麗",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 2848,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 21,
+      "name_as_reported": "尚潔梅",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 4972,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 22,
+      "name_as_reported": "闕河淵",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14741,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 23,
+      "name_as_reported": "熊元和",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 276,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 24,
+      "name_as_reported": "王昆和",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 14818,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 25,
+      "name_as_reported": "徐世雄",
+      "party_as_reported": "工黨",
+      "votes_as_reported": 1040,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 26,
+      "name_as_reported": "劉家菁",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 228,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 27,
+      "name_as_reported": "李定中",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 5085,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 28,
+      "name_as_reported": "陳俊雄",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 18920,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 29,
+      "name_as_reported": "陳世昌",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 23606,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 2,
+      "candidate_no_reported": 30,
+      "name_as_reported": "謝英美",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 20398,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 1,
+      "name_as_reported": "陳式武",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 1431,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 2,
+      "name_as_reported": "陳振芳",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14274,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 3,
+      "name_as_reported": "林壯聰",
+      "party_as_reported": "無黨籍[註 1]",
+      "votes_as_reported": 4908,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 4,
+      "name_as_reported": "陳中村",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 8151,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 5,
+      "name_as_reported": "王正義",
+      "party_as_reported": "無黨籍[註 1]",
+      "votes_as_reported": 402,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 6,
+      "name_as_reported": "林晉章",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 12639,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 7,
+      "name_as_reported": "潘維剛",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 27587,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 8,
+      "name_as_reported": "黃金如",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 13892,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 9,
+      "name_as_reported": "謝明達",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 18259,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 10,
+      "name_as_reported": "藍美津",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 14068,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 11,
+      "name_as_reported": "許木元",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 9032,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 12,
+      "name_as_reported": "陳金鳳",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 8377,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 13,
+      "name_as_reported": "葉林傳[註 4]",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 413,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 3,
+      "candidate_no_reported": 14,
+      "name_as_reported": "洪志賢",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 6417,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 1,
+      "name_as_reported": "施文堅",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 763,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 2,
+      "name_as_reported": "陳桂雲",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 4203,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 3,
+      "name_as_reported": "黃種釧",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 5851,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 4,
+      "name_as_reported": "周陳阿春",
+      "party_as_reported": "無黨籍[註 1]",
+      "votes_as_reported": 7151,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 5,
+      "name_as_reported": "馮定亞",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14164,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 6,
+      "name_as_reported": "柯恆東",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 522,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 7,
+      "name_as_reported": "謝有文",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 12146,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 8,
+      "name_as_reported": "凌渝英",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 4394,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 9,
+      "name_as_reported": "黃禮恭",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 4111,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 10,
+      "name_as_reported": "康文雄",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 6999,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 11,
+      "name_as_reported": "林宏熙",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14949,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 12,
+      "name_as_reported": "陳曾秀英",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 1572,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 13,
+      "name_as_reported": "周柏雅",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 17680,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 14,
+      "name_as_reported": "張富忠",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 11904,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 15,
+      "name_as_reported": "林慶隆",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 13783,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 16,
+      "name_as_reported": "蔣乃辛",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 24270,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 17,
+      "name_as_reported": "鄭宗玄",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 1429,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 18,
+      "name_as_reported": "陳烱松",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 19837,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 4,
+      "candidate_no_reported": 19,
+      "name_as_reported": "張忠民",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 17278,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 1,
+      "name_as_reported": "陳學聖",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14463,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 2,
+      "name_as_reported": "廖芳卿",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 4194,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 3,
+      "name_as_reported": "陳必強",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 18810,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 4,
+      "name_as_reported": "柯景昇",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 6779,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 5,
+      "name_as_reported": "陳盈守",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 12108,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 6,
+      "name_as_reported": "張元成",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 19401,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 7,
+      "name_as_reported": "蕭學光",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 13598,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 8,
+      "name_as_reported": "李仁人",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 14416,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 9,
+      "name_as_reported": "欒保中",
+      "party_as_reported": "中國民眾黨",
+      "votes_as_reported": 365,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 10,
+      "name_as_reported": "林榮剛",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 15372,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 11,
+      "name_as_reported": "顏錦福",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 24398,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 12,
+      "name_as_reported": "康水木",
+      "party_as_reported": "民主進步黨",
+      "votes_as_reported": 16780,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 13,
+      "name_as_reported": "邱錦添",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 13898,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 14,
+      "name_as_reported": "黃義清",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 17379,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "男",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 15,
+      "name_as_reported": "張泮香",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 1192,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 16,
+      "name_as_reported": "張玲",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 26923,
+      "elected_flag_reported": true,
+      "winner_name_matched_to_city_history": true,
+      "winner_sex_from_city_history": "女",
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 17,
+      "name_as_reported": "許文龍",
+      "party_as_reported": "中國國民黨",
+      "votes_as_reported": 13378,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    },
+    {
+      "district_no": 5,
+      "candidate_no_reported": 18,
+      "name_as_reported": "謝昭雄",
+      "party_as_reported": "無黨籍",
+      "votes_as_reported": 434,
+      "elected_flag_reported": false,
+      "winner_name_matched_to_city_history": false,
+      "winner_sex_from_city_history": null,
+      "candidate_no_votes_party_evidence": "secondary_only_pending_original",
+      "formal_party_nomination": null,
+      "incumbent_at_election": null
+    }
+  ],
+  "subdistrict_beitou": {
+    "district_no": 1,
+    "admin_area": "北投區",
+    "registered": 185755,
+    "actual_ballots_cast": 137297,
+    "valid_votes": 133459,
+    "invalid_votes": 3838,
+    "issued_not_cast": 2,
+    "issued_ballots": 137299,
+    "unused_ballots": 48456,
+    "turnout_percentage_reported": 73.91,
+    "party_votes_as_published": {
+      "中國國民黨": 82775,
+      "民主進步黨": 32867,
+      "中國青年黨": 140,
+      "無黨籍": 17677
+    }
+  },
+  "pending_comparison": {
+    "population_city_stats": 2699636,
+    "population_dgbas_yearbook": 2700373,
+    "official_turnout_numerator": 1215198,
+    "secondary_actual_cast_total": 1215160,
+    "difference": 38,
+    "hypothesis": "可能是发出票数与实际投入票箱数之差。《北投区志》可证明北投区自身有两张已领未投；未直接查阅五选区原表，不推定全市归因。",
+    "secondary_valid_total": 1179883,
+    "secondary_invalid_total": 35277,
+    "original_candidate_returns_and_statistics_pending": true
+  }
+}
