@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "8266b7382f3f85881f2674a937d8edc90cb08d32",
+  "revision": "50987dd19179c32e6a29b2b4a2cd669b6fc3dca6",
   "scope": "所有县市",
   "before": {
     "core": 28,
@@ -180,38 +180,13 @@
       "coverageGaps": [
         {
           "group": "coverage",
-          "label": "已取得候选人原表的县域",
-          "complete": 1,
+          "label": "已取得当届原始资料的县域",
+          "complete": 2,
           "total": null
         }
       ],
       "coreGaps": [],
-      "otherGaps": [
-        {
-          "group": "identity",
-          "label": "推荐政党（含原表明确“无”）",
-          "complete": 56,
-          "total": 60
-        },
-        {
-          "group": "identity",
-          "label": "现任身份",
-          "complete": 0,
-          "total": 60
-        },
-        {
-          "group": "statistics",
-          "label": "已有选举人数和投票人数的选区",
-          "complete": 1,
-          "total": 9
-        },
-        {
-          "group": "statistics",
-          "label": "四项独立投票统计",
-          "complete": 0,
-          "total": 9
-        }
-      ],
+      "otherGaps": [],
       "conflicts": [],
       "geographicConflicts": [],
       "countyBlockers": [
@@ -221,7 +196,7 @@
         },
         {
           "county": "新北市／台北县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "桃园市／桃园县",
