@@ -60,9 +60,6 @@
         1
       ]
     },
-    "legislatureQian": {
-      "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1291"
-    },
     "legislatureLi": {
       "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=886"
     },
@@ -88,33 +85,9 @@
         "jinchengTownChronicle"
       ],
       "note": "县志和镇志核对补选身份；2009 年中选会同县当选人正式名册直接印有性别；不移植号次、现任或政党。"
-    },
-    {
-      "county": "臺南市",
-      "candidate_name": "錢林慧君",
-      "field": "gender",
-      "value": "女",
-      "baselineValue": null,
-      "status": "official-cross-election-identity",
-      "evidence": [
-        "cec2005AssemblyBulletin",
-        "legislatureQian"
-      ],
-      "note": "2005 年原件第 1 页台联名单第 7 行，立法机构履历明确曾任第三届代表；不把 2005 年党名用于 1999 年。"
     }
   ],
   "notApplied": [
-    {
-      "county": "臺南市",
-      "candidate_name": "蔣月琴",
-      "field": "gender",
-      "sourceValue": "女",
-      "status": "identity-link-pending",
-      "evidence": [
-        "cec2005AssemblyBulletin"
-      ],
-      "note": "2005 年公报第 1 页台联名单第 42 行，同名且台南出生；只有同名同地，未找到能明确连到 1999 年补选的资料，不补正式字段。"
-    },
     {
       "county": "金門縣",
       "candidate_name": "王水彰",
@@ -173,11 +146,23 @@
     ],
     "tainan": [
       "当届候选人公报及正式推荐",
-      "蔣月琴身份桥接",
       "其他候选人性别与现任",
       "县市／分区与乡镇四项原表",
       "补选共享妇保适用公告"
     ],
     "notes": "14,017 为两候选票和；县志没有独立有效票。台南现有汇总数字不升级为官方。"
+  },
+  "relatedPRs": {
+    "149": {
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/149",
+      "scope": "台南三个跨届性别证据及选区范围、投票率已在该 PR；本 PR 不重计。复核 2005 公报第 1 页原图，第 42 行蔣月琴所在名单实际为台灣團結聯盟，非该 PR 描述中的 PFP；不移植任何 2005 党名至 1999。"
+    },
+    "148_and_173": {
+      "urls": [
+        "https://github.com/AlexWei2048/taiwan-map-painter/pull/148",
+        "https://github.com/AlexWei2048/taiwan-map-painter/pull/173"
+      ],
+      "scope": "同一份宜兰清册与六乡镇数据，须去重，未在本 PR 重录。"
+    }
   }
 }
