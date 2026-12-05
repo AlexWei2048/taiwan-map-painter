@@ -247,3 +247,7 @@ PR #48 选举结果范围调整版全部回归与发布验收通过；整合主�
 ### 原台南市 1989 市长、1990 市议员：全市投票统计
 
 民国90年《[原台南市统计要览](https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/108/90totalstat.pdf#page=107)》PDF 107–108、109–110（两跨页的页脚均印94–95，以PDF页码为准）表3-8、3-9，资料来源“本市選委會”。分别补四项全市投票统计，保留已领未投作为独立字段。1989年四名已存市长候选人得票合计302,371，与年报有效票闭合，不重复导入。1990议员仅有全市91人参选、40人当选的汇总，不补名单、逐人票数或选区。原表“79/2/20”与[同市市志](https://tm.ncl.edu.tw/article?u=017_008_0000275556)和[同届高雄县结果册（日期旁证）](https://web.cec.gov.tw/api/file/2060adba-8bf0-4186-9d09-80a09e64d852.pdf#page=1)1/20不符，保留原印并采用1/20。年报投票率72.67%由304,176/418,597复算，市志约73.01%仅存为异文。不可与原台南县或合并后的台南市混用。复现：`python3 scripts/import_tainan_early_yearbook.py <PDF文件> <输出JSON>`。
+
+### 基隆 1990 市议员：市志当选名单
+
+[国家图书馆《重修基隆市志》大事记](https://tm.ncl.edu.tw/article?u=017_085_0000835831) 的1990年1月20日条目，补七个地区分组与平地少数民族一组的28名当选人；全市当选人数和59.07%投票率都与市府年报对上。中正区“謝建政郭民通”连写，参考[议会历届副议长](https://www.kmc.gov.tw/index.php/about-us/psads)及[后来选委会中正区候选人公告资料](https://web.cec.gov.tw/api/file/95793944-58f1-4d17-b65d-c589b2bb5dea.pdf#page=5)区分二人；安乐区原写“社卻”，按[第十二届任内内政部会议记录](https://www.nlma.gov.tw/filesys/file/chinese/committee/cpc/record/370record.pdf#page=28)采用“杜卻”，保留异文。不推定选区编号、正式划界、推荐党籍、当选者个别性别或票数。名单不计入候选人完整票表，不重复入库年报统计。复现：以 `month=1&day=20` 查询国图 `/ajax/today-in-history`，将 JSON 正文交给 `scripts/import_keelung_1990_council_chronicle.py`。
