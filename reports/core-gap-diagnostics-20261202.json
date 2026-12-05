@@ -420,14 +420,39 @@
       "office": "council",
       "county": "原高雄县",
       "year": 1990,
-      "status": "unknown",
+      "status": "conflict",
       "coreGaps": [],
       "rosterVerified": null,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "identity",
+          "label": "能释读的原印政党栏（不等于推荐）",
+          "complete": 102,
+          "total": 116
+        },
+        {
+          "group": "identity",
+          "label": "明示推荐政党",
+          "complete": 31,
+          "total": 116
+        },
+        {
+          "group": "identity",
+          "label": "无冲突的逐人当选状态",
+          "complete": 114,
+          "total": 116
+        },
+        {
+          "group": "statistics",
+          "label": "选区四项独立统计",
+          "complete": 0,
+          "total": 10
+        }
+      ],
       "verificationConflicts": []
     },
     {

@@ -4614,8 +4614,8 @@ test('History provincial council 1994 regional geography, legal seats and minori
  assert.match(await page.locator('#scopeTitle').textContent(),/台湾省议员/);
  assert.match(await page.locator('#historyBoundaryNote').textContent(),/180票/);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.filter(a=>a.elected_official).length),79);
- await page.locator('#historyLegislativeSummary details summary').click();
- assert.equal(await page.locator('#historyLegislativeSummary details tbody tr').count(),10);
+ await page.locator('#historyLegislativeSummary > details > summary').click();
+ assert.equal(await page.locator('#historyLegislativeSummary > details .history-candidate-table > tbody > tr').count(),10);
  await page.locator('#historyViewCandidates').click();
  assert.match(await page.locator('#historyResults').textContent(),/候选人|楊泰順|杨泰顺/);
  await page.locator('#historyViewOverview').click();
