@@ -4775,3 +4775,29 @@ test('Historical coverage links the early Chiayi council member missing from the
  const row=p.getByRole('row',{name:/吕金山/});assert.equal(await row.count(),1);assert.match(await row.textContent(),/吕金山.*男.*9页/);
  assert.equal(await row.locator('a[href$="021z-03-01-0011.jpg"]').count(),1);
 });
+
+test('Early legislative map and overview switch together, retaining joint and nonregional seats',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>History2022View.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
+ await page.locator('#historyOffice').selectOption('legislative');
+ await page.waitForFunction(()=>History2022View.routeReady({office:'legislative',year:2024}),{},{timeout:45000});
+ await page.locator('#historyYear').selectOption('1989');
+ await page.waitForFunction(()=>History2022View.routeReady({office:'legislative',year:1989})&&document.querySelector('#earlyHistoryMap [data-early-seat-badges]'),{},{timeout:45000});
+ assert.match(await page.locator('#mapDataRail .map-rail-scope').textContent(),/1989年.*立法机构民代/);
+ assert.match(await page.locator('#legend').textContent(),/1989年立法机构民代/);
+ assert.doesNotMatch(await page.locator('#legend').textContent(),/2022|县市长|台湾民众党/);
+ assert.match(await page.locator('#historyOverviewCards').textContent(),/302/);
+ assert.match(await page.locator('#historyOverviewCards').textContent(),/101/);
+ assert.equal(await page.locator('#earlyHistoryMap [data-early-seat-badges]').evaluateAll(ns=>ns.reduce((n,x)=>n+Number(x.dataset.seatTotal),0)),79);
+ assert.equal(await page.locator('#earlyHistoryMap [data-early-nongeographic-seats]').count(),1);
+ assert.equal(await page.locator('#earlyHistoryMap pattern').count(),0);
+ await page.locator('#historyElectorate').selectOption('regional');
+ await page.waitForFunction(()=>document.querySelector('#earlyHistoryMap')&&!document.querySelector('#earlyHistoryMap [data-early-seat-badges]'));
+ assert.match(await page.locator('#historyOverviewCards').textContent(),/79/);
+ assert.match(await page.locator('#legend').textContent(),/区域/);
+ await page.locator('#historyYear').selectOption('1992');
+ await page.waitForFunction(()=>History2022View.routeReady({office:'legislative',year:1992}),{},{timeout:45000});
+ assert.equal(await page.locator('#earlyHistoryMap').count(),0);
+ assert.match(await page.locator('#legend').textContent(),/1992/);
+});
