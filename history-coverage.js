@@ -2192,6 +2192,12 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&(office==='legislative'?!!r.electorate:r.type===office)&&(!e.electorate||r.electorate===e.electorate)&&(county===null||countyKey(norm(r.county),year)===county));
     return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),norm(r.name||r.candidate),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
    }
+   if(kind==='council_winner_identity'){
+    const d=contestById.get(e.contest_id);if(office!=='council'||!d||countyKey(norm(d.county_name),year)!==county)return null;
+    const cs=(members.get(d.contest_id)||[]).filter(c=>c.candidate_name_official===arg);
+    if(cs.length!==1)return null;
+    const c=cs[0];return [Number(d.district_number),c.candidate_name_official,c.gender,c.elected_official];
+   }
    if(kind==='candidate_party'||kind==='candidate_record'||kind==='candidate_votes'||kind==='candidate_elected'){
     const ds=[...contestById.values()].filter(d=>(!e.electorate||d.electorate===e.electorate)&&(county===null||countyKey(norm(d.county_name),year)===county));
     const cs=ds.flatMap(d=>members.get(d.contest_id)||[]).filter(r=>norm(r.candidate_name)===norm(arg));
@@ -2236,7 +2242,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    b.rosterDifferences={missingContests:missingIds(ev.contestIds,contestIds.get(b)),extraContests:extraIds(ev.contestIds,contestIds.get(b)),missingCandidates:missingIds(ev.candidateIds,candidateIds.get(b)),extraCandidates:extraIds(ev.candidateIds,candidateIds.get(b))};
    b.geographyGaps=geographyGaps.get(b)||[];
    b.rosterVerified=verified;if(ev.composedCountyRoster){b.composedCountyRoster=true;b.composedCountySources=ev.composedCountySources;}b.metrics=[...coverage,...m];b.sourceState=ev.sourceConflict||localConflicts.has(b)?'conflict':ev.sourceVerified===true&&snapshot.publicationStatus!=='provisional'?'verified':snapshot.publicationStatus==='provisional'?'provisional':'unverified';
-   b.sourceReference=ev.source||null;b.coverageNotes=b.coverageNotes||[];
+   b.sourceReference=ev.sourceConflictReference||ev.source||null;b.coverageNotes=b.coverageNotes||[];
    b.verificationReports=[ev.rosterVerificationReport,ev.voteVerificationReport,ev.townVerificationReport].filter(Boolean);
    const fieldChecks=checked.filter(e=>b===all||countyKey(norm(e.county),year)===b.county);
    b.verificationReports=[...new Set([...b.verificationReports,...fieldChecks.map(c=>c.report).filter(Boolean)])];
@@ -2292,6 +2298,28 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   else if(all.status==='recorded'&&result.counties.some(b=>['unknown','partial_verified','core'].includes(b.status)))all.status='core';
   return result;
  }
+ const hualien1994WinnerProofPath='sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json';
+ function appendHualien1994WinnerEvidence(snapshot,evidence,proof){
+  const rows=proof?.rows,source=proof?.source,unresolved=proof?.unresolved;
+  const invalid=()=>{throw Error('1994花莲县当选原件核验失败')};
+  if(proof?.schema_version!==1||proof.office!=='council'||proof.county!=='花蓮縣'||proof.date!=='1994-01-29'||proof.term!==13||rows?.length!==33||new Set(rows.map(x=>x.candidate_name)).size!==33||new Set(rows.map(x=>x.district)).size!==10||rows.filter(x=>x.gender==='女').length!==6||rows.some(x=>x.elected_official!==true||!['男','女'].includes(x.gender)||x.printed_page<17||x.printed_page>20||['ballot_number','party_name','votes','vote_share','incumbent_at_election'].some(k=>x[k]!==null))||source?.archive_id!=='024c-13-01-030100-0017'||Object.keys(source.printed_pages||{}).length!==4||Object.values(source.printed_pages).some(x=>!/^[a-f0-9]{64}$/.test(x.sha256))||unresolved?.length!==1||unresolved[0].district!==5||unresolved[0].printed_roster_value!=='曾玉蘭'||unresolved[0].existing_staged_value!=='曾玉霞'||unresolved[0].existing_staged_candidate_number!==2)invalid();
+  const ds=(snapshot.contests||[]).filter(x=>x.election_id==='1994-council-counties'&&x.county_name==='花莲县');
+  if(ds.length!==10||ds.some(x=>!Number.isInteger(x.district_number)))invalid();
+  const by=new Map(ds.map(x=>[x.district_number,x])),members=snapshot.candidacies||[];
+  const exact=rows.filter(x=>x.baseline_match==='exact_name_same_district_gender_and_elected');
+  if(exact.length!==32||rows.filter(x=>x.baseline_match==='unresolved_name_variant'&&x.candidate_name==='曾玉蘭'&&x.district===5).length!==1)invalid();
+  const checks=exact.map(x=>({year:1994,office:'council',county:'花莲县',kind:'council_winner_identity:'+x.candidate_name,expected:[x.district,x.candidate_name,x.gender,true],contest_id:by.get(x.district).contest_id,electorate:by.get(x.district).electorate,source:source.printed_pages[x.printed_page].url,report:hualien1994WinnerProofPath,label:x.candidate_name+'：当选名册选区／性别／身份',note:'当届正式当选名册印'+x.printed_page+'页；不是完整候选票表，不核推荐、号次、得票或现任。'}));
+  const known=members.find(x=>x.contest_id===by.get(5).contest_id&&Number(x.ballot_number)===2);
+  if(!known||known.candidate_name_official!=='曾玉霞'||known.elected_official!==true)invalid();
+  const previous=evidence?.verifiedChecks||[],seen=new Set(previous.map(e=>JSON.stringify([e.year,e.office,e.county,e.kind]))),entries=[...(evidence?.entries||[])];
+  const i=entries.findIndex(x=>Number(x.year)===1994&&x.office==='council'&&['花莲县','花蓮縣'].includes(x.county));
+  const old=i>=0?entries[i]:{year:1994,office:'council',county:'花莲县'};
+  const note='1994花莲县正式当选名册33人，32人姓名、选区、性别及当选身份与现档相符；第5区印19页曾玉蘭／现档2号曾玉霞异文待当届选委会原票表裁定。不替换姓名、不增席，不据党籍推正式推荐。';
+  const updated={...old,sourceConflict:true,sourceConflictReference:source.printed_pages['19'].url,conflictNote:[old.conflictNote,note].filter(Boolean).join('；'),rosterVerificationReport:hualien1994WinnerProofPath};
+  if(i>=0)entries[i]=updated;else entries.push(updated);
+  return {...evidence,entries,verifiedChecks:[...previous,...checks.filter(c=>!seen.has(JSON.stringify([c.year,c.office,c.county,c.kind])))]};
+ }
+ 
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   // The dated announcement checkpoint is deliberately separate from the large evidence archive.
@@ -2315,6 +2343,11 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
      }
     }
    }catch{/* unavailable supplementary evidence must not be counted */}
+  }
+  if(office==='council'&&Number(snapshot.year)===1994&&services.fetcher&&(snapshot.contests||[]).some(d=>d.election_id==='1994-council-counties'&&d.county_name==='花莲县')){
+   const response=await services.fetcher(hualien1994WinnerProofPath,{cache:'no-cache'});
+   if(!response.ok)throw Error('1994花莲县当选原件读取失败');
+   options.evidence=appendHualien1994WinnerEvidence(snapshot,options.evidence,await response.json());
   }
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
@@ -2478,7 +2511,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  throw Error('早期地方选举范围错误');
 }
 
- const api={appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
