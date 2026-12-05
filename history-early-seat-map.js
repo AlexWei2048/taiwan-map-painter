@@ -51,7 +51,7 @@ function model(records,office,normalize=norm){
 }
 // A joint legal constituency can cover several counties. Associate each polygon
 // with the same result group; never copy the group's votes or seats into totals.
-function groupDisplayName(g){return g.members.length>1&&g.members.map(norm).sort().join('、')===['连江县','金门县'].sort().join('、')?'金门、马祖（共同选区）':g.name}
+function groupDisplayName(g){return g.members.length>1&&g.members.map(v=>norm(v).replaceAll('門','门').replaceAll('連','连')).sort().join('、')===['连江县','金门县'].sort().join('、')?'金门、马祖（共同选区）':g.name}
 function geographicLookup(m){
  const lookup=new Map();
  for(const g of m.counties)for(const county of g.members){
