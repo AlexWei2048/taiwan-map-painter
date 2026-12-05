@@ -1,0 +1,29 @@
+{
+  "checked_on":"2026-12-05",
+  "status":"research_only",
+  "date":"2005-05-14",
+  "office":"national-assembly",
+  "electorate":"party",
+  "baseline":{"main":"c414588125923dcfb95f98e5cd76bf072a36022a","audit_input":"eee87d3ac462cf37be88c127de11fdc3f671c21c","task_count":6295},
+  "chiayi_county":{
+    "source":"https://web.cec.gov.tw/api/file/71c2e6e6-9b52-495b-aa11-4d8347718f81.pdf#page=1",
+    "sha256":"a95baa562927c9cbddcae6479ff9b10e34486d4ee3231b1c27dd4298b6614349",
+    "scope":"嘉義縣 and all 18 towns; not 嘉義市",
+    "tasks":{"source_verification":"efae550e2717d21ad1e39e74","geography_verification":"180b4bd1f9d1a120faa572be"},
+    "place_in_document":{"1":"names and list numbers 1–8","2":"list numbers 9–12, valid, invalid, cast, issued-not-cast, issued","3":"unused, registered and turnout"},
+    "numbers_checked":{"list_votes":228,"mandatory_statistics":76},
+    "precinct_source_available":"https://web.cec.gov.tw/api/file/b9c6d165-ac02-42bd-8447-d99ae6b013c6.pdf",
+    "precinct_sha256":"742debbe00677a4585ebf9ac9282fa6f5281c1ae3af908fbce7afa70f3e4c870",
+    "notes":"Official posted county tally labeled for reference; this batch checks the published town and county figures, not precinct transcription or mapped polygons. County issued 101683; cast 101680; 3 issued not cast. Printed alliance 12 label order differs from formal ballot name; join on number."
+  },
+  "keelung":{
+    "source":"https://web.cec.gov.tw/api/file/1e553ba1-98cf-47fc-839d-9ca726f8f1c2.pdf#page=2",
+    "sha256":"d172da23f3fc87cc21eee96f2ffd38c63693859109ce125a9e8352f9413163fd",
+    "source_task_id":"744078f1f3430efd5e94669a",
+    "preliminary_reported":293195,
+    "preliminary_locator":"PDF p4, attached work summary, preliminary April 24 compiled roll",
+    "final_reported":293107,
+    "final_locator":"PDF p2, No.202 May 5 oral report following completed tabulation",
+    "limits":"City-wide electorate only. Why the difference occurred and exact district changes are not printed; no new claim about turnout or votes."
+  }
+}
