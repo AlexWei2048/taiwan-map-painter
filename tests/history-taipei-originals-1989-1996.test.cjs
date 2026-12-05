@@ -7,6 +7,7 @@ const sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0),pm=()=>C.provincialCouncil1989Cover
 test('1989 Taipei original adds 754 local vote cells and 87 profiles without rewriting source totals',()=>{
  const before=JSON.stringify(provincial),out=C.provincialTaipei1989OriginalCoverage(pm(),p,provincial,norm),county=out.counties.find(c=>c.county==='新北市／台北县');
  assert.deepEqual([county.candidates,county.contests,county.towns,county.townRows],[19,1,29,551]);
+ assert.equal(county.status,'conflict');assert.equal(county.verificationStatus,'conflict');assert.equal(county.sourceState,'conflict');
  assert.equal(county.originalTownArchives.length,3);assert.equal(sum(county.originalTownArchives,g=>sum(g.towns,t=>t.votes.length)),754);
  assert.equal(sum(county.originalTownArchives,g=>g.towns.length),87);assert.equal(p.regional.statistics.registered_voters,1762958);assert.equal(provincial.contests[0].statistics.registered_voters,1762968);
  assert.deepEqual(p.minority.map(g=>g.statistics.valid_votes),[3389,1226]);assert.equal(p.minority[0].towns.find(t=>t.town==='坪林鄉').statistics.registered_voters,0);

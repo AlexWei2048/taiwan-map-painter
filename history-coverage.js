@@ -1365,6 +1365,7 @@ function provincialTaipei1989OriginalCoverage(out,a,snapshot,normalize=defaultNo
  if(groups.some(g=>g.towns.some(t=>!region.towns.some(r=>r.town===t.town))))throw Error('1989少数民族乡镇范围错误');
  county.originalTownArchives=[{title:'1989区域省议员：29乡镇得票及投票统计',source:src.url,pdfPages:[1,2],...region},...groups.map((g,i)=>({title:'1989'+['平地少数民族北区','山地少数民族'][i]+'：仅原台北县地方票',source:src.url,pdfPages:[i+3],...g}))];
  for(const e of [out.all,county]){
+  e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';
   e.towns+=29;e.townRows+=551;
   if(e===county){const m=e.metrics.find(m=>m.label==='分乡镇完整得票');m.complete=29;m.total=29;}
   else{const m=e.metrics.find(m=>m.label==='分乡镇完整得票');m.complete+=29;}
