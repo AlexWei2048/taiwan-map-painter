@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "208b8f45eac9a7a18ed90b06f6fb085d02a1dead",
+  "revision": "fe16ce9a49407370d036191f1bbb9ad6ae429be7",
   "scope": "所有县市",
   "before": {
     "conflict": 6,
@@ -48,7 +48,7 @@
         {
           "group": "identity",
           "label": "正式当选人",
-          "complete": 14,
+          "complete": 18,
           "total": 21
         },
         {
@@ -74,6 +74,12 @@
           "label": "罗东镇原件佐证四项投票统计",
           "complete": 2,
           "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "新竹市投票概况已核字段",
+          "complete": 2,
+          "total": 4
         }
       ],
       "conflicts": [],
@@ -97,7 +103,7 @@
         },
         {
           "county": "原台南市",
-          "status": "partial"
+          "status": "partial_verified"
         },
         {
           "county": "原台南县",
@@ -141,11 +147,11 @@
         },
         {
           "county": "花莲县",
-          "status": "partial"
+          "status": "partial_verified"
         },
         {
           "county": "台东县",
-          "status": "partial"
+          "status": "partial_verified"
         },
         {
           "county": "澎湖县",

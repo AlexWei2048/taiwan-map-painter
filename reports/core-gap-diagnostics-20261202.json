@@ -136,7 +136,7 @@
       "office": "mayor",
       "county": "原台南市",
       "year": 1989,
-      "status": "partial",
+      "status": "partial_verified",
       "coreGaps": [],
       "rosterVerified": null,
       "direct": [],
@@ -144,12 +144,6 @@
       "rosterDifferences": null,
       "verificationSummary": null,
       "metrics": [
-        {
-          "group": "identity",
-          "label": "正式当选人",
-          "complete": 0,
-          "total": 1
-        },
         {
           "group": "identity",
           "label": "性别",
@@ -511,7 +505,7 @@
       "office": "mayor",
       "county": "花莲县",
       "year": 1989,
-      "status": "partial",
+      "status": "partial_verified",
       "coreGaps": [],
       "rosterVerified": null,
       "direct": [],
@@ -530,12 +524,6 @@
           "label": "推荐政党",
           "complete": 0,
           "total": 2
-        },
-        {
-          "group": "identity",
-          "label": "正式当选人",
-          "complete": 0,
-          "total": 1
         },
         {
           "group": "identity",
@@ -562,7 +550,7 @@
       "office": "mayor",
       "county": "台东县",
       "year": 1989,
-      "status": "partial",
+      "status": "partial_verified",
       "coreGaps": [],
       "rosterVerified": null,
       "direct": [],
@@ -570,12 +558,6 @@
       "rosterDifferences": null,
       "verificationSummary": null,
       "metrics": [
-        {
-          "group": "identity",
-          "label": "正式当选人",
-          "complete": 0,
-          "total": 1
-        },
         {
           "group": "identity",
           "label": "性别",
@@ -689,12 +671,6 @@
         },
         {
           "group": "identity",
-          "label": "正式当选人",
-          "complete": 0,
-          "total": 1
-        },
-        {
-          "group": "identity",
           "label": "性别",
           "complete": 0,
           "total": 4
@@ -710,6 +686,12 @@
           "label": "县市完整投票统计",
           "complete": 0,
           "total": 1
+        },
+        {
+          "group": "statistics",
+          "label": "新竹市投票概况已核字段",
+          "complete": 2,
+          "total": 4
         }
       ],
       "verificationConflicts": []
