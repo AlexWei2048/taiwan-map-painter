@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "date": "2018-11-24",
+  "office": "council",
+  "nature": "regular",
+  "status": "research-only",
+  "main_revision": "f97472bd1f360463cff205cecb35205ab10b0d7e",
+  "audit_revision": "68b4e736b89ada41e5bdcc858fed14633a6e1858",
+  "source": {
+    "issuer": "中央選舉委員會",
+    "document_id": "中選務字第1073150265號",
+    "date": "2018-08-16",
+    "catalog": "https://web.cec.gov.tw/central/article/24922",
+    "pdf": "https://web.cec.gov.tw/api/file/f685a8e7-dbd4-48bb-9cf2-0e580c04bb88.pdf",
+    "sha256": "7b67aae2afe116884ad4f17f072ca2c685e401bdaf5c7c38ad5959ac1c0e465a",
+    "stamped_copy_url": "https://web.cec.gov.tw/api/file/b024626e-52d7-4e0c-95ca-0fa0c402ede2.pdf",
+    "stamped_copy_sha256": "a3292a5351bda832dc0205b0cbb9350fee48cb1d963f858a76d74157fe439e90",
+    "format_note": "原PDF的檔案內嵌標題為舊標題；以公文正文1073150265及投票日認定。"
+  },
+  "summary": {
+    "counties": 22,
+    "districts": 214,
+    "sum_announced_seats": 912,
+    "shared_groups": 10,
+    "announced_quota_sum": 160,
+    "explicit_zero_single": 71,
+    "zero_shared_groups": 6,
+    "district_dispositions": {
+      "new_single_district_quota": 179,
+      "shared_group_no_per_district_value": 35
+    }
+  },
+  "seats_by_county_electorate": {
+    "台北市": {
+      "regional": 61,
+      "plains": 1,
+      "mountain": 1
+    },
+    "新北市": {
+      "regional": 62,
+      "plains": 3,
+      "mountain": 1
+    },
+    "桃园市": {
+      "regional": 56,
+      "plains": 4,
+      "mountain": 3
+    },
+    "台中市": {
+      "regional": 62,
+      "plains": 1,
+      "mountain": 2
+    },
+    "台南市": {
+      "regional": 55,
+      "plains": 1,
+      "mountain": 1
+    },
+    "高雄市": {
+      "regional": 62,
+      "plains": 1,
+      "mountain": 3
+    },
+    "新竹县": {
+      "regional": 33,
+      "plains": 1,
+      "mountain": 2
+    },
+    "苗栗县": {
+      "regional": 36,
+      "plains": 1,
+      "mountain": 1
+    },
+    "彰化县": {
+      "regional": 53,
+      "plains": 1
+    },
+    "南投县": {
+      "regional": 34,
+      "plains": 1,
+      "mountain": 2
+    },
+    "云林县": {
+      "regional": 43
+    },
+    "嘉义县": {
+      "regional": 36,
+      "mountain": 1
+    },
+    "屏东县": {
+      "regional": 46,
+      "plains": 1,
+      "mountain": 8
+    },
+    "宜兰县": {
+      "regional": 31,
+      "plains": 1,
+      "mountain": 2
+    },
+    "花莲县": {
+      "regional": 23,
+      "plains": 7,
+      "mountain": 3
+    },
+    "台东县": {
+      "regional": 17,
+      "plains": 8,
+      "mountain": 5
+    },
+    "澎湖县": {
+      "regional": 19
+    },
+    "金门县": {
+      "regional": 19
+    },
+    "连江县": {
+      "regional": 9
+    },
+    "基隆市": {
+      "regional": 30,
+      "plains": 1
+    },
+    "新竹市": {
+      "regional": 33,
+      "plains": 1
+    },
+    "嘉义市": {
+      "regional": 23
+    }
+  },
+  "shared_groups": [
+    {
+      "id": "2018-council:台中市:16-17",
+      "county_id": "台中市",
+      "members": [
+        16,
+        17
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        5
+      ],
+      "stamped_copy_pdf_pages": [
+        5
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2018-council:台中市:mountain:第16选举区",
+        "2018-council:台中市:mountain:第17选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:高雄市:13-15",
+      "county_id": "高雄市",
+      "members": [
+        13,
+        14,
+        15
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        6,
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        6,
+        7
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2018-council:高雄市:mountain:第13选举区",
+        "2018-council:高雄市:mountain:第14选举区",
+        "2018-council:高雄市:mountain:第15选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:新竹县:12-13",
+      "county_id": "新竹县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        7
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2018-council:新竹县:mountain:第12选举区",
+        "2018-council:新竹县:mountain:第13选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:南投县:7-8",
+      "county_id": "南投县",
+      "members": [
+        7,
+        8
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        8,
+        9
+      ],
+      "stamped_copy_pdf_pages": [
+        8,
+        9
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2018-council:南投县:mountain:第7选举区",
+        "2018-council:南投县:mountain:第8选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:屏东县:9-16",
+      "county_id": "屏东县",
+      "members": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        10
+      ],
+      "stamped_copy_pdf_pages": [
+        10
+      ],
+      "electorate": "mountain",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2018-council:屏东县:mountain:第9选举区",
+        "2018-council:屏东县:mountain:第10选举区",
+        "2018-council:屏东县:mountain:第11选举区",
+        "2018-council:屏东县:mountain:第12选举区",
+        "2018-council:屏东县:mountain:第13选举区",
+        "2018-council:屏东县:mountain:第14选举区",
+        "2018-council:屏东县:mountain:第15选举区",
+        "2018-council:屏东县:mountain:第16选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:宜兰县:12-13",
+      "county_id": "宜兰县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        11
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2018-council:宜兰县:mountain:第12选举区",
+        "2018-council:宜兰县:mountain:第13选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:花莲县:5-7",
+      "county_id": "花莲县",
+      "members": [
+        5,
+        6,
+        7
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        11
+      ],
+      "electorate": "plains",
+      "announced_seats": 7,
+      "baseline_contest_ids": [
+        "2018-council:花莲县:plains:第5选举区",
+        "2018-council:花莲县:plains:第6选举区",
+        "2018-council:花莲县:plains:第7选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:花莲县:8-10",
+      "county_id": "花莲县",
+      "members": [
+        8,
+        9,
+        10
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        11
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2018-council:花莲县:mountain:第8选举区",
+        "2018-council:花莲县:mountain:第9选举区",
+        "2018-council:花莲县:mountain:第10选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:台东县:7-11",
+      "county_id": "台东县",
+      "members": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        12
+      ],
+      "stamped_copy_pdf_pages": [
+        12
+      ],
+      "electorate": "plains",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2018-council:台东县:plains:第7选举区",
+        "2018-council:台东县:plains:第8选举区",
+        "2018-council:台东县:plains:第9选举区",
+        "2018-council:台东县:plains:第10选举区",
+        "2018-council:台东县:plains:第11选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2018-council:台东县:12-16",
+      "county_id": "台东县",
+      "members": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        12
+      ],
+      "stamped_copy_pdf_pages": [
+        12
+      ],
+      "electorate": "mountain",
+      "announced_seats": 5,
+      "baseline_contest_ids": [
+        "2018-council:台东县:mountain:第12选举区",
+        "2018-council:台东县:mountain:第13选举区",
+        "2018-council:台东县:mountain:第14选举区",
+        "2018-council:台东县:mountain:第15选举区",
+        "2018-council:台东县:mountain:第16选举区"
+      ],
+      "disposition": "new_shared_group"
+    }
+  ],
+  "results_crosscheck": {
+    "reported_totals": [
+      912,
+      307,
+      4
+    ],
+    "column_order": [
+      "all_elected",
+      "women_elected",
+      "elected_by_reserved_seat_rule"
+    ],
+    "reported_and_matched_by_county": {
+      "台北市": [
+        63,
+        24,
+        0
+      ],
+      "新北市": [
+        66,
+        26,
+        0
+      ],
+      "桃园市": [
+        63,
+        20,
+        0
+      ],
+      "台中市": [
+        65,
+        18,
+        0
+      ],
+      "台南市": [
+        57,
+        22,
+        0
+      ],
+      "高雄市": [
+        66,
+        26,
+        0
+      ],
+      "新竹县": [
+        36,
+        11,
+        0
+      ],
+      "苗栗县": [
+        38,
+        12,
+        1
+      ],
+      "彰化县": [
+        54,
+        22,
+        1
+      ],
+      "南投县": [
+        37,
+        11,
+        0
+      ],
+      "云林县": [
+        43,
+        14,
+        0
+      ],
+      "嘉义县": [
+        37,
+        13,
+        0
+      ],
+      "屏东县": [
+        55,
+        19,
+        1
+      ],
+      "宜兰县": [
+        34,
+        9,
+        0
+      ],
+      "花莲县": [
+        33,
+        13,
+        0
+      ],
+      "台东县": [
+        30,
+        9,
+        0
+      ],
+      "澎湖县": [
+        19,
+        5,
+        0
+      ],
+      "基隆市": [
+        31,
+        9,
+        0
+      ],
+      "新竹市": [
+        34,
+        12,
+        0
+      ],
+      "嘉义市": [
+        23,
+        7,
+        0
+      ],
+      "金门县": [
+        19,
+        4,
+        1
+      ],
+      "连江县": [
+        9,
+        1,
+        0
+      ]
+    },
+    "not_the_statutory_quota": true,
+    "source": {
+      "url": "https://web.cec.gov.tw/api/file/656ffb8a-1b92-447b-a621-98974f7401b4.pdf#page=1",
+      "sha256": "cde86b501cae4eb13dea22494d4885c5d42da763cbd290d65e8d8f56800f5ea3"
+    }
+  }
+}
