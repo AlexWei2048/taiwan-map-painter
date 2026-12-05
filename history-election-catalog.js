@@ -21,14 +21,14 @@
  const el=(tag,t)=>{const n=doc.createElement(tag);if(t!==undefined)n.textContent=t;return n};
  const btn=(t,fn)=>{const b=el('button',t);b.type='button';b.className='button quiet';b.onclick=fn;return b};
  let mode='history';
- function audit(office,n,year=null){dialog.close();root.HistoryCoverage.openDialog({office,nature:n,year})}
+ function audit(office,n,year=null,singleYear=false){dialog.close();root.HistoryCoverage.openDialog({office,nature:n,year,singleYear})}
  function draw(){
   const published=root.HISTORY_2026_RESULTS_AVAILABLE===true,office=select.value,by=nature.value==='by-election';
   const table=el('table'),head=el('thead'),hr=el('tr'),body=el('tbody');table.className='history-candidate-table';
   for(const t of ['选举届次','查询状态','操作']){const th=el('th',t);th.scope='col';hr.append(th)}head.append(hr);table.append(head,body);
   function row(title,state,actions){const tr=el('tr'),td=el('td');td.append(...actions);tr.append(el('td',title),el('td',state),td);body.append(tr)}
   if(by){const b=byMode(office);if(b)row('已知补选场次',b==='map'?'已接入补选查询；目录总量待核':'已有专项档案；地图及统一补选统计待接入',[...(b==='map'&&mode==='history'?[btn('补选结果',()=>{dialog.close();root.SiteWorkspaceCategories.openHistory({mode:'history',office,nature:'by-election',year:null,view:'map'},()=>true,'history')})]:[]),btn('查看场次与完整度',()=>audit(office,'by-election'))]);else row('补选','无已接入的补选类别；不推定目录完整',[])}
-  else for(const y of coverageYears(office,published).slice().reverse()){const e=entry(office,y,published),actions=[];if(e.map)actions.push(btn(mode==='analysis'?'查看统计':'查看地图',()=>{dialog.close();root.SiteWorkspaceCategories.openHistory({mode:'history',office,year:y,view:mode==='analysis'?'trends':'map'},()=>true,mode)}));actions.push(btn(e.map?'数据完整度':archiveMap(office,y)?'查看档案地图与完整度':'查看档案与完整度',()=>audit(office,'regular',y)));row(label(office,y),e.map?(e.observation==='single-cycle'?'已接入结果；专项统计':'已接入结果及统计'):archiveMap(office,y)?'已有档案地图；标准趋势待接入':'已有档案；标准地图与趋势待接入',actions)}
+  else for(const y of coverageYears(office,published).slice().reverse()){const e=entry(office,y,published),actions=[];if(e.map)actions.push(btn(mode==='analysis'?'查看统计':'查看地图',()=>{dialog.close();root.SiteWorkspaceCategories.openHistory({mode:'history',office,year:y,view:mode==='analysis'?'trends':'map'},()=>true,mode)}));if(!e.map&&archiveMap(office,y))actions.push(btn('查看档案地图',()=>audit(office,'regular',y,true)));actions.push(btn('数据完整度',()=>audit(office,'regular',y)));row(label(office,y),e.map?(e.observation==='single-cycle'?'已接入结果；专项统计':'已接入结果及统计'):archiveMap(office,y)?'已有档案地图；标准趋势待接入':'已有档案；标准地图与趋势待接入',actions)}
   const wrap=el('div');wrap.className='coverage-scroll';wrap.append(table);const count=totals(published),note=el('p',by?'补选仅列已知场次，历史目录仍待普查。':'全部定期选举：'+count.total+' 个届次（标准地图 '+count.standard+'，档案地图 '+count.archive+'）。档案地图可以查询部分结果；标准地图接入不等于数据完整。');note.className='data-help';host.replaceChildren(note,wrap)
  }
  function open(from='history'){mode=from==='analysis'?'analysis':'history';select.value=$('historyOffice')?.value||'mayor';nature.value=root.HistoryByElection?.active()?'by-election':'regular';draw();dialog.showModal()}

@@ -3150,9 +3150,9 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
      const fmt=v=>valid(v)?v.toLocaleString('zh-CN'):'待核实';
      detail.append(element('p','应选 '+r.seats+' 席；'+Object.entries(fields).map(([f,l])=>l+' '+fmt(r.statistics[f])).join(' · '),'data-help'));
      if(r.candidates.length){const t=element('table',undefined,'history-candidate-table'),head=element('thead'),tr=element('tr'),body=element('tbody');
-      for(const label of ['号次','候选人','推荐政党','得票数','得票率','当选'])tr.append(element('th',label));head.append(tr);t.append(head,body);
-      for(const c of [...r.candidates].sort((a,b)=>b.votes-a.votes)){const row=element('tr'),mark=element('td');if(c.elected===true){const img=element('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;mark.append(img);}
-       row.append(element('td',String(c.number??'—')),element('td',typeof simplify==='function'?simplify(c.name):c.name),element('td',c.party==null?'待核':typeof simplify==='function'?simplify(c.party):c.party),element('td',fmt(c.votes)),element('td',r.statistics.valid_votes>0?(100*c.votes/r.statistics.valid_votes).toFixed(2)+'%':'—'),mark);body.append(row);}
+      for(const label of ['号次','姓名','推荐政党','性别','现任','得票数','得票率','当选'])tr.append(element('th',label));head.append(tr);t.append(head,body);
+      for(const c of [...r.candidates].sort((a,b)=>(b.votes??-1)-(a.votes??-1))){const row=element('tr'),mark=element('td');if(c.elected===true){const img=element('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;mark.append(img);}
+       row.append(element('td',String(c.number??'—')),element('td',typeof simplify==='function'?simplify(c.name):c.name),element('td',c.party==null?'待核':typeof simplify==='function'?simplify(c.party):c.party),element('td',c.gender??'—'),element('td',c.incumbent===true?'是':c.incumbent===false?'':'—'),element('td',fmt(c.votes)),element('td',valid(c.votes)&&r.statistics.valid_votes>0?(100*c.votes/r.statistics.valid_votes).toFixed(2)+'%':'—'),mark);body.append(row);}
       const wrap=element('div',undefined,'discovery-table-wrap');wrap.append(t);detail.append(wrap);}
      else detail.append(element('p','完整候选人票表待补。','data-help'));
      const sources=element('p');for(const [i,url] of r.sources.entries()){if(!/^https:\/\//.test(url))continue;const a=link('来源 '+(i+1),url);a.target='_blank';a.rel='noopener noreferrer';sources.append(a,'　');}detail.append(sources);
@@ -3700,8 +3700,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   }
   table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p',isBy?'没有符合筛选条件的补选记录。':'没有符合筛选条件的记录。'));
  }
- async function refresh(targetYear=null){
-  const token=++request,office=select.value,ys=[...years(office)],results=new Array(ys.length);
+ async function refresh(targetYear=null,singleYear=false){
+  const token=++request,office=select.value,allYears=[...years(office)],ys=singleYear&&allYears.includes(Number(targetYear))?[Number(targetYear)]:allYears,results=new Array(ys.length);
   lastMatrix=null;host.replaceChildren();detail.replaceChildren();status.textContent='正在检查 '+officeNames[office]+' 历届档案…';
   let next=0,finished=0;
   async function worker(){while(token===request&&next<ys.length){const i=next++;try{results[i]=await load(office,ys[i])}catch(e){results[i]={error:e.message}}if(token!==request)return;status.textContent='已检查 '+(++finished)+' / '+ys.length+' 届'}}
@@ -3710,10 +3710,10 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const geoReport=await geoPromise;
   if(token!==request)return;lastMatrix={office,ys,results:results.map((r,i)=>applyGeographicReport(r,ys[i],office,geoReport))};filteredDraw();if(targetYear!==null){const i=ys.indexOf(Number(targetYear));if(i>=0)showDetail(matrixEntry(lastMatrix.results[i],'全部地区',ys[i],office),ys[i],'全部地区',office)}status.textContent='已检查 '+ys.length+' 届'+(results.some(r=>r?.error)?'，部分档案读取失败，可重新检查。':'。');
  }
- function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor',year=null}={}){
+ function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor',year=null,singleYear=false}={}){
   select.value=office;countyFilter.value='';statusFilter.value='';if(nature)nature.value=mode;
   if(!dialog.open)dialog.showModal();
-  if(syncNature())refreshByElection();else refresh(year);
+  if(syncNature())refreshByElection();else refresh(year,singleYear);
  }
  api.openDialog=openDialog;
  button.onclick=()=>openDialog();

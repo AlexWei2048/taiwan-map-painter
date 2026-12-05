@@ -121,10 +121,13 @@
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
  const nature=$c('historyNature'),office=$c('historyOffice');
- function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor','national-assembly','provincial-council'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
  nature?.addEventListener('change',()=>{
   if(nature.value==='by-election'){
    const target=office.value;
+   if(['national-assembly','provincial-council'].includes(target)){
+    nature.value='regular';window.HistoryCoverage?.openDialog({office:target,nature:'by-election'});return;
+   }
    openHistory({mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history').then(ok=>{if(!ok)syncNature()});
   }else if(window.HistoryByElection?.active()){
    const target=office.value;
