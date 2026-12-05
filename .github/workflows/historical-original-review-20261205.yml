@@ -1,0 +1,37 @@
+name: Review historical original election tables
+on:
+  push:
+    branches: [data-original-review-20261205]
+    paths: ['.github/workflows/historical-original-review-20261205.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: python -m pip install --disable-pip-version-check pymupdf requests
+      - name: Download and render official election records
+        run: |
+          python - <<'PY'
+          import requests,fitz,hashlib,json,pathlib
+          out=pathlib.Path('review');out.mkdir()
+          docs={'provincial-taipei-1989':'https://web.cec.gov.tw/api/file/25c28440-7266-4165-a67e-05837adfa65f.pdf','assembly-taipei-1996-winners':'https://web.cec.gov.tw/api/file/48b2c390-733f-404e-be6b-e5365c9b866b.pdf','assembly-taipei-1996-towns':'https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf'}
+          manifest=[]
+          for name,url in docs.items():
+              r=requests.get(url,timeout=90);r.raise_for_status();data=r.content
+              assert data.startswith(b'%PDF'),name
+              doc=fitz.open(stream=data,filetype='pdf')
+              manifest.append(dict(name=name,url=url,sha256=hashlib.sha256(data).hexdigest(),pages=len(doc)))
+              for i,p in enumerate(doc):
+                  scale=3200/max(p.rect.width,p.rect.height)
+                  p.get_pixmap(matrix=fitz.Matrix(scale,scale),alpha=False).save(out/f'{name}-{i+1}.jpg')
+                  (out/f'{name}-{i+1}.txt').write_text(p.get_text())
+          (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+          print(json.dumps(manifest))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-original-review
+          path: review/
+          retention-days: 3
