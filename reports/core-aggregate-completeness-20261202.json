@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "c10b056f962a33a9a0ef2daf66ee7cba2460cfcd",
+  "revision": "6e008f052e0056da0488daa1b7a18eb9c0a07b10",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -2203,12 +2203,12 @@
           "total": 50
         },
         {
-          "key": "reserved_seats_minority",
-          "label": "少数民族法定妇女保障名额及适用制度",
+          "key": "reserved_seats_list",
+          "label": "旧制名单妇保配额原始席次输入核验",
           "complete": 0,
-          "total": 2,
+          "total": 4,
           "group": "statistics",
-          "auditField": "reserved_seats_minority",
+          "auditField": "reserved_seats_list",
           "auditState": "unverified"
         },
         {
@@ -2368,24 +2368,6 @@
           "auditState": "unverified"
         },
         {
-          "key": "reserved_seats_plains",
-          "label": "法定妇女保障名额及适用制度（plains）",
-          "complete": 0,
-          "total": 1,
-          "group": "statistics",
-          "auditField": "reserved_seats_plains",
-          "auditState": "unverified"
-        },
-        {
-          "key": "reserved_seats_mountain",
-          "label": "法定妇女保障名额及适用制度（mountain）",
-          "complete": 0,
-          "total": 1,
-          "group": "statistics",
-          "auditField": "reserved_seats_mountain",
-          "auditState": "unverified"
-        },
-        {
           "key": "nominee_gender",
           "label": "旧制名单逐人性别（已存值）",
           "complete": 77,
@@ -2395,15 +2377,6 @@
           "auditState": "partial"
         },
         {
-          "key": "reserved_seats_list",
-          "label": "旧制名单妇女保障制度及法定名额（统一字段）",
-          "complete": 0,
-          "total": 7,
-          "group": "statistics",
-          "auditField": "reserved_seats_list",
-          "auditState": "unverified"
-        },
-        {
           "key": "minority_incumbent",
           "label": "少数民族候选人现任（无已知来源冲突）",
           "complete": 7,
@@ -2411,6 +2384,24 @@
           "group": "identity",
           "auditField": "minority_incumbent",
           "auditState": "conflict"
+        },
+        {
+          "key": "reserved_seats_original_notice",
+          "auditField": "reserved_seats_original_notice",
+          "auditState": "unverified",
+          "group": "statistics",
+          "label": "区域县市共享组原始法定名额分配公告独立核验",
+          "complete": 0,
+          "total": 25
+        },
+        {
+          "key": "reserved_seats_list_original",
+          "auditField": "reserved_seats_list_original",
+          "auditState": "unverified",
+          "group": "statistics",
+          "label": "旧制名单妇保正式配额独立原件核验",
+          "complete": 2,
+          "total": 7
         }
       ],
       "conflicts": [],
