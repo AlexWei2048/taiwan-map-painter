@@ -103,7 +103,7 @@
  }
 
  function updateYearOptions(office=el('historyOffice').value){
-  const years=office==='provincial-council'?HistoryProvincialCouncil.YEARS:office==='national-assembly'?[1996,2005]:office==='governor'?HistoryGovernor.YEARS:office==='president'?HistoryPresidential.YEARS:office==='legislative'?HistoryLegislative.YEARS:HistoryLocal.years(office,history2026Manifest?.status==='published'),select=el('historyYear');
+  const years=window.HistoryElectionCatalog.mapYears(office,history2026Manifest?.status==='published'),select=el('historyYear');
   const requested=HistoryLocal.cycleYear(Number(select.value),office);
   const chosen=years.includes(requested)?requested:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:years.includes(localYear)?localYear:2022);
   if(select.options.length!==years.length||years.some((year,i)=>Number(select.options[i]?.value)!==year)){
@@ -2068,7 +2068,7 @@
  }
  function routeReady(route){
   const current=routeSelection(),target=HistoryLocal.cycleYear(Number(route.year),route.office);
-  const years=route.office==='provincial-council'?HistoryProvincialCouncil.YEARS:route.office==='national-assembly'?[1996,2005]:route.office==='governor'?HistoryGovernor.YEARS:route.office==='president'?HistoryPresidential.YEARS:route.office==='legislative'?HistoryLegislative.YEARS:HistoryLocal.years(route.office,history2026Manifest?.status==='published');
+  const years=window.HistoryElectionCatalog.mapYears(route.office,history2026Manifest?.status==='published');
   const expected=years.includes(target)?target:route.office==='provincial-council'?1994:route.office==='national-assembly'?2005:route.office==='governor'?1994:['president','legislative'].includes(route.office)?2024:2022;
   return active&&current.office===route.office&&current.year===expected&&snapshotData?.year===expected&&snapshotData?.elections?.some(e=>e.office===route.office)&&el('historyLoadStatus').hidden;
  }
