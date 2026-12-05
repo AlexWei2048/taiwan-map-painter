@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "4f41d3f1e32b3d34c26b31b44c79fc5f1a79c050",
+  "revision": "3460583e1c69da89741464e8e4eb68b1e72d1280",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -2084,7 +2084,7 @@
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "许家琛公报推荐／二手无党籍异文；杨荆生公报登记／投票前撤销线索待正式公告。；南投第1选区6号：公报原印朱柯銚／二手票表朱阿銚；号次相同，待当届最终清册裁定，不覆盖姓名或推定两人。",
+      "conflictNote": "许家琛公报推荐／二手无党籍异文；杨荆生公报登记／投票前撤销线索待正式公告。；南投第1选区6号：公报原印朱柯銚／二手票表朱阿銚；号次相同，待当届最终清册裁定，不覆盖姓名或推定两人。；原台南市第1区10号涂韶芳／凃韶芳，原台南县第1区10号涂昇佐／凃昇佐、第2区2号宋照光／宋煦光；屏东第2区8号曹啓鴻／曹啟鴻字形异文",
       "coverageGaps": [
         {
           "group": "coverage",
@@ -2175,6 +2175,30 @@
           "total": 99
         },
         {
+          "group": "identity",
+          "label": "原台南市县公报姓名号次一致",
+          "complete": 34,
+          "total": 37
+        },
+        {
+          "group": "identity",
+          "label": "原台南市县公报明确登记推荐",
+          "complete": 34,
+          "total": 37
+        },
+        {
+          "group": "identity",
+          "label": "屏东及原高雄市公报姓名号次一致",
+          "complete": 49,
+          "total": 50
+        },
+        {
+          "group": "identity",
+          "label": "屏东及原高雄市公报明确登记推荐",
+          "complete": 42,
+          "total": 50
+        },
+        {
           "key": "reserved_seats_minority",
           "label": "少数民族法定妇女保障名额及适用制度",
           "complete": 0,
@@ -2223,11 +2247,11 @@
         },
         {
           "county": "原台南市",
-          "status": "partial"
+          "status": "conflict"
         },
         {
           "county": "原台南县",
-          "status": "partial"
+          "status": "conflict"
         },
         {
           "county": "原高雄市",
@@ -2259,7 +2283,7 @@
         },
         {
           "county": "屏东县",
-          "status": "partial"
+          "status": "conflict"
         },
         {
           "county": "宜兰县",
