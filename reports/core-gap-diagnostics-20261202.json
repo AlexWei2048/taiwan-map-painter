@@ -293,12 +293,6 @@
           "label": "现任身份",
           "complete": 0,
           "total": 3
-        },
-        {
-          "group": "statistics",
-          "label": "县市完整投票统计",
-          "complete": 0,
-          "total": 1
         }
       ],
       "verificationConflicts": []
@@ -1244,14 +1238,33 @@
       "office": "council",
       "county": "苗栗县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "identity",
+          "label": "苗栗县当届议员原印性别",
+          "complete": 34,
+          "total": 38
+        },
+        {
+          "group": "identity",
+          "label": "苗栗县当届议员原印党籍（不是推荐）",
+          "complete": 34,
+          "total": 38
+        },
+        {
+          "group": "statistics",
+          "label": "苗栗县议员县级投票统计",
+          "complete": 2,
+          "total": 4
+        }
+      ],
       "verificationConflicts": []
     },
     {
@@ -2100,14 +2113,21 @@
       "office": "council",
       "county": "新竹市",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "statistics",
+          "label": "新竹市1990年市级投票统计（两项）",
+          "complete": 2,
+          "total": 4
+        }
+      ],
       "verificationConflicts": []
     },
     {
@@ -2659,14 +2679,21 @@
       "office": "township",
       "county": "苗栗县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "statistics",
+          "label": "苗栗乡镇市长县级投票统计",
+          "complete": 2,
+          "total": 4
+        }
+      ],
       "verificationConflicts": []
     },
     {
