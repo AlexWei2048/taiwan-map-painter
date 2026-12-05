@@ -264,3 +264,7 @@ PR #48 选举结果范围调整版全部回归与发布验收通过；整合主�
 ### 台东 1990 县议员、乡镇市长：县史当选名单
 
 [国家图书馆收录《台东县史‧大事篇（下册）》](https://tm.ncl.edu.tw/article?u=017_037_0000408362) 的1990年1月20日条目：14个选区分组30名议员、16地乡镇市长的开票记载。兰屿原写“謝失明”，[1992年同届官方记录](https://www.president.gov.tw/NEWS/22784)称在任乡长“謝朱明”；暂保留两者，正式选举姓名只记15/16。绿岛原写“綠島鎮”，据[官方沿革](https://nchdb.boch.gov.tw/city/TAITUNG/assets/overview/historicalBuilding/20031231000006/)对应綠島鄉；海端黄字务与[乡公所第11届名单](https://www.haiduau.gov.tw/home/attachments/article/1502/%E7%B0%A1%E4%BB%8B.pdf#page=1)相符。保留原括注“國”或空，不作正式推荐或无党籍推断；不补票数、正选名额和地图。复现：以 `month=1&day=20` 查询国图 `/ajax/today-in-history`，把响应 JSON 交给 `scripts/import_taitung_1990_local_chronicle.py`。
+
+### 原台南市 1990 市议员：当届官方名册
+
+[国史馆台湾文献馆议事录目录](https://tncc.digital.th.gov.tw/query.php?act=opendata)的台南市议会卷008c-12-01，档目00111756（1990年3月16日至28日），印180–199页（影像0230–0249），逐页只转录姓名及原印性别。40人（35男5女）与既有年报当选人数一致；册内[1990年3月1日宣誓记录印第5页](https://digital.th.gov.tw/app.php?act=getimg&file=008c-12-01/008c-12-01-0039.jpg)另注明40人宣誓、38人出席随后议长选举，不混为同一统计。蘇囿戩的字形另以[议会后期档案](https://www.tncc.gov.tw/2019/page.asp?nsub=C0A200)核对，只佐证身份。此为当届议员名册，不替代1月20日选举结果册，不推断逐人当选状态、区划、票数、正式推荐或现任，不收地址电话等非项目字段。复现：`python3 scripts/import_tainan_1990_council_roster.py <入库TSV> <原图目录> <输出JSON>`，原图可按卷的影像链接下载清单取用。
