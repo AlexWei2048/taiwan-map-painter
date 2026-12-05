@@ -1852,9 +1852,9 @@
       "office": "council",
       "county": "台东县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -3059,14 +3059,21 @@
       "office": "township",
       "county": "台东县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "identity",
+          "label": "台东县史所列无异文乡镇市长当选人姓名",
+          "complete": 15,
+          "total": 16
+        }
+      ],
       "verificationConflicts": []
     },
     {
