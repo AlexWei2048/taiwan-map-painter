@@ -86,7 +86,34 @@ function createAPI(root){
  function townResult(s,county,town,normalize=x=>x){const p=s.townProfiles.find(p=>normalize(p.county)===normalize(county)&&normalize(p.town)===normalize(town));if(!p)return null;const c=s.contests.find(c=>c.contest_id===p.contest_id),rs=s.rows.filter(r=>r.contest_id===p.contest_id&&r.level==='town'&&r.town===p.town);if(!c||sum(rs,r=>r.votes)!==p.valid_votes)throw Error('1996乡镇票不完整');return {county:p.county,town:p.town,contestId:c.contest_id,statistics:stat(p),legalSeats:c.seats,localSeatAllocation:null,seatScope:'contest',candidates:rs.map(r=>({...r,share:p.valid_votes?r.votes/p.valid_votes*100:0})).sort((a,b)=>b.votes-a.votes||Number(a.number)-Number(b.number))};}
  let pending=null;
  async function load(fetcher=root.fetch){if(!pending)pending=Promise.all(names.map(async name=>{const r=await fetcher('sources/history-expansion/'+name+'.json',{cache:'default'});if(!r.ok)throw Error('1996代表档案 HTTP '+r.status);return r.json();})).then(([regional,minority,lists,yilan,evidence])=>{const b={regional,minority,lists,yilan,evidence};requireValid(b);return b;}).catch(e=>{pending=null;throw e;});return pending;}
- return {OFFICE,YEAR,validate,workspaceSnapshot,geometry,townResult,load,clearPending:()=>{pending=null}};
+ function choices(s,county='',normalize=x=>x,scope='town'){
+  const cs=s.contests.filter(c=>c.electorate==='regional'),counties=[...new Set(cs.map(c=>normalize(c.county_name)))];
+  const areas=scope==='district'?cs.filter(c=>normalize(c.county_name)===county).map(c=>({value:c.contest_id,label:normalize(c.district_name)})):s.townProfiles.filter(p=>normalize(p.county)===county).map(p=>({value:normalize(p.town),label:normalize(p.town)}));
+  return {counties,areas};
+ }
+ function workspaceResult(indexed,selection={},normalize=x=>x,core=root.HistoryCore){
+  const s=indexed?.snapshot;if(!s||s.year!==1996||s.office!==OFFICE||!core)return null;
+  const scope=selection.scope||'all',county=selection.county||'',area=selection.area||'',cs=s.contests.filter(c=>c.electorate==='regional'&&normalize(c.county_name)===county);
+  if(!['all','county','district','town'].includes(scope))return null;
+  const p=scope==='town'?s.townProfiles.find(p=>normalize(p.county)===county&&normalize(p.town)===area):null;
+  const c=scope==='district'?cs.find(c=>c.contest_id===area||normalize(c.district_name)===area):p?cs.find(c=>c.contest_id===p.contest_id):null;
+  if(scope!=='all'&&!cs.length||scope==='town'&&!p||scope==='district'&&!c)return null;
+  const query={year:1996,office:OFFICE,electorate:'regional',...(scope!=='all'?{countyId:cs[0].county_id}:{}),...(c?{contestId:c.contest_id}:{})},result=core.filter(indexed,query),base=core.overview(result);
+  if(!p)return {result,overview:{...base,peopleNote:'仅区域代表；少数民族和旧制名单另列。'},scope,county,area};
+  const group={electorate:'regional',registeredVoters:p.registered_voters,ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null};
+  return {result,overview:{...base,...group,turnoutGroups:[group],peopleNote:'候选人与当选席次属于原法定选区；乡镇只统计当地票。'},scope,county,area};
+ }
+ function exportSelection(s,selection={},normalize=x=>x){
+  const scope=selection.scope||'',county=scope==='all'?'':selection.county||'',area=selection.area||selection.townFocus||'',focus=selection.focus||'',level=scope==='town'||!scope&&selection.level==='town'?'town':'district';
+  const cs=s.contests.filter(c=>c.electorate==='regional'&&(!county||normalize(c.county_name)===county)),contest=scope==='district'?cs.find(c=>c.contest_id===area||normalize(c.district_name)===area):null;
+  if(scope==='district'&&!contest||scope==='town'&&(!county||!area))return '';
+  const rows=s.rows.filter(r=>r.electorate==='regional'&&r.level===level&&(!county||normalize(r.county)===county)&&(!contest||r.contest_id===contest.contest_id)&&(!area||level!=='town'||normalize(r.town)===area)&&(!focus||scope||normalize(r.district)===focus.replace(/^district:regional\\|/,'')));
+  const key=r=>r.contest_id+'|'+r.town,totals=new Map();for(const r of rows)totals.set(key(r),(totals.get(key(r))||0)+r.votes);
+  const q=v=>{let text=String(v??'');if(/^[=+@\\t\\r-]/.test(text))text="'"+text;return '"'+text.replaceAll('"','""')+'"';},out=[['年份','选举类别','县市','法定选区','乡镇市区','号次','候选人','性别','选举时现任','政党','得票数','得票率','所属法定选区当选','来源备注']];
+  for(const r of [...rows].sort((a,b)=>key(a).localeCompare(key(b),'zh',{numeric:true})||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1996,'区域国大代表',normalize(r.county),normalize(r.district),normalize(r.town),r.number,String(r.name).split('乾').map(normalize).join('乾'),r.gender,r.incumbent?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(key(r))).toFixed(4)+'%',r.elected?'是':'',r.source_cell==='omitted'?'原格省略；双向对账确认为0':'']);
+  return '\uFEFF'+out.map(r=>r.map(q).join(',')).join('\r\n');
+ }
+ return {OFFICE,YEAR,validate,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
 }
  const api=createAPI(root);if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryAssembly1996=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
