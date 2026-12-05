@@ -307,7 +307,45 @@ function applyTaipeiMayor1989Coverage(out,archive,bulletin,normalize){
   e.verificationReports.push(taipeiMayor1989OriginalPath);
  }
 }
- function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null){
+const provincialMayor1989WinnerPath='sources/history-expansion/mayor-1989-provincial-winners-p411.json';
+function adjudicateProvincialMayor1989Winners(snapshot,a){
+ const src=a?.source,order='臺北縣 宜蘭縣 桃園縣 新竹縣 苗栗縣 臺中縣 彰化縣 南投縣 雲林縣 嘉義縣 臺南縣'.split(' ');
+ if(a?.schema_version!==1||a.office!=='mayor'||a.date!=='1989-12-02'||a.nature!=='regular'||
+  src?.url!=='https://web.cec.gov.tw/api/file/6eec22c6-99c4-482b-94b5-7ee51e52cd41.pdf'||
+  src.catalog!=='https://web.cec.gov.tw/tpcec/article/16539'||src.sha256!=='992d741ed229789225bd34a0a953533d88f28658e05b1317810725e03432fca8'||
+  src.announcement_date!=='1989-12-09'||src.printed_page!==411||src.pdf_page!==1||src.partial_edition!==true||
+  a.winners?.map(r=>r.county).join(' ')!==order.join(' '))throw Error('1989县市长省当选公告原件范围错误');
+ const updated=new Map();
+ for(const [i,r] of a.winners.entries()){
+  const region=snapshot.contests.find(c=>c.county===r.county),name=i===10?'李亞樵':r.name;
+  const ref=region?.candidates.find(c=>c.name===name),actualGender=i===6?'女':'男';
+  if(!ref||ref.votes!==r.votes||(ref.gender!=null&&ref.gender!==r.gender)||r.gender!==actualGender||
+     ref.elected===false||region.candidates.some(c=>c!==ref&&c.elected===true)||
+     i===10&&(r.name!=='李雅樵'||r.votes!==243766))throw Error('1989县市长省公告与已存当选范围不一致');
+  updated.set(region,{...region,candidates:region.candidates.map(c=>c===ref?{...c,name:r.name,gender:r.gender,elected:true,...(i===10?{prior_name:ref.name}:null)}:c)});
+ }
+ const conflicts=snapshot.conflicts.filter(c=>!(c.county==='臺南縣'&&c.candidate==='李亞樵'&&c.otherName==='李雅樵'&&c.votes===243766));
+ if(conflicts.length!==snapshot.conflicts.length-1)throw Error('1989县市长省公告缺台南姓名异文对照');
+ return {...snapshot,contests:snapshot.contests.map(c=>updated.get(c)||c),conflicts};
+}
+function applyProvincialMayor1989WinnerCoverage(result,proof,normalize){
+ const covered=proof.winners.slice(2);
+ for(const r of covered){
+  const row=result.counties.find(c=>c.county===countyKey(normalize(r.county),1989));
+  if(!row)throw Error('1989县市长省公告所属县不在完整度表');
+  if(row.status!=='conflict'){row.status='partial_verified';row.verificationStatus='partial';row.sourceState='archive_checked';}
+  row.mayorWinnerProof={source:proof.source,winners:[r]};
+  row.metrics.push({group:'core',label:'省公告明确当选结果',complete:1,total:1});
+  row.coverageNotes.push('省选委会1989年12月9日正式当选公告印411，核实'+normalize(r.name)+'、'+r.gender+'、'+r.votes.toLocaleString('zh-CN')+'票当选；其余候选人号次、推荐、身份与投票统计不由当选公告推断。'+(r.county==='臺南縣'?'原暂存李亚樵，原公告为李雅樵；李宗潘／李宗藩异文仍待核。':''));
+  row.verificationReports.push(provincialMayor1989WinnerPath);
+ }
+ const all=result.all;
+ all.mayorWinnerProof={source:proof.source,winners:proof.winners};
+ all.metrics.push({group:'core',label:'省公告印411所列县的当选结果',complete:11,total:11});
+ all.coverageNotes.push('取得省选委会正式当选公告印411的11个县：新增9名当选人标记及性别，原台北县、宜兰县已由其他原件确认，不重复计数。本页不是21个县市完整名单；苗栗候选人票差、新竹市及原台南县其他姓名异文保留。');
+ all.verificationReports.push(provincialMayor1989WinnerPath);
+}
+ function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
  if(office==='provincial-council'){
   const p=snapshot.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -319,6 +357,7 @@ function applyTaipeiMayor1989Coverage(out,archive,bulletin,normalize){
  if(kaohsiungOriginal)snapshot=adjudicateKaohsiungMayor1989(snapshot,kaohsiungOriginal);
  if(yilanOriginal)snapshot=adjudicateYilanMayor1989(snapshot,yilanOriginal);
  if(taipeiOriginal)snapshot=adjudicateTaipeiMayor1989(snapshot,taipeiOriginal,taipeiBulletin);
+ if(provincialWinners)snapshot=adjudicateProvincialMayor1989Winners(snapshot,provincialWinners);
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
@@ -331,6 +370,7 @@ function applyTaipeiMayor1989Coverage(out,archive,bulletin,normalize){
  if(yilanOriginal)applyYilanMayor1989Coverage(out,yilanOriginal,normalize);
  if(taipeiBulletin)applyTaipei1989Bulletin(snapshot,out,taipeiBulletin,normalize);
  if(taipeiOriginal)applyTaipeiMayor1989Coverage(out,taipeiOriginal,taipeiBulletin,normalize);
+ if(provincialWinners)applyProvincialMayor1989WinnerCoverage(out,provincialWinners,normalize);
  return out;
 }
 const taipeiTownship1990Path='sources/history-expansion/township-taipei-1990-official.json';
@@ -1471,7 +1511,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t);}
     if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2],sources[3]);}
     if(year===1990&&office==='township'){const [t,y]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return township1990Coverage(t,y,typeof simplify==='function'?simplify:defaultNorm);}
-    if(year===1989&&office==='mayor'){const [r,t,k,y,p]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json());}
+    if(year===1989&&office==='mayor'){const [r,t,k,y,p,o]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json());}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official'].map(read));return earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm);}
@@ -1544,6 +1584,15 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     nested.append(element('p','应选 '+d.statutory_seats+' 席，其中妇女保障 '+d.women_reserved_seats+' 席。','data-help'));
     appendProfiles(nested,d.towns.map(t=>[t.town,t]));panel.append(nested);
    }
+   detail.append(panel);
+  }
+  if(entry.mayorWinnerProof){
+   const {source,winners}=entry.mayorWinnerProof,panel=element('details',undefined,'region-trend-disclosure');
+   panel.append(element('summary','查看省选委会正式当选公告（印 411 页）'));
+   const norm=typeof simplify==='function'?simplify:defaultNorm;
+   const a=link('查看当届正式公告',source.url+'#page='+source.pdf_page);a.target='_blank';a.rel='noopener noreferrer';
+   panel.append(a);
+   for(const w of winners)panel.append(element('p',norm(w.county)+' · '+norm(w.name)+' · '+w.gender+' · '+w.votes.toLocaleString('zh-CN')+' 票'));
    detail.append(panel);
   }
   if(entry.mayorYilanTownArchive||entry.mayorTaipeiTownArchive){
