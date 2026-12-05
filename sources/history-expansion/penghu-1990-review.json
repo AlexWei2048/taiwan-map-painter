@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "county": "澎湖縣",
+  "sources": [
+    {
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_104.jpg",
+      "sha256": "df9254895d17f5887b3ab34648c53e7ae13bc609d2a5ab752ddd55ed2ece9bf9",
+      "printed_page": 98,
+      "scan_number": 104,
+      "meaning": "1990議員投票、行政區與應選席次"
+    },
+    {
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_106.jpg",
+      "sha256": "e502463e77987f619d1d57bd1173618ed7205da2a067677033ee04f0ba83a4d5",
+      "printed_page": 100,
+      "scan_number": 106,
+      "meaning": "1990議員6區開票統計摘要"
+    },
+    {
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_108.jpg",
+      "sha256": "ce31c6a580abbfba30d8a129ea20265d54b53aa02db1a7575df058610a9384a8",
+      "printed_page": 102,
+      "scan_number": 108,
+      "meaning": "1990議員19位當選、六選區"
+    },
+    {
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_109.jpg",
+      "sha256": "99ef1d323a10ee53853394479dbf6891eb08a3be3569d7c5b875fb3a94f2eb15",
+      "printed_page": 103,
+      "scan_number": 109,
+      "meaning": "議員當選名錄的原始選務實錄來源註"
+    },
+    {
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_112.jpg",
+      "sha256": "eb1d1566b311a5f6c0716e5d993e03ae236fa516a0c8981835862d9bf6d5f1fd",
+      "printed_page": 106,
+      "scan_number": 112,
+      "meaning": "1990鄉市長六位當選；不證投票日期或在任狀態"
+    }
+  ],
+  "council": {
+    "date": "1990-01-20",
+    "districts": [
+      {
+        "number": 1,
+        "town": "馬公市",
+        "seats": 10,
+        "women_reserved_confirmed": 1,
+        "returns": {
+          "electorate": 33900,
+          "ballots": 25367,
+          "valid": 24868,
+          "invalid": 499,
+          "received_not_cast": 0,
+          "male_candidates": 12,
+          "female_candidates": 3,
+          "male_elected": 8,
+          "female_elected": 2
+        },
+        "printed_turnout": "74.83",
+        "winners": [
+          "張再扶",
+          "林敬欽",
+          "蘇崑雄",
+          "黃建築",
+          "許南豐",
+          "洪榮郎",
+          "呂春茶",
+          "藍俊昇",
+          "許麗音",
+          "陳海山"
+        ]
+      },
+      {
+        "number": 2,
+        "town": "湖西鄉",
+        "seats": 3,
+        "women_reserved_confirmed": null,
+        "returns": {
+          "electorate": 9499,
+          "ballots": 6111,
+          "valid": 5812,
+          "invalid": 299,
+          "received_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 1,
+          "male_elected": 2,
+          "female_elected": 1
+        },
+        "printed_turnout": "64.33",
+        "winners": [
+          "陳進兩",
+          "劉陳昭玲",
+          "李毓璋"
+        ]
+      },
+      {
+        "number": 3,
+        "town": "白沙鄉",
+        "seats": 2,
+        "women_reserved_confirmed": null,
+        "returns": {
+          "electorate": 6693,
+          "ballots": 4528,
+          "valid": 4457,
+          "invalid": 71,
+          "received_not_cast": 1,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "male_elected": 2,
+          "female_elected": 0
+        },
+        "printed_turnout": "67.65",
+        "winners": [
+          "黃宗妙",
+          "方榮一"
+        ]
+      },
+      {
+        "number": 4,
+        "town": "西嶼鄉",
+        "seats": 2,
+        "women_reserved_confirmed": null,
+        "returns": {
+          "electorate": 6675,
+          "ballots": 4517,
+          "valid": 4446,
+          "invalid": 71,
+          "received_not_cast": 0,
+          "male_candidates": 4,
+          "female_candidates": 0,
+          "male_elected": 2,
+          "female_elected": 0
+        },
+        "printed_turnout": "67.67",
+        "winners": [
+          "許永春",
+          "歐中慨"
+        ]
+      },
+      {
+        "number": 5,
+        "town": "望安鄉",
+        "seats": 1,
+        "women_reserved_confirmed": null,
+        "returns": {
+          "electorate": 3097,
+          "ballots": 1771,
+          "valid": 1504,
+          "invalid": 267,
+          "received_not_cast": 0,
+          "male_candidates": 1,
+          "female_candidates": 1,
+          "male_elected": 1,
+          "female_elected": 0
+        },
+        "printed_turnout": "57.18",
+        "winners": [
+          "許龍富"
+        ]
+      },
+      {
+        "number": 6,
+        "town": "七美鄉",
+        "seats": 1,
+        "women_reserved_confirmed": null,
+        "returns": {
+          "electorate": 2594,
+          "ballots": 1725,
+          "valid": 1698,
+          "invalid": 27,
+          "received_not_cast": 0,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "male_elected": 1,
+          "female_elected": 0
+        },
+        "printed_turnout": "66.50",
+        "winners": [
+          "陳友志"
+        ]
+      }
+    ],
+    "county_as_printed": {
+      "electorate": 62458,
+      "ballots": 44019,
+      "valid": 24868,
+      "invalid": 1234,
+      "received_not_cast": 1,
+      "male_candidates": 24,
+      "female_candidates": 5,
+      "male_elected": 16,
+      "female_elected": 3
+    },
+    "county_printed_turnout": "70.48",
+    "mismatch": {
+      "valid": {
+        "county_as_printed": 24868,
+        "district_sum": 42785
+      },
+      "male_candidates": {
+        "county_as_printed": 24,
+        "district_sum": 23
+      }
+    }
+  },
+  "township": {
+    "year": 1990,
+    "date": "1990-01-20",
+    "date_source": {
+      "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
+      "pdf_page": 4,
+      "scope": "79.01.20 臺灣省各縣第11屆鄉鎮縣轄市長投票紀錄"
+    },
+    "winners": [
+      {
+        "town": "馬公市",
+        "name": "楊國夫"
+      },
+      {
+        "town": "湖西鄉",
+        "name": "吳明浩"
+      },
+      {
+        "town": "白沙鄉",
+        "name": "鄭武雄"
+      },
+      {
+        "town": "西嶼鄉",
+        "name": "呂正黨"
+      },
+      {
+        "town": "望安鄉",
+        "name": "許有竹"
+      },
+      {
+        "town": "七美鄉",
+        "name": "許福存"
+      }
+    ]
+  }
+}
