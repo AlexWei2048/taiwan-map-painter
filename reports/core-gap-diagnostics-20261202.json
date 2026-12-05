@@ -457,9 +457,9 @@
       "office": "mayor",
       "county": "屏东县",
       "year": 1989,
-      "status": "partial",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": true,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -467,27 +467,9 @@
       "metrics": [
         {
           "group": "identity",
-          "label": "正式当选人",
-          "complete": 0,
-          "total": 1
-        },
-        {
-          "group": "identity",
-          "label": "性别",
-          "complete": 0,
-          "total": 2
-        },
-        {
-          "group": "identity",
           "label": "现任身份",
           "complete": 0,
           "total": 2
-        },
-        {
-          "group": "statistics",
-          "label": "县市完整投票统计",
-          "complete": 0,
-          "total": 1
         }
       ],
       "verificationConflicts": []

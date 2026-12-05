@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "9a557c8b9bbb39587ca83cdfca489260a469ffb8",
+  "revision": "fff80101fda013585b50e5d7b4cff25e426dd907",
   "scope": "所有县市",
   "before": {
     "conflict": 5,
@@ -48,13 +48,13 @@
         {
           "group": "identity",
           "label": "正式当选人",
-          "complete": 12,
+          "complete": 13,
           "total": 21
         },
         {
           "group": "identity",
           "label": "性别",
-          "complete": 21,
+          "complete": 23,
           "total": 69
         },
         {
@@ -66,7 +66,7 @@
         {
           "group": "statistics",
           "label": "县市完整投票统计",
-          "complete": 2,
+          "complete": 3,
           "total": 21
         },
         {
@@ -133,7 +133,7 @@
         },
         {
           "county": "屏东县",
-          "status": "partial"
+          "status": "partial_verified"
         },
         {
           "county": "宜兰县",
