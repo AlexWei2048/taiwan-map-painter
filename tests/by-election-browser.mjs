@@ -430,3 +430,19 @@ test('pre-cutoff by-election routes cannot display archived results',{timeout:75
  const scope=await page.evaluate(async()=>{const data=await window.HistoryLoader.loadByElectionData();return {dates:data.contests.map(c=>c.date),years:window.HistoryByElectionCore.years(data,'mayor')}});
  assert.ok(scope.dates.length);assert.ok(scope.dates.every(d=>d>='1987-07-15'));assert.ok(scope.years.every(y=>y>=1987));
 });
+
+
+test('Mobile map shortcut jumps to the active by-election map rather than the hidden regular map',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ await page.goto(base+'#/history/mayor/2020?nature=by-election');
+ const title=page.locator('#byElectionTitle');await title.waitFor();
+ await page.locator('#byElectionPane svg[data-by-map-scope]').first().waitFor();
+ assert.equal(await page.locator('.map-topbar').isVisible(),false);
+ await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+ await page.locator('#mobileMapJump').click();
+ await page.waitForFunction(()=>{
+  const title=document.getElementById('byElectionTitle'),r=title.getBoundingClientRect(),header=document.querySelector('header').getBoundingClientRect(),nav=document.querySelector('.mobile-map-nav').getBoundingClientRect();
+  return r.top>=header.bottom-1&&r.bottom<nav.top&&document.activeElement===title&&document.scrollingElement.scrollTop>0;
+ });
+});

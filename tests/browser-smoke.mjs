@@ -3792,8 +3792,11 @@ test('Mobile shortcuts, site information and touch zoom preserve saved map data'
  await page.locator('#mobileMapJump').click();
  await page.waitForFunction(()=>{
   const topbar=document.querySelector('.map-topbar'),b=topbar.getBoundingClientRect(),header=document.querySelector('header')?.getBoundingClientRect().bottom??0;
-  const expected=parseFloat(getComputedStyle(topbar).scrollMarginTop)+(parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0);
-  return scrollY>0&&b.top>=header-1&&Math.abs(b.top-expected)<4&&b.bottom<innerHeight;
+  const expected=Math.max((parseFloat(getComputedStyle(topbar).scrollMarginTop)||0)+(parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0),header+8);
+  const root=document.scrollingElement;
+  const nav=document.querySelector('.mobile-map-nav').getBoundingClientRect();
+  return root.scrollTop>0&&b.top>=header-1&&Math.abs(b.top-expected)<4&&b.bottom<nav.top;
+
  });
  const result=await page.evaluate(()=>{
   const map=document.querySelector('#map'),p=map.querySelector('[data-region]'),r=map.getBoundingClientRect();
@@ -3806,6 +3809,7 @@ test('Mobile shortcuts, site information and touch zoom preserve saved map data'
   return {before,after:view.w,unchanged:JSON.stringify(state.fills)===original,dialog:!!document.querySelector('dialog[open]')};
  });
  assert.ok(result.after<result.before);assert.equal(result.unchanged,true);assert.equal(result.dialog,false);
+ assert.equal(await page.locator('#scopeTitle').evaluate(el=>el===document.activeElement),true,'map navigation focuses its heading');
  await page.locator('#mobileSettingsJump').click();
  await page.waitForFunction(()=>Math.abs(document.querySelector('.workspace-categories').getBoundingClientRect().top-76)<12);
  await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.snapshot());

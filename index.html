@@ -191,10 +191,32 @@
 <nav class="mobile-map-nav" aria-label="手机快捷导航"><button type="button" id="mobileSettingsJump">地图与设置</button><button type="button" id="mobileMapJump">查看地图</button><button type="button" id="mobileResultsJump">地图填色</button></nav>
 <script>
 (()=>{
- const scroll=(target,focus)=>{const el=document.querySelector(target);if(!el||!el.getClientRects().length)return;const destination=document.querySelector(focus);if(destination?.getClientRects().length)destination.focus({preventScroll:true});el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})};
+ // The document is the primary scroll container. A fixed navigation bar and
+ // asynchronous map layout updates can interrupt native smooth scrolling.
+ let jumpToken=0;
+ const scroll=(target,focus)=>{
+  const el=document.querySelector(target);if(!el||!el.getClientRects().length)return;
+  const token=++jumpToken,destination=document.querySelector(focus);
+  if(destination?.getClientRects().length){
+   if(!destination.hasAttribute('tabindex')&&destination.tabIndex<0)destination.tabIndex=-1;
+   destination.focus({preventScroll:true});
+  }
+  const align=()=>{
+   if(token!==jumpToken||!el.isConnected||!el.getClientRects().length)return;
+   const root=document.scrollingElement||document.documentElement;
+   const margin=parseFloat(getComputedStyle(el).scrollMarginTop)||0;
+   const padding=parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||0;
+   const header=document.querySelector('header')?.getBoundingClientRect().bottom||0;
+   const offset=Math.max(margin+padding,header+8);
+   const top=Math.max(0,Math.min(root.scrollHeight-root.clientHeight,root.scrollTop+el.getBoundingClientRect().top-offset));
+   if(Math.abs(root.scrollTop-top)>1)window.scrollTo({top,behavior:'instant'});
+  };
+  align();requestAnimationFrame(align);
+ };
  document.getElementById('mobileSettingsJump').onclick=()=>scroll('.workspace-categories','.workspace-categories [aria-selected="true"]');
  document.getElementById('mobileMapJump').onclick=()=>{
   if(window.SiteWorkspaceCategories?.group()==='analysis')scroll('#analysisResultSection','#analysisWorkspaceTitle');
+  else if(document.body.classList.contains('by-election-mode'))scroll(document.querySelector('#byElectionTitle')?'#byElectionTitle':'#byElectionPane','#byElectionTitle');
   else if(document.querySelector('#canvas.history-loading'))scroll('#canvas','.history-load-overlay p');
   else scroll('.map-topbar','#scopeTitle');
  };
