@@ -80,7 +80,7 @@
    const prior=currentRoute();
    const destination=route||remembered[desired]||(prior?forGroup(prior,desired):null);
    select(desired);
-   if(desired==='history'&&destination?.nature==='by-election'&&!['president','governor','national-assembly','provincial-council'].includes(destination.office)){
+   if(desired==='history'&&destination?.nature==='by-election'&&!['president','governor'].includes(destination.office)){
     await window.HistoryLoader.loadByElections();
     if(request!==navigation||!isCurrent())return false;
     if(!view.active())view.activate();
@@ -121,21 +121,21 @@
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
  const nature=$c('historyNature'),office=$c('historyOffice');
- function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor','national-assembly','provincial-council'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
  nature?.addEventListener('change',()=>{
   if(nature.value==='by-election'){
    const target=office.value;
    openHistory({mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history').then(ok=>{if(!ok)syncNature()});
   }else if(window.HistoryByElection?.active()){
    const target=office.value;
-   openHistory({mode:'history',office:target,year:target==='legislative'?2024:2022,view:'map'});
+   openHistory({mode:'history',office:target,year:target==='legislative'?2024:target==='provincial-council'?1994:target==='national-assembly'?2005:2022,view:'map'});
   }
  });
  office?.addEventListener('change',event=>{
   if(window.HistoryByElection?.active()){
    event.stopImmediatePropagation();
    const target=office.value;
-   openHistory(['president','governor','national-assembly','provincial-council'].includes(target)?{mode:'history',office:target,year:target==='provincial-council'?1994:target==='national-assembly'?2005:target==='governor'?1994:2024,view:'map'}:{mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history');
+   openHistory(['president','governor'].includes(target)?{mode:'history',office:target,year:target==='provincial-council'?1994:target==='national-assembly'?2005:target==='governor'?1994:2024,view:'map'}:{mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history');
   }
   syncNature();
  },true);

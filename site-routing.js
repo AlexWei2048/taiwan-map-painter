@@ -30,7 +30,7 @@
    }else return null;
    const params=new URLSearchParams(query);
    for(const k of queryKeys(mode)){const v=params.get(k);if(v!==null&&v.length<=1024)r[k]=v}
-   if(mode==='history'&&(['president','governor','national-assembly','provincial-council'].includes(r.office)||r.nature!=='by-election')){delete r.nature;delete r.byContest;delete r.byTown}
+   if(mode==='history'&&(['president','governor'].includes(r.office)||r.nature!=='by-election')){delete r.nature;delete r.byContest;delete r.byTown}
    return r;
   }catch(e){return null}
  }
