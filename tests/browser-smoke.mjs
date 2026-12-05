@@ -4547,7 +4547,9 @@ test('Governor 1994 uses shared map, single legal seat, overview and archive cut
  await page.locator('#historyOffice').selectOption('governor');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'governor',year:1994}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'1994');
- assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),true,'special office supports by-election navigation');
+ assert.equal(await page.locator('#historyNature').inputValue(),'regular');
+ assert.equal(await page.locator('#historyNature option[value="by-election"]').count(),1);
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().contests.length),1);
  assert.match(await page.locator('#scopeTitle').textContent(),/台湾省长.* · 台湾省 · /);
@@ -4583,7 +4585,9 @@ test('History assembly 2005 shares county and town maps, list results and export
  await page.locator('#historyOffice').selectOption('national-assembly');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'national-assembly',year:2005}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'2005');
- assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),true,'special office supports by-election navigation');
+ assert.equal(await page.locator('#historyNature').inputValue(),'regular');
+ assert.equal(await page.locator('#historyNature option[value="by-election"]').count(),1);
  assert.equal(await page.evaluate(()=>History2022View.items().length),25);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().office),'national-assembly');
  assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),0);

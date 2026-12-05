@@ -1,7 +1,7 @@
 /* Independent by-election view. Never insert BEL results into the regular history store. */
 (()=>{'use strict';
  const $=id=>document.getElementById(id),core=window.HistoryByElectionCore;
- const labels={legislative:'立法机构民代',mayor:'县市长',council:'议员',township:'乡镇市区长'};
+ const labels={legislative:'立法机构民代',mayor:'县市长',council:'议员',township:'乡镇市区长','provincial-council':'台湾省议员','national-assembly':'“国大代表”'};
  const electorateLabels={all:'全部类型',regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',unknown:'选区类型待核实'};
  const n=s=>simplify(String(s??'')).replaceAll('臺','台');
  const region=c=>[n(c.county),n(c.district)].filter((v,i,a)=>i===0||v!==a[0]).join(' · ');
@@ -58,6 +58,12 @@
   picker.replaceChildren();pane.replaceChildren(el('p','正在载入补选资料…','data-help'));graph=null;
   try{
    // Election returns are usable independently of map downloads and map initialization.
+   if(window.HistorySpecialByElection?.offices.includes(r.office)){
+    const rows=await window.HistorySpecialByElection.load(r.office,window.HistoryCoverage,window.fetch,n);
+    if(token!==request||!valid())return;
+    ctx.specialRecords=rows;ctx.metric='party';ctx.level='district';ctx.town='';ctx.county='';graph=null;byAppearance=null;
+    window.HistorySpecialByElection.draw(pane,picker,ctx,notify);return;
+   }
    const dataset=await window.HistoryLoader.loadByElectionData({refresh});
    if(token!==request||!valid())return;
    ctx.data=dataset;const availableYears=core.years(dataset,ctx.office);ctx.year=availableYears.includes(ctx.year)?ctx.year:(availableYears[0]||null);
@@ -68,7 +74,7 @@
   }catch(error){
    if(token!==request||!valid())return;
    console.error('补选资料载入失败',error);
-   const message=el('p',ctx?.data?'补选页面显示出现问题，请重试。':'补选资料暂时未能载入，请重试。','data-help');message.setAttribute('role','alert');
+   const message=el('p',ctx?.data||ctx?.specialRecords?'补选页面显示出现问题，请重试。':'补选资料暂时未能载入，请重试。','data-help');message.setAttribute('role','alert');
    const details=el('details','','data-help');details.append(el('summary','查看错误详情'),el('p',error?.message||String(error)));
    pane.replaceChildren(message,details,button('重试',()=>open(r,valid,true)));
   }
