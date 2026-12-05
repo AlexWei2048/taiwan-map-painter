@@ -16782,7 +16782,23 @@
         }
       ],
       "town_result_source": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/11a1c0827795c0f589952a1573a65351/D/15_000_00_000_0000.json",
-      "town_turnout_source": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/11a1c0827795c0f589952a1573a65351/D/15_000_00_000_0000.json"
+      "town_turnout_source": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/11a1c0827795c0f589952a1573a65351/D/15_000_00_000_0000.json",
+      "original_return_review": {
+        "type": "official-document-vs-official-database-match",
+        "report": "sources/history-expansion/research/early-assembly-and-hualien-by-election-evidence/evidence.json",
+        "source": "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+        "registerSource": "https://web.cec.gov.tw/api/file/0c9e6c9b-bcc1-4c37-8095-49e57bf509e0.pdf",
+        "overviewSource": "https://web.cec.gov.tw/api/file/7b9fe3a9-2e98-44b2-849d-ad52691b091e.pdf",
+        "source_sha256": "d84ad029c3413bc114735e918aa9aa7845f75aa735fe584d176925ce27f6938f",
+        "towns": 13,
+        "voteCells": 39,
+        "statCells": 52,
+        "countyCells": 7,
+        "ballots": 82100,
+        "issued": 82101,
+        "issuedNotCast": 1,
+        "scope": "same election authority; original document cross-check, not a separate institution"
+      }
     },
     {
       "id": "by:legislative:2010-01-09:台东县:all",
@@ -22256,6 +22272,23 @@
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
           }
         ]
+      },
+      "legal_notice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 3,
+        "finalSeats": 3,
+        "scope": [
+          "左營區",
+          "楠梓區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 1,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": null
       }
     },
     {
@@ -22381,6 +22414,22 @@
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
           }
         ]
+      },
+      "legal_notice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 3,
+        "finalSeats": 4,
+        "scope": [
+          "三民區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 0,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+        "amendment_sha256": "34f27329c2bbef400367f9ab0352ee89b7fe6f2d475764f0ad847a38ee7694bd",
+        "continuingWomenQuotaHoldersOriginal": 2
       }
     },
     {
@@ -22477,7 +22526,13 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-crosschecked-primary-pending",
             "partyConflictSource": "https://tcmb.culture.tw/zh-tw/detail?id=733044&indexCode=Culture_Object",
-            "partyCrosscheck": "https://news.cts.com.tw/cts/politics/200407/200407170150234.html"
+            "partyCrosscheck": "https://news.cts.com.tw/cts/politics/200407/200407170150234.html",
+            "party_campaign_corroboration": {
+              "source": "https://tcmb.culture.tw/zh-tw/detail?id=733044&indexCode=Culture_Object",
+              "sha256": "49a50c3ea9c2c890ff83a5b370d836e6000fcb972c6a1878a4e4f036815cb4f1",
+              "conflict": "民主進步黨",
+              "conclusion": "campaign-evidence-supports-existing-party; formal-election-nomination-not-yet-reviewed"
+            }
           },
           {
             "number": null,
@@ -22522,6 +22577,24 @@
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
           }
         ]
+      },
+      "legal_notice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 3,
+        "finalSeats": 3,
+        "scope": [
+          "新興區",
+          "前金區",
+          "苓雅區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 0,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": 2
       }
     },
     {
@@ -22806,6 +22879,23 @@
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
           }
         ]
+      },
+      "legal_notice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 7,
+        "finalSeats": 7,
+        "scope": [
+          "前鎮區",
+          "小港區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 0,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": 2
       }
     },
     {
@@ -22902,6 +22992,20 @@
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
           }
         ]
+      },
+      "legal_notice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 1,
+        "finalSeats": 1,
+        "scope": null,
+        "scopeStatus": "official-ballot-type-only",
+        "womenReservedSeats": null,
+        "womenEvidenceStatus": "blank-no-inference",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": null
       }
     },
     {
