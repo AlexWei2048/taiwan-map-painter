@@ -5,7 +5,10 @@ test('1989 provincial archived seats distinguish county and cross-county ballots
  const rows=await A.loadProvincial(fetcher),m=A.model(rows,'provincial-council');
  assert.equal(rows.length,157);assert.equal(m.counties.length,21);assert.equal(m.special.length,3);
  assert.equal(m.counties.reduce((n,g)=>n+g.seats,0),73);assert.equal(m.special.reduce((n,g)=>n+g.seats,0),4);
- assert.equal(m.counties.reduce((n,g)=>n+g.confirmed,0),7);assert(m.counties.every(g=>g.confirmedParty===0));
+ assert.equal(m.counties.reduce((n,g)=>n+g.confirmed,0),7);assert.equal(m.counties.reduce((n,g)=>n+g.confirmedParty,0),2);
+ assert.equal(rows.filter(r=>r.gender!==null).length,44);assert.equal(rows.filter(r=>r.registrationRecommendationVerified).length,15);assert.equal(rows.filter(r=>r.votesVerified).length,28);
+ const t=rows.find(r=>r.county==='台北县'&&r.number===13);assert.equal(t.gender,'男');assert.equal(t.recommendationAsPrinted,null);assert.equal(t.listedParty,true);assert.equal(t.elected,null);
+ assert(rows.filter(r=>r.ballot!=='regional').every(r=>r.elected===null));
  assert(!m.counties.some(g=>['台北市','高雄市','金门县','连江县'].includes(g.name)));
 });
 test('1991 assembly county map never assigns minority seats or unverified old list positions to counties',async()=>{

@@ -60,14 +60,46 @@ function geographicLookup(m){
  }
  return lookup;
 }
+// Reuse the already archived, individually matched evidence. The original
+// legal district rows remain the only source of totals; local minority votes
+// are never added to them, and registration evidence is not a final result.
+function provincialEvidence(raw,k,y,t,b,h){
+ const a=y.records.find(x=>x.date==='1989-12-02'&&x.nature==='regular'&&x.ballotType==='regional');
+ if(k.office!=='provincial-council'||k.date!=='1989-12-02'||!a||
+    t.office!=='provincial-council'||t.date!=='1989-12-02'||t.county!=='臺北縣'||t.source?.imageVerified!==true||
+    b.date!=='1989-12-02'||b.county!=='臺北縣'||b.source?.kind!=='pre-election-bulletin'||
+    h.office!=='provincial-council'||h.pollingDate!=='1989-12-02'||h.county!=='新竹市')throw Error('省议员逐人原件范围错误');
+ const rows=provincial(raw,[{county:k.county,candidates:k.regional.verifiedCandidates},{county:a.county,candidates:a.candidates}]);
+ const find=(district,x)=>{const rs=rows.filter(r=>r.district===norm(district)&&r.number===x.number&&r.name===norm(x.name));if(rs.length!==1)throw Error('省议员身份逐人对应失败：'+x.name);return rs[0]};
+ const gender=(r,g)=>{if(!['男','女'].includes(g)||r.gender&&r.gender!==g)throw Error('省议员性别证据冲突：'+r.name);r.gender=g};
+ const note=(r,s)=>{r.sourceStatus+='；'+s};
+ const recommendation=(r,v)=>{if(typeof v!=='string'||!v||v==='無')throw Error('推荐证据无效');r.reportedParty=r.party;r.party=norm(v);r.listedParty=false};
+ const taipei=b.provincialCouncil?.regional,north=b.provincialCouncil?.plainsNorth;
+ if(taipei?.length!==19||north?.length!==2||t.regional?.candidates?.length!==19)throw Error('台北县省议员公报名录不符');
+ for(const [district,ps] of [['臺北縣',taipei],['平地山胞（北區）',north]]){
+  for(const x of ps){const r=find(district,x);gender(r,x.gender);if(x.nomination){if(x.nomination!==x.partyAsPrinted)throw Error('公报推荐栏不符');recommendation(r,x.nomination)}
+   r.recommendationAsPrinted=x.partyAsPrinted??null;r.registrationRecommendationVerified=!!x.nomination;
+   note(r,'原台北县公报核实登记性别及原印党籍／推荐栏'+(x.nomination?'，明确登记推荐':'，未推断正式推荐'));
+   if(district==='臺北縣'){const z=t.regional.candidates.find(p=>p.number===x.number&&p.name===x.name);if(!z||z.votes!==r.votes)throw Error('台北县原票表不符');r.votesVerified=true;note(r,'原台北县原件核实县级候选人得票，正式当选仍待核')}
+  }
+ }
+ for(const x of a.candidates){const r=find(a.district,x);if(r.votes!==x.votes||r.elected!==x.elected)throw Error('宜兰原件票表不符');r.votesVerified=true;r.recommendationAsPrinted=x.party??null;if(x.party&&x.party!=='無'){recommendation(r,x.party)}else if(x.party==='無'){r.reportedParty=r.party;r.party='无党籍';r.listedParty=false}note(r,'宜兰原件核实推荐栏（原印无为无推荐）')}
+ for(const g of k.minority?.districts||[]){for(const x of g.candidates){const r=find(g.district,x);if(!safe(x.countyVotes)||x.countyVotes>r.votes)throw Error('高雄县少数民族地方票不符');gender(r,x.gender);note(r,'高雄县地方原表核实性别，地方票不计入全区总票')}}
+ if(h.groups?.length!==3)throw Error('新竹市省议员档案范围错误');
+ for(const g of h.groups){if(!['legal_regional_contest','county_reporting_only'].includes(g.geographic_role)||g.roster?.length!==g.votes?.length)throw Error('新竹市票种范围错误');
+  for(const x of g.roster){const r=find(g.legal_district,x),v=g.votes.find(p=>p.number===x.number&&p.name===x.name);if(!v||v.gender!==x.gender||!safe(v.votes)||v.votes>r.votes)throw Error('新竹市逐人证据不符');gender(r,x.gender);
+   if(g.geographic_role==='legal_regional_contest'){if(v.votes!==r.votes||v.printedElected!==r.reportedElected)throw Error('新竹市区域票表不符');r.votesVerified=true;note(r,'市志转录原实录，区域票数及表列当选一致；原件终核待补')}else {if(v.printedElected!==null)throw Error('新竹市地方票不得确认全区当选');note(r,'市志地方票核实性别；不推断全区当选')}
+   r.chronicleRecommendationAsPrinted=x.results_recommendation_as_printed??null;
+  }
+ }
+ return rows;
+}
 async function loadProvincial(fetcher=root.fetch){
  const read=async name=>{const r=await fetcher('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('省议员档案读取失败：'+name);return r.json()};
- const [raw,k,y]=await Promise.all(['provincial-council-1989-secondary-staging','provincial-council-kaohsiung-1989-official','provincial-council-yilan-1989-1998-official'].map(read));
- const a=y.records.find(x=>x.date==='1989-12-02'&&x.nature==='regular'&&x.ballotType==='regional');
- if(k.office!=='provincial-council'||k.date!=='1989-12-02'||!a)throw Error('省议员原件日期错误');
- return provincial(raw,[{county:k.county,candidates:k.regional.verifiedCandidates},{county:a.county,candidates:a.candidates}]);
+ const [raw,k,y,t,b,h]=await Promise.all(['provincial-council-1989-secondary-staging','provincial-council-kaohsiung-1989-official','provincial-council-yilan-1989-1998-official','provincial-council-taipei-1989-official','taipei-1989-provincial-mayor-bulletin','provincial-council-1989-hsinchu-city-reporting'].map(read));
+ return provincialEvidence(raw,k,y,t,b,h);
 }
-const api={provincial,model,geographicLookup,groupDisplayName,loadProvincial,townKey};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+const api={provincial,provincialEvidence,model,geographicLookup,groupDisplayName,loadProvincial,townKey};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryEarlySeatMap=api;
 const el=(tag,t,cls)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(cls)n.className=cls;return n};
 const svg=(tag,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n};

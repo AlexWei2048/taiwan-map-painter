@@ -95,6 +95,7 @@ async function snapshot(office,year){
 async function records(office,year){
  if(office==='council'&&[1989,1990].includes(year)||office==='township'&&year===1990)return (await root.HistoryEarlyLocalArchive.load(office,year)).filter(p=>!p.nameUnclear);
  if(office==='national-assembly'&&year===1991)return load1991();
+ if(office==='provincial-council'&&year===1989)return root.HistoryEarlySeatMap.loadProvincial();
  if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
  const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const rows=stagedRecords(await res.json(),office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');return annotateLegislative1989(rows,await p.json())}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;

@@ -80,13 +80,13 @@ async function pdfPages(pages){const result=[];for(const p of pages){const r=awa
 // Archive exports preserve reported versus confirmed values. Unknown numeric fields stay blank.
 function archiveCsv(records,normalize=v=>String(v??'')){
  const ballot={regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',occupation:'职业团体',party:'名单',overseas:'侨选',unknown:'待核'};
- const header=['年份','选举类别','地区','票种','选区','号次','姓名','政党','政党核验','性别','现任','得票数','得票率（%）','已核当选','档案表列当选','资料状态'];
+ const header=['年份','选举类别','地区','票种','选区','号次','姓名','政党','政党核验','原表政党','登记原印党籍／推荐','市志原印推荐栏','性别','现任','得票数','得票率（%）','已核当选','档案表列当选','资料状态'];
  const number=v=>Number.isSafeInteger(v)&&v>=0?v:'';
  const yn=v=>v===true?'是':v===false?'否':'';
  const text=v=>normalize(v??'');
  const rows=[...records].sort((a,b)=>String(a.county||'').localeCompare(String(b.county||''),'zh-CN')||String(a.district||'').localeCompare(String(b.district||''),'zh-CN',{numeric:true})||String(a.ballot||'').localeCompare(String(b.ballot||''))||(b.votes??-1)-(a.votes??-1)||(a.number??Infinity)-(b.number??Infinity));
  const office={mayor:'县市长',council:'县市议员',township:'乡镇市区长',legislative:'立法机构民代','provincial-council':'台湾省议员','national-assembly':'“国大代表”'};
- const out=rows.map(r=>[r.year??'',office[r.office]||r.office,text(r.county),ballot[r.ballot]||text(r.ballot),text(r.district),number(r.number),text(r.name),text(r.party),r.party?(r.listedParty?'表列，待核':'按现有证据收录'):'待核',text(r.gender),yn(r.incumbent),number(r.votes),Number.isFinite(r.share)?r.share.toFixed(6):'',yn(r.elected),yn(r.reportedElected),text(r.sourceStatus||'档案资料，待核')]);
+ const out=rows.map(r=>[r.year??'',office[r.office]||r.office,text(r.county),ballot[r.ballot]||text(r.ballot),text(r.district),number(r.number),text(r.name),text(r.party),r.party?(r.listedParty?'表列，待核':'按现有证据收录'):'待核',text(r.reportedParty),text(r.recommendationAsPrinted),text(r.chronicleRecommendationAsPrinted),text(r.gender),yn(r.incumbent),number(r.votes),Number.isFinite(r.share)?r.share.toFixed(6):'',yn(r.elected),yn(r.reportedElected),text(r.sourceStatus||'档案资料，待核')]);
  const cell=v=>{let s=String(v??'');if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
  return '\ufeff'+[header,...out].map(r=>r.map(cell).join(',')).join('\r\n')+'\r\n';
 }
