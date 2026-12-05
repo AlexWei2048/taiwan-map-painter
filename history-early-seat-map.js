@@ -83,7 +83,7 @@ function provincialEvidence(raw,k,y,t,b,h){
    if(district==='臺北縣'){const z=t.regional.candidates.find(p=>p.number===x.number&&p.name===x.name);if(!z||z.votes!==r.votes)throw Error('台北县原票表不符');r.votesVerified=true;note(r,'原台北县原件核实县级候选人得票，正式当选仍待核')}
   }
  }
- for(const x of a.candidates){const r=find(a.district,x);if(r.votes!==x.votes||r.elected!==x.elected)throw Error('宜兰原件票表不符');r.votesVerified=true;r.recommendationAsPrinted=x.party??null;if(x.party&&x.party!=='無'){recommendation(r,x.party)}else if(x.party==='無'){r.reportedParty=r.party;r.party='无党籍';r.listedParty=false}note(r,'宜兰原件核实推荐栏（原印无为无推荐）')}
+ for(const x of a.candidates){const r=find(a.county,x);if(r.votes!==x.votes||r.elected!==x.elected)throw Error('宜兰原件票表不符');r.votesVerified=true;r.recommendationAsPrinted=x.party??null;if(x.party&&x.party!=='無'){recommendation(r,x.party)}else if(x.party==='無'){r.reportedParty=r.party;r.party='无党籍';r.listedParty=false}r.sourceStatus='宜兰原件核实姓名、票数、性别、当选及推荐栏（原印无为无推荐）'}
  for(const g of k.minority?.districts||[]){for(const x of g.candidates){const r=find(g.district,x);if(!safe(x.countyVotes)||x.countyVotes>r.votes)throw Error('高雄县少数民族地方票不符');gender(r,x.gender);note(r,'高雄县地方原表核实性别，地方票不计入全区总票')}}
  if(h.groups?.length!==3)throw Error('新竹市省议员档案范围错误');
  for(const g of h.groups){if(!['legal_regional_contest','county_reporting_only'].includes(g.geographic_role)||g.roster?.length!==g.votes?.length)throw Error('新竹市票种范围错误');
