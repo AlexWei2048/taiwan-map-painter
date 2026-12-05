@@ -277,3 +277,9 @@ PR #48 选举结果范围调整版全部回归与发布验收通过；整合主�
 ### 彰化 1989 县长、1990 县议员及乡镇市长：同期期报和名册
 
 [民国79年彰化县统计要览](https://ctrl.chcg.gov.tw/files/79%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.Pdf#page=72) PDF 72–75（印46–49）。表21县长760,886选举人、626,613实投；表23议员762,164选举人、591,684实投、94名参选、53名当选。县议会[第十二届名册](https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,36)53名及男女44/9均对上，[沿革](https://www.chcc.gov.tw/content/index.aspx?Parser=1,4,28#s12)列八区当选人数，不把出生地当选区。两来源保留“凃銓重／涂銓重”，不重复为二人。表24的26个乡镇市长选区合计750,950选举人、585,553实投、71名参选、26名当选，原写北斗乡按[官方沿革](https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20080421000002)对应北斗镇。三个表都不列有效/无效，不由现有候选票倒推；不重复导入候选票或当选名录。复现：`python3 scripts/import_changhua_1989_1990_yearbook.py <原PDF> <名册HTML> <已核TSV> <输出JSON>`。
+
+### 新竹市 1990 年议员
+
+- 中选会[历届议员选举概况表第 1 页](https://web.cec.gov.tw/api/file/5405a8b6-a012-4cc9-8d73-6cd3efbad85d.pdf#page=1)第三届行：1990-01-20，选举人数 199,271、实投 138,803、投票率 69.66%，25 人当选。PDF 校验值保存在 `hsinchu-city-1990-council-review.json`。
+- [新竹市议会历届议员](https://www.hsinchu-cc.gov.tw/tc/history.aspx?mid=103)选择“第3屆”，取页面原序 25 个姓名（含议长、副议长），与[议会沿革](https://www.hsinchu-cc.gov.tw/TC/page.aspx?mid=24)及中选会总数对照。原印“張淇淋彡”暂保留。官方名册的地区分组不能替代当届选区，勿推性别、党派或票数。
+- 复核：`python3 scripts/import_hsinchu_city_1990_council.py ORIGINAL_PDF sources/history-expansion/hsinchu-city-1990-council-roster.tsv`。名册按 25/25 审计；正式候选人票表、有效票和无效票、逐选区结果仍待取得。

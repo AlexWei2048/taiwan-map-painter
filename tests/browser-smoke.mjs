@@ -4686,3 +4686,23 @@ test('Historical Taipei original tables keep local minority votes and official w
  const mountain=detail.locator('details').filter({has:page.getByText('1996山地少数民族代表：仅原台北县地方票',{exact:true})});await mountain.locator('summary').click();
  assert.equal(await mountain.locator('tbody tr').count(),30);assert.equal(await mountain.locator('thead th').count(),10);assert.equal(await mountain.locator('img[alt="当选"]').count(),0);
 });
+
+test('Historical coverage distinguishes Hsinchu City 1990 roster from missing candidate results',async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageOffice').selectOption('council');
+ const cell=page.locator('#historyCoverageMatrix button[aria-label^="新竹市 1990 "]');
+ await cell.waitFor({timeout:90000});
+ await cell.click();
+ const detail=page.locator('#historyCoverageDetail');
+ const summary=detail.getByText('查看新竹市第3届议员名册与投票统计',{exact:true});
+ await summary.click();
+ const section=summary.locator('..');
+ assert.match(await section.textContent(),/199,271.*138,803.*69.66%/);
+ assert.match(await section.textContent(),/有效票、无效票仍待查/);
+ assert.equal(await section.locator('tbody tr').count(),25);
+ assert.equal(await section.getByText('張淇淋彡',{exact:true}).count(),1);
+ assert.equal(await section.getByRole('link',{name:'中选会历届投票概况'}).count(),1);
+});
