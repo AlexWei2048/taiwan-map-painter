@@ -3055,7 +3055,35 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  throw Error('早期地方选举范围错误');
 }
 
- const api={appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ // 1989 direct ballots remain explicitly staged. Do not treat a secondary party field as nomination.
+ const legislative1989Path='sources/history-expansion/legislative-1989-secondary-staging.json';
+ const legislative1989Audit='reports/history-expansion-legislative-1989-audit.json';
+ function legislative1989Coverage(raw,norm=defaultNorm){
+  if(raw?.office!=='legislative'||raw.year!==1989||raw.date!=='1989-12-02'||!Array.isArray(raw.contests)||!raw.contests.length)throw Error('1989民代档案结构错误');
+  const groups=new Map(),seen=new Set();
+  for(const c of raw.contests){
+   if(seen.has(c.district)||!Array.isArray(c.candidates)||!c.candidates.length||!['regional','plains','mountain','occupation'].includes(c.electorate))throw Error('1989民代重复或无效选区');
+   seen.add(c.district);
+   if(c.electorate!=='regional'||!c.county)continue;
+   const key=countyKey(norm(c.county),1989);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(c);
+  }
+  const metric=(group,label,complete,total)=>({group,label,complete,total});
+  function entry(county,cs,all=false){
+   const people=cs.flatMap(c=>c.candidates),sum=c=>c.candidates.reduce((n,x)=>n+(valid(x.votes)?x.votes:0),0),conflicts=cs.filter(c=>!c.candidates.every(x=>valid(x.votes))||sum(c)!==c.statistics?.valid_votes);
+   const profiles=cs.filter(c=>Object.keys(fields).every(k=>valid(c.statistics?.[k]))&&c.statistics.registered_voters>=c.statistics.ballots_cast&&c.statistics.valid_votes+c.statistics.invalid_votes===c.statistics.ballots_cast).length;
+   return {county,status:conflicts.length?'conflict':'partial_verified',dataStatus:'partial',verificationStatus:conflicts.length?'conflict':'partial',sourceState:conflicts.length?'conflict':'archive_checked',rosterVerified:false,contests:cs.length,candidates:people.length,towns:0,townRows:0,metrics:[
+    metric('coverage','已收录选区票表（应有目录待核）',cs.length,null),metric('coverage','已收录候选人（应有名录待核）',people.length,null),
+    metric('core','选区内部候选人票数对账',cs.length-conflicts.length,cs.length),metric('statistics','选区四项投票统计内部对账',profiles,cs.length),
+    metric('identity','候选人号次',people.filter(c=>valid(c.number)).length,people.length),metric('identity','正式推荐政党',people.filter(c=>typeof c.nomination==='string'&&c.nomination.trim()).length,people.length),
+    metric('identity','候选人性别',people.filter(c=>['男','女'].includes(c.gender)).length,people.length),metric('identity','当届现任身份',people.filter(c=>typeof c.incumbent==='boolean').length,people.length),metric('identity','正式当选标记独立核实',0,people.length),
+    metric('geography','分乡镇得票及投票统计',0,null)],
+    verificationReports:[legislative1989Audit,legislative1989Path],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；福建省跨县选区不把票数或席次重复分配给金门、连江。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
+  }
+  return {office:'legislative',year:1989,all:entry('全部地区',raw.contests,true),counties:[...groups].map(([k,v])=>entry(k,v))};
+ }
+ async function loadLegislative1989Coverage(norm=defaultNorm,fetcher=root.fetch){const res=await fetcher(legislative1989Path,{cache:'no-cache'});if(!res.ok)throw Error('1989民代档案读取失败');return legislative1989Coverage(await res.json(),norm)}
+
+ const api={legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -3155,12 +3183,13 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  const matchStatus=(s,v)=>!v||v==='gaps'?(!v||['core','partial','missing','conflict','unknown','partial_verified','error'].includes(s)):s===v;
  const matrixMatches=(entry,value)=>value==='gaps'&&entry.directoryUnknown?false:matchStatus(entry.status,value)||entry.byElection&&value==='missing'&&entry.byRecords?.some(r=>r.tickets==='pending'&&!r.partialRoster&&!r.partialTurnout&&!r.citywideSummary);
  function filteredDraw(){if(!lastMatrix)return;const {office,ys,results}=lastMatrix;draw(office,ys,results);}
- const years=office=>office==='national-assembly'?[1991,1996,2005]:office==='provincial-council'?[1989,...root.HistoryProvincialCouncil.YEARS]:office==='council'?[1989,1990,...root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true)]:office==='township'?[1990,...root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true)]:office==='mayor'?[1989,...root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true)]:office==='governor'?root.HistoryGovernor.YEARS:office==='president'?root.HistoryPresidential.YEARS:office==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
+ const years=office=>root.HistoryElectionCatalog.coverageYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
  async function load(office,year){
   const key=office+'|'+year+(Number(year)===2026?'|'+(root.HISTORY_2026_RESULT_VERSION||'unpublished'):'');
   if(!cache.has(key)){
    const p=(async()=>{
     if(['governor','provincial-council','national-assembly'].includes(office))return loadExpansionCoverage(office,year,typeof simplify==='function'?simplify:defaultNorm);
+    if(office==='legislative'&&year===1989)return loadLegislative1989Coverage(typeof simplify==='function'?simplify:defaultNorm);
     if(isEarlyLocalCycle(office,year))return loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:defaultNorm);
 
 
@@ -3210,6 +3239,13 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   detail.append(element('p','来源核验：'+(sourceLabels[entry.sourceState]||'待核实')+' · 名录核验：'+(entry.rosterVerified?'已核验':entry.rosterCountVerified?'人数已核实，逐人待核':'待核实'),'data-help'));
   for(const file of entry.verificationReports||[]){const p=element('p'),label=file.includes('council-nccu-town')?'查看乡镇原表与逐候选人核验记录':file.includes('2004-tainan-plains')?'查看台南县地名修正及原表记录':'查看逐项核验记录与来源',a=element('a',label);a.href=file;a.target='_blank';a.rel='noopener noreferrer';p.append(a);detail.append(p)}
   detail.append(element('p','已存 '+(entry.contests||0)+(entry.byElection?' 场补选、':' 个选区或票种、')+(entry.candidates||0)+' 条候选人／政党记录；乡镇得票明细 '+(entry.townRows||0)+' 条。'));
+  if(entry.earlyLegislative1989){
+   const panel=element('details',undefined,'region-trend-disclosure'),wrap=element('div',undefined,'coverage-scroll'),t=element('table',undefined,'history-candidate-table'),head=element('thead'),hr=element('tr'),body=element('tbody'),norm=typeof simplify==='function'?simplify:defaultNorm;
+   panel.append(element('summary','查看1989年已存候选人票表（待原件核验）'),element('p','保留原始表列党别和当选状态，未裁定的票数差额不修补。非地域票种不画地图。','data-help'));
+   for(const k of ['选区','号次','姓名','表列政党','得票','表列当选'])hr.append(element('th',k));head.append(hr);t.append(head,body);
+   for(const c of entry.earlyLegislative1989)for(const p of [...c.candidates].sort((a,b)=>b.votes-a.votes)){const tr=element('tr');for(const v of [norm(c.district),p.number??'待核',norm(p.name),p.party_as_listed?norm(p.party_as_listed):'待核',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核',p.elected_as_listed===true?'表列当选':p.elected_as_listed===false?'—':'待核'])tr.append(element('td',String(v)));body.append(tr)}
+   wrap.append(t);panel.append(wrap);detail.append(panel);
+  }
   if(entry.turnoutArchive){
    const {source,companion,countyTotal,groups}=entry.turnoutArchive, panel=element('details',undefined,'region-trend-disclosure');
    panel.append(element('summary','查看原台北县分选区及分乡镇投票统计'));

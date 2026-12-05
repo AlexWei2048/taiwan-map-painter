@@ -10,7 +10,8 @@
  const PRESIDENT_YEARS=[1996,2000,2004,2008,2012,2016,2020,2024];
  const Local=typeof module!=='undefined'&&module.exports?require('./history-local.js'):null;
  const displayYear=(year,office,separator)=> (root.HistoryLocal||Local)?.yearLabel(year,office,separator)||String(year);
- const yearsForOffice=office=>office==='provincial-council'?[1994]:office==='national-assembly'?[1996,2005]:office==='governor'?[1994]:office==='president'?PRESIDENT_YEARS:office==='legislative'?(root.HistoryLegislative?.YEARS||[1992,1995,1998,2001,2004,2008,2012,2016,2020,2024]):(root.HistoryLocal||Local)?.years(office,root.HISTORY_2026_RESULTS_AVAILABLE===true)||[2022];
+ const Catalog=typeof module!=='undefined'&&module.exports?require('./history-election-catalog.js'):root.HistoryElectionCatalog;
+ const yearsForOffice=office=>Catalog.mapYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true);
  const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
  const VIEWS=new Set(['map','candidates','overview','trends']);
  const ELECTORATES=new Set(['all','regional','minority']);

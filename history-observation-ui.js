@@ -5,7 +5,7 @@ const $=id=>document.getElementById(id),host=$('observationContent'),C=root.Hist
 const panel=$('historyTrendsPanel'),buttons=[...document.querySelectorAll('[data-observation]')],ns='http://www.w3.org/2000/svg',n=v=>simplify(String(v??'')).trim(),cn=v=>String(v??'').trim().split('乾').map(n).join('乾');
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);if(cls)e.className=cls;return e},svg=(tag,attrs={},text)=>{const e=document.createElementNS(ns,tag);for(const [k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=String(text);return e};
 const color=p=>predictionParty(p).color,pct=x=>Number.isFinite(x)?x.toFixed(2)+'%':'—',num=x=>Number.isFinite(x)?x.toLocaleString('zh-CN'):'—',label=(y,o)=>root.HistoryLocal.yearLabel(y,o);
-const years=o=>o==='president'?root.HistoryPresidential.YEARS:o==='legislative'?root.HistoryLegislative.YEARS:root.HistoryLocal.years(o,root.HISTORY_2026_RESULTS_AVAILABLE===true);
+const years=o=>root.HistoryElectionCatalog.mapYears(o,root.HISTORY_2026_RESULTS_AVAILABLE===true);
 const snapshot=(o,y)=>root.HistoryQuery.snapshot(o,y);
 const stageLabel=s=>root.HistoryCore.official2026Label(s),snapshotLabel=(s,o)=>[label(s.year,o),stageLabel(s)].filter(Boolean).join(' · ');
 let tab='trends',token=0,previous='',lastData=null,query='';
