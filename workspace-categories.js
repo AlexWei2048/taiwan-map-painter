@@ -78,9 +78,11 @@
    const view=await window.HistoryLoader.load();
    if(request!==navigation||!isCurrent())return false;
    const prior=currentRoute();
-   const destination=route||remembered[desired]||(prior?forGroup(prior,desired):null);
+   let destination=route||remembered[desired]||(prior?forGroup(prior,desired):null);
+   if(desired==='analysis'&&destination&&window.HistoryElectionCatalog.archiveMap(destination.office,Number(destination.year)))destination={...destination,year:window.HistoryElectionCatalog.mapYears(destination.office,window.HISTORY_2026_RESULTS_AVAILABLE===true).at(-1),county:'',view:'trends'};
    select(desired);
    if(desired==='history'&&destination?.nature==='by-election'&&!['president','governor','national-assembly','provincial-council'].includes(destination.office)){
+    window.HistoryEarlyWorkspace?.close();
     await window.HistoryLoader.loadByElections();
     if(request!==navigation||!isCurrent())return false;
     if(!view.active())view.activate();
@@ -121,18 +123,14 @@
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
  const nature=$c('historyNature'),office=$c('historyOffice');
- function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular';window.HistoryElectionCatalog?.syncArchiveOptions($c('historyYear'),office.value,group==='history'&&!window.HistoryByElection?.active())}
- // Consume the archive selection before normal map/trend change handlers.
- // Restore the actual numeric year behind the dialog: never claim the old map
- // is the newly selected archive, and never request a nonexistent snapshot.
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
+ // Numeric early years use the normal query route.
  $c('historyYear')?.addEventListener('change',event=>{
-  const select=event.currentTarget,catalog=window.HistoryElectionCatalog,year=catalog?.archiveChoiceYear(office.value,select.value);
-  if(year==null)return;
-  event.stopImmediatePropagation();
-  const available=catalog.standardOptions(select),prior=String(window.History2022View?.routeSelection()?.year??'');
-  select.value=available.some(o=>o.value===prior)?prior:(available.at(-1)?.value||'');
   if(group!=='history'||window.HistoryByElection?.active())return;
-  window.HistoryCoverage?.openDialog({office:office.value,nature:'regular',year,singleYear:true});
+  const year=Number(event.currentTarget.value),early=window.HistoryElectionCatalog.archiveMap(office.value,year);
+  if(!early&&!window.HistoryEarlyWorkspace?.active())return;
+  event.stopImmediatePropagation();
+  openHistory({mode:'history',office:office.value,year,view:'map'},()=>true,'history');
  },true);
  nature?.addEventListener('change',()=>{
   if(nature.value==='by-election'){
@@ -151,6 +149,9 @@
    event.stopImmediatePropagation();
    const target=office.value;
    openHistory(['president','governor','national-assembly','provincial-council'].includes(target)?{mode:'history',office:target,year:target==='provincial-council'?1994:target==='national-assembly'?2005:target==='governor'?1994:2024,view:'map'}:{mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history');
+  }
+  if(group==='history'&&window.HistoryEarlyWorkspace?.active()){
+   event.stopImmediatePropagation();const target=office.value,ys=window.HistoryElectionCatalog.workspaceYears(target,window.HISTORY_2026_RESULTS_AVAILABLE===true),y=Number($c('historyYear').value);openHistory({mode:'history',office:target,year:ys.includes(y)?y:ys.at(-1),view:'map'},()=>true,'history');return;
   }
   syncNature();
  },true);

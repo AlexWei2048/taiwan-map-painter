@@ -91,7 +91,8 @@
   if(!r)return;
   if(r.mode==='history'&&r.nature!=='by-election'){
    const snap=root.History2022View.snapshot();
-   if(!snap||snap.year!==r.year||!snap.elections?.some(e=>e.office===r.office))return;
+   if(root.HistoryEarlyWorkspace?.active()){if(!root.HistoryEarlyWorkspace.ready(r))return;}
+   else if(!snap||snap.year!==r.year||!snap.elections?.some(e=>e.office===r.office))return;
    if($('historyOffice')?.value!==r.office||Number($('historyYear')?.value)!==r.year)return;
    if($('historyLoadStatus')&&!$('historyLoadStatus').hidden)return;
   }

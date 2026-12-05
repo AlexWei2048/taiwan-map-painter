@@ -12,12 +12,12 @@
   fetchByElection:(url,options)=>root.fetch(url,options)
  });
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
- const HISTORY_STYLES=['history-legislative.css'];
+ const HISTORY_STYLES=['history-legislative.css','history-early-workspace.css'];
  const HISTORY_SCRIPTS=[
   'assets/party-logos-archive.js','assets/polygon-clipping-0.15.7.min.js','history-town-geometry.js','history-core.js','history-export-core.js','history-query-cache.js','history-presidential-turnout.js',
   'history-presidential.js','history-governor.js','history-provincial-council.js','history-national-assembly.js','history-assembly-1996.js','history-legislative.js','history-legislative-party.js',
   'history-legislative-turnout.js','history-legislative-data.js','history-local.js',
-  'history-workspace.js','history-2022.js','history-early-mayor-map.js','history-early-seat-map.js','history-early-local-archive.js','history-coverage.js','history-compare-import.js','history-compare.js','history-observation-core.js','history-candidate-archive.js','history-observation-ui.js'
+  'history-workspace.js','history-2022.js','history-early-mayor-map.js','history-early-seat-map.js','history-early-local-archive.js','history-coverage.js','history-compare-import.js','history-compare.js','history-observation-core.js','history-candidate-archive.js','history-observation-ui.js','history-early-workspace.js'
  ];
  const LEGISLATIVE_CANDIDATES='assets/history-legislative-candidates.js';
  const TREND_SCRIPTS=['history-trends.js','history-trend-summary.js','history-trends-ui.js'];
@@ -40,6 +40,7 @@
  Object.assign(versions,{'history-assembly-1996.js':'20261205-incumbent-evidence1','history-coverage.js':'20261205-incumbent-evidence1'});
  Object.assign(versions,{'history-assembly-1996.js':'20261205-assembly-bulletin-review2','history-coverage.js':'20261205-assembly-bulletin-review2'});
  Object.assign(versions,{'history-early-local-archive.js':'20261205-taitung-single1','history-early-seat-map.js':'20261205-taitung-single1','history-coverage.js':'20261205-taitung-single1'});
+ Object.assign(versions,{'history-early-workspace.js':'20261205-unified-early1','history-early-workspace.css':'20261205-unified-early1','history-2022.js':'20261205-unified-early1','history-workspace.js':'20261205-unified-early1','history-candidate-archive.js':'20261205-unified-early1','history-early-mayor-map.js':'20261205-unified-early1','history-early-seat-map.js':'20261205-unified-early1','history-early-local-archive.js':'20261205-unified-early1'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}

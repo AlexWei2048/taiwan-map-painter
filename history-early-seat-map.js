@@ -23,7 +23,7 @@ function provincial(raw,proofs=[],normalize=norm){
   seen.add(c.district);
   return c.candidates.map(p=>{
    const a=matched.get(JSON.stringify([c.district,p.number]));
-   return {office:'provincial-council',year:1989,county:normalize(c.county),district:normalize(c.district),ballot:c.electorate,name:normalize(p.name),number:p.number,party:normalize(p.party_as_listed),listedParty:true,votes:p.votes,share:c.statistics.valid_votes>0?p.votes/c.statistics.valid_votes*100:null,elected:a?a.elected:null,reportedElected:p.elected,gender:a?.gender||null,sourceStatus:a?'原件核实姓名、票数及当选；推荐政党仍按表列':'二手票表，正式当选及推荐待核',archiveOnly:true};
+   return {office:'provincial-council',year:1989,county:normalize(c.county),district:normalize(c.district),ballot:c.electorate,name:normalize(p.name),number:p.number,party:normalize(p.party_as_listed),listedParty:true,votes:p.votes,share:c.statistics.valid_votes>0?p.votes/c.statistics.valid_votes*100:null,elected:a?a.elected:null,reportedElected:p.elected,gender:a?.gender||null,statistics:c.statistics||null,sourceStatus:a?'原件核实姓名、票数及当选；推荐政党仍按表列':'二手票表，正式当选及推荐待核',archiveOnly:true};
   });
  });
 }

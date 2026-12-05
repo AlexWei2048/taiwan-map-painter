@@ -103,18 +103,17 @@
  }
 
  function updateYearOptions(office=el('historyOffice').value){
-  const years=window.HistoryElectionCatalog.mapYears(office,history2026Manifest?.status==='published'),select=el('historyYear');
+  const years=window.HistoryElectionCatalog.workspaceYears(office,history2026Manifest?.status==='published',window.SiteWorkspaceCategories?.group()==='analysis'),select=el('historyYear');
   const requested=HistoryLocal.cycleYear(Number(select.value),office);
   const chosen=years.includes(requested)?requested:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:years.includes(localYear)?localYear:2022);
-  const catalog=window.HistoryElectionCatalog,standard=catalog.standardOptions(select);
+  const standard=Array.from(select.options);
   if(standard.length!==years.length||years.some((year,i)=>Number(standard[i]?.value)!==year)){
    select.replaceChildren(...years.map(year=>new Option(HistoryLocal.yearLabel(year,office),String(year))));
   }
-  for(const option of catalog.standardOptions(select)){
+  for(const option of select.options){
    const label=HistoryLocal.yearLabel(Number(option.value),office);
    if(option.textContent!==label)option.textContent=label;
   }
-  catalog.syncArchiveOptions(select,office,window.SiteWorkspaceCategories?.group()==='history'&&!window.HistoryByElection?.active());
   select.value=String(chosen);
   return chosen;
  }
@@ -1157,6 +1156,7 @@
  }
  function syncAssemblyExportLabels(forceRegular=false){const list=!forceRegular&&assemblyMode(),check=el('exportWinnerTable'),scope=el('exportCandidateScope');if(check?.nextSibling?.nodeType===3)check.nextSibling.textContent=list?'添加名单票表格':'添加候选人表格';if(scope){const label=scope.parentNode.firstChild;if(label?.nodeType===3)label.textContent=list?'名单票表格范围':'候选人范围';scope.options[0].textContent=list?'显示当前范围汇总':'仅显示当选人';scope.options[1].textContent=list?'显示全部地区明细':'显示全部候选人';}}
  function deactivate(){
+  window.HistoryEarlyWorkspace?.close();
   syncAssemblyExportLabels(true);
   if(el('historyResultDialog').open)el('historyResultDialog').close();routeDetail=null;
   loadingPresidentialId++;active=false;document.body.classList.remove('history-mode');
@@ -2056,6 +2056,7 @@
  }
 
  function routeSelection(){
+  if(window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.route();
   const office=presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind;
   const year=presidentialMode?presidentialYear:legislativeMode?legislativeYear:localYear;
   const workspace=window.HistoryWorkspace?.selection?.(),v=workspace?.view||'map';
@@ -2069,6 +2070,7 @@
   return result;
  }
  function routeReady(route){
+  if(window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.ready(route);
   const current=routeSelection(),target=HistoryLocal.cycleYear(Number(route.year),route.office);
   const years=window.HistoryElectionCatalog.mapYears(route.office,history2026Manifest?.status==='published');
   const expected=years.includes(target)?target:route.office==='provincial-council'?1994:route.office==='national-assembly'?2005:route.office==='governor'?1994:['president','legislative'].includes(route.office)?2024:2022;
@@ -2076,6 +2078,8 @@
  }
  async function restoreRoute(route,isCurrent=()=>true){
   if(!active)activate();
+  if(window.HistoryElectionCatalog.archiveMap(route.office,Number(route.year))&&window.SiteWorkspaceCategories?.group()!=='analysis')return window.HistoryEarlyWorkspace.open(route,isCurrent);
+  window.HistoryEarlyWorkspace?.close();
   // A previous dialog is not part of the requested view.
   if(el('historyResultDialog').open)el('historyResultDialog').close();routeDetail=null;
   if(!await snapshot()||!isCurrent())return false;
@@ -2084,7 +2088,7 @@
   const office=route.office;
   el('historyOffice').value=office;
   updateYearOptions(office);
-  const available=Array.from(el('historyYear').options,o=>Number(o.value));
+  const available=window.HistoryElectionCatalog.mapYears(office,history2026Manifest?.status==='published');
   const target=HistoryLocal.cycleYear(Number(route.year),office);
   const year=available.includes(target)?target:office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:['president','legislative'].includes(office)?2024:2022;
   el('historyYear').value=String(year);
@@ -2247,7 +2251,7 @@
    county=nextCounty;if(kind==='township')scale='town';if(kind==='council')scale='district';el('historyCounty').value=county;switchMode();render()
   }else openHistoryRegion(feature)};
  const defaultSaveState=projectStateForSave;projectStateForSave=function(){return active&&savedMapScope?savedMapScope:defaultSaveState()};
- const defaultRender=render;render=function(){if(active&&data){delete el('legend').dataset.historyBox;syncHistoryControls();syncTownFocusControl();currentResult=analyze()}defaultRender();if(active){update();for(const id of ['workspacePrediction','workspaceFree']){el(id).classList.remove('active');el(id).setAttribute('aria-pressed','false')}}};
+ const defaultRender=render;render=function(){if(active&&window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.refreshAppearance();if(active&&data){delete el('legend').dataset.historyBox;syncHistoryControls();syncTownFocusControl();currentResult=analyze()}defaultRender();if(active){update();for(const id of ['workspacePrediction','workspaceFree']){el(id).classList.remove('active');el(id).setAttribute('aria-pressed','false')}}};
  const defaultLegendBox=legendBox;legendBox=function(spec){
   const historyBox=active&&el('legend')?.dataset.historyBox;
   if(historyBox&&state.legend.show){const [x,y,width,height]=historyBox.split(',').map(Number);return{x,y,width,height}}

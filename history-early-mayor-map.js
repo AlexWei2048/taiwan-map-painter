@@ -23,7 +23,7 @@ function model(contests,normalize=norm){
  return out;
 }
 function records(contests,normalize=norm){
- return model(contests,normalize).flatMap(c=>c.people.map(p=>({office:'mayor',year:1989,routeYear:1989,ballot:'regional',county:c.county,district:c.county,name:p.name,party:p.party||'',listedParty:!!p.party&&!officialPartyCounties.has(c.county),number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:c.closed&&valid(p.votes)?p.votes/c.totals.valid_votes*100:null,elected:typeof p.elected==='boolean'?p.elected:null,incumbent:typeof p.incumbent==='boolean'?p.incumbent:null,gender:p.gender||null,archiveOnly:true,sourceStatus:'历史档案；当选、推荐及得票按字段分别核验'+(c.closed?'':'；有效票或完整对账待核')})));
+ return model(contests,normalize).flatMap(c=>c.people.map(p=>({office:'mayor',year:1989,routeYear:1989,ballot:'regional',county:c.county,district:c.county,name:p.name,party:p.party||'',listedParty:!!p.party&&!officialPartyCounties.has(c.county),number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:c.closed&&valid(p.votes)?p.votes/c.totals.valid_votes*100:null,elected:typeof p.elected==='boolean'?p.elected:null,incumbent:typeof p.incumbent==='boolean'?p.incumbent:null,gender:p.gender||null,archiveOnly:true,statistics:c.totals,sourceStatus:'当选、推荐及得票按字段分别核验'+(c.closed?'':'；有效票或完整对账待核')})));
 }
 const api={model,records};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryEarlyMayorMap=api;

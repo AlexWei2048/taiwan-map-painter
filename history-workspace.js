@@ -637,17 +637,16 @@
  }
  function refreshYearOptions(){
   const select=el('historyYear');if(!select)return;
-  const office=el('historyOffice')?.value||state.office,years=yearsForOffice(office);
+  const office=el('historyOffice')?.value||state.office,years=Catalog.workspaceYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true,root.SiteWorkspaceCategories?.group()==='analysis');
   const current=root.HistoryLocal.cycleYear(Number(select.value),office),preferred=years.includes(current)?current:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:2022);
-  const standard=Catalog.standardOptions(select);
+  const standard=Array.from(select.options);
   if(standard.length!==years.length||years.some((y,i)=>Number(standard[i]?.value)!==y)){
    select.replaceChildren(...years.map(y=>new Option(displayYear(y,office),String(y))));
   }
-  for(const option of Catalog.standardOptions(select)){
+  for(const option of select.options){
    const label=displayYear(Number(option.value),office);
    if(option.textContent!==label)option.textContent=label;
   }
-  Catalog.syncArchiveOptions(select,office,root.SiteWorkspaceCategories?.group()==='history'&&!root.HistoryByElection?.active());
   select.value=String(preferred);
  }
  function readSelection(){
@@ -808,6 +807,7 @@
   }).catch(error=>{status.textContent='历史趋势模块载入失败：'+error.message+' ';const retry=document.createElement('button');retry.type='button';retry.className='button quiet';retry.textContent='重试';retry.onclick=()=>syncTrends();status.append(retry)}).finally(()=>{trendLoading=null});
  }
  function render(){
+  if(root.HistoryEarlyWorkspace?.active())return;
   state=readSelection();
   chooseOverviewOnMapChange();
   syncOverviewControls();
@@ -844,6 +844,7 @@
   }emit();return{...state};
  }
  function restoreRouteView(route){
+  if(root.HistoryEarlyWorkspace?.active())return root.HistoryEarlyWorkspace.setView(route.view);
   const v=VIEWS.has(route.view)?route.view:'map';
   state=normalizeSelection({...readSelection(),view:v});
   if(v==='overview'&&['all','county','district','town'].includes(route.scope)){
@@ -852,7 +853,7 @@
    changeOverviewMap();
   }else render();
  }
- function setView(view){state=normalizeSelection({...readSelection(),view});
+ function setView(view){if(root.HistoryEarlyWorkspace?.active())return root.HistoryEarlyWorkspace.setView(view);state=normalizeSelection({...readSelection(),view});
   render()}
  function activate(initialSelection={}){
   const target=normalizeSelection({...state,...initialSelection});state=target;active=true;
@@ -869,6 +870,7 @@
   root.History2022View?.openContest?.(contestId,summary);
  }
  function exportCsv(){
+  if(root.HistoryEarlyWorkspace?.active())return root.HistoryEarlyWorkspace.exportCsv();
   if(state.view==='trends')return root.HistoryTrendsUI?.exportCsv();
   if(!currentResult)return;
   const mayorDistricts=state.office==='mayor'&&state.year===2018&&

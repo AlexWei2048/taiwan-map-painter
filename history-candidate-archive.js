@@ -11,7 +11,7 @@ function stagedRecords(raw,office,year){
  return raw.contests.flatMap(c=>{
   if(!Array.isArray(c.candidates))throw Error('候选人表缺失');
   const total=c.statistics?.valid_votes,ok=valid(total)&&total>0&&c.candidates.every(p=>valid(p.votes))&&c.candidates.reduce((n,p)=>n+p.votes,0)===total;
-  return c.candidates.filter(p=>text(p.name)).map(p=>({office,year,routeYear:year,ballot:c.electorate,county:c.county||'',district:c.district||c.county||'',name:p.name,party:p.party_as_listed||'',number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:ok?p.votes/total*100:null,elected:null,incumbent:null,gender:null,archiveOnly:true,listedParty:true,sourceStatus:'二手表列记录，未作正式裁定'+(ok?'':'；票数合计待核'),reportedElected:yesno(p.elected_as_listed??p.elected)}));
+  return c.candidates.filter(p=>text(p.name)).map(p=>({office,year,routeYear:year,ballot:c.electorate,county:c.county||'',district:c.district||c.county||'',name:p.name,party:p.party_as_listed||'',number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:ok?p.votes/total*100:null,elected:null,incumbent:null,gender:null,archiveOnly:true,listedParty:true,statistics:c.statistics||null,sourceStatus:'二手表列记录，未作正式裁定'+(ok?'':'；票数合计待核'),reportedElected:yesno(p.elected_as_listed??p.elected)}));
  });
 }
 // County election commission PDF text is a corroboration, not a reviewed page image.
@@ -57,7 +57,7 @@ function assemble1991(inventory,files){
    const cancelled=p.eligibilityStatus==='reported-cancelled-before-voting-unverified';
    const recommendation=text(p.recommendedParty);
    const listed=text(p.printedParty||p.reportedParty||p.party);
-   out.push({office:'national-assembly',year:1991,routeYear:1991,ballot,county,district:ballot==='regional'?(d.number==null?county:'第'+d.number+'选区'):ballot==='plains'?'平地少数民族':'山地少数民族',name:p.name,party:recommendation||listed,listedParty:!recommendation&&!!listed,number:valid(p.number)?p.number:null,votes:!cancelled&&valid(p.votes)?p.votes:null,share:!cancelled&&ok?p.votes/total*100:null,elected:official&&!cancelled?yesno(p.elected):null,reportedElected:yesno(p.elected),incumbent:official?yesno(p.incumbent):null,gender:official&&['男','女'].includes(p.gender)?p.gender:null,archiveOnly:true,sourcePath:path,sourceStatus:(official?'当届选委会原件；其余字段按原表保留':'二手票表；正式当选及推荐待核')+(cancelled?'；据报投票前撤销登记，资格待核，未列有效候选票':'')+(!ok?'；完整有效票或票数对账待核':'')});
+   out.push({office:'national-assembly',year:1991,routeYear:1991,ballot,county,district:ballot==='regional'?(d.number==null?county:'第'+d.number+'选区'):ballot==='plains'?'平地少数民族':'山地少数民族',name:p.name,party:recommendation||listed,listedParty:!recommendation&&!!listed,number:valid(p.number)?p.number:null,votes:!cancelled&&valid(p.votes)?p.votes:null,share:!cancelled&&ok?p.votes/total*100:null,elected:official&&!cancelled?yesno(p.elected):null,reportedElected:yesno(p.elected),incumbent:official?yesno(p.incumbent):null,gender:official&&['男','女'].includes(p.gender)?p.gender:null,archiveOnly:true,statistics:d.statistics||null,sourcePath:path,sourceStatus:(official?'当届选委会原件；其余字段按原表保留':'二手票表；正式当选及推荐待核')+(cancelled?'；据报投票前撤销登记，资格待核，未列有效候选票':'')+(!ok?'；完整有效票或票数对账待核':'')});
   }
  }
  for(const x of inventory.districts){

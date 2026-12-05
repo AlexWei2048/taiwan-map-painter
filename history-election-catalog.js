@@ -10,24 +10,13 @@
  function mapYears(office,published2026=false){return [...(map[office]||[]),...(published2026&&local.includes(office)?[2026]:[])]}
  function coverageYears(office,published2026=false){return [...(archives[office]||[]),...mapYears(office,published2026)].sort((a,b)=>a-b)}
  function archiveMap(office,year){return (archives[office]||[]).includes(year)}
- // Archive choices open a read-only result dialog, not a standard snapshot.
- // The sentinel prevents numeric-year consumers from treating them as trend data.
- function archiveChoices(office){return (archives[office]||[]).map(year=>({year,value:'archive:'+year,label:year+'（档案地图）'}))}
- function archiveChoiceYear(office,value){return archiveChoices(office).find(x=>x.value===value)?.year??null}
- function standardOptions(select){return Array.from(select.options).filter(o=>!o.value.startsWith('archive:'))}
- function syncArchiveOptions(select,office,enabled){
-  if(!select)return;
-  const desired=enabled?archiveChoices(office):[],old=Array.from(select.options).filter(o=>o.value.startsWith('archive:'));
-  if(old.length===desired.length&&old.every((o,i)=>o.value===desired[i].value&&o.textContent===desired[i].label))return;
-  for(const o of old)o.remove();
-  if(desired.length){const group=select.ownerDocument.createElement('optgroup');group.label='早期选举档案';group.dataset.archiveYears='true';for(const x of desired){const o=select.ownerDocument.createElement('option');o.value=x.value;o.textContent=x.label;group.append(o)}select.prepend(group)}
-  for(const g of select.querySelectorAll('optgroup[data-archive-years]'))if(!g.children.length)g.remove();
- }
- function totals(published2026=false){const standard=Object.keys(offices).reduce((n,o)=>n+mapYears(o,published2026).length,0),archive=Object.values(archives).reduce((n,ys)=>n+ys.length,0);return {standard,archive,total:standard+archive}}
- function entry(office,year,published2026=false){const mapped=mapYears(office,published2026).includes(year);return {office,year,nature:'regular',map:mapped,observation:mapped?(special.includes(office)?'single-cycle':'standard'):'archive',coverage:coverageYears(office,published2026).includes(year)}}
+ // Early regular results share the history workspace. Aggregate trend snapshots remain separate.
+ function workspaceYears(office,published2026=false,analysis=false){return analysis?mapYears(office,published2026):coverageYears(office,published2026)}
+ function totals(published2026=false){const total=Object.keys(offices).reduce((n,o)=>n+coverageYears(o,published2026).length,0);return {standard:total,archive:0,total}}
+ function entry(office,year,published2026=false){const early=archiveMap(office,year),mapped=mapYears(office,published2026).includes(year);return {office,year,nature:'regular',map:mapped||early,observation:early?'partial-cycle':mapped?(special.includes(office)?'single-cycle':'standard'):'unavailable',coverage:coverageYears(office,published2026).includes(year)}}
  function byMode(office){return byMap.includes(office)?'map':byArchive.includes(office)?'archive':null}
  function label(office,year){if(office==='mayor'&&[1994,1998,2002,2006,2010].includes(year)||office==='council'&&[2006,2010].includes(year))return (year-1)+'/'+year;return String(year)}
- const api={offices,cutoff,mapYears,coverageYears,entry,byMode,label,archiveMap,archiveChoices,archiveChoiceYear,standardOptions,syncArchiveOptions,totals};
+ const api={offices,cutoff,mapYears,coverageYears,entry,byMode,label,archiveMap,workspaceYears,totals};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryElectionCatalog=api;
  const doc=root.document,$=id=>doc.getElementById(id),dialog=$('historyElectionCatalogDialog'),host=$('historyElectionCatalogRows'),select=$('historyElectionCatalogOffice'),nature=$('historyElectionCatalogNature');if(!dialog||!host||!select||!nature)return;
@@ -41,8 +30,8 @@
   for(const t of ['选举届次','查询状态','操作']){const th=el('th',t);th.scope='col';hr.append(th)}head.append(hr);table.append(head,body);
   function row(title,state,actions){const tr=el('tr'),td=el('td');td.append(...actions);tr.append(el('td',title),el('td',state),td);body.append(tr)}
   if(by){const b=byMode(office);if(b)row('已知补选场次',b==='map'?'已接入补选查询；目录总量待核':'已有专项档案；部分乡镇得票地图及县市位置示意',[...(b==='map'&&mode==='history'?[btn('补选结果',()=>{dialog.close();root.SiteWorkspaceCategories.openHistory({mode:'history',office,nature:'by-election',year:null,view:'map'},()=>true,'history')})]:[]),btn('查看场次与完整度',()=>audit(office,'by-election'))]);else row('补选','无已接入的补选类别；不推定目录完整',[])}
-  else for(const y of coverageYears(office,published).slice().reverse()){const e=entry(office,y,published),actions=[];if(e.map)actions.push(btn(mode==='analysis'?'查看统计':'查看地图',()=>{dialog.close();root.SiteWorkspaceCategories.openHistory({mode:'history',office,year:y,view:mode==='analysis'?'trends':'map'},()=>true,mode)}));if(!e.map&&archiveMap(office,y))actions.push(btn('查看档案地图',()=>audit(office,'regular',y,true)));actions.push(btn('数据完整度',()=>audit(office,'regular',y)));row(label(office,y),e.map?(e.observation==='single-cycle'?'已接入结果；专项统计':'已接入结果及统计'):archiveMap(office,y)?'已有档案地图；标准趋势待接入':'已有档案；标准地图与趋势待接入',actions)}
-  const wrap=el('div');wrap.className='coverage-scroll';wrap.append(table);const count=totals(published),note=el('p',by?'补选仅列已知场次，历史目录仍待普查。':'全部定期选举：'+count.total+' 个届次（标准地图 '+count.standard+'，档案地图 '+count.archive+'）。档案地图可以查询部分结果；标准地图接入不等于数据完整。');note.className='data-help';host.replaceChildren(note,wrap)
+  else for(const y of coverageYears(office,published).slice().reverse()){const e=entry(office,y,published),actions=[];if(e.map)actions.push(btn(mode==='analysis'&&e.observation!=='partial-cycle'?'查看统计':'查看地图',()=>{dialog.close();const target=mode==='analysis'&&e.observation!=='partial-cycle'?'analysis':'history';root.SiteWorkspaceCategories.openHistory({mode:'history',office,year:y,view:target==='analysis'?'trends':'map'},()=>true,target)}));actions.push(btn('数据完整度',()=>audit(office,'regular',y)));row(label(office,y),e.map?(e.observation==='partial-cycle'?'已接入结果；部分资料待补':e.observation==='single-cycle'?'已接入结果；专项统计':'已接入结果及统计'):'资料待补',actions)}
+  const wrap=el('div');wrap.className='coverage-scroll';wrap.append(table);const count=totals(published),note=el('p',by?'补选仅列已知场次，历史目录仍待普查。':'全部定期选举：'+count.total+' 个届次，统一在岛屿图鉴查询。数据核验及缺项见完整度。');note.className='data-help';host.replaceChildren(note,wrap)
  }
  function open(from='history'){mode=from==='analysis'?'analysis':'history';select.value=$('historyOffice')?.value||'mayor';nature.value=root.HistoryByElection?.active()?'by-election':'regular';draw();dialog.showModal()}
  for(const [value,name] of Object.entries(offices))select.add(new Option(name,value));
