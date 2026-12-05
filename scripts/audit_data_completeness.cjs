@@ -55,7 +55,7 @@ for(const office of ['mayor','council','township','president','legislative']){
  for(const year of years){try{
   if(office==='mayor'&&year===1989){
    const archive=name=>json('sources/history-expansion/'+name+'.json');
-   const r=C.earlyLocalCoverage(await archive('mayor-1989-secondary-staging'),office,norm,await archive('taipei-1989-provincial-mayor-bulletin'),await archive('mayor-kaohsiung-1989-official'),await archive('mayor-yilan-1989-official'),await archive('mayor-taipei-1989-official'),await archive('mayor-1989-provincial-winners-p411'),await archive('mayor-pingtung-1989-official'),await archive('mayor-1989-incumbents-review'),await archive('penghu-mayor-1989-and-1993-review'),await archive('mayor-1989-four-local-winner-evidence'));
+   const r=C.earlyLocalCoverage(await archive('mayor-1989-secondary-staging'),office,norm,await archive('taipei-1989-provincial-mayor-bulletin'),await archive('mayor-kaohsiung-1989-official'),await archive('mayor-yilan-1989-official'),await archive('mayor-taipei-1989-official'),await archive('mayor-1989-provincial-winners-p411'),await archive('mayor-pingtung-1989-official'),await archive('mayor-1989-incumbents-review'),await archive('penghu-mayor-1989-and-1993-review'),await archive('mayor-1989-four-local-winner-evidence'),await archive('mayor-1989-final-three-winner-evidence'));
    baselineAll.push({year,...r.all});results.push(r);continue;
   }
   if(office==='council'&&year===1990){
