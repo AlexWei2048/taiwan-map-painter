@@ -4757,3 +4757,17 @@ test('Historical coverage links the early Chiayi council member missing from the
  const row=p.getByRole('row',{name:/吕金山/});assert.equal(await row.count(),1);assert.match(await row.textContent(),/吕金山.*男.*9页/);
  assert.equal(await row.locator('a[href$="021z-03-01-0011.jpg"]').count(),1);
 });
+
+test('Historical coverage shows the original Nantou council roll and excludes separate polling cycles in 1990',async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.locator('#historyCoverageOpen').click();await page.locator('#historyCoverageOffice').selectOption('council');
+ const table=page.locator('#historyCoverageMatrix');
+ await table.locator('button[aria-label^="南投县 1990 "]').click({timeout:90000});
+ const detail=page.locator('#historyCoverageDetail'),summary=detail.getByText('查看南投县第十二届议员原始名册',{exact:true});
+ await summary.click();const p=summary.locator('..');
+ assert.equal(await p.locator('tbody tr').count(),37);assert.match(await p.textContent(),/男29、女8.*宣誓18人/);
+ assert.equal(await p.locator('a[href$="018c-12-01-0015.jpg"]').count(),1);
+ for(const name of ['台北市','原高雄市','金门','马祖'])
+  assert.equal(await table.locator('button[aria-label^="'+name+' 1990 "]').getAttribute('data-coverage-status'),'na');
+});

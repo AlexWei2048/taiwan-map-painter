@@ -295,3 +295,9 @@ PR #48 选举结果范围调整版全部回归与发布验收通过；整合主�
 
 - 当届嘉义市议会《第三届第一次定期会暨第一、二次临时会议事录》（台湾文献馆，021z-03-01）印 2–25 页，逐人名册与原印性别 22/22（男 19、女 3）。现行议会网页称 22 人、正文仅列 21 名；印 9 页“呂議員金山”补出吕金山。原始档案印 7 页为馮百舒、印 21 页为蔡嘉文，避免继承文字目录的附字及错录。
 - JSON 与 TSV 保留每条来源页、图档编号、元数据 ID 和原图 SHA-256。原件的通讯资料和照片未收录，未推候选人得票、推荐政党、个人选区或投票统计。
+
+### 南投 1990 年议员及同期范围
+
+- 国史馆台湾文献馆[南投县议会档案目录](https://ntcc.digital.th.gov.tw/query.php?act=opendata)卷 018c-12-01：[印 7 页](https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0014.jpg)第十二届分类统计、[印 8 页](https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0015.jpg)七区名单，和印 9–28 页逐人档案互核，37 位姓名和原印性别一致（男 29、女 8）。新当选 20、连任 17 只列全县汇总，不补个人现任字段。[印 3 页](https://digital.th.gov.tw/app.php?act=getimg&file=018c-12-01/018c-12-01-0010.jpg)记该场宣誓 18 人，不能替代当选名单。名册里的乡镇栏目不绘成选区边界。
+- 运行 `python3 scripts/import_nantou_1990_council_roster.py sources/history-expansion/nantou-1990-council-{districts,biographies}.tsv` 可用转录重建 JSON，加 `--scans DIR` 可验证每张原件摘要。未收录住址、年龄、照片，不填原表没有的得票、投票统计或正式推荐。
+- 1990 年 1 月 20 日这场覆盖当时台湾省 21 县市。按中选会[直辖市记录](https://web.cec.gov.tw/central/article/18801)和[县市记录](https://web.cec.gov.tw/central/article/18789)，台北市、原高雄市在 1989 年 12 月 2 日另行选举，金门、连江县首届在 1994 年 1 月 29 日，这四个格子不属于 1990 场次，不作为数据缺口，不更改实际已录数据。
