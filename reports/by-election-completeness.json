@@ -66,7 +66,9 @@
       "knownWinners": 32,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 8,
+    "partialTurnoutContests": 9,
+    "electorateConflictContests": 1,
+    "partialTownVoteRecords": 12,
     "citywideSummaries": {
       "complete": 0,
       "partial": 0
@@ -157,7 +159,9 @@
         "knownWinners": 0,
         "completeRosters": 0
       },
-      "partialTurnoutContests": 0,
+      "partialTurnoutContests": 1,
+      "electorateConflictContests": 1,
+      "partialTownVoteRecords": 12,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
@@ -5821,13 +5825,19 @@
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=6",
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf#page=13",
-      "turnoutSource": null,
-      "townSource": null,
+      "turnoutSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+      "townSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
       "sourceReview": "pending",
-      "status": "partial",
+      "status": "conflict",
       "tickets": "verified",
       "turnout": "pending",
       "town": "pending",
+      "partialTurnout": true,
+      "electorateConflict": {
+        "countyAsPrinted": 63902,
+        "townSum": 64172
+      },
+      "partialTownVoteRecords": 12,
       "towns": 0,
       "number": {
         "checked": 2,
