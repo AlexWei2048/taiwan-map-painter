@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "dependsOnPR": 78,
+  "sourcePRs": [
+    77,
+    79
+  ],
+  "sources": [
+    "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+    "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json"
+  ],
+  "registeredBulletinRecords": 99,
+  "countyCounts": {
+    "台中市": 17,
+    "台中县": 28,
+    "桃园县": 26,
+    "彰化县": 28
+  },
+  "regionalDistricts": 15,
+  "exactNameMatches": 99,
+  "gender": 99,
+  "female": 10,
+  "explicitRecommendationAtBulletin": 92,
+  "printedNone": 2,
+  "printedBlank": 5,
+  "legalScope": {
+    "districts": 6,
+    "townEntries": 29,
+    "exactComparisonToReportedCrosswalk": true,
+    "countySeats": [
+      4,
+      2,
+      4,
+      3
+    ],
+    "citySeats": null,
+    "geometryVerified": false
+  },
+  "productionResultChanges": 0,
+  "limitations": [
+    "未重取原图",
+    "不以公报代替正式票表",
+    "不推断原市应选名额、现任、投票资格或历史测绘边界"
+  ]
+}
