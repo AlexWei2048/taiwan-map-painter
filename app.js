@@ -1001,7 +1001,7 @@ function historicalUniformCountyLabels(){
  const h=typeof History2022View!=='undefined'&&History2022View.active()?History2022View:null;
  return !!h&&state.level==='counties'&&!state.county&&['national-assembly','provincial-council'].includes(h.office());
 }
-function countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders){
+function countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders,coastFor){
  const mainland=items.filter(q=>!isInsetIslandFeature(q)),frames=leaderFrames(t,6);
  const w=Array.from(name).length*font*1.04+8,h=font*1.5+5;
  const reserved=reserve?[reserve.x,reserve.y,reserve.x+reserve.width,reserve.y+reserve.height]:null;
@@ -1017,7 +1017,7 @@ function countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders){
    const y=top+(bottom-top)*fraction;
    for(let x=side==='left'?left:right;side==='left'?x<=right:x>=left;x-=sign*step){
     if(!regionContains(f,x,y,t))continue;
-    const coast=mapLabelColumnEdge(mainland,t,side,[y,y],Math.max(3,font*.24),x);
+    const coast=coastFor(side,[y,y],Math.max(3,font*.24),x);
     anchors.push({side,sign,x,y,coast,cost:Math.abs(coast-x)+Math.abs(y-center.y)*.25});break;
    }
   }
@@ -1031,7 +1031,7 @@ function countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders){
    const y=anchor.y+offset*(h+5);
    if(y-h/2<area.top||y+h/2>area.bottom)continue;
    // Rail is outside every coastline along the complete vertical segment.
-   const coast=mapLabelColumnEdge(mainland,t,side,[anchor.y,y],font,anchor.coast);
+   const coast=coastFor(side,[anchor.y,y],font,anchor.coast);
    for(const gap of [12,24,40,60,85,115]){
     const rail=coast+sign*gap,end=rail+sign*8,x=end+sign*(w/2+4);
     const rect=[x-w/2,y-h/2,x+w/2,y+h/2];
@@ -1052,14 +1052,25 @@ function countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders){
 function uniformHistoricalCountyLayout(items,t,font,area,reserve){
  // Reduce all labels together only if the available map canvas is too tight.
  let best=[];
+ const mainland=items.filter(q=>!isInsetIslandFeature(q)),cache=new Map();
+ const coastFor=(side,ys,margin,fallback)=>{
+  let edge=side==='left'?Infinity:-Infinity;
+  for(let row=Math.floor((Math.min(...ys)-margin)/4)*4;row<=Math.max(...ys)+margin+4;row+=4){
+   const key=side+':'+row;
+   if(!cache.has(key))cache.set(key,mapLabelColumnEdge(mainland,t,side,[row,row],4,NaN));
+   const value=cache.get(key);
+   if(Number.isFinite(value))edge=side==='left'?Math.min(edge,value):Math.max(edge,value);
+  }
+  return Number.isFinite(edge)?edge:fallback;
+ };
  for(const size of [font,font*.88,font*.76,font*.68,font*.6]){
-  const layout=countyMayorLabelLayout(items,t,size,area,reserve,true);
+  const layout=countyMayorLabelLayout(items,t,size,area,reserve,true,coastFor);
   if(layout.length===items.length)return layout;
   if(layout.length>best.length)best=layout;
  }
  return best;
 }
-function countyMayorLabelLayout(items,t,font,area,reserve,fixedFont=false){
+function countyMayorLabelLayout(items,t,font,area,reserve,fixedFont=false,coastFor=null){
  const sizes=f=>(f.box[2]-f.box[0])*(f.box[3]-f.box[1]);
  const regular=[],offshore=[],cities=[],missing=[],labels=[],used=[],leaders=[];
  for(const f of items){
@@ -1083,7 +1094,7 @@ function countyMayorLabelLayout(items,t,font,area,reserve,fixedFont=false){
  cities.sort((a,b)=>order.indexOf(a.name)-order.indexOf(b.name));
  for(const f of [...cities,...missing]){
   const name=shownLabel(f);let pos=null;
-  for(const ratio of fixedFont?[1]:[1,.85,.72]){pos=fixedFont?countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders):countyCityCallout(f,t,name,font*ratio,used,area,reserve,items,leaders);if(pos)break}
+  for(const ratio of fixedFont?[1]:[1,.85,.72]){pos=fixedFont?countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders,coastFor):countyCityCallout(f,t,name,font*ratio,used,area,reserve,items,leaders);if(pos)break}
   if(pos){used.push(pos.rect);labels.push({f,...pos,text:name,numeric:false});leaders.push(pos.leaderPoints)}
  }
  return labels;
