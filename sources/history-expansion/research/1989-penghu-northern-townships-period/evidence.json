@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "election_date": "1989-12-02",
+  "county": "澎湖縣",
+  "natures": [
+    "regular"
+  ],
+  "baseline_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "candidate_keys": {
+    "mayor_1": "王乾同",
+    "legislative_1": "陳癸淼",
+    "legislative_2": "洪條根",
+    "provincial_1": "許素葉",
+    "provincial_2": "許麗音"
+  },
+  "sources": [
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+      "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+      "locator": "建國日報 1989-12-03 第7版；較銳利版本，用於逐字讀取"
+    },
+    {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19891225_89/rb19891225_20.jpg",
+      "sha256": "37172ad535e4ddeca1419bbadda441893a885eaa8c0b1448b58944b81255bb6f",
+      "locator": "路與橋第89期印20，相同版面，不構成獨立計票；註以選委會資料為準"
+    }
+  ],
+  "prior": {
+    "pr": 186,
+    "head": "ed3f3512d4810cce45f2492393b0d65e430c9217",
+    "first": 79,
+    "last": 105,
+    "precinct_blob_sha256": "9de014dd2a25907a930784402621730df443eea8449cee7de58ae050dab37d25"
+  },
+  "counts": {
+    "new_precincts": 78,
+    "new_research_candidate_cells": 312,
+    "mayor_comparison_cells": 78,
+    "source_covered_precincts_across_both_prs": 105,
+    "new_town_research_aggregates": 12,
+    "published_data_changes": 0
+  },
+  "town_aggregates": [
+    {
+      "town": "馬公市",
+      "printed_first": 1,
+      "printed_last": 41,
+      "precincts": 41,
+      "mayor_1": 19537,
+      "legislative_1": 11412,
+      "legislative_2": 4398,
+      "provincial_1": 13501,
+      "provincial_2": 8315,
+      "baseline_mayor": 19539,
+      "mayor_delta": -2,
+      "disposition": "hold_for_original_return_reconciliation"
+    },
+    {
+      "town": "湖西鄉",
+      "printed_first": 42,
+      "printed_last": 63,
+      "precincts": 22,
+      "mayor_1": 5443,
+      "legislative_1": 3758,
+      "legislative_2": 574,
+      "provincial_1": 4748,
+      "provincial_2": 1369,
+      "baseline_mayor": 5443,
+      "mayor_delta": 0,
+      "disposition": "hold_for_original_return_reconciliation"
+    },
+    {
+      "town": "白沙鄉",
+      "printed_first": 64,
+      "printed_last": 78,
+      "precincts": 15,
+      "mayor_1": 3850,
+      "legislative_1": 1927,
+      "legislative_2": 632,
+      "provincial_1": 2392,
+      "provincial_2": 1899,
+      "baseline_mayor": 3850,
+      "mayor_delta": 0,
+      "disposition": "hold_for_original_return_reconciliation"
+    }
+  ],
+  "county_comparison": [
+    {
+      "field": "mayor_1",
+      "research_transcribed_105": 34786,
+      "period_county_as_printed": 34788,
+      "current_county": 34788,
+      "transcript_minus_print": -2,
+      "print_minus_main": 0
+    },
+    {
+      "field": "legislative_1",
+      "research_transcribed_105": 19616,
+      "period_county_as_printed": 19516,
+      "current_county": 19516,
+      "transcript_minus_print": 100,
+      "print_minus_main": 0
+    },
+    {
+      "field": "legislative_2",
+      "research_transcribed_105": 6243,
+      "period_county_as_printed": 6210,
+      "current_county": 6210,
+      "transcript_minus_print": 33,
+      "print_minus_main": 0
+    },
+    {
+      "field": "provincial_1",
+      "research_transcribed_105": 25605,
+      "period_county_as_printed": 25647,
+      "current_county": 25657,
+      "transcript_minus_print": -42,
+      "print_minus_main": -10
+    },
+    {
+      "field": "provincial_2",
+      "research_transcribed_105": 13360,
+      "period_county_as_printed": 13348,
+      "current_county": 13348,
+      "transcript_minus_print": 12,
+      "print_minus_main": 0
+    }
+  ],
+  "disposition": "未通过全县逐栏对账，不作为正式票源。残差并不能区分报刊印误、误读与后续更正；不回填差额。县长票仅为控制列。"
+}
