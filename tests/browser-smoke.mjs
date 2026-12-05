@@ -4725,7 +4725,7 @@ test('Historical coverage separates Miaoli county returns, term roster, and abse
  }
 });
 
-test('Historical coverage distinguishes Hsinchu City 1990 roster from missing candidate results',async t=>{
+test('Historical coverage distinguishes Hsinchu City 1990 term roster from newly integrated full candidate returns',async t=>{
  const page=await pageFor(t,{width:390,height:844},false);
  await page.locator('#categoryHistory').click();
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
@@ -4739,10 +4739,24 @@ test('Historical coverage distinguishes Hsinchu City 1990 roster from missing ca
  await summary.click();
  const section=summary.locator('..');
  assert.match(await section.textContent(),/199,271.*138,803.*69.66%/);
- assert.match(await section.textContent(),/有效票、无效票仍待查/);
+ assert.match(await section.textContent(),/完整候选票表与新增统计见本页另列市志转录表/);
  assert.equal(await section.locator('tbody tr').count(),25);
  assert.equal(await section.getByText('張淇淋彡',{exact:true}).count(),1);
  assert.equal(await section.locator('a[href="https://web.cec.gov.tw/api/file/5405a8b6-a012-4cc9-8d73-6cd3efbad85d.pdf#page=1"]').count(),1);
+ const stats=detail.getByText('1990年新竹市议员五区投票统计及法定名额',{exact:true});
+ await stats.click();
+ const statPanel=stats.locator('..');
+ assert.equal(await statPanel.locator('tbody tr').count(),5);
+ assert.match(await statPanel.textContent(),/45,838/);
+ assert.match(await statPanel.textContent(),/25,769/);
+ const ballot=detail.getByText('1990年新竹市议员逐人票表',{exact:true});await ballot.click();
+ const ballotPanel=ballot.locator('..');
+ assert.equal(await ballotPanel.locator('tbody tr').count(),49);
+ const disputed=ballotPanel.locator('tbody tr').filter({hasText:'郑万信'});
+ assert.equal(await disputed.count(),1);
+ assert.match(await disputed.textContent(),/2,263/);
+ assert.equal(await disputed.locator('td').last().textContent(),'');
+ assert.equal(await ballotPanel.locator('tbody tr').filter({hasText:'待核'}).count(),49);
 });
 
 test('Historical coverage links the early Chiayi council member missing from the current council website',async t=>{
