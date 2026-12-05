@@ -49,10 +49,42 @@ const api=(function createAPI(root){
   for(const [type,[nc,na,ns]] of Object.entries(expected)){const cs=contests.filter(c=>c.electorate===type);if(cs.length!==nc||sum(cs,c=>groups.get(c.contest_id)?.length||0)!==na||sum(cs,c=>c.seats)!==ns)fail('票种覆盖错误：'+type)}
   return e;
  }
+
+ // The original mirror stays immutable. Effective data are produced by explicit, fail-closed adjudications.
+ const ADJUDICATION_URL='assets/history-provincial-council-1994-adjudications.json?v=20261205-identity1';
+ function adjudicate(d,proof){
+  const fail=()=>{throw Error('1994省议员原件纠错档案不符')};
+  const ds=proof?.decisions,local=proof?.localReporting,cells=local?.cells,groups=local?.groups;
+  if(validate(d).length||proof?.schemaVersion!==1||proof.year!==1994||proof.office!==OFFICE||ds?.length!==7||new Set(ds.map(x=>x.id+'|'+x.field)).size!==7||ds.filter(x=>x.field==='gender').length!==2||ds.filter(x=>x.field==='incumbent_at_election').length!==5||local?.county!=='新竹市'||cells?.length!==21||groups?.length!==2)fail();
+  const expected=new Map([['01|007:4','gender'],['01|013:7','gender'],['01|013:2','incumbent_at_election'],['01|004:5','incumbent_at_election'],['01|011:10','incumbent_at_election'],['01|017:7','incumbent_at_election'],['01|019:7','incumbent_at_election']]);
+  const changes=new Map();
+  for(const x of ds){
+   const a=d.candidacies.find(c=>c.candidacy_id===x.id),suffix=x.id.replace('provincial-council:1994:regional:','');
+   if(!a||a.candidate_name_official!==x.name||expected.get(suffix)!==x.field||a[x.field]!==x.oldValue||x.field==='gender'&&(x.oldValue!=='男'||x.newValue!=='女')||x.field==='incumbent_at_election'&&(x.oldValue!==false||x.newValue!==true)||typeof x.observation!=='string'||!x.source.startsWith('https://bulletin.cec.gov.tw/')||!(/^[a-f0-9]{64}$/).test(x.sha256)||x.page!==1)fail();
+   changes.set(x.id,x);
+  }
+  const candidacies=d.candidacies.map(a=>{const x=changes.get(a.candidacy_id);if(!x)return a;return {...a,[x.field]:x.newValue,...(x.field==='gender'?{gender_source_variant:x.oldValue,gender_verification:'original-bulletin-adjudicated'}:{incumbent_source_variant:x.oldValue,incumbent_verification:'original-bulletin-adjudicated'}),identity_adjudication_source:x.source};});
+  const rows=d.rows.map(r=>{const x=changes.get(r.candidacy_id);if(!x)return r;return {...r,...(x.field==='gender'?{gender:x.newValue,gender_source_variant:x.oldValue,gender_verification:'original-bulletin-adjudicated'}:{incumbent:x.newValue,incumbent_source_variant:x.oldValue,incumbent_verification:'original-bulletin-adjudicated'})};});
+  const regional=candidacies.filter(c=>c.contest_id.includes(':regional:'));
+  if(regional.filter(c=>c.gender==='女').length!==31||regional.filter(c=>c.gender==='女'&&c.elected_official).length!==16||candidacies.filter(c=>c.incumbent_at_election===true).length!==39)fail();
+  const townKey=t=>String(t).replaceAll('區','区').replaceAll('東','东'),towns=d.townProfiles.filter(p=>p.contest_id==='provincial-council:1994:regional:01|018').map(p=>townKey(p.town));
+  const cellKey=x=>[x.ballot,townKey(x.town),x.number].join('|');
+  if(towns.length!==3||new Set(cells.map(cellKey)).size!==21||cells.filter(x=>x.votes===0&&x.zeroStatus==='printed_zero').length!==1)fail();
+  for(const [i,g] of groups.entries()){
+   const code=['plains-north','mountain'][i],id='provincial-council:1994:'+['plains','mountain'][i]+':'+code,cs=candidacies.filter(c=>c.contest_id===id).sort((a,b)=>Number(a.ballot_number)-Number(b.ballot_number)),xs=cells.filter(c=>c.ballot===code);
+   if(g.ballot_code!==code||g.reporting_geography!=='新竹市'||g.geography_role!=='local_reporting_not_legal_district'||g.reporting_towns?.length!==3||xs.length!==cs.length*3||g.valid_votes_derived_from_candidates!==[173,131][i]||['registered_voters','ballots_cast','invalid_votes'].some(k=>g[k]!==null))fail();
+   for(const x of xs){const c=cs.find(c=>Number(c.ballot_number)===x.number),src=local.sources?.[x.sourceKey];if(!c||c.candidate_name_official!==x.name||x.county!=='新竹市'||!towns.includes(townKey(x.town))||!safe(x.votes)||x.votes>c.votes||x.page!==874||!src||!(/^[a-f0-9]{64}$/).test(src.sha256)||x.zeroStatus!==(x.votes===0?'printed_zero':'nonzero'))fail();}
+   if(cs.some((c,j)=>sum(xs.filter(x=>x.number===Number(c.ballot_number)),x=>x.votes)!==g.votes_city_printed[j]||g.votes_city_printed[j]>c.votes)||sum(xs,x=>x.votes)!==g.valid_votes_derived_from_candidates)fail();
+   for(const t of g.reporting_towns)if(!towns.includes(townKey(t.town))||sum(xs.filter(x=>townKey(x.town)===townKey(t.town)),x=>x.votes)!==t.valid_votes_derived||['registered_voters','ballots_cast','invalid_votes'].some(k=>t[k]!==null))fail();
+  }
+  const effective={...d,candidacies,rows,identityAdjudications:ds,localMinorityReporting:local};
+  if(validate(effective).length)fail();return effective;
+ }
+
  let pending=null;
  async function load(year=1994,fetcher=root.fetch){
   if(Number(year)!==1994)throw Error('不支持的省议员选举年份');
-  if(!pending)pending=(async()=>{const r=await fetcher(URL,{cache:'default'});if(!r.ok)throw Error('省议员资料 HTTP '+r.status);const d=await r.json();const e=validate(d);if(e.length)throw Error(e[0]);return d})().catch(e=>{pending=null;throw e});
+  if(!pending)pending=(async()=>{const r=await fetcher(URL,{cache:'default'});if(!r.ok)throw Error('省议员资料 HTTP '+r.status);const d=await r.json();const e=validate(d);if(e.length)throw Error(e[0]);const a=await fetcher(ADJUDICATION_URL,{cache:'no-cache'});if(!a.ok)throw Error('省议员纠错档案 HTTP '+a.status);return adjudicate(d,await a.json())})().catch(e=>{pending=null;throw e});
   return pending;
  }
  function levels(electorate='regional'){return electorate==='regional'?[['district','选举区'],['county','县市'],['town','乡镇市区']]:[]}
@@ -87,7 +119,7 @@ function coverage(d){
  return ['regional','plains','mountain'].map(electorate=>{const cs=d.contests.filter(c=>c.electorate===electorate),ids=new Set(cs.map(c=>c.contest_id));return {electorate,contests:cs.length,candidates:d.candidacies.filter(a=>ids.has(a.contest_id)).length,seats:sum(cs,c=>c.seats),townProfiles:d.townProfiles.filter(p=>ids.has(p.contest_id)).length,validVotes:sum(cs,c=>c.valid_votes),status:electorate==='regional'?'core':'partial',missing:electorate==='regional'?[]:['分县市及乡镇得票与投票统计','当届少数民族选区边界','独立来源复核']};});
 }
  const termConflictRows=[["01|001",5,"陳照郎"],["01|004",5,"邱鏡淳"],["01|011",2,"方醫良"],["01|011",9,"謝鈞惠"],["01|011",10,"謝三升"],["01|013",2,"邱茂男"],["01|013",6,"余慎"],["01|017",7,"劉文雄"],["01|019",4,"賴誠吉"],["01|019",7,"張溫鷹"],["01|020",1,"黃永欽"],["01|021",1,"蔡介雄"]];
- const termConflict=(d,r,normalize=x=>x)=>{const c=d.contests.find(c=>c.contest_id===r.contest_id),num=Number(r.ballot_number??r.number),name=normalize(r.candidate_name??r.name);return c&&termConflictRows.some(([code,n,s])=>c.source_code===code&&n===num&&normalize(s)===name);};
+ const termConflict=(d,r,normalize=x=>x)=>{if(r.incumbent_verification==='original-bulletin-adjudicated')return false;const c=d.contests.find(c=>c.contest_id===r.contest_id),num=Number(r.ballot_number??r.number),name=normalize(r.candidate_name??r.name);return c&&termConflictRows.some(([code,n,s])=>c.source_code===code&&n===num&&normalize(s)===name);};
 function workspaceSnapshot(d,normalize=x=>x){
  const errors=validate(d);if(errors.length)throw Error(errors[0]);
  const norm=x=>normalize(String(x||'')),merged=(county,town)=>norm(county)==='台南市'&&['中区','西区'].includes(norm(town))?'中区、西区（合并）':norm(town);
@@ -120,7 +152,7 @@ function exportSelection(d,selection={},normalize=x=>x){
  for(const r of [...rows].sort((a,b)=>group(a).localeCompare(group(b),'zh')||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1994,'台湾省议员',normalize(r.county),normalize(r.town),'区域',r.number,normalize(r.name),r.gender,r.incumbent===null||termConflict(d,r,normalize)?'待核':r.incumbent===true?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(group(r))).toFixed(4)+'%',r.elected?'是':'']);
  return '\uFEFF'+out.map(r=>r.map(q).join(',')).join('\r\n');
 }
- return {OFFICE,YEARS,validate,load,levels,geometry,townResult,coverage,workspaceSnapshot,choices,workspaceResult,exportSelection,clearPending:()=>{pending=null}};
+ return {OFFICE,YEARS,validate,adjudicate,load,levels,geometry,townResult,coverage,workspaceSnapshot,choices,workspaceResult,exportSelection,clearPending:()=>{pending=null}};
 })(root);
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryProvincialCouncil=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
