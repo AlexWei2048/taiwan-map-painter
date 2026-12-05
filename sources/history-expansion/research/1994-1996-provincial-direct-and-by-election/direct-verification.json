@@ -1,0 +1,1052 @@
+{
+  "schemaVersion": 1,
+  "office": "provincial-council",
+  "nature": "regular",
+  "pollingDate": "1994-12-03",
+  "checkedAgainst": "38789f0d4071d9c68de9276ae9bed046e6480ba1",
+  "checkedDate": "2026-12-05",
+  "sourceType": "direct NCCU Election Study Center HTML, not the existing downstream mirror",
+  "candidateSources": {
+    "I": {
+      "source": {
+        "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M9AA%3CI%3E%3A88888888iii%28%28",
+        "sha256": "3e0b60caca8c4be6c7b6c3126441170b7b6ae064302f3631e4f0102bb131a0a1"
+      },
+      "count": 166,
+      "winners": 75
+    },
+    "J": {
+      "source": {
+        "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M9AA%3CJ%3E%3A88888888iii%28%28",
+        "sha256": "4f92adc3eba9f90d1a79867f0f5241cf7671d4c2c45c5b3a1c71d90e9b866089"
+      },
+      "count": 5,
+      "winners": 2
+    },
+    "K": {
+      "source": {
+        "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M9AA%3CK%3E%3A88888888iii%28%28",
+        "sha256": "a6aaabfcdd3e4352db26515ed689a9b7f3818030f59e7398b595191da3548727"
+      },
+      "count": 5,
+      "winners": 2
+    }
+  },
+  "rawSpaceVariants": [
+    [
+      "provincial-council:1994:regional:01|009:5",
+      "曾蔡美  佐",
+      "曾蔡美佐"
+    ]
+  ],
+  "candidateSourceDifferences": [
+    {
+      "id": "provincial-council:1994:regional:01|004:5",
+      "candidate": "邱鏡淳",
+      "differences": [
+        {
+          "field": "incumbent_at_election",
+          "nccu": false,
+          "raw": false,
+          "effective": true
+        }
+      ]
+    },
+    {
+      "id": "provincial-council:1994:regional:01|007:4",
+      "candidate": "周清玉",
+      "differences": [
+        {
+          "field": "gender",
+          "nccu": "男",
+          "raw": "男",
+          "effective": "女"
+        }
+      ]
+    },
+    {
+      "id": "provincial-council:1994:regional:01|011:10",
+      "candidate": "謝三升",
+      "differences": [
+        {
+          "field": "incumbent_at_election",
+          "nccu": false,
+          "raw": false,
+          "effective": true
+        }
+      ]
+    },
+    {
+      "id": "provincial-council:1994:regional:01|013:2",
+      "candidate": "邱茂男",
+      "differences": [
+        {
+          "field": "incumbent_at_election",
+          "nccu": false,
+          "raw": false,
+          "effective": true
+        }
+      ]
+    },
+    {
+      "id": "provincial-council:1994:regional:01|013:7",
+      "candidate": "鄭錦絨",
+      "differences": [
+        {
+          "field": "gender",
+          "nccu": "男",
+          "raw": "男",
+          "effective": "女"
+        }
+      ]
+    },
+    {
+      "id": "provincial-council:1994:regional:01|017:7",
+      "candidate": "劉文雄",
+      "differences": [
+        {
+          "field": "incumbent_at_election",
+          "nccu": false,
+          "raw": false,
+          "effective": true
+        }
+      ]
+    },
+    {
+      "id": "provincial-council:1994:regional:01|019:7",
+      "candidate": "張溫鷹",
+      "differences": [
+        {
+          "field": "incumbent_at_election",
+          "nccu": false,
+          "raw": false,
+          "effective": true
+        }
+      ]
+    }
+  ],
+  "minorityCandidates": [
+    {
+      "id": "provincial-council:1994:plains:plains-north:1",
+      "printedDistrict": "台灣省第一選區",
+      "ballot_number": 1,
+      "candidate_name": "黃金文",
+      "party_name": "民主進步黨",
+      "gender": "男",
+      "votes": 6131,
+      "elected_official": false,
+      "incumbent_at_election": false,
+      "party_printed": "民主進步黨",
+      "vote_share_printed": "19.9%"
+    },
+    {
+      "id": "provincial-council:1994:plains:plains-north:2",
+      "printedDistrict": "台灣省第一選區",
+      "ballot_number": 2,
+      "candidate_name": "楊仁福",
+      "party_name": "中國國民黨",
+      "gender": "男",
+      "votes": 24680,
+      "elected_official": true,
+      "incumbent_at_election": true,
+      "party_printed": "中國國民黨",
+      "vote_share_printed": "80.1%"
+    },
+    {
+      "id": "provincial-council:1994:plains:plains-south:1",
+      "printedDistrict": "台灣省第二選區",
+      "ballot_number": 1,
+      "candidate_name": "林昌榮",
+      "party_name": "無",
+      "gender": "男",
+      "votes": 8806,
+      "elected_official": false,
+      "incumbent_at_election": false,
+      "party_printed": "無黨籍及未經政黨推薦",
+      "vote_share_printed": "39.98%"
+    },
+    {
+      "id": "provincial-council:1994:plains:plains-south:2",
+      "printedDistrict": "台灣省第二選區",
+      "ballot_number": 2,
+      "candidate_name": "胡德夫",
+      "party_name": "無",
+      "gender": "男",
+      "votes": 1561,
+      "elected_official": false,
+      "incumbent_at_election": false,
+      "party_printed": "無黨籍及未經政黨推薦",
+      "vote_share_printed": "7.09%"
+    },
+    {
+      "id": "provincial-council:1994:plains:plains-south:3",
+      "printedDistrict": "台灣省第二選區",
+      "ballot_number": 3,
+      "candidate_name": "林正二",
+      "party_name": "中國國民黨",
+      "gender": "男",
+      "votes": 11661,
+      "elected_official": true,
+      "incumbent_at_election": false,
+      "party_printed": "中國國民黨",
+      "vote_share_printed": "52.94%"
+    },
+    {
+      "id": "provincial-council:1994:mountain:mountain:1",
+      "printedDistrict": "台灣省",
+      "ballot_number": 1,
+      "candidate_name": "林福喜",
+      "party_name": "無",
+      "gender": "男",
+      "votes": 1122,
+      "elected_official": false,
+      "incumbent_at_election": false,
+      "party_printed": "無黨籍及未經政黨推薦",
+      "vote_share_printed": "1.58%"
+    },
+    {
+      "id": "provincial-council:1994:mountain:mountain:2",
+      "printedDistrict": "台灣省",
+      "ballot_number": 2,
+      "candidate_name": "黃金英",
+      "party_name": "無",
+      "gender": "男",
+      "votes": 3197,
+      "elected_official": false,
+      "incumbent_at_election": false,
+      "party_printed": "無黨籍及未經政黨推薦",
+      "vote_share_printed": "4.5%"
+    },
+    {
+      "id": "provincial-council:1994:mountain:mountain:3",
+      "printedDistrict": "台灣省",
+      "ballot_number": 3,
+      "candidate_name": "古春玉",
+      "party_name": "民主進步黨",
+      "gender": "女",
+      "votes": 7180,
+      "elected_official": false,
+      "incumbent_at_election": false,
+      "party_printed": "民主進步黨",
+      "vote_share_printed": "10.11%"
+    },
+    {
+      "id": "provincial-council:1994:mountain:mountain:4",
+      "printedDistrict": "台灣省",
+      "ballot_number": 4,
+      "candidate_name": "林春德",
+      "party_name": "中國國民黨",
+      "gender": "男",
+      "votes": 31648,
+      "elected_official": true,
+      "incumbent_at_election": true,
+      "party_printed": "中國國民黨",
+      "vote_share_printed": "44.56%"
+    },
+    {
+      "id": "provincial-council:1994:mountain:mountain:5",
+      "printedDistrict": "台灣省",
+      "ballot_number": 5,
+      "candidate_name": "曾華德",
+      "party_name": "中國國民黨",
+      "gender": "男",
+      "votes": 27871,
+      "elected_official": true,
+      "incumbent_at_election": true,
+      "party_printed": "中國國民黨",
+      "vote_share_printed": "39.24%"
+    }
+  ],
+  "noDataMinorityDrilldowns": [
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A8889898888",
+      "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A88898%3A8888",
+      "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A888%3A898888",
+      "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A888%3A8%3A8888",
+      "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CJ%3E%3A888%3A8%3B8888",
+      "sha256": "57906b6001f58884ce854feafb322e2515a1bd155ff0f700d5ef139652e2fd07"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A8888898888",
+      "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3A8888",
+      "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3B8888",
+      "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3C8888",
+      "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote314.asp?pass1=M9AA%3CK%3E%3A88888%3D8888",
+      "sha256": "7a4416777f7697ba78ca90f287d39c2bf3da602120c098d8cbeb8f07b2bc181b"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=M9AA%3CJ%3E%3A88888888",
+      "sha256": "cf31560677fd5610629d62b339c6e9a6eae897458f040bd44b1a74507cc69a8b"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote212.asp?pass1=M9AA%3CK%3E%3A88888888",
+      "sha256": "215fcd656482e9492bc133f594e3deeec8ce96d991abcf388c7511265b352330"
+    }
+  ],
+  "regionalCountySummarySource": {
+    "url": "https://vote.nccu.edu.tw/cec/vote421.asp?pass1=M9AA%3CI%3E%3A88888888",
+    "sha256": "9e6a9a55ae244651aa840728ec40921271b9ca09ff91b1dae0478eb25bb2634c"
+  },
+  "countySummaries": [
+    {
+      "contestId": "provincial-council:1994:regional:01|001",
+      "county": "台北县",
+      "rawGeography": "臺北縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8988888888",
+        "sha256": "42c3c3e9a4f4210c0c2afff1d2b72db078e08914e2cc47fb8275e84907c514ed"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A89888888",
+        "sha256": "ba064070bc049260533d33c37bcb7da2fe1892c9d2bf7138bf94b11316e85a8a"
+      },
+      "printedMatchedVotes": 638,
+      "matchedTownProfiles": 29,
+      "matchedTownStatCells": 116,
+      "townProfileCount": 29,
+      "sourceCountyStats": [
+        2065188,
+        1568659,
+        1526644,
+        42015
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|002",
+      "county": "宜蘭县",
+      "rawGeography": "宜蘭縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3A88888888",
+        "sha256": "2b1ba7e715dcb32d293f62b67e99c373ead06ea73f7781b93acaef05a2edfd84"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3A888888",
+        "sha256": "f472a685d8e5e84943562de57c0528ebf743b1287a969798533424a2afd0e1af"
+      },
+      "printedMatchedVotes": 48,
+      "matchedTownProfiles": 12,
+      "matchedTownStatCells": 48,
+      "townProfileCount": 12,
+      "sourceCountyStats": [
+        303029,
+        236479,
+        232350,
+        4129
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|003",
+      "county": "桃園县",
+      "rawGeography": "桃園縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3B88888888",
+        "sha256": "a1194a1a002ff5dfafbbca35a8b6e36a31be7ed12f3ae8866101151d0b4544b1"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3B888888",
+        "sha256": "94df9dbdf47cb848eb9379bf96ad8660096d5bc3802dfdd912428ce5ae8f060b"
+      },
+      "printedMatchedVotes": 182,
+      "matchedTownProfiles": 13,
+      "matchedTownStatCells": 52,
+      "townProfileCount": 13,
+      "sourceCountyStats": [
+        919861,
+        720420,
+        702557,
+        17863
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|004",
+      "county": "新竹县",
+      "rawGeography": "新竹縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3C88888888",
+        "sha256": "80bbfab6f8d2831bc92d4629986b3c5d4c9e23c6ce865a9e59fb70cb7b4833c9"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3C888888",
+        "sha256": "29e32782198e4d60607d3b024f716006a19b30bb2b75dd46649eb167d20fa9f8"
+      },
+      "printedMatchedVotes": 65,
+      "matchedTownProfiles": 13,
+      "matchedTownStatCells": 52,
+      "townProfileCount": 13,
+      "sourceCountyStats": [
+        251871,
+        202211,
+        196264,
+        5947
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|005",
+      "county": "苗栗县",
+      "rawGeography": "苗栗縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3D88888888",
+        "sha256": "bade4daeca2f366fc23eb427ba840ed584b6f58886b309fd1b89079f139b41b5"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3D888888",
+        "sha256": "48120298100c68bf5188e540dd66110b3d164a1c900aa9ffd1186f711e771be7"
+      },
+      "printedMatchedVotes": 180,
+      "matchedTownProfiles": 18,
+      "matchedTownStatCells": 72,
+      "townProfileCount": 18,
+      "sourceCountyStats": [
+        365563,
+        291291,
+        285034,
+        6257
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|006",
+      "county": "台中县",
+      "rawGeography": "臺中縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3E88888888",
+        "sha256": "87eb8b0831e35e525978f240e60d3a4a1d617262a6182808adbb78c1668a516f"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3E888888",
+        "sha256": "b2e1022d6bb44351e6e0cba3e8916abd74e7fdc015280d62728eeaec4bbeaa90"
+      },
+      "printedMatchedVotes": 210,
+      "matchedTownProfiles": 21,
+      "matchedTownStatCells": 84,
+      "townProfileCount": 21,
+      "sourceCountyStats": [
+        853492,
+        690832,
+        669475,
+        21357
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|007",
+      "county": "彰化县",
+      "rawGeography": "彰化縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%3F88888888",
+        "sha256": "1c8e81b94fbc16b7a16614104896305bb02a68fa6106654dfdab378522054a10"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%3F888888",
+        "sha256": "f75ca8b92e3ae6910950a98a6c785806f8d735dd26181663db7fc41adf86adb2"
+      },
+      "printedMatchedVotes": 286,
+      "matchedTownProfiles": 26,
+      "matchedTownStatCells": 104,
+      "townProfileCount": 26,
+      "sourceCountyStats": [
+        821077,
+        664896,
+        650195,
+        14701
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|008",
+      "county": "南投县",
+      "rawGeography": "南投縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8%4088888888",
+        "sha256": "bf01e30d1cf0aba1a5546c33bd13bca847cfad2a275e53816744e62fc473daed"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8%40888888",
+        "sha256": "a89305f0bd5286812122a3b87940bdd3ca36bae47fb06459b284409ade03653a"
+      },
+      "printedMatchedVotes": 65,
+      "matchedTownProfiles": 13,
+      "matchedTownStatCells": 52,
+      "townProfileCount": 13,
+      "sourceCountyStats": [
+        350917,
+        271418,
+        265140,
+        6278
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|009",
+      "county": "雲林县",
+      "rawGeography": "雲林縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A8A88888888",
+        "sha256": "0bcd01b07cbb0c8f57980de787e2a573542515f398231e2530d636760f335599"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A8A888888",
+        "sha256": "e5b6d7c445922ccbd7e0efa1d170e770ef9d1a392285184ba3c489d8fa7bb91e"
+      },
+      "printedMatchedVotes": 140,
+      "matchedTownProfiles": 20,
+      "matchedTownStatCells": 80,
+      "townProfileCount": 20,
+      "sourceCountyStats": [
+        513972,
+        364462,
+        357284,
+        7178
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|010",
+      "county": "嘉義县",
+      "rawGeography": "嘉義縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9888888888",
+        "sha256": "a79b29fb5f10ee0b66794e874cabf26aaec9e8d441eda89f386f71582f9596c8"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A98888888",
+        "sha256": "d57a8082873a1a894bf46864ad357ba600443a7d1560f1a1e159cae39b86cdcb"
+      },
+      "printedMatchedVotes": 108,
+      "matchedTownProfiles": 18,
+      "matchedTownStatCells": 72,
+      "townProfileCount": 18,
+      "sourceCountyStats": [
+        388786,
+        298680,
+        291825,
+        6855
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|011",
+      "county": "台南县",
+      "rawGeography": "臺南縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9988888888",
+        "sha256": "adbccdc2149c531ce64fef90ae5a0adcde3dfb38e1e9a78cda514d72da92a103"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A99888888",
+        "sha256": "404c6759fd94668d4fbad8958a2144136a4187c0d254b8788d44389674f09ed7"
+      },
+      "printedMatchedVotes": 310,
+      "matchedTownProfiles": 31,
+      "matchedTownStatCells": 124,
+      "townProfileCount": 31,
+      "sourceCountyStats": [
+        720348,
+        544486,
+        534060,
+        10426
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|012",
+      "county": "高雄县",
+      "rawGeography": "高雄縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3A88888888",
+        "sha256": "17b509193a6f075e351c694dc0df14ccc63bdbc086181d07e881de9467a68455"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3A888888",
+        "sha256": "8b174b7dbcebfb85e22d95eb081f724439c55caaf87f8856bb806d68ccfad157"
+      },
+      "printedMatchedVotes": 317,
+      "matchedTownProfiles": 26,
+      "matchedTownStatCells": 107,
+      "townProfileCount": 27,
+      "sourceCountyStats": [
+        770950,
+        609875,
+        598932,
+        10943
+      ],
+      "unprintedCandidateZero": [
+        [
+          [
+            "三民乡",
+            1
+          ],
+          [
+            "黃豐生",
+            0
+          ]
+        ],
+        [
+          [
+            "桃源乡",
+            7
+          ],
+          [
+            "李天水",
+            0
+          ]
+        ],
+        [
+          [
+            "茂林乡",
+            1
+          ],
+          [
+            "黃豐生",
+            0
+          ]
+        ],
+        [
+          [
+            "茂林乡",
+            2
+          ],
+          [
+            "許福森",
+            0
+          ]
+        ],
+        [
+          [
+            "茂林乡",
+            4
+          ],
+          [
+            "吳陳惠珍",
+            0
+          ]
+        ],
+        [
+          [
+            "茂林乡",
+            7
+          ],
+          [
+            "李天水",
+            0
+          ]
+        ],
+        [
+          [
+            "茂林乡",
+            10
+          ],
+          [
+            "吳陳瓊秋",
+            0
+          ]
+        ]
+      ],
+      "unprintedInvalidZero": [
+        [
+          "茂林乡",
+          [
+            92,
+            65,
+            65,
+            null
+          ],
+          [
+            92,
+            65,
+            65,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|013",
+      "county": "屏東县",
+      "rawGeography": "屏東縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3B88888888",
+        "sha256": "df44b776ad8196587817092d6f9619f6a013d84d1174de5d56d923272eb480b6"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3B888888",
+        "sha256": "42ed6952ef1774e354f01dbf5553542f10dcac1adde8a02db5d731560d5c5bfe"
+      },
+      "printedMatchedVotes": 292,
+      "matchedTownProfiles": 32,
+      "matchedTownStatCells": 131,
+      "townProfileCount": 33,
+      "sourceCountyStats": [
+        580043,
+        431372,
+        424904,
+        6468
+      ],
+      "unprintedCandidateZero": [
+        [
+          [
+            "來義乡",
+            7
+          ],
+          [
+            "鄭錦絨",
+            0
+          ]
+        ],
+        [
+          [
+            "牡丹乡",
+            7
+          ],
+          [
+            "鄭錦絨",
+            0
+          ]
+        ],
+        [
+          [
+            "獅子乡",
+            7
+          ],
+          [
+            "鄭錦絨",
+            0
+          ]
+        ],
+        [
+          [
+            "霧台乡",
+            3
+          ],
+          [
+            "林素蓮",
+            0
+          ]
+        ],
+        [
+          [
+            "霧台乡",
+            9
+          ],
+          [
+            "李景雯",
+            0
+          ]
+        ]
+      ],
+      "unprintedInvalidZero": [
+        [
+          "霧台乡",
+          [
+            54,
+            28,
+            28,
+            null
+          ],
+          [
+            54,
+            28,
+            28,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|014",
+      "county": "台東县",
+      "rawGeography": "臺東縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3C88888888",
+        "sha256": "579186d0100ac7a66ce6435699cc43ca7f33049f1a2d88d52bc36152f3e8444c"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3C888888",
+        "sha256": "6d3f5e65604d0df8bf111d6252d6bcfc0d6943909e98d56119fdb7e284f4d2d1"
+      },
+      "printedMatchedVotes": 64,
+      "matchedTownProfiles": 16,
+      "matchedTownStatCells": 64,
+      "townProfileCount": 16,
+      "sourceCountyStats": [
+        122280,
+        78795,
+        76954,
+        1841
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|015",
+      "county": "花蓮县",
+      "rawGeography": "花蓮縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3D88888888",
+        "sha256": "ca134c9b7d00b39fe87806f60b35502b565c4678e3777a5100af51d94af4783a"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3D888888",
+        "sha256": "ee983327728ea39d14826c381e1dca0786a20bcf10695b31e22053812753f1f6"
+      },
+      "printedMatchedVotes": 26,
+      "matchedTownProfiles": 13,
+      "matchedTownStatCells": 52,
+      "townProfileCount": 13,
+      "sourceCountyStats": [
+        188597,
+        121080,
+        116202,
+        4878
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|016",
+      "county": "澎湖县",
+      "rawGeography": "澎湖縣",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3E88888888",
+        "sha256": "b4f4e20a065262a2791d620318f0f73ef5db54fb1f44b6686be667fec6b06068"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3E888888",
+        "sha256": "aadd3e1b5b092b170fc176a87cec3115759ac5024350f04cdcdec22c545e22e5"
+      },
+      "printedMatchedVotes": 12,
+      "matchedTownProfiles": 6,
+      "matchedTownStatCells": 24,
+      "townProfileCount": 6,
+      "sourceCountyStats": [
+        64170,
+        40311,
+        38760,
+        1551
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|017",
+      "county": "基隆市",
+      "rawGeography": "基隆市",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3F88888888",
+        "sha256": "ee0beb148e047296dcf26785acc81310bdd2a981cf754d9377bd641d16b0f350"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3F888888",
+        "sha256": "b5421a6237189045151947ad5e44a658844692bf7daf5d60dedc7e386b2faa46"
+      },
+      "printedMatchedVotes": 70,
+      "matchedTownProfiles": 7,
+      "matchedTownStatCells": 28,
+      "townProfileCount": 7,
+      "sourceCountyStats": [
+        243567,
+        182150,
+        177659,
+        4491
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|018",
+      "county": "新竹市",
+      "rawGeography": "新竹市",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%4088888888",
+        "sha256": "648ebf5022247e5fcb10fa06f98b47bbeadc53ab9af84f19dae10c68e52230db"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%40888888",
+        "sha256": "4de00de72ab1a47dd421a797bb4b60f5cb76ae60fc4eb9d2333c35d4599d1ff4"
+      },
+      "printedMatchedVotes": 6,
+      "matchedTownProfiles": 3,
+      "matchedTownStatCells": 12,
+      "townProfileCount": 3,
+      "sourceCountyStats": [
+        220070,
+        158699,
+        153407,
+        5292
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|019",
+      "county": "台中市",
+      "rawGeography": "臺中市",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9A88888888",
+        "sha256": "2303fd75f0f7ed259cde49e5f9ecca59704931fccabeca68e3eb8c75ca991caf"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9A888888",
+        "sha256": "74fdefa383251999622db27699c01895ddfc0b32d14148a2959936462b88fa64"
+      },
+      "printedMatchedVotes": 80,
+      "matchedTownProfiles": 8,
+      "matchedTownStatCells": 32,
+      "townProfileCount": 8,
+      "sourceCountyStats": [
+        523077,
+        394518,
+        387439,
+        7079
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|020",
+      "county": "嘉義市",
+      "rawGeography": "嘉義市",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A%3A888888888",
+        "sha256": "eff0438068e1e3a6cb56484fed249f312a2437aac09a1c48c19de707b3d8ff56"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A%3A8888888",
+        "sha256": "b9bb4f681c857eb7c7fe68f00e3a0ff32146f1d0807e6108c98b25bfd8b8632d"
+      },
+      "printedMatchedVotes": 8,
+      "matchedTownProfiles": 2,
+      "matchedTownStatCells": 8,
+      "townProfileCount": 2,
+      "sourceCountyStats": [
+        169913,
+        125288,
+        121670,
+        3618
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    },
+    {
+      "contestId": "provincial-council:1994:regional:01|021",
+      "county": "台南市",
+      "rawGeography": "臺南市",
+      "candidateTownReturn": {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A%3A988888888",
+        "sha256": "f1b8963a435df018c9055ee563a58272a4034840513ac8ca6c038024009c3e83"
+      },
+      "townTurnout": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A%3A9888888",
+        "sha256": "a75bb471b56621375cf163de7d453360b470bea8b5950e53c99434053d7cb411"
+      },
+      "printedMatchedVotes": 49,
+      "matchedTownProfiles": 7,
+      "matchedTownStatCells": 28,
+      "townProfileCount": 7,
+      "sourceCountyStats": [
+        456135,
+        355884,
+        347219,
+        8665
+      ],
+      "unprintedCandidateZero": [],
+      "unprintedInvalidZero": []
+    }
+  ],
+  "provinceSummarySource": {
+    "url": "https://vote.nccu.edu.tw/cec/vote411.asp?pass1=M9AA%3C8%3E%3A88888888iii%28%28",
+    "sha256": "2cd6c62e4083b39a94c5d58d511bfe1c40efa665cad0dee6595eed0ba0a2835d"
+  },
+  "provinceSummary": [
+    {
+      "sourceLabel": "區域",
+      "registered_voters": 10892906,
+      "ballots_cast": 8351806,
+      "valid_votes": 8153974,
+      "invalid_votes": 197832
+    },
+    {
+      "sourceLabel": "原住民(平地)",
+      "registered_voters": 102156,
+      "ballots_cast": 54616,
+      "valid_votes": 52839,
+      "invalid_votes": 1777
+    },
+    {
+      "sourceLabel": "原住民(山地)",
+      "registered_voters": 116398,
+      "ballots_cast": 73619,
+      "valid_votes": 71018,
+      "invalid_votes": 2601
+    },
+    {
+      "sourceLabel": "總計",
+      "registered_voters": 11111460,
+      "ballots_cast": 8480041,
+      "valid_votes": 8277831,
+      "invalid_votes": 202210
+    }
+  ],
+  "statisticOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "appliedGeographyAliases": [
+    {
+      "county": "苗栗縣",
+      "NCCU": "頭份市",
+      "electionPeriod": "頭份鎮"
+    },
+    {
+      "county": "彰化縣",
+      "NCCU": "員林市",
+      "electionPeriod": "員林鎮"
+    }
+  ],
+  "cautions": [
+    "既有镜像不是独立原始来源；本批增加政大直接网页可重验出处，不重录既有票数或覆盖当届公报裁决。",
+    "平地北、南候选票分别闭合，但直接概况仅列北南合计，不能视为已经独立核验北南分列四项统计。",
+    "地名归一只对账，请保留历史地名；政大不显示的印刷零格仍按既有官方证据或算术口径区分。"
+  ]
+}
