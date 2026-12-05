@@ -1,32 +1,32 @@
 # 数据完整性审计
 
-数据基准：`bced74fbc7e07af689366b7357ea0deffca3c086`。行数为任务记录数，非缺失候选人总数。
+数据基准：`5f91d88af302c8a7fd42346b9fd870b9bc433b27`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
-- unverified: 609
-- conflict: 68
+- unverified: 784
+- conflict: 69
 - partial: 248
 - missing: 1110
 - not_applicable: 6
 
 ## 字段
 
-- incumbent_at_election: 821
+- incumbent_at_election: 846
 - candidate_results: 253
-- gender: 158
+- gender: 183
+- party: 155
 - source_verification: 144
 - council_town_returns: 134
-- party: 130
 - ballots_cast: 93
 - invalid_votes: 93
 - registered_voters: 76
+- independent_roster: 75
+- town_returns: 74
 - reserved_seats: 68
 - historical_boundary: 60
-- source_conflict: 50
-- town_returns: 49
-- elected: 25
-- independent_roster: 25
+- source_conflict: 51
+- elected: 50
 - direct_identity_review: 25
 - turnout: 24
 - council_town_statistics: 21
@@ -235,6 +235,7 @@
 | 2026 | township | regional | 204 | 475 | {} |
 | 2026 | council | town_statistics | 221 | — | {"expectedTownProfiles":1053,"completeTownProfiles":1053,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":1053,"ballots_cast":1053,"valid_votes":1053,"invalid_votes":1053}} |
 | 1994 | township | provisional_roster | 96 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":223} |
+| 1989 | legislative | secondary_staging | 34 | 302 | {} |
 | 1994 | governor | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
 | 1989 | provincial-council | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
 | 1994 | provincial-council | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |

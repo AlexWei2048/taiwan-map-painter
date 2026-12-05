@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "revision": "bced74fbc7e07af689366b7357ea0deffca3c086",
+  "revision": "5f91d88af302c8a7fd42346b9fd870b9bc433b27",
   "scope": "所有县市",
   "before": {
-    "conflict": 13,
+    "conflict": 14,
     "core": 28,
     "partial_verified": 12,
     "partial": 2
   },
   "after": {
-    "conflict": 13,
+    "conflict": 14,
     "core": 40,
     "partial": 2
   },
@@ -1484,6 +1484,173 @@
     },
     {
       "office": "legislative",
+      "year": 1989,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "group": "coverage",
+          "label": "已收录选区票表（应有目录待核）",
+          "complete": 34,
+          "total": null
+        },
+        {
+          "group": "coverage",
+          "label": "已收录候选人（应有名录待核）",
+          "complete": 302,
+          "total": null
+        }
+      ],
+      "coreGaps": [
+        {
+          "group": "core",
+          "label": "选区内部候选人票数对账",
+          "complete": 28,
+          "total": 34
+        }
+      ],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "正式推荐政党",
+          "complete": 0,
+          "total": 302
+        },
+        {
+          "group": "identity",
+          "label": "候选人性别",
+          "complete": 0,
+          "total": 302
+        },
+        {
+          "group": "identity",
+          "label": "当届现任身份",
+          "complete": 0,
+          "total": 302
+        },
+        {
+          "group": "identity",
+          "label": "正式当选标记独立核实",
+          "complete": 0,
+          "total": 302
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "台北市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "新北市／台北县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "桃园市／桃园县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原台中市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原台中县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原台南市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原台南县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原高雄市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "原高雄县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "新竹县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "苗栗县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "彰化县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "南投县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "云林县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "嘉义县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "屏东县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "宜兰县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "花莲县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "台东县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "澎湖县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "基隆市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "新竹市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "嘉义市",
+          "status": "partial_verified"
+        },
+        {
+          "county": "金门县",
+          "status": "unknown"
+        },
+        {
+          "county": "连江县",
+          "status": "unknown"
+        },
+        {
+          "county": "金门县、连江县",
+          "status": "partial_verified"
+        }
+      ]
+    },
+    {
+      "office": "legislative",
       "year": 1992,
       "scope": "所有县市",
       "before": "conflict",
@@ -1551,6 +1718,10 @@
         {
           "county": "连江县",
           "status": "conflict"
+        },
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
         }
       ]
     },
@@ -1577,7 +1748,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1602,7 +1778,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1627,7 +1808,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1652,7 +1838,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1677,7 +1868,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1702,7 +1898,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1727,7 +1928,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1752,7 +1958,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "legislative",
@@ -1777,7 +1988,12 @@
       ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "金门县、连江县",
+          "status": "unknown"
+        }
+      ]
     },
     {
       "office": "governor",
