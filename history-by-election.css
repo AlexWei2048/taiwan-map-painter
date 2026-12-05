@@ -1,4 +1,4 @@
-.by-election-mode #historyControls > :not(.section-label,#historyOffice,label[for="historyOffice"],#historyNatureBox,#historyByFilters){display:none!important}
+.by-election-mode #historyControls > :not(.section-label,#historyOffice,label[for="historyOffice"],#historyNatureBox,#historyByFilters,#historyElectionCatalogOpen){display:none!important}
 .by-election-mode #mapWithKey,.by-election-mode #historyResultSection,.by-election-mode #districtReference,.by-election-mode #mobileResultsJump,.by-election-mode #regionSearchTools,.by-election-mode .map-topbar{display:none!important}
 .by-election-pane{min-width:0;max-width:100%;overflow:hidden}
 .by-election-pane h2,.by-election-pane h3{overflow-wrap:anywhere}
@@ -104,3 +104,5 @@
 .by-election-map-stage [data-by-contest-marker]:hover,.by-election-map-stage [data-by-contest-marker]:focus-visible{stroke:#a65a17;stroke-width:3;outline:none}
 .by-election-panel>h3{font-size:17px}
 .by-election-map-stage .canvas-bottom{flex-wrap:wrap;gap:6px;font-size:11px}
+
+.archive-history-mode #archiveElectionResults .coverage-scroll{max-width:100%;overflow:auto}.archive-history-mode #archiveElectionResults h5{font-size:1.05rem;color:#233d39}.archive-history-mode #archiveElectionResults .coverage-v2-panel{padding:12px 0}.archive-history-mode #archiveElectionResults svg[data-archive-map-frame]{background:#fff;border:1px solid #dce6dd;border-radius:12px}.archive-history-mode #archiveElectionResults .history-view-switch{margin:8px 0 14px}

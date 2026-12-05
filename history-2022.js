@@ -103,14 +103,14 @@
  }
 
  function updateYearOptions(office=el('historyOffice').value){
-  const years=window.HistoryElectionCatalog.mapYears(office,history2026Manifest?.status==='published'),select=el('historyYear');
+  const catalog=window.HistoryElectionCatalog,years=window.SiteWorkspaceCategories?.group()==='history'?catalog.atlasYears(office,history2026Manifest?.status==='published'):catalog.mapYears(office,history2026Manifest?.status==='published'),select=el('historyYear');
   const requested=HistoryLocal.cycleYear(Number(select.value),office);
   const chosen=years.includes(requested)?requested:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:years.includes(localYear)?localYear:2022);
   if(select.options.length!==years.length||years.some((year,i)=>Number(select.options[i]?.value)!==year)){
    select.replaceChildren(...years.map(year=>new Option(HistoryLocal.yearLabel(year,office),String(year))));
   }
   for(const option of select.options){
-   const label=HistoryLocal.yearLabel(Number(option.value),office);
+   const label=HistoryLocal.yearLabel(Number(option.value),office)+(catalog.archiveMap(office,Number(option.value))?'（档案）':'');
    if(option.textContent!==label)option.textContent=label;
   }
   select.value=String(chosen);

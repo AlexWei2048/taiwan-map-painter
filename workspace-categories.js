@@ -29,7 +29,7 @@
  function sameBase(a,b){return !!a&&!!b&&baseKeys.every(k=>String(a[k]??'')===String(b[k]??''))}
  function forGroup(route,target){
   const next={...route,view:target==='analysis'?'trends':route.view==='trends'?'map':route.view||'map',analysis:target==='analysis'?(route.analysis||'trends'):undefined};
-  if(target==='analysis'){delete next.nature;delete next.byContest;delete next.byTown}
+  if(target==='analysis'){delete next.nature;delete next.byContest;delete next.byTown;if(window.HistoryElectionCatalog?.archiveMap(next.office,next.year)){next.year=window.HistoryElectionCatalog.mapYears(next.office).at(-1);delete next.yearLabel;next.analysis='candidate'}}
   if(next.view!=='overview')for(const key of ['scope','overviewCounty','overviewArea'])delete next[key];
   if(next.view!=='trends')delete next.years;
   return next;
@@ -80,6 +80,10 @@
    const prior=currentRoute();
    const destination=route||remembered[desired]||(prior?forGroup(prior,desired):null);
    select(desired);
+   if(desired==='history'&&destination&&destination.nature!=='by-election'&&window.HistoryElectionCatalog.archiveMap(destination.office,destination.year)){
+    await window.HistoryLoader.loadByElections();if(request!==navigation||!isCurrent())return false;
+    if(!view.active())view.activate();await window.HistoryByElection.openArchive(destination,()=>request===navigation&&isCurrent());if(request!==navigation||!isCurrent())return false;notify();return true;
+   }
    if(desired==='history'&&destination?.nature==='by-election'&&!['president','governor'].includes(destination.office)){
     await window.HistoryLoader.loadByElections();
     if(request!==navigation||!isCurrent())return false;
@@ -89,7 +93,7 @@
     notify();return true;
    }
    window.HistoryByElection?.close();
-   if(destination&&(route||prior?.nature==='by-election'||!sameBase(prior,destination))){
+   if(destination&&(route||prior?.nature==='by-election'||window.HistoryElectionCatalog.archiveMap(prior?.office,prior?.year)||!sameBase(prior,destination))){
     await view.restoreRoute(destination,()=>request===navigation&&isCurrent());
     if(request!==navigation||!isCurrent()||!view.routeReady(destination))return false;
    }else{
@@ -121,7 +125,7 @@
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
  const nature=$c('historyNature'),office=$c('historyOffice');
- function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active()||window.HistoryByElection?.isArchive())nature.value='regular'}
  nature?.addEventListener('change',()=>{
   if(nature.value==='by-election'){
    const target=office.value;
@@ -135,10 +139,12 @@
   if(window.HistoryByElection?.active()){
    event.stopImmediatePropagation();
    const target=office.value;
+   if(window.HistoryByElection.isArchive()){const year=window.HistoryElectionCatalog.mapYears(target,window.HISTORY_2026_RESULTS_AVAILABLE===true).at(-1);openHistory({mode:'history',office:target,year,view:'map'},()=>true,'history');return}
    openHistory(['president','governor'].includes(target)?{mode:'history',office:target,year:target==='provincial-council'?1994:target==='national-assembly'?2005:target==='governor'?1994:2024,view:'map'}:{mode:'history',office:target,nature:'by-election',year:null,view:'map'},()=>true,'history');
   }
   syncNature();
  },true);
+ $c('historyYear')?.addEventListener('change',event=>{const y=Number(event.target.value),o=office.value;if(group==='history'&&window.HistoryElectionCatalog.archiveMap(o,y)){event.stopImmediatePropagation();openHistory({mode:'history',office:o,year:y,view:'map'},()=>true,'history')}},true);
  window.addEventListener('site-route-change',syncNature);
  window.addEventListener('historysnapshotready',syncNature);
  syncNature();

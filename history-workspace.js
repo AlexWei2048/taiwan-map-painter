@@ -637,13 +637,13 @@
  }
  function refreshYearOptions(){
   const select=el('historyYear');if(!select)return;
-  const office=el('historyOffice')?.value||state.office,years=yearsForOffice(office);
+  const office=el('historyOffice')?.value||state.office,years=root.SiteWorkspaceCategories?.group()==='history'?Catalog.atlasYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true):yearsForOffice(office);
   const current=root.HistoryLocal.cycleYear(Number(select.value),office),preferred=years.includes(current)?current:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:2022);
   if(select.options.length!==years.length||years.some((y,i)=>Number(select.options[i]?.value)!==y)){
    select.replaceChildren(...years.map(y=>new Option(displayYear(y,office),String(y))));
   }
   for(const option of select.options){
-   const label=displayYear(Number(option.value),office);
+   const label=displayYear(Number(option.value),office)+(Catalog.archiveMap(office,Number(option.value))?'（档案）':'');
    if(option.textContent!==label)option.textContent=label;
   }
   select.value=String(preferred);

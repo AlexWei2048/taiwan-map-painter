@@ -463,3 +463,15 @@ test('Special provincial by-election route and map export preserve archive bound
  await page.locator('#byElectionYear').selectOption('1996');await page.locator('#byElectionPane').getByText('跨县少数民族法定选区边界未核',{exact:false}).waitFor();
  assert.equal(await page.locator('#byElectionPane [data-archive-map-export]').count(),0);assert.deepEqual(errors,[]);
 });
+
+test('Early archive regular year is accessible in the atlas and can return to a standard cycle',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1440,height:950}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'#/history/mayor/2022');await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.locator('#historyYear').selectOption('1989');await page.locator('#byElectionTitle').filter({hasText:'1989年县市长档案结果'}).waitFor();
+ assert.equal(await page.locator('#historyNature').inputValue(),'regular');await page.locator('#archiveElectionResults [data-archive-map-frame]').waitFor();
+ await page.waitForFunction(()=>window.SiteRouting.parse(location.hash)?.year===1989);
+ const route=await page.evaluate(()=>window.SiteRouting.parse(location.hash));assert.equal(route.nature,undefined);
+ await page.reload();await page.locator('#byElectionTitle').filter({hasText:'1989年县市长档案结果'}).waitFor();
+ await page.locator('#archiveElectionYear').selectOption('2022');await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&!window.HistoryByElection?.active());
+ assert.equal(await page.locator('#historyYear').inputValue(),'2022');assert.deepEqual(errors,[]);
+});
