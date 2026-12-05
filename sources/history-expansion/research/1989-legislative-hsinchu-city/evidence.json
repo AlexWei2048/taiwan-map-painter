@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "year": 1989,
+  "date": "1989-12-02",
+  "office": "legislative",
+  "county": "新竹市",
+  "regional_district": "臺灣省第十八選舉區",
+  "regional_seats": 1,
+  "source": {
+    "url": "https://tcmb.culture.tw/zh-tw/detail?id=167261&indexCode=Culture_Object",
+    "title": "續修新竹市志中冊・卷四選舉志・立法委員選舉概況",
+    "publisher": "新竹市政府",
+    "publication_date": "2005-11",
+    "evidence_type": "local_government_chronicle_transcribing_bulletin_and_official_record_not_original_bulletin_images",
+    "scans": [
+      {
+        "printed_page": 817,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/fddc350e-8401-40db-9820-afdfb053776b/c9d3ee88-5f82-4a7b-aaa6-01600b9095ff.jpg",
+        "sha256": "2b719d41e461e176afa755bd1263f74610e83add141ca24b2e65a9b6e8b839d2"
+      },
+      {
+        "printed_page": 818,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/0f610b50-3cab-487b-8429-7bbb33fbd7ab/84fc6e5b-38b6-476d-a778-7dbd829e356b.jpg",
+        "sha256": "9950d9d1f5ac38dcb561b4cdad1b0e6fe3c41851524593f273b7713bb0bd45fe"
+      },
+      {
+        "printed_page": 819,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/0f972c54-d311-4418-991b-ee50f2f35329/c1057bf5-aed5-4b2d-946d-dd1658a48c46.jpg",
+        "sha256": "92a90a2d725d6bc74997a3fbc24d90a834a720c9eddd10f564d2783acf085e60"
+      },
+      {
+        "printed_page": 820,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/a5052ec1-0a3f-4342-a3fa-e79ea643f2e1/99ac1b5d-d062-43ff-85d0-6e9da9b1ac00.jpg",
+        "sha256": "0caf5123b654800ba6df97bd8fb8fb81a70e2df259ab2fd521795c79622ead8a"
+      }
+    ],
+    "underlying_originals": [
+      {
+        "type": "新竹市選舉委員會78年增額立法委員選舉選舉公報",
+        "city_chronicle_tables": [
+          "3-1",
+          "3-2"
+        ]
+      },
+      {
+        "type": "新竹市選舉委員會七十八年增額立法委員、第九屆省議員、第三屆市長、市議員選舉臺灣省新竹市選務實錄",
+        "publication_date": "1990-06",
+        "pages": [
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          395,
+          396,
+          397
+        ],
+        "original_inspected": false
+      }
+    ]
+  },
+  "discrepancies": [
+    {
+      "key": "regional_candidate_votes",
+      "printed_total": 117539,
+      "existing_total": 117490,
+      "valid_votes": 117490,
+      "difference": 49,
+      "status": "unresolved_do_not_replace",
+      "rows": [
+        {
+          "number": 2,
+          "name": "蔡仁堅",
+          "city_chronicle": 52893,
+          "existing": 52898
+        },
+        {
+          "number": 4,
+          "name": "趙福龍",
+          "city_chronicle": 1493,
+          "existing": 1439
+        }
+      ]
+    },
+    {
+      "key": "plains_local_candidate_votes",
+      "printed_total": 48,
+      "valid_votes": 57,
+      "difference": -9,
+      "status": "unresolved_do_not_apportion_or_promote_candidate_votes",
+      "note": "開票表逐人票均保留；市級四項統計自身閉合。"
+    },
+    {
+      "key": "minority_seats_city_chronicle",
+      "page_817_text_seats_per_group": 1,
+      "page_819_table_elected_per_group": 2,
+      "existing_election_wide_source_seats_per_group": 2,
+      "scope": "全域，不是新竹市席次",
+      "status": "unresolved_do_not_override_seats"
+    },
+    {
+      "key": "industrial_local_denominator",
+      "population_as_printed": 682,
+      "registered_voters_as_printed": 1029,
+      "status": "unresolved_optional_population_and_occupation_registration_scope"
+    },
+    {
+      "key": "regional_roster_count_printed_prose",
+      "page_817_intro": 5,
+      "page_817_table_and_following_text": 6,
+      "page_819_results_table": 6,
+      "status": "use_six_printed_roster_and_results_rows"
+    },
+    {
+      "key": "plains_candidate_2_name",
+      "city_chronicle": "蔡中涵",
+      "existing_national": "蔡中涵",
+      "yilan_transcription": "蔡中函",
+      "status": "keep_yilan_source_spelling_as_variant"
+    }
+  ],
+  "notes": [
+    "蔡中涵：p818 逐人候選人公報轉錄職業明印立法委員；其餘未據職業簡稱或空欄推定非現任。",
+    "p817 正文稱兩黨各推薦一人，與表3-1 唯二有黨籍欄對照；兩名推薦有明文支持。少數民族表只列黨籍，不轉作推薦。",
+    "p818 下方概說誤稱第二屆；p817、819、820 各表日期與 1989-12-02 及區次一致。",
+    "六項職業團體統計為地方選務記錄，不視作六場地域選區，不推定各組法定席次或地區贏家。",
+    "少數民族11人性別已可從宜蘭選委會轉錄取得，這裡是獨立照核而不是新覆蓋。",
+    "1989-12-02投票時尚未設東、北、香山區公所，三區於1990-11-01成立；不把新竹市票數配至後設三區。"
+  ],
+  "historical_boundary_source": {
+    "url": "https://tourism.hccg.gov.tw/about-city",
+    "publisher": "新竹市政府",
+    "three_district_offices_established": "1990-11-01"
+  }
+}
