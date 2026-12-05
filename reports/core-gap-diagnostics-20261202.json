@@ -1948,13 +1948,7 @@
       "county": "澎湖县",
       "year": 1990,
       "status": "conflict",
-      "coreGaps": [
-        [
-          null,
-          0,
-          6
-        ]
-      ],
+      "coreGaps": [],
       "rosterVerified": false,
       "direct": [],
       "evidence": [],
@@ -1962,16 +1956,22 @@
       "verificationSummary": null,
       "metrics": [
         {
-          "group": "core",
-          "label": "完整候选人票表",
-          "complete": 0,
-          "total": 6
+          "group": "identity",
+          "label": "澎湖无异文候选人性别",
+          "complete": 28,
+          "total": 29
         },
         {
-          "group": "statistics",
-          "label": "无冲突的县级四项统计",
+          "group": "identity",
+          "label": "澎湖正式推荐政党（未取原清册）",
           "complete": 0,
-          "total": 1
+          "total": 29
+        },
+        {
+          "group": "identity",
+          "label": "澎湖投票日现任身份",
+          "complete": 0,
+          "total": 29
         }
       ],
       "verificationConflicts": []
@@ -3161,13 +3161,7 @@
       "county": "澎湖县",
       "year": 1990,
       "status": "partial_verified",
-      "coreGaps": [
-        [
-          null,
-          0,
-          6
-        ]
-      ],
+      "coreGaps": [],
       "rosterVerified": false,
       "direct": [],
       "evidence": [],
@@ -3175,16 +3169,22 @@
       "verificationSummary": null,
       "metrics": [
         {
-          "group": "core",
-          "label": "完整候选人票表",
-          "complete": 0,
-          "total": 6
-        },
-        {
           "group": "statistics",
           "label": "四项独立投票统计",
           "complete": 0,
           "total": 6
+        },
+        {
+          "group": "identity",
+          "label": "澎湖正式推荐政党（未取原清册）",
+          "complete": 0,
+          "total": 13
+        },
+        {
+          "group": "identity",
+          "label": "澎湖投票日现任身份",
+          "complete": 0,
+          "total": 13
         }
       ],
       "verificationConflicts": []

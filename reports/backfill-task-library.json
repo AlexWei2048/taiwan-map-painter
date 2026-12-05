@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "c90f2b16db994f0cd09f96620e6e19becb2ed79a",
-  "taskCount": 6011,
+  "revision": "bb3fa1db7ce7ad98eca19733371ebd60d6983f2d",
+  "taskCount": 6022,
   "byPriority": {
-    "P0": 517,
+    "P0": 518,
     "P1": 377,
-    "P2": 124,
-    "P3": 4008,
-    "P4": 985
+    "P2": 126,
+    "P3": 4014,
+    "P4": 987
   },
   "byYear": {
     "1989": 295,
-    "1990": 206,
+    "1990": 217,
     "1991": 283,
     "1992": 116,
     "1994": 2051,
@@ -38,18 +38,18 @@
   },
   "byOffice": {
     "provincial-council": 327,
-    "township": 880,
+    "council": 2063,
+    "township": 884,
     "national-assembly": 590,
     "legislative": 782,
-    "council": 2056,
     "mayor": 721,
     "governor": 89,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 60,
+    "conflict": 61,
     "missing": 1379,
-    "unverified": 4323,
+    "unverified": 4333,
     "partial": 249
   },
   "records": [
@@ -144,6 +144,30 @@
       ],
       "notes": [
         "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；原苗栗县1989年新增18乡镇的有效票及林佾廷逐乡票二手资料（36格）：有效票合计248,185相符；逐乡候选人票67,694，既有县级67,644，差50票保留。《大湖乡志》另核3名当选者，论文姓名作林俞廷，保留异文；连续任职为二手线索。不补推其他候选人票或乡镇实投。；上届任期名录及已知异动：现任线索 3 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "f43a588a85b4d1cda45f3cd6",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "第1选区",
+      "recordId": "source_conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "第1区12号吕春茶：登记男／选后简介女，原值保留。"
       ],
       "priority": "P0",
       "research": null,
@@ -21838,6 +21862,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "bafc44f17f1ca83667eaddca",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "town_returns",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "选区与六乡市对应，仍待核正式分乡镇票及当届法定范围。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "dde388b9e6eff1c51a6cc976",
       "year": 1990,
       "office": "council",
@@ -21904,6 +21952,30 @@
       ],
       "notes": [
         "原市统计未取得，不借用原县。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "378d2370301ce213e9937bec",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "town_turnout",
+      "name": "",
+      "field": "town_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "六乡市各四项独立投票统计待核。"
       ],
       "priority": "P2",
       "research": null,
@@ -30632,6 +30704,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "6ddd25b34ffdabd7e6c9098b",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "district_scope",
+      "name": "",
+      "field": "district_scope",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "法定选区范围原公告待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "6e1d857e6759e4b64e9a308c",
       "year": 1990,
       "office": "council",
@@ -30698,6 +30794,30 @@
       ],
       "notes": [
         "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "78824af681574617a800a99e",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "reserved_seats",
+      "name": "",
+      "field": "reserved_seats",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "马公市1席已核；其余5区妇保规则待核。"
       ],
       "priority": "P3",
       "research": null,
@@ -31064,6 +31184,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "b3c07713ada5e6dc976aaa84",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "正式推荐待查；不转录党籍栏为推荐。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "b4393fec5486bc42a9e599f6",
       "year": 1990,
       "office": "council",
@@ -31346,6 +31490,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "cb28a77c16a9604d03b91722",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "independent_roster",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "同期刊物已补逐人票表，尚待当届选委会正式清册独立核验。"
       ],
       "priority": "P3",
       "research": null,
@@ -32840,6 +33008,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "7845e90495c0887831a87af8",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "正式推荐待查；不转录党籍栏为推荐。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "7cd5fc8abf2ab49b62e577b3",
       "year": 1990,
       "office": "township",
@@ -33602,6 +33794,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "df4c583b316d9118c86f772d",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "independent_roster",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "同期刊物已补逐人票表，尚待当届选委会正式清册独立核验。"
       ],
       "priority": "P3",
       "research": null,
@@ -121544,6 +121760,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "1e3ed2d9b0d2b6dab4de522d",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "投票日现任待查。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "589fcfe7c5b3d97e83245ab6",
       "year": 1990,
       "office": "council",
@@ -121826,6 +122066,30 @@
       ],
       "notes": [
         "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f7f02916cdfd56629d0bcfd9",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
+      ],
+      "notes": [
+        "投票日现任待查。"
       ],
       "priority": "P4",
       "research": null,
