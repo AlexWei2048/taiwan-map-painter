@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "date": "1989-12-02",
+  "county": "臺北縣",
+  "nature": "regular",
+  "office": "mayor",
+  "sources": {
+    "town_returns": {
+      "catalog": "https://web.cec.gov.tw/tpcec/article/16543",
+      "url": "https://web.cec.gov.tw/api/file/f5b7b1c1-cf33-42ad-b21b-de1b535caf15.pdf",
+      "sha256": "f16565871911b6609656f7682e9a0350436b551d66f401844027a37c4b02e4b3",
+      "pdf_page": 2,
+      "printed_page": 454
+    },
+    "profile_page1": {
+      "catalog": "https://web.cec.gov.tw/tpcec/article/16541",
+      "url": "https://web.cec.gov.tw/api/file/d479dbda-b19f-4231-86e7-bc91b8f769ff.pdf",
+      "sha256": "6b016740e80f8001b7af230e7579ed7600148a80c07657ecd4257f804f8b2fd2",
+      "pdf_page": 1,
+      "printed_page": 437
+    },
+    "profile_page2": {
+      "catalog": "https://web.cec.gov.tw/tpcec/article/16543",
+      "url": "https://web.cec.gov.tw/api/file/f5b7b1c1-cf33-42ad-b21b-de1b535caf15.pdf",
+      "sha256": "f16565871911b6609656f7682e9a0350436b551d66f401844027a37c4b02e4b3",
+      "pdf_page": 1,
+      "printed_page": 438
+    },
+    "provincial_winner": {
+      "catalog": "https://web.cec.gov.tw/tpcec/article/16539",
+      "url": "https://web.cec.gov.tw/api/file/6eec22c6-99c4-482b-94b5-7ee51e52cd41.pdf",
+      "sha256": "992d741ed229789225bd34a0a953533d88f28658e05b1317810725e03432fca8",
+      "pdf_page": 1,
+      "printed_page": 411
+    }
+  },
+  "county_statistics": {
+    "registered_voters": 1771296,
+    "ballots_cast": 1319949,
+    "valid_votes": 1284441,
+    "invalid_votes": 35508,
+    "received_not_cast": 46
+  },
+  "candidates": [
+    {
+      "number": 1,
+      "name": "陳進炮",
+      "votes": 10889,
+      "elected": false
+    },
+    {
+      "number": 2,
+      "name": "王精明",
+      "votes": 6806,
+      "elected": false
+    },
+    {
+      "number": 3,
+      "name": "卓定俊",
+      "votes": 6842,
+      "elected": false
+    },
+    {
+      "number": 4,
+      "name": "李錫錕",
+      "votes": 622248,
+      "elected": false
+    },
+    {
+      "number": 5,
+      "name": "李華京",
+      "votes": 11323,
+      "elected": false
+    },
+    {
+      "number": 6,
+      "name": "尤清",
+      "votes": 626333,
+      "elected": true
+    }
+  ],
+  "published_turnout_percent": "74.52",
+  "towns": [
+    {
+      "name": "板橋市",
+      "votes": [
+        1194,
+        1124,
+        699,
+        96832,
+        1719,
+        118452
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 304065,
+        "ballots_cast": 226233,
+        "valid_votes": 220020,
+        "invalid_votes": 6213,
+        "received_not_cast": 7
+      }
+    },
+    {
+      "name": "三重市",
+      "votes": [
+        2458,
+        703,
+        1411,
+        58412,
+        1723,
+        95659
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 220263,
+        "ballots_cast": 164806,
+        "valid_votes": 160366,
+        "invalid_votes": 4440,
+        "received_not_cast": 2
+      }
+    },
+    {
+      "name": "中和市",
+      "votes": [
+        966,
+        575,
+        365,
+        93504,
+        1108,
+        62343
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 224453,
+        "ballots_cast": 163407,
+        "valid_votes": 158861,
+        "invalid_votes": 4546,
+        "received_not_cast": 10
+      }
+    },
+    {
+      "name": "永和市",
+      "votes": [
+        450,
+        266,
+        211,
+        63874,
+        799,
+        36852
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 153014,
+        "ballots_cast": 104713,
+        "valid_votes": 102452,
+        "invalid_votes": 2261,
+        "received_not_cast": 3
+      }
+    },
+    {
+      "name": "新莊市",
+      "votes": [
+        780,
+        451,
+        432,
+        47500,
+        953,
+        66275
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 154134,
+        "ballots_cast": 119728,
+        "valid_votes": 116391,
+        "invalid_votes": 3337,
+        "received_not_cast": 1
+      }
+    },
+    {
+      "name": "新店市",
+      "votes": [
+        506,
+        455,
+        582,
+        64140,
+        718,
+        35199
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 144655,
+        "ballots_cast": 103900,
+        "valid_votes": 101600,
+        "invalid_votes": 2300,
+        "received_not_cast": 2
+      }
+    },
+    {
+      "name": "樹林鎮",
+      "votes": [
+        351,
+        283,
+        236,
+        19571,
+        397,
+        24403
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 60993,
+        "ballots_cast": 46434,
+        "valid_votes": 45241,
+        "invalid_votes": 1193,
+        "received_not_cast": 1
+      }
+    },
+    {
+      "name": "鶯歌鎮",
+      "votes": [
+        268,
+        253,
+        261,
+        12887,
+        315,
+        14949
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 37035,
+        "ballots_cast": 29937,
+        "valid_votes": 28933,
+        "invalid_votes": 1004,
+        "received_not_cast": 1
+      }
+    },
+    {
+      "name": "三峽鎮",
+      "votes": [
+        270,
+        258,
+        199,
+        13661,
+        228,
+        13090
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 36377,
+        "ballots_cast": 28472,
+        "valid_votes": 27706,
+        "invalid_votes": 766,
+        "received_not_cast": 6
+      }
+    },
+    {
+      "name": "淡水鎮",
+      "votes": [
+        493,
+        284,
+        378,
+        19351,
+        378,
+        16588
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 49770,
+        "ballots_cast": 38496,
+        "valid_votes": 37472,
+        "invalid_votes": 1024,
+        "received_not_cast": 1
+      }
+    },
+    {
+      "name": "汐止鎮",
+      "votes": [
+        428,
+        407,
+        335,
+        18327,
+        525,
+        19691
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 54700,
+        "ballots_cast": 40921,
+        "valid_votes": 39713,
+        "invalid_votes": 1208,
+        "received_not_cast": 4
+      }
+    },
+    {
+      "name": "瑞芳鎮",
+      "votes": [
+        366,
+        285,
+        225,
+        12606,
+        239,
+        11842
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 36012,
+        "ballots_cast": 26267,
+        "valid_votes": 25563,
+        "invalid_votes": 704,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "土城鄉",
+      "votes": [
+        316,
+        289,
+        202,
+        25461,
+        433,
+        28171
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 74912,
+        "ballots_cast": 56675,
+        "valid_votes": 54872,
+        "invalid_votes": 1803,
+        "received_not_cast": 2
+      }
+    },
+    {
+      "name": "蘆洲鄉",
+      "votes": [
+        399,
+        204,
+        250,
+        14949,
+        652,
+        23045
+      ],
+      "profiles_page": 437,
+      "statistics": {
+        "registered_voters": 53626,
+        "ballots_cast": 40730,
+        "valid_votes": 39499,
+        "invalid_votes": 1231,
+        "received_not_cast": 1
+      }
+    },
+    {
+      "name": "五股鄉",
+      "votes": [
+        203,
+        103,
+        111,
+        9385,
+        198,
+        10377
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 26486,
+        "ballots_cast": 20955,
+        "valid_votes": 20377,
+        "invalid_votes": 578,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "泰山鄉",
+      "votes": [
+        150,
+        110,
+        97,
+        10971,
+        190,
+        10427
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 29105,
+        "ballots_cast": 22520,
+        "valid_votes": 21945,
+        "invalid_votes": 575,
+        "received_not_cast": 3
+      }
+    },
+    {
+      "name": "林口鄉",
+      "votes": [
+        156,
+        87,
+        114,
+        6486,
+        116,
+        7368
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 18345,
+        "ballots_cast": 14767,
+        "valid_votes": 14327,
+        "invalid_votes": 440,
+        "received_not_cast": 2
+      }
+    },
+    {
+      "name": "深坑鄉",
+      "votes": [
+        49,
+        31,
+        29,
+        3097,
+        46,
+        2717
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 7834,
+        "ballots_cast": 6134,
+        "valid_votes": 5969,
+        "invalid_votes": 165,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "石碇鄉",
+      "votes": [
+        36,
+        22,
+        30,
+        1706,
+        26,
+        1830
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 5000,
+        "ballots_cast": 3740,
+        "valid_votes": 3650,
+        "invalid_votes": 90,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "坪林鄉",
+      "votes": [
+        19,
+        17,
+        25,
+        1363,
+        19,
+        1364
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 3822,
+        "ballots_cast": 2878,
+        "valid_votes": 2807,
+        "invalid_votes": 71,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "三芝鄉",
+      "votes": [
+        190,
+        81,
+        72,
+        5218,
+        98,
+        2478
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 10624,
+        "ballots_cast": 8401,
+        "valid_votes": 8137,
+        "invalid_votes": 264,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "石門鄉",
+      "votes": [
+        138,
+        76,
+        57,
+        2595,
+        45,
+        1924
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 6250,
+        "ballots_cast": 4944,
+        "valid_votes": 4835,
+        "invalid_votes": 109,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "八里鄉",
+      "votes": [
+        128,
+        82,
+        105,
+        3611,
+        90,
+        4106
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 10269,
+        "ballots_cast": 8387,
+        "valid_votes": 8122,
+        "invalid_votes": 265,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "平溪鄉",
+      "votes": [
+        81,
+        27,
+        36,
+        2051,
+        33,
+        1680
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 5346,
+        "ballots_cast": 3977,
+        "valid_votes": 3908,
+        "invalid_votes": 69,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "雙溪鄉",
+      "votes": [
+        105,
+        49,
+        77,
+        3663,
+        60,
+        2224
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 8682,
+        "ballots_cast": 6334,
+        "valid_votes": 6178,
+        "invalid_votes": 156,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "貢寮鄉",
+      "votes": [
+        99,
+        63,
+        95,
+        2165,
+        49,
+        4152
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 9636,
+        "ballots_cast": 6782,
+        "valid_votes": 6623,
+        "invalid_votes": 159,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "金山鄉",
+      "votes": [
+        103,
+        92,
+        101,
+        3841,
+        92,
+        4453
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 11841,
+        "ballots_cast": 8872,
+        "valid_votes": 8682,
+        "invalid_votes": 190,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "萬里鄉",
+      "votes": [
+        181,
+        116,
+        97,
+        4030,
+        65,
+        4151
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 11905,
+        "ballots_cast": 8935,
+        "valid_votes": 8640,
+        "invalid_votes": 295,
+        "received_not_cast": 0
+      }
+    },
+    {
+      "name": "烏來鄉",
+      "votes": [
+        6,
+        13,
+        10,
+        991,
+        9,
+        523
+      ],
+      "profiles_page": 438,
+      "statistics": {
+        "registered_voters": 2142,
+        "ballots_cast": 1604,
+        "valid_votes": 1552,
+        "invalid_votes": 52,
+        "received_not_cast": 0
+      }
+    }
+  ]
+}
