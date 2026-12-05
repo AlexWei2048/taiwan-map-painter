@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "analysisBase": "dd207c2142bcacc462af3279d9cfabb28d06a236",
+  "auditBase": "6e008f052e0056da0488daa1b7a18eb9c0a07b10",
+  "sources": {
+    "m1995": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1995_12.pdf#page=5",
+      "file": "m1995.pdf",
+      "pdfPages": [
+        5
+      ],
+      "printedPages": [
+        2
+      ],
+      "sha256": "13fec2ee9cc967fac1d8e103a92b82d980c0a17004f2ec598a9a66d59d74b27c"
+    },
+    "m1998": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+      "file": "m1998.pdf",
+      "pdfPages": [
+        11
+      ],
+      "printedPages": [
+        2
+      ],
+      "sha256": "b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7"
+    },
+    "kin": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf",
+      "file": "kin.pdf",
+      "pdfPages": [
+        121,
+        143,
+        164
+      ],
+      "printedPages": [
+        327,
+        349,
+        370
+      ],
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59"
+    },
+    "srda": {
+      "url": "https://srda.sinica.edu.tw/file/df850035-3ba2-42a9-af98-784020f13aa2#page=42",
+      "file": "srda.pdf",
+      "pdfPages": [
+        42
+      ],
+      "printedPages": null,
+      "sha256": "4359ae93a42eab5436311a41b7ce99844b49042d55035e941beca03be6fa5a1d"
+    }
+  },
+  "lienchiang1995": {
+    "year": 1995,
+    "county": "连江县",
+    "date": "1995-12-02",
+    "source": "m1995",
+    "officialPublisherOnPrint": "未作独立签章清册；按同期报纸所刊原表",
+    "candidateOrder": [
+      "陳源奇",
+      "魏耀乾",
+      "曹爾忠",
+      "曹原彰"
+    ],
+    "countyPrinted": {
+      "regionalCandidateVotes": [
+        5,
+        33,
+        1743,
+        1332
+      ],
+      "regionalValid": 3113,
+      "plainsValid": 1,
+      "mixedValid": 3114,
+      "invalid": 40,
+      "electorate": 3782,
+      "ballots": 3154,
+      "unused": 628
+    },
+    "rows": [
+      {
+        "station": 1,
+        "town": "南竿乡",
+        "regionalCandidateVotes": [
+          1,
+          11,
+          739,
+          546
+        ],
+        "regionalValidPrinted": 1285,
+        "plainsCandidate4VotesPrinted": 1,
+        "mixedValidPrinted": 1297,
+        "invalidPrinted": 18,
+        "mixedElectorate": 1509,
+        "mixedBallots": 1316,
+        "unused": 193
+      },
+      {
+        "station": 2,
+        "town": "南竿乡",
+        "regionalCandidateVotes": [
+          2,
+          6,
+          349,
+          244
+        ],
+        "regionalValidPrinted": 601,
+        "plainsCandidate4VotesPrinted": null,
+        "mixedValidPrinted": 601,
+        "invalidPrinted": 10,
+        "mixedElectorate": 724,
+        "mixedBallots": 611,
+        "unused": 113
+      },
+      {
+        "station": 3,
+        "town": "北竿乡",
+        "regionalCandidateVotes": [
+          1,
+          4,
+          225,
+          190
+        ],
+        "regionalValidPrinted": 420,
+        "plainsCandidate4VotesPrinted": null,
+        "mixedValidPrinted": 420,
+        "invalidPrinted": 4,
+        "mixedElectorate": 515,
+        "mixedBallots": 424,
+        "unused": 91
+      },
+      {
+        "station": 4,
+        "town": "北竿乡",
+        "regionalCandidateVotes": [
+          0,
+          0,
+          67,
+          116
+        ],
+        "regionalValidPrinted": 183,
+        "plainsCandidate4VotesPrinted": null,
+        "mixedValidPrinted": 183,
+        "invalidPrinted": 3,
+        "mixedElectorate": 234,
+        "mixedBallots": 186,
+        "unused": 48
+      },
+      {
+        "station": 5,
+        "town": "莒光乡",
+        "regionalCandidateVotes": [
+          0,
+          7,
+          123,
+          47
+        ],
+        "regionalValidPrinted": 177,
+        "plainsCandidate4VotesPrinted": null,
+        "mixedValidPrinted": 177,
+        "invalidPrinted": 0,
+        "mixedElectorate": 219,
+        "mixedBallots": 177,
+        "unused": 42
+      },
+      {
+        "station": 6,
+        "town": "莒光乡",
+        "regionalCandidateVotes": [
+          0,
+          1,
+          85,
+          41
+        ],
+        "regionalValidPrinted": 127,
+        "plainsCandidate4VotesPrinted": null,
+        "mixedValidPrinted": 127,
+        "invalidPrinted": 1,
+        "mixedElectorate": 155,
+        "mixedBallots": 128,
+        "unused": 27
+      },
+      {
+        "station": 7,
+        "town": "东引乡",
+        "regionalCandidateVotes": [
+          1,
+          4,
+          155,
+          148
+        ],
+        "regionalValidPrinted": 308,
+        "plainsCandidate4VotesPrinted": null,
+        "mixedValidPrinted": 308,
+        "invalidPrinted": 4,
+        "mixedElectorate": 426,
+        "mixedBallots": 312,
+        "unused": 114
+      }
+    ],
+    "plainsObservation": {
+      "station": 1,
+      "ballotNumber": 4,
+      "candidate": "莊金生",
+      "votes": 1,
+      "sourceStatus": "source-conflict-unresolved",
+      "existingCountyAndTownCandidate": {
+        "number": 1,
+        "name": "章仁香",
+        "votes": 1
+      },
+      "candidateNumberInCurrentNationalRosterForPrintedName": 3,
+      "candidateNameInCurrentNationalRosterForPrintedNumber": "林榮元",
+      "recommendation": "保留两来源，不能按号次或姓名单方面将1票改配；平地县/乡四项统计与区域四项对账不因此改变。"
+    },
+    "conflict": {
+      "station": 1,
+      "regionalValidPrinted": 1285,
+      "regionalValidFromCandidateCells": 1297,
+      "mixedValidPrinted": 1297,
+      "mixedValidFromBallotsMinusInvalid": 1298,
+      "action": "保留原印两格，不改现库；第1所另外1票平地票，现库县及乡级口径对账成立；站级空白不填0"
+    },
+    "incumbency": {
+      "name": "曹爾忠",
+      "incumbent_at_election": true,
+      "basis": "开票当日报纸正文明确称中国国民党提名的现任立委；只做独立出处补强，不重复已有身份裁定"
+    }
+  },
+  "lienchiang1998": {
+    "year": 1998,
+    "county": "连江县",
+    "date": "1998-12-05",
+    "source": "m1998",
+    "officialPublisherOnPrint": "連江縣選委會 製表",
+    "candidateOrder": [
+      "曹爾忠"
+    ],
+    "countyPrinted": {
+      "regionalCandidateVotes": [
+        2443
+      ],
+      "invalid": 312,
+      "electorate": 4734,
+      "ballots": 2755,
+      "unused": 1979
+    },
+    "rows": [
+      {
+        "station": 1,
+        "town": "南竿乡",
+        "regionalCandidateVotes": [
+          568
+        ],
+        "invalidPrinted": 63,
+        "ballots": 631,
+        "electorate": 996,
+        "unused": 365,
+        "issuedNotCast": 0
+      },
+      {
+        "station": 2,
+        "town": "南竿乡",
+        "regionalCandidateVotes": [
+          477
+        ],
+        "invalidPrinted": 35,
+        "ballots": 512,
+        "electorate": 790,
+        "unused": 278,
+        "issuedNotCast": 0
+      },
+      {
+        "station": 3,
+        "town": "南竿乡",
+        "regionalCandidateVotes": [
+          443
+        ],
+        "invalidPrinted": 52,
+        "ballots": 495,
+        "electorate": 852,
+        "unused": 357,
+        "issuedNotCast": 0
+      },
+      {
+        "station": 4,
+        "town": "北竿乡",
+        "regionalCandidateVotes": [
+          277
+        ],
+        "invalidPrinted": 76,
+        "ballots": 353,
+        "electorate": 666,
+        "unused": 313,
+        "issuedNotCast": 0
+      },
+      {
+        "station": 5,
+        "town": "北竿乡",
+        "regionalCandidateVotes": [
+          122
+        ],
+        "invalidPrinted": 28,
+        "ballots": 150,
+        "electorate": 263,
+        "unused": 113,
+        "issuedNotCast": 0
+      },
+      {
+        "station": 6,
+        "town": "莒光乡",
+        "regionalCandidateVotes": [
+          140
+        ],
+        "invalidPrinted": 19,
+        "ballots": 159,
+        "electorate": 426,
+        "unused": 267,
+        "issuedNotCast": 0
+      },
+      {
+        "station": 7,
+        "town": "莒光乡",
+        "regionalCandidateVotes": [
+          113
+        ],
+        "invalidPrinted": 9,
+        "ballots": 122,
+        "electorate": 226,
+        "unused": 104,
+        "issuedNotCast": 0
+      },
+      {
+        "station": 8,
+        "town": "东引乡",
+        "regionalCandidateVotes": [
+          303
+        ],
+        "invalidPrinted": 30,
+        "ballots": 333,
+        "electorate": 515,
+        "unused": 182,
+        "issuedNotCast": 0
+      }
+    ],
+    "incumbency": {
+      "name": "曹爾忠",
+      "incumbent_at_election": true,
+      "basis": "开票次日报道标题明确蝉连，正文记同额当选，不从前届结果倒推"
+    }
+  },
+  "kinmenCountyCrosschecks": [
+    {
+      "year": 1992,
+      "county": "金门县",
+      "pdfPage": 121,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳清寶",
+          "votes": 10926
+        },
+        {
+          "number": 2,
+          "name": "吳成典",
+          "votes": 9048
+        },
+        {
+          "number": 3,
+          "name": "翁明志",
+          "votes": 557
+        }
+      ],
+      "announcementStatus": "县志三票独立核验；号次来自同期中研院研究附表而非县志",
+      "winner": "陳清寶"
+    },
+    {
+      "year": 1995,
+      "county": "金门县",
+      "pdfPage": 143,
+      "candidates": [
+        {
+          "number": 2,
+          "name": "陳清寶",
+          "votes": 11041
+        }
+      ],
+      "winner": "陳清寶",
+      "incumbencyEvidence": "县志记国民党提名且寻求连任"
+    },
+    {
+      "year": 1998,
+      "county": "金门县",
+      "pdfPage": 164,
+      "candidates": [
+        {
+          "number": 3,
+          "name": "陳清寶",
+          "votes": 9097
+        }
+      ],
+      "winner": "陳清寶",
+      "incumbencyEvidence": "同年10月地方竞选登记称现任，12月记第三度当选"
+    }
+  ],
+  "1992NominationControl": [
+    {
+      "county": "金门县",
+      "number": 1,
+      "name": "陳清寶",
+      "printed": "國自",
+      "reading": "國民黨籍自行參選，非正式推薦"
+    },
+    {
+      "county": "金门县",
+      "number": 2,
+      "name": "吳成典",
+      "printed": "國提",
+      "reading": "國民黨提名"
+    },
+    {
+      "county": "金门县",
+      "number": 3,
+      "name": "翁明志",
+      "printed": "民徵",
+      "reading": "民進黨徵召"
+    },
+    {
+      "county": "连江县",
+      "number": 1,
+      "name": "曹原彰",
+      "printed": "國自",
+      "reading": "國民黨籍自行參選；不採後出連江縣志網路轉錄把1995年新黨身份回填至1992年"
+    },
+    {
+      "county": "连江县",
+      "number": 2,
+      "name": "曹爾忠",
+      "printed": "國提",
+      "reading": "國民黨提名"
+    }
+  ]
+}
