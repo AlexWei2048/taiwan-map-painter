@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "2c3041fc89441cce8c78d0ad2cdf4423762a73df",
-  "taskCount": 6005,
+  "revision": "6290ff76949e8ffbd031b85ef1c39f184ec3890a",
+  "taskCount": 6011,
   "byPriority": {
-    "P0": 515,
+    "P0": 517,
     "P1": 377,
-    "P2": 121,
-    "P3": 4007,
+    "P2": 124,
+    "P3": 4008,
     "P4": 985
   },
   "byYear": {
-    "1989": 293,
-    "1990": 202,
+    "1989": 295,
+    "1990": 206,
     "1991": 283,
     "1992": 116,
     "1994": 2051,
@@ -38,18 +38,18 @@
   },
   "byOffice": {
     "provincial-council": 327,
+    "township": 880,
     "national-assembly": 590,
     "legislative": 782,
     "council": 2056,
-    "township": 876,
-    "mayor": 719,
+    "mayor": 721,
     "governor": 89,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 58,
+    "conflict": 60,
     "missing": 1379,
-    "unverified": 4319,
+    "unverified": 4323,
     "partial": 249
   },
   "records": [
@@ -144,6 +144,54 @@
       ],
       "notes": [
         "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；原苗栗县1989年新增18乡镇的有效票及林佾廷逐乡票二手资料（36格）：有效票合计248,185相符；逐乡候选人票67,694，既有县级67,644，差50票保留。《大湖乡志》另核3名当选者，论文姓名作林俞廷，保留异文；连续任职为二手线索。不补推其他候选人票或乡镇实投。；上届任期名录及已知异动：现任线索 3 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "1cbdc9b38ea3642b5e0b3a11",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "鹿野乡",
+      "recordId": "source_conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json"
+      ],
+      "notes": [
+        "鹿野乡当选姓名县志龚有恆／乡年报李仁生，待同届正式公告；4,156票不归属姓名。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "f5985dbf29c23ca9ec87fee8",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "兰屿乡",
+      "recordId": "source_conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/taitung-1990-local-winners-review.json"
+      ],
+      "notes": [
+        "兰屿县史谢失明／任内资料谢朱明，待当届当选公告。"
       ],
       "priority": "P0",
       "research": null,
@@ -21070,6 +21118,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "0396a48914a08f812ac3ffc1",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "town_turnout",
+      "name": "",
+      "field": "town_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json"
+      ],
+      "notes": [
+        "分乡镇四项统计仍待查。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "5f343254025a6de59845698e",
       "year": 1989,
       "office": "mayor",
@@ -21112,6 +21184,30 @@
       ],
       "notes": [
         "县级统计已收录，不推定分乡票或逐人属性。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "d6d94f9635405bc9073d443f",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "town_returns",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json"
+      ],
+      "notes": [
+        "县级统计已补，分乡镇候选票仍待查。"
       ],
       "priority": "P2",
       "research": null,
@@ -21828,10 +21924,12 @@
       "collectionState": "not_determined",
       "verificationState": "pending",
       "sources": [
-        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json",
+        "sources/history-expansion/research/1989-1998-hualien-gazette/evidence.json"
       ],
       "notes": [
-        "逐乡完整票表和身份仍待原件。"
+        "逐乡完整票表和身份仍待原件。",
+        "全县汇总已补，13乡镇个别统计仍待核。"
       ],
       "priority": "P2",
       "research": null,
@@ -21880,6 +21978,30 @@
       ],
       "notes": [
         "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "e09bf6a320c10c3156744566",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "town_turnout",
+      "name": "",
+      "field": "town_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json"
+      ],
+      "notes": [
+        "六乡四项已补；其余十乡镇统计仍待核。"
       ],
       "priority": "P2",
       "research": null,
@@ -32236,6 +32358,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "358482236c010fd7a7d642f2",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-taitung-township-statistics/evidence.json"
+      ],
+      "notes": [
+        "其他乡镇完整候选票表、号次及推荐待查。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "41b86f949cda53f8d11bd87f",

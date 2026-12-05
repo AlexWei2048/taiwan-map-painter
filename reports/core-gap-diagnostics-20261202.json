@@ -510,14 +510,8 @@
         {
           "group": "identity",
           "label": "现任身份",
-          "complete": 0,
+          "complete": 1,
           "total": 2
-        },
-        {
-          "group": "statistics",
-          "label": "县市完整投票统计",
-          "complete": 0,
-          "total": 1
         }
       ],
       "verificationConflicts": []
@@ -3093,7 +3087,7 @@
       "office": "township",
       "county": "台东县",
       "year": 1990,
-      "status": "partial_verified",
+      "status": "conflict",
       "coreGaps": [],
       "rosterVerified": false,
       "direct": [],
@@ -3104,8 +3098,14 @@
         {
           "group": "identity",
           "label": "台东县史所列无异文乡镇市长当选人姓名",
-          "complete": 15,
+          "complete": 14,
           "total": 16
+        },
+        {
+          "group": "identity",
+          "label": "六乡当选姓名双来源一致",
+          "complete": 5,
+          "total": 6
         }
       ],
       "verificationConflicts": []

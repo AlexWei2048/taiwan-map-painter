@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "2c3041fc89441cce8c78d0ad2cdf4423762a73df",
+  "revision": "6290ff76949e8ffbd031b85ef1c39f184ec3890a",
   "scope": "所有县市",
   "before": {
-    "conflict": 11,
+    "conflict": 12,
     "core": 29,
     "partial_verified": 12,
-    "partial": 3
+    "partial": 2
   },
   "after": {
-    "conflict": 11,
+    "conflict": 12,
     "core": 41,
-    "partial": 3
+    "partial": 2
   },
   "rows": [
     {
@@ -54,13 +54,13 @@
         {
           "group": "identity",
           "label": "现任身份",
-          "complete": 4,
+          "complete": 5,
           "total": 69
         },
         {
           "group": "statistics",
           "label": "县市完整投票统计",
-          "complete": 9,
+          "complete": 10,
           "total": 21
         },
         {
@@ -876,8 +876,8 @@
       "office": "township",
       "year": 1990,
       "scope": "所有县市",
-      "before": "partial",
-      "status": "partial",
+      "before": "conflict",
+      "status": "conflict",
       "composedCountyRoster": false,
       "source": null,
       "conflictNote": "",
@@ -912,7 +912,7 @@
         {
           "group": "identity",
           "label": "台东县史所列无异文乡镇市长当选人姓名",
-          "complete": 15,
+          "complete": 14,
           "total": 16
         },
         {
@@ -926,6 +926,12 @@
           "label": "苗栗乡镇市长县级投票统计",
           "complete": 2,
           "total": 4
+        },
+        {
+          "group": "identity",
+          "label": "六乡当选姓名双来源一致",
+          "complete": 5,
+          "total": 6
         }
       ],
       "conflicts": [],
@@ -989,7 +995,7 @@
         },
         {
           "county": "台东县",
-          "status": "partial_verified"
+          "status": "conflict"
         },
         {
           "county": "澎湖县",
