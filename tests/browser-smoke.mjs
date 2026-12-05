@@ -4827,3 +4827,50 @@ test('T1994 Taiwan governor has a working township map, local data and merged Ta
  await page.waitForFunction(()=>History2022View.comparisonRows().length===5,{},{timeout:30000});
  await page.waitForFunction(()=>HistoryWorkspace.overview()?.registeredVoters>0,{},{timeout:30000});
 });
+
+
+test('Historical 1989 county clicks stay in the selected ballot; map titles cannot reset the county',async t=>{
+ const page=await pageFor(t,{width:1440,height:920},false);
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
+ await page.locator('#historyOffice').selectOption('legislative');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:2024}),{},{timeout:45000});
+ await page.locator('#historyYear').selectOption('1989');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:1989})&&document.querySelector('#earlyHistoryMap [data-1989-geographic-panel="mountain"] [data-1989-county="宜兰县"]'),{},{timeout:45000});
+ const clickFilledPath=async locator=>{
+  const point=await locator.evaluate(node=>{
+   const b=node.getBBox();
+   for(let iy=1;iy<30;iy++)for(let ix=1;ix<30;ix++){
+    const x=b.x+b.width*ix/30,y=b.y+b.height*iy/30,p=new DOMPoint(x,y);
+    if(node.isPointInFill(p)){const s=p.matrixTransform(node.getScreenCTM());return{x:s.x,y:s.y}}
+   }
+   return null;
+  });
+  assert.ok(point,'A clickable point exists inside the selected county path');
+  await page.mouse.click(point.x,point.y);
+ };
+ const mountain=page.locator('#earlyHistoryMap [data-1989-geographic-panel="mountain"] [data-1989-county="宜兰县"]');
+ await clickFilledPath(mountain);
+ assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'宜兰县',view:'map'});
+ assert.equal(await page.locator('#returnTaiwanMap').isVisible(),true);
+ const local=page.locator('#earlyHistoryMap [data-1989-county="宜兰县"]');
+ assert.equal(await local.count(),1);
+ await clickFilledPath(local);
+ assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'宜兰县',view:'candidates'});
+ await page.locator('#historyViewCandidates').click();
+ await page.waitForFunction(()=>HistoryEarlyWorkspace.route()?.view==='map');
+ await page.locator('#returnTaiwanMap').click();
+ assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'',view:'map'});
+ assert.ok(await page.locator('#earlyHistoryMap [data-1989-county]').count()>=20,'National mountain map is reached only through the explicit return control');
+ await page.locator('#returnParentMap').click();
+ await page.waitForFunction(()=>HistoryEarlyWorkspace.route()?.electorate==='all');
+ assert.equal(await page.locator('#earlyHistoryMap [data-1989-geographic-panel]').count(),3);
+ const before=await page.evaluate(()=>HistoryEarlyWorkspace.route());
+ await page.locator('#earlyHistoryMap [data-1989-panel-title="mountain"]').dispatchEvent('click');
+ assert.deepEqual(await page.evaluate(()=>HistoryEarlyWorkspace.route()),before,'Panel title is descriptive, not a navigation target');
+ await page.locator('#early1989SpecialNav button').filter({hasText:'职业团体'}).click();
+ assert.equal(await page.evaluate(()=>HistoryEarlyWorkspace.route().electorate),'occupation');
+ assert.equal(await page.locator('#returnParentMap').isVisible(),true);
+ await page.locator('#returnParentMap').click();
+ assert.equal(await page.evaluate(()=>HistoryEarlyWorkspace.route().electorate),'all');
+});
