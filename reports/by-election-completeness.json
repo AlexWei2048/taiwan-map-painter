@@ -90,7 +90,12 @@
       "checked": 391,
       "expected": 419
     },
-    "pendingTasks": 83
+    "pendingTasks": 85,
+    "legalNotice": {
+      "contests": 5,
+      "quotaVerified": 4,
+      "scopeVerified": 4
+    }
   },
   "offices": {
     "legislative": {
@@ -228,7 +233,12 @@
         "checked": 50,
         "expected": 50
       },
-      "pendingTasks": 26
+      "pendingTasks": 28,
+      "legalNotice": {
+        "contests": 5,
+        "quotaVerified": 4,
+        "scopeVerified": 4
+      }
     },
     "township": {
       "known": 84,
@@ -3636,6 +3646,22 @@
       "party": {
         "checked": 3,
         "expected": 3
+      },
+      "originalReturnReview": {
+        "type": "official-document-vs-official-database-match",
+        "report": "sources/history-expansion/research/early-assembly-and-hualien-by-election-evidence/evidence.json",
+        "source": "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+        "registerSource": "https://web.cec.gov.tw/api/file/0c9e6c9b-bcc1-4c37-8095-49e57bf509e0.pdf",
+        "overviewSource": "https://web.cec.gov.tw/api/file/7b9fe3a9-2e98-44b2-849d-ad52691b091e.pdf",
+        "source_sha256": "d84ad029c3413bc114735e918aa9aa7845f75aa735fe584d176925ce27f6938f",
+        "towns": 13,
+        "voteCells": 39,
+        "statCells": 52,
+        "countyCells": 7,
+        "ballots": 82100,
+        "issued": 82101,
+        "issuedNotCast": 1,
+        "scope": "same election authority; original document cross-check, not a separate institution"
       }
     },
     {
@@ -4788,6 +4814,23 @@
       "party": {
         "checked": 0,
         "expected": 0
+      },
+      "legalNotice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 3,
+        "finalSeats": 3,
+        "scope": [
+          "左營區",
+          "楠梓區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 1,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": null
       }
     },
     {
@@ -4830,6 +4873,22 @@
       "party": {
         "checked": 0,
         "expected": 0
+      },
+      "legalNotice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 3,
+        "finalSeats": 4,
+        "scope": [
+          "三民區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 0,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
+        "amendment_sha256": "34f27329c2bbef400367f9ab0352ee89b7fe6f2d475764f0ad847a38ee7694bd",
+        "continuingWomenQuotaHoldersOriginal": 2
       }
     },
     {
@@ -4872,6 +4931,24 @@
       "party": {
         "checked": 0,
         "expected": 0
+      },
+      "legalNotice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 3,
+        "finalSeats": 3,
+        "scope": [
+          "新興區",
+          "前金區",
+          "苓雅區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 0,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": 2
       }
     },
     {
@@ -4914,6 +4991,23 @@
       "party": {
         "checked": 0,
         "expected": 0
+      },
+      "legalNotice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 7,
+        "finalSeats": 7,
+        "scope": [
+          "前鎮區",
+          "小港區"
+        ],
+        "scopeStatus": "official-explicit",
+        "womenReservedSeats": 0,
+        "womenEvidenceStatus": "official-explicit",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": 2
       }
     },
     {
@@ -4956,6 +5050,20 @@
       "party": {
         "checked": 0,
         "expected": 0
+      },
+      "legalNotice": {
+        "report": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+        "initialSeats": 1,
+        "finalSeats": 1,
+        "scope": null,
+        "scopeStatus": "official-ballot-type-only",
+        "womenReservedSeats": null,
+        "womenEvidenceStatus": "blank-no-inference",
+        "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
+        "source_sha256": "d3f7115a25a1a0631083e440f70873d47dbc4df72a5ee421c36b1926b73c7bcc",
+        "amendmentSource": null,
+        "amendment_sha256": null,
+        "continuingWomenQuotaHoldersOriginal": null
       }
     },
     {
@@ -6451,6 +6559,26 @@
       "field": "primary-source",
       "priority": 2,
       "source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉"
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:indigenous",
+      "office": "council",
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "reserved-seats",
+      "priority": 2,
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19"
+    },
+    {
+      "id": "by:council:2004-07-17:高雄市:indigenous",
+      "office": "council",
+      "date": "2004-07-17",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "district-scope",
+      "priority": 2,
+      "source": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19"
     },
     {
       "id": "by:council:2003-12-27:台中市:7",
