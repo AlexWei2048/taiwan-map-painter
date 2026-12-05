@@ -20,6 +20,7 @@ test('all six expansion cycles share the browser loader and generate actionable 
   assert.ok(scan.issues.every(x=>x.year===year&&x.office===office&&x.status!=='missing'));
   if(office==='governor')assert.ok(!scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
   else assert.ok(scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
+  if(office==='provincial-council'||office==='national-assembly'&&year!==2005)assert.ok(scan.issues.some(x=>x.fields==='minority_town_returns'&&x.status==='unverified'));
   if(office==='national-assembly'&&year===2005){
    assert.equal(r.all.metrics.find(m=>m.key==='nomination_rank').total,686);
    assert.equal(r.all.metrics.find(m=>m.key==='nominee_gender').complete,90);

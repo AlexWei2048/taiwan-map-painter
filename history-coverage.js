@@ -2303,7 +2303,7 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
    if(!e.metrics.some(m=>m.key===key))e.metrics.push({key,label,complete,total,group,auditField:key,auditState:state});
    if((total===null||complete<total)&&!['na','error','conflict','missing'].includes(e.status)){
     if(e.dataStatus==='complete'||e.dataStatus==='core_complete')e.dataStatus='partial';
-    if(e.status==='recorded'||e.status==='core')e.status='partial';
+    if(e.status==='recorded')e.status='core'; // supplementary fields do not erase complete core results
    }
   };
   const quota=(e,ds,scope)=>{if(config.rules[office][scope]?.womenReservedSeats!=='historical_rule')return;const known=ds.filter(d=>(valid(d.reserved_seats)&&!!d.reserved_seats_source)||(d.reserved_seats_group&&valid(d.reserved_seats_group.reserved)&&!!d.reserved_seats_group.source&&d.reserved_seats_group.verification_status!=='pending_original_notice')).length;add(e,'reserved_seats','法定妇女保障名额及适用制度（'+scope+'）',known,ds.length,'statistics','unverified');};
@@ -2318,6 +2318,8 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
   if(office==='provincial-council'){
    const d=year===1994?await readPath('assets/history-provincial-council-1994.json'):await archive('provincial-council-1989-secondary-staging');
    for(const e of result.counties)quota(e,d.contests.filter(c=>c.electorate==='regional'&&key(c.county_name||c.county)===e.county),'regional');
+   add(result.all,'minority_town_returns','少数民族选区完整县市及乡镇候选人票',0,null,'geography','unverified');
+   add(result.all,'minority_turnout','少数民族县市及乡镇四项投票统计',0,null,'statistics','unverified');
    for(const scope of ['regional','plains','mountain']){
     const ds=d.contests.filter(c=>c.electorate===scope);
     const known=ds.filter(c=>valid(c.reserved_seats)&&!!c.reserved_seats_source).length;
@@ -2331,6 +2333,8 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
     add(e,'gender','区域候选人性别（已存值）',cs.filter(c=>['男','女'].includes(c.gender)).length,cs.length);
     add(e,'incumbent_at_election','区域候选人现任（无已知来源冲突）',conflict?0:cs.filter(c=>typeof c.incumbent==='boolean').length,cs.length,'identity',conflict?'conflict':'unverified');
    }
+   add(result.all,'minority_town_returns','少数民族选区完整县市及乡镇候选人票',0,null,'geography','unverified');
+   add(result.all,'minority_turnout','少数民族县市及乡镇四项投票统计',0,null,'statistics','unverified');
    for(const b of m.ballots){add(result.all,'reserved_seats_'+b.ballot,'法定妇女保障名额及适用制度（'+b.ballot+'）',valid(b.stats.reserved_seats)&&b.stats.reserved_seats_source?1:0,1,'statistics','unverified');}
    const nominees=l.groups.flatMap(g=>g.candidates);
    add(result.all,'nominee_gender','旧制名单逐人性别（已存值）',nominees.filter(c=>['男','女'].includes(c.gender)).length,nominees.length);
@@ -2342,7 +2346,10 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
     const ds=d.districts.filter(c=>key(c.county)===e.county);
     quota(e,ds,'regional');
     add(e,'independent_roster','区域选区独立原件（非二手暂存）',ds.filter(c=>c.sourceTier==='official-archive').length,ds.length,'coverage','unverified');
+    add(e,'direct_identity_review','区域候选人姓名、号次、推荐、性别、现任及当选逐项原件核验',0,null,'identity','unverified');
    }
+   add(result.all,'minority_town_returns','少数民族选区完整县市及乡镇候选人票',0,null,'geography','unverified');
+   add(result.all,'minority_turnout','少数民族县市及乡镇四项投票统计',0,null,'statistics','unverified');
    add(result.all,'reserved_seats_minority','少数民族法定妇女保障名额及适用制度',0,2,'statistics','unverified');
    add(result.all,'reserved_seats_list','旧制名单妇女保障制度及法定名额',0,null,'statistics','unverified');
    add(result.all,'nomination_rank','旧制正式提名名录及排序核验',0,160,'identity','unverified');

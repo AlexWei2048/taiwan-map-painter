@@ -16,12 +16,12 @@ function scanExpansionCoverage(result){
  const source='config/election-data-requirements.json';
  for(const [all,e] of [[true,result.all],...result.counties.map(e=>[false,e])]){
   const seen=new Set();
-  const push=(field,status,note,id=field)=>{if(seen.has(field))return;seen.add(field);issues.push({year,office,electorate:'',level:all?'national':'county',county:all?'全部地区':e.county,district:'',id,name:'',status,fields:field,source:e.verificationReports?.[0]||source,note});};
+  const push=(field,status,note,id=['source_verification','independent_roster'].includes(field)?'':field)=>{if(seen.has(field))return;seen.add(field);issues.push({year,office,electorate:'',level:all?'national':'county',county:all?'全部地区':e.county,district:'',id,name:'',status,fields:field,source:e.verificationReports?.[0]||source,note});};
   if(['na','error'].includes(e.status))continue;
   for(const m of e.metrics||[]){
    if(all&&!m.auditField&&!/少数民族|不分区|侨选|名单|提名|全省|全域/.test(m.label))continue;
    if(all&&/^reserved_seats_regional$/.test(m.auditField||''))continue; // county tasks already represent each regional contest
-   if(!m.auditField&&m.total===null)continue; // unknown denominator is not a numerical gap
+   if(!m.auditField&&m.total===null&&!/分乡镇|乡镇投票数据|分地区票表/.test(m.label))continue; // unknown denominator is not a numerical gap
    if(m.total!==null&&m.complete>=m.total)continue;
    const field=m.auditField||labels.find(([re])=>re.test(m.label))?.[1];
    if(!field)continue;
