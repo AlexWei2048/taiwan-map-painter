@@ -4637,3 +4637,22 @@ test('History assembly 1996 separates regional contests, minority and old lists 
  assert.equal(await page.evaluate(()=>History2022View.items().length),56);assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),432);assert.match(await page.locator('#scopeTitle').textContent(),/国大代表/);assert.match(await page.locator('#historyBoundaryNote').textContent(),/中区、西区/);assert.equal(await page.locator('#historyLegislativeSummary > details').count(),2);assert.equal(await page.locator('#historyLegislativeSummary > details').nth(1).locator('tbody > tr').count(),159);
  await page.locator('#historyViewCandidates').click();assert.match(await page.locator('#historyResults thead').textContent(),/候选人/);await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===10284454);await page.locator('#historyOverviewScope').selectOption('town');await page.locator('#historyOverviewCounty').selectOption('台南市');await page.locator('#historyOverviewContest').selectOption('中区');await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===25127);const csv=await download(page,'#historyExportCsv');assert.match(csv,/所属法定选区当选/);assert.match(csv,/中区/);await page.locator('#historyYear').selectOption('2005');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}));assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),0);
 });
+
+
+test('Historical Taipei original tables keep local minority votes and official winners separate',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ await page.locator('#categoryHistory').click();await page.locator('#historyCoverageOpen').click();
+ await page.locator('#historyCoverageOffice').selectOption('provincial-council');
+ const first=page.locator('#historyCoverageMatrix button[aria-label^="台北县 1989 "]');await first.waitFor({timeout:90000});await first.click();
+ const detail=page.locator('#historyCoverageDetail');assert.match(await detail.innerText(),/1,762,958.*1,762,968/);
+ const regional=detail.locator('details').filter({has:page.getByText('1989区域省议员：29乡镇得票及投票统计',{exact:true})});
+ await regional.locator('summary').click();assert.equal(await regional.locator('tbody tr').count(),30);
+ assert.equal(await regional.locator('thead th').count(),24);assert.match(await regional.locator('tbody tr').last().innerText(),/1,265,561/);
+ await page.locator('#historyCoverageOffice').selectOption('national-assembly');
+ const second=page.locator('#historyCoverageMatrix button[aria-label^="台北县 1996 "]');await second.waitFor({timeout:90000});await second.click();
+ assert.match(await detail.innerText(),/原印县合计150.*159/);
+ const winners=detail.locator('details').filter({has:page.getByText('查看原台北县1996年正式当选名册',{exact:true})});await winners.locator('summary').click();
+ assert.equal(await winners.locator('tbody tr').count(),33);assert.equal(await winners.locator('img[alt="当选"]').count(),33);assert.match(await winners.innerText(),/原印空白／待核/);
+ const mountain=detail.locator('details').filter({has:page.getByText('1996山地少数民族代表：仅原台北县地方票',{exact:true})});await mountain.locator('summary').click();
+ assert.equal(await mountain.locator('tbody tr').count(),30);assert.equal(await mountain.locator('thead th').count(),10);assert.equal(await mountain.locator('img[alt="当选"]').count(),0);
+});

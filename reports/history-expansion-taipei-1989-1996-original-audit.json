@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "baseCommit": "aef0ae6c2f6b333e90b60ba443888154f98c05de",
+  "scope": "original-election-results-only",
+  "provincial1989": {
+    "county": "臺北縣",
+    "regionalVoteCells": 551,
+    "minorityLocalVoteCells": 203,
+    "townProfiles": 87,
+    "regionalStatistics": {
+      "registered_voters": 1762958,
+      "ballots_cast": 1315131,
+      "valid_votes": 1265561,
+      "invalid_votes": 49570
+    },
+    "registeredVotersReview": {
+      "secondary": 1762968,
+      "official": 1762958,
+      "difference": -10,
+      "basis": "官方原表29乡镇加总与县合计均1762958；本档采用原表，二手源档保留原值，不分配差额。"
+    }
+  },
+  "assembly1996": {
+    "county": "臺北縣",
+    "officialWinnersChecked": 33,
+    "explicitRecommendations": 31,
+    "blankRecommendations": 2,
+    "minorityLocalVoteCells": 348,
+    "townProfiles": 58,
+    "sourceVariants": [
+      {
+        "ballot": "mountain",
+        "number": 5,
+        "field": "countyCandidateTotals",
+        "printed": 150,
+        "townSum": 159,
+        "status": "retained-source-internal-difference",
+        "note": "原表第5页末行印150，29乡镇逐格相加159；逐乡票和、县有效1978均支持明细。保留原印，不向乡镇补减9票。"
+      }
+    ]
+  },
+  "totals": {
+    "newLocalCandidateVoteCells": 1102,
+    "newTownProfiles": 145,
+    "newTownStatisticValues": 580,
+    "independentWinnerChecks": 33,
+    "newCandidacies": 0,
+    "newContests": 0,
+    "changedExistingCandidateVotes": 0
+  },
+  "sources": {
+    "provincial": {
+      "index": "https://web.cec.gov.tw/tpcec/article/17357",
+      "url": "https://web.cec.gov.tw/api/file/25c28440-7266-4165-a67e-05837adfa65f.pdf",
+      "sha256": "36482787e73f63b02b29757b0efa7139a33c4608936681a9c7792632c6221d49",
+      "pdfPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "imageVerified": true
+    },
+    "assembly": {
+      "winners": {
+        "index": "https://web.cec.gov.tw/tpcec/article/16359",
+        "url": "https://web.cec.gov.tw/api/file/48b2c390-733f-404e-be6b-e5365c9b866b.pdf",
+        "sha256": "80d1e2c7a8de3df1ed03e289b5983f9874f495c67c51acd37dfee48f0b71fdd6",
+        "pdfPages": [
+          1,
+          2,
+          3
+        ],
+        "imageVerified": true
+      },
+      "townReturns": {
+        "index": "https://web.cec.gov.tw/tpcec/article/16360",
+        "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+        "sha256": "d052de5c500a779a08f4b2d7b4a25ef6c57511049eb48f26054821223e01f7bd",
+        "pdfPages": [
+          4,
+          5
+        ],
+        "imageVerified": true
+      }
+    }
+  },
+  "validation": {
+    "localDataTests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "rebuildCheck": "passed",
+    "browser": "pending",
+    "deployment": "pending"
+  },
+  "remaining": [
+    "1989及1996其余县市与少数民族地方票原件复核",
+    "1989原台北县选举人数10人差额保留旧二手值",
+    "1996山地第5号原印县合计与逐乡9票差异",
+    "1991宜兰原表分乡100票及全域选举人数13人差异",
+    "1996完整名单正式当选公告与选举时现任",
+    "其他类别依各自审计继续；本批不修改标准定期选举或补选任务数"
+  ]
+}
