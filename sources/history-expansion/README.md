@@ -277,3 +277,9 @@ PR #48 选举结果范围调整版全部回归与发布验收通过；整合主�
 ### 彰化 1989 县长、1990 县议员及乡镇市长：同期期报和名册
 
 [民国79年彰化县统计要览](https://ctrl.chcg.gov.tw/files/79%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.Pdf#page=72) PDF 72–75（印46–49）。表21县长760,886选举人、626,613实投；表23议员762,164选举人、591,684实投、94名参选、53名当选。县议会[第十二届名册](https://www.chcc.gov.tw/form/Details.aspx?Parser=2,4,34,,,,36)53名及男女44/9均对上，[沿革](https://www.chcc.gov.tw/content/index.aspx?Parser=1,4,28#s12)列八区当选人数，不把出生地当选区。两来源保留“凃銓重／涂銓重”，不重复为二人。表24的26个乡镇市长选区合计750,950选举人、585,553实投、71名参选、26名当选，原写北斗乡按[官方沿革](https://nchdb.boch.gov.tw/assets/overview/historicalBuilding/20080421000002)对应北斗镇。三个表都不列有效/无效，不由现有候选票倒推；不重复导入候选票或当选名录。复现：`python3 scripts/import_changhua_1989_1990_yearbook.py <原PDF> <名册HTML> <已核TSV> <输出JSON>`。
+
+### 苗栗 1989–1990 年三类选举
+
+- `miaoli-1989-1990-primary-records.json` 记录县政府 112 年统计要览表 3-8、3-9、3-11，分别见 PDF 116–117、118–119、122–123 页。1989 县长有四项投票统计；原存 3 人票数合计相符，不替代个人原始票表。1990 议员和乡镇市长仅列全县选举人数、实投、候选人数；原表的省略号不是零。
+- 国史馆台湾文献馆苗栗县议会议事录 016z-12-01：印 39 页按八区列出 38 人；印 41 页为全体统计（男 34、女 4；新任 25、连任 13 仅为合计）；印 13–29 页明确标出 34 人性别及议会登记党籍，后者不作选时正式推荐。洪木贵在印 39 页异写洪木桂，个人传略、印 33 页宣誓记录和现行官方名册均作洪木贵。印 39 页乡镇栏目不作为地图边界。
+- 复现：`python3 scripts/import_miaoli_1989_1990_records.py YEARBOOK.pdf sources/history-expansion/miaoli-1990-council-districts.tsv sources/history-expansion/miaoli-1990-council-biographies.tsv`。对照 JSON 的来源链接及页码可回溯；未收录原件地址、年龄等与选举无关字段。
