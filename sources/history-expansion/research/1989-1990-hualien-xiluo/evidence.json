@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "hl-yearbook-112": {
+      "publisher": "花蓮縣政府主計處",
+      "title": "112年花蓮縣統計年報 · 三、行政組織",
+      "catalog_url": "https://as.hl.gov.tw/Detail_sp/992240f521334429a2a90c1c6c78b35d",
+      "archive_url": "https://as.hl.gov.tw/Upload/202410211040246365411.zip",
+      "sha256": "15f43f5dc8d0829e9fdceb04acb4f40087e72896a5c22ab021c81d5f38866457",
+      "attribution_printed": "中央選舉委員會",
+      "files": {
+        "3-7": {
+          "member": "3.選舉PDF/表3-7、立法委員區域選舉概況.pdf",
+          "printed_pages": [
+            100,
+            101
+          ],
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "sha256": "514aa51e3b1389cbdf38540fa0878be02353881176b69543400d363f017ba93c"
+        },
+        "3-9": {
+          "member": "3.選舉PDF/表3-9、縣議員選舉概況.pdf",
+          "printed_pages": [
+            104,
+            105
+          ],
+          "pdf_pages": [
+            1,
+            2
+          ],
+          "sha256": "c3ef7e7fbcbfc5c75f667a8eb368d266386bc0648ceede05703344aaf34354e7"
+        }
+      }
+    },
+    "xiluo-110": {
+      "publisher": "雲林縣西螺鎮公所",
+      "title": "110年統計年報",
+      "table": "3-6",
+      "printed_pages": [
+        42,
+        43
+      ],
+      "pdf_pages": [
+        60,
+        61
+      ],
+      "url": "https://www.hsilo.gov.tw/class1/%E7%B5%B1%E8%A8%88%E5%B0%88%E5%8D%80/02_%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E5%85%AC%E6%89%80%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1/%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE110%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf#page=60",
+      "attribution_printed": "縣府選委會",
+      "verification": "official_pdf_indexed_table_checked_direct_download_503"
+    },
+    "guangfu-history": {
+      "publisher": "花蓮縣光復鄉公所",
+      "title": "本鄉沿革",
+      "url": "https://www.guangfu.gov.tw/cp.aspx?n=1220",
+      "verification": "official_local_history_explicit_reelection_two_terms"
+    },
+    "hl-cec-archive-index": {
+      "publisher": "花蓮縣選舉委員會",
+      "title": "花蓮縣各類選舉實錄索引",
+      "url": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=1",
+      "records": {
+        "1989-12-02": 7,
+        "1990-01-20": 8,
+        "1995-03-12": 14
+      },
+      "limitations": "Index dates and references only, does not certify candidate votes."
+    }
+  },
+  "rows": [
+    {
+      "id": "hl-1989-leg",
+      "date": "1989-12-02",
+      "county": "花蓮縣",
+      "district": "臺灣省第十五選舉區",
+      "office": "legislative",
+      "electorate": "regional",
+      "source_id": "hl-yearbook-112",
+      "table": "3-7",
+      "printed_label": "第一屆 78/12/02",
+      "round": "1989年增額",
+      "profile": {
+        "registered_voters": 126912,
+        "ballots_cast": 73690,
+        "valid_votes": 69988,
+        "invalid_votes": 3702,
+        "candidate_count": 4,
+        "male_candidates": 4,
+        "female_candidates": 0,
+        "elected_count": 1,
+        "male_elected": 1,
+        "female_elected": 0,
+        "turnout_as_printed": "58.06",
+        "elected_candidate_rate_as_printed": "25.00"
+      },
+      "raw_halves": [
+        "78/12/02 126,912 4 4 -",
+        "73,690 69,988 3,702 1 1 - 58.06 25.00"
+      ],
+      "candidate_level": null,
+      "verification": "official_pdf_text_and_image_checked",
+      "delta": "Existing four statistics, four candidates and one listed winner independently corroborated only at aggregate level. Sex breakdown and printed ratios are new evidence. No member-level attributes added. Female cells normalized from dash only because all men account for the printed totals."
+    },
+    {
+      "id": "hl-1990-council",
+      "date": "1990-01-20",
+      "county": "花蓮縣",
+      "office": "council",
+      "term": 12,
+      "source_id": "hl-yearbook-112",
+      "table": "3-9",
+      "printed_label": "第十二屆 79/01/20",
+      "profile": {
+        "registered_voters": 226151,
+        "ballots_cast": 139609,
+        "valid_votes": 135046,
+        "invalid_votes": 4563,
+        "candidate_count": 71,
+        "male_candidates": 59,
+        "female_candidates": 12,
+        "elected_count": 33,
+        "male_elected": 27,
+        "female_elected": 6,
+        "turnout_as_printed": "61.73",
+        "elected_candidate_rate_as_printed": "46.48"
+      },
+      "raw_halves": [
+        "79/01/20 226,151 71 59 12",
+        "139,609 135,046 4,563 33 27 6 61.73 46.48"
+      ],
+      "candidate_level": null,
+      "verification": "official_pdf_text_and_image_checked",
+      "delta": "All 12 fields already in main; adds visual verification of an alternative official edition only. No reimport."
+    },
+    {
+      "id": "yl-1990-xiluo",
+      "date": "1990-01-20",
+      "county": "雲林縣",
+      "township": "西螺鎮",
+      "term": 11,
+      "office": "township",
+      "name": "程錦倫",
+      "source_id": "xiluo-110",
+      "evidence_type": "official_statistics_named_winner",
+      "pages": "42–43",
+      "votes": null,
+      "gender": null,
+      "nomination": null,
+      "incumbent": null,
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "note": "1990 row explicitly names winner. Dashes in ballot statistics mean unavailable; not zero. Do not use neighboring 1994 numeric cells."
+    },
+    {
+      "id": "hl-1990-guangfu",
+      "date": "1990-01-20",
+      "county": "花蓮縣",
+      "township": "光復鄉",
+      "term": 11,
+      "office": "township",
+      "name": "陳文光",
+      "source_id": "guangfu-history",
+      "evidence_type": "official_local_history_election_statement",
+      "pages": null,
+      "votes": null,
+      "gender": null,
+      "nomination": null,
+      "incumbent": null,
+      "note": "地方公所明确记载连任第十一、十二届；不是从纯历任名册推断。日期与花莲县选举实录索引核对，个人票数和正式公告待查。",
+      "date_source_id": "hl-cec-archive-index"
+    }
+  ],
+  "non_importable_term_holders": [
+    {
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "term": 11,
+      "name": "徐永滿",
+      "record_as": "listed officeholder from 1990-03-01; no election statement in the referenced table",
+      "pdf_page": 169,
+      "url": "https://cloud.hakka.gov.tw/Attachment/1/842313544171.pdf#page=169"
+    },
+    {
+      "county": "彰化縣",
+      "township": "秀水鄉",
+      "term": 11,
+      "name": "陳濱樹",
+      "record_as": "listed officeholder from 1990-03-01; does not establish the officially elected identity",
+      "pdf_page": 85,
+      "printed_page": 258,
+      "url": "https://town.chcg.gov.tw/files/62_1060120_%E7%AC%AC%E4%B8%89%E7%AF%87%20%E6%94%BF%E4%BA%8B%E7%AF%87P174-P292.pdf#page=85"
+    }
+  ]
+}
