@@ -86,13 +86,15 @@ function coverage(d){
  const errors=validate(d);if(errors.length)throw Error(errors[0]);
  return ['regional','plains','mountain'].map(electorate=>{const cs=d.contests.filter(c=>c.electorate===electorate),ids=new Set(cs.map(c=>c.contest_id));return {electorate,contests:cs.length,candidates:d.candidacies.filter(a=>ids.has(a.contest_id)).length,seats:sum(cs,c=>c.seats),townProfiles:d.townProfiles.filter(p=>ids.has(p.contest_id)).length,validVotes:sum(cs,c=>c.valid_votes),status:electorate==='regional'?'core':'partial',missing:electorate==='regional'?[]:['分县市及乡镇得票与投票统计','当届少数民族选区边界','独立来源复核']};});
 }
- function workspaceSnapshot(d,normalize=x=>x){
+ const termConflictRows=[["01|001",5,"陳照郎"],["01|004",5,"邱鏡淳"],["01|011",2,"方醫良"],["01|011",9,"謝鈞惠"],["01|011",10,"謝三升"],["01|013",2,"邱茂男"],["01|013",6,"余慎"],["01|017",7,"劉文雄"],["01|019",4,"賴誠吉"],["01|019",7,"張溫鷹"],["01|020",1,"黃永欽"],["01|021",1,"蔡介雄"]];
+ const termConflict=(d,r,normalize=x=>x)=>{const c=d.contests.find(c=>c.contest_id===r.contest_id),num=Number(r.ballot_number??r.number),name=normalize(r.candidate_name??r.name);return c&&termConflictRows.some(([code,n,s])=>c.source_code===code&&n===num&&normalize(s)===name);};
+function workspaceSnapshot(d,normalize=x=>x){
  const errors=validate(d);if(errors.length)throw Error(errors[0]);
  const norm=x=>normalize(String(x||'')),merged=(county,town)=>norm(county)==='台南市'&&['中区','西区'].includes(norm(town))?'中区、西区（合并）':norm(town);
  const rs=new Map();
- for(const r of d.rows){const row={...r,county:norm(r.county),district:norm(r.district),town:r.level==='town'?merged(r.county,r.town):'',name:norm(r.name),party:norm(r.party)},id=JSON.stringify([row.candidacy_id,row.level,row.town]);if(rs.has(id))rs.get(id).votes+=row.votes;else rs.set(id,row);}
+ for(const r of d.rows){const conflict=termConflict(d,r,norm),row={...r,...(conflict?{incumbent:null,incumbent_source_variant:r.incumbent,incumbent_verification:'source-conflict'}:{}),county:norm(r.county),district:norm(r.district),town:r.level==='town'?merged(r.county,r.town):'',name:norm(r.name),party:norm(r.party)},id=JSON.stringify([row.candidacy_id,row.level,row.town]);if(rs.has(id))rs.get(id).votes+=row.votes;else rs.set(id,row);}
  const ps=new Map();for(const p of d.townProfiles){const q={...p,county:norm(p.county),district:norm(p.district),town:merged(p.county,p.town)},k=JSON.stringify([q.contest_id,q.town]);if(ps.has(k)){for(const f of fields)ps.get(k)[f]+=q[f];}else ps.set(k,q);}
- return {...d,contests:d.contests.map(c=>({...c,county_name:norm(c.county_name),district_name:norm(c.district_name)})),candidacies:d.candidacies.map(c=>({...c,candidate_name:norm(c.candidate_name),party_name:norm(c.party_name)})),rows:[...rs.values()],townProfiles:[...ps.values()],sourceConflict:'台北县选委会原表支持现有县级候选人票及投票统计；政大汇总仍差180票，不分摊差额。'};
+ return {...d,contests:d.contests.map(c=>({...c,county_name:norm(c.county_name),district_name:norm(c.district_name)})),candidacies:d.candidacies.map(c=>({...c,...(termConflict(d,c,norm)?{incumbent_at_election:null,incumbent_source_variant:c.incumbent_at_election,incumbent_verification:'source-conflict'}:{}),candidate_name:norm(c.candidate_name),party_name:norm(c.party_name)})),rows:[...rs.values()],townProfiles:[...ps.values()],sourceConflict:'台北县选委会原表支持现有县级候选人票及投票统计；政大汇总仍差180票，不分摊差额。'};
 }
 function choices(d,county='',normalize=x=>x){
  const counties=d.contests.filter(c=>c.electorate==='regional').map(c=>normalize(c.county_name));
@@ -104,18 +106,18 @@ function workspaceResult(indexed,selection={},normalize=x=>x,core=root.HistoryCo
  const scope=['all','county','town'].includes(selection.scope)?selection.scope:'all',county=selection.county||'',area=selection.area||'';
  const c=scope==='all'?null:d.contests.find(c=>c.electorate==='regional'&&normalize(c.county_name)===county);
  if(scope!=='all'&&!c)return null;
- const result=core.filter(indexed,{year:1994,office:OFFICE,electorate:'regional',countyId:c?.county_id}),base=core.overview(result);
- if(scope!=='town')return {result,overview:{...base,peopleNote:'仅统计区域省议员；少数民族跨县市选区另列。'+(scope==='all'||county==='台北县'?' 台北县有效票与政大汇总差180票，按现有明细显示。':'')},scope,county,area};
+ const result=core.filter(indexed,{year:1994,office:OFFICE,electorate:'regional',countyId:c?.county_id}),base=core.overview(result),incumbency=result.candidacies.some(c=>c.incumbent_at_election===null)?{incumbentCount:null}:{};
+ if(scope!=='town')return {result,overview:{...base,...incumbency,peopleNote:'仅统计区域省议员；少数民族跨县市选区另列。'+(scope==='all'||county==='台北县'?' 台北县有效票与政大汇总差180票，按现有明细显示。':'')},scope,county,area};
  const p=d.townProfiles.find(p=>p.contest_id===c.contest_id&&normalize(p.town)===area);if(!p)return null;
  const group={electorate:'regional',registeredVoters:p.registered_voters,ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null};
- return {result,overview:{...base,...group,turnoutGroups:[group],peopleNote:'候选人及当选席次为所属法定县市选区结果，乡镇不分配席次。'},scope,county,area,townVotesVerified:true};
+ return {result,overview:{...base,...incumbency,...group,turnoutGroups:[group],peopleNote:'候选人及当选席次为所属法定县市选区结果，乡镇不分配席次。'},scope,county,area,townVotesVerified:true};
 }
 function exportSelection(d,selection={},normalize=x=>x){
  const scope=selection.scope||'',county=selection.county||'',area=selection.area||selection.townFocus||'',level=scope==='town'||!scope&&selection.level==='town'?'town':'district';
  const rows=d.rows.filter(r=>r.level===level&&r.electorate==='regional'&&(!county||normalize(r.county)===county)&&(!area||level!=='town'||normalize(r.town)===area));
  const group=r=>[r.contest_id,r.town].join('|'),totals=new Map();for(const r of rows)totals.set(group(r),(totals.get(group(r))||0)+r.votes);
  const q=v=>'"'+String(v??'').replaceAll('"','""')+'"',out=[['年份','选举类别','县市','乡镇市区','选区类型','号次','候选人','性别','选举时现任','政党','得票数','得票率','所属法定选区当选']];
- for(const r of [...rows].sort((a,b)=>group(a).localeCompare(group(b),'zh')||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1994,'台湾省议员',normalize(r.county),normalize(r.town),'区域',r.number,normalize(r.name),r.gender,r.incumbent===true?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(group(r))).toFixed(4)+'%',r.elected?'是':'']);
+ for(const r of [...rows].sort((a,b)=>group(a).localeCompare(group(b),'zh')||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1994,'台湾省议员',normalize(r.county),normalize(r.town),'区域',r.number,normalize(r.name),r.gender,r.incumbent===null||termConflict(d,r,normalize)?'待核':r.incumbent===true?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(group(r))).toFixed(4)+'%',r.elected?'是':'']);
  return '\uFEFF'+out.map(r=>r.map(q).join(',')).join('\r\n');
 }
  return {OFFICE,YEARS,validate,load,levels,geometry,townResult,coverage,workspaceSnapshot,choices,workspaceResult,exportSelection,clearPending:()=>{pending=null}};

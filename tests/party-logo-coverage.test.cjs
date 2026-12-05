@@ -53,12 +53,12 @@ test('Historical incumbency uses the same visible badge as prediction, not a yes
  const csv=fs.readFileSync(path.join(root,'history-workspace.js'),'utf8');
  const labelSource=hist.match(/function incumbentLabel\(r\)\{[^}]+\}/)?.[0];
  assert.ok(labelSource,'incumbentLabel definition missing');
- for(const is1996 of [false,true]){
-  const label=vm.runInNewContext(labelSource+'\nincumbentLabel',{assembly1996Mode:()=>is1996});
+ for(const is1996 of [false,true])for(const isProvince of [false,true]){
+  const label=vm.runInNewContext(labelSource+'\nincumbentLabel',{assembly1996Mode:()=>is1996,provinceMode:()=>isProvince});
   assert.equal(label({incumbent:true}),'现任');
   assert.equal(label({incumbent:false}),'');
-  assert.equal(label({incumbent:null}),is1996?'待核':'');
-  assert.equal(label({}),is1996?'待核':'');
+  assert.equal(label({incumbent:null}),(is1996||isProvince)?'待核':'');
+  assert.equal(label({}),(is1996||isProvince)?'待核':'');
  }
  assert.match(hist,/if\(value==='现任'\)cell\.append\(createHistoryElement\('span','incumbent-tag','现任'\)\)/);
  assert.match(hist,/function appendIncumbentTag\(cell,value\)/);
