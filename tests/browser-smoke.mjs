@@ -465,7 +465,7 @@ test('Compact export and preview are available at mobile width',async t=>{
  assert.equal(await page.locator('#exportLayout').count(),0);assert.equal(await page.locator('#previewLayout').count(),0);await page.waitForFunction(()=>document.querySelector('#exportPreviewStatus').textContent.includes('像素'));
  assert.equal(await page.locator('#exportPreviewImage').isVisible(),true);await page.locator('#closeExportPreview').click();
  await page.evaluate(()=>{state.exportSettings.layout='complete'});
- const svg=await exportSvg(page);assert.ok(!svg.includes('data-export-detail-maps'));assert.ok(svg.includes('data-map-number-key='),'Compact exports preserve every administrative number mapping');
+ const svg=await exportSvg(page);assert.ok(!svg.includes('data-export-detail-maps'));assert.ok(!svg.includes('data-map-number-key='),'All-county exports must not include an administrative index');
 });
 test('CSV import previews changes and blank cells retain earlier choices',async t=>{
  const page=await pageFor(t);await selectMayor(page);await page.locator('#saved').click();
@@ -673,7 +673,7 @@ test('Administrative index stays fixed in normal flow during map zoom and pan',a
  assert.equal(exported.key,1,'export keeps exactly one index in the separate sidebar');
  assert.equal(exported.side,true);
 });
-test('Export sidebar moves into reserved map rail and result table fills the right margin',async t=>{
+test('Export sidebar stays outside the map and result table fills the right margin',async t=>{
  const page=await pageFor(t);
  await page.locator('#categoryHistory').click();
  await page.locator('#historyOffice').selectOption('mayor');
@@ -700,6 +700,8 @@ test('Export sidebar moves into reserved map rail and result table fills the rig
  assert.equal(data.stretchedWidth,data.initialWidth+240,'winner card uses the full available export width');
  assert.equal(data.entries,22);
  assert.ok(data.lastColumnX>data.initialWidth*.5,'header columns expand into the new width');
+ await page.locator('#historyCounty').selectOption({value:'高雄市'});
+ await page.locator('#historyScale').selectOption('town');
  const svg=await exportSvg(page);
  const shape=await page.evaluate(source=>{
   const doc=new DOMParser().parseFromString(source,'image/svg+xml');
@@ -711,7 +713,7 @@ test('Export sidebar moves into reserved map rail and result table fills the rig
    hasLegend:!!legend,keyInsideMapRight:start<Number(map?.getAttribute('x')||40)+Number(map?.getAttribute('width')||0),
    tailMargin:w-(start+Number(key?.getAttribute('width')||0))};
  },svg);
- assert.ok(shape.keyInsideMapRight,'index shifts left into the map reserved rail');
+ assert.equal(shape.keyInsideMapRight,false,'index stays entirely outside the fitted map');
  assert.ok(shape.tailMargin>=30,'export retains a safe right margin');
  assert.ok(shape.keyFont>=16,'exported index uses readable vector text');
  assert.ok(shape.hasLegend,'legend remains aligned beneath index');
@@ -744,6 +746,7 @@ test('Export index and legend descend to the scale-bar bottom',async t=>{
    await page.locator('#historyScale').selectOption('town');
   }
   const source=await exportSvg(page);
+  if(scenario==='all'){assert.doesNotMatch(source,/data-map-number-key=|data-export-legend-below-key=/);continue}
   const geo=await page.evaluate(source=>{
    const doc=new DOMParser().parseFromString(source,'image/svg+xml');
    const map=doc.querySelector('svg[x][y][viewBox]');

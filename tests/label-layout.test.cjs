@@ -38,10 +38,10 @@ test('Dense callout rows respect both canvas edges and minimum spacing',()=>{
  for(let i=1;i<ys.length;i++)assert.ok(ys[i]-ys[i-1]>=40);
  assert.equal(solve([1,2,3],0,20,30),null);
 });
-test('Council township forecast pieces use administrative references rather than inherited district numbers',()=>{
+test('Council detail pieces use full names rather than lookup numbers or inherited district numbers',()=>{
  const f={...tiny('local',400,400),name:'盐埕区',number:8,parentDistrictId:'council:64000:08'};
  const q=layout().labelLayout([f],t,15)[0];
- assert.equal(q.text,'1');assert.equal(q.numeric,true);assert.equal(q.districtNumber,undefined);
+ assert.equal(q.text,'盐埕区');assert.equal(q.numeric,false);assert.equal(q.districtNumber,undefined);assert.ok(q.leaderAnchor);
 });
 
 test('Long township callouts on the correct side are shortened without losing names',()=>{
@@ -61,7 +61,7 @@ test('Long township callouts on the correct side are shortened without losing na
  assert.ok(distance<100);assert.ok(q.rect[2]<390);
 });
 
-test('Every administrative map uses interior names or geographic reference digits, including prediction views',()=>{
+test('Only county township maps may use lookup numbers; other levels use full names and leaders',()=>{
  const small={id:'urban',name:'放不下的行政区',county:'高雄市',center:[410,310],box:[400,300,420,320]};
  const large={id:'rural',name:'大树区',county:'高雄市',center:[600,400],box:[530,330,670,470]};
  for(const level of ['counties','towns','villages'])for(const office of ['mayor','township']){
@@ -69,9 +69,9 @@ test('Every administrative map uses interior names or geographic reference digit
   const labels=solver.labelLayout([small,large],t,15);
   assert.equal(labels.length,2);
   const numbered=labels.find(q=>q.f.id===small.id),named=labels.find(q=>q.f.id===large.id);
-  assert.equal(numbered.numeric,true);assert.equal(numbered.text,'1');
+  assert.equal(numbered.numeric,level==='towns');assert.equal(numbered.text,level==='towns'?'1':small.name);
+  if(level!=='towns')assert.ok(numbered.leaderAnchor,'Full name requires a connected exterior callout');
   assert.equal(named.text,large.name);assert.equal(named.numeric,false);
-  assert.ok(labels.every(q=>q.numeric||!q.leaderAnchor),'Administrative full names must never become long callouts');
  }
 });
 
@@ -100,7 +100,7 @@ test('Overlapping extreme polygons retain all district identifiers in export cov
 
 test('Live index retains unplaced names without inventing numbers or contaminating export keys',()=>{
  const begin=app.indexOf('let mapNumberRows=[]'),end=app.indexOf('function mapNumberNameCounts',begin);
- const run=new Function('featureElectorate',app.slice(begin,end)+';return {recordUnplacedMapLabels,mapNumberRecord,mapNumberSorted,rows:()=>mapNumberRows,exportRows:()=>exportNumberRows,beginExport:()=>{exportNumberRows=[]}}')(()=> 'regional');
+ const run=new Function('featureElectorate','state',app.slice(begin,end)+';return {recordUnplacedMapLabels,mapNumberRecord,mapNumberSorted,rows:()=>mapNumberRows,exportRows:()=>exportNumberRows,beginExport:()=>{exportNumberRows=[]}}')(()=> 'regional',{level:'towns',county:'高雄市'});
  const a={id:'a',name:'甲区',county:'高雄市'},b={id:'b',name:'乙区',county:'高雄市'},c={id:'c',name:'丙区',county:'高雄市'};
  run.recordUnplacedMapLabels([a,b,c],[{f:a},{f:b}]);run.mapNumberRecord(b,1);
  assert.deepEqual(run.mapNumberSorted(run.rows()).map(r=>[r.id,r.number]),[['b','1'],['c','—']]);

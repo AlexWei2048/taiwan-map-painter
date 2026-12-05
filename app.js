@@ -288,7 +288,7 @@ function panelIdentities(){if(historicalCombinedMap())return History2022View.com
 function furnitureFooterHeight(){return Math.max(126,state.legend.show?legendMetrics(legendReserveEntries()).height+48:0)}
 function sceneSpec(){if(historicalCombinedMap()){const n=panelIdentities().length,base=state.county?{width:n===4?2000:1600,height:n===4?1630:1450,pad:80,font:32}:{width:3200,height:2650,pad:110,font:40};return{...base,height:base.height+furnitureFooterHeight()}}const panels=identityPanelsActive()?panelIdentities().length:0,base=panels===1?(state.county?{width:1200,height:900,pad:110,font:18}:{width:1400,height:1700,pad:160,font:25}):panels===4?(state.county?{width:2800,height:1500,pad:130,font:26}:{width:3200,height:2300,pad:180,font:28}):identityPanelsActive()?(state.county?{width:2400,height:1050,pad:120,font:26}:{width:3000,height:2100,pad:180,font:28}):isNationwide()?{width:1400,height:1700,pad:160,font:25}:{width:1200,height:900,pad:110,font:18};const n=data&&state.level==='villages'?currentItems().length:0;const townCount=directTownNameLabels()&&data?.towns?data.towns.reduce((count,f)=>count+(f.county===state.county),0):0;const calloutRoom=townCount>=35?180:townCount>=27?125:directTownNameLabels()?60:0;const mapHeight=Math.max(base.height+calloutRoom,n&&n<=120?n*8+220:0);return{...base,height:mapHeight+furnitureFooterHeight()}}
 function mapKeyRailWidth(spec){
- // The free nationwide map keeps its legend in the footer and its index below.
+ // Free nationwide overview has no administrative index.
  if(typeof freeNationwideDistrictMap==='function'&&freeNationwideDistrictMap())return 160;
  const pixels=typeof document!=='undefined'?$('map')?.getBoundingClientRect().width:0;
  return Math.max(310,legendMetrics(legendReserveEntries()).width+80,pixels?155*spec.width/pixels+55:0);
@@ -1061,7 +1061,7 @@ function countyCoastCallout(f,t,name,font,used,area,reserve,items,leaders,coastF
  return best;
 }
 function uniformHistoricalCountyLayout(items,t,font,area,reserve){
- // Reduce all labels together only if the available map canvas is too tight.
+ // Keep every county name at the scene font; recover difficult names with exterior callouts.
  let best=[];
  const mainland=items.filter(q=>!isInsetIslandFeature(q)),cache=new Map();
  const coastFor=(side,ys,margin,fallback)=>{
@@ -2715,8 +2715,8 @@ function exportSvg(){
     keyMetrics=numberTableExportMetrics(keyRows,keyColumns);
    }
    const sidebarContentWidth=Math.max(keyMetrics.width,state.legend.show?box.width*legendScale:0);
-   const railStart=40+(spec.width-mapKeyRailWidth(spec))*factor;
-   const lx=Math.max(railStart+12,coreWidth-Math.min(196,mapKeyRailWidth(spec)*factor*.62));
+   // Keep the index entirely outside the fitted map; it must never cover geography.
+   const lx=40+contentWidth+18;
    // Exceptional very long lists keep all rows without overlapping title.
    const legendTop=Math.max(targetLegendTop,topLimit+keyMetrics.height+sideGap);
    const ly=legendTop-keyMetrics.height-sideGap;
