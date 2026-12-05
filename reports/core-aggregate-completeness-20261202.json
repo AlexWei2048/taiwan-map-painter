@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": "bb3fa1db7ce7ad98eca19733371ebd60d6983f2d",
+  "revision": "746dc1215f7f04d3ffc7b55e473319816cf846c0",
   "scope": "所有县市",
   "before": {
-    "conflict": 12,
-    "core": 29,
+    "conflict": 13,
+    "core": 28,
     "partial_verified": 12,
     "partial": 2
   },
   "after": {
-    "conflict": 12,
-    "core": 41,
+    "conflict": 13,
+    "core": 40,
     "partial": 2
   },
   "rows": [
@@ -1771,18 +1771,30 @@
       "office": "governor",
       "year": 1994,
       "scope": "所有县市",
-      "before": "core",
-      "status": "core",
+      "before": "conflict",
+      "status": "conflict",
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "",
+      "conflictNote": "澎湖：白沙乡朱高正刊物65／现行68",
       "coverageGaps": [],
       "coreGaps": [],
-      "otherGaps": [],
+      "otherGaps": [
+        {
+          "group": "geography",
+          "label": "澎湖同期刊物分乡票数核验（含逐所复算）",
+          "complete": 29,
+          "total": 30
+        }
+      ],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "澎湖县",
+          "status": "conflict"
+        }
+      ]
     },
     {
       "office": "provincial-council",
@@ -1966,7 +1978,7 @@
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "",
+      "conflictNote": "澎湖：马公市许丽音刊物10524／现行10525；马公市许素叶刊物12253／现行12256；湖西乡许丽音刊物2510／现行2509；湖西乡许素叶刊物3579／现行3669；白沙乡许丽音刊物1566／现行1537；西屿乡许丽音刊物1605／现行1606；西屿乡许素叶刊物2057／现行2017；七美乡许素叶刊物863／现行871；马公市选民刊物35356／现行35324；湖西乡选民刊物10154／现行10152；西屿乡选民刊物6612／现行6620；望安乡选民刊物2860／现行2859；七美乡选民刊物2321／现行2318；县选民原印64218／分乡原印合计64200／现行合计64170",
       "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [
@@ -1981,6 +1993,18 @@
           "label": "选区范围及乡镇候选人得票",
           "complete": 21,
           "total": 24
+        },
+        {
+          "group": "geography",
+          "label": "澎湖同期刊物分乡票数核验（含逐所复算）",
+          "complete": 4,
+          "total": 12
+        },
+        {
+          "group": "statistics",
+          "label": "澎湖同期刊物分乡选举人数核验",
+          "complete": 1,
+          "total": 6
         },
         {
           "key": "reserved_seats_regional",
@@ -2038,6 +2062,10 @@
           "status": "conflict"
         },
         {
+          "county": "澎湖县",
+          "status": "conflict"
+        },
+        {
           "county": "基隆市",
           "status": "conflict"
         },
@@ -2056,7 +2084,7 @@
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "",
+      "conflictNote": "许家琛公报推荐／二手无党籍异文；杨荆生公报登记／投票前撤销线索待正式公告。；南投第1选区6号：公报原印朱柯銚／二手票表朱阿銚；号次相同，待当届最终清册裁定，不覆盖姓名或推定两人。",
       "coverageGaps": [
         {
           "group": "coverage",
@@ -2109,6 +2137,36 @@
           "label": "不分区／侨选当选人姓名",
           "complete": 0,
           "total": 100
+        },
+        {
+          "group": "identity",
+          "label": "公报明确印推荐（含待裁定登记记录）",
+          "complete": 65,
+          "total": 77
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 7,
+          "total": 77
+        },
+        {
+          "group": "identity",
+          "label": "公报原印空白",
+          "complete": 5,
+          "total": 77
+        },
+        {
+          "group": "identity",
+          "label": "新增三县公报登记姓名及号次一致",
+          "complete": 42,
+          "total": 43
+        },
+        {
+          "group": "identity",
+          "label": "新增三县公报明确登记推荐",
+          "complete": 39,
+          "total": 43
         },
         {
           "key": "reserved_seats_minority",
@@ -2183,7 +2241,7 @@
         },
         {
           "county": "南投县",
-          "status": "partial"
+          "status": "conflict"
         },
         {
           "county": "云林县",
@@ -2203,11 +2261,11 @@
         },
         {
           "county": "花莲县",
-          "status": "partial"
+          "status": "conflict"
         },
         {
           "county": "台东县",
-          "status": "partial"
+          "status": "conflict"
         },
         {
           "county": "澎湖县",

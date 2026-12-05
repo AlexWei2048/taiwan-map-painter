@@ -3446,6 +3446,27 @@
       "verificationConflicts": []
     },
     {
+      "office": "governor",
+      "county": "澎湖县",
+      "year": 1994,
+      "status": "conflict",
+      "coreGaps": [],
+      "rosterVerified": false,
+      "direct": [],
+      "evidence": [],
+      "rosterDifferences": null,
+      "verificationSummary": null,
+      "metrics": [
+        {
+          "group": "geography",
+          "label": "澎湖同期刊物分乡票数核验（含逐所复算）",
+          "complete": 29,
+          "total": 30
+        }
+      ],
+      "verificationConflicts": []
+    },
+    {
       "office": "provincial-council",
       "county": "新北市／台北县",
       "year": 1989,
@@ -4386,6 +4407,42 @@
           "label": "当届现任身份",
           "complete": 0,
           "total": 2
+        },
+        {
+          "key": "reserved_seats",
+          "label": "法定妇女保障名额及适用制度（regional）",
+          "complete": 0,
+          "total": 1,
+          "group": "statistics",
+          "auditField": "reserved_seats",
+          "auditState": "unverified"
+        }
+      ],
+      "verificationConflicts": []
+    },
+    {
+      "office": "provincial-council",
+      "county": "澎湖县",
+      "year": 1994,
+      "status": "conflict",
+      "coreGaps": [],
+      "rosterVerified": false,
+      "direct": [],
+      "evidence": [],
+      "rosterDifferences": null,
+      "verificationSummary": null,
+      "metrics": [
+        {
+          "group": "geography",
+          "label": "澎湖同期刊物分乡票数核验（含逐所复算）",
+          "complete": 4,
+          "total": 12
+        },
+        {
+          "group": "statistics",
+          "label": "澎湖同期刊物分乡选举人数核验",
+          "complete": 1,
+          "total": 6
         },
         {
           "key": "reserved_seats",
@@ -5354,6 +5411,18 @@
           "total": 1
         },
         {
+          "group": "identity",
+          "label": "公报登记时明确推荐",
+          "complete": 7,
+          "total": 9
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 0,
+          "total": 9
+        },
+        {
           "key": "reserved_seats",
           "label": "法定妇女保障名额及适用制度（regional）",
           "complete": 0,
@@ -5454,6 +5523,12 @@
           "label": "当届原始选区边界",
           "complete": 0,
           "total": 2
+        },
+        {
+          "group": "identity",
+          "label": "新增公报明确登记推荐",
+          "complete": 13,
+          "total": 14
         },
         {
           "key": "reserved_seats",
@@ -5621,7 +5696,7 @@
       "office": "national-assembly",
       "county": "南投县",
       "year": 1991,
-      "status": "partial",
+      "status": "conflict",
       "coreGaps": [
         [
           null,
@@ -5658,6 +5733,18 @@
           "label": "当届原始选区边界",
           "complete": 0,
           "total": 2
+        },
+        {
+          "group": "identity",
+          "label": "新增公报登记姓名及号次一致",
+          "complete": 14,
+          "total": 15
+        },
+        {
+          "group": "identity",
+          "label": "新增公报明确登记推荐",
+          "complete": 13,
+          "total": 15
         },
         {
           "key": "reserved_seats",
@@ -5762,6 +5849,12 @@
           "total": 2
         },
         {
+          "group": "identity",
+          "label": "新增公报明确登记推荐",
+          "complete": 13,
+          "total": 14
+        },
+        {
           "key": "reserved_seats",
           "label": "法定妇女保障名额及适用制度（regional）",
           "complete": 0,
@@ -5862,6 +5955,18 @@
           "label": "当届原始选区边界",
           "complete": 0,
           "total": 2
+        },
+        {
+          "group": "identity",
+          "label": "公报登记时明确推荐",
+          "complete": 10,
+          "total": 12
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 1,
+          "total": 12
         },
         {
           "key": "reserved_seats",
@@ -6116,7 +6221,7 @@
       "office": "national-assembly",
       "county": "花莲县",
       "year": 1991,
-      "status": "partial",
+      "status": "conflict",
       "coreGaps": [
         [
           null,
@@ -6155,6 +6260,18 @@
           "total": 1
         },
         {
+          "group": "identity",
+          "label": "公报登记时明确推荐",
+          "complete": 9,
+          "total": 11
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 2,
+          "total": 11
+        },
+        {
           "key": "reserved_seats",
           "label": "法定妇女保障名额及适用制度（regional）",
           "complete": 0,
@@ -6179,7 +6296,7 @@
       "office": "national-assembly",
       "county": "台东县",
       "year": 1991,
-      "status": "partial",
+      "status": "conflict",
       "coreGaps": [
         [
           null,
@@ -6216,6 +6333,12 @@
           "label": "当届原始选区边界",
           "complete": 0,
           "total": 1
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 0,
+          "total": 5
         },
         {
           "key": "reserved_seats",
@@ -6281,6 +6404,18 @@
           "total": 1
         },
         {
+          "group": "identity",
+          "label": "公报登记时明确推荐",
+          "complete": 4,
+          "total": 5
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 1,
+          "total": 5
+        },
+        {
           "key": "reserved_seats",
           "label": "法定妇女保障名额及适用制度（regional）",
           "complete": 0,
@@ -6342,6 +6477,18 @@
           "label": "当届原始选区边界",
           "complete": 0,
           "total": 1
+        },
+        {
+          "group": "identity",
+          "label": "公报登记时明确推荐",
+          "complete": 7,
+          "total": 9
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 1,
+          "total": 9
         },
         {
           "key": "reserved_seats",
@@ -6446,6 +6593,12 @@
           "total": 1
         },
         {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 0,
+          "total": 6
+        },
+        {
           "key": "reserved_seats",
           "label": "法定妇女保障名额及适用制度（regional）",
           "complete": 0,
@@ -6548,6 +6701,18 @@
           "total": 1
         },
         {
+          "group": "identity",
+          "label": "公报登记时明确推荐",
+          "complete": 3,
+          "total": 4
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 1,
+          "total": 4
+        },
+        {
           "key": "reserved_seats",
           "label": "法定妇女保障名额及适用制度（regional）",
           "complete": 0,
@@ -6611,6 +6776,12 @@
           "total": 1
         },
         {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 0,
+          "total": 4
+        },
+        {
           "key": "reserved_seats",
           "label": "法定妇女保障名额及适用制度（regional）",
           "complete": 0,
@@ -6672,6 +6843,18 @@
           "label": "当届原始选区边界",
           "complete": 0,
           "total": 1
+        },
+        {
+          "group": "identity",
+          "label": "公报登记时明确推荐",
+          "complete": 2,
+          "total": 3
+        },
+        {
+          "group": "identity",
+          "label": "公报明确原印无／无党无派",
+          "complete": 1,
+          "total": 3
         },
         {
           "key": "reserved_seats",
