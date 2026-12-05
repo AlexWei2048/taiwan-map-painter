@@ -1,0 +1,6 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),base='../sources/history-expansion/national-assembly-1991-';
+const d=require(base+'five-counties-secondary-staging.json'),s=require(base+'seat-distribution-staging.json');
+test('1991 five countywide secondary rosters reconcile with their published valid votes and staged seats, not official coverage',()=>{
+ assert.equal(d.status,'secondary-candidate-results-staging');assert.equal(d.districts.length,5);assert.equal(d.totals.candidates,33);assert.equal(d.totals.elected,17);for(const g of d.districts){const orig=s.districts.find(x=>x.county===g.county&&x.number===null);assert.ok(orig);assert.deepEqual(g.partySeats,orig.partySeats);assert.equal(g.candidates.reduce((n,c)=>n+c.votes,0),g.statistics.valid_votes);assert.equal(g.statistics.valid_votes+g.statistics.invalid_votes,g.statistics.ballots_cast);assert.ok(g.statistics.ballots_cast<=g.statistics.registered_voters);assert.ok(g.candidates.every(c=>c.gender===null&&c.recommendedParty===null&&c.incumbent===null&&c.electedVerification==='secondary-only'));assert.equal(g.townReturns,null);assert.equal(g.officialRosterStatus,'pending');assert.equal(g.officialStatisticsStatus,'pending');}
+});
