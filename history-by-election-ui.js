@@ -240,6 +240,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
  }
  function save(blob,name){const a=el('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
  function exportSource(){
+  if(ctx?.archiveExport?.ready())return ctx.archiveExport.source();
   if(!graph)throw Error('补选地图尚未载入');
   const panels=renderedPanels.map(p=>{
    const copy=p.map.cloneNode(true);for(const node of copy.querySelectorAll('.party-filter-muted,.party-filter-selected'))node.classList.remove('party-filter-muted','party-filter-selected');copy.setAttribute('viewBox',p.fitViewBox);
@@ -716,5 +717,5 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   for(const [view,label] of [['candidates','候选人结果'],['overview','选举概况']]){const b=button(label,()=>{resultView=view;renderPanel();notify()});b.dataset.view=view;switcher.append(b)}switcher.append(openCoverage);head.append(button('导出结果 CSV',()=>save(new Blob([rowsAsCsv(scope,town)],{type:'text/csv;charset=utf-8'}),HistoryExport.filename(title)+'.csv')));renderPanel();
   // All contests remain in the contest selector and candidate result listing; no duplicate annual table.
  }
- window.HistoryByElection={open,close,route,active:()=>!!ctx,appearance:()=>byAppearance,exportSource,exportReady:()=>!!graph,exportTitle:()=>currentTitle,exportKey:()=>JSON.stringify([route(),ctx?.level,ctx?.metric,ctx?.candidate,ctx?.party,ctx?.county])};
+ window.HistoryByElection={open,close,route,active:()=>!!ctx,appearance:()=>byAppearance,exportSource,exportReady:()=>!!graph||!!ctx?.archiveExport?.ready(),exportTitle:()=>ctx?.archiveExport?.title||currentTitle,exportKey:()=>JSON.stringify([route(),ctx?.level,ctx?.metric,ctx?.candidate,ctx?.party,ctx?.county])};
 })();

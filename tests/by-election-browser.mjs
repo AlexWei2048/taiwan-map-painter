@@ -446,3 +446,20 @@ test('Mobile map shortcut jumps to the active by-election map rather than the hi
   return r.top>=header.bottom-1&&r.bottom<nav.top&&document.activeElement===title&&document.scrollingElement.scrollTop>0;
  });
 });
+
+test('Special provincial by-election route and map export preserve archive boundaries',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1440,height:950}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'#/history/provincial-council/1998?nature=by-election');
+ await page.locator('#byElectionTitle').filter({hasText:'台湾省议员'}).waitFor();
+ const id=await page.locator('#byElectionContest option').last().getAttribute('value');await page.locator('#byElectionContest').selectOption(id);
+ await page.locator('#byElectionPane [data-archive-map-frame]').waitFor();
+ assert.equal(await page.locator('#byElectionPane [data-decoration="scale-bar"]').count(),1);
+ assert.equal(await page.locator('#byElectionPane [data-decoration="north-arrow"]').count(),1);
+ const [download]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'导出档案地图 SVG',exact:true}).click()]);
+ const image=await readFile(await download.path(),'utf8');assert.match(image,/1998年台湾省议员补选/);assert.match(image,/分乡镇最高票候选人/);assert.match(image,/scale-bar/);
+ await page.waitForFunction(id=>window.SiteRouting.parse(location.hash)?.byContest===id,id);
+ await page.reload();await page.locator('#byElectionTitle').filter({hasText:'宜兰县'}).waitFor();
+ await page.locator('#byElectionYear').selectOption('1996');await page.locator('#byElectionPane').getByText('跨县少数民族法定选区边界未核',{exact:false}).waitFor();
+ assert.equal(await page.locator('#byElectionPane [data-archive-map-export]').count(),0);assert.deepEqual(errors,[]);
+});
