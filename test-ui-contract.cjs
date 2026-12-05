@@ -635,7 +635,7 @@ test('Electoral districts display their own numbers without numeric lookup entri
  const $=()=>null;
  const logic=new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap',
   'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames','historicalCombinedMap','isNationwide',
-  src+';return {labelLayout,drawLabels,mapNumberDisplayName,getRows:()=>mapNumberRows,resetRows:()=>{mapNumberRows=[]}}')(
+  src+';return {labelLayout,drawLabels,mapNumberDisplayName,insetDefinitions,getRows:()=>mapNumberRows,resetRows:()=>{mapNumberRows=[]}}')(
   state,data,()=> 'regional',f=>f.name,()=>true,(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],
   ()=>({left:0,right:1200,top:0,bottom:700}),()=>({width:1200,height:900}),()=>({}),el,()=>{},$,()=>false,{},()=>[],()=>false,()=>false);
  const fifth={id:'c5',name:'第5选区',number:5,county:'台北市',box:[0,0,100,100],center:[50,50]};
@@ -670,7 +670,11 @@ test('Electoral districts display their own numbers without numeric lookup entri
  const islandLabel=logic.labelLayout([island],{scale:1,tx:0,ty:0,area:{left:0,right:1200,top:0,bottom:700}},14)[0];
  assert.equal(islandLabel.text,'澎湖县');
  assert.equal(islandLabel.numeric,false);
- assert.ok(islandLabel.y>=island.box[1]&&islandLabel.y<=island.box[3]);
+ const frame=logic.insetDefinitions().find(x=>x.county===island.county).box;
+ assert.equal(islandLabel.insetBottom,true);
+ assert.equal(islandLabel.x,(frame[0]+frame[2])/2);
+ assert.ok(islandLabel.rect[1]>=frame[1]&&islandLabel.rect[3]<=frame[3],'title rectangle stays in the reserved inset');
+ assert.equal(frame[3]-islandLabel.rect[3],7,'title keeps the bottom margin');
 });
 test('Export recovers every label omitted by collision-free main map placement, including districts',()=>{
  const src=leaderGeometry+app.slice(app.indexOf('function mapLeaderSegments('),app.indexOf('\nfunction activeInsetDefinitions(){'));
