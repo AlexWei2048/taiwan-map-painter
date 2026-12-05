@@ -1,0 +1,14 @@
+{
+  "status":"research_only",
+  "checked_on":"2026-12-05",
+  "date":"2005-05-14",
+  "office":"national-assembly",
+  "electorate":"party",
+  "county":"嘉義縣",
+  "baseline":{"main":"61656453d49e27420211179ed6a96e7e281b193a","audit_input":"c414588125923dcfb95f98e5cd76bf072a36022a","task_count":6295},
+  "primary":{"url":"https://web.cec.gov.tw/api/file/b9c6d165-ac02-42bd-8447-d99ae6b013c6.pdf","catalog":"https://web.cec.gov.tw/cycec/article/4810","title":"國民大會代表選舉嘉義縣各投開票所開票結果統計表","sha256":"742debbe00677a4585ebf9ac9282fa6f5281c1ae3af908fbce7afa70f3e4c870","pages":[1,20],"inclusive_station_numbers":[1,466]},
+  "relationship_to_prior":"PR #151 checked the 3-page town compilation. This is a separate document and a lower-level aggregation check by the same authority, not a new issuing authority or a re-entry of votes.",
+  "coverage":{"stations":466,"towns":18,"county_rollups":1,"existing_required_fields_matched":304},
+  "validation":{"each_row":["sum of 12 list counts equals printed valid","valid + invalid equals cast","cast + issued-not-cast equals issued","issued + unused equals electorate"],"rollups":"All 18 townhouse group sums and county sums equal existing published/authoritative corresponding cells", "aggregation_level":"town and county only; station data not output"},
+  "exception_note":"Blank party/invalid cells in this layout are not advertised as printed zeros; internal zero contributions are arithmetically forced by the nonnegative present cells and the published totals. No blank is exported or filled as a new public value."
+}
