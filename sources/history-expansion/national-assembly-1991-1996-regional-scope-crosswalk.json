@@ -1,0 +1,2568 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "year": 1991,
+  "referenceYear": 1996,
+  "asOf": "2026-12-05",
+  "status": "reference-crosswalk-not-original-boundary",
+  "sources": {
+    "officialContinuity": {
+      "url": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
+      "meeting": 257,
+      "printedPages": [
+        40,
+        43,
+        45
+      ],
+      "textVerified": true,
+      "screenshotVerified": false,
+      "summary": "第153次会议审议的1991年6月19日公告划分适用于第二、三届；第257次会议最终决定维持原划分。其1998年底人口试算席次并非1991或1996当届席次。"
+    },
+    "inventory": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+    "reference1996": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
+  },
+  "totals": {
+    "matchedDistricts": 56,
+    "referenceTownRows": 369,
+    "reportedScopeComparisons": 33,
+    "sameAfterNormalization": 30,
+    "nameDifferences": 3,
+    "notCompared": 23,
+    "exactOriginalGeometryVerified": 0
+  },
+  "limitations": [
+    "二手范围比较仅将台／臺与末尾行政单位类别归一，不宣称当时名称完全相同；保留两侧原字。",
+    "1996原始乡镇记录作为待核范围参照，行政单位升格、名称变化、原始测绘边界须逐项核实；不把1996票数、席额、候选人或投票统计带入1991。",
+    "本档仅供1991年地图范围补全工作，不直接开启地图，不更改完整度已核指标。",
+    "嘉义县、台南市、屏东县异文保留；不得自动改为当届名称。"
+  ],
+  "districts": [
+    {
+      "county": "基隆市",
+      "number": null,
+      "reference1996DistrictCode": "03|017|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|017|01|001|0000",
+          "rawName": "中正區"
+        },
+        {
+          "code": "03|017|01|002|0000",
+          "rawName": "七堵區"
+        },
+        {
+          "code": "03|017|01|003|0000",
+          "rawName": "暖暖區"
+        },
+        {
+          "code": "03|017|01|004|0000",
+          "rawName": "仁愛區"
+        },
+        {
+          "code": "03|017|01|005|0000",
+          "rawName": "中山區"
+        },
+        {
+          "code": "03|017|01|006|0000",
+          "rawName": "安樂區"
+        },
+        {
+          "code": "03|017|01|007|0000",
+          "rawName": "信義區"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "新竹縣",
+      "number": null,
+      "reference1996DistrictCode": "03|004|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|004|01|001|0000",
+          "rawName": "竹北市"
+        },
+        {
+          "code": "03|004|01|002|0000",
+          "rawName": "竹東鎮"
+        },
+        {
+          "code": "03|004|01|003|0000",
+          "rawName": "新埔鎮"
+        },
+        {
+          "code": "03|004|01|004|0000",
+          "rawName": "關西鎮"
+        },
+        {
+          "code": "03|004|01|005|0000",
+          "rawName": "湖口鄉"
+        },
+        {
+          "code": "03|004|01|006|0000",
+          "rawName": "新豐鄉"
+        },
+        {
+          "code": "03|004|01|007|0000",
+          "rawName": "芎林鄉"
+        },
+        {
+          "code": "03|004|01|008|0000",
+          "rawName": "橫山鄉"
+        },
+        {
+          "code": "03|004|01|009|0000",
+          "rawName": "北埔鄉"
+        },
+        {
+          "code": "03|004|01|010|0000",
+          "rawName": "寶山鄉"
+        },
+        {
+          "code": "03|004|01|011|0000",
+          "rawName": "峨眉鄉"
+        },
+        {
+          "code": "03|004|01|012|0000",
+          "rawName": "尖石鄉"
+        },
+        {
+          "code": "03|004|01|013|0000",
+          "rawName": "五峰鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "新竹市",
+      "number": null,
+      "reference1996DistrictCode": "03|018|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|018|01|001|0000",
+          "rawName": "東區"
+        },
+        {
+          "code": "03|018|01|002|0000",
+          "rawName": "北區"
+        },
+        {
+          "code": "03|018|01|003|0000",
+          "rawName": "香山區"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "嘉義市",
+      "number": null,
+      "reference1996DistrictCode": "03|020|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|020|01|001|0000",
+          "rawName": "東區"
+        },
+        {
+          "code": "03|020|01|002|0000",
+          "rawName": "西區"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "澎湖縣",
+      "number": null,
+      "reference1996DistrictCode": "03|016|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|016|01|001|0000",
+          "rawName": "馬公市"
+        },
+        {
+          "code": "03|016|01|002|0000",
+          "rawName": "湖西鄉"
+        },
+        {
+          "code": "03|016|01|003|0000",
+          "rawName": "白沙鄉"
+        },
+        {
+          "code": "03|016|01|004|0000",
+          "rawName": "西嶼鄉"
+        },
+        {
+          "code": "03|016|01|005|0000",
+          "rawName": "望安鄉"
+        },
+        {
+          "code": "03|016|01|006|0000",
+          "rawName": "七美鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "花蓮縣",
+      "number": null,
+      "reference1996DistrictCode": "03|015|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|015|01|001|0000",
+          "rawName": "花蓮市"
+        },
+        {
+          "code": "03|015|01|002|0000",
+          "rawName": "鳳林鎮"
+        },
+        {
+          "code": "03|015|01|003|0000",
+          "rawName": "玉里鎮"
+        },
+        {
+          "code": "03|015|01|004|0000",
+          "rawName": "新城鄉"
+        },
+        {
+          "code": "03|015|01|005|0000",
+          "rawName": "吉安鄉"
+        },
+        {
+          "code": "03|015|01|006|0000",
+          "rawName": "壽豐鄉"
+        },
+        {
+          "code": "03|015|01|007|0000",
+          "rawName": "光復鄉"
+        },
+        {
+          "code": "03|015|01|008|0000",
+          "rawName": "豐濱鄉"
+        },
+        {
+          "code": "03|015|01|009|0000",
+          "rawName": "瑞穗鄉"
+        },
+        {
+          "code": "03|015|01|010|0000",
+          "rawName": "富里鄉"
+        },
+        {
+          "code": "03|015|01|011|0000",
+          "rawName": "秀林鄉"
+        },
+        {
+          "code": "03|015|01|012|0000",
+          "rawName": "萬榮鄉"
+        },
+        {
+          "code": "03|015|01|013|0000",
+          "rawName": "卓溪鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺東縣",
+      "number": null,
+      "reference1996DistrictCode": "03|014|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|014|01|001|0000",
+          "rawName": "臺東市"
+        },
+        {
+          "code": "03|014|01|002|0000",
+          "rawName": "成功鎮"
+        },
+        {
+          "code": "03|014|01|003|0000",
+          "rawName": "關山鎮"
+        },
+        {
+          "code": "03|014|01|004|0000",
+          "rawName": "卑南鄉"
+        },
+        {
+          "code": "03|014|01|005|0000",
+          "rawName": "鹿野鄉"
+        },
+        {
+          "code": "03|014|01|006|0000",
+          "rawName": "池上鄉"
+        },
+        {
+          "code": "03|014|01|007|0000",
+          "rawName": "東河鄉"
+        },
+        {
+          "code": "03|014|01|008|0000",
+          "rawName": "長濱鄉"
+        },
+        {
+          "code": "03|014|01|009|0000",
+          "rawName": "太麻里鄉"
+        },
+        {
+          "code": "03|014|01|010|0000",
+          "rawName": "大武鄉"
+        },
+        {
+          "code": "03|014|01|011|0000",
+          "rawName": "綠島鄉"
+        },
+        {
+          "code": "03|014|01|012|0000",
+          "rawName": "海端鄉"
+        },
+        {
+          "code": "03|014|01|013|0000",
+          "rawName": "延平鄉"
+        },
+        {
+          "code": "03|014|01|014|0000",
+          "rawName": "金峰鄉"
+        },
+        {
+          "code": "03|014|01|015|0000",
+          "rawName": "達仁鄉"
+        },
+        {
+          "code": "03|014|01|016|0000",
+          "rawName": "蘭嶼鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "金門縣",
+      "number": null,
+      "reference1996DistrictCode": "03|022|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|022|01|001|0000",
+          "rawName": "金城鎮"
+        },
+        {
+          "code": "03|022|01|002|0000",
+          "rawName": "金沙鎮"
+        },
+        {
+          "code": "03|022|01|003|0000",
+          "rawName": "金湖鎮"
+        },
+        {
+          "code": "03|022|01|004|0000",
+          "rawName": "金寧鄉"
+        },
+        {
+          "code": "03|022|01|005|0000",
+          "rawName": "烈嶼鄉"
+        },
+        {
+          "code": "03|022|01|006|0000",
+          "rawName": "烏坵鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "連江縣",
+      "number": null,
+      "reference1996DistrictCode": "03|023|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|023|01|001|0000",
+          "rawName": "南竿鄉"
+        },
+        {
+          "code": "03|023|01|002|0000",
+          "rawName": "北竿鄉"
+        },
+        {
+          "code": "03|023|01|003|0000",
+          "rawName": "莒光鄉"
+        },
+        {
+          "code": "03|023|01|004|0000",
+          "rawName": "東引鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "苗栗縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|005|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|005|01|001|0000",
+          "rawName": "苗栗市"
+        },
+        {
+          "code": "03|005|01|002|0000",
+          "rawName": "頭份鎮"
+        },
+        {
+          "code": "03|005|01|003|0000",
+          "rawName": "卓蘭鎮"
+        },
+        {
+          "code": "03|005|01|004|0000",
+          "rawName": "大湖鄉"
+        },
+        {
+          "code": "03|005|01|005|0000",
+          "rawName": "公館鄉"
+        },
+        {
+          "code": "03|005|01|006|0000",
+          "rawName": "銅鑼鄉"
+        },
+        {
+          "code": "03|005|01|007|0000",
+          "rawName": "南庄鄉"
+        },
+        {
+          "code": "03|005|01|008|0000",
+          "rawName": "頭屋鄉"
+        },
+        {
+          "code": "03|005|01|009|0000",
+          "rawName": "三義鄉"
+        },
+        {
+          "code": "03|005|01|010|0000",
+          "rawName": "西湖鄉"
+        },
+        {
+          "code": "03|005|01|011|0000",
+          "rawName": "造橋鄉"
+        },
+        {
+          "code": "03|005|01|012|0000",
+          "rawName": "三灣鄉"
+        },
+        {
+          "code": "03|005|01|013|0000",
+          "rawName": "獅潭鄉"
+        },
+        {
+          "code": "03|005|01|014|0000",
+          "rawName": "泰安鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "苗栗市",
+        "頭屋鄉",
+        "公館鄉",
+        "銅鑼鄉",
+        "三義鄉",
+        "大湖鄉",
+        "卓蘭鎮",
+        "獅潭鄉",
+        "泰安鄉",
+        "頭份鎮",
+        "三灣鄉",
+        "南庄鄉",
+        "造橋鄉",
+        "西湖鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "苗栗縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|005|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|005|02|015|0000",
+          "rawName": "苑裡鎮"
+        },
+        {
+          "code": "03|005|02|016|0000",
+          "rawName": "通霄鎮"
+        },
+        {
+          "code": "03|005|02|017|0000",
+          "rawName": "竹南鎮"
+        },
+        {
+          "code": "03|005|02|018|0000",
+          "rawName": "後龍鎮"
+        }
+      ],
+      "reported1991TownScope": [
+        "竹南鎮",
+        "後龍鎮",
+        "通霄鎮",
+        "苑裡鎮"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "南投縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|008|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|008|01|001|0000",
+          "rawName": "南投市"
+        },
+        {
+          "code": "03|008|01|002|0000",
+          "rawName": "竹山鎮"
+        },
+        {
+          "code": "03|008|01|003|0000",
+          "rawName": "集集鎮"
+        },
+        {
+          "code": "03|008|01|004|0000",
+          "rawName": "名間鄉"
+        },
+        {
+          "code": "03|008|01|005|0000",
+          "rawName": "鹿谷鄉"
+        },
+        {
+          "code": "03|008|01|006|0000",
+          "rawName": "水里鄉"
+        },
+        {
+          "code": "03|008|01|007|0000",
+          "rawName": "信義鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "南投市",
+        "名間鄉",
+        "竹山鎮",
+        "鹿谷鄉",
+        "集集鎮",
+        "水里鄉",
+        "信義鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "南投縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|008|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|008|02|008|0000",
+          "rawName": "埔里鎮"
+        },
+        {
+          "code": "03|008|02|009|0000",
+          "rawName": "草屯鎮"
+        },
+        {
+          "code": "03|008|02|010|0000",
+          "rawName": "中寮鄉"
+        },
+        {
+          "code": "03|008|02|011|0000",
+          "rawName": "魚池鄉"
+        },
+        {
+          "code": "03|008|02|012|0000",
+          "rawName": "國姓鄉"
+        },
+        {
+          "code": "03|008|02|013|0000",
+          "rawName": "仁愛鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "草屯鎮",
+        "中寮鄉",
+        "國姓鄉",
+        "埔里鎮",
+        "魚池鄉",
+        "仁愛鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "雲林縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|009|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|009|01|001|0000",
+          "rawName": "斗六市"
+        },
+        {
+          "code": "03|009|01|002|0000",
+          "rawName": "斗南鎮"
+        },
+        {
+          "code": "03|009|01|003|0000",
+          "rawName": "西螺鎮"
+        },
+        {
+          "code": "03|009|01|004|0000",
+          "rawName": "古坑鄉"
+        },
+        {
+          "code": "03|009|01|005|0000",
+          "rawName": "大埤鄉"
+        },
+        {
+          "code": "03|009|01|006|0000",
+          "rawName": "莿桐鄉"
+        },
+        {
+          "code": "03|009|01|007|0000",
+          "rawName": "林內鄉"
+        },
+        {
+          "code": "03|009|01|008|0000",
+          "rawName": "二崙鄉"
+        },
+        {
+          "code": "03|009|01|009|0000",
+          "rawName": "崙背鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "斗六市",
+        "莿桐鄉",
+        "林內鄉",
+        "斗南鎮",
+        "古坑鄉",
+        "大埤鄉",
+        "西螺鎮",
+        "崙背鄉",
+        "二崙鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "雲林縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|009|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|009|02|010|0000",
+          "rawName": "虎尾鎮"
+        },
+        {
+          "code": "03|009|02|011|0000",
+          "rawName": "土庫鎮"
+        },
+        {
+          "code": "03|009|02|012|0000",
+          "rawName": "北港鎮"
+        },
+        {
+          "code": "03|009|02|013|0000",
+          "rawName": "麥寮鄉"
+        },
+        {
+          "code": "03|009|02|014|0000",
+          "rawName": "東勢鄉"
+        },
+        {
+          "code": "03|009|02|015|0000",
+          "rawName": "褒忠鄉"
+        },
+        {
+          "code": "03|009|02|016|0000",
+          "rawName": "臺西鄉"
+        },
+        {
+          "code": "03|009|02|017|0000",
+          "rawName": "元長鄉"
+        },
+        {
+          "code": "03|009|02|018|0000",
+          "rawName": "四湖鄉"
+        },
+        {
+          "code": "03|009|02|019|0000",
+          "rawName": "口湖鄉"
+        },
+        {
+          "code": "03|009|02|020|0000",
+          "rawName": "水林鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "嘉義縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|010|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|010|01|001|0000",
+          "rawName": "太保市"
+        },
+        {
+          "code": "03|010|01|002|0000",
+          "rawName": "大林鎮"
+        },
+        {
+          "code": "03|010|01|003|0000",
+          "rawName": "溪口鄉"
+        },
+        {
+          "code": "03|010|01|004|0000",
+          "rawName": "鹿草鄉"
+        },
+        {
+          "code": "03|010|01|005|0000",
+          "rawName": "水上鄉"
+        },
+        {
+          "code": "03|010|01|006|0000",
+          "rawName": "中埔鄉"
+        },
+        {
+          "code": "03|010|01|007|0000",
+          "rawName": "竹崎鄉"
+        },
+        {
+          "code": "03|010|01|008|0000",
+          "rawName": "梅山鄉"
+        },
+        {
+          "code": "03|010|01|009|0000",
+          "rawName": "番路鄉"
+        },
+        {
+          "code": "03|010|01|010|0000",
+          "rawName": "大埔鄉"
+        },
+        {
+          "code": "03|010|01|011|0000",
+          "rawName": "里山鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "太保鄉",
+        "鹿草鄉",
+        "水上鄉",
+        "大林鎮",
+        "竹崎鄉",
+        "番路鄉",
+        "溪口鄉",
+        "梅山鄉",
+        "中埔鄉",
+        "大埔鄉",
+        "阿里山鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "scopeComparison": "name-difference",
+      "only1991Reported": [
+        "阿里山鄉"
+      ],
+      "only1996Raw": [
+        "里山鄉"
+      ],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "嘉義縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|010|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|010|02|012|0000",
+          "rawName": "朴子市"
+        },
+        {
+          "code": "03|010|02|013|0000",
+          "rawName": "布袋鎮"
+        },
+        {
+          "code": "03|010|02|014|0000",
+          "rawName": "民雄鄉"
+        },
+        {
+          "code": "03|010|02|015|0000",
+          "rawName": "新港鄉"
+        },
+        {
+          "code": "03|010|02|016|0000",
+          "rawName": "六腳鄉"
+        },
+        {
+          "code": "03|010|02|017|0000",
+          "rawName": "東石鄉"
+        },
+        {
+          "code": "03|010|02|018|0000",
+          "rawName": "義竹鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "民雄鄉",
+        "新港鄉",
+        "朴子鎮",
+        "東石鄉",
+        "六腳鄉",
+        "布袋鎮",
+        "義竹鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "桃園縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|003|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|003|01|001|0000",
+          "rawName": "桃園市"
+        }
+      ],
+      "reported1991TownScope": [
+        "桃園市"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "桃園縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|003|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|003|02|002|0000",
+          "rawName": "中壢市"
+        }
+      ],
+      "reported1991TownScope": [
+        "中壢市"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "桃園縣",
+      "number": 3,
+      "reference1996DistrictCode": "03|003|03",
+      "reference1996TownScope": [
+        {
+          "code": "03|003|03|003|0000",
+          "rawName": "大溪鎮"
+        },
+        {
+          "code": "03|003|03|004|0000",
+          "rawName": "龜山鄉"
+        },
+        {
+          "code": "03|003|03|005|0000",
+          "rawName": "八德市"
+        },
+        {
+          "code": "03|003|03|006|0000",
+          "rawName": "復興鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "八德鄉",
+        "大溪鎮",
+        "復興鄉",
+        "龜山鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "桃園縣",
+      "number": 4,
+      "reference1996DistrictCode": "03|003|04",
+      "reference1996TownScope": [
+        {
+          "code": "03|003|04|007|0000",
+          "rawName": "蘆竹鄉"
+        },
+        {
+          "code": "03|003|04|008|0000",
+          "rawName": "大園鄉"
+        },
+        {
+          "code": "03|003|04|009|0000",
+          "rawName": "新屋鄉"
+        },
+        {
+          "code": "03|003|04|010|0000",
+          "rawName": "觀音鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "蘆竹鄉",
+        "大園鄉",
+        "觀音鄉",
+        "新屋鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "桃園縣",
+      "number": 5,
+      "reference1996DistrictCode": "03|003|05",
+      "reference1996TownScope": [
+        {
+          "code": "03|003|05|011|0000",
+          "rawName": "楊梅鎮"
+        },
+        {
+          "code": "03|003|05|012|0000",
+          "rawName": "龍潭鄉"
+        },
+        {
+          "code": "03|003|05|013|0000",
+          "rawName": "平鎮市"
+        }
+      ],
+      "reported1991TownScope": [
+        "楊梅鎮",
+        "平鎮鄉",
+        "龍潭鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺中縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|006|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|006|01|001|0000",
+          "rawName": "豐原市"
+        },
+        {
+          "code": "03|006|01|002|0000",
+          "rawName": "東勢鎮"
+        },
+        {
+          "code": "03|006|01|003|0000",
+          "rawName": "神岡鄉"
+        },
+        {
+          "code": "03|006|01|004|0000",
+          "rawName": "潭子鄉"
+        },
+        {
+          "code": "03|006|01|005|0000",
+          "rawName": "大雅鄉"
+        },
+        {
+          "code": "03|006|01|006|0000",
+          "rawName": "新社鄉"
+        },
+        {
+          "code": "03|006|01|007|0000",
+          "rawName": "石岡鄉"
+        },
+        {
+          "code": "03|006|01|008|0000",
+          "rawName": "和平鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "豐原市",
+        "潭子鄉",
+        "神岡鄉",
+        "東勢鎮",
+        "大雅鄉",
+        "石岡鄉",
+        "新社鄉",
+        "和平鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺中縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|006|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|006|02|009|0000",
+          "rawName": "大甲鎮"
+        },
+        {
+          "code": "03|006|02|010|0000",
+          "rawName": "后里鄉"
+        },
+        {
+          "code": "03|006|02|011|0000",
+          "rawName": "外埔鄉"
+        },
+        {
+          "code": "03|006|02|012|0000",
+          "rawName": "大安鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "大甲鎮",
+        "大安鄉",
+        "外埔鄉",
+        "后里鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺中縣",
+      "number": 3,
+      "reference1996DistrictCode": "03|006|03",
+      "reference1996TownScope": [
+        {
+          "code": "03|006|03|013|0000",
+          "rawName": "清水鎮"
+        },
+        {
+          "code": "03|006|03|014|0000",
+          "rawName": "沙鹿鎮"
+        },
+        {
+          "code": "03|006|03|015|0000",
+          "rawName": "梧棲鎮"
+        },
+        {
+          "code": "03|006|03|016|0000",
+          "rawName": "烏日鄉"
+        },
+        {
+          "code": "03|006|03|017|0000",
+          "rawName": "大肚鄉"
+        },
+        {
+          "code": "03|006|03|018|0000",
+          "rawName": "龍井鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "沙鹿鎮",
+        "龍井鄉",
+        "大肚鄉",
+        "烏日鄉",
+        "梧棲鎮",
+        "清水鎮"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺中縣",
+      "number": 4,
+      "reference1996DistrictCode": "03|006|04",
+      "reference1996TownScope": [
+        {
+          "code": "03|006|04|019|0000",
+          "rawName": "霧峰鄉"
+        },
+        {
+          "code": "03|006|04|020|0000",
+          "rawName": "太平市"
+        },
+        {
+          "code": "03|006|04|021|0000",
+          "rawName": "大里市"
+        }
+      ],
+      "reported1991TownScope": [
+        "太平鄉",
+        "大里鄉",
+        "霧峰鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "彰化縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|007|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|007|01|001|0000",
+          "rawName": "彰化市"
+        },
+        {
+          "code": "03|007|01|002|0000",
+          "rawName": "和美鎮"
+        },
+        {
+          "code": "03|007|01|003|0000",
+          "rawName": "線西鄉"
+        },
+        {
+          "code": "03|007|01|004|0000",
+          "rawName": "伸港鄉"
+        },
+        {
+          "code": "03|007|01|005|0000",
+          "rawName": "花壇鄉"
+        },
+        {
+          "code": "03|007|01|006|0000",
+          "rawName": "芬園鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "彰化市",
+        "和美鎮",
+        "花壇鄉",
+        "伸港鄉",
+        "芬園鄉",
+        "線西鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "彰化縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|007|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|007|02|007|0000",
+          "rawName": "鹿港鎮"
+        },
+        {
+          "code": "03|007|02|008|0000",
+          "rawName": "福興鄉"
+        },
+        {
+          "code": "03|007|02|009|0000",
+          "rawName": "秀水鄉"
+        },
+        {
+          "code": "03|007|02|010|0000",
+          "rawName": "溪湖鎮"
+        },
+        {
+          "code": "03|007|02|011|0000",
+          "rawName": "埔鹽鄉"
+        },
+        {
+          "code": "03|007|02|012|0000",
+          "rawName": "埔心鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "鹿港鎮",
+        "溪湖鎮",
+        "福興鄉",
+        "埔心鄉",
+        "秀水鄉",
+        "埔鹽鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "彰化縣",
+      "number": 3,
+      "reference1996DistrictCode": "03|007|03",
+      "reference1996TownScope": [
+        {
+          "code": "03|007|03|013|0000",
+          "rawName": "員林鎮"
+        },
+        {
+          "code": "03|007|03|014|0000",
+          "rawName": "田中鎮"
+        },
+        {
+          "code": "03|007|03|015|0000",
+          "rawName": "大村鄉"
+        },
+        {
+          "code": "03|007|03|016|0000",
+          "rawName": "永靖鄉"
+        },
+        {
+          "code": "03|007|03|017|0000",
+          "rawName": "社頭鄉"
+        },
+        {
+          "code": "03|007|03|018|0000",
+          "rawName": "二水鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "員林鎮",
+        "田中鎮",
+        "大村鄉",
+        "社頭鄉",
+        "永靖鄉",
+        "二水鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "彰化縣",
+      "number": 4,
+      "reference1996DistrictCode": "03|007|04",
+      "reference1996TownScope": [
+        {
+          "code": "03|007|04|019|0000",
+          "rawName": "北斗鎮"
+        },
+        {
+          "code": "03|007|04|020|0000",
+          "rawName": "二林鎮"
+        },
+        {
+          "code": "03|007|04|021|0000",
+          "rawName": "田尾鄉"
+        },
+        {
+          "code": "03|007|04|022|0000",
+          "rawName": "埤頭鄉"
+        },
+        {
+          "code": "03|007|04|023|0000",
+          "rawName": "芳苑鄉"
+        },
+        {
+          "code": "03|007|04|024|0000",
+          "rawName": "大城鄉"
+        },
+        {
+          "code": "03|007|04|025|0000",
+          "rawName": "竹塘鄉"
+        },
+        {
+          "code": "03|007|04|026|0000",
+          "rawName": "溪州鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "北斗鎮",
+        "二林鎮",
+        "溪州鄉",
+        "竹塘鄉",
+        "田尾鄉",
+        "大城鄉",
+        "埤頭鄉",
+        "芳苑鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺中市",
+      "number": 1,
+      "reference1996DistrictCode": "03|019|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|019|01|001|0000",
+          "rawName": "中區"
+        },
+        {
+          "code": "03|019|01|002|0000",
+          "rawName": "東區"
+        },
+        {
+          "code": "03|019|01|003|0000",
+          "rawName": "南區"
+        },
+        {
+          "code": "03|019|01|004|0000",
+          "rawName": "西區"
+        },
+        {
+          "code": "03|019|01|005|0000",
+          "rawName": "北區"
+        }
+      ],
+      "reported1991TownScope": [
+        "中區",
+        "東區",
+        "西區",
+        "南區",
+        "北區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺中市",
+      "number": 2,
+      "reference1996DistrictCode": "03|019|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|019|02|006|0000",
+          "rawName": "西屯區"
+        },
+        {
+          "code": "03|019|02|007|0000",
+          "rawName": "南屯區"
+        },
+        {
+          "code": "03|019|02|008|0000",
+          "rawName": "北屯區"
+        }
+      ],
+      "reported1991TownScope": [
+        "西屯區",
+        "南屯區",
+        "北屯區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺南縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|011|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|011|01|001|0000",
+          "rawName": "新營市"
+        },
+        {
+          "code": "03|011|01|002|0000",
+          "rawName": "鹽水鎮"
+        },
+        {
+          "code": "03|011|01|003|0000",
+          "rawName": "白河鎮"
+        },
+        {
+          "code": "03|011|01|004|0000",
+          "rawName": "柳營鄉"
+        },
+        {
+          "code": "03|011|01|005|0000",
+          "rawName": "後壁鄉"
+        },
+        {
+          "code": "03|011|01|006|0000",
+          "rawName": "東山鄉"
+        },
+        {
+          "code": "03|011|01|007|0000",
+          "rawName": "麻豆鎮"
+        },
+        {
+          "code": "03|011|01|008|0000",
+          "rawName": "下營鄉"
+        },
+        {
+          "code": "03|011|01|009|0000",
+          "rawName": "六甲鄉"
+        },
+        {
+          "code": "03|011|01|010|0000",
+          "rawName": "官田鄉"
+        },
+        {
+          "code": "03|011|01|011|0000",
+          "rawName": "大內鄉"
+        },
+        {
+          "code": "03|011|01|012|0000",
+          "rawName": "佳里鎮"
+        },
+        {
+          "code": "03|011|01|013|0000",
+          "rawName": "學甲鎮"
+        },
+        {
+          "code": "03|011|01|014|0000",
+          "rawName": "西港鄉"
+        },
+        {
+          "code": "03|011|01|015|0000",
+          "rawName": "七股鄉"
+        },
+        {
+          "code": "03|011|01|016|0000",
+          "rawName": "將軍鄉"
+        },
+        {
+          "code": "03|011|01|017|0000",
+          "rawName": "北門鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "新營市",
+        "鹽水鎮",
+        "柳營鄉",
+        "後壁鄉",
+        "東山鄉",
+        "麻豆鎮",
+        "下營鄉",
+        "六甲鄉",
+        "官田鄉",
+        "大內鄉",
+        "佳里鎮",
+        "學甲鎮",
+        "白河鎮",
+        "西港鄉",
+        "七股鄉",
+        "將軍鄉",
+        "北門鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺南縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|011|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|011|02|018|0000",
+          "rawName": "新化鎮"
+        },
+        {
+          "code": "03|011|02|019|0000",
+          "rawName": "善化鎮"
+        },
+        {
+          "code": "03|011|02|020|0000",
+          "rawName": "新市鄉"
+        },
+        {
+          "code": "03|011|02|021|0000",
+          "rawName": "安定鄉"
+        },
+        {
+          "code": "03|011|02|022|0000",
+          "rawName": "山上鄉"
+        },
+        {
+          "code": "03|011|02|023|0000",
+          "rawName": "玉井鄉"
+        },
+        {
+          "code": "03|011|02|024|0000",
+          "rawName": "楠西鄉"
+        },
+        {
+          "code": "03|011|02|025|0000",
+          "rawName": "南化鄉"
+        },
+        {
+          "code": "03|011|02|026|0000",
+          "rawName": "左鎮鄉"
+        },
+        {
+          "code": "03|011|02|027|0000",
+          "rawName": "仁德鄉"
+        },
+        {
+          "code": "03|011|02|028|0000",
+          "rawName": "歸仁鄉"
+        },
+        {
+          "code": "03|011|02|029|0000",
+          "rawName": "關廟鄉"
+        },
+        {
+          "code": "03|011|02|030|0000",
+          "rawName": "龍崎鄉"
+        },
+        {
+          "code": "03|011|02|031|0000",
+          "rawName": "永康市"
+        }
+      ],
+      "reported1991TownScope": [
+        "新化鎮",
+        "善化鎮",
+        "新市鄉",
+        "安定鄉",
+        "玉井鄉",
+        "山上鄉",
+        "楠西鄉",
+        "南化鄉",
+        "左鎮鄉",
+        "仁德鄉",
+        "歸仁鄉",
+        "關廟鄉",
+        "龍崎鄉",
+        "永康鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺南市",
+      "number": 1,
+      "reference1996DistrictCode": "03|021|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|021|01|001|0000",
+          "rawName": "東區"
+        },
+        {
+          "code": "03|021|01|002|0000",
+          "rawName": "南區"
+        },
+        {
+          "code": "03|021|01|003|0000",
+          "rawName": "中區"
+        },
+        {
+          "code": "03|021|01|004|0000",
+          "rawName": "安平區"
+        }
+      ],
+      "reported1991TownScope": [
+        "東區",
+        "南區",
+        "中區",
+        "安平區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺南市",
+      "number": 2,
+      "reference1996DistrictCode": "03|021|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|021|02|005|0000",
+          "rawName": "區西區"
+        },
+        {
+          "code": "03|021|02|006|0000",
+          "rawName": "區北區"
+        },
+        {
+          "code": "03|021|02|007|0000",
+          "rawName": "安南區"
+        }
+      ],
+      "reported1991TownScope": [
+        "北區",
+        "西區",
+        "安南區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "name-difference",
+      "only1991Reported": [
+        "北區",
+        "西區"
+      ],
+      "only1996Raw": [
+        "區西區",
+        "區北區"
+      ],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "屏東縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|013|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|013|01|001|0000",
+          "rawName": "屏東市"
+        },
+        {
+          "code": "03|013|01|002|0000",
+          "rawName": "萬丹鄉"
+        },
+        {
+          "code": "03|013|01|003|0000",
+          "rawName": "長治鄉"
+        },
+        {
+          "code": "03|013|01|004|0000",
+          "rawName": "麟洛鄉"
+        },
+        {
+          "code": "03|013|01|005|0000",
+          "rawName": "九如鄉"
+        },
+        {
+          "code": "03|013|01|006|0000",
+          "rawName": "里港鄉"
+        },
+        {
+          "code": "03|013|01|007|0000",
+          "rawName": "鹽埔鄉"
+        },
+        {
+          "code": "03|013|01|008|0000",
+          "rawName": "高樹鄉"
+        },
+        {
+          "code": "03|013|01|009|0000",
+          "rawName": "內埔鄉"
+        },
+        {
+          "code": "03|013|01|010|0000",
+          "rawName": "地門鄉"
+        },
+        {
+          "code": "03|013|01|011|0000",
+          "rawName": "霧臺鄉"
+        },
+        {
+          "code": "03|013|01|012|0000",
+          "rawName": "瑪家鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "屏東市",
+        "萬丹鄉",
+        "長治鄉",
+        "麟洛鄉",
+        "里港鄉",
+        "九如鄉",
+        "高樹鄉",
+        "鹽埔鄉",
+        "內埔鄉",
+        "三地鄉",
+        "霧台鄉",
+        "瑪家鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "name-difference",
+      "only1991Reported": [
+        "三地鄉"
+      ],
+      "only1996Raw": [
+        "地門鄉"
+      ],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "屏東縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|013|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|013|02|013|0000",
+          "rawName": "潮州鎮"
+        },
+        {
+          "code": "03|013|02|014|0000",
+          "rawName": "東港鎮"
+        },
+        {
+          "code": "03|013|02|015|0000",
+          "rawName": "恆春鎮"
+        },
+        {
+          "code": "03|013|02|016|0000",
+          "rawName": "萬巒鄉"
+        },
+        {
+          "code": "03|013|02|017|0000",
+          "rawName": "竹田鄉"
+        },
+        {
+          "code": "03|013|02|018|0000",
+          "rawName": "新埤鄉"
+        },
+        {
+          "code": "03|013|02|019|0000",
+          "rawName": "枋寮鄉"
+        },
+        {
+          "code": "03|013|02|020|0000",
+          "rawName": "新園鄉"
+        },
+        {
+          "code": "03|013|02|021|0000",
+          "rawName": "崁頂鄉"
+        },
+        {
+          "code": "03|013|02|022|0000",
+          "rawName": "林邊鄉"
+        },
+        {
+          "code": "03|013|02|023|0000",
+          "rawName": "南州鄉"
+        },
+        {
+          "code": "03|013|02|024|0000",
+          "rawName": "佳冬鄉"
+        },
+        {
+          "code": "03|013|02|025|0000",
+          "rawName": "琉球鄉"
+        },
+        {
+          "code": "03|013|02|026|0000",
+          "rawName": "車城鄉"
+        },
+        {
+          "code": "03|013|02|027|0000",
+          "rawName": "滿州鄉"
+        },
+        {
+          "code": "03|013|02|028|0000",
+          "rawName": "枋山鄉"
+        },
+        {
+          "code": "03|013|02|029|0000",
+          "rawName": "泰武鄉"
+        },
+        {
+          "code": "03|013|02|030|0000",
+          "rawName": "來義鄉"
+        },
+        {
+          "code": "03|013|02|031|0000",
+          "rawName": "春日鄉"
+        },
+        {
+          "code": "03|013|02|032|0000",
+          "rawName": "獅子鄉"
+        },
+        {
+          "code": "03|013|02|033|0000",
+          "rawName": "牡丹鄉"
+        }
+      ],
+      "reported1991TownScope": [
+        "潮州鎮",
+        "新埤鄉",
+        "竹田鄉",
+        "萬巒鄉",
+        "東港鎮",
+        "新園鄉",
+        "林邊鄉",
+        "崁頂鄉",
+        "南州鄉",
+        "琉球鄉",
+        "枋寮鄉",
+        "佳冬鄉",
+        "枋山鄉",
+        "恆春鎮",
+        "滿州鄉",
+        "車城鄉",
+        "來義鄉",
+        "泰武鄉",
+        "春日鄉",
+        "獅子鄉",
+        "牡丹鄉"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北市",
+      "number": 1,
+      "reference1996DistrictCode": "01|000|01",
+      "reference1996TownScope": [
+        {
+          "code": "01|000|01|001|0000",
+          "rawName": "中山區"
+        },
+        {
+          "code": "01|000|01|002|0000",
+          "rawName": "大同區"
+        },
+        {
+          "code": "01|000|01|003|0000",
+          "rawName": "士林區"
+        },
+        {
+          "code": "01|000|01|004|0000",
+          "rawName": "北投區"
+        }
+      ],
+      "reported1991TownScope": [
+        "北投區",
+        "士林區",
+        "中山區",
+        "大同區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北市",
+      "number": 2,
+      "reference1996DistrictCode": "01|000|02",
+      "reference1996TownScope": [
+        {
+          "code": "01|000|02|005|0000",
+          "rawName": "松山區"
+        },
+        {
+          "code": "01|000|02|006|0000",
+          "rawName": "信義區"
+        },
+        {
+          "code": "01|000|02|007|0000",
+          "rawName": "南港區"
+        },
+        {
+          "code": "01|000|02|008|0000",
+          "rawName": "內湖區"
+        }
+      ],
+      "reported1991TownScope": [
+        "松山區",
+        "信義區",
+        "南港區",
+        "內湖區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北市",
+      "number": 3,
+      "reference1996DistrictCode": "01|000|03",
+      "reference1996TownScope": [
+        {
+          "code": "01|000|03|009|0000",
+          "rawName": "大安區"
+        },
+        {
+          "code": "01|000|03|010|0000",
+          "rawName": "中正區"
+        },
+        {
+          "code": "01|000|03|011|0000",
+          "rawName": "萬華區"
+        },
+        {
+          "code": "01|000|03|012|0000",
+          "rawName": "文山區"
+        }
+      ],
+      "reported1991TownScope": [
+        "大安區",
+        "中正區",
+        "萬華區",
+        "文山區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "高雄市",
+      "number": 1,
+      "reference1996DistrictCode": "02|000|01",
+      "reference1996TownScope": [
+        {
+          "code": "02|000|01|001|0000",
+          "rawName": "鹽埕區"
+        },
+        {
+          "code": "02|000|01|002|0000",
+          "rawName": "鼓山區"
+        },
+        {
+          "code": "02|000|01|003|0000",
+          "rawName": "左營區"
+        },
+        {
+          "code": "02|000|01|004|0000",
+          "rawName": "楠梓區"
+        },
+        {
+          "code": "02|000|01|005|0000",
+          "rawName": "三民區"
+        },
+        {
+          "code": "02|000|01|006|0000",
+          "rawName": "旗津區"
+        }
+      ],
+      "reported1991TownScope": [
+        "鹽埕區",
+        "鼓山區",
+        "旗津區",
+        "左營區",
+        "楠梓區",
+        "三民區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "高雄市",
+      "number": 2,
+      "reference1996DistrictCode": "02|000|02",
+      "reference1996TownScope": [
+        {
+          "code": "02|000|02|007|0000",
+          "rawName": "新興區"
+        },
+        {
+          "code": "02|000|02|008|0000",
+          "rawName": "前金區"
+        },
+        {
+          "code": "02|000|02|009|0000",
+          "rawName": "苓雅區"
+        },
+        {
+          "code": "02|000|02|010|0000",
+          "rawName": "前鎮區"
+        },
+        {
+          "code": "02|000|02|011|0000",
+          "rawName": "小港區"
+        }
+      ],
+      "reported1991TownScope": [
+        "新興區",
+        "前金區",
+        "苓雅區",
+        "前鎮區",
+        "小港區"
+      ],
+      "reportedScopeSource": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+      "scopeComparison": "same-after-normalization",
+      "only1991Reported": [],
+      "only1996Raw": [],
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|001|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|001|01|001|0000",
+          "rawName": "樹林市"
+        },
+        {
+          "code": "03|001|01|002|0000",
+          "rawName": "鶯歌鎮"
+        },
+        {
+          "code": "03|001|01|003|0000",
+          "rawName": "三峽鎮"
+        },
+        {
+          "code": "03|001|01|004|0000",
+          "rawName": "土城市"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|001|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|001|02|005|0000",
+          "rawName": "板橋市"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北縣",
+      "number": 3,
+      "reference1996DistrictCode": "03|001|03",
+      "reference1996TownScope": [
+        {
+          "code": "03|001|03|006|0000",
+          "rawName": "三重市"
+        },
+        {
+          "code": "03|001|03|007|0000",
+          "rawName": "蘆洲市"
+        },
+        {
+          "code": "03|001|03|008|0000",
+          "rawName": "八里鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北縣",
+      "number": 4,
+      "reference1996DistrictCode": "03|001|04",
+      "reference1996TownScope": [
+        {
+          "code": "03|001|04|009|0000",
+          "rawName": "新莊市"
+        },
+        {
+          "code": "03|001|04|010|0000",
+          "rawName": "五股鄉"
+        },
+        {
+          "code": "03|001|04|011|0000",
+          "rawName": "泰山鄉"
+        },
+        {
+          "code": "03|001|04|012|0000",
+          "rawName": "林口鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北縣",
+      "number": 5,
+      "reference1996DistrictCode": "03|001|05",
+      "reference1996TownScope": [
+        {
+          "code": "03|001|05|013|0000",
+          "rawName": "中和市"
+        },
+        {
+          "code": "03|001|05|014|0000",
+          "rawName": "永和市"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北縣",
+      "number": 6,
+      "reference1996DistrictCode": "03|001|06",
+      "reference1996TownScope": [
+        {
+          "code": "03|001|06|015|0000",
+          "rawName": "新店市"
+        },
+        {
+          "code": "03|001|06|016|0000",
+          "rawName": "深坑鄉"
+        },
+        {
+          "code": "03|001|06|017|0000",
+          "rawName": "石碇鄉"
+        },
+        {
+          "code": "03|001|06|018|0000",
+          "rawName": "坪林鄉"
+        },
+        {
+          "code": "03|001|06|019|0000",
+          "rawName": "烏來鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "臺北縣",
+      "number": 7,
+      "reference1996DistrictCode": "03|001|07",
+      "reference1996TownScope": [
+        {
+          "code": "03|001|07|020|0000",
+          "rawName": "淡水鎮"
+        },
+        {
+          "code": "03|001|07|021|0000",
+          "rawName": "汐止市"
+        },
+        {
+          "code": "03|001|07|022|0000",
+          "rawName": "瑞芳鎮"
+        },
+        {
+          "code": "03|001|07|023|0000",
+          "rawName": "三芝鄉"
+        },
+        {
+          "code": "03|001|07|024|0000",
+          "rawName": "石門鄉"
+        },
+        {
+          "code": "03|001|07|025|0000",
+          "rawName": "平溪鄉"
+        },
+        {
+          "code": "03|001|07|026|0000",
+          "rawName": "雙溪鄉"
+        },
+        {
+          "code": "03|001|07|027|0000",
+          "rawName": "貢寮鄉"
+        },
+        {
+          "code": "03|001|07|028|0000",
+          "rawName": "金山鄉"
+        },
+        {
+          "code": "03|001|07|029|0000",
+          "rawName": "萬里鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "高雄縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|012|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|012|01|001|0000",
+          "rawName": "鳳山市"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "高雄縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|012|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|012|02|002|0000",
+          "rawName": "林園鄉"
+        },
+        {
+          "code": "03|012|02|003|0000",
+          "rawName": "大寮鄉"
+        },
+        {
+          "code": "03|012|02|004|0000",
+          "rawName": "大樹鄉"
+        },
+        {
+          "code": "03|012|02|005|0000",
+          "rawName": "大社鄉"
+        },
+        {
+          "code": "03|012|02|006|0000",
+          "rawName": "仁武鄉"
+        },
+        {
+          "code": "03|012|02|007|0000",
+          "rawName": "鳥松鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "高雄縣",
+      "number": 3,
+      "reference1996DistrictCode": "03|012|03",
+      "reference1996TownScope": [
+        {
+          "code": "03|012|03|008|0000",
+          "rawName": "岡山鎮"
+        },
+        {
+          "code": "03|012|03|009|0000",
+          "rawName": "橋頭鄉"
+        },
+        {
+          "code": "03|012|03|010|0000",
+          "rawName": "燕巢鄉"
+        },
+        {
+          "code": "03|012|03|011|0000",
+          "rawName": "田寮鄉"
+        },
+        {
+          "code": "03|012|03|012|0000",
+          "rawName": "阿蓮鄉"
+        },
+        {
+          "code": "03|012|03|013|0000",
+          "rawName": "路竹鄉"
+        },
+        {
+          "code": "03|012|03|014|0000",
+          "rawName": "湖內鄉"
+        },
+        {
+          "code": "03|012|03|015|0000",
+          "rawName": "茄萣鄉"
+        },
+        {
+          "code": "03|012|03|016|0000",
+          "rawName": "永安鄉"
+        },
+        {
+          "code": "03|012|03|017|0000",
+          "rawName": "彌陀鄉"
+        },
+        {
+          "code": "03|012|03|018|0000",
+          "rawName": "梓官鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "高雄縣",
+      "number": 4,
+      "reference1996DistrictCode": "03|012|04",
+      "reference1996TownScope": [
+        {
+          "code": "03|012|04|019|0000",
+          "rawName": "旗山鎮"
+        },
+        {
+          "code": "03|012|04|020|0000",
+          "rawName": "美濃鎮"
+        },
+        {
+          "code": "03|012|04|021|0000",
+          "rawName": "六龜鄉"
+        },
+        {
+          "code": "03|012|04|022|0000",
+          "rawName": "甲仙鄉"
+        },
+        {
+          "code": "03|012|04|023|0000",
+          "rawName": "杉林鄉"
+        },
+        {
+          "code": "03|012|04|024|0000",
+          "rawName": "內門鄉"
+        },
+        {
+          "code": "03|012|04|025|0000",
+          "rawName": "茂林鄉"
+        },
+        {
+          "code": "03|012|04|026|0000",
+          "rawName": "桃源鄉"
+        },
+        {
+          "code": "03|012|04|027|0000",
+          "rawName": "三民鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "宜蘭縣",
+      "number": 1,
+      "reference1996DistrictCode": "03|002|01",
+      "reference1996TownScope": [
+        {
+          "code": "03|002|01|001|0000",
+          "rawName": "宜蘭市"
+        },
+        {
+          "code": "03|002|01|002|0000",
+          "rawName": "頭城鎮"
+        },
+        {
+          "code": "03|002|01|003|0000",
+          "rawName": "礁溪鄉"
+        },
+        {
+          "code": "03|002|01|004|0000",
+          "rawName": "壯圍鄉"
+        },
+        {
+          "code": "03|002|01|005|0000",
+          "rawName": "員山鄉"
+        },
+        {
+          "code": "03|002|01|006|0000",
+          "rawName": "大同鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    },
+    {
+      "county": "宜蘭縣",
+      "number": 2,
+      "reference1996DistrictCode": "03|002|02",
+      "reference1996TownScope": [
+        {
+          "code": "03|002|02|007|0000",
+          "rawName": "羅東鎮"
+        },
+        {
+          "code": "03|002|02|008|0000",
+          "rawName": "蘇澳鎮"
+        },
+        {
+          "code": "03|002|02|009|0000",
+          "rawName": "冬山鄉"
+        },
+        {
+          "code": "03|002|02|010|0000",
+          "rawName": "五結鄉"
+        },
+        {
+          "code": "03|002|02|011|0000",
+          "rawName": "三星鄉"
+        },
+        {
+          "code": "03|002|02|012|0000",
+          "rawName": "南澳鄉"
+        }
+      ],
+      "reported1991TownScope": null,
+      "reportedScopeSource": null,
+      "scopeComparison": "not-compared",
+      "only1991Reported": null,
+      "only1996Raw": null,
+      "exact1991Geometry": null,
+      "official1991OriginalScope": null
+    }
+  ]
+}
