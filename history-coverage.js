@@ -223,7 +223,46 @@ function applyKaohsiungMayor1989Coverage(out,proof,normalize){
  }
  return out;
 }
- function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null){
+const yilanMayor1989Path='sources/history-expansion/mayor-yilan-1989-official.json';
+function adjudicateYilanMayor1989(snapshot,b){
+ const county=snapshot.contests.find(x=>x.county==='宜蘭縣'),s=b?.source,t=b?.town_partial_statistics;
+ const names='宜蘭市 羅東鎮 蘇澳鎮 頭城鎮 礁溪鄉 壯圍鄉 員山鄉 冬山鄉 五結鄉 三星鄉 大同鄉 南澳鄉'.split(' ');
+ if(!county||county.candidates.length!==3||b?.schema_version!==1||b.office!=='mayor'||b.nature!=='regular'||b.date!=='1989-12-02'||b.county!==county.county||
+ s?.url!=='https://web.cec.gov.tw/api/file/77cca0a0-89b7-40a8-8503-96b0474260f9.pdf'||s.sha256!=='72fa67319a01552c9ba32584641bc9b60cb79c38729f9dcfd8a2d7d36afbc832'||
+ String(s.pdf_pages)!=='1,2'||b.candidates?.length!==3||b.towns?.length!==names.length||b.towns.some((r,i)=>r.name!==names[i]||r.votes?.length!==3||
+ !r.votes.every(v=>Number.isSafeInteger(v)&&v>=0)||String(r.pdf_pages)!==(i===7?'1,1,2':i<7?'1,1,1':'2,2,2')))throw Error('宜兰县1989县长原件范围错误');
+ if(t?.name!=='羅東鎮'||t.registered_voters!==40323||t.ballots_cast!==32204||t.published_turnout_percent!=='79.87'||
+ (100*t.ballots_cast/t.registered_voters).toFixed(2)!==t.published_turnout_percent||t.valid_votes!==null||t.invalid_votes!==null||
+ t.printed_page!==190||t.pdf_page!==42||!t.source?.startsWith('https://www.lotong.gov.tw/TW/')||!t.source.endsWith('.pdf#page=42'))
+ throw Error('宜兰县1989县长罗东统计来源范围错误');
+ const candidates=b.candidates.map((c,i)=>{
+  const ref=county.candidates.find(x=>x.number===c.number),party=i===0?'無黨籍':c.printed_nomination;
+  if(!ref||c.number!==i+1||c.name!==ref.name||c.votes!==ref.votes||party!==ref.party||
+  c.printed_nomination!==['無','中國國民黨','民主進步黨'][i]||c.gender!=='男'||c.elected!==(i===2)||
+  (ref.gender!=null&&ref.gender!==c.gender)||(ref.elected!=null&&ref.elected!==c.elected)||
+  c.votes!==b.towns.reduce((n,r)=>n+r.votes[i],0))throw Error('宜兰县1989县长候选人或分乡票数无法对账');
+  return {...ref,gender:c.gender,elected:c.elected};
+ });
+ return {...snapshot,contests:snapshot.contests.map(c=>c===county?{...c,candidates}:c)};
+}
+function applyYilanMayor1989Coverage(out,proof,normalize){
+ const county=out.counties.find(c=>c.county===countyKey(normalize('宜蘭縣'),1989));
+ for(const e of [county,out.all]){
+  if(e===county){
+   if(e.status!=='conflict'){e.status='partial_verified';e.verificationStatus='partial';e.sourceState='archive_checked';}
+   e.rosterVerified=true;e.mayorYilanTownArchive=proof;
+   e.coverageNotes=e.coverageNotes.filter(n=>!['完整候选人名录及官方票表待核。','现有票表来自二手资料，票数合计不等同正式有效票；不根据得票高低擅自补当选标记。'].includes(n));
+  }
+  e.towns+=proof.towns.length;e.townRows+=proof.towns.reduce((n,t)=>n+t.votes.length,0);
+  const townMetric=e.metrics.find(m=>m.label==='分乡镇票表');
+  townMetric.complete=e.towns;if(e===county)townMetric.total=proof.towns.length;
+  e.metrics.push({group:'core',label:'宜兰县长原件候选人票与当选',complete:3,total:3},
+   {group:'statistics',label:'罗东镇原件佐证四项投票统计',complete:2,total:4});
+  e.coverageNotes.push('宜兰县长原件独立确认既有3人全县票、号次及推荐栏，补3人性别及当选标记、12乡镇36笔候选人票。罗东镇选举人数40,323、实投32,204、公布投票率79.87%；未以票差推算有效或无效票。与原高雄县分开计数，现任、县级四项统计及其他乡镇投票统计待查。');
+  e.verificationReports.push(yilanMayor1989Path);
+ }
+}
+ function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
  if(office==='provincial-council'){
   const p=snapshot.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -233,6 +272,7 @@ function applyKaohsiungMayor1989Coverage(out,proof,normalize){
  }
  if(office!=='mayor'||snapshot.year!==1989||snapshot.contests?.length!==21||new Set(snapshot.contests.map(c=>normalize(c.county))).size!==21)throw Error('1989县市长档案范围不符');
  if(kaohsiungOriginal)snapshot=adjudicateKaohsiungMayor1989(snapshot,kaohsiungOriginal);
+ if(yilanOriginal)snapshot=adjudicateYilanMayor1989(snapshot,yilanOriginal);
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
@@ -242,6 +282,7 @@ function applyKaohsiungMayor1989Coverage(out,proof,normalize){
  for(const county of ['台北市','原高雄市','金门县','连江县'])counties.push({county,status:'na',dataStatus:'na',verificationStatus:'na',reason:'不在已确认的1989年21县市长定期选举范围内。'});
  const out={office,year,all:entry('全部地区',snapshot.contests,true),counties};
  if(kaohsiungOriginal)applyKaohsiungMayor1989Coverage(out,kaohsiungOriginal,normalize);
+ if(yilanOriginal)applyYilanMayor1989Coverage(out,yilanOriginal,normalize);
  return taipeiBulletin?applyTaipei1989Bulletin(snapshot,out,taipeiBulletin,normalize):out;
 }
 const taipeiTownship1990Path='sources/history-expansion/township-taipei-1990-official.json';
@@ -1332,7 +1373,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin'].map(read));return provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t);}
     if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2]);}
     if(year===1990&&office==='township'){const [t,y]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return township1990Coverage(t,y,typeof simplify==='function'?simplify:defaultNorm);}
-    if(year===1989&&office==='mayor'){const [r,t,k]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json());}
+    if(year===1989&&office==='mayor'){const [r,t,k,y]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json());}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k]=await Promise.all(['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official'].map(read));return earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm);}
@@ -1405,6 +1446,31 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     nested.append(element('p','应选 '+d.statutory_seats+' 席，其中妇女保障 '+d.women_reserved_seats+' 席。','data-help'));
     appendProfiles(nested,d.towns.map(t=>[t.town,t]));panel.append(nested);
    }
+   detail.append(panel);
+  }
+  if(entry.mayorYilanTownArchive){
+   const {candidates,towns,source,town_partial_statistics:stats}=entry.mayorYilanTownArchive,panel=element('details',undefined,'region-trend-disclosure');
+   panel.append(element('summary','查看宜兰县长候选人及分乡镇得票'));
+   const fmt=n=>n.toLocaleString('zh-CN');
+   const cite=(text,url)=>{const a=link(text,url);a.target='_blank';a.rel='noopener noreferrer';return a;};
+   function appendTable(labels,rows){
+    const wrap=element('div',undefined,'discovery-table-wrap'),table=element('table',undefined,'history-candidate-table');
+    const head=element('thead'),tr=element('tr'),body=element('tbody');
+    for(const l of labels)tr.append(element('th',l));
+    head.append(tr);table.append(head,body);wrap.append(table);panel.append(wrap);
+    for(const cells of rows){const row=element('tr');for(const c of cells){const td=element('td');td.append(c);row.append(td);}body.append(row);}
+   }
+   appendTable(['号次','候选人','性别','推荐政党','全县得票','当选'],candidates.map(c=>{
+    const mark=element('span');
+    if(c.elected){const image=element('img');image.src='assets/elected-mark.png';image.alt='当选';image.width=18;image.height=18;mark.append(image);}
+    return [String(c.number),c.name,c.gender,c.printed_nomination,fmt(c.votes),mark];
+   }));
+   appendTable(['乡镇市',...candidates.map(c=>c.name),'原件'],towns.map(t=>{
+    const pages=element('span');
+    for(const p of new Set(t.pdf_pages)){if(pages.childNodes.length)pages.append('、');pages.append(cite('第 '+p+' 页',source.url+'#page='+p));}
+    return [t.name,...t.votes.map(fmt),pages];
+   }));
+   panel.append(element('p','罗东镇：选举人数 '+fmt(stats.registered_voters)+'，投票人数 '+fmt(stats.ballots_cast)+'，公布投票率 '+stats.published_turnout_percent+'%；有效票与无效票未核实。','data-help'),cite('查看罗东镇志印 190 页',stats.source));
    detail.append(panel);
   }
   if(entry.candidateArchive){
