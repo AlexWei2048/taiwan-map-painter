@@ -895,7 +895,7 @@
  root.addEventListener('historysnapshotready',event=>setSnapshot(event.detail.snapshot));
  const existing=root.History2022View?.snapshot?.();if(existing)setSnapshot(existing);
  const heading=el('historyResultSection')?.querySelector('.history-result-heading');if(heading&&!el('historyExportCsv')){const button=doc.createElement('button');button.type='button';button.id='historyExportCsv';button.className='button quiet';button.textContent='导出当前结果 CSV';button.onclick=exportCsv;heading.append(button)}
- root.HistoryWorkspace={...api,renderSharedOverviewCharts,activate,deactivate,restoreRouteView,selection:()=>({...state}),render,openContest,
+ root.HistoryWorkspace={...api,renderSharedOverviewCharts,activate,deactivate,restoreRouteView,selection:()=>root.HistoryEarlyWorkspace?.active()?root.HistoryEarlyWorkspace.route():({...state}),render,openContest,
   openContestOverview,openFeatureOverview,contestForFeature,selectedOverviewContest:()=>overviewContestId,
   selectedOverviewScope:()=>({scope:overviewScope,county:overviewCounty,area:overviewArea}),
   setSnapshot,exportCsv,result:()=>currentResult,overview:()=>currentOverview,active:()=>active};

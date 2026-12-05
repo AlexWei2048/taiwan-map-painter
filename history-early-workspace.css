@@ -6,3 +6,6 @@
 .early-history-legend span{display:flex;gap:5px;align-items:center}.early-history-legend i{width:12px;height:12px;display:inline-block;border:1px solid #98a99e;border-radius:2px}.early-history-legend small{flex-basis:100%}
 .early-history-mode #historyOverviewCards .history-stat-card{display:grid;gap:5px;padding:12px;border:1px solid #d5e1db;border-radius:8px}.early-history-mode #historyOverviewCards .history-stat-card strong{font-size:20px}.early-history-mode #historyOverviewCards .history-stat-card small{font-size:11px;color:#667c70}
 @media(max-width:700px){.early-history-mode #earlyHistoryMap{min-height:330px;max-height:65vh}.early-history-mode #canvas{min-height:350px}}
+
+.early-history-mode #mapWithKey.map-rail-open #earlyHistoryLegend{display:none!important}
+.early-history-mode #earlyHistoryMap [data-early-seat-badges]{pointer-events:none}
