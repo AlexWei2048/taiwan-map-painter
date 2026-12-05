@@ -1,0 +1,27 @@
+{
+  "base_commit": "325a51bdf55a5ffe24ba1903f21483fde0fd990d",
+  "date": "2026-12-05",
+  "scope": "1990-01-20 Hualien county council",
+  "source_file": "sources/history-expansion/hualien-1990-council-profile-review.json",
+  "added": {
+    "county_vote_statistics": 4,
+    "aggregate_candidate_and_elected_counts": 6,
+    "published_rates": 2,
+    "candidate_rows": 0
+  },
+  "checks": [
+    "valid + invalid = ballots",
+    "male + female = candidates",
+    "male + female = elected",
+    "turnout rounds to 61.73",
+    "elected/candidates rounds to 46.48"
+  ],
+  "remaining": [
+    "original image",
+    "official candidate roster",
+    "individual vote totals and identities",
+    "district and township statistics"
+  ],
+  "status": "partial_source_text_checked_ci_pending",
+  "audit_note": "1990 not included in regular generated historical audit; no alteration to its denominator"
+}
