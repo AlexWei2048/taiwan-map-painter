@@ -52,24 +52,16 @@ const geoEvidence=await json('reports/historical-electorate-source-reconciliatio
 const evidence=await json('reports/coverage-evidence-v2.json');
 const matrix={schemaVersion:3,revision:require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),offices:{},evidence:'reports/coverage-evidence-v2.json'};
 for(const office of ['mayor','council','township','president','legislative',...Expansion.expandedOffices]){
- const years=Expansion.config.expandedRegularYears[office]|| (office==='president'?P.YEARS:office==='legislative'?G.YEARS:['township','council'].includes(office)?[1990,...L.years(office,!!published2026)]:[1989,...L.years(office,!!published2026)]),results=[],baselineAll=[];
+ const years=Expansion.config.expandedRegularYears[office]|| (office==='president'?P.YEARS:office==='legislative'?G.YEARS:office==='council'?[1989,1990,...L.years(office,!!published2026)]:office==='township'?[1990,...L.years(office,!!published2026)]:[1989,...L.years(office,!!published2026)]),results=[],baselineAll=[];
  for(const year of years){try{
   if(Expansion.expandedOffices.includes(office)){
    const r=await Expansion.loadExpansionCoverage(office,year,norm,fetcher);
    reports.push(Expansion.scanExpansionCoverage(r));baselineAll.push({year,...r.all});results.push(r);continue;
   }
-  if(office==='mayor'&&year===1989){
-   const archive=name=>json('sources/history-expansion/'+name+'.json');
-   const r=C.earlyLocalCoverage(await archive('mayor-1989-secondary-staging'),office,norm,await archive('taipei-1989-provincial-mayor-bulletin'),await archive('mayor-kaohsiung-1989-official'),await archive('mayor-yilan-1989-official'),await archive('mayor-taipei-1989-official'),await archive('mayor-1989-provincial-winners-p411'),await archive('mayor-pingtung-1989-official'),await archive('mayor-1989-incumbents-review'),await archive('penghu-mayor-1989-and-1993-review'),await archive('mayor-1989-four-local-winner-evidence'),await archive('mayor-1989-final-three-winner-evidence'),await archive('keelung-1989-1990-profiles-review'),await archive('tainan-1989-and-1990-yearbook-review'),await json('sources/history-expansion/changhua-1989-1990-yearbook-review.json'),await json('sources/history-expansion/miaoli-1989-1990-primary-records.json'));
-   baselineAll.push({year,...r.all});results.push(r);continue;
-  }
-  if(office==='council'&&year===1990){
-   const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm,await json('sources/history-expansion/council-kaohsiung-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-official.json'),await json('sources/history-expansion/penghu-1990-review.json'),await json('sources/history-expansion/keelung-1989-1990-profiles-review.json'),await json('sources/history-expansion/tainan-1989-and-1990-yearbook-review.json'),await json('sources/history-expansion/keelung-1990-council-winners-review.json'),await json('sources/history-expansion/taitung-1990-local-winners-review.json'),await json('sources/history-expansion/tainan-1990-council-term-roster-review.json'),await json('sources/history-expansion/changhua-1989-1990-yearbook-review.json'),await json('sources/history-expansion/miaoli-1989-1990-primary-records.json'),await json('sources/history-expansion/hsinchu-city-1990-council-review.json'),await json('sources/history-expansion/chiayi-city-1990-council-review.json'));
-   baselineAll.push({year,...r.all});results.push(r);continue;
-  }
-  if(office==='township'&&year===1990){
-   const r=C.township1990Coverage(await json('sources/history-expansion/township-taipei-1990-official.json'),await json('sources/history-expansion/township-yilan-1990-official.json'),norm,await json('sources/history-expansion/penghu-1990-review.json'),await json('sources/history-expansion/taitung-1990-local-winners-review.json'),await json('sources/history-expansion/changhua-1989-1990-yearbook-review.json'),await json('sources/history-expansion/miaoli-1989-1990-primary-records.json'));
-   baselineAll.push({year,...r.all});results.push(r);continue;
+  if(C.isEarlyLocalCycle(office,year)){
+   const r=await C.loadEarlyLocalCoverage(office,year,norm,fetcher);
+   const issues=r.counties.flatMap(c=>(c.earlyAuditGaps||[]).map(g=>({year,office,electorate:'',level:'county',county:c.county,district:'',id:g.field,name:'',status:'unverified',fields:g.field,source:g.source,note:g.note})));
+   reports.push({issues,coverage:[]});baselineAll.push({year,...r.all});results.push(r);continue;
   }
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
   const turnout=office==='legislative'?await T.load(year,fetcher):null;
