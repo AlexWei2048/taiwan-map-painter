@@ -16,3 +16,12 @@ test('1989 selected overseas roster has 29 non-voting seats and keeps the 101 di
  assert.equal(W.overview([...direct,...roster]).listed,130);
  assert.deepEqual(['regional','plains','mountain','occupation','overseas'].map(b=>W.overview([...direct,...roster].filter(r=>r.ballot===b)).listed),[79,2,2,18,29]);
 });
+
+test('1989 repeated county clicks open local details instead of returning to the full map',()=>{
+ assert.equal(W.countyClick1989('','南投县'),'drilldown');
+ assert.equal(W.countyClick1989('南投县','南投县'),'detail');
+ assert.equal(W.countyClick1989('宜兰县','宜兰县'),'detail');
+ assert.equal(W.countyClick1989('宜兰县','台北县'),'drilldown');
+ assert.equal(W.countyClick1989('宜兰县','宜兰县',{town:true}),'none');
+ assert.equal(W.countyClick1989('宜兰县',''),'none');
+});
