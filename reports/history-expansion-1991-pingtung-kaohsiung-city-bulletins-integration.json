@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "dependsOnPR": 83,
+  "sourcePR": 82,
+  "source": "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
+  "registeredBulletinRecords": 50,
+  "countyCounts": {
+    "屏东县": 20,
+    "原高雄市": 30
+  },
+  "regionalDistricts": 4,
+  "exactNameMatches": 49,
+  "gender": 50,
+  "female": 5,
+  "explicitRecommendationAtBulletin": 42,
+  "printedNone": 3,
+  "printedBlank": 5,
+  "conflicts": [
+    {
+      "county": "屏东县",
+      "district": 2,
+      "number": 8,
+      "printedName": "曹啓鴻",
+      "stagedName": "曹啟鴻",
+      "decision": "retain both spellings; later official biography supports existing spelling"
+    }
+  ],
+  "districtDesignations": [
+    "北区",
+    "南区"
+  ],
+  "geometryVerified": false,
+  "productionResultChanges": 0,
+  "limitations": [
+    "未重取原图",
+    "不以登记资料代替正式结果",
+    "保留姓名字形异文"
+  ]
+}

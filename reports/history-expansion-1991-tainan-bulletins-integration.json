@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "dependsOnPR": 80,
+  "sourcePR": 81,
+  "source": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+  "registeredBulletinRecords": 37,
+  "countyCounts": {
+    "原台南市": 17,
+    "原台南县": 20
+  },
+  "regionalDistricts": 4,
+  "exactNameMatches": 34,
+  "gender": 37,
+  "female": 5,
+  "explicitRecommendationAtBulletin": 34,
+  "printedNone": 2,
+  "printedBlank": 1,
+  "conflicts": [
+    {
+      "county": "臺南市",
+      "district": 1,
+      "number": 10,
+      "printedName": "涂韶芳",
+      "stagedName": "凃韶芳",
+      "decision": "pending final original returns"
+    },
+    {
+      "county": "臺南縣",
+      "district": 1,
+      "number": 10,
+      "printedName": "涂昇佐",
+      "stagedName": "凃昇佐",
+      "decision": "pending final original returns"
+    },
+    {
+      "county": "臺南縣",
+      "district": 2,
+      "number": 2,
+      "printedName": "宋照光",
+      "stagedName": "宋煦光",
+      "decision": "pending final original returns"
+    }
+  ],
+  "legalScope": {
+    "districts": 2,
+    "townEntries": 7,
+    "geometryVerified": false
+  },
+  "productionResultChanges": 0,
+  "limitations": [
+    "未重取原图",
+    "不以登记资料代替正式结果",
+    "未裁定姓名"
+  ]
+}
