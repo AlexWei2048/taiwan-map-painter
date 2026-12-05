@@ -1933,7 +1933,7 @@ function sharedMapBorders(level,identity='regional',includeCoast=false){
  const historicOffice=typeof History2022View!=='undefined'&&History2022View.active()?History2022View.office?.():null;
  if(level==='legislative'&&['legislative','provincial-council'].includes(historicOffice)){
   const features=History2022View.legislativeFeatures?.()||[];
-  const key='historic-legislative:'+History2022View.year()+':'+(includeCoast?'complete':'internal');
+  const key='historic-legislative:'+History2022View.office()+':'+History2022View.year()+':'+(includeCoast?'complete':'internal');
   const prior=sharedBorderCache.get(key);
   if(prior?.source===features)return prior.mesh;
   const mesh=sharedBoundaryGeometry(features,includeCoast);

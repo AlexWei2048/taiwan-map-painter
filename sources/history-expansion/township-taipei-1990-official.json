@@ -1,0 +1,1014 @@
+{
+  "schema_version": 1,
+  "office": "township",
+  "nature": "regular",
+  "date": "1990-01-20",
+  "county": "臺北縣",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/64ea6020-88b5-47b7-9b49-a24ebde175f0.pdf",
+    "index": "https://web.cec.gov.tw/tpcec/article/16620",
+    "sha256": "8bc58b1371958c1e6e192f406dc212098761086ad501528eeff55cbba7d104c3",
+    "printed_pages": [
+      395,
+      396,
+      397,
+      398
+    ],
+    "confirmed_sources": [
+      {
+        "url": "https://www.tucheng.ntpc.gov.tw/home.jsp?id=72d11405ac902ac4",
+        "note": "土城原鄉名與盧國雄當選姓名複核"
+      },
+      {
+        "url": "https://www.pingxi.ntpc.gov.tw/home.jsp?id=72d11405ac902ac4",
+        "note": "平溪王瑞琦姓名複核"
+      },
+      {
+        "url": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+        "note": "新店鄭貞德姓名複核"
+      },
+      {
+        "url": "https://www.yingge.ntpc.gov.tw/home.jsp?id=c20ffc1064376a3a",
+        "note": "鶯歌詹清火姓名複核"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/c84f2ed2-5cdb-434c-ad88-847941e3e579.pdf#page=1",
+        "note": "林慶麒姓名異體清晰版本；不採其他屆次結果"
+      },
+      {
+        "url": "https://www.ly.gov.tw/EngPages/List.aspx?nodeid=143",
+        "note": "王兆釧姓名複核；不採其他屆次結果"
+      }
+    ],
+    "county_chronicle": {
+      "index": "https://www.culture.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244827637114014178",
+      "url": "https://drive.google.com/file/d/1EWjPb4tyra_oyQyPbGGv3hFwSNV_y55O/view",
+      "sha256": "0ac24ee6f920e503a3f8a9fabc7c5995340b40de2b0e01a0f32e0a715d89209e",
+      "title": "續修臺北縣志・卷七選舉志第六篇",
+      "printed_pages": [
+        79,
+        80,
+        81,
+        114
+      ],
+      "underlying_source": "臺北縣第十二屆縣議員第十一屆鄉鎮市長選舉選務實錄，頁383"
+    }
+  },
+  "county_scope_only": true,
+  "notes": [
+    "清冊印有「黨籍」，並非正式推薦；原印無及空白分別收錄。",
+    "得票數為原件逐人記錄，票數合計是候選人票和，非獨立選舉概況原表。",
+    "候選人選民、實投、有效、無效四項原表及當時邊界均待查；現任不從前一屆結果推定。",
+    "頁396–397銜接土城鄉，頁397–398銜接八里鄉。部分名字掃描模糊，保留號次及其餘清晰原印字段，未查清字保留空。",
+    "縣志引用選務實錄的原臺北縣選民1,752,767及公告投票率65.40%，不能從四捨五入比率回填實投。"
+  ],
+  "towns": [
+    {
+      "town": "板橋市",
+      "seats": 1,
+      "candidate_vote_sum": 198830,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "丁中",
+          "gender": "男",
+          "affiliation_as_printed": "中華民國自由黨",
+          "votes": 1881,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "劉炳信",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 28837,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 3,
+          "name": "陳東輝",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 1181,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 4,
+          "name": "吳清池",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 97356,
+          "elected": true,
+          "pdf_page": 1
+        },
+        {
+          "number": 5,
+          "name": "王兆釧",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 69575,
+          "elected": false,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "town": "三重市",
+      "seats": 1,
+      "candidate_vote_sum": 137766,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蔡火石",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 75213,
+          "elected": true,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "陳茂男",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 62553,
+          "elected": false,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "town": "中和市",
+      "seats": 1,
+      "candidate_vote_sum": 113598,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "童永雄",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 113598,
+          "elected": true,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "town": "永和市",
+      "seats": 1,
+      "candidate_vote_sum": 78393,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "吳長新",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 25606,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "張炳中",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 2598,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 3,
+          "name": "林忠榮",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 50189,
+          "elected": true,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "town": "新莊市",
+      "seats": 1,
+      "candidate_vote_sum": 101241,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蔡家福",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 61242,
+          "elected": true,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "劉進郎",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 30872,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 3,
+          "name": "張喜財",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 9127,
+          "elected": false,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "town": "新店市",
+      "seats": 1,
+      "candidate_vote_sum": 77224,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "孫德紀",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 15597,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "王慶三",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 14296,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 3,
+          "name": "鄭貞德",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 47331,
+          "elected": true,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "town": "樹林鎮",
+      "seats": 1,
+      "candidate_vote_sum": 35164,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "廖本煙",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 15104,
+          "elected": false,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "劉寬明",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 20060,
+          "elected": true,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "town": "鶯歌鎮",
+      "seats": 1,
+      "candidate_vote_sum": 26738,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "王輝煌",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 1164,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "阮金盛",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 7544,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "詹清火",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 13974,
+          "elected": true,
+          "pdf_page": 2
+        },
+        {
+          "number": 4,
+          "name": "黃正平",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 4056,
+          "elected": false,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "town": "三峽鎮",
+      "seats": 1,
+      "candidate_vote_sum": 24755,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "劉文秀",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 13084,
+          "elected": true,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "劉豐銘",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 11671,
+          "elected": false,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "town": "淡水鎮",
+      "seats": 1,
+      "candidate_vote_sum": 35843,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳俊哲",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 20913,
+          "elected": true,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "鄭振豐",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 4239,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "林松",
+          "gender": "男",
+          "affiliation_as_printed": null,
+          "votes": 10691,
+          "elected": false,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "town": "汐止鎮",
+      "seats": 1,
+      "candidate_vote_sum": 35471,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蕭信雄",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 484,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "鄭政津",
+          "gender": "男",
+          "affiliation_as_printed": null,
+          "votes": 851,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "曹聯亮",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 7681,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 4,
+          "name": "廖學廣",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 12093,
+          "elected": true,
+          "pdf_page": 2
+        },
+        {
+          "number": 5,
+          "name": "高富吉",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 5487,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 6,
+          "name": "王永福",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 8875,
+          "elected": false,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "town": "瑞芳鎮",
+      "seats": 1,
+      "candidate_vote_sum": 23456,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "詹金城",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 2895,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "周清龍",
+          "gender": "男",
+          "affiliation_as_printed": null,
+          "votes": 7739,
+          "elected": true,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "徐永諒",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 6740,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 4,
+          "name": "方毅偉",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 6082,
+          "elected": false,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "town": "土城鄉",
+      "seats": 1,
+      "candidate_vote_sum": 47735,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林阿坤",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 9520,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "廖嘉明",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 471,
+          "elected": false,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "劉朝金",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 17096,
+          "elected": false,
+          "pdf_page": 3
+        },
+        {
+          "number": 4,
+          "name": "盧國雄",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 19901,
+          "elected": true,
+          "pdf_page": 3
+        },
+        {
+          "number": 5,
+          "name": "董尚中",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 747,
+          "elected": false,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "蘆洲鄉",
+      "seats": 1,
+      "candidate_vote_sum": 38823,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "李幸夫",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 18264,
+          "elected": false,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "周慶陽",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 20559,
+          "elected": true,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "五股鄉",
+      "seats": 1,
+      "candidate_vote_sum": 19999,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蔡郁男",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 14085,
+          "elected": true,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "林進榮",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 5914,
+          "elected": false,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "泰山鄉",
+      "seats": 1,
+      "candidate_vote_sum": 20780,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "李進發",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 9990,
+          "elected": false,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "黃中興",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 10790,
+          "elected": true,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "林口鄉",
+      "seats": 1,
+      "candidate_vote_sum": 15744,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蔡正宗",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 6960,
+          "elected": false,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "黃茂松",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 8784,
+          "elected": true,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "深坑鄉",
+      "seats": 1,
+      "candidate_vote_sum": 6049,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "黃明貴",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 1577,
+          "elected": false,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "張書銘",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 4472,
+          "elected": true,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "石碇鄉",
+      "seats": 1,
+      "candidate_vote_sum": 3936,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "王銘忠",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 2190,
+          "elected": true,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "黃奕榮",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 1746,
+          "elected": false,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "坪林鄉",
+      "seats": 1,
+      "candidate_vote_sum": 3301,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳錦波",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 1778,
+          "elected": true,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "陳燦煌",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 1523,
+          "elected": false,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "三芝鄉",
+      "seats": 1,
+      "candidate_vote_sum": 7745,
+      "candidates": [
+        {
+          "number": 1,
+          "name": null,
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 1494,
+          "elected": false,
+          "pdf_page": 3,
+          "name_readable_fragment": "田國□"
+        },
+        {
+          "number": 2,
+          "name": "花村祥",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 6251,
+          "elected": true,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "石門鄉",
+      "seats": 1,
+      "candidate_vote_sum": 5337,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "練國義",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 3039,
+          "elected": true,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "陳瑞銘",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 2298,
+          "elected": false,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "town": "八里鄉",
+      "seats": 1,
+      "candidate_vote_sum": 8596,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林堯昆",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 4944,
+          "elected": true,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "蔡萬得",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 3652,
+          "elected": false,
+          "pdf_page": 4
+        }
+      ]
+    },
+    {
+      "town": "平溪鄉",
+      "seats": 1,
+      "candidate_vote_sum": 4306,
+      "candidates": [
+        {
+          "number": 1,
+          "name": null,
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 466,
+          "elected": false,
+          "pdf_page": 4,
+          "name_readable_fragment": "林樹□"
+        },
+        {
+          "number": 2,
+          "name": "蔡義雄",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 490,
+          "elected": false,
+          "pdf_page": 4
+        },
+        {
+          "number": 3,
+          "name": "胡欲彰",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 1151,
+          "elected": false,
+          "pdf_page": 4
+        },
+        {
+          "number": 4,
+          "name": "王瑞琦",
+          "gender": "男",
+          "affiliation_as_printed": "無",
+          "votes": 2030,
+          "elected": true,
+          "pdf_page": 4
+        },
+        {
+          "number": 5,
+          "name": "胡朝進",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 169,
+          "elected": false,
+          "pdf_page": 4
+        }
+      ]
+    },
+    {
+      "town": "雙溪鄉",
+      "seats": 1,
+      "candidate_vote_sum": 4235,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林慶麒",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 4235,
+          "elected": true,
+          "pdf_page": 4
+        }
+      ]
+    },
+    {
+      "town": "貢寮鄉",
+      "seats": 1,
+      "candidate_vote_sum": 6409,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "吳清同",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 3694,
+          "elected": true,
+          "pdf_page": 4
+        },
+        {
+          "number": 2,
+          "name": null,
+          "gender": "女",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 2715,
+          "elected": false,
+          "pdf_page": 4,
+          "name_readable_fragment": "林美□"
+        }
+      ]
+    },
+    {
+      "town": "金山鄉",
+      "seats": 1,
+      "candidate_vote_sum": 8450,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "李國芳",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 5155,
+          "elected": true,
+          "pdf_page": 4
+        },
+        {
+          "number": 2,
+          "name": "張孝勤",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 3033,
+          "elected": false,
+          "pdf_page": 4
+        },
+        {
+          "number": 3,
+          "name": "黃漢雲",
+          "gender": "男",
+          "affiliation_as_printed": "民主進步黨",
+          "votes": 262,
+          "elected": false,
+          "pdf_page": 4
+        }
+      ]
+    },
+    {
+      "town": "萬里鄉",
+      "seats": 1,
+      "candidate_vote_sum": 9144,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蔡蒼明",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 4782,
+          "elected": true,
+          "pdf_page": 4
+        },
+        {
+          "number": 2,
+          "name": "唐有吉",
+          "gender": "男",
+          "affiliation_as_printed": null,
+          "votes": 4362,
+          "elected": false,
+          "pdf_page": 4
+        }
+      ]
+    },
+    {
+      "town": "烏來鄉",
+      "seats": 1,
+      "candidate_vote_sum": 1532,
+      "candidates": [
+        {
+          "number": 1,
+          "name": null,
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 275,
+          "elected": false,
+          "pdf_page": 4,
+          "name_readable_fragment": "吳建□"
+        },
+        {
+          "number": 2,
+          "name": "林義長",
+          "gender": "男",
+          "affiliation_as_printed": "中國國民黨",
+          "votes": 1257,
+          "elected": true,
+          "pdf_page": 4
+        }
+      ]
+    }
+  ],
+  "county_partial_statistics": {
+    "registered_voters": 1752767,
+    "published_turnout_percent": "65.40",
+    "ballots_cast": null,
+    "valid_votes": null,
+    "invalid_votes": null,
+    "evidence": "county_chronicle",
+    "printed_pages": [
+      79,
+      114
+    ]
+  },
+  "name_review": [
+    {
+      "town": "三重市",
+      "number": 1,
+      "name": "蔡火石",
+      "alternative": "蔡大石",
+      "source": "https://www.sanchong.ntpc.gov.tw/home.jsp?id=b53646fbee8d8864",
+      "note": "原表筆畫易誤讀為大；縣志表五－四及區公所姓名一致。"
+    },
+    {
+      "town": "三峽鎮",
+      "number": 1,
+      "name": "劉文秀",
+      "alternative": "劉文芳",
+      "source": "https://www.sanxia.ntpc.gov.tw/userfiles/3110400/files/2023-%E9%B3%B6%E5%B1%B1%E5%9B%9B%E5%AD%A3%E9%81%8A%E8%B3%9E.pdf#page=2",
+      "note": "原表筆畫易誤讀為芳；縣志表五－四及區公所前鎮長資料一致。"
+    },
+    {
+      "town": "雙溪鄉",
+      "number": 1,
+      "name": "林慶麒",
+      "alternative": "林慶麟",
+      "source": "https://web.cec.gov.tw/api/file/c84f2ed2-5cdb-434c-ad88-847941e3e579.pdf#page=1",
+      "note": "後編縣志表五－四為麟，原表與後續同一人的官方選舉公報支持麒，保留異文。"
+    }
+  ]
+}

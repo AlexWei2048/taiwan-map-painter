@@ -4603,7 +4603,6 @@ test('History assembly 2005 shares county and town maps, list results and export
  assert.equal(await page.locator('#historyYear').inputValue(),'2024');
 });
 
-
 test('History provincial council 1994 regional geography, legal seats and minority tables stay separate',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
  await page.locator('#categoryHistory').click();

@@ -51,8 +51,16 @@ const geoEvidence=await json('reports/historical-electorate-source-reconciliatio
 const evidence=await json('reports/coverage-evidence-v2.json');
 const matrix={schemaVersion:3,revision:require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),offices:{},evidence:'reports/coverage-evidence-v2.json'};
 for(const office of ['mayor','council','township','president','legislative']){
- const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:L.years(office,!!published2026),results=[],baselineAll=[];
+ const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:['township','council'].includes(office)?[1990,...L.years(office,!!published2026)]:L.years(office,!!published2026),results=[],baselineAll=[];
  for(const year of years){try{
+  if(office==='council'&&year===1990){
+   const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm);
+   baselineAll.push({year,...r.all});results.push(r);continue;
+  }
+  if(office==='township'&&year===1990){
+   const r=C.township1990Coverage(await json('sources/history-expansion/township-taipei-1990-official.json'),await json('sources/history-expansion/township-yilan-1990-official.json'),norm);
+   baselineAll.push({year,...r.all});results.push(r);continue;
+  }
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
   const turnout=office==='legislative'?await T.load(year,fetcher):null;
   const options=await C.prepareOptions(snapshot,office,{turnout,evidence,local:L,party,fetcher});

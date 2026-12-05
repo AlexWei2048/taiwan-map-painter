@@ -1,0 +1,798 @@
+{
+  "schema_version": 1,
+  "office": "council",
+  "nature": "regular",
+  "date": "1990-01-20",
+  "county": "宜蘭縣",
+  "source": {
+    "index": "https://web.cec.gov.tw/ilec/article/23633",
+    "url": "https://web.cec.gov.tw/api/file/0965a18d-e101-4921-bee3-e56b5e0dd062.pdf",
+    "sha256": "77ee0abe50c01629f732c321a2e7611ed29c15c18918408271cfadd2bb81e3df",
+    "pdf_pages": [
+      1,
+      2,
+      3
+    ],
+    "source_title": "宜蘭縣第12屆縣議員選舉結果清冊",
+    "external_title_warning": "舊索引標題誤標第10屆；以首頁第12屆及實際投票日79.01.20為準。"
+  },
+  "companion_sources": {
+    "luodong_chronicle": {
+      "url": "https://www.lotong.gov.tw/TW/%E7%BE%85%E6%9D%B1%E9%8E%AE%E5%BF%97/04_%E7%AC%AC%E5%9B%9B%E7%AF%87%E6%94%BF%E4%BA%8B%E7%AF%87.pdf",
+      "printed_page": 192,
+      "pdf_page": 44,
+      "reported_county_candidates": 60,
+      "reported_county_seats": 33,
+      "reported_district_candidates": 7,
+      "reported_district_elected": 4,
+      "district": 4,
+      "registered_voters": 40279,
+      "ballots_cast": 24498,
+      "published_turnout_percent": "60.82",
+      "valid_votes": null,
+      "invalid_votes": null
+    },
+    "name_review": {
+      "name": "游濸木",
+      "district": 3,
+      "number": 7,
+      "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=002&dataLevel=D&dataType=tickets&deptCode=000&legisId=00&liCode=0000&prvCode=03&subjectId=D2&themeId=7c61e665a3315cc23d1c4b7896e6b0fb&typeId=ELC",
+      "scope": "公庫後屆壯圍鄉同名佐證，只供辨字；不使用後屆推薦、票數或當選資料。"
+    }
+  },
+  "source_artifacts": {
+    "duplicated_rows": [
+      {
+        "district": 9,
+        "number": 2,
+        "name": "陳生喜",
+        "votes": 763,
+        "pdf_page": 3,
+        "count_as_printed": 2
+      }
+    ],
+    "repeated_district_heading": {
+      "district": 3,
+      "pdf_page": 1
+    },
+    "continuations": [
+      {
+        "district": 3,
+        "number": 7,
+        "pdf_page": 2
+      }
+    ],
+    "scope_separator_note": "第八區原文在員山鄉和三星鄉間缺頓號；分為兩個當時行政區。"
+  },
+  "notes": [
+    "推薦政黨的空白和明示「無」分開，不作無黨籍推定。",
+    "婦女保障只收第一選區12號備註，不推論各區應選婦女保障名額。",
+    "候選人票數合計不是獨立核對的有效票；只錄當屆鎮志所載羅東第四區兩個統計值，不以差額推無效票。",
+    "本檔無當屆現任或歷史測繪邊界；第八與第九選區是山地，不能用當代第八、第九區或平地選區替代。"
+  ],
+  "districts": [
+    {
+      "number": 1,
+      "electorate": "regional",
+      "electorate_limit_as_printed": null,
+      "towns_as_printed": [
+        "宜蘭市"
+      ],
+      "candidate_vote_sum": 37162,
+      "elected_count": 6,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "林榮星",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 5154,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "張建榮",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3833,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 3,
+          "name": "林振三",
+          "gender": "男",
+          "nomination_as_printed": "無",
+          "votes": 1514,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 4,
+          "name": "陳惠娟",
+          "gender": "女",
+          "nomination_as_printed": "無",
+          "votes": 2333,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 5,
+          "name": "王振英",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 1861,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 6,
+          "name": "林明昌",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3588,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 7,
+          "name": "尤正國",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 2341,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 8,
+          "name": "游萬年",
+          "gender": "男",
+          "nomination_as_printed": "無",
+          "votes": 3253,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 9,
+          "name": "周凱",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 415,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 10,
+          "name": "林海進",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4260,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 11,
+          "name": "吳美容",
+          "gender": "女",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 2598,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 12,
+          "name": "林于月",
+          "gender": "女",
+          "nomination_as_printed": "無",
+          "votes": 2919,
+          "elected": true,
+          "remark_as_printed": "婦女保障",
+          "pdf_page": 1
+        },
+        {
+          "number": 13,
+          "name": "李鑫城",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 3093,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "electorate": "regional",
+      "electorate_limit_as_printed": null,
+      "towns_as_printed": [
+        "頭城鎮",
+        "礁溪鄉"
+      ],
+      "candidate_vote_sum": 33865,
+      "elected_count": 5,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蔡朝賓",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 3199,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "林月霞",
+          "gender": "女",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4404,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 3,
+          "name": "吳清正",
+          "gender": "男",
+          "nomination_as_printed": null,
+          "votes": 604,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 4,
+          "name": "吳坤鐘",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 5701,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 5,
+          "name": "鄭美蘭",
+          "gender": "女",
+          "nomination_as_printed": "無",
+          "votes": 5437,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 6,
+          "name": "游旺欉",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 5251,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 7,
+          "name": "林景崧",
+          "gender": "男",
+          "nomination_as_printed": null,
+          "votes": 3921,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 8,
+          "name": "尤松雄",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 5348,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "electorate": "regional",
+      "electorate_limit_as_printed": null,
+      "towns_as_printed": [
+        "壯圍鄉",
+        "員山鄉"
+      ],
+      "candidate_vote_sum": 25808,
+      "elected_count": 4,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "李福生",
+          "gender": "男",
+          "nomination_as_printed": "無",
+          "votes": 1395,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 2,
+          "name": "陳榮宗",
+          "gender": "男",
+          "nomination_as_printed": "無",
+          "votes": 4045,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 3,
+          "name": "歐耀北",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 5170,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 4,
+          "name": "林文賢",
+          "gender": "男",
+          "nomination_as_printed": null,
+          "votes": 3212,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 5,
+          "name": "黃重邱",
+          "gender": "男",
+          "nomination_as_printed": null,
+          "votes": 4655,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 6,
+          "name": "廖明灶",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4306,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 1
+        },
+        {
+          "number": 7,
+          "name": "游濸木",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3025,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "electorate": "regional",
+      "electorate_limit_as_printed": null,
+      "towns_as_printed": [
+        "羅東鎮"
+      ],
+      "candidate_vote_sum": 24193,
+      "elected_count": 4,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "羅國雄",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4865,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "陳淑暖",
+          "gender": "女",
+          "nomination_as_printed": "無",
+          "votes": 4297,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "賴翰霆",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4946,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 4,
+          "name": "李榮圳",
+          "gender": "男",
+          "nomination_as_printed": "無",
+          "votes": 1209,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 5,
+          "name": "游德全",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 2901,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 6,
+          "name": "吳李龍",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 2447,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 7,
+          "name": "游玉麟",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 3528,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "electorate": "regional",
+      "electorate_limit_as_printed": null,
+      "towns_as_printed": [
+        "五結鄉",
+        "冬山鄉"
+      ],
+      "candidate_vote_sum": 36758,
+      "elected_count": 6,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "羅素貞",
+          "gender": "女",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4511,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "林丙丁",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4639,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "游振亮",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 4283,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 4,
+          "name": "楊政誠",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4380,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 5,
+          "name": "簡信二",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 3553,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 6,
+          "name": "曾忠華",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 1931,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 7,
+          "name": "張春煌",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 5147,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 8,
+          "name": "李阿紅",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 4641,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 9,
+          "name": "張瓊文",
+          "gender": "女",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3673,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "electorate": "regional",
+      "electorate_limit_as_printed": "非山地原住民",
+      "towns_as_printed": [
+        "三星鄉",
+        "大同鄉"
+      ],
+      "candidate_vote_sum": 10423,
+      "elected_count": 2,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳文昌",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 3146,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "江明勝",
+          "gender": "男",
+          "nomination_as_printed": "無",
+          "votes": 2341,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "李正廷",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3019,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 4,
+          "name": "劉燉亮",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 1917,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "electorate": "regional",
+      "electorate_limit_as_printed": "非山地原住民",
+      "towns_as_printed": [
+        "蘇澳鎮",
+        "南澳鄉"
+      ],
+      "candidate_vote_sum": 23636,
+      "elected_count": 4,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "伍榮茂",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3101,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 2,
+          "name": "陳鑑庭",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 1146,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 3,
+          "name": "陳金麟",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3815,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 4,
+          "name": "翁瑞毅",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 1443,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 5,
+          "name": "陳正信",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 2696,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 6,
+          "name": "高正人",
+          "gender": "男",
+          "nomination_as_printed": "民主進步黨",
+          "votes": 1237,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 7,
+          "name": "吳文發",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3784,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 8,
+          "name": "李坤山",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3112,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        },
+        {
+          "number": 9,
+          "name": "林正標",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 3302,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 2
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "electorate": "mountain",
+      "electorate_limit_as_printed": "山地原住民",
+      "towns_as_printed": [
+        "宜蘭市",
+        "頭城鎮",
+        "礁溪鄉",
+        "壯圍鄉",
+        "員山鄉",
+        "三星鄉",
+        "大同鄉"
+      ],
+      "candidate_vote_sum": 1380,
+      "elected_count": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "許金虎",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 1380,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 3
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "electorate": "mountain",
+      "electorate_limit_as_printed": "山地原住民",
+      "towns_as_printed": [
+        "羅東鎮",
+        "蘇澳鎮",
+        "五結鄉",
+        "冬山鄉",
+        "南澳鄉"
+      ],
+      "candidate_vote_sum": 1959,
+      "elected_count": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "江新財",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 1196,
+          "elected": true,
+          "remark_as_printed": null,
+          "pdf_page": 3
+        },
+        {
+          "number": 2,
+          "name": "陳生喜",
+          "gender": "男",
+          "nomination_as_printed": "中國國民黨",
+          "votes": 763,
+          "elected": false,
+          "remark_as_printed": null,
+          "pdf_page": 3
+        }
+      ]
+    }
+  ]
+}

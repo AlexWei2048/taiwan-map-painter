@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "status": "conflict-awaiting-original",
+  "status": "adjudicated-retain-official-return",
   "scope": "1994 provincial council, Taipei County regional",
   "source": "https://vote.nccu.edu.tw/engcec/E199462E.PDF",
   "sourceAccess": "search-index table only; full PDF open failed",
@@ -34,5 +34,15 @@
       "regional",
       "all"
     ]
+  },
+  "adjudication": {
+    "officialAudit": "reports/history-expansion-provincial-council-1994-taipei-original-audit.json",
+    "retained": {
+      "valid_votes": 1526644,
+      "independent_votes": 38913,
+      "allProvinceValidVotes": 8277831,
+      "allProvinceInvalidVotes": 202210
+    },
+    "reason": "台北县选委会原清册22人及选举概况、乡镇四项合计均支持1,526,644有效票和38,913无党籍票；政大逐人索引22人亦一致。政大汇总差额保留，形成原因仍未知。不对全省或乡镇分配180票。"
   }
 }

@@ -832,7 +832,7 @@
    root.append(createHistoryElement('p','data-help',legal.filter(r=>r.elected).length+'席 · '+legal.length+'名候选人 · '+records.reduce((n,r)=>n+r.votes,0).toLocaleString('zh-CN')+'票（当前范围）'));
    if(!county){
     const detail=document.createElement('details');detail.append(createHistoryElement('summary','','少数民族选区结果（3区、4席）'));
-    detail.append(createHistoryElement('p','data-help','跨县市选区单独统计，未取得分地区票数和历史边界，不提供少数民族地图。'));
+    detail.append(createHistoryElement('p','data-help','跨县市选区单独统计，部分分乡镇原表已取得，但全省明细及历史边界仍不完整，不提供少数民族地图。'));
     for(const c of snapshotData.contests.filter(c=>c.electorate!=='regional')){
      detail.append(createHistoryElement('h4','',c.district_name+' · '+c.seats+'席 · 有效票 '+c.valid_votes.toLocaleString('zh-CN')));
      const table=createHistoryElement('table','history-candidate-table'),thead=document.createElement('thead'),tr=document.createElement('tr'),body=document.createElement('tbody');
@@ -1525,7 +1525,7 @@
   if(el('historyWorkspaceTitle'))el('historyWorkspaceTitle').textContent='结果与统计';
   if(el('historyBoundaryNote')){
   el('historyBoundaryNote').hidden=!presidentialMode&&!legislativeMode&&localYear===2022&&!councilTownView();
-  if(provinceMode())el('historyBoundaryNote').textContent='1994年区域省议员21个法定县市选区、75席；336个原始乡镇统计映射335个轮廓（台南市中、西区合并）。台北县无党籍及有效票与政大汇总差180票，暂按现有候选人明细显示。少数民族3区4席另列，不分配地方席次。边界为近似。';
+  if(provinceMode())el('historyBoundaryNote').textContent='1994年区域省议员21个法定县市选区、75席；336个原始乡镇统计映射335个轮廓（台南市中、西区合并）。台北县选委会原表支持现有县级票数；与政大汇总仍差180票，不分摊差额。少数民族3区4席另列，不分配地方席次。边界为近似。';
   else if(assemblyMode())el('historyBoundaryNote').textContent='按2005年25县市、368乡镇市区原始统计显示；轮廓采用对应现行底图近似。当地领先不等于当选，300席只在全部地区分配。';
   else if(governorMode())el('historyBoundaryNote').textContent='按1994年台湾省21个县市显示；当地最高票不等于当选。全省仅一个法定席次，原台南市中区、西区地图合并显示，历史边界为近似。';
   else if(legislativeMode)el('historyBoundaryNote').textContent=legislativePartyTownView()?'政党票票数均为当届乡镇市区的实际统计值，完整对账至县市与全区；2008及2012年的行政区名称遵循当届，轮廓采用对应现行乡镇市区图形，并不保证还原每一处历史边界。':legislativeYear===1992?(legislativeBallot==='regional'?'1992年区域选区主要按政大当届乡镇归属显示，轮廓采用现行底图近似。金门选区范围依据当届选举公报，马祖乡镇归属依据当年报纸，图形仍为近似边界。':'1992年少数民族民代地方票数来自政大逐乡镇档案。行政区名称沿用资料库，部分名称为后来升格后的用法。'):legislativeYear<2008?'1995—2004年区域选区按当届选区归属重建，使用现行乡镇市区轮廓近似绘制；县市内部分界或旧村里界线可能不精确，点选选区可查看具体说明。':legislativeYear>=2008&&legislativeYear<2020?
@@ -1764,7 +1764,7 @@
   renderDialogScope(f,district);
   if(provinceMode()){
    const c=snapshotData.contests.find(c=>c.electorate==='regional'&&c.county_name===f.county),p=scale==='town'?snapshotData.townProfiles.find(p=>p.county===f.county&&p.town===f.name):c,fmt=v=>Number.isSafeInteger(v)?v.toLocaleString('zh-CN'):'—';
-   if(p)el('historyDialogMessage').append(' · 法定选区 '+c.seats+' 席 · 选举人数 '+fmt(p.registered_voters)+' · 投票人数 '+fmt(p.ballots_cast)+' · 有效票 '+fmt(p.valid_votes)+' · 无效票 '+fmt(p.invalid_votes)+' · 投票率 '+(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%'+(f.county==='台北县'?' · 台北县汇总来源差180票，逐人原表待核。':''));
+   if(p)el('historyDialogMessage').append(' · 法定选区 '+c.seats+' 席 · 选举人数 '+fmt(p.registered_voters)+' · 投票人数 '+fmt(p.ballots_cast)+' · 有效票 '+fmt(p.valid_votes)+' · 无效票 '+fmt(p.invalid_votes)+' · 投票率 '+(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%'+(f.county==='台北县'?' · 台北县选委会原表支持现有县级票数，与政大汇总仍差180票。':''));
   }else if(assemblyMode()){
    const r=HistoryNationalAssembly.result(snapshotData,scale==='town'?'town':'county',f.county,f.name,norm),p=r?.statistics,fmt=v=>Number.isSafeInteger(v)?v.toLocaleString('zh-CN'):'—';
    if(p)el('historyDialogMessage').append(' · 选举人数 '+fmt(p.registered_voters)+' · 投票人数 '+fmt(p.ballots_cast)+' · 有效票 '+fmt(p.valid_votes)+' · 无效票 '+fmt(p.invalid_votes)+' · 投票率 '+(p.registered_voters?(100*p.ballots_cast/p.registered_voters).toFixed(2)+'%':'—')+' · 不分配当地席次。');
@@ -1949,7 +1949,7 @@
  function exportMetadata(){
   const office=presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind;
   const election=snapshotData?.elections?.find(item=>item.office===office&&(!legislativeMode||item.electorate===legislativeBallot))||snapshotData?.elections?.[0];
-  const source=provinceMode()?'中选会资料镜像、政大政党汇总对账；台北县180票差异待原表核实':assemblyMode()?'中选会名单票资料及2005年5月20日当选公告':governorMode()?'中选会及政大资料镜像（逐级票数交叉核对）':snapshotData?.year===2026?mainlandTerms(election?.source_name||'台湾地区选举事务主管机构及地方选委会公开选举结果'):partialTownship()?'地方选举委员会原始清册、地方志、统计年报及同期报纸':
+  const source=provinceMode()?'中选会资料镜像、政大政党汇总及台北县选委会原表；汇总仍差180票':assemblyMode()?'中选会名单票资料及2005年5月20日当选公告':governorMode()?'中选会及政大资料镜像（逐级票数交叉核对）':snapshotData?.year===2026?mainlandTerms(election?.source_name||'台湾地区选举事务主管机构及地方选委会公开选举结果'):partialTownship()?'地方选举委员会原始清册、地方志、统计年报及同期报纸':
    archivedCouncil()?'选举事务主管机构公开资料、地方选务档案转录':
    mainlandTerms(election?.source_name||'台湾地区选举事务主管机构公开资料')+(legislativeMode&&legislativeYear===1992?'（政治大学选举研究数据库）':'（经 taiwanvotes.tw 整理）');
   const metadata=['资料来源：'+source,'行政区边界版本：'+(snapshotData?.cycleYears?yearLabel():election?.boundary_version||yearLabel()),'历史数据架构版本：'+(snapshotData?.schemaVersion||2)];

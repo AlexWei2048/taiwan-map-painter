@@ -1,0 +1,42 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
+const d=require('../sources/history-expansion/provincial-council-1989-secondary-staging.json'),a=require('../sources/history-expansion/early-election-aggregate-staging.json'),y=require('../sources/history-expansion/provincial-council-yilan-1989-1998-official.json'),k=require('../sources/history-expansion/provincial-council-kaohsiung-1989-official.json'),m=require('../sources/history-expansion/mayor-1989-secondary-staging.json'),b=require('../sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json');
+const path='sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json',metric=(r,label)=>r.metrics.find(m=>m.label===label).complete;
+const county=(o,office)=>o.counties.find(c=>c.verificationReports?.includes(path))||C.matrixEntry(o,C.countyKey(norm('臺北縣'),1989),1989,office);
+test('1989 Taipei bulletin adds 19 regional and 2 northern plains gender fields without re-counting existing recommendations or legal totals',()=>{
+ const prev=C.provincialCouncil1989OfficialCoverage(d,a,y,norm,k),out=C.provincialCouncil1989OfficialCoverage(d,a,y,norm,k,b),taipei=county(out,'provincial-council');
+ assert.equal(metric(taipei,'候选人性别'),19);
+ assert.equal(metric(out.all,'候选人性别'),41);
+ assert.equal(metric(taipei,'明确标注推荐'),15);
+ assert.equal(metric(out.all,'明确标注推荐'),metric(prev.all,'明确标注推荐'));
+ assert.equal(metric(out.all,'表列当选人'),77);
+ assert.equal(metric(out.all,'官方候选人票及当选已核'),13);
+ assert.equal(out.all.status,'conflict');
+ assert.equal(out.all.townRows,prev.all.townRows);
+ assert.equal(out.counties.filter(c=>c.verificationReports.includes(path)).length,1);
+ assert.equal(b.provincialCouncil.regional[12].partyAsPrinted,null);
+ assert.equal(b.provincialCouncil.regional[15].partyAsPrinted,'無');
+ assert.deepEqual(b.provincialCouncil.regional.filter(x=>x.gender==='女').map(x=>x.number),[5,7,14]);
+ assert.equal(out.counties.find(c=>c.county==='原高雄县').verificationReports.includes(path),false);
+});
+test('1989 Taipei mayor bulletin fills nomination identities, never poll results',()=>{
+ const out=C.earlyLocalCoverage(m,'mayor',norm,b),taipei=county(out,'mayor'),prev=C.earlyLocalCoverage(m,'mayor',norm);
+ assert.equal(taipei.status,'partial_verified');
+ assert.equal(metric(taipei,'号次'),6);
+ assert.equal(metric(taipei,'性别'),6);
+ assert.equal(metric(taipei,'推荐政党'),3);
+ assert.equal(metric(out.all,'已存候选人'),metric(prev.all,'已存候选人'));
+ for(const key of ['正式当选人','县市完整投票统计','现任身份','分乡镇票表'])assert.equal(metric(taipei,key),0);
+ assert.equal(b.mayor[2].nomination,'中國復興黨');
+ assert.equal(b.mayor[0].partyAsPrinted,'無');
+ assert.equal(b.mayor[0].nomination,null);
+ assert.equal(out.counties.filter(c=>c.verificationReports?.includes(path)).length,1);
+});
+test('1989 candidate bulletin refuses bogus result fields, unsupported nomination, or name and number drift',()=>{
+ const mayor=mutate=>{const x=structuredClone(b);mutate(x);return ()=>C.earlyLocalCoverage(m,'mayor',norm,x)};
+ assert.throws(mayor(x=>x.mayor[0].votes=0),/候选人范围/);
+ assert.throws(mayor(x=>x.mayor[2].name='卓定均'),/候选人范围/);
+ assert.throws(mayor(x=>x.mayor[0].nomination='無'),/候选人范围/);
+ const x=structuredClone(b);x.provincialCouncil.regional[4].number=8;
+ assert.throws(()=>C.provincialCouncil1989OfficialCoverage(d,a,y,norm,k,x),/候选人范围/);
+});

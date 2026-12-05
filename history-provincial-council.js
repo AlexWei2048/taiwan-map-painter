@@ -1,5 +1,5 @@
 'use strict';
-/* 1994 provincial council: validated data adapter; not registered in public UI yet. */
+/* 1994 provincial council: validated data and shared workspace adapter. */
 (function(root){
 const api=(function createAPI(root){
  const OFFICE='provincial-council', YEARS=Object.freeze([1994]), URL='assets/history-provincial-council-1994.json?v=20261205-schema2';
@@ -92,7 +92,7 @@ function coverage(d){
  const rs=new Map();
  for(const r of d.rows){const row={...r,county:norm(r.county),district:norm(r.district),town:r.level==='town'?merged(r.county,r.town):'',name:norm(r.name),party:norm(r.party)},id=JSON.stringify([row.candidacy_id,row.level,row.town]);if(rs.has(id))rs.get(id).votes+=row.votes;else rs.set(id,row);}
  const ps=new Map();for(const p of d.townProfiles){const q={...p,county:norm(p.county),district:norm(p.district),town:merged(p.county,p.town)},k=JSON.stringify([q.contest_id,q.town]);if(ps.has(k)){for(const f of fields)ps.get(k)[f]+=q[f];}else ps.set(k,q);}
- return {...d,contests:d.contests.map(c=>({...c,county_name:norm(c.county_name),district_name:norm(c.district_name)})),candidacies:d.candidacies.map(c=>({...c,candidate_name:norm(c.candidate_name),party_name:norm(c.party_name)})),rows:[...rs.values()],townProfiles:[...ps.values()],sourceConflict:'台北县无党籍及有效票与政大汇总差180票，候选人原表待核；按现有候选人明细展示，不分摊差额。'};
+ return {...d,contests:d.contests.map(c=>({...c,county_name:norm(c.county_name),district_name:norm(c.district_name)})),candidacies:d.candidacies.map(c=>({...c,candidate_name:norm(c.candidate_name),party_name:norm(c.party_name)})),rows:[...rs.values()],townProfiles:[...ps.values()],sourceConflict:'台北县选委会原表支持现有县级候选人票及投票统计；政大汇总仍差180票，不分摊差额。'};
 }
 function choices(d,county='',normalize=x=>x){
  const counties=d.contests.filter(c=>c.electorate==='regional').map(c=>normalize(c.county_name));

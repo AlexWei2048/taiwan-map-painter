@@ -1,0 +1,2622 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "electionDate": "1991-12-21",
+  "nature": "regular",
+  "county": "臺北縣",
+  "term": 2,
+  "sources": {
+    "candidateRoster": {
+      "url": "https://web.cec.gov.tw/api/file/37c10f44-ed12-4b68-838f-3941e573123d.pdf",
+      "index": "https://web.cec.gov.tw/tpcec/article/18085",
+      "sha256": "281639eadaa7cf29ae10e605db00d8c38d9ffa84df3a5e4bf55d2c4d409b2e69",
+      "pdfPages": {
+        "regional": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "minority": 5,
+        "regionalElected": [
+          6,
+          7
+        ]
+      }
+    },
+    "townReturns": {
+      "url": "https://web.cec.gov.tw/api/file/db042f64-fcd2-46ec-901d-effb4ac21ebf.pdf",
+      "index": "https://web.cec.gov.tw/tpcec/article/18742",
+      "sha256": "c6895e74e23bf28c061a5679cb45dce87a6f2d5aded74aae451866637c0f6a75",
+      "pdfPages": {
+        "regional": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "plains": 5,
+        "mountain": 6
+      }
+    },
+    "overview": {
+      "url": "https://web.cec.gov.tw/api/file/3354566f-9ea5-42ac-9403-20a50039f981.pdf",
+      "index": "https://web.cec.gov.tw/tpcec/article/18743",
+      "sha256": "368578da85ff3b8ea56ab87093aeaf4ad3d18971c2408b041baeba4576a21ac9",
+      "pdfPages": {
+        "regional": 1,
+        "minority": 2
+      }
+    },
+    "candidateBulletin": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/62b8f8f4-be93-4322-b2ad-f11203047c9d.pdf",
+        "index": "https://web.cec.gov.tw/tpcec/article/11926",
+        "sha256": "c6a0109aac0f90d0ef67701003f94469602b8d33df1cf9738bb01c137f4b1edf",
+        "pdfPage": 1,
+        "regionalDistricts": [
+          1,
+          4
+        ],
+        "minorityBallots": [
+          "plains",
+          "mountain"
+        ]
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/33a96371-179f-4a69-b626-f99504c994da.pdf",
+        "index": "https://web.cec.gov.tw/tpcec/article/11926",
+        "sha256": "849e70ee143ef84264da6b1b156a6859e300a449caff40f90edbff07d54eba51",
+        "pdfPage": 1,
+        "regionalDistricts": [
+          2,
+          3
+        ],
+        "minorityBallots": []
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/3fabc504-2240-4156-88f5-de43f343a88a.pdf",
+        "index": "https://web.cec.gov.tw/tpcec/article/11926",
+        "sha256": "caf3a404cb6f78013bde244444462b877235676821c8e02fc75acf64624798f0",
+        "pdfPage": 1,
+        "regionalDistricts": [
+          5,
+          6,
+          7
+        ],
+        "minorityBallots": []
+      }
+    ]
+  },
+  "districts": [
+    {
+      "number": 1,
+      "seats": 4,
+      "sourcePages": {
+        "candidateRoster": [
+          1
+        ],
+        "townReturns": 1,
+        "overview": 1
+      },
+      "statistics": {
+        "registered_voters": 225846,
+        "ballots_cast": 151349,
+        "valid_votes": 147813,
+        "invalid_votes": 3536,
+        "received_not_cast": 2
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "簡德源",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 26480,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "許順龍",
+          "gender": "男",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 3806,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "王文諒",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "recommendedParty": "全國民主非政黨聯盟",
+          "incumbent": null,
+          "votes": 8923,
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        },
+        {
+          "number": 4,
+          "name": "洪見文",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 24203,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 5,
+          "name": "黃明聰",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 26456,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 6,
+          "name": "簡省三",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 29430,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 7,
+          "name": "張清芳",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 17866,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 8,
+          "name": "洪瑞隆",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 10649,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "三峽鎮",
+          "votes": [
+            1198,
+            588,
+            758,
+            16272,
+            2937,
+            799,
+            2171,
+            1848
+          ],
+          "statistics": {
+            "registered_voters": 38521,
+            "ballots_cast": 27167,
+            "valid_votes": 26571,
+            "invalid_votes": 596,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "鶯歌鎮",
+          "votes": [
+            1628,
+            464,
+            404,
+            2712,
+            17156,
+            517,
+            3355,
+            1575
+          ],
+          "statistics": {
+            "registered_voters": 38815,
+            "ballots_cast": 28454,
+            "valid_votes": 27811,
+            "invalid_votes": 643,
+            "received_not_cast": 1
+          }
+        },
+        {
+          "town": "樹林鎮",
+          "votes": [
+            21270,
+            923,
+            6674,
+            1843,
+            1140,
+            1000,
+            5888,
+            3277
+          ],
+          "statistics": {
+            "registered_voters": 66009,
+            "ballots_cast": 42946,
+            "valid_votes": 42015,
+            "invalid_votes": 931,
+            "received_not_cast": 1
+          }
+        },
+        {
+          "town": "土城鄉",
+          "votes": [
+            2384,
+            1831,
+            1087,
+            3376,
+            5223,
+            27114,
+            6452,
+            3949
+          ],
+          "statistics": {
+            "registered_voters": 82501,
+            "ballots_cast": 52782,
+            "valid_votes": 51416,
+            "invalid_votes": 1366,
+            "received_not_cast": 0
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "seats": 6,
+      "sourcePages": {
+        "candidateRoster": [
+          1,
+          2
+        ],
+        "townReturns": 1,
+        "overview": 1
+      },
+      "statistics": {
+        "registered_voters": 319613,
+        "ballots_cast": 203288,
+        "valid_votes": 198240,
+        "invalid_votes": 5048,
+        "received_not_cast": 12
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "游春龍",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 17680,
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "潘金宗",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 7215,
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "蕭芳萬",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "recommendedParty": "全國民主非政黨聯盟",
+          "incumbent": null,
+          "votes": 18567,
+          "elected": true,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        },
+        {
+          "number": 4,
+          "name": "林鴻池",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 42532,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 5,
+          "name": "蔡憲浩",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 12897,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 6,
+          "name": "廖榮清",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 25546,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 7,
+          "name": "游麗珠",
+          "gender": "女",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 5951,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 8,
+          "name": "李文忠",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 23590,
+          "elected": true,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 9,
+          "name": "洪茂坤",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 4569,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 10,
+          "name": "江惠貞",
+          "gender": "女",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 15539,
+          "elected": true,
+          "winnerNote": "保障名額當選",
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 11,
+          "name": "張馥堂",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 24154,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "板橋市",
+          "votes": [
+            17680,
+            7215,
+            18567,
+            42532,
+            12897,
+            25546,
+            5951,
+            23590,
+            4569,
+            15539,
+            24154
+          ],
+          "statistics": {
+            "registered_voters": 319613,
+            "ballots_cast": 203288,
+            "valid_votes": 198240,
+            "invalid_votes": 5048,
+            "received_not_cast": 12
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "seats": 5,
+      "sourcePages": {
+        "candidateRoster": [
+          2
+        ],
+        "townReturns": 2,
+        "overview": 1
+      },
+      "statistics": {
+        "registered_voters": 301899,
+        "ballots_cast": 225412,
+        "valid_votes": 219032,
+        "invalid_votes": 6380,
+        "received_not_cast": 0
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "莊隆昌",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 32721,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "黃榮椿",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 28254,
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "張忠源",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "recommendedParty": "全國民主非政黨聯盟",
+          "incumbent": null,
+          "votes": 1174,
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        },
+        {
+          "number": 4,
+          "name": "林鴻志",
+          "gender": "男",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 9606,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 5,
+          "name": "郭錦如",
+          "gender": "女",
+          "printedParty": "無",
+          "recommendedParty": null,
+          "incumbent": null,
+          "votes": 2455,
+          "elected": false,
+          "bulletinPartyText": ""
+        },
+        {
+          "number": 6,
+          "name": "李先仁",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 37449,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 7,
+          "name": "陳悅",
+          "gender": "女",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 21251,
+          "elected": true,
+          "winnerNote": "保障名額當選",
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 8,
+          "name": "陳茂男",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 30787,
+          "elected": true,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 9,
+          "name": "吳碧寬",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 23313,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 10,
+          "name": "朱俊曉",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 32022,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "三重市",
+          "votes": [
+            17760,
+            26266,
+            718,
+            7647,
+            1854,
+            22182,
+            15756,
+            25514,
+            17348,
+            29902
+          ],
+          "statistics": {
+            "registered_voters": 228618,
+            "ballots_cast": 169776,
+            "valid_votes": 164947,
+            "invalid_votes": 4829,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "蘆洲鄉",
+          "votes": [
+            12871,
+            1486,
+            406,
+            1754,
+            520,
+            13500,
+            3885,
+            4559,
+            5493,
+            1212
+          ],
+          "statistics": {
+            "registered_voters": 62566,
+            "ballots_cast": 47026,
+            "valid_votes": 45686,
+            "invalid_votes": 1340,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "八里鄉",
+          "votes": [
+            2090,
+            502,
+            50,
+            205,
+            81,
+            1767,
+            1610,
+            714,
+            472,
+            908
+          ],
+          "statistics": {
+            "registered_voters": 10715,
+            "ballots_cast": 8610,
+            "valid_votes": 8399,
+            "invalid_votes": 211,
+            "received_not_cast": 0
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "seats": 4,
+      "sourcePages": {
+        "candidateRoster": [
+          2,
+          3
+        ],
+        "townReturns": 2,
+        "overview": 1
+      },
+      "statistics": {
+        "registered_voters": 249010,
+        "ballots_cast": 184038,
+        "valid_votes": 179497,
+        "invalid_votes": 4541,
+        "received_not_cast": 4
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "陳信銘",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 11886,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "蔡正欽",
+          "gender": "男",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 3802,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "康國鋒",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 36592,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 4,
+          "name": "陳林讓",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 25514,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 5,
+          "name": "張孟育",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 25479,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 6,
+          "name": "林阿仁",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 33400,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 7,
+          "name": "楊家和",
+          "gender": "男",
+          "printedParty": "無",
+          "recommendedParty": null,
+          "incumbent": null,
+          "votes": 3065,
+          "elected": false,
+          "bulletinPartyText": ""
+        },
+        {
+          "number": 8,
+          "name": "丁小川",
+          "gender": "男",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 4943,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 9,
+          "name": "王必榮",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 34816,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "新莊市",
+          "votes": [
+            8210,
+            1812,
+            31637,
+            6085,
+            20096,
+            13251,
+            2461,
+            4018,
+            31125
+          ],
+          "statistics": {
+            "registered_voters": 168967,
+            "ballots_cast": 121693,
+            "valid_votes": 118695,
+            "invalid_votes": 2998,
+            "received_not_cast": 1
+          }
+        },
+        {
+          "town": "泰山鄉",
+          "votes": [
+            1358,
+            1540,
+            2180,
+            5298,
+            2103,
+            7730,
+            325,
+            365,
+            2583
+          ],
+          "statistics": {
+            "registered_voters": 30692,
+            "ballots_cast": 24117,
+            "valid_votes": 23482,
+            "invalid_votes": 635,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "林口鄉",
+          "votes": [
+            1278,
+            232,
+            2472,
+            4866,
+            1738,
+            3716,
+            119,
+            220,
+            804
+          ],
+          "statistics": {
+            "registered_voters": 20315,
+            "ballots_cast": 15765,
+            "valid_votes": 15445,
+            "invalid_votes": 320,
+            "received_not_cast": 3
+          }
+        },
+        {
+          "town": "五股鄉",
+          "votes": [
+            1040,
+            218,
+            303,
+            9265,
+            1542,
+            8703,
+            160,
+            340,
+            304
+          ],
+          "statistics": {
+            "registered_voters": 29036,
+            "ballots_cast": 22463,
+            "valid_votes": 21875,
+            "invalid_votes": 588,
+            "received_not_cast": 0
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "seats": 6,
+      "sourcePages": {
+        "candidateRoster": [
+          3
+        ],
+        "townReturns": 3,
+        "overview": 1
+      },
+      "statistics": {
+        "registered_voters": 396517,
+        "ballots_cast": 272999,
+        "valid_votes": 266568,
+        "invalid_votes": 6431,
+        "received_not_cast": 5
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "張慶忠",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 29928,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "陳柏仁",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "recommendedParty": "全國民主非政黨聯盟",
+          "incumbent": null,
+          "votes": 576,
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        },
+        {
+          "number": 3,
+          "name": "周大業",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 33101,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 4,
+          "name": "賴勁麟",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 33435,
+          "elected": true,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 5,
+          "name": "華明燦",
+          "gender": "男",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 8299,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 6,
+          "name": "劉秀寶",
+          "gender": "女",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 4195,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 7,
+          "name": "陳明雄",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 39259,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 8,
+          "name": "游克明",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 22536,
+          "elected": false,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 9,
+          "name": "呂學圖",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 48777,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 10,
+          "name": "朱建亮",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "recommendedParty": "全國民主非政黨聯盟",
+          "incumbent": null,
+          "votes": 540,
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        },
+        {
+          "number": 11,
+          "name": "吳長新",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "recommendedParty": "全國民主非政黨聯盟",
+          "incumbent": null,
+          "votes": 6144,
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        },
+        {
+          "number": 12,
+          "name": "黃桃義",
+          "gender": "女",
+          "printedParty": "無",
+          "recommendedParty": null,
+          "incumbent": null,
+          "votes": 1676,
+          "elected": false,
+          "bulletinPartyText": ""
+        },
+        {
+          "number": 13,
+          "name": "林長勳",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 38102,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "永和市",
+          "votes": [
+            4080,
+            294,
+            15491,
+            12769,
+            3019,
+            1223,
+            23649,
+            2263,
+            13452,
+            180,
+            4352,
+            461,
+            22648
+          ],
+          "statistics": {
+            "registered_voters": 155154,
+            "ballots_cast": 106214,
+            "valid_votes": 103881,
+            "invalid_votes": 2333,
+            "received_not_cast": 2
+          }
+        },
+        {
+          "town": "中和市",
+          "votes": [
+            25848,
+            282,
+            17610,
+            20666,
+            5280,
+            2972,
+            15610,
+            20273,
+            35325,
+            360,
+            1792,
+            1215,
+            15454
+          ],
+          "statistics": {
+            "registered_voters": 241363,
+            "ballots_cast": 166785,
+            "valid_votes": 162687,
+            "invalid_votes": 4098,
+            "received_not_cast": 3
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "seats": 3,
+      "sourcePages": {
+        "candidateRoster": [
+          4
+        ],
+        "townReturns": 3,
+        "overview": 1
+      },
+      "statistics": {
+        "registered_voters": 176592,
+        "ballots_cast": 114843,
+        "valid_votes": 112553,
+        "invalid_votes": 2290,
+        "received_not_cast": 1
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "傅崐成",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 47097,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "羅明才",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 22402,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "孫游美珠",
+          "gender": "女",
+          "printedParty": "無",
+          "recommendedParty": null,
+          "incumbent": null,
+          "votes": 2194,
+          "elected": false,
+          "bulletinPartyText": ""
+        },
+        {
+          "number": 4,
+          "name": "李碧華",
+          "gender": "女",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 2972,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 5,
+          "name": "陳忠作",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 20001,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 6,
+          "name": "劉啟群",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 17352,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 7,
+          "name": "連慶瑤",
+          "gender": "男",
+          "printedParty": "中國青年黨",
+          "recommendedParty": "中國青年黨",
+          "incumbent": null,
+          "votes": 155,
+          "elected": false,
+          "bulletinPartyText": "中國青年黨推薦"
+        },
+        {
+          "number": 8,
+          "name": "張永村",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "recommendedParty": "全國民主非政黨聯盟",
+          "incumbent": null,
+          "votes": 380,
+          "elected": false,
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "新店市",
+          "votes": [
+            45247,
+            17408,
+            2014,
+            2716,
+            16838,
+            15099,
+            111,
+            329
+          ],
+          "statistics": {
+            "registered_voters": 157502,
+            "ballots_cast": 101799,
+            "valid_votes": 99762,
+            "invalid_votes": 2037,
+            "received_not_cast": 1
+          }
+        },
+        {
+          "town": "深坑鄉",
+          "votes": [
+            1165,
+            2328,
+            55,
+            152,
+            1092,
+            1111,
+            23,
+            37
+          ],
+          "statistics": {
+            "registered_voters": 8548,
+            "ballots_cast": 6104,
+            "valid_votes": 5963,
+            "invalid_votes": 141,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "石碇鄉",
+          "votes": [
+            325,
+            1779,
+            33,
+            67,
+            653,
+            601,
+            15,
+            6
+          ],
+          "statistics": {
+            "registered_voters": 5283,
+            "ballots_cast": 3552,
+            "valid_votes": 3479,
+            "invalid_votes": 73,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "坪林鄉",
+          "votes": [
+            142,
+            716,
+            38,
+            18,
+            1208,
+            375,
+            6,
+            6
+          ],
+          "statistics": {
+            "registered_voters": 4000,
+            "ballots_cast": 2534,
+            "valid_votes": 2509,
+            "invalid_votes": 25,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "烏來鄉",
+          "votes": [
+            218,
+            171,
+            54,
+            19,
+            210,
+            166,
+            0,
+            2
+          ],
+          "statistics": {
+            "registered_voters": 1259,
+            "ballots_cast": 854,
+            "valid_votes": 840,
+            "invalid_votes": 14,
+            "received_not_cast": 0
+          }
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "seats": 3,
+      "sourcePages": {
+        "candidateRoster": [
+          4
+        ],
+        "townReturns": 4,
+        "overview": 1
+      },
+      "statistics": {
+        "registered_voters": 214481,
+        "ballots_cast": 141696,
+        "valid_votes": 138772,
+        "invalid_votes": 2924,
+        "received_not_cast": 3
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "呂清游",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 33769,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "張正修",
+          "gender": "男",
+          "printedParty": "民主進步黨",
+          "recommendedParty": "民主進步黨",
+          "incumbent": null,
+          "votes": 26414,
+          "elected": false,
+          "bulletinPartyText": "民主進步黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "郭素春",
+          "gender": "女",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 27148,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 4,
+          "name": "曾炳煌",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "recommendedParty": "中國國民黨",
+          "incumbent": null,
+          "votes": 49409,
+          "elected": true,
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 5,
+          "name": "呂金貴",
+          "gender": "男",
+          "printedParty": "中華社會民主黨",
+          "recommendedParty": "中華社會民主黨",
+          "incumbent": null,
+          "votes": 2032,
+          "elected": false,
+          "bulletinPartyText": "中華社會民主黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "淡水鎮",
+          "votes": [
+            18630,
+            7119,
+            2454,
+            7466,
+            774
+          ],
+          "statistics": {
+            "registered_voters": 53577,
+            "ballots_cast": 37361,
+            "valid_votes": 36443,
+            "invalid_votes": 918,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "石門鄉",
+          "votes": [
+            1665,
+            600,
+            540,
+            1535,
+            70
+          ],
+          "statistics": {
+            "registered_voters": 6434,
+            "ballots_cast": 4475,
+            "valid_votes": 4410,
+            "invalid_votes": 65,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "三芝鄉",
+          "votes": [
+            4266,
+            1108,
+            720,
+            1690,
+            101
+          ],
+          "statistics": {
+            "registered_voters": 11154,
+            "ballots_cast": 8050,
+            "valid_votes": 7885,
+            "invalid_votes": 165,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "金山鄉",
+          "votes": [
+            663,
+            1170,
+            3877,
+            2479,
+            53
+          ],
+          "statistics": {
+            "registered_voters": 12256,
+            "ballots_cast": 8399,
+            "valid_votes": 8242,
+            "invalid_votes": 157,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "萬里鄉",
+          "votes": [
+            270,
+            1013,
+            5451,
+            1655,
+            59
+          ],
+          "statistics": {
+            "registered_voters": 12407,
+            "ballots_cast": 8618,
+            "valid_votes": 8448,
+            "invalid_votes": 170,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "貢寮鄉",
+          "votes": [
+            1264,
+            1644,
+            1409,
+            1347,
+            49
+          ],
+          "statistics": {
+            "registered_voters": 9895,
+            "ballots_cast": 5813,
+            "valid_votes": 5713,
+            "invalid_votes": 100,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "瑞芳鎮",
+          "votes": [
+            3877,
+            3237,
+            8077,
+            6999,
+            288
+          ],
+          "statistics": {
+            "registered_voters": 35725,
+            "ballots_cast": 22929,
+            "valid_votes": 22478,
+            "invalid_votes": 451,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "雙溪鄉",
+          "votes": [
+            692,
+            602,
+            2288,
+            1654,
+            47
+          ],
+          "statistics": {
+            "registered_voters": 8512,
+            "ballots_cast": 5370,
+            "valid_votes": 5283,
+            "invalid_votes": 87,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "平溪鄉",
+          "votes": [
+            741,
+            387,
+            633,
+            1140,
+            30
+          ],
+          "statistics": {
+            "registered_voters": 5178,
+            "ballots_cast": 2977,
+            "valid_votes": 2931,
+            "invalid_votes": 46,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "汐止鎮",
+          "votes": [
+            1701,
+            9534,
+            1699,
+            23444,
+            561
+          ],
+          "statistics": {
+            "registered_voters": 59343,
+            "ballots_cast": 37704,
+            "valid_votes": 36939,
+            "invalid_votes": 765,
+            "received_not_cast": 3
+          }
+        }
+      ]
+    }
+  ],
+  "minorityLocalBreakdowns": [
+    {
+      "ballot": "plains",
+      "scope": "taipei-county-only",
+      "sourcePages": {
+        "candidateRoster": 5,
+        "townReturns": 5,
+        "overview": 2
+      },
+      "statistics": {
+        "registered_voters": 7417,
+        "ballots_cast": 2870,
+        "valid_votes": 2729,
+        "invalid_votes": 141,
+        "received_not_cast": 2
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "張有德",
+          "gender": "男",
+          "printedParty": "無",
+          "votes": 146,
+          "recommendedParty": null,
+          "bulletinPartyText": ""
+        },
+        {
+          "number": 2,
+          "name": "林榮輝",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "votes": 1046,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "林正二",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "votes": 610,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 4,
+          "name": "林忠信",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "votes": 927,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "板橋市",
+          "votes": [
+            9,
+            78,
+            51,
+            49
+          ],
+          "statistics": {
+            "registered_voters": 610,
+            "ballots_cast": 191,
+            "valid_votes": 187,
+            "invalid_votes": 4,
+            "received_not_cast": 1
+          }
+        },
+        {
+          "town": "三重市",
+          "votes": [
+            6,
+            24,
+            20,
+            24
+          ],
+          "statistics": {
+            "registered_voters": 217,
+            "ballots_cast": 76,
+            "valid_votes": 74,
+            "invalid_votes": 2,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "中和市",
+          "votes": [
+            3,
+            69,
+            36,
+            46
+          ],
+          "statistics": {
+            "registered_voters": 511,
+            "ballots_cast": 167,
+            "valid_votes": 154,
+            "invalid_votes": 13,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "永和市",
+          "votes": [
+            5,
+            18,
+            8,
+            5
+          ],
+          "statistics": {
+            "registered_voters": 130,
+            "ballots_cast": 36,
+            "valid_votes": 36,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "新莊市",
+          "votes": [
+            23,
+            118,
+            57,
+            121
+          ],
+          "statistics": {
+            "registered_voters": 764,
+            "ballots_cast": 337,
+            "valid_votes": 319,
+            "invalid_votes": 18,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "新店市",
+          "votes": [
+            6,
+            88,
+            25,
+            50
+          ],
+          "statistics": {
+            "registered_voters": 477,
+            "ballots_cast": 175,
+            "valid_votes": 169,
+            "invalid_votes": 6,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "樹林鎮",
+          "votes": [
+            17,
+            104,
+            65,
+            176
+          ],
+          "statistics": {
+            "registered_voters": 898,
+            "ballots_cast": 381,
+            "valid_votes": 362,
+            "invalid_votes": 19,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "鶯歌鎮",
+          "votes": [
+            6,
+            14,
+            24,
+            13
+          ],
+          "statistics": {
+            "registered_voters": 230,
+            "ballots_cast": 62,
+            "valid_votes": 57,
+            "invalid_votes": 5,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "三峽鎮",
+          "votes": [
+            4,
+            10,
+            14,
+            24
+          ],
+          "statistics": {
+            "registered_voters": 147,
+            "ballots_cast": 54,
+            "valid_votes": 52,
+            "invalid_votes": 2,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "淡水鎮",
+          "votes": [
+            5,
+            17,
+            10,
+            11
+          ],
+          "statistics": {
+            "registered_voters": 130,
+            "ballots_cast": 43,
+            "valid_votes": 43,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "汐止鎮",
+          "votes": [
+            8,
+            243,
+            82,
+            59
+          ],
+          "statistics": {
+            "registered_voters": 851,
+            "ballots_cast": 409,
+            "valid_votes": 392,
+            "invalid_votes": 17,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "瑞芳鎮",
+          "votes": [
+            12,
+            72,
+            42,
+            84
+          ],
+          "statistics": {
+            "registered_voters": 485,
+            "ballots_cast": 222,
+            "valid_votes": 210,
+            "invalid_votes": 12,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "土城鄉",
+          "votes": [
+            6,
+            80,
+            51,
+            113
+          ],
+          "statistics": {
+            "registered_voters": 944,
+            "ballots_cast": 268,
+            "valid_votes": 250,
+            "invalid_votes": 18,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "蘆洲鄉",
+          "votes": [
+            23,
+            31,
+            55,
+            65
+          ],
+          "statistics": {
+            "registered_voters": 384,
+            "ballots_cast": 183,
+            "valid_votes": 174,
+            "invalid_votes": 9,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "五股鄉",
+          "votes": [
+            5,
+            9,
+            26,
+            32
+          ],
+          "statistics": {
+            "registered_voters": 164,
+            "ballots_cast": 79,
+            "valid_votes": 72,
+            "invalid_votes": 7,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "泰山鄉",
+          "votes": [
+            3,
+            23,
+            22,
+            18
+          ],
+          "statistics": {
+            "registered_voters": 158,
+            "ballots_cast": 67,
+            "valid_votes": 66,
+            "invalid_votes": 1,
+            "received_not_cast": 1
+          }
+        },
+        {
+          "town": "林口鄉",
+          "votes": [
+            1,
+            40,
+            17,
+            15
+          ],
+          "statistics": {
+            "registered_voters": 187,
+            "ballots_cast": 78,
+            "valid_votes": 73,
+            "invalid_votes": 5,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "深坑鄉",
+          "votes": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "statistics": {
+            "registered_voters": 17,
+            "ballots_cast": 3,
+            "valid_votes": 3,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "石碇鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "坪林鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "三芝鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "statistics": {
+            "registered_voters": 16,
+            "ballots_cast": 6,
+            "valid_votes": 4,
+            "invalid_votes": 2,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "石門鄉",
+          "votes": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "八里鄉",
+          "votes": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "statistics": {
+            "registered_voters": 33,
+            "ballots_cast": 11,
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "平溪鄉",
+          "votes": [
+            0,
+            0,
+            2,
+            7
+          ],
+          "statistics": {
+            "registered_voters": 18,
+            "ballots_cast": 9,
+            "valid_votes": 9,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "雙溪鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "貢寮鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "金山鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "萬里鄉",
+          "votes": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "statistics": {
+            "registered_voters": 10,
+            "ballots_cast": 4,
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "烏來鄉",
+          "votes": [
+            0,
+            3,
+            0,
+            4
+          ],
+          "statistics": {
+            "registered_voters": 26,
+            "ballots_cast": 8,
+            "valid_votes": 7,
+            "invalid_votes": 1,
+            "received_not_cast": 0
+          }
+        }
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "scope": "taipei-county-only",
+      "sourcePages": {
+        "candidateRoster": 5,
+        "townReturns": 6,
+        "overview": 2
+      },
+      "statistics": {
+        "registered_voters": 2222,
+        "ballots_cast": 978,
+        "valid_votes": 936,
+        "invalid_votes": 42,
+        "received_not_cast": 0
+      },
+      "candidates": [
+        {
+          "number": 1,
+          "name": "江吉明",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "votes": 116,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 2,
+          "name": "孔欽海",
+          "gender": "男",
+          "printedParty": "中華社會民主黨",
+          "votes": 118,
+          "recommendedParty": "中華社會民主黨",
+          "bulletinPartyText": "中華社會民主黨推薦"
+        },
+        {
+          "number": 3,
+          "name": "翁文德",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "votes": 546,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
+        },
+        {
+          "number": 4,
+          "name": "謝正福",
+          "gender": "男",
+          "printedParty": "全國民主非政黨聯盟",
+          "votes": 26,
+          "recommendedParty": "全國民主非政黨聯盟",
+          "bulletinPartyText": "全國民主非政黨聯盟推薦"
+        },
+        {
+          "number": 5,
+          "name": "陳正德",
+          "gender": "男",
+          "printedParty": "中國國民黨",
+          "votes": 130,
+          "recommendedParty": "中國國民黨",
+          "bulletinPartyText": "中國國民黨推薦"
+        }
+      ],
+      "towns": [
+        {
+          "town": "板橋市",
+          "votes": [
+            8,
+            2,
+            16,
+            1,
+            11
+          ],
+          "statistics": {
+            "registered_voters": 127,
+            "ballots_cast": 43,
+            "valid_votes": 38,
+            "invalid_votes": 5,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "三重市",
+          "votes": [
+            5,
+            4,
+            6,
+            0,
+            7
+          ],
+          "statistics": {
+            "registered_voters": 80,
+            "ballots_cast": 26,
+            "valid_votes": 22,
+            "invalid_votes": 4,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "中和市",
+          "votes": [
+            13,
+            2,
+            10,
+            4,
+            13
+          ],
+          "statistics": {
+            "registered_voters": 100,
+            "ballots_cast": 45,
+            "valid_votes": 42,
+            "invalid_votes": 3,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "永和市",
+          "votes": [
+            1,
+            1,
+            7,
+            3,
+            4
+          ],
+          "statistics": {
+            "registered_voters": 48,
+            "ballots_cast": 19,
+            "valid_votes": 16,
+            "invalid_votes": 3,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "新莊市",
+          "votes": [
+            18,
+            0,
+            13,
+            2,
+            15
+          ],
+          "statistics": {
+            "registered_voters": 168,
+            "ballots_cast": 51,
+            "valid_votes": 48,
+            "invalid_votes": 3,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "新店市",
+          "votes": [
+            8,
+            5,
+            24,
+            4,
+            8
+          ],
+          "statistics": {
+            "registered_voters": 174,
+            "ballots_cast": 49,
+            "valid_votes": 49,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "樹林鎮",
+          "votes": [
+            10,
+            3,
+            6,
+            0,
+            6
+          ],
+          "statistics": {
+            "registered_voters": 90,
+            "ballots_cast": 26,
+            "valid_votes": 25,
+            "invalid_votes": 1,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "鶯歌鎮",
+          "votes": [
+            7,
+            1,
+            10,
+            1,
+            14
+          ],
+          "statistics": {
+            "registered_voters": 83,
+            "ballots_cast": 36,
+            "valid_votes": 33,
+            "invalid_votes": 3,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "三峽鎮",
+          "votes": [
+            2,
+            1,
+            7,
+            1,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 28,
+            "ballots_cast": 11,
+            "valid_votes": 11,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "淡水鎮",
+          "votes": [
+            5,
+            3,
+            5,
+            0,
+            15
+          ],
+          "statistics": {
+            "registered_voters": 79,
+            "ballots_cast": 30,
+            "valid_votes": 28,
+            "invalid_votes": 2,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "汐止鎮",
+          "votes": [
+            1,
+            0,
+            5,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 24,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "瑞芳鎮",
+          "votes": [
+            1,
+            0,
+            1,
+            0,
+            2
+          ],
+          "statistics": {
+            "registered_voters": 7,
+            "ballots_cast": 4,
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "土城鄉",
+          "votes": [
+            8,
+            4,
+            11,
+            0,
+            8
+          ],
+          "statistics": {
+            "registered_voters": 113,
+            "ballots_cast": 35,
+            "valid_votes": 31,
+            "invalid_votes": 4,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "蘆洲鄉",
+          "votes": [
+            8,
+            1,
+            4,
+            0,
+            9
+          ],
+          "statistics": {
+            "registered_voters": 61,
+            "ballots_cast": 22,
+            "valid_votes": 22,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "五股鄉",
+          "votes": [
+            6,
+            0,
+            3,
+            0,
+            3
+          ],
+          "statistics": {
+            "registered_voters": 37,
+            "ballots_cast": 15,
+            "valid_votes": 12,
+            "invalid_votes": 3,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "泰山鄉",
+          "votes": [
+            6,
+            3,
+            1,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 26,
+            "ballots_cast": 10,
+            "valid_votes": 10,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "林口鄉",
+          "votes": [
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "statistics": {
+            "registered_voters": 15,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "深坑鄉",
+          "votes": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 6,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "石碇鄉",
+          "votes": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "坪林鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "三芝鄉",
+          "votes": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "石門鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 1,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "八里鄉",
+          "votes": [
+            1,
+            0,
+            3,
+            0,
+            3
+          ],
+          "statistics": {
+            "registered_voters": 19,
+            "ballots_cast": 7,
+            "valid_votes": 7,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "平溪鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "雙溪鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "貢寮鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "金山鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "statistics": {
+            "registered_voters": 0,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "萬里鄉",
+          "votes": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "statistics": {
+            "registered_voters": 9,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0,
+            "received_not_cast": 0
+          }
+        },
+        {
+          "town": "烏來鄉",
+          "votes": [
+            7,
+            88,
+            408,
+            10,
+            9
+          ],
+          "statistics": {
+            "registered_voters": 924,
+            "ballots_cast": 533,
+            "valid_votes": 522,
+            "invalid_votes": 11,
+            "received_not_cast": 0
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "县选委会清册、实际投票概况、乡镇开票原表均经图像核对。候选人黨籍按原栏记录；没有据此推断推荐政党或现任身份。原件的「無」为原栏明确写无。",
+    "区域七个选区为法定选区。地方少数民族两组只是跨区法定选区在台北县的票数，不增加法定选区、名额或当选人，县内最高票不等于全区当选。",
+    "用投票数、有效票、无效票核算，不用发出票（含已领未投）作实投。区域合计27张已领未投，平地2张，山地0张。",
+    "原行政区名及分组以当时选务表为准；本次未取得测绘边界。保留原表第二区江惠贞、第三区陈悦备注「保障名额当选」；不推断法定妇女保障总数。",
+    "同届选举公报的「黨籍」栏逐人核对号次和姓名；只有公报明确印有「推薦」才录为正式推荐政党。区域64人中60人、两类少数民族9人中8人有明确推荐。另5位公报该栏为空，结果清册另明确记「無」；保留两份原件各自表述，不补推党名或现任。三份公报均为第1页。"
+  ],
+  "countyRegionalStatistics": {
+    "registered_voters": 1883958,
+    "ballots_cast": 1293625,
+    "valid_votes": 1262475,
+    "invalid_votes": 31150,
+    "received_not_cast": 27
+  }
+}

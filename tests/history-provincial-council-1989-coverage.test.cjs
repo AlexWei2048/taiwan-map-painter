@@ -1,3 +1,35 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'}),d=require('../sources/history-expansion/provincial-council-1989-secondary-staging.json'),a=require('../sources/history-expansion/early-election-aggregate-staging.json');
 test('1989 provincial coverage counts archived district results but preserves source conflict and missing fields',()=>{const r=C.provincialCouncil1989Coverage(d,a,norm);assert.equal(r.all.contests,24);assert.equal(r.all.candidates,157);assert.equal(r.all.status,'conflict');assert.equal(r.counties.length,21);assert.equal(r.all.metrics.find(x=>x.label==='表列当选人').complete,77);assert.equal(r.all.metrics.find(x=>x.label==='候选人性别').complete,0);assert.equal(C.matrixEntry(r,'原台中市',1989,'provincial-council').status,'partial_verified');assert.equal(C.matrixEntry(r,'桃园市／桃园县',1989,'provincial-council').status,'conflict');assert.equal(C.matrixEntry(r,'原高雄市',1989,'provincial-council').status,'na');assert.equal(r.all.coverageNotes.filter(x=>x.includes('差 ')).length,4);const bad=structuredClone(d);bad.contests[0].candidates[0].votes++;assert.throws(()=>C.provincialCouncil1989Coverage(bad,a,norm),/对账错误/);});
+const y=require('../sources/history-expansion/provincial-council-yilan-1989-1998-official.json'),k=require('../sources/history-expansion/provincial-council-kaohsiung-1989-official.json');
+const report='sources/history-expansion/provincial-council-kaohsiung-1989-official.json';
+test('1989 former Kaohsiung County original keeps local minority votes separate from seats and district totals',()=>{
+ const baseline=C.provincialCouncil1989OfficialCoverage(d,a,y,norm),out=C.provincialCouncil1989OfficialCoverage(d,a,y,norm,k);
+ const county=out.counties.find(c=>c.county==='原高雄县'),metric=(r,label)=>r.metrics.find(m=>m.label===label);
+ assert.deepEqual([county.candidates,county.contests,county.towns,county.townRows],[7,1,0,0]);
+ assert.deepEqual([metric(county,'候选人性别').complete,metric(out.all,'候选人性别').complete,metric(out.all,'候选人性别').total],[7,20,157]);
+ assert.equal(metric(out.all,'官方候选人票及当选已核').complete,13);
+ assert.equal(metric(out.all,'原高雄县少数民族县内候选人票').complete,7);
+ assert.equal(metric(county,'原高雄县少数民族县内候选人票').complete,7);
+ assert.equal(metric(out.all,'表列当选人').complete,77);
+ assert.equal(out.all.status,'conflict');
+ assert.equal(out.all.coverageNotes.some(n=>n.includes('20575／20567')),true);
+ assert.equal(out.all.townRows,baseline.all.townRows);
+ assert.equal(k.regional.verifiedCandidates[2].genderAsPrinted,'男');
+ assert.equal(k.regional.verifiedCandidates[2].gender,'女');
+ assert.equal(k.minority.districts[1].candidates[4].countyVotes,1192);
+ assert.equal(county.verificationReports.includes(report),true);
+ assert.equal(out.counties.filter(c=>c.verificationReports.includes(report)).length,1);
+ assert.equal(C.matrixEntry(out,'原高雄市',1989,'provincial-council').status,'na');
+ assert.equal(out.counties.find(c=>c.county==='宜兰县').townRows,72);
+});
+test('1989 original rejects nonexistent province-wide results, mismatched entries and unsupported disputed sex',()=>{
+ const check=(mutate,pattern)=>{const bad=structuredClone(k);mutate(bad);assert.throws(()=>C.provincialCouncil1989OfficialCoverage(d,a,y,norm,bad),pattern);};
+ check(v=>v.regional.verifiedCandidates[2].gender='男',/区域候选人对账/);
+ check(v=>v.regional.verifiedCandidates[4].votes++,/区域候选人对账/);
+ check(v=>v.sources.genderIdentity.laterBallotNumber=3,/性别裁定证据/);
+ check(v=>v.minority.districts[0].seats=1,/县内票范围/);
+ check(v=>v.minority.districts[1].candidates[4].elected=true,/县内票对账/);
+ check(v=>{v.minority.districts[1].candidates[4].countyVotes=1292;},/县内票范围/);
+ check(v=>v.date='1987-07-15',/原表范围/);
+});
