@@ -66,7 +66,160 @@
     "officialPublishedCandidates": 627,
     "officialPublishedSeats": 325,
     "reportedDirectEligibleCandidates": 467,
-    "notes": "13人选举人数异文不裁定归属；候选人票全域合计闭合但不代表逐票原件核实。"
+    "notes": "13人选举人数异文不裁定归属；候选人票全域合计闭合但不代表逐票原件核实。",
+    "reportedTotalCandidateCount": 627,
+    "candidateCountReconciles": true,
+    "secondarySummaryComparison": {
+      "url": "https://zh.wikipedia.org/wiki/1991年中華民國國民大會代表選舉",
+      "sourceTier": "secondary; some candidate source tables share provenance",
+      "partyTotals": [
+        {
+          "party": "中國國民黨",
+          "directVotes": 6053366,
+          "directSeats": 179,
+          "nationalSeats": 60,
+          "overseasSeats": 15,
+          "totalSeats": 254
+        },
+        {
+          "party": "民主進步黨",
+          "directVotes": 2036271,
+          "directSeats": 41,
+          "nationalSeats": 20,
+          "overseasSeats": 5,
+          "totalSeats": 66
+        },
+        {
+          "party": "全國民主非政黨聯盟",
+          "directVotes": 193234,
+          "directSeats": 3,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 3
+        },
+        {
+          "party": "中華社會民主黨",
+          "directVotes": 185515,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "勞動黨",
+          "directVotes": 18008,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "工黨",
+          "directVotes": 7698,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "農民黨",
+          "directVotes": 4268,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國青年黨",
+          "directVotes": 1573,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國復興黨",
+          "directVotes": 1189,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國民主社會黨",
+          "directVotes": 1125,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國老兵統一黨",
+          "directVotes": 910,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國民主憲政黨",
+          "directVotes": 695,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中華共和黨",
+          "directVotes": 576,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國全民福利黨",
+          "directVotes": 530,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中興黨",
+          "directVotes": 430,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國忠義黨",
+          "directVotes": 276,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "中國大同民主黨",
+          "directVotes": 183,
+          "directSeats": 0,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 0
+        },
+        {
+          "party": "無黨籍",
+          "directVotes": 253032,
+          "directSeats": 2,
+          "nationalSeats": 0,
+          "overseasSeats": 0,
+          "totalSeats": 2
+        }
+      ],
+      "notes": "18组直接选票及325席汇总；侨选24名提名统计使627人总数闭合；不是独立原件核验。"
+    }
   },
   "nationalList": {
     "groups": [
@@ -297,9 +450,32 @@
         "votes": null
       }
     ],
-    "overseasNomineeTotal": null,
+    "overseasNomineeTotal": 24,
     "officialElectionRoster": null,
-    "notes": "学术资料给出五组提名人数与席次，公报文本识别可比较前17名；第6及9名异文，未核图像，不设标准姓名或当选标记；名单没有独立个人得票。"
+    "notes": "学术资料给出五组提名人数与席次，公报文本识别可比较前17名；第6及9名异文，未核图像，不设标准姓名或当选标记；名单没有独立个人得票。",
+    "overseasGroups": [
+      {
+        "party": "中國國民黨",
+        "nominees": 15,
+        "seats": 15,
+        "ballot": "overseas",
+        "sourceTier": "secondary"
+      },
+      {
+        "party": "民主進步黨",
+        "nominees": 8,
+        "seats": 5,
+        "ballot": "overseas",
+        "sourceTier": "secondary"
+      },
+      {
+        "party": "全國民主非政黨聯盟",
+        "nominees": 1,
+        "seats": 0,
+        "ballot": "overseas",
+        "sourceTier": "secondary"
+      }
+    ]
   },
   "limitations": [
     "宜兰两个选区的统计值是二手来源，不覆盖原始清册或100票分乡差异。",
