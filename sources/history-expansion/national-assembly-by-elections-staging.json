@@ -10,16 +10,53 @@
       "district": "第三選舉區",
       "seats": 2,
       "statistics": {
-        "registered_voters": null,
-        "ballots_cast": null,
-        "valid_votes": null,
-        "invalid_votes": null
+        "registered_voters": 217286,
+        "ballots_cast": 107459,
+        "valid_votes": 105146,
+        "invalid_votes": 2313
       },
-      "candidates": [],
+      "candidates": [
+        {
+          "number": 1,
+          "name": "蘇秀姃",
+          "party": "中國國民黨",
+          "votes": 36278,
+          "elected": true,
+          "gender": null,
+          "incumbent": null,
+          "number_source_status": "secondary-transcription",
+          "party_source_status": "secondary-transcription",
+          "result_source_status": "secondary-transcription-pending-primary"
+        },
+        {
+          "number": 2,
+          "name": "周家齊",
+          "party": "民主進步黨",
+          "votes": 34566,
+          "elected": true,
+          "gender": null,
+          "incumbent": null,
+          "number_source_status": "secondary-transcription",
+          "party_source_status": "secondary-transcription",
+          "result_source_status": "secondary-transcription-pending-primary"
+        },
+        {
+          "number": 3,
+          "name": "吳政彥",
+          "party": "中國國民黨",
+          "votes": 34302,
+          "elected": false,
+          "gender": null,
+          "incumbent": null,
+          "number_source_status": "secondary-transcription",
+          "party_source_status": "secondary-transcription",
+          "result_source_status": "secondary-transcription-pending-primary"
+        }
+      ],
       "sources": [
         "https://zh.wikipedia.org/wiki/1993年臺中縣第三選舉區國民大會代表缺額補選"
       ],
-      "verification": "secondary-directory-only",
+      "verification": "secondary-transcription-pending-primary",
       "towns": [
         "沙鹿鎮",
         "龍井鄉",
@@ -28,7 +65,16 @@
         "梧棲鎮",
         "清水鎮"
       ],
-      "townVotes": null
+      "townVotes": null,
+      "previous_verification": "secondary-directory-only",
+      "statistics_verification": {
+        "registered_voters": "secondary-transcription-pending-primary",
+        "ballots_cast": "derived-from-secondary-valid-plus-invalid",
+        "valid_votes": "secondary-transcription-pending-primary",
+        "invalid_votes": "secondary-transcription-pending-primary"
+      },
+      "source_evidence": "sources/history-expansion/research/early-assembly-and-hualien-by-election-evidence/evidence.json",
+      "primary_reference": "中央選舉委員會會議議事錄第八輯，第182次會議，第五案，印85–89頁；尚未直閱"
     },
     {
       "date": "1998-04-25",
@@ -44,31 +90,53 @@
       "candidates": [
         {
           "number": 1,
+          "number_verification": "secondary-transcription",
           "name": "李榮勝",
-          "party": "中國國民黨",
           "votes": 22363,
           "elected": true,
           "gender": null,
-          "incumbent": null
+          "incumbent": null,
+          "party": "中國國民黨",
+          "party_verification": "secondary-transcription",
+          "number_source_status": "secondary-transcription",
+          "party_source_status": "secondary-transcription",
+          "gender_source": null
         },
         {
           "number": 2,
+          "number_verification": "secondary-transcription",
           "name": "魏秀珍",
-          "party": "民主進步黨",
           "votes": 12162,
           "elected": true,
-          "gender": null,
-          "incumbent": null
+          "gender": "女",
+          "gender_source": "https://web.cec.gov.tw/api/file/59832bed-4a85-47a6-8333-470043e5ea26.pdf#page=86",
+          "incumbent": null,
+          "party": "民主進步黨",
+          "party_verification": "same-election-party-resolution",
+          "number_source_status": "secondary-transcription",
+          "party_source_status": "same-election-party-resolution"
         }
       ],
       "sources": [
         "https://zh.wikipedia.org/wiki/1998年新竹市選舉區國民大會代表缺額補選",
         "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf",
-        "https://www.dpp.org.tw/content_print/media/3849"
+        "https://www.dpp.org.tw/content_print/media/3849",
+        "https://web.archive.org/web/20240525230250id_/https://www.cec.gov.tw/old_upload/0/1000/attach/51/20091023165235.pdf",
+        "https://web.cec.gov.tw/api/file/59832bed-4a85-47a6-8333-470043e5ea26.pdf#page=86"
       ],
-      "verification": "candidate-registration-primary; returns-secondary",
+      "verification": "official-votes-and-winners; official-electorate-and-ballots; derived-valid-invalid",
       "towns": null,
-      "townVotes": null
+      "townVotes": null,
+      "previous_verification": "candidate-registration-primary; returns-secondary",
+      "statistics_verification": {
+        "registered_voters": "official-direct",
+        "ballots_cast": "official-direct",
+        "valid_votes": "derived-from-official-complete-candidate-votes",
+        "invalid_votes": "derived-from-official-ballots-minus-valid"
+      },
+      "source_evidence": "sources/history-expansion/research/early-assembly-and-hualien-by-election-evidence/evidence.json",
+      "minimum_elected_votes": 11730,
+      "winning_announcement_date": "1998-05-02"
     },
     {
       "date": "1999-03-27",
@@ -208,7 +276,7 @@
     }
   ],
   "notes": [
-    "1999三场票数及当选人由第257次会议记录正文第32–33页确认；原件截图服务失败，文本可读。1998候选人资格记录为原始资料；票数与统计来自引用第242次会议记录的二手表，原PDF暂不可读。1993仅二手场次与范围，完整票表待查。",
+    "1999三场票数及当选由第257次会议正文32–33页确认。1998新竹据第242次会议原刊存档核实两人得票、当选、选民及实投，有效与无效为官方数唯一闭合计算，号次和李榮勝推荐仍为次级资料；魏秀珍性别据后届公报。1993原台中县三人及四项统计为二手转录，待第182次会议原件。",
     "不得将政党党籍等同推荐政党。钱林慧君未获政党推荐，有建国党党籍，保留两个字段。",
     "未知选举人数、无效票、性别、现任与乡镇票保留空值；不推定为零。"
   ]

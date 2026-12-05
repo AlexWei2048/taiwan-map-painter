@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "analysisBase": "eac8861585ee52ad0258d51bdf7697c3ebd59996",
+  "auditBase": "b2044ba74bd39f5cd35d627849682a8e9d1f42a9",
+  "sources": {
+    "cec242": {
+      "url": "https://web.archive.org/web/20240525230250id_/https://www.cec.gov.tw/old_upload/0/1000/attach/51/20091023165235.pdf",
+      "file": "archive.pdf",
+      "pages": "PDF 1, 3–5 / 印 37, 39–41（中選會原刊存檔）",
+      "sha256": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109"
+    },
+    "cec241": {
+      "url": "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf",
+      "file": "241.pdf",
+      "pages": "PDF 3 / 印 33",
+      "sha256": "46681c987e448ec9f0dd2abc010793ce92f8fb47163c2b4d3a6b29f3c83c57a0"
+    },
+    "hsinchu2009": {
+      "url": "https://web.cec.gov.tw/api/file/59832bed-4a85-47a6-8333-470043e5ea26.pdf#page=86",
+      "file": "hsinchu2009.pdf",
+      "pages": "PDF 86，第2區選舉公報",
+      "sha256": "b85bbf5066a98bab33ee9277ca9d769f8467521057ea58f5b2346ddd6b748ad0"
+    },
+    "hualienStation": {
+      "url": "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+      "file": "stations.pdf",
+      "pages": "表8，分鄉小計頁次依各列",
+      "sha256": "d84ad029c3413bc114735e918aa9aa7845f75aa735fe584d176925ce27f6938f"
+    },
+    "hualienRegister": {
+      "url": "https://web.cec.gov.tw/api/file/0c9e6c9b-bcc1-4c37-8095-49e57bf509e0.pdf",
+      "file": "register.pdf",
+      "pages": "PDF 1–2，確定選舉人數",
+      "sha256": "e4ab55805261556aaf7e2d1dac75f44bfcb9a4ced63e8a19f17908857eca85d3"
+    },
+    "hualienOverview": {
+      "url": "https://web.cec.gov.tw/api/file/7b9fe3a9-2e98-44b2-849d-ad52691b091e.pdf",
+      "file": "close.pdf",
+      "pages": "PDF 1 / 表1",
+      "sha256": "e1a1c3587f6947ad66d64dc0017a177fdccfd41a2d26255917666fe372569830"
+    },
+    "dpp1998": {
+      "url": "https://www.dpp.org.tw/content_print/media/3849",
+      "role": "當屆政黨徵召決議，並非選務公告"
+    },
+    "taichung1993Secondary": {
+      "url": "https://zh.wikipedia.org/wiki/1993年臺中縣第三選舉區國民大會代表缺額補選",
+      "role": "可讀二手轉錄（不是官方原件）；引第182次會議印85–89頁及1993年10月3日《中國時報》"
+    }
+  },
+  "hualien2010": {
+    "id": "by:legislative:2010-02-27:花蓮县:all",
+    "status": "official-document-vs-official-database-match",
+    "candidate_order": [
+      "施勝郎",
+      "蕭美琴",
+      "王廷升"
+    ],
+    "row_field_order": [
+      "votes_1",
+      "votes_2",
+      "votes_3",
+      "valid",
+      "invalid",
+      "ballots",
+      "issued_not_cast",
+      "issued",
+      "unused",
+      "electorate"
+    ],
+    "rows": [
+      {
+        "town": "總計",
+        "printed": [
+          8863,
+          33249,
+          39379,
+          81491,
+          609,
+          82100,
+          1,
+          82101,
+          115325,
+          197426
+        ],
+        "printed_rate": "41.59",
+        "station_pdf_page": 1,
+        "register_pdf_page": 1
+      },
+      {
+        "town": "花蓮市",
+        "printed": [
+          2301,
+          12824,
+          16811,
+          31936,
+          224,
+          32160,
+          0,
+          32160,
+          41902,
+          74062
+        ],
+        "printed_rate": "43.42",
+        "station_pdf_page": 1,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "新城鄉",
+        "printed": [
+          390,
+          1768,
+          2496,
+          4654,
+          34,
+          4688,
+          0,
+          4688,
+          7178,
+          11866
+        ],
+        "printed_rate": "39.51",
+        "station_pdf_page": 4,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "秀林鄉",
+        "printed": [
+          53,
+          146,
+          386,
+          585,
+          3,
+          588,
+          0,
+          588,
+          949,
+          1537
+        ],
+        "printed_rate": "38.26",
+        "station_pdf_page": 5,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "吉安鄉",
+        "printed": [
+          2123,
+          9266,
+          9870,
+          21259,
+          175,
+          21434,
+          1,
+          21435,
+          31408,
+          52843
+        ],
+        "printed_rate": "40.56",
+        "station_pdf_page": 6,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "壽豐鄉",
+        "printed": [
+          721,
+          1994,
+          1737,
+          4452,
+          32,
+          4484,
+          0,
+          4484,
+          6363,
+          10847
+        ],
+        "printed_rate": "41.34",
+        "station_pdf_page": 7,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "鳳林鎮",
+        "printed": [
+          1025,
+          1285,
+          1433,
+          3743,
+          27,
+          3770,
+          0,
+          3770,
+          4721,
+          8491
+        ],
+        "printed_rate": "44.40",
+        "station_pdf_page": 8,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "光復鄉",
+        "printed": [
+          419,
+          974,
+          1234,
+          2627,
+          20,
+          2647,
+          0,
+          2647,
+          3233,
+          5880
+        ],
+        "printed_rate": "45.02",
+        "station_pdf_page": 9,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "豐濱鄉",
+        "printed": [
+          13,
+          102,
+          201,
+          316,
+          1,
+          317,
+          0,
+          317,
+          534,
+          851
+        ],
+        "printed_rate": "37.25",
+        "station_pdf_page": 10,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "萬榮鄉",
+        "printed": [
+          26,
+          18,
+          51,
+          95,
+          2,
+          97,
+          0,
+          97,
+          182,
+          279
+        ],
+        "printed_rate": "34.77",
+        "station_pdf_page": 10,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "瑞穗鄉",
+        "printed": [
+          400,
+          1344,
+          1162,
+          2906,
+          22,
+          2928,
+          0,
+          2928,
+          3737,
+          6665
+        ],
+        "printed_rate": "43.93",
+        "station_pdf_page": 11,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "玉里鎮",
+        "printed": [
+          714,
+          2427,
+          2511,
+          5652,
+          45,
+          5697,
+          0,
+          5697,
+          9881,
+          15578
+        ],
+        "printed_rate": "36.57",
+        "station_pdf_page": 11,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "富里鄉",
+        "printed": [
+          670,
+          1071,
+          1422,
+          3163,
+          23,
+          3186,
+          0,
+          3186,
+          5050,
+          8236
+        ],
+        "printed_rate": "38.68",
+        "station_pdf_page": 12,
+        "register_pdf_page": 2
+      },
+      {
+        "town": "卓溪鄉",
+        "printed": [
+          8,
+          30,
+          65,
+          103,
+          1,
+          104,
+          0,
+          104,
+          187,
+          291
+        ],
+        "printed_rate": "35.74",
+        "station_pdf_page": 13,
+        "register_pdf_page": 2
+      }
+    ]
+  },
+  "hsinchu1998": {
+    "office": "national-assembly",
+    "nature": "by-election",
+    "date": "1998-04-25",
+    "county": "新竹市",
+    "district": "新竹市選舉區",
+    "term": 3,
+    "seats": 2,
+    "minimum_elected_votes": 11730,
+    "published_turnout_percent": 15.02,
+    "statistics": {
+      "registered_voters": {
+        "value": 234589,
+        "verification": "official-direct"
+      },
+      "ballots_cast": {
+        "value": 35240,
+        "verification": "official-direct"
+      },
+      "valid_votes": {
+        "value": 34525,
+        "verification": "derived-from-official-complete-candidate-votes"
+      },
+      "invalid_votes": {
+        "value": 715,
+        "verification": "derived-from-official-ballots-minus-valid"
+      }
+    },
+    "candidates": [
+      {
+        "number": 1,
+        "number_verification": "secondary-transcription",
+        "name": "李榮勝",
+        "votes": 22363,
+        "elected": true,
+        "gender": null,
+        "incumbent": null,
+        "party": "中國國民黨",
+        "party_verification": "secondary-transcription"
+      },
+      {
+        "number": 2,
+        "number_verification": "secondary-transcription",
+        "name": "魏秀珍",
+        "votes": 12162,
+        "elected": true,
+        "gender": "女",
+        "gender_source": "hsinchu2009",
+        "incumbent": null,
+        "party": "民主進步黨",
+        "party_verification": "same-election-party-resolution"
+      }
+    ],
+    "winning_announcement_date": "1998-05-02",
+    "towns": null
+  },
+  "taichung1993": {
+    "office": "national-assembly",
+    "nature": "by-election",
+    "date": "1993-10-02",
+    "county": "臺中縣",
+    "district": "第三選舉區",
+    "term": 2,
+    "seats": 2,
+    "status": "secondary-transcription-pending-primary",
+    "source": "taichung1993Secondary",
+    "reference": "中央選舉委員會會議議事錄第八輯，第182次會議，第五案，印85–89頁；尚未直閱",
+    "towns": [
+      "沙鹿鎮",
+      "龍井鄉",
+      "大肚鄉",
+      "烏日鄉",
+      "梧棲鎮",
+      "清水鎮"
+    ],
+    "statistics": {
+      "registered_voters": 217286,
+      "ballots_cast": 107459,
+      "valid_votes": 105146,
+      "invalid_votes": 2313
+    },
+    "ballots_cast_basis": "derived-from-secondary-valid-plus-invalid",
+    "candidates": [
+      {
+        "number": 1,
+        "name": "蘇秀姃",
+        "party": "中國國民黨",
+        "votes": 36278,
+        "elected": true,
+        "gender": null,
+        "incumbent": null
+      },
+      {
+        "number": 2,
+        "name": "周家齊",
+        "party": "民主進步黨",
+        "votes": 34566,
+        "elected": true,
+        "gender": null,
+        "incumbent": null
+      },
+      {
+        "number": 3,
+        "name": "吳政彥",
+        "party": "中國國民黨",
+        "votes": 34302,
+        "elected": false,
+        "gender": null,
+        "incumbent": null
+      }
+    ],
+    "townVotes": null
+  }
+}
