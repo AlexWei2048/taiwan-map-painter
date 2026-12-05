@@ -70,12 +70,19 @@
   const match=direct.match(/第\s*0*(\d+)\s*(?:选|選)(?:举|舉)?(?:区|區)/);
   if(match)return String(Number(match[1]));
   const chinese=direct.match(/第([一二三四五六七八九十]+)(?:选(?:举)?区|選(?:舉)?區)/);
-  if(!chinese)return '';
-  const digit={'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9,'十':10},v=chinese[1];
-  if(v==='十')return '10';
-  if(v.startsWith('十'))return String(10+(digit[v[1]]||0));
-  if(v.endsWith('十'))return String((digit[v[0]]||0)*10);
-  return String(digit[v]||'');
+  if(chinese){
+   const digit={'一':1,'二':2,'三':3,'四':4,'五':5,'六':6,'七':7,'八':8,'九':9,'十':10},v=chinese[1];
+   if(v==='十')return '10';
+   if(v.startsWith('十'))return String(10+(digit[v[1]]||0));
+   if(v.endsWith('十'))return String((digit[v[0]]||0)*10);
+   return String(digit[v]||'');
+  }
+  // Before 2008, many multi-member legislative constituencies were
+  // recorded simply as the county/city name (1992) or "县/市选举区"
+  // (1995–2004). The geometry adapter assigns these whole-county seats
+  // district number 0; keep the result-key parser in sync with it.
+  if(/^(?:.+[县市])(?:选(?:举)?区)?$/.test(direct))return '0';
+  return '';
  }
  const COUNTY_ORDER=['台北市','新北市','台北县','桃园市','桃园县','台中市','台中县','台南市','台南县','高雄市','高雄县','新竹县','苗栗县','彰化县','南投县','云林县','嘉义县','屏东县','宜兰县','花莲县','台东县','澎湖县','基隆市','新竹市','嘉义市','金门县','连江县'];
  const ELECTORATE_ORDER=['regional','plains','mountain','indigenous'];
