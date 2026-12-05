@@ -2861,7 +2861,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
       [2022,2026].includes(year)?await root.History2022View.trendSnapshot(year):
        await root.HistoryLocal.loadCycle(year,office),null];
     const evidence=await getEvidence();
-    const options=await prepareOptions(shard,office,{turnout,evidence,local:root.HistoryLocal,party:root.HistoryLegislativeParty,fetcher:root.fetch});
+    const options=await prepareOptions(shard,office,{turnout,evidence,local:root.HistoryLocal,party:root.HistoryLegislativeParty,fetcher:root.fetch.bind(root)});
     return analyze(shard,office,typeof simplify==='function'?simplify:defaultNorm,options);
    })();
    cache.set(key,p);p.catch(()=>{if(cache.get(key)===p)cache.delete(key)});
