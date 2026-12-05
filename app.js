@@ -122,7 +122,7 @@ function freeNationwideDistrictMap(){return state.workspaceMode==='free'&&!state
 function freeNationwideCouncilMap(){return freeNationwideDistrictMap()&&state.level==='council'}
 function councilCountyOverview(){if(typeof History2022View!=='undefined'&&History2022View.active())return History2022View.kind()==='council'&&History2022View.overview();return state.workspaceMode==='prediction'&&state.predictionOffice==='council'&&state.level==='council'&&!state.county}
 function historicalCombinedMap(){return typeof History2022View!=='undefined'&&History2022View.combinedMap?.()===true}
-function identityPanelsActive(){if(historicalCombinedMap())return true;return !(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative')&&!regionalLegislativeOnly()&&!freeNationwideCouncilMap()&&!freeCountyOverview()&&!councilCountyOverview()&&['council','legislative'].includes(state.level)&&!(typeof localPredictionActive==='function'&&localPredictionActive()&&!!state.county)}
+function identityPanelsActive(){if(historicalCombinedMap())return true;return !(typeof History2022View!=='undefined'&&History2022View.active()&&['legislative','provincial-council'].includes(History2022View.office()))&&!regionalLegislativeOnly()&&!freeNationwideCouncilMap()&&!freeCountyOverview()&&!councilCountyOverview()&&['council','legislative'].includes(state.level)&&!(typeof localPredictionActive==='function'&&localPredictionActive()&&!!state.county)}
 function legislativeTownItems(identity){return(data?.towns||[]).filter(f=>!state.county||f.county===state.county).map(f=>({...f,id:identity+':'+f.id,sourceId:f.id,electorate:identity,legislativeTown:true}))}
 // Legacy county-only township overview has been retired. In the mayoral
 // "township" scale both nationwide and county maps render saved township results.
@@ -339,7 +339,7 @@ function refreshMapView(){
 }
 function fit(){view=fittedView();baseView={...view};renderedMapScope=mapViewScope();flushView();renderLabels()}
 
-function geometryLayout(items,labels=true){if(!items.length)items=data.counties.filter(f=>!state.county||f.name===state.county);const spec=sceneSpec(),area=contentArea(spec),b=bounds(items);if(items.some(belowIslandTown))area.bottom-=48;const historicalPresidential=typeof History2022View!=='undefined'&&History2022View.active()&&['president','governor','legislative','national-assembly'].includes(History2022View.office?.());const visibleOutlines=historicalPresidential?[]:state.level==='villages'&&state.villageTown?data.towns.filter(f=>f.id===state.villageTown):state.level!=='counties'?data.counties.filter(f=>!state.county||f.name===state.county):[];for(const outline of visibleOutlines){b[0]=Math.min(b[0],outline.box[0]);b[1]=Math.min(b[1],outline.box[1]);b[2]=Math.max(b[2],outline.box[2]);b[3]=Math.max(b[3],outline.box[3])}for(const q of activeInsetDefinitions()){b[0]=Math.min(b[0],q.box[0]);b[1]=Math.min(b[1],q.box[1]);b[2]=Math.max(b[2],q.box[2]);b[3]=Math.max(b[3],q.box[3])}const gutter=labels?(isNationwide()?(councilCountyOverview()||freeNationwideDistrictMap()?100:250):state.level==='villages'?95:directTownNameLabels()?(mayorTownBoundaryOverlay()?90:116):state.level==='counties'||mayorTownBoundaryOverlay()?100:140):20,left=area.left+gutter,right=Math.min(area.right-gutter,state.labels?spec.width-mapKeyRailWidth(spec)-10:area.right-gutter),w=right-left,h=area.bottom-area.top,scale=Math.min(w/Math.max(.0001,b[2]-b[0]),h/Math.max(.0001,b[3]-b[1]));return{scale,tx:(left+right)/2-(b[0]+b[2])/2*scale,ty:(area.top+area.bottom)/2-(b[1]+b[3])/2*scale,labelLeft:left-22,labelRight:Math.min(right+22,spec.width-mapKeyRailWidth(spec)-8),area:{...area,right:state.labels?Math.min(area.right,spec.width-mapKeyRailWidth(spec)-8):area.right}}}
+function geometryLayout(items,labels=true){if(!items.length)items=data.counties.filter(f=>!state.county||f.name===state.county);const spec=sceneSpec(),area=contentArea(spec),b=bounds(items);if(items.some(belowIslandTown))area.bottom-=48;const historicalPresidential=typeof History2022View!=='undefined'&&History2022View.active()&&['president','governor','legislative','national-assembly','provincial-council'].includes(History2022View.office?.());const visibleOutlines=historicalPresidential?[]:state.level==='villages'&&state.villageTown?data.towns.filter(f=>f.id===state.villageTown):state.level!=='counties'?data.counties.filter(f=>!state.county||f.name===state.county):[];for(const outline of visibleOutlines){b[0]=Math.min(b[0],outline.box[0]);b[1]=Math.min(b[1],outline.box[1]);b[2]=Math.max(b[2],outline.box[2]);b[3]=Math.max(b[3],outline.box[3])}for(const q of activeInsetDefinitions()){b[0]=Math.min(b[0],q.box[0]);b[1]=Math.min(b[1],q.box[1]);b[2]=Math.max(b[2],q.box[2]);b[3]=Math.max(b[3],q.box[3])}const gutter=labels?(isNationwide()?(councilCountyOverview()||freeNationwideDistrictMap()?100:250):state.level==='villages'?95:directTownNameLabels()?(mayorTownBoundaryOverlay()?90:116):state.level==='counties'||mayorTownBoundaryOverlay()?100:140):20,left=area.left+gutter,right=Math.min(area.right-gutter,state.labels?spec.width-mapKeyRailWidth(spec)-10:area.right-gutter),w=right-left,h=area.bottom-area.top,scale=Math.min(w/Math.max(.0001,b[2]-b[0]),h/Math.max(.0001,b[3]-b[1]));return{scale,tx:(left+right)/2-(b[0]+b[2])/2*scale,ty:(area.top+area.bottom)/2-(b[1]+b[3])/2*scale,labelLeft:left-22,labelRight:Math.min(right+22,spec.width-mapKeyRailWidth(spec)-8),area:{...area,right:state.labels?Math.min(area.right,spec.width-mapKeyRailWidth(spec)-8):area.right}}}
 function identityPanelBounds(){
  if(historicalCombinedMap()){const counties=History2022View.historicalCountyFeatures().filter(f=>!state.county||(f.county||f.name)===state.county);const items=currentItems();const geo=[...counties,...items];if(geo.length)return bounds(geo)}
  const historicTowns=typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='council'?
@@ -1713,7 +1713,7 @@ function drawFreeNationwideDistrictLabels(group){
  completeCountyLabelsWithLeaders(group,names,transform,false);
 }
 function historicalLegislativeNationalRegional(){
- return typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative'
+ return typeof History2022View!=='undefined'&&History2022View.active()&&['legislative','provincial-council'].includes(History2022View.office())
   &&History2022View.legislativeNationwide()&&History2022View.legislativeBallot()==='regional';
 }
 function historicalLegislativeMultiBadges(){
@@ -1846,7 +1846,7 @@ function modernMapStatus(f){
  const r=regionResult(f);return r.status==='winner'?'result':r.status==='tie'?'tie':'missing';
 }
 const renderedRegionFeatures=new WeakMap();
-function regionPathAttributes(f,identity){return {d:f.d,fill:fillColor(f),stroke:'none','stroke-width':0,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office?.()==='legislative'&&History2022View.legislativeBallot?.()==='regional'?'nonzero':'evenodd'),'data-region':f.id,'data-electorate':featureElectorate(f),'data-map-link':'modern|'+f.id+'|'+featureElectorate(f),'data-party-keys':JSON.stringify(mapPartyKeys(f)),'data-map-status':modernMapStatus(f),tabindex:-1,role:'button','aria-label':`${f.county}${f.name===f.county?'':f.name}${identity}，${regionDetail(f)}`}}
+function regionPathAttributes(f,identity){return {d:f.d,fill:fillColor(f),stroke:'none','stroke-width':0,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||(typeof History2022View!=='undefined'&&History2022View.active()&&['legislative','provincial-council'].includes(History2022View.office?.())&&History2022View.legislativeBallot?.()==='regional'?'nonzero':'evenodd'),'data-region':f.id,'data-electorate':featureElectorate(f),'data-map-link':'modern|'+f.id+'|'+featureElectorate(f),'data-party-keys':JSON.stringify(mapPartyKeys(f)),'data-map-status':modernMapStatus(f),tabindex:-1,role:'button','aria-label':`${f.county}${f.name===f.county?'':f.name}${identity}，${regionDetail(f)}`}}
 function refreshRegionPath(p,f){
  const identity=identityPanelsActive()?' · '+electorateName(featureElectorate(f)):'';
  const attrs=regionPathAttributes(f,identity);
@@ -1931,9 +1931,9 @@ function sharedMapBorders(level,identity='regional',includeCoast=false){
  // Historical presidential borders must use the original year's township assignment.
  // In particular, do not draw post-2010 merged county outlines over old county maps.
  const historicOffice=typeof History2022View!=='undefined'&&History2022View.active()?History2022View.office?.():null;
- if(level==='legislative'&&historicOffice==='legislative'){
+ if(level==='legislative'&&['legislative','provincial-council'].includes(historicOffice)){
   const features=History2022View.legislativeFeatures?.()||[];
-  const key='historic-legislative:'+History2022View.year()+':'+(includeCoast?'complete':'internal');
+  const key='historic-legislative:'+History2022View.office()+':'+History2022View.year()+':'+(includeCoast?'complete':'internal');
   const prior=sharedBorderCache.get(key);
   if(prior?.source===features)return prior.mesh;
   const mesh=sharedBoundaryGeometry(features,includeCoast);
@@ -1972,11 +1972,11 @@ function sharedMapBorders(level,identity='regional',includeCoast=false){
  return mesh;
 }
 function appendSharedBorders(group,level,identity='regional',filterTown=false){
- const historicalRegional=level==='legislative'&&typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office?.()==='legislative';
+ const historicalRegional=level==='legislative'&&typeof History2022View!=='undefined'&&History2022View.active()&&['legislative','provincial-council'].includes(History2022View.office?.());
  // National historic legislative regions need complete perimeters, including coasts and islands.
  const mesh=sharedMapBorders(level,identity,!!state.county||historicalRegional);
  const d=filterTown&&state.villageTown?mesh.byTown[state.villageTown]||'':state.county?mesh.byCounty[state.county]||'':mesh.all;
- if(d){const historicCounty=level==='counties'&&typeof History2022View!=='undefined'&&History2022View.active()&&['president','governor','legislative','national-assembly'].includes(History2022View.office?.());group.append(svgEl('path',{d,fill:'none','vector-effect':'non-scaling-stroke','data-shared-boundary':level,...(historicCounty?{'data-historical-county-outline':'true'}:{})}));}
+ if(d){const historicCounty=level==='counties'&&typeof History2022View!=='undefined'&&History2022View.active()&&['president','governor','legislative','national-assembly','provincial-council'].includes(History2022View.office?.());group.append(svgEl('path',{d,fill:'none','vector-effect':'non-scaling-stroke','data-shared-boundary':level,...(historicCounty?{'data-historical-county-outline':'true'}:{})}));}
 }
 
 
@@ -2047,7 +2047,7 @@ function render(){
    // its internal borders must be the SAME township mesh as the 2026 map.
    // The separate county-border layer remains above it for county outlines.
    const historicalCountySeats=typeof History2022View!=='undefined'&&History2022View.active()&&
-    History2022View.office()==='legislative'&&History2022View.legislativeScale()==='county'&&
+    ['legislative','provincial-council'].includes(History2022View.office())&&History2022View.legislativeScale()==='county'&&
     History2022View.legislativeBallot()==='regional'&&History2022View.legislativeNationwide();
    const historicalCountyMap=typeof History2022View!=='undefined'&&History2022View.active()&&state.level==='counties';
    const clippedHistoryTowns=typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.isConstituencyTownMap?.();
@@ -2788,7 +2788,7 @@ if(comparisonEmbedded){
    const requested=window.SiteRouting?.parse(location.hash);if(requested?.mode==='history'&&!v.routeReady(requested))return null;
    const text=id=>{const e=$(id);return e?.selectedOptions?.[0]?.textContent||''};
    const scope=[r.county||'全部地区（含金门、马祖）',r.focus?text('historyFocus'):'',r.townFocus?text('historyTownFocus'):''].filter(Boolean).join(' · ');
-   return {route:r,title:v.yearLabel()+'年 '+({president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长','national-assembly':'“国大代表”',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[r.office])+(r.electorate? ' · '+text('historyElectorate'):'' )+(v.publicationLabel()?' · '+v.publicationLabel():''),scope,level:text('historyScale'),focus:text('historyFocus'),town:text('historyTownFocus'),metric:text('historyMetric'),boundary:$('historyBoundaryNote')?.hidden?'':$('historyBoundaryNote')?.textContent||'',warning:'',rows:v.comparisonRows()};
+   return {route:r,title:v.yearLabel()+'年 '+({president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[r.office])+(r.electorate? ' · '+text('historyElectorate'):'' )+(v.publicationLabel()?' · '+v.publicationLabel():''),scope,level:text('historyScale'),focus:text('historyFocus'),town:text('historyTownFocus'),metric:text('historyMetric'),boundary:$('historyBoundaryNote')?.hidden?'':$('historyBoundaryNote')?.textContent||'',warning:'',rows:v.comparisonRows()};
   },
   exportMap:async()=>{
    await ensureExportMapReady();if(!window.IslandComparisonCard.snapshot())throw Error('地图仍在载入');
@@ -2797,7 +2797,7 @@ if(comparisonEmbedded){
  };
 }
 function exportElectionType(){
- if(typeof History2022View!=='undefined'&&History2022View.active())return History2022View.yearLabel()+' '+({mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长','national-assembly':'“国大代表”'}[History2022View.office()]);
+ if(typeof History2022View!=='undefined'&&History2022View.active())return History2022View.yearLabel()+' '+({mayor:'县市长',council:'县市议员',township:'乡镇市区长',president:'台湾地区领导人',legislative:'立法机构民代',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”'}[History2022View.office()]);
  if(state.workspaceMode==='prediction')return '2026 '+directoryOfficeName[state.predictionOffice];
  return {counties:'县市地图',towns:'乡镇市区地图',council:'议员选区',legislative:'立法机构区域民代',villages:'村里地图'}[state.level]||'行政区地图';
 }
@@ -2971,7 +2971,7 @@ function syncBorderControls(){
  const tier=primaryBoundaryTier(),by=globalThis.HistoryByElection?.appearance?.();
  $('primaryBoundaryLabel').textContent=(tier==='county'?'县市':tier==='town'?'乡镇市区':by?'选区':levelLabel(state.level))+'边界';
  $('countyBoundarySettings').hidden=by?!by.countyOverlay:tier==='county'||mayorTownBoundaryOverlay();
- $('townBoundarySettings').hidden=!!by||!['counties','legislative','council','villages'].includes(state.level)&&!mayorTownBoundaryOverlay()&&!(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative');
+ $('townBoundarySettings').hidden=!!by||!['counties','legislative','council','villages'].includes(state.level)&&!mayorTownBoundaryOverlay()&&!(typeof History2022View!=='undefined'&&History2022View.active()&&['legislative','provincial-council'].includes(History2022View.office()));
  $('showTownBoundaries').checked=state.showTownBoundaries;
  for(const [id,key]of borderControls){const value=state[borderControlKey(id,key)];$(id).value=id.endsWith('Hex')?value.toUpperCase():value;}
  $('boundaryWidthValue').value=Number(state[primaryBoundaryKeys().width]).toFixed(1)+' px';
@@ -2981,7 +2981,7 @@ function applyBorders(){
  const primary=primaryBoundaryKeys();
  for(const [selector,color,width]of [['#regions path','none',0],['#districtBorders path',state[primary.color],state[primary.width]],['#borders path',state.countyBorderColor,state.countyBorderWidth],['#townBorders path',state.townBorderColor,state.townBorderWidth]])
  for(const p of document.querySelectorAll(selector)){const historicCounty=p.hasAttribute('data-historical-county-outline');
-  const historicTown=selector==='#townBorders path'&&typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative';
+  const historicTown=selector==='#townBorders path'&&typeof History2022View!=='undefined'&&History2022View.active()&&['legislative','provincial-council'].includes(History2022View.office());
   // The ordinary township preset is only 0.5px and nearly invisible in
   // full-Taiwan historical maps. Give history a visible neutral baseline;
   // honor explicitly customized colors and widths without overriding them.
@@ -3295,7 +3295,7 @@ function moveParty(id,direction){const index=state.palette.findIndex(p=>p.id===i
 function renderTownBorders(group=$('townBorders')){
  group.replaceChildren();if(freeCountyOverview())return;
  if(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.isConstituencyTownMap?.())return;
- const historicLegislative=typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='legislative';
+ const historicLegislative=typeof History2022View!=='undefined'&&History2022View.active()&&['legislative','provincial-council'].includes(History2022View.office());
  if(!historicLegislative&&!['counties','legislative','council','villages'].includes(state.level)&&!mayorTownBoundaryOverlay())return;
  if(identityPanelsActive()){
   for(const panel of identityPanelLayouts()){
