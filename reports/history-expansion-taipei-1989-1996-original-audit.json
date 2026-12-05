@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-05",
-  "baseCommit": "aef0ae6c2f6b333e90b60ba443888154f98c05de",
+  "baseCommit": "61be603b84e1b0ef25c02555ba5cfbd2bb80deb0",
   "scope": "original-election-results-only",
   "provincial1989": {
     "county": "臺北縣",
@@ -92,15 +92,41 @@
       "failed": 0
     },
     "rebuildCheck": "passed",
-    "browser": "pending",
-    "deployment": "pending"
+    "calculationRegression": {
+      "passed": 916,
+      "failed": 0,
+      "pythonContractTests": 7,
+      "run": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47476671062",
+      "workflowConclusion": "cancelled-after-new-main-push",
+      "note": "计算916项与Python7项均通过；该批浏览器长分组被并行主分支提交替换。新增原表及1994/1996/2005相邻工作台另经固定版本3项浏览器测试通过，不称完整长分组全部验收。"
+    },
+    "browser": {
+      "liveSite": "passed",
+      "regionalTableRows": 30,
+      "officialWinnerRows": 33,
+      "electedImages": 33,
+      "conflictStatus": "confirmed-on-published-site",
+      "ci": "passed-targeted-3-tests",
+      "run": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47477115930",
+      "testedBaseCommit": "8fa9099bec3380c3bd5d79923784fbccb6ba4897",
+      "fixedAuditCommit": "67f79a10701e042334738712a2e983adca6a2631"
+    },
+    "deployment": {
+      "status": "success",
+      "run": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47476670120",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/"
+    }
   },
   "remaining": [
     "1989及1996其余县市与少数民族地方票原件复核",
-    "1989原台北县选举人数10人差额保留旧二手值",
+    "1989原台北县选举人数相差10人，完整度标为数据冲突，官方原表和二手原档并存",
     "1996山地第5号原印县合计与逐乡9票差异",
     "1991宜兰原表分乡100票及全域选举人数13人差异",
     "1996完整名单正式当选公告与选举时现任",
     "其他类别依各自审计继续；本批不修改标准定期选举或补选任务数"
-  ]
+  ],
+  "commits": {
+    "data": "2624b84600956bf0490a80c7749d15a0a63004f5",
+    "conflictStatus": "7a74e0d36aa842890a9f9ca786b2ab703fdb47f4"
+  }
 }

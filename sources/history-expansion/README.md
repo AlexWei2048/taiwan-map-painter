@@ -264,3 +264,8 @@ PR #48 选举结果范围调整版全部回归与发布验收通过；整合主�
 ### 台东 1990 县议员、乡镇市长：县史当选名单
 
 [国家图书馆收录《台东县史‧大事篇（下册）》](https://tm.ncl.edu.tw/article?u=017_037_0000408362) 的1990年1月20日条目：14个选区分组30名议员、16地乡镇市长的开票记载。兰屿原写“謝失明”，[1992年同届官方记录](https://www.president.gov.tw/NEWS/22784)称在任乡长“謝朱明”；暂保留两者，正式选举姓名只记15/16。绿岛原写“綠島鎮”，据[官方沿革](https://nchdb.boch.gov.tw/city/TAITUNG/assets/overview/historicalBuilding/20031231000006/)对应綠島鄉；海端黄字务与[乡公所第11届名单](https://www.haiduau.gov.tw/home/attachments/article/1502/%E7%B0%A1%E4%BB%8B.pdf#page=1)相符。保留原括注“國”或空，不作正式推荐或无党籍推断；不补票数、正选名额和地图。复现：以 `month=1&day=20` 查询国图 `/ajax/today-in-history`，把响应 JSON 交给 `scripts/import_taitung_1990_local_chronicle.py`。
+
+
+#### 原台北县1989／1996原表批次验收（2026-12-05）
+
+资料提交 `2624b84`，冲突提示修正 `7a74e0d` 已发布。1989原台北县的10名选举人数差异在完整度矩阵直接标为「数据冲突」，原表与二手值并列。916项计算回归、7项Python资料契约、数据审计、性能、Firefox及WebKit兼容性通过；主分支频繁合入地方选举资料使浏览器长分组被替换，未称全套长分组全部完成。固定版本 `8fa9099` 的[独立验收](https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47477115930)完成原件8项校验及3项真实浏览器测试，覆盖新增表格、33个当选图标、1994省议员和1996／2005代表切换。公开站点另逐项确认30行区域乡镇表、33行当选名册及冲突提示；[部署成功](https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47476670120)。保留并行新增的基隆、台东1990年地方选举资料。审计详见[本批验收记录](../../reports/history-expansion-taipei-1989-1996-original-audit.json)。
