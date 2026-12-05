@@ -70,6 +70,15 @@
    e.partyColumnAsPrinted==='黨籍'&&c.candidates.every((r,i)=>{const x=e.candidateRows[i];return Array.isArray(x)&&x[0]===r.number&&x[1]===r.name&&x[2]===r.gender&&x[3]===r.party_membership_as_printed&&
     (x[3]==='無'?'無黨籍':x[3])===r.party&&x[4]===r.votes&&x[5]===r.elected&&r.party_source_status==='historical-membership-only'});
  }
+ function verifyByElectionOriginalResearch(manifest,assembly,kaohsiung){
+  const fail=()=>{throw Error('补选原始票表或法定名额证据不符')},eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0),h=assembly?.hualien2010,c=manifest.contests.find(c=>c.id===h?.id);
+  if(!c?.original_return_review||h.rows?.length!==14||c.town_results?.length!==13||!eq(c.candidates.map(x=>x.name),h.candidate_order))fail();
+  for(const x of h.rows){const q=x.town==='總計'?c:c.town_results.find(t=>t.name===x.town),v=x.printed;if(!q||!eq(q.candidates.map(c=>c.votes),v.slice(0,3))||!eq([q.turnout.valid,q.turnout.invalid,q.turnout.ballots,q.turnout.electorate],[v[3],v[4],v[5],v[9]])||v[5]!==v[3]+v[4]||v[7]!==v[5]+v[6]||v[7]+v[8]!==v[9])fail();}
+  const review=c.original_return_review;if(review.source!==assembly.sources.hualienStation.url||review.source_sha256!==assembly.sources.hualienStation.sha256||review.towns!==13||review.voteCells!==39||review.statCells!==52||review.countyCells!==7||review.ballots!==82100||review.issued!==82101||review.issuedNotCast!==1)fail();
+  if(kaohsiung.districts?.length!==5||sum(kaohsiung.districts,d=>d.initialSeats)!==17||sum(kaohsiung.districts,d=>d.finalSeats)!==18||!eq(kaohsiung.districts.map(d=>d.womenReservedSeats),[1,0,0,0,null]))fail();
+  for(const d of kaohsiung.districts){const c=manifest.contests.find(c=>c.id===d.contestId),n=c?.legal_notice;if(!n||c.scheduledSeats!==d.finalSeats||!eq(n.scope,d.legalAdministrativeScope)||n.initialSeats!==d.initialSeats||n.finalSeats!==d.finalSeats||n.womenReservedSeats!==d.womenReservedSeats||n.womenEvidenceStatus!==d.womenEvidenceStatus||n.source!==kaohsiung.sources.initial.url||n.source_sha256!==kaohsiung.sources.initial.sha256||n.amendmentSource!==(d.seatSource==='amendment'?kaohsiung.sources.amendment.url:null)||c.partial_candidate_returns?.rows.filter(x=>x.elected===true).length!==d.finalSeats)fail();}
+  return {hualienTownVoteCells:39,hualienTownStatCells:52,hualienCountyCells:7,kaohsiungLegalScopes:4,kaohsiungQuotaVerified:4,kaohsiungQuotaPending:1};
+ }
  function validate(manifest){
   const errors=[],ids=new Set();
   if(manifest?.schemaVersion!==1||manifest?.nature!=="by-election"||!Array.isArray(manifest?.contests))return ["不兼容的补选数据"];
@@ -82,6 +91,8 @@
    if(typeof c.source_url!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(c.source_url)&&!(c.catalogSourceType==="supplemental-official-return"&&c.source_url==="https://www.taichung.gov.tw/8868/8872/9962/920806")&&!isXindianArchive(c,c.source_url)&&!isLinxiCouncilRecord(c,c.source_url)&&!citywideSummary(c)))issue("缺少官方来源");
    if((c.citywide_summary!==undefined||c.subtype==='incorporation-supplementary')&&!citywideSummary(c))issue("增额补选全市统计无法对账");
    if(c.official_induction_evidence!==undefined&&!verifiedHualienInduction(c,c.partial_candidate_returns?.rows?.[0]))issue("当届宣誓记录无法对账");
+   if(c.legal_notice!==undefined){const n=c.legal_notice;if(!n||c.office!=='council'||c.status!=='catalog-only'||n.finalSeats!==c.scheduledSeats||!isCount(n.initialSeats)||!isCount(n.finalSeats)||n.finalSeats<1||n.womenReservedSeats!==null&&(!isCount(n.womenReservedSeats)||n.womenReservedSeats>n.finalSeats)||!/^https:\/\/web\.cec\.gov\.tw\//.test(n.source)||!/^[a-f0-9]{64}$/.test(n.source_sha256)||n.scope!==null&&(!Array.isArray(n.scope)||!n.scope.length||new Set(n.scope).size!==n.scope.length)||n.womenReservedSeats===null&&n.womenEvidenceStatus!=='blank-no-inference'||n.womenReservedSeats!==null&&n.womenEvidenceStatus!=='official-explicit')issue('补选法定名额或范围证据无效');}
+   if(c.original_return_review!==undefined){const n=c.original_return_review;if(!n||c.status!=='district-results'||n.towns!==c.town_results?.length||n.voteCells!==n.towns*c.candidates?.length||n.statCells!==4*n.towns||n.ballots!==c.turnout?.ballots||n.issued!==n.ballots+n.issuedNotCast||!/^https:\/\/web\.cec\.gov\.tw\//.test(n.source)||!/^[a-f0-9]{64}$/.test(n.source_sha256))issue('补选原表核验证据无效');}
    if(c.status==="catalog-only"){if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");const p=c.partial_candidate_returns;if(p!==undefined){const nums=new Set(),names=new Set();
     const reported=p?.reportedResults;
     if(reported&&(!Array.isArray(p.rows)||p.rosterComplete||p.rows.length!==p.expectedCandidates||!isCount(reported.reportedElectorate)||!isCount(reported.reportedVoteSum)||reported.reportedVoteSum>reported.reportedElectorate||!p.rows.every(r=>isCount(r.votes)&&r.voteSource===reported.source&&r.voteSourceStatus==="contemporaneous-media-primary-pending")||p.rows.reduce((sum,r)=>sum+r.votes,0)!==reported.reportedVoteSum||!p.rows.some(r=>isDouliuDispatch(c,r))))issue("同期报道字段无效");
@@ -232,6 +243,7 @@
    ...(c.partial_turnout||c.citywide_summary?.ballots===null?{partialTurnout:true}:{}),
    ...(c.partial_turnout?.status==='electorate-conflict-ballots-verified'?{electorateConflict:c.partial_turnout.electorateConflict,partialTownVoteRecords:(c.partial_town_results??[]).reduce((n,r)=>n+(r.candidates??[]).length,0)}:{}),
    ...(c.citywide_summary?{citywideSummary:{complete:c.citywide_summary.ballots!==null,source:c.citywide_summary.sources[0].source,scope:c.citywide_summary.scope}}:{}),
+   ...(c.legal_notice?{legalNotice:c.legal_notice}:{}),...(c.original_return_review?{originalReturnReview:c.original_return_review}:{}),
    towns:c.town_results?.length||0,number:field('number',v=>isCount(v)&&v>0),gender:field('gender',v=>v==='男'||v==='女'),
    incumbent:field('incumbent',v=>typeof v==='boolean'),
    party:field('party',(v,r)=>!!v&&v!=='政党资料缺失'&&!['historical-membership-only','secondary-by-election-nomination-crosschecked-primary-pending'].includes(r.party_source_status))};
@@ -246,7 +258,8 @@
    ...(records.some(r=>r.electorateConflict)?{electorateConflictContests:records.filter(r=>r.electorateConflict).length,partialTownVoteRecords:records.reduce((n,r)=>n+(r.partialTownVoteRecords??0),0)}:{}),
    citywideSummaries:{complete:records.filter(r=>r.citywideSummary?.complete).length,partial:records.filter(r=>r.citywideSummary&&!r.citywideSummary.complete).length},
    townRecords:records.reduce((n,r)=>n+r.towns,0),number:field('number'),gender:field('gender'),incumbent:field('incumbent'),party:field('party'),
-   pendingTasks:records.reduce((n,r)=>n+(r.tickets==='pending'?1:(r.turnout==='pending')+(r.town==='pending')+(r.sourceReview==='pending')+['number','gender','incumbent','party'].filter(k=>r[k].checked<r[k].expected).length),0)};
+   ...(records.some(r=>r.legalNotice)?{legalNotice:{contests:records.filter(r=>r.legalNotice).length,quotaVerified:records.filter(r=>r.legalNotice&&r.legalNotice.womenReservedSeats!==null).length,scopeVerified:records.filter(r=>r.legalNotice?.scope).length}}:{}),
+   pendingTasks:records.reduce((n,r)=>n+(r.legalNotice?(r.legalNotice.womenReservedSeats===null)+(r.legalNotice.scope===null):0)+(r.tickets==='pending'?1:(r.turnout==='pending')+(r.town==='pending')+(r.sourceReview==='pending')+['number','gender','incumbent','party'].filter(k=>r[k].checked<r[k].expected).length),0)};
  }
  function completeness(manifest){
   const errors=validate(manifest);if(errors.length)throw Error('补选评价：'+errors.join('；'));
@@ -256,6 +269,7 @@
    const fields=r.tickets==='pending'?[['tickets',1]]:[
     ...(r.sourceReview==='pending'?[['primary-source',2]]:[]),...(r.turnout==='pending'?[['turnout',2]]:[]),...(r.town==='pending'?[['town',3]]:[]),
     ...['number','party','gender','incumbent'].filter(k=>r[k].checked<r[k].expected).map(k=>[k,4])];
+   if(r.legalNotice){if(r.legalNotice.womenReservedSeats===null)fields.push(['reserved-seats',2]);if(r.legalNotice.scope===null)fields.push(['district-scope',2]);}
    return fields.map(([field,priority])=>({id:r.id,office:r.office,date:r.date,county:r.county,district:r.district,field,priority,source:r.resultSource||r.source}));
   }).sort((a,b)=>a.priority-b.priority||order(a,b));
   return {schemaVersion:1,nature:'by-election',source:'assets/history-by-elections.json',updated:manifest.updated,
@@ -269,5 +283,5 @@
   const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||r.sourceReview==='pending'||['number','gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};
  }
- return {scopeStart,inScope,activeManifest,offices,validate,years,contestsFor,latestForMap,candidateRows,coverage,mapStatus,completeness,coverageSelection};
+ return {scopeStart,inScope,activeManifest,offices,verifyByElectionOriginalResearch,validate,years,contestsFor,latestForMap,candidateRows,coverage,mapStatus,completeness,coverageSelection};
 });

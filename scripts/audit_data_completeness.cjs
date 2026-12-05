@@ -46,7 +46,9 @@ const C=require('../history-coverage.js');
 const Expansion=require('./audit_data_completeness_expansion.cjs');
 const By=require('../history-by-election-core.js');
 let byElection=null,byElectionError=null;
-try{byElection=By.completeness(By.activeManifest(await json('assets/history-by-elections.json')))}catch(e){byElectionError=String(e);console.warn('Independent by-election audit unavailable: '+byElectionError)}
+const byManifest=By.activeManifest(await json('assets/history-by-elections.json'));
+const byOriginalResearch=By.verifyByElectionOriginalResearch(byManifest,await json('sources/history-expansion/research/early-assembly-and-hualien-by-election-evidence/evidence.json'),await json('sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json'));
+try{byElection=By.completeness(byManifest)}catch(e){byElectionError=String(e);console.warn('Independent by-election audit unavailable: '+byElectionError)}
 const Geo=require('./audit_data_completeness_geography.cjs'),geoParts=[];
 const geoEvidence=await json('reports/historical-electorate-source-reconciliation-20261201.json');
 const evidence=await json('reports/coverage-evidence-v2.json');
@@ -140,10 +142,15 @@ out.md+='\n## 补选完整度（独立评价）\n\n'+
 }
 // Specialized cross-county provincial contests remain outside the four-office manifest denominator.
 const provincialSpecialized=C.provincialByElectionAudit(await json('sources/history-expansion/provincial-council-yilan-1989-1998-official.json'),await json('sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json'));
-result.byElection.specializedProvincial= {report:'reports/provincial-council-by-election-completeness.json',known:provincialSpecialized.known,catalogExpected:null,taskCount:provincialSpecialized.tasks.length};
+const assemblySpecialized=C.assemblyByElectionAudit(await json('sources/history-expansion/national-assembly-by-elections-staging.json'));
+result.byElection.specializedProvincial= {report:'reports/data-completeness.json',known:provincialSpecialized.known,catalogExpected:null,taskCount:provincialSpecialized.tasks.length,records:provincialSpecialized.records,tasks:provincialSpecialized.tasks};
+result.byElection.specializedAssembly={report:'reports/data-completeness.json',known:assemblySpecialized.known,catalogExpected:null,taskCount:assemblySpecialized.tasks.length,storedCandidateReturns:assemblySpecialized.storedCandidateReturns,officialCandidateReturns:assemblySpecialized.officialCandidateReturns,records:assemblySpecialized.records,tasks:assemblySpecialized.tasks};
+result.byElection.originalResearch=byOriginalResearch;
+if(matrix.byElection){matrix.byElection.specializedAssembly=result.byElection.specializedAssembly;matrix.byElection.originalResearch=byOriginalResearch;}
 if(matrix.byElection)matrix.byElection.specializedProvincial=result.byElection.specializedProvincial;
-out.json=JSON.stringify(result,null,2)+'\n';out.md+='\n另列台湾省议员已发现补选 '+provincialSpecialized.known+' 场，完整历史目录总量未知。专项待办见 [台湾省议员补选完整度](provincial-council-by-election-completeness.json)。\n';
+out.json=JSON.stringify(result,null,2)+'\n';out.md+='\n另列台湾省议员已发现补选 '+provincialSpecialized.known+' 场，完整历史目录总量未知。专项待办见 [统一完整度JSON中的补选独立队列](data-completeness.json)。\n';
 await fs.writeFile(path.join(root,'reports/provincial-council-by-election-completeness.json'),JSON.stringify(provincialSpecialized,null,2)+'\n');
+await fs.writeFile(path.join(root,'reports/national-assembly-by-election-completeness.json'),JSON.stringify(assemblySpecialized,null,2)+'\n');
 // The standalone by-election generator owns its report and task queue.
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');
 console.log('Administrative coverage matrix: '+JSON.stringify(Object.fromEntries(Object.entries(matrix.offices).map(([k,v])=>[k,v.counts]))));
