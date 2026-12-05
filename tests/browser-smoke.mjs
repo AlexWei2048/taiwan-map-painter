@@ -1893,7 +1893,7 @@ test('Presidential history loads real 2024 and 1996 shards, navigates historical
  await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022&&
   History2022View.items().length===22);
  assert.match(await page.locator('#historySummary').textContent(),/22个县市/);
- assert.deepEqual(await page.locator('#historyYear option').allTextContents(),['1993/1994','1997/1998','2001/2002','2005/2006','2009/2010','2014','2018','2022',...(await page.evaluate(()=>window.HISTORY_2026_RESULTS_AVAILABLE===true)?['2026']:[])]);
+ assert.deepEqual(await page.locator('#historyYear option').allTextContents(),['1989','1993/1994','1997/1998','2001/2002','2005/2006','2009/2010','2014','2018','2022',...(await page.evaluate(()=>window.HISTORY_2026_RESULTS_AVAILABLE===true)?['2026']:[])]);
  assert.equal(await page.locator('#historyYear').inputValue(),'2022');
 });
 
@@ -3238,7 +3238,7 @@ test('All archived mayor and council national maps use official winners and seat
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  for(const office of ['mayor','council']){
   await page.locator('#historyOffice').selectOption(office);
-  for(const year of await page.locator('#historyYear option').evaluateAll(options=>options.map(option=>Number(option.value)))){
+  for(const year of await page.evaluate(office=>HistoryElectionCatalog.mapYears(office,window.HISTORY_2026_RESULTS_AVAILABLE===true),office)){
    await page.locator('#historyYear').selectOption(String(year));
    await page.waitForFunction(({office,year})=>History2022View.office()===office&&History2022View.snapshot()?.year===year,{office,year});
    const failures=await page.evaluate(office=>{
@@ -4587,7 +4587,7 @@ test('History assembly 2005 shares county and town maps, list results and export
  await page.locator('#historyOffice').selectOption('national-assembly');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'national-assembly',year:2005}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'2005');
- assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),true);
  assert.equal(await page.evaluate(()=>History2022View.items().length),25);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().office),'national-assembly');
  assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),0);
@@ -4604,6 +4604,7 @@ test('History assembly 2005 shares county and town maps, list results and export
  await page.locator('#historyOverviewScope').selectOption('town');
  const town=await page.locator('#historyOverviewContest').inputValue();
  await page.waitForFunction(town=>HistoryWorkspace.overview()?.validVotes===History2022View.snapshot().towns.find(x=>simplify(x.county)==='台北市'&&simplify(x.town)===town).valid_votes,town);
+ assert.equal(await page.locator('#historyOverviewCards .history-overview-card[data-group="people"]').count(),0,'Non-constituency local results do not repeat legal seats or nominees');
  await page.locator('#historyViewOverview').click();
  await openHistoryMapSettings(page);
  await page.locator('#historyMetric').selectOption('share');
@@ -4644,7 +4645,7 @@ test('History provincial council 1994 regional geography, legal seats and minori
  await page.locator('#historyOffice').selectOption('provincial-council');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'provincial-council',year:1994}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'1994');
- assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),true);
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
  assert.equal(await page.locator('#historyScale').inputValue(),'county');
  assert.equal(await page.locator('#historyCounty option').first().textContent(),'台湾省');
@@ -4675,6 +4676,7 @@ test('History provincial council 1994 regional geography, legal seats and minori
  await page.locator('#historyOverviewScope').selectOption('town');
  await page.locator('#historyOverviewContest').selectOption('板桥市');
  await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===History2022View.snapshot().townProfiles.find(x=>x.county==='台北县'&&x.town==='板桥市').valid_votes);
+ assert.equal(await page.locator('#historyOverviewCards .history-overview-card[data-group="people"]').count(),0,'Non-constituency local results do not repeat legal seats or nominees');
  const csv=await download(page,'#historyExportCsv');assert.match(csv,/台湾省议员/);assert.match(csv,/所属法定选区当选/);
  await page.locator('#historyOffice').selectOption('national-assembly');
  await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}),{},{timeout:30000});
@@ -4779,25 +4781,37 @@ test('Historical coverage links the early Chiayi council member missing from the
 test('Early legislative map and overview switch together, retaining joint and nonregional seats',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
  await page.locator('#categoryHistory').click();
- await page.waitForFunction(()=>History2022View.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
  await page.locator('#historyOffice').selectOption('legislative');
- await page.waitForFunction(()=>History2022View.routeReady({office:'legislative',year:2024}),{},{timeout:45000});
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:2024}),{},{timeout:45000});
  await page.locator('#historyYear').selectOption('1989');
- await page.waitForFunction(()=>History2022View.routeReady({office:'legislative',year:1989})&&document.querySelector('#earlyHistoryMap [data-early-seat-badges]'),{},{timeout:45000});
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:1989})&&document.querySelector('#earlyHistoryMap [data-1989-geographic-panel="regional"]'),{},{timeout:45000});
  assert.match(await page.locator('#mapDataRail .map-rail-scope').textContent(),/1989年.*立法机构民代/);
  assert.match(await page.locator('#legend').textContent(),/1989年立法机构民代/);
  assert.doesNotMatch(await page.locator('#legend').textContent(),/2022|县市长|台湾民众党/);
  assert.match(await page.locator('#historyOverviewCards').textContent(),/302/);
- assert.match(await page.locator('#historyOverviewCards').textContent(),/101/);
- assert.equal(await page.locator('#earlyHistoryMap [data-early-seat-badges]').evaluateAll(ns=>ns.reduce((n,x)=>n+Number(x.dataset.seatTotal),0)),79);
- assert.equal(await page.locator('#earlyHistoryMap [data-early-nongeographic-seats]').count(),1);
- assert.equal(await page.locator('#earlyHistoryMap pattern').count(),0);
+ assert.match(await page.locator('#historyOverviewCards').textContent(),/130/);
+ assert.equal(await page.locator('#earlyHistoryMap [data-1989-geographic-panel]').count(),3);
+ assert.equal(await page.locator('#earlyHistoryMap [data-1989-geographic-panel="regional"] [data-1989-county="金门县"]').count(),1);
+ assert.equal(await page.locator('#earlyHistoryMap [data-1989-geographic-panel="regional"] [data-1989-county="连江县"]').count(),1);
+ assert.match(await page.locator('#early1989SpecialNav').textContent(),/职业团体/);
+ assert.match(await page.locator('#early1989SpecialNav').textContent(),/侨选/);
+ assert.equal(await page.locator('#historyMetric option[value="share"]').count(),0,'Mixed ballot overview has no single quantitative scale');
  await page.locator('#historyElectorate').selectOption('regional');
- await page.waitForFunction(()=>document.querySelector('#earlyHistoryMap')&&!document.querySelector('#earlyHistoryMap [data-early-seat-badges]'));
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.electorate==='regional'&&document.querySelector('#earlyHistoryMap [data-1989-county]')&&!document.querySelector('#earlyHistoryMap [data-1989-geographic-panel]'));
  assert.match(await page.locator('#historyOverviewCards').textContent(),/79/);
  assert.match(await page.locator('#legend').textContent(),/区域/);
+ await openHistoryMapSettings(page);
+ await page.locator('#historyMetric').selectOption('share');
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.metric==='share'&&document.querySelector('#legend linearGradient[id^="early-vote-gradient-"]'));
+ assert.match(await page.locator('#legend').textContent(),/得票率/);
+ assert.match(await page.locator('#legend').textContent(),/100%/);
+ await page.locator('#historyMetric').selectOption('votes');
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.metric==='votes'&&document.querySelector('#legend linearGradient[id^="early-vote-gradient-"]'));
+ assert.match(await page.locator('#legend').textContent(),/得票数/);
+ assert.doesNotMatch(await page.locator('#legend').textContent(),/100%/);
  await page.locator('#historyYear').selectOption('1992');
- await page.waitForFunction(()=>History2022View.routeReady({office:'legislative',year:1992}),{},{timeout:45000});
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:1992}),{},{timeout:45000});
  assert.equal(await page.locator('#earlyHistoryMap').count(),0);
  assert.match(await page.locator('#legend').textContent(),/1992/);
 });
@@ -4806,7 +4820,7 @@ test('Early legislative map and overview switch together, retaining joint and no
 test('T1994 Taiwan governor has a working township map, local data and merged Tainan town filter',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
  await page.locator('#categoryHistory').click();
- await page.waitForFunction(()=>History2022View.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
  await page.locator('#historyOffice').selectOption('governor');
  await page.waitForFunction(()=>History2022View.routeReady({office:'governor',year:1994}),{},{timeout:45000});
  const levels=await page.locator('#historyScale option').evaluateAll(nodes=>nodes.map(n=>({value:n.value,label:n.textContent})));
