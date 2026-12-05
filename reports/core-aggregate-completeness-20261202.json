@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "11cd626bc9c0d581d6875101a94a1ea049574e84",
+  "revision": "4990e4eab93229b59ec8d7f5c5c481da514ff4de",
   "scope": "所有县市",
   "before": {
     "conflict": 6,
@@ -72,6 +72,12 @@
         {
           "group": "statistics",
           "label": "新竹市投票概况已核字段",
+          "complete": 2,
+          "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "彰化县长县级投票统计（两项）",
           "complete": 2,
           "total": 4
         }
@@ -343,6 +349,12 @@
           "label": "原高雄县无冲突的逐人当选状态",
           "complete": 114,
           "total": 116
+        },
+        {
+          "group": "statistics",
+          "label": "彰化县议员县级投票统计（两项）",
+          "complete": 2,
+          "total": 4
         }
       ],
       "conflicts": [],
@@ -394,7 +406,7 @@
         },
         {
           "county": "彰化县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "南投县",
@@ -848,6 +860,12 @@
           "label": "台东县史所列无异文乡镇市长当选人姓名",
           "complete": 15,
           "total": 16
+        },
+        {
+          "group": "statistics",
+          "label": "彰化乡镇市长县级投票统计（两项）",
+          "complete": 2,
+          "total": 4
         }
       ],
       "conflicts": [],
@@ -883,7 +901,7 @@
         },
         {
           "county": "彰化县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "南投县",

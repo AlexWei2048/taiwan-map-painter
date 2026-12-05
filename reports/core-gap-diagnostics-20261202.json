@@ -332,6 +332,12 @@
           "label": "县市完整投票统计",
           "complete": 0,
           "total": 1
+        },
+        {
+          "group": "statistics",
+          "label": "彰化县长县级投票统计（两项）",
+          "complete": 2,
+          "total": 4
         }
       ],
       "verificationConflicts": []
@@ -1326,14 +1332,21 @@
       "office": "council",
       "county": "彰化县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "statistics",
+          "label": "彰化县议员县级投票统计（两项）",
+          "complete": 2,
+          "total": 4
+        }
+      ],
       "verificationConflicts": []
     },
     {
@@ -2693,14 +2706,21 @@
       "office": "township",
       "county": "彰化县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "statistics",
+          "label": "彰化乡镇市长县级投票统计（两项）",
+          "complete": 2,
+          "total": 4
+        }
+      ],
       "verificationConflicts": []
     },
     {
