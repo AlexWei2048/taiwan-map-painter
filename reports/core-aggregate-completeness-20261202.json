@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "revision": "cc10f6e489b0974128ea792cd074080a8d357f15",
+  "revision": "ad45e88aed0a981e6a1f74a8b55403c2eeaacf6f",
   "scope": "所有县市",
   "before": {
-    "conflict": 10,
+    "conflict": 11,
     "core": 29,
     "partial_verified": 12,
     "partial": 3
   },
   "after": {
-    "conflict": 10,
+    "conflict": 11,
     "core": 41,
     "partial": 3
   },
@@ -60,7 +60,7 @@
         {
           "group": "statistics",
           "label": "县市完整投票统计",
-          "complete": 7,
+          "complete": 9,
           "total": 21
         },
         {
@@ -326,6 +326,46 @@
     },
     {
       "office": "council",
+      "year": 1989,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "rosterVerified": false,
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [],
+      "coreGaps": [
+        {
+          "group": "core",
+          "label": "台北市逐人票表原件核验（已存二手100行）",
+          "complete": 0,
+          "total": 100
+        }
+      ],
+      "otherGaps": [
+        {
+          "group": "statistics",
+          "label": "原高雄市市级四项独立统计",
+          "complete": 2,
+          "total": 4
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "台北市",
+          "status": "conflict"
+        },
+        {
+          "county": "原高雄市",
+          "status": "conflict"
+        }
+      ]
+    },
+    {
+      "office": "council",
       "year": 1990,
       "scope": "所有县市",
       "before": "conflict",
@@ -379,6 +419,12 @@
           "label": "新竹市1990年市级投票统计（两项）",
           "complete": 2,
           "total": 4
+        },
+        {
+          "group": "identity",
+          "label": "花莲县原印明确正式推荐",
+          "complete": 17,
+          "total": 33
         }
       ],
       "conflicts": [],
@@ -390,15 +436,15 @@
         },
         {
           "county": "桃园市／桃园县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "原台中市",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "原台中县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "原台南市",
@@ -426,11 +472,11 @@
         },
         {
           "county": "南投县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "云林县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "嘉义县",
@@ -446,7 +492,7 @@
         },
         {
           "county": "花莲县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "台东县",
@@ -891,11 +937,11 @@
         },
         {
           "county": "桃园市／桃园县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "原台中县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "原台南县",
@@ -923,7 +969,7 @@
         },
         {
           "county": "云林县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "嘉义县",
@@ -939,7 +985,7 @@
         },
         {
           "county": "花莲县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "台东县",

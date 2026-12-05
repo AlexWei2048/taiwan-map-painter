@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "cc10f6e489b0974128ea792cd074080a8d357f15",
-  "taskCount": 5945,
+  "revision": "ad45e88aed0a981e6a1f74a8b55403c2eeaacf6f",
+  "taskCount": 6004,
   "byPriority": {
     "P0": 514,
     "P1": 377,
-    "P2": 108,
-    "P3": 3975,
-    "P4": 971
+    "P2": 121,
+    "P3": 4007,
+    "P4": 985
   },
   "byYear": {
-    "1989": 280,
-    "1990": 156,
+    "1989": 293,
+    "1990": 202,
     "1991": 283,
     "1992": 116,
     "1994": 2050,
@@ -40,16 +40,16 @@
     "provincial-council": 327,
     "national-assembly": 590,
     "legislative": 782,
-    "council": 2016,
-    "township": 861,
-    "mayor": 714,
+    "council": 2055,
+    "township": 876,
+    "mayor": 719,
     "governor": 89,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 57,
     "missing": 1379,
-    "unverified": 4260,
+    "unverified": 4319,
     "partial": 249
   },
   "records": [
@@ -21046,6 +21046,54 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "5f343254025a6de59845698e",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "town_turnout",
+      "name": "",
+      "field": "town_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计已收录，不推定分乡票或逐人属性。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "89f7209d3f17d25f77c7647f",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "town_returns",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计已收录，不推定分乡票或逐人属性。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "00dd97d0aee5074cc54a76fe",
       "year": 1989,
       "office": "provincial-council",
@@ -21544,6 +21592,270 @@
       ],
       "notes": [
         "分乡镇完整得票：0 / 待确认分母；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "1fdcd79db63444f4f37bb317",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "town_returns",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "297ed8fdab4ab7a8548f2437",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "ballots_cast",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "原市统计未取得，不借用原县。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "817327469e4a2ad93c9cb7a6",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "district_turnout",
+      "name": "",
+      "field": "district_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b079b7c349c41d2ac53796e8",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "town_returns",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b9a6e3afdf0a26af1b242869",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "valid_votes",
+      "name": "",
+      "field": "valid_votes",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "原市统计未取得，不借用原县。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "dde388b9e6eff1c51a6cc976",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "town_returns",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "fa8b9eb8ec717a26d363ed1d",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "invalid_votes",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "原市统计未取得，不借用原县。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "fdb2943eed55b3513b1dff64",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "registered_voters",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "原市统计未取得，不借用原县。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "4067673d5ec6ecf2416a9e76",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "town_turnout",
+      "name": "",
+      "field": "town_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "aef5b6277ec6e7709f901a2a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "town_turnout",
+      "name": "",
+      "field": "town_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "c6f7b7cd81d6db9167c88da5",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "town_turnout",
+      "name": "",
+      "field": "town_turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
       ],
       "priority": "P2",
       "research": null,
@@ -23578,6 +23890,198 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "2b5f6347953a65d1bd4340e6",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "2e0b1ccbd14f0315ee3c6a01",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "312bd07217a3b870ca93ceab",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "61719866e087ac1003594b9f",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "61933ca8ac558641d9beda21",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "7b3eb75d50468cc9c2b713dc",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "boundary_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8a8e450e6677fd4bf0d1bea2",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e48240f2ce4acb9d1e759ce1",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "",
+      "name": "",
+      "field": "geography_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "reports/coverage-evidence-v2.json"
+      ],
+      "notes": [
+        "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "0050d26917a442f3419ea61c",
       "year": 1989,
       "office": "mayor",
@@ -23840,6 +24344,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1a72730b4c766b4de1db8363",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计已收录，不推定分乡票或逐人属性。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "1dc1dd8f3d3510a0ffbb52ca",
@@ -28854,6 +29382,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "070ac8cb32d0da316de2bf13",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "reserved_seats",
+      "name": "",
+      "field": "reserved_seats",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "0976961a07c577fd8def39f3",
       "year": 1990,
       "office": "council",
@@ -29046,6 +29598,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "1a36c516f7449c55fa07f496",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "1b3c4868ac336d48352a8f87",
       "year": 1990,
       "office": "council",
@@ -29068,6 +29644,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "1b46bdcb43e6544ac7de5e19",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "1bc808e65c16188853d3fdfa",
@@ -29262,6 +29862,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "321903fb5f85f9e68731b8d2",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "district_scope",
+      "name": "",
+      "field": "district_scope",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "34d0d468b2b20b30e2ed0576",
       "year": 1990,
       "office": "council",
@@ -29406,6 +30030,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "45cbaca82893504400cdc81a",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "elected",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "47a80d97e8ca01be5b0ac3ae",
       "year": 1990,
       "office": "council",
@@ -29428,6 +30076,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "4b19df602cc51dd2eb22ff41",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "reserved_seats",
+      "name": "",
+      "field": "reserved_seats",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "4b359feca709df2e24da0520",
@@ -29524,6 +30196,54 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "52f5ebe53fb2e7fc5493a753",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "54c67c3074e74ff632a3be7a",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "elected",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "56a748f16f9616d8695d0f66",
@@ -29814,6 +30534,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "74cade4ba1367a10a8a7633d",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "district_scope",
+      "name": "",
+      "field": "district_scope",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "7a3e4c1ceb84526d9b196f4f",
       "year": 1990,
       "office": "council",
@@ -29934,6 +30678,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "92e8a12d5a59857f05715486",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "97914d795bd20c307d72d056",
       "year": 1990,
       "office": "council",
@@ -30052,6 +30820,78 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "adcfc0001e03776b212be208",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "ballot_number",
+      "name": "",
+      "field": "ballot_number",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "adee677da7318011570a9d3c",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "ballot_number",
+      "name": "",
+      "field": "ballot_number",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b1ec45092d179103c52e8574",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "reserved_seats",
+      "name": "",
+      "field": "reserved_seats",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "b2c6fdc34a23ea91ac702c49",
@@ -30196,6 +31036,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "c1b8ded51618f35fdac8b529",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "district_scope",
+      "name": "",
+      "field": "district_scope",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "c1f7a89e8b332f985a140f6f",
@@ -30366,6 +31230,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "d3db2e2190cb91ae006a8f16",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "d869d799a0277f15e7601aa3",
       "year": 1990,
       "office": "council",
@@ -30532,6 +31420,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e2cf033036e076ba29208f6f",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "ballot_number",
+      "name": "",
+      "field": "ballot_number",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "e518234fa971a39f1d92f9d8",
@@ -30796,6 +31708,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "fe98ede6754786eb94499612",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "ffca6b5e6ad1bddedb6b84d2",
@@ -31084,6 +32020,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "209dea10f1ca17f5544b5ee8",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "265181fc18d6e0de48d8d4fa",
@@ -31758,6 +32718,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "83ba7f0aaba63a5e524cb222",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "8738484c8faf7a5017a17f82",
       "year": 1990,
       "office": "township",
@@ -31948,6 +32932,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "993f032f5c9450652a9fc658",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "9bdd664593b307a16809774a",
@@ -32190,6 +33198,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "be324c958f98ca9a8b7825b0",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "bed8886a339aa92d6205141b",
       "year": 1990,
       "office": "township",
@@ -32358,6 +33390,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "d61fbd426054f621b8b19586",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "dadf6aa1d1228aa23c2f9076",
       "year": 1990,
       "office": "township",
@@ -32500,6 +33556,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "ef5033f179d33270bcc38e64",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "f9ffa7a845cd37dc5cbd4743",
@@ -119310,6 +120390,54 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "2352f3f3cc58b1095a229cb1",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计已收录，不推定分乡票或逐人属性。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "c277d388a9cb80b016b7747b",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计已收录，不推定分乡票或逐人属性。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "048fd97804d06bfa7626c8a0",
       "year": 1989,
       "office": "provincial-council",
@@ -120240,6 +121368,294 @@
       ],
       "notes": [
         "当届现任身份：0 / 5；专项统计及来源核查，不等同缺失候选人数。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "589fcfe7c5b3d97e83245ab6",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "67ab5fd8b9e9d4cca96ba1e7",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "7cc185c940ba5cf757c8a00d",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "818e31b89c1ff9a5fe6558a2",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-hualien-council-elected/elected-roster.json"
+      ],
+      "notes": [
+        "33名正式当选名册已取得；非当选38名及全部逐人票、部分正式推荐与当届范围、席额和分区统计仍待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "8fea287393877c12086e1f9f",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "96adabd2affbbbe888cf9d89",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "届期名册不是正式当选结果；逐人及当届选区字段待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "0dabb0e143f533afad6ca6a5",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "187688f60f9a018ceb386f6a",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计与三地线索已收录；逐乡完整票表仍待核。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "42b7a8b2067c813fd0496163",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "89344e1c11a09e16a0ba4caf",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "c10609e149b901169d340a19",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-hualien-xiluo/evidence.json"
+      ],
+      "notes": [
+        "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f00f5ac2dce0619989d4047e",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1989-1990-taichung/evidence.json"
+      ],
+      "notes": [
+        "县级统计与三地线索已收录；逐乡完整票表仍待核。"
       ],
       "priority": "P4",
       "research": null,

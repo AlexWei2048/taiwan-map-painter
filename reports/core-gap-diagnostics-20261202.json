@@ -50,12 +50,6 @@
           "label": "现任身份",
           "complete": 0,
           "total": 4
-        },
-        {
-          "group": "statistics",
-          "label": "县市完整投票统计",
-          "complete": 0,
-          "total": 1
         }
       ],
       "verificationConflicts": []
@@ -116,12 +110,6 @@
           "label": "现任身份",
           "complete": 0,
           "total": 2
-        },
-        {
-          "group": "statistics",
-          "label": "县市完整投票统计",
-          "complete": 0,
-          "total": 1
         }
       ],
       "verificationConflicts": []
@@ -707,6 +695,33 @@
     },
     {
       "office": "council",
+      "county": "台北市",
+      "year": 1989,
+      "status": "conflict",
+      "coreGaps": [
+        [
+          null,
+          0,
+          100
+        ]
+      ],
+      "rosterVerified": false,
+      "direct": [],
+      "evidence": [],
+      "rosterDifferences": null,
+      "verificationSummary": null,
+      "metrics": [
+        {
+          "group": "core",
+          "label": "台北市逐人票表原件核验（已存二手100行）",
+          "complete": 0,
+          "total": 100
+        }
+      ],
+      "verificationConflicts": []
+    },
+    {
+      "office": "council",
       "county": "新北市／台北县",
       "year": 1990,
       "status": "partial_verified",
@@ -742,9 +757,9 @@
       "office": "council",
       "county": "桃园市／桃园县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -802,9 +817,9 @@
       "office": "council",
       "county": "原台中市",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -862,9 +877,9 @@
       "office": "council",
       "county": "原台中县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -1089,6 +1104,27 @@
           "group": "geography",
           "complete": 0,
           "total": 10
+        }
+      ],
+      "verificationConflicts": []
+    },
+    {
+      "office": "council",
+      "county": "原高雄市",
+      "year": 1989,
+      "status": "conflict",
+      "coreGaps": [],
+      "rosterVerified": false,
+      "direct": [],
+      "evidence": [],
+      "rosterDifferences": null,
+      "verificationSummary": null,
+      "metrics": [
+        {
+          "group": "statistics",
+          "label": "原高雄市市级四项独立统计",
+          "complete": 2,
+          "total": 4
         }
       ],
       "verificationConflicts": []
@@ -1384,9 +1420,9 @@
       "office": "council",
       "county": "南投县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -1479,9 +1515,9 @@
       "office": "council",
       "county": "云林县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -1790,14 +1826,21 @@
       "office": "council",
       "county": "花莲县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "identity",
+          "label": "花莲县原印明确正式推荐",
+          "complete": 17,
+          "total": 33
+        }
+      ],
       "verificationConflicts": []
     },
     {
@@ -2402,9 +2445,9 @@
       "office": "township",
       "county": "桃园市／桃园县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -2449,9 +2492,9 @@
       "office": "township",
       "county": "原台中县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -2791,9 +2834,9 @@
       "office": "township",
       "county": "云林县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
@@ -2990,9 +3033,9 @@
       "office": "township",
       "county": "花莲县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
