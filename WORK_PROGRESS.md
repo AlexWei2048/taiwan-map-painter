@@ -362,3 +362,7 @@ Latest source revision: 20261030-no-offline-v11.
 - 来源证据单独保存于 sources/history-1994-hualien-council-profile.json、sources/history-1994-tainan-county-council-profile.json；合并进入1994议员资料的 verified_county_profiles，并新增逐区数字、候选人性别及当选身份合计一致性检查。
 - 修复1994年基隆市混合区域/平地少数民族选区的县级投票率不应统一归为“区域议员”的问题；彰化县8个纯区域选区的官方县级补全逻辑保持不变。
 - 本次为独立来源核验，不将已经存在的逐区数字计入新增缺口填补数量，不擅自把县级合计分摊到未公开逐选区资料。1994乡镇市长及金门县议员逐人结果仍需持续核查。
+
+
+## 2026-12-05 花莲县1990议员续接
+- 补入县级四项投票统计及候选/当选男女合计，见 `sources/history-expansion/hualien-1990-council-profile-review.json`；原图、逐人及分区票仍待补。5项数据算术检查通过；新增2项回归，待CI。未改变地图、其他届次或现有缺口分母。
