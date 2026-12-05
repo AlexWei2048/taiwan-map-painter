@@ -51,8 +51,13 @@ const geoEvidence=await json('reports/historical-electorate-source-reconciliatio
 const evidence=await json('reports/coverage-evidence-v2.json');
 const matrix={schemaVersion:3,revision:require('node:child_process').execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim(),offices:{},evidence:'reports/coverage-evidence-v2.json'};
 for(const office of ['mayor','council','township','president','legislative']){
- const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:['township','council'].includes(office)?[1990,...L.years(office,!!published2026)]:L.years(office,!!published2026),results=[],baselineAll=[];
+ const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:['township','council'].includes(office)?[1990,...L.years(office,!!published2026)]:[1989,...L.years(office,!!published2026)],results=[],baselineAll=[];
  for(const year of years){try{
+  if(office==='mayor'&&year===1989){
+   const archive=name=>json('sources/history-expansion/'+name+'.json');
+   const r=C.earlyLocalCoverage(await archive('mayor-1989-secondary-staging'),office,norm,await archive('taipei-1989-provincial-mayor-bulletin'),await archive('mayor-kaohsiung-1989-official'),await archive('mayor-yilan-1989-official'));
+   baselineAll.push({year,...r.all});results.push(r);continue;
+  }
   if(office==='council'&&year===1990){
    const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm,await json('sources/history-expansion/council-kaohsiung-1990-official.json'));
    baselineAll.push({year,...r.all});results.push(r);continue;

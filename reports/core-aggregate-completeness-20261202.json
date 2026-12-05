@@ -1,19 +1,170 @@
 {
   "schemaVersion": 1,
-  "revision": "d092ad87c20df89c2c234367c28f0dbe116dca50",
+  "revision": "86a491c8a2f1a4e5b4238a7878d9017068c439a8",
   "scope": "所有县市",
   "before": {
+    "conflict": 5,
     "core": 28,
     "partial": 3,
-    "conflict": 4,
     "partial_verified": 12
   },
   "after": {
+    "conflict": 5,
     "core": 40,
-    "partial": 3,
-    "conflict": 4
+    "partial": 3
   },
   "rows": [
+    {
+      "office": "mayor",
+      "year": 1989,
+      "scope": "所有县市",
+      "before": "conflict",
+      "status": "conflict",
+      "composedCountyRoster": false,
+      "source": null,
+      "conflictNote": "",
+      "coverageGaps": [
+        {
+          "group": "coverage",
+          "label": "已存候选人",
+          "complete": 69,
+          "total": null
+        }
+      ],
+      "coreGaps": [],
+      "otherGaps": [
+        {
+          "group": "identity",
+          "label": "号次",
+          "complete": 56,
+          "total": 69
+        },
+        {
+          "group": "identity",
+          "label": "推荐政党",
+          "complete": 52,
+          "total": 69
+        },
+        {
+          "group": "identity",
+          "label": "正式当选人",
+          "complete": 2,
+          "total": 21
+        },
+        {
+          "group": "identity",
+          "label": "性别",
+          "complete": 12,
+          "total": 69
+        },
+        {
+          "group": "identity",
+          "label": "现任身份",
+          "complete": 0,
+          "total": 69
+        },
+        {
+          "group": "statistics",
+          "label": "县市完整投票统计",
+          "complete": 1,
+          "total": 21
+        },
+        {
+          "group": "statistics",
+          "label": "罗东镇原件佐证四项投票统计",
+          "complete": 2,
+          "total": 4
+        }
+      ],
+      "conflicts": [],
+      "geographicConflicts": [],
+      "countyBlockers": [
+        {
+          "county": "新北市／台北县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "桃园市／桃园县",
+          "status": "partial"
+        },
+        {
+          "county": "原台中市",
+          "status": "partial"
+        },
+        {
+          "county": "原台中县",
+          "status": "partial"
+        },
+        {
+          "county": "原台南市",
+          "status": "partial"
+        },
+        {
+          "county": "原台南县",
+          "status": "conflict"
+        },
+        {
+          "county": "原高雄县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "新竹县",
+          "status": "partial"
+        },
+        {
+          "county": "苗栗县",
+          "status": "conflict"
+        },
+        {
+          "county": "彰化县",
+          "status": "partial"
+        },
+        {
+          "county": "南投县",
+          "status": "partial"
+        },
+        {
+          "county": "云林县",
+          "status": "partial"
+        },
+        {
+          "county": "嘉义县",
+          "status": "partial"
+        },
+        {
+          "county": "屏东县",
+          "status": "partial"
+        },
+        {
+          "county": "宜兰县",
+          "status": "partial_verified"
+        },
+        {
+          "county": "花莲县",
+          "status": "partial"
+        },
+        {
+          "county": "台东县",
+          "status": "partial"
+        },
+        {
+          "county": "澎湖县",
+          "status": "partial"
+        },
+        {
+          "county": "基隆市",
+          "status": "partial"
+        },
+        {
+          "county": "新竹市",
+          "status": "conflict"
+        },
+        {
+          "county": "嘉义市",
+          "status": "partial"
+        }
+      ]
+    },
     {
       "office": "mayor",
       "year": 1994,
