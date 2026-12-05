@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "date": "2014-11-29",
+  "office": "council",
+  "nature": "regular",
+  "status": "research-only",
+  "main_revision": "67593152ceae31a96bdd75ef65001a9cd82c69d7",
+  "audit_revision": "68b4e736b89ada41e5bdcc858fed14633a6e1858",
+  "source": {
+    "issuer": "中央選舉委員會",
+    "document_id": "中選務字第1033150145號",
+    "date": "2014-08-21",
+    "catalog": "https://web.cec.gov.tw/central/article/17495",
+    "pdf": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf",
+    "sha256": "0cc91b59c22fcadf8f937327cf7fdd1b88d8e5d28169cfe4fffe329b8d8215a5",
+    "stamped_copy_url": "https://web.cec.gov.tw/api/file/b537f0f3-907f-4d01-bf0c-803147b34cbe.pdf",
+    "stamped_copy_sha256": "15747b2e263a13108d09d432565e2c8b6cfeab8a23d21d354a8bf31e18bab4d3",
+    "format_note": "原PDF的檔案內嵌標題為舊標題；以公文正文1033150145及投票日認定。"
+  },
+  "summary": {
+    "counties": 22,
+    "districts": 217,
+    "sum_announced_seats": 907,
+    "shared_groups": 9,
+    "quota_sum_including_pr154": 157,
+    "explicit_zero_single": 78,
+    "zero_shared_groups": 5,
+    "district_dispositions": {
+      "already_handed_off_pr154": 2,
+      "new_single_district_quota": 183,
+      "shared_group_no_per_district_value": 32
+    }
+  },
+  "seats_by_county_electorate": {
+    "台北市": {
+      "regional": 61,
+      "plains": 1,
+      "mountain": 1
+    },
+    "新北市": {
+      "regional": 62,
+      "plains": 3,
+      "mountain": 1
+    },
+    "桃园市": {
+      "regional": 55,
+      "plains": 3,
+      "mountain": 2
+    },
+    "台中市": {
+      "regional": 61,
+      "plains": 1,
+      "mountain": 1
+    },
+    "台南市": {
+      "regional": 55,
+      "plains": 1,
+      "mountain": 1
+    },
+    "高雄市": {
+      "regional": 62,
+      "plains": 1,
+      "mountain": 3
+    },
+    "新竹县": {
+      "regional": 33,
+      "plains": 1,
+      "mountain": 2
+    },
+    "苗栗县": {
+      "regional": 36,
+      "plains": 1,
+      "mountain": 1
+    },
+    "彰化县": {
+      "regional": 53,
+      "plains": 1
+    },
+    "南投县": {
+      "regional": 34,
+      "plains": 1,
+      "mountain": 2
+    },
+    "云林县": {
+      "regional": 43
+    },
+    "嘉义县": {
+      "regional": 36,
+      "mountain": 1
+    },
+    "屏东县": {
+      "regional": 46,
+      "plains": 1,
+      "mountain": 8
+    },
+    "宜兰县": {
+      "regional": 31,
+      "plains": 1,
+      "mountain": 2
+    },
+    "花莲县": {
+      "regional": 23,
+      "plains": 7,
+      "mountain": 3
+    },
+    "台东县": {
+      "regional": 17,
+      "plains": 8,
+      "mountain": 5
+    },
+    "澎湖县": {
+      "regional": 19
+    },
+    "金门县": {
+      "regional": 19
+    },
+    "连江县": {
+      "regional": 9
+    },
+    "基隆市": {
+      "regional": 30,
+      "plains": 1
+    },
+    "新竹市": {
+      "regional": 32,
+      "plains": 1
+    },
+    "嘉义市": {
+      "regional": 24
+    }
+  },
+  "shared_groups": [
+    {
+      "id": "2014-council:高雄市:13-15",
+      "county_id": "高雄市",
+      "members": [
+        13,
+        14,
+        15
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        6,
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        46,
+        47
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2014-council:高雄市:mountain:第13选举区",
+        "2014-council:高雄市:mountain:第14选举区",
+        "2014-council:高雄市:mountain:第15选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:新竹县:12-13",
+      "county_id": "新竹县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        47
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2014-council:新竹县:mountain:第12选举区",
+        "2014-council:新竹县:mountain:第13选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:南投县:7-8",
+      "county_id": "南投县",
+      "members": [
+        7,
+        8
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        8
+      ],
+      "stamped_copy_pdf_pages": [
+        48
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2014-council:南投县:mountain:第7选举区",
+        "2014-council:南投县:mountain:第8选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:屏东县:9-16",
+      "county_id": "屏东县",
+      "members": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        9,
+        10
+      ],
+      "stamped_copy_pdf_pages": [
+        49,
+        50
+      ],
+      "electorate": "mountain",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2014-council:屏东县:mountain:第9选举区",
+        "2014-council:屏东县:mountain:第10选举区",
+        "2014-council:屏东县:mountain:第11选举区",
+        "2014-council:屏东县:mountain:第12选举区",
+        "2014-council:屏东县:mountain:第13选举区",
+        "2014-council:屏东县:mountain:第14选举区",
+        "2014-council:屏东县:mountain:第15选举区",
+        "2014-council:屏东县:mountain:第16选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:宜兰县:12-13",
+      "county_id": "宜兰县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        10
+      ],
+      "stamped_copy_pdf_pages": [
+        50
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2014-council:宜兰县:mountain:第12选举区",
+        "2014-council:宜兰县:mountain:第13选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:花莲县:5-7",
+      "county_id": "花莲县",
+      "members": [
+        5,
+        6,
+        7
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        51
+      ],
+      "electorate": "plains",
+      "announced_seats": 7,
+      "baseline_contest_ids": [
+        "2014-council:花莲县:plains:第5选举区",
+        "2014-council:花莲县:plains:第6选举区",
+        "2014-council:花莲县:plains:第7选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:花莲县:8-10",
+      "county_id": "花莲县",
+      "members": [
+        8,
+        9,
+        10
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        51
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2014-council:花莲县:mountain:第8选举区",
+        "2014-council:花莲县:mountain:第9选举区",
+        "2014-council:花莲县:mountain:第10选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:台东县:7-10",
+      "county_id": "台东县",
+      "members": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        51
+      ],
+      "electorate": "plains",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2014-council:台东县:plains:第7选举区",
+        "2014-council:台东县:plains:第8选举区",
+        "2014-council:台东县:plains:第9选举区",
+        "2014-council:台东县:plains:第10选举区"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2014-council:台东县:11-15",
+      "county_id": "台东县",
+      "members": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        12
+      ],
+      "stamped_copy_pdf_pages": [
+        52
+      ],
+      "electorate": "mountain",
+      "announced_seats": 5,
+      "baseline_contest_ids": [
+        "2014-council:台东县:mountain:第11选举区",
+        "2014-council:台东县:mountain:第12选举区",
+        "2014-council:台东县:mountain:第13选举区",
+        "2014-council:台东县:mountain:第14选举区",
+        "2014-council:台东县:mountain:第15选举区"
+      ],
+      "disposition": "new_shared_group"
+    }
+  ]
+}
