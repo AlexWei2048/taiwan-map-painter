@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only",
+  "office": "legislative",
+  "date": "1989-12-02",
+  "nature": "regular",
+  "electorate": "regional",
+  "baselineCommit": "a04250c7c17edb46c64ff17104a068816d9a5170",
+  "baselinePath": "sources/history-expansion/legislative-1989-secondary-staging.json",
+  "evidence": {
+    "kaohsiungCivilAffairs2010": {
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221672/1fee07a6-49b3-42c2-ac56-9741da156a96.pdf",
+      "page": 48,
+      "printedPage": 34,
+      "table": 22,
+      "sha256": "eb65aac3ae8a16e702e4221248f72285420ae176f1e17914541323268e59072d",
+      "rowLabel": "民國78年 第二屆增額立法委員選舉",
+      "note": "保留原印「第二屆增額」标签；按年度、同表序列及第25990号公告对齐1989第一届第六次增额。"
+    },
+    "kaohsiungCivilAffairs2006": {
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221666/19de2986-24f6-4707-8e17-ad4ef04b2e72.pdf",
+      "page": 33,
+      "printedPage": 28,
+      "table": 14,
+      "sha256": "b59b88fa283d9915a0a6bea81d249292746cdd38c5189d29e0eba67285a439d6",
+      "rowLabel": "民國75年 增額立法委員選舉",
+      "note": "原表另有真正的75年区域11人、5席一行；此行数值与明确78年版本一致，记录年份错列。同一主管机构，不计独立第二套实投证据。"
+    },
+    "taipeiCityCec": {
+      "url": "https://web.cec.gov.tw/api/file/6ad1d358-fcb2-4e46-b0bf-2b707b2df7e5.pdf",
+      "page": 1,
+      "sha256": "0da3e213d3635bedd857b416f5512216606ef136f118fe4866b5f6bc8934530c",
+      "table": "中華民國中央民意代表選舉台北市概況統計表"
+    },
+    "taipeiDBASDownload": {
+      "url": "https://data.gov.tw/dataset/157859",
+      "firstAvailableYearInDownloadedCSV": 1995,
+      "note": "原链接和将起始年度选为民国78年的链接都从民国84年起，不用于1989核验。"
+    }
+  },
+  "kaohsiung": {
+    "scope": "原高雄市；不含高雄县，不分配到北、南二区",
+    "directCityEvidence": {
+      "registered_voters": 749116,
+      "ballots_cast": 596203,
+      "candidates": 24,
+      "seats": 8,
+      "turnout_percent_printed": "79.59"
+    },
+    "priorDistrictTotals": {
+      "registered_voters": 749116,
+      "ballots_cast": 596203,
+      "valid_votes": 577701,
+      "invalid_votes": 18502,
+      "candidates": 24,
+      "seats": 8,
+      "districts": [
+        "高雄市第一選舉區",
+        "高雄市第二選舉區"
+      ]
+    },
+    "directlyCorroborated": [
+      "registered_voters",
+      "ballots_cast",
+      "candidates",
+      "seats"
+    ],
+    "notIndependentlyCorroborated": [
+      "valid_votes",
+      "invalid_votes",
+      "per-district counts",
+      "candidate vote cells",
+      "individual election results"
+    ]
+  },
+  "taipei": {
+    "scope": "台北市增额民代；不是同日台北市议员",
+    "directCitySourcePrinted": {
+      "registered_voters": 1519847,
+      "ballots_cast": 1064880,
+      "printed_turnout_percent": "69.10"
+    },
+    "priorDistrictTotals": {
+      "registered_voters": 1519847,
+      "ballots_cast": 1046880,
+      "valid_votes": 1020193,
+      "invalid_votes": 26687,
+      "candidates": 37,
+      "seats": 12,
+      "districts": [
+        "臺北市第一選舉區",
+        "臺北市第二選舉區"
+      ]
+    },
+    "directlyCorroborated": [
+      "registered_voters"
+    ],
+    "computedTurnoutUsingPrintedCounts": "70.06",
+    "computedTurnoutUsingDistrictTotal": "68.88",
+    "ballotsDifference": 18000,
+    "status": "unresolved-conflict",
+    "verdict": "不替换分区票、不把两位移位数字或不同口径的猜测当裁定；原印投票率与给出的分子和分母不闭合。"
+  },
+  "remaining": [
+    "不可把行政概况的全市实投拆成各区有效或无效票。仍需台北市两区签章票表、完整当选公告正本和1989工业团体投票前名册。",
+    "国家档案目录 A200000000A/0078/35304/0018/001/080 为受理登记统计与速報表，非当选资料。"
+  ]
+}
