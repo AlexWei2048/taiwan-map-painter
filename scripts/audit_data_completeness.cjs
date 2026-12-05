@@ -54,7 +54,7 @@ for(const office of ['mayor','council','township','president','legislative']){
  const years=office==='president'?P.YEARS:office==='legislative'?G.YEARS:['township','council'].includes(office)?[1990,...L.years(office,!!published2026)]:L.years(office,!!published2026),results=[],baselineAll=[];
  for(const year of years){try{
   if(office==='council'&&year===1990){
-   const r=C.yilanCouncil1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),norm);
+   const r=C.council1990Coverage(await json('sources/history-expansion/council-yilan-1990-official.json'),await json('sources/history-expansion/council-taipei-1990-turnout.json'),norm);
    baselineAll.push({year,...r.all});results.push(r);continue;
   }
   if(office==='township'&&year===1990){
