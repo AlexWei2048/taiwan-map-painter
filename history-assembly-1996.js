@@ -3,7 +3,7 @@
 (function(root){
 function createAPI(root){
  const OFFICE='national-assembly',YEAR=1996,DATE='1996-03-23',fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=x=>Number.isSafeInteger(x)&&x>=0,unique=a=>new Set(a).size===a.length,clone=x=>JSON.parse(JSON.stringify(x));
- const names=['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-official-evidence'];
+ const names=['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence'];
  const aliases={'03|021|02|005|0000':'西區','03|021|02|006|0000':'北區','03|010|01|011|0000':'阿里山鄉','03|013|01|010|0000':'三地門鄉'},sourceAliases={'03|021|02|005|0000':'區西區','03|021|02|006|0000':'區北區','03|010|01|011|0000':'里山鄉','03|013|01|010|0000':'地門鄉'},omitted=new Set(['03|013|01|011|0000:2','03|013|01|011|0000:3','03|013|02|031|0000:6']);
  const tainanSource='https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7';
  const townName=t=>aliases[t.code]||t.town,stat=p=>Object.fromEntries(fields.map(f=>[f,p[f]])),validStat=p=>p&&fields.every(f=>safe(p[f]))&&p.valid_votes+p.invalid_votes===p.ballots_cast&&p.ballots_cast<=p.registered_voters,roll=(p,a)=>validStat(p)&&a.length>0&&fields.every(f=>sum(a,x=>x[f])===p[f]);
@@ -37,7 +37,7 @@ function createAPI(root){
   for(const g of l.groups)if(g.expectedCandidates!==g.candidates.length||g.candidates.filter(c=>c.elected).length!==g.seats||g.candidates.some((c,i)=>c.rank!==i+1||!c.name||c.votes!==null||typeof c.elected!=='boolean'||c.electedVerification!=='secondary-roster'))fail('旧制名单个人票或席次不符');
   const patch=y.audit1996?.differences?.[0],c=r.districts.find(d=>d.code==='03|002|01')?.candidates.find(c=>c.number===1),o=y.audit1996?.districts?.find(d=>d.number===1)?.candidates?.find(c=>c.number===1);
   if(y.audit1996?.differences?.length!==1||!patch||patch.status!=='adjudicated'||patch.field!=='gender'||patch.name!=='張慶文'||patch.official!=='男'||patch.existing!=='女'||!c||!o||c.name!==patch.name||c.gender!==patch.existing||o.gender!==patch.official||o.name!==c.name||o.votes!==c.votes||o.party!==c.party||o.elected!==c.elected)fail('宜兰性别裁定与原件不符');
-  if(v.groups?.length!==2||v.replacementEvents?.length!==5)fail('名单局部核验证据范围不符');
+  if(v.scope!=='original-election-results-only'||v.groups?.length!==1||v.sources?.length!==1||v.sources[0].meeting!==225)fail('名单局部核验证据范围不符');
   for(const g of v.groups||[]){const orig=l.groups.find(a=>a.party===g.party&&a.ballot===g.ballot);if(!orig||orig.seats!==g.officialSeats||orig.candidates.length!==g.officialNominees||g.checks.some(c=>{const a=orig.candidates.find(a=>a.rank===c.rank);return !a||a.name!==c.stagedName||a.elected!==c.originalElected||(c.gender&&a.gender!==c.gender)}))fail('名单局部核验对账不符');}
   return e;
  }
@@ -86,7 +86,34 @@ function createAPI(root){
  function townResult(s,county,town,normalize=x=>x){const p=s.townProfiles.find(p=>normalize(p.county)===normalize(county)&&normalize(p.town)===normalize(town));if(!p)return null;const c=s.contests.find(c=>c.contest_id===p.contest_id),rs=s.rows.filter(r=>r.contest_id===p.contest_id&&r.level==='town'&&r.town===p.town);if(!c||sum(rs,r=>r.votes)!==p.valid_votes)throw Error('1996乡镇票不完整');return {county:p.county,town:p.town,contestId:c.contest_id,statistics:stat(p),legalSeats:c.seats,localSeatAllocation:null,seatScope:'contest',candidates:rs.map(r=>({...r,share:p.valid_votes?r.votes/p.valid_votes*100:0})).sort((a,b)=>b.votes-a.votes||Number(a.number)-Number(b.number))};}
  let pending=null;
  async function load(fetcher=root.fetch){if(!pending)pending=Promise.all(names.map(async name=>{const r=await fetcher('sources/history-expansion/'+name+'.json',{cache:'default'});if(!r.ok)throw Error('1996代表档案 HTTP '+r.status);return r.json();})).then(([regional,minority,lists,yilan,evidence])=>{const b={regional,minority,lists,yilan,evidence};requireValid(b);return b;}).catch(e=>{pending=null;throw e;});return pending;}
- return {OFFICE,YEAR,validate,workspaceSnapshot,geometry,townResult,load,clearPending:()=>{pending=null}};
+ function choices(s,county='',normalize=x=>x,scope='town'){
+  const cs=s.contests.filter(c=>c.electorate==='regional'),counties=[...new Set(cs.map(c=>normalize(c.county_name)))];
+  const areas=scope==='district'?cs.filter(c=>normalize(c.county_name)===county).map(c=>({value:c.contest_id,label:normalize(c.district_name)})):s.townProfiles.filter(p=>normalize(p.county)===county).map(p=>({value:normalize(p.town),label:normalize(p.town)}));
+  return {counties,areas};
+ }
+ function workspaceResult(indexed,selection={},normalize=x=>x,core=root.HistoryCore){
+  const s=indexed?.snapshot;if(!s||s.year!==1996||s.office!==OFFICE||!core)return null;
+  const scope=selection.scope||'all',county=selection.county||'',area=selection.area||'',cs=s.contests.filter(c=>c.electorate==='regional'&&normalize(c.county_name)===county);
+  if(!['all','county','district','town'].includes(scope))return null;
+  const p=scope==='town'?s.townProfiles.find(p=>normalize(p.county)===county&&normalize(p.town)===area):null;
+  const c=scope==='district'?cs.find(c=>c.contest_id===area||normalize(c.district_name)===area):p?cs.find(c=>c.contest_id===p.contest_id):null;
+  if(scope!=='all'&&!cs.length||scope==='town'&&!p||scope==='district'&&!c)return null;
+  const query={year:1996,office:OFFICE,electorate:'regional',...(scope!=='all'?{countyId:cs[0].county_id}:{}),...(c?{contestId:c.contest_id}:{})},result=core.filter(indexed,query),base=core.overview(result);
+  if(!p)return {result,overview:{...base,peopleNote:'仅区域代表；少数民族和旧制名单另列。'},scope,county,area};
+  const group={electorate:'regional',registeredVoters:p.registered_voters,ballotsCast:p.ballots_cast,validVotes:p.valid_votes,invalidVotes:p.invalid_votes,turnout:p.registered_voters?p.ballots_cast/p.registered_voters*100:null};
+  return {result,overview:{...base,...group,turnoutGroups:[group],peopleNote:'候选人与当选席次属于原法定选区；乡镇只统计当地票。'},scope,county,area};
+ }
+ function exportSelection(s,selection={},normalize=x=>x){
+  const scope=selection.scope||'',county=scope==='all'?'':selection.county||'',area=selection.area||selection.townFocus||'',focus=selection.focus||'',level=scope==='town'||!scope&&selection.level==='town'?'town':'district';
+  const cs=s.contests.filter(c=>c.electorate==='regional'&&(!county||normalize(c.county_name)===county)),contest=scope==='district'?cs.find(c=>c.contest_id===area||normalize(c.district_name)===area):null;
+  if(scope==='district'&&!contest||scope==='town'&&(!county||!area))return '';
+  const rows=s.rows.filter(r=>r.electorate==='regional'&&r.level===level&&(!county||normalize(r.county)===county)&&(!contest||r.contest_id===contest.contest_id)&&(!area||level!=='town'||normalize(r.town)===area)&&(!focus||scope||normalize(r.district)===focus.replace(/^district:regional\\|/,'')));
+  const key=r=>r.contest_id+'|'+r.town,totals=new Map();for(const r of rows)totals.set(key(r),(totals.get(key(r))||0)+r.votes);
+  const q=v=>{let text=String(v??'');if(/^[=+@\\t\\r-]/.test(text))text="'"+text;return '"'+text.replaceAll('"','""')+'"';},out=[['年份','选举类别','县市','法定选区','乡镇市区','号次','候选人','性别','选举时现任','政党','得票数','得票率','所属法定选区当选','来源备注']];
+  for(const r of [...rows].sort((a,b)=>key(a).localeCompare(key(b),'zh',{numeric:true})||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1996,'区域国大代表',normalize(r.county),normalize(r.district),normalize(r.town),r.number,String(r.name).split('乾').map(normalize).join('乾'),r.gender,r.incumbent?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(key(r))).toFixed(4)+'%',r.elected?'是':'',r.source_cell==='omitted'?'原格省略；双向对账确认为0':'']);
+  return '\uFEFF'+out.map(r=>r.map(q).join(',')).join('\r\n');
+ }
+ return {OFFICE,YEAR,validate,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
 }
  const api=createAPI(root);if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryAssembly1996=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

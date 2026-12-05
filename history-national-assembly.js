@@ -19,7 +19,9 @@
  if(!err.length){const a=d.lists.map(l=>({number:l.number,seats:Math.floor(l.votes*300/d.national.valid_votes),remainder:l.votes*300%d.national.valid_votes})).sort((x,y)=>y.remainder-x.remainder);const n=300-sum(a,x=>x.seats);if(n<0||n>a.length||(n>0&&n<a.length&&a[n-1].remainder===a[n].remainder))fail('余数席次待裁定');else{for(let i=0;i<n;i++)a[i].seats++;if(a.some(x=>x.seats!==d.lists.find(l=>l.number===x.number).seats))fail('名单席次不符');}}
  return err;
 }
+ const listSnapshot=d=>d?.office===OFFICE&&d.year===2005&&Array.isArray(d.lists)&&Array.isArray(d.counties)&&Array.isArray(d.towns)&&!!d.national;
  function result(d,scope='all',county='',town='',normalize=x=>x){
+ if(!listSnapshot(d))return null;
  if(!['all','county','town'].includes(scope))throw Error('不支持的报告范围');
  const norm=x=>normalize(String(x||'')),p=scope==='all'?d.national:scope==='county'?d.counties.find(c=>norm(c.county)===norm(county)):d.towns.find(t=>norm(t.county)===norm(county)&&norm(t.town)===norm(town));
  if(!p)return null;
@@ -40,6 +42,7 @@
   return {...d,elections:[{election_id:'2005-national-assembly-party-list',office:OFFICE,year:2005,electorate:'party',election_date:d.electionDate,source_name:'中选会资料及当选公告'}],contests:[],candidacies:[],rows};
  }
  function choices(d,county='',normalize=x=>x){
+  if(!listSnapshot(d))return {counties:[],areas:[]};
   return {counties:d.counties.map(c=>normalize(c.county)),areas:d.towns.filter(t=>normalize(t.county)===county).map(t=>({value:normalize(t.town),label:normalize(t.town)})).sort((x,y)=>x.label.localeCompare(y.label,'zh'))};
  }
  function workspaceResult(d,selection={},normalize=x=>x){
@@ -48,6 +51,7 @@
   return {result:{selection:{office:OFFICE,year:2005,electorate:'party'},contests:[],candidacies:[],summaries:[],lists:r.lists},overview:{...group,turnoutGroups:[group],candidateCount:null,electedCount:null,peopleComparison:false,peopleMetrics:[{label:'参选政党及联盟',value:12,detail:'全域名单数'},{label:'全域分配席次',value:300,detail:'非当地席次'}],peopleNote:'12组政党及联盟名单、300席仅在全部地区分配；县市及乡镇为报告范围。'},scope,county,area};
  }
  function exportSelection(d,selection={},normalize=x=>x){
+  if(!listSnapshot(d))return null;
   const scope=selection.scope||'',county=selection.county||'',area=selection.area||selection.focus||'';
   const profiles=scope==='all'?[d.national]:scope==='county'?d.counties.filter(p=>normalize(p.county)===county):scope==='town'?d.towns.filter(p=>normalize(p.county)===county&&normalize(p.town)===area):(selection.level==='town'?d.towns:d.counties).filter(p=>(!county||normalize(p.county)===county)&&(!area||normalize(p.town)===area));
   const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"',table=[['年份','选举类别','县市','乡镇市区','名单号次','政党或联盟','得票数','得票率','全部地区席次']];
