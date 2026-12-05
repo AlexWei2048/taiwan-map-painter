@@ -137,7 +137,7 @@ const active=()=>!!ctx,route=()=>ctx?{office:ctx.office,year:ctx.year,yearLabel:
 const ready=r=>!!ctx?.loaded&&ctx.office===r.office&&ctx.year===Number(r.year);
 const notify=()=>root.dispatchEvent(new Event('site-route-change'));
 function hidden(id,value){const a=$(id);if(!a)return;if(!saved.has(a))saved.set(a,a.hidden);a.hidden=value}
-function options(id,values,value){const a=$(id);if(!a)return;a.replaceChildren(...values.map(([v,t])=>new Option(t,v)));a.value=String(value??'');}
+function options(id,values,value){const a=$(id);if(!a)return;a.replaceChildren(...values.map(([v,t])=>new Option(t,v)));a.value=String(value??'');if(id==='historyMetric'){a.disabled=values.length<=1;a.title=a.disabled?'当前范围只有这一种地图显示内容':'';}}
 function title(){return ctx.year+'年'+root.HistoryElectionCatalog.offices[ctx.office]+'选举结果'}
 const scopeName=()=>ctx.county||(ctx.office==='provincial-council'?'台湾省':'所有县市');
 const metricTitle=()=>ctx.metric==='share'?'得票率':ctx.metric==='votes'?'得票数':minority1989()?'得票领先政党':ctx.ballot==='overseas'?'遴选席次':'当选结果';
