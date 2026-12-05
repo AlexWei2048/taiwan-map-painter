@@ -10,6 +10,22 @@ function overview(rows){const cs=contests(rows),stats={};for(const f of fields){
  const elected=rows.filter(r=>r.elected===true),listed=rows.filter(r=>r.elected===true||r.elected==null&&r.reportedElected===true),parties=new Map();for(const r of listed){const p=r.party||'政党待核',q=parties.get(p)||{party:p,listed:0,confirmed:0};q.listed++;if(r.elected===true)q.confirmed++;parties.set(p,q)}
  const pair=(a,b)=>cs.length>0&&cs.every(c=>safe(c.statistics[a])&&safe(c.statistics[b]))&&stats[b].value>0?100*stats[a].value/stats[b].value:null;
  return {contests:cs.length,candidates:rows.length,confirmed:elected.length,listed:listed.length,statistics:stats,turnout:pair('ballots_cast','registered_voters'),validRate:pair('valid_votes','ballots_cast'),parties:[...parties.values()].sort((a,b)=>b.listed-a.listed||a.party.localeCompare(b.party,'zh-CN'))};}
+// Adapt archived statistics to the common overview without promoting
+// partially known sums or table-listed winners into certified totals.
+function earlyOverviewModel(rows){
+ const o=overview(rows),keys={registered_voters:'registeredVoters',ballots_cast:'ballotsCast',valid_votes:'validVotes',invalid_votes:'invalidVotes'};
+ const stats=q=>{
+  const fieldsOut={},partial={};
+  for(const [key,name] of Object.entries(keys)){const s=q.statistics[key];fieldsOut[name]=s.value;if(s.known&&s.known<s.total)partial[name]=s.known+'/'+s.total+'个已收录选区（部分合计）';}
+  if(partial.registeredVoters||partial.ballotsCast)partial.turnout='资料不完整，不计算汇总投票率';
+  if(partial.validVotes||partial.ballotsCast||partial.invalidVotes)partial.validRate='资料不完整，不计算汇总有效率';
+  return {...fieldsOut,turnout:q.turnout,partial};
+ };
+ const allTypes=[...new Set(rows.map(r=>r.ballot||'regional'))],direct=rows.filter(r=>!r.selectionOnly),names={regional:'区域选举',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',occupation:'职业团体',party:'名单',unknown:'选区类型待核'};
+ const groups=allTypes.filter(b=>b!=='overseas').map(b=>({electorate:b,title:names[b]||b,...stats(overview(rows.filter(r=>(r.ballot||'regional')===b)))}));
+ const separated=allTypes.length>1;
+ return {...stats(o),...(separated?{registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null}:{}),turnoutGroups:groups,separateBallots:separated&&groups.length>1,hidePeopleMetrics:false,peopleComparison:false,candidateCount:direct.length,electedCount:o.listed,peopleMetrics:[{label:'候选人数',value:direct.length,detail:'已收录直选候选人'},{label:'表列当选人数',value:o.listed,detail:'已独立核实 '+o.confirmed+'席；非正式完整名录'}]};
+}
 // Only closed candidate tallies support quantitative coloring. A known
 // independent valid-vote total takes precedence over rounded row shares.
 // Province election coverage comes from the complete regional contest directory,
@@ -77,7 +93,7 @@ function countyClick1989(currentCounty,targetCounty,{town=false}={}){
  if(town||!targetCounty)return 'none';
  return currentCounty===targetCounty?'detail':'drilldown';
 }
-const api={contests,overview,seatPresentation,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+const api={contests,overview,seatPresentation,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames,earlyOverviewModel};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 const doc=root.document,$=id=>doc.getElementById(id),n=v=>typeof simplify==='function'?simplify(String(v??'')):String(v??''),fmt=v=>safe(v)?v.toLocaleString('zh-CN'):'—',pct=v=>finite(v)?v.toFixed(2)+'%':'—';
 const el=(tag,t,cls)=>{const a=doc.createElement(tag);if(t!==undefined)a.textContent=t;if(cls)a.className=cls;return a},svg=(tag,attrs,t)=>{const a=doc.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs||{}))a.setAttribute(k,String(v));if(t!==undefined)a.textContent=t;return a};
 const partyColorOf=p=>p&&p!=='政党待核'?(typeof partyMatch==='function'?partyMatch(p)?.color:null)||((p==='无党籍'||p==='无')?'#333333':'#87988e'):'#d9dfdc';
@@ -211,12 +227,14 @@ function drawLegend(){
  root.IslandMapLayout?.refresh();
 }
 function drawOverview(){const rows=filtered(),o=overview(rows),cs=$('historyOverviewCards'),ch=$('historyOverviewCharts');
- if(minority1989()&&ctx.county){const total=rows.length?sum(rows,r=>r.votes):null;cs.replaceChildren(card('已列候选人票数',fmt(total),rows.length?'原表文字记录，原页待核':'地方票表未收录'));ch.replaceChildren(rows.length?candidateTable(sorted(rows)):el('p','当前层级地方得票资料尚未收录。','data-help'));$('historyCoverage').textContent='县市、乡镇不是独立的少数民族民代当选选区。';$('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='地方得票资料';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{peopleNote:'地方票数不决定当选席次'});drawLegend();return}
- if(is1989()&&ctx.ballot==='overseas'){cs.replaceChildren(card('表列获选席次',String(o.listed),'遴选产生，非投票选举','people'),card('侨选地区',String(o.contests),'含侨选不分区','people'));ch.replaceChildren(table(['政党','表列获选席次'],o.parties.map(p=>[p.party,p.listed])),el('p','侨选不适用选举人数、得票数、得票率和投票率；正式遴定公告待核。','data-help'));$('historyCoverage').textContent='侨选名单据二手资料整理，原件待核。';$('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='侨选遴选结果';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{peopleNote:'遴选产生'});drawLegend();return}const names=['选举人数','投票人数','有效票','无效票'];cs.replaceChildren(...fields.map((f,i)=>{const s=o.statistics[f];return card(names[i],fmt(s.value),s.known===s.total&&s.total?'已收录选区合计':s.known?s.known+'/'+s.total+'个已收录选区有数值（部分合计）':'待核实')}),card('投票率',pct(o.turnout)),card('有效率',pct(o.validRate)),card('候选人数',String(o.candidates),'已收录候选人','people'),card('当选人数',String(o.listed),'表列当选；已独立核实 '+o.confirmed+'席','people'));
- ch.replaceChildren(table(['政党','表列当选席次','已核当选席次'],o.parties.map(p=>[p.party,p.listed,p.confirmed])));
- if(ctx.ballot==='all'&&new Set(rows.map(r=>r.ballot)).size>1){cs.replaceChildren(card('候选人数',String(rows.filter(r=>!r.selectionOnly).length),is1989()?'已收录直选候选人':'已收录候选人','people'),card('当选人数',String(o.listed),is1989()?'表列直选及侨选席次':'表列当选；已独立核实 '+o.confirmed+'席','people'));ch.prepend(el('p','各票种分开统计，不将不同票种的选民、实投及有效票相加。','data-help'),table(['票种','选举人数（部分合计）','实投（部分合计）','有效票（部分合计）','无效票（部分合计）','投票率'],[...new Set(rows.map(r=>r.ballot))].map(b=>{const q=overview(rows.filter(r=>r.ballot===b));if(is1989()&&b==='overseas')return ['侨选（遴选）','不适用','不适用','不适用','不适用','不适用'];return [ballots[b]||b,...fields.map(f=>{const s=q.statistics[f];return fmt(s.value)+(s.known&&s.known<s.total?'（'+s.known+'/'+s.total+'区）':'')}),pct(q.turnout)]})))}
+ if(minority1989()&&ctx.county){const total=rows.length&&rows.every(r=>safe(r.votes))?sum(rows,r=>r.votes):null;cs.replaceChildren(card('已列候选人票数',fmt(total),rows.length?'原表文字记录，原页待核':'地方票表未收录'));ch.replaceChildren(rows.length?candidateTable(sorted(rows)):el('p','当前层级地方得票资料尚未收录。','data-help'));$('historyCoverage').textContent='县市、乡镇不是独立的少数民族民代当选选区。';$('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='地方得票资料';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{peopleNote:'地方票数不决定当选席次'});drawLegend();return}
+ if(is1989()&&ctx.ballot==='overseas'){cs.replaceChildren(card('表列获选席次',String(o.listed),'遴选产生，非投票选举','people'),card('侨选地区',String(o.contests),'含侨选不分区','people'));ch.replaceChildren(table(['政党','表列获选席次'],o.parties.map(p=>[p.party,p.listed])),el('p','侨选不适用选举人数、得票数、得票率和投票率；正式遴定公告待核。','data-help'));$('historyCoverage').textContent='侨选名单据二手资料整理，原件待核。';$('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='侨选遴选结果';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{peopleNote:'遴选产生'});drawLegend();return}const model=earlyOverviewModel(rows),W=root.HistoryWorkspace;
+ const cards=W.overviewCards(model);cs.replaceChildren(...cards.map(m=>card(m.label,m.value,m.detail,m.group)));
+ W.renderSharedOverviewCharts(ch,model,{office:ctx.office,year:ctx.year});
+ ch.append(table(['政党','表列当选席次','已核当选席次'],o.parties.map(p=>[p.party,p.listed,p.confirmed])));
+ if(rows.some(r=>r.selectionOnly))ch.append(el('p','侨选为遴选产生，不适用投票统计；席次按表列记录另计。','data-help'));
  $('historyCoverage').textContent='仅汇总当前范围已收录选区；缺值不计为0，未收录地区不代表未举行选举。';
- $('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='已收录资料的统计；完整度见对应届次。';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{separateBallots:new Set(rows.map(r=>r.ballot)).size>1,peopleNote:'表列当选及独立核验分别保留'});drawLegend();}
+ $('historyOverviewTitle').textContent=overviewHeading();$('historyOverviewDescription').textContent='已收录资料的统计；完整度见对应届次。';root.IslandMapLayout?.updateOverview([...cs.children],overviewHeading(),{separateBallots:model.separateBallots,peopleNote:'表列当选及独立核验分别保留'});drawLegend();}
 function setView(view){if(!ctx)return;ctx.view=['candidates','overview'].includes(view)?view:'map';for(const [v,id] of [['map','historyMapPanel'],['candidates','historyCandidatesPanel'],['overview','historyOverviewPanel']])$(id).hidden=ctx.view!==v;for(const [v,id] of [['candidates','historyViewCandidates'],['overview','historyViewOverview']]){$(id).classList.toggle('active',ctx.view===v);$(id).setAttribute('aria-pressed',String(ctx.view===v))}if(ctx.loaded){drawCandidates();drawOverview()}notify();}
 function selectCounty(county){if(!ctx)return;ctx.county=county||'';if(is1989())ctx.level='county';if(is1989())$('historySearch').value='';page=0;$('historyCounty').value=ctx.county;draw();notify();}
 function groupData(rs){const o=overview(rs),max=o.parties[0]?.listed||0,leaders=o.parties.filter(p=>p.listed===max&&max>0).map(p=>p.party),confirmed=rs.filter(r=>r.elected===true&&!r.listedParty&&r.party).length;return {o,leaders,confirmed};}

@@ -181,7 +181,7 @@
    String(a.ballot_number||'').localeCompare(String(b.ballot_number||''),'zh'));
   const winners=ranked.filter(item=>item.elected_official===true);
   const leader=ranked[0]||null,runnerUp=ranked[1]||null;
-  const validVotes=Number.isInteger(contest.valid_votes)?contest.valid_votes:ranked.reduce((sum,item)=>sum+(Number(item.votes)||0),0);
+  const validVotes=historicalVote(contest.valid_votes)??(ranked.length&&ranked.every(item=>historicalVote(item.votes)!==null)?ranked.reduce((sum,item)=>sum+Number(item.votes),0):null);
   const share=item=>{
    if(!item)return 0;
    if(Number.isFinite(item.vote_share))return Number(item.vote_share);
@@ -227,13 +227,13 @@
  function aggregateBallots(summaries){
   if(!summaries.length)return{registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null};
   const contests=summaries.map(item=>item.contest);
-  const sum=key=>contests.every(item=>Number.isInteger(item[key]))?
+  const sum=key=>contests.every(item=>Number.isSafeInteger(item[key])&&item[key]>=0)?
    contests.reduce((total,item)=>total+item[key],0):null;
   const registeredVoters=sum('registered_voters'),ballotsCast=sum('ballots_cast');
   return{
-   registeredVoters,ballotsCast,validVotes:summaries.reduce((total,item)=>total+item.validVotes,0),
+   registeredVoters,ballotsCast,validVotes:summaries.every(item=>historicalVote(item.validVotes)!==null)?summaries.reduce((total,item)=>total+Number(item.validVotes),0):null,
    invalidVotes:sum('invalid_votes'),
-   turnout:registeredVoters&&ballotsCast!==null?ballotsCast/registeredVoters*100:null
+   turnout:registeredVoters&&ballotsCast!==null&&ballotsCast<=registeredVoters?ballotsCast/registeredVoters*100:null
   };
  }
 
@@ -246,7 +246,7 @@
     const national=!scoped&&!result.selection.countyId&&!result.selection.contestId?
      result.index?.snapshot?.national:null;
     const summaries=result.summaries||[];
-    const validVotes=summaries.reduce((n,item)=>n+item.validVotes,0);
+    const validVotes=summaries.length&&summaries.every(item=>historicalVote(item.validVotes)!==null)?summaries.reduce((n,item)=>n+Number(item.validVotes),0):null;
     const uniq=new Map();
     for(const candidate of result.candidacies||[]){
       const key=String(candidate.ballot_number||'')+'|'+String(candidate.candidate_name||'');

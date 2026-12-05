@@ -56,7 +56,7 @@
    const sumPeople=key=>parts.length===ids.length&&parts.every(p=>Number.isFinite(p.overview[key]))?parts.reduce((n,p)=>n+p.overview[key],0):null;
    const candidateCount=national?sumPeople('candidateCount'):regional?.candidateCount??null;
    const electedCount=national?sumPeople('electedCount'):regional?.electedCount??null;
-   const overview={...Core.overview(result),registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,turnoutGroups:groups,candidateCount,electedCount};
+   const overview={...Core.overview(result),registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,turnoutGroups:groups,separateBallots:groups.length>1,candidateCount,electedCount};
    if(!national){overview.peopleMetrics=regional?[
     {label:scope==='town'?'涉及区域候选人数':'区域候选人数',value:candidateCount,detail:'仅区域民代；不含全台名单及少数民族选区'},
     ...(scope==='town'?[]:[{label:'区域当选人数',value:electedCount,detail:'仅本县市区域选区正式当选人'}])]:parts.flatMap(p=>p.overview.peopleMetrics||[]);

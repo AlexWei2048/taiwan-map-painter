@@ -106,13 +106,13 @@
  function rateBar(value,color){const rate=Number(value);if(value==null||!Number.isFinite(rate)||rate<0||rate>100)return null;const track=create('div','map-stat-track'),fill=create('div','map-stat-fill');track.setAttribute('aria-hidden','true');fill.style.width=rate+'%';if(color)fill.style.backgroundColor=color;track.append(fill);return track}
  function decorateMetrics(node,{separateBallots=false,peopleNote=''}={}){
   let missing=false,extra=false;
-  for(const card of node.querySelectorAll('.history-overview-card')){const value=card.querySelector('strong')?.textContent||'';const label=card.querySelector('span')?.textContent||'';const primary=card.dataset.group==='people'||['投票率','有效率','候选人数','当选人数'].includes(label),isRate=['投票率','有效率'].includes(label),unknown=value==='暂无资料'||value==='—';
+  for(const card of node.querySelectorAll('.history-overview-card')){const value=card.querySelector('strong')?.textContent||'';const label=card.querySelector('span')?.textContent||'';const primary=['people','scope'].includes(card.dataset.group)||['投票率','有效率','候选人数','当选人数'].includes(label),isRate=['投票率','有效率'].includes(label),unknown=value==='暂无资料'||value==='—';
   card.classList.toggle('map-rail-primary',primary);card.classList.toggle('map-rail-rate',isRate);card.classList.toggle('map-rail-separate',separateBallots&&isRate);card.classList.toggle('map-rail-missing',unknown);
   if(unknown){const strong=card.querySelector('strong');strong.textContent='—';strong.setAttribute('aria-label','统计待核');if(!separateBallots||!isRate)missing=true;}
   if(!primary&&!unknown&&value!=='不适用')extra=true;
   if(!/^\d+(?:\.\d+)?%$/.test(value)||card.querySelector('.map-stat-track'))continue;const bar=rateBar(parseFloat(value));if(bar)card.append(bar)}
   node.querySelector('.map-rail-metric-note')?.remove();
-  const notes=[...(separateBallots?['各票种投票率、有效率分别统计']:[]),...(missing?['部分统计待核']:[]),...(peopleNote?[peopleNote.replace(/。$/,'')]:[])];
+  const notes=[...(separateBallots?['各票种投票统计分别列示']:[]),...(missing?['部分统计待核']:[]),...(peopleNote?[peopleNote.replace(/。$/,'')]:[])];
   if(notes.length)node.append(create('p','map-rail-metric-note',notes.join('；')+'。'));
   return extra;
  }

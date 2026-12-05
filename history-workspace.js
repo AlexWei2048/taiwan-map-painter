@@ -27,7 +27,8 @@
   const raw=String(value||''),match=/^legislative:(\d{4}):(regional|plains|mountain|party)$/.exec(raw);
   return match?match[1]+'年立法机构民代选举 · '+legislativeBallotLabel(Number(match[1]),match[2]):raw;
  };
- const rate=(valid,cast,invalid)=>Number.isFinite(valid)&&Number.isFinite(cast)&&cast>0?valid/cast*100:Number.isFinite(valid)&&Number.isFinite(invalid)&&valid+invalid>0?valid/(valid+invalid)*100:null;
+ const countKnown=n=>Number.isSafeInteger(n)&&n>=0;
+ const rate=(valid,cast,invalid)=>!countKnown(valid)?null:countKnown(cast)?(cast>0&&valid<=cast&&(!countKnown(invalid)||valid+invalid===cast)?valid/cast*100:null):countKnown(invalid)&&valid+invalid>0?valid/(valid+invalid)*100:null;
  const levelOptions=(office,year=2024,electorate='regional',county='')=>office==='provincial-council'?(county?[['district','县市（选区）'],['town','乡镇市区']]:[['county','县市'],['town','乡镇市区']]):office==='national-assembly'?(Number(year)===1996?(county?[['district','选举区'],['town','乡镇市区']]:[['county','县市'],['town','乡镇市区']]):[['county','县市'],['town','乡镇市区']]):office==='legislative'?((root.HistoryLegislative||(typeof module!=='undefined'&&module.exports?require('./history-legislative.js'):null))?.levels(year,electorate)||[['district','选举区']]):['mayor','president','governor'].includes(office)?[['county','县市'],['town','乡镇市区']]:office==='council'?[['district','选举区'],['county','县市'],['town','乡镇市区']]:[['town','乡镇市区'],['county','县市']];
  const electorateOptions=(office,year=2024)=>office==='national-assembly'?(Number(year)===1996?[['regional','区域代表']]:[['party','名单票']]):office==='legislative'?(root.HistoryLegislative?.ballots(year)||[]).map(item=>[item.value,item.label]):office==='council'?[['all','全部类型'],['regional','区域议员'],['minority','少数民族']]:[['regional','区域选举']];
  function normalizeSelection(input={},years=null){
@@ -50,9 +51,10 @@
   const visible=groups;
   return visible.map(group=>({
    electorate:group.electorate,
-   title:selection.office==='national-assembly'?(Number(selection.year)===1996?'区域代表':'名单票'):selection.office==='legislative'?legislativeBallotLabel(selection.year,group.electorate):
+   title:group.title|| (selection.office==='national-assembly'?(Number(selection.year)===1996?'区域代表':'名单票'):selection.office==='legislative'?legislativeBallotLabel(selection.year,group.electorate):
     selection.office==='council'?(labels[group.electorate]||'其他议员'):
-    selection.office==='township'?(group.electorate==='mountain'?'山地少数民族区长':group.electorate==='plains'?'平地少数民族乡镇市长':'区域乡镇市长'):'区域选举',
+    selection.office==='township'?(group.electorate==='mountain'?'山地少数民族区长':group.electorate==='plains'?'平地少数民族乡镇市长':'区域乡镇市长'):'区域选举'),
+   partial:group.partial||null,
    registeredVoters:group.registeredVoters??null,
    ballotsCast:group.ballotsCast??null,
    validVotes:group.validVotes??null,
@@ -320,19 +322,26 @@
   return rows.filter(row=>(!party||row.party_name===party)&&(!search||[row.candidate_name,row.party_name,row.contest_name].some(value=>String(value||'').toLocaleLowerCase('zh-CN').includes(search))))
    .sort((a,b)=>Core.compareResultRows(a,b,filters.office||'council'));
  }
+ function separateOverviewBallots(overview={}){return overview.separateBallots===true&&(overview.turnoutGroups||[]).length>1;}
  function overviewCards(overview={}){
-  const value=n=>Number.isFinite(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
-  const percent=(n,denominator)=>denominator===0?'不适用':Number.isFinite(n)?n.toFixed(2)+'%':'暂无资料';
-  // The key metrics show the sum of election records across identities.
-  // Separate charts keep their own denominators; this sum is not a distinct-voter count.
+  const value=n=>countKnown(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
+  const percent=(n,denominator)=>denominator===0?'不适用':Number.isFinite(n)&&n>=0&&n<=100?n.toFixed(2)+'%':'暂无资料';
+  const detail=(key,fallback)=>overview.partial?.[key]||fallback;
+  const isSeparated=separateOverviewBallots(overview),acc=overview.accumulated===true,pre=acc?'累计':'';
+  const people=overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:pre+'候选人数',value:value(overview.candidateCount),group:'people',detail:acc?'按场次累计，未按人去重':'本范围候选人'},{label:pre+'当选人数',value:value(overview.electedCount),group:'people',detail:acc?'按场次累计的正式当选记录':'当选人数'}];
+  if(isSeparated)return[
+   {label:'投票统计',value:'按票种分别统计',group:'scope',detail:'不同票种不合并为选民人数；详见分票种统计'},
+   ...people
+  ];
+  const turnout=Number.isFinite(overview.turnout)&&overview.turnout>=0&&overview.turnout<=100&&(!countKnown(overview.registeredVoters)||!countKnown(overview.ballotsCast)||overview.ballotsCast<=overview.registeredVoters)?overview.turnout:null;
   return[
-   {label:'选举人数',value:value(overview.registeredVoters),group:'participation',detail:'登记选民（涉及不同类别时为各类别加总）'},
-   {label:'投票人数',value:value(overview.ballotsCast),group:'participation',detail:'投票记录数（涉及不同类别时为各类别加总）'},
-   {label:'投票率',value:percent(overview.turnout,overview.registeredVoters),group:'participation',detail:'各类别加总投票数／各类别加总选举人数'},
-   {label:'有效票',value:value(overview.validVotes),group:'ballots',detail:'各类别候选人有效票合计'},
-   {label:'无效票',value:value(overview.invalidVotes),group:'ballots',detail:'各类别无效票合计'},
-   {label:'有效率',value:percent(rate(overview.validVotes,overview.ballotsCast,overview.invalidVotes),overview.ballotsCast),group:'ballots',detail:'各类别合计有效票／合计投票人数'},
-   ...(overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:'候选人数',value:value(overview.candidateCount),group:'people',detail:'本范围候选人'},{label:'当选人数',value:value(overview.electedCount),group:'people',detail:'当选人数'}])
+   {label:pre+'选举人数',value:value(overview.registeredVoters),group:'participation',detail:detail('registeredVoters',acc?'按补选场次累计的登记选民记录':'登记选民（互斥选举类别可合计）')},
+   {label:pre+'投票人数',value:value(overview.ballotsCast),group:'participation',detail:detail('ballotsCast',acc?'按补选场次累计的投票记录':'投票记录数')},
+   {label:'投票率',value:percent(turnout,overview.registeredVoters),group:'participation',detail:detail('turnout',acc?'累计投票人数／累计选举人数':'投票人数／选举人数')},
+   {label:pre+'有效票',value:value(overview.validVotes),group:'ballots',detail:detail('validVotes',acc?'按补选场次累计的有效票':'有效票合计')},
+   {label:pre+'无效票',value:value(overview.invalidVotes),group:'ballots',detail:detail('invalidVotes',acc?'按补选场次累计的无效票':'无效票合计')},
+   {label:'有效率',value:percent(overview.partial?.validRate?null:rate(overview.validVotes,overview.ballotsCast,overview.invalidVotes),overview.partial?.validRate?null:overview.ballotsCast),group:'ballots',detail:detail('validRate','有效票／投票人数')},
+   ...people
   ];
  }
  const summaryFormat=n=>Number.isFinite(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
@@ -344,7 +353,7 @@
   const groups=turnoutCards(overview,selection);
   const separated=groups.length>1;
   const breakdown=(title,part,other,total,firstLabel,secondLabel)=>{
-   const valid=Number.isFinite(part)&&Number.isFinite(other)&&Number.isFinite(total)&&
+   const valid=countKnown(part)&&countKnown(other)&&countKnown(total)&&
     total>0&&part>=0&&other>=0&&part+other===total;
    return{title,firstLabel,secondLabel,first:valid?part:null,second:valid?other:null,
     percent:valid?portion(part,total):null,notApplicable:total===0&&part===0&&other===0};
@@ -352,17 +361,19 @@
   const result=[];
   if(separated){
    for(const group of groups){
+    const field=(name,key)=>name+' '+summaryFormat(group[key])+(group.partial?.[key]?'（部分）':'');
+    const clean=key=>group.partial?.[key]?null:group[key];
     result.push({type:'electorate',title:group.title,eyebrow:'分组选举统计',
-     subtitle:'选举人数 '+summaryFormat(group.registeredVoters),
+     subtitle:[field('选举人数','registeredVoters'),field('投票人数','ballotsCast'),field('有效票','validVotes'),field('无效票','invalidVotes')].join(' · '),
      bars:[
-      breakdown('投票率',group.ballotsCast,
-       Number.isFinite(group.registeredVoters)&&Number.isFinite(group.ballotsCast)?group.registeredVoters-group.ballotsCast:null,
-       group.registeredVoters,'已投票','未投票'),
-      breakdown('有效率',group.validVotes,group.invalidVotes,group.ballotsCast,'有效票','无效票')
+      breakdown('投票率',clean('ballotsCast'),
+       countKnown(clean('registeredVoters'))&&countKnown(clean('ballotsCast'))?clean('registeredVoters')-clean('ballotsCast'):null,
+       clean('registeredVoters'),'已投票','未投票'),
+      breakdown('有效率',clean('validVotes'),clean('invalidVotes'),clean('ballotsCast'),'有效票','无效票')
      ]});
    }
   }else{
-   const group=groups[0]||overview;
+   const g=groups[0]||overview,group={...g};for(const k of ['registeredVoters','ballotsCast','validVotes','invalidVotes'])if(g.partial?.[k])group[k]=null;
    result.push({type:'participation',title:'投票参与',eyebrow:'投票情况',
     subtitle:'选举人数 '+summaryFormat(group.registeredVoters),
     bars:[breakdown('投票率',group.ballotsCast,
@@ -375,7 +386,7 @@
   const candidates=Number.isFinite(overview.candidateCount)?overview.candidateCount:null;
   const elected=Number.isFinite(overview.electedCount)?overview.electedCount:null;
   if(!overview.hidePeopleMetrics&&overview.peopleComparison!==false)result.push({type:'candidates',title:'候选与当选对比',eyebrow:'参选结果',
-   candidates,elected,percent:portion(elected,candidates),candidateLabel:overview.peopleMetrics?.[0]?.label,electedLabel:overview.peopleMetrics?.[1]?.label});
+   candidates,elected,percent:portion(elected,candidates),candidateLabel:overview.peopleMetrics?.[0]?.label||(overview.accumulated?'累计候选人数':undefined),electedLabel:overview.peopleMetrics?.[1]?.label||(overview.accumulated?'累计当选人数':undefined)});
   return result;
  }
  function drilldownSelection(selection={},county){
@@ -441,7 +452,7 @@
   }
   return '\uFEFF'+output.map(row=>row.map(csvCell).join(',')).join('\r\n');
  }
- const api={focusedOverviewTarget,governorChoices,governorRegionData,governorCsv,councilTownResult,councilTownCsv,normalizeSelection,yearsForOffice,levelOptions,electorateOptions,legislativeBallotLabel,readableElectionName,turnoutCards,overviewRegionChoices,overviewRegionData,featurePresentation,badgeFallback,candidateRows,overviewCards,overviewCharts,drilldownSelection,exportStem,historyCsv,presidentialTownCsv,mayorTownCsv};
+ const api={separateOverviewBallots,focusedOverviewTarget,governorChoices,governorRegionData,governorCsv,councilTownResult,councilTownCsv,normalizeSelection,yearsForOffice,levelOptions,electorateOptions,legislativeBallotLabel,readableElectionName,turnoutCards,overviewRegionChoices,overviewRegionData,featurePresentation,badgeFallback,candidateRows,overviewCards,overviewCharts,drilldownSelection,exportStem,historyCsv,presidentialTownCsv,mayorTownCsv};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 
  const doc=root.document;
@@ -800,10 +811,10 @@
    note.textContent='整届合计含区域与少数民族选举，不代表当前票种的投票数据。';
    rootNode.append(note);
   }
-  root.IslandMapLayout?.updateOverview(overviewCards(currentOverview),el('historyOverviewTitle')?.textContent,{separateBallots:state.office==='legislative'&&['all','minority'].includes(state.electorate),peopleNote:currentOverview.peopleNote});
+  root.IslandMapLayout?.updateOverview(overviewCards(currentOverview),el('historyOverviewTitle')?.textContent,{separateBallots:separateOverviewBallots(currentOverview),peopleNote:currentOverview.peopleNote});
   renderOverviewCharts();
   const note=el('historyOverviewNote');
-  if(note){note.hidden=!(currentOverview.turnoutGroups?.length>1);note.textContent=state.electorate==='minority'?'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。 平地、山地及少数民族（合设）按当届实际票种统计。':'上方指标为各选举类别的记录合计，未跨类别去重（如同一选民涉及多种票种，可能被重复计入）。下方图表按类别分别统计，不合并。';}
+  if(note){note.hidden=!(currentOverview.turnoutGroups?.length>1);note.textContent=separateOverviewBallots(currentOverview)?'各票种的选举人数、投票人数和有效票分别统计，不合并；同一选民可能同时参与区域票和政党票。':'上方指标按当届互斥选民类别汇总；未跨类别去重（若口径不同，可能被重复计入）。下方图表按类别分别统计，不合并。';}
  }
  let trendLoading=null;
  function syncTrends(){
