@@ -4629,7 +4629,7 @@ test('History provincial council 1994 regional geography, legal seats and minori
  assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
  assert.equal(await page.locator('#historyScale').inputValue(),'county');
- assert.equal(await page.locator('#historyCounty option').first().textContent(),'台湾省');
+ assert.equal(await page.locator('#historyCounty option').first().textContent(),'台湾省（当时辖区）');
  assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);
  assert.equal(await page.locator('#insetFrames [data-inset]').count(),1);
  await assertHistoricalCountyLabels(page,21);

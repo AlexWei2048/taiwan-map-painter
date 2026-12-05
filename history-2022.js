@@ -315,7 +315,7 @@
    db.legislative.length=0;dbIds.clear();addRows(shard.rows.filter(r=>r.electorate==='regional').map(r=>({...r,type:'legislative'})));
    legislativeMode=true;legislativeOffice='provincial-council';presidentialMode=false;legislativeYear=1994;kind='legislative';snapshotData=shard;
    legislativeGeometry=g.districts;legislativeAreaGeometry=g;legislativeBallot='regional';electorate='regional';scale=county?'district':'county';legislativeFocus='';townFocus='';candidateScope='top';selectedCandidate='';resultPage=0;metric='party';
-   updateHistoricCounties(g.countyNames,'台湾省');el('historyYear').value='1994';indicator.hidden=true;indicator.textContent='';
+   updateHistoricCounties(g.countyNames,'台湾省（当时辖区）');el('historyYear').value='1994';indicator.hidden=true;indicator.textContent='';
    window.dispatchEvent(new CustomEvent('historysnapshotready',{detail:{snapshot:shard}}));switchMode();render();
   }catch(error){if(requestId!==loadingPresidentialId)return;indicator.hidden=false;indicator.textContent='1994年省议员结果读取失败：'+error.message;}
  }
