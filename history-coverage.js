@@ -537,7 +537,54 @@ function applyMayor1989FinalWinnerCoverage(out,a,normalize){
  all.coverageNotes.push('目前已有'+winners.complete+'／'+winners.total+'县市当选身份有佐证。本批基隆用市志投票日实录，原台中市和嘉义市用正式任职与独立资料交叉；不表示已取到所有当届正式票表，其他字段和原有冲突继续保留。');
  all.verificationReports.push(mayor1989FinalWinnerPath);
 }
- function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null,pingtungOriginal=null,incumbentProof=null,penghuProof=null,localWinners=null,finalWinners=null){
+const keelungEarlyYearbookPath='sources/history-expansion/keelung-1989-1990-profiles-review.json';
+function keelungEarlyYearbookEvidence(a,office){
+ const src=a?.source,r=a?.[office],p=r?.profile,mayor=office==='mayor';
+ const eq=(a,b)=>Array.isArray(a)&&a.join()===b.join(),fields=['registered_voters','ballots_cast','valid_votes','invalid_votes','received_not_cast'];
+ const expected=mayor?[224990,161099,156944,4155,9]:[225324,133107,130475,2632,2];
+ if(a?.schema_version!==1||a.county!=='基隆市'||src?.url!=='https://www.klcg.gov.tw/wSite/public/Attachment/022/f1638788728150.pdf'||
+   src.sha256!=='f1d9aaf6cc4639e496c692ca3e6b2908dcc8fc4eb49085ebe05a353094c313c8'||src.as_credited!=='中央選舉委員會'||r?.date!==(mayor?'1989-12-02':'1990-01-20')||
+   !eq(r.source_pages,mayor?[31,32]:[33,34])||!eq(r.printed_pages,mayor?['3-30','3-31']:['3-32','3-33'])||r.table!==(mayor?'3-8':'3-9')||
+   !p||!eq(fields.map(k=>p[k]),expected)||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast+p.received_not_cast>p.registered_voters||
+   p.published_turnout_percent!==(mayor?'71.60':'59.07')||(100*p.ballots_cast/p.registered_voters).toFixed(2)!==p.published_turnout_percent||
+   (mayor?r.winner!=='林水木'||r.candidate_count!==3||r.candidate_male_total!==3||r.candidate_female_as_printed!=='-'||!eq(r.candidate_votes_verified_elsewhere,['王拓:66152','金國凱:2454','林水木:88338']):
+    r.candidate_count!==58||r.candidate_male_total!==50||r.candidate_female_total!==8||r.winners_count!==28||r.winners_male_count!==25||r.winners_female_count!==3))
+     throw Error('1989—1990基隆市统计年报对账错误');
+ return {source:src,archive:r,office};
+}
+function adjudicateKeelungMayor1989(snapshot,a){
+ const e=keelungEarlyYearbookEvidence(a,'mayor'),d=snapshot.contests.find(c=>c.county==='基隆市'),p=e.archive.profile;
+ const totals=e.archive.candidate_votes_verified_elsewhere;
+ if(!d||d.candidates.length!==totals.length||d.sourceVoteSum!==p.valid_votes||d.candidates.reduce((n,c)=>n+c.votes,0)!==p.valid_votes||
+   totals.some(x=>!d.candidates.some(c=>c.name+':'+c.votes===x))||d.candidates.some(c=>c.elected===true&&c.name!==e.archive.winner)||
+   Object.keys(fields).some(k=>d[k]!=null&&d[k]!==p[k]))throw Error('1989基隆市长年报票数与旧候选人料不符');
+ const updated={...d,registered_voters:p.registered_voters,ballots_cast:p.ballots_cast,valid_votes:p.valid_votes,invalid_votes:p.invalid_votes};
+ return {...snapshot,contests:snapshot.contests.map(c=>c===d?updated:c)};
+}
+function applyKeelungMayor1989Profile(out,a,normalize){
+ const row=out.counties.find(c=>c.county===countyKey(normalize('基隆市'),1989)),e=keelungEarlyYearbookEvidence(a,'mayor');
+ if(!row)throw Error('1989基隆市长完整度县市不匹配');
+ if(row.status!=='conflict'){row.status='partial_verified';row.verificationStatus='partial';row.sourceState='archive_checked';}
+ row.keelungEarlyProfile=e;
+ for(const t of [row,out.all]){
+  t.metrics.push({group:'statistics',label:'基隆市长年报四项投票统计',complete:4,total:4});
+  t.coverageNotes.push('基隆市统计要览表3-8（引中选会）：选举人数224,990、实投161,099、有效156,944、无效4,155。已领未投9张另列，候选人旧票合计等于有效票；未填分区细目、性别或身份。');
+  t.verificationReports.push(keelungEarlyYearbookPath);
+ }
+}
+function appendKeelungCouncil1990Profile(out,a,normalize){
+ if(!a)return out;
+ const office='council',e=keelungEarlyYearbookEvidence(a,office),county=countyKey(normalize('基隆市'),1990);
+ if(out.counties.some(c=>c.county===county&&c.status!=='unknown'))throw Error('1990基隆市议员旧证据须先去重');
+ const row={county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'archive_checked',rosterVerified:false,contests:0,candidates:0,towns:0,townRows:0,keelungEarlyProfile:e,
+  metrics:[{group:'statistics',label:'基隆市议员年报四项投票统计',complete:4,total:4},{group:'coverage',label:'年报列参选人数（非候选人名录）',complete:58,total:null},{group:'identity',label:'年报列当选人数（非姓名或席额）',complete:28,total:null}],
+  verificationReports:[keelungEarlyYearbookPath],coverageNotes:['基隆市统计要览表3-9（引中选会）：选举人数225,324、实投133,107、有效130,475、无效2,632；另2张已领未投。年报载58人参选、28人当选；仅全市统计，不能补列任一人姓名、得票、选区/法定席次或个人性别。']};
+ out.all.metrics.push(row.metrics[0]);
+ out.all.coverageNotes.push('另收录基隆市议员全市年报四项统计；不是按区结果或完整名录。');
+ out.all.verificationReports.push(keelungEarlyYearbookPath);
+ return {...out,counties:[...out.counties.filter(c=>c.county!==county),row]};
+}
+ function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null,pingtungOriginal=null,incumbentProof=null,penghuProof=null,localWinners=null,finalWinners=null,keelung=null){
  const year=1989,metric=(group,label,complete,total)=>({group,label,complete,total});
  if(office==='provincial-council'){
   const p=snapshot.elections?.find(e=>e.office===office&&e.date==='1989-12-02');
@@ -555,6 +602,7 @@ function applyMayor1989FinalWinnerCoverage(out,a,normalize){
  if(penghuProof)snapshot=adjudicatePenghuMayor1989(snapshot,penghuProof);
  if(localWinners)snapshot=adjudicateMayor1989LocalWinners(snapshot,localWinners);
  if(finalWinners)snapshot=adjudicateMayor1989FinalWinners(snapshot,finalWinners);
+ if(keelung)snapshot=adjudicateKeelungMayor1989(snapshot,keelung);
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
@@ -573,6 +621,7 @@ function applyMayor1989FinalWinnerCoverage(out,a,normalize){
  if(penghuProof)applyPenghuMayor1989Coverage(out,penghuProof,normalize);
  if(localWinners)applyMayor1989LocalWinnerCoverage(out,localWinners,normalize);
  if(finalWinners)applyMayor1989FinalWinnerCoverage(out,finalWinners,normalize);
+ if(keelung)applyKeelungMayor1989Profile(out,keelung,normalize);
  return out;
 }
 const taipeiTownship1990Path='sources/history-expansion/township-taipei-1990-official.json';
@@ -832,15 +881,15 @@ function attachTaipeiCouncil1990Results(entry,turnout,a,normalize){
  entry.verificationReports.push(taipeiCouncil1990ResultsPath);
  return entry;
 }
-function council1990Coverage(yilan,taipei,normalize=defaultNorm,kaohsiung=null,taipeiResults=null,penghu=null){
+function council1990Coverage(yilan,taipei,normalize=defaultNorm,kaohsiung=null,taipeiResults=null,penghu=null,keelung=null){
  const r=yilanCouncil1990Coverage(yilan,normalize),t=taipeiCouncil1990Coverage(taipei,normalize);
  if(taipeiResults)attachTaipeiCouncil1990Results(t,taipei,taipeiResults,normalize);
  const k=kaohsiung?kaohsiungCouncil1990Coverage(kaohsiung,normalize):null;
  const metric=(group,label,complete,total)=>({group,label,complete,total});
- return appendPenghu1990Chronicle({...r,counties:[...r.counties,t,...(k?[k]:[])],all:{...r.all,contests:r.all.contests+t.contests+(k?.contests??0),candidates:r.all.candidates+t.candidates+(k?.candidates??0),
+ return appendKeelungCouncil1990Profile(appendPenghu1990Chronicle({...r,counties:[...r.counties,t,...(k?[k]:[])],all:{...r.all,contests:r.all.contests+t.contests+(k?.contests??0),candidates:r.all.candidates+t.candidates+(k?.candidates??0),
   metrics:[metric('coverage','已取得当届原始资料的县域',k?3:2,null),metric('coverage','宜兰县已有逐人结果的选区',9,9),metric('core','宜兰县已录候选人得票',60,60),metric('statistics','原台北县有四项统计的选区',12,12),metric('statistics','原台北县有四项统计的分乡镇组',87,87),...(taipeiResults?[metric('core','原台北县已录候选人得票',t.candidates,152)]:[]),...(k?[metric('core','原高雄县已录候选人得票',116,116),metric('identity','原高雄县无冲突的逐人当选状态',114,116)]:[])],
   verificationReports:[...r.all.verificationReports,...t.verificationReports,...(k?.verificationReports??[])],
-  coverageNotes:[k?(taipeiResults?'收录宜兰县、原台北县和原高雄县候选人票表，原台北县原有分乡镇概况单列；不视为全域齐全，原高雄县两人当选证据有冲突。':'收录宜兰县、原高雄县候选人票表与原台北县投票概况，不视为全域齐全；原高雄县两人当选证据有冲突。'):'收录宜兰县候选人票表与原台北县投票概况；两类证据分别核验，不视为全域结果齐全。','原台北县分乡镇概况不是分乡镇候选人票；其他县市和地图仍待核。' ]}},penghu,'council',normalize);
+  coverageNotes:[k?(taipeiResults?'收录宜兰县、原台北县和原高雄县候选人票表，原台北县原有分乡镇概况单列；不视为全域齐全，原高雄县两人当选证据有冲突。':'收录宜兰县、原高雄县候选人票表与原台北县投票概况，不视为全域齐全；原高雄县两人当选证据有冲突。'):'收录宜兰县候选人票表与原台北县投票概况；两类证据分别核验，不视为全域结果齐全。','原台北县分乡镇概况不是分乡镇候选人票；其他县市和地图仍待核。' ]}},penghu,'council',normalize),keelung,normalize);
 }
 const yilanProvincialPath='sources/history-expansion/provincial-council-yilan-1989-1998-official.json';
 function validateYilanProvincialArchive(snapshot){
@@ -1882,9 +1931,9 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(!cache.has(key)){
    const p=(async()=>{
     if(year===1989&&office==='provincial-council'){const read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('1989省议员档案读取失败');return r.json();};const [d,p,o,k,t,ty,mi,term]=await Promise.all(['provincial-council-1989-secondary-staging','early-election-aggregate-staging','provincial-council-yilan-1989-1998-official','provincial-council-kaohsiung-1989-official','taipei-1989-provincial-mayor-bulletin','provincial-council-1989-taoyuan-town-secondary','provincial-council-miaoli-1989-1994-town-review','provincial-council-1989-1994-incumbency-review'].map(read));return provincialTermReview(provincialMiaoliTownReview(provincialCouncil1989TaoyuanCoverage(provincialCouncil1989OfficialCoverage(d,p,o,typeof simplify==='function'?simplify:defaultNorm,k,t),ty,typeof simplify==='function'?simplify:defaultNorm),mi,d,typeof simplify==='function'?simplify:defaultNorm),term,d,typeof simplify==='function'?simplify:defaultNorm);}
-    if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath,penghu1990ChroniclePath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2],sources[3],sources[4]);}
+    if(year===1990&&office==='council'){const sources=await Promise.all([yilanCouncil1990Path,taipeiCouncil1990Path,kaohsiungCouncil1990Path,taipeiCouncil1990ResultsPath,penghu1990ChroniclePath,keelungEarlyYearbookPath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990县议员原件读取失败');return r.json();}));return council1990Coverage(sources[0],sources[1],typeof simplify==='function'?simplify:defaultNorm,sources[2],sources[3],sources[4],sources[5]);}
     if(year===1990&&office==='township'){const [t,y,p]=await Promise.all([taipeiTownship1990Path,yilanTownship1990Path,penghu1990ChroniclePath].map(async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error('1990乡镇市长原件读取失败');return r.json();}));return township1990Coverage(t,y,typeof simplify==='function'?simplify:defaultNorm,p);}
-    if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath,mayor1989LocalWinnerPath,mayor1989FinalWinnerPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok||!l.ok||!f.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json(),await l.json(),await f.json());}
+    if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b]=await Promise.all(['sources/history-expansion/mayor-1989-secondary-staging.json',taipei1989BulletinPath,kaohsiungMayor1989Path,yilanMayor1989Path,taipeiMayor1989OriginalPath,provincialMayor1989WinnerPath,pingtungMayor1989Path,incumbentMayor1989Path,penghuMayorChroniclePath,mayor1989LocalWinnerPath,mayor1989FinalWinnerPath,keelungEarlyYearbookPath].map(p=>fetch(p,{cache:'no-cache'})));if(!r.ok||!t.ok||!k.ok||!y.ok||!p.ok||!o.ok||!g.ok||!i.ok||!h.ok||!l.ok||!f.ok||!b.ok)throw Error('1989历史档案读取失败');return earlyLocalCoverage(await r.json(),office,typeof simplify==='function'?simplify:defaultNorm,await t.json(),await k.json(),await y.json(),await p.json(),await o.json(),await g.json(),await i.json(),await h.json(),await l.json(),await f.json(),await b.json());}
     if(office==='national-assembly'){
      const norm=typeof simplify==='function'?simplify:defaultNorm,read=async name=>{const r=await fetch('sources/history-expansion/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error('代表选举档案读取失败');return r.json()};
      if(year===1991){const [d,o,t,k,scope,inventory,aggregate,listText]=await Promise.all([...['national-assembly-1991-seat-distribution-staging','national-assembly-yilan-1991-1996-official','national-assembly-taipei-1991-official','national-assembly-kaohsiung-1991-official','national-assembly-1991-1996-regional-scope-crosswalk'].map(read),fetch('reports/history-expansion-national-assembly-1991-roster-inventory.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991代表名录清单读取失败');return r.json();}),fetch('reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('1991全域对账读取失败');return r.json();}),read('national-assembly-1991-list-text-review')]);return assembly1991ListTextCoverage(assembly1991AggregateCoverage(assembly1991InventoryCoverage(earlyAssemblyKaohsiung1991Coverage(d,k,earlyAssemblyTaipei1991Coverage(d,t,earlyAssemblyOfficialCoverage(d,o,norm),norm),norm),inventory,scope,norm),aggregate,norm),listText);}
@@ -1994,6 +2043,13 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     body.append(tr);
    }
    table.append(thead,body);wrap.append(table);panel.append(wrap);detail.append(panel);
+  }
+  if(entry.keelungEarlyProfile){
+   const {archive:r,source:s,office}=entry.keelungEarlyProfile,f=v=>v.toLocaleString('zh-CN'),p=r.profile,panel=element('details',undefined,'region-trend-disclosure');
+   panel.append(element('summary','查看基隆市统计年报投票概况'));
+   for(const pg of r.source_pages){const a=link('原年报 PDF 第 '+pg+' 页',s.url+'#page='+pg);a.target='_blank';a.rel='noopener noreferrer';panel.append(a,element('span',' '));}
+   panel.append(element('p','选举人数 '+f(p.registered_voters)+' · 实投 '+f(p.ballots_cast)+' · 有效 '+f(p.valid_votes)+' · 无效 '+f(p.invalid_votes)+' · 公布投票率 '+p.published_turnout_percent+'%。','data-help'));
+   panel.append(element('p','另有 '+f(p.received_not_cast)+' 张已领未投，不计入实投。'+(office==='council'?'全市参选58人（男50、女8），当选28人（男25、女3）；此表不列当选姓名或分区结果。':'全市有效票与已存3位候选人票数相符；没有分乡镇票表。'),'data-help'));detail.append(panel);
   }
   if(entry.mayorLocalWinnerEvidence){
    const panel=element('details',undefined,'region-trend-disclosure'),norm=typeof simplify==='function'?simplify:defaultNorm;
