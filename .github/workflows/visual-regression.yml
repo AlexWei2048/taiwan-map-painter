@@ -1,13 +1,15 @@
 name: Map visual regression (desktop, mobile and export)
 on:
   push:
-    branches: [main]
+    branches: [main, qa/history-early-map-regression]
     paths:
       - index.html
       - app.js
       - history-2022.js
       - history-legislative.js
       - history-workspace.js
+      - history-early-workspace.js
+      - history-export-core.js
       - candidate-directory.js
       - '*.css'
       - assets/history-legislative-*.json
