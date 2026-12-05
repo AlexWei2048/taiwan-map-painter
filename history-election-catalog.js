@@ -19,7 +19,7 @@
  const el=(tag,t)=>{const n=doc.createElement(tag);if(t!==undefined)n.textContent=t;return n};
  const btn=(t,fn)=>{const b=el('button',t);b.type='button';b.className='button quiet';b.onclick=fn;return b};
  let mode='history';
- function archiveMap(office,year){return year===1989&&['mayor','provincial-council','legislative'].includes(office)||year===1991&&office==='national-assembly'}
+ function archiveMap(office,year){return year===1989&&['mayor','provincial-council','legislative','council'].includes(office)||year===1990&&['council','township'].includes(office)||year===1991&&office==='national-assembly'}
  function audit(office,n,year=null){dialog.close();root.HistoryCoverage.openDialog({office,nature:n,year})}
  function draw(){
   const published=root.HISTORY_2026_RESULTS_AVAILABLE===true,office=select.value,by=nature.value==='by-election';

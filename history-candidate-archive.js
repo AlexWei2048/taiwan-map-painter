@@ -85,7 +85,7 @@ async function load1991(fetcher=root.fetch){
  const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
  return assemble1991(inventory,files);
 }
-function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
+function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='council'?[1989,1990,...base]:office==='township'?[1990,...base]:office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){
  if(office==='governor')return root.HistoryGovernor.load(year);
  if(office==='provincial-council')return root.HistoryProvincialCouncil.workspaceSnapshot(await root.HistoryProvincialCouncil.load(year),root.simplify||String);
@@ -93,6 +93,7 @@ async function snapshot(office,year){
  return root.HistoryQuery.snapshot(office,year);
 }
 async function records(office,year){
+ if(office==='council'&&[1989,1990].includes(year)||office==='township'&&year===1990)return (await root.HistoryEarlyLocalArchive.load(office,year)).filter(p=>!p.nameUnclear);
  if(office==='national-assembly'&&year===1991)return load1991();
  if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
  const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const rows=stagedRecords(await res.json(),office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');return annotateLegislative1989(rows,await p.json())}return rows}

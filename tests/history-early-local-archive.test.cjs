@@ -1,0 +1,18 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),A=require('../history-early-local-archive.js'),H=require('../history-coverage.js'),M=require('../history-early-seat-map.js'),C=require('../history-candidate-archive.js');
+const fetcher=async p=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(__dirname,'..',p),'utf8'))});
+test('1989 city council separates elections and preserves original source tiers',async()=>{
+ const r=A.records(await H.loadEarlyLocalCoverage('council',1989,undefined,fetcher)),m=M.model(r,'council');
+ assert.equal(r.length,194);assert.equal(m.counties.length,2);assert.equal(m.counties.reduce((n,g)=>n+g.seats,0),94);assert(r.every(x=>x.listedParty||!x.party));assert(C.years('council').includes(1989));
+});
+test('1990 council map includes only existing candidate tables, not term rosters',async()=>{
+ const r=A.records(await H.loadEarlyLocalCoverage('council',1990,undefined,fetcher)),m=M.model(r,'council');
+ assert.equal(r.length,406);assert.equal(m.counties.length,5);assert(!r.some(x=>x.county==='南投县'||x.county==='云林县'));
+ const k=r.filter(x=>x.county==='高雄县'&&x.district==='第3选区'&&[7,8].includes(x.number));assert.equal(k.length,2);assert(k.every(x=>x.elected===null));assert(C.years('council').includes(1990));
+});
+test('1990 township map uses 47 individual township contests, never county winner totals',async()=>{
+ const r=A.records(await H.loadEarlyLocalCoverage('township',1990,undefined,fetcher)),m=M.model(r,'township');
+ assert.equal(r.length,124);assert.equal(m.counties.length,47);assert.equal(M.geographicLookup(m).size,47);
+ assert(m.counties.every(g=>g.seats===1));assert.equal(r.filter(x=>x.nameUnclear).length,4);assert(C.years('township').includes(1990));
+ assert.equal(M.townKey('台北县','板桥市'),M.townKey('台北县','板桥区'));
+});
