@@ -71,6 +71,28 @@ const EARLY_MAP_STATES=Object.freeze({
 function earlyMapStatus(rows,usable){return usable?'result':rows.length?'partial':'missing';}
 function earlyStatusEntries(statuses){const found=new Set(statuses);return Object.entries(EARLY_MAP_STATES).filter(([k])=>found.has(k)).map(([status,v])=>({status,label:v.label,color:v.color}));}
 function earlyExportViewBox(fit,current){return Array.isArray(fit)&&fit.length===4&&fit.every(Number.isFinite)&&fit[2]>0&&fit[3]>0?fit.join(' '):current;}
+// Rectangles in map coordinates. Never silently overlap after exhausting
+// local candidates: use a separate column beyond the fitted map instead.
+function earlyRectOverlap(a,b,gap=0){return a[0]<b[2]+gap&&a[2]+gap>b[0]&&a[1]<b[3]+gap&&a[3]+gap>b[1];}
+function earlyBadgePlacement(anchor,width,height,occupied,bounds,gap){
+ const [cx,cy]=anchor,[x,y,w,h]=bounds,rect=(a,b)=>[a,b,a+width,b+height];
+ const free=r=>!occupied.some(b=>earlyRectOverlap(r,b,gap));
+ const inside=r=>r[0]>=x&&r[1]>=y&&r[2]<=x+w&&r[3]<=y+h;
+ const choices=[];
+ for(const distance of [gap,2*gap,4*gap,8*gap]){
+  choices.push(rect(cx-width/2,cy+distance),rect(cx-width/2,cy-height-distance),rect(cx+distance,cy-height/2),rect(cx-width-distance,cy-height/2));
+  for(const sign of [-1,1])choices.push(rect(cx-width/2+sign*(width/2+distance),cy+distance));
+ }
+ const local=choices.find(r=>inside(r)&&free(r));if(local)return {rect:local,outside:false};
+ const column=x+w+2*gap;let top=y+gap;
+ // Every prior rectangle is finite and the loop strictly advances.
+ while(true){const r=rect(column,top),blockers=occupied.filter(b=>earlyRectOverlap(r,b,gap));if(!blockers.length)return{rect:r,outside:true};top=Math.max(...blockers.map(b=>b[3]+gap));}
+}
+function earlyExpandedFit(fit,rects,pad){
+ if(!rects.length)return [...fit];
+ const [x,y,w,h]=fit,minX=Math.min(x,...rects.map(b=>b[0]-pad)),minY=Math.min(y,...rects.map(b=>b[1]-pad)),maxX=Math.max(x+w,...rects.map(b=>b[2]+pad)),maxY=Math.max(y+h,...rects.map(b=>b[3]+pad));
+ return[minX,minY,maxX-minX,maxY-minY];
+}
 function earlyVoteRange(metric,values){return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>finite(v)&&v>=0)):100};}
 function earlyVoteTone(color,value,range){
  if(!/^#[0-9a-f]{6}$/i.test(color)||!finite(value))return color;
@@ -102,7 +124,7 @@ function countyClick1989(currentCounty,targetCounty,{town=false}={}){
  if(town||!targetCounty)return 'none';
  return currentCounty===targetCounty?'detail':'drilldown';
 }
-const api={contests,overview,seatPresentation,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames,earlyOverviewModel,earlyMapStatus,earlyStatusEntries,earlyExportViewBox};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+const api={contests,overview,seatPresentation,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames,earlyOverviewModel,earlyMapStatus,earlyStatusEntries,earlyExportViewBox,earlyRectOverlap,earlyBadgePlacement,earlyExpandedFit};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 const doc=root.document,$=id=>doc.getElementById(id),n=v=>typeof simplify==='function'?simplify(String(v??'')):String(v??''),fmt=v=>safe(v)?v.toLocaleString('zh-CN'):'—',pct=v=>finite(v)?v.toFixed(2)+'%':'—';
 const el=(tag,t,cls)=>{const a=doc.createElement(tag);if(t!==undefined)a.textContent=t;if(cls)a.className=cls;return a},svg=(tag,attrs,t)=>{const a=doc.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs||{}))a.setAttribute(k,String(v));if(t!==undefined)a.textContent=t;return a};
 const partyColorOf=p=>p&&p!=='政党待核'?(typeof partyMatch==='function'?partyMatch(p)?.color:null)||((p==='无党籍'||p==='无')?'#333333':'#87988e'):'#d9dfdc';
@@ -145,9 +167,9 @@ function sharedEarlyCountyLabels(group,fs,t,font,area){
  const named=fs.map(f=>({...f,name:n(f.name),county:n(f.county||f.name),id:f.id||n(f.name)}));
  let placed=[];try{if(typeof uniformHistoricalCountyLayout==='function')placed=uniformHistoricalCountyLayout(named,t,font,area,null)}catch(e){placed=[]}
  const lines=svg('g',{'data-map-leader-layer':'true'}),texts=svg('g',{'data-early-county-label-layer':'true'});group.append(lines,texts);
- const used=new Set();
+ const used=new Set(),rects=[];
  for(const q of placed){
-  used.add(q.f.id);
+  used.add(q.f.id);if(q.rect)rects.push(q.rect);
   if(q.leaderAnchor){const a=q.leaderAnchor,d=q.x<a.x?-1:1,ex=q.x-d*(Array.from(q.text).length*font*.52+5),elbow=a.x+d*12,path=q.leaderPath||'M'+a.x+','+a.y+'H'+elbow+'V'+q.y+'H'+ex;
    lines.append(svg('path',{d:path,fill:'none',stroke:'#fff','stroke-width':2.1,'stroke-linecap':'round','stroke-linejoin':'round'}),svg('path',{d:path,fill:'none',stroke:'#537d6b','stroke-width':.9,'stroke-linecap':'round','stroke-linejoin':'round','data-label-leader':q.f.id,'data-leader-points':JSON.stringify(q.leaderPoints||[[a.x,a.y],[elbow,a.y],[elbow,q.y],[ex,q.y]])}));
   }
@@ -158,8 +180,10 @@ function sharedEarlyCountyLabels(group,fs,t,font,area){
  for(const f of named.filter(f=>!used.has(f.id))){
   const c=f.center||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2],frame=insetFramesFor(fs).find(q=>q.county===f.name);
   const x=frame?(frame.box[0]+frame.box[2])/2*t.scale+t.tx:c[0]*t.scale+t.tx,y=frame?frame.box[3]*t.scale+t.ty-font*.65:c[1]*t.scale+t.ty;
+  const width=Array.from(frame?.name||f.name).length*font+6;rects.push([x-width/2,y-font*.8,x+width/2,y+font*.8]);
   texts.append(svg('text',{x,y,'font-size':font,'font-weight':650,'text-anchor':'middle','dominant-baseline':'middle',fill:'#203d30',stroke:'#fff','stroke-width':2.1,'paint-order':'stroke','data-history-county-name':f.name,'data-label-fallback':'true'},frame?.name||f.name));
  }
+ return rects;
 }
 function earlyScaleBar(group,scale,x,y,target=105){
  // Same projected geometry and kilometre conversion as drawMapFurniture.
@@ -402,7 +426,7 @@ function drawMap(){
  if(is1989()){drawLeg1989Geography();return}
  const town=ctx.level==='town',fs=geographicFeatures(town),frames=insetFramesFor(fs);
  graph.replaceChildren();fit=null;if(!fs.length)return;
- const rs=filtered(),mapRows=rs.filter(r=>ctx.office==='council'||ctx.office==='township'||r.ballot==='regional'),townKey=root.HistoryEarlySeatMap.townKey,drawnJoint=new Set(),seatLayer=svg('g',{'data-early-seat-layer':'','pointer-events':'none'}),seatBoxes=[];
+ const rs=filtered(),mapRows=rs.filter(r=>ctx.office==='council'||ctx.office==='township'||r.ballot==='regional'),townKey=root.HistoryEarlySeatMap.townKey,drawnJoint=new Set(),seatLayer=svg('g',{'data-early-seat-layer':'','pointer-events':'none'}),seatBoxes=[],pendingBadges=[];
  const [x,y,x2,y2]=earlyMapBounds(fs,frames),pad=Math.max(x2-x,y2-y)*.12;
  fit=[x-pad,y-pad,x2-x+2*pad,y2-y+2*pad];graph.setAttribute('viewBox',fit.join(' '));const defs=svg('defs');graph.append(defs);appendEarlyFrames(graph,frames);legend=[];const used=new Set(),labels=svg('g',{'pointer-events':'none'}),placed=[];
  const voteModel=ctx.metric!=='party'?voteMapModel():null;
@@ -418,15 +442,28 @@ function drawMap(){
   else if(ps.length>1)fill=typeof localTiePatternFill==='function'?localTiePatternFill(defs,ps.map(p=>({id:p,color:partyColorOf(p)})),Math.max(2,font*.28)):partyColorOf(ps[0]);
   const status=earlyMapStatus(fr,ctx.metric==='party'?(presentation.badges&&presentation.seats>0||ps.length>0):!!v);if(status!=='result')fill=EARLY_MAP_STATES[status].color;
   const a=svg('path',{d:f.d,fill,'data-map-status':status,stroke:'#546f62','stroke-width':'.8','vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd','aria-label':name+' · '+detail,tabindex:0,role:'button'});a.append(svg('title',{},name+' · '+detail));a.style.cursor='pointer';const choose=()=>{if(town){if(fr.length)root.History2022View.openByElectionResult({title:title()+' · '+name,message:detail,rows:fr.map(r=>({number:r.number,name:r.name,gender:r.gender,incumbent:r.incumbent,party:r.party||'待核',votes:r.votes,share:r.share,officialWinner:r.elected===true}))});}else selectCounty(ctx.county===county?'':county)};a.onclick=choose;a.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose()}};graph.append(a);
-  if(presentation.badges&&presentation.seats){const joint=fr.find(r=>String(r.county).includes('、')),jointKey=joint?.county;if(!jointKey||!drawnJoint.has(jointKey)){if(jointKey)drawnJoint.add(jointKey);const [cx,cy]=f.center||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2],size=font*.96,pads=font*.28,items=presentation.parties,cols=Math.min(5,Math.max(1,Math.ceil(Math.sqrt(presentation.seats)))),symbols=items.flatMap(p=>Array.from({length:p.listed},()=>p.party)),bw=Math.min(cols,symbols.length)*(size+pads)+pads,bh=Math.ceil(symbols.length/cols)*(size+pads)+pads;let bx=cx-bw/2,by=cy+font*.7;const overlaps=(x,y)=>seatBoxes.some(b=>x<b[2]&&x+bw>b[0]&&y<b[3]&&y+bh>b[1]);for(let k=0;k<24&&overlaps(bx,by);k++){const dir=k%2?1:-1;bx=cx-bw/2+dir*Math.ceil((k+1)/2)*bw*.72;by=cy+font*.7+Math.floor(k/8)*bh}seatBoxes.push([bx,by,bx+bw,by+bh]);const g=svg('g',{'data-early-seat-badges':jointKey||county,'data-seat-total':presentation.seats});if(Math.abs(bx+bw/2-cx)>font||Math.abs(by-cy)>font*2)g.append(svg('line',{x1:cx,y1:cy,x2:bx+bw/2,y2:by,stroke:'#81968a','stroke-width':font*.055}));g.append(svg('rect',{x:bx,y:by,width:bw,height:bh,rx:pads,fill:'#fff',stroke:'#bdccc4','stroke-width':font*.05}));symbols.forEach((party,i)=>badge(g,party,bx+pads+size/2+(i%cols)*(size+pads),by+pads+size/2+Math.floor(i/cols)*(size+pads),size));seatLayer.append(g)}}
-  if(showNames&&town&&ctx.county){const [cx,cy]=f.center||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2],w=name.length*font*.93,rect=[cx-w/2,cy-font*.7,cx+w/2,cy+font*.7];if(!placed.some(b=>rect[0]<b[2]&&rect[2]>b[0]&&rect[1]<b[3]&&rect[3]>b[1])){placed.push(rect);labels.append(svg('text',{x:cx,y:cy,'font-size':font,'text-anchor':'middle','dominant-baseline':'central',fill:'#233d39',stroke:'#fff','stroke-width':font*.14,'paint-order':'stroke','font-family':'Microsoft YaHei, sans-serif'},name))}}
+  if(presentation.badges&&presentation.seats){const joint=fr.find(r=>String(r.county).includes('、')),jointKey=joint?.county;if(!jointKey||!drawnJoint.has(jointKey)){if(jointKey)drawnJoint.add(jointKey);const center=f.center||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2];pendingBadges.push({center,county,jointKey,presentation});}}
+  if(showNames&&town&&ctx.county){const [cx,cy]=f.center||[(f.box[0]+f.box[2])/2,(f.box[1]+f.box[3])/2],w=Array.from(name).length*font*.93,rect=[cx-w/2,cy-font*.7,cx+w/2,cy+font*.7];if(!placed.some(b=>earlyRectOverlap(rect,b,font*.12))){placed.push(rect);labels.append(svg('text',{x:cx,y:cy,'font-size':font,'text-anchor':'middle','dominant-baseline':'central',fill:'#233d39',stroke:'#fff','stroke-width':font*.14,'paint-order':'stroke','font-family':'Microsoft YaHei, sans-serif'},name))}}
+
  }
  if(showNames&&(!town||!ctx.county)){
   const named=town?geographicFeatures(false):fs;
   const sc=680/fit[3],tx=-fit[0]*sc,ty=-fit[1]*sc,area={left:4,right:fit[2]*sc-4,top:4,bottom:640},t={scale:sc,tx,ty,area,labelLeft:area.left,labelRight:area.right};
   labels.setAttribute('transform','translate('+(-tx/sc)+' '+(-ty/sc)+') scale('+(1/sc)+')');
-  sharedEarlyCountyLabels(labels,named,t,14,area);
+  const boxes=sharedEarlyCountyLabels(labels,named,t,14,area);placed.push(...boxes.map(b=>b.map((v,i)=>(v-(i%2?ty:tx))/sc)));
  }
+ // Place badges after labels, reserving name rectangles and prior badges.
+ const baseFit=[...fit];
+ for(const {center,county,jointKey,presentation} of pendingBadges){
+  const [cx,cy]=center,size=font*.96,pads=font*.28,cols=Math.min(5,Math.max(1,Math.ceil(Math.sqrt(presentation.seats)))),symbols=presentation.parties.flatMap(p=>Array.from({length:p.listed},()=>p.party)),bw=Math.min(cols,symbols.length)*(size+pads)+pads,bh=Math.ceil(symbols.length/cols)*(size+pads)+pads;
+  const position=earlyBadgePlacement(center,bw,bh,[...placed,...seatBoxes],baseFit,font*.4),[bx,by]=position.rect;
+  seatBoxes.push(position.rect);
+  const g=svg('g',{'data-early-seat-badges':jointKey||county,'data-seat-total':presentation.seats,'data-badge-placement':position.outside?'external':'local'});
+  if(Math.abs(bx+bw/2-cx)>font||Math.abs(by-cy)>font*2){const ex=Math.max(bx,Math.min(bx+bw,cx)),ey=Math.max(by,Math.min(by+bh,cy));g.append(svg('line',{x1:cx,y1:cy,x2:ex,y2:ey,stroke:'#81968a','stroke-width':font*.055}));}
+  g.append(svg('rect',{x:bx,y:by,width:bw,height:bh,rx:pads,fill:'#fff',stroke:'#bdccc4','stroke-width':font*.05}));
+  symbols.forEach((party,i)=>badge(g,party,bx+pads+size/2+(i%cols)*(size+pads),by+pads+size/2+Math.floor(i/cols)*(size+pads),size));seatLayer.append(g);
+ }
+ fit=earlyExpandedFit(fit,seatBoxes,font*.6);graph.setAttribute('viewBox',fit.join(' '));
  graph.append(seatLayer,labels);
  if(is1989()&&(ctx.ballot==='all'||ctx.county)&&ctx.metric==='party'){
   const groups=ctx.county?contests(mapRows).map(c=>({label:c.district,rows:c.rows,ballot:c.ballot})):['plains','mountain','occupation','overseas'].map(b=>({label:ballots[b],rows:rs.filter(r=>r.ballot===b),ballot:b}));

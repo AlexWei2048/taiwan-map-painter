@@ -9,6 +9,12 @@
 - 原始补选 manifest 保留全部档案，公开读取与独立审计、任务生成使用 activeManifest；原始来源目录计数仍为原来源全量，不能用作本范围的应有场次分母。
 
 
+## 2026-12-05 岛屿图鉴显示规范化
+
+统一常规、早期与补选地图的统计口径：法定选区展示当选席次，非独立地方票区保留原选区当选标记但不重复统计当地席次；重叠票种分别统计，补选跨场次明确累计，缺值与真实零值区分。早期地图按当届地理范围、可闭合票表和适用指标显示，地图及图例同步，导出完整选定范围。CSV 按当前统计区域和票种导出，不以旧地图焦点替代概况范围。历史边界仍为可对应的重建示意，未收录资料不等于未举行选举。
+
+本阶段实施及测试记录：[第一批](docs/audits/history-display-standardization-20261205.md)、[第二批](docs/audits/history-display-standardization-phase2-20261205.md)、[第三批](docs/audits/history-display-standardization-phase3-20261205.md)、[第四批](docs/audits/history-display-standardization-phase4-20261205.md)、[第五批](docs/audits/history-display-standardization-phase5-20261205.md)、[第六批](docs/audits/history-display-standardization-phase6-20261205.md)、[第七批](docs/audits/history-display-standardization-phase7-20261205.md)。专项逻辑测试与正式浏览器验收分别记录；不以主分支提交成功代替线上验收。
+
 ## 2026-12-02 易用性与地图整理
 
 手机快捷导航按画布、图鉴、观测显示各自的操作名称；备份提示仅在可编辑画布显示。地图视觉与性能检查统一通过公开画布图层进入，旧预测兼容测试独立保留。
