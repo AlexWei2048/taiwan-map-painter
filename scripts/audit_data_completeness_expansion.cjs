@@ -16,7 +16,7 @@ function scanExpansionCoverage(result){
  const source='config/election-data-requirements.json';
  for(const [all,e] of [[true,result.all],...result.counties.map(e=>[false,e])]){
   const seen=new Set();
-  const push=(field,status,note,id=['source_verification','independent_roster'].includes(field)?'':field)=>{if(seen.has(field))return;seen.add(field);issues.push({year,office,electorate:'',level:all?'national':'county',county:all?'全部地区':e.county,district:'',id,name:'',status,fields:field,source:e.verificationReports?.[0]||source,note});};
+  const push=(field,status,note,id=['source_verification','independent_roster'].includes(field)?'':field)=>{if(seen.has(field))return;seen.add(field);issues.push({year,office,electorate:'',level:all?'national':'county',county:all?'全部地区':e.county,district:'',id,name:'',status,fields:field,source:field==='source_conflict'&&e.sourceConflictReference?e.sourceConflictReference:e.verificationReports?.[0]||source,note});};
   if(['na','error'].includes(e.status))continue;
   for(const m of e.metrics||[]){
    if(all&&!m.auditField&&!/少数民族|不分区|侨选|名单|提名|全省|全域/.test(m.label))continue;
@@ -27,7 +27,7 @@ function scanExpansionCoverage(result){
    if(!field)continue;
    push(field,m.auditState||'unverified',m.label+'：'+m.complete+' / '+(m.total??'待确认分母')+'；专项统计及来源核查，不等同缺失候选人数。');
   }
-  if(e.status==='conflict'||e.verificationStatus==='conflict')push('source_conflict','conflict',(e.coverageNotes||[]).join('；'));
+  if(e.status==='conflict'||e.verificationStatus==='conflict')push('source_conflict','conflict',[e.sourceConflictNote,...(e.coverageNotes||[])].filter(Boolean).join('；'));
   if(e.verificationStatus!=='verified')push('source_verification','unverified','依当届原件独立核实；已收录、暂存和已核实分别记录。');
   if(all)push('historical_boundary','unverified','适用的历史测绘边界待独立核查；非地域名单不绘制边界。');
  }
