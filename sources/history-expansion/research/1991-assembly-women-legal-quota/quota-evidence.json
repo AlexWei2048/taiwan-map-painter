@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 1,
+  "status": "mixed-source-research-only",
+  "year": 1991,
+  "date": "1991-12-21",
+  "office": "national-assembly",
+  "nature": "regular",
+  "mainRevision": "4fcf5d8e52c4efafacbef4fb8e429a73e34363ec",
+  "source": {
+    "url": "https://www.president.gov.tw/Page/294/40726",
+    "sha256": "15ff30c5348cc670f611c981714da30dd972322ce5473a4a408871bc09306bda",
+    "issue": 5403,
+    "promulgated": "1991-05-01",
+    "locator": "增修条文第1条第1、2项及第5条"
+  },
+  "countCrosscheck": {
+    "sourceArchive": "https://visiontaiwan.info/media/photo/%E7%AC%AC%E4%BA%8C%E5%B1%86%E5%9C%8B%E6%B0%91%E5%A4%A7%E6%9C%83%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%88%89%E4%BF%82%E4%BE%9D%E6%86%B2%E6%B3%95%E5%A2%9E%E4%BF%AE%E6%A2%9D%E6%96%87%E7%AC%AC%E4%BA%94-14/",
+    "regionalSeats": 219,
+    "minoritySeats": 6,
+    "nationalSeats": 80,
+    "overseasSeats": 20,
+    "sourceLimit": "当年照片后编档案说明，只核合计，不是逐县公告。"
+  },
+  "listComparison": "https://ntupoli.s3.amazonaws.com/wp-content/uploads/2014/07/finalP01322008.pdf#page=36",
+  "baselineSources": [
+    {
+      "path": "sources/history-expansion/national-assembly-1991-seat-distribution-staging.json",
+      "sha256": "db88240cec896b1f8c418c77bb55365cf3f9da996dbc8948321e10342992140e"
+    },
+    {
+      "path": "reports/history-expansion-national-assembly-1991-aggregate-reconciliation.json",
+      "sha256": "38c7f110ebdb8350acbfac3cb68408a309a630c38757bc832fc439f6494eb450"
+    },
+    {
+      "path": "reports/backfill-task-library.json",
+      "sha256": "278199bf9b0fd9eb5949103393615837485a2b1ad5bf630163ef594626b97e1c"
+    }
+  ],
+  "basis": "每县市作为一组；不足5席为0，5至10席为1，其余为席次除10的整数部分。名单分不分区与侨选并按党；实际女当选标记不用于计算。",
+  "regionalGroups": [
+    {
+      "groupId": "1991:assembly:regional:臺北市",
+      "countyOfficial": "臺北市",
+      "auditArea": "台北市",
+      "taskId": "366fddef21c9de752c74af3d",
+      "seats": 28,
+      "womenReservedSeatsDerived": 2,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 10,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 8,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 3,
+          "seats": 10,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:高雄市",
+      "countyOfficial": "高雄市",
+      "auditArea": "原高雄市",
+      "taskId": "1d5fc9f24d5dc6cf89dbe264",
+      "seats": 14,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 7,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 7,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:臺北縣",
+      "countyOfficial": "臺北縣",
+      "auditArea": "新北市／台北县",
+      "taskId": "b594c3df9ad64affb10ad37c",
+      "seats": 31,
+      "womenReservedSeatsDerived": 3,
+      "status": "quota-derived-from-official-seat-source",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 6,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 3,
+          "seats": 5,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 4,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 5,
+          "seats": 6,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 6,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 7,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ],
+      "originalSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/db042f64-fcd2-46ec-901d-effb4ac21ebf.pdf",
+          "index": "https://web.cec.gov.tw/tpcec/article/18742",
+          "sha256": "c6895e74e23bf28c061a5679cb45dce87a6f2d5aded74aae451866637c0f6a75",
+          "pdfPages": {
+            "regional": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "plains": 5,
+            "mountain": 6
+          }
+        }
+      ],
+      "originalTranscription": "sources/history-expansion/national-assembly-taipei-1991-official.json"
+    },
+    {
+      "groupId": "1991:assembly:regional:基隆市",
+      "countyOfficial": "基隆市",
+      "auditArea": "基隆市",
+      "taskId": "33e49ea50ebbb6712dfe2510",
+      "seats": 4,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 4,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:宜蘭縣",
+      "countyOfficial": "宜蘭縣",
+      "auditArea": "宜兰县",
+      "taskId": "dfc1058c00d385fe547ecbcd",
+      "seats": 5,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-official-seat-source",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 2,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ],
+      "originalSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/4bd560da-e3d2-4a5b-b3fa-29e3f598b1c8.pdf",
+          "sha256": "f66cb196fef6f416350af47f3c2b5af842510280c2bf90187766aa781bd71314",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "evidence": "official source images previously visually checked"
+        }
+      ],
+      "originalTranscription": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json"
+    },
+    {
+      "groupId": "1991:assembly:regional:桃園縣",
+      "countyOfficial": "桃園縣",
+      "auditArea": "桃园市／桃园县",
+      "taskId": "2b1ab348e676fbb5c1672c54",
+      "seats": 14,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 3,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 4,
+          "seats": 2,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 5,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:新竹縣",
+      "countyOfficial": "新竹縣",
+      "auditArea": "新竹县",
+      "taskId": "3f28db27a2ac00bd612ad7b5",
+      "seats": 4,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 4,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:新竹市",
+      "countyOfficial": "新竹市",
+      "auditArea": "新竹市",
+      "taskId": "2316f13941d244364e2f6390",
+      "seats": 4,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 4,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:苗栗縣",
+      "countyOfficial": "苗栗縣",
+      "auditArea": "苗栗县",
+      "taskId": "28ea20bd5b7dbe206643ed5a",
+      "seats": 6,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 2,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:臺中縣",
+      "countyOfficial": "臺中縣",
+      "auditArea": "原台中县",
+      "taskId": "80b42ffdc4792f1a8c8dedc8",
+      "seats": 13,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-official-seat-source",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 2,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 3,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 4,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ],
+      "originalSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/01臺中縣第1選區選舉國大代表.pdf",
+          "page": 1,
+          "sha256": "6fc5ea39c16dc60d0c5ebe5691df08bd5a92a1ac720711486c156060d2189fb9",
+          "type": "official_pre_election_bulletin"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/02臺中縣第2選區選舉國大代表.pdf",
+          "page": 1,
+          "sha256": "820a5317f53dae1aa31be141d00a2ecea9570bc1f1c16e369844f8cce1188bf2",
+          "type": "official_pre_election_bulletin"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/03臺中縣第3選區選舉國大代表.pdf",
+          "page": 1,
+          "sha256": "800b4c2f7cf695b4a4f4933eae171f6e068fbe1a501cd599bc8d1c401cbbf3f3",
+          "type": "official_pre_election_bulletin"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/04臺中縣第4選區選舉國大代表.pdf",
+          "page": 1,
+          "sha256": "7859438fb60a88fa09eb514206cd5df75f5b9df9bfd73375cd33f19caac38783",
+          "type": "official_pre_election_bulletin"
+        }
+      ],
+      "originalTranscription": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json"
+    },
+    {
+      "groupId": "1991:assembly:regional:臺中市",
+      "countyOfficial": "臺中市",
+      "auditArea": "原台中市",
+      "taskId": "3a9b8a943d3dcb1b51470589",
+      "seats": 8,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 5,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:彰化縣",
+      "countyOfficial": "彰化縣",
+      "auditArea": "彰化县",
+      "taskId": "ae5bd5b96dad4b871ba6cc8c",
+      "seats": 13,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 3,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 4,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:南投縣",
+      "countyOfficial": "南投縣",
+      "auditArea": "南投县",
+      "taskId": "f257fe706b6b68658c319d51",
+      "seats": 6,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:雲林縣",
+      "countyOfficial": "雲林縣",
+      "auditArea": "云林县",
+      "taskId": "25636cafe7a826a70a348423",
+      "seats": 8,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 4,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:嘉義縣",
+      "countyOfficial": "嘉義縣",
+      "auditArea": "嘉义县",
+      "taskId": "0b25f6144bb9de43d22326b5",
+      "seats": 6,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:嘉義市",
+      "countyOfficial": "嘉義市",
+      "auditArea": "嘉义市",
+      "taskId": "6df6d342cc671bc0488788fa",
+      "seats": 3,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 3,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:臺南縣",
+      "countyOfficial": "臺南縣",
+      "auditArea": "原台南县",
+      "taskId": "a73e96aacb4e6b7c4a28904c",
+      "seats": 11,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 6,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 5,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:臺南市",
+      "countyOfficial": "臺南市",
+      "auditArea": "原台南市",
+      "taskId": "7a2c0222fea0dcda64e26d83",
+      "seats": 7,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:高雄縣",
+      "countyOfficial": "高雄縣",
+      "auditArea": "原高雄县",
+      "taskId": "9adf02703bc16153820368c1",
+      "seats": 12,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-official-seat-source",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 3,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 3,
+          "seats": 4,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 4,
+          "seats": 2,
+          "independentDistrictQuota": null
+        }
+      ],
+      "originalSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/2c3ef538-812f-40ff-a99b-f54218a7146b.pdf",
+          "sha256": "2820e0893a9d9d592733c6dd292abde390c0bfca5aaf2a2e3d8d573df5d67203",
+          "index": "https://web.cec.gov.tw/khec/article/11826",
+          "pdfPages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "printedPages": [
+            1,
+            9,
+            17,
+            27
+          ]
+        }
+      ],
+      "originalTranscription": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json"
+    },
+    {
+      "groupId": "1991:assembly:regional:屏東縣",
+      "countyOfficial": "屏東縣",
+      "auditArea": "屏东县",
+      "taskId": "881195dec2e45441e32b7d16",
+      "seats": 9,
+      "womenReservedSeatsDerived": 1,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": true,
+      "districts": [
+        {
+          "number": 1,
+          "seats": 5,
+          "independentDistrictQuota": null
+        },
+        {
+          "number": 2,
+          "seats": 4,
+          "independentDistrictQuota": null
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:花蓮縣",
+      "countyOfficial": "花蓮縣",
+      "auditArea": "花莲县",
+      "taskId": "228257359b41fe3ed91a583a",
+      "seats": 4,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 4,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:臺東縣",
+      "countyOfficial": "臺東縣",
+      "auditArea": "台东县",
+      "taskId": "3e3eb1318b1c2d07dabca1b1",
+      "seats": 3,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 3,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:澎湖縣",
+      "countyOfficial": "澎湖縣",
+      "auditArea": "澎湖县",
+      "taskId": "fc302abdbf0fb7e2718f4d56",
+      "seats": 2,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 2,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:金門縣",
+      "countyOfficial": "金門縣",
+      "auditArea": "金门县",
+      "taskId": "c080faea0f08c13f30769e85",
+      "seats": 2,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 2,
+          "independentDistrictQuota": 0
+        }
+      ]
+    },
+    {
+      "groupId": "1991:assembly:regional:連江縣",
+      "countyOfficial": "連江縣",
+      "auditArea": "连江县",
+      "taskId": "8aa5255b8d8892167a10c8e0",
+      "seats": 2,
+      "womenReservedSeatsDerived": 0,
+      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "sharedCountyGroup": false,
+      "districts": [
+        {
+          "number": null,
+          "seats": 2,
+          "independentDistrictQuota": 0
+        }
+      ]
+    }
+  ],
+  "regionalCalculationSummary": {
+    "groups": 25,
+    "districts": 56,
+    "seats": 219,
+    "womenReservedSeatsDerivedTotal": 19,
+    "statusBreakdown": {
+      "quota-derived-from-secondary-seat-input-pending-original": [
+        21,
+        39,
+        13
+      ],
+      "quota-derived-from-official-seat-source": [
+        4,
+        17,
+        6
+      ]
+    },
+    "statusBreakdownOrder": [
+      "groups",
+      "districts",
+      "womenReservedSeatsDerived"
+    ],
+    "totalStatus": "provisional-mixed-sources"
+  },
+  "lists": {
+    "taskId": "a508c0b256f4175d4cc7fd06",
+    "groups": [
+      {
+        "party": "中國國民黨",
+        "ballot": "national",
+        "electedSeatsReference": 60,
+        "womenReservedSeatsDerived": 6,
+        "status": "secondary-allocation-verified-by-academic-comparison"
+      },
+      {
+        "party": "民主進步黨",
+        "ballot": "national",
+        "electedSeatsReference": 20,
+        "womenReservedSeatsDerived": 2,
+        "status": "secondary-allocation-verified-by-academic-comparison"
+      },
+      {
+        "party": "中國國民黨",
+        "ballot": "overseas",
+        "electedSeatsReference": 15,
+        "womenReservedSeatsDerived": 1,
+        "status": "secondary-allocation-pending-official"
+      },
+      {
+        "party": "民主進步黨",
+        "ballot": "overseas",
+        "electedSeatsReference": 5,
+        "womenReservedSeatsDerived": 1,
+        "status": "secondary-allocation-pending-official"
+      }
+    ],
+    "nationalWomenReservedSeatsDerived": 8,
+    "overseasWomenReservedSeatsDerived": 2
+  },
+  "minority": {
+    "taskId": "7df389a2f6c574c102c5ee8c",
+    "ballots": [
+      "plains",
+      "mountain"
+    ],
+    "seatsPerBallot": 3,
+    "womenReservedSeats": null,
+    "status": "na",
+    "reason": "1991年第1条第2项仅适用第1、3、4款，两个少数民族票种为第2款。"
+  },
+  "archiveLead": {
+    "url": "https://ndlsearch.ndl.go.jp/rnavi/asia/post_100",
+    "reference": "AC8-251-C8",
+    "title": "國民大會第二屆國民大會代表選舉選舉實錄",
+    "publisher": "中央選舉委員會",
+    "published": "1993-05",
+    "availability": "book holdings, not full original table online"
+  },
+  "notes": [
+    "现仅4个县的席次输入由地方选委会结果或同期正式公报全组独立支持；其他21组虽可计算，但等逐县逐区复核，不直接将其审计标记为完全。",
+    "共享名额不预分至区，也不替代正式当选标记。无数据不标零；不从投票数或女性当选人数倒推保障。"
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 1,
+  "year": 1996,
+  "date": "1996-03-23",
+  "office": "national-assembly",
+  "nature": "regular",
+  "status": "research-only",
+  "mainRevision": "4fcf5d8e52c4efafacbef4fb8e429a73e34363ec",
+  "auditRevision": "d33f82c84a3b07809e411fee48c87944a4cc22e8",
+  "sources": {
+    "constitutional-gazette": {
+      "url": "https://www.president.gov.tw/Page/294/40712",
+      "sha256": "45b27485da4f6f9a3c06a15cf3884def906611e4293dcaab0380ea3675d51d6d",
+      "promulgated": "1994-08-01",
+      "issue": 5903,
+      "locator": "增修条文第1条第1、2项"
+    },
+    "cec225": {
+      "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+      "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+      "pdfPages": [
+        6,
+        7
+      ],
+      "printedPages": [
+        16,
+        17
+      ],
+      "locator": "民进党侨选6席与妇保1席"
+    },
+    "cec227": {
+      "url": "https://web.cec.gov.tw/api/file/36b35b04-49ac-47cb-80ca-f7fb1b5330fd.pdf",
+      "sha256": "cacdde6c2f726905b3af58602ea8782237cb1b608511d07ada57e808c9b904a5",
+      "pdfPages": [
+        4
+      ],
+      "printedPages": [
+        40
+      ],
+      "locator": "国民党不分区43席与妇保4席；实际女当选7"
+    },
+    "cec273": {
+      "url": "https://web.cec.gov.tw/api/file/f71d850e-45f1-43a0-98f7-782a8df53f1b.pdf",
+      "sha256": "ceb7884711324914dbac02d28669f87cfa74882dbdbf50337c03016f69f85ee0",
+      "pdfPages": [
+        7,
+        8,
+        10
+      ],
+      "printedPages": [
+        57,
+        58,
+        60
+      ],
+      "locator": "第4届方案文件仅用于核对区域县市共享门槛的算法、以旧届为比较的228席；不得用其第4届地区分配替代第3届。"
+    }
+  },
+  "sourceInputs": [
+    {
+      "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+      "sha256": "b37bcb9bd07b63ce596e47b8f56c995d5ca121e7cb59dc8316d335c8f19dce21"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "sha256": "71287c7de67cb5345557f484dad242b65cfe8cd015016deba04a96ccfc7af0c1"
+    },
+    {
+      "path": "sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json",
+      "sha256": "9b0ba512bf33241777d8aa9885e123eb081d9e2bafd61fa68dd6904dd3b75eae"
+    }
+  ],
+  "method": [
+    "当届条文对区域席次按各直辖市／县市计算，而非各分区；对名单按当选政党和名单类型分别计算。",
+    "低于5席为0，5至10席为1，11席起取总席次除以10的整数部分（例如中选会确认43席对应4席）。",
+    "跨区共享的法律配额只在组级记录；分区值为null，不把实际妇保当选者所在分区写为法定预分配。"
+  ],
+  "regional": [
+    {
+      "groupId": "1996:assembly:regional:01|000",
+      "countyOfficial": "臺北市",
+      "auditArea": "台北市",
+      "taskId": "f9cc015e2fddf4a70a94f205",
+      "seats": 27,
+      "womenReservedSeats": 2,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "01|000|01",
+          "name": "臺北市第一選區",
+          "seats": 9,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "01|000|02",
+          "name": "臺北市第二選區",
+          "seats": 8,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "01|000|03",
+          "name": "臺北市第三選區",
+          "seats": 10,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 4
+    },
+    {
+      "groupId": "1996:assembly:regional:02|000",
+      "countyOfficial": "高雄市",
+      "auditArea": "原高雄市",
+      "taskId": "bba80f04894dac3e6da78420",
+      "seats": 15,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "02|000|01",
+          "name": "高雄市第一選區",
+          "seats": 8,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "02|000|02",
+          "name": "高雄市第二選區",
+          "seats": 7,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 3
+    },
+    {
+      "groupId": "1996:assembly:regional:03|001",
+      "countyOfficial": "臺北縣",
+      "auditArea": "新北市／台北县",
+      "taskId": "df81bb0b0f7ec747b87c4f76",
+      "seats": 33,
+      "womenReservedSeats": 3,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|001|01",
+          "name": "臺北縣第一選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|001|02",
+          "name": "臺北縣第二選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|001|03",
+          "name": "臺北縣第三選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|001|04",
+          "name": "臺北縣第四選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|001|05",
+          "name": "臺北縣第五選區",
+          "seats": 6,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|001|06",
+          "name": "臺北縣第六選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|001|07",
+          "name": "臺北縣第七選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 5
+    },
+    {
+      "groupId": "1996:assembly:regional:03|002",
+      "countyOfficial": "宜蘭縣",
+      "auditArea": "宜兰县",
+      "taskId": "c0a85504b6d2b27d906820e8",
+      "seats": 5,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|002|01",
+          "name": "宜蘭縣第一選區",
+          "seats": 2,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|002|02",
+          "name": "宜蘭縣第二選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|003",
+      "countyOfficial": "桃園縣",
+      "auditArea": "桃园市／桃园县",
+      "taskId": "6cce09e3f007a834df755169",
+      "seats": 16,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|003|01",
+          "name": "桃園縣第一選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|003|02",
+          "name": "桃園縣第二選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|003|03",
+          "name": "桃園縣第三選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|003|04",
+          "name": "桃園縣第四選區",
+          "seats": 2,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|003|05",
+          "name": "桃園縣第五選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 1
+    },
+    {
+      "groupId": "1996:assembly:regional:03|004",
+      "countyOfficial": "新竹縣",
+      "auditArea": "新竹县",
+      "taskId": "dd2b478a448e0dbe49339d32",
+      "seats": 5,
+      "womenReservedSeats": 1,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|004|01",
+          "name": "新竹縣選區",
+          "seats": 5,
+          "womenReservedSeats": 1
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|005",
+      "countyOfficial": "苗栗縣",
+      "auditArea": "苗栗县",
+      "taskId": "5b1b0a523090c2e504b46559",
+      "seats": 6,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|005|01",
+          "name": "苗栗縣第一選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|005|02",
+          "name": "苗栗縣第二選區",
+          "seats": 2,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|006",
+      "countyOfficial": "臺中縣",
+      "auditArea": "原台中县",
+      "taskId": "a30b140a04a4b49d044bc0e2",
+      "seats": 14,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|006|01",
+          "name": "臺中縣第一選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|006|02",
+          "name": "臺中縣第二選區",
+          "seats": 2,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|006|03",
+          "name": "臺中縣第三選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|006|04",
+          "name": "臺中縣第四選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 4
+    },
+    {
+      "groupId": "1996:assembly:regional:03|007",
+      "countyOfficial": "彰化縣",
+      "auditArea": "彰化县",
+      "taskId": "5eac2f59a5bdec67e1a134ed",
+      "seats": 13,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|007|01",
+          "name": "彰化縣第一選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|007|02",
+          "name": "彰化縣第二選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|007|03",
+          "name": "彰化縣第三選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|007|04",
+          "name": "彰化縣第四選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 4
+    },
+    {
+      "groupId": "1996:assembly:regional:03|008",
+      "countyOfficial": "南投縣",
+      "auditArea": "南投县",
+      "taskId": "040e1f1b7e826b38a1af429d",
+      "seats": 6,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|008|01",
+          "name": "南投縣第一選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|008|02",
+          "name": "南投縣第二選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 1
+    },
+    {
+      "groupId": "1996:assembly:regional:03|009",
+      "countyOfficial": "雲林縣",
+      "auditArea": "云林县",
+      "taskId": "45d93e07f085f737d4c6406b",
+      "seats": 8,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|009|01",
+          "name": "雲林縣第一選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|009|02",
+          "name": "雲林縣第二選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 1
+    },
+    {
+      "groupId": "1996:assembly:regional:03|010",
+      "countyOfficial": "嘉義縣",
+      "auditArea": "嘉义县",
+      "taskId": "e192ce33f6a8010f262be3b4",
+      "seats": 6,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|010|01",
+          "name": "嘉義縣第一選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|010|02",
+          "name": "嘉義縣第二選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|011",
+      "countyOfficial": "臺南縣",
+      "auditArea": "原台南县",
+      "taskId": "32fafac30bce63739edb991b",
+      "seats": 11,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|011|01",
+          "name": "臺南縣第一選區",
+          "seats": 6,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|011|02",
+          "name": "臺南縣第二選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|012",
+      "countyOfficial": "高雄縣",
+      "auditArea": "原高雄县",
+      "taskId": "cf54fd8ccff122c1f773f8a0",
+      "seats": 12,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|012|01",
+          "name": "高雄縣第一選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|012|02",
+          "name": "高雄縣第二選區",
+          "seats": 3,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|012|03",
+          "name": "高雄縣第三選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|012|04",
+          "name": "高雄縣第四選區",
+          "seats": 2,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|013",
+      "countyOfficial": "屏東縣",
+      "auditArea": "屏东县",
+      "taskId": "a01fb94504c49f661f532386",
+      "seats": 10,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|013|01",
+          "name": "屏東縣第一選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|013|02",
+          "name": "屏東縣第二選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|014",
+      "countyOfficial": "臺東縣",
+      "auditArea": "台东县",
+      "taskId": "75c28fb0cca6edf3b9e11b7b",
+      "seats": 3,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|014|01",
+          "name": "臺東縣選區",
+          "seats": 3,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 1
+    },
+    {
+      "groupId": "1996:assembly:regional:03|015",
+      "countyOfficial": "花蓮縣",
+      "auditArea": "花莲县",
+      "taskId": "9ad17325444937be72a403be",
+      "seats": 4,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|015|01",
+          "name": "花蓮縣選區",
+          "seats": 4,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 0
+    },
+    {
+      "groupId": "1996:assembly:regional:03|016",
+      "countyOfficial": "澎湖縣",
+      "auditArea": "澎湖县",
+      "taskId": "cf3e570d4c93fc41ebe44b45",
+      "seats": 2,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|016|01",
+          "name": "澎湖縣選區",
+          "seats": 2,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 0
+    },
+    {
+      "groupId": "1996:assembly:regional:03|017",
+      "countyOfficial": "基隆市",
+      "auditArea": "基隆市",
+      "taskId": "d6c431f3ecb4c40ade8c6172",
+      "seats": 4,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|017|01",
+          "name": "基隆市選區",
+          "seats": 4,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 1
+    },
+    {
+      "groupId": "1996:assembly:regional:03|018",
+      "countyOfficial": "新竹市",
+      "auditArea": "新竹市",
+      "taskId": "f19c012c008db2b2618981ff",
+      "seats": 4,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|018|01",
+          "name": "新竹市選區",
+          "seats": 4,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 0
+    },
+    {
+      "groupId": "1996:assembly:regional:03|019",
+      "countyOfficial": "臺中市",
+      "auditArea": "原台中市",
+      "taskId": "977e16f8cc6483090be6b229",
+      "seats": 9,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|019|01",
+          "name": "臺中市第一選區",
+          "seats": 5,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|019|02",
+          "name": "臺中市第二選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 1
+    },
+    {
+      "groupId": "1996:assembly:regional:03|020",
+      "countyOfficial": "嘉義市",
+      "auditArea": "嘉义市",
+      "taskId": "161654142f444ac3d1ba509e",
+      "seats": 3,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|020|01",
+          "name": "嘉義市選區",
+          "seats": 3,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 1
+    },
+    {
+      "groupId": "1996:assembly:regional:03|021",
+      "countyOfficial": "臺南市",
+      "auditArea": "原台南市",
+      "taskId": "ad65ba391f7f162716928726",
+      "seats": 8,
+      "womenReservedSeats": 1,
+      "groupKind": "shared-across-districts",
+      "districts": [
+        {
+          "code": "03|021|01",
+          "name": "臺南市第一選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        },
+        {
+          "code": "03|021|02",
+          "name": "臺南市第二選區",
+          "seats": 4,
+          "womenReservedSeats": null
+        }
+      ],
+      "observedWomenElected": 2
+    },
+    {
+      "groupId": "1996:assembly:regional:03|022",
+      "countyOfficial": "金門縣",
+      "auditArea": "金门县",
+      "taskId": "88e2af82a0ec084b2bfd29ee",
+      "seats": 2,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|022|01",
+          "name": "金門縣選區",
+          "seats": 2,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 0
+    },
+    {
+      "groupId": "1996:assembly:regional:03|023",
+      "countyOfficial": "連江縣",
+      "auditArea": "连江县",
+      "taskId": "1aaaaabed8b1d76d166be91d",
+      "seats": 2,
+      "womenReservedSeats": 0,
+      "groupKind": "single-district",
+      "districts": [
+        {
+          "code": "03|023|01",
+          "name": "連江縣選區",
+          "seats": 2,
+          "womenReservedSeats": 0
+        }
+      ],
+      "observedWomenElected": 0
+    }
+  ],
+  "regionalPrintedResultMarkers": [
+    {
+      "district": "臺中市第二選區",
+      "name": "陳玉惠",
+      "votes": 20586,
+      "marker": "!",
+      "basis": "existing original-source return; observed separately from quota calculation"
+    }
+  ],
+  "regionalTotals": {
+    "groups": 25,
+    "districts": 56,
+    "seats": 228,
+    "womenReservedSeats": 20,
+    "observedWomenElected": 43
+  },
+  "list": {
+    "taskId": "a7f09fcac88089d26a72a862",
+    "groups": [
+      {
+        "ballot": "national",
+        "partyOfficial": "中國國民黨",
+        "seats": 43,
+        "womenReservedSeats": 4,
+        "evidence": {
+          "scope": "按党、按当届名单类型从现有当选配额推得，不从名单提名人数推算",
+          "basis": "constitutional-gazette-and-existing-allocation",
+          "cecReference": "cec227",
+          "pdfPage": 4,
+          "independentOfficialSeats": 43,
+          "independentOfficialQuota": 4,
+          "independentOfficialWomenElected": 7
+        }
+      },
+      {
+        "ballot": "national",
+        "partyOfficial": "民主進步黨",
+        "seats": 25,
+        "womenReservedSeats": 2,
+        "evidence": {
+          "scope": "按党、按当届名单类型从现有当选配额推得，不从名单提名人数推算",
+          "basis": "constitutional-gazette-and-existing-allocation"
+        }
+      },
+      {
+        "ballot": "national",
+        "partyOfficial": "新黨",
+        "seats": 12,
+        "womenReservedSeats": 1,
+        "evidence": {
+          "scope": "按党、按当届名单类型从现有当选配额推得，不从名单提名人数推算",
+          "basis": "constitutional-gazette-and-existing-allocation"
+        }
+      },
+      {
+        "ballot": "national",
+        "partyOfficial": "綠色本土清新黨",
+        "seats": 0,
+        "womenReservedSeats": 0,
+        "evidence": {
+          "scope": "按党、按当届名单类型从现有当选配额推得，不从名单提名人数推算",
+          "basis": "constitutional-gazette-and-existing-allocation"
+        }
+      },
+      {
+        "ballot": "overseas",
+        "partyOfficial": "中國國民黨",
+        "seats": 11,
+        "womenReservedSeats": 1,
+        "evidence": {
+          "scope": "按党、按当届名单类型从现有当选配额推得，不从名单提名人数推算",
+          "basis": "constitutional-gazette-and-existing-allocation"
+        }
+      },
+      {
+        "ballot": "overseas",
+        "partyOfficial": "民主進步黨",
+        "seats": 6,
+        "womenReservedSeats": 1,
+        "evidence": {
+          "scope": "按党、按当届名单类型从现有当选配额推得，不从名单提名人数推算",
+          "basis": "constitutional-gazette-and-existing-allocation",
+          "cecReference": "cec225",
+          "pdfPage": 6,
+          "independentOfficialSeats": 6,
+          "independentOfficialQuota": 1
+        }
+      },
+      {
+        "ballot": "overseas",
+        "partyOfficial": "新黨",
+        "seats": 3,
+        "womenReservedSeats": 0,
+        "evidence": {
+          "scope": "按党、按当届名单类型从现有当选配额推得，不从名单提名人数推算",
+          "basis": "constitutional-gazette-and-existing-allocation"
+        }
+      }
+    ],
+    "nationalWomenReservedSeats": 7,
+    "overseasWomenReservedSeats": 2
+  },
+  "minority": [
+    {
+      "ballot": "plains",
+      "taskId": "f014017d3f2dfd0f4aeaf699",
+      "seats": 3,
+      "womenReservedSeats": null,
+      "status": "na",
+      "reason": "第1条第2项妇保仅列第1、3、4款；平地与山地是第2款。"
+    },
+    {
+      "ballot": "mountain",
+      "taskId": "58fe8671dc990b116de21656",
+      "seats": 3,
+      "womenReservedSeats": null,
+      "status": "na",
+      "reason": "第1条第2项妇保仅列第1、3、4款；平地与山地是第2款。"
+    }
+  ],
+  "limits": [
+    "区域是用当届法律加已有逐区应选席次计算；未拿后届会议拟案作为当年原始完整席次表。",
+    "未据法条或席次重算得票及候选人当选，不混入届中递补。",
+    "1997年起旧制名单门槛修改，不套到1996。"
+  ]
+}
