@@ -4,7 +4,7 @@
 const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('黨','党').replaceAll('無','无').replaceAll('選','选').replaceAll('區','区').replaceAll('蘭','兰').replaceAll('鄉','乡').replaceAll('鎮','镇').replaceAll('義','义').replaceAll('東','东').replaceAll('門','门').replaceAll('連','连').replaceAll('園','园');
 const safe=v=>Number.isSafeInteger(v)&&v>=0;
 const yn=v=>typeof v==='boolean'?v:null;
-const countyName=(v,n=norm)=>n(v).replace(/^原(?=高雄[县市]|台[中南北]县)/,'');
+const countyName=(v,n=norm)=>{const s=n(v);if(s==='新北市／台北县')return '台北县';if(s==='桃园市／桃园县')return '桃园县';return s.replace(/^原(?=高雄[县市]|台[中南北]县)/,'')};
 function records(result,n=norm){
  const {office,year}=result||{};
  if(!((office==='council'&&[1989,1990].includes(year))||(office==='township'&&year===1990))||!Array.isArray(result.counties))throw Error('早期地方档案类别错误');
@@ -24,9 +24,13 @@ function records(result,n=norm){
     add(c,'第'+p.district_no+'选区',{number:p.candidate_no,name:p.name_as_printed,listed:p.party_affiliation_as_printed,votes:p.votes_as_printed,elected:p.elected_in_results_table,gender:p.sex_as_printed,note:'历史原印票表；当选名单独立核验'+(p.comparison_conflict_fields?.length?'；保留姓名或票数异文':'')});
    }
   }
-  if(office==='council'&&e.candidateArchive)for(const d of e.candidateArchive.groups)for(const p of d.candidates){
+  if(office==='council'&&e.candidateArchive)for(const d of e.candidateArchive.groups){
+   const profile=e.turnoutArchive?.groups?.find(t=>t.district===d.number&&t.electorate===d.electorate),valid=profile?.statistics?.valid_votes;
+   const closed=safe(valid)&&valid>0&&profile.candidates?.total===d.candidates.length&&d.candidates.every(p=>safe(p.votes))&&d.candidates.reduce((sum,p)=>sum+p.votes,0)===valid;
+   for(const p of d.candidates){
    const rec=p.nomination||p.nomination_as_printed;
-   add(c,'第'+d.number+'选区',{ballot:d.electorate||'unknown',number:p.number,name:p.name,nameUnclear:p.nameUnclear,gender:p.gender,recommendation:rec,listed:p.party_cell_resolved||p.party_cell_as_printed||p.affiliation_as_printed,votes:p.votes,elected:p.elected,reportedElected:p.elected_as_printed,note:'当届原表；'+(p.elected==null?'当选状态冲突，保留原印标记；':'')+'推荐、统计及边界依完整度核验'});
+   add(c,'第'+d.number+'选区',{ballot:d.electorate||'unknown',number:p.number,name:p.name,nameUnclear:p.nameUnclear,gender:p.gender,recommendation:rec,listed:p.party_cell_resolved||p.party_cell_as_printed||p.affiliation_as_printed,votes:p.votes,share:closed?100*p.votes/valid:null,elected:p.elected,reportedElected:p.elected_as_printed,note:'当届原表；'+(p.elected==null?'当选状态冲突，保留原印标记；':'')+(closed?'得票率以独立选区概况有效票计算；':'')+'推荐、统计及边界依完整度核验'});
+   }
   }
   if(office==='council'&&e.hsinchu1990Returns){
    const a=e.hsinchu1990Returns;
