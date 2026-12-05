@@ -30,8 +30,8 @@ root.HistoryEarlyMayorMap=api;
 const el=(tag,t,cls)=>{const x=document.createElement(tag);if(t!==undefined)x.textContent=t;if(cls)x.className=cls;return x};
 const svg=(tag,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n};
 function color(p){if(!p)return '#d9dfdc';if(typeof isIndependentParty==='function'&&isIndependentParty(p))return '#000000';return (typeof partyMatch==='function'?partyMatch(p)?.color:null)||'#87988e'}
-function render(host,contests,normalize=norm){
- const rows=model(contests,normalize),lookup=new Map(rows.map(x=>[x.county,x]));
+function render(host,contests,normalize=norm,options={}){
+ const rows=model(contests,normalize);options.onRecords?.(records(contests,normalize));const lookup=new Map(rows.map(x=>[x.county,x]));
  const section=el('section',undefined,'coverage-v2-panel');section.append(el('h5','1989年县市长当选档案地图'),el('p','当选身份有来源佐证才着色；实色为已核推荐，斜纹为档案表列政党，灰色为推荐待核或不适用。县市边界由网站既有合并前县市归属和现有几何重建，并非1989年历史测绘图。点击地图或县市查看逐人档案。','data-help'));
  const status=el('p',rows.filter(x=>x.winner).length+' / '+rows.length+' 个已收录县市有唯一当选标记；正在读取地图…','data-help'),graph=svg('svg',{role:'group','aria-label':'1989年县市长档案地图',preserveAspectRatio:'xMidYMid meet'});graph.style.cssText='width:100%;height:clamp(300px,55vh,540px);display:block';
  const detail=el('div'),wrap=el('div',undefined,'coverage-scroll'),table=el('table',undefined,'history-candidate-table'),head=el('thead'),hr=el('tr'),body=el('tbody');
@@ -70,7 +70,7 @@ function render(host,contests,normalize=norm){
    graph.append(p);
   }
   if(selected)choose(selected);
-  root.HistoryArchiveMapExport.attach(graph,{title:'1989年县市长当选档案地图',notes:['实色：已核推荐；斜纹：表列政党待核；灰色：待核或不适用。','县市边界按合并前行政区归属重建，不是当届历史测绘图。'],legend:[...new Set(rows.map(r=>r.party).filter(Boolean))].map(p=>({label:p,color:color(p)})),rows:records(contests,normalize)});
+  const exportMap=root.HistoryArchiveMapExport.attach(graph,{title:'1989年县市长当选档案地图',notes:['实色：已核推荐；斜纹：表列政党待核；灰色：待核或不适用。','县市边界按合并前行政区归属重建，不是当届历史测绘图。'],legend:[...new Set(rows.map(r=>r.party).filter(Boolean))].map(p=>({label:p,color:color(p)})),rows:records(contests,normalize)});options.onExport?.(exportMap);
   status.textContent=rows.filter(x=>x.winner).length+' / '+rows.length+' 个已收录县市有唯一当选标记；'+rows.filter(x=>x.partyVerified).length+' 个已核推荐政党。其余按资料状态标记。';
  })().catch(e=>{if(section.isConnected){graph.remove();status.textContent='地图暂不可用：'+e.message}});
 }

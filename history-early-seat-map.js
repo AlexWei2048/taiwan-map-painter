@@ -71,13 +71,13 @@ root.HistoryEarlySeatMap=api;
 const el=(tag,t,cls)=>{const n=document.createElement(tag);if(t!==undefined)n.textContent=t;if(cls)n.className=cls;return n};
 const svg=(tag,attrs={})=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));return n};
 function color(p){if(p==='政党待核')return '#9ca3af';if(typeof isIndependentParty==='function'&&isIndependentParty(p))return '#000000';return (typeof partyMatch==='function'?partyMatch(p)?.color:null)||'#87988e'}
-function render(host,office,year,normalize=norm){
+function render(host,office,year,normalize=norm,options={}){
  const local=['council','township'].includes(office),town=office==='township',section=el('section',undefined,'coverage-v2-panel'),status=el('p','正在读取逐人档案…','data-help');
  section.append(el('h5',year+'年'+(office==='provincial-council'?'台湾省议员':office==='legislative'?'立法机构民代':office==='council'?'县市议员':town?'乡镇市区长':'“国大代表”')+'席次档案地图'),el('p',local?'仅显示已取得逐人票表的县市或乡镇市；其他地区灰色表示未接入本图（不等于未举行或无席次）。任期名录、局部统计等证据仍见完整度，不自动算作当选。实色为已核当选与推荐，斜纹为表列政党，未知推荐留灰；边界沿用合并前行政区归属重建。':'区域票按当届县市或跨县法定选区汇总，斜纹表示表列席次领先政党（尚未全面核实），只有当选及推荐全部核实才使用实色。并列政党分别显示，不强行判定领先者。少数民族、职业团体等非单一县市票种单列，不分摊县市席次。金门、连江共同选区共享同一结果。使用网站既有合并前县市几何重建，不是当届精确选区边界。','data-help'),status);
  host.append(section);
  (async()=>{
   const records=local?await root.HistoryEarlyLocalArchive.load(office,year):office==='provincial-council'?await loadProvincial():office==='legislative'?await root.HistoryCandidateArchive.records(office,year):await root.HistoryCandidateArchive.load1991();
-  const m=model(records,office,normalize);if(!section.isConnected)return;
+  const m=model(records,office,normalize);if(!section.isConnected)return;options.onRecords?.(records);
   const lookup=geographicLookup(m),graph=svg('svg',{role:'group','aria-label':year+'年区域席次档案地图',preserveAspectRatio:'xMidYMid meet'});graph.style.cssText='width:100%;height:clamp(300px,55vh,540px);display:block';
   const summary=el('p',lookup.size+(town?'个乡镇市':'个县市')+' · '+m.counties.length+'组'+(local?'已接入档案':'区域档案')+' · '+sum(m.counties,g=>g.districts)+(local?'个已接入选区 · 表列':'个区域选区 · 表列')+sum(m.counties,g=>g.seats)+'席，其中'+sum(m.counties,g=>g.confirmed)+'席当选身份有本查询所用档案佐证。'+(local?'并非全台总数。':'非区域档案另列。'),'data-help');
   const wrap=el('div',undefined,'coverage-scroll'),table=el('table',undefined,'history-candidate-table'),head=el('thead'),hr=el('tr'),body=el('tbody'),detail=el('div'),controls=new Map(),shapes=new Map();
@@ -118,7 +118,7 @@ function render(host,office,year,normalize=norm){
    const p=svg('path',{d:f.d,fill,stroke:'#546f62','stroke-width':'.8','vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd','aria-label':label,...(g?{tabindex:0,role:'button'}:{})});const t=svg('title');t.textContent=label;p.append(t);graph.append(p);
    if(g){shapes.set(key,p);p.style.cursor='pointer';p.onclick=()=>choose(g,g.name);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(g,g.name)}}}
   }
-  root.HistoryArchiveMapExport.attach(graph,{title:section.querySelector('h5').textContent,notes:['实色：已核当选及推荐；斜纹：表列政党席次领先；灰色：待核、未接入或不适用。','档案席次不等于全域正式结果；跨县共同选区不重复计席，非区域票种不分摊。','边界由合并前行政区归属重建，不是当届精确选区。'],legend:[...new Set([...m.counties,...m.special].flatMap(g=>g.parties.map(p=>p.party)))].map(p=>({label:p,color:color(p)})),rows:records});
+  const exportMap=root.HistoryArchiveMapExport.attach(graph,{title:section.querySelector('h5').textContent,notes:['实色：已核当选及推荐；斜纹：表列政党席次领先；灰色：待核、未接入或不适用。','档案席次不等于全域正式结果；跨县共同选区不重复计席，非区域票种不分摊。','边界由合并前行政区归属重建，不是当届精确选区。'],legend:[...new Set([...m.counties,...m.special].flatMap(g=>g.parties.map(p=>p.party)))].map(p=>({label:p,color:color(p)})),rows:records});options.onExport?.(exportMap);
   status.textContent=(town?'乡镇市':'县市')+'几何对应通过；点击地图或表格查看档案。';
  })().catch(e=>{if(section.isConnected){section.querySelector('svg')?.remove();status.textContent='部分档案或地图暂不可用：'+e.message}});
 }

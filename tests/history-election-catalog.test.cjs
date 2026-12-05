@@ -11,3 +11,5 @@ test('1989 actual staged data keeps unresolved conflicts and excludes duplicated
  assert.equal(v.all.contests,34);assert.equal(v.all.candidates,302);assert.equal(v.all.status,'conflict');assert.equal(v.all.rosterVerified,false);assert.equal(v.all.metrics.find(m=>m.label==='选区内部候选人票数对账').complete,28);
  assert(v.counties.some(c=>c.county.includes('金门县')&&c.county.includes('连江县')));assert(!v.counties.some(c=>c.county==='金门县'||c.county==='连江县'));
 });
+
+test('atlas year list includes staged archives without expanding formal statistical years',()=>{for(const [office,year] of [['mayor',1989],['council',1989],['council',1990],['township',1990],['provincial-council',1989],['national-assembly',1991],['legislative',1989]]){assert(C.atlasYears(office).includes(year));assert(C.archiveMap(office,year));assert(C.entry(office,year).archiveMap);assert(!C.mapYears(office).includes(year))}assert(!C.archiveMap('mayor',2022))});

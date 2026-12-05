@@ -89,7 +89,7 @@
   if(!started||restoring)return;
   const r=read();
   if(!r)return;
-  if(r.mode==='history'&&r.nature!=='by-election'){
+  if(r.mode==='history'&&r.nature!=='by-election'&&!root.HistoryByElection?.isArchive?.()){
    const snap=root.History2022View.snapshot();
    if(!snap||snap.year!==r.year||!snap.elections?.some(e=>e.office===r.office))return;
    if($('historyOffice')?.value!==r.office||Number($('historyYear')?.value)!==r.year)return;
@@ -134,7 +134,7 @@
   }finally{
    if(valid()){
     restoring=false;lastHash=root.location.hash;
-    if(!r||r.mode!=='history'||r.nature==='by-election'&&root.HistoryByElection?.active()||root.History2022View?.routeReady?.(r))write(true);
+    if(!r||r.mode!=='history'||r.nature==='by-election'&&root.HistoryByElection?.active()||root.HistoryByElection?.isArchive?.()||root.History2022View?.routeReady?.(r))write(true);
    }
   }
  }
