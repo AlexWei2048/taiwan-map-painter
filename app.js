@@ -1744,7 +1744,8 @@ function insetDefinitions(){return[
  {name:'马祖',county:'连江县',box:[20,20,140,140],label:[80,30]},
  {name:'金门',county:'金门县',d:'M20,160H110V190H140V220H20Z',label:[65,169],box:[20,160,140,220]},
  {name:'乌坵',town:'乌坵乡',box:[110,160,140,190],label:[125,183]},
- {name:'澎湖',county:'澎湖县',box:[20,435,110,565],label:[65,445]}
+ // Keep a dedicated name band below the southernmost islet; no geometry is moved.
+ {name:'澎湖',county:'澎湖县',box:[20,435,110,590],label:[65,445]}
  ]}
 function activeInsetDefinitions(){if(offshoreTownMap()||state.county==='金门县')return[];if(typeof History2022View!=='undefined'&&History2022View.active()&&History2022View.office()==='provincial-council'&&!state.county)return insetDefinitions().filter(q=>q.county==='澎湖县');const town=state.level==='villages'&&state.villageTown?data.towns.find(f=>f.id===state.villageTown):null,county=state.county||town?.county||'';return insetDefinitions().filter(q=>{if(town?.name==='乌坵乡')return q.town==='乌坵乡';if(town&&q.town==='乌坵乡')return false;return !county||q.county===county||data.towns.some(f=>f.name===q.town&&f.county===county)})}
 function appendInsetFrames(group,t,spec,prefix=''){for(const q of activeInsetDefinitions()){const b=q.box,g=svgEl('g',{'data-inset':prefix+q.name});const p=q.d?svgEl('path',{d:q.d,transform:transformOf(t),fill:'none',stroke:'#a3b5a8','stroke-width':.75,'vector-effect':'non-scaling-stroke'}):svgEl('rect',{x:b[0]*t.scale+t.tx,y:b[1]*t.scale+t.ty,width:(b[2]-b[0])*t.scale,height:(b[3]-b[1])*t.scale,rx:3,fill:'none',stroke:'#a3b5a8','stroke-width':.75,'vector-effect':'non-scaling-stroke'});g.append(p);group.append(g)}}

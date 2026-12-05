@@ -180,10 +180,12 @@ test('Floating candidate dialogs have full-width readable layout and top-right c
  await local.locator('.floating-dialog-drag > .dialog-close').click();
  assert.equal(await local.isVisible(),false);
 });
-test('Nationwide mayor map identifies all 22 counties by an interior name or its complete number key',async t=>{
+test('Nationwide mayor map identifies all 22 counties by full names with equal fonts and no index',async t=>{
  const page=await pageFor(t);await page.waitForFunction(()=>document.querySelectorAll('#labels [data-label]').length===22);
- const result=await assertAdministrativeKey(page);assert.equal(result.total,22);assert.ok(result.numbers>0);
- const invalid=await page.evaluate(()=>[...document.querySelectorAll('#labels text[data-label]:not([data-number-key]):not([data-placement="inset-bottom"])')].filter(el=>{
+ const result=await assertAdministrativeKey(page);assert.equal(result.total,22);assert.equal(result.numbers,0);assert.equal(result.rows,0);
+ assert.equal(await page.locator('#mapNumberKey').isHidden(),true);
+ const typography=await page.evaluate(()=>[...new Set([...document.querySelectorAll('#labels text[data-label]')].map(el=>el.getAttribute('font-size')))]);assert.equal(typography.length,1);
+ const invalid=await page.evaluate(()=>[...document.querySelectorAll('#labels text[data-placement="inside"][data-label]')].filter(el=>{
   const polygon=document.querySelector('#regions [data-region="'+el.dataset.label+'"]');
   const r=el.getBoundingClientRect(),inv=polygon.getScreenCTM().inverse();
   return ![-.3,0,.3].every(dx=>[-.3,0,.3].every(dy=>{
@@ -192,7 +194,8 @@ test('Nationwide mayor map identifies all 22 counties by an interior name or its
   }));
  }).map(el=>el.textContent));
  assert.deepEqual(invalid,[]);
- const svg=await exportSvg(page);
+ const callouts=await page.evaluate(()=>[...document.querySelectorAll('#labels text[data-placement="outside"]')].map(el=>({name:el.textContent,leader:!!document.querySelector('#labels path[data-label-leader="'+el.dataset.label+'"]')})));assert.ok(callouts.length>0);assert.ok(callouts.every(q=>q.leader));
+ const svg=await exportSvg(page);assert.doesNotMatch(svg,/data-map-number-key=/);
  const names=await page.evaluate(()=>data.counties.map(f=>XinhuaWording.normalize(f.name)));
  for(const name of names)assert.ok(svg.includes(name),'Export identifies '+name);
 });
@@ -705,7 +708,7 @@ test('Export sidebar stays outside the map and result table fills the right marg
  const svg=await exportSvg(page);
  const shape=await page.evaluate(source=>{
   const doc=new DOMParser().parseFromString(source,'image/svg+xml');
-  const root=doc.documentElement,key=doc.querySelector('[data-map-number-key] > rect'),map=doc.querySelector('svg[viewBox]');
+  const root=doc.documentElement,key=doc.querySelector('[data-map-number-key] > rect'),map=doc.querySelector('svg[x][y][viewBox]');
   const legend=doc.querySelector('[data-export-legend-below-key]');
   const w=Number(root.getAttribute('width'));
   const start=Number(key?.getAttribute('x'));
