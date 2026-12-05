@@ -21,7 +21,23 @@ BULLETINS = [
      {6: {7: 'D', 9: 'K', 16: 'D', 17: 'Y', 23: 'D'}}),
     ('e1b588b0-b887-4fa5-8c2c-3cb93a0a06f5', '04ca67ac3770b4c0df97ddf86dea9b101d13e47b17e2d8c8c7183b0ed1bd3e3f', [10, 11, 12], '6754',
      {10: {1: 'D', 4: 'K', 10: 'K'}, 11: {3: 'K'}, 12: {1: 'K'}}),
+    ('ad4dbb07-3f6d-41b7-a8a6-437c5202ecfe', 'fbd048d40fc4268a0edf9d5377e7871dc73a70de76ea7572d1ef3e7f01d90040', [2, 3], '6135',
+     {2: {2: 'K', 3: 'C', 5: 'D', 6: 'K', 8: 'K', 9: 'K', 10: 'D', 11: 'D', 13: 'K', 14: 'K', 16: 'K'},
+      3: {1: 'K', 2: 'D', 3: 'K', 5: 'K', 8: 'K'}}),
+    ('79268339-2659-44b5-88fa-4a985535d4d6', 'e5a80ee8526e81c6e793c0c759c5af1060d2b4fe233266269325912aefabf49b', [5], '5563',
+     {5: {2: 'K', 3: 'K', 5: 'K', 6: 'K', 8: 'D', 9: 'K', 10: 'K', 15: 'D', 16: 'D', 17: 'D', 21: 'K'}}),
+    ('eac04004-edf1-4bb1-a2fc-2f7ade333921', 'a66295382d1b2dcd109dc1b0e9426fd7efb3519006c8d84de03d205841b8fea3', [7, 8, 9], '6759',
+     {7: {2: 'K', 3: 'D'}, 8: {1: 'K', 4: 'D', 5: 'K'}, 9: {1: 'D', 3: 'K', 5: 'K'}}),
 ]
+
+# (result-sheet transcription, registration-bulletin reading).
+# This mapping changes the display name, not the independent winner match or any numeric result.
+BULLETIN_NAMES = {
+    (2, 10): ('徐阿淇', '徐阿樹'), (2, 11): ('張漢霖', '張溪霖'), (2, 12): ('梁□銓', '梁鎗銓'),
+    (5, 5): ('王□□', '王銓榮'), (5, 6): ('葉幸準', '葉幸雄'), (5, 10): ('黃崇海', '黃榮椿'),
+    (5, 11): ('李後櫻鄉', '李張櫻卿'), (5, 15): ('朱永忠', '朱永惠'), (5, 17): ('江祿雄', '江振雄'),
+    (8, 2): ('郭得光', '郭博光'), (8, 6): ('周祥淑', '周雅淑'), (8, 7): ('郭宗□', '郭宗麟'),
+}
 
 
 def rows(name):
@@ -47,6 +63,10 @@ def build(pdf_dir):
         for district, records in entries.items():
             for number, party in records.items():
                 nominations[district, number] = (PARTIES[party], s['url'])
+    by_district = {d: s['url'] for s in bulletins for d in s['districts']}
+    if sorted(by_district) != list(range(1, 13)):
+        raise ValueError('Missing bulletin scope')
+    names = dict(BULLETIN_NAMES)
     winners = {}
     for p, d, n, g, v in rows('council-taipei-1990-winners-transcription.tsv'):
         key = (int(d), n, g, int(v))
@@ -66,12 +86,16 @@ def build(pdf_dir):
                 or (flag == 'W' and gender != '女') or gender not in ('男', '女') or votes < 0):
             raise ValueError('Mismatched vote or winner record: ' + str(key))
         party, evidence = nominations.pop((d, n), (None, None))
+        name_check = names.pop((d, n), None)
+        if name_check and name_check[0] != raw:
+            raise ValueError('Incorrect result transcription at bulletin name cross-check')
         groups[d].append(dict(number=n, pdf_page=p, name_as_printed=raw,
-                              name=None if '□' in raw else '周雅淑' if (d, n) == (8, 6) else raw,
+                              name=name_check[1] if name_check else raw,
+                              name_bulletin_source=by_district[d] if name_check else None,
                               gender=gender, affiliation_as_printed=PARTIES[affiliation],
                               nomination=party, nomination_source=evidence, votes=votes, elected=elected,
                               winner_pdf_page=winner_page, remark_as_printed='婦女保障' if flag == 'W' else None))
-    if winners or nominations:
+    if winners or nominations or names:
         raise ValueError('Unmatched winner or corroborating nomination')
     districts = []
     for ref in projection['districts']:

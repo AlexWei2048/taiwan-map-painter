@@ -441,15 +441,18 @@ function attachTaipeiCouncil1990Results(entry,turnout,a,normalize){
  const results=a?.sources?.results,winners=a?.sources?.winners,bs=a?.sources?.bulletins;
  const pdf='https://web.cec.gov.tw/api/file/',recognized=['中國國民黨','民主進步黨','中國青年黨','中國民眾黨','無',null];
  const requireSource=(s,id,sha,first,count)=>s?.url===pdf+id+'.pdf'&&s.sha256===sha&&s.printed_pages?.join()===Array.from({length:count},(_,i)=>first+i).join();
- const bulletinIds=['ef3694d7-5403-485e-b5ba-7d5125187d73','a9a254cc-d51b-49c1-b613-104420b6af03','246ad60d-5267-4f1e-8cd5-af8a2e72a70b','e1b588b0-b887-4fa5-8c2c-3cb93a0a06f5'];
- const bulletinScopes=['1','4','6','10,11,12'];
+ const bulletinIds=['ef3694d7-5403-485e-b5ba-7d5125187d73','a9a254cc-d51b-49c1-b613-104420b6af03','246ad60d-5267-4f1e-8cd5-af8a2e72a70b','e1b588b0-b887-4fa5-8c2c-3cb93a0a06f5','ad4dbb07-3f6d-41b7-a8a6-437c5202ecfe','79268339-2659-44b5-88fa-4a985535d4d6','eac04004-edf1-4bb1-a2fc-2f7ade333921'];
+ const bulletinScopes=['1','4','6','10,11,12','2,3','5','7,8,9'];
+ const addedHashes=['fbd048d40fc4268a0edf9d5377e7871dc73a70de76ea7572d1ef3e7f01d90040','e5a80ee8526e81c6e793c0c759c5af1060d2b4fe233266269325912aefabf49b','a66295382d1b2dcd109dc1b0e9426fd7efb3519006c8d84de03d205841b8fea3'];
  if(a?.schema_version!==1||a.county!=='臺北縣'||a.office!=='council'||a.nature!=='regular'||a.date!=='1990-01-20'||a.districts?.length!==12||
  !requireSource(results,'25c06b98-b647-47b3-8bbe-d195f0e30893','21bed6d0571f037b4f2fbdf023c3753839e8eb84a02635b5153b40a38fb1ce74',387,8)||
  !requireSource(winners,'94604380-9cda-4584-b6a8-dc45830bbada','9d25698bcc24ce7ca808633b88e98f04ee6cfcc0e2947ffdeafb4c8dc465efac',399,4)||
- bs?.length!==4||bs.some((b,i)=>b.url!==pdf+bulletinIds[i]+'.pdf'||!/^[a-f0-9]{64}$/.test(b.sha256)||b.pdf_page!==1||b.districts?.join()!==bulletinScopes[i])||
+ bs?.length!==bulletinIds.length||bs.some((b,i)=>b.url!==pdf+bulletinIds[i]+'.pdf'||!/^[a-f0-9]{64}$/.test(b.sha256)||i>=4&&b.sha256!==addedHashes[i-4]||b.pdf_page!==1||b.districts?.join()!==bulletinScopes[i])||
  a.sources.name_crosscheck!=='https://www.ly.gov.tw/Pages/List.aspx?nodeid=929')throw Error('1990台北县议员结果清册范围错误');
  const pageLimits=[19,40,61,82,103,124,145,152],winnerPages=[[1],[1,2],[2],[2],[2,3],[3],[3],[3],[3],[4],[4],[4]];
- const unclear={'2/12':'梁□銓','5/5':'王□□','8/7':'郭宗□'},marked=new Set(['2/8','6/12','10/4']);
+ const nameChecks={'2/10':['徐阿淇','徐阿樹'],'2/11':['張漢霖','張溪霖'],'2/12':['梁□銓','梁鎗銓'],'5/5':['王□□','王銓榮'],
+  '5/6':['葉幸準','葉幸雄'],'5/10':['黃崇海','黃榮椿'],'5/11':['李後櫻鄉','李張櫻卿'],'5/15':['朱永忠','朱永惠'],'5/17':['江祿雄','江振雄'],
+  '8/2':['郭得光','郭博光'],'8/6':['周祥淑','周雅淑'],'8/7':['郭宗□','郭宗麟']},marked=new Set(['2/8','6/12','10/4']);
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  let seen=0;
  const groups=a.districts.map((d,i)=>{
@@ -458,11 +461,11 @@ function attachTaipeiCouncil1990Results(entry,turnout,a,normalize){
      rows.reduce((n,c)=>n+c.votes,0)!==d.candidate_vote_sum)throw Error('1990台北县议员票数未与独立概况闭合');
   let f=0,e=0,ef=0;
   const candidates=rows.map((c,j)=>{
-   const index=seen++,page=pageLimits.findIndex(n=>n>index)+1,key=d.number+'/'+c.number,alias=key==='8/6';
+   const index=seen++,page=pageLimits.findIndex(n=>n>index)+1,key=d.number+'/'+c.number,nameCheck=nameChecks[key];
    const bulletin=bs.find(x=>x.districts.includes(d.number));
    if(c.number!==j+1||c.pdf_page!==page||!valid(c.votes)||!c.name_as_printed||
-    (unclear[key]?c.name_as_printed!==unclear[key]||c.name!==null:c.name!==(alias?'周雅淑':c.name_as_printed)||c.name_as_printed.includes('□'))||
-    alias&&c.name_as_printed!=='周祥淑'||!['男','女'].includes(c.gender)||typeof c.elected!=='boolean'||
+    (nameCheck?c.name_as_printed!==nameCheck[0]||c.name!==nameCheck[1]||c.name_bulletin_source!==bulletin?.url:c.name!==c.name_as_printed||c.name_as_printed.includes('□')||c.name_bulletin_source!==null)||
+    !['男','女'].includes(c.gender)||typeof c.elected!=='boolean'||
     (c.elected?!winnerPages[i].includes(c.winner_pdf_page):c.winner_pdf_page!==null)||!recognized.includes(c.affiliation_as_printed)||
     (c.nomination===null?c.nomination_source!==null:!recognized.slice(0,4).includes(c.nomination)||!bulletin||c.nomination_source!==bulletin.url)||
     c.remark_as_printed!==(marked.has(key)?'婦女保障':null)||marked.has(key)&&(!c.elected||c.gender!=='女')||Object.hasOwn(c,'incumbent'))throw Error('1990台北县议员逐人清册错误');
@@ -477,16 +480,16 @@ function attachTaipeiCouncil1990Results(entry,turnout,a,normalize){
  });
  const rows=a.districts.flatMap(d=>d.candidates);
  const counts=rows.reduce((n,c)=>(c.winner_pdf_page&&(n[c.winner_pdf_page-1]++),n),[0,0,0,0]);
- if(counts.join()!=='18,20,20,7'||rows.filter(c=>c.nomination!==null).length!==33||rows.filter(c=>c.affiliation_as_printed!==null).length!==141)throw Error('1990台北县议员当选册或推荐原件数量错误');
+ if(counts.join()!=='18,20,20,7'||rows.filter(c=>c.nomination!==null).length!==68||rows.filter(c=>c.affiliation_as_printed!==null).length!==141)throw Error('1990台北县议员当选册或推荐原件数量错误');
  entry.candidates=rows.length;
  entry.candidateArchive={source:results.url,companion:winners.url,groups,title:'查看原台北县逐选区候选人结果',
   companionLabel:'查看原台北县正式当选人名册',partyLabel:'结果原表党籍',rawParty:true,printedOffset:386,showNomination:true,winnerPrintOffset:398};
  entry.metrics.find(m=>m.label==='候选人得票与逐人当选标记').complete=rows.length;
- entry.metrics.push(metric('identity','可释读的候选人完整姓名',149,152),metric('identity','号次及性别',152,152),
-  metric('identity','结果册原印党籍（不等于推荐）',141,152),metric('identity','公报明示推荐',33,152),
+ entry.metrics.push(metric('identity','可释读的候选人完整姓名',152,152),metric('identity','号次及性别',152,152),
+  metric('identity','结果册原印党籍（不等于推荐）',141,152),metric('identity','公报明示推荐',68,152),
   metric('identity','逐人与正式当选册对照',65,65),metric('identity','原表妇女保障当选人（非应选名额）',3,null));
  entry.coverageNotes=entry.coverageNotes.map(n=>n.replace('全县152名参选、65名实际当选只为原表汇总；不代表已有候选人名单、得票或逐人当选。',''));
- entry.coverageNotes.push('结果册印387–394补152名候选人县内选区级得票；12区逐区候选人票合与已存概况有效票闭合。独立当选册印399–402逐人核对65人。三处非当选候选人名字字迹待核，票及号次保留；第8区周祥淑按后续官方履历展示周雅淑，保留原写。','结果册党籍不代替推荐：四份选前公报明确推荐33项；三名妇女保障当选按原备注，不等于全县法定7席妇保。本轮不添加分乡镇候选人票、不开放地图。');
+ entry.coverageNotes.push('结果册印387–394补152名候选人县内选区级得票；12区逐区候选人票合与已存概况有效票闭合。独立当选册印399–402逐人核对65人。后补三份当届公报按区及号次核对姓名，补齐原本三处难读字迹、修正八处初读；第8区周祥淑保留原写，按公报显示周雅淑。','结果册党籍不代替推荐：七份选前公报覆盖12区，明确推荐68项（新增35项）；三名妇女保障当选按原备注，不等于全县法定7席妇保。本轮不添加分乡镇候选人票、不开放地图。');
  entry.verificationReports.push(taipeiCouncil1990ResultsPath);
  return entry;
 }
@@ -1545,7 +1548,9 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
      if(c.elected){const img=element('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;mark.append(img);if(c.remark_as_printed==='婦女保障'||c.remark_as_printed==='保障名額當選')mark.append(' 妇女保障');}
      if(rawParty&&c.elected===null)mark.append('待核（原表：'+(c.elected_as_printed?'是':'否')+'）');
      const partyText=rawParty?(c.party_cell_as_printed==='〃'?'同前'+(c.party_cell_resolved?'：'+c.party_cell_resolved:'（待核）'):c.party_cell_as_printed??'原印空白'):c.nomination_as_printed??'原印空白';
-     const displayedName=rawParty&&!c.nameUnclear&&c.name!==c.name_as_printed?c.name+'（原印 '+c.name_as_printed+'）':c.name;
+     const displayedName=rawParty&&!c.nameUnclear&&c.name!==c.name_as_printed?c.name+'（'+(c.name_bulletin_source?'结果册转录':'原印')+' '+c.name_as_printed+'）':c.name;
+     if(c.name_bulletin_source){const b=link('姓名公报',c.name_bulletin_source+'#page=1');b.target='_blank';b.rel='noopener noreferrer';ref.append(' · ',b);}
+     if(c.nomination_source&&c.nomination_source!==c.name_bulletin_source){const b=link('推荐公报',c.nomination_source+'#page=1');b.target='_blank';b.rel='noopener noreferrer';ref.append(' · ',b);}
      row.append(element('td',String(c.number)),element('td',displayedName),element('td',c.gender),element('td',partyText),...(showNomination?[element('td',c.nomination??'未核实')]:[]),element('td',c.votes.toLocaleString('zh-CN')),mark,ref);body.append(row);
     }
    }
