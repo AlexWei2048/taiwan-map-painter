@@ -1,0 +1,12 @@
+# 研究交接｜2009 县市长和乡镇市长选举，开票原表、现任汇总及恆春留号
+
+本批为实际投票日 2009-12-05，项目按 2010 合并批次显示。与 [PR #219](https://github.com/AlexWei2048/taiwan-map-painter/pull/219) 的县市议员个人票表不重复。本批不改生产文件。
+
+- **原始候选票表：**[中选会当晚纸本式计票表](https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf)，中表 1-1／1-3（PDF 1–3／42–60 页）。17 场县市长的 54 人、211 场乡镇市长的 470 人，共 524 名候选人的姓名、号次、性别、得票、结果与生产数据相符。305 条明列推荐一致，219 条原表留空保留空白。每场候选人合计均与已有有效票闭合；10 个文字层自造字核图后保留现有字形，不算更名。
+- **签章当选与补报姓名：**[17 名县市长正式公告](https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf)、[宜兰 12 名乡镇市长](https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf)和[屏东 33 名乡镇市长](https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65)，共 62 人的原始当选与票数逐一对上。屏东狮子乡孔朝的当选公告还并列族语名 **Qaljayub・Palaeculju**（印 61 页／PDF 66 页），建议只为 2009 当届增加可追溯的原文别名，原计票表的姓名“孔朝”不替换。其他 166 名乡镇市首长本批仅核了开票表，未声称逐人核对各县签章公告。
+- **恆春镇两个零票空栏：**[屏东县选委会 2009-11-27 撤销公告](https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58)（印 53 页／PDF 58 页）证实第 2、3 号投票前已撤销登记，不是零票候选人，也不属于资料缺失。中表仍印号次与 0，保留原样在研究记录，个人有效票不适用。正式公告确认唯一正式候选人叶明顺得 8,037 票。
+- **统计复核：**[中表 4-1／4-3](https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf)的 31 组县级投票概况（124 项）全对上；乡镇首长统计按当届 14 县累加，不能用同时举行的县市长投票人数代替。[候选人](https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf)与[当选人资历汇总](https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf)另含县市长、乡镇市长、议员的 96 组现任／非现任分列，全部与项目逐人数据的汇总一致。只补汇总独立证据，**不是**每名候选人的当届现任已经独立核实。
+
+[证据包](../../sources/history-expansion/research/2009-mayor-township-printed-results/)附候选人 CSV、统计和资格裁定 JSON。check.py 默认与当前资产逐行对账，加 --originals 可复算转录及核验七个原件 SHA-256，签章名册以逐行人工看图转录补足。未改正式数据、任务库、网站或任何上线状态。
+
+审计 2010 合并批次县级来源核查对应任务（只验收实际覆盖字段）：mayor/云林县 9a41a751a482d0f7bcf4d8cd、mayor/南投县 1bbe15b8bfe08f67b3fc8458、mayor/台东县 d21b81e60e84b2319783ef3e、mayor/台中市 f8c5915851452b8be93e2d0c、mayor/台北市 a8f757d1bc6f12444cf935e2、mayor/台南市 9fdba699e6119370c2d0702a、mayor/嘉义县 853367831fc5cfe6014e0ff2、mayor/嘉义市 6a227bc8d6b8b020bb1310d1、mayor/基隆市 855376715e8202c8df14f0db、mayor/宜兰县 bf3e617ca540da4dd0b98eae、mayor/屏东县 5be2c33f87293d39353da074、mayor/彰化县 df5effcead38adcd526d571d、mayor/新北市／台北县 8845c2a73dcffbb20ca33bd6、mayor/新竹县 dfa4bbaa3871670f8a42f720、mayor/新竹市 fe3df168b957c4e24655869d、mayor/桃园市／桃园县 37ee2a9bc88f4ec1f80acd0d、mayor/澎湖县 1ade9d5a87456d78cf00a58c、mayor/花莲县 2c2fceb17a56b0290962926a、mayor/苗栗县 8f17faa865c47bf1134d50ed、mayor/连江县 37e78b6cbd22481d12ed8907、mayor/金门县 844b5ab2e065b35d8832cdba、mayor/高雄市 2c1de793c20a5b52271ce753。
