@@ -2815,7 +2815,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    if(Number(e.year)!==2010||e.office!==office||e.sourceConflict||e.rosterVerified!==true||e.referenceOnly)return e;
    const r=records.find(r=>canon(r.county)===canon(e.county));
    if(!r||e.expectedContests!==r.contests||e.expectedCandidates!==r.candidates)return e;
-   const ds=(snapshot.contests||[]).filter(d=>canon(d.county_name)===canon(r.county)&&String(d.election_id).startsWith('2010-'));
+   const ds=(snapshot.contests||[]).filter(d=>canon(d.county_name)===canon(r.county)&&d.election_id==='2010-'+office);
    const cids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>cids.has(c.contest_id));
    if(ds.length!==r.contests||cs.length!==r.candidates||!exactIds(e.contestIds,cids)||!exactIds(e.candidateIds,new Set(cs.map(c=>c.candidacy_id))))return e;
    const a={...e,note:[e.note,r.note,'独立来源或分行政区票表核验，不代替个人现任或边界几何。'].filter(Boolean).join('；')};
