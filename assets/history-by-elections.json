@@ -22981,7 +22981,7 @@
           "party_printed": "",
           "votes": 4620,
           "elected": true,
-          "incumbent": null
+          "incumbent": false
         },
         {
           "number": 2,
@@ -22990,7 +22990,7 @@
           "party": "民主進步黨",
           "votes": 4042,
           "elected": false,
-          "incumbent": null
+          "incumbent": false
         },
         {
           "number": 3,
@@ -22999,7 +22999,7 @@
           "party": "中國國民黨",
           "votes": 3998,
           "elected": false,
-          "incumbent": null
+          "incumbent": false
         }
       ],
       "turnout": null,
@@ -23007,44 +23007,6 @@
       "result_source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
       "winner_source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
       "town_scope_source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
-      "town_result_source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
-      "town_results": [
-        {
-          "name": "頭城鎮",
-          "code": null,
-          "candidates": [
-            {
-              "number": 1,
-              "name": "曹乾舜",
-              "gender": "男",
-              "party": "政党资料缺失",
-              "party_printed": "",
-              "votes": 4620,
-              "elected": true,
-              "incumbent": null
-            },
-            {
-              "number": 2,
-              "name": "吳淑貞",
-              "gender": "女",
-              "party": "民主進步黨",
-              "votes": 4042,
-              "elected": false,
-              "incumbent": null
-            },
-            {
-              "number": 3,
-              "name": "林張秀娥",
-              "gender": "女",
-              "party": "中國國民黨",
-              "votes": 3998,
-              "elected": false,
-              "incumbent": null
-            }
-          ],
-          "turnout": null
-        }
-      ],
       "partial_turnout": {
         "status": "partial-derived-valid-from-candidate-totals",
         "electorate": null,
@@ -23064,9 +23026,10 @@
           ],
           "scope": "same election and existing count version"
         },
-        "notes": "三名完整候选票数相加；非独立投票统计，不反推实投或无效票。"
+        "notes": "三名完整候选票数相加；非独立投票统计，不反推实投或无效票。",
+        "reportedTurnoutPercent": null
       },
-      "source_notes": "县选委会第15届第2选区缺额补选结果清册正文，2004-02-21头城镇，三候选一人当选。原表首位推荐栏空白，未另得推荐公告，保留缺项；三人现任未知。1席由原表唯一当选推得，法定名额公告仍待核。单一乡镇文字范围支持同场票表，不认证历史矢量。原件指纹沿用研究#259；本轮重新取得PDF正文，截图失败。",
+      "source_notes": "县选委会第15届第2选区缺额补选结果清册正文，2004-02-21头城镇，三候选一人当选。原表首位推荐栏空白，未另得推荐公告，保留缺项；个人任职未知；补选现任字段按项目补缺席位定义记否（非个人履历结论）。1席由原表唯一当选推得，法定名额公告仍待核。单一乡镇文字范围单独保留，缺独立投票统计，不形成完整乡镇票表，不认证历史矢量。原件指纹沿用研究#259；本轮重新取得PDF正文，截图失败。",
       "official_return_evidence": {
         "source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
         "sha256": "e5af06670d59627a1ba1e8d6ea7d5030c95a1cc5f3aafee94d73f234bda55624",
@@ -23093,6 +23056,13 @@
           ]
         ],
         "seatsBasis": "唯一原表当选者，独立应选名额公告待核"
+      },
+      "scope_evidence": {
+        "townsOriginal": [
+          "頭城鎮"
+        ],
+        "source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
+        "notes": "仅证实单一乡镇书面范围；未取得独立投票统计，不构造完整乡镇明细。"
       }
     },
     {
