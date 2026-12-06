@@ -1,0 +1,27 @@
+{
+  "contest_id": "by:council:2007-12-22:台中市:7",
+  "date": "2007-12-22",
+  "nature": "by-election",
+  "electorate": "plains",
+  "seats": 1,
+  "source": "https://web.cec.gov.tw/api/file/e054b7fd-99cc-45a7-b219-cdefb7cdad86.pdf",
+  "sha256": "ee9815112aafe3408a783528167dc585961e45a29b3b2eae3d15b50d83c95d28",
+  "pages": {
+    "registered_voters": {"pdf":24,"printed":13,"notice":"中市選二字第09623505271號"},
+    "winner_notice": {"pdf":25,"printed":14,"notice":"中市選一字第0963100339號"},
+    "shared_station_rule": {"pdf":45,"printed":34},
+    "candidate_results": {"pdf":63,"printed":52},
+    "district_turnout": {"pdf":65,"printed":54},
+    "reporting_group_turnout": {"pdf":66,"printed":55},
+    "reporting_group_votes": {"pdf":67,"printed":56}
+  },
+  "candidates": [
+    {"number":1,"name_as_printed":"楊壽","gender":"男","recommendation_as_printed":null,"elected":false,"votes":211},
+    {"number":2,"name_as_printed":"温建華","gender":"男","recommendation_as_printed":"中國國民黨","elected":true,"votes":273}
+  ],
+  "adjudication": {
+    "中西區": "投票所合并统计标签：第1所设在西区；中区14人、西区83人合计97，得票与投票统计只印共同小计。不得将票数拆分，也不得解释为2007年同名的一个法定行政区。",
+    "recommendation": "楊壽原表推荐栏空白；项目区级已有无政党推荐的裁定，分区七处仍写政党资料缺失。分区应继承同场区级推荐口径，不另判断个人党籍。",
+    "name": "正式结果及当选公告印作温建華，项目现用溫建華；保留原字形作为来源证据，不要求改项目规范名。"
+  }
+}
