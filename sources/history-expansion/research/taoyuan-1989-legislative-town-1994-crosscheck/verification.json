@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only",
+  "baselineMain": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "baselineFiles": [
+    "sources/history-expansion/legislative-1989-secondary-staging.json",
+    "assets/history-provincial-council-1994.json"
+  ],
+  "auditRevision": "27a06aba7690278dfdcf80942632d1bc61fec5ff",
+  "source": {
+    "url": "https://www.hakka.gov.tw/File/Attach/42328/File_79012.pdf",
+    "title": "中壢事件對桃園客家族群政治發展之研究",
+    "author": "陳婕如",
+    "sourceKind": "researcher transcription citing original county election reports, not a reproduction of certified result",
+    "sha256": "11e39ec392ddca20a9ebbdb1d8352fcc3173a08b815969949441bd7bbe788369",
+    "locators": {
+      "legislative1989": {
+        "pdfPages": [
+          124,
+          125,
+          147,
+          155
+        ],
+        "printedPages": [
+          106,
+          107,
+          129,
+          137
+        ]
+      },
+      "provincial1994": {
+        "pdfPages": [
+          121,
+          122,
+          145,
+          153
+        ],
+        "printedPages": [
+          103,
+          104,
+          127,
+          135
+        ]
+      }
+    }
+  },
+  "legislative1989": {
+    "eventDate": "1989-12-02",
+    "district": "臺灣省第三選舉區",
+    "county": "桃園縣",
+    "townReturnsTaskId": "74f986f37ef981533bb09048",
+    "newExactVoteCells": 48,
+    "townsWithExactVotes": [
+      "中壢",
+      "楊梅",
+      "龍潭",
+      "平鎮",
+      "新屋",
+      "觀音"
+    ],
+    "candidateVoteSumsPerTownNotCertifiedValidVotes": {
+      "中壢": 106944,
+      "楊梅": 39145,
+      "龍潭": 32759,
+      "平鎮": 58145,
+      "新屋": 19479,
+      "觀音": 18294
+    },
+    "recomputedShareMatchesUsingAll8Candidates": 0,
+    "recomputedShareMatchesUsing7CandidateDenominator": 48,
+    "comparedPercentageCellsWithExactVotes": 48,
+    "limits": [
+      "县选务总报告为原始线索，未取得。保留48个原印票数为二手待原册验证，不用未闭合比例替代数据。",
+      "乡镇简称不充当法定名。无复兴乡原印行，乡镇四项统计与县总候选票不可倒算。",
+      "县级5位当选姓名吻合，论文党籍不冒充正式推荐。"
+    ]
+  },
+  "provincial1994": {
+    "eventDate": "1994-12-03",
+    "contestId": "provincial-council:1994:regional:01|003",
+    "sourceVerificationTaskId": "45e168020a562ae1b940335f",
+    "exactVoteMatches": 84,
+    "printedShareMatches": 167,
+    "printedShareConflict": {
+      "candidate_id": "provincial-council:1994:regional:01|003:12",
+      "name_as_printed": "郭義輝",
+      "town_as_printed": "新屋",
+      "town_key_main": "新屋乡",
+      "printed_votes": "56",
+      "main_votes": 56,
+      "main_valid": 25908,
+      "printed_share_pct": "0.2",
+      "share_pct_recomputed": "0.22",
+      "share_status": "printed_share_conflict",
+      "vote_pdf_page": 153,
+      "share_pdf_page": 145
+    },
+    "townsCompared": 12,
+    "limitations": "复兴乡未见原印，不作交叉核验。原表并非登记公报或法定名额公告。"
+  }
+}
