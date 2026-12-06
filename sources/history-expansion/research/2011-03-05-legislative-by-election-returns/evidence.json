@@ -1,0 +1,143 @@
+{
+  "sources": {
+    "workbook": {
+      "url": "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf",
+      "sha256": "38946cc8e8f7f21006c0b9af8813522185a7e15c84ba49bbabfa99ba26291473"
+    },
+    "scope": {
+      "url": "https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf",
+      "sha256": "f81e502b20e1eed97e1f66a7fbbc0b04b80e67eb7c1ae876e3c0fde0a72c3f32",
+      "notice": "1003150007"
+    }
+  },
+  "scopes": {
+    "台南市": {
+      "seats": 1,
+      "towns": [
+        "安平區",
+        "南區",
+        "東區"
+      ],
+      "page": 1
+    },
+    "高雄市": {
+      "seats": 1,
+      "towns": [
+        "仁武區",
+        "鳥松區",
+        "大寮區",
+        "林園區"
+      ],
+      "page": 1
+    }
+  },
+  "original_winners": {
+    "台南市": {
+      "name": "許添財",
+      "gender": "男",
+      "party": "民主進步黨",
+      "votes": 49002,
+      "page": 219
+    },
+    "高雄市": {
+      "name": "林岱樺",
+      "gender": "女",
+      "party": "民主進步黨",
+      "votes": 53833,
+      "page": 219
+    }
+  },
+  "tainan_candidates": [
+    {
+      "number": 1,
+      "name": "陳源奇",
+      "gender": "男",
+      "party_printed": null,
+      "votes": 503,
+      "elected": false,
+      "page": 224
+    },
+    {
+      "number": 2,
+      "name": "許添財",
+      "gender": "男",
+      "party_printed": "民主進步黨",
+      "votes": 49002,
+      "elected": true,
+      "page": 224
+    },
+    {
+      "number": 3,
+      "name": "陳淑慧",
+      "gender": "女",
+      "party_printed": "中國國民黨",
+      "votes": 30504,
+      "elected": false,
+      "page": 224
+    }
+  ],
+  "tainan_subtotals": {
+    "總計": {
+      "page": 226,
+      "candidate_1": 503,
+      "candidate_2": 49002,
+      "candidate_3": 30504,
+      "valid": 80009,
+      "invalid": 375,
+      "ballots": 80384,
+      "unreturned": 1,
+      "issued": 80385,
+      "unused": 211203,
+      "electorate": 291588,
+      "turnout_pct": "27.57"
+    },
+    "安平區": {
+      "page": 226,
+      "candidate_1": 87,
+      "candidate_2": 6949,
+      "candidate_3": 3696,
+      "valid": 10732,
+      "invalid": 44,
+      "ballots": 10776,
+      "unreturned": 0,
+      "issued": 10776,
+      "unused": 35410,
+      "electorate": 46186,
+      "turnout_pct": "23.33"
+    },
+    "南區": {
+      "page": 226,
+      "candidate_1": 197,
+      "candidate_2": 19173,
+      "candidate_3": 10908,
+      "valid": 30278,
+      "invalid": 155,
+      "ballots": 30433,
+      "unreturned": 1,
+      "issued": 30434,
+      "unused": 71787,
+      "electorate": 102221,
+      "turnout_pct": "29.77"
+    },
+    "東區": {
+      "page": 226,
+      "candidate_1": 219,
+      "candidate_2": 22880,
+      "candidate_3": 15900,
+      "valid": 38999,
+      "invalid": 176,
+      "ballots": 39175,
+      "unreturned": 0,
+      "issued": 39175,
+      "unused": 104006,
+      "electorate": 143181,
+      "turnout_pct": "27.36"
+    }
+  },
+  "turnout_conflict": {
+    "minutes_page": 107,
+    "minutes_pct": "71.01",
+    "return_page": 226,
+    "return_pct": "27.57"
+  }
+}
