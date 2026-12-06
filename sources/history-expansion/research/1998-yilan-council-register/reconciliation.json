@@ -1,0 +1,200 @@
+{
+  "date": "1998-01-24",
+  "county": "宜蘭縣",
+  "office": "council",
+  "status": "official_register_crosscheck_research_only",
+  "baseline": "assets/history-local-1998.json",
+  "source": {
+    "title": "宜蘭縣第14屆縣議員選舉結果清冊",
+    "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf",
+    "pdfPages": [
+      1,
+      2,
+      3
+    ],
+    "sha256": "58b415a8887b7e538718679d6df2648e0c8154e8aacfe679c1e9f7f40a6dd88c"
+  },
+  "counts": {
+    "name": 69,
+    "gender": 69,
+    "votes": 69,
+    "elected": 69,
+    "explicit_recommendation": 51
+  },
+  "districts": 12,
+  "elected": 34,
+  "partyBlanks": [
+    {
+      "district": 1,
+      "number": 1,
+      "name": "林錫明",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 1,
+      "number": 2,
+      "name": "林文欽",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 1,
+      "number": 8,
+      "name": "李孟潔",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 2,
+      "number": 1,
+      "name": "關得基",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 2,
+      "number": 2,
+      "name": "陳秀暖",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 3,
+      "number": 4,
+      "name": "林懋倉",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 3,
+      "number": 5,
+      "name": "魏仁吉",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 4,
+      "number": 1,
+      "name": "林錦坤",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 4,
+      "number": 4,
+      "name": "黃重邱",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 5,
+      "number": 2,
+      "name": "陳榮宗",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 6,
+      "number": 7,
+      "name": "黃呈浦",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 7,
+      "number": 4,
+      "name": "黃武助",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 7,
+      "number": 6,
+      "name": "簡漢文",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 8,
+      "number": 2,
+      "name": "官樹林",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 9,
+      "number": 3,
+      "name": "江明勝",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 10,
+      "number": 3,
+      "name": "王明輝",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 12,
+      "number": 1,
+      "name": "游約翰",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    },
+    {
+      "district": 12,
+      "number": 2,
+      "name": "江明順",
+      "originalRecommendation": null,
+      "baselineParty": "無"
+    }
+  ],
+  "specialRemarks": [
+    [
+      1,
+      9,
+      "江碧華",
+      "婦女保障"
+    ]
+  ],
+  "chronicleChecks": [
+    {
+      "year": 1994,
+      "district": 5,
+      "chroniclePage": 193,
+      "omits": "賴翰霆",
+      "registerVotes": 3990,
+      "registerElected": true,
+      "officialRegisterPage": 2,
+      "officialRegisterURL": "https://web.cec.gov.tw/api/file/8c0c7bea-1128-43b9-aec7-4e18-bc46-c499271fae92.pdf",
+      "officialRegisterSHA256": "d8a2e62683e0bcdd32ac07d2fdadd6783155868294401bf75f0740f87638b77b"
+    },
+    {
+      "year": 1998,
+      "district": 6,
+      "chroniclePage": 193,
+      "winners": [
+        "劉添梧",
+        "林傳泉",
+        "賴翰霆",
+        "林姿妙",
+        "魏炎輝"
+      ],
+      "registerWinners": [
+        "林姿妙",
+        "魏炎輝",
+        "林傳泉",
+        "劉添梧",
+        "賴翰霆"
+      ],
+      "same": true
+    }
+  ],
+  "limits": [
+    "空白是原印空白，不当作原件明确印無，不认定私人党籍。",
+    "一项妇女保障为当选备注，不替代各区法定妇保名额。",
+    "未包括乡镇投票四项和现任；没有变更任何正式数据。"
+  ]
+}
