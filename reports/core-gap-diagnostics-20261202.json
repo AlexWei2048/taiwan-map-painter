@@ -1800,6 +1800,56 @@
     },
     {
       "office": "council",
+      "county": "宜兰县",
+      "year": 1998,
+      "status": "conflict",
+      "coreGaps": [],
+      "rosterVerified": true,
+      "direct": [
+        {
+          "year": 1998,
+          "complete": true,
+          "eligible": true,
+          "incompatible": false,
+          "conflict": false,
+          "previouslyVerified": true,
+          "expectedCandidates": 69,
+          "actualCandidates": 69,
+          "expectedContests": 12,
+          "actualContests": 12,
+          "unmatched": [],
+          "differentWinners": [],
+          "extra": []
+        }
+      ],
+      "evidence": [
+        {
+          "year": 1998,
+          "rosterVerified": true,
+          "expectedContests": 12,
+          "expectedCandidates": 69,
+          "referenceOnly": false,
+          "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA@8>:8:888888iii((",
+          "note": "政大当届完整县市名录已按县市、选区、姓名及号次逐人匹配。候选资料部分字段与该来源存在差异，保留原资料；差异及来源详见逐人核验报告。乡镇明细、投票统计及历史边界另行核验。"
+        }
+      ],
+      "rosterDifferences": {
+        "missingContests": [],
+        "extraContests": [],
+        "missingCandidates": [],
+        "extraCandidates": []
+      },
+      "verificationSummary": {
+        "passed": 0,
+        "conflicts": 0,
+        "unread": 0,
+        "total": 0
+      },
+      "metrics": [],
+      "verificationConflicts": []
+    },
+    {
+      "office": "council",
       "county": "花莲县",
       "year": 1990,
       "status": "partial_verified",

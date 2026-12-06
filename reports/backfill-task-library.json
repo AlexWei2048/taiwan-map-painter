@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "b6a3efc49f51e0d3e71ce0728807a2ec4bcb9801",
-  "taskCount": 6239,
+  "revision": "cec8704e916de8d8220d6d4b2654b54df6b0b995",
+  "taskCount": 6234,
   "byPriority": {
-    "P0": 527,
+    "P0": 528,
     "P1": 377,
     "P2": 152,
-    "P3": 4150,
+    "P3": 4144,
     "P4": 1033
   },
   "byYear": {
@@ -17,13 +17,13 @@
     "1994": 2046,
     "1995": 78,
     "1996": 257,
-    "1998": 286,
+    "1998": 285,
     "2000": 76,
     "2001": 78,
-    "2002": 203,
+    "2002": 202,
     "2004": 153,
-    "2005": 160,
-    "2006": 146,
+    "2005": 159,
+    "2006": 144,
     "2008": 153,
     "2009": 30,
     "2010": 89,
@@ -40,16 +40,16 @@
     "legislative": 1058,
     "provincial-council": 324,
     "council": 2038,
-    "township": 870,
+    "township": 868,
     "national-assembly": 593,
     "governor": 91,
-    "mayor": 699,
+    "mayor": 696,
     "president": 566
   },
   "byAuditStatus": {
-    "conflict": 70,
+    "conflict": 71,
     "missing": 1375,
-    "unverified": 4546,
+    "unverified": 4540,
     "partial": 248
   },
   "records": [
@@ -12379,6 +12379,30 @@
       ],
       "notes": [
         "1998年新竹县山地议员第11选区：政大原表宝山乡选举人数6、投票数7，投票率116.67%；六乡镇候选人票数、投票数、有效票、无效票已对账并补入；其余五乡镇选举人数亦已补入。仅宝山乡选举人数留空，保留原表6及冲突，待原件核实。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "840241e5a281f732301bc10c",
+      "year": 1998,
+      "office": "council",
+      "electorate": "",
+      "level": "evidence",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "declared-source-conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json"
+      ],
+      "notes": [
+        "69人原表与现库一致；政大第10区5、6号当选标记相反，未得首次签章公告或后续裁定，保留冲突。12区文字范围一致，非历史几何。"
       ],
       "priority": "P0",
       "research": null,
@@ -52163,7 +52187,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -52361,7 +52414,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -52433,7 +52515,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -52457,7 +52568,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -52603,7 +52743,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -52797,7 +52966,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -52965,7 +53163,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -53257,7 +53484,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -53381,7 +53637,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -53453,7 +53738,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -53501,7 +53815,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -53675,7 +54018,36 @@
         "全区及不分区名录独立证据待核"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -53941,7 +54313,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54065,7 +54466,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54187,7 +54617,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54211,7 +54670,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54455,7 +54943,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54555,7 +55072,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54651,7 +55197,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54675,7 +55250,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54699,7 +55303,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54773,7 +55406,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 183,
+        "researchPRs": [
+          183
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷10页",
+            "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷12页",
+            "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+            "locator": "印刷13页",
+            "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4",
+            "access": "蛋卷原扫描转录及指纹，本轮未重新取得"
+          }
+        ],
+        "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
+        "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -62206,7 +62868,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 198,
+        "researchPRs": [
+          198
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf",
+            "locator": "PDF 1–3",
+            "sha256": "58b415a8887b7e538718679d6df2648e0c8154e8aacfe679c1e9f7f40a6dd88c",
+            "access": "本轮可提取正文，截图失败"
+          }
+        ],
+        "decision": "12区文字范围相符，历史几何未核。",
+        "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -62326,7 +63005,28 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 197,
+        "researchPRs": [
+          197
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf",
+            "locator": "PDF 1–3",
+            "sha256": "58b415a8887b7e538718679d6df2648e0c8154e8aacfe679c1e9f7f40a6dd88c",
+            "access": "本轮可提取正文，截图失败"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA@8>:8:888888iii((",
+            "locator": "第10区两人当选标记；既有政大对照报告"
+          }
+        ],
+        "decision": "69人原表与现库一致；政大第10区5、6号当选标记相反，未得首次签章公告或后续裁定，保留冲突。12区文字范围一致，非历史几何。",
+        "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -62854,7 +63554,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 198,
+        "researchPRs": [
+          198
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf",
+            "locator": "PDF 1–3",
+            "sha256": "58b415a8887b7e538718679d6df2648e0c8154e8aacfe679c1e9f7f40a6dd88c",
+            "access": "本轮可提取正文，截图失败"
+          }
+        ],
+        "decision": "第9–12区原印选民限定，不能替代乡镇票表。",
+        "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -66422,7 +67139,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 198,
+        "researchPRs": [
+          198
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/c71207da-f04a-4f2a-9ecc-0737fed2af34.pdf",
+            "locator": "PDF 1",
+            "sha256": "d095c700d23ab00e6b737edc72b70bd8dbb9c6b702115e0c8906c6925c6984dd",
+            "access": "本轮原页截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "12乡镇24候选票格核对一致；四项统计尚未独立核验。",
+        "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -67606,30 +68340,6 @@
       "recordId": "",
       "name": "",
       "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "dd8a54cfdf62b253bef3e3ee",
-      "year": 1998,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -68902,30 +69612,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "ee041e8b5f9028142aa8233d",
-      "year": 1998,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -75117,30 +75803,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "2bd2dfde6ba06b72e6b032e8",
-      "year": 2002,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2e78aba9b20a8690155ab96a",
       "year": 2002,
       "office": "mayor",
@@ -75233,7 +75895,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 257,
+        "researchPRs": [
+          257
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/c0c8df5a-bb3e-4673-bb2e-4e7fda85c3b2.pdf",
+            "locator": "{\"candidates\":[1],\"municipal_votes\":[1,2]}",
+            "sha256": "2787b93bce242a48033c963f29e30723356798ed97859a21eb1372e377930d3b",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "分乡候选票逐格相符；独立四项投票统计仍待核验。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -75809,7 +76488,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 257,
+        "researchPRs": [
+          257
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/c0c8df5a-bb3e-4673-bb2e-4e7fda85c3b2.pdf",
+            "locator": "{\"candidates\":[1],\"municipal_votes\":[1,2]}",
+            "sha256": "2787b93bce242a48033c963f29e30723356798ed97859a21eb1372e377930d3b",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "原表文字范围不等于历史矢量。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -84597,7 +85293,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 255,
+        "researchPRs": [
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ab08a75-85bd-4aa9-a890-f55c28cf6e61.pdf",
+            "locator": "{\"candidates_and_elections\":[1,2]}",
+            "sha256": "5c5e136f0a38f608824a3a743cb7dbe130893ddfd627532424e8195297a9583e",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "原始清册与已有候选票一致，未覆盖细分地理投票统计。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -84889,30 +85602,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "4dead92da7b0b5d1f42c5c08",
-      "year": 2005,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "502861c10b5a15df1c7be5e9",
       "year": 2005,
       "office": "township",
@@ -85005,7 +85694,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 255,
+        "researchPRs": [
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ab08a75-85bd-4aa9-a890-f55c28cf6e61.pdf",
+            "locator": "{\"candidates_and_elections\":[1,2]}",
+            "sha256": "5c5e136f0a38f608824a3a743cb7dbe130893ddfd627532424e8195297a9583e",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "原表文字范围不等于历史矢量。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -87180,7 +87886,37 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 253,
+        "researchPRs": [
+          253,
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/upload/file/2017-11-30/f3dee092-cd42-4a97-a147-16720c68c46d/7048690a21fe01733e9663ed1aac7708.pdf",
+            "locator": "PDF 1–2",
+            "sha256": null,
+            "access": "公开索引留存的两页原表文本；下载原链接现跳转中选会首页，未取得PDF字节，不能提供指纹或称已重下载原件。"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf",
+            "locator": "PDF 3–4",
+            "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6",
+            "access": "本轮正文可读，截图失败"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/b31ce837-147d-470f-8c27-c947a00ab51a.pdf",
+            "locator": "{\"candidates\":[1,2],\"electoral_scope\":[2,3]}",
+            "sha256": "d4349370fcd54f012ccb43cf23196766c4b6e12c1f3fbd3f487a1d6b8700fbca",
+            "access": "研究PR已取得原件并按指纹复核；本轮主聊天未取得原PDF"
+          }
+        ],
+        "decision": "原表文字范围不等于历史矢量。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -87672,30 +88408,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "ec1ea7d683e985bd20f893de",
-      "year": 2006,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "edf6984bf8511624aaa5c7b7",
       "year": 2006,
       "office": "council",
@@ -87740,7 +88452,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 253,
+        "researchPRs": [
+          253
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/upload/file/2017-11-30/f3dee092-cd42-4a97-a147-16720c68c46d/7048690a21fe01733e9663ed1aac7708.pdf",
+            "locator": "PDF 1–2",
+            "sha256": null,
+            "access": "公开索引留存的两页原表文本；下载原链接现跳转中选会首页，未取得PDF字节，不能提供指纹或称已重下载原件。"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf",
+            "locator": "PDF 3–4",
+            "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6",
+            "access": "本轮正文可读，截图失败"
+          }
+        ],
+        "decision": "57人清册索引转录与库一致，但全文原PDF未取到；第8区5人及3席获中选会会议独立确认，递补与初始结果分开。",
+        "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -87764,7 +88499,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 255,
+        "researchPRs": [
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/06cc0570-824d-41a1-a178-fc230c55532a.pdf",
+            "locator": "{\"candidates\":[1],\"mayor_town_vote_cells\":[1,2]}",
+            "sha256": "b42b13b94bd09441c939544b946c1f150b8ab2f66108286daa6b5a2a5a083937",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "原表文字范围不等于历史矢量。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -87942,30 +88694,6 @@
       "electorate": "",
       "level": "county",
       "county": "原台南市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "1b56b977851674e2201469c1",
-      "year": 2006,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
       "district": "",
       "recordId": "",
       "name": "",
@@ -89080,7 +89808,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 255,
+        "researchPRs": [
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/06cc0570-824d-41a1-a178-fc230c55532a.pdf",
+            "locator": "{\"candidates\":[1],\"mayor_town_vote_cells\":[1,2]}",
+            "sha256": "b42b13b94bd09441c939544b946c1f150b8ab2f66108286daa6b5a2a5a083937",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "分乡候选票逐格相符；独立四项投票统计仍待核验。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -154022,6 +154767,151 @@
         ],
         "decision": "1991年原高雄市两区域选区四项统计逐格与原表吻合，另计未投票16张。",
         "acceptance": "按实际运行及自动审计确认；原高雄市与原高雄县分开，少数民族市级统计不分摊、不计席次。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "dd8a54cfdf62b253bef3e3ee",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 198,
+        "researchPRs": [
+          198
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/c71207da-f04a-4f2a-9ecc-0737fed2af34.pdf",
+            "locator": "PDF 1",
+            "sha256": "d095c700d23ab00e6b737edc72b70bd8dbb9c6b702115e0c8906c6925c6984dd",
+            "access": "本轮原页截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "原表两名候选、12乡镇24票格一致；四项乡镇统计仍待独立核验。",
+        "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ee041e8b5f9028142aa8233d",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 198,
+        "researchPRs": [
+          198
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/3d0bd255-dfe6-4cad-9081-1b592ef69752.pdf",
+            "locator": "PDF 1–2",
+            "sha256": "ab9f8680446cacd8faba8befa5edf1b3a0794005d29d99a4d282df5bc05bab34",
+            "access": "本轮正文可读，截图失败；指纹沿用研究"
+          }
+        ],
+        "decision": "31名候选人原始票表及12名初始当选与政大一致；5项推荐原印空白，保留原值，不推断私人党籍。",
+        "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ec1ea7d683e985bd20f893de",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 253,
+        "researchPRs": [
+          253,
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/upload/file/2017-11-30/f3dee092-cd42-4a97-a147-16720c68c46d/7048690a21fe01733e9663ed1aac7708.pdf",
+            "locator": "PDF 1–2",
+            "sha256": null,
+            "access": "公开索引留存的两页原表文本；下载原链接现跳转中选会首页，未取得PDF字节，不能提供指纹或称已重下载原件。"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf",
+            "locator": "PDF 3–4",
+            "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6",
+            "access": "本轮正文可读，截图失败"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/b31ce837-147d-470f-8c27-c947a00ab51a.pdf",
+            "locator": "{\"candidates\":[1,2],\"electoral_scope\":[2,3]}",
+            "sha256": "d4349370fcd54f012ccb43cf23196766c4b6e12c1f3fbd3f487a1d6b8700fbca",
+            "access": "研究PR已取得原件并按指纹复核；本轮主聊天未取得原PDF"
+          }
+        ],
+        "decision": "57人清册索引转录与现库逐项吻合；#255取得完整官方PDF并复核同一57人和12区书面范围，指纹已归档；本轮主聊天未重新取得该PDF二进制。第8区5人及3席获中选会会议独立确认，递补与初始结果分开。未认证历史几何、现任、分乡或法定妇保。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "1b56b977851674e2201469c1",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 255,
+        "researchPRs": [
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/06cc0570-824d-41a1-a178-fc230c55532a.pdf",
+            "locator": "{\"candidates\":[1],\"mayor_town_vote_cells\":[1,2]}",
+            "sha256": "b42b13b94bd09441c939544b946c1f150b8ab2f66108286daa6b5a2a5a083937",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "2005县长原表3人及12乡镇36个票格相符；未核个人现任及四项独立投票统计。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "4dead92da7b0b5d1f42c5c08",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 255,
+        "researchPRs": [
+          255
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ab08a75-85bd-4aa9-a890-f55c28cf6e61.pdf",
+            "locator": "{\"candidates_and_elections\":[1,2]}",
+            "sha256": "5c5e136f0a38f608824a3a743cb7dbe130893ddfd627532424e8195297a9583e",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "2005乡镇市长原表12场30人一致；原印推荐空白保留，不推党籍。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "2bd2dfde6ba06b72e6b032e8",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 257,
+        "researchPRs": [
+          257
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/c0c8df5a-bb3e-4673-bb2e-4e7fda85c3b2.pdf",
+            "locator": "{\"candidates\":[1],\"municipal_votes\":[1,2]}",
+            "sha256": "2787b93bce242a48033c963f29e30723356798ed97859a21eb1372e377930d3b",
+            "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+          }
+        ],
+        "decision": "2001县长原表4人及12乡镇48个票格相符；未核个人现任及四项独立投票统计。",
+        "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
