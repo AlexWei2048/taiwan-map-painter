@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "298b8158fc29420f47edd4d178267b51f17ffdef",
+  "revision": "568f5a5a8248b2f803ce32199425fa1694750c49",
   "taskCount": 6299,
   "byPriority": {
     "P0": 526,
@@ -54729,7 +54729,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 205,
+        "checkedSources": [
+          {
+            "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "locator": "当届候选字段；物理行号见 differences-do-not-import.csv",
+            "access": "原ZIP哈希及逐键核验沿用研究交接"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=823",
+            "locator": "第3届个人页，经历史"
+          }
+        ],
+        "decision": "1995嘉义县；蔡式渊：未裁定冲突",
+        "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -54921,7 +54938,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 205,
+        "checkedSources": [
+          {
+            "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "locator": "当届候选字段；物理行号见 differences-do-not-import.csv",
+            "access": "原ZIP哈希及逐键核验沿用研究交接"
+          },
+          {
+            "url": "https://www.cy.gov.tw/IntraGen_detailS1.aspx?file_id=28050&n=523",
+            "locator": "监察院历届委员简历，经历史"
+          }
+        ],
+        "decision": "1995原高雄市；叶耀鹏：未裁定冲突",
+        "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -55750,7 +55784,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 205,
+        "checkedSources": [
+          {
+            "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "locator": "当届候选字段；物理行号见 differences-do-not-import.csv",
+            "access": "原ZIP哈希及逐键核验沿用研究交接"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=843",
+            "locator": "第3届个人页，到职及经历栏"
+          }
+        ],
+        "decision": "1995原高雄县；萧金兰：未裁定冲突",
+        "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -70719,7 +70770,48 @@
         "全区及不分区名录独立证据待核"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 205,
+        "checkedSources": [
+          {
+            "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "locator": "当届候选字段；物理行号见 differences-do-not-import.csv",
+            "access": "原ZIP哈希及逐键核验沿用研究交接"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=969",
+            "locator": "第4届，第6会期委员会及到职栏"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1024",
+            "locator": "第4届，第6会期委员会及到职栏"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=903",
+            "locator": "第4届，第6会期委员会及到职栏"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=872",
+            "locator": "第4届，第6会期委员会及到职栏"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=949",
+            "locator": "第4届，第6会期委员会及到职栏"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=913",
+            "locator": "第4届，第6会期委员会及到职栏"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1007",
+            "locator": "第4届，第6会期委员会及到职栏"
+          }
+        ],
+        "decision": "2001全域少数民族；章仁香：正式裁定为现任；杨仁福：正式裁定为现任；林正二：正式裁定为现任；瓦历斯‧贝林：正式裁定为现任；高扬升：正式裁定为现任；林春德：正式裁定为现任；曾华德：正式裁定为现任",
+        "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -70959,7 +71051,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 205,
+        "checkedSources": [
+          {
+            "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "locator": "当届候选字段；物理行号见 differences-do-not-import.csv",
+            "access": "原ZIP哈希及逐键核验沿用研究交接"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1498",
+            "locator": "第6届个人页，经历史"
+          }
+        ],
+        "decision": "2001原高雄县；赵良燕：未裁定冲突",
+        "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -71295,7 +71404,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 205,
+        "checkedSources": [
+          {
+            "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "locator": "当届候选字段；物理行号见 differences-do-not-import.csv",
+            "access": "原ZIP哈希及逐键核验沿用研究交接"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=996",
+            "locator": "第4届，第6会期委员会及到职栏"
+          }
+        ],
+        "decision": "2001苗栗；陈超明：正式裁定为现任",
+        "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -71439,7 +71565,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 205,
+        "checkedSources": [
+          {
+            "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+            "locator": "当届候选字段；物理行号见 differences-do-not-import.csv",
+            "access": "原ZIP哈希及逐键核验沿用研究交接"
+          },
+          {
+            "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=967",
+            "locator": "第4届个人页，到职及会期栏"
+          }
+        ],
+        "decision": "2001原台北县；罗恩敏：原码0不覆盖已有值；郭素春：未裁定冲突；郑三元：原码0不覆盖已有值",
+        "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
