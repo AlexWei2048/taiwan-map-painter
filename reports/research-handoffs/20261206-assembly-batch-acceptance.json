@@ -22,12 +22,20 @@
       "fields": 82,
       "decision": "公报第1页转录逐键复算，填补82项性别；未直接重取原图，保持当选状态不变",
       "commit": "e957b86d888c7ee4838e3afbe406929c8a297e7c"
+    },
+    {
+      "pr": 199,
+      "fields": 0,
+      "verifiedExistingGender": 51,
+      "verifiedCountyVoteCells": 51,
+      "verifiedTownVoteCells": 192,
+      "decision": "已按运行时元数据查重，1998/2001宜兰52项性别实际51项已有一致值、1项冲突；县级票数51相符1冲突，区域乡镇票格192相符。原始JSON空值不重复计入缺失。两届原件正文已取得，截图失败。研究台账已写入两项未关闭任务。"
     }
   ],
   "pending": [
     {
       "pr": 199,
-      "decision": "1998宜兰21项性别、72个区域乡镇票格已与当前数据复算，正式文件写入失败，未采用；2001年31项性别、120票格仍待完整复算；两届PDF正文已取得，截图失败。1998庄金生原件22/现库23票，保持现库、不分摊；马跃异文保留。"
+      "decision": "1998庄金生原件22/现库23票，保留原值，不分摊；马跃／马耀异文保留。2001杨德金宜兰清册女、现库男、新竹公报文字男，待原页复核，不改性别。"
     }
   ],
   "evidence": [
@@ -145,12 +153,30 @@
         },
         "limits": "不含当选、现任及个人票数，不转录公报年龄、地址等无关字段。不同来源名字异文保留，不将当选转录替换。"
       }
+    },
+    {
+      "pr": 199,
+      "ref": "997d9b9e47a8eabf891b45ef9156b9af6d75d699",
+      "paths": [
+        "sources/history-expansion/research/1998-2001-yilan-legislative/candidate-county-crosscheck.csv",
+        "sources/history-expansion/research/1998-2001-yilan-legislative/town-regional-crosscheck.csv"
+      ],
+      "sourceUrls": [
+        "https://web.cec.gov.tw/api/file/aa6de778-c883-497c-8cc9-49be8fa7f3a9.pdf",
+        "https://web.cec.gov.tw/api/file/8c14ab03-3b23-469a-b9c4-94e67bd65960.pdf",
+        "https://web.cec.gov.tw/api/file/d0708334-5933-4c2a-ba47-52a039b6d031.pdf"
+      ],
+      "ledgerTasks": [
+        "7df5962bbf344c3b524419f1",
+        "f79f1c5618433ee3390deaec"
+      ]
     }
   ],
   "tests": [
     "1991两条原值、姓名、号次、票数，四席及167071有效票与党别席次对账通过",
     "1996共159个唯一提名键、82空值、77原值相符、3姓名异文；回读确认159项性别",
-    "全站CI、完整度任务库重新生成及Pages部署待验收"
+    "全站CI、完整度任务库重新生成及Pages部署待验收",
+    "2001县级31票格及120乡镇票格与原件逐项复算相符；两届52个性别键与运行时元数据复核51相符、1冲突。"
   ],
-  "next": "优先继续#199，再处理#167–170完整首次公告及#155–158法定妇保。"
+  "next": "优先#167–170尚未采用的首次公告及#155–158法定妇保；补查#199冲突原件。"
 }
