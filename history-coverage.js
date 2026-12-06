@@ -3033,6 +3033,27 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   return {years,results:years.map(year=>{const rows=records.filter(r=>r.year===year),groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return {byElection:true,all:entry(rows,'全部地区'),counties:[...groups].map(([county,part])=>entry(part,county))}})};
  }
  // Shared expansion loader: browser and generated audit consume the same reviewed sources.
+
+const assemblyKaohsiungCityReturnsPath='sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json';
+function appendAssemblyKaohsiungCityReturns(out,proof,stage,norm=defaultNorm){
+ const fail=()=>{throw Error('原高雄市代表原表核验失败')},year=out.year,ds=stage?.districts?.filter(d=>d.county==='高雄市'),city=out.counties.find(x=>x.county===countyKey(norm('高雄市'),year)),p=proof?.turnout1991,fs=proof?.turnoutFields;
+ if(out.office!=='national-assembly'||![1991,1996].includes(year)||stage?.year!==year||ds?.length!==2||!city||proof?.dates?.[year]!==stage.date||fs?.join()!=='registered_voters,ballots_cast,valid_votes,invalid_votes,received_not_cast'||Object.values(proof.sources).filter(x=>x.sha256).some(x=>!/^[a-f0-9]{64}$/.test(x.sha256)))fail();
+ const metric=(group,label,complete,total)=>({group,label,complete,total}),sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
+ if(year===1991){
+  if(Object.values(p).some(v=>v.length!==5||v.some(x=>!Number.isSafeInteger(x)||x<0)||v[1]!==v[2]+v[3]||v[1]+v[4]>v[0])||p.regional1.some((x,i)=>x+p.regional2[i]!==p.regionalTotal[i])||p.plainsCityOnly.some((x,i)=>x+p.mountainCityOnly[i]!==p.minorityTotalCityOnly[i]))fail();
+  for(let i=1;i<=2;i++){const d=ds.find(x=>x.number===i);if(!d||fs.slice(0,4).some((f,n)=>d.statistics[f]!==p['regional'+i][n])||JSON.stringify(d.reportedTownScope)!==JSON.stringify(proof.regionalAreaMembership1991[i])||sum(d.candidates,c=>c.votes)!==d.statistics.valid_votes)fail();}
+  const conflict=proof.conflicts?.[0],c=ds.find(x=>x.number===1).candidates.find(x=>x.number===1);
+  if(conflict?.cityElectionHistoryRaw!==35155||conflict.centralNotice!==39155||c.votes!==39155||conflict.districtRawCandidateSum+4000!==conflict.districtPublishedValidVotes||sum(ds,d=>d.candidates.length)!==30||sum(ds,d=>d.candidates.filter(c=>c.elected).length)!==14)fail();
+  const note='1991原高雄市两区四项投票统计及11行政区文字范围与选举史原表一致；30候选票中29格一致，黄丁全原印35,155与正式公告39,155异文，保留正式值，14当选标记一致。另补平地、山地少数民族市内四项投票统计，不分配当地席次或推算分区票；文字范围不等于矢量。';
+  for(const x of [city,out.all]){const m=x.metrics.find(m=>m.label==='区域选区投票统计');if(!m||m.complete+2>m.total)fail();m.complete+=2;addArchiveReview(x,[metric('statistics','原高雄市少数民族市级四项投票统计',2,2),metric('geography','原高雄市当届文字选区范围',2,2)],note,[assemblyKaohsiungCityReturnsPath],x===city?{title:'1991原高雄市少数民族市内统计（非独立席次）',headers:['票种','选举人数','实投','有效票','无效票','领票未投'],rows:[['平地',...p.plainsCityOnly],['山地',...p.mountainCityOnly]],links:[['高雄市选举史印刷134页',proof.sources.city_1991.url+'#page=1']]}:null);}
+  city.assemblyKaohsiungCityMinorityStatistics=[{electorate:'plains',...Object.fromEntries(fs.map((f,i)=>[f,p.plainsCityOnly[i]]))},{electorate:'mountain',...Object.fromEntries(fs.map((f,i)=>[f,p.mountainCityOnly[i]]))}];
+ }else{
+  const q=proof['1996LegalSeats'];if(q?.district1!==8||q.district2!==7||q.cityTotal!==15||q.womenReservedSeats!==1||ds.find(d=>d.code==='02|000|01')?.seats!==8||ds.find(d=>d.code==='02|000|02')?.seats!==7||sum(ds,d=>d.candidates.length)!==29||sum(ds,d=>d.candidates.filter(c=>c.elected).length)!==15)fail();
+  for(const x of [city,out.all])addArchiveReview(x,[metric('statistics','原高雄市两区共享妇女保障名额原表',1,1)],'1996原高雄市两区8、7席，全市15席共用1名妇女保障名额；29候选票及15当选标记一致，个人现任冲突仍保留。',[assemblyKaohsiungCityReturnsPath]);
+  city.assemblyKaohsiungCitySharedWomenQuota={seats:15,womenReservedSeats:1,scope:'两区共用'};
+ }
+ return out;
+}
  async function loadExpansionCoverage(office,year,norm=defaultNorm,fetcher=root.fetch){
   year=Number(year);
   const fetch=fetcher,provider=(name,file)=>root[name]||(typeof module!=='undefined'&&module.exports?require(file):null);
@@ -3051,6 +3072,7 @@ if(office==='provincial-council'){const [snapshot,proof,mi,term]=await Promise.a
 if(office==='governor')return analyze(await provider('HistoryGovernor','./history-governor.js').load(year,fetcher),office,norm);
    throw Error('扩展选举档案不支持');
   })();
+  if(office==='national-assembly'&&[1991,1996].includes(year))appendAssemblyKaohsiungCityReturns(result,await readPath(assemblyKaohsiungCityReturnsPath),await readPath(year===1991?assembly1991KaohsiungCityStage:'sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json'),norm);
   return applyExpansionStandard(result,config,readPath,norm);
  }
  // Unknown statutory rules are verification tasks, never guessed zero quotas.

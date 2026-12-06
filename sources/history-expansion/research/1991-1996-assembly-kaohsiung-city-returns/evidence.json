@@ -1,0 +1,64 @@
+{
+  "scope": "原高雄市；不含原高雄縣。兩屆定期選舉；少數民族數值僅為市內實投統計。",
+  "checkedAt": "2026-12-05",
+  "baseMain": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "dates": {"1991":"1991-12-21","1996":"1996-03-23"},
+  "sources": {
+    "city_1991": {
+      "url": "https://web.cec.gov.tw/api/file/df3ca2f7-4aa5-4700-b8ce-568f95b94a2a.pdf",
+      "sha256": "82022fa4c4b9acd0af5283aaf10a3c2f7ebe53ff559807b2f004ce2e21c49a8b",
+      "locator": "《高雄市選舉史》印刷134–137頁（PDF 1–4）；p134引高雄市選舉實錄p583；pp135–137引市選委會選舉結果清冊。區域候選人資料、投票四項與行政區名分開記錄。"
+    },
+    "province_1996": {
+      "url": "https://web.cec.gov.tw/api/file/8a10703d-ba43-49b7-8293-7ba18d0d01cb.pdf",
+      "sha256": "5ad031ddf9df6b7f859db14da37522b80e542974d50dc82a65b704bba8f29cb8",
+      "locator": "台灣省選務實錄表十三，印刷267頁（PDF 1），報表頁4。PDF第2頁非高雄市，不納入。"
+    },
+    "municipal_aggregate": {
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221670/08ffff65-fb5c-46f9-ae26-2b66c136ae25.pdf#page=45",
+      "sha256": "2016a9addb6752c390196e32ac43a7148ccc27f701eacc14bf312a11d416f8d1",
+      "locator": "《高雄市行政概況》表15，印刷35頁（PDF 45）；民政局數據。兩屆區域的選舉人數／實投：1991年875075／627839；1996年934369／729099。只做市級對帳。"
+    },
+    "central_1991_notice": {
+      "locator": "中選會第三八一五七號（1991-12-28），PDF第2頁；#170原公告的轉錄，第1區1號黃丁全39155票。",
+      "workingReference": "https://github.com/AlexWei2048/taiwan-map-painter/pull/170"
+    }
+  },
+  "turnoutFields": ["registered_voters","ballots_cast","valid_votes","invalid_votes","received_not_cast"],
+  "turnout1991": {
+    "regional1": [465306,337162,330520,6642,10],
+    "regional2": [409769,290677,285095,5582,6],
+    "regionalTotal": [875075,627839,615615,12224,16],
+    "plainsCityOnly": [1979,725,690,35,1],
+    "mountainCityOnly": [529,263,252,11,0],
+    "minorityTotalCityOnly": [2508,988,942,46,1]
+  },
+  "regionalAreaMembership1991": {
+    "1": ["鹽埕區","鼓山區","旗津區","左營區","楠梓區","三民區"],
+    "2": ["新興區","前金區","苓雅區","前鎮區","小港區"]
+  },
+  "minorityCaveat": "平地、山地原表報的是高雄市內投票；候選與當選總數欄不是市級席位，未轉錄。不能把市內票當成跨區總票或另創選區。原表未列分區、逐人票。",
+  "conflicts": [{
+    "year": 1991,
+    "district": 1,
+    "ballotNumber": 1,
+    "name": "黃丁全",
+    "cityElectionHistoryRaw": 35155,
+    "centralNotice": 39155,
+    "mainStaging": 39155,
+    "districtRawCandidateSum": 326520,
+    "districtPublishedValidVotes": 330520,
+    "signedDifference": -4000,
+    "judgment": "保留39155及原印異文：正式中選會公告與分區有效票閉合均支持前者；不據市史孤立票格回改。"
+  }],
+  "1996LegalSeats": {
+    "district1": 8,
+    "district2": 7,
+    "cityTotal": 15,
+    "womenReservedSeats": 1,
+    "scope": "兩區共用的原高雄市名額；不拆成一區一名。",
+    "taskIds": ["14130cecac8d9396690fe631","0e329119ea89d06b646bac0e"]
+  },
+  "1991ResearchTaskIds": ["ff6bd338e912547581b9930c","42ef3ef85da6e429c1cb5516","03ef1313831cd26539e581f9"],
+  "notInScope": ["分行政區得票或實投拆分","歷史幾何測繪","1991婦保法定名額","1996投票日現任","從表列黨籍推斷正式推薦"]
+}
