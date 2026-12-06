@@ -5873,7 +5873,9 @@
       "state": "unresolved",
       "researchPR": 241,
       "researchPRs": [
-        241
+        241,
+        244,
+        245
       ],
       "checkedSources": [
         {
@@ -5881,10 +5883,16 @@
           "locator": "PDF 272页",
           "sha256": "6b189becf6497ad6aa0da24eb1eec56c47b5ea06df2dd8aa7f583ea20fe683f4",
           "access": "蛋卷原件转录；本轮原PDF访问失败，专项CI复算"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/d421a2f9-0c35-4fa7-a9c9-f844e9159e23.pdf",
+          "locator": "PDF 314–342；印308–336",
+          "sha256": "6b189becf6497ad6aa0da24eb1eec56c47b5ea06df2dd8aa7f583ea20fe683f4",
+          "access": "蛋卷原件转录及逐格复算，未重新取得原PDF"
         }
       ],
-      "decision": "七区28项投票统计；分乡镇原表未核",
-      "acceptance": "仅按已核维度及实际审计结案；其余保持开放"
+      "decision": "区域六区及山地第七区完整分乡镇票表：216票格、144项必需统计与既有校正后数据相符，175投开票所另复算；不改变正式数据。",
+      "acceptance": "只按真实运行矩阵及CI确认地理票表维度；不认证历史矢量边界。"
     },
     "c2b24e23635f7584c3e9295a": {
       "checkedAt": "2026-12-06",
