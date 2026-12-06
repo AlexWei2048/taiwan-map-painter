@@ -1016,6 +1016,12 @@ The official result importer supports an optional --town-turnout CSV for county-
 - 搜索记录按标准化关键词去重，保留最近使用的筛选条件，支持单条删除；领导人候选人检索使用当届已核实的所有县市汇总，不重复分县市展示。结果提供得票率、得票数及地图跳转，领导人得票地图直接选中该候选人；选举实值不变。
 - 站内弹窗统一提供拖动、四角调整大小、最大化和最小化；搜索与地区档案可非模态查看。行政区索引默认保持原位，可拖动、缩放、折叠或恢复原位。右上角方案独立入口移除，本机备份仍可从保存提示进入；左下角使用指南与纠错移除。
 
+### 2011年3月5日立法机构民代补选独立原件核验
+
+2026-12-06：验收蛋卷 #232（2011-03-05 台南、高雄第4选区补选）。复阅台南实录 PDF 198、211、219、224、226 页可提取文本；截图及独立范围公告入口未取到。两场名录共5人、两名正式当选者、两场法定范围与席次核对；台南198所逐行990项算术与投票率校验，三行政区及全区四组小计与正式库一致，保留会议71.01%与原表27.57%异值及裁定。高雄未取得逐区原表，不认证其分区票或落选者全部字段；不认证矢量。归档研究、补选专项台账及复算回归，既有票数不改、任务分母不变，实际合并和部署以CI为准。
+
+[原研究及可复算证据](reports/research-handoffs/2011-03-05-legislative-by-election-returns.md)。
+
 ### 数据补齐任务队列（2026-12-03）
 
 定期选举与补选独立维护，不合并任务数或完整率。定期选举：[任务库CSV](reports/backfill-task-library.csv) / [JSON](reports/backfill-task-library.json)；补选：[任务队列CSV](reports/by-election-backfill-queue.csv) / [JSON](reports/by-election-backfill-queue.json) / [专项完整度](reports/by-election-completeness.json)。补选按实际投票日期和场次区分；未确认历史场次总量不作为缺档或完整率分母。详见[任务库方法](reports/backfill-task-library-methodology.md)。

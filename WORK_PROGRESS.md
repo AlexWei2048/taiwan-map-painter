@@ -9,6 +9,12 @@
 - 原始补选 manifest 保留全部档案，公开读取与独立审计、任务生成使用 activeManifest；原始来源目录计数仍为原来源全量，不能用作本范围的应有场次分母。
 
 
+## 2026-12-06：2011年两场补选研究验收
+
+2026-12-06：验收蛋卷 #232（2011-03-05 台南、高雄第4选区补选）。复阅台南实录 PDF 198、211、219、224、226 页可提取文本；截图及独立范围公告入口未取到。两场名录共5人、两名正式当选者、两场法定范围与席次核对；台南198所逐行990项算术与投票率校验，三行政区及全区四组小计与正式库一致，保留会议71.01%与原表27.57%异值及裁定。高雄未取得逐区原表，不认证其分区票或落选者全部字段；不认证矢量。归档研究、补选专项台账及复算回归，既有票数不改、任务分母不变，实际合并和部署以CI为准。
+
+接续：高雄同届独立行政区票表仍待原件；检查 #251 CI 及其他未采用早期研究，不重复录入本批数据。
+
 ## 2026-11-14 legislative history
 - Added 1992—2024 regular legislative election history as ten validated year shards.
 - Added regional, party/list-allocation, plains and mountain electorate modes with era-correct 2008 reform wording.
