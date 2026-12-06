@@ -507,11 +507,22 @@
           "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
           "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
           "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+        },
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第19行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
         }
       ],
-      "decision": "#202 南投县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
-      "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
-      "researchPR": 202
+      "decision": "#202 南投县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。；既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。",
+      "researchPR": 214,
+      "researchPRs": [
+        202,
+        214
+      ]
     },
     "aa8606f92d8de7c6cba19753": {
       "checkedAt": "2026-12-06",
@@ -1232,6 +1243,329 @@
       ],
       "decision": "東引鄉议员选举人数423与正式现值一致；实投和无效票仍缺，不挪用乡长统计。",
       "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "e797951f8a7565425fb69b4c": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 213,
+      "researchPRs": [
+        213
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-9.xls A19:Q19",
+          "sha256": "b83b963dbfd685f880cf221197b54cb2bc7548d0df47978fdb228074e6bf2d3b",
+          "access": "沿用蛋卷原XLS复核及指纹；主聊天以结构化值、正式数据和闭合对账验收"
+        }
+      ],
+      "decision": "1990县级统计补入；当选性别汇总28/9与任期名册29/8冲突，保留。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "5ee659309d047c918ca6671c": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 213,
+      "researchPRs": [
+        213
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-9.xls A20:Q20",
+          "sha256": "b83b963dbfd685f880cf221197b54cb2bc7548d0df47978fdb228074e6bf2d3b",
+          "access": "沿用蛋卷原XLS复核及指纹；主聊天以结构化值、正式数据和闭合对账验收"
+        }
+      ],
+      "decision": "1994县级统计补入；有效票与七区73人37当选一致，七区各三项缺口不分摊。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "de72c53097d67935684bf6f0": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第14行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "5af76de18002f545ff783ae9": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第15行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "03eb9cbfa3ca3c50ac48ed75": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第16行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；年表日期原印1995-12-03，实际投票日1995-12-02，保留原印异文不改场次。分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "c2aaed538c70acfea08e3005": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第17行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "459e82ce3539adadae102598": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第18行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "5430ed66c2deeada5a99046a": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第20行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "e6a41c1f708ca43e7ae68f60": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-7.xls 第21行",
+          "sha256": "fd530a86761f4defb707b784e1fe7f7f797c01f5635e198feeb31854f98aa289",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "43af4e49a9ad7a3c6e5d9393": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第22行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "正式补4项县级统计；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "1afc8adac20efd5dd8693842": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第23行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "665a474ad1945f9b8d667b79": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第24行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "dc497347bfcf01ac894153df": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第25行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "652aef5d83a4260d10acf5f5": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第26行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "1bbe15b8bfe08f67b3fc8458": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第27行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "70946483cb4d0ae873880f98": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第28行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+    },
+    "ff968d6618ec311c7acc8fe1": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 214,
+      "researchPRs": [
+        214
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+          "archive": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+          "locator": "3-8.xls 第29行",
+          "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
+          "access": "蛋卷原XLS复核；整合保留原印日期"
+        }
+      ],
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
+      "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
     }
   }
 }
