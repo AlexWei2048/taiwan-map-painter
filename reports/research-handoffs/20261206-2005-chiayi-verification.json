@@ -10,7 +10,8 @@
       "auditYear": 2006,
       "researchPR": 241,
       "dimensions": {
-        "source": "159c5a08ae907668334068a9"
+        "source": "159c5a08ae907668334068a9",
+        "geography": "8bbb6d6cc11dba717b1b1745"
       },
       "contestIds": [
         "2005-council:嘉义县:mountain:第7选举区",
@@ -79,7 +80,12 @@
         "2005-council:嘉义县:regional:第6选举区:8",
         "2005-council:嘉义县:regional:第6选举区:9"
       ],
-      "note": "七区56人原始票表及37人正式当选公告、28项选区统计；分乡镇票表和几何仍待核。"
+      "note": "七区56人原始票表及37人正式当选公告、28项选区统计；区域第1–6区18乡镇162票格、山地第7区175投开票所汇总18乡镇54票格，合计144项分乡镇必需统计，与运行数据及既有行政代码校正一致；不核历史几何。",
+      "researchPRs": [
+        241,
+        244,
+        245
+      ]
     },
     {
       "office": "township",
@@ -150,6 +156,23 @@
   ],
   "limitations": [
     "原始PDF本轮访问失败，沿用研究原件转录及指纹；专项CI复算。",
-    "不核实空白推荐、个人现任、议员分乡镇票或历史几何。"
+    "不核实空白推荐、个人现任、历史几何。"
+  ],
+  "townEvidence": [
+    {
+      "pr": 244,
+      "report": "reports/research-handoffs/2005-chiayi-county-council-regional-town-returns.md",
+      "pdfPages": "314–335",
+      "candidateVoteCells": 162,
+      "requiredStatistics": 72
+    },
+    {
+      "pr": 245,
+      "report": "reports/research-handoffs/2005-chiayi-county-council-mountain-town-returns.md",
+      "pdfPages": "336–342",
+      "precincts": 175,
+      "candidateVoteCells": 54,
+      "requiredStatistics": 72
+    }
   ]
 }
