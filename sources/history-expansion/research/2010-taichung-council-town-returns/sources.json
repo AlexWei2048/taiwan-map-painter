@@ -1,0 +1,78 @@
+{
+  "pdfs": {
+    "tc-votes.pdf": {
+      "file": "tc-votes.pdf",
+      "url": "https://web.cec.gov.tw/api/file/246aadc5-3da0-4226-9415-66415962bc33.pdf",
+      "sha256": "665973505c85207e4b32a5d19923f7ec2489a738a750ffeccd45c56fd276905d"
+    },
+    "gender.pdf": {
+      "file": "gender.pdf",
+      "url": "https://web.cec.gov.tw/api/file/9953ab45-1790-4149-9c34-2b85d909a140.pdf",
+      "sha256": "3fe53086fab7b7a4d22a64d72fe1dd96a835e5369be793f4b7288f0fcf6d90c9"
+    },
+    "draw.pdf": {
+      "file": "draw.pdf",
+      "url": "https://web.cec.gov.tw/api/file/969e7a8c-00af-47a4-9c52-d25cd6abc616.pdf",
+      "sha256": "3ea5be2d3046cfcbd498d8a7ebbe55934f1f0c6ef31cff802de14304ca244038"
+    },
+    "revoke.pdf": {
+      "file": "revoke.pdf",
+      "url": "https://web.cec.gov.tw/api/file/57a8545d-9b20-4011-9b94-a855723c2c50.pdf",
+      "sha256": "f8966e9c2f776316450323126ed0501eb02c4f19f59c157f7a1d4f5b5febdf92"
+    },
+    "2010.pdf": {
+      "file": "2010.pdf",
+      "url": "https://web.cec.gov.tw/api/file/77408b34-ceb8-4703-935a-5f6de2f523ae.pdf",
+      "sha256": "1591f6fb7a4ff173791ece097a261ce97c5f46e342ea1f8f802dd5c3f9bf27ce"
+    }
+  },
+  "election_date": "2010-11-27",
+  "registration_poll_reconciliation": [
+    649,
+    2,
+    647,
+    1,
+    646
+  ],
+  "eligibility": [
+    {
+      "city": "台北市",
+      "district": 2,
+      "name": "許德興",
+      "number": null,
+      "status": "application_invalid",
+      "source": "2010.pdf",
+      "pdf_pages": [
+        116
+      ]
+    },
+    {
+      "city": "新北市",
+      "district": 2,
+      "name": "蔡宗一",
+      "number": null,
+      "status": "application_not_approved",
+      "source": "2010.pdf",
+      "pdf_pages": [
+        116,
+        117
+      ]
+    },
+    {
+      "city": "台中市",
+      "district": 1,
+      "name": "姚應龍",
+      "number": 10,
+      "status": "revoked_before_poll_retained_blank",
+      "source": "revoke.pdf",
+      "pdf_pages": [
+        1
+      ],
+      "notice": "中市選一字第0992350631號",
+      "notice_date": "2010-11-18",
+      "counts_as_candidate": false,
+      "votes_for_blank_are_invalid": true,
+      "votes_for_blank_count": null
+    }
+  ]
+}
