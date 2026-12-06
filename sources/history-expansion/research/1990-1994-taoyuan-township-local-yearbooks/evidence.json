@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "county": "桃園縣",
+  "office": "township",
+  "nature": "regular",
+  "review_date": "2026-12-05",
+  "sources": {
+    "guishan": {
+      "title": "龜山區志：行政組織與地方選舉，表3-7",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOTIvUmVsRmlsZS8xMjE0My83MDI2NDAv5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D",
+      "sha256": "be2c60e501adfa89d44942ecc08a39a29bea41190b6b8338d43d46f6aad6db01",
+      "pdf_pages": [
+        16
+      ]
+    },
+    "luzhu": {
+      "title": "99年蘆竹鄉統計要覽，表4-2",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=OTnlubTluqbomIbnq7nphInntbHoqIjopoHopr0tNC5wZGY%3D&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMjY4NC8xMTc5Njk0Lzk55bm05bqm6JiG56u56YSJ57Wx6KiI6KaB6Ka9LTQucGRm",
+      "sha256": "7a05de4b9dd18c4c416c774e93c815dc0c532f58bdbe42c4c3d4b183b2bdc166",
+      "pdf_pages": [
+        5,
+        6
+      ]
+    },
+    "pingzhen": {
+      "title": "平鎮區105年統計年報，第43–44頁",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTA15bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNzUvUmVsRmlsZS8xMTg0Ny82ODE1MjUvMTA15bm057Wx6KiI5bm05aCxLnBkZg%3D%3D",
+      "sha256": "3f26d0bb46915573217c0abc826d044c0e7743e216ba79bc66e3d6e117ffe36f",
+      "pdf_pages": [
+        12,
+        13
+      ]
+    },
+    "luzhu_crosscheck": {
+      "title": "蘆竹改制後區統計資料，表3-2",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=My7ooYzmlL%2FntYTnuZToiIflnLDmlrnpgbjoiIkucGRm&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMjY4NC8xMTgwMDc0LzMu6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D",
+      "sha256": "291564cd4eed8d349cef04fd7a858eb32cddbd0c593a7684b5a5cf55ee305e53",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "independent_primary_record": false
+    }
+  },
+  "records": [
+    {
+      "date": "1990-01-20",
+      "town": "龜山鄉",
+      "source": "guishan",
+      "pdf_pages": [
+        16
+      ],
+      "status": "four_counts_verified_from_official_local_secondary_source",
+      "statistics": {
+        "registered_voters": 53100,
+        "ballots_cast": 40258,
+        "valid_votes": 39058,
+        "invalid_votes": 1200
+      },
+      "candidate_count": 3,
+      "male_candidates": null,
+      "female_candidates": null,
+      "issued_not_cast": null,
+      "issued_not_cast_as_printed": "—",
+      "turnout_pct_as_printed": "75.82",
+      "winner_name_as_printed": "曾忠義",
+      "winner_party": null,
+      "candidate_votes": null
+    },
+    {
+      "date": "1990-01-20",
+      "town": "蘆竹鄉",
+      "source": "luzhu",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "status": "ballot_counts_conflict",
+      "statistics": {
+        "registered_voters": 32083,
+        "ballots_cast": null,
+        "valid_votes": null,
+        "invalid_votes": null
+      },
+      "statistics_as_printed": {
+        "registered_voters": 32083,
+        "ballots_cast": 27680,
+        "valid_votes": 26983,
+        "invalid_votes": 696
+      },
+      "ballots_minus_valid_and_invalid": 1,
+      "candidate_count": 3,
+      "male_candidates": 3,
+      "female_candidates": 0,
+      "issued_not_cast_as_printed": 1,
+      "turnout_pct_as_printed": "86.27",
+      "winner_name_as_printed": "曾文敬",
+      "winner_party_as_printed": "國民黨",
+      "formal_nomination": null,
+      "candidate_votes": null,
+      "limits": "A matching secondary edition repeats the same one-ballot issue. The printed issued-but-not-cast count is 1, but that does not prove the totals are using different definitions. Do not subtract it from turnout or alter either component without the original return."
+    },
+    {
+      "date": "1994-01-29",
+      "town": "龜山鄉",
+      "source": "guishan",
+      "pdf_pages": [
+        16
+      ],
+      "status": "optional_field_increment_only",
+      "issued_not_cast": 1,
+      "existing_statistics_crosscheck": {
+        "registered_voters": 53373,
+        "ballots_cast": 38228,
+        "valid_votes": 37261,
+        "invalid_votes": 967
+      },
+      "existing_candidate_count": 2,
+      "existing_winner_name": "曾忠義"
+    },
+    {
+      "date": "1990-01-20",
+      "town": "平鎮鄉",
+      "source": "pingzhen",
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "printed_pages": [
+        43,
+        44
+      ],
+      "status": "term_evidence_only_not_official_result",
+      "officeholder_at_poll": "陳進祥",
+      "officeholder_at_poll_term": [
+        "1986-03-01",
+        "1990-02-28"
+      ],
+      "next_term_officeholder": "莊玉光",
+      "next_term": [
+        "1990-03-01",
+        "1994-02-28"
+      ],
+      "within_term_redesignation": {
+        "effective_date": "1992-03-01",
+        "name_after": "平鎮市"
+      },
+      "official_winner": null,
+      "candidate_votes": null
+    }
+  ]
+}
