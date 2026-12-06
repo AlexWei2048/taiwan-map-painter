@@ -6400,7 +6400,8 @@
       "state": "unresolved",
       "researchPR": 253,
       "researchPRs": [
-        253
+        253,
+        255
       ],
       "checkedSources": [
         {
@@ -6414,17 +6415,24 @@
           "locator": "PDF 3–4",
           "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6",
           "access": "本轮正文可读，截图失败"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b31ce837-147d-470f-8c27-c947a00ab51a.pdf",
+          "locator": "{\"candidates\":[1,2],\"electoral_scope\":[2,3]}",
+          "sha256": "d4349370fcd54f012ccb43cf23196766c4b6e12c1f3fbd3f487a1d6b8700fbca",
+          "access": "研究PR已取得原件并按指纹复核；本轮主聊天未取得原PDF"
         }
       ],
-      "decision": "57人清册索引转录与库一致，但全文原PDF未取到；第8区5人及3席获中选会会议独立确认，递补与初始结果分开。",
-      "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      "decision": "57人清册索引转录与现库逐项吻合；#255取得完整官方PDF并复核同一57人和12区书面范围，指纹已归档；本轮主聊天未重新取得该PDF二进制。第8区5人及3席获中选会会议独立确认，递补与初始结果分开。未认证历史几何、现任、分乡或法定妇保。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
     },
     "beef405403121a8037b553a7": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
       "researchPR": 253,
       "researchPRs": [
-        253
+        253,
+        255
       ],
       "checkedSources": [
         {
@@ -6438,10 +6446,16 @@
           "locator": "PDF 3–4",
           "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6",
           "access": "本轮正文可读，截图失败"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b31ce837-147d-470f-8c27-c947a00ab51a.pdf",
+          "locator": "{\"candidates\":[1,2],\"electoral_scope\":[2,3]}",
+          "sha256": "d4349370fcd54f012ccb43cf23196766c4b6e12c1f3fbd3f487a1d6b8700fbca",
+          "access": "研究PR已取得原件并按指纹复核；本轮主聊天未取得原PDF"
         }
       ],
-      "decision": "57人清册索引转录与库一致，但全文原PDF未取到；第8区5人及3席获中选会会议独立确认，递补与初始结果分开。",
-      "acceptance": "按实际运行与自动审计确认；未覆盖字段继续开放。"
+      "decision": "原表文字范围不等于历史矢量。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
     },
     "f776c8d8f09c7f78958a0d6f": {
       "checkedAt": "2026-12-06",
@@ -7126,6 +7140,168 @@
       ],
       "decision": "同期图录79名原当选与24个应选数均相符，仅核获选者及同期报道。",
       "acceptance": "待完整候选人正式结果清册及签章公告；不关闭独立名录任务。"
+    },
+    "1b56b977851674e2201469c1": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 255,
+      "researchPRs": [
+        255
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/06cc0570-824d-41a1-a178-fc230c55532a.pdf",
+          "locator": "{\"candidates\":[1],\"mayor_town_vote_cells\":[1,2]}",
+          "sha256": "b42b13b94bd09441c939544b946c1f150b8ab2f66108286daa6b5a2a5a083937",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "2005县长原表3人及12乡镇36个票格相符；未核个人现任及四项独立投票统计。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "b1dd7f0080aa811fe452b0b0": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 255,
+      "researchPRs": [
+        255
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/06cc0570-824d-41a1-a178-fc230c55532a.pdf",
+          "locator": "{\"candidates\":[1],\"mayor_town_vote_cells\":[1,2]}",
+          "sha256": "b42b13b94bd09441c939544b946c1f150b8ab2f66108286daa6b5a2a5a083937",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "分乡候选票逐格相符；独立四项投票统计仍待核验。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "0059f1b91509e064536b174f": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 255,
+      "researchPRs": [
+        255
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/06cc0570-824d-41a1-a178-fc230c55532a.pdf",
+          "locator": "{\"candidates\":[1],\"mayor_town_vote_cells\":[1,2]}",
+          "sha256": "b42b13b94bd09441c939544b946c1f150b8ab2f66108286daa6b5a2a5a083937",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "原表文字范围不等于历史矢量。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "4dead92da7b0b5d1f42c5c08": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 255,
+      "researchPRs": [
+        255
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/2ab08a75-85bd-4aa9-a890-f55c28cf6e61.pdf",
+          "locator": "{\"candidates_and_elections\":[1,2]}",
+          "sha256": "5c5e136f0a38f608824a3a743cb7dbe130893ddfd627532424e8195297a9583e",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "2005乡镇市长原表12场30人一致；原印推荐空白保留，不推党籍。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "0eab88e9fc5300a0504230ad": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 255,
+      "researchPRs": [
+        255
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/2ab08a75-85bd-4aa9-a890-f55c28cf6e61.pdf",
+          "locator": "{\"candidates_and_elections\":[1,2]}",
+          "sha256": "5c5e136f0a38f608824a3a743cb7dbe130893ddfd627532424e8195297a9583e",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "原始清册与已有候选票一致，未覆盖细分地理投票统计。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "56c34366f2a29e6a91abfb92": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 255,
+      "researchPRs": [
+        255
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/2ab08a75-85bd-4aa9-a890-f55c28cf6e61.pdf",
+          "locator": "{\"candidates_and_elections\":[1,2]}",
+          "sha256": "5c5e136f0a38f608824a3a743cb7dbe130893ddfd627532424e8195297a9583e",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "原表文字范围不等于历史矢量。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "2bd2dfde6ba06b72e6b032e8": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 257,
+      "researchPRs": [
+        257
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/c0c8df5a-bb3e-4673-bb2e-4e7fda85c3b2.pdf",
+          "locator": "{\"candidates\":[1],\"municipal_votes\":[1,2]}",
+          "sha256": "2787b93bce242a48033c963f29e30723356798ed97859a21eb1372e377930d3b",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "2001县长原表4人及12乡镇48个票格相符；未核个人现任及四项独立投票统计。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "39056d31fe11da384a2e74ab": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 257,
+      "researchPRs": [
+        257
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/c0c8df5a-bb3e-4673-bb2e-4e7fda85c3b2.pdf",
+          "locator": "{\"candidates\":[1],\"municipal_votes\":[1,2]}",
+          "sha256": "2787b93bce242a48033c963f29e30723356798ed97859a21eb1372e377930d3b",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "分乡候选票逐格相符；独立四项投票统计仍待核验。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "723d0935798601b1556a0da8": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 257,
+      "researchPRs": [
+        257
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/c0c8df5a-bb3e-4673-bb2e-4e7fda85c3b2.pdf",
+          "locator": "{\"candidates\":[1],\"municipal_votes\":[1,2]}",
+          "sha256": "2787b93bce242a48033c963f29e30723356798ed97859a21eb1372e377930d3b",
+          "access": "本轮主聊天复阅原件截图及正文；指纹沿用研究"
+        }
+      ],
+      "decision": "原表文字范围不等于历史矢量。",
+      "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
     }
   }
 }
