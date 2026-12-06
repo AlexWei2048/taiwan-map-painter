@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "e896e265c3b61b5e1defde096569d080152eb8f7",
+  "revision": "4ed3ada05f42f59a5cc5c83d8caa01acc9f94fa9",
   "taskCount": 6302,
   "byPriority": {
     "P0": 528,
@@ -94433,7 +94433,8 @@
         "state": "unresolved",
         "researchPR": 218,
         "researchPRs": [
-          218
+          218,
+          223
         ],
         "checkedSources": [
           {
@@ -94447,10 +94448,15 @@
             "locator": "PDF第2页",
             "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-five-cities-council-legal-scope-and-results.md；reports/research-handoffs/2010-taipei-council-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。；103人原始候选票、36组行政区小计、296条分区得票、144统计格。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -95042,10 +95048,15 @@
             "url": "https://web.cec.gov.tw/api/file/d013c16c-c2dd-46e9-afbc-25fa81ca073a.zip",
             "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
             "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-five-cities-council-legal-scope-and-results.md；reports/research-handoffs/2010-new-taipei-town-returns.md；reports/research-handoffs/2010-new-taipei-council-candidate-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010新北142名候选人、12区、90项明印推荐、66名表列当选，逐区有效票闭合。原印空白不作为独立党籍证据。未核个人现任、分乡票及几何。；2010新北议员87组737票、市长29组58票及464项统计，分票种闭合。不覆盖2009原台北县。",
-        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010新北142名候选人、12区、90项明印推荐、66名表列当选，逐区有效票闭合。原印空白不作为独立党籍证据。未核个人现任、分乡票及几何。；2010新北议员87组737票、市长29组58票及464项统计，分票种闭合。不覆盖2009原台北县。；仅2010新北实际选举；142人原表、87组分行政区737票格及348统计格；不覆盖2009原台北县。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -95298,10 +95309,11 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 226,
+        "researchPR": 235,
         "researchPRs": [
           218,
-          226
+          226,
+          235
         ],
         "checkedSources": [
           {
@@ -95342,10 +95354,30 @@
             "url": "https://web.cec.gov.tw/api/file/5bae8f2a-69fe-48dd-b089-f8e8362b04a8.pdf#page=5",
             "locator": "reports/research-handoffs/2010-tainan-council-returns.md；原件页码与哈希见证据包",
             "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/tnec/article/591",
+            "locator": "reports/research-handoffs/2010-tainan-council-original-status.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/bfb639f9-655e-46ac-95cc-2ccebdc137d8.pdf",
+            "locator": "reports/research-handoffs/2010-tainan-council-original-status.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/23b881e8-2e80-45a5-bcb3-7d96f16a4e85.pdf#page=131",
+            "locator": "reports/research-handoffs/2010-tainan-council-original-status.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-five-cities-council-legal-scope-and-results.md；reports/research-handoffs/2010-tainan-council-returns.md；reports/research-handoffs/2010-tainan-council-original-status.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 台南市 18区书面范围、57应选席和8法定妇保席与正式库一致。57名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台南18区130名候选人、74明印推荐，得票和原印百分比复算；地方实录误印山地第17区，正式候选公告及当晚表支持第18区。原表无当选标记，不认证当选或现任。",
-        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+        "decision": "2010实际选举 台南市 18区书面范围、57应选席和8法定妇保席与正式库一致。57名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台南18区130名候选人、74明印推荐，得票和原印百分比复算；地方实录误印山地第17区，正式候选公告及当晚表支持第18区。原表无当选标记，不认证当选或现任。；130人候选原表和逐人当选标记；山地第17区误植以当晚表和公告裁定第18区；乡镇票表仍待核。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -95606,7 +95638,8 @@
         "state": "unresolved",
         "researchPR": 218,
         "researchPRs": [
-          218
+          218,
+          222
         ],
         "checkedSources": [
           {
@@ -95620,10 +95653,15 @@
             "locator": "PDF第3页",
             "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。；87组完整分行政区票表448票格348统计；137人总票回加；独立逐人候选原表仍待核。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -96621,10 +96659,15 @@
             "url": "https://web.cec.gov.tw/api/file/a2a89f86-10ad-4875-8c8c-39b7fb4dd433.pdf",
             "locator": "reports/research-handoffs/2010-taipei-council-returns.md；原件页码与哈希见证据包",
             "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-five-cities-council-legal-scope-and-results.md；reports/research-handoffs/2010-taipei-council-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。62名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台北103名候选人、84明印推荐、36组行政区小计、296票及144统计值；黄向羣字形保留。",
-        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。62名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台北103名候选人、84明印推荐、36组行政区小计、296票及144统计值；黄向羣字形保留。；103人原始候选票、36组行政区小计、296条分区得票、144统计格。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -97458,9 +97501,12 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 218,
+        "researchPR": 234,
         "researchPRs": [
-          218
+          218,
+          233,
+          234,
+          229
         ],
         "checkedSources": [
           {
@@ -97474,10 +97520,55 @@
             "locator": "PDF第4、5页",
             "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/khec/article/22394",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=952",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=953",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=954",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=955",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote411.asp?pass1=M%3A8988%3E%3C88888888iii%28%28",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=905",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-regional-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/229",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-regional-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-five-cities-council-legal-scope-and-results.md；reports/research-handoffs/2010-kaohsiung-council-candidate-returns.md；reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；reports/research-handoffs/2010-kaohsiung-council-regional-town.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。；134人原始候选表、苏炎城当选公告裁定、全15区114组分行政区票表584票格456统计。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -97558,11 +97649,13 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 227,
+        "researchPR": 234,
         "researchPRs": [
           218,
           229,
-          227
+          227,
+          233,
+          234
         ],
         "checkedSources": [
           {
@@ -97623,10 +97716,50 @@
             "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=42",
             "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md；原件页码与哈希见证据包",
             "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=952",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=953",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=954",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=955",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote411.asp?pass1=M%3A8988%3E%3C88888888iii%28%28",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=905",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-regional-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/229",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-regional-town.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-five-cities-council-legal-scope-and-results.md；reports/research-handoffs/2010-kaohsiung-council-candidate-returns.md；reports/research-handoffs/2010-kaohsiung-council-indigenous-town.md；reports/research-handoffs/2010-kaohsiung-council-regional-town.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010高雄134名候选人、15区、87项明印推荐；苏炎城地方册否、正式公告是，主聊天复阅高雄市议会2010-12-06首批当选名单，维持现库当选。其余姓名异文保留，未核个人现任、分区票及几何。；2010高雄市长38区114条候选票和152统计值；议员仅4组市级选民实投8值，不代替议员逐区统计。",
-        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010高雄134名候选人、15区、87项明印推荐；苏炎城地方册否、正式公告是，主聊天复阅高雄市议会2010-12-06首批当选名单，维持现库当选。其余姓名异文保留，未核个人现任、分区票及几何。；2010高雄市长38区114条候选票和152统计值；议员仅4组市级选民实投8值，不代替议员逐区统计。；134人原始候选表、苏炎城当选公告裁定、全15区114组分行政区票表584票格456统计。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -97868,7 +98001,9 @@
         "state": "unresolved",
         "researchPR": 218,
         "researchPRs": [
-          218
+          218,
+          224,
+          228
         ],
         "checkedSources": [
           {
@@ -97882,10 +98017,15 @@
             "locator": "PDF第2、3页",
             "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-five-cities-council-legal-scope-and-results.md；reports/research-handoffs/2010-new-taipei-town-returns.md；reports/research-handoffs/2010-new-taipei-council-candidate-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
           }
         ],
-        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。；仅2010新北实际选举；142人原表、87组分行政区737票格及348统计格；不覆盖2009原台北县。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -98929,7 +99069,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPRs": [
+          224
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
+          }
+        ],
+        "decision": "仅2010新北29区58票格116统计值，独立原表回加闭合。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99664,7 +99819,28 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 230,
+        "researchPRs": [
+          230
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/e75b3706-6249-4d38-aa26-82594fd30ce7.pdf#page=1",
+            "locator": "reports/research-handoffs/2010-tainan-mayor-town-returns.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-tainan-mayor-town-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
+          }
+        ],
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。",
+        "decision": "37区74票格148统计值，完整原表及全市回加。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99787,7 +99963,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 230,
+        "researchPRs": [
+          230
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/e75b3706-6249-4d38-aa26-82594fd30ce7.pdf#page=1",
+            "locator": "reports/research-handoffs/2010-tainan-mayor-town-returns.md；页码与指纹见证据包",
+            "access": "研究原件转录；按现行资产复算，未重复下载原件"
+          }
+        ],
+        "acceptance": "仅验收该字段维度，不认证未核字段或几何。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99907,7 +100098,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPRs": [
+          227
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/reports/research-handoffs/20261206-2010-verification-dimensions.json",
+            "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md",
+            "access": "完整维度逐键复算；生效状态由实际审计重新计算"
+          }
+        ],
+        "decision": "38区114票格152统计值，完整原表及全市回加。",
+        "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
