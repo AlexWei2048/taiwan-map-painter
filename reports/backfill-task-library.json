@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "9323f16d415d642923f6c10c552e4beba288f241",
+  "revision": "e896e265c3b61b5e1defde096569d080152eb8f7",
   "taskCount": 6302,
   "byPriority": {
     "P0": 528,
@@ -94550,9 +94550,10 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 218,
+        "researchPR": 222,
         "researchPRs": [
-          218
+          218,
+          222
         ],
         "checkedSources": [
           {
@@ -94578,10 +94579,35 @@
             "locator": "同号正式当选公告签章原件",
             "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/246aadc5-3da0-4226-9415-66415962bc33.pdf",
+            "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/77408b34-ceb8-4703-935a-5f6de2f523ae.pdf#page=116",
+            "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/969e7a8c-00af-47a4-9c52-d25cd6abc616.pdf#page=1",
+            "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/57a8545d-9b20-4011-9b94-a855723c2c50.pdf#page=1",
+            "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/9953ab45-1790-4149-9c34-2b85d909a140.pdf",
+            "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
           }
         ],
-        "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。63名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。63名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台中87组行政区统计、448条分区候选票、348统计值，137人选区票闭合；五都48组统计仅为聚合证据，三名未实际参选资格另存。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -94971,9 +94997,11 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 218,
+        "researchPR": 224,
         "researchPRs": [
-          218
+          218,
+          228,
+          224
         ],
         "checkedSources": [
           {
@@ -94999,10 +95027,25 @@
             "locator": "同号正式当选公告签章原件",
             "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/0ce479b1-ba14-474e-8329-d5bd05e732a2.pdf#page=2",
+            "locator": "reports/research-handoffs/2010-new-taipei-council-candidate-returns.md；页码、原件指纹见结构化证据",
+            "access": "蛋卷转录及原件定位；待CI复算，主聊天未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/tpcec/article/20462",
+            "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d013c16c-c2dd-46e9-afbc-25fa81ca073a.zip",
+            "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
           }
         ],
-        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010新北142名候选人、12区、90项明印推荐、66名表列当选，逐区有效票闭合。原印空白不作为独立党籍证据。未核个人现任、分乡票及几何。；2010新北议员87组737票、市长29组58票及464项统计，分票种闭合。不覆盖2009原台北县。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -95255,9 +95298,10 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 218,
+        "researchPR": 226,
         "researchPRs": [
-          218
+          218,
+          226
         ],
         "checkedSources": [
           {
@@ -95283,10 +95327,25 @@
             "locator": "同号正式当选公告签章原件",
             "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/23b881e8-2e80-45a5-bcb3-7d96f16a4e85.pdf#page=53",
+            "locator": "reports/research-handoffs/2010-tainan-council-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/23b881e8-2e80-45a5-bcb3-7d96f16a4e85.pdf#page=542",
+            "locator": "reports/research-handoffs/2010-tainan-council-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/5bae8f2a-69fe-48dd-b089-f8e8362b04a8.pdf#page=5",
+            "locator": "reports/research-handoffs/2010-tainan-council-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
           }
         ],
-        "decision": "2010实际选举 台南市 18区书面范围、57应选席和8法定妇保席与正式库一致。57名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 台南市 18区书面范围、57应选席和8法定妇保席与正式库一致。57名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台南18区130名候选人、74明印推荐，得票和原印百分比复算；地方实录误印山地第17区，正式候选公告及当晚表支持第18区。原表无当选标记，不认证当选或现任。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -96523,9 +96582,10 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 218,
+        "researchPR": 223,
         "researchPRs": [
-          218
+          218,
+          223
         ],
         "checkedSources": [
           {
@@ -96551,10 +96611,20 @@
             "locator": "同号正式当选公告签章原件",
             "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/70437e2a-e37a-4413-a0a8-97834e348903.pdf#page=2",
+            "locator": "reports/research-handoffs/2010-taipei-council-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/a2a89f86-10ad-4875-8c8c-39b7fb4dd433.pdf",
+            "locator": "reports/research-handoffs/2010-taipei-council-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
           }
         ],
-        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。62名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。62名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台北103名候选人、84明印推荐、36组行政区小计、296票及144统计值；黄向羣字形保留。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -97488,9 +97558,11 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 218,
+        "researchPR": 227,
         "researchPRs": [
-          218
+          218,
+          229,
+          227
         ],
         "checkedSources": [
           {
@@ -97516,10 +97588,45 @@
             "locator": "同号正式当选公告签章原件",
             "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
             "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=738",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-candidate-returns.md；页码、原件指纹见结构化证据",
+            "access": "蛋卷转录及原件定位；待CI复算，主聊天未重取原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016236/ch02/type3/gov15/num4/OEg.pdf#page=11",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-candidate-returns.md；页码、原件指纹见结构化证据",
+            "access": "蛋卷转录及原件定位；待CI复算，主聊天未重取原件"
+          },
+          {
+            "url": "https://www.kcc.gov.tw/News_Content.aspx?n=47&s=2412",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-candidate-returns.md；页码、原件指纹见结构化证据",
+            "access": "主聊天直接复阅首届当选公告"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/33df71c1-c2cb-4630-9c88-c87df94e2412.pdf#page=3",
+            "locator": "reports/research-handoffs/2010-kaohsiung-council-candidate-returns.md；页码、原件指纹见结构化证据",
+            "access": "蛋卷转录及原件定位；待CI复算，主聊天未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/khec/article/22394",
+            "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=859",
+            "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=42",
+            "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
           }
         ],
-        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
-        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010高雄134名候选人、15区、87项明印推荐；苏炎城地方册否、正式公告是，主聊天复阅高雄市议会2010-12-06首批当选名单，维持现库当选。其余姓名异文保留，未核个人现任、分区票及几何。；2010高雄市长38区114条候选票和152统计值；议员仅4组市级选民实投8值，不代替议员逐区统计。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -98173,7 +98280,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98200,9 +98358,10 @@
       "research": {
         "checkedAt": "2026-12-06",
         "state": "unresolved",
-        "researchPR": 214,
+        "researchPR": 220,
         "researchPRs": [
-          214
+          214,
+          220
         ],
         "checkedSources": [
           {
@@ -98211,10 +98370,50 @@
             "locator": "3-8.xls 第27行",
             "sha256": "8af16cf549ff11fe9d5e8edef5431be1114d88230a27a905ce22e28cd193a621",
             "access": "蛋卷原XLS复核；整合保留原印日期"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
           }
         ],
-        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。",
-        "acceptance": "仅补列明县级或地方统计证据；逐人、原始票表与边界仍按独立任务核验。"
+        "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。；2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -98311,7 +98510,33 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 227,
+        "researchPRs": [
+          227
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/khec/article/22394",
+            "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=859",
+            "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/96c73d1c-0597-45ac-aadc-1a27cff31e58.pdf#page=42",
+            "locator": "reports/research-handoffs/2010-kaohsiung-mayor-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2010高雄市长38区114条候选票和152统计值；议员仅4组市级选民实投8值，不代替议员逐区统计。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98335,7 +98560,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98359,7 +98635,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98383,7 +98710,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98599,7 +98977,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98743,7 +99172,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98839,7 +99319,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98863,7 +99394,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98887,7 +99469,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98911,7 +99544,28 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 224,
+        "researchPRs": [
+          224
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/tpcec/article/20462",
+            "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d013c16c-c2dd-46e9-afbc-25fa81ca073a.zip",
+            "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2010新北议员87组737票、市长29组58票及464项统计，分票种闭合。不覆盖2009原台北县。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98935,7 +99589,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -98983,7 +99688,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99199,7 +99955,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99343,7 +100150,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99391,7 +100249,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99415,7 +100324,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -99559,7 +100519,58 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "state": "unresolved",
+        "checkedAt": "2026-12-06",
+        "researchPR": 220,
+        "researchPRs": [
+          220
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/f8a695fa-acf4-42ba-8c8c-078d238b990c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ebabe5c5-73d7-4942-a755-59fb44aa9230.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=65",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/c3aa3ba2-909a-4133-9016-216001b3f80b.pdf#page=58",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e7610047-e0e4-44f1-9309-e8d4c50442db.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d01ab37a-8b7f-4c96-b2e0-15148fe42661.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
+            "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
+            "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+          }
+        ],
+        "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
+        "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
