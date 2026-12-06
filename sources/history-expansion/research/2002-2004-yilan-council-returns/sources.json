@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-12-06",
+  "county": "宜兰县",
+  "sources": [
+    {
+      "file": "t02.pdf", "office": "township", "electionDate": "2002-01-26",
+      "pdf": "https://web.cec.gov.tw/api/file/aeaf30d2-d186-40a9-8ab5-1f4280482b7e.pdf",
+      "sha256": "650341419d4f4ab2db6d4dfe1305dca54a945afa8861bc73b3f812df3f937f32",
+      "pages": {"candidates": [1, 2]},
+      "taskIds": {"source": "ad545efd231dfd76b17a9cac", "geography": "e0b56568415880ea8260d878", "boundary": "22485ed9a7505213d47dfb18"}
+    },
+    {
+      "file": "c02.pdf", "office": "council", "electionDate": "2002-01-26",
+      "pdf": "https://web.cec.gov.tw/api/file/f13b89b9-36cd-44a6-af74-3c5a5b914291.pdf",
+      "sha256": "7770f2930c808874e30dbea6f5303b524fb208e1abdcf7d5a7520f398ef81fd6",
+      "pages": {"candidates": [1, 2, 3], "district_scope": [3], "reserved_winner_annotation": [2]},
+      "taskIds": {"source": "5d2945eb6471b930935d9aed", "geography": "0dd4fd7b71c8028055f0c36e", "boundary": "0c917d48f563521135ff066a"}
+    },
+    {
+      "file": "cb.pdf", "office": "council", "electionDate": "2004-02-21",
+      "pdf": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf",
+      "sha256": "e5af06670d59627a1ba1e8d6ea7d5030c95a1cc5f3aafee94d73f234bda55624",
+      "pages": {"candidates": [1], "district_scope": [1]},
+      "suggestedContestId": "by:council:2004-02-21:宜兰县:2",
+      "taskIds": null
+    }
+  ]
+}
