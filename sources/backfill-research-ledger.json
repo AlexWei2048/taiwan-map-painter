@@ -1565,10 +1565,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。；2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "既有四项县级统计补证；分乡镇或补选证据见独立研究档。；2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举南投县 1区 4人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "70946483cb4d0ae873880f98": {
       "checkedAt": "2026-12-06",
@@ -1771,7 +1776,7 @@
     "040f42253acf85e06a460ed4": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -1812,10 +1817,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 连江县 4区书面范围、9应选席和1法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 连江县 4区书面范围、9应选席和1法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举连江县 4区 12人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "083276e8ae9302f719f8d5f0": {
       "checkedAt": "2026-12-06",
@@ -1850,7 +1860,7 @@
     "08393dff292d4193a47cb3d4": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -1891,10 +1901,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 澎湖县 6区书面范围、19应选席和2法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 澎湖县 6区书面范围、19应选席和2法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举澎湖县 6区 27人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "0e2c5886893628eb2ae99a1b": {
       "checkedAt": "2026-12-06",
@@ -1959,7 +1974,7 @@
     "15fc3ca8b6829f60a907b1e3": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -2000,10 +2015,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 云林县 6区书面范围、43应选席和8法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 云林县 6区书面范围、43应选席和8法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举云林县 6区 66人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "19143dca92da1ef0f2081da3": {
       "checkedAt": "2026-12-06",
@@ -2160,7 +2180,7 @@
     "269f5864f55650a6f47d2baa": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -2207,10 +2227,15 @@
           "locator": "2009-12-01，印第2–4、6、8–9頁",
           "sha256": "27e2fa61a23f79d03fc9dee1a0ba9bbc42e93d5c0cc48e4b843c3e8bc437a281",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 新竹县 13区书面范围、35应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。留号空栏非正式候选人，不纳入分母。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 新竹县 13区书面范围、35应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。留号空栏非正式候选人，不纳入分母。未核现任、乡镇票表及其他字段保持开放。；2009实际选举新竹县 13区 57人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "276f054276020b03aa88c7ef": {
       "checkedAt": "2026-12-06",
@@ -2245,7 +2270,7 @@
     "29ee3353cc7c1037de6bbbf8": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -2286,10 +2311,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 屏东县 16区书面范围、55应选席和12法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 屏东县 16区书面范围、55应选席和12法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举屏东县 16区 85人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "2bad1d66292358a218d1deb4": {
       "checkedAt": "2026-12-06",
@@ -2352,7 +2382,7 @@
     "2d6b18efad18931ff73a1ef7": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -2393,10 +2423,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 嘉义市 2区书面范围、24应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 嘉义市 2区书面范围、24应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举嘉义市 2区 30人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "2f4e8901e9fa1aec64d96d31": {
       "checkedAt": "2026-12-06",
@@ -2618,7 +2653,7 @@
     "468eb9f782c2cc3c91ea7ba1": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -2659,10 +2694,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 金门县 2区书面范围、19应选席和4法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 金门县 2区书面范围、19应选席和4法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举金门县 2区 30人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "4ba9ce76c3ddab7463fcc4a0": {
       "checkedAt": "2026-12-06",
@@ -2841,7 +2881,7 @@
     "5608c25490614c7ad3f0dff3": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -2882,10 +2922,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 嘉义县 7区书面范围、37应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 嘉义县 7区书面范围、37应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举嘉义县 7区 53人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "57392868037253eebec26907": {
       "checkedAt": "2026-12-06",
@@ -2920,7 +2965,7 @@
     "5fdf89ea6f032a4b611e02ae": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -2961,10 +3006,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 花莲县 10区书面范围、33应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 花莲县 10区书面范围、33应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举花莲县 10区 56人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "642513ffd6bd80c49feca480": {
       "checkedAt": "2026-12-06",
@@ -3113,7 +3163,7 @@
     "7b4cc72b7062c20b1a9f741a": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -3160,10 +3210,15 @@
           "locator": "2009-12-01，印第2–4、6、8–9頁",
           "sha256": "27e2fa61a23f79d03fc9dee1a0ba9bbc42e93d5c0cc48e4b843c3e8bc437a281",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 桃园县 14区书面范围、60应选席和10法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。留号空栏非正式候选人，不纳入分母。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 桃园县 14区书面范围、60应选席和10法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。留号空栏非正式候选人，不纳入分母。未核现任、乡镇票表及其他字段保持开放。；2009实际选举桃园市／桃园县 14区 99人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "7bb8ac693af06c80ae29ed11": {
       "checkedAt": "2026-12-06",
@@ -3192,7 +3247,7 @@
     "875de1b0c23a38e537f35f3d": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -3233,15 +3288,20 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 新竹市 5区书面范围、33应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 新竹市 5区书面范围、33应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举新竹市 5区 57人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "9e13051a79c437644c4818ca": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -3282,10 +3342,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 宜兰县 13区书面范围、34应选席和3法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 宜兰县 13区书面范围、34应选席和3法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举宜兰县 13区 56人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "a383f719ca6ed5865cea6a97": {
       "checkedAt": "2026-12-06",
@@ -3462,7 +3527,7 @@
     "b55c27d4eb77de4bba5360f4": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -3503,15 +3568,20 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 南投县 7区书面范围、37应选席和8法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 南投县 7区书面范围、37应选席和8法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举南投县 7区 58人候选票表按独立原印号次精确匹配。；政大林昆熠、张经魁现任异文，原表无逐人现任。",
+      "acceptance": "原始开票证据补足，保留来源异文待裁定，不结案。"
     },
     "b5e30095a8db455af6ddb5ab": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -3552,10 +3622,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 苗栗县 8区书面范围、38应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 苗栗县 8区书面范围、38应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举苗栗县 8区 66人候选票表按独立原印号次精确匹配。；政大杨恭林、杨庆汶现任异文，原表无逐人现任。",
+      "acceptance": "原始开票证据补足，保留来源异文待裁定，不结案。"
     },
     "b840637f91ff1d351e7b6054": {
       "checkedAt": "2026-12-06",
@@ -3704,7 +3779,7 @@
     "c96e45ce161a50830fdebc71": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -3745,15 +3820,20 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 彰化县 9区书面范围、54应选席和11法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 彰化县 9区书面范围、54应选席和11法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举彰化县 9区 82人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "cc2414d659196fed2c51a761": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -3794,10 +3874,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 台东县 14区书面范围、30应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 台东县 14区书面范围、30应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举台东县 14区 49人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "cd63df5a6a7dfe4319750dfe": {
       "checkedAt": "2026-12-06",
@@ -4254,7 +4339,7 @@
     "fec3505a8ab67163f28e5ce2": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 217,
+      "researchPR": 219,
       "researchPRs": [
         217,
         219
@@ -4295,10 +4380,15 @@
           "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
           "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-council-printed-results/candidate-evidence.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际选举 基隆市 8区书面范围、32应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2009实际选举 基隆市 8区书面范围、32应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。；2009实际选举基隆市 8区 52人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "189ea2099c4b80c15e8f2bd5": {
       "checkedAt": "2026-12-06",
@@ -4506,10 +4596,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举云林县 1区 2人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "d21b81e60e84b2319783ef3e": {
       "state": "unresolved",
@@ -4558,10 +4653,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举台东县 1区 2人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "853367831fc5cfe6014e0ff2": {
       "state": "unresolved",
@@ -4610,10 +4710,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举嘉义县 1区 4人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "6a227bc8d6b8b020bb1310d1": {
       "state": "unresolved",
@@ -4662,10 +4767,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举嘉义市 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "855376715e8202c8df14f0db": {
       "state": "unresolved",
@@ -4714,10 +4824,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举基隆市 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "bf3e617ca540da4dd0b98eae": {
       "state": "unresolved",
@@ -4766,10 +4881,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举宜兰县 1区 2人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "5be2c33f87293d39353da074": {
       "state": "unresolved",
@@ -4818,10 +4938,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举屏东县 1区 2人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "df5effcead38adcd526d571d": {
       "state": "unresolved",
@@ -4870,10 +4995,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举彰化县 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "dfa4bbaa3871670f8a42f720": {
       "state": "unresolved",
@@ -4922,10 +5052,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举新竹县 1区 4人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "fe3df168b957c4e24655869d": {
       "state": "unresolved",
@@ -4974,10 +5109,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举新竹市 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "37ee2a9bc88f4ec1f80acd0d": {
       "state": "unresolved",
@@ -5026,10 +5166,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举桃园市／桃园县 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "1ade9d5a87456d78cf00a58c": {
       "state": "unresolved",
@@ -5078,10 +5223,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举澎湖县 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "2c2fceb17a56b0290962926a": {
       "state": "unresolved",
@@ -5130,10 +5280,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举花莲县 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "8f17faa865c47bf1134d50ed": {
       "state": "unresolved",
@@ -5182,10 +5337,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举苗栗县 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "37e78b6cbd22481d12ed8907": {
       "state": "unresolved",
@@ -5234,10 +5394,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举连江县 1区 3人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "844b5ab2e065b35d8832cdba": {
       "state": "unresolved",
@@ -5286,10 +5451,15 @@
           "url": "https://web.cec.gov.tw/api/file/8548848a-e1fc-402d-9ba2-47d13836103c.pdf",
           "locator": "reports/research-handoffs/2009-mayor-township-printed-results.md；原件页码与哈希见证据包",
           "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
         }
       ],
-      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。",
-      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
+      "decision": "2009实际县市长、乡镇市长开票原表；本县相应候选票及县级统计补证，不覆盖2010五都。资历汇总不用于推定逐人现任。恒春两个撤销号不计为零票候选人。；2009实际选举金门县 1区 7人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     },
     "2c1de793c20a5b52271ce753": {
       "state": "unresolved",
@@ -5387,6 +5557,244 @@
       ],
       "decision": "38区114票格152统计值，完整原表及全市回加。",
       "acceptance": "独立核验维度按实际CI与审计结案；不推定个人现任或历史几何。"
+    },
+    "f48a8f6c6cac87b3665aa69d": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举宜兰县 12区 27人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "92ea87759e060fd9a5a267ab": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举桃园市／桃园县 13区 27人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "4fcc1cd81f965cab3f3e0e74": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举新竹县 13区 28人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "5e828a8be0f852b326ae8f74": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举苗栗县 18区 51人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "0a7e40b22884d4e6a65c24ed": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举彰化县 26区 61人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "86257c32e799234e221ba545": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举南投县 13区 27人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "d3bc577ec51e178c5f7ce321": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举云林县 20区 42人候选票表按独立原印号次精确匹配。；政大王呈现任异文，原表无逐人现任。",
+      "acceptance": "原始开票证据补足，保留来源异文待裁定，不结案。"
+    },
+    "d35af96a769a49b0c98bfe8f": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举嘉义县 18区 39人候选票表按独立原印号次精确匹配。；政大黄石吟、李文堂号次0且0票；未见当届资格撤销原件，保留待裁定。",
+      "acceptance": "原始开票证据补足，保留来源异文待裁定，不结案。"
+    },
+    "dbda0487fce8f08ad5a607dd": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举屏东县 33区 71人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "fdc2bfcbcd99946fb5a9c1b2": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举台东县 16区 34人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "41145bc899fd92db66d11bf5": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举花莲县 13区 30人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "ef908424c780484e4b1e81d5": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举澎湖县 6区 9人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "fff510d52bc0d0b56bec0d0c": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举金门县 6区 17人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
+    },
+    "3b770958d2c7bfb2b136b0e5": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 220,
+      "researchPRs": [
+        220
+      ],
+      "checkedSources": [
+        {
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/main/sources/history-expansion/research/2009-mayor-township-printed-results/candidates.csv",
+          "locator": "原件逐行页码与号次；reports/research-handoffs/20261206-2009-original-source-acceptance.json",
+          "access": "已通过原件转录对账脚本；与正式候选键和独立名录逐项比对，未重取全部原件"
+        }
+      ],
+      "decision": "2009实际选举连江县 4区 7人候选票表按独立原印号次精确匹配。",
+      "acceptance": "候选来源维度凭据覆盖全区；依实际CI与审计状态结案。其他维度不变。"
     }
   }
 }

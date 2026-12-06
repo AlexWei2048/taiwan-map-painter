@@ -2826,8 +2826,41 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   return {...evidence,entries};
  }
 
+
+ const local2009SourcePath='reports/research-handoffs/20261206-2009-original-source-acceptance.json';
+ function appendLocal2009Sources(snapshot,office,evidence,proof){
+  if(![2009,2010].includes(Number(snapshot.year))||!['mayor','council','township'].includes(office))return evidence;
+  const rs=proof?.records;
+  if(proof?.schemaVersion!==1||proof.actualElectionDate!=='2009-12-05'||rs?.length!==48||rs.filter(r=>r.accepted===true).length!==44)throw Error('2009原始来源凭据范围错误');
+  const groups=new Set(),ids=new Set(),contests=new Set(),candidates=new Set(),officeCounts={};
+  const holds=new Set(['council|南投县','council|苗栗县','township|云林县','township|嘉义县']);
+  const canon=c=>countyKey(defaultNorm(c),2009);
+  for(const r of rs){
+   const k=r.office+'|'+canon(r.county),prefix='2009-'+r.office+':';
+   if(!['mayor','council','township'].includes(r.office)||groups.has(k)||ids.has(r.taskId)||!(/^[a-f0-9]{24}$/).test(r.taskId)||!r.contestIds?.length||!r.candidateIds?.length||r.accepted!==!holds.has(k)||(!r.accepted&&!r.holdReason)||r.researchPR!==(r.office==='council'?219:220))throw Error('2009原始来源凭据记录错误');
+   groups.add(k);ids.add(r.taskId);officeCounts[r.office]=(officeCounts[r.office]||0)+1;
+   const ds=new Set(r.contestIds);
+   for(const id of r.contestIds){if(!id.startsWith(prefix)||contests.has(id)||canon(id.split(':')[1])!==canon(r.county))throw Error('2009原始选区键错误');contests.add(id);}
+   for(const id of r.candidateIds){if(candidates.has(id)||!ds.has(id.slice(0,id.lastIndexOf(':')))||!/:[1-9]\d*$/.test(id))throw Error('2009原始候选键错误');candidates.add(id);}
+  }
+  if(contests.size!==372||candidates.size!==1459||officeCounts.council!==17||officeCounts.mayor!==17||officeCounts.township!==14)throw Error('2009原始来源凭据总数错误');
+  const entries=(evidence?.entries||[]).map(e=>{
+   if(e.office!==office||e.sourceConflict||e.referenceOnly||e.rosterVerified!==true)return e;
+   if(!(Number(e.year)===2009||(office==='mayor'&&Number(e.year)===2010&&Number(e.electionYear)===2009)))return e;
+   const r=rs.find(r=>r.office===office&&canon(r.county)===canon(e.county)&&r.accepted);
+   if(!r)return e;
+   const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2009-'+office&&canon(d.county_name)===canon(r.county));
+   const cids=new Set(ds.map(d=>d.contest_id)),cs=new Set((snapshot.candidacies||[]).filter(c=>cids.has(c.contest_id)).map(c=>c.candidacy_id));
+   if(!exactIds(r.contestIds,cids)||!exactIds(r.candidateIds,cs)||!exactIds(e.contestIds,cids)||!exactIds(e.candidateIds,cs)||e.expectedContests!==cids.size||e.expectedCandidates!==cs.size)return e;
+   return {...e,sourceVerified:true,voteVerificationReport:local2009SourcePath,note:[e.note,'2009-12-05原始开票清册按选区、号次、姓名、性别、明列推荐、票数及原始当选标记逐项对账；不将个人现任、乡镇细分或历史几何一并认定。'].filter(Boolean).join('；')};
+  });
+  return {...evidence,entries};
+ }
+
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  if([2009,2010].includes(Number(snapshot.year))&&['mayor','council','township'].includes(office)&&services.fetcher){try{const response=await services.fetcher(local2009SourcePath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2009Sources(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
+
   if(Number(snapshot.year)===2010&&['mayor','council'].includes(office)&&services.fetcher){try{const response=await services.fetcher(local2010DimensionPath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2010Dimensions(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
 
   if(services.fetcher&&Number(snapshot.year)===1994&&(office==='mayor'&&(snapshot.contests||[]).some(d=>d.county_name==='澎湖县'&&d.election_date==='1993-11-27')||office==='township'&&(snapshot.partialTownshipReturns||[]).some(d=>d.county==='澎湖縣'&&d.winners?.length))){
@@ -3174,7 +3207,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  }
  async function loadLegislative1989Coverage(norm=defaultNorm,fetcher=root.fetch){const res=await fetcher(legislative1989Path,{cache:'no-cache'});if(!res.ok)throw Error('1989民代档案读取失败');return legislative1989Coverage(await res.json(),norm)}
 
- const api={legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
