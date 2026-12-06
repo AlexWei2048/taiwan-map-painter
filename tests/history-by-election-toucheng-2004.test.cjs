@@ -14,3 +14,9 @@ test('2004 Toucheng original by-election returns: unique contest and no invented
  a.equal(d.geometry,null);a.deepEqual(d.scope_evidence.townsOriginal,['頭城鎮']);a.equal(d.town_results,undefined);a.equal(d.partial_turnout.reportedTurnoutPercent,null);
  a.equal(d.official_return_evidence.sha256,proof.sha256);
 });
+
+test('2004 Toucheng is retained in rebuild source and live audit, with missing fields preserved',()=>{
+ const core=require('../history-by-election-core.js'),g=require('../sources/history-by-election-gazette-returns.json')[proof.id],d=m.contests.find(x=>x.id===proof.id);
+ a.deepEqual({...g.catalog,...Object.fromEntries(Object.entries(g).filter(([k])=>k!=='catalog'))},d);
+ const report=core.completeness(core.activeManifest(m));a.deepEqual(report.tasks.filter(x=>x.id===proof.id).map(x=>x.field),['turnout','town','party']);a.deepEqual(require('../reports/by-election-completeness.json'),report);
+});

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
-  "sourceUpdated": "2026-12-05",
-  "taskCount": 83,
-  "affectedContests": 57,
+  "sourceUpdated": "2026-12-06",
+  "taskCount": 86,
+  "affectedContests": 58,
   "byOffice": {
     "township": 39,
-    "council": 26,
+    "council": 29,
     "legislative": 14,
     "mayor": 4
   },
@@ -23,7 +23,7 @@
     "1999": 7,
     "2000": 3,
     "2003": 3,
-    "2004": 5,
+    "2004": 8,
     "2006": 2,
     "2007": 18,
     "2008": 8,
@@ -36,17 +36,17 @@
   "byField": {
     "tickets": 32,
     "primary-source": 9,
-    "turnout": 10,
-    "town": 12,
+    "turnout": 11,
+    "town": 13,
     "gender": 6,
-    "party": 11,
+    "party": 12,
     "number": 3
   },
   "byPriority": {
     "1": 32,
-    "2": 19,
-    "3": 12,
-    "4": 20
+    "2": 20,
+    "3": 13,
+    "4": 21
   },
   "catalog": {
     "universe": "unknown",
@@ -82,7 +82,7 @@
         "count": 10
       }
     ],
-    "supplemental": 112,
+    "supplemental": 113,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -91,18 +91,18 @@
     }
   },
   "total": {
-    "known": 159,
+    "known": 160,
     "tickets": {
-      "checked": 127,
-      "expected": 159
+      "checked": 128,
+      "expected": 160
     },
     "turnout": {
       "checked": 117,
-      "expected": 159
+      "expected": 160
     },
     "town": {
       "checked": 44,
-      "expected": 75
+      "expected": 76
     },
     "sourceReviewPending": 9,
     "partialRoster": {
@@ -111,7 +111,7 @@
       "knownWinners": 32,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 9,
+    "partialTurnoutContests": 10,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -120,22 +120,22 @@
     },
     "townRecords": 297,
     "number": {
-      "checked": 412,
-      "expected": 419
+      "checked": 415,
+      "expected": 422
     },
     "gender": {
-      "checked": 413,
-      "expected": 419
+      "checked": 416,
+      "expected": 422
     },
     "incumbent": {
-      "checked": 419,
-      "expected": 419
+      "checked": 422,
+      "expected": 422
     },
     "party": {
-      "checked": 391,
-      "expected": 419
+      "checked": 393,
+      "expected": 422
     },
-    "pendingTasks": 83
+    "pendingTasks": 86
   },
   "offices": {
     "legislative": {
@@ -231,18 +231,18 @@
       "pendingTasks": 4
     },
     "council": {
-      "known": 34,
+      "known": 35,
       "tickets": {
-        "checked": 16,
-        "expected": 34
+        "checked": 17,
+        "expected": 35
       },
       "turnout": {
         "checked": 16,
-        "expected": 34
+        "expected": 35
       },
       "town": {
         "checked": 10,
-        "expected": 34
+        "expected": 35
       },
       "sourceReviewPending": 1,
       "partialRoster": {
@@ -251,29 +251,29 @@
         "knownWinners": 19,
         "completeRosters": 7
       },
-      "partialTurnoutContests": 0,
+      "partialTurnoutContests": 1,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
       },
       "townRecords": 22,
       "number": {
-        "checked": 50,
-        "expected": 50
+        "checked": 53,
+        "expected": 53
       },
       "gender": {
-        "checked": 49,
-        "expected": 50
+        "checked": 52,
+        "expected": 53
       },
       "incumbent": {
-        "checked": 50,
-        "expected": 50
+        "checked": 53,
+        "expected": 53
       },
       "party": {
-        "checked": 50,
-        "expected": 50
+        "checked": 52,
+        "expected": 53
       },
-      "pendingTasks": 26
+      "pendingTasks": 29
     },
     "township": {
       "known": 84,
@@ -1252,6 +1252,31 @@
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
     {
+      "taskId": "by:council:2004-02-21:宜兰县:2#turnout",
+      "nature": "by-election",
+      "contestId": "by:council:2004-02-21:宜兰县:2",
+      "year": 2004,
+      "date": "2004-02-21",
+      "office": "council",
+      "county": "宜兰县",
+      "district": "第2选区",
+      "field": "turnout",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
+      "research": {
+        "date": "2026-12-06",
+        "state": "pending",
+        "researchPR": 259,
+        "findings": "原清册三名候选票数4620、4042、3998合计12660，仅为候选票推导有效票；选举人数、实投、无效票及独立统计原件待核。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1"
+        ],
+        "acceptance": "取得当届独立四项统计并对账"
+      },
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+    },
+    {
       "taskId": "by:council:2003-12-27:台中市:7#primary-source",
       "nature": "by-election",
       "contestId": "by:council:2003-12-27:台中市:7",
@@ -1491,6 +1516,31 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237",
       "research": null,
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+    },
+    {
+      "taskId": "by:council:2004-02-21:宜兰县:2#town",
+      "nature": "by-election",
+      "contestId": "by:council:2004-02-21:宜兰县:2",
+      "year": 2004,
+      "date": "2004-02-21",
+      "office": "council",
+      "county": "宜兰县",
+      "district": "第2选区",
+      "field": "town",
+      "priority": 3,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
+      "research": {
+        "date": "2026-12-06",
+        "state": "pending",
+        "researchPR": 259,
+        "findings": "原清册写明头城镇，仅证书面范围；没有独立投票统计，不构造分乡镇完整明细。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1"
+        ],
+        "acceptance": "取得当届乡镇候选票及完整投票统计、范围证据"
+      },
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
@@ -1859,6 +1909,31 @@
       "missingCount": 1,
       "source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
       "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:council:2004-02-21:宜兰县:2#party",
+      "nature": "by-election",
+      "contestId": "by:council:2004-02-21:宜兰县:2",
+      "year": 2004,
+      "date": "2004-02-21",
+      "office": "council",
+      "county": "宜兰县",
+      "district": "第2选区",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 1,
+      "source": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
+      "research": {
+        "date": "2026-12-06",
+        "state": "pending",
+        "researchPR": 259,
+        "findings": "曹乾舜原清册推荐栏空白，保留缺项，不能据此推断无党籍或个人党籍。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1"
+        ],
+        "acceptance": "取得当届正式推荐公告；原件空白不能冒充已核推荐"
+      },
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
@@ -2313,6 +2388,61 @@
           "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf#page=238"
         ],
         "acceptance": "研究原表转录通过程序对账；原件截图失败，不声称重新逐页看图。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2012-09-08:宜兰县:礁溪鄉#original-book",
+      "research": {
+        "date": "2026-12-06",
+        "state": "pending",
+        "researchPR": 260,
+        "findings": "24所登记人数及男女分项逐行算术、唯一所号、28,568合计、3候选票及四项统计与正式库相符；县选委会新闻稿直接核对3票数与51.16%投票率。林成功研究原印推荐空白，现库无党籍参选标签不改，不能推个人党籍。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/50952032-44a2-402f-8ebd-1f3c9bcd8680.pdf",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=375",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=381",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=384",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=385",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=386"
+        ],
+        "acceptance": "全册原件本轮无法重取，沿用研究指纹与页码；独立正式公告截图、分所得票和历史边界未认证。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2012-11-10:宜兰县:三星鄉#original-book",
+      "research": {
+        "date": "2026-12-06",
+        "state": "pending",
+        "researchPR": 260,
+        "findings": "20所登记人数及男女分项逐行对账，17,230合计；2候选及四项统计均与现库一致；单页正式清册正文直接复阅，独立原始全册范围、分所选民和签章页沿用研究转录。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/63282376-57b8-43cc-8f34-4a5a494d1cae.pdf",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=418",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=424",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=426",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=427",
+          "https://web.cec.gov.tw/api/file/5943dc35-ff7c-44ce-b290-1b662d9a3697.pdf#page=428"
+        ],
+        "acceptance": "不以登记选民数代替分所得票；全册原页、历史几何未重取。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "1998-01-24|宜蘭縣|宜蘭縣選舉區#date",
+      "research": {
+        "date": "2026-12-06",
+        "state": "verified",
+        "researchPR": 260,
+        "findings": "省议员补选清册正文明确1998-01-24，会议第238次第4页正文确认同日投票、第6页图像确认两人票数及原当选和1月26日公告；12乡镇24票格逐键与已存专项档案一致。大事纪1997-11-29条目异文继承研究，未重取，不另建重复场次。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/a415a2c2-9478-45fc-82e8-98035be0fe24.pdf#page=1",
+          "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=4",
+          "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
+          "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=10"
+        ],
+        "acceptance": "仅日期、两人候选结果和分乡候选票核验；投票统计附件、投票日现任和法定范围/矢量继续待核。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }

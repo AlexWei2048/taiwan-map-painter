@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "b6a3efc49f51e0d3e71ce0728807a2ec4bcb9801",
+  "revision": "d0a14c625b36627b9afc7338891009af8a70648a",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -773,6 +773,10 @@
       "countyBlockers": [
         {
           "county": "新竹县",
+          "status": "conflict"
+        },
+        {
+          "county": "宜兰县",
           "status": "conflict"
         }
       ]
