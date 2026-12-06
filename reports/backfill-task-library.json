@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "a423e47c7341c5431fca8bae714bb510631317b6",
+  "revision": "fb93e6131c7c9461992ab406ac470f82e7e1a8a1",
   "taskCount": 6300,
   "byPriority": {
     "P0": 527,
@@ -94021,7 +94021,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "连江县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 连江县 4区书面范围、9应选席和1法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94045,7 +94093,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "新竹市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第10、11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 新竹市 5区书面范围、33应选席和6法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94069,7 +94146,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "澎湖县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第9页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 澎湖县 6区书面范围、19应选席和2法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94093,7 +94218,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "花莲县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第8页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 花莲县 10区书面范围、33应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94117,7 +94271,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台北市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第2页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94141,7 +94318,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "云林县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 云林县 6区书面范围、43应选席和8法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94165,7 +94390,42 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台中市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第3页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016236/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "原印第31329、31330、31331页",
+            "sha256": "33d901b03e7052a51135e09134e58dfff47f6644d741321b5ed42b0dd243693f",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/16496e7c-f4eb-4fc0-8054-b88177c9ddea.pdf",
+            "locator": "同号正式当选公告签章原件",
+            "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。63名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94189,7 +94449,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "宜兰县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第2页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 宜兰县 13区书面范围、34应选席和3法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94213,7 +94502,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "嘉义县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 嘉义县 7区书面范围、37应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94237,7 +94555,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "嘉义县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 嘉义县 7区书面范围、37应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94261,7 +94608,61 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "新竹县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第3页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/6bd0ed86-d6e1-4cf0-bf6e-47bcb6708b64.pdf",
+            "locator": "2009-12-01，印第2–4、6、8–9頁",
+            "sha256": "27e2fa61a23f79d03fc9dee1a0ba9bbc42e93d5c0cc48e4b843c3e8bc437a281",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 新竹县 13区书面范围、35应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。留号空栏非正式候选人，不纳入分母。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94285,7 +94686,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "桃园县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第2、3页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 桃园县 14区书面范围、60应选席和10法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94309,7 +94739,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "屏东县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第6、7页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 屏东县 16区书面范围、55应选席和12法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94333,7 +94811,42 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "新北市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第2、3页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016236/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "原印第31327、31328、31329页",
+            "sha256": "33d901b03e7052a51135e09134e58dfff47f6644d741321b5ed42b0dd243693f",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/16496e7c-f4eb-4fc0-8054-b88177c9ddea.pdf",
+            "locator": "同号正式当选公告签章原件",
+            "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94357,7 +94870,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "嘉义市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 嘉义市 2区书面范围、24应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94381,7 +94942,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "苗栗县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 苗栗县 8区书面范围、38应选席和6法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94405,7 +94995,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台南市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第4页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台南市 18区书面范围、57应选席和8法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94429,7 +95042,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "台东县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第7、8页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 台东县 14区书面范围、30应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94453,7 +95095,42 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台南市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第4页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016236/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "原印第31331、31332、31333页",
+            "sha256": "33d901b03e7052a51135e09134e58dfff47f6644d741321b5ed42b0dd243693f",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/16496e7c-f4eb-4fc0-8054-b88177c9ddea.pdf",
+            "locator": "同号正式当选公告签章原件",
+            "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台南市 18区书面范围、57应选席和8法定妇保席与正式库一致。57名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94477,7 +95154,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "桃园县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第2、3页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 桃园县 14区书面范围、60应选席和10法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94501,7 +95207,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "彰化县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 彰化县 9区书面范围、54应选席和11法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94525,7 +95260,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "金门县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 金门县 2区书面范围、19应选席和4法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94549,7 +95332,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "花莲县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第8页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 花莲县 10区书面范围、33应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94573,7 +95385,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台中市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第3页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94597,7 +95432,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台北市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第2页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94621,7 +95479,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "澎湖县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第9页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 澎湖县 6区书面范围、19应选席和2法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94645,7 +95532,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "南投县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4、5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 南投县 7区书面范围、37应选席和8法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94669,7 +95585,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "新竹市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第10、11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 新竹市 5区书面范围、33应选席和6法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94693,7 +95638,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "嘉义县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 嘉义县 7区书面范围、37应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94717,7 +95710,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "基隆市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第9页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 基隆市 8区书面范围、32应选席和6法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94741,7 +95763,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "花莲县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第8页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 花莲县 10区书面范围、33应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94765,7 +95835,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "连江县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 连江县 4区书面范围、9应选席和1法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94789,7 +95888,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "彰化县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 彰化县 9区书面范围、54应选席和11法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94813,7 +95941,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "基隆市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第9页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 基隆市 8区书面范围、32应选席和6法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94837,7 +95994,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台南市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第4页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台南市 18区书面范围、57应选席和8法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94861,7 +96041,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "屏东县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第6、7页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 屏东县 16区书面范围、55应选席和12法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94885,7 +96094,61 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "桃园县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第2、3页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/6bd0ed86-d6e1-4cf0-bf6e-47bcb6708b64.pdf",
+            "locator": "2009-12-01，印第2–4、6、8–9頁",
+            "sha256": "27e2fa61a23f79d03fc9dee1a0ba9bbc42e93d5c0cc48e4b843c3e8bc437a281",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 桃园县 14区书面范围、60应选席和10法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。留号空栏非正式候选人，不纳入分母。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94909,7 +96172,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "新北市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第2、3页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94933,7 +96219,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "新竹市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第10、11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 新竹市 5区书面范围、33应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94957,7 +96291,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "宜兰县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第2页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 宜兰县 13区书面范围、34应选席和3法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -94981,7 +96363,42 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台北市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第2页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016236/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "原印第31325、31326、31327页",
+            "sha256": "33d901b03e7052a51135e09134e58dfff47f6644d741321b5ed42b0dd243693f",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/16496e7c-f4eb-4fc0-8054-b88177c9ddea.pdf",
+            "locator": "同号正式当选公告签章原件",
+            "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。62名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95005,7 +96422,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "苗栗县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 苗栗县 8区书面范围、38应选席和6法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95029,7 +96475,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "云林县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 云林县 6区书面范围、43应选席和8法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95053,7 +96528,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "新竹县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第3页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 新竹县 13区书面范围、35应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95077,7 +96581,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "新竹县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第3页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 新竹县 13区书面范围、35应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95101,7 +96634,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "南投县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4、5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 南投县 7区书面范围、37应选席和8法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95125,7 +96706,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "苗栗县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 苗栗县 8区书面范围、38应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95149,7 +96778,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "屏东县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第6、7页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 屏东县 16区书面范围、55应选席和12法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95173,7 +96831,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "台中市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第3页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95197,7 +96878,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "金门县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 金门县 2区书面范围、19应选席和4法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95221,7 +96931,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "金门县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 金门县 2区书面范围、19应选席和4法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95245,7 +96984,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "台东县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第7、8页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 台东县 14区书面范围、30应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95269,7 +97037,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "彰化县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 彰化县 9区书面范围、54应选席和11法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95293,7 +97109,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "台东县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第7、8页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 台东县 14区书面范围、30应选席和5法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95317,7 +97181,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "高雄市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第4、5页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95341,7 +97228,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "高雄市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第4、5页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95365,7 +97275,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "宜兰县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第2页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 宜兰县 13区书面范围、34应选席和3法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95389,7 +97328,42 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "高雄市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第4、5页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg016236/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "原印第31333、31334、31335页",
+            "sha256": "33d901b03e7052a51135e09134e58dfff47f6644d741321b5ed42b0dd243693f",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/16496e7c-f4eb-4fc0-8054-b88177c9ddea.pdf",
+            "locator": "同号正式当选公告签章原件",
+            "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 高雄市 15区书面范围、66应选席和14法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95413,7 +97387,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "连江县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 连江县 4区书面范围、9应选席和1法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95437,7 +97440,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "澎湖县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第9页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 澎湖县 6区书面范围、19应选席和2法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95461,7 +97493,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "嘉义市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 嘉义市 2区书面范围、24应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95485,7 +97546,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "嘉义市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第11页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 嘉义市 2区书面范围、24应选席和5法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95509,7 +97599,30 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 218,
+        "researchPRs": [
+          218
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=0993100192&rtype=E",
+            "locator": "新北市公告原文",
+            "sha256": "70ef6a40dabb250b629e9ad0ce2a921531224c42a80e50effa32856993fbcc28",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/2ff2c07a-bddb-4a4c-a271-7b6115ed9883.pdf",
+            "locator": "PDF第2、3页",
+            "sha256": "6565f5cf86e8925eef24111e3ac11c5c2f992e0e45ca5d15f55304636dbb1623",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95533,7 +97646,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "云林县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 云林县 6区书面范围、43应选席和8法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95557,7 +97699,36 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "南投县原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第4、5页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 南投县 7区书面范围、37应选席和8法定妇保席与正式库一致。仅核文字范围及法定名额，不等于历史矢量、里界、乡镇票表已核。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -95581,7 +97752,55 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 217,
+        "researchPRs": [
+          217,
+          219
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.law.ntpc.gov.tw/scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00200&eno=0983100246&rtype=E",
+            "locator": "基隆市原文；逐区行号见 evidence.json",
+            "sha256": "6d8ee3d0650f4485db4b7238e3d3f5cdefcafcbdefcd0804c2bf1760ce4f44b8",
+            "access": "主聊天直接查阅政府法规库公告正文；逐区结构化转录复算，未重下载全套原扫描"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/8e6b0d1f-5d64-4975-bf28-8460833a5c43.pdf",
+            "locator": "PDF第9页，含共享栏",
+            "sha256": "4cac9a2ac5a8aca0ad855d60c8a5c49a317d902ee36ab95b0268dc886e5cabe4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e3bfa18e-5511-4dba-a669-cd6e55b0d583.pdf",
+            "locator": "minutes 390, proposal 3, printed pp.7–9, approved p.10",
+            "sha256": "99ce0f54005077e89c65e01d855f7b88d89c10df5fb55bd1e60a0b2baa5bdc32",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+            "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+            "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+            "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+            "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+            "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+            "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c",
+            "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+          }
+        ],
+        "decision": "2009实际选举 基隆市 8区书面范围、32应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
+        "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
