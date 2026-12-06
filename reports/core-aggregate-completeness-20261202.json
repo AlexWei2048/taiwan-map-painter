@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "a221610bab3019efce4f1b5ebf69d16bd487d0f0",
+  "revision": "1137a5d49dc1565a1086bb5d90ed56f678e85402",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -428,12 +428,6 @@
         },
         {
           "group": "identity",
-          "label": "澎湖无异文候选人性别",
-          "complete": 28,
-          "total": 29
-        },
-        {
-          "group": "identity",
           "label": "澎湖正式推荐政党（未取原清册）",
           "complete": 0,
           "total": 29
@@ -530,7 +524,7 @@
         },
         {
           "county": "澎湖县",
-          "status": "conflict"
+          "status": "partial_verified"
         },
         {
           "county": "基隆市",
