@@ -2860,7 +2860,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
 
  const local2005ChiayiPath='reports/research-handoffs/20261206-2005-chiayi-verification.json';
  function appendLocal2005Chiayi(snapshot,office,evidence,proof){
-  const expected={council:[2006,7,56,'source'],township:[2005,18,34,'geography,source']};
+  const expected={council:[2006,7,56,'geography,source'],township:[2005,18,34,'geography,source']};
   const spec=expected[office];
   if(!spec||Number(snapshot.year)!==spec[0])return evidence;
   if(proof?.schemaVersion!==1||proof.county!=='嘉义县'||proof.actualElectionDate!=='2005-12-03'||proof.records?.length!==2)throw Error('2005嘉义核验凭据格式错误');
