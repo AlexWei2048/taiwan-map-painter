@@ -1107,3 +1107,6 @@ The official result importer supports an optional --town-turnout CSV for county-
 
 ### 2026-12-06 立法机构民代候选性别研究去重
 验收蛋卷 #200/#202：1992、1995宜兰44个、2004年386个候选键性别与正式运行时元数据逐一吻合，新增性别0，保留来源CSV、原件链接及核验脚本。登记册原空推荐栏不推断，1992林天生及1995礁溪票数原值异文留档，28项来源任务保持未完全解决。不修改正式票数、身份或席次，不混入补选。见 [reports/research-handoffs/20261206-legislative-runtime-dedup-acceptance.json](reports/research-handoffs/20261206-legislative-runtime-dedup-acceptance.json)。
+
+### 2026-12-06 四届立法机构民代现任裁定
+验收蛋卷 #205；1995、1998、2001、2004四届1,570名候选人原档同源对账（姓名、推荐、性别、当选一致），不重复导入 #203。2001年8项现任否→是（区域1、平地3、山地4），采用当届原档Y及第4届实际任职证据；7人直接复阅个人页，杨仁福采用官方检索快照和国图连续任期佐证。5项冲突、2项原码0保留，7项来源任务仍开放。统一候选元数据和缓存版本同步，票数及席次不改；原ZIP未重取，新增运行时回归。详见 [reports/research-handoffs/20261206-legislative-incumbency-acceptance.json](reports/research-handoffs/20261206-legislative-incumbency-acceptance.json)。
