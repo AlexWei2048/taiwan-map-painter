@@ -1,0 +1,124 @@
+{
+  "date": "1990-01-20",
+  "county": "云林县",
+  "office": "township",
+  "nature": "regular",
+  "task_ids": [
+    "c6f7b7cd81d6db9167c88da5",
+    "771d8130bb3ff29df4b27abe",
+    "e74737a34ef0603cd780599a"
+  ],
+  "rows": [
+    {
+      "town": "四湖鄉",
+      "winner": "蘇金煌",
+      "registered_voters": 22221,
+      "ballots_cast": 12550,
+      "valid_votes": 11713,
+      "invalid_votes": 837,
+      "candidate_count": 2,
+      "candidates_male": 1,
+      "candidates_female": 1,
+      "turnout_printed": "56.48",
+      "source": "S",
+      "missing_token": null
+    },
+    {
+      "town": "褒忠鄉",
+      "winner": "柯清雄",
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "candidate_count": null,
+      "source": "B",
+      "missing_token": "-"
+    },
+    {
+      "town": "莿桐鄉",
+      "winner": "陳振恭",
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "candidate_count": null,
+      "source": "C",
+      "missing_token": "…"
+    },
+    {
+      "town": "麥寮鄉",
+      "winner": "林松村",
+      "registered_voters": null,
+      "ballots_cast": null,
+      "valid_votes": null,
+      "invalid_votes": null,
+      "candidate_count": null,
+      "source": "M",
+      "missing_token": "…"
+    }
+  ],
+  "sources": {
+    "S": {
+      "url": "https://ws.yunlin.gov.tw/Download.ashx?icon=..pdf&n=MTA55bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTAzL3JlbGZpbGUvMTM5NTQvMzg3ODkxLzYwOTg0M2Y0LWI3OWMtNDNjMS04MjI3LTMwNGJkZDExZjcwOS5wZGY%3D#page=61",
+      "title": "109年雲林縣四湖鄉統計年報",
+      "table": "3-6",
+      "pages": [
+        61,
+        62
+      ],
+      "printed_pages": [
+        42,
+        43
+      ],
+      "mode": "official_pdf_readable_table",
+      "crosscheck": "https://zuhu.yunlin.gov.tw/cp.aspx?n=5092"
+    },
+    "B": {
+      "url": "https://www.baojhong.gov.tw/df_ufiles/115/112%E5%B9%B4%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1.pdf#page=64",
+      "title": "112年雲林縣褒忠鄉統計年報",
+      "table": "3-6",
+      "pages": [
+        64,
+        65
+      ],
+      "printed_pages": [
+        44,
+        45
+      ],
+      "mode": "official_pdf_readable_table"
+    },
+    "C": {
+      "url": "https://ws.yunlin.gov.tw/Download.ashx?n=6I6%2F5qGQ6YSJMTA05bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTE0L3JlbGZpbGUvMTY0MzQvMzQyMTM0LzI5ZmQ3MGJiLWY5MzItNDg4Yi1iMDEyLTNjY2FhMTcwOTkxZS5wZGY%3D#page=59",
+      "title": "104年雲林縣莿桐鄉統計年報",
+      "table": "3-6",
+      "pages": [
+        59,
+        60
+      ],
+      "printed_pages": [
+        42,
+        43
+      ],
+      "mode": "official_pdf_readable_table"
+    },
+    "M": {
+      "url": "https://www.mlvillage.gov.tw/df_ufiles/183/104年麥寮鄉統計年報.zip",
+      "title": "104年麥寮鄉統計年報",
+      "table": "3-6",
+      "worksheet": "3-6",
+      "excel_row": 6,
+      "workbook_sha256": "a13a73fa11c6ef5c255ba9567a2c476b6e3056234e984a4095c0ea4bca0d1c30",
+      "mode": "original_workbook"
+    }
+  },
+  "officeholder_only": [
+    {
+      "town": "林內鄉",
+      "name": "鄭文煌",
+      "term": 11,
+      "from": "1990-03-01",
+      "to": "1994-02-28",
+      "source": "https://linnei.yunlin.gov.tw/02012.htm"
+    }
+  ]
+}
