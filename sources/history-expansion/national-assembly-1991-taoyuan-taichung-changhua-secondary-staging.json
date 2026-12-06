@@ -700,8 +700,14 @@
           "gender": null,
           "incumbent": null,
           "votes": 34207,
-          "elected": false,
-          "electedVerification": "secondary-only"
+          "elected": true,
+          "electedVerification": "official-initial-announcement",
+          "electedPrevious": false,
+          "electedSource": {
+            "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html#page=4",
+            "printedPage": 50,
+            "researchPR": 169
+          }
         },
         {
           "number": 4,
@@ -711,8 +717,14 @@
           "gender": null,
           "incumbent": null,
           "votes": 27736,
-          "elected": true,
-          "electedVerification": "secondary-only"
+          "elected": false,
+          "electedVerification": "official-initial-announcement",
+          "electedPrevious": true,
+          "electedSource": {
+            "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html#page=4",
+            "printedPage": 50,
+            "researchPR": 169
+          }
         },
         {
           "number": 5,
@@ -1354,6 +1366,7 @@
   "notes": [
     "逐人票数、席次及投票率算术对账；既有席次表与本表同为二手资料，不视为独立核验。",
     "所报乡镇范围待原始法定选区文件确认，不作为已核实地图；第1选区林嫦茹妇女保障当选据二手来源明确标注，未由票数推定或据此补性别。",
-    "候选人正式推荐政党、性别、现任及分乡镇得票未取得，不推填、不计为正式已核实覆盖。"
+    "候选人正式推荐政党、性别、现任及分乡镇得票未取得，不推填、不计为正式已核实覆盖。",
+    "2026-12-06：原台中县第3区3号张文仪、4号杨斌建首次当选标记依1991-12-28公告裁定；旧值保留，票数、席次、党别不变。"
   ]
 }
