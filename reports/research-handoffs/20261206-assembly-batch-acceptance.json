@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-06",
+  "base": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "scope": "regular elections; no by-election changes",
+  "state": "integration branch; not deployed; CI and generated audit pending",
+  "accepted": [
+    {
+      "pr": 169,
+      "fields": 2,
+      "decision": "原台中县第3区3号张文仪、4号杨斌建首次当选标记纠正，直接复阅首次公告PDF第4页（印50页）；票数、党别和席次不变",
+      "commit": "2f7f20eed3a8dda4855adb955d2f02602e57b233"
+    },
+    {
+      "pr": 189,
+      "fields": 0,
+      "verifiedExistingGender": 77,
+      "decision": "公报第2页转录逐键复算，保留3项姓名异文，未直接重取原图"
+    },
+    {
+      "pr": 190,
+      "fields": 82,
+      "decision": "公报第1页转录逐键复算，填补82项性别；未直接重取原图，保持当选状态不变",
+      "commit": "e957b86d888c7ee4838e3afbe406929c8a297e7c"
+    },
+    {
+      "pr": 199,
+      "fields": 0,
+      "verifiedExistingGender": 51,
+      "verifiedCountyVoteCells": 51,
+      "verifiedTownVoteCells": 192,
+      "decision": "已按运行时元数据查重，1998/2001宜兰52项性别实际51项已有一致值、1项冲突；县级票数51相符1冲突，区域乡镇票格192相符。原始JSON空值不重复计入缺失。两届原件正文已取得，截图失败。研究台账已写入两项未关闭任务。"
+    }
+  ],
+  "pending": [
+    {
+      "pr": 199,
+      "decision": "1998庄金生原件22/现库23票，保留原值，不分摊；马跃／马耀异文保留。2001杨德金宜兰清册女、现库男、新竹公报文字男，待原页复核，不改性别。"
+    }
+  ],
+  "evidence": [
+    {
+      "pr": 169,
+      "ref": "1c4ba3a1cffa7e86d238bdf5431aac43f0b5b2a0",
+      "path": "sources/history-expansion/research/1991-assembly-original-elected-central/initial-status-correction.csv",
+      "blobSha": "af40f39e13dbb56d1603392ee345dd2b92644e68",
+      "transcription": "election_date,county,district,candidate_number,name,existing_elected,initial_announcement_elected,votes_unchanged,source_pdf_page,reason\n1991-12-21,臺中縣,3,3,張文儀,false,true,34207,4,列入完整四人首次公告\n1991-12-21,臺中縣,3,4,楊斌建,true,false,27736,4,未列入完整四人首次公告\n",
+      "sourceMetadata": {
+        "election_date": "1991-12-21",
+        "announcement_date": "1991-12-28",
+        "office": "national-assembly",
+        "document_id": "八十中選一字第三八一五七號",
+        "source_url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+        "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+        "scope": "PDF p3 last three, p4–5, p6 top; printed 49–52. 23 districts with complete initial winner counts, no overlap with PRs 167/168.",
+        "rows": 76,
+        "existing_votes_match": 76,
+        "existing_winner_flags_match": 75,
+        "existing_winner_flags_conflict": 1,
+        "suggested_initial_status_changes": 2,
+        "aliases_notice_to_roster": {
+          "林厚": "林熺厚",
+          "楊嘉獻": "楊嘉猷"
+        },
+        "limits": "Announcement is complete for initial winners in these districts, not a complete candidate roster. Do not infer later replacements, resignations, nomination, boundary, legal quota or consolidated turnout from this batch."
+      }
+    },
+    {
+      "pr": 189,
+      "ref": "92c485c49f4489a30b89dcf70e72b3a58e4cc1ed",
+      "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/candidate-comparison.csv",
+      "blobSha": "efde1f4d551da0b267ea762376101f5aa6f59c0c",
+      "transcription": "election_date,ballot,nominating_party,nomination_rank,official_name_as_printed,official_gender_as_printed,pdf_page,page_band_top_to_bottom,baseline_name,baseline_gender,name_comparison,gender_comparison\n1996-03-23,overseas,中國國民黨,1,孫英善,男,2,A,孫英善,男,match,match\n1996-03-23,overseas,中國國民黨,2,李學英,男,2,A,李學英,男,match,match\n1996-03-23,overseas,中國國民黨,3,何啟建,男,2,A,何啟建,男,match,match\n1996-03-23,overseas,中國國民黨,4,王智,男,2,A,王智,男,match,match\n1996-03-23,overseas,中國國民黨,5,黃握中,男,2,A,黃握中,男,match,match\n1996-03-23,overseas,中國國民黨,6,陳潤吾,男,2,A,陳潤吾,男,match,match\n1996-03-23,overseas,中國國民黨,7,蔡亮亮,女,2,A,蔡亮亮,女,match,match\n1996-03-23,overseas,中國國民黨,8,馮汝城,男,2,A,馮汝城,男,match,match\n1996-03-23,overseas,中國國民黨,9,廖芳洲,男,2,A,廖芳洲,男,match,match\n1996-03-23,overseas,中國國民黨,10,林光顯,男,2,B,林光顯,男,match,match\n1996-03-23,overseas,中國國民黨,11,郭正崇,男,2,B,郭正崇,男,match,match\n1996-03-23,overseas,中國國民黨,12,陳沛泉,男,2,B,陳沛泉,男,match,match\n1996-03-23,overseas,中國國民黨,13,關沃暖,男,2,B,關沃暖,男,match,match\n1996-03-23,overseas,中國國民黨,14,王涵萬,男,2,B,王涵萬,男,match,match\n1996-03-23,overseas,中國國民黨,15,陳之望,男,2,B,陳之望,男,match,match\n1996-03-23,overseas,中國國民黨,16,王倩儀,女,2,B,王倩儀,女,match,match\n1996-03-23,overseas,中國國民黨,17,楊鑑珉,男,2,B,楊鑑珪,男,differs_from_baseline,match\n1996-03-23,overseas,中國國民黨,18,李明星,男,2,B,李明星,男,match,match\n1996-03-23,overseas,中國國民黨,19,黃泰生,男,2,B,黃泰生,男,match,match\n1996-03-23,overseas,民主進步黨,1,蕭秋德,男,2,C,蕭秋德,男,match,match\n1996-03-23,overseas,民主進步黨,2,胡維剛,男,2,C,胡維剛,男,match,match\n1996-03-23,overseas,民主進步黨,3,江昭儀,男,2,C,江昭儀,男,match,match\n1996-03-23,overseas,民主進步黨,4,洪順五,男,2,C,洪順五,男,match,match\n1996-03-23,overseas,民主進步黨,5,康泰山,男,2,C,康泰山,男,match,match\n1996-03-23,overseas,民主進步黨,6,施明雄,男,2,C,施明雄,男,match,match\n1996-03-23,overseas,民主進步黨,7,張秀珍,女,2,C,張秀珍,女,match,match\n1996-03-23,overseas,民主進步黨,8,陳隆,男,2,C,陳隆,男,match,match\n1996-03-23,overseas,民主進步黨,9,王萃堂,男,2,C,王萃堂,男,match,match\n1996-03-23,overseas,新黨,1,營志宏,男,2,D,營志宏,男,match,match\n1996-03-23,overseas,新黨,2,江素惠,女,2,D,江素惠,女,match,match\n1996-03-23,overseas,新黨,3,陳自明,女,2,D,陳自明,女,match,match\n1996-03-23,overseas,新黨,4,季蕉森,男,2,D,季蕉森,男,match,match\n1996-03-23,overseas,新黨,5,張樹清,女,2,D,張樹清,女,match,match\n1996-03-23,overseas,新黨,6,何一龍,男,2,D,何一龍,男,match,match\n1996-03-23,national,民主進步黨,15,洪平朗,男,2,A,洪平朗,男,match,match\n1996-03-23,national,民主進步黨,16,蔡文斌,男,2,A,蔡文斌,男,match,match\n1996-03-23,national,民主進步黨,17,張國慶,男,2,A,張國慶,男,match,match\n1996-03-23,national,民主進步黨,18,鍾淑姬,女,2,A,鍾淑姬,女,match,match\n1996-03-23,national,民主進步黨,19,黃文和,男,2,A,黃文和,男,match,match\n1996-03-23,national,民主進步黨,20,林意楨,男,2,A,林意楨,男,match,match\n1996-03-23,national,民主進步黨,21,鄭新助,男,2,A,鄭新助,男,match,match\n1996-03-23,national,民主進步黨,22,陳朝龍,男,2,A,陳朝龍,男,match,match\n1996-03-23,national,民主進步黨,23,劉俊秀,男,2,A,劉俊秀,男,match,match\n1996-03-23,national,民主進步黨,24,陳秀惠,女,2,A,陳秀惠,女,match,match\n1996-03-23,national,民主進步黨,25,朱銅樹,男,2,A,朱銅樹,男,match,match\n1996-03-23,national,民主進步黨,26,余政靖,男,2,B,余政靖,男,match,match\n1996-03-23,national,民主進步黨,27,李茂全,男,2,B,李茂全,男,match,match\n1996-03-23,national,民主進步黨,28,蘇嘉富,男,2,B,蘇嘉富,男,match,match\n1996-03-23,national,民主進步黨,29,黃清賢,男,2,B,黃清賢,男,match,match\n1996-03-23,national,民主進步黨,30,郭炳宏,男,2,B,郭炳宏,男,match,match\n1996-03-23,national,民主進步黨,31,陳聖治,男,2,B,陳聖治,男,match,match\n1996-03-23,national,民主進步黨,32,徐正樹,男,2,B,徐正樹,男,match,match\n1996-03-23,national,民主進步黨,33,何春樹,男,2,B,何春樹,男,match,match\n1996-03-23,national,民主進步黨,34,吳天富,男,2,B,吳天富,男,match,match\n1996-03-23,national,民主進步黨,35,葉淑霞,女,2,B,葉淑霞,女,match,match\n1996-03-23,national,民主進步黨,36,許義雄,男,2,B,許義雄,男,match,match\n1996-03-23,national,新黨,1,許歷農,男,2,C,許歷農,男,match,match\n1996-03-23,national,新黨,2,溫梅桂,女,2,C,溫梅桂,女,match,match\n1996-03-23,national,新黨,3,陳義揚,男,2,C,陳義揚,男,match,match\n1996-03-23,national,新黨,4,楊世雄,男,2,C,楊世雄,男,match,match\n1996-03-23,national,新黨,5,宗景宜,女,2,C,宗景宜,女,match,match\n1996-03-23,national,新黨,6,施純義,男,2,C,施純義,男,match,match\n1996-03-23,national,新黨,7,何振盛,男,2,C,何振盛,男,match,match\n1996-03-23,national,新黨,8,李炳南,男,2,C,李炳南,男,match,match\n1996-03-23,national,新黨,9,湯阿根,男,2,C,湯阿根,男,match,match\n1996-03-23,national,新黨,10,李新,男,2,C,李新,男,match,match\n1996-03-23,national,新黨,11,馮滬祥,男,2,C,馮滬祥,男,match,match\n1996-03-23,national,新黨,12,張馥堂,男,2,D,張馥堂,男,match,match\n1996-03-23,national,新黨,13,吳成典,男,2,D,吳成典,男,match,match\n1996-03-23,national,新黨,14,黃鴻鈞,男,2,D,黃鴻釣,男,differs_from_baseline,match\n1996-03-23,national,新黨,15,邱智淵,男,2,D,邱智淵,男,match,match\n1996-03-23,national,新黨,16,李瀛生,男,2,D,李瀛生,男,match,match\n1996-03-23,national,新黨,17,徐正邦,男,2,D,徐正邦,男,match,match\n1996-03-23,national,新黨,18,鍾日紅,男,2,D,鍾日紅,男,match,match\n1996-03-23,national,綠色本土清新黨,1,司秋美,女,2,D,司秋美,女,match,match\n1996-03-23,national,綠色本土清新黨,2,李能棋,男,2,D,李能棋,男,match,match\n1996-03-23,national,綠色本土清新黨,3,高成炎,男,2,D,高成英,男,differs_from_baseline,match\n",
+      "sourceMetadata": {
+        "election_date": "1996-03-23",
+        "office": "national-assembly",
+        "official_bulletin": {
+          "title": "第三屆國民大會代表選舉：全國不分區及僑居國外國民選舉公報",
+          "publisher_as_printed": "臺灣省新竹縣選舉委員會",
+          "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=2",
+          "pdf_page": 2,
+          "file_page_count": 2,
+          "sha256": "ed1d91023dbf3c8a4943df3b6d8ffdca6635bbe7fc1fb83d0740c002b5c116fa"
+        },
+        "baseline_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+        "comparison_key": [
+          "ballot",
+          "nominating_party",
+          "nomination_rank"
+        ],
+        "verified": {
+          "overseas_candidates": 34,
+          "national_candidates": 43,
+          "source_name_variants_against_staging": 3,
+          "matching_candidate_genders": 77,
+          "page_bands": "A、B、C、D 由上至下。左半侨选，右半不分区；每组由右向左读取原印名次。"
+        },
+        "limits": "只核登记名单、提名序和性别，不将选前公报当作正式当选公告，不转录年龄、地址、无关履历。选民并无独立的个人名单票。"
+      }
+    },
+    {
+      "pr": 190,
+      "ref": "13c01821f64b147e2101f4830b2facc1438aacc9",
+      "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/candidate-comparison.csv",
+      "blobSha": "8223959a6d067eb73c32e5fc2670a956a11a09b9",
+      "transcription": "election_date,ballot,nominating_party,nomination_rank,official_name_as_printed,official_gender_as_printed,pdf_page,page_band_top_to_bottom,baseline_name,baseline_gender,name_comparison,gender_comparison\n1996-03-23,national,中國國民黨,1,錢復,男,1,A,錢復,,match,no_baseline_value\n1996-03-23,national,中國國民黨,2,陳金讓,男,1,A,陳金讓,,match,no_baseline_value\n1996-03-23,national,中國國民黨,3,謝隆盛,男,1,A,謝隆盛,,match,no_baseline_value\n1996-03-23,national,中國國民黨,4,荊知仁,男,1,A,荊知仁,,match,no_baseline_value\n1996-03-23,national,中國國民黨,5,郎裕憲,男,1,A,郎裕憲,,match,no_baseline_value\n1996-03-23,national,中國國民黨,6,謝瑞智,男,1,A,謝瑞智,,match,no_baseline_value\n1996-03-23,national,中國國民黨,7,許勝發,男,1,A,許勝發,,match,no_baseline_value\n1996-03-23,national,中國國民黨,8,蘇南成,男,1,A,蘇南成,,match,no_baseline_value\n1996-03-23,national,中國國民黨,9,劉景義,男,1,A,劉景義,,match,no_baseline_value\n1996-03-23,national,中國國民黨,10,林澄枝,女,1,A,林澄枝,,match,no_baseline_value\n1996-03-23,national,中國國民黨,11,陳川,男,1,A,陳川,,match,no_baseline_value\n1996-03-23,national,中國國民黨,12,劉裕獻,男,1,A,劉裕獻,,match,no_baseline_value\n1996-03-23,national,中國國民黨,13,陳漢春,男,1,A,陳漢春,,match,no_baseline_value\n1996-03-23,national,中國國民黨,14,趙玲玲,女,1,A,趙玲玲,,match,no_baseline_value\n1996-03-23,national,中國國民黨,15,許慶復,男,1,A,許慶復,,match,no_baseline_value\n1996-03-23,national,中國國民黨,16,柯三吉,男,1,A,柯三吉,,match,no_baseline_value\n1996-03-23,national,中國國民黨,17,彭錦鵬,男,1,A,彭錦鵬,,match,no_baseline_value\n1996-03-23,national,中國國民黨,18,朱新民,男,1,A,朱新民,,match,no_baseline_value\n1996-03-23,national,中國國民黨,19,林淵源,男,1,A,林淵源,,match,no_baseline_value\n1996-03-23,national,中國國民黨,20,王世雄,男,1,A,王世雄,,match,no_baseline_value\n1996-03-23,national,中國國民黨,21,蔡鈴蘭,女,1,B,蔡鈴蘭,,match,no_baseline_value\n1996-03-23,national,中國國民黨,22,陳恒盛,男,1,B,陳恒盛,,match,no_baseline_value\n1996-03-23,national,中國國民黨,23,李詩益,男,1,B,李詩益,,match,no_baseline_value\n1996-03-23,national,中國國民黨,24,陳鏡仁,男,1,B,陳鏡仁,,match,no_baseline_value\n1996-03-23,national,中國國民黨,25,張光輝,男,1,B,張光輝,,match,no_baseline_value\n1996-03-23,national,中國國民黨,26,吳東昇,男,1,B,吳東昇,,match,no_baseline_value\n1996-03-23,national,中國國民黨,27,李正宗,男,1,B,李正宗,,match,no_baseline_value\n1996-03-23,national,中國國民黨,28,侯彩鳳,女,1,B,侯彩鳳,,match,no_baseline_value\n1996-03-23,national,中國國民黨,29,陳明吉,男,1,B,陳明吉,,match,no_baseline_value\n1996-03-23,national,中國國民黨,30,陳明仁,男,1,B,陳明仁,,match,no_baseline_value\n1996-03-23,national,中國國民黨,31,鄭美蘭,女,1,B,鄭美蘭,,match,no_baseline_value\n1996-03-23,national,中國國民黨,32,陳子欽,男,1,B,陳子欽,,match,no_baseline_value\n1996-03-23,national,中國國民黨,33,張輝元,男,1,B,張輝元,,match,no_baseline_value\n1996-03-23,national,中國國民黨,34,蔡定邦,男,1,B,蔡定邦,,match,no_baseline_value\n1996-03-23,national,中國國民黨,35,張明致,男,1,B,張明致,,match,no_baseline_value\n1996-03-23,national,中國國民黨,36,彭芳谷,男,1,B,彭芳谷,,match,no_baseline_value\n1996-03-23,national,中國國民黨,37,莊隆昌,男,1,B,莊隆昌,,match,no_baseline_value\n1996-03-23,national,中國國民黨,38,李成家,男,1,B,李成家,,match,no_baseline_value\n1996-03-23,national,中國國民黨,39,高忠信,男,1,B,高忠信,,match,no_baseline_value\n1996-03-23,national,中國國民黨,40,郭素春,女,1,B,郭素春,,match,no_baseline_value\n1996-03-23,national,中國國民黨,41,沈銀和,男,1,B,沈銀和,,match,no_baseline_value\n1996-03-23,national,中國國民黨,42,趙寧,男,1,C,趙寧,,match,no_baseline_value\n1996-03-23,national,中國國民黨,43,石元娜,女,1,C,石元娜,,match,no_baseline_value\n1996-03-23,national,中國國民黨,44,高巍和,男,1,C,高巍和,,match,no_baseline_value\n1996-03-23,national,中國國民黨,45,黃文堯,男,1,C,黃文堯,,match,no_baseline_value\n1996-03-23,national,中國國民黨,46,郭哲,男,1,C,郭哲,,match,no_baseline_value\n1996-03-23,national,中國國民黨,47,陳志明,男,1,C,陳志明,,match,no_baseline_value\n1996-03-23,national,中國國民黨,48,洪團樟,男,1,C,洪團樟,,match,no_baseline_value\n1996-03-23,national,中國國民黨,49,馬家珍,男,1,C,馬家珍,,match,no_baseline_value\n1996-03-23,national,中國國民黨,50,多長有,男,1,C,多長有,,match,no_baseline_value\n1996-03-23,national,中國國民黨,51,公保,男,1,C,公保,,match,no_baseline_value\n1996-03-23,national,中國國民黨,52,林聰明,男,1,C,林聰明,,match,no_baseline_value\n1996-03-23,national,中國國民黨,53,呂新民,男,1,C,呂新民,,match,no_baseline_value\n1996-03-23,national,中國國民黨,54,羅文山,男,1,C,羅文山,,match,no_baseline_value\n1996-03-23,national,中國國民黨,55,李偉,男,1,C,李偉,,match,no_baseline_value\n1996-03-23,national,中國國民黨,56,吳海瑞,男,1,C,吳海瑞,,match,no_baseline_value\n1996-03-23,national,中國國民黨,57,莊光明,男,1,C,莊光明,,match,no_baseline_value\n1996-03-23,national,中國國民黨,58,楊思勤,男,1,C,楊思勤,,match,no_baseline_value\n1996-03-23,national,中國國民黨,59,洪吉春,男,1,C,洪吉春,,match,no_baseline_value\n1996-03-23,national,中國國民黨,60,郭柏村,男,1,C,郭柏村,,match,no_baseline_value\n1996-03-23,national,中國國民黨,61,許石吉,男,1,C,許石吉,,match,no_baseline_value\n1996-03-23,national,中國國民黨,62,倪敏然,男,1,C,倪敏然,,match,no_baseline_value\n1996-03-23,national,中國國民黨,63,郭獎吉,男,1,D,郭獎吉,,match,no_baseline_value\n1996-03-23,national,中國國民黨,64,沈靜,女,1,D,沈靜,,match,no_baseline_value\n1996-03-23,national,中國國民黨,65,陳月卿,女,1,D,陳月卿,,match,no_baseline_value\n1996-03-23,national,中國國民黨,66,陳政輝,男,1,D,陳政輝,,match,no_baseline_value\n1996-03-23,national,中國國民黨,67,張正義,男,1,D,張正義,,match,no_baseline_value\n1996-03-23,national,中國國民黨,68,洪福緣,男,1,D,洪福緣,,match,no_baseline_value\n1996-03-23,national,民主進步黨,1,利錦祥,男,1,D,利錦祥,,match,no_baseline_value\n1996-03-23,national,民主進步黨,2,張富美,女,1,D,張富美,,match,no_baseline_value\n1996-03-23,national,民主進步黨,3,陳道明,男,1,D,陳道明,,match,no_baseline_value\n1996-03-23,national,民主進步黨,4,許龍俊,男,1,D,許龍俊,,match,no_baseline_value\n1996-03-23,national,民主進步黨,5,林逸民,男,1,D,林逸民,,match,no_baseline_value\n1996-03-23,national,民主進步黨,6,王明玉,女,1,D,王明玉,,match,no_baseline_value\n1996-03-23,national,民主進步黨,7,黃昭凱,男,1,D,黃昭凱,,match,no_baseline_value\n1996-03-23,national,民主進步黨,8,陳耀昌,男,1,D,陳耀昌,,match,no_baseline_value\n1996-03-23,national,民主進步黨,9,蘇治芬,女,1,D,蘇治芬,,match,no_baseline_value\n1996-03-23,national,民主進步黨,10,周民進,男,1,D,周民進,,match,no_baseline_value\n1996-03-23,national,民主進步黨,11,陳儀深,男,1,D,陳儀深,,match,no_baseline_value\n1996-03-23,national,民主進步黨,12,蔡啟芳,男,1,D,蔡啟芳,,match,no_baseline_value\n1996-03-23,national,民主進步黨,13,蘇明南,男,1,D,蘇明南,,match,no_baseline_value\n1996-03-23,national,民主進步黨,14,彭百崇,男,1,D,彭百崇,,match,no_baseline_value\n",
+      "sourceMetadata": {
+        "election_date": "1996-03-23",
+        "office": "national-assembly",
+        "baseline_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+        "source": {
+          "title": "第三屆國民大會代表全國不分區選舉選舉公報",
+          "publisher_as_printed": "臺灣省新竹縣選舉委員會",
+          "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=1",
+          "file_page_count": 2,
+          "pdf_page": 1,
+          "sha256": "ed1d91023dbf3c8a4943df3b6d8ffdca6635bbe7fc1fb83d0740c002b5c116fa",
+          "method": "原件转图后，按每组右起逐栏读取姓名、名次和性别行；A、B、C、D从上至下"
+        },
+        "evidence_scope": {
+          "nomination_keys_verified": 82,
+          "names_match": 82,
+          "missing_genders_filled_in_research": 82,
+          "group_counts": [
+            {
+              "party": "中國國民黨",
+              "ranks": [
+                1,
+                68
+              ],
+              "male": 59,
+              "female": 9
+            },
+            {
+              "party": "民主進步黨",
+              "ranks": [
+                1,
+                14
+              ],
+              "male": 11,
+              "female": 3
+            }
+          ],
+          "baseline_nominee_gender_count": [
+            77,
+            159
+          ],
+          "potential_nominee_gender_count_after_integration": [
+            159,
+            159
+          ],
+          "complementary_pr": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189"
+        },
+        "limits": "不含当选、现任及个人票数，不转录公报年龄、地址等无关字段。不同来源名字异文保留，不将当选转录替换。"
+      }
+    },
+    {
+      "pr": 199,
+      "ref": "997d9b9e47a8eabf891b45ef9156b9af6d75d699",
+      "paths": [
+        "sources/history-expansion/research/1998-2001-yilan-legislative/candidate-county-crosscheck.csv",
+        "sources/history-expansion/research/1998-2001-yilan-legislative/town-regional-crosscheck.csv"
+      ],
+      "sourceUrls": [
+        "https://web.cec.gov.tw/api/file/aa6de778-c883-497c-8cc9-49be8fa7f3a9.pdf",
+        "https://web.cec.gov.tw/api/file/8c14ab03-3b23-469a-b9c4-94e67bd65960.pdf",
+        "https://web.cec.gov.tw/api/file/d0708334-5933-4c2a-ba47-52a039b6d031.pdf"
+      ],
+      "ledgerTasks": [
+        "7df5962bbf344c3b524419f1",
+        "f79f1c5618433ee3390deaec"
+      ]
+    }
+  ],
+  "tests": [
+    "1991两条原值、姓名、号次、票数，四席及167071有效票与党别席次对账通过",
+    "1996共159个唯一提名键、82空值、77原值相符、3姓名异文；回读确认159项性别",
+    "全站CI、完整度任务库重新生成及Pages部署待验收",
+    "2001县级31票格及120乡镇票格与原件逐项复算相符；两届52个性别键与运行时元数据复核51相符、1冲突。"
+  ],
+  "next": "优先#167–170尚未采用的首次公告及#155–158法定妇保；补查#199冲突原件。"
+}
