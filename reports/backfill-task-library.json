@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "cec8704e916de8d8220d6d4b2654b54df6b0b995",
-  "taskCount": 6234,
+  "revision": "3f226c10833c2d9c16d527c2840421daf7da740c",
+  "taskCount": 6233,
   "byPriority": {
     "P0": 528,
     "P1": 377,
     "P2": 152,
-    "P3": 4144,
+    "P3": 4143,
     "P4": 1033
   },
   "byYear": {
@@ -20,7 +20,7 @@
     "1998": 285,
     "2000": 76,
     "2001": 78,
-    "2002": 202,
+    "2002": 201,
     "2004": 153,
     "2005": 159,
     "2006": 144,
@@ -39,7 +39,7 @@
   "byOffice": {
     "legislative": 1058,
     "provincial-council": 324,
-    "council": 2038,
+    "council": 2037,
     "township": 868,
     "national-assembly": 593,
     "governor": 91,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 71,
     "missing": 1375,
-    "unverified": 4540,
+    "unverified": 4539,
     "partial": 248
   },
   "records": [
@@ -73831,7 +73831,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 259,
+        "researchPRs": [
+          259
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/f13b89b9-36cd-44a6-af74-3c5a5b914291.pdf",
+            "locator": "{\"candidates\":[1,2,3],\"district_scope\":[3],\"reserved_winner_annotation\":[2]}",
+            "sha256": "7770f2930c808874e30dbea6f5303b524fb208e1abdcf7d5a7520f398ef81fd6",
+            "access": "正文复阅；截图失败；指纹沿用研究"
+          }
+        ],
+        "decision": "书面范围不等于历史矢量。",
+        "acceptance": "依自动审计及所列独立原件验收，不扩展未核字段。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -73855,7 +73872,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 259,
+        "researchPRs": [
+          259
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/f13b89b9-36cd-44a6-af74-3c5a5b914291.pdf",
+            "locator": "{\"candidates\":[1,2,3],\"district_scope\":[3],\"reserved_winner_annotation\":[2]}",
+            "sha256": "7770f2930c808874e30dbea6f5303b524fb208e1abdcf7d5a7520f398ef81fd6",
+            "access": "正文复阅；截图失败；指纹沿用研究"
+          }
+        ],
+        "decision": "原表书面范围及候选票匹配，独立分乡票与投票统计不结案。",
+        "acceptance": "依自动审计及所列独立原件验收，不扩展未核字段。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -74421,30 +74455,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "5d2945eb6471b930935d9aed",
-      "year": 2002,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -77603,7 +77613,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 259,
+        "researchPRs": [
+          259
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/aeaf30d2-d186-40a9-8ab5-1f4280482b7e.pdf",
+            "locator": "{\"candidates\":[1,2]}",
+            "sha256": "650341419d4f4ab2db6d4dfe1305dca54a945afa8861bc73b3f812df3f937f32",
+            "access": "正文及第1页截图复阅；第2页截图失败；指纹沿用研究"
+          }
+        ],
+        "decision": "书面范围不等于历史矢量。",
+        "acceptance": "依自动审计及所列独立原件验收，不扩展未核字段。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78395,7 +78422,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 259,
+        "researchPRs": [
+          259
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/aeaf30d2-d186-40a9-8ab5-1f4280482b7e.pdf",
+            "locator": "{\"candidates\":[1,2]}",
+            "sha256": "650341419d4f4ab2db6d4dfe1305dca54a945afa8861bc73b3f812df3f937f32",
+            "access": "正文及第1页截图复阅；第2页截图失败；指纹沿用研究"
+          }
+        ],
+        "decision": "33人及12名原当选逐项一致；陈淑暖原号次空白，现3号保留，独立完整号次仍待核。",
+        "acceptance": "依自动审计及所列独立原件验收，不扩展未核字段。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78563,7 +78607,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 259,
+        "researchPRs": [
+          259
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/aeaf30d2-d186-40a9-8ab5-1f4280482b7e.pdf",
+            "locator": "{\"candidates\":[1,2]}",
+            "sha256": "650341419d4f4ab2db6d4dfe1305dca54a945afa8861bc73b3f812df3f937f32",
+            "access": "正文及第1页截图复阅；第2页截图失败；指纹沿用研究"
+          }
+        ],
+        "decision": "原表书面范围及候选票匹配，独立分乡票与投票统计不结案。",
+        "acceptance": "依自动审计及所列独立原件验收，不扩展未核字段。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -154912,6 +154973,28 @@
         ],
         "decision": "2001县长原表4人及12乡镇48个票格相符；未核个人现任及四项独立投票统计。",
         "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "5d2945eb6471b930935d9aed",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 259,
+        "researchPRs": [
+          259
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/f13b89b9-36cd-44a6-af74-3c5a5b914291.pdf",
+            "locator": "{\"candidates\":[1,2,3],\"district_scope\":[3],\"reserved_winner_annotation\":[2]}",
+            "sha256": "7770f2930c808874e30dbea6f5303b524fb208e1abdcf7d5a7520f398ef81fd6",
+            "access": "正文复阅；截图失败；指纹沿用研究"
+          }
+        ],
+        "decision": "65名原候选及34名原当选逐项一致，来源维度以CI自动审计结案。",
+        "acceptance": "依自动审计及所列独立原件验收，不扩展未核字段。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
