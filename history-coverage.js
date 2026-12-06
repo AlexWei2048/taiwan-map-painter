@@ -1157,7 +1157,7 @@ function appendPenghu1990Period(out,p,norm=defaultNorm){
 
 const penghu1990GenderPath='sources/history-expansion/research/1990-penghu-lu-gender-adjudication/evidence.json';
 function appendPenghu1990Gender(out,p,norm=defaultNorm){
- const fail=()=>{throw Error('1990澎湖性别裁定凭据不符')},e=out.counties.find(x=>x.county===countyKey(norm('澎湖縣'),1990)),period=e?.penghu1990Period,d=period?.districts?.find(x=>x.district_number===1),x=d?.candidates?.find(x=>x.ballot_number===12),a=p?.event,src=p?.sources;
+ const fail=()=>{throw Error('1990澎湖性别裁定凭据不符')},e=out.counties.find(x=>x.county===countyKey(norm('澎湖縣'),1990)),period=e?.penghu1990Period,d=period?.districts?.find(x=>x.office==='council'&&x.town==='馬公市'),x=d?.candidates?.find(x=>x.ballot_number===12),a=p?.event,src=p?.sources;
  if(out.year!==1990||out.office!=='council'||p?.task_id!=='f43a588a85b4d1cda45f3cd6'||a?.date!=='1990-01-20'||a.office!=='council'||a.county!=='澎湖县'||a.district!==1||a.ballot_number!==12||a.name!=='呂春茶'||p.proposed_value!=='女'||p.original_values?.registration_reprint!=='男'||p.original_values?.contemporary_elected_profile!=='女'||p.original_values?.prior_research_field!==null||!x||x.candidate_name!==a.name||x.votes!==1860||!x.period_result_elected_mark||x.gender!==null||x.gender_registration_as_printed!=='男'||x.gender_winner_profile_as_printed!=='女'||src?.contemporary_elected_profile?.printed_gender!=='女'||src?.later_official_bulletin?.printed_gender!=='女'||src.later_official_bulletin.prior_elected_office!=='澎湖縣議會第十二屆議員'||src.later_official_bulletin.printed_age-src.contemporary_elected_profile.printed_age!==15||!['registration_reprint','contemporary_elected_profile','later_official_bulletin','county_chronicle'].every(k=>/^[a-f0-9]{64}$/.test(src[k]?.sha256||'')&&src[k]?.url?.startsWith('https://')))fail();
  const corrected=d.candidates.map(r=>r===x?{...r,gender:'女',gender_adjudication:penghu1990GenderPath}:r);
  const check=(rows,expect)=>['男','女'].every(k=>rows.filter(r=>r.gender===k).length===expect?.[k]);
@@ -1170,7 +1170,7 @@ function appendPenghu1990Gender(out,p,norm=defaultNorm){
  const note='1990澎湖第1区12号吕春茶：同期选后简介及2005正式公报（明确载第12届任职）支持女，县志候选12男3女、当选8男2女同时闭合；登记转载男原值留档。当届正式清册仍待核，未改得票、推荐、现任或当选。';
  const seen=new Set();
  for(const v of [e,out.all]){
-  const m=v.metrics.find(m=>m.label==='澎湖无异文候选人性别'&&m.total===29);if(!m)fail();
+  const m=v.metrics.find(m=>['澎湖无异文候选人性别','澎湖已核候选人性别（含跨源裁定）'].includes(m.label)&&m.total===29);if(!m)fail();
   if(!seen.has(m)){if(m.complete!==28)fail();m.complete=29;m.label='澎湖已核候选人性别（含跨源裁定）';seen.add(m);}
   v.coverageNotes=v.coverageNotes.map(t=>t.replace('吕春茶登记男、选后简介女，性别保留待核。',note));
   v.verificationReports=[...new Set([...(v.verificationReports||[]),penghu1990GenderPath])];
