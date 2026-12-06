@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only",
+  "electionDate": "1994-12-03",
+  "baselineMain": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "auditRevision": "27a06aba7690278dfdcf80942632d1bc61fec5ff",
+  "baselineFiles": [
+    "assets/history-provincial-council-1994.json",
+    "assets/history-provincial-council-1994-adjudications.json",
+    "reports/backfill-task-library.json",
+    "reports/data-completeness.matrix.json"
+  ],
+  "sources": [
+    {
+      "printedPage": 10,
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_10.jpg&imgFolder=rb19941226_149",
+      "sha256": "1e7e4ec615c22b85d8c7e047d40ec86c50d93e9893675cfdcee913e55f034222"
+    },
+    {
+      "printedPage": 12,
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_12.jpg&imgFolder=rb19941226_149",
+      "sha256": "a6f41761eca751d30284b2eb7694c336229306e8f191b26a791a1898889667bf"
+    },
+    {
+      "printedPage": 13,
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19941226_13.jpg&imgFolder=rb19941226_149",
+      "sha256": "bac7653fd7a3c07931ae8eb6de420d5335c47bbc9484244637776f817c2f04f4"
+    }
+  ],
+  "archive": "澎湖縣文化局典藏《路與橋》149期，1994-12-26",
+  "role": "contemporaneous reported announcement and winner directory, not a certified election-office original",
+  "summary": {
+    "reportedAnnouncementDate": "1994-12-10",
+    "reportedAnnouncementStatus": "contemporaneous reportage; original announcement and document number not yet obtained",
+    "winnerMatches": 79,
+    "constituencies": 24,
+    "regionalElected": 75,
+    "minorityDirectElected": 4,
+    "rosterTaskIds": [
+      "12b7eb82252cdd903b0d98c0",
+      "231efd51c060b9fa4229c59e",
+      "2baf227dc3d349caf7fffba5",
+      "2be79fd152c71ad308d553d0",
+      "365d1c11eae60aa35fe8f04f",
+      "5677a92265395a76ad43b580",
+      "6f04dac9dac032cd863fde95",
+      "8428aa5a7f84bc27d80a62a3",
+      "8636dade4af2fd0eb52bb2b7",
+      "8973ab1b057bd011583f7df4",
+      "8b2d656f2e29d98fd9e4890f",
+      "95d1cda8e62747640b29dece",
+      "b18676b1a75024556c061d5c",
+      "ba5255301da60955da79160b",
+      "c162439f215086e9082722dd",
+      "c2c1ad1cb20598b2a5773ce9",
+      "d733b0842411125092de4c5a",
+      "e0fccbf1e8075653d1a0097d",
+      "ee08281e511ff3b586306923",
+      "efa536de0d35625b9ba7e937",
+      "f0f1bcaa05498443cf0ffdac",
+      "fc40487c6b6be70ff294b252"
+    ]
+  },
+  "penghuReporting": {
+    "page": 10,
+    "contestId": "provincial-council:1994:regional:01|016",
+    "printedBallotsCast": 40311,
+    "printedValidVotes": 38760,
+    "printedTurnoutPercent": "62.82",
+    "registeredVotersAlternative": null,
+    "note": "版面印列的选举人数与现档不同且十位字模不够明晰；本轮不转成替换值。其余县级同刊乡镇表已在前批保存，不据此裁定 64,170/64,218/64,200 或细分冲突。"
+  },
+  "limits": [
+    "姓名列为核对后匹配键，少量形近字不作正式字形裁定；版面未列号次。",
+    "只核报载初始当选名单及应选，不把政治简介党籍或相片转写为正式推荐、性别或投票日现任。",
+    "妇保、落选人、票数和地理边界不是两页图录的覆盖内容。"
+  ]
+}
