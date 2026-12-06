@@ -1961,9 +1961,10 @@
     "19143dca92da1ef0f2081da3": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 218,
+      "researchPR": 222,
       "researchPRs": [
-        218
+        218,
+        222
       ],
       "checkedSources": [
         {
@@ -1989,10 +1990,35 @@
           "locator": "同号正式当选公告签章原件",
           "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/246aadc5-3da0-4226-9415-66415962bc33.pdf",
+          "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/77408b34-ceb8-4703-935a-5f6de2f523ae.pdf#page=116",
+          "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/969e7a8c-00af-47a4-9c52-d25cd6abc616.pdf#page=1",
+          "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/57a8545d-9b20-4011-9b94-a855723c2c50.pdf#page=1",
+          "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/9953ab45-1790-4149-9c34-2b85d909a140.pdf",
+          "locator": "reports/research-handoffs/2010-taichung-council-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
         }
       ],
-      "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。63名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2010实际选举 台中市 16区书面范围、63应选席和10法定妇保席与正式库一致。63名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台中87组行政区统计、448条分区候选票、348统计值，137人选区票闭合；五都48组统计仅为聚合证据，三名未实际参选资格另存。",
+      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
     },
     "1a4fedd5012446d39a1eb1aa": {
       "checkedAt": "2026-12-06",
@@ -2221,10 +2247,11 @@
     "2bad1d66292358a218d1deb4": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 228,
+      "researchPR": 224,
       "researchPRs": [
         218,
-        228
+        228,
+        224
       ],
       "checkedSources": [
         {
@@ -2255,10 +2282,20 @@
           "url": "https://web.cec.gov.tw/api/file/0ce479b1-ba14-474e-8329-d5bd05e732a2.pdf#page=2",
           "locator": "reports/research-handoffs/2010-new-taipei-council-candidate-returns.md；页码、原件指纹见结构化证据",
           "access": "蛋卷转录及原件定位；待CI复算，主聊天未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/tpcec/article/20462",
+          "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/d013c16c-c2dd-46e9-afbc-25fa81ca073a.zip",
+          "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
         }
       ],
-      "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010新北142名候选人、12区、90项明印推荐、66名表列当选，逐区有效票闭合。原印空白不作为独立党籍证据。未核个人现任、分乡票及几何。",
-      "acceptance": "仅补候选人维度证据，不重复入库、不结案广义来源任务。须通过专项CI。"
+      "decision": "2010实际选举 新北市 12区书面范围、66应选席和12法定妇保席与正式库一致。66名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010新北142名候选人、12区、90项明印推荐、66名表列当选，逐区有效票闭合。原印空白不作为独立党籍证据。未核个人现任、分乡票及几何。；2010新北议员87组737票、市长29组58票及464项统计，分票种闭合。不覆盖2009原台北县。",
+      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
     },
     "2d6b18efad18931ff73a1ef7": {
       "checkedAt": "2026-12-06",
@@ -3158,9 +3195,10 @@
     "a383f719ca6ed5865cea6a97": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 218,
+      "researchPR": 223,
       "researchPRs": [
-        218
+        218,
+        223
       ],
       "checkedSources": [
         {
@@ -3186,10 +3224,20 @@
           "locator": "同号正式当选公告签章原件",
           "sha256": "fca2e0dce5368914aec12dc0a790da9e5349c9ba76575d2932ff7eabce4dee2d",
           "access": "蛋卷原件转录、页码、哈希；主聊天与正式数据逐键复算，未重新取得原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/70437e2a-e37a-4413-a0a8-97834e348903.pdf#page=2",
+          "locator": "reports/research-handoffs/2010-taipei-council-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/a2a89f86-10ad-4875-8c8c-39b7fb4dd433.pdf",
+          "locator": "reports/research-handoffs/2010-taipei-council-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
         }
       ],
-      "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。62名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。",
-      "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+      "decision": "2010实际选举 台北市 8区书面范围、62应选席和14法定妇保席与正式库一致。62名正式当选者姓名、性别、得票及明确刊载推荐一致，不认证落选者资料。未核现任、乡镇票表及其他字段保持开放。；2010台北103名候选人、84明印推荐、36组行政区小计、296票及144统计值；黄向羣字形保留。",
+      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
     },
     "a9c503050f144fd63cd76e0f": {
       "checkedAt": "2026-12-06",
@@ -4175,6 +4223,28 @@
       ],
       "decision": "民进党及国民党不分区会议回述法定妇保2、4席，实际女当选5、7人另列；保留其他组原件任务。",
       "acceptance": "保留未核维度；不重复录入席次或把局部证据视为全量核实。"
+    },
+    "8845c2a73dcffbb20ca33bd6": {
+      "state": "unresolved",
+      "checkedAt": "2026-12-06",
+      "researchPR": 224,
+      "researchPRs": [
+        224
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/tpcec/article/20462",
+          "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/d013c16c-c2dd-46e9-afbc-25fa81ca073a.zip",
+          "locator": "reports/research-handoffs/2010-new-taipei-town-returns.md；原件页码与哈希见证据包",
+          "access": "蛋卷转录及来源定位；待CI复算，未重取原件"
+        }
+      ],
+      "decision": "2010新北议员87组737票、市长29组58票及464项统计，分票种闭合。不覆盖2009原台北县。",
+      "acceptance": "只补本次来源维度，不关闭全部任务；不认证个人现任或边界几何，不重复入库。须通过专项CI。"
     }
   }
 }
