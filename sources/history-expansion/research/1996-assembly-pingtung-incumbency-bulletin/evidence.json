@@ -1,0 +1,42 @@
+{
+  "polling_date": "1996-03-23",
+  "county": "屏東縣",
+  "office": "national-assembly",
+  "electorate": "regional",
+  "task_ids": ["4ae48d96c1a3010ffe845d78","41686ae7991bb6eaff0c51b0","18e7f89ca4fa49b868441fe6","e4f0ff406ade1a1cdb0485be"],
+  "sources": {
+    "bulletin": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/01%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "476f6f2d01ddf8208fe649d146f2989d2a8840fd95668f9fbacd0b47038f6fc8",
+      "pdf_page": 1
+    },
+    "nccu": {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+      "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+      "locator": "屏東縣第一、第二選區，末欄是否現任"
+    },
+    "office_history": {
+      "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1258",
+      "locator": "廖婉汝、經歷、第二、三屆國大代表"
+    },
+    "term_end": {
+      "url": "https://www.president.gov.tw/Page/294/40712",
+      "locator": "憲法增修條文第一條，第二屆國民大會代表任期至民國85年5月19日"
+    }
+  },
+  "scope": {
+    "1": ["屏東市","萬丹鄉","長治鄉","麟洛鄉","里港鄉","九如鄉","高樹鄉","鹽埔鄉","內埔鄉","三地門鄉","霧台鄉","瑪家鄉"],
+    "2": ["潮州鎮","新埤鄉","竹田鄉","萬巒鄉","東港鎮","新園鄉","林邊鄉","崁頂鄉","南州鄉","琉球鄉","枋寮鄉","佳冬鄉","枋山鄉","恆春鎮","滿州鄉","車城鄉","來義鄉","泰武鄉","春日鄉","獅子鄉","牡丹鄉"]
+  },
+  "incumbency_proposal": {
+    "district_code": "03|013|02",
+    "ballot": 1,
+    "name": "廖婉汝",
+    "bulletin_printed_role": "第二屆國大代表",
+    "bulletin_locator": "PDF第1页下半、第二选区1号、学经历第4项",
+    "existing": false,
+    "nccu": true,
+    "proposed": true,
+    "scope": "only this candidacy; do not infer others from comparison"
+  }
+}
