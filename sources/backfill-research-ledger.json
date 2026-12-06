@@ -926,7 +926,7 @@
     "c5a29f8fd68540e7664a0ba4": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 207,
+      "researchPR": 210,
       "checkedSources": [
         {
           "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
@@ -948,13 +948,20 @@
           "locator": "任职登记镜像",
           "sha256": "ca73ae0ad4c9d610aa493c620d609cd89137fba4443118f1f54150aeba2fd19d",
           "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/f4d2086c-874a-447a-bce7-0135f426853e.pdf#page=3",
+          "locator": "PDF 3/5/7、4/6/8；印11、13、15",
+          "sha256": "bab75586d226f9bfde975f2db5399dbd166b60a30a775aa377c325e8f13e99b8",
+          "access": "沿用蛋卷原件转录及指纹；整合分支复算"
         }
       ],
-      "decision": "1995原高雄县；萧金兰：未裁定冲突；蕭金蘭:第1页第11号职业印公，经历史列立法委员及立法院委员会召集职务；第2届名册镜像显示1993-02-01到职、未离职。并非凭职业栏的公字推断。；拟正式更新",
-      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。",
+      "decision": "1995原高雄县；萧金兰：未裁定冲突；蕭金蘭:第1页第11号职业印公，经历史列立法委员及立法院委员会召集职务；第2届名册镜像显示1993-02-01到职、未离职。并非凭职业栏的公字推断。；拟正式更新；1995原高雄县县级及27乡镇共112项原印四项统计；有效票与候选票合计逐地复算，不认证逐人逐乡票或矢量边界。任务库地理项为geography_verification，保留开放。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。",
       "researchPRs": [
         205,
-        207
+        207,
+        210
       ]
     },
     "20a687c2085857dab696c326": {
@@ -1070,6 +1077,161 @@
       ],
       "decision": "434区域候选总票对账；#203底层39格非运行数据缺口；旗津184、林锦煌4168现值保留。",
       "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
+    },
+    "06591d0bff1531b5936102c1": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 210,
+      "researchPRs": [
+        210
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/f4d2086c-874a-447a-bce7-0135f426853e.pdf#page=3",
+          "locator": "PDF 3/5/7、4/6/8；印11、13、15",
+          "sha256": "bab75586d226f9bfde975f2db5399dbd166b60a30a775aa377c325e8f13e99b8",
+          "access": "沿用蛋卷原件转录及指纹；整合分支复算"
+        }
+      ],
+      "decision": "1995原高雄县县级及27乡镇共112项原印四项统计；有效票与候选票合计逐地复算，不认证逐人逐乡票或矢量边界。任务库地理项为geography_verification，保留开放。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "b774e67a442bfc92ced32ae7": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 210,
+      "researchPRs": [
+        210
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/cc63768c-701a-4de7-b37a-3d2168aa8f7f.pdf#page=2",
+          "locator": "PDF第2页，印4",
+          "sha256": "d1b04d5f00ac0cc0551e4e9464dee2efa46662ae3ec5958ec5a85cc36c1674af",
+          "access": "沿用蛋卷原件转录及指纹；整合分支复算"
+        }
+      ],
+      "decision": "1998原高雄县县级及27乡镇共112项原印四项统计；有效票与候选票合计逐地复算，不认证逐人逐乡票或矢量边界。任务库地理项为geography_verification，保留开放。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "cd59c2bab7c6fc758e71722c": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 210,
+      "researchPRs": [
+        210
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/cc63768c-701a-4de7-b37a-3d2168aa8f7f.pdf#page=2",
+          "locator": "PDF第2页，印4",
+          "sha256": "d1b04d5f00ac0cc0551e4e9464dee2efa46662ae3ec5958ec5a85cc36c1674af",
+          "access": "沿用蛋卷原件转录及指纹；整合分支复算"
+        }
+      ],
+      "decision": "1998原高雄县县级及27乡镇共112项原印四项统计；有效票与候选票合计逐地复算，不认证逐人逐乡票或矢量边界。任务库地理项为geography_verification，保留开放。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "a7ed49f6d1e3da8a4b31b64c": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 212,
+      "researchPRs": [
+        212
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=47",
+          "locator": "1994-01-26第2版，PDF47",
+          "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+          "access": "沿用蛋卷高分辨率原件转录；非本轮直接复阅"
+        },
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf#page=9",
+          "locator": "1994-02-05第2版，PDF9",
+          "sha256": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+          "access": "沿用蛋卷原件转录"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/d1b78f48-6c7a-4251-ad4a-d274a731ec5b.pdf#page=1",
+          "locator": "PDF第1页",
+          "access": "研究报告与正式名册对照"
+        }
+      ],
+      "decision": "县议员分母3528，乡长3514；9位正式当选者票数与现库一致。旧交接3588误读已在同一旧文后段修正；保留历史原值。未取得完整落选者独立名册，不结案。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "fe8a4c3fa970abedda4d21f1": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 212,
+      "researchPRs": [
+        212
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=47",
+          "locator": "1994-01-26第2版，PDF47",
+          "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+          "access": "沿用蛋卷高分辨率原件转录；非本轮直接复阅"
+        }
+      ],
+      "decision": "南竿鄉议员选举人数2000与正式现值一致；实投和无效票仍缺，不挪用乡长统计。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "aa51c37fb5df284395e61cb2": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 212,
+      "researchPRs": [
+        212
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=47",
+          "locator": "1994-01-26第2版，PDF47",
+          "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+          "access": "沿用蛋卷高分辨率原件转录；非本轮直接复阅"
+        }
+      ],
+      "decision": "北竿鄉议员选举人数711与正式现值一致；实投和无效票仍缺，不挪用乡长统计。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "c9505df1960b43c360a00479": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 212,
+      "researchPRs": [
+        212
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=47",
+          "locator": "1994-01-26第2版，PDF47",
+          "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+          "access": "沿用蛋卷高分辨率原件转录；非本轮直接复阅"
+        }
+      ],
+      "decision": "莒光鄉议员选举人数394与正式现值一致；实投和无效票仍缺，不挪用乡长统计。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
+    },
+    "f80c1980644b9b34c4acd3a1": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 212,
+      "researchPRs": [
+        212
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=47",
+          "locator": "1994-01-26第2版，PDF47",
+          "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+          "access": "沿用蛋卷高分辨率原件转录；非本轮直接复阅"
+        }
+      ],
+      "decision": "東引鄉议员选举人数423与正式现值一致；实投和无效票仍缺，不挪用乡长统计。",
+      "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
     }
   }
 }
