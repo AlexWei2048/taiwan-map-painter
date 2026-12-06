@@ -1,0 +1,32 @@
+{
+  "county_id": "嘉义县",
+  "election_id": "2005-council",
+  "election_date": "2005-12-03",
+  "term": 16,
+  "auditYear": 2006,
+  "taskIds": {
+    "source_verification": "159c5a08ae907668334068a9",
+    "geography_verification": "8bbb6d6cc11dba717b1b1745",
+    "boundary_verification": "c2b24e23635f7584c3e9295a"
+  },
+  "source": {
+    "title": "94年嘉義縣長、縣議員、鄉鎮市長選舉嘉義縣選舉實錄",
+    "url": "https://web.cec.gov.tw/api/file/d421a2f9-0c35-4fa7-a9c9-f844e9159e23.pdf",
+    "sha256": "6b189becf6497ad6aa0da24eb1eec56c47b5ea06df2dd8aa7f583ea20fe683f4",
+    "pageReferences": {
+      "scope_and_seats": {"pdf": [115,116], "printed": [106,107], "documentNumber": "省選一字第0940150277號"},
+      "candidate_registration": {"pdf": [131], "printed": [122], "documentNumber": "嘉縣選一字第0941450646號"},
+      "signed_winners": {"pdf": [122,123], "printed": [113,114], "documentNumber": "省選一字第0940150429號"},
+      "candidate_demographics": {"pdf": [270], "printed": [263]},
+      "turnout": {"pdf": [272], "printed": [265], "table": "縣表7-1"},
+      "polling_result": {"pdf": [275,276,277], "printed": [268,269,270], "table": "縣表10-1"}
+    }
+  },
+  "countyTotals": {"registered_voters":422144,"ballots_cast":302538,"valid_votes":296279,"invalid_votes":6259,"issued_not_cast":11,"seats":37,"candidates":56,"women_candidates":19,"women_elected":13,"incumbents_aggregate":25},
+  "caveats": {
+    "nomination_blank": "結果清冊留空時原樣保留。不能僅靠空白推斷無黨籍。",
+    "district7": "全縣山地原住民專屬票種，不是阿里山鄉單一地區或全縣全部選民。公告婦女名額欄留白，0 是當屆制度下全縣山地總名額 1 席未達 4 席的推導，不是原表印零。",
+    "incumbency": "僅逐選區合計，不作逐人現任狀態認定。",
+    "geography": "只支持書面選區及選民範圍，未驗證地圖幾何或分鄉鎮投票。"
+  }
+}
