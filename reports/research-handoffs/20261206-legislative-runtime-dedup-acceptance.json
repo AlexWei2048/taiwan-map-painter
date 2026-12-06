@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-06",
+  "baseline": "b26773c024365966859d4c0a3b59bdc53684fcdf",
+  "priorMergedPR": 201,
+  "priorMerge": "ec4133027f57889ed507b014f0543837510b4373",
+  "research": [
+    {
+      "pr": 200,
+      "head": "96123567ce7eec1d87a18b099a079379d053497d",
+      "genderKeys": 44,
+      "matchingExisting": 44,
+      "newGender": 0,
+      "regionalTownVotesResearch": {
+        "match": 95,
+        "conflict": 1,
+        "total": 96
+      },
+      "conflicts": [
+        "1992林天生原印女与运行时男",
+        "1995礁溪文祖湘原印1106与运行时1776"
+      ],
+      "sourceUrls": [
+        "https://web.cec.gov.tw/api/file/a2aaa05f-8376-4085-8c15-41e08f259b61.pdf",
+        "https://web.cec.gov.tw/api/file/7c0b227e-af7f-4cd4-9a4c-cf65718f3097.pdf"
+      ],
+      "limitations": "本轮逐键复算性别；乡镇票格计数沿用研究报告。1992第1页复阅，1995正文可读而截图失败。"
+    },
+    {
+      "pr": 202,
+      "head": "dc07b45fabff431eddfcd51a6e2a17a3ceda8980",
+      "genderKeys": 386,
+      "matchingExisting": 386,
+      "newGender": 0,
+      "byBallot": {
+        "regional": 368,
+        "plains": 9,
+        "mountain": 9
+      },
+      "sourceUrls": [
+        "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf"
+      ],
+      "limitations": "本轮逐键复算性别；原件正文可读，截图失败。登记册不是最终当选公告。"
+    }
+  ],
+  "ledgerTaskCount": 28,
+  "productionChanges": 0,
+  "sourceFileBlobs": [
+    {
+      "path": "reports/research-handoffs/1992-1995-yilan-legislative.md",
+      "sha": "20850b472be303aa336c2522810281ef2c889e94",
+      "pr": 200
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-yilan-legislative/candidate-evidence.csv",
+      "sha": "2c19e335cdb518150933b612f5f41c8c276345ee",
+      "pr": 200
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-yilan-legislative/gender-suggestions.json",
+      "sha": "d85ef99c3c86dafd2164d54aa8e581018cf8f483",
+      "pr": 200
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-yilan-legislative/reconcile.py",
+      "sha": "c93c8ab2a5e5ce6a8215cfdc6d193996e112984b",
+      "pr": 200
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-yilan-legislative/regional-town-votes.csv",
+      "sha": "fbd7612282a26b6048ebc75a1a4b82ffa9f17b90",
+      "pr": 200
+    },
+    {
+      "path": "reports/research-handoffs/2004-legislative-registration.md",
+      "sha": "d0261f0daae4c09f2100e5405aade199248144b3",
+      "pr": 202
+    },
+    {
+      "path": "sources/history-expansion/research/2004-legislative-registration/reconcile.cjs",
+      "sha": "5a80c7cdfdb08beb0f2f9e3f45ee82aae425a77a",
+      "pr": 202
+    },
+    {
+      "path": "sources/history-expansion/research/2004-legislative-registration/registry-p1-3.csv",
+      "sha": "4782f50267323312265ab3a66b6de89afec0dab2",
+      "pr": 202
+    },
+    {
+      "path": "sources/history-expansion/research/2004-legislative-registration/registry-p4-6.csv",
+      "sha": "1fee184c0924271c96d6a9601db15a36614f0912",
+      "pr": 202
+    },
+    {
+      "path": "sources/history-expansion/research/2004-legislative-registration/registry-p7-9.csv",
+      "sha": "7ef8eb8b344fb66c05806fd0a7a19ae6181869ab",
+      "pr": 202
+    },
+    {
+      "path": "sources/history-expansion/research/2004-legislative-registration/source-task-ids.csv",
+      "sha": "fb824a5937ee514598b5844146b8de0e3d203b70",
+      "pr": 202
+    }
+  ],
+  "next": "按运行时元数据而非原始镜像null值去重；继续验收1991首次当选公告#167–170及1989法定名额#175，保留分乡票冲突；定期与补选分账。"
+}
