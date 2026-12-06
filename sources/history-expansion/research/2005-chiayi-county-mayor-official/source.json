@@ -1,0 +1,11 @@
+{
+  "contest_id": "2005-mayor:嘉义县:regional:嘉义县",
+  "actualElectionDate": "2005-12-03",
+  "auditYear": 2006,
+  "townPdf": {"url": "https://web.cec.gov.tw/api/file/ccaf086a-2ad7-4261-8c44-cc881d83fb93.pdf", "sha256": "2555211a614465dfab9ad2a79799bc03ade653e1e51c5111e386620b8e303afb", "pages": 2},
+  "precinctPdf": {"url": "https://web.cec.gov.tw/api/file/27279f1b-9460-420f-866d-ee675d6eb455.pdf", "sha256": "663d1cc5dfc398be63a97cff30f7d42e2e6573ff0c4f44e53a2506b1246dca25", "pages": 22},
+  "registerPdf": {"url": "https://web.cec.gov.tw/api/file/d421a2f9-0c35-4fa7-a9c9-f844e9159e23.pdf", "sha256": "6b189becf6497ad6aa0da24eb1eec56c47b5ea06df2dd8aa7f583ea20fe683f4", "scope": {"pdfPage":114,"printedPage":105,"documentNumber":"省選一字第0940150275號"}, "winner": {"pdfPage":121,"printedPage":112,"documentNumber":"省選一字第0940150427號"}, "countyTurnout": {"pdfPage":271,"printedPage":264}, "candidateResult": {"pdfPage":274,"printedPage":267}},
+  "candidates": [{"ballot_number":"1","candidate_name_official":"陳明文","gender":"男","party_name_official":"民主進步黨","votes":183476,"elected_official":true},{"ballot_number":"2","candidate_name_official":"陳明振","gender":"男","party_name_official":"中國國民黨","votes":109192,"elected_official":false}],
+  "countyTotals": [183476,109192,292668,9946,302614,9,302623,119764,422387],
+  "taskIds": {"source_verification":"39726b8c4235f39306403359","geography_verification":"4a72da5fbb83b6d920b440b2","boundary_verification":"7e475d63c72267d882fa5588"}
+}
