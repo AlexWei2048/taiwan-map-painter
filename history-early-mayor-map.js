@@ -51,6 +51,7 @@ function render(host,contests,normalize=norm){
  for(const c of rows){const tr=el('tr'),td=el('td'),b=el('button',c.county,'button quiet');b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>choose(c.county);controls.set(c.county,b);td.append(b);tr.append(td,el('td',c.winner||'待核'),el('td',c.party||'待核'),el('td',c.partyVerified?'已核':c.party?'表列，待核':'待核'));body.append(tr)}
  section.append(status,graph,wrap,detail);host.append(section);
  (async()=>{
+  if(typeof data==='undefined'||!data){if(typeof mapPromise!=='undefined')await mapPromise}
   if(typeof data==='undefined'||!data?.counties)throw Error('基础地图尚未载入，可先查阅表格。');
   const reference=await root.HistoryPresidential.load(2008);
   const geo=root.HistoryLocal.geometry({year:1989,rows:[],contests:[]},data,reference,normalize,root.HistoryCore.mergePaths,root.HistoryPresidential.modernCounty,root.HistoryPresidential.baseTown);
@@ -69,6 +70,7 @@ function render(host,contests,normalize=norm){
    graph.append(p);
   }
   if(selected)choose(selected);
+  root.HistoryArchiveMapExport.attach(graph,{title:'1989年县市长当选档案地图',notes:['实色：已核推荐；斜纹：表列政党待核；灰色：待核或不适用。','县市边界按合并前行政区归属重建，不是当届历史测绘图。'],legend:[...new Set(rows.map(r=>r.party).filter(Boolean))].map(p=>({label:p,color:color(p)})),rows:records(contests,normalize)});
   status.textContent=rows.filter(x=>x.winner).length+' / '+rows.length+' 个已收录县市有唯一当选标记；'+rows.filter(x=>x.partyVerified).length+' 个已核推荐政党。其余按资料状态标记。';
  })().catch(e=>{if(section.isConnected){graph.remove();status.textContent='地图暂不可用：'+e.message}});
 }

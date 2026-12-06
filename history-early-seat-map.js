@@ -99,6 +99,7 @@ function render(host,office,year,normalize=norm){
    const key=g.ballot==='regional'?g.name:g.ballot+'|'+g.name,tr=el('tr'),td=el('td'),b=el('button',g.name,'button quiet'),p=el('td');b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>choose(g,key);controls.set(key,b);td.append(b);p.append(...g.parties.map(badge));tr.append(td,el('td',String(g.districts)),el('td',String(g.seats)),el('td',String(g.confirmed)),p);body.append(tr);
   }
   wrap.append(table);section.append(summary,graph,wrap,detail);status.textContent='档案已载入；正在核对县市几何…';
+  if(typeof data==='undefined'||!data){if(typeof mapPromise!=='undefined')await mapPromise}
   if(typeof data==='undefined'||!data?.counties)throw Error('基础地图尚未载入');
   const reference=await root.HistoryPresidential.load(2008),geo=root.HistoryLocal.geometry({year,rows:[],contests:[]},data,reference,normalize,root.HistoryCore.mergePaths,root.HistoryPresidential.modernCounty,root.HistoryPresidential.baseTown);
   if(!section.isConnected)return;
@@ -117,6 +118,7 @@ function render(host,office,year,normalize=norm){
    const p=svg('path',{d:f.d,fill,stroke:'#546f62','stroke-width':'.8','vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd','aria-label':label,...(g?{tabindex:0,role:'button'}:{})});const t=svg('title');t.textContent=label;p.append(t);graph.append(p);
    if(g){shapes.set(key,p);p.style.cursor='pointer';p.onclick=()=>choose(g,g.name);p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(g,g.name)}}}
   }
+  root.HistoryArchiveMapExport.attach(graph,{title:section.querySelector('h5').textContent,notes:['实色：已核当选及推荐；斜纹：表列政党席次领先；灰色：待核、未接入或不适用。','档案席次不等于全域正式结果；跨县共同选区不重复计席，非区域票种不分摊。','边界由合并前行政区归属重建，不是当届精确选区。'],legend:[...new Set([...m.counties,...m.special].flatMap(g=>g.parties.map(p=>p.party)))].map(p=>({label:p,color:color(p)})),rows:records});
   status.textContent=(town?'乡镇市':'县市')+'几何对应通过；点击地图或表格查看档案。';
  })().catch(e=>{if(section.isConnected){section.querySelector('svg')?.remove();status.textContent='部分档案或地图暂不可用：'+e.message}});
 }

@@ -45,13 +45,14 @@ function saveCsv(rows,title){const blob=new Blob([csv(rows)],{type:'text/csv;cha
 function partyColor(p){if(!p)return '#a6afaa';if(typeof isIndependentParty==='function'&&isIndependentParty(p))return '#000000';return (typeof partyMatch==='function'?partyMatch(p)?.color:null)||'#87988e'}
 function mark(c){if(c.elected===true){const img=e('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;return img}return c.elected===false?'':c.reportedElected===true?'表列当选，待核':'待核'}
 function draw(host,picker,ctx,notify){
+ ctx.archiveExport=null;
  const all=ctx.specialRecords,years=[...new Set(all.map(r=>r.year))].sort((a,b)=>b-a);
  if(!years.includes(ctx.year))ctx.year=years[0]??null;
  const batch=all.filter(r=>r.year===ctx.year),selected=batch.find(r=>r.id===ctx.id);
  if(!selected)ctx.id='';
  const scope=selected?[selected]:batch;
  function select(id,label,options,value,fn){const l=e('label',label,'label'),s=e('select');l.htmlFor=id;s.id=id;for(const [v,t] of options)s.add(new Option(t,v));s.value=String(value??'');s.onchange=()=>fn(s.value);picker.append(l,s)}
- function change(fn){fn();ctx.town='';draw(host,picker,ctx,notify);notify()}
+ function change(fn){fn();ctx.town='';draw(host,picker,ctx,notify);notify();root.dispatchEvent(new Event('site-route-commit'))}
  picker.replaceChildren();host.replaceChildren();
  select('byElectionYear','选举年份',years.map(y=>[y,y+'年']),ctx.year,v=>change(()=>{ctx.year=Number(v);ctx.id='';ctx.county=''}));
  select('byElectionContest','补选场次',[['','全年汇总'],...batch.map(r=>[r.id,r.date+' · '+name(r)])],ctx.id,v=>change(()=>{ctx.id=v;ctx.county=''}));
@@ -92,6 +93,8 @@ function draw(host,picker,ctx,notify){
    if(r&&!townMode){path.style.cursor='pointer';path.onclick=()=>change(()=>{ctx.id=r.id});path.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();change(()=>{ctx.id=r.id})}}}
   }
   mapHost.append(g);msg.textContent=townMode?'分乡镇最高票候选人（不是乡镇当选人）；沿用合并前行政区归属重建。':'绿色仅标示场次所在县市，不代表整县选区或当选政党；点击县市查看场次。';
+  ctx.archiveExport=root.HistoryArchiveMapExport.attach(g,{title,notes:[msg.textContent,'档案来源及核验状态按场次分别保留；空值不是零。'],legend:colors.size?[...colors].map(([label,color])=>({label,color})):[{label:'已收录场次所在县市',color:'#bdd6c8'}],rows:scope.flatMap(r=>r.candidates.map(c=>({...c,county:n(r.county)||'台湾省',district:n(r.district),name:n(c.name),party:n(c.party),listedParty:!!c.party&&!c.partyVerified})))});
+  root.dispatchEvent(new Event('site-route-change'));
   if(colors.size){const legend=e('p');for(const [key,color] of colors){const l=e('span',key);l.style.cssText='display:inline-block;margin-right:1rem;border-left:5px solid '+color+';padding-left:.4rem';legend.append(l)}mapHost.append(legend)}
  })().catch(error=>{if(mapHost.isConnected)msg.textContent='地图暂不可用：'+error.message+'；结果表仍可查询。'});
 }
