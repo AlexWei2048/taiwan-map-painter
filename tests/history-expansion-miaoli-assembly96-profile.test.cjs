@@ -10,7 +10,7 @@ test('Miaoli partial town returns retain 50-vote source conflict, 1994 matches 3
 test('1996 conflicting incumbency remains unknown in candidate, town, overview and CSV; raw data unchanged',()=>{
  const b={regional,minority,lists,yilan,evidence},raw=JSON.stringify(b),out=C.earlyAssemblyCoverage({year:1996,regional,minority,lists},norm);
  C.assembly1996ProfileCoverage(out,p,{regional,minority},norm);assert.equal(out.counties.filter(c=>c.status==='conflict').length,17);
- const s=A.workspaceSnapshot(b,norm);assert.equal(s.candidacies.filter(c=>c.incumbent_verification==='source-conflict').length,328);assert.ok(s.candidacies.filter(c=>c.incumbent_verification==='source-conflict').every(c=>c.incumbent_at_election===null&&typeof c.incumbent_source_variant==='boolean'));assert.equal(s.rows.filter(r=>r.level==='district'&&r.electorate==='regional'&&r.incumbent===null).length,323);assert.equal(JSON.stringify(b),raw);
+ const s=A.workspaceSnapshot(b,norm);assert.equal(s.candidacies.filter(c=>c.incumbent_verification==='source-conflict').length,334);assert.ok(s.candidacies.filter(c=>c.incumbent_verification==='source-conflict').every(c=>c.incumbent_at_election===null&&typeof c.incumbent_source_variant==='boolean'));assert.equal(s.rows.filter(r=>r.level==='district'&&r.electorate==='regional'&&r.incumbent===null).length,329);assert.equal(JSON.stringify(b),raw);
  const ix=Core.index(s);assert.equal(A.workspaceResult(ix,{scope:'all'},norm,Core).overview.incumbentCount,null);assert.match(A.exportSelection(s,{scope:'county',county:'苗栗县'},norm),/待核/);
  const bad=structuredClone(p);bad.counties[0].mirror.incumbent++;assert.throws(()=>C.assembly1996ProfileCoverage(out,bad,{regional,minority},norm));
 });

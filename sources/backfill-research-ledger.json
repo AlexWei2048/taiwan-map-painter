@@ -4011,6 +4011,143 @@
       ],
       "decision": "2009实际选举 基隆市 8区书面范围、32应选席和6法定妇保席与正式库一致。全体正式候选人票数、性别、当选标记及明列推荐逐键匹配，逐区候选票合计闭合；正式当选名单一致。未核现任、乡镇票表及其他字段保持开放。",
       "acceptance": "仅补已核维度证据；广义任务未全部核实，保留开放。不重复录入正式数值。"
+    },
+    "189ea2099c4b80c15e8f2bd5": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 185,
+      "researchPRs": [
+        185
+      ],
+      "checkedSources": [
+        {
+          "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "locator": "區域候選人得票概況，末欄「是否現任」",
+          "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1",
+          "access": "主聊天直接复阅政大逐人原表及一、三区公报截图；细字采用蛋卷转录与原件指纹"
+        },
+        {
+          "url": "https://www-ws.gov.taipei/001/Upload/public/Attachment/17414345133.pdf",
+          "locator": "大安區志卷八表8-2-1、8-2-2。引用市選委會兩屆選舉實錄；吳茂雄的經歷及第二屆任期。",
+          "sha256": "43adfe5454357d86733a2ed7204aeb94add6a8992abba13b50643ebfd9f93d7c",
+          "access": "主聊天直接复阅政大逐人原表及一、三区公报截图；细字采用蛋卷转录与原件指纹"
+        },
+        {
+          "url": "https://catalog.digitalarchives.tw/item/00/60/99/20.html",
+          "locator": "國史館館藏影音目錄 007-040101-00173-004；吳茂雄 01:05:46、曾憲棨 01:21:22。索引的角色標記是任期旁證，不是原選舉清冊。",
+          "access": "主聊天直接复阅政大逐人原表及一、三区公报截图；细字采用蛋卷转录与原件指纹"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "第一页，學歷／經歷栏，依当届号次定位。",
+          "sha256": "87623b41f5a7bb1143131f546422ef0a7a412bd221ddfc382e3d2c01cbd15d01",
+          "access": "主聊天直接复阅政大逐人原表及一、三区公报截图；细字采用蛋卷转录与原件指纹"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/02%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "第一页，學歷／經歷栏，依当届号次定位。",
+          "sha256": "fb73ae7a8b31a61a8119858b09c6f9c6b51295bf33e8806e9e9ef6186b98ed86",
+          "access": "主聊天直接复阅政大逐人原表及一、三区公报截图；细字采用蛋卷转录与原件指纹"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/03%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC3%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "第一页，學歷／經歷栏，依当届号次定位。",
+          "sha256": "caa8506da13d6e732280403eb5c861ccb01247ea28f82df934fb5ae643635539",
+          "access": "主聊天直接复阅政大逐人原表及一、三区公报截图；细字采用蛋卷转录与原件指纹"
+        }
+      ],
+      "decision": "台北市50人范围；三项false→true，六项反向冲突展示待核，刘正文已有true补证。原始字段保留；不关闭其他字段。",
+      "acceptance": "保留未核维度；不重复录入席次或把局部证据视为全量核实。"
+    },
+    "65526f0f5eb71b59297a8402": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 191,
+      "researchPRs": [
+        191
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf",
+          "locator": "第254次印20–21页",
+          "sha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+          "access": "主聊天直接复阅会议PDF可提取文字，截图获取失败；沿用原件哈希"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+          "locator": "第225次印12–13页",
+          "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+          "access": "主聊天直接复阅会议PDF可提取文字，截图获取失败；沿用原件哈希"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/2e43ce92-869f-4e9b-8ccc-02f9c293616a.pdf",
+          "locator": "第274次印102页",
+          "sha256": "3a7c609ee70819e565e5e956b762c7a2c5f75c7a535a74c87d5ba705846054e1",
+          "access": "蛋卷原件转录；本轮未重读"
+        }
+      ],
+      "decision": "四组83席及17名初始当选回述对账；非完整首次公告；王智终审未核。",
+      "acceptance": "保留未核维度；不重复录入席次或把局部证据视为全量核实。"
+    },
+    "c10edc25133b256d3a72c137": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 191,
+      "researchPRs": [
+        191
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf",
+          "locator": "第254次印20–21页",
+          "sha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+          "access": "主聊天直接复阅会议PDF可提取文字，截图获取失败；沿用原件哈希"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+          "locator": "第225次印12–13页",
+          "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+          "access": "主聊天直接复阅会议PDF可提取文字，截图获取失败；沿用原件哈希"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/2e43ce92-869f-4e9b-8ccc-02f9c293616a.pdf",
+          "locator": "第274次印102页",
+          "sha256": "3a7c609ee70819e565e5e956b762c7a2c5f75c7a535a74c87d5ba705846054e1",
+          "access": "蛋卷原件转录；本轮未重读"
+        }
+      ],
+      "decision": "17名逐名回述证据，其他名单成员正式当选原件仍待核。",
+      "acceptance": "保留未核维度；不重复录入席次或把局部证据视为全量核实。"
+    },
+    "b2f6788ea8d15adce6974916": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 191,
+      "researchPRs": [
+        191
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf",
+          "locator": "第254次印20–21页",
+          "sha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7",
+          "access": "主聊天直接复阅会议PDF可提取文字，截图获取失败；沿用原件哈希"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+          "locator": "第225次印12–13页",
+          "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+          "access": "主聊天直接复阅会议PDF可提取文字，截图获取失败；沿用原件哈希"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/2e43ce92-869f-4e9b-8ccc-02f9c293616a.pdf",
+          "locator": "第274次印102页",
+          "sha256": "3a7c609ee70819e565e5e956b762c7a2c5f75c7a535a74c87d5ba705846054e1",
+          "access": "蛋卷原件转录；本轮未重读"
+        }
+      ],
+      "decision": "民进党及国民党不分区会议回述法定妇保2、4席，实际女当选5、7人另列；保留其他组原件任务。",
+      "acceptance": "保留未核维度；不重复录入席次或把局部证据视为全量核实。"
     }
   }
 }
