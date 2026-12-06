@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-06",
+  "base": "a20a8703c83938f1d8c4cfccfb57ee5718424ed0",
+  "researchPR": 266,
+  "researchHead": "860d462a88951bdf2dca425bbf69de37945a4548",
+  "source": {
+    "office": "council",
+    "polling_date": "1998-01-24",
+    "county": "屏东县",
+    "task_ids": [
+      "11c27a07f53862a6398bd0de"
+    ],
+    "nccu": {
+      "nccu.html": {
+        "url": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=O9AA%408%3E%3A9%3B88888",
+        "sha256": "5aabe574b2da4e01c70fb57a8b057d8e6cf48753d809eec512a55ceacbb97d8a"
+      },
+      "candidates.html": {
+        "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA%408%3E%3A9%3B888888iii%28%28",
+        "sha256": "f4fd29fe26940fa8a8d4abf133708582b15f62558630d01e77736c9e025dd341"
+      },
+      "d8.html": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40J%3E%3A9%3B8%408888",
+        "sha256": "d111c7fd418981c9273e875b759ae9de8f0d0be4f811c1ad3457d924ecde5045"
+      },
+      "d9.html": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40K%3E%3A9%3B8A8888",
+        "sha256": "a58fac35ae239e2bff10ae99c965e03bb77da3970f742efa73208043be6b299e"
+      }
+    },
+    "paper": {
+      "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+      "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+      "research_prs": [
+        261,
+        262
+      ]
+    }
+  },
+  "counts": {
+    "candidates": 133,
+    "districts": 16,
+    "townGroups": 38,
+    "districtStatistics": 64,
+    "townStatistics": 152,
+    "decisions": 10
+  },
+  "decision": "retain_current",
+  "limitations": "本轮政大URL无法重新访问，核对研究转录及现行库；保留纸本异文，法定范围、妇保、历史几何另核；不增加正式票数。",
+  "rawFiles": [
+    {
+      "path": "reports/research-handoffs/1998-pingtung-council-source-adjudication.md",
+      "blob": "2b12158b1385755c2e21369ff1ed44a3f65290a6"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/additional-differences.csv",
+      "blob": "d9e8940b72dd612e61da5ba71af154f4affbb2e1"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/candidacies.csv",
+      "blob": "8c7e0fe3a9747a7ee1418e074b78fc0a5c6ddc24"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/district-8-9-town-returns.csv",
+      "blob": "195bb9c9b3c2b60b8d8f4d878d429508a895905f"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/district-returns.csv",
+      "blob": "f6a2efe0897fe0f13948630894af8b4fe1e0068d"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/resolutions.csv",
+      "blob": "2fcc58ab9616455523d69342af12381dd5669041"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/source.json",
+      "blob": "340df81063997f43f4af928934a0f47d65863d6f"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-source-adjudication/verify.py",
+      "blob": "87e24935dd26f8f4e7c6cadf65d9668adc254bcb"
+    }
+  ]
+}
