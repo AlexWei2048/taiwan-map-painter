@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": "27a06aba7690278dfdcf80942632d1bc61fec5ff",
-  "taskCount": 6300,
+  "revision": "ec4133027f57889ed507b014f0543837510b4373",
+  "taskCount": 6299,
   "byPriority": {
     "P0": 526,
     "P1": 377,
     "P2": 153,
     "P3": 4211,
-    "P4": 1033
+    "P4": 1032
   },
   "byYear": {
     "1989": 571,
@@ -16,7 +16,7 @@
     "1992": 116,
     "1994": 2046,
     "1995": 78,
-    "1996": 256,
+    "1996": 255,
     "1998": 286,
     "2000": 76,
     "2001": 78,
@@ -41,7 +41,7 @@
     "provincial-council": 324,
     "council": 2063,
     "township": 884,
-    "national-assembly": 593,
+    "national-assembly": 592,
     "governor": 91,
     "mayor": 721,
     "president": 566
@@ -50,7 +50,7 @@
     "conflict": 69,
     "missing": 1375,
     "unverified": 4607,
-    "partial": 249
+    "partial": 248
   },
   "records": [
     {
@@ -64128,7 +64128,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/aa6de778-c883-497c-8cc9-49be8fa7f3a9.pdf",
+            "locator": "1998宜兰县清册，第1–4页",
+            "observed": "21县级候选人票数20相符、1冲突；72乡镇区域票数全部相符；21性别均已有运行时元数据；庄金生22/23票冲突保留，马跃／马耀异文保留。",
+            "access": "PDF文字可读，截图接口失败；研究PR #199交叉比对"
+          }
+        ],
+        "decision": "21县级候选人票数20相符、1冲突；72乡镇区域票数全部相符；21性别均已有运行时元数据；庄金生22/23票冲突保留，马跃／马耀异文保留。",
+        "acceptance": "部分独立核实，保留待核实任务；不得将原始JSON空值重复计作缺失。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -71880,7 +71893,26 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/8c14ab03-3b23-469a-b9c4-94e67bd65960.pdf",
+            "locator": "2001宜兰县清册，第1–6页",
+            "observed": "31县级票数、120乡镇区域票数全部相符；30性别与运行时元数据一致，杨德金清册女与现库男、2001新竹县公报文字提取男冲突，暂不改。",
+            "access": "PDF文字可读，截图接口失败；研究PR #199交叉比对"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d0708334-5933-4c2a-ba47-52a039b6d031.pdf",
+            "locator": "新竹县选举公报第1页，平地少数民族6号",
+            "observed": "文字提取男；姓名竖排提取有异序，截图失败",
+            "access": "PDF文字可读"
+          }
+        ],
+        "decision": "31县级票数、120乡镇区域票数全部相符；30性别与运行时元数据一致，杨德金清册女与现库男、2001新竹县公报文字提取男冲突，暂不改。",
+        "acceptance": "部分独立核实，保留待核实任务；不得将原始JSON空值重复计作缺失。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -149118,30 +149150,6 @@
       ],
       "notes": [
         "本批公报登记性别原值相符：14 / 15；专项统计及来源核查，不等同缺失候选人数。"
-      ],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "a2adbe8359af4a6e370c2364",
-      "year": 1996,
-      "office": "national-assembly",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "nominee_gender",
-      "name": "",
-      "field": "nominee_gender",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
-      ],
-      "notes": [
-        "旧制名单逐人性别（已存值）：77 / 159；专项统计及来源核查，不等同缺失候选人数。"
       ],
       "priority": "P4",
       "research": null,

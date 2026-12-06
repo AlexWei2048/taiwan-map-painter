@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "27a06aba7690278dfdcf80942632d1bc61fec5ff",
+  "revision": "ec4133027f57889ed507b014f0543837510b4373",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -2543,15 +2543,6 @@
           "label": "本批公报推荐与结果及政大一致",
           "complete": 48,
           "total": 58
-        },
-        {
-          "key": "nominee_gender",
-          "label": "旧制名单逐人性别（已存值）",
-          "complete": 77,
-          "total": 159,
-          "group": "identity",
-          "auditField": "nominee_gender",
-          "auditState": "partial"
         },
         {
           "key": "minority_incumbent",

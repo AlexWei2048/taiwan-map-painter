@@ -1,12 +1,12 @@
 # 数据完整性审计
 
-数据基准：`27a06aba7690278dfdcf80942632d1bc61fec5ff`。行数为任务记录数，非缺失候选人总数。
+数据基准：`ec4133027f57889ed507b014f0543837510b4373`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 789
 - conflict: 69
-- partial: 248
+- partial: 247
 - missing: 1110
 - not_applicable: 6
 
@@ -35,10 +35,10 @@
 - district_scope: 8
 - minority_town_returns: 4
 - minority_turnout: 4
-- nominee_gender: 3
 - reserved_seats_mountain: 2
 - reserved_seats_plains: 2
 - nomination_rank: 2
+- nominee_gender: 2
 - reserved_seats_list: 2
 - regional_town_printed_vote_verification: 2
 - valid_votes: 1
