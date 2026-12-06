@@ -189,6 +189,7 @@
       if(!town.name||seen.has(town.name)||!Array.isArray(rs)||rs.length!==names.size||new Set(rs.map(r=>r.number)).size!==names.size||!st||
        !["electorate","ballots","valid","invalid"].every(k=>isCount(st[k]))||st.valid+st.invalid!==st.ballots||st.ballots>st.electorate||
        rs.some(r=>names.get(r.number)!==r.name||!isCount(r.votes)||r.incumbent!==false)||rs.reduce((n,r)=>n+r.votes,0)!==st.valid){issue("乡镇票表无法对账");continue}
+      if(town.reporting_group){const g=town.reporting_group;if(g.kind!=='joint-administrative-return'||g.source_label!==town.name||typeof g.display_label!=='string'||!g.display_label.includes('合报')||!Array.isArray(g.members)||g.members.length<2||new Set(g.members.map(m=>m.name)).size!==g.members.length||g.members.some(m=>!m.name||!isCount(m.electorate))||g.members.reduce((n,m)=>n+m.electorate,0)!==st.electorate||g.geometry_status!=='unverified'||town.code!==null||!g.source?.startsWith('https://')||!g.rule_source?.startsWith('https://'))issue('共同汇报组原表或地理口径无效');}
       seen.add(town.name);
       for(const r of rs)summed.set(r.number,(summed.get(r.number)||0)+r.votes);
      }
