@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "ec4133027f57889ed507b014f0543837510b4373",
+  "revision": "298b8158fc29420f47edd4d178267b51f17ffdef",
   "taskCount": 6299,
   "byPriority": {
     "P0": 526,
@@ -46204,7 +46204,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/a2aaa05f-8376-4085-8c15-41e08f259b61.pdf",
+            "locator": "PDF第1–4页",
+            "access": "正文及第1页原图已复阅"
+          }
+        ],
+        "decision": "#200 性别23项与现行运行时元数据全部一致；研究60个区域分乡票格相符；平地9格是宜兰市非县级，林天生原印女与现行男异文保留。",
+        "acceptance": "保留独立来源部分证据；未逐项复核全部必需字段、当届现任、历史边界；不关闭来源核验任务。",
+        "researchPR": 200
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -55220,7 +55233,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/7c0b227e-af7f-4cd4-9a4c-cf65718f3097.pdf",
+            "locator": "PDF第1–3页",
+            "access": "正文可读；本轮截图失败，研究转录保留"
+          }
+        ],
+        "decision": "#200 性别21项与现行运行时元数据全部一致；研究36个乡镇票格35相符，礁溪文祖湘原印1106、现用1776，后者与县级及有效票闭合，保留异文。",
+        "acceptance": "保留独立来源部分证据；未逐项复核全部必需字段、当届现任、历史边界；不关闭来源核验任务。",
+        "researchPR": 200
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -76976,7 +77002,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 澎湖县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77048,7 +77087,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 原台中市：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77072,7 +77124,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 新竹县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77120,7 +77185,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 原台中县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77168,7 +77246,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 原高雄县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77192,7 +77283,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 桃园市／桃园县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77216,7 +77320,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 云林县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77312,7 +77429,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 台东县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77336,7 +77466,20 @@
         "全区及不分区名录独立证据待核"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 全部地区：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77360,7 +77503,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 金门县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77456,7 +77612,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 屏东县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77528,7 +77697,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 台北市：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77600,7 +77782,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 嘉义市：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77816,7 +78011,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 南投县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77864,7 +78072,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 宜兰县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77912,7 +78133,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 新竹市：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -77960,7 +78194,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 花莲县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78080,7 +78327,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 彰化县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78128,7 +78388,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 原台南县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78176,7 +78449,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 苗栗县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78272,7 +78558,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 连江县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78320,7 +78619,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 原高雄市：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78440,7 +78752,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 嘉义县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78536,7 +78861,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 基隆市：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78584,7 +78922,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 原台南市：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -78632,7 +78983,20 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+            "locator": "登记名册PDF第1–9页；逐键页码见三份CSV",
+            "access": "正文可读，截图失败；研究原件哈希及脚本保留"
+          }
+        ],
+        "decision": "#202 新北市／台北县：386项全域研究性别与正式运行时元数据逐键吻合，新增性别0；270处明确推荐及116原空栏仅按研究证据记录，不改正式推荐。",
+        "acceptance": "候选登记来源部分验收；其余字段和最终结果需独立核验；不关闭任务。",
+        "researchPR": 202
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
