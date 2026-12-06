@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "fb93e6131c7c9461992ab406ac470f82e7e1a8a1",
+  "revision": "9323f16d415d642923f6c10c552e4beba288f241",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -2501,7 +2501,7 @@
         {
           "group": "core",
           "label": "官方会议文本核对名单组席次",
-          "complete": 1,
+          "complete": 5,
           "total": 7
         }
       ],
@@ -2545,6 +2545,12 @@
           "total": 58
         },
         {
+          "group": "identity",
+          "label": "台北市现任身份差异逐人核验",
+          "complete": 3,
+          "total": 9
+        },
+        {
           "key": "minority_incumbent",
           "label": "少数民族候选人现任（无已知来源冲突）",
           "complete": 7,
@@ -2575,6 +2581,10 @@
       "conflicts": [],
       "geographicConflicts": [],
       "countyBlockers": [
+        {
+          "county": "台北市",
+          "status": "conflict"
+        },
         {
           "county": "新北市／台北县",
           "status": "conflict"
