@@ -2927,8 +2927,28 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   return {...evidence,entries:(evidence?.entries||[]).map(e=>Number(e.year)===2006&&e.office===office&&defaultNorm(e.county_name??e.county)==='嘉义县'&&!e.sourceConflict&&!e.referenceOnly&&e.rosterVerified===true&&exactIds(e.contestIds,ids)&&exactIds(e.candidateIds,candIds)?{...e,sourceVerified:true,geographyVerified:true,voteVerificationReport:chiayi2005MayorPath,townVerificationReport:chiayi2005MayorPath,note:[e.note,'2005嘉义县长原始名册及18乡镇36票格、72项投票统计独立复核；467投票所汇总与原表闭合。未认证历史矢量或个人现任。'].filter(Boolean).join('；')}:e)};
  }
+
+ const yilanLocalAcceptancePath='reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json';
+ function appendYilanLocalAcceptance(snapshot,office,evidence,proof){
+  if(![1998,2006].includes(Number(snapshot.year)))return evidence;
+  if(proof?.schemaVersion!==1||proof.county!=='宜兰县'||proof.records?.length!==4)throw Error('宜兰核验凭据格式错误');
+  const r=proof.records.find(r=>r.office===office&&r.auditYear===Number(snapshot.year));
+  if(!r)return evidence;
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id===r.year+'-'+office&&defaultNorm(d.county_name)==='宜兰县'&&d.election_date===r.date);
+  const ids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id)),byId=new Map(cs.map(c=>[c.candidacy_id,c]));
+  if(!exactIds(r.contestIds,ids)||!exactIds(r.candidateIds,new Set(byId.keys()))||r.rows?.length!==cs.length||new Set(r.rows.map(x=>x.id)).size!==cs.length)return evidence;
+  const trim=x=>String(x??'').replace(/\s/g,'');
+  if(r.rows.some(x=>{const c=byId.get(x.id);return !c||trim(c.candidate_name_official)!==trim(x.name)||c.gender!==x.gender||c.votes!==x.votes||c.elected_official!==x.elected||trim(c.party_name_official)!==(trim(x.party)||'無')}))return evidence;
+  const permitted=r.year===1997&&office==='mayor'||r.year===1998&&office==='township';
+  if(r.sourceVerified!==permitted)return evidence;
+  return {...evidence,entries:(evidence?.entries||[]).map(e=>{
+   if(e.office!==office||defaultNorm(e.county_name??e.county)!=='宜兰县'||Number(e.electionYear??e.year)!==r.year||e.referenceOnly||e.rosterVerified!==true||!exactIds(e.contestIds,ids)||!exactIds(e.candidateIds,new Set(byId.keys())))return e;
+   return {...e,note:[e.note,r.notes].filter(Boolean).join('；'),voteVerificationReport:yilanLocalAcceptancePath,...(permitted&&!e.sourceConflict?{sourceVerified:true}:{}),...(r.year===1998&&office==='council'?{sourceConflict:true,sourceConflictReference:yilanLocalAcceptancePath,conflictNote:[e.conflictNote,r.notes].filter(Boolean).join('；')}: {})};
+  })};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  if(services.fetcher&&[1998,2006].includes(Number(snapshot.year))&&['mayor','council','township'].includes(office)){try{const response=await services.fetcher(yilanLocalAcceptancePath,{cache:'no-cache'});if(response.ok)options.evidence=appendYilanLocalAcceptance(snapshot,office,options.evidence,await response.json());}catch{/* unavailable evidence is not counted */}}
   if(services.fetcher&&office==='mayor'&&Number(snapshot.year)===2006){try{const response=await services.fetcher(chiayi2005MayorPath,{cache:'no-cache'});if(response.ok)options.evidence=appendChiayi2005Mayor(snapshot,office,options.evidence,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
   if(services.fetcher&&((office==='council'&&Number(snapshot.year)===2006)||(office==='township'&&Number(snapshot.year)===2005))){try{const response=await services.fetcher(local2005ChiayiPath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2005Chiayi(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
 
