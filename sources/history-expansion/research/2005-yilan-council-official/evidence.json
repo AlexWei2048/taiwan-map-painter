@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-12-06",
+  "contest": {"electionDate": "2005-12-03", "auditCycle": 2006, "office": "council", "county": "宜兰县"},
+  "taskIds": {
+    "source_verification": "ec1ea7d683e985bd20f893de",
+    "boundary_verification": "beef405403121a8037b553a7",
+    "geography_verification": "f776c8d8f09c7f78958a0d6f"
+  },
+  "sources": {
+    "original_roster": {
+      "title": "宜蘭縣議會第16屆縣議員選舉結果清冊",
+      "url": "https://web.cec.gov.tw/upload/file/2017-11-30/f3dee092-cd42-4a97-a147-16720c68c46d/7048690a21fe01733e9663ed1aac7708.pdf",
+      "pages": [1, 2],
+      "access": "公开索引留存的两页原表文本；下载原链接现跳转中选会首页，未取得PDF字节，不能提供指纹或称已重下载原件。",
+      "sha256": null
+    },
+    "district8_cec_confirmation": {
+      "title": "中央選舉委員會第三七五次會議紀錄",
+      "url": "https://web.cec.gov.tw/api/file/9db403a2-8f94-4ae6-8c39-3d2c3439485d.pdf",
+      "pages": [3, 4],
+      "sha256": "3614e13bec295a2f697e4c8f7831319398776c66100e7458a93ddd06faf0c4c6",
+      "county_filing": "2005-12-05 宜選一字第0940650541號"
+    }
+  },
+  "rawRecommendationSemantics": "空白保留为清册未印推荐政党，不证明候选人没有党籍。第6区7号的親 民 黨留其索引抽取空格，比对按親民黨。",
+  "scope": [
+    {"district": 1, "towns_original": ["宜蘭市"], "towns_project": ["宜兰市"], "electorate": "regional"},
+    {"district": 2, "towns_original": ["頭城鎮"], "towns_project": ["头城镇"], "electorate": "regional"},
+    {"district": 3, "towns_original": ["礁溪鄉"], "towns_project": ["礁溪乡"], "electorate": "regional"},
+    {"district": 4, "towns_original": ["員山鄉"], "towns_project": ["员山乡"], "electorate": "regional"},
+    {"district": 5, "towns_original": ["壯圍鄉"], "towns_project": ["壮围乡"], "electorate": "regional"},
+    {"district": 6, "towns_original": ["羅東鎮"], "towns_project": ["罗东镇"], "electorate": "regional"},
+    {"district": 7, "towns_original": ["五結鄉"], "towns_project": ["五结乡"], "electorate": "regional"},
+    {"district": 8, "towns_original": ["冬山鄉"], "towns_project": ["冬山乡"], "electorate": "regional", "statutory_seats_from_cec_minutes": 3},
+    {"district": 9, "towns_original": ["三星鄉", "大同鄉"], "towns_project": ["三星乡", "大同乡"], "electorate": "regional", "scope_qualifier_original": "三星鄉及大同鄉之非山地原住民"},
+    {"district": 10, "towns_original": ["蘇澳鎮", "南澳鄉"], "towns_project": ["苏澳镇", "南澳乡"], "electorate": "regional", "scope_qualifier_original": "蘇澳鎮及南澳鄉之非山地原住民"},
+    {"district": 11, "towns_original": ["宜蘭市", "頭城鎮", "礁溪鄉", "壯圍鄉", "員山鄉", "三星鄉", "大同鄉"], "towns_project": ["宜兰市", "头城镇", "礁溪乡", "壮围乡", "员山乡", "三星乡", "大同乡"], "electorate": "mountain"},
+    {"district": 12, "towns_original": ["羅東鎮", "蘇澳鎮", "五結鄉", "冬山鄉", "南澳鄉"], "towns_project": ["罗东镇", "苏澳镇", "五结乡", "冬山乡", "南澳乡"], "electorate": "mountain"}
+  ],
+  "post_election_events": [
+    {"district": 8, "ballot_number": 4, "name": "劉石純", "event": "invalidation_final", "date": "2007-12-31", "elected_at_return": true},
+    {"district": 8, "ballot_number": 3, "name": "楊政誠", "event": "replacement_announced", "date": "2008-01-29", "elected_at_return": false}
+  ],
+  "remaining": ["仍须取得可直接下载的原清册和县级签章当选名册", "选举人、投票人及无效票不在原清册所见列，分乡镇票表、法定妇保和投票日现任待独立核验", "原表文字边界不等于历史几何核验"]
+}
