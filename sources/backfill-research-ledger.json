@@ -7302,6 +7302,143 @@
       ],
       "decision": "原表文字范围不等于历史矢量。",
       "acceptance": "以实际CI和自动审计为准；不据未覆盖字段结案。"
+    },
+    "11c27a07f53862a6398bd0de": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 261,
+      "researchPRs": [
+        261,
+        262
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+          "locator": "PDF 1–139, 各区小计页见核验凭据",
+          "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+          "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        }
+      ],
+      "decision": "691票格全对，6处姓名异文与原印保留；未核独立正式名录其他字段。",
+      "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+      "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+    },
+    "557d6b16f9272357594fe873": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 261,
+      "researchPRs": [
+        261,
+        262
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+          "locator": "PDF 1–139, 各区小计页见核验凭据",
+          "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+          "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        }
+      ],
+      "decision": "99组396项统计394项一致，万丹9/10与高树33/27保留原值；区级1636/1637与4643/4637。",
+      "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+      "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+    },
+    "b603faef578b4b70c98f6792": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 261,
+      "researchPRs": [
+        261,
+        262
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+          "locator": "PDF 1–139, 各区小计页见核验凭据",
+          "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+          "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        }
+      ],
+      "decision": "原表汇报范围非历史矢量，保留边界任务。",
+      "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+      "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+    },
+    "bfbf257199846f48d3cf6793": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 261,
+      "researchPRs": [
+        261,
+        262
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+          "locator": "PDF 1–139, 各区小计页见核验凭据",
+          "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+          "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        }
+      ],
+      "decision": "原始开票表不能核全区法定妇保，仍待公告。",
+      "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+      "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+    },
+    "a885a2a54041d1083ff8ea52": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 265,
+      "researchPRs": [
+        265
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+          "locator": "PDF 1–134, 第9区93/96页",
+          "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+          "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        }
+      ],
+      "decision": "614票格全对，3处姓名异文保留，研究政大区级支持现库151532；本轮政大访问失败。",
+      "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+      "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+    },
+    "1a73c77a73ca4baa24b4b22f": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 265,
+      "researchPRs": [
+        265
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+          "locator": "PDF 1–134, 第9区93/96页",
+          "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+          "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        }
+      ],
+      "decision": "99组396项统计395项一致，屏东市151254/151532保留；三地门乡范围、票表和统计三处正名。",
+      "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+      "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+    },
+    "a5210e5d95cdbabc0ed1711a": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 265,
+      "researchPRs": [
+        265
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+          "locator": "PDF 1–134, 第9区93/96页",
+          "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+          "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        }
+      ],
+      "decision": "原表汇报范围非历史矢量，保留边界任务。",
+      "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+      "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
     }
   }
 }
