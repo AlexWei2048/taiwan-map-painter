@@ -1,0 +1,28 @@
+{
+  "status": "research_only",
+  "checked_on": "2026-12-05",
+  "county": "连江县",
+  "office": "township",
+  "sources": {
+    "nangan": {"url": "https://www.nankan.gov.tw/chhtml/content/2173", "locator": "歷屆鄉長列表，陳秀華、林樹清任期"},
+    "beigan": {"url": "https://www.beigan.gov.tw/chhtml/Detail/2347?mcid=32449", "locator": "鄉長任期、王朝生小傳，原公所明載91年連任"},
+    "beigan_terms": {"url": "https://www.beigan.gov.tw/Chhtml/content/2199", "locator": "王朝生任期87-03-01至95-03-01"},
+    "juguang": {"url": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317", "locator": "第三屆至第七屆鄉長選舉及任期，含第七屆代理"},
+    "dongyin": {"url": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270", "locator": "四、歷任鄉長任期表；林日福、陳寶銘小傳"},
+    "acting_corroboration": {"url": "https://www.matsu.idv.tw/print.php?f=1&p=1&t=71704", "locator": "連江選情／逐鹿莒光鄉，追述派代，佐證非補選"}
+  },
+  "roster_column_order": ["official_name", "main_simplified_name", "expected_main_incumbent_at_baseline", "verified_incumbent"],
+  "checks": [
+    {"date":"1990-01-20","district":"莒光乡","source":"juguang","office_holder":"陳樂團","tenure_from":"1986-03-01","tenure_until":"1990-02-28","flags":[["曹爾思","曹尔思",null,false],["陳樂團","陈乐团",null,true]],"baseline_status":"staged in PR #127, not yet formal"},
+    {"date":"1998-01-24","district":"莒光乡","source":"juguang","office_holder":"王大捷","tenure_from":"1994-03-01","tenure_until":"1998-02-28","flags":[["姜繼興","姜继兴",false,false],["王大捷","王大捷",false,true]],"baseline_status":"PR #119 had campaign evidence for Wang seeking reelection, not this official town-office tenure record; no retabulation"},
+    {"date":"2002-01-26","district":"南竿乡","source":"nangan","office_holder":"陳秀華","tenure_from":"1998-03-01","tenure_until":"2002-03-01","flags":[["陳志銘","陈志铭",false,false],["林慶官","林庆官",false,false],["林樹清","林树清",false,false]]},
+    {"date":"2002-01-26","district":"北竿乡","source":"beigan","office_holder":"王朝生","tenure_from":"1998-03-01","tenure_until":"2006-03-01","flags":[["王朝生","王朝生",false,true]]},
+    {"date":"2002-01-26","district":"莒光乡","source":"juguang","office_holder":"姜繼興","tenure_from":"1998-03-01","tenure_until":"2002-02-28","flags":[["陳宜道","陈宜道",false,false],["王大捷","王大捷",false,false]]},
+    {"date":"2002-01-26","district":"东引乡","source":"dongyin","office_holder":"陳端才","tenure_from":null,"vacancy_date":"2001-06-20","tenure_until":null,"term_coverage":"Remainder of sixth term per town office after Lin died on the given date; exact handover date not specified.","role":"acting","flags":[["林光東","林光东",false,false],["陳寶銘","陈宝铭",false,false]]}
+  ],
+  "acting_transitions_not_independent_by_elections":[
+    {"date":"2001-06-20","district":"东引乡","source":"dongyin","date_basis":"Vacancy date; not stated exact appointment date","office_holder":"陳端才","mode":"acting_for_remainder"},
+    {"date":"2004-07-16","district":"莒光乡","source":"juguang","office_holder":"柯玉官","mode":"acting_from_given_date","existing_2005_incumbency_flag":true,"handling":"Keep role as acting; no unverified change to project classification."},
+    {"date":"2005-08-13","district":"东引乡","source":"dongyin","date_basis":"Vacancy date; not stated exact appointment date","office_holder":"陳端才","mode":"acting_for_remainder"}
+  ]
+}
