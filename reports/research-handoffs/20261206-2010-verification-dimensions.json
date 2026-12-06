@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "base": "bb1eb0b1ab01b950c3f9dd21d7f905f2008ca9eb",
+  "year": 2010,
+  "electionDate": "2010-11-27",
+  "scope": "定期选举；候选来源、分行政区票表两种独立核验维度",
+  "records": [
+    {
+      "office": "council",
+      "county": "台北市",
+      "contests": 8,
+      "candidates": 103,
+      "dimensions": {
+        "source": "a383f719ca6ed5865cea6a97",
+        "geography": "0f132d7042eb95b044ad33c5"
+      },
+      "prs": [
+        218,
+        223
+      ],
+      "reports": [
+        "2010-five-cities-council-legal-scope-and-results",
+        "2010-taipei-council-returns"
+      ],
+      "note": "103人原始候选票、36组行政区小计、296条分区得票、144统计格。"
+    },
+    {
+      "office": "council",
+      "county": "新北市／台北县",
+      "contests": 12,
+      "candidates": 142,
+      "dimensions": {
+        "source": "2bad1d66292358a218d1deb4",
+        "geography": "f78b355b16c7ceb623d18a7c"
+      },
+      "prs": [
+        218,
+        224,
+        228
+      ],
+      "reports": [
+        "2010-five-cities-council-legal-scope-and-results",
+        "2010-new-taipei-town-returns",
+        "2010-new-taipei-council-candidate-returns"
+      ],
+      "note": "仅2010新北实际选举；142人原表、87组分行政区737票格及348统计格；不覆盖2009原台北县。"
+    },
+    {
+      "office": "council",
+      "county": "台中市",
+      "contests": 16,
+      "candidates": 137,
+      "dimensions": {
+        "geography": "4ee2b07dc66355ed54dbb99b"
+      },
+      "prs": [
+        222
+      ],
+      "reports": [
+        "2010-taichung-council-town-returns"
+      ],
+      "note": "87组完整分行政区票表448票格348统计；137人总票回加；独立逐人候选原表仍待核。"
+    },
+    {
+      "office": "council",
+      "county": "台南市",
+      "contests": 18,
+      "candidates": 130,
+      "dimensions": {
+        "source": "434bedfac9d6e989effe779a"
+      },
+      "prs": [
+        218,
+        226,
+        235
+      ],
+      "reports": [
+        "2010-five-cities-council-legal-scope-and-results",
+        "2010-tainan-council-returns",
+        "2010-tainan-council-original-status"
+      ],
+      "note": "130人候选原表和逐人当选标记；山地第17区误植以当晚表和公告裁定第18区；乡镇票表仍待核。"
+    },
+    {
+      "office": "council",
+      "county": "高雄市",
+      "contests": 15,
+      "candidates": 134,
+      "dimensions": {
+        "source": "d7148afeea94a4146af9c9f5",
+        "geography": "d1674d07ddd47c04899c851c"
+      },
+      "prs": [
+        218,
+        229,
+        233,
+        234
+      ],
+      "reports": [
+        "2010-five-cities-council-legal-scope-and-results",
+        "2010-kaohsiung-council-candidate-returns",
+        "2010-kaohsiung-council-indigenous-town",
+        "2010-kaohsiung-council-regional-town"
+      ],
+      "note": "134人原始候选表、苏炎城当选公告裁定、全15区114组分行政区票表584票格456统计。"
+    },
+    {
+      "office": "mayor",
+      "county": "新北市",
+      "contests": 1,
+      "candidates": 2,
+      "dimensions": {
+        "geography": "574326bcf8f5b734447c764d"
+      },
+      "prs": [
+        224
+      ],
+      "reports": [
+        "2010-new-taipei-town-returns"
+      ],
+      "note": "仅2010新北29区58票格116统计值，独立原表回加闭合。"
+    },
+    {
+      "office": "mayor",
+      "county": "台南市",
+      "contests": 1,
+      "candidates": 2,
+      "dimensions": {
+        "geography": "92f6b103caeb341978bb66f1"
+      },
+      "prs": [
+        230
+      ],
+      "reports": [
+        "2010-tainan-mayor-town-returns"
+      ],
+      "note": "37区74票格148统计值，完整原表及全市回加。"
+    },
+    {
+      "office": "mayor",
+      "county": "高雄市",
+      "contests": 1,
+      "candidates": 3,
+      "dimensions": {
+        "geography": "afe0e17a0878138c32cb73b5"
+      },
+      "prs": [
+        227
+      ],
+      "reports": [
+        "2010-kaohsiung-mayor-town-returns"
+      ],
+      "note": "38区114票格152统计值，完整原表及全市回加。"
+    }
+  ],
+  "limitations": [
+    "不认证历史矢量几何",
+    "不将原表未印政党或个人现任认定为独立核实",
+    "未重取全部原件，保留原件指纹及复算",
+    "2009原台北县不借用2010新北证据"
+  ],
+  "newResearch": [
+    {
+      "pr": 230,
+      "folder": "2010-tainan-mayor-town-returns",
+      "ref": "e6669a13378749ed1672e3609c96db96cfa1a676",
+      "script": "check.py"
+    },
+    {
+      "pr": 233,
+      "folder": "2010-kaohsiung-council-indigenous-town",
+      "ref": "e8f425810344ccf0f609ebebd0ae9f3091d37c9d",
+      "script": "verify.py"
+    },
+    {
+      "pr": 234,
+      "folder": "2010-kaohsiung-council-regional-town",
+      "ref": "8b0a7e2bf4642e765b75a6ff9ba02271c186d173",
+      "script": "verify.py"
+    },
+    {
+      "pr": 235,
+      "folder": "2010-tainan-council-original-status",
+      "ref": "9d7a61c654cf0642275181b147ada7411e934838",
+      "script": "verify.py"
+    }
+  ]
+}

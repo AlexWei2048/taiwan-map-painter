@@ -1,0 +1,36 @@
+{
+  "election_date": "2010-11-27",
+  "county": "台南市",
+  "form": {
+    "url": "https://web.cec.gov.tw/api/file/bfb639f9-655e-46ac-95cc-2ccebdc137d8.pdf",
+    "index": "https://web.cec.gov.tw/tnec/article/591",
+    "form_number": "市表10-2",
+    "pdf_pages": [1, 2, 3, 4, 5, 6],
+    "printed_at_local": "2010-11-27T21:47:58+08:00",
+    "sha256": "562c2ca6c1052f2cdeef20d698adf430a09dc025f3c9d51a30d20accdb7833e7"
+  },
+  "summary": {
+    "url": "https://web.cec.gov.tw/api/file/23b881e8-2e80-45a5-bcb3-7d96f16a4e85.pdf",
+    "pdf_pages": [131, 132, 133],
+    "printed_pages": [121, 122, 123],
+    "sha256": "00930efc7bdaacb6aabad3c1e586f842679e4ccbe1ddeaadca30812df340b2c1",
+    "row_fields": ["registered_voters", "ballots_cast", "turnout_printed", "candidate_count", "elected_count"],
+    "rows": {
+      "total": [1462844, 1039888, "71.09", 130, 57],
+      "regional": [1459320, 1037561, "71.10", 119, 55],
+      "plains": [1699, 1068, "62.86", 6, 1],
+      "mountain": [1825, 1259, "68.99", 5, 1]
+    },
+    "nomination_votes_fields": ["total", "regional", "plains", "mountain"],
+    "omitted_cells": "null means not expressly printed; no inference from omission",
+    "nomination_votes": {
+      "民主進步黨": [378139, 377890, 138, 111],
+      "中國國民黨": [288861, 287849, 511, 501],
+      "親民黨": [5774, 5774, null, null],
+      "台灣團結聯盟": [4701, 4701, null, null],
+      "新黨": [810, 810, null, null],
+      "台灣民意黨": [138, 0, 138, null],
+      "無黨籍及未經政黨推薦": [343300, 342425, 251, 624]
+    }
+  }
+}
