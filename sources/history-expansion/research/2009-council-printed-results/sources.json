@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "election_date": "2009-12-05",
+  "election_id": "2009-council",
+  "sources": {
+    "all.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf",
+      "title": "98年臺灣省、福建省縣（市）議員選舉候選人得票及當選情形表",
+      "locator": "中表1-2，第1–38表頁（PDF第4–41頁）；2009-12-05開票當晚列印",
+      "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4"
+    },
+    "gazette.pdf": {
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg015243/ch02/type3/gov15/num4/OEg.pdf",
+      "title": "行政院公報第15卷第243期，縣市議員當選人名單",
+      "locator": "2009-12-11中選一字第0983100370號，印34858–34877頁，僅縣市議員部分",
+      "sha256": "b53e3e62434c0eca2deef8fe2267e0e2832558549903a208306601ca8f3b7e60"
+    },
+    "signed.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/4d9c46ec-b2fb-43ab-a925-00a8ff476bff.pdf",
+      "title": "中選一字第0983100370號簽章原件",
+      "locator": "原件影像與發文日期確認；逐人對帳使用同號行政院公報的表格",
+      "sha256": "5756f9f05e82eaadbf4e929caac2223e64ef174888e5fb0bb2210e1cb7435a4c"
+    },
+    "agenda396.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/6bd0ed86-d6e1-4cf0-bf6e-47bcb6708b64.pdf",
+      "title": "中央選舉委員會第三九六次會議紀錄",
+      "locator": "2009-12-01，印第2–4、6、8–9頁",
+      "sha256": "27e2fa61a23f79d03fc9dee1a0ba9bbc42e93d5c0cc48e4b843c3e8bc437a281"
+    },
+    "ty1.pdf": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/098%E5%B9%B4/09%E6%A1%83%E5%9C%92%E7%B8%A3/%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "title": "桃園縣議會第17屆議員第1選舉區公報",
+      "locator": "第1頁，投票說明之原號次第7號",
+      "sha256": "c9dbf8533f0409f86d1df34240b3ee339e73031fa01c2fe75d8ccba773164950"
+    },
+    "ty4.pdf": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/098%E5%B9%B4/09%E6%A1%83%E5%9C%92%E7%B8%A3/%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "title": "桃園縣議會第17屆議員第4選舉區公報",
+      "locator": "第1頁，投票說明之原號次第4號",
+      "sha256": "796e828e4a783721fe6eb787fa917455738b64424f6b401b57380cc6b98084ed"
+    }
+  },
+  "verified_non_candidate_slots": [
+    {
+      "contest_id": "2009-council:桃园县:regional:第1选举区",
+      "ballot_number": 7,
+      "registrant_name_as_printed": "吳寶鈺",
+      "polling_day_status": "not_proclaimed_as_eligible_candidate",
+      "include_in_result": false,
+      "valid_candidate_votes": null,
+      "rank_in_candidate_results": null,
+      "selection_legal_effect": "vote marked in empty slot invalid",
+      "sources": {
+        "agenda396.pdf": [
+          3,
+          4,
+          6
+        ],
+        "ty1.pdf": [
+          1
+        ]
+      }
+    },
+    {
+      "contest_id": "2009-council:桃园县:regional:第4选举区",
+      "ballot_number": 4,
+      "registrant_name_as_printed": "劉勝全",
+      "polling_day_status": "registration_revoked_after_announcement",
+      "include_in_result": false,
+      "valid_candidate_votes": null,
+      "rank_in_candidate_results": null,
+      "selection_legal_effect": "vote marked in empty slot invalid",
+      "sources": {
+        "agenda396.pdf": [
+          8,
+          9
+        ],
+        "ty4.pdf": [
+          1
+        ]
+      }
+    },
+    {
+      "contest_id": "2009-council:新竹县:regional:第8选举区",
+      "ballot_number": 5,
+      "registrant_name_as_printed": "陳文宏",
+      "polling_day_status": "registration_revoked_after_announcement",
+      "include_in_result": false,
+      "valid_candidate_votes": null,
+      "rank_in_candidate_results": null,
+      "selection_legal_effect": "vote marked in empty slot invalid",
+      "sources": {
+        "agenda396.pdf": [
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}
