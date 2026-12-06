@@ -15471,5 +15471,47 @@
       96
     ],
     "decision": "同时改选区书面范围、候选分乡票与乡镇统计的缺字；保留旧源写法及来源行，不增加地区、不改票。"
-  }
+  },
+  "researchRawDifferences": [
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/differences.csv",
+      "ref": "da849fbe0bbcd011375f0187bd5e920b22795b88",
+      "content": "field,district,reporting_scope,ballot_number,original,existing,pdf_pages\ncandidate_name,1,總計,6,韓端屏,韓瑞屏,1\ncandidate_name,1,總計,18,邱金定,邱定金,7\ncandidate_name,1,總計,21,鍾明輝,鐘明輝,7\ncandidate_name,1,總計,39,何長恩,柯長恩,13\n"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/name-variants.csv",
+      "ref": "6de26acdad78afeb8ad4b289e73ac39dccf2035a",
+      "content": "district,ballot_number,official_table_name,existing_name,pdf_page\n7,1,王新民,王新展,68\n7,3,曾明濬,曾明睿,68\n"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/district-statistics-differences.csv",
+      "ref": "6de26acdad78afeb8ad4b289e73ac39dccf2035a",
+      "content": "district,field,official_table,existing,left_pdf_page,right_pdf_page\n8,registered_voters,1636,1637,70,85\n9,registered_voters,4643,4637,100,103\n"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-profile-differences.csv",
+      "ref": "6de26acdad78afeb8ad4b289e73ac39dccf2035a",
+      "content": "district,town,field,official,vetted_source_profile,left_pdf_page,right_pdf_page\n8,万丹乡,registered_voters,9,10,70,85\n9,高树乡,registered_voters,33,27,100,103\n"
+    },
+    {
+      "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/differences.csv",
+      "ref": "9adbfd57e90bd86de353d7481acd101cd88824a2",
+      "content": "field,district,reporting_scope,ballot_number,original,existing,pdf_pages\ncandidate_name,1,總計,33,黃木火,黃木水,10\ncandidate_name,1,總計,34,李美麗,李瑪麗,13\nregistered_voters,1,總計,,151254,151532,\"1,4,7,10,13\"\nregistered_voters,1,屏东市,,151254,151532,\"1,4,7,10,13\"\ntown_name,9,三地门乡,,三地门乡,地门乡,\"93,96\"\ncandidate_name,16,總計,2,顏金成,賴金成,133\n"
+    },
+    {
+      "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/nccu-district-statistics.csv",
+      "ref": "9adbfd57e90bd86de353d7481acd101cd88824a2",
+      "content": "district,name,registered,cast,valid,invalid\n1,屏東縣第一選區,151532,93916,93131,785\n2,屏東縣第二選區,111058,81109,79953,1156\n3,屏東縣第三選區,148207,97452,96267,1185\n4,屏東縣第四選區,101589,72849,71947,902\n5,屏東縣第五選區,54876,40627,40051,576\n6,屏東縣第六選區,41740,29599,29002,597\n7,屏東縣第七選區,10749,8226,8129,97\n8,屏東縣第八選區,1876,1442,1427,15\n9,屏東縣第九選區,4911,3716,3399,317\n10,屏東縣第十選區,6202,4205,4154,51\n11,屏東縣第十一選區,3678,2861,2829,32\n12,屏東縣第十二選區,6024,4403,4326,77\n13,屏東縣第十三選區,3443,1945,1840,105\n14,屏東縣第十四選區,3419,2366,2280,86\n15,屏東縣第十五選區,4143,2958,2908,50\n16,屏東縣第十六選區,2436,2155,2124,31\n"
+    },
+    {
+      "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/district1-precinct-sums.csv",
+      "ref": "9adbfd57e90bd86de353d7481acd101cd88824a2",
+      "content": "field,sum_of_printed_precinct_cells,printed_district_total,pdf_pages\ncandidate_34_votes,5452,5452,\"13,14,15\"\nvalid_votes,93131,93131,\"13,14,15\"\ninvalid_votes,785,785,\"13,14,15\"\nballots_cast,93916,93916,\"13,14,15\"\nissued_not_cast,0,0,\"13,14,15\"\nissued,93732,93732,\"13,14,15\"\nunused,57522,57522,\"13,14,15\"\nregistered_voters,151254,151254,\"13,14,15\"\n"
+    },
+    {
+      "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/internal-arithmetic.csv",
+      "ref": "9adbfd57e90bd86de353d7481acd101cd88824a2",
+      "content": "district,scope,calculation,calculated,printed,pdf_pages\n1,總計,cast + issued not cast,93916,93732,\"1,4,7,10,13\"\n1,station 49,station printed columns,\"[53, 776, 1, 777, 0, 593, 500, 1093]\",,14\n"
+    }
+  ]
 }
