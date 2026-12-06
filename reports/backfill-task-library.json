@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "0bec5603a2ebe30f39230732e57bc54339b4d238",
-  "taskCount": 6244,
+  "revision": "4d4e6d274ae1d87abd0970c15a533774362e7329",
+  "taskCount": 6243,
   "byPriority": {
     "P0": 528,
     "P1": 377,
     "P2": 153,
-    "P3": 4153,
+    "P3": 4152,
     "P4": 1033
   },
   "byYear": {
@@ -23,7 +23,7 @@
     "2002": 203,
     "2004": 153,
     "2005": 160,
-    "2006": 149,
+    "2006": 148,
     "2008": 153,
     "2009": 30,
     "2010": 89,
@@ -39,7 +39,7 @@
   "byOffice": {
     "legislative": 1058,
     "provincial-council": 324,
-    "council": 2040,
+    "council": 2039,
     "township": 870,
     "national-assembly": 594,
     "governor": 91,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 71,
     "missing": 1375,
-    "unverified": 4550,
+    "unverified": 4549,
     "partial": 248
   },
   "records": [
@@ -86732,47 +86732,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "8bbb6d6cc11dba717b1b1745",
-      "year": 2006,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": {
-        "checkedAt": "2026-12-06",
-        "state": "unresolved",
-        "researchPR": 241,
-        "researchPRs": [
-          241
-        ],
-        "checkedSources": [
-          {
-            "url": "https://web.cec.gov.tw/api/file/d421a2f9-0c35-4fa7-a9c9-f844e9159e23.pdf",
-            "locator": "PDF 272页",
-            "sha256": "6b189becf6497ad6aa0da24eb1eec56c47b5ea06df2dd8aa7f583ea20fe683f4",
-            "access": "蛋卷原件转录；本轮原PDF访问失败，专项CI复算"
-          }
-        ],
-        "decision": "七区28项投票统计；分乡镇原表未核",
-        "acceptance": "仅按已核维度及实际审计结案；其余保持开放"
-      },
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "90ba228241f2d59047a6283f",
       "year": 2006,
       "office": "council",
@@ -153750,6 +153709,36 @@
         ],
         "decision": "七区56人原表、37名签署公告当选",
         "acceptance": "仅按已核维度及实际审计结案；其余保持开放"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "8bbb6d6cc11dba717b1b1745",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 241,
+        "researchPRs": [
+          241,
+          244,
+          245
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/d421a2f9-0c35-4fa7-a9c9-f844e9159e23.pdf",
+            "locator": "PDF 272页",
+            "sha256": "6b189becf6497ad6aa0da24eb1eec56c47b5ea06df2dd8aa7f583ea20fe683f4",
+            "access": "蛋卷原件转录；本轮原PDF访问失败，专项CI复算"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/d421a2f9-0c35-4fa7-a9c9-f844e9159e23.pdf",
+            "locator": "PDF 314–342；印308–336",
+            "sha256": "6b189becf6497ad6aa0da24eb1eec56c47b5ea06df2dd8aa7f583ea20fe683f4",
+            "access": "蛋卷原件转录及逐格复算，未重新取得原PDF"
+          }
+        ],
+        "decision": "区域六区及山地第七区完整分乡镇票表：216票格、144项必需统计与既有校正后数据相符，175投开票所另复算；不改变正式数据。",
+        "acceptance": "只按真实运行矩阵及CI确认地理票表维度；不认证历史矢量边界。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
