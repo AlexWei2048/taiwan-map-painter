@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "3f226c10833c2d9c16d527c2840421daf7da740c",
+  "revision": "d0a14c625b36627b9afc7338891009af8a70648a",
   "taskCount": 6233,
   "byPriority": {
     "P0": 528,
@@ -62981,7 +62981,51 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 261,
+        "researchPRs": [
+          261,
+          262,
+          266
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+            "locator": "PDF 1–139, 各区小计页见核验凭据",
+            "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=O9AA%408%3E%3A9%3B88888",
+            "locator": "nccu.html",
+            "sha256": "5aabe574b2da4e01c70fb57a8b057d8e6cf48753d809eec512a55ceacbb97d8a",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA%408%3E%3A9%3B888888iii%28%28",
+            "locator": "candidates.html",
+            "sha256": "f4fd29fe26940fa8a8d4abf133708582b15f62558630d01e77736c9e025dd341",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40J%3E%3A9%3B8%408888",
+            "locator": "d8.html",
+            "sha256": "d111c7fd418981c9273e875b759ae9de8f0d0be4f811c1ad3457d924ecde5045",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40K%3E%3A9%3B8A8888",
+            "locator": "d9.html",
+            "sha256": "a58fac35ae239e2bff10ae99c965e03bb77da3970f742efa73208043be6b299e",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          }
+        ],
+        "decision": "691票格全对，6处姓名异文与原印保留；未核独立正式名录其他字段。 #266 政大133名候选人、16区64项及38组152项统计全部与正式值吻合，10处纸本异文支持维持现值；原公告/几何未核维度仍开放。",
+        "acceptance": "仅验收已覆盖字段；不据转录替代未取原件，不关闭其他未核维度。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -63530,7 +63574,51 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 261,
+        "researchPRs": [
+          261,
+          262,
+          266
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+            "locator": "PDF 1–139, 各区小计页见核验凭据",
+            "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=O9AA%408%3E%3A9%3B88888",
+            "locator": "nccu.html",
+            "sha256": "5aabe574b2da4e01c70fb57a8b057d8e6cf48753d809eec512a55ceacbb97d8a",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA%408%3E%3A9%3B888888iii%28%28",
+            "locator": "candidates.html",
+            "sha256": "f4fd29fe26940fa8a8d4abf133708582b15f62558630d01e77736c9e025dd341",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40J%3E%3A9%3B8%408888",
+            "locator": "d8.html",
+            "sha256": "d111c7fd418981c9273e875b759ae9de8f0d0be4f811c1ad3457d924ecde5045",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40K%3E%3A9%3B8A8888",
+            "locator": "d9.html",
+            "sha256": "a58fac35ae239e2bff10ae99c965e03bb77da3970f742efa73208043be6b299e",
+            "access": "蛋卷原HTML转录及指纹；本轮政大网页重取失败，逐键核对现行库"
+          }
+        ],
+        "decision": "99组396项统计394项一致，万丹9/10与高树33/27保留原值；区级1636/1637与4643/4637。 #266 政大133名候选人、16区64项及38组152项统计全部与正式值吻合，10处纸本异文支持维持现值；原公告/几何未核维度仍开放。",
+        "acceptance": "仅验收已覆盖字段；不据转录替代未取原件，不关闭其他未核维度。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -64363,7 +64451,26 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 261,
+        "researchPRs": [
+          261,
+          262
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+            "locator": "PDF 1–139, 各区小计页见核验凭据",
+            "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          }
+        ],
+        "decision": "原表汇报范围非历史矢量，保留边界任务。",
+        "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -64435,7 +64542,26 @@
         "1998年山地议员8席已有选委会官方回溯统计证实；按当届旧制推算1席，二手表列2席，2009年官方2席不是1998年原始公告，仍待当届公告核实。 新获同期修法对照表支持1席计算，但仍未找到1998年实际适用的组织章程及选举公告，故不解除待核标记。"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 261,
+        "researchPRs": [
+          261,
+          262
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+            "locator": "PDF 1–139, 各区小计页见核验凭据",
+            "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          }
+        ],
+        "decision": "原始开票表不能核全区法定妇保，仍待公告。",
+        "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -74009,7 +74135,25 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 265,
+        "researchPRs": [
+          265
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+            "locator": "PDF 1–134, 第9区93/96页",
+            "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          }
+        ],
+        "decision": "99组396项统计395项一致，屏东市151254/151532保留；三地门乡范围、票表和统计三处正名。",
+        "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -74921,7 +75065,25 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 265,
+        "researchPRs": [
+          265
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+            "locator": "PDF 1–134, 第9区93/96页",
+            "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          }
+        ],
+        "decision": "原表汇报范围非历史矢量，保留边界任务。",
+        "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -74945,7 +75107,25 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 265,
+        "researchPRs": [
+          265
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+            "locator": "PDF 1–134, 第9区93/96页",
+            "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+            "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+          }
+        ],
+        "decision": "614票格全对，3处姓名异文保留，研究政大区级支持现库151532；本轮政大访问失败。",
+        "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
