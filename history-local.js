@@ -17,9 +17,10 @@
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
  const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1993?'20261205-hsinchu-incumbent1':year===1994?'73':year===2018?'7':year===2002?'8':year===2006?'6':'5');
- const legacyCouncilUrl='assets/history-local-1994-council.json?v=74',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
+ const legacyCouncilUrl='assets/history-local-1994-council.json?v=75-nantou',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
  // The 1993 Hsinchu incumbent-only correction changes candidate identity metadata, not any cached trend projection. Keep its aggregate input version unchanged; the full regression compares every generated summary.
- const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(y=>y===1993?localUrl(y).replace('20261205-hsinchu-incumbent1','5'):localUrl(y)).concat([legacyCouncilUrl,legacyProfileUrl,supplementUrl]));
+ // Nantou 1994 adds county-only turnout evidence; no candidate votes, seats, or party trend inputs change. Keep the aggregate projection version stable; regression tests compare actual generated summaries.
+ const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(y=>y===1993?localUrl(y).replace('20261205-hsinchu-incumbent1','5'):localUrl(y)).concat([legacyCouncilUrl.replace('75-nantou','74'),legacyProfileUrl,supplementUrl]));
  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
  let supplementRequest;
  let legacyCouncilRequest;

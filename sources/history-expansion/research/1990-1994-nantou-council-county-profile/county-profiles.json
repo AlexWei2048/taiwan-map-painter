@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "office": "council",
+  "election_type": "regular",
+  "level": "county",
+  "county": "南投縣",
+  "base_main": "41af7ed7f40090b971754de1be0b3f10b48fba90",
+  "source": {
+    "issuer": "南投縣政府主計處",
+    "title": "110年南投縣統計要覽",
+    "index_url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=143746",
+    "download_url": "https://www.nantou.gov.tw/upload/143746_f1.rar",
+    "archive_sha256": "b2e35ae198d922e3cb1a09c6d4515689d82f68a4f0151a316644f46f2153726d",
+    "member_path": "110年/03行政組織/3-9.xls",
+    "member_sha256": "b83b963dbfd685f880cf221197b54cb2bc7548d0df47978fdb228074e6bf2d3b",
+    "sheet": "3-9",
+    "table": "南投縣縣議員選舉概況",
+    "evidence_type": "official_yearbook_county_aggregate"
+  },
+  "records": [
+    {
+      "task_id_source_verification_partial": "e797951f8a7565425fb69b4c",
+      "election_date": "1990-01-20",
+      "term": 12,
+      "source_cells": "A19:Q19",
+      "raw_cells": [
+        "第12屆",
+        "The 12th Term",
+        79,
+        1,
+        20,
+        343760,
+        71,
+        58,
+        13,
+        256067,
+        251024,
+        5043,
+        37,
+        28,
+        9,
+        74.49,
+        52.11
+      ],
+      "statistics": {
+        "registered_voters": 343760,
+        "candidate_count": 71,
+        "male_candidates": 58,
+        "female_candidates": 13,
+        "ballots_cast": 256067,
+        "valid_votes": 251024,
+        "invalid_votes": 5043,
+        "elected_count": 37,
+        "male_elected": 28,
+        "female_elected": 9
+      },
+      "printed_rates_pct": {
+        "turnout": 74.49,
+        "elected_to_candidates": 52.11
+      },
+      "status": "confirmed_county_aggregate_gender_split_conflict"
+    },
+    {
+      "task_id_source_verification_partial": "5ee659309d047c918ca6671c",
+      "election_date": "1994-01-29",
+      "term": 13,
+      "source_cells": "A20:Q20",
+      "raw_cells": [
+        "第13屆",
+        "The 13th Term",
+        83,
+        1,
+        29,
+        360037,
+        73,
+        64,
+        9,
+        275659,
+        271015,
+        4644,
+        37,
+        31,
+        6,
+        76.56,
+        50.68
+      ],
+      "statistics": {
+        "registered_voters": 360037,
+        "candidate_count": 73,
+        "male_candidates": 64,
+        "female_candidates": 9,
+        "ballots_cast": 275659,
+        "valid_votes": 271015,
+        "invalid_votes": 4644,
+        "elected_count": 37,
+        "male_elected": 31,
+        "female_elected": 6
+      },
+      "printed_rates_pct": {
+        "turnout": 76.56,
+        "elected_to_candidates": 50.68
+      },
+      "status": "confirmed_county_aggregate_matches_existing_districts"
+    }
+  ],
+  "unresolved_1990_elected_sex_split": {
+    "yearbook": {
+      "male": 28,
+      "female": 9
+    },
+    "term_roster": {
+      "male": 29,
+      "female": 8
+    },
+    "term_roster_reference": "sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json",
+    "action": "retain both as printed, no sex changes or election-day attribution without the formal proclamation"
+  }
+}
