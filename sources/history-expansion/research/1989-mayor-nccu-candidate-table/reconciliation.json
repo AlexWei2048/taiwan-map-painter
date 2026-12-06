@@ -1,0 +1,1367 @@
+{
+  "source": {
+    "author": "何金銘",
+    "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf",
+    "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+    "table_pdf_pages": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "printed_pages": [
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "method_pdf_page": 13,
+    "penghu_provenance": "澎湖縣選舉委員會《台灣省澎湖縣第十一屆縣長補選實錄》，經學術論文轉錄，非實錄原件"
+  },
+  "checked_main": "9da2c7f7847f9d5f9c532e64cd6128bfaa1996b2",
+  "audit_revision": "caf24799207f030c75ce7e5ac9c0f703e4bd7d03",
+  "comparison_inputs": [
+    "reports/data-completeness.matrix.json",
+    "assets/history-by-elections.json",
+    "sources/history-expansion/taipei-1989-provincial-mayor-bulletin.json"
+  ],
+  "counts": {
+    "1989-12-02": {
+      "conflict_party": 1,
+      "identity-review-before-proposal_elected": 4,
+      "identity-review-before-proposal_gender": 4,
+      "identity-review-before-proposal_number": 1,
+      "identity-review-before-proposal_party": 1,
+      "match_elected": 33,
+      "match_gender": 27,
+      "match_number": 60,
+      "match_party": 34,
+      "match_votes": 68,
+      "name_variants": 5,
+      "party_clearance_not_nomination": 2,
+      "printed_share_differs_from_calculation": 3,
+      "published-study-proposal_elected": 31,
+      "published-study-proposal_gender": 37,
+      "published-study-proposal_number": 7,
+      "published-study-proposal_party": 3,
+      "rows": 68,
+      "same_office_positive": 5,
+      "same_office_positive_absent": 1
+    },
+    "1993-02-27": {
+      "match_elected": 2,
+      "match_gender": 2,
+      "match_number": 2,
+      "match_party": 2,
+      "match_votes": 2,
+      "rows": 2
+    }
+  },
+  "candidate_checks": [
+    {
+      "date": "1989-12-02",
+      "county": "臺北縣",
+      "number": 1,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "陳進炮",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.85",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺北縣",
+      "number": 2,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "王精明",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.53",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺北縣",
+      "number": 3,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "卓定俊",
+      "printed_nomination_code": "復提",
+      "recalculated_share_pct": "0.53",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺北縣",
+      "number": 4,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "李錫錕",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "48.45",
+      "differences": {
+        "share": {
+          "source": "48.44",
+          "derived_from_candidate_sum": "48.45"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺北縣",
+      "number": 5,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "李華京",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.88",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺北縣",
+      "number": 6,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "尤清",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "48.76",
+      "differences": {
+        "share": {
+          "source": "48.77",
+          "derived_from_candidate_sum": "48.76"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "宜蘭縣",
+      "number": 1,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "游耀長",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "1.66",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "宜蘭縣",
+      "number": 2,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "李讚成",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "43.86",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "宜蘭縣",
+      "number": 3,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "游錫堃",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "54.48",
+      "differences": {
+        "name": {
+          "source": "游錫",
+          "baseline": "游錫堃",
+          "status": "name-text-difference-review-before-field-updates"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "桃園縣",
+      "number": 1,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "楊良茂",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "3.80",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "桃園縣",
+      "number": 2,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "曾宗振",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "1.45",
+      "differences": {
+        "name": {
+          "source": "曾榮振",
+          "baseline": "曾宗振",
+          "status": "name-text-difference-review-before-field-updates"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "桃園縣",
+      "number": 3,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "張貴木",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "41.28",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "桃園縣",
+      "number": 4,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "劉邦友",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "53.47",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "新竹縣",
+      "number": 1,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "范振宗",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "51.08",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "新竹縣",
+      "number": 2,
+      "pdf_page": 8,
+      "printed_page": 118,
+      "baseline_name": "傅忠雄",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "48.92",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "苗栗縣",
+      "number": 1,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "張榮顯",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "5.71",
+      "differences": {
+        "number": {
+          "source": 1,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "苗栗縣",
+      "number": 2,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "張秋華",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "59.19",
+      "differences": {
+        "number": {
+          "source": 2,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "party": {
+          "source": "中國國民黨",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "苗栗縣",
+      "number": 3,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "陳秀龍",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "35.10",
+      "differences": {
+        "number": {
+          "source": 3,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺中縣",
+      "number": 1,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "楊嘉猷",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "40.31",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺中縣",
+      "number": 2,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "廖了以",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "59.69",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "彰化縣",
+      "number": 1,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "施松輝",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "47.48",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "彰化縣",
+      "number": 2,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "周清玉",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "49.25",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "彰化縣",
+      "number": 3,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "白忠信",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "3.27",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "南投縣",
+      "number": 1,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "陳啟吉",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "48.81",
+      "differences": {
+        "name": {
+          "source": "陳啓吉",
+          "baseline": "陳啟吉",
+          "status": "name-text-difference-review-before-field-updates"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "南投縣",
+      "number": 2,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "林源朗",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "50.40",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "南投縣",
+      "number": 3,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "楊國平",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.79",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "雲林縣",
+      "number": 1,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "呂耀旒",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "3.45",
+      "differences": {
+        "name": {
+          "source": "呂耀毓",
+          "baseline": "呂耀旒",
+          "status": "name-text-difference-review-before-field-updates"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "雲林縣",
+      "number": 2,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "張清泉",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "6.91",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "雲林縣",
+      "number": 3,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "廖大林",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "27.05",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "share": {
+          "source": "27.07",
+          "derived_from_candidate_sum": "27.05"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "雲林縣",
+      "number": 4,
+      "pdf_page": 9,
+      "printed_page": 119,
+      "baseline_name": "廖泉裕",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "62.58",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義縣",
+      "number": 1,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "何嘉榮",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "36.67",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義縣",
+      "number": 2,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "侯海熊",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "22.00",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義縣",
+      "number": 3,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "陳適庸",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "41.33",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺南縣",
+      "number": 1,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "蔡四結",
+      "printed_nomination_code": "自提",
+      "recalculated_share_pct": "3.43",
+      "differences": {
+        "number": {
+          "source": 1,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "party": {
+          "source": "中國自強黨",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺南縣",
+      "number": 2,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "李宗潘",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "47.32",
+      "differences": {
+        "name": {
+          "source": "李宗藩",
+          "baseline": "李宗潘",
+          "status": "name-text-difference-review-before-field-updates"
+        },
+        "number": {
+          "source": 2,
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        },
+        "party": {
+          "source": "民主進步黨",
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "identity-review-before-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺南縣",
+      "number": 3,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "李雅樵",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "49.25",
+      "differences": {
+        "number": {
+          "source": 3,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "party": {
+          "source": "中國國民黨",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "高雄縣",
+      "number": 1,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "蔡明耀",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "4.01",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "高雄縣",
+      "number": 2,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "陳義秋",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "39.73",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "高雄縣",
+      "number": 3,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "余陳月瑛",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "56.26",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "屏東縣",
+      "number": 1,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "蘇貞昌",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "54.28",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "屏東縣",
+      "number": 2,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "曾永權",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "45.72",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺東縣",
+      "number": 1,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "宋彥雄",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "24.96",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺東縣",
+      "number": 2,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "屠耀生",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "3.29",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺東縣",
+      "number": 3,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "鄭烈",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "61.42",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺東縣",
+      "number": 4,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "楊傳廣",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "9.05",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺東縣",
+      "number": 5,
+      "pdf_page": 10,
+      "printed_page": 120,
+      "baseline_name": "許添枝",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "1.29",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "花蓮縣",
+      "number": 1,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "吳國棟",
+      "printed_nomination_code": "國准",
+      "recalculated_share_pct": "63.36",
+      "differences": {
+        "number": {
+          "source": 1,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "花蓮縣",
+      "number": 2,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "陳清水",
+      "printed_nomination_code": "國准",
+      "recalculated_share_pct": "36.64",
+      "differences": {
+        "number": {
+          "source": 2,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "incumbent": {
+          "source": "花蓮縣長",
+          "baseline": null,
+          "status": "published-study-positive-incumbency"
+        }
+      }
+    },
+    {
+      "date": "1993-02-27",
+      "county": "澎湖縣",
+      "number": 1,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "鄭永發",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "41.98",
+      "differences": {}
+    },
+    {
+      "date": "1993-02-27",
+      "county": "澎湖縣",
+      "number": 2,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "高植澎",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "58.02",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "基隆市",
+      "number": 1,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "王拓",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "42.15",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "基隆市",
+      "number": 2,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "金國凱",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "1.56",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "基隆市",
+      "number": 3,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "林水木",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "56.29",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "新竹市",
+      "number": 1,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "施性融",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "31.76",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "新竹市",
+      "number": 2,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "施姬美",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "9.44",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "新竹市",
+      "number": 3,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "林聖崇",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "2.20",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "新竹市",
+      "number": 4,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "童勝男",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "56.60",
+      "differences": {}
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺中市",
+      "number": 1,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "許榮淑",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "38.81",
+      "differences": {
+        "gender": {
+          "source": "女",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺中市",
+      "number": 2,
+      "pdf_page": 11,
+      "printed_page": 121,
+      "baseline_name": "林柏榕",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "61.19",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義市",
+      "number": 1,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "張榮藏",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "9.81",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "party": {
+          "source": "民主進步黨",
+          "baseline": "無黨籍",
+          "status": "conflict-needs-primary-review"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義市",
+      "number": 2,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "李宣鋒",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.56",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義市",
+      "number": 3,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "張文英",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "51.30",
+      "differences": {
+        "gender": {
+          "source": "女",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義市",
+      "number": 4,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "呂秀惠",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "37.01",
+      "differences": {
+        "gender": {
+          "source": "女",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義市",
+      "number": 5,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "龍宜群",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.14",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義市",
+      "number": 6,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "周哲宇",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.33",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "嘉義市",
+      "number": 7,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "黃福卿",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "0.85",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺南市",
+      "number": 1,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "陳森茂",
+      "printed_nomination_code": "工提",
+      "recalculated_share_pct": "27.70",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺南市",
+      "number": 2,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "蘇裕夫",
+      "printed_nomination_code": "",
+      "recalculated_share_pct": "8.34",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺南市",
+      "number": 3,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "施治明",
+      "printed_nomination_code": "國提",
+      "recalculated_share_pct": "56.76",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    },
+    {
+      "date": "1989-12-02",
+      "county": "臺南市",
+      "number": 4,
+      "pdf_page": 12,
+      "printed_page": 122,
+      "baseline_name": "陳進興",
+      "printed_nomination_code": "民提",
+      "recalculated_share_pct": "7.20",
+      "differences": {
+        "gender": {
+          "source": "男",
+          "baseline": null,
+          "status": "published-study-proposal"
+        },
+        "elected": {
+          "source": false,
+          "baseline": null,
+          "status": "published-study-proposal"
+        }
+      }
+    }
+  ]
+}
