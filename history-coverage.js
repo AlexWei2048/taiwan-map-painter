@@ -2931,7 +2931,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  const yilanLocalAcceptancePath='reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json';
  function appendYilanLocalAcceptance(snapshot,office,evidence,proof){
   if(![1998,2002,2005,2006].includes(Number(snapshot.year)))return evidence;
-  if(proof?.schemaVersion!==1||proof.county!=='宜兰县'||proof.records?.length!==7)throw Error('宜兰核验凭据格式错误');
+  if(proof?.schemaVersion!==1||proof.county!=='宜兰县'||proof.records?.length!==9)throw Error('宜兰核验凭据格式错误');
   const r=proof.records.find(r=>r.office===office&&r.auditYear===Number(snapshot.year));
   if(!r)return evidence;
   const ds=(snapshot.contests||[]).filter(d=>d.election_id===r.year+'-'+office&&defaultNorm(d.county_name)==='宜兰县'&&d.election_date===r.date);
@@ -2939,7 +2939,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(!exactIds(r.contestIds,ids)||!exactIds(r.candidateIds,new Set(byId.keys()))||r.rows?.length!==cs.length||new Set(r.rows.map(x=>x.id)).size!==cs.length)return evidence;
   const trim=x=>String(x??'').replace(/\s/g,'');
   if(r.rows.some(x=>{const c=byId.get(x.id);return !c||trim(c.candidate_name_official)!==trim(x.name)||c.gender!==x.gender||c.votes!==x.votes||c.elected_official!==x.elected||trim(c.party_name_official)!==(trim(x.party)||'無')}))return evidence;
-  const permitted=(office==='mayor'&&[1997,2001,2005].includes(r.year))||(office==='township'&&[1998,2005].includes(r.year))||(office==='council'&&r.year===2005);
+  const permitted=(office==='mayor'&&[1997,2001,2005].includes(r.year))||(office==='township'&&[1998,2005].includes(r.year))||(office==='council'&&[2002,2005].includes(r.year));
   if(r.sourceVerified!==permitted)return evidence;
   return {...evidence,entries:(evidence?.entries||[]).map(e=>{
    if(e.office!==office||defaultNorm(e.county_name??e.county)!=='宜兰县'||Number(e.electionYear??e.year)!==r.year||e.referenceOnly||e.rosterVerified!==true||!exactIds(e.contestIds,ids)||!exactIds(e.candidateIds,new Set(byId.keys())))return e;
