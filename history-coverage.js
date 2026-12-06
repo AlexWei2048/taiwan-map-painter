@@ -1693,7 +1693,9 @@ function earlyAssemblyListOfficialCoverage(snapshot,archive,evidence,normalize=d
  for(const c of p.checks){const row=pg.candidates.find(r=>r.rank===c.rank);if(!row||row.name!==c.stagedName||row.elected!==c.originalElected)throw Error('1996代表名单候选人对账不符');if(c.gender!==row.gender||c.nameDirectlyConfirmed!==(c.rank>=6))throw Error('1996侨选性别及当选记录不符');}
  if(p.checks.filter(c=>c.originalElected).length!==6||[6,8,9].some(rank=>p.checks.find(c=>c.rank===rank).originalElected)||!p.checks.find(c=>c.rank===7).originalElected)throw Error('1996侨选性别及当选记录不符');
  const all=out.all,metric=(group,label,complete,total)=>({group,label,complete,total});
- all.metrics.push(metric('core','官方会议文本核对名单组席次',1,7),metric('identity','民进党侨选性别顺序已核',9,9));
+ const A=typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):root.HistoryAssembly1996,retro=A.retrospectiveListReview(snapshot.lists);
+ all.metrics.push(metric('core','官方会议文本核对名单组席次',1+(retro?.groups||0),7),metric('identity','民进党侨选性别顺序已核',9,9));
+ if(retro)addArchiveReview(all,[metric('identity','本批会议回述逐名原始当选证据',retro.named,retro.named)],'第254次会议回述四组83席及16名当选者，第225次另证王智初始当选、一审无效及拟上诉。17人非83人；终审未取得，保留初始结果，完整正式公告仍待核。',[retro.path]);
  all.verificationReports.push(assemblyListEvidencePath);
  all.coverageNotes.push('第225次会议印刷16–17页回述当届民进党侨选6席，第7号女性保障当选，第6、8、9号未当选；9名候选人的性别顺序已核，截图与完整正式当选公告仍待取得。仅计原始选举结果，其余名单仍待核。');
  return out;
@@ -1871,6 +1873,7 @@ function assembly1996IncumbentEvidence(out,regional,proofs,norm=defaultNorm){
  for(const e of groups){const part=rows.filter(r=>e===out.all||r.county===e.county);
   addArchiveReview(e,[{group:'identity',label:'现任冲突逐人裁定',complete:part.length,total:part.length}],'本批逐人证据确认 '+part.length+' 名当届现任，原镜像否值留档。其他候选人仍按原冲突处理，不由汇总差额反推。',A.incumbentEvidencePaths,{title:'1996年现任身份逐人裁定',headers:['选区','号次','姓名','原值','裁定','证据'],rows:part.map(r=>[r.district,r.number,r.name,'否','是',norm(r.incumbent_evidence)]),links:[...new Map(part.flatMap(r=>[[r.incumbent_source,['当届公报',r.incumbent_source]],...(r.incumbent_additional_source?[[r.incumbent_additional_source,['任期交叉证据',r.incumbent_additional_source]]]:[])])).values()]});
  }
+ const city=A.taipeiIncumbencyReview(regional);if(city.size){const e=out.counties.find(e=>e.county===countyKey(norm('臺北市'),1996)),count=[...city.values()].filter(x=>x.value===null).length;if(!e||count!==6)throw Error('台北市现任核验覆盖范围错误');e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';for(const target of [e,out.all]){addArchiveReview(target,[{group:'identity',label:'台北市现任身份差异逐人核验',complete:3,total:9}],'台北市两源当选现任汇总相同不代表逐人相符；三项原否裁定为是，六项反向冲突显示待核，刘正文原是获得补证。不推定全县候选现任已核。',['sources/history-expansion/research/1996-assembly-taipei-city-incumbency/evidence.json']);}}
  return out;
 }
 function provincialTermReview(out,review,snapshot,normalize=defaultNorm){

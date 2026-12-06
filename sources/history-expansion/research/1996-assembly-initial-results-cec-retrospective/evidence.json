@@ -1,0 +1,33 @@
+{
+  "date": "1996-03-23",
+  "office": "national-assembly",
+  "baseline_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "sources": {
+    "cec254": {"url": "https://web.cec.gov.tw/api/file/3ee46810-8aed-4efd-b842-0a7a36b4cce2.pdf", "meeting_date": "1999-02-08", "sha256": "33723b4f431bbde65aebfff8997887492c5c2b6f173e8167d62f4d344a25e0a7"},
+    "cec225": {"url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf", "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03"},
+    "cec274": {"url": "https://web.cec.gov.tw/api/file/2e43ce92-869f-4e9b-8ccc-02f9c293616a.pdf", "meeting_date": "2000-04-19", "pdf_page": 26, "printed_page": 102, "sha256": "3a7c609ee70819e565e5e956b762c7a2c5f75c7a535a74c87d5ba705846054e1"}
+  },
+  "groups": [
+    {"ballot": "national", "party": "民主進步黨", "nominees": 36, "elected": 25, "women_elected": 5, "women_reserved": 2, "winners_named": ["利錦祥"], "women_named": ["張富美", "王明玉", "蘇治芬", "鍾淑姬", "陳秀惠"], "source": "cec254", "pdf_page": 10, "printed_page": 20},
+    {"ballot": "national", "party": "中國國民黨", "nominees": 68, "elected": 43, "women_elected": 7, "women_reserved": 4, "winners_named": ["錢復"], "women_named": ["林澄枝", "趙玲玲", "蔡鈴蘭", "侯彩鳳", "鄭美蘭", "郭素春", "石元娜"], "source": "cec254", "pdf_page": 11, "printed_page": 21},
+    {"ballot": "national", "party": "新黨", "nominees": 18, "elected": 12, "women_elected": null, "women_reserved": null, "winners_named": ["許歷農"], "women_named": [], "source": "cec254", "pdf_page": 11, "printed_page": 21},
+    {"ballot": "overseas", "party": "新黨", "nominees": 6, "elected": 3, "women_elected": null, "women_reserved": null, "winners_named": ["營志宏"], "women_named": [], "source": "cec254", "pdf_page": 11, "printed_page": 21}
+  ],
+  "initial_outcome_and_litigation": {
+    "ballot": "overseas",
+    "party": "中國國民黨",
+    "rank": 4,
+    "name": "王智",
+    "initial_elected": true,
+    "first_instance_date": "1996-08-23",
+    "first_instance_outcome": "臺北地方法院判該人當選部分及該人當選無效",
+    "appeal": "中選會第225次會議紀錄記載擬提起上訴；未取得二審判決",
+    "final_amended_elected": null,
+    "final_resolution_source": null,
+    "source": "cec225",
+    "pdf_pages": [2, 3],
+    "printed_pages": [12, 13],
+    "later_mention": "第274次會議印102頁回述地院判決，並未交代上訴結果；不是判決確定證明"
+  },
+  "limits": "初始結果之會議回述證據，不是原首次公告。只計逐名可見的核證，不推列其他人。既有個別證據不重入庫；不處理遞補，不據一審覆蓋初始當選。"
+}

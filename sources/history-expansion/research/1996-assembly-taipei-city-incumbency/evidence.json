@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "office": "national-assembly",
+  "year": 1996,
+  "polling_date": "1996-03-23",
+  "nature": "regular",
+  "electorate": "regional",
+  "county": "臺北市",
+  "checked_at_utc_date": "2026-12-05",
+  "baseline": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+  "base_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "baseline_historical_aid": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+  "duplicate_exclusions": [
+    87,
+    181
+  ],
+  "counts": {
+    "target_count": 50,
+    "existing_nccu_disagreements": 9,
+    "new_research_proposals": 3,
+    "unresolved_conflicts": 6,
+    "existing_positive_corroborated": 1
+  },
+  "sources": {
+    "nccu": {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+      "locator": "區域候選人得票概況，末欄「是否現任」",
+      "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+    },
+    "district_gazette": {
+      "url": "https://www-ws.gov.taipei/001/Upload/public/Attachment/17414345133.pdf",
+      "pdf_pages": [
+        17,
+        18,
+        19
+      ],
+      "printed_pages": [
+        356,
+        357,
+        358
+      ],
+      "locator": "大安區志卷八表8-2-1、8-2-2。引用市選委會兩屆選舉實錄；吳茂雄的經歷及第二屆任期。",
+      "sha256": "43adfe5454357d86733a2ed7204aeb94add6a8992abba13b50643ebfd9f93d7c"
+    },
+    "academia_sinica_digital_archives": {
+      "url": "https://catalog.digitalarchives.tw/item/00/60/99/20.html",
+      "locator": "國史館館藏影音目錄 007-040101-00173-004；吳茂雄 01:05:46、曾憲棨 01:21:22。索引的角色標記是任期旁證，不是原選舉清冊。"
+    },
+    "bulletin_d1": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "pdf_page": 1,
+      "issue_date": "1996-03-13",
+      "locator": "第一页，學歷／經歷栏，依当届号次定位。",
+      "sha256": "87623b41f5a7bb1143131f546422ef0a7a412bd221ddfc382e3d2c01cbd15d01"
+    },
+    "bulletin_d2": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/02%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "pdf_page": 1,
+      "issue_date": "1996-03-13",
+      "locator": "第一页，學歷／經歷栏，依当届号次定位。",
+      "sha256": "fb73ae7a8b31a61a8119858b09c6f9c6b51295bf33e8806e9e9ef6186b98ed86"
+    },
+    "bulletin_d3": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/03%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC3%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "pdf_page": 1,
+      "issue_date": "1996-03-13",
+      "locator": "第一页，學歷／經歷栏，依当届号次定位。",
+      "sha256": "caa8506da13d6e732280403eb5c861ccb01247ea28f82df934fb5ae643635539"
+    }
+  },
+  "records": [
+    {
+      "district_code": "01|000|01",
+      "ballot_number": 3,
+      "candidate_name": "蔡重吉",
+      "nccu_incumbent_raw": "Y",
+      "baseline_incumbent": false,
+      "proposed_incumbent": true,
+      "status": "corroborated_reelection",
+      "note": "当届公报经历印「國民大會黨團副書記長」；未用该经历单独判定。政大当届逐人项 Y，对应同届同区同号；上届资料另列同名当选。",
+      "source_keys": [
+        "bulletin_d1",
+        "nccu"
+      ]
+    },
+    {
+      "district_code": "01|000|01",
+      "ballot_number": 5,
+      "candidate_name": "曾憲棨",
+      "nccu_incumbent_raw": "Y",
+      "baseline_incumbent": false,
+      "proposed_incumbent": true,
+      "status": "confirmed_current",
+      "note": "当届公报经历明确列现任国民大会代表主席团主席，政大当届逐人项为 Y。",
+      "source_keys": [
+        "bulletin_d1",
+        "nccu",
+        "academia_sinica_digital_archives"
+      ]
+    },
+    {
+      "district_code": "01|000|01",
+      "ballot_number": 9,
+      "candidate_name": "廖正國",
+      "nccu_incumbent_raw": "N",
+      "baseline_incumbent": true,
+      "proposed_incumbent": null,
+      "status": "unresolved",
+      "note": "当届公报经历未提供可确认该职在任或不在任的证据；不得凭无记载改否。",
+      "source_keys": [
+        "bulletin_d1",
+        "nccu"
+      ]
+    },
+    {
+      "district_code": "01|000|01",
+      "ballot_number": 17,
+      "candidate_name": "汪志冰",
+      "nccu_incumbent_raw": "N",
+      "baseline_incumbent": true,
+      "proposed_incumbent": null,
+      "status": "unresolved",
+      "note": "当届公报经历未提供可确认该职在任或不在任的证据；不得凭无记载改否。",
+      "source_keys": [
+        "bulletin_d1",
+        "nccu"
+      ]
+    },
+    {
+      "district_code": "01|000|02",
+      "ballot_number": 10,
+      "candidate_name": "劉正文",
+      "nccu_incumbent_raw": "Y",
+      "baseline_incumbent": true,
+      "proposed_incumbent": null,
+      "status": "existing_corroborated",
+      "note": "当届公报经历列第二届国民大会代表，政大当届逐人现任 Y，原值不改。",
+      "source_keys": [
+        "bulletin_d2",
+        "nccu"
+      ]
+    },
+    {
+      "district_code": "01|000|03",
+      "ballot_number": 2,
+      "candidate_name": "吳茂雄",
+      "nccu_incumbent_raw": "Y",
+      "baseline_incumbent": false,
+      "proposed_incumbent": true,
+      "status": "corroborated_reelection",
+      "note": "当届公报经历列二届国大代表（原扫描部分褪色）；区志表8-2-2字样清楚，表8-2-1记第二届任期至1996-05-19。政大当届逐人现任 Y。",
+      "source_keys": [
+        "bulletin_d3",
+        "nccu",
+        "district_gazette",
+        "academia_sinica_digital_archives"
+      ]
+    },
+    {
+      "district_code": "01|000|03",
+      "ballot_number": 5,
+      "candidate_name": "莊勝榮",
+      "nccu_incumbent_raw": "N",
+      "baseline_incumbent": true,
+      "proposed_incumbent": null,
+      "status": "unresolved",
+      "note": "当届公报另列省选委会委员（非现任），这是另一职务，不能用于判定本职。",
+      "source_keys": [
+        "bulletin_d3",
+        "nccu"
+      ]
+    },
+    {
+      "district_code": "01|000|03",
+      "ballot_number": 7,
+      "candidate_name": "張玲",
+      "nccu_incumbent_raw": "N",
+      "baseline_incumbent": true,
+      "proposed_incumbent": null,
+      "status": "unresolved",
+      "note": "当届公报列曾担任第六届市议员；不是本职证据。",
+      "source_keys": [
+        "bulletin_d3",
+        "nccu"
+      ]
+    },
+    {
+      "district_code": "01|000|03",
+      "ballot_number": 10,
+      "candidate_name": "何穎怡",
+      "nccu_incumbent_raw": "N",
+      "baseline_incumbent": true,
+      "proposed_incumbent": null,
+      "status": "unresolved",
+      "note": "当届公报经历未提供可确认该职在任或不在任的证据。",
+      "source_keys": [
+        "bulletin_d3",
+        "nccu"
+      ]
+    },
+    {
+      "district_code": "01|000|03",
+      "ballot_number": 17,
+      "candidate_name": "戴維揚",
+      "nccu_incumbent_raw": "N",
+      "baseline_incumbent": true,
+      "proposed_incumbent": null,
+      "status": "unresolved",
+      "note": "当届公报经历未提供可确认该职在任或不在任的证据。",
+      "source_keys": [
+        "bulletin_d3",
+        "nccu"
+      ]
+    }
+  ]
+}
