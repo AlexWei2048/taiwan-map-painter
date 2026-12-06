@@ -744,7 +744,7 @@
     "c2105709d2aca087dd1cc79b": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 205,
+      "researchPR": 207,
       "checkedSources": [
         {
           "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
@@ -754,15 +754,48 @@
         {
           "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=967",
           "locator": "第4届个人页，到职及会期栏"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/090%E5%B9%B4%E7%AC%AC5%E5%B1%86/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/%E8%87%BA%E5%8C%97%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89%E7%AC%AC2%E9%81%B8%E5%8D%80.pdf",
+          "locator": "PDF第1页",
+          "sha256": "133534cc432d50b8878a9bc71f59613f5941ce3534bfe23f4d93e944387104b5",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openfun/tw-ly-legislator/resolve/main/legislator-04.jsonl",
+          "locator": "任职登记镜像",
+          "sha256": "be9a2dcb2309df377d491ea84183bb9abb15b6951db6353cdc0cd680f8fe6f88",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/090%E5%B9%B4%E7%AC%AC5%E5%B1%86/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/%E8%87%BA%E5%8C%97%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89%E7%AC%AC3%E9%81%B8%E5%8D%80.pdf",
+          "locator": "PDF第1页",
+          "sha256": "cb9284edc39d22fab74f75cb8fb0e0c4f5e7ef69dc2a875cd4ad353d77e4996f",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openfun/tw-ly-legislator/resolve/main/legislator-05.jsonl",
+          "locator": "任职登记镜像",
+          "sha256": "c004400b36d041faa7cb25c3035831290108bf19c656d683b2e3b62d2c7f8ba4",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=967",
+          "locator": "第4届到职栏",
+          "access": "主聊天索引快照可读，直接打开失败"
         }
       ],
-      "decision": "2001原台北县；罗恩敏：原码0不覆盖已有值；郭素春：未裁定冲突；郑三元：原码0不覆盖已有值",
-      "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      "decision": "2001原台北县；罗恩敏：原码0不覆盖已有值；郭素春：未裁定冲突；郑三元：原码0不覆盖已有值；羅恩敏:第1页第1号职业印待业中；第4届完整任职登记无该名，支持维持网站非现任。不以CEC原档0代表否。；保留既有值，原0不转否；郭素春:第1页第5号职业印立法委员；立法院第4届官方个人页列1999-02-01到职，第4届完整登记镜像无离任，支持当届现任。；拟正式更新；鄭三元:第1页下栏第20号职业印商；第4届登记不在册，第5届到职为2002-02-01，支持维持网站非现任。不以CEC原档0代表否。；保留既有值，原0不转否",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。",
+      "researchPRs": [
+        205,
+        207
+      ]
     },
     "8606ddc315c5b04495e31503": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 205,
+      "researchPR": 209,
       "checkedSources": [
         {
           "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
@@ -772,15 +805,44 @@
         {
           "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=1498",
           "locator": "第6届个人页，经历史"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/090%E5%B9%B4%E7%AC%AC5%E5%B1%86/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf",
+          "locator": "PDF第1页",
+          "sha256": "50fd419cb0c9c9ab728faa696b05e2e5f15c3f726348f16ee0a190a08761c659",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openfun/tw-ly-legislator/resolve/main/legislator-04.jsonl",
+          "locator": "任职登记镜像",
+          "sha256": "be9a2dcb2309df377d491ea84183bb9abb15b6951db6353cdc0cd680f8fe6f88",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openfun/tw-ly-legislator/resolve/main/legislator-05.jsonl",
+          "locator": "任职登记镜像",
+          "sha256": "c004400b36d041faa7cb25c3035831290108bf19c656d683b2e3b62d2c7f8ba4",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/cb8ac581-c771-469f-a588-de74e91ee9aa.pdf#page=8",
+          "locator": "PDF第8页（原印第9页）",
+          "sha256": "d2c2068426d2bc4a1d36aeebc9306b5a3ac4b91ba1f5796bb7abd0332baa0006",
+          "access": "主聊天可打开PDF，截图失败；蛋卷转录及脚本留存"
         }
       ],
-      "decision": "2001原高雄县；赵良燕：未裁定冲突",
-      "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      "decision": "2001原高雄县；赵良燕：未裁定冲突；趙良燕:第1页第3号职业印教，经历列第10届台湾省议员；第4届登记不在册，第5届到职为2002-02-01，支持投票日不是立法机构民代。；拟正式更新；原高雄县28个县乡报告地112四项统计及84候选票与现值一致；无新增票。",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。",
+      "researchPRs": [
+        205,
+        207,
+        209
+      ]
     },
     "30ab53e6d7fb4969afcedeed": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 205,
+      "researchPR": 207,
       "checkedSources": [
         {
           "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
@@ -790,15 +852,36 @@
         {
           "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=823",
           "locator": "第3届个人页，经历史"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/084%E5%B9%B4%E7%AC%AC3%E5%B1%86/01%E5%8D%80%E5%9F%9F/19%E5%98%89%E7%BE%A9%E7%B8%A3/%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf",
+          "locator": "PDF第1页",
+          "sha256": "e4c2a11348390171d192cc98383deb7f7a3f459ef9bddb95e273767cfad59a9b",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openfun/tw-ly-legislator/resolve/main/legislator-02.jsonl",
+          "locator": "任职登记镜像",
+          "sha256": "ca73ae0ad4c9d610aa493c620d609cd89137fba4443118f1f54150aeba2fd19d",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=823",
+          "locator": "第3届个人页经历第5项",
+          "access": "主聊天直接读正文"
         }
       ],
-      "decision": "1995嘉义县；蔡式渊：未裁定冲突",
-      "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      "decision": "1995嘉义县；蔡式渊：未裁定冲突；蔡式淵:第1页右上区域第5号职业明确印现任立法委员；第2届名册镜像显示1993-02-01到职、未离职。；拟正式更新",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。",
+      "researchPRs": [
+        205,
+        207
+      ]
     },
     "58560fff7f008006f8f3a4a1": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 205,
+      "researchPR": 207,
       "checkedSources": [
         {
           "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
@@ -808,15 +891,42 @@
         {
           "url": "https://www.cy.gov.tw/IntraGen_detailS1.aspx?file_id=28050&n=523",
           "locator": "监察院历届委员简历，经历史"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/084%E5%B9%B4%E7%AC%AC3%E5%B1%86/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89%E5%8C%97%E5%8D%80.pdf",
+          "locator": "PDF第1页",
+          "sha256": "69e959e7f09e968fb2d7e8606dd9eba2d37195a1f4aa1f9e2b7a5e41c5b6e5dc",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf",
+          "locator": "PDF第9页",
+          "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openfun/tw-ly-legislator/resolve/main/legislator-02.jsonl",
+          "locator": "任职登记镜像",
+          "sha256": "ca73ae0ad4c9d610aa493c620d609cd89137fba4443118f1f54150aeba2fd19d",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=9",
+          "locator": "大事纪84.11.15条",
+          "access": "主聊天读取检索文本，截图失败"
         }
       ],
-      "decision": "1995原高雄市；叶耀鹏：未裁定冲突",
-      "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      "decision": "1995原高雄市；叶耀鹏：未裁定冲突；葉耀鵬:CEC大事纪第9页载1995-11-15已丧失资格、由朱胜号递补；投票为12-02，按投票日不是现任。名册镜像所列离职日1995-10-30与中选会记载的资格终止/递补日分存。；拟正式更新",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。",
+      "researchPRs": [
+        205,
+        207
+      ]
     },
     "c5a29f8fd68540e7664a0ba4": {
       "checkedAt": "2026-12-06",
       "state": "unresolved",
-      "researchPR": 205,
+      "researchPR": 207,
       "checkedSources": [
         {
           "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
@@ -826,10 +936,140 @@
         {
           "url": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=843",
           "locator": "第3届个人页，到职及经历栏"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/084%E5%B9%B4%E7%AC%AC3%E5%B1%86/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf",
+          "locator": "PDF第1页",
+          "sha256": "b93e96b8acd98e846504c3b1d0efbd8c401daa7be214c1fd21e0f35e85e2939a",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openfun/tw-ly-legislator/resolve/main/legislator-02.jsonl",
+          "locator": "任职登记镜像",
+          "sha256": "ca73ae0ad4c9d610aa493c620d609cd89137fba4443118f1f54150aeba2fd19d",
+          "access": "蛋卷已阅并留存指纹；主聊天未重新取得全部原页"
         }
       ],
-      "decision": "1995原高雄县；萧金兰：未裁定冲突",
-      "acceptance": "只验收明确现任裁定；其余来源、地理、票表及未决冲突任务保持开放。"
+      "decision": "1995原高雄县；萧金兰：未裁定冲突；蕭金蘭:第1页第11号职业印公，经历史列立法委员及立法院委员会召集职务；第2届名册镜像显示1993-02-01到职、未离职。并非凭职业栏的公字推断。；拟正式更新",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。",
+      "researchPRs": [
+        205,
+        207
+      ]
+    },
+    "20a687c2085857dab696c326": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 208,
+      "researchPRs": [
+        208
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/76da0087-8fd9-4052-8924-aba139ae8b97.pdf#page=1",
+          "locator": "PDF第1页；原印650",
+          "sha256": "c06e575ef08e76496f591909827819467d795fe2c8ca58ccdfc7c13f967383ca",
+          "access": "蛋卷原件转录与指纹"
+        }
+      ],
+      "decision": "两选区11行政区书面范围一致；不认证矢量边界。",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
+    },
+    "eb8d504bc1cdef56bed60acf": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 208,
+      "researchPRs": [
+        208
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/62e4d73a-3907-4538-9cd0-f8ee7238b50b.pdf#page=1",
+          "locator": "PDF第1页；原印466",
+          "sha256": "a18b6bd6bfa6b6d13399d78db379eccd8ecc93dd800f129878b3e1ba1a38bfdf",
+          "access": "蛋卷原件转录与指纹"
+        }
+      ],
+      "decision": "两选区11行政区书面范围一致；不认证矢量边界。",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
+    },
+    "7243606cc67f0d467b485cb7": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 208,
+      "researchPRs": [
+        208
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/2c57d41d-4e3a-4dee-8245-0f69072c2c26.pdf#page=1",
+          "locator": "PDF第1页；原印70",
+          "sha256": "f8ea2c3cede76cd595616edcebbfcc3ef02a68fbf5794580c8f2ca0f84ddb008",
+          "access": "主聊天直接复阅扫描第1页；其余依研究"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/2c57d41d-4e3a-4dee-8245-0f69072c2c26.pdf#page=2",
+          "locator": "PDF第2页；原印71",
+          "sha256": "f8ea2c3cede76cd595616edcebbfcc3ef02a68fbf5794580c8f2ca0f84ddb008",
+          "access": "蛋卷原件转录与指纹"
+        }
+      ],
+      "decision": "两选区11行政区书面范围一致；原册25人候选字段核对（主聊天直接见第1页11人，余据研究）；不认证矢量边界。",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
+    },
+    "d5f65c1ac4ded03089355f3d": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 208,
+      "researchPRs": [
+        208
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/d6556450-0ad2-48e6-ae40-9b835636eb10.pdf#page=1",
+          "locator": "PDF第1页；原印333",
+          "sha256": "47e0644b3d47bdb8347ff99d26e7b6a5e01bb9153e6436988960b553c4d02f09",
+          "access": "蛋卷原件转录与指纹"
+        }
+      ],
+      "decision": "两选区11行政区书面范围一致；不认证矢量边界。",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
+    },
+    "6eb4b3e5d9caa62fbc5bd40c": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 208,
+      "researchPRs": [
+        208
+      ],
+      "checkedSources": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/f96269aa-442d-4732-895d-ff0fb8da3e28.pdf#page=1",
+          "locator": "PDF第1页；原印180",
+          "sha256": "ae4c24b5501a6d9497e3d0377ad4d958d043bef8e3e792c24bf9bfa26d1c5809",
+          "access": "蛋卷原件转录与指纹"
+        }
+      ],
+      "decision": "两选区11行政区书面范围一致；不认证矢量边界。",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
+    },
+    "a613d0daa8630f3111dd5b9d": {
+      "checkedAt": "2026-12-06",
+      "state": "unresolved",
+      "researchPR": 209,
+      "researchPRs": [
+        209
+      ],
+      "checkedSources": [
+        {
+          "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "locator": "2001区域 elctks 73、1555、29955、181200、181201；elprof 73、1100",
+          "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+          "access": "蛋卷原ZIP复算，主聊天未重下载"
+        }
+      ],
+      "decision": "434区域候选总票对账；#203底层39格非运行数据缺口；旗津184、林锦煌4168现值保留。",
+      "acceptance": "本批仅验收列明字段；其余来源、矢量、统计或名录仍须核验，不整体结案。"
     }
   }
 }
