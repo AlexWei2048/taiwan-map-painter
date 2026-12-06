@@ -2874,8 +2874,25 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    return {...e,sourceVerified:true,voteVerificationReport:local2005ChiayiPath,...(r.dimensions.geography?{geographyVerified:true,townVerificationReport:local2005ChiayiPath}:{}),note:[e.note,r.note].filter(Boolean).join('；')};
   })};
  }
+
+ const chiayi2005MayorPath='sources/history-expansion/research/2005-chiayi-county-mayor-official/source.json';
+ function appendChiayi2005Mayor(snapshot,office,evidence,proof){
+  if(office!=='mayor'||Number(snapshot.year)!==2006)return evidence;
+  const cid='2005-mayor:嘉义县:regional:嘉义县',ids=new Set([cid]),candIds=new Set([cid+':1',cid+':2']);
+  if(proof?.contest_id!==cid||proof.actualElectionDate!=='2005-12-03'||proof.auditYear!==2006||proof.candidates?.length!==2||proof.taskIds?.source_verification!=='39726b8c4235f39306403359'||proof.taskIds?.geography_verification!=='4a72da5fbb83b6d920b440b2'||!['townPdf','precinctPdf','registerPdf'].every(k=>/^[a-f0-9]{64}$/.test(proof[k]?.sha256||'')&&proof[k].url.startsWith('https://web.cec.gov.tw/'))||proof.townPdf.pages!==2||proof.precinctPdf.pages!==22)throw Error('2005嘉义县长原件凭据不符');
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2005-mayor'&&defaultNorm(d.county_name)==='嘉义县'&&d.election_date===proof.actualElectionDate),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id));
+  if(ds.length!==1||!exactIds([cid],new Set(ds.map(d=>d.contest_id)))||cs.length!==2||!exactIds([...candIds],new Set(cs.map(c=>c.candidacy_id)))||ds[0].seats!==1)return evidence;
+  const total=proof.countyTotals;
+  if(!Array.isArray(total)||total.length!==9||total.some(x=>!Number.isSafeInteger(x)||x<0)||total[0]+total[1]!==total[2]||total[2]+total[3]!==total[4]||total[4]+total[5]!==total[6]||total[6]+total[7]!==total[8]||['valid_votes','invalid_votes','ballots_cast','registered_voters'].some((k,i)=>ds[0][k]!==total[[2,3,4,8][i]]))return evidence;
+  for(const [i,c] of proof.candidates.entries()){
+   const x=cs.find(r=>r.candidacy_id===cid+':'+(i+1));
+   if(!x||String(c.ballot_number)!==String(i+1)||c.votes!==total[i]||c.elected_official!==(i===0)||Object.entries(c).some(([k,v])=>k==='ballot_number'?String(x[k])!==String(v):x[k]!==v))return evidence;
+  }
+  return {...evidence,entries:(evidence?.entries||[]).map(e=>Number(e.year)===2006&&e.office===office&&defaultNorm(e.county_name??e.county)==='嘉义县'&&!e.sourceConflict&&!e.referenceOnly&&e.rosterVerified===true&&exactIds(e.contestIds,ids)&&exactIds(e.candidateIds,candIds)?{...e,sourceVerified:true,geographyVerified:true,voteVerificationReport:chiayi2005MayorPath,townVerificationReport:chiayi2005MayorPath,note:[e.note,'2005嘉义县长原始名册及18乡镇36票格、72项投票统计独立复核；467投票所汇总与原表闭合。未认证历史矢量或个人现任。'].filter(Boolean).join('；')}:e)};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  if(services.fetcher&&office==='mayor'&&Number(snapshot.year)===2006){try{const response=await services.fetcher(chiayi2005MayorPath,{cache:'no-cache'});if(response.ok)options.evidence=appendChiayi2005Mayor(snapshot,office,options.evidence,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
   if(services.fetcher&&((office==='council'&&Number(snapshot.year)===2006)||(office==='township'&&Number(snapshot.year)===2005))){try{const response=await services.fetcher(local2005ChiayiPath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2005Chiayi(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
 
   if([2009,2010].includes(Number(snapshot.year))&&['mayor','council','township'].includes(office)&&services.fetcher){try{const response=await services.fetcher(local2009SourcePath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2009Sources(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
