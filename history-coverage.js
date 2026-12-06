@@ -2857,8 +2857,27 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   return {...evidence,entries};
  }
 
+
+ const local2005ChiayiPath='reports/research-handoffs/20261206-2005-chiayi-verification.json';
+ function appendLocal2005Chiayi(snapshot,office,evidence,proof){
+  const expected={council:[2006,7,56,'source'],township:[2005,18,34,'geography,source']};
+  const spec=expected[office];
+  if(!spec||Number(snapshot.year)!==spec[0])return evidence;
+  if(proof?.schemaVersion!==1||proof.county!=='嘉义县'||proof.actualElectionDate!=='2005-12-03'||proof.records?.length!==2)throw Error('2005嘉义核验凭据格式错误');
+  const r=proof.records.find(x=>x.office===office);
+  if(!r||r.auditYear!==spec[0]||r.contestIds?.length!==spec[1]||r.candidateIds?.length!==spec[2]||Object.keys(r.dimensions||{}).sort().join(',')!==spec[3])throw Error('2005嘉义核验范围错误');
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2005-'+office&&defaultNorm(d.county_name)==='嘉义县'&&d.election_date===proof.actualElectionDate);
+  const ids=new Set(ds.map(d=>d.contest_id)),cs=new Set((snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id)).map(c=>c.candidacy_id));
+  if(!exactIds(r.contestIds,ids)||!exactIds(r.candidateIds,cs))return evidence;
+  return {...evidence,entries:(evidence?.entries||[]).map(e=>{
+   if(Number(e.year)!==2005||e.office!==office||defaultNorm(e.county)!=='嘉义县'||e.sourceConflict||e.referenceOnly||e.rosterVerified!==true||!exactIds(e.contestIds,ids)||!exactIds(e.candidateIds,cs))return e;
+   return {...e,sourceVerified:true,voteVerificationReport:local2005ChiayiPath,...(r.dimensions.geography?{geographyVerified:true,townVerificationReport:local2005ChiayiPath}:{}),note:[e.note,r.note].filter(Boolean).join('；')};
+  })};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  if(services.fetcher&&((office==='council'&&Number(snapshot.year)===2006)||(office==='township'&&Number(snapshot.year)===2005))){try{const response=await services.fetcher(local2005ChiayiPath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2005Chiayi(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
+
   if([2009,2010].includes(Number(snapshot.year))&&['mayor','council','township'].includes(office)&&services.fetcher){try{const response=await services.fetcher(local2009SourcePath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2009Sources(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
 
   if(Number(snapshot.year)===2010&&['mayor','council'].includes(office)&&services.fetcher){try{const response=await services.fetcher(local2010DimensionPath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2010Dimensions(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
