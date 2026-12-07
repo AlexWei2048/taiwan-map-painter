@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "a1a248cd2f72b70eaba102871fd12fc43ed8bb60",
-  "taskCount": 6233,
+  "revision": "545591595470fc2697db33cf168dc0866ba3df02",
+  "taskCount": 6228,
   "byPriority": {
     "P0": 528,
     "P1": 377,
     "P2": 152,
-    "P3": 4143,
+    "P3": 4138,
     "P4": 1033
   },
   "byYear": {
@@ -22,8 +22,8 @@
     "2001": 78,
     "2002": 201,
     "2004": 153,
-    "2005": 159,
-    "2006": 144,
+    "2005": 158,
+    "2006": 140,
     "2008": 153,
     "2009": 30,
     "2010": 89,
@@ -39,17 +39,17 @@
   "byOffice": {
     "legislative": 1058,
     "provincial-council": 324,
-    "council": 2037,
-    "township": 868,
+    "council": 2035,
+    "township": 867,
     "national-assembly": 593,
     "governor": 91,
-    "mayor": 696,
+    "mayor": 694,
     "president": 566
   },
   "byAuditStatus": {
     "conflict": 71,
     "missing": 1375,
-    "unverified": 4539,
+    "unverified": 4534,
     "partial": 248
   },
   "records": [
@@ -85579,30 +85579,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "184af5c12a9910c76211630b",
-      "year": 2005,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "1e3ab212dd36266a69c9873d",
       "year": 2005,
       "office": "township",
@@ -86000,7 +85976,26 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 268,
+        "researchPRs": [
+          268,
+          272
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/8f4b96c6-f433-4df9-93c3-9d764be7ccfd.pdf",
+            "sha256": "cb52be46f21e12e3fe4fdb229e087717ac2436e4f290d8029350cd33162b2bdc",
+            "locator": "PDF 1–50，第1页原图",
+            "access": "正文及第1页图像复阅，其余沿用研究"
+          }
+        ],
+        "decision": "33场92人、33名原当选、132项正式统计一致；原表第1页图像复阅。玛家乡古國輝／胡國輝异文维持胡國輝。620所研究明细7处汇总差异及屏东市已领未投算术异文保留；不覆盖正式乡镇值，不认证未明确现任、地域细节和历史矢量。",
+        "acceptance": "不关闭未核维度。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -86761,7 +86756,26 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 268,
+        "researchPRs": [
+          268,
+          272
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/8f4b96c6-f433-4df9-93c3-9d764be7ccfd.pdf",
+            "sha256": "cb52be46f21e12e3fe4fdb229e087717ac2436e4f290d8029350cd33162b2bdc",
+            "locator": "PDF 1–50，第1页原图",
+            "access": "正文及第1页图像复阅，其余沿用研究"
+          }
+        ],
+        "decision": "书面地域不等同历史矢量，边界继续待核。",
+        "acceptance": "不关闭未核维度。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -87363,30 +87377,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "53cfaf5671d3edfe10ea2a5b",
-      "year": 2006,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "54deb3379dbb254cf1dd50de",
       "year": 2006,
       "office": "council",
@@ -87863,7 +87853,27 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 268,
+        "researchPRs": [
+          268,
+          270,
+          271
+        ],
+        "checkedSources": [
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3D8%3E%3A9%3B888888iii%28%28",
+            "sha256": "c4c7df509f453d2876fcb02cae386a963cd036eac7a803ef6627b6c8b430bb58",
+            "locator": "完整原始政大名录及16区原表，分区/公报各原网址、页码、指纹见研究source.json",
+            "access": "蛋卷原件转录及指纹；本轮原网页未取"
+          }
+        ],
+        "decision": "书面地域不等同历史矢量，边界继续待核。",
+        "acceptance": "不关闭未核维度。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -87877,30 +87887,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9bc9b4a39d6c7253ea5639d9",
-      "year": 2006,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -88987,30 +88973,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "21175e82db60ddd5ce716788",
-      "year": 2006,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -90382,30 +90344,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "eaae1561679a4a713baedeab",
-      "year": 2006,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "ef62fbf5bdd1e64fbbcfc10a",
       "year": 2006,
       "office": "mayor",
@@ -90450,7 +90388,25 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 273,
+        "researchPRs": [
+          273
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/90d1f4cd-7ba7-4f37-b1d3-227524510b54.pdf",
+            "sha256": "5282aa373ba36e8664d16ff8f02bf7ce502623c41a21fd90855a6fe3491949f1",
+            "locator": "PDF 1–36",
+            "access": "正文复阅、截图未取，沿用研究原件指纹及转录"
+          }
+        ],
+        "decision": "书面地域不等同历史矢量，边界继续待核。",
+        "acceptance": "不关闭未核维度。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -155175,6 +155131,126 @@
         ],
         "decision": "65名原候选及34名原当选逐项一致，来源维度以CI自动审计结案。",
         "acceptance": "依自动审计及所列独立原件验收，不扩展未核字段。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "53cfaf5671d3edfe10ea2a5b",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 268,
+        "researchPRs": [
+          268,
+          270,
+          271
+        ],
+        "checkedSources": [
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3D8%3E%3A9%3B888888iii%28%28",
+            "sha256": "c4c7df509f453d2876fcb02cae386a963cd036eac7a803ef6627b6c8b430bb58",
+            "locator": "完整原始政大名录及16区原表，分区/公报各原网址、页码、指纹见研究source.json",
+            "access": "蛋卷原件转录及指纹；本轮原网页未取"
+          }
+        ],
+        "decision": "93名候选、16区及99组乡镇四项统计、480个候选票格（15个原始零）与现值相符；登记公报号次性别及明确现任交叉核验。四处姓名异体留原值。政大原页本轮不可取，沿用蛋卷已取得的原件指纹及转录。历史矢量和法定妇保未认证。",
+        "acceptance": "本维度拟提交自动审计，实际验收以CI生成审计为准。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9bc9b4a39d6c7253ea5639d9",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 268,
+        "researchPRs": [
+          268,
+          270,
+          271
+        ],
+        "checkedSources": [
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3D8%3E%3A9%3B888888iii%28%28",
+            "sha256": "c4c7df509f453d2876fcb02cae386a963cd036eac7a803ef6627b6c8b430bb58",
+            "locator": "完整原始政大名录及16区原表，分区/公报各原网址、页码、指纹见研究source.json",
+            "access": "蛋卷原件转录及指纹；本轮原网页未取"
+          }
+        ],
+        "decision": "93名候选、16区及99组乡镇四项统计、480个候选票格（15个原始零）与现值相符；登记公报号次性别及明确现任交叉核验。四处姓名异体留原值。政大原页本轮不可取，沿用蛋卷已取得的原件指纹及转录。历史矢量和法定妇保未认证。",
+        "acceptance": "本维度拟提交自动审计，实际验收以CI生成审计为准。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "184af5c12a9910c76211630b",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 268,
+        "researchPRs": [
+          268,
+          272
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/8f4b96c6-f433-4df9-93c3-9d764be7ccfd.pdf",
+            "sha256": "cb52be46f21e12e3fe4fdb229e087717ac2436e4f290d8029350cd33162b2bdc",
+            "locator": "PDF 1–50，第1页原图",
+            "access": "正文及第1页图像复阅，其余沿用研究"
+          }
+        ],
+        "decision": "33场92人、33名原当选、132项正式统计一致；原表第1页图像复阅。玛家乡古國輝／胡國輝异文维持胡國輝。620所研究明细7处汇总差异及屏东市已领未投算术异文保留；不覆盖正式乡镇值，不认证未明确现任、地域细节和历史矢量。",
+        "acceptance": "本维度拟提交自动审计，实际验收以CI生成审计为准。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "eaae1561679a4a713baedeab",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 273,
+        "researchPRs": [
+          273
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/90d1f4cd-7ba7-4f37-b1d3-227524510b54.pdf",
+            "sha256": "5282aa373ba36e8664d16ff8f02bf7ce502623c41a21fd90855a6fe3491949f1",
+            "locator": "PDF 1–36",
+            "access": "正文复阅、截图未取，沿用研究原件指纹及转录"
+          }
+        ],
+        "decision": "4人县级票、33乡镇132票格及136项四项统计完全相符；620所研究汇总闭合，余票.77异常留档。正式PDF正文复阅，截图未取，公报及政大身份依据继承研究，不认证历史矢量。",
+        "acceptance": "本维度拟提交自动审计，实际验收以CI生成审计为准。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "21175e82db60ddd5ce716788",
+      "research": {
+        "checkedAt": "2026-12-06",
+        "state": "unresolved",
+        "researchPR": 273,
+        "researchPRs": [
+          273
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/90d1f4cd-7ba7-4f37-b1d3-227524510b54.pdf",
+            "sha256": "5282aa373ba36e8664d16ff8f02bf7ce502623c41a21fd90855a6fe3491949f1",
+            "locator": "PDF 1–36",
+            "access": "正文复阅、截图未取，沿用研究原件指纹及转录"
+          }
+        ],
+        "decision": "4人县级票、33乡镇132票格及136项四项统计完全相符；620所研究汇总闭合，余票.77异常留档。正式PDF正文复阅，截图未取，公报及政大身份依据继承研究，不认证历史矢量。",
+        "acceptance": "本维度拟提交自动审计，实际验收以CI生成审计为准。",
+        "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
