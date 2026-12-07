@@ -1,0 +1,40 @@
+{
+  "date": "1989-12-02",
+  "office": "legislative",
+  "electorate": "regional",
+  "districtAsStaged": "臺灣省第三選舉區",
+  "countyAsStaged": "桃園縣",
+  "status": "secondary-transcription-citing-official-election-report; pending independent original-table verification",
+  "source": {
+    "author": "陳婕如",
+    "title": "中壢事件對桃園客家族群政治發展之研究",
+    "institution": "國立中央大學",
+    "year": 2018,
+    "url": "https://www.hakka.gov.tw/File/Attach/42328/File_79012.pdf",
+    "pdfSha256": "11e39ec392ddca20a9ebbdb1d8352fcc3173a08b815969949441bd7bbe788369",
+    "roster": {"pdfPage": 116, "printedPage": 98, "table": "4-8"},
+    "votes": {"pdfPage": 155, "printedPage": 137, "table": "附錄三"},
+    "percentages": {"pdfPage": 147, "printedPage": 129, "table": "附錄一", "conflicted": true},
+    "primaryReportCited": "1989年桃園縣選務總報告（论文表4-8、4-17标注；未取得原件）"
+  },
+  "taskIds": {
+    "town_returns": "74f986f37ef981533bb09048",
+    "source_verification": "897cc9026d28d31fd8229f74",
+    "elected": "521f829f104ad898dfbfb384",
+    "party": "8808bbf57496dff1d6b615b6"
+  },
+  "stagingBase": "493b9b61a6848eef0bfb92a11f7a918672cef1a6",
+  "derivedCandidateVoteSums": {
+    "中壢": 106944, "楊梅": 39145, "龍潭": 32759, "平鎮": 58145, "新屋": 19479, "觀音": 18294
+  },
+  "reportedSixTownCandidateVoteSum": 274766,
+  "countyAggregateCandidateVoteSumAsStaged": 513837,
+  "statusByField": {
+    "town_candidate_votes": "48 exact printed cells; six towns only",
+    "town_candidate_percentages": "96 printed cells conflicted; none importer-ready as printed",
+    "town_eligible_cast_valid_invalid": "not separately printed here; candidate sums are derived, not certified valid votes",
+    "winner_roster": "8 secondary crosschecks, 5 winner stars; official proclamation pending",
+    "party": "affiliation corroboration only; no formal nomination inferred",
+    "ballot_number_gender_incumbency": "not attested by these tables"
+  }
+}
