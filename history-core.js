@@ -54,17 +54,20 @@
   if(!name)return '政党资料缺失';
   return name;
  }
- // An explicitly listed contest with a missing result must not become a non-election.
- function townshipNoElection({snapshot,county,town,hasVotes,normalize=String}={}){
-  if(!snapshot||!county||!town||county===town||hasVotes)return false;
-  const elections=(snapshot.elections||[]).filter(e=>e.office==='township');
-  if(!elections.length||elections.some(e=>e.coverage==='partial')||snapshot.completeness==='partial')return false;
-  const ids=new Set(elections.map(e=>e.election_id));
-  const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id));
-  if(!contests.length)return false;
-  if(contests.some(c=>normalize(c.county_name)===normalize(county)&&normalize(c.district_name)===normalize(town)))return false;
-  return true;
+ // The legal directory, not missing candidate votes, determines non-election.
+ function townshipScopeStatus({snapshot,county,town='',hasVotes=false,normalize=String}={}){
+  if(hasVotes)return 'recorded';
+  if(!snapshot||!county)return 'unverified';
+  const name=normalize(county),local=town?normalize(town):'',countyLevel=!local||local===name;
+  const elections=(snapshot.elections||[]).filter(e=>e.office==='township'),ids=new Set(elections.map(e=>e.election_id));
+  const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)),inCounty=contests.filter(c=>normalize(c.county_name)===name);
+  if(inCounty.some(c=>countyLevel||normalize(c.district_name)===local))return 'recorded';
+  if(!elections.length||!contests.length||elections.some(e=>e.coverage==='partial')||snapshot.completeness==='partial')return 'unverified';
+  const mayorIds=new Set((snapshot.elections||[]).filter(e=>e.office==='mayor').map(e=>e.election_id));
+  const knownCounty=inCounty.length>0||(snapshot.contests||[]).some(c=>mayorIds.has(c.election_id)&&normalize(c.county_name)===name);
+  return knownCounty?'not-held':'unverified';
  }
+ function townshipNoElection(options={}){return townshipScopeStatus(options)==='not-held';}
  // Equal votes do not establish a unique local leader or alter official winners.
  function voteLeaders(rows=[]){
   const valid=rows.filter(r=>historicalVote(r.votes)!==null);
@@ -670,6 +673,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   }
   return keys.size;
  }
- const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);

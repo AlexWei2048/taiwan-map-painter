@@ -228,13 +228,13 @@
    if(!countyContest)return null;
    query.countyId=countyContest.county_id;
   }
-  let noElection=false;
+  const scopeStatus=office==='township'&&scope!=='all'?Core.townshipScopeStatus({snapshot:indexed.snapshot,county,normalize:csvSimplify}):'';
+  let noElection=scopeStatus==='not-held';
   if(scope==='district'||(scope==='town'&&office==='township')){
    if(!all.contests.some(c=>c.contest_id===area&&c.county_name===county)){
     if(office!=='township'||area)return null;
-    // A county without a township-head election is a real geographic choice,
-    // but it must never inherit results from the previous map selection.
-    noElection=true;query.contestId='__no_local_election__';
+    // A blank town choice never inherits another constituency's results.
+    query.contestId='__no_local_election__';
    }else query.contestId=area;
   }
   const result=Core.filter(indexed,query);
@@ -299,7 +299,7 @@
    overview={...overview,registeredVoters,ballotsCast,validVotes,
     invalidVotes,turnout,turnoutGroups:[group],hidePeopleMetrics:true,peopleComparison:false,peopleNote:'乡镇市区仅统计当地投票，正式当选依据原法定选区。'};
   }
-  return{result,overview,scope,county,area,townVotesVerified,noElection,tallyBasis};
+  return{result,overview,scope,county,area,townVotesVerified,noElection,scopeStatus,tallyBasis};
  }
  function featurePresentation({office='mayor',level='county',metric='party',region=null,partyColor=()=> '#edf1e9'}={}){
   if(office==='council'){
@@ -616,7 +616,7 @@
    const fullArea=all?(['governor','provincial-council'].includes(state.office)?'台湾省':'全部地区（含金门、马祖）'):
     [county,district].filter(Boolean).join(' · ');
    description.textContent='当前统计范围：'+fullArea+
-    (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':'')+
+    (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':scoped?.scopeStatus==='unverified'?' · 选举目录或历史范围待核，不认定为未举行':'')+
     (scoped?.overview?.turnoutSource?' · 投票统计来自已核验的选举概况':'')+(scoped?.overview?.peopleNote?' · '+scoped.overview.peopleNote:'')+
     (scoped?.tallyBasis==='certified_recount'?' · 本区投票统计和候选人分区得票均采用重计后数据。':
     overviewScope==='town'&&['president','mayor','governor'].includes(state.office)?
@@ -883,6 +883,7 @@
   if(coverage&&currentResult){coverage.textContent=state.office==='provincial-council'?'区域省议员：县市为法定选区，少数民族结果另列。台北县原表支持现有县级票数；政大汇总仍差180票。':state.office==='national-assembly'?(state.year===1996?'区域代表：228席；少数民族6席、旧制名单100席另列。':'名单票：12组名单，300席仅全部地区分配。'):state.office==='legislative'?'当前票种：'+(root.HistoryLegislative?.ballots(state.year).find(x=>x.value===state.electorate)?.label||'立法机构民代')+' · '+currentResult.contests.length+'个统计区域 · '+currentResult.candidacies.length+'条结果。':'当前范围：'+currentResult.contests.length+'个选举区 · '+currentResult.candidacies.length+'条候选人记录。';
    const missing=currentOverview?[[currentOverview.registeredVoters,'选举人数'],[currentOverview.ballotsCast,'投票人数'],[currentOverview.validVotes,'有效票'],[currentOverview.invalidVotes,'无效票']].filter(([v])=>!Number.isFinite(v)).map(([,name])=>name):[];
    if(scoped?.noElection)coverage.textContent='该地区当届未举行此类选举，不适用投票统计。';
+   else if(scoped?.scopeStatus==='unverified')coverage.textContent='当前县市选举目录或历史范围待核，不能认定未举行选举。';
    else if(missing.length)coverage.append(' 暂无可核实统计：'+missing.join('、')+'。缺值不按0计算。');
   }emit();return{...state};
  }
