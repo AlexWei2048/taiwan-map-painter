@@ -2705,6 +2705,11 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(kind==='council_town_profiles')return a.town_profiles?.length?a.town_profiles.map(p=>[canonicalTown(norm(p.town)),...Object.keys(fields).map(f=>p[f])]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
     return a.rows?.length?a.rows.map(r=>[canonicalTown(norm(r.town)),Number(r.ballot_number),norm(r.name),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
    }
+   if(kind==='council_town_ballot_votes'){
+    const d=contestById.get(e.contest_id),a=options.councilTown?.[e.contest_id];
+    if(office!=='council'||!d||!a?.rows?.length||countyKey(norm(d.county_name),year)!==county)return null;
+    return a.rows.map(r=>[canonicalTown(norm(r.town)),Number(r.ballot_number),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]);
+   }
    if(kind==='ballot_town_profiles'){
     if(office!=='legislative'||county===null)return null;
     const profiles=Object.entries(options.turnout?.ballots?.[e.electorate]?.town||{}).find(([name])=>countyKey(norm(name),year)===county)?.[1];
@@ -3045,6 +3050,30 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   const old=(base.verifiedChecks||[]).filter(e=>e.report!==report);
   return {...base,entries,verifiedChecks:[...old,...checks]};
  }
+ const penghu2026OriginalPath='sources/history-expansion/research/2026-penghu-council-county-original/evidence.json';
+ function appendPenghu2026Original(snapshot,evidence,archive,proof){
+  const fs=['registered_voters','ballots_cast','valid_votes','invalid_votes'],base=evidence||{},same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=xs=>xs.reduce((n,x)=>n+x,0);
+  const towns=proof?.townAndDistricts,ss=proof?.sources;
+  if(snapshot.year!==2026||proof?.schemaVersion!==1||proof.pollingDate!=='2026-11-28'||proof.precinctCount!==121||proof.matchingCandidateCells!==72||towns?.length!==6||!ss?.table2||!ss?.table3||Object.values(ss).some(x=>!/^https:\/\//.test(x.url)||!/^[a-f0-9]{64}$/.test(x.sha256)))return base;
+  const districts=(snapshot.contests||[]).filter(d=>d.election_id==='2026-council'&&d.county_name==='澎湖县'),ids=Array.from({length:6},(_,i)=>'council:10016:0'+(i+1));
+  if(!same(districts.map(d=>d.contest_id).sort(),ids)||!same(towns.map(t=>t.contest_id).sort(),ids)||new Set(towns.map(t=>t.town)).size!==6)return base;
+  const stations=towns.flatMap(t=>t.precinctIds||[]).map(Number).sort((a,b)=>a-b);
+  if(!same(stations,Array.from({length:121},(_,i)=>i+1)))return base;
+  const checks=[],meta={year:2026,office:'council',county:'澎湖县',electorate:'regional',source:ss.table3.url,report:penghu2026OriginalPath,note:'澎湖县原表2-2及3-2；只核验候选票及四项统计，不认证候选人身份或历史边界。'};
+  let cells=0;
+  for(const t of towns){
+   const id=t.contest_id,d=districts.find(x=>x.contest_id===id),a=archive?.[id],p=a?.town_profiles?.[0],v=t.candidate_votes_by_ballot||{},st=t.statistics||{},cs=(snapshot.candidacies||[]).filter(x=>x.contest_id===id),rr=(snapshot.rows||[]).filter(r=>r.type==='council'&&r.county==='澎湖县'&&r.electorate==='regional'&&r.level==='town'&&r.town===t.town),ar=a?.rows||[];
+   if(!p||a.town_profiles.length!==1||canonicalTown(p.town)!==canonicalTown(t.town)||!fs.every(f=>Number.isSafeInteger(st[f])&&st[f]>=0&&p[f]===st[f]&&d[f]===st[f])||st.registered_voters<st.ballots_cast||st.ballots_cast!==st.valid_votes+st.invalid_votes||sum(Object.values(v))!==st.valid_votes)return base;
+   const match=(rows,key)=>rows.length===Object.keys(v).length&&new Set(rows.map(r=>String(r[key]))).size===rows.length&&rows.every(r=>Number.isSafeInteger(r.votes)&&v[r[key]]===r.votes);
+   if(!match(cs,'ballot_number')||!match(rr,'number')||!match(ar,'ballot_number')||ar.some(r=>canonicalTown(r.town)!==canonicalTown(t.town)))return base;
+   cells+=cs.length+rr.length;
+   checks.push({...meta,contest_id:id,kind:'council_town_profiles',label:t.town+'原表乡镇统计',expected:[[canonicalTown(t.town),...fs.map(f=>st[f])]]});
+   checks.push({...meta,contest_id:id,kind:'council_town_ballot_votes',label:t.town+'原表候选人得票',expected:Object.entries(v).map(([n,x])=>[canonicalTown(t.town),Number(n),x]).sort((a,b)=>a[1]-b[1])});
+  }
+  if(cells!==72)return base;
+  const entries=(base.entries||[]).map(e=>Number(e.year)===2026&&e.office==='council'&&e.county==='澎湖县'&&e.rosterVerified===true&&!e.sourceConflict?{...e,geographyVerified:true,townVerificationReport:penghu2026OriginalPath,note:[e.note,'澎湖原表核对6乡镇、36笔乡镇候选票及24项统计；不认证历史边界。'].filter(Boolean).join('；')}:e);
+  return {...base,entries,verifiedChecks:[...(base.verifiedChecks||[]).filter(e=>e.report!==penghu2026OriginalPath),...checks]};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   if(services.fetcher&&[1994,1998,2002].includes(Number(snapshot.year))&&['mayor','township'].includes(office)){try{const response=await services.fetcher(pingtungFivePath,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtungFive(snapshot,office,options.evidence,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
@@ -3117,6 +3146,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
    try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
+   if(options.councilTown)try{const response=await services.fetcher(penghu2026OriginalPath,{cache:'no-cache'});if(response.ok)options.evidence=appendPenghu2026Original(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable or invalid evidence is not counted */}
    if(options.councilTown)try{const response=await services.fetcher(kinmen2026OriginalPath,{cache:'no-cache'});if(response.ok)options.evidence=appendKinmen2026Original(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable or invalid evidence is not counted */}
   }
   if(office==='legislative'&&Number(snapshot.year)===1998&&services.fetcher){
