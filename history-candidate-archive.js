@@ -31,6 +31,7 @@ function annotateLegislative1989(rows,proof){
 }
 function assemblyLists(s){
  if(s.year===2005){
+  if(s.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled')return (s.lists||[]).flatMap(g=>g.nominees.map(p=>({office:'national-assembly',year:2005,routeYear:2005,ballot:'party',listCandidate:true,county:'',district:'正式提名名单',name:p.name,party:g.name,number:p.nominationRank,votes:null,share:null,elected:p.elected,incumbent:null,gender:p.gender,archiveOnly:true,sourceStatus:'最终公报提名与正式当选公告核对'})));
   return (s.lists||[]).flatMap(g=>(g.members||[]).filter(p=>text(p.name)).map(p=>({office:'national-assembly',year:2005,routeYear:2005,ballot:'party',listCandidate:true,county:'',district:'名单当选公告',name:p.name,party:g.name,number:p.nominationRank??null,votes:null,share:null,elected:true,incumbent:null,gender:p.genderMarker||null,archiveOnly:true,sourceStatus:'正式当选公告；最终提名顺序及原件仍需逐项核验'})));
  }
  const evidence=s.listEvidence?.groups||[];

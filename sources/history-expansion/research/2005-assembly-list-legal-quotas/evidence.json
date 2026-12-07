@@ -1,0 +1,44 @@
+{
+  "status": "research_only",
+  "checked_on": "2026-12-05",
+  "election_date": "2005-05-14",
+  "office": "national-assembly",
+  "electorate": "party",
+  "audit_target": "628bd22946e7bcc2df7bd18e",
+  "audit_field": "reserved_seats_list",
+  "baseline": {
+    "main": "22863d414d07b560fe1731661fc6322c3b1eee46",
+    "audit_input": "18e509799786c6d649af6ae27168a63233bf7925",
+    "task_count": 6343
+  },
+  "legal_text": {
+    "promulgation": "2005-02-05 presidential gazette No. 6617, order 09400017791",
+    "url": "https://www.president.gov.tw/Page/294/36434",
+    "crosscheck": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055",
+    "scope_total_and_articles": [2,3],
+    "largest_remainder_article": 24,
+    "minimums_article": 25,
+    "pre_assumption_successor_article": 26
+  },
+  "certification": {
+    "url": "https://web.cec.gov.tw/api/file/9fa90602-f646-406f-b114-03ffb9a32784.pdf#page=5",
+    "pdf_pages": [5,6,7,8,9],
+    "sha256": "2145da763ed7fd8dcc2e764df06ee3642d1681ba930db6cc3350ad5221881c9e",
+    "press_summary": "https://web.cec.gov.tw/api/file/eff0d0fe-c33c-465f-bf7b-f3a56cdd0915.pdf#page=1",
+    "source_discrepancy": "The public minutes p5 cites Article 14 for seat calculation; the enacted statute's Article 14 covers bulletins, and Article 24 governs seat allocation. The referenced calculation annex is not present in the public 16-page PDF."
+  },
+  "method": {
+    "scope": "Single all-region party/alliance contest; counties and towns are reporting geographies, not quota groups.",
+    "women_reserved_per_list": "floor(certified_seats / 4)",
+    "indigenous_reserved_per_list": "floor(certified_seats / 30)",
+    "overlap": "Member with both markers counts only in the indigenous minimum comparison, but remains a woman in the descriptive count.",
+    "source_of_vote_denominator": "Existing main asset, not a fresh original official vote certification.",
+    "no_quota_promotion": "Verified all six formal bulletin batches, with only lists 3 and 4 showing rank differences attributed to loss of party membership by CEC No. 346 pp8–9."
+  },
+  "rollup": {
+    "lists": 12, "seats": 300, "women_reserved": 70, "indigenous_reserved": 7,
+    "women_elected": 90, "indigenous_elected": 13, "dual_elected": 1
+  },
+  "roster_prs": [134,136,138,140,141,143],
+  "limits": "No duplicate roster rows; no new claim for local turnout, historical mapped geometry, or later membership changes. Statutory minimums are not actual elected counts."
+}
