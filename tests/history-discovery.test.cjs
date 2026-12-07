@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),D=require('../history-discovery.js');
-test('history search recognizes year, office and historical county separately',()=>{assert.deepEqual(D.parseQuery('2022年台北市长'),{year:2022,office:'mayor',county:'台北市',keyword:'台北'});assert.equal(D.parseQuery('2022年台北市县市长').county,'台北市');assert.equal(D.countyMatches('台北县',2022),false);assert.equal(D.partition('高雄市',2006),'合并前市');assert.equal(D.partition('高雄市',2022),'合并后市')});
+test('history search recognizes year, office and historical county separately',()=>{assert.deepEqual(D.parseQuery('2022年台北市长'),{year:2022,office:'mayor',county:'台北市',keyword:''});assert.equal(D.parseQuery('2022年台北市县市长').county,'台北市');assert.equal(D.countyMatches('台北县',2022),false);assert.equal(D.partition('高雄市',2006),'合并前市');assert.equal(D.partition('高雄市',2022),'合并后市')});
 test('candidate search preserves names and distinguishes party and candidate modes',()=>{const rows=[{name:'李乾',party:'甲党',year:2022},{name:'李甲',party:'乙党',year:2018}];assert.equal(D.searchRows(rows,'乾','candidate').length,1);assert.equal(D.searchRows(rows,'甲党','party').length,1);assert.equal(D.searchRows(rows,'甲党','candidate').length,0)});
 
 test('Region trends separate merger periods, preserve absent parties and unverified profiles',()=>{const rec=[{office:'mayor',y:2006,entry:{complete:true,valid:100,seats:1,parties:{甲党:{share:60,votes:60,seats:1},乙党:{share:40,votes:40,seats:0}},profile:{turnout:70,registered:200}}},{office:'mayor',y:2010,entry:{complete:true,valid:100,seats:1,parties:{甲党:{share:100,votes:100,seats:1}}}},{office:'mayor',y:2014,entry:{complete:false,parties:{乙党:{share:50}}}}];const r=D.archiveTrendRows(rec,'高雄市','share');assert.equal(r[1].parties.乙党,undefined);assert.equal(r[2].complete,false);assert.equal(D.archiveSections(r).length,2);assert.equal(D.archiveTrendRows(rec,'高雄市','turnout')[1].complete,false);assert.equal(D.archiveTrendRows(rec,'高雄市','seats')[0].parties.乙党,0);const csv=D.archiveCSV(rec,'高雄市');assert.equal(csv.length,5);assert.equal(csv.at(-1).at(-1),'缺档或未核实')});
@@ -27,4 +27,16 @@ test('presidential searches use official national totals, not county results',()
  assert.equal(D.presidentSearchRecords({year:2024,national:{valid_votes:100,candidate_totals:[{name:'A',votes:50}]}}).length,0);
  const route=D.searchResultRoutes(hou);assert.equal(route.detail.county,'');assert.equal(route.detail.contest,undefined);assert.equal(route.map.metric,'share');assert.equal(route.map.candidate,'president|2024|3|侯友宜');
  const local=D.searchResultRoutes({office:'council',year:2022,county:'台北市',ballot:'regional',contest:'abc'});assert.equal(local.detail.contest,'abc');assert.equal(local.map.contest,undefined);assert.equal(local.map.county,'台北市');
+});
+
+
+test('Combined search separates overlapping county and office, exact polling year and party aliases',()=>{
+ const rows=[{"name":"蒋万安","party":"中国国民党","county":"台北市","year":2022},{"name":"蒋万安","party":"中国国民党","county":"新北市","year":2022},{"name":"蒋万安","party":"中国国民党","county":"台北市","year":2018},{"name":"甲","party":"中国国民党","county":"台北市","year":2022},{"name":"蒋万安","party":"民主进步党","county":"台北市","year":2022}],presets=[["中国国民党","国民党"],["民主进步党","民进党"]];
+ for(const q of ['2022台北市长国民党蒋万安','台北市县市长蒋万安国民党2022'])assert.deepEqual(D.scopedSearchRows(rows,D.parseQuery(q),'all',String,presets),[rows[0]]);
+ assert.deepEqual(D.scopedSearchRows(rows,D.parseQuery('2022台北市长国民党'),'party',String,presets).map(r=>r.name).sort(),[rows[0].name,rows[3].name].sort());
+ assert.equal(D.parseQuery('1994年乡镇市长').office,'township');
+ assert.deepEqual(D.parseQuery('2009/2010高雄市县市议员 国民党').cycleYears,[2009,2010]);
+ assert.equal(D.searchCycleMatches(D.parseQuery('1989年议员'),1990,'council',()=>1990,true),false);
+ assert.equal(D.searchCycleMatches(D.parseQuery('1989年议员'),1990,'council',()=>1990),true);
+ assert.equal(D.scopedSearchRows(rows,D.parseQuery('2022台北市长不存在'),'all').length,0);
 });
