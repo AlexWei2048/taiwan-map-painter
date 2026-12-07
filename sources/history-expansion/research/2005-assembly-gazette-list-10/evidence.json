@@ -1,0 +1,35 @@
+{
+  "status": "research_only",
+  "checked_on": "2026-12-05",
+  "election_date": "2005-05-14",
+  "office": "national-assembly",
+  "list_number": 10,
+  "party_name_as_printed": "中國國民黨",
+  "final_bulletin": {
+    "url": "https://web.cec.gov.tw/api/file/72500233-eb30-47c6-a013-72cf3802b520.pdf#page=5",
+    "sha256": "22290956a88f166dbe15149cd7422d9eda279a4eddc2aa6fd2c31ce11bc11776",
+    "columns": [[5,"left",1,28],[5,"middle",29,70],[5,"right",71,112],[6,"left",113,147]]
+  },
+  "certification": {
+    "url": "https://web.cec.gov.tw/api/file/9fa90602-f646-406f-b114-03ffb9a32784.pdf#page=6",
+    "sha256": "2145da763ed7fd8dcc2e764df06ee3642d1681ba930db6cc3350ad5221881c9e",
+    "pdf_pages": [6,7],
+    "initial_seats": 117,
+    "source_locator": "中選會第346次會議第一案（二）中國國民黨當選名單"
+  },
+  "pre_publication": {
+    "eligibility_ruling_url": "https://web.cec.gov.tw/api/file/51c81eac-92f5-4ab6-8bd5-e76102724eb3.pdf#page=11",
+    "eligibility_ruling_sha256": "3b9340c0293f9df6d65ba621b27bcffb1201dbacef4e9b29cfa04f998427c346",
+    "county_minutes_url": "https://web.cec.gov.tw/api/file/edbab336-1b4f-4093-8ea2-dcc2d72ad313.pdf",
+    "county_minutes_sha256": "4b9bf683d74d6bdfc763a6ffc61e0228d5f14ee10c0e094db81f9ee27ba6350b",
+    "finding": "第345次會議中的申請順位120張美麗並非正式候選人。4月29日苗栗紀要的147名與5月公報相符，兩者第120名皆為簡良鑑。苗栗紀要未在第80名黃秀榕後標女；以正式公報性別欄與第346次當選名單的女性標記為準。"
+  },
+  "series": {
+    "prior_pull_requests": {"134":[5,6,7],"136":[3,4,12],"138":[1,2,9],"140":[11],"141":[8]},
+    "this_batch": [10],
+    "final_nomination_counts_by_number": [50,22,4,30,83,26,1,150,3,147,150,20],
+    "final_nomination_total": 686,
+    "initial_certified_seats_total": 300
+  },
+  "limits": "Research handoff, not online publication. List votes are not individual votes or county seats. Certification means initial CEC result, not later replacement history. No dates of birth, addresses or biographies collected."
+}
