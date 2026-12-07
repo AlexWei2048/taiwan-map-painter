@@ -7561,11 +7561,12 @@
       "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
     },
     "a885a2a54041d1083ff8ea52": {
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "state": "unresolved",
       "researchPR": 265,
       "researchPRs": [
-        265
+        265,
+        306
       ],
       "checkedSources": [
         {
@@ -7573,9 +7574,15 @@
           "locator": "PDF 1–134, 第9区93/96页",
           "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
           "access": "原PDF正文可读，关键页截图失败；逐格采用研究原转录及指纹"
+        },
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_013_00_000_0000.json",
+          "sha256": "e379c07b166b011e9e76a8c9a00e9ddba8d4d86a49886d35f3d7d82c3342235e",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
         }
       ],
-      "decision": "614票格全对，3处姓名异文保留，研究政大区级支持现库151532；本轮政大访问失败。",
+      "decision": "614票格全对，3处姓名异文保留，研究政大区级支持现库151532；本轮政大访问失败。；屏東縣区域议员7区、33乡镇组；研究对账132/132项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
       "acceptance": "精确对账已通过；未核字段和来源冲突保留，须原公告及自动审计。",
       "evidence": "reports/research-handoffs/20261206-pingtung-1998-2002-original-acceptance.json"
     },
@@ -8921,6 +8928,404 @@
       ],
       "decision": "#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
       "acceptance": "余下候选和正式公告取得独立证据后结案。"
+    },
+    "1191a0de6fabe628f7f5b81a": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_003_00_000_0000.json",
+          "sha256": "e9ebd0b794e4af585a0fabdfd66f2379bcf39c4a73bc4fbbce5fdb73017fee04",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "桃園縣区域议员12区、13乡镇组；研究对账51/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "b346236861aab9f08f968748": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_004_00_000_0000.json",
+          "sha256": "2ee5e41dcff7342ffd7c0a5ff656121ebbf2f8e6129cefc83570cb3842034231",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "新竹縣区域议员9区、13乡镇组；研究对账52/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "6d7db594bad3960d0f9fecc2": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_005_00_000_0000.json",
+          "sha256": "8c728b6353bd16b511e859cca87b8e83bda8fe4ab05e78d291bb9a59f6950de1",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "苗栗縣区域议员6区、18乡镇组；研究对账72/72项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "8e59d696aafcb3a04e510464": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_006_00_000_0000.json",
+          "sha256": "4e9910b450b7acf3d8eda7b77ba6ef21b3a0e15a40ba3aa745478c6790223cef",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "臺中縣区域议员8区、21乡镇组；研究对账84/84项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "bca7797a3301f163c4a4379f": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_007_00_000_0000.json",
+          "sha256": "b244b21e0ccd23fffeeef037b95f184a127e2d072c2587cca620985d369b2bcd",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "彰化縣区域议员8区、26乡镇组；研究对账104/104项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "33abd896bc40cb048318be60": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_008_00_000_0000.json",
+          "sha256": "bf8b15e569b2dceaf247659f1f9de4427ffc0fcadea9cd10e2d743ae4a83172e",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "南投縣区域议员5区、13乡镇组；研究对账44/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "8ff80bf271d5c0eca38064e9": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_009_00_000_0000.json",
+          "sha256": "dacec815a6a0b7f98cf93aa8e94ce75563ae786ec07b235fc61590d08295ee7e",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "雲林縣区域议员6区、20乡镇组；研究对账80/80项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "b6ace05b97c1ad59bfd05a5a": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_010_00_000_0000.json",
+          "sha256": "9dc49d3622722d7a4cc50a4ff2d478e8ad2bf7040c4132005e20ca2b206685a5",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "嘉義縣区域议员6区、18乡镇组；研究对账72/72项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "986d5619a4f5200298733a09": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306,
+        303
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_011_00_000_0000.json",
+          "sha256": "f64adb616f03374ffcee905b5783f093729d72653ab5243599dc96e402e904c7",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        },
+        {
+          "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+          "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+          "locator": "附表3-3，PDF页36–37；reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "研究原件转录；本轮复算内部及县乡合计"
+        }
+      ],
+      "decision": "臺南縣区域议员10区、31乡镇组；研究对账124/124项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。；原台南县31乡镇124项已收录，不重复导入；新化、安定选民数保留中选会具名值32468、20911，县报告32558、21631存为异文。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "2ed97d75dd8f1af1382ed5f1": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_012_00_000_0000.json",
+          "sha256": "970bcc54e3255f5c09a73ce61c1d616b0ee879d60de547757f66926d56b39171",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "高雄縣区域议员6区、27乡镇组；研究对账108/108项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "ec6bf1119452933fe860631a": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_014_00_000_0000.json",
+          "sha256": "87ee97b74f56dbfad6a8a203260a8286bcaa6d1118742cf925e6fa8b4b368153",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "臺東縣区域议员5区、16乡镇组；研究对账64/64项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "d59181df8092dcfcc2ddb948": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_015_00_000_0000.json",
+          "sha256": "5ec1c509ac430b593838046a312c6dfa578561959898c6b38f8d49bfd330b330",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "花蓮縣区域议员4区、13乡镇组；研究对账52/52项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "2cfbe3c11c25aeb8fcf5a0a3": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_016_00_000_0000.json",
+          "sha256": "f54d82a7bc69dc3ace8e9fe5c5a3bfa7b43a4b4da42f51cc8d2d4648ffbebacc",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "澎湖縣区域议员6区、6乡镇组；研究对账24/24项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "869a3fca209d3745fd694624": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_023_00_000_0000.json",
+          "sha256": "6ee05b65b1457e1b7d56f03d1602def800bc8269c12f87fbf1123581326b4304",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "連江縣区域议员4区、4乡镇组；研究对账0/16项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "8bcdd7f5399f509cb5750dd4": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_022_00_000_0000.json",
+          "sha256": "4ced1ffbe90656540e61836a326a960a72b7486a4771c8052b596eb043a51f2b",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "金門縣区域议员1区、6乡镇组；研究对账24/24项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "30ba2752c193a79ad126e557": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_017_00_000_0000.json",
+          "sha256": "a454f76e87caa5c41b93474d4775864be6355592395040e23ca0d95b408e7a89",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "基隆市区域议员7区、7乡镇组；研究对账28/28项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "3ba0de5248564faff9ebd59e": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_018_00_000_0000.json",
+          "sha256": "1a8d923a480873829bbe3d5d9001a10b3aca8b7975bca42c64a7397196ccc345",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "新竹市区域议员5区、5乡镇组；研究对账20/20项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "e5e22c5b8c9ec5f3dee64fcc": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_019_00_000_0000.json",
+          "sha256": "8a9796ccb863af7bd4719ca5b37613b62c7ceca30c4201c0a8b68b5225c73d7e",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "臺中市区域议员6区、8乡镇组；研究对账32/32项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "41e23f6c9de10e34645c3775": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_020_00_000_0000.json",
+          "sha256": "2cf50ac704e9af70f05195cf898deb3e23f2b94d60babe718a73c4c9dac4227b",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "嘉義市区域议员2区、2乡镇组；研究对账8/8项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "414513de9a16a3b613c63ea8": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        306
+      ],
+      "checkedSources": [
+        {
+          "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_021_00_000_0000.json",
+          "sha256": "f9738bfb67d049f009b883e90bcfd81491d0026a32bb222271c69ca9b13073f1",
+          "locator": "reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "采用研究转录与指纹；当前未重取原JSON"
+        }
+      ],
+      "decision": "臺南市区域议员6区、7乡镇组；研究对账28/28项直读相同。保留差异及既有裁定，不扩大认证至候选身份、法定边界或几何。",
+      "acceptance": "待其余来源核验维度独立验收。"
+    },
+    "a07c19fb9c1d280f95daba88": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        303
+      ],
+      "checkedSources": [
+        {
+          "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+          "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+          "locator": "附表3-1，PDF页32–33；reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "研究原件转录；本轮复算内部及县乡合计"
+        }
+      ],
+      "decision": "保留县报告按党组票与投票统计核验，不据党组票推定逐人票或身份。",
+      "acceptance": "整项来源认证仍须补齐其他证据。"
+    },
+    "612148cb103db6d0f7f8b9a9": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        303
+      ],
+      "checkedSources": [
+        {
+          "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+          "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+          "locator": "附表3-2，PDF页34–35；reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "研究原件转录；本轮复算内部及县乡合计"
+        }
+      ],
+      "decision": "保留县报告按党组票与投票统计核验，不据党组票推定逐人票或身份。",
+      "acceptance": "整项来源认证仍须补齐其他证据。"
+    },
+    "a3a68cd88cbbbd9a990c10a3": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        303
+      ],
+      "checkedSources": [
+        {
+          "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/92_03.pdf",
+          "sha256": "df030889428b0d546b39084bb741fec669bef27cbcf62aef35e75f56db22d14a",
+          "locator": "附表3-4，PDF页38–39；reports/research-handoffs/20261207-council2002-source-review.json",
+          "access": "研究原件转录；本轮复算内部及县乡合计"
+        }
+      ],
+      "decision": "保留县报告按党组票与投票统计核验，不据党组票推定逐人票或身份。",
+      "acceptance": "整项来源认证仍须补齐其他证据。"
     }
   }
 }
