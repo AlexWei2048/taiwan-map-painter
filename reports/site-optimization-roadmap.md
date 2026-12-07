@@ -140,3 +140,7 @@
 
 ### OPT-017 发布核验
 - 代码提交 `3eefc1956850e7c56e6612a71109d6a929e01bc3`：Pages [47772458455](https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47772458455) 成功；公开站点自动地图核验 [47772459864](https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47772459864) 成功；全量回归 [47772459735](https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/47772459735) 中 data-audit 已通过，其余写入时仍在运行。OPT-016 全量回归 47771467226、视觉、性能、搜索、乡镇票层及公开站点核验均成功；其审计提交 bb042b0e 的 Pages 47771755214 成功。手工线上浏览受网络限制，未声称全量视觉验收完成。
+
+## 2026-12-07 / OPT-018
+- L01/L02/S03：历届结果地图与导出按同一统计范围检查独立有效票字段、候选人名录和重复记录；未核分母不计算比例或得票领先。正式单席当选人由原选区名额和当选标记独立确定，保留当选结果与已收录票数，不强行补齐。2018台北市分区采用已有原始投票日五列票表，明确与后续验票不同口径，避免使用验票有效票作为投票日分母；导出注明。未改原始数据及趋势缓存算法，其他趋势图分母仍待核查。
+- 基准 6a47b36235aa2664cd35ba723115f7ed73e27d77；三个脚本编译、40 项实际模块断言、4组专项回归；抽查 [{"path":"assets/history-president-2024.json","office":"president","level":"town","groups":368,"valid":368,"shown":368,"day":0},{"path":"assets/history-president-1996.json","office":"president","level":"town","groups":369,"valid":369,"shown":369,"day":0},{"path":"assets/history-local-2018.json","office":"mayor","level":"town","groups":368,"valid":368,"shown":368,"day":12},{"path":"assets/history-local-2018.json","office":"mayor","level":"county","groups":22,"valid":22,"shown":22,"day":0},{"path":"assets/history-local-1994.json","office":"township","level":"town","groups":96,"valid":96,"shown":84,"day":0}]。两入口缓存版本同步。OPT-017 搜索、性能及 Pages 已成功，全量旧任务因后续提交取消；自动审计 47772459784 前置校验及缓存重建成功，最后写回失败（并行更新防护），不据此改写审计或研究文件。新 CI/Pages 待实际核验。
