@@ -50,7 +50,7 @@
  Object.assign(versions,{'history-coverage.js':'20261207-pingtung-five-returns'});
  Object.assign(versions,{'history-local.js':'20261207-wanrong-scope1'});
  Object.assign(versions,{'history-coverage.js':'20261207-legislative1989-local-evidence1'});
- Object.assign(versions,{'history-coverage.js':'20261207-assembly96-registration-285-290'});
+ Object.assign(versions,{'history-coverage.js':'20261207-assembly96-registration-audit-dimension'});
  Object.assign(versions,{'history-local.js':'20261207-council8990-cycle1','history-early-local-archive.js':'20261207-council8990-cycle1','history-early-workspace.js':'20261207-council8990-cycle1','history-coverage.js':'20261207-council8990-cycle1'});
  Object.assign(versions,{'history-core.js':'20261207-rail-results2','history-early-workspace.js':'20261207-rail-results2','history-early-local-archive.js':'20261207-rail-results2','history-early-workspace.css':'20261207-rail-results2'});
  Object.assign(versions,{'history-by-election-ui.js':'20261207-rail-results2'});
@@ -114,7 +114,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=Promise.all([loadByElectionCore(),(async()=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261206-joint-return1',{cache:refresh?'reload':'no-cache'});
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261207-partial-identity336',{cache:refresh?'reload':'no-cache'});
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      return r.json();
     })()]).then(([core,manifest])=>{const errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return core.activeManifest(manifest)});

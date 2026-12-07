@@ -1,0 +1,3 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),C=require('../history-by-election-core.js'),db=require('../assets/history-by-elections.json'),proof=require('../reports/research-handoffs/20261207-336-partial-acceptance.json');
+test('partial acceptance #336 preserves five verified identity cells without upgrading contest status',()=>{assert.deepEqual(C.validate(db),[]);assert.equal(proof.changes.length,5);for(const x of proof.changes){const c=db.contests.find(c=>c.id===x.id),row=c.partial_candidate_returns.rows.find(r=>r.name===x.name);assert.equal(row[x.field],x.value);assert.equal(row[x.field+'Source'],x.source);assert.equal(c.status,'catalog-only');assert.equal(c.turnout,null);assert.equal(c.candidates,null);}});
