@@ -42,8 +42,8 @@
  // Presentation only: preserve source cells, and never resolve ditto marks without evidence.
  function archiveParty(value,normalize=String){
   const raw=normalize(String(value??'')).trim();
-  const p=raw.replaceAll('國','国').replaceAll('黨','党').replaceAll('無','无').replaceAll('進','进').replaceAll('薦','荐').replaceAll('臺','台').replaceAll('灣','湾').replaceAll('連','连');
-  if(!p||/^(?:〃|″|”|“|["']+|同上|同前|[—–-]+|未知|不详|缺失|暂无资料|政党资料缺失|政党待核|待核)$/.test(p))return '';
+  const p=raw.replaceAll('國','国').replaceAll('黨','党').replaceAll('無','无').replaceAll('進','进').replaceAll('薦','荐').replaceAll('臺','台').replaceAll('灣','湾').replaceAll('連','连').replaceAll('資','资').replaceAll('詳','详');
+  if(!p||/^(?:〃|″|”|“|["']+|同上|同前|[—–-]+|未知|不详|不明|缺失|暂无资料|未提供|政党资料缺失|政党待核|待核)$/.test(p))return '';
   if(/^(?:无|无党籍|无党派|连署|未经政党推荐|无党籍及未经政党推荐|无党籍[（(]连署[）)])$/.test(p))return '无党籍';
   if(/^(?:中国国民党|国民党|KMT)(?:\s*[（(]?推荐[）)]?)?$/i.test(p))return '中国国民党';
   if(/^(?:民主进步党|民进党|DPP)(?:\s*[（(]?推荐[）)]?)?$/i.test(p))return '民主进步党';
@@ -192,26 +192,23 @@
   return indexed;
  }
 
+ // Formal winners and reported totals are retained independently of the vote ranking.
+ function validTurnout(registered,cast){
+  return Number.isSafeInteger(registered)&&registered>0&&Number.isSafeInteger(cast)&&cast>=0&&cast<=registered?cast/registered*100:null;
+ }
  function contestSummary(contest,candidacies){
-  const ranked=[...(candidacies||[])].sort((a,b)=>b.votes-a.votes||
+  const ranked=[...(candidacies||[])].sort((a,b)=>(historicalVote(b.votes)??-1)-(historicalVote(a.votes)??-1)||
    String(a.ballot_number||'').localeCompare(String(b.ballot_number||''),'zh'));
   const winners=ranked.filter(item=>item.elected_official===true);
-  const leader=ranked[0]||null,runnerUp=ranked[1]||null;
-  const validVotes=historicalVote(contest.valid_votes)??(ranked.length&&ranked.every(item=>historicalVote(item.votes)!==null)?ranked.reduce((sum,item)=>sum+Number(item.votes),0):null);
-  const share=item=>{
-   if(!item)return 0;
-   if(Number.isFinite(item.vote_share))return Number(item.vote_share);
-   return validVotes?item.votes/validVotes*100:0;
-  };
+  const reported=historicalVote(contest.valid_votes),allVotes=ranked.length>0&&ranked.every(item=>historicalVote(item.votes)!==null);
+  const sum=allVotes?ranked.reduce((total,item)=>total+Number(item.votes),0):null;
+  const validVotes=reported??sum;
+  const reconciled=reported!==null&&allVotes&&sum===reported;
+  const leader=reconciled&&reported>0?ranked[0]:null,runnerUp=leader?ranked[1]||null:null;
+  const margin=leader?(Number(leader.votes)-Number(runnerUp?.votes??0))/reported*100:null;
   const partySeats=new Map();
   for(const item of winners)partySeats.set(item.party_name,(partySeats.get(item.party_name)||0)+1);
-  const turnout=Number.isInteger(contest.registered_voters)&&contest.registered_voters>0&&Number.isInteger(contest.ballots_cast)?
-   contest.ballots_cast/contest.registered_voters*100:null;
-  return{
-   contest,candidacies:ranked,winners,leader,runnerUp,
-   margin:leader&&runnerUp?share(leader)-share(runnerUp):leader?share(leader):null,
-   validVotes,turnout,partySeats
-  };
+  return{contest,candidacies:ranked,winners,leader,runnerUp,margin,validVotes,turnout:validTurnout(contest.registered_voters,contest.ballots_cast),partySeats};
  }
 
  function filter(indexed,selection={}){
@@ -249,7 +246,7 @@
   return{
    registeredVoters,ballotsCast,validVotes:summaries.every(item=>historicalVote(item.validVotes)!==null)?summaries.reduce((total,item)=>total+Number(item.validVotes),0):null,
    invalidVotes:sum('invalid_votes'),
-   turnout:registeredVoters&&ballotsCast!==null&&ballotsCast<=registeredVoters?ballotsCast/registeredVoters*100:null
+   turnout:contests.every(c=>Number.isSafeInteger(c.registered_voters)&&Number.isSafeInteger(c.ballots_cast)&&c.registered_voters>=0&&c.ballots_cast>=0&&c.ballots_cast<=c.registered_voters)?validTurnout(registeredVoters,ballotsCast):null
   };
  }
 
@@ -275,7 +272,7 @@
     const ballotsCast=count('ballots_cast');
     const invalidVotes=count('invalid_votes');
     const group={electorate:'regional',registeredVoters,ballotsCast,validVotes,invalidVotes,
-      turnout:registeredVoters&&ballotsCast!==null?ballotsCast/registeredVoters*100:null};
+      turnout:validTurnout(registeredVoters,ballotsCast)};
     return{...group,turnoutGroups:[group],hidePeopleMetrics:!!scoped,peopleComparison:!scoped,peopleNote:scoped?'县市仅统计当地投票，正式当选依据全部地区结果。':'',candidateCount:candidates.length,
       electedCount:candidates.filter(c=>c.elected_official===true).length,
       gender:{},electedGender:{},incumbentCount:null};
@@ -301,7 +298,7 @@
    const ids=new Set(all.map(c=>c.county_id));
    if(selected.size===all.length&&all.every(c=>selected.has(c.contest_id))&&profiles.length===ids.size&&profiles.every(p=>ids.has(p.county_id)&&Number.isSafeInteger(p.registered_voters)&&p.registered_voters>=0&&p.contest_count===all.filter(c=>c.county_id===p.county_id).length)){
     combined.registeredVoters=profiles.reduce((sum,p)=>sum+p.registered_voters,0);
-    combined.turnout=combined.ballotsCast!==null&&combined.registeredVoters?combined.ballotsCast/combined.registeredVoters*100:null;
+    combined.turnout=validTurnout(combined.registeredVoters,combined.ballotsCast);
     if(turnoutGroups.length===1){turnoutGroups[0].registeredVoters=combined.registeredVoters;turnoutGroups[0].turnout=combined.turnout;}
    }
   }

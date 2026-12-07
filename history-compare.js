@@ -4,7 +4,7 @@
 const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
 const number=v=>Number.isSafeInteger(v)&&v>=0;
 const norm=v=>String(v??'').trim().replaceAll('臺','台').replaceAll('縣','县').replaceAll('無黨籍','无党籍');
-const groupParty=v=>{const p=norm(v);return /^无党籍|^连署$/.test(p)?'无党籍（连署）':Core.partyIdentity(p)||'政党资料缺失'};
+const groupParty=v=>{const p=Core.historicalParty(v,norm);return p==='无党籍'?'无党籍（连署）':Core.partyIdentity(p)};
 const blank=reason=>({complete:false,reason,valid:null,parties:{},leader:null,seats:null});
 function verifiedProfile(checks,valid){
  if(!checks.length||!number(valid))return null;
@@ -37,7 +37,7 @@ function summarize(snapshot,office,ballot,normalize=norm){
   }else{
    const expected=new Map(),actual=new Map(),seen=new Set(),identity=(name,num,party)=>JSON.stringify([n(name),String(num??''),groupParty(n(party))]);
    let ok=contests.length>0&&source.length>0;
-   for(const c of contests){const cs=byContest.get(c.contest_id)||[];if(!cs.length||!number(c.valid_votes)||cs.reduce((a,r)=>a+r.votes,0)!==c.valid_votes)ok=false;for(const r of cs){const k=identity(r.candidate_name,r.ballot_number,r.party_name);if(expected.has(k)||!number(r.votes)||!r.party_name||/缺失|待核|未知/.test(r.party_name))ok=false;expected.set(k,r.votes)}}
+   for(const c of contests){const cs=byContest.get(c.contest_id)||[];if(!cs.length||!number(c.valid_votes)||cs.reduce((a,r)=>a+r.votes,0)!==c.valid_votes)ok=false;for(const r of cs){const k=identity(r.candidate_name,r.ballot_number,r.party_name);if(expected.has(k)||!number(r.votes)||groupParty(n(r.party_name))==='政党资料缺失')ok=false;expected.set(k,r.votes)}}
    for(const r of source){const k=identity(r.name,r.number,r.party),unique=n(r.county)+'|'+k;if(seen.has(unique)||!expected.has(k)||!number(r.votes))ok=false;seen.add(unique);actual.set(k,(actual.get(k)||0)+r.votes)}
    if(!ok||actual.size!==expected.size||[...expected].some(([k,v])=>actual.get(k)!==v))return {year:snapshot.year,office,ballot,all:blank('少数民族县市票数尚未逐候选人对账'),counties:new Map()};
   }
@@ -53,7 +53,8 @@ function summarize(snapshot,office,ballot,normalize=norm){
  function aggregate(rows,checks,county=''){
   if(!rows.length)return blank('没有可核实的得票记录');
   if(rows.some(r=>!number(r.votes)))return blank('候选人得票缺失');
-  if(checks.some(({contest:c,cs})=>!cs.length||number(c.valid_votes)&&cs.reduce((a,r)=>a+r.votes,0)!==c.valid_votes))return blank('候选人得票与有效票未对账');
+  if(checks.some(({contest:c,cs})=>!cs.length||!number(c.valid_votes)||cs.reduce((a,r)=>a+r.votes,0)!==c.valid_votes))return blank('候选人得票与有效票未对账');
+  if(rows.some(r=>groupParty(n(r.party))==='政党资料缺失'))return blank('推荐政党待核，无法计算完整政党统计');
   if(office==='township'&&(snapshot.elections||[]).some(e=>ids.has(e.election_id)&&e.coverage==='partial'))return blank('当届乡镇市区长档案尚不完整');
   if(office==='council'&&snapshot.year===1994&&(!county||county==='金门县'))return blank('1994年议员档案存在已知缺口');
   const valid=rows.reduce((s,r)=>s+r.votes,0);if(!number(valid)||!valid)return blank('有效票缺失或为零');
@@ -80,7 +81,7 @@ function regionalTownResults(snapshot,normalize=norm){
  const n=v=>normalize(norm(v)),ids=new Set((snapshot.elections||[]).filter(e=>e.office==='legislative').map(e=>e.election_id));
  const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&Core.identity(c.electorate)==='regional'),members=new Map(),byCounty=new Map(),result=new Map();
  const getCounty=county=>{if(!byCounty.has(county))byCounty.set(county,{districts:[],towns:new Map(),bad:false});return byCounty.get(county)};
- const knownParty=p=>String(p??'').trim()&&!/缺失|待核|未知/.test(p);
+ const knownParty=p=>groupParty(n(p))!=='政党资料缺失';
  const person=(name,no)=>n(name)&&number(Number(no))&&String(no??'').trim()!==''?JSON.stringify([n(name),Number(no)]):'';
  for(const r of snapshot.candidacies||[]){if(!members.has(r.contest_id))members.set(r.contest_id,[]);members.get(r.contest_id).push(r)}
  for(const c of contests){const county=n(c.county_name);if(!county)continue;const bucket=getCounty(county),expected=new Map(),cs=members.get(c.contest_id)||[];let bad=!number(c.valid_votes)||!c.valid_votes||!cs.length;
@@ -132,7 +133,7 @@ function summarizeTowns(snapshot,office,ballot,normalize=norm){
    if(!ids.has(contest.election_id)||!contest.county_name||!contest.district_name)continue;
    const key=n(contest.county_name)+'|'+n(contest.district_name),rs=members.get(contest.contest_id)||[];
    if(seen.has(key)){counties.set(key,blank('同名乡镇选举区无法唯一匹配'));continue}seen.add(key);
-   if(contest.seats!==1||!number(contest.valid_votes)||!contest.valid_votes||!rs.length||rs.some(r=>!number(r.votes)||!r.party_name||/缺失|待核|未知/.test(r.party_name)||typeof r.elected_official!=='boolean')||rs.reduce((a,r)=>a+r.votes,0)!==contest.valid_votes||rs.filter(r=>r.elected_official).length!==1){counties.set(key,blank('乡镇市区长候选人或当选结果未能核实'));continue}
+   if(contest.seats!==1||!number(contest.valid_votes)||!contest.valid_votes||!rs.length||rs.some(r=>!number(r.votes)||groupParty(n(r.party_name))==='政党资料缺失'||typeof r.elected_official!=='boolean')||rs.reduce((a,r)=>a+r.votes,0)!==contest.valid_votes||rs.filter(r=>r.elected_official).length!==1){counties.set(key,blank('乡镇市区长候选人或当选结果未能核实'));continue}
    const parties=Object.create(null),valid=contest.valid_votes;
    for(const r of rs){const p=groupParty(n(r.party_name)),v=parties[p]||(parties[p]={votes:0,share:0,seats:0});v.votes+=r.votes;if(r.elected_official)v.seats++}
    for(const p of Object.values(parties))p.share=p.votes/valid*100;
