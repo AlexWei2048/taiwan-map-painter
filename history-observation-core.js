@@ -61,8 +61,15 @@ function evolutionLeader(entry,metric){
  const ps=Object.entries(entry.parties||{});if(!ps.length||ps.some(([p,v])=>!p||/缺失|待核|未知/.test(p)||!valid(v[metric])))return [];
  const max=Math.max(...ps.map(([,v])=>v[metric]));return max>0?ps.filter(([,v])=>v[metric]===max).map(([p])=>party(p)).filter((p,i,a)=>a.indexOf(p)===i).sort((a,b)=>a.localeCompare(b,'zh-CN')):[];
 }
+function evolutionMapStatus({snapshot,office,feature,entry,metric,normalize=norm}={}){
+ const scope=Core.historicalMapScopeStatus({snapshot,office,feature,recorded:!!entry?.complete,normalize});
+ const leaders=evolutionLeader(entry,metric);
+ if(scope)return {status:scope,leaders:[],verifiedLeaders:leaders};
+ if(leaders.length)return {status:leaders.length>1?'tie':'result',leaders,verifiedLeaders:leaders};
+ return {status:entry?.complete&&metric==='seats'&&entry.seats===null?'seats-pending':'missing',leaders:[],verifiedLeaders:[]};
+}
 function marginBand(v){return !Number.isFinite(v)?-1:v<2?0:v<5?1:v<10?2:v<20?3:4}
 function dots(seats){if(!valid(seats)||seats<1)return [];const rings=Math.min(10,Math.max(1,Math.ceil(Math.sqrt(seats/6)))),weights=Array.from({length:rings},(_,i)=>i+2),sum=weights.reduce((a,b)=>a+b,0),counts=weights.map(w=>Math.floor(seats*w/sum));let left=seats-counts.reduce((a,b)=>a+b,0);for(let i=rings-1;left>0;i=(i+rings-1)%rings){counts[i]++;left--}const points=[];counts.forEach((n,i)=>{const r=62+i*112/Math.max(1,rings-1);for(let j=0;j<n;j++){const a=Math.PI-(j+.5)/n*Math.PI;points.push({a,x:200+Math.cos(a)*r,y:191-Math.sin(a)*r,r:Math.min(8,Math.max(1.6,Math.min(51/rings,r*Math.PI/n*.39)))})}});return points.sort((a,b)=>b.a-a.a||a.x-b.x)}
-const api={valid,party,offices,select,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,marginBand,dots};
+const api={valid,party,offices,select,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryObservationCore=api;
 })(typeof window==='undefined'?globalThis:window);

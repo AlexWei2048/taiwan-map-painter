@@ -284,7 +284,7 @@ async function model(o,y,b,grain){
    const reference=y<=2010?await root.HistoryPresidential.load(2008):null;
    const geometry=o==='president'?root.HistoryPresidential.geometry(shard,data,normalize,Core.mergePaths):o==='legislative'?root.HistoryLegislative.scopeGeometry(shard,data,normalize,Core.mergePaths,root.HistoryPresidential.modernCounty,root.HistoryPresidential.baseTown):
     root.HistoryLocal.geometry(shard,data,reference,normalize,Core.mergePaths,root.HistoryPresidential.modernCounty,root.HistoryPresidential.baseTown);
-   const summary=grain==='town'?summarizeTowns(shard,o,b,normalize):summarize(shard,o,b,normalize);return {summary:legislativeProfiles(summary,root.HistoryLegislativeTurnout),publicationLabel:Core.official2026Label(shard),shapes:grain==='town'?geometry.towns:geometry.counties};
+   const summary=grain==='town'?summarizeTowns(shard,o,b,normalize):summarize(shard,o,b,normalize);return {snapshot:shard,summary:legislativeProfiles(summary,root.HistoryLegislativeTurnout),publicationLabel:Core.official2026Label(shard),shapes:grain==='town'?geometry.towns:geometry.counties};
   })();cache.set(key,p);p.catch(()=>{if(cache.get(key)===p)cache.delete(key)});
   if(cache.size>8)cache.delete(cache.keys().next().value);
  }
@@ -300,6 +300,7 @@ const rate=v=>Number.isFinite(v)?v.toFixed(2)+'%':'—',signed=(v,d=2)=>Number.i
 function seatBaseMax(){return Math.max(1,...(models?[...models[0].summary.counties.values()].map(r=>r.seats??0):[]))}
 function drawMap(model,id,index){
  const graph=$(id);graph.replaceChildren();const defs=svg('defs');graph.append(defs);
+ const previousShapes=index===1?new Map(models[0].shapes.map(f=>[shapeKey(f),f])):null;
  const seatMax=mode.value==='seats'?seatBaseMax():1,voteMax=mode.value==='votes'?voteBaseMax():1,profileMax=['turnout','registered'].includes(mode.value)?profileBaseMax(mode.value):1,changeMax=mode.value==='seats'?seatChangeMax():mode.value==='votes'?voteChangeMax():['turnout','registered'].includes(mode.value)?profileDeltaMax(mode.value):30;
  for(const f of model.shapes){
   const name=shapeKey(f),entry=model.summary.counties.get(name),selected=party.value,share=entry?.complete?entry.parties[selected]?.share:null;
@@ -327,7 +328,12 @@ function drawMap(model,id,index){
     changeLabel=Number.isFinite(change)?signed(change,['seats','votes','registered'].includes(mode.value)?0:2)+(mode.value==='seats'?' 席':mode.value==='votes'?' 票':mode.value==='registered'?' 人':' 个百分点'):'不可比较';
    }
   }
-  const path=svg('path',{d:f.d,fill,stroke:name===chosen?'#182d26':'#546f62','stroke-width':name===chosen?2.5:.8,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd',tabindex:'0',role:'button','aria-label':areaLabel(name)+' '+(changeMode?changeLabel:profileMode?(Number.isFinite(baseProfile)?(mode.value==='turnout'?rate(baseProfile):baseProfile.toLocaleString('zh-CN')+' 人'):'统计待核'):baseVotes?(Number.isFinite(baseVote)?baseVote+' 票':'缺档或未参选'):baseSeats?(Number.isFinite(seats)?seats+' 席':'席次待核'):entry?.complete?(selected?(Number.isFinite(share)?rate(share):metricState(entry,selected)):leaders.join('、')||'席次待核'):model.summary.office==='township'&&model.summary.level==='town'&&!entry?'无直选记录／不适用':metricState(entry,selected))});
+  const scope=Core.historicalMapScopeStatus({snapshot:model.snapshot,office:model.summary.office,feature:f,recorded:!!entry?.complete,normalize});
+  const other=changeMode&&previousShapes?.get(name),otherBoundary=other&&Core.historicalBoundaryStatus(other)==='unresolved';
+  const boundaryPending=scope==='unresolved'||otherBoundary;
+  if(boundaryPending)fill='#b9aaa1';else if(scope==='no-election')fill='#fff';
+  const scopeLabel=boundaryPending?'历史边界待核':scope==='no-election'?'当批未举行选举':'';
+  const path=svg('path',{d:f.d,fill,'data-scope-status':boundaryPending?'unresolved':scope,stroke:name===chosen?'#182d26':'#546f62','stroke-width':name===chosen?2.5:.8,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd',tabindex:'0',role:'button','aria-label':areaLabel(name)+' '+(scopeLabel|| (changeMode?changeLabel:profileMode?(Number.isFinite(baseProfile)?(mode.value==='turnout'?rate(baseProfile):baseProfile.toLocaleString('zh-CN')+' 人'):'统计待核'):baseVotes?(Number.isFinite(baseVote)?baseVote+' 票':'缺档或未参选'):baseSeats?(Number.isFinite(seats)?seats+' 席':'席次待核'):entry?.complete?(selected?(Number.isFinite(share)?rate(share):metricState(entry,selected)):leaders.join('、')||'席次待核'):metricState(entry,selected)))});
   path.dataset.compareArea=name;const title=svg('title');title.textContent=path.getAttribute('aria-label');path.append(title);path.onclick=()=>{chosen=name;county.value=name;render()};path.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();chosen=name;county.value=name;render()}};graph.append(path);
  }
 }
@@ -391,6 +397,9 @@ function render(){
  for(const p of parties){const tr=node('tr'),l=x?.parties[p],r=y?.parties[p],d=available?delta(x,y,p):{};for(const v of [p,rate(l?.share),rate(r?.share),signed(d.share),x?.complete&&x.seats!==null?(l?.seats||0):'—',y?.complete&&y.seats!==null?(r?.seats||0):'—',signed(d.seats,0),Number.isFinite(l?.votes)?l.votes.toLocaleString('zh-CN'):'—',Number.isFinite(r?.votes)?r.votes.toLocaleString('zh-CN'):'—',signed(d.votes,0)])tr.append(node('td',v));body.append(tr)}
  table.append(body);host.append(table);renderRanking();
  $('compareLegend').textContent=mode.value==='turnover'?'左图为左届当选政党；右图橙色为党籍易手、浅绿色为党籍未变、灰色不可比。无党籍归为同一类别，不代表同一候选人。':mode.value==='seats'?'左图为所选政党左届席次（0—'+seatBaseMax()+' 席）；右图为右届减左届席次（绿增、红减，最大绝对变化 '+seatChangeMax()+' 席；灰色不可比）。':['turnout','registered'].includes(mode.value)?'左图为原届已核实统计；右图为右届减左届（绿增、红减；灰色不可比或缺档）。不同身份选票分开计算。':mode.value==='votes'?'左图为原届得票数（0—'+voteBaseMax().toLocaleString('zh-CN')+'票）；右图为右届减左届票数（绿增、红减；灰色不可比）。':mode.value==='share'?'左图为原届得票率；右图为右届减左届的百分点变化（绿增、红减，绝对值≥30百分点同为最深色，灰色不可比）。':party.value?'同一政党得票率：0%—100%；未参选或缺档为灰色。':!seatAllowed(as)?'颜色表示最高票政党；并列使用多色。':'颜色表示当选席次最多政党；并列使用多色。';
+ const scopeStatuses=new Set([...$('compareMapA').querySelectorAll('[data-scope-status]'),...$('compareMapB').querySelectorAll('[data-scope-status]')].map(p=>p.dataset.scopeStatus));
+ if(scopeStatuses.has('no-election'))$('compareLegend').textContent+=' 白色：当批未举行选举。';
+ if(scopeStatuses.has('unresolved'))$('compareLegend').textContent+=' 灰褐色：历史边界待核，仅可查统计表。';
  if(as.level==='town')$('compareLegend').textContent+=(as.office==='township'?' 乡镇市区长仅比较2014年起同名直选地区及正式当选结果；普通直辖市市辖区不适用。':' 乡镇市区采用当届名称及现行近似轮廓；仅比较2014年起同名地区且逐候选人对账的资料，不分摊席次。');
  for(const id of ['compareExportSvg','compareExportCsv','compareExportPng','compareExportPdf'])$(id).disabled=exporting;
 }
