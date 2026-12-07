@@ -1,0 +1,128 @@
+{
+  "baseline": "bfd20154da7d86dd9cc2c40adf362f024b8bbb6a",
+  "fields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "sources": {
+    "profiles_D_hl": {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/8264e79befb42f8d0f93d1f0ad609407/D/01_009_00_000_0000.json",
+      "sha256": "a2b6c5d8e04b7f1ac17c1783bd65851c90f86e562cc2166df9b5f63ce582d6e0"
+    },
+    "profiles_A_hl": {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/8264e79befb42f8d0f93d1f0ad609407/A/01_009_00_000_0000.json",
+      "sha256": "d428dd8615ab3fcb27b420d31ac5abbaa2df7355c50146b8c16988d6ea5ee7e7"
+    },
+    "tickets_D_hl": {
+      "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T2/8264e79befb42f8d0f93d1f0ad609407/D/01_009_00_000_0000.json",
+      "sha256": "27069ae6e068a81d8f186c8fcd28fecf7cbe835fa3323d8f9e4c9737e3f4483b"
+    },
+    "profiles_D_hc": {
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/0d8aa15b66488c2fbff4deabe4a760a3/D/01_004_00_000_0000.json",
+      "sha256": "a9f671634fbe6a879c3783aa90b7ac212dd0945196c77200dcd1efee103389ea"
+    }
+  },
+  "nccu_sources": {
+    "6": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=O9AA%40J%3E%3A9%3D8%3E888888",
+    "7": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=O9AA%40J%3E%3A9%3D8%3F888888"
+  },
+  "districts": {
+    "6": {
+      "contest_id": "1998-council:花莲县:plains:第6选举区",
+      "raw_web_group": "01_009_06_000_0000",
+      "direct_town_sum": [
+        14408,
+        8369,
+        8234,
+        135
+      ],
+      "official_district": [
+        14496,
+        8417,
+        8273,
+        144
+      ],
+      "direct_town_sum_minus_district": [
+        -88,
+        -48,
+        -39,
+        -9
+      ],
+      "nccu_town_valid_votes": {
+        "鳳林鎮": 658,
+        "壽豐鄉": 2379,
+        "光復鄉": 3232,
+        "豐濱鄉": 1965,
+        "萬榮鄉": 39
+      },
+      "nccu_candidate_town_rows": 45,
+      "runtime_scope_names": [
+        "丰滨乡",
+        "光复乡",
+        "凤林镇",
+        "寿丰乡"
+      ]
+    },
+    "7": {
+      "contest_id": "1998-council:花莲县:plains:第7选举区",
+      "raw_web_group": "01_009_07_000_0000",
+      "direct_town_sum": [
+        10626,
+        5455,
+        5294,
+        161
+      ],
+      "official_district": [
+        10538,
+        5407,
+        5255,
+        152
+      ],
+      "direct_town_sum_minus_district": [
+        88,
+        48,
+        39,
+        9
+      ],
+      "nccu_town_valid_votes": {
+        "玉里鎮": 2939,
+        "瑞穗鄉": 1744,
+        "富里鄉": 517,
+        "卓溪鄉": 55
+      },
+      "nccu_candidate_town_rows": 28,
+      "runtime_scope_names": [
+        "万荣乡",
+        "卓溪乡",
+        "富里乡",
+        "玉里镇",
+        "瑞穗乡"
+      ]
+    }
+  },
+  "wanrong": {
+    "cec_profile_group": "07",
+    "cec_ticket_group": null,
+    "nccu_candidate_vote_group": 6,
+    "department": "009",
+    "ris_department": "120",
+    "counts": [
+      88,
+      48,
+      39,
+      9
+    ]
+  },
+  "baoshang": {
+    "known_conflict_task": "5404403b7f47ff179ee5a9a5",
+    "raw_counts": [
+      6,
+      7,
+      5,
+      2
+    ],
+    "warning": "7 votes cast exceeds 6 registered; do not adopt denominator"
+  }
+}
