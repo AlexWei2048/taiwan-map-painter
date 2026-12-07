@@ -3232,7 +3232,7 @@ test('The earliest local cycle shows dated council returns and preserves actual 
  assert.equal(await page.locator('#historyCounty').inputValue(),'');
 });
 
-test('All archived mayor and council national maps use official winners and seat pluralities',async t=>{
+test('All archived mayor and council national maps distinguish verified seat pluralities from incomplete party records',async t=>{
  const page=await pageFor(t);
  await page.locator('#categoryHistory').click();
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
@@ -3242,21 +3242,25 @@ test('All archived mayor and council national maps use official winners and seat
    await page.locator('#historyYear').selectOption(String(year));
    await page.waitForFunction(({office,year})=>History2022View.office()===office&&History2022View.snapshot()?.year===year,{office,year});
    const failures=await page.evaluate(office=>{
-    const winners=new Map(),combined=office==='council'&&History2022View.allCouncil();
-    for(const row of History2022View.snapshot().rows){
+    const winners=new Map(),partial=new Set(),districtWinners=new Map(),snapshot=History2022View.snapshot(),combined=office==='council'&&History2022View.allCouncil();
+    for(const row of snapshot.rows){
      if(row.type!==office||!row.elected||row.level!==(office==='mayor'?'county':'district'))continue;
      const county=simplify(row.county),raw=simplify(row.party),party=raw.startsWith('无党籍')?'无党籍':raw;
      const key=combined?HistoryCore.identity(row.electorate)+'|'+county:county;
+     if(office==='council'&&HistoryCore.historicalParty(raw)==='政党资料缺失')partial.add(key);
+     const districtKey=[county,HistoryCore.identity(row.electorate),HistoryCore.districtNumber(row.district)].join('|');districtWinners.set(districtKey,(districtWinners.get(districtKey)||0)+1);
      if(!winners.has(key))winners.set(key,new Map());
      const tally=winners.get(key);
      tally.set(party,(tally.get(party)||0)+1);
     }
+    if(office==='council'&&snapshot.contests&&snapshot.elections){const ids=new Set(snapshot.elections.filter(e=>e.office==='council').map(e=>e.election_id));for(const c of snapshot.contests.filter(c=>ids.has(c.election_id))){const county=simplify(c.county_name),identity=HistoryCore.identity(c.electorate),district=HistoryCore.districtNumber(c.district_name),key=combined?identity+'|'+county:county;if(!Number.isSafeInteger(c.seats)||(districtWinners.get([county,identity,district].join('|'))||0)!==c.seats)partial.add(key);}}
     const items=new Map(History2022View.items().map(f=>[combined?f.electorate+'|'+f.county:f.county,f.id]));
-    const paths=new Map([...document.querySelectorAll('#regions path[data-region]')].map(p=>[p.dataset.region,p.getAttribute('fill')]));
+    const paths=new Map([...document.querySelectorAll('#regions path[data-region]')].map(p=>[p.dataset.region,p]));
     return [...winners].flatMap(([county,tally])=>{
      const leading=[...tally].sort((a,b)=>b[1]-a[1]);
      const colors=[...new Set(leading.filter(([,seats])=>seats===leading[0][1]).map(([party])=>predictionParty(party).color))];
-     const fill=paths.get(items.get(county));
+     const path=paths.get(items.get(county)),fill=path?.getAttribute('fill');
+     if(partial.has(county))return path?.dataset.mapStatus==='partial-seats'&&fill==='#d5ddd7'?[]:[{county,fill,status:path?.dataset.mapStatus,expected:'partial-seats / #d5ddd7'}];
      if(colors.length===1)return fill===colors[0]?[]:[{county,fill,expected:colors[0]}];
      const id=fill?.match(/^url\(#(.+)\)$/)?.[1],pattern=id&&document.getElementById(id);
      const shown=new Set([...pattern?.children||[]].map(child=>child.getAttribute('fill')));
