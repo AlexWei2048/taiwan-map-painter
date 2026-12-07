@@ -2304,7 +2304,7 @@
           "party_as_listed": "無黨籍",
           "votes": 3810,
           "elected_as_listed": false,
-          "gender": null,
+          "gender": "男",
           "incumbent": null,
           "nomination": null
         },
@@ -2314,7 +2314,7 @@
           "party_as_listed": "民主進步黨",
           "votes": 52898,
           "elected_as_listed": false,
-          "gender": null,
+          "gender": "男",
           "incumbent": null,
           "nomination": null
         },
@@ -2324,7 +2324,7 @@
           "party_as_listed": "無黨籍",
           "votes": 3093,
           "elected_as_listed": false,
-          "gender": null,
+          "gender": "女",
           "incumbent": null,
           "nomination": null
         },
@@ -2334,7 +2334,7 @@
           "party_as_listed": "無黨籍",
           "votes": 1439,
           "elected_as_listed": false,
-          "gender": null,
+          "gender": "男",
           "incumbent": null,
           "nomination": null
         },
@@ -2344,7 +2344,7 @@
           "party_as_listed": "中國國民黨",
           "votes": 55174,
           "elected_as_listed": true,
-          "gender": null,
+          "gender": "男",
           "incumbent": null,
           "nomination": null
         },
@@ -2354,7 +2354,7 @@
           "party_as_listed": "無黨籍",
           "votes": 1076,
           "elected_as_listed": false,
-          "gender": null,
+          "gender": "男",
           "incumbent": null,
           "nomination": null
         }
@@ -2683,7 +2683,7 @@
           "votes": 10736,
           "elected_as_listed": true,
           "gender": null,
-          "incumbent": null,
+          "incumbent": true,
           "nomination": null
         },
         {
@@ -3709,6 +3709,579 @@
     "Party affiliation and winner marks are transcribed, not independently certified. Registration evidence for 71 candidates, 24 explicit nominations, one positive incumbency and one name adjudication is recorded separately; remaining unknown fields stay null.",
     "Occupation electorate is not a geographic district. Registrations and ballots may represent separate electoral rolls; summed counts are records, not distinct people.",
     "Combined Fujian district must not be duplicated in Kinmen and Lienchiang. Overseas selected members are not included; no invented votes or roster.",
-    "Preserve candidate-table and profile differences until original evidence resolves them. Do not redistribute missing votes."
-  ]
+    "Preserve candidate-table and profile differences until original evidence resolves them. Do not redistribute missing votes.",
+    "Supplemental partial town counts, local reporting profiles and original Kaohsiung result verification are stored separately; no invented valid/invalid ballots or additional seats."
+  ],
+  "localResearch": {
+    "source": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+    "townGroups": [
+      {
+        "district": "福建省選舉區",
+        "county": "連江縣",
+        "pr": 294,
+        "level": "contemporary press transcription; county subtotal corroborated in research by county history; not complete joint district",
+        "towns": [
+          {
+            "town": "南竿鄉",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "陳永財",
+                "votes": 155
+              },
+              {
+                "number": 2,
+                "name": "黃武仁",
+                "votes": 834
+              },
+              {
+                "number": 3,
+                "name": "楊成家",
+                "votes": 60
+              },
+              {
+                "number": 4,
+                "name": "翁明志",
+                "votes": 86
+              }
+            ]
+          },
+          {
+            "town": "北竿鄉",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "陳永財",
+                "votes": 13
+              },
+              {
+                "number": 2,
+                "name": "黃武仁",
+                "votes": 368
+              },
+              {
+                "number": 3,
+                "name": "楊成家",
+                "votes": 30
+              },
+              {
+                "number": 4,
+                "name": "翁明志",
+                "votes": 28
+              }
+            ]
+          },
+          {
+            "town": "莒光鄉",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "陳永財",
+                "votes": 16
+              },
+              {
+                "number": 2,
+                "name": "黃武仁",
+                "votes": 126
+              },
+              {
+                "number": 3,
+                "name": "楊成家",
+                "votes": 2
+              },
+              {
+                "number": 4,
+                "name": "翁明志",
+                "votes": 12
+              }
+            ]
+          },
+          {
+            "town": "東引鄉",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "陳永財",
+                "votes": 4
+              },
+              {
+                "number": 2,
+                "name": "黃武仁",
+                "votes": 283
+              },
+              {
+                "number": 3,
+                "name": "楊成家",
+                "votes": 2
+              },
+              {
+                "number": 4,
+                "name": "翁明志",
+                "votes": 46
+              }
+            ]
+          }
+        ],
+        "countyStatistics": {
+          "registered_voters": 2846,
+          "ballots_cast": 2101,
+          "valid_votes": null,
+          "invalid_votes": null
+        },
+        "derivedCandidateVoteSum": 2065
+      },
+      {
+        "district": "臺灣省第三選舉區",
+        "county": "桃園縣",
+        "pr": 298,
+        "level": "published thesis table; text rechecked; original election report not obtained; percentages excluded",
+        "towns": [
+          {
+            "town": "中壢",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "林熺模",
+                "votes": 3038
+              },
+              {
+                "number": 2,
+                "name": "陳益男",
+                "votes": 908
+              },
+              {
+                "number": 3,
+                "name": "劉興善",
+                "votes": 26465
+              },
+              {
+                "number": 4,
+                "name": "朱鳳芝",
+                "votes": 26999
+              },
+              {
+                "number": 5,
+                "name": "楊敏盛",
+                "votes": 5435
+              },
+              {
+                "number": 6,
+                "name": "余惠南",
+                "votes": 650
+              },
+              {
+                "number": 7,
+                "name": "許國泰",
+                "votes": 29913
+              },
+              {
+                "number": 8,
+                "name": "黃主文",
+                "votes": 13536
+              }
+            ]
+          },
+          {
+            "town": "楊梅",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "林熺模",
+                "votes": 1139
+              },
+              {
+                "number": 2,
+                "name": "陳益男",
+                "votes": 574
+              },
+              {
+                "number": 3,
+                "name": "劉興善",
+                "votes": 6876
+              },
+              {
+                "number": 4,
+                "name": "朱鳳芝",
+                "votes": 7784
+              },
+              {
+                "number": 5,
+                "name": "楊敏盛",
+                "votes": 2262
+              },
+              {
+                "number": 6,
+                "name": "余惠南",
+                "votes": 268
+              },
+              {
+                "number": 7,
+                "name": "許國泰",
+                "votes": 14302
+              },
+              {
+                "number": 8,
+                "name": "黃主文",
+                "votes": 5940
+              }
+            ]
+          },
+          {
+            "town": "龍潭",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "林熺模",
+                "votes": 1027
+              },
+              {
+                "number": 2,
+                "name": "陳益男",
+                "votes": 203
+              },
+              {
+                "number": 3,
+                "name": "劉興善",
+                "votes": 3101
+              },
+              {
+                "number": 4,
+                "name": "朱鳳芝",
+                "votes": 14498
+              },
+              {
+                "number": 5,
+                "name": "楊敏盛",
+                "votes": 3498
+              },
+              {
+                "number": 6,
+                "name": "余惠南",
+                "votes": 141
+              },
+              {
+                "number": 7,
+                "name": "許國泰",
+                "votes": 6669
+              },
+              {
+                "number": 8,
+                "name": "黃主文",
+                "votes": 3622
+              }
+            ]
+          },
+          {
+            "town": "平鎮",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "林熺模",
+                "votes": 1470
+              },
+              {
+                "number": 2,
+                "name": "陳益男",
+                "votes": 588
+              },
+              {
+                "number": 3,
+                "name": "劉興善",
+                "votes": 12341
+              },
+              {
+                "number": 4,
+                "name": "朱鳳芝",
+                "votes": 15704
+              },
+              {
+                "number": 5,
+                "name": "楊敏盛",
+                "votes": 3127
+              },
+              {
+                "number": 6,
+                "name": "余惠南",
+                "votes": 383
+              },
+              {
+                "number": 7,
+                "name": "許國泰",
+                "votes": 17852
+              },
+              {
+                "number": 8,
+                "name": "黃主文",
+                "votes": 6680
+              }
+            ]
+          },
+          {
+            "town": "新屋",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "林熺模",
+                "votes": 534
+              },
+              {
+                "number": 2,
+                "name": "陳益男",
+                "votes": 378
+              },
+              {
+                "number": 3,
+                "name": "劉興善",
+                "votes": 3204
+              },
+              {
+                "number": 4,
+                "name": "朱鳳芝",
+                "votes": 1555
+              },
+              {
+                "number": 5,
+                "name": "楊敏盛",
+                "votes": 1516
+              },
+              {
+                "number": 6,
+                "name": "余惠南",
+                "votes": 189
+              },
+              {
+                "number": 7,
+                "name": "許國泰",
+                "votes": 8791
+              },
+              {
+                "number": 8,
+                "name": "黃主文",
+                "votes": 3312
+              }
+            ]
+          },
+          {
+            "town": "觀音",
+            "candidates": [
+              {
+                "number": 1,
+                "name": "林熺模",
+                "votes": 1255
+              },
+              {
+                "number": 2,
+                "name": "陳益男",
+                "votes": 237
+              },
+              {
+                "number": 3,
+                "name": "劉興善",
+                "votes": 2514
+              },
+              {
+                "number": 4,
+                "name": "朱鳳芝",
+                "votes": 1448
+              },
+              {
+                "number": 5,
+                "name": "楊敏盛",
+                "votes": 1944
+              },
+              {
+                "number": 6,
+                "name": "余惠南",
+                "votes": 159
+              },
+              {
+                "number": 7,
+                "name": "許國泰",
+                "votes": 8169
+              },
+              {
+                "number": 8,
+                "name": "黃主文",
+                "votes": 2568
+              }
+            ]
+          }
+        ],
+        "countyStatistics": null,
+        "derivedCandidateVoteSum": 274766
+      }
+    ],
+    "localStats": [
+      {
+        "county": "新竹市",
+        "ballot": "平地原住民",
+        "pr": 293,
+        "registered_voters": 123,
+        "ballots_cast": 58,
+        "valid_votes": 57,
+        "invalid_votes": 1
+      },
+      {
+        "county": "新竹市",
+        "ballot": "山地原住民",
+        "pr": 293,
+        "registered_voters": 165,
+        "ballots_cast": 93,
+        "valid_votes": 88,
+        "invalid_votes": 5
+      },
+      {
+        "county": "新竹市",
+        "ballot": "農民團體",
+        "pr": 293,
+        "registered_voters": 2341,
+        "ballots_cast": 1941,
+        "valid_votes": 1843,
+        "invalid_votes": 98
+      },
+      {
+        "county": "新竹市",
+        "ballot": "漁民團體",
+        "pr": 293,
+        "registered_voters": 2907,
+        "ballots_cast": 2318,
+        "valid_votes": 2223,
+        "invalid_votes": 95
+      },
+      {
+        "county": "新竹市",
+        "ballot": "勞工團體",
+        "pr": 293,
+        "registered_voters": 15155,
+        "ballots_cast": 9984,
+        "valid_votes": 9249,
+        "invalid_votes": 735
+      },
+      {
+        "county": "新竹市",
+        "ballot": "工業團體",
+        "pr": 293,
+        "registered_voters": 1029,
+        "ballots_cast": 827,
+        "valid_votes": 811,
+        "invalid_votes": 16
+      },
+      {
+        "county": "新竹市",
+        "ballot": "商業團體",
+        "pr": 293,
+        "registered_voters": 2112,
+        "ballots_cast": 1727,
+        "valid_votes": 1685,
+        "invalid_votes": 42
+      },
+      {
+        "county": "新竹市",
+        "ballot": "教育團體",
+        "pr": 293,
+        "registered_voters": 500,
+        "ballots_cast": 422,
+        "valid_votes": 416,
+        "invalid_votes": 6
+      },
+      {
+        "county": "高雄市",
+        "ballot": "平地",
+        "pr": 301,
+        "registered_voters": 1867,
+        "ballots_cast": 985,
+        "valid_votes": 928,
+        "invalid_votes": 57
+      },
+      {
+        "county": "高雄市",
+        "ballot": "山地",
+        "pr": 301,
+        "registered_voters": 421,
+        "ballots_cast": 284,
+        "valid_votes": 265,
+        "invalid_votes": 19
+      },
+      {
+        "county": "高雄市",
+        "ballot": "農民",
+        "pr": 301,
+        "registered_voters": 4546,
+        "ballots_cast": 4139,
+        "valid_votes": 3929,
+        "invalid_votes": 210
+      },
+      {
+        "county": "高雄市",
+        "ballot": "漁民",
+        "pr": 301,
+        "registered_voters": 14005,
+        "ballots_cast": 8869,
+        "valid_votes": 8394,
+        "invalid_votes": 475
+      },
+      {
+        "county": "高雄市",
+        "ballot": "勞工",
+        "pr": 301,
+        "registered_voters": 54313,
+        "ballots_cast": 42199,
+        "valid_votes": 39497,
+        "invalid_votes": 2702
+      },
+      {
+        "county": "高雄市",
+        "ballot": "工業",
+        "pr": 301,
+        "registered_voters": 3040,
+        "ballots_cast": 2507,
+        "valid_votes": 2451,
+        "invalid_votes": 56
+      },
+      {
+        "county": "高雄市",
+        "ballot": "商業",
+        "pr": 301,
+        "registered_voters": 9388,
+        "ballots_cast": 7688,
+        "valid_votes": 7343,
+        "invalid_votes": 345
+      },
+      {
+        "county": "高雄市",
+        "ballot": "教育",
+        "pr": 301,
+        "registered_voters": 6454,
+        "ballots_cast": 5579,
+        "valid_votes": 5488,
+        "invalid_votes": 91
+      }
+    ],
+    "verifiedKeys": [
+      "高雄市第一選舉區:1",
+      "高雄市第一選舉區:2",
+      "高雄市第一選舉區:3",
+      "高雄市第一選舉區:4",
+      "高雄市第一選舉區:5",
+      "高雄市第一選舉區:6",
+      "高雄市第一選舉區:7",
+      "高雄市第一選舉區:8",
+      "高雄市第一選舉區:9",
+      "高雄市第一選舉區:10",
+      "高雄市第一選舉區:11",
+      "高雄市第一選舉區:12",
+      "高雄市第一選舉區:13",
+      "高雄市第二選舉區:1",
+      "高雄市第二選舉區:2",
+      "高雄市第二選舉區:3",
+      "高雄市第二選舉區:4",
+      "高雄市第二選舉區:5",
+      "高雄市第二選舉區:6",
+      "高雄市第二選舉區:7",
+      "高雄市第二選舉區:8",
+      "高雄市第二選舉區:9",
+      "高雄市第二選舉區:10",
+      "高雄市第二選舉區:11"
+    ]
+  }
 }
