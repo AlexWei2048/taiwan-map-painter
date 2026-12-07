@@ -794,6 +794,54 @@
       "researchPR": 313,
       "report": "reports/research-handoffs/20261207-legislative-by-election-20100109-acceptance.json",
       "acceptance": "已验收的证据维度明确；未独立重新读取台东原件，沿用研究转录和指纹。"
+    },
+    "by:legislative:2010-01-09:桃園县:2#precinct-return-archive-314": {
+      "date": "2026-12-07",
+      "state": "resolved",
+      "findings": "原表转录复算177所、99组村里小计、4组乡镇；与正式库票数和投票统计一致。未重复导入。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf",
+        "https://github.com/AlexWei2048/taiwan-map-painter/pull/314"
+      ],
+      "researchPR": 314,
+      "report": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+      "acceptance": "此项仅验收研究转录及逐级对账；原件图像本轮未重读。"
+    },
+    "by:legislative:2010-01-09:台中县:3#precinct-return-archive-314": {
+      "date": "2026-12-07",
+      "state": "resolved",
+      "findings": "原表转录复算170所、64组村里小计、2组乡镇；与正式库票数和投票统计一致。未重复导入。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf",
+        "https://github.com/AlexWei2048/taiwan-map-painter/pull/314"
+      ],
+      "researchPR": 314,
+      "report": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+      "acceptance": "此项仅验收研究转录及逐级对账；原件图像本轮未重读。"
+    },
+    "by:legislative:2010-02-27:桃園县:3#precinct-return-archive-314": {
+      "date": "2026-12-07",
+      "state": "resolved",
+      "findings": "原表转录复算158所、73组村里小计、1组乡镇；与正式库票数和投票统计一致。未重复导入。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf",
+        "https://github.com/AlexWei2048/taiwan-map-painter/pull/314"
+      ],
+      "researchPR": 314,
+      "report": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+      "acceptance": "此项仅验收研究转录及逐级对账；原件图像本轮未重读。"
+    },
+    "by:legislative:2010-02-27:桃園县:3#legal-scope": {
+      "date": "2026-12-07",
+      "state": "pending",
+      "findings": "原公告69里与补充公告新增4里、实际73里原表转录相符。仅采纳文字范围，历史边界几何待核。",
+      "sources": [
+        "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=154",
+        "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=158"
+      ],
+      "researchPR": 314,
+      "report": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+      "acceptance": "历史地图几何需独立核验。"
     }
   }
 }
