@@ -431,7 +431,7 @@ function legislativeParliamentSections(snapshot,year){
    const model=HistoryLegislativeParty.build(year,snapshot),nominationTotal=HistoryLegislativeParty.nominationCount(year);
    const raw=model.parties.reduce((n,p)=>n+p.winners.length+(model.old?p.overseasNominees.length:0),0);
    nominationsComplete=Number.isInteger(nominationTotal)&&raw===nominationTotal;
-   seatsComplete=Boolean(model.matchesOfficial);complete=model.total>0&&model.parties.every(p=>Number.isFinite(p.votes)&&p.votes>=0);
+   seatsComplete=T.legislativeBallotSeats(snapshot,ballot,model,norm).complete;complete=model.total>0&&model.parties.every(p=>Number.isFinite(p.votes)&&p.votes>=0);
    valid=complete?model.total:null;
    for(const p of model.parties){const r=add(p.party);r.votes+=p.votes;r.candidates+=p.winners.filter(c=>!c.disqualified).length+(model.old?p.overseasNominees.length:0);r.elected+=p.seats}
    if(model.old)title+='及侨选（旧制席次计算票）';else title+='（政党票）';
@@ -449,7 +449,7 @@ function legislativeParliamentSections(snapshot,year){
    const quota=nationalQuotas?.[['regional','mountain','plains'].indexOf(ballot)];
    const coverage=Number.isSafeInteger(quota)&&contests.every(c=>Number.isSafeInteger(c.seats)&&c.seats>0)&&contests.reduce((n,c)=>n+c.seats,0)===quota;
    complete=complete&&coverage;
-   seatsComplete=coverage&&contests.every(c=>{const rs=records.filter(r=>r.contest_id===c.contest_id);return rs.length>0&&rs.every(r=>typeof r.elected_official==='boolean'&&String(r.party_name??'').trim()&&!/缺失|待核|未知/.test(r.party_name))&&rs.filter(r=>r.elected_official).length===c.seats});
+   seatsComplete=T.legislativeBallotSeats(snapshot,ballot,null,norm).complete;
    nominationsComplete=complete;valid=complete?votes:null;
    for(const c of records){const r=add(c.party_name);r.votes+=Number.isFinite(c.votes)?c.votes:0;r.candidates++;r.elected+=Number(c.elected_official===true)}
   }

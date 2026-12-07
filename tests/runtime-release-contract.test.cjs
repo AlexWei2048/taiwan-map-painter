@@ -127,10 +127,11 @@ test('2026 publication labels reflect loaded snapshots and leave other election 
 test('Generic party trend lines distinguish no participation from participation without a win',()=>{
  const T=require('../history-trends.js'),ui=read('history-trends-ui.js');
  const snapshot={year:2022,elections:[{office:'mayor',election_id:'e1',year:2022}],
-  contests:[{election_id:'e1',county_name:'台北市',district_name:'台北市',election_date:'2022-11-26'}],
+  contests:[{election_id:'e1',contest_id:'c1',county_name:'台北市',district_name:'台北市',election_date:'2022-11-26',valid_votes:190,seats:1}],
+  candidacies:[{contest_id:'c1',candidate_name:'甲候选人',ballot_number:1,votes:100,party_name:'甲党',elected_official:true},{contest_id:'c1',candidate_name:'乙候选人',ballot_number:2,votes:90,party_name:'乙党',elected_official:false}],
   rows:[
-   {type:'mayor',level:'county',county:'台北市',electorate:'regional',votes:100,party:'甲党',name:'甲候选人',elected:true},
-   {type:'mayor',level:'county',county:'台北市',electorate:'regional',votes:90,party:'乙党',name:'乙候选人',elected:false}
+   {type:'mayor',level:'county',county:'台北市',electorate:'regional',votes:100,number:1,party:'甲党',name:'甲候选人',elected:true},
+   {type:'mayor',level:'county',county:'台北市',electorate:'regional',votes:90,number:2,party:'乙党',name:'乙候选人',elected:false}
   ]};
  const row=T.mapTrend(snapshot,{office:'mayor',electorate:'all',county:'台北市',metric:'party',normalize:value=>value});
  assert.deepEqual(row.participatingParties,['乙党','甲党'].sort((a,b)=>a.localeCompare(b,'zh-CN')));
@@ -159,9 +160,9 @@ test('History asset version keys are unique and current versions are effective',
 
 test('Party trends retain ties and normalize the participation of independent candidates',()=>{
  const T=require('../history-trends.js');
- const snapshot={year:2024,elections:[],contests:[],rows:[
-  {type:'president',level:'county',county:'甲县',electorate:'regional',party:'连署',name:'甲',votes:10},
-  {type:'president',level:'county',county:'甲县',electorate:'regional',party:'乙党',name:'乙',votes:10}
+ const snapshot={year:2024,elections:[{office:'president',election_id:'p'}],contests:[{election_id:'p',contest_id:'c',county_name:'甲县',valid_votes:20,seats:1}],candidacies:[{contest_id:'c',candidate_name:'甲',ballot_number:1,votes:10,party_name:'连署'},{contest_id:'c',candidate_name:'乙',ballot_number:2,votes:10,party_name:'乙党'}],rows:[
+  {type:'president',level:'county',county:'甲县',electorate:'regional',party:'连署',name:'甲',number:1,votes:10},
+  {type:'president',level:'county',county:'甲县',electorate:'regional',party:'乙党',name:'乙',number:2,votes:10}
  ]};
  const row=T.mergePresidentialIndependents(T.mapTrend(snapshot,{office:'president',electorate:'all',metric:'party'}));
  assert.equal(T.partyParticipationValue(row,'并列'),1);
