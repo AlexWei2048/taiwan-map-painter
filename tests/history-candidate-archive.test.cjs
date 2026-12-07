@@ -5,8 +5,8 @@ test('staged rows preserve the raw vote but do not certify nomination or elected
  assert.equal(r.length,302);assert(r.every(x=>x.archiveOnly&&x.elected===null&&x.incumbent===null&&x.listedParty));assert(r.filter(x=>x.ballot==='occupation').every(x=>x.share===null));assert.equal(r.find(x=>x.name==='趙少康').votes,139641);
  assert(A.years('legislative').includes(1989));assert(A.years('provincial-council').includes(1989));assert(A.years('national-assembly').includes(1991));
 });
-test('2005 list winners have neither a personal vote nor inferred nomination rank',()=>{
- const raw=require('../assets/history-national-assembly-2005.json'),r=A.assemblyLists(raw);assert.equal(r.length,300);assert(r.every(x=>x.elected===true&&x.votes===null&&x.share===null&&x.number===null&&x.archiveOnly));
+test('2005 final nominees have documented ranks and no personal votes',()=>{
+ const raw=require('../assets/history-national-assembly-2005.json'),r=A.assemblyLists(raw);assert.equal(r.length,686);assert.equal(r.filter(x=>x.elected===true).length,300);assert(r.every(x=>x.votes===null&&x.share===null&&Number.isInteger(x.number)&&x.archiveOnly));
 });
 test('1996 list rows require explicit evidence for elected status',()=>{
  const l=require('../sources/history-expansion/national-assembly-1996-list-roster-staging.json'),e=require('../sources/history-expansion/national-assembly-1996-list-election-evidence.json'),r=A.assemblyLists({year:1996,listGroups:l.groups,listEvidence:e});

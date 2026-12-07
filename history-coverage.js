@@ -1868,6 +1868,7 @@ function assembly2005NominationCoverage(out,report,snapshot){
  const all=gs.flatMap(g=>g.nominees);if(t.exactAnnouncementMatches!==297||all.filter(n=>n.elected===true).length!==297||t.explicitFemaleMarkers!==178||all.filter(n=>n.femaleMarker==='女').length!==178||gs.find(g=>g.number===4).nominees.some(n=>n.correctedTextName==='王志豐')||gs.find(g=>g.number===11).nominees[70].correctedTextName!=='陳福誠'||!gs.find(g=>g.number===5).nominees.some(n=>n.nameAsExtracted==='葉是民'&&n.correctedTextName==='蔡是民'))throw Error('2005代表提名修正不符');
  const metric=out.all.metrics.find(m=>m.label==='完整提名名录及提名顺序');if(metric)metric.total=686;
  out.all.stagedNomination={nominees:686,groups:12,exactAnnouncementMatches:297,unmatchedOfficialMembers:3,explicitFemaleMarkers:178,finalRankVerified:0};
+ if(out.all.rosterVerified){out.all.coverageNotes.push('此前公告前提名档案保留为历史证据；最终提名以正式公报686条和正式当选公告300人为准。');out.all.verificationReports.push('reports/assembly2005-final-nominations-integration.md');return out;}
  out.all.coverageNotes.push('已暂存12组686条公告前提名资料，人数与公报馆藏一致；297位与正式当选名录姓名完全相同，3处异文待原图核验，178条明确女性标记。公告前顺序不是最终提名顺序；不改变300名正式当选者，也不推定其他人落选。');
  out.all.verificationReports.push('sources/history-expansion/national-assembly-2005-nomination-text-staging.json');return out;
 }
@@ -2336,13 +2337,13 @@ function assemblyTaipei1996OriginalCoverage(out,a,snapshot,normalize=defaultNorm
 function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  const provider=options.nationalAssemblyProvider||root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null);
  if(!provider)throw Error('代表名单票校验组件未载入');
- const errors=provider.validate(snapshot),metric=(group,label,complete,total)=>({group,label,complete,total});
+ const errors=provider.validate(snapshot),verified=!errors.length&&snapshot.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled',metric=(group,label,complete,total)=>({group,label,complete,total});
  function entry(county,profiles,all=false){
   const towns=all?snapshot.towns:snapshot.towns.filter(t=>normalize(t.county)===normalize(profiles[0].county)),n=towns.length;
-  return {county,status:errors.length?'conflict':all?'partial':'core',dataStatus:errors.length?'conflict':all?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:false,rosterCountVerified:all&&!errors.length,
+  return {county,status:errors.length?'conflict':all&&!verified?'partial':'core',dataStatus:errors.length?'conflict':all&&!verified?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:all&&verified,rosterCountVerified:all&&!errors.length,
    contests:all?1:0,candidates:all?12:0,countyRows:profiles.length*12,townRows:n*12,towns:n,
-   metrics:[...(all?[metric('coverage','法定名单席次分配范围',1,1),metric('coverage','政党及联盟名单',12,12),metric('core','名单分配席次',300,300),metric('identity','正式公告当选人名录',snapshot.lists.reduce((n,l)=>n+l.members.length,0),300),metric('identity','完整提名名录及提名顺序',0,null)]:[]),metric('geography','县市名单票',profiles.length,all?25:1),metric('geography','乡镇市区名单票',n,all?368:n),metric('statistics','县市投票统计',profiles.length,all?25:1),metric('statistics','乡镇市区投票统计',n,all?368:n)],
-   coverageNotes:[all?'2005年为全域唯一名单席次分配范围，12组名单、300席。完整提名名录及提名顺序尚未取得，部分姓名尚待原件逐字复核。':'本县市为名单票的报告范围，不分配县市或乡镇当选席次。','逐级票数与投票统计及名单席次算术核对通过；当届原始测绘边界及部分原始资料仍待核。',...errors.slice(0,5)],
+   metrics:[...(all?[metric('coverage','法定名单席次分配范围',1,1),metric('coverage','政党及联盟名单',12,12),metric('core','名单分配席次',300,300),metric('identity','正式公告当选人名录',snapshot.lists.reduce((n,l)=>n+l.members.length,0),300),metric('identity','完整提名名录及提名顺序',verified?686:0,verified?686:null)]:[]),metric('geography','县市名单票',profiles.length,all?25:1),metric('geography','乡镇市区名单票',n,all?368:n),metric('statistics','县市投票统计',profiles.length,all?25:1),metric('statistics','乡镇市区投票统计',n,all?368:n)],
+   coverageNotes:[all?(verified?'2005年全域12组正式提名686人，与300名当选人逐组核对；县市、乡镇不另分配席次。':'2005年为全域唯一名单席次分配范围，12组名单、300席。完整提名名录及提名顺序尚未取得，部分姓名尚待原件逐字复核。'):'本县市为名单票的报告范围，不分配县市或乡镇当选席次。','逐级票数与投票统计及名单席次算术核对通过；当届原始测绘边界及部分原始资料仍待核。',...errors.slice(0,5)],
    verificationReports:['reports/history-expansion-national-assembly-2005-audit.json']};
  }
  return {office:'national-assembly',year:2005,all:entry('全部地区',snapshot.counties,true),counties:snapshot.counties.map(p=>entry(countyKey(normalize(p.county),2005),[p]))};
@@ -3335,9 +3336,9 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
    add(result.all,'nomination_rank','旧制正式提名名录及排序核验',0,160,'identity','unverified');
    add(result.all,'nominee_gender','旧制名单逐人性别核验',0,160,'identity','unverified');
   }else if(office==='national-assembly'&&year===2005){
-   const d=await readPath('assets/history-national-assembly-2005.json'),ns=await archive('national-assembly-2005-nomination-text-staging'),people=d.lists.flatMap(g=>g.members);
-   add(result.all,'nominee_gender','正式当选者性别（明确标记）',people.filter(c=>['男','女'].includes(c.gender||c.genderMarker)).length,people.length,'identity','unverified');
-   add(result.all,'nomination_rank','最终提名顺序核验',ns.totals.finalRankVerified,ns.totals.finalCountReference,'identity','unverified');
+   const d=await readPath('assets/history-national-assembly-2005.json'),ns=await archive('national-assembly-2005-nomination-text-staging'),people=d.lists.flatMap(g=>result.all.rosterVerified?g.nominees:g.members);
+   add(result.all,'nominee_gender',result.all.rosterVerified?'正式提名者性别':'正式当选者性别（明确标记）',people.filter(c=>['男','女'].includes(c.gender||c.genderMarker)).length,people.length,'identity','unverified');
+   add(result.all,'nomination_rank','最终提名顺序核验',result.all.rosterVerified?686:ns.totals.finalRankVerified,ns.totals.finalCountReference,'identity','unverified');
    add(result.all,'reserved_seats_list','名单妇女保障制度及法定名额',d.lists.filter(g=>valid(g.reserved_seats)&&g.reserved_seats_source).length,d.lists.length,'statistics','unverified');
   }
   if(office==='national-assembly'&&[1991,1996].includes(year)){const early=year===1991,[q,r,l,m]=await Promise.all([readPath(assemblyQuotaPaths[year]),archive(early?'national-assembly-1991-seat-distribution-staging':'national-assembly-1996-regional-raw-reconciled'),early?null:archive('national-assembly-1996-list-roster-staging'),early?null:archive('national-assembly-1996-minority-raw-reconciled')]);assemblyLegalQuota(result,q,r,l,m,norm);}
