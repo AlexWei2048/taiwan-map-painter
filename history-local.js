@@ -9,10 +9,12 @@
  const CYCLES={1994:1993,1998:1997,2002:2001,2006:2005,2010:2009};
  const groupedOffice=office=>office==='mayor'||office==='council';
  function cycleYear(year,office){
+  if(office==='council'&&year===1989)return 1990;
   if(!groupedOffice(office))return year;
   return Number(Object.keys(CYCLES).find(end=>CYCLES[end]===year))||year;
  }
  function yearLabel(year,office,separator='/'){
+  if(office==='council'&&Number(year)===1990)return '1989'+separator+'1990';
   const splitYear=groupedOffice(office)&&CYCLES[year]&&!(office==='council'&&Number(year)<=2002);
   return splitYear?CYCLES[year]+separator+year:String(year);
  }

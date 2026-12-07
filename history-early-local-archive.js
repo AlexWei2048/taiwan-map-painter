@@ -51,7 +51,13 @@ function records(result,n=norm){
  for(const p of out){const k=JSON.stringify([p.county,p.district,p.ballot,p.number]);if(keys.has(k)||!safe(p.votes)||p.number===null&&!p.derivedSingleCandidate)throw Error('早期地方档案重复或票数缺失：'+k);keys.add(k)}
  return out;
 }
-const api={records,countyName};
+// Keep raw-year loading available to audits and candidate search.
+function combineCouncilCycle(first,second){
+ const counties=new Set(first.map(r=>r.county));
+ if(first.some(r=>r.office!=='council'||r.year!==1989)||second.some(r=>r.office!=='council'||r.year!==1990||counties.has(r.county)))throw Error('1989/1990议员档案范围重叠或年份错误');
+ return [...first,...second].map(r=>({...r,routeYear:1990}));
+}
+const api={records,countyName,combineCouncilCycle};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryEarlyLocalArchive=api;
 const cache=new Map();
@@ -60,4 +66,5 @@ api.load=(office,year)=>{
  if(!cache.has(key)){const n=typeof simplify==='function'?simplify:norm,p=root.HistoryCoverage.loadEarlyLocalCoverage(office,year,n).then(result=>records(result,n));cache.set(key,p);p.catch(()=>cache.delete(key))}
  return cache.get(key);
 };
+api.loadCycle=(office,year)=>office==='council'&&[1989,1990].includes(year)?Promise.all([api.load(office,1989),api.load(office,1990)]).then(([first,second])=>combineCouncilCycle(first,second)):api.load(office,year);
 })(typeof globalThis!=='undefined'?globalThis:this);

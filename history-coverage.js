@@ -3992,7 +3992,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    if(entry.byElection)appendByElectionDetails(entry);
  }
  function draw(office,ys,results,isBy=false){
-   const yearLabel=y=>isBy?String(y):root.HistoryLocal.yearLabel(y,office);
+   const yearLabel=y=>isBy||office==='council'&&[1989,1990].includes(y)?String(y):root.HistoryLocal.yearLabel(y,office);
   const q=defaultNorm(countyFilter.value).replaceAll('金门县','金门').replaceAll('连江县','马祖');
   const names=['全部地区',...countyRows(results)].filter(county=>(!q||defaultNorm(isBy?county+' '+ys.map(y=>countyLabel(county,y)).join(' '):countyLabel(county,ys[0])).replaceAll('金门县','金门').replaceAll('连江县','马祖').includes(q))&&ys.some((y,i)=>matrixMatches(matrixEntry(results[i],county,y,office),statusFilter.value)));
   const table=element('table',undefined,'coverage-matrix'),head=element('thead'),row=element('tr');row.append(element('th','当届县市'));
