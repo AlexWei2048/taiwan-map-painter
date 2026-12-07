@@ -331,7 +331,7 @@ test('Party-list trends use the specified nine parties and exclude independents 
  assert.ok(T.partyListTrendExcluded('连署'));
  assert.ok(!T.partyListTrendExcluded('无党团结联盟'));
  assert.notEqual(T.partyListTrendKey('绿党社会民主党联盟'),T.partyListTrendKey('台湾绿党'));
- const snapshot={year:2020,rows:[{type:'legislative',electorate:'party',level:'national',party:'基進黨',votes:3},{type:'legislative',electorate:'party',level:'national',party:'台灣基進',votes:7},{type:'legislative',electorate:'party',level:'national',party:'甲',votes:90}]};
+ const snapshot={year:2020,elections:[{office:'legislative',election_id:'e'}],contests:[{contest_id:'party',election_id:'e',electorate:'party',valid_votes:100}],rows:[{type:'legislative',electorate:'party',level:'national',party:'基進黨',votes:3},{type:'legislative',electorate:'party',level:'national',party:'台灣基進',votes:7},{type:'legislative',electorate:'party',level:'national',party:'甲',votes:90}]};
  const r=T.legislativeVoteShares(snapshot,{office:'legislative',electorate:'party'})[0];
  assert.equal(r.votes['台湾基进'],10);assert.equal(r.valid,100);assert.equal(r.parties['台湾基进'],10);
 });
@@ -389,12 +389,15 @@ test('Presidential independent aliases merge cached and raw vote rows without al
 test('Old list vote normalization excludes independents, not the nonpartisan alliance; other ballot types stay unchanged',()=>{
  const rows=[{party:'中国国民党',votes:40},{party:'民主联盟',votes:10},{party:'无党团结联盟',votes:5},{party:'无党籍',votes:20},{party:'连署',votes:5},{party:'甲党',votes:20}].map(r=>({...r,type:'legislative',electorate:'party',level:'national'}));
  const conf={office:'legislative',electorate:'party'};
- const r=T.legislativeVoteShares({year:2004,rows},conf)[0];
+ const make=(year,rows,total)=>({year,rows,elections:[{office:'legislative',election_id:'e'}],contests:[{contest_id:'party',election_id:'e',electorate:'party',valid_votes:total}]});
+ const r=T.legislativeVoteShares(make(2004,rows,100),conf)[0];
  assert.equal(r.rawValid,100);assert.equal(r.excludedVotes,25);assert.equal(r.valid,75);
  assert.equal(r.parties['中国国民党'],40/75*100);assert.equal(r.parties['无党团结联盟'],5/75*100);
  assert.ok(!Object.hasOwn(r.parties,'无党籍'));assert.ok(T.partyListTrendGroups([r]).other.includes('民主联盟'));
- const later=T.legislativeVoteShares({year:2008,rows},conf)[0];assert.equal(later.valid,100);assert.equal(later.parties['中国国民党'],40);
- const empty=T.legislativeVoteShares({year:2004,rows:rows.filter(x=>x.party==='无党籍')},conf)[0];assert.equal(empty.complete,false);assert.equal(empty.valid,null);
+ const laterRows=rows.map(x=>({...x,party:x.party==='无党籍'?'乙党':x.party==='连署'?'丙党':x.party}));
+ const later=T.legislativeVoteShares(make(2008,laterRows,100),conf)[0];assert.equal(later.valid,100);assert.equal(later.parties['中国国民党'],40);
+ assert.equal(T.legislativeVoteShares(make(2008,rows,100),conf)[0].complete,false);
+ const empty=T.legislativeVoteShares(make(2004,rows.filter(x=>x.party==='无党籍'),20),conf)[0];assert.equal(empty.complete,false);assert.equal(empty.valid,null);
 });
 test('Percentage drag preserves zoom span and bounds the range to 0–100',()=>{
  assert.deepEqual(T.percentPanRange([10,40],12),[22,52]);
@@ -446,4 +449,30 @@ test('2014–2022 township trend includes the six elected mountain districts and
   assert.equal(Object.values(national.parties).reduce((a,b)=>a+b,0),204);
   assert.equal(national.valid,T.localPartyVoteShares(s,{office:'township',normalize:norm})[0].valid);
  }
+});
+
+test('Legislative vote trends reconcile display rows with legal candidate returns and reject same-total errors',()=>{
+ const rows=[{type:'legislative',electorate:'regional',level:'county',county:'甲县',district:'甲县第1选区',number:'01',name:'甲',party:'甲党',votes:60},{type:'legislative',electorate:'regional',level:'county',county:'甲县',district:'甲县第1选区',number:'02',name:'乙',party:'乙党',votes:40}];
+ const s={year:2024,elections:[{office:'legislative',election_id:'e'}],contests:[{contest_id:'a',election_id:'e',electorate:'regional',county_name:'甲县',district_name:'甲县第1选区',seats:1,valid_votes:100}],candidacies:rows.map((r,i)=>({contest_id:'a',candidacy_id:'a'+i,ballot_number:i+1,candidate_name:r.name,party_name:r.party,votes:r.votes})),rows};
+ const conf={office:'legislative',electorate:'regional',county:'甲县'};
+ assert.equal(T.legislativeVoteShares(s,conf)[0].valid,100);
+ const shifted={...s,rows:[{...rows[0],votes:59},{...rows[1],votes:41}]};
+ assert.equal(T.legislativeVoteShares(shifted,conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...s,rows:[...rows,{...rows[0],votes:0}]},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...s,contests:[{...s.contests[0],valid_votes:null}]},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...s,rows:[{...rows[0],votes:100}]},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteEvidence(s,'regional','','',rows).complete,false);
+});
+test('Geographic list trends reject duplicate and per-party offset errors while preserving verified old-system denominator',()=>{
+ const n=(party,votes,county='')=>({type:'legislative',electorate:'party',level:county?'county':'national',county,party,votes});
+ const rows=[n('甲党',60),n('乙党',40),n('甲党',30,'甲县'),n('乙党',20,'甲县'),n('甲党',30,'乙县'),n('乙党',20,'乙县')];
+ const s={year:2024,elections:[{office:'legislative',election_id:'e'}],contests:[{contest_id:'p',election_id:'e',electorate:'party',valid_votes:100}],rows};
+ const conf={office:'legislative',electorate:'party',county:'甲县'};
+ assert.equal(T.legislativeVoteShares(s,conf)[0].valid,50);
+ const shifted=rows.map((r,i)=>i===2?{...r,votes:29}:i===3?{...r,votes:21}:r);
+ assert.equal(T.legislativeVoteShares({...s,rows:shifted},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...s,rows:[...rows,n('甲党',0,'甲县')]},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...s,contests:[{...s.contests[0],valid_votes:101}]},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...s,rows:rows.filter((r,i)=>i!==3)},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...s,rows:rows.filter((r,i)=>i!==0)}, {...conf,county:''})[0].complete,false);
 });

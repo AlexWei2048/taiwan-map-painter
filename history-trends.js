@@ -274,6 +274,61 @@ function historicalScopeRows(snapshot,selection,anchor){
   return result;
  });
 }
+// Compare the displayed geographic grain with the original legal returns.
+// County subtotals of national ballots must close per candidate/party, not just
+// in aggregate. Older calculation votes can omit nonparticipating parties.
+function legislativeVoteEvidence(snapshot,ballot,county,focus,rows,normalize=String){
+ const fail=reason=>({complete:false,reason,valid:null}),ok=valid=>({complete:true,reason:'',valid});
+ const vote=n=>Number.isSafeInteger(n)&&n>=0;
+ const norm=v=>normalize(String(v??'')).trim(),party=p=>Core.partyIdentity(Core.historicalParty(p,normalize));
+ const num=v=>/^\d+$/.test(norm(v))?String(Number(v)):norm(v);
+ const ids=electionIds(snapshot,'legislative'),all=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&Core.identity(c.electorate)===ballot);
+ const rosterKey=r=>JSON.stringify([norm(r.district),num(r.number),norm(r.name),party(r.party)]);
+ const partyKey=r=>norm(r.party||r.name);
+ const old=Number(snapshot.year)<2008,rawKey=ballot==='party'?partyKey:rosterKey;
+ function map(list,key){
+  const out=new Map();
+  for(const r of list){const k=key(r);if(!k||!vote(r.votes)||party(r.party||r.name)==='政党资料缺失'||out.has(k))return null;out.set(k,r.votes)}
+  return out;
+ }
+ const same=(a,b)=>a&&b&&a.size===b.size&&[...a].every(([k,v])=>b.get(k)===v);
+ const shown=map(rows,rawKey);
+ if(!shown||!rows.length)return fail('得票记录缺失、重复或推荐政党待核');
+ const sum=m=>[...m.values()].reduce((n,v)=>n+v,0);
+ const direct=(cs,list)=>{
+  const wantedIds=new Set(cs.map(c=>c.contest_id)),records=(snapshot.candidacies||[]).filter(c=>wantedIds.has(c.contest_id)),byId=new Map(cs.map(c=>[c.contest_id,c]));
+  const evidence=directContestVotes(cs,records,normalize);
+  if(!evidence.complete)return fail('正式选区有效票与候选人票表未逐区对账');
+  const source=map(records.map(r=>({district:byId.get(r.contest_id).district_name,number:r.ballot_number,name:r.candidate_name,party:r.party_name,votes:r.votes})),rosterKey);
+  return same(source,list)?ok(evidence.valid):fail('展示票表与正式候选人记录不一致');
+ };
+ if(ballot==='regional'||!county&&ballot!=='party'){
+  const cs=all.filter(c=>(!county||norm(c.county_name)===county)&&(!focus||Core.districtNumber(c.district_name)===Core.districtNumber(focus)));
+  if(!county){const year=Number(snapshot.year),quotas=year===1992?[119,3,3]:year===1995?[122,3,3]:[1998,2001,2004].includes(year)?[168,4,4]:[2008,2012,2016,2020,2024].includes(year)?[73,3,3]:null,expected=quotas?.[['regional','plains','mountain'].indexOf(ballot)];
+   if(!Number.isSafeInteger(expected)||cs.some(c=>!Number.isSafeInteger(c.seats)||c.seats<=0)||cs.reduce((n,c)=>n+c.seats,0)!==expected)return fail('当届法定选区目录尚未核全');
+  }
+  return direct(cs,shown);
+ }
+ const nationalRows=(snapshot.rows||[]).filter(r=>r.type==='legislative'&&r.electorate===ballot&&r.level==='national');
+ const national=map(nationalRows,rawKey);
+ if(!national||!national.size)return fail('全国票表缺失或重复');
+ if(ballot==='party'){
+  if(all.length!==1||!vote(all[0].valid_votes)||sum(national)!==all[0].valid_votes)return fail('名单票与当届有效票未对账');
+  if(!old&&nationalRows.some(r=>partyListTrendExcluded(party(r.party||r.name))))return fail('独立政党票不得混入无党籍计算票');
+ }else{
+  const evidence=direct(all,national);
+  if(!evidence.complete)return evidence;
+ }
+ if(!county)return same(shown,national)?ok(sum(national)):fail('全国展示票表与原票表不一致');
+ const countyRows=(snapshot.rows||[]).filter(r=>r.type==='legislative'&&r.electorate===ballot&&r.level==='county');
+ const groups=new Map(),rollup=new Map();
+ for(const r of countyRows){const name=norm(r.county),k=rawKey(r);if(!name||!national.has(k)||!vote(r.votes))return fail('地方票表与全国名录未匹配');
+  if(!groups.has(name))groups.set(name,new Set());const set=groups.get(name);if(set.has(k))return fail('地方票表存在重复记录');set.add(k);rollup.set(k,(rollup.get(k)||0)+r.votes);
+ }
+ if(!same(rollup,national))return fail('县市汇总与全国逐项票数未对账');
+ if((ballot!=='party'||!old)&&shown.size!==national.size)return fail('地方候选人或政党名录不完整');
+ return ok(sum(shown));
+}
 // Party shares come from one ballot and one geographic grain. The combined
 // national view uses the party-list allocation vote, never adds four ballots.
 function legislativeVoteShares(snapshot,selection,anchor){
@@ -292,8 +347,9 @@ function legislativeVoteShares(snapshot,selection,anchor){
   const rows=(snapshot.rows||[]).filter(r=>r.type==='legislative'&&r.electorate===ballot&&r.level===level&&
    (!actualCounty||norm(r.county)===actualCounty)&&(!focus||Core.districtNumber(r.district)===Core.districtNumber(focus)));
   if(!rows.length)return empty('该票种当前范围没有可核实的得票记录');
-  if(rows.some(r=>!Number.isFinite(r.votes)||r.votes<0))return empty('该票种得票资料不完整');
-  const rawValid=rows.reduce((n,r)=>n+r.votes,0);
+  const evidence=legislativeVoteEvidence(snapshot,ballot,actualCounty,focus,rows,norm);
+  if(!evidence.complete)return empty(evidence.reason);
+  const rawValid=evidence.valid;
   if(!rawValid)return empty('该票种有效票为零');
   const votes=Object.create(null);let excludedVotes=0;
   for(const r of rows){
@@ -716,7 +772,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);
