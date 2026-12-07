@@ -1,0 +1,1854 @@
+{
+  "schemaVersion": 1,
+  "verifiedDate": "2026-12-07",
+  "asOfMain": "90323fec859265119944fbd1abf00d022fb92145",
+  "sourceDocs": [
+    {
+      "filename": "2022.pdf",
+      "url": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+      "documentNumber": "1113150255",
+      "sha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb"
+    },
+    {
+      "filename": "2025.pdf",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031185/ch02/type3/gov15/num2/Eg.pdf",
+      "documentNumber": "1143150729",
+      "sha256": "2cb3caf5372190e13b38ee7137c76b2004a47c1bedad37dcfc13f01bd1d87ca6"
+    },
+    {
+      "filename": "2026.pdf",
+      "url": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+      "documentNumber": "1153150253",
+      "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629"
+    }
+  ],
+  "counties": [
+    {
+      "county": "新竹縣",
+      "countyCode": "10004",
+      "taskIds": {
+        "2022": "2def6c1b69cbb9929dec4bff",
+        "2026": "f9fcee0c84929657f5bdc1ae"
+      },
+      "seats2022": 37,
+      "seats2026": 37,
+      "oldDistricts": 13,
+      "newDistricts": 14,
+      "districts": [
+        {
+          "district": 1,
+          "assetId": "council:10004:01",
+          "electorate": "regional",
+          "relation": "split",
+          "old2022": {
+            "district": 1,
+            "assetId": "2022:新竹縣:regional:新竹縣第01選舉區",
+            "scope": "竹北市",
+            "seats": 12,
+            "reserved": 3,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "竹北市尚義里、崇義里、新港里、大義里、白地里、大眉里、麻園里、溪州里、新庄里、聯興里、泰和里、新社里、新國里、竹義里、新崙里等15個里",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "竹北市尚義里、崇義里、新港里、大義里、白地里、大眉里、麻園里、溪州里、新庄里、聯興里、泰和里、新社里、新國里、竹義里、新崙里",
+            "seats": 4,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7,
+            "villagesWithinZhubei": [
+              "尚義里",
+              "崇義里",
+              "新港里",
+              "大義里",
+              "白地里",
+              "大眉里",
+              "麻園里",
+              "溪州里",
+              "新庄里",
+              "聯興里",
+              "泰和里",
+              "新社里",
+              "新國里",
+              "竹義里",
+              "新崙里"
+            ]
+          }
+        },
+        {
+          "district": 2,
+          "assetId": "council:10004:02",
+          "electorate": "regional",
+          "relation": "split",
+          "old2022": {
+            "district": 1,
+            "assetId": "2022:新竹縣:regional:新竹縣第01選舉區",
+            "scope": "竹北市",
+            "seats": 12,
+            "reserved": 3,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "竹北市竹北里、竹仁里、福德里、北崙里、中崙里、文化里、興安里、斗崙里、北興里、十興里、鹿場里、東興里、中興里、東平里、東海里、隘口里等16里",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "竹北市竹北里、竹仁里、福德里、北崙里、中崙里、文化里、興安里、斗崙里、北興里、十興里、鹿場里、東興里、中興里、東平里、東海里、隘口里",
+            "seats": 9,
+            "reserved": 2,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7,
+            "villagesWithinZhubei": [
+              "竹北里",
+              "竹仁里",
+              "福德里",
+              "北崙里",
+              "中崙里",
+              "文化里",
+              "興安里",
+              "斗崙里",
+              "北興里",
+              "十興里",
+              "鹿場里",
+              "東興里",
+              "中興里",
+              "東平里",
+              "東海里",
+              "隘口里"
+            ]
+          }
+        },
+        {
+          "district": 3,
+          "assetId": "council:10004:03",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 2,
+            "assetId": "2022:新竹縣:regional:新竹縣第02選舉區",
+            "scope": "湖口鄉",
+            "seats": 5,
+            "reserved": 1,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "湖口鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "湖口鄉",
+            "seats": 5,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 4,
+          "assetId": "council:10004:04",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 3,
+            "assetId": "2022:新竹縣:regional:新竹縣第03選舉區",
+            "scope": "新豐鄉",
+            "seats": 3,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "新豐鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "新豐鄉",
+            "seats": 3,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 5,
+          "assetId": "council:10004:05",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 4,
+            "assetId": "2022:新竹縣:regional:新竹縣第04選舉區",
+            "scope": "關西鎮",
+            "seats": 2,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "關西鎮",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "關西鎮",
+            "seats": 2,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 6,
+          "assetId": "council:10004:06",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 5,
+            "assetId": "2022:新竹縣:regional:新竹縣第05選舉區",
+            "scope": "新埔鎮",
+            "seats": 2,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "新埔鎮",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "新埔鎮",
+            "seats": 2,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 7,
+          "assetId": "council:10004:07",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 6,
+            "assetId": "2022:新竹縣:regional:新竹縣第06選舉區",
+            "scope": "橫山鄉、尖石鄉",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "橫山鄉、尖石鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "橫山鄉、尖石鄉",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 8,
+          "assetId": "council:10004:08",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 7,
+            "assetId": "2022:新竹縣:regional:新竹縣第07選舉區",
+            "scope": "芎林鄉",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "芎林鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "芎林鄉",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 9,
+          "assetId": "council:10004:09",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 8,
+            "assetId": "2022:新竹縣:regional:新竹縣第08選舉區",
+            "scope": "竹東鎮、五峰鄉",
+            "seats": 6,
+            "reserved": 1,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "竹東鎮、五峰鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "竹東鎮、五峰鄉",
+            "seats": 5,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 10,
+          "assetId": "council:10004:10",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 9,
+            "assetId": "2022:新竹縣:regional:新竹縣第09選舉區",
+            "scope": "寶山鄉",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "寶山鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "寶山鄉",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 11,
+          "assetId": "council:10004:11",
+          "electorate": "regional",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 10,
+            "assetId": "2022:新竹縣:regional:新竹縣第10選舉區",
+            "scope": "北埔鄉、峨眉鄉",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "北埔鄉、峨眉鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "北埔鄉、峨眉鄉",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 12,
+          "assetId": "council:10004:12",
+          "electorate": "plains",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 11,
+            "assetId": "2022:新竹縣:plains:新竹縣第11選舉區",
+            "scope": "新竹縣之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "新竹縣之平地原住民",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "新竹縣之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 13,
+          "assetId": "council:10004:13",
+          "electorate": "mountain",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 12,
+            "assetId": "2022:新竹縣:mountain:新竹縣第12選舉區",
+            "scope": "尖石鄉及竹北市、湖口鄉、新豐鄉、關西鎮、新埔鎮、橫山鄉之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "尖石鄉及竹北市、湖口鄉、新豐鄉、關西鎮、新埔鎮、橫山鄉之山地原住民",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "尖石鄉及竹北市、湖口鄉、新豐鄉、關西鎮、新埔鎮、橫山鄉之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [
+              "council:10004:13",
+              "council:10004:14"
+            ],
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          }
+        },
+        {
+          "district": 14,
+          "assetId": "council:10004:14",
+          "electorate": "mountain",
+          "relation": "same_scope_renumbered",
+          "old2022": {
+            "district": 13,
+            "assetId": "2022:新竹縣:mountain:新竹縣第13選舉區",
+            "scope": "五峰鄉及芎林鄉、竹東鎮、寶山鄉、北埔鄉、峨眉鄉之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              7
+            ],
+            "seatPage": 7
+          },
+          "change2025": {
+            "scopeLiteral": "五峰鄉及芎林鄉、竹東鎮、寶山鄉、北埔鄉、峨眉鄉之山地原住民",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "五峰鄉及芎林鄉、竹東鎮、寶山鄉、北埔鄉、峨眉鄉之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [
+              "council:10004:13",
+              "council:10004:14"
+            ],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        }
+      ]
+    },
+    {
+      "county": "彰化縣",
+      "countyCode": "10007",
+      "taskIds": {
+        "2022": "9134eef8d6fbfded41716a12",
+        "2026": "cc9343927456b379cd2c9535"
+      },
+      "seats2022": 54,
+      "seats2026": 55,
+      "oldDistricts": 9,
+      "newDistricts": 10,
+      "districts": [
+        {
+          "district": 1,
+          "assetId": "council:10007:01",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 1,
+            "assetId": "2022:彰化縣:regional:彰化縣第01選舉區",
+            "scope": "彰化市、花壇鄉、芬園鄉",
+            "seats": 13,
+            "reserved": 3,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "彰化市、花壇鄉、芬園鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "彰化市、花壇鄉、芬園鄉",
+            "seats": 12,
+            "reserved": 3,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 2,
+          "assetId": "council:10007:02",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 2,
+            "assetId": "2022:彰化縣:regional:彰化縣第02選舉區",
+            "scope": "鹿港鎮、福興鄉、秀水鄉",
+            "seats": 7,
+            "reserved": 1,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "鹿港鎮、福興鄉、秀水鄉",
+            "page": [
+              1
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "鹿港鎮、福興鄉、秀水鄉",
+            "seats": 7,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 3,
+          "assetId": "council:10007:03",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 3,
+            "assetId": "2022:彰化縣:regional:彰化縣第03選舉區",
+            "scope": "和美鎮、伸港鄉、線西鄉",
+            "seats": 6,
+            "reserved": 1,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "和美鎮、伸港鄉、線西鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "和美鎮、伸港鄉、線西鄉",
+            "seats": 6,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 4,
+          "assetId": "council:10007:04",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 4,
+            "assetId": "2022:彰化縣:regional:彰化縣第04選舉區",
+            "scope": "員林市、大村鄉、永靖鄉",
+            "seats": 8,
+            "reserved": 2,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "員林市、大村鄉、永靖鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "員林市、大村鄉、永靖鄉",
+            "seats": 9,
+            "reserved": 2,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 5,
+          "assetId": "council:10007:05",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 5,
+            "assetId": "2022:彰化縣:regional:彰化縣第05選舉區",
+            "scope": "溪湖鎮、埔鹽鄉、埔心鄉",
+            "seats": 5,
+            "reserved": 1,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "溪湖鎮、埔鹽鄉、埔心鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "溪湖鎮、埔鹽鄉、埔心鄉",
+            "seats": 5,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 6,
+          "assetId": "council:10007:06",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 6,
+            "assetId": "2022:彰化縣:regional:彰化縣第06選舉區",
+            "scope": "田中鎮、社頭鄉、二水鄉",
+            "seats": 4,
+            "reserved": 1,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "田中鎮、社頭鄉、二水鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "田中鎮、社頭鄉、二水鄉",
+            "seats": 4,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 7,
+          "assetId": "council:10007:07",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 7,
+            "assetId": "2022:彰化縣:regional:彰化縣第07選舉區",
+            "scope": "北斗鎮、田尾鄉、埤頭鄉、溪州鄉",
+            "seats": 5,
+            "reserved": 1,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "北斗鎮、田尾鄉、埤頭鄉、溪州鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "北斗鎮、田尾鄉、埤頭鄉、溪州鄉",
+            "seats": 5,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 8,
+          "assetId": "council:10007:08",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 8,
+            "assetId": "2022:彰化縣:regional:彰化縣第08選舉區",
+            "scope": "二林鎮、大城鄉、芳苑鄉、竹塘鄉",
+            "seats": 5,
+            "reserved": 1,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "二林鎮、大城鄉、芳苑鄉、竹塘鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "二林鎮、大城鄉、芳苑鄉、竹塘鄉",
+            "seats": 5,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 9,
+          "assetId": "council:10007:09",
+          "electorate": "plains",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 9,
+            "assetId": "2022:彰化縣:plains:彰化縣第09選舉區",
+            "scope": "彰化縣之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          },
+          "change2025": {
+            "scopeLiteral": "彰化縣之平地原住民",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "彰化縣之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        },
+        {
+          "district": 10,
+          "assetId": "council:10007:10",
+          "electorate": "mountain",
+          "relation": "new_electorate",
+          "old2022": null,
+          "change2025": {
+            "scopeLiteral": "彰化縣之山地原住民",
+            "page": [
+              2
+            ],
+            "conditional": true
+          },
+          "new2026": {
+            "scope": "彰化縣之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              8
+            ],
+            "seatPage": 8
+          }
+        }
+      ]
+    },
+    {
+      "county": "雲林縣",
+      "countyCode": "10009",
+      "taskIds": {
+        "2022": "d78295bba5a63da94f1c4f8c",
+        "2026": "0b06f997b83a7a6c2d7705ca"
+      },
+      "seats2022": 43,
+      "seats2026": 45,
+      "oldDistricts": 6,
+      "newDistricts": 8,
+      "districts": [
+        {
+          "district": 1,
+          "assetId": "council:10009:01",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 1,
+            "assetId": "2022:雲林縣:regional:雲林縣第01選舉區",
+            "scope": "斗六市、莿桐鄉、林內鄉",
+            "seats": 10,
+            "reserved": 2,
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          },
+          "change2025": {
+            "scopeLiteral": "斗六市、莿桐鄉、林內鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "斗六市、莿桐鄉、林內鄉",
+            "seats": 10,
+            "reserved": 2,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        },
+        {
+          "district": 2,
+          "assetId": "council:10009:02",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 2,
+            "assetId": "2022:雲林縣:regional:雲林縣第02選舉區",
+            "scope": "斗南鎮、古坑鄉、大埤鄉",
+            "seats": 6,
+            "reserved": 1,
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          },
+          "change2025": {
+            "scopeLiteral": "斗南鎮、古坑鄉、大埤鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "斗南鎮、古坑鄉、大埤鄉",
+            "seats": 6,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        },
+        {
+          "district": 3,
+          "assetId": "council:10009:03",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 3,
+            "assetId": "2022:雲林縣:regional:雲林縣第03選舉區",
+            "scope": "虎尾鎮、土庫鎮、褒忠鄉、元長鄉",
+            "seats": 9,
+            "reserved": 2,
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          },
+          "change2025": {
+            "scopeLiteral": "虎尾鎮、土庫鎮、褒忠鄉、元長鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "虎尾鎮、土庫鎮、褒忠鄉、元長鄉",
+            "seats": 9,
+            "reserved": 2,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        },
+        {
+          "district": 4,
+          "assetId": "council:10009:04",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 4,
+            "assetId": "2022:雲林縣:regional:雲林縣第04選舉區",
+            "scope": "西螺鎮、二崙鄉、崙背鄉",
+            "seats": 6,
+            "reserved": 1,
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          },
+          "change2025": {
+            "scopeLiteral": "西螺鎮、二崙鄉、崙背鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "西螺鎮、二崙鄉、崙背鄉",
+            "seats": 6,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        },
+        {
+          "district": 5,
+          "assetId": "council:10009:05",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 5,
+            "assetId": "2022:雲林縣:regional:雲林縣第05選舉區",
+            "scope": "臺西鄉、麥寮鄉、東勢鄉、四湖鄉",
+            "seats": 7,
+            "reserved": 1,
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          },
+          "change2025": {
+            "scopeLiteral": "臺西鄉、麥寮鄉、東勢鄉、四湖鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "臺西鄉、麥寮鄉、東勢鄉、四湖鄉",
+            "seats": 7,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        },
+        {
+          "district": 6,
+          "assetId": "council:10009:06",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 6,
+            "assetId": "2022:雲林縣:regional:雲林縣第06選舉區",
+            "scope": "北港鎮、口湖鄉、水林鄉",
+            "seats": 5,
+            "reserved": 1,
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          },
+          "change2025": {
+            "scopeLiteral": "北港鎮、口湖鄉、水林鄉",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "北港鎮、口湖鄉、水林鄉",
+            "seats": 5,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        },
+        {
+          "district": 7,
+          "assetId": "council:10009:07",
+          "electorate": "plains",
+          "relation": "new_electorate",
+          "old2022": null,
+          "change2025": {
+            "scopeLiteral": "雲林縣之平地原住民",
+            "page": [
+              2
+            ],
+            "conditional": true
+          },
+          "new2026": {
+            "scope": "雲林縣之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        },
+        {
+          "district": 8,
+          "assetId": "council:10009:08",
+          "electorate": "mountain",
+          "relation": "new_electorate",
+          "old2022": null,
+          "change2025": {
+            "scopeLiteral": "雲林縣之山地原住民",
+            "page": [
+              2
+            ],
+            "conditional": true
+          },
+          "new2026": {
+            "scope": "雲林縣之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              9
+            ],
+            "seatPage": 9
+          }
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "countyCode": "10017",
+      "taskIds": {
+        "2022": "5e13e3dde33584673a35dbd0",
+        "2026": "b2f39f19a2a4d0200a30ef4d"
+      },
+      "seats2022": 31,
+      "seats2026": 32,
+      "oldDistricts": 8,
+      "newDistricts": 9,
+      "districts": [
+        {
+          "district": 1,
+          "assetId": "council:10017:01",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 1,
+            "assetId": "2022:基隆市:regional:基隆市第01選舉區",
+            "scope": "中正區",
+            "seats": 4,
+            "reserved": 1,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "中正區",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "中正區",
+            "seats": 4,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 2,
+          "assetId": "council:10017:02",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 2,
+            "assetId": "2022:基隆市:regional:基隆市第02選舉區",
+            "scope": "信義區",
+            "seats": 4,
+            "reserved": 1,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "信義區",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "信義區",
+            "seats": 5,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 3,
+          "assetId": "council:10017:03",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 3,
+            "assetId": "2022:基隆市:regional:基隆市第03選舉區",
+            "scope": "仁愛區",
+            "seats": 4,
+            "reserved": 1,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "仁愛區",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "仁愛區",
+            "seats": 3,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 4,
+          "assetId": "council:10017:04",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 4,
+            "assetId": "2022:基隆市:regional:基隆市第04選舉區",
+            "scope": "中山區",
+            "seats": 4,
+            "reserved": 1,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "中山區",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "中山區",
+            "seats": 4,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 5,
+          "assetId": "council:10017:05",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 5,
+            "assetId": "2022:基隆市:regional:基隆市第05選舉區",
+            "scope": "安樂區",
+            "seats": 7,
+            "reserved": 1,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "安樂區",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "安樂區",
+            "seats": 7,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 6,
+          "assetId": "council:10017:06",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 6,
+            "assetId": "2022:基隆市:regional:基隆市第06選舉區",
+            "scope": "暖暖區",
+            "seats": 3,
+            "reserved": 0,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "暖暖區",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "暖暖區",
+            "seats": 3,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 7,
+          "assetId": "council:10017:07",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 7,
+            "assetId": "2022:基隆市:regional:基隆市第07選舉區",
+            "scope": "七堵區",
+            "seats": 4,
+            "reserved": 1,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "七堵區",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "七堵區",
+            "seats": 4,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 8,
+          "assetId": "council:10017:08",
+          "electorate": "plains",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 8,
+            "assetId": "2022:基隆市:plains:基隆市第08選舉區",
+            "scope": "基隆市之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              13
+            ],
+            "seatPage": 13
+          },
+          "change2025": {
+            "scopeLiteral": "基隆市之平地原住民",
+            "page": [
+              2
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "基隆市之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 9,
+          "assetId": "council:10017:09",
+          "electorate": "mountain",
+          "relation": "new_electorate",
+          "old2022": null,
+          "change2025": {
+            "scopeLiteral": "基隆市之山地原住民",
+            "page": [
+              2
+            ],
+            "conditional": true
+          },
+          "new2026": {
+            "scope": "基隆市之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "countyCode": "10018",
+      "taskIds": {
+        "2022": "23d729815209d95e167abfe2",
+        "2026": "252141dca1ae848c49090b66"
+      },
+      "seats2022": 34,
+      "seats2026": 35,
+      "oldDistricts": 6,
+      "newDistricts": 7,
+      "districts": [
+        {
+          "district": 1,
+          "assetId": "council:10018:01",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 1,
+            "assetId": "2022:新竹市:regional:新竹市第01選舉區",
+            "scope": "東門里、榮光里、成功里、育賢里、中正里、親仁里、文華里、復中里、三民里、公園里、東園里、東山里、東勢里、光復里、前溪里、水源里、千甲里、綠水里、埔頂里、仙宮里、龍山里、新莊里、關新里、仙水里、金山里、建功里、光明里、立功里、軍功里、武功里、豐功里、科園里、關東里、建華里、錦華里、復興里",
+            "seats": 12,
+            "reserved": 3,
+            "scopePages": [
+              13,
+              14
+            ],
+            "seatPage": 13,
+            "existing2022VillageCodes": [
+              "10018010005",
+              "10018010006",
+              "10018010007",
+              "10018010011",
+              "10018010012",
+              "10018010017",
+              "10018010018",
+              "10018010019",
+              "10018010020",
+              "10018010013",
+              "10018010021",
+              "10018010027",
+              "10018010022",
+              "10018010023",
+              "10018010038",
+              "10018010039",
+              "10018010040",
+              "10018010026",
+              "10018010041",
+              "10018010032",
+              "10018010042",
+              "10018010043",
+              "10018010054",
+              "10018010044",
+              "10018010045",
+              "10018010037",
+              "10018010033",
+              "10018010035",
+              "10018010036",
+              "10018010025",
+              "10018010024",
+              "10018010047",
+              "10018010046",
+              "10018010048",
+              "10018010051",
+              "10018010050"
+            ]
+          },
+          "change2025": {
+            "scopeLiteral": "東門里、榮光里、成功里、育賢里、中正里、親仁里、文華里、復中里、三民里、公園里、東園里、東山里、東勢里、光復里、前溪里、水源里、千甲里、綠水里、埔頂里、仙宮里、龍山里、新莊里、關新里、仙水里、金山里、建功里、光明里、立功里、軍功里、武功里、豐功里、科園里、關東里、建華里、錦華里、復興里",
+            "page": [
+              3
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "東門里、榮光里、成功里、育賢里、中正里、親仁里、文華里、復中里、三民里、公園里、東園里、東山里、東勢里、光復里、前溪里、水源里、千甲里、綠水里、埔頂里、仙宮里、龍山里、新莊里、關新里、仙水里、金山里、建功里、光明里、立功里、軍功里、武功里、豐功里、科園里、關東里、建華里、錦華里、復興里",
+            "seats": 12,
+            "reserved": 3,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 2,
+          "assetId": "council:10018:02",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 2,
+            "assetId": "2022:新竹市:regional:新竹市第02選舉區",
+            "scope": "南門里、關帝里、南市里、福德里、振興里、新興里、竹蓮里、南大里、寺前里、下竹里、頂竹里、光鎮里、高峰里、柴橋里、新光里、湖濱里、明湖里",
+            "seats": 4,
+            "reserved": 1,
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14,
+            "existing2022VillageCodes": [
+              "10018010001",
+              "10018010004",
+              "10018010003",
+              "10018010002",
+              "10018010016",
+              "10018010029",
+              "10018010009",
+              "10018010015",
+              "10018010010",
+              "10018010008",
+              "10018010014",
+              "10018010028",
+              "10018010031",
+              "10018010030",
+              "10018010049",
+              "10018010052",
+              "10018010053"
+            ]
+          },
+          "change2025": {
+            "scopeLiteral": "南門里、關帝里、南市里、福德里、振興里、新興里、竹蓮里、南大里、寺前里、下竹里、頂竹里、光鎮里、高峰里、柴橋里、新光里、湖濱里、明湖里",
+            "page": [
+              3
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "南門里、關帝里、南市里、福德里、振興里、新興里、竹蓮里、南大里、寺前里、下竹里、頂竹里、光鎮里、高峰里、柴橋里、新光里、湖濱里、明湖里",
+            "seats": 4,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 3,
+          "assetId": "council:10018:03",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 3,
+            "assetId": "2022:新竹市:regional:新竹市第03選舉區",
+            "scope": "客雅里、中雅里、育英里、曲溪里、西雅里、南勢里、大鵬里、西門里、仁德里、潛園里、中央里、崇禮里、石坊里、興南里、台溪里",
+            "seats": 2,
+            "reserved": 0,
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14,
+            "existing2022VillageCodes": [
+              "10018020030",
+              "10018020045",
+              "10018020031",
+              "10018020032",
+              "10018020033",
+              "10018020034",
+              "10018020035",
+              "10018020001",
+              "10018020002",
+              "10018020003",
+              "10018020004",
+              "10018020005",
+              "10018020006",
+              "10018020007",
+              "10018020044"
+            ]
+          },
+          "change2025": {
+            "scopeLiteral": "客雅里、中雅里、育英里、曲溪里、西雅里、南勢里、大鵬里、西門里、仁德里、潛園里、中央里、崇禮里、石坊里、興南里、台溪里",
+            "page": [
+              3
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "客雅里、中雅里、育英里、曲溪里、西雅里、南勢里、大鵬里、西門里、仁德里、潛園里、中央里、崇禮里、石坊里、興南里、台溪里",
+            "seats": 2,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              14,
+              15
+            ],
+            "seatPage": 14
+          }
+        },
+        {
+          "district": 4,
+          "assetId": "council:10018:04",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 4,
+            "assetId": "2022:新竹市:regional:新竹市第04選舉區",
+            "scope": "北門里、中興里、大同里、中山里、長和里、新民里、民富里、水田里、文雅里、光田里、士林里、福林里、古賢里、湳雅里、舊社里、武陵里、南寮里、舊港里、康樂里、港北里、中寮里、海濱里、磐石里、新雅里、光華里、金華里、境福里、金竹里、湳中里、金雅里",
+            "seats": 9,
+            "reserved": 2,
+            "scopePages": [
+              14
+            ],
+            "seatPage": 14,
+            "existing2022VillageCodes": [
+              "10018020008",
+              "10018020009",
+              "10018020010",
+              "10018020011",
+              "10018020012",
+              "10018020013",
+              "10018020014",
+              "10018020015",
+              "10018020016",
+              "10018020017",
+              "10018020018",
+              "10018020019",
+              "10018020020",
+              "10018020021",
+              "10018020022",
+              "10018020023",
+              "10018020024",
+              "10018020025",
+              "10018020026",
+              "10018020027",
+              "10018020028",
+              "10018020029",
+              "10018020037",
+              "10018020038",
+              "10018020039",
+              "10018020040",
+              "10018020036",
+              "10018020041",
+              "10018020042",
+              "10018020043"
+            ]
+          },
+          "change2025": {
+            "scopeLiteral": "北門里、中興里、大同里、中山里、長和里、新民里、民富里、水田里、文雅里、光田里、士林里、福林里、古賢里、湳雅里、舊社里、武陵里、南寮里、舊港里、康樂里、港北里、中寮里、海濱里、磐石里、新雅里、光華里、金華里、境福里、金竹里、湳中里、金雅里",
+            "page": [
+              3
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "北門里、中興里、大同里、中山里、長和里、新民里、民富里、水田里、文雅里、光田里、士林里、福林里、古賢里、湳雅里、舊社里、武陵里、南寮里、舊港里、康樂里、港北里、中寮里、海濱里、磐石里、新雅里、光華里、金華里、境福里、金竹里、湳中里、金雅里",
+            "seats": 9,
+            "reserved": 2,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              15
+            ],
+            "seatPage": 15
+          }
+        },
+        {
+          "district": 5,
+          "assetId": "council:10018:05",
+          "electorate": "regional",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 5,
+            "assetId": "2022:新竹市:regional:新竹市第05選舉區",
+            "scope": "頂埔里、中埔里、埔前里、牛埔里、樹下里、浸水里、虎林里、虎山里、港南里、大庄里、美山里、朝山里、東香里、香山里、香村里、海山里、鹽水里、內湖里、南港里、中隘里、南隘里、大湖里、茄苳里、頂福里",
+            "seats": 6,
+            "reserved": 1,
+            "scopePages": [
+              15
+            ],
+            "seatPage": 15,
+            "existing2022VillageCodes": [
+              "10018030009",
+              "10018030007",
+              "10018030006",
+              "10018030008",
+              "10018030005",
+              "10018030004",
+              "10018030003",
+              "10018030002",
+              "10018030001",
+              "10018030013",
+              "10018030014",
+              "10018030015",
+              "10018030010",
+              "10018030012",
+              "10018030011",
+              "10018030016",
+              "10018030022",
+              "10018030021",
+              "10018030023",
+              "10018030020",
+              "10018030019",
+              "10018030018",
+              "10018030017",
+              "10018030024"
+            ]
+          },
+          "change2025": {
+            "scopeLiteral": "頂埔里、中埔里、埔前里、牛埔里、樹下里、浸水里、虎林里、虎山里、港南里、大庄里、美山里、朝山里、東香里、香山里、香村里、海山里、鹽水里、內湖里、南港里、中隘里、南隘里、大湖里、茄苳里、頂福里",
+            "page": [
+              3
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "頂埔里、中埔里、埔前里、牛埔里、樹下里、浸水里、虎林里、虎山里、港南里、大庄里、美山里、朝山里、東香里、香山里、香村里、海山里、鹽水里、內湖里、南港里、中隘里、南隘里、大湖里、茄苳里、頂福里",
+            "seats": 6,
+            "reserved": 1,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              15
+            ],
+            "seatPage": 15
+          }
+        },
+        {
+          "district": 6,
+          "assetId": "council:10018:06",
+          "electorate": "plains",
+          "relation": "same_scope",
+          "old2022": {
+            "district": 6,
+            "assetId": "2022:新竹市:plains:新竹市第06選舉區",
+            "scope": "新竹市之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "scopePages": [
+              15
+            ],
+            "seatPage": 15
+          },
+          "change2025": {
+            "scopeLiteral": "新竹市之平地原住民",
+            "page": [
+              3
+            ],
+            "conditional": false
+          },
+          "new2026": {
+            "scope": "新竹市之平地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              15
+            ],
+            "seatPage": 15
+          }
+        },
+        {
+          "district": 7,
+          "assetId": "council:10018:07",
+          "electorate": "mountain",
+          "relation": "new_electorate",
+          "old2022": null,
+          "change2025": {
+            "scopeLiteral": "新竹市之山地原住民",
+            "page": [
+              3
+            ],
+            "conditional": true
+          },
+          "new2026": {
+            "scope": "新竹市之山地原住民",
+            "seats": 1,
+            "reserved": 0,
+            "sharedQuotaGroup": [],
+            "scopePages": [
+              15
+            ],
+            "seatPage": 15
+          }
+        }
+      ]
+    }
+  ]
+}
