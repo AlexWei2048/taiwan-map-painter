@@ -81,6 +81,14 @@
   for(const x of p.derivedStatistics){if(keys.some(k=>sum(ds.filter(d=>x.source_constituencies.includes(d.number)),d=>d[k])!==x.statistics[k]))fail();}
   return {...archive,districts:archive.districts.map(d=>patched.get(d)||d)};
  }
+ function applyHualien1994CouncilEvidence(archive){
+  const ds=archive.districts.filter(d=>d.county==='花蓮縣'&&d.number===5&&d.electorate==='plains');
+  const d=ds[0],c=d?.candidates.find(c=>c[0]===2);
+  if(ds.length!==1||!c||c[1]!=='曾玉霞'||c[2]!==1618||c[4]!=='女'||c[5]!==true||d.candidates.length!==6||d.seats!==2||d.valid_votes!==6128||d.candidates.reduce((n,c)=>n+c[2],0)!==6128||d.candidates.filter(c=>c[5]).length!==2||d.incumbent_sources?.[2]?.value===false)throw Error('1994花莲县议员身份原件对账失败');
+  const incumbent={"value":true,"source_url":"https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/25%E8%8A%B1%E8%93%AE%E7%B8%A3/%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%AC%AC1-10%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=4","source_locator":"2005年花莲县第5选区选举公报第1号曾玉霞，履历明确第11、12、13、14届议员。","secondary_source":"https://www.hlcc.gov.tw/upfile/20091015092355-f174.pdf#page=1","additional_source":"https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0023.jpg","source_report":"sources/history-expansion/research/1994-hualien-council-name-resolution/evidence.json","method":"documented_consecutive_term_biography","confidence":"official_council_and_election_bulletin_term_crosscheck","limitation":"相邻连续任期与同届议员简介互证，非投票日逐日任免名册；本轮公报和问政报告文字可读、截图失败，同届原图沿用研究交接。","election_date":"1994-01-29","original_name":"曾玉霞","ballot_number":2,"votes":1618};
+  const nameSource={"source_report":"sources/history-expansion/research/1994-hualien-council-name-resolution/evidence.json","source_url":"https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0023.jpg","corroboration_url":"https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0039.jpg","variant":"曾玉蘭","variant_source":"https://hlcc.digital.th.gov.tw/application.php?act=getimg&file=024c-13-01/024c-13-01-0033.jpg","disposition":"retain_existing_name_pending_original_election_return"};
+  return {...archive,districts:archive.districts.map(x=>x===d?{...x,incumbent_sources:{...x.incumbent_sources,2:x.incumbent_sources?.[2]??incumbent},name_sources:{...x.name_sources,2:x.name_sources?.[2]??nameSource}}:x)};
+ }
  function loadLegacyCouncil(fetcher){
   if(!legacyCouncilRequest)legacyCouncilRequest=(async()=>{
    const response=await fetcher(legacyCouncilUrl);
@@ -103,7 +111,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(applyHsinchu1994CouncilEvidence(archive),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(archive)),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -1068,7 +1076,7 @@
   }
   return [...new Set(names.filter(n=>typeof n==='string'&&n.trim()).map(normalize))];
  }
- const api={applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
