@@ -61,7 +61,7 @@
  Object.assign(versions,{'history-core.js':'20261207-seat-coverage1','history-workspace.js':'20261207-seat-coverage1','history-2022.js':'20261207-seat-coverage1'});
  Object.assign(versions,{'history-core.js':'20261207-township-scope1','history-workspace.js':'20261207-township-scope1','history-2022.js':'20261207-township-scope1'});
  Object.assign(versions,{'history-workspace.js':'20261207-scope-clarity1','history-by-election-ui.js':'20261207-scope-clarity1'});
- Object.assign(versions,{'history-core.js':'20261207-boundary-confidence1','history-legislative.js':'20261207-boundary-confidence1','history-2022.js':'20261207-boundary-legend2'});
+ Object.assign(versions,{'history-core.js':'20261207-city-township-scope2','history-legislative.js':'20261207-boundary-confidence1','history-2022.js':'20261207-boundary-legend2'});
  Object.assign(versions,{'history-early-workspace.js':'20261207-early-party-scope2','history-by-election-ui.js':'20261207-boundary-guard2'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.

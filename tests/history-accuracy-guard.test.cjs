@@ -26,3 +26,5 @@ test('Party placeholders never become a party or independent nomination in stati
  }
  assert.equal(O.model(snapshot(),'mayor').parties[1].party,'无党籍');
 });
+
+test('city administrative districts remain non-electoral even when their mayor contests are not in this cycle',()=>{for(const year of [2005,2009]){const s=require('../assets/history-local-'+year+'.json');assert.equal(H.townshipScopeStatus({snapshot:s,county:'台北市',town:'松山区'}),'not-held');assert.equal(H.townshipScopeStatus({snapshot:s,county:'高雄市'}),'not-held');assert.equal(H.townshipScopeStatus({snapshot:s,county:'高雄县',town:'桃源乡',hasVotes:true}),'recorded');}const partial={year:2014,elections:[{office:'township',election_id:'t',coverage:'partial'}],contests:[]};assert.equal(H.townshipScopeStatus({snapshot:partial,county:'台北市'}),'not-held');assert.equal(H.townshipScopeStatus({snapshot:partial,county:'高雄市',town:'桃源区'}),'unverified');assert.equal(H.townshipScopeStatus({snapshot:partial,county:'台中市',town:'和平区'}),'unverified');assert.equal(H.townshipScopeStatus({snapshot:partial,county:'未知县'}),'unverified');assert.equal(H.townshipScopeStatus({snapshot:partial,county:'台北市',hasVotes:true}),'recorded');});

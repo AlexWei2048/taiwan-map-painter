@@ -68,6 +68,14 @@
   const elections=(snapshot.elections||[]).filter(e=>e.office==='township'),ids=new Set(elections.map(e=>e.election_id));
   const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)),inCounty=contests.filter(c=>normalize(c.county_name)===name);
   if(inCounty.some(c=>countyLevel||normalize(c.district_name)===local))return 'recorded';
+  // City districts are administrative offices, not autonomous townships. This
+  // is independent of which city mayors happened to vote in a split cycle.
+  // The four-year cycles from 2014 include special mountain districts; never
+  // extrapolate the pre-merger city rule to those expanded jurisdictions.
+  // https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003 (arts. 57, 58, 83-2)
+  // https://www.moi.gov.tw/cp.aspx?n=674 (2014 mountain district reform)
+  const year=Number(snapshot.year),city=name.replace(/^原/,'').replace(/^臺/,'台');
+  if(Number.isInteger(year)&&year>=1994&&(['台北市','基隆市','新竹市','嘉义市','嘉義市'].includes(city)||year<2010&&['台中市','台南市','高雄市'].includes(city)))return 'not-held';
   if(!elections.length||!contests.length||elections.some(e=>e.coverage==='partial')||snapshot.completeness==='partial')return 'unverified';
   const mayorIds=new Set((snapshot.elections||[]).filter(e=>e.office==='mayor').map(e=>e.election_id));
   const knownCounty=inCounty.length>0||(snapshot.contests||[]).some(c=>mayorIds.has(c.election_id)&&normalize(c.county_name)===name);
