@@ -383,14 +383,12 @@ function parliamentStats(row,conf,totalLeg){
  const accepts=e=>totalLeg?['regional','plains','mountain','indigenous'].includes(C.identity(e)):ballot==='all'||C.identity(e)===ballot;
  const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&accepts(c.electorate)&&(!row.county||norm(c.county_name)===row.county)&&(!conf.focus||!isLeg||ballot!=='regional'||C.districtNumber(c.district_name)===C.districtNumber(conf.focus)));
  const contestIds=new Set(contests.map(c=>c.contest_id));
- const seen=new Set(),records=[];
- for(const c of snapshot.candidacies||[]){if(!contestIds.has(c.contest_id))continue;const id=c.candidacy_id||[c.contest_id,c.ballot_number,c.candidate_name].join('|');if(seen.has(id))continue;seen.add(id);records.push(c)}
- const expected=contests.length&&contests.every(c=>Number.isFinite(c.valid_votes))?contests.reduce((s,c)=>s+c.valid_votes,0):null;
- const votes=records.reduce((s,c)=>s+(Number.isFinite(c.votes)?c.votes:0),0);
+ const records=(snapshot.candidacies||[]).filter(c=>contestIds.has(c.contest_id));
+ const evidence=T.directContestVotes(contests,records,norm),votes=evidence.valid;
  const directSeats=records.filter(c=>c.elected_official===true).length;
  const totalSeats=Object.values(row.parties||{}).reduce((s,n)=>s+n,0);
  const listModel=totalLeg||listOnly?HistoryLegislativeParty.build(row.year,snapshot):null;
- const complete=records.length>0&&records.every(c=>Number.isFinite(c.votes)&&c.votes>=0)&&(expected===null||expected===votes)&&(totalLeg?listModel?.matchesOfficial&&directSeats+listModel.totalAssigned===totalSeats:directSeats===totalSeats);
+ const complete=evidence.complete&&(totalLeg?T.legislativeBallotSeats(snapshot,'party',listModel,norm).complete&&directSeats+listModel.totalAssigned===totalSeats:directSeats===totalSeats);
  if(!listOnly&&complete){
   for(const p of stats.values()){p.candidates=0;p.directElected=0}
   for(const c of records){const p=add(c.party_name);p.votes=(p.votes??0)+c.votes;p.candidates=(p.candidates??0)+1;p.directElected=(p.directElected??0)+Number(c.elected_official===true)}
@@ -404,11 +402,12 @@ function parliamentStats(row,conf,totalLeg){
   // The published roster total includes the disqualified 2004 nominee; the valid candidate count excludes that entry.
   const rawRosterCount=model.parties.reduce((n,p)=>n+p.winners.length+(model.old?p.overseasNominees.length:0),0);
   const rostersComplete=Number.isInteger(nominationTotal)&&rawRosterCount===nominationTotal;
-  listValid=model.total>0?model.total:null;
+  const listEvidence=T.legislativePartyVotes(snapshot,model,norm),listSeats=T.legislativeBallotSeats(snapshot,'party',model,norm).complete;
+  listValid=listEvidence.valid;
   for(let i=0;i<model.parties.length;i++){
-   const p=model.parties[i],s=add(p.party);s.listVotes=Number.isFinite(p.votes)?(s.listVotes??0)+p.votes:null;
+   const p=model.parties[i],s=add(p.party);s.listVotes=listEvidence.complete?(s.listVotes??0)+p.votes:null;
    if(listOnly){s.votes=s.listVotes;s.candidates=rostersComplete?(s.candidates??0)+counts[i]:null}
-   else{s.listCandidates=rostersComplete?(s.listCandidates??0)+counts[i]:null;s.listElected=model.matchesOfficial?(s.listElected??0)+p.seats:null;if(complete){s.candidates=s.candidates??0;s.directElected=s.directElected??0}}
+   else{s.listCandidates=rostersComplete?(s.listCandidates??0)+counts[i]:null;s.listElected=listSeats?(s.listElected??0)+p.seats:null;if(complete){s.candidates=s.candidates??0;s.directElected=s.directElected??0}}
   }
   if(totalLeg)list={valid:listValid,old:model.old};
  }
@@ -431,17 +430,16 @@ function legislativeParliamentSections(snapshot,year){
    const model=HistoryLegislativeParty.build(year,snapshot),nominationTotal=HistoryLegislativeParty.nominationCount(year);
    const raw=model.parties.reduce((n,p)=>n+p.winners.length+(model.old?p.overseasNominees.length:0),0);
    nominationsComplete=Number.isInteger(nominationTotal)&&raw===nominationTotal;
-   seatsComplete=T.legislativeBallotSeats(snapshot,ballot,model,norm).complete;complete=model.total>0&&model.parties.every(p=>Number.isFinite(p.votes)&&p.votes>=0);
-   valid=complete?model.total:null;
+   const evidence=T.legislativePartyVotes(snapshot,model,norm);
+   seatsComplete=T.legislativeBallotSeats(snapshot,ballot,model,norm).complete;complete=evidence.complete;
+   valid=evidence.valid;
    for(const p of model.parties){const r=add(p.party);r.votes+=p.votes;r.candidates+=p.winners.filter(c=>!c.disqualified).length+(model.old?p.overseasNominees.length:0);r.elected+=p.seats}
    if(model.old)title+='及侨选（旧制席次计算票）';else title+='（政党票）';
   }else{
    const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&C.identity(c.electorate)===ballot),contestIds=new Set(contests.map(c=>c.contest_id));
-   const seen=new Set(),records=[];
-   for(const c of snapshot.candidacies||[]){if(!contestIds.has(c.contest_id))continue;const k=c.candidacy_id||[c.contest_id,c.ballot_number,c.candidate_name].join('|');if(seen.has(k))continue;seen.add(k);records.push(c)}
-   const expected=contests.length&&contests.every(c=>Number.isFinite(c.valid_votes))?contests.reduce((n,c)=>n+c.valid_votes,0):null;
-   const votes=records.reduce((n,c)=>n+(Number.isFinite(c.votes)?c.votes:0),0);
-   complete=records.length>0&&contests.every(c=>{const rs=records.filter(r=>r.contest_id===c.contest_id);return rs.length>0&&rs.every(r=>Number.isSafeInteger(r.votes)&&r.votes>=0&&String(r.party_name??'').trim()&&!/缺失|待核|未知/.test(r.party_name))&&(!Number.isSafeInteger(c.valid_votes)||rs.reduce((n,r)=>n+r.votes,0)===c.valid_votes)})&&(expected===null||expected===votes);
+   const records=(snapshot.candidacies||[]).filter(c=>contestIds.has(c.contest_id));
+   const evidence=T.directContestVotes(contests,records,norm);
+   const votes=evidence.valid;complete=evidence.complete;
    // Seats are independently verifiable even if a candidate vote is missing.
    // Independently verify the statutory national seat quota; a missing entire
    // district must not masquerade as a complete ballot.

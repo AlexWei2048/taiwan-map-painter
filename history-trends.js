@@ -628,6 +628,43 @@ function majorityBoundary(points){
  const angle=seats===total?0:(points[seats-1].angle+points[seats].angle)/2;
  return {seats,angle};
 }
+// Validate votes independently of seats. Never net errors across districts,
+// deduplicate away source conflicts, or use candidate sums as official totals.
+function directContestVotes(contests,records,normalize=String){
+ const fail={complete:false,valid:null},valid=v=>Number.isSafeInteger(v)&&v>=0;
+ const ids=new Set(contests.map(c=>c.contest_id));
+ if(!contests.length||ids.size!==contests.length||ids.has(undefined)||ids.has(null)||ids.has(''))return fail;
+ const byContest=new Map(contests.map(c=>[c.contest_id,[]])),seen=new Set();
+ for(const r of records){
+  if(!byContest.has(r.contest_id)||!valid(r.votes)||Core.historicalParty(r.party_name,normalize)==='政党资料缺失')return fail;
+  const name=normalize(String(r.candidate_name??'')).trim(),number=String(r.ballot_number??'').trim();
+  const ballot=/^\d+$/.test(number)?String(Number(number)):number;
+  const identity=JSON.stringify([r.contest_id,ballot?'number':'name',ballot||name]),id=r.candidacy_id;
+  if(!name||seen.has(identity)||id&&seen.has('id:'+id))return fail;
+  seen.add(identity);if(id)seen.add('id:'+id);byContest.get(r.contest_id).push(r);
+ }
+ let total=0;
+ for(const c of contests){const rows=byContest.get(c.contest_id);if(!rows.length||!valid(c.valid_votes)||rows.reduce((n,r)=>n+r.votes,0)!==c.valid_votes)return fail;total+=c.valid_votes}
+ return {complete:Number.isSafeInteger(total),valid:Number.isSafeInteger(total)?total:null};
+}
+// National list rows use the recorded ballot total, including independents in
+// old-system calculation votes. The displayed party denominator excludes them.
+function legislativePartyVotes(snapshot,model,normalize=String){
+ const fail={complete:false,valid:null},valid=v=>Number.isSafeInteger(v)&&v>=0;
+ const ids=electionIds(snapshot,'legislative'),contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&Core.identity(c.electorate)==='party');
+ if(contests.length!==1||!valid(contests[0].valid_votes))return fail;
+ const rows=(snapshot.rows||[]).filter(r=>r.type==='legislative'&&r.electorate==='party'&&r.level==='national');
+ const key=p=>Core.partyIdentity(Core.historicalParty(p,normalize)),source=new Map(),seen=new Set(),old=Number(snapshot.year)<2008;
+ if(!rows.length||model?.old!==old)return fail;
+ let total=0;
+ for(const r of rows){const k=key(r.party||r.name);if(!valid(r.votes)||k==='政党资料缺失'||seen.has(k))return fail;seen.add(k);total+=r.votes;
+  if(partyListTrendExcluded(k)){if(!old)return fail;continue}source.set(k,r.votes)}
+ if(total!==contests[0].valid_votes||!source.size||!Array.isArray(model.parties)||model.parties.length!==source.size)return fail;
+ const modelKeys=new Set();
+ for(const p of model.parties){const k=key(p.party);if(modelKeys.has(k)||!source.has(k)||source.get(k)!==p.votes)return fail;modelKeys.add(k)}
+ const sum=[...source.values()].reduce((n,v)=>n+v,0);
+ return sum>0&&model.total===sum?{complete:true,valid:sum}:fail;
+}
 // National seats are independently verified; missing allocation must not become zero.
 function legislativeBallotSeats(snapshot,ballot,listModel=null,normalize=String){
  const year=Number(snapshot.year),direct=year===1992?[119,3,3]:year===1995?[122,3,3]:[1998,2001,2004].includes(year)?[168,4,4]:[2008,2012,2016,2020,2024].includes(year)?[73,3,3]:null;
@@ -679,7 +716,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);

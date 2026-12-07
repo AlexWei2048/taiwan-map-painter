@@ -1272,11 +1272,19 @@ test('History controls omit manual reload and update buttons in both entrances',
 
 test('Parliament ballot comparisons survive an incomplete different ballot and detect missing whole districts',()=>{
  const source=read('history-trends-ui.js'),part=source.slice(source.indexOf('function legislativeParliamentSections('),source.indexOf('function priorParliament('));
- const calc=new Function('C','displayParty','norm','HistoryLegislativeParty',part+';return legislativeParliamentBreakdown;')({partyIdentity:String,identity:String},String,String,{nominationCount:()=>1,build:()=>({old:false,total:100,matchesOfficial:true,parties:[{party:'甲党',votes:100,seats:34,winners:[{name:'甲',elected:true}],overseasNominees:[]}]})});
- const sample=bad=>{const contests=[['regional',73],['mountain',3],['plains',3]].flatMap(([b,n])=>Array.from({length:b==='regional'?n:1},(_,i)=>({contest_id:b+i,election_id:'e',electorate:b,seats:b==='regional'?1:n,valid_votes:100*(b==='regional'?1:n)})));return {year:2024,elections:[{office:'legislative',election_id:'e'}],contests,candidacies:contests.flatMap(c=>Array.from({length:c.seats},(_,i)=>({contest_id:c.contest_id,candidacy_id:c.contest_id+'-'+i,candidate_name:'甲'+i,party_name:'甲党',ballot_number:i+1,votes:100,elected_official:bad&&c.electorate==='plains'?null:true})))}};
+ const T=require('./history-trends.js'),C=require('./history-core.js');
+ const calc=new Function('C','T','displayParty','norm','HistoryLegislativeParty',part+';return legislativeParliamentBreakdown;')(C,T,String,String,{nominationCount:()=>1,build:()=>({old:false,total:100,totalAssigned:34,matchesOfficial:true,parties:[{party:'甲党',votes:100,seats:34,winners:[{name:'甲',elected:true}],overseasNominees:[]}]})});
+ const sample=bad=>{const contests=[['regional',73],['mountain',3],['plains',3]].flatMap(([b,n])=>Array.from({length:b==='regional'?n:1},(_,i)=>({contest_id:b+i,election_id:'e',electorate:b,seats:b==='regional'?1:n,valid_votes:100*(b==='regional'?1:n)})));return {year:2024,elections:[{office:'legislative',election_id:'e'}],contests:[...contests,{contest_id:'party',election_id:'e',electorate:'party',valid_votes:100}],rows:[{type:'legislative',electorate:'party',level:'national',party:'甲党',votes:100}],candidacies:contests.flatMap(c=>Array.from({length:c.seats},(_,i)=>({contest_id:c.contest_id,candidacy_id:c.contest_id+'-'+i,candidate_name:'甲'+i,party_name:'甲党',ballot_number:i+1,votes:100,elected_official:bad&&c.electorate==='plains'?null:true})))}};
  const r=calc(sample(false),sample(true),2024,2020,113,null);assert.equal(r.sections[0].total.change,0);assert.equal(r.sections[1].total.change,0);assert.equal(r.sections[2].total.change,null);assert.equal(r.total.change,null);
  const broken=sample(false);broken.candidacies[0].votes=null;const v=calc(broken,sample(false),2024,2020,113,113);assert.equal(v.sections[0].valid,null);assert.equal(v.sections[0].total.elected,73);
  const missing=sample(false);missing.contests.shift();const m=calc(missing,sample(false),2024,2020,112,113);assert.equal(m.sections[0].complete,false);assert.equal(m.sections[0].seatsComplete,false);assert.equal(m.total.elected,null);
+ const absent=sample(false);absent.contests[0].valid_votes=null;const a=calc(absent,sample(false),2024,2020,113,113);assert.equal(a.sections[0].valid,null);assert.equal(a.sections[0].total.elected,73);
+ const offset=sample(false);offset.candidacies[0].votes=99;offset.candidacies[1].votes=101;const o=calc(offset,sample(false),2024,2020,113,113);assert.equal(o.sections[0].valid,null);assert.equal(o.sections[0].total.elected,73);
+ const duplicate=sample(false);duplicate.candidacies.push({...duplicate.candidacies[0],candidacy_id:'other',votes:0,elected_official:false});assert.equal(calc(duplicate,null,2024,null,113,null).sections[0].valid,null);
+ const unknown=sample(false);unknown.candidacies.push({contest_id:'regional0',candidate_name:'乙',ballot_number:2,party_name:'—',votes:0,elected_official:false});assert.equal(calc(unknown,null,2024,null,113,null).sections[0].valid,null);
+ const listMissing=sample(false);listMissing.rows[0].votes=null;const l=calc(listMissing,null,2024,null,113,null);assert.equal(l.sections[3].valid,null);assert.equal(l.sections[3].total.elected,34);
+ assert.equal(calc(sample(false),null,2024,null,113,null).sections[3].valid,100);
+
 });
 
 
@@ -1300,4 +1308,26 @@ test('Every election-office selector uses the shared public category order while
   const known=values.filter(v=>order.includes(v));if(!known.length)continue;
   assert.deepEqual(known,order.filter(v=>known.includes(v)),m[0].match(/id="([^"]+)"/)?.[1]);
  }
+});
+
+test('Party-list vote evidence retains the old independent-vote exclusion and refuses duplicate or absent official totals',()=>{
+ const T=require('./history-trends.js');
+ const snapshot={year:1992,elections:[{election_id:'e',office:'legislative'}],contests:[{contest_id:'p',election_id:'e',electorate:'party',valid_votes:150}],rows:[{type:'legislative',electorate:'party',level:'national',party:'甲党',votes:100},{type:'legislative',electorate:'party',level:'national',party:'无党籍',votes:50}]};
+ const model={old:true,total:100,parties:[{party:'甲党',votes:100}]};
+ assert.deepEqual(T.legislativePartyVotes(snapshot,model),{complete:true,valid:100});
+ assert.equal(T.legislativePartyVotes({...snapshot,contests:[{...snapshot.contests[0],valid_votes:null}]},model).complete,false);
+ assert.equal(T.legislativePartyVotes({...snapshot,rows:[...snapshot.rows,{...snapshot.rows[0],votes:0}]},model).complete,false);
+ assert.equal(T.legislativePartyVotes(snapshot,{...model,total:99}).complete,false);
+ assert.equal(T.legislativePartyVotes({...snapshot,year:2024},{...model,old:false}).complete,false);
+});
+test('Direct contest vote evidence preserves true zero and does not net mismatched district totals',()=>{
+ const T=require('./history-trends.js');
+ const contests=[{contest_id:'a',valid_votes:0},{contest_id:'b',valid_votes:2}];
+ const records=[{contest_id:'a',candidate_name:'甲',ballot_number:'01',party_name:'无党籍',votes:0},{contest_id:'b',candidate_name:'乙',ballot_number:1,party_name:'甲党',votes:2}];
+ assert.deepEqual(T.directContestVotes(contests,records),{complete:true,valid:2});
+ assert.equal(T.directContestVotes([contests[0]],[records[0]]).valid,0);
+ assert.equal(T.directContestVotes(contests,[{...records[0],votes:1},{...records[1],votes:1}]).complete,false);
+ assert.equal(T.directContestVotes(contests,[...records,{...records[0],ballot_number:1}]).complete,false);
+ assert.equal(T.directContestVotes(contests,[records[0]]).complete,false);
+ assert.equal(T.directContestVotes([...contests,contests[0]],records).complete,false);
 });
