@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": "5a8ee85edaa487568026e0295f4d38e91b37437a",
-  "taskCount": 6220,
+  "revision": "2fcb502cb7497924d5908132647fce1c59636182",
+  "taskCount": 6268,
   "byPriority": {
     "P0": 528,
     "P1": 377,
-    "P2": 152,
-    "P3": 4130,
-    "P4": 1033
+    "P2": 177,
+    "P3": 4154,
+    "P4": 1032
   },
   "byYear": {
-    "1989": 571,
+    "1989": 619,
     "1990": 221,
     "1991": 304,
     "1992": 116,
@@ -37,7 +37,7 @@
     "2026": 183
   },
   "byOffice": {
-    "legislative": 1058,
+    "legislative": 1106,
     "provincial-council": 324,
     "council": 2035,
     "township": 865,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 71,
     "missing": 1375,
-    "unverified": 4526,
+    "unverified": 4574,
     "partial": 248
   },
   "records": [
@@ -74,7 +74,41 @@
         "选区内部候选人票数对账：28 / 34"
       ],
       "priority": "P0",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          293,
+          294,
+          301,
+          291,
+          292
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/293",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/294",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/307",
+            "locator": "reports/research-handoffs/20261207-legislative1989-registration-291-292.json",
+            "access": "#307 已合并并通过两套CI；原件复阅限制见报告"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。；#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
@@ -22127,256 +22161,16 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "1d5a4cb87b86a66bc331c01d",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "基隆市",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "303b8364fa8fa92979ee19d7",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南市",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "3dad3791439edf43b551f044",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县、连江县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "431a7ceb89be2a24d026ec3f",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "4687447c6cfa510ff1198d56",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "5bb1dc70758eadf86226f400",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台东县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "661bc77d761bfcacb5aa60c9",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "6c0530e85d9444ace0359c1d",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "原台中县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "720d27c74e0ab036a99e86e3",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "屏东县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "74f986f37ef981533bb09048",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "桃园市／桃园县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "7673cfe97a27dadd565c37d8",
+      "taskId": "050e369c9ebd96b163558af2",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
       "county": "彰化县",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
       "name": "",
-      "field": "town_returns",
+      "field": "turnout",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -22384,167 +22178,23 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
       ],
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "7930c3032480aa240a8784d1",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "南投县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "7d85dec40170b49446d90677",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "856483727778f36952e295db",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "88ec576dc28274eb9adbf4e9",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台北市",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "9113e1ede74a87c80658dd06",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "a58b3b8c76c3778cbddf9330",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "花莲县",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "b1c47d542a14b48dfc12d839",
+      "taskId": "1a5690ce66a4f2dfdc68dab7",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
       "county": "苗栗县",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
       "name": "",
-      "field": "town_returns",
+      "field": "turnout",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
@@ -22552,45 +22202,21 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
       ],
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "c051bd43fe496779e6199f62",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "national",
-      "county": "全部地区",
-      "district": "",
-      "recordId": "分乡镇得票及投票统计",
-      "name": "",
-      "field": "town_returns",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
-      ],
-      "priority": "P2",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "c055ed26cad145e695553bf8",
+      "taskId": "1b5ff86a5e6450ddbf3d58fb",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
-      "county": "原高雄市",
+      "county": "嘉义市",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增分乡镇候选票格（部分档案）",
       "name": "",
       "field": "town_returns",
       "auditStatus": "unverified",
@@ -22600,21 +22226,21 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
       ],
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "c495a1119511a248fbac2e41",
+      "taskId": "1d25a61f78ec1d6b31dea722",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
-      "county": "原台中市",
+      "county": "花莲县",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增分乡镇候选票格（部分档案）",
       "name": "",
       "field": "town_returns",
       "auditStatus": "unverified",
@@ -22624,21 +22250,93 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
       ],
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "cec621475d83f2e63243797f",
+      "taskId": "1dfdbc3aecb7c93bfa126a81",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南市",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "20d5d39155ab93004125b798",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "22a1007d4add9674a04a440d",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
       "county": "云林县",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "25ef45a45ec837dbc8e9785c",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "national",
+      "county": "全部地区",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
       "name": "",
       "field": "town_returns",
       "auditStatus": "unverified",
@@ -22648,21 +22346,21 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增分乡镇候选票格（部分档案）：64 / 待核"
       ],
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "df02b4eba1efb17908da9dd2",
+      "taskId": "27af7a38bbb4db576fbf152c",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
-      "county": "嘉义县",
+      "county": "新竹市",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增分乡镇候选票格（部分档案）",
       "name": "",
       "field": "town_returns",
       "auditStatus": "unverified",
@@ -22672,21 +22370,45 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
       ],
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "e0abbf033f7a260145dbacdf",
+      "taskId": "2ba2433b10b5a8c52482705b",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "2da9b9c956e2758ea88e30c2",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
       "county": "原高雄县",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增分乡镇候选票格（部分档案）",
       "name": "",
       "field": "town_returns",
       "auditStatus": "unverified",
@@ -22696,21 +22418,21 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
       ],
       "priority": "P2",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "f1d57689925b510e0b32ebc5",
+      "taskId": "3f9662a27ec86497f1ba46fb",
       "year": 1989,
       "office": "legislative",
       "electorate": "",
       "level": "county",
-      "county": "新北市／台北县",
+      "county": "基隆市",
       "district": "",
-      "recordId": "分乡镇得票及投票统计",
+      "recordId": "新增分乡镇候选票格（部分档案）",
       "name": "",
       "field": "town_returns",
       "auditStatus": "unverified",
@@ -22720,7 +22442,919 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "分乡镇得票及投票统计：0 / 待核"
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "4461010dfd177ee51b3b40d4",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "447e376cf7015d613f6b3fd6",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "467f1b86fc927dc063c9c78a",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "4affdfb22a1ba26da6755b1d",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "national",
+      "county": "全部地区",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：64 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "4d2bbd989f5139e426c22baf",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南市",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "4d8a807cb173d661d32be3d6",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "526d7003e568aac28a6ee0f8",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "57b1190acde1cf16ce61a42f",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "583fd690961b5d8b78e6e507",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "614cada5d629561d56ecc4b0",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "65cfb0c8818f302ac9017cf5",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "7378a731c0ac21efd61626ff",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "73a089dddca7204d7c67096f",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "7cad37e4c90bc681b7de54e1",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县、连江县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：16 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "823092f9efc619a367ca255f",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "836db332981e470b46e0a02b",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "8911d75b7d244cee684362d9",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "94c00153b17f5eb7a514c0c7",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "9783d8de6dae684310d83c6b",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义市",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "9d4c1e82f535b63fad0452a6",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "9e5eab1183419daa9d7c4bbe",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b6bd2e83c2a804c740db2e95",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b80b734587283c922f379125",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b8e181bdb627f40a5c6bf179",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "be16216a8f994f5e0a026582",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "cd2c434f590b6426211a09e8",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "d1d2649078f444e2b25305eb",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "基隆市",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "d7b54ec5eb5cbc259aa2ef97",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县、连江县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "df2d003be06bc4fa1ad0ede6",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：48 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "e5a09525aed150939e1c8066",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ec62d6f869f63020008e5e9f",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "新增分乡镇候选票格（部分档案）",
+      "name": "",
+      "field": "town_returns",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增分乡镇候选票格（部分档案）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ed5a85df76dfafd4793bf455",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ed6c60a406c9513f0149eeb5",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f35ba8df391084397d004d77",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f488a483e7c0b917baa6050a",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹市",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：32 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f55903b17df8e55c424c8d89",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：32 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f8caed3d46d921d4382d18e2",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ffa750c19978c50077a6f147",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "新增地方非区域票四项统计（非全域票）",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "新增地方非区域票四项统计（非全域票）：0 / 待核"
       ],
       "priority": "P2",
       "research": null,
@@ -25965,6 +26599,54 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "036ff5a04ce62e24b04b634e",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 7"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "06edd8108a4176475041e6d4",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中市",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 12"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "071bb1c33f07b31db79a8100",
       "year": 1989,
       "office": "legislative",
@@ -26009,7 +26691,23 @@
         "正式推荐政党：24 / 302"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          291,
+          292
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/307",
+            "locator": "reports/research-handoffs/20261207-legislative1989-registration-291-292.json",
+            "access": "#307 已合并并通过两套CI；原件复阅限制见报告"
+          }
+        ],
+        "decision": "#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
+        "acceptance": "余下候选和正式公告取得独立证据后结案。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -26031,6 +26729,45 @@
       ],
       "notes": [
         "正式当选标记独立核实：0 / 24"
+      ],
+      "priority": "P3",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          301
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "0c2f69b48f80ed869950405e",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 6"
       ],
       "priority": "P3",
       "research": null,
@@ -26081,8 +26818,54 @@
         "已收录候选人（应有名录待核）：302 / 待核"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          294,
+          291,
+          292
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/294",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          },
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/307",
+            "locator": "reports/research-handoffs/20261207-legislative1989-registration-291-292.json",
+            "access": "#307 已合并并通过两套CI；原件复阅限制见报告"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。；#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "0f5995aef1f8a03e5f3a2d30",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 10"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "11f32c6c65b4331992c44e3c",
@@ -26177,7 +26960,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          293
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/293",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -26227,6 +27025,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "14117c306d6f1aee86d20169",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 8"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "165c80eff05194ad491cf538",
@@ -26349,6 +27171,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "1bd0772a15b88c9cc8028796",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 4"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "1fedb71a93e0bd9adfc96fd9",
       "year": 1989,
       "office": "legislative",
@@ -26371,6 +27217,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "20efc664c3db6c5dedd068f5",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台中县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 12"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "22f179eb168224e08d1d1432",
@@ -26445,6 +27315,78 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "252b0a13ad616a0aa31fcde1",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "宜兰县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 4"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "2568ce4dbccd0bb87fa75bf8",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "澎湖县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 2"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "27e3d41c9d6216520300b004",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "桃园市／桃园县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 8"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "2dce68ffad9a60e779ddcba2",
       "year": 1989,
       "office": "legislative",
@@ -26517,6 +27459,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "312f6ba08544aa55e607de62",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新北市／台北县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 29"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "31f0a36315558dcd5c9132d8",
       "year": 1989,
       "office": "legislative",
@@ -26587,6 +27553,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "33abed90396a585a1fadb593",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 37"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "354843fabef3145dd675b33a",
@@ -27237,6 +28227,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "5183823dedf786722d1c0ff1",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "花莲县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 4"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "519cccfa2e9bdfac9610ac3a",
       "year": 1989,
       "office": "legislative",
@@ -27281,7 +28295,22 @@
         "正式当选标记独立核实：0 / 8"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          298
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/298",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -27427,6 +28456,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "5a55db6658c478c2fdc6ef45",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "基隆市",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 2"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "5ba74a443ff700bf9319faf1",
@@ -28313,7 +29366,22 @@
         "正式推荐政党：0 / 8"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          298
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/298",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -28337,7 +29405,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          298
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/298",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -28605,6 +29688,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "968de4b70bbc5e844967752c",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "台东县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 6"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "9790e9a4f880f314d87d3f71",
       "year": 1989,
       "office": "legislative",
@@ -28625,7 +29732,22 @@
         "已收录候选人（应有名录待核）：24 / 待核"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          301
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -28725,6 +29847,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "9e778833992f68fcc5ee8541",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县、连江县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 4"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "a01398ed64d8b2ccb332e772",
       "year": 1989,
       "office": "legislative",
@@ -28771,6 +29917,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "a08f965a052664ac0b6b6d0a",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "彰化县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 13"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "a1765291bb638ff1d185f9f9",
@@ -28965,6 +30135,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "a7a93ab7f3cfb82660b36777",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "云林县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 7"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "a95dba347f3338872c910b64",
       "year": 1989,
       "office": "legislative",
@@ -29081,7 +30275,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          301
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -29199,6 +30408,30 @@
       ],
       "notes": [
         "正式推荐政党：0 / 29"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "b5d52b21d1db5e8f22880bb6",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "national",
+      "county": "全部地区",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：24 / 302"
       ],
       "priority": "P3",
       "research": null,
@@ -29561,7 +30794,22 @@
         "已收录选区票表（应有目录待核）：2 / 待核"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          301
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -29757,6 +31005,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "d03c10c5f15e58a8f7c7b605",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 3"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "d415a3f860215a4697c004c4",
       "year": 1989,
       "office": "legislative",
@@ -29853,6 +31125,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "d5c422fc5cea0512c5804bf0",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "屏东县",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 6"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "d6115d6528d1276a79986c94",
       "year": 1989,
       "office": "legislative",
@@ -29925,6 +31221,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "d7520d6d471c32f6b35ee2e2",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南市",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 9"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "d7552f5c958d7bcc22837f9c",
       "year": 1989,
       "office": "legislative",
@@ -29995,6 +31315,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "dad8f932792d22dd43a7de3c",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "嘉义市",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 3"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "dcb270c75bdccf282567d36a",
@@ -30083,7 +31427,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          301
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -30613,6 +31972,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "f937ec7cc095bddcdafaa042",
+      "year": 1989,
+      "office": "legislative",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹市",
+      "district": "",
+      "recordId": "原计票清册候选与当选标记核对",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "原计票清册候选与当选标记核对：0 / 6"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "fa02821027112fe0053ef703",
@@ -129707,10 +131090,26 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "候选人性别：71 / 302"
+        "候选人性别：77 / 302"
       ],
       "priority": "P4",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          291,
+          292
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/307",
+            "locator": "reports/research-handoffs/20261207-legislative1989-registration-291-292.json",
+            "access": "#307 已合并并通过两套CI；原件复阅限制见报告"
+          }
+        ],
+        "decision": "#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
+        "acceptance": "余下候选和正式公告取得独立证据后结案。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -130091,7 +131490,7 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "当届现任身份：0 / 4"
+        "当届现任身份：1 / 4"
       ],
       "priority": "P4",
       "research": null,
@@ -130314,30 +131713,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "c5d68ebab885620f32e520cb",
-      "year": 1989,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "新竹市",
-      "district": "",
-      "recordId": "候选人性别",
-      "name": "",
-      "field": "gender",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "sources/history-expansion/legislative-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "候选人性别：0 / 6"
-      ],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "c8b379a10531f483029af828",
       "year": 1989,
       "office": "legislative",
@@ -130451,10 +131826,25 @@
         "sources/history-expansion/legislative-1989-secondary-staging.json"
       ],
       "notes": [
-        "当届现任身份：1 / 302"
+        "当届现任身份：2 / 302"
       ],
       "priority": "P4",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          291
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/307",
+            "locator": "reports/research-handoffs/20261207-legislative1989-registration-291-292.json",
+            "access": "#307 已合并并通过两套CI；原件复阅限制见报告"
+          }
+        ],
+        "decision": "#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
+        "acceptance": "余下候选和正式公告取得独立证据后结案。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -155918,6 +157308,46 @@
         ],
         "decision": "政大逐人票表及分乡概况与现库逐键一致；乡镇首长本级不重复拆分。签章当选公告及历史边界未独立核验。 源证据已接入适配器，专项回归通过并合并后由自动审计决定该任务是否退出；不预先删除任务。",
         "acceptance": "使用实际快照验证全部候选、票数、统计及适用乡镇组；不将签章公告、历史边界及未列身份字段认证为完整。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "c5d68ebab681f383d320f7db2",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          293
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/293",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "74f986f37ef981533bb09048",
+      "research": {
+        "checkedAt": "2026-12-07",
+        "state": "unresolved",
+        "researchPRs": [
+          298
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/298",
+            "locator": "reports/research-handoffs/20261207-legislative1989-local-returns.json",
+            "access": "研究转录、指纹及逐键复算；桃园论文正文复阅，原图未重取"
+          }
+        ],
+        "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。",
+        "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }

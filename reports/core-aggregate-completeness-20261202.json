@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "5a8ee85edaa487568026e0295f4d38e91b37437a",
+  "revision": "2fcb502cb7497924d5908132647fce1c59636182",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -1522,19 +1522,25 @@
         {
           "group": "identity",
           "label": "候选人性别",
-          "complete": 71,
+          "complete": 77,
           "total": 302
         },
         {
           "group": "identity",
           "label": "当届现任身份",
-          "complete": 1,
+          "complete": 2,
           "total": 302
         },
         {
           "group": "identity",
           "label": "正式当选标记独立核实",
           "complete": 0,
+          "total": 302
+        },
+        {
+          "group": "identity",
+          "label": "原计票清册候选与当选标记核对",
+          "complete": 24,
           "total": 302
         }
       ],
