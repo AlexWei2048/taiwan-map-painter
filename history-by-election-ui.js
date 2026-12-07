@@ -683,11 +683,11 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   reconcileMapFilters(ctx,selected,batch);
   const town=townRows(selected).find(t=>t.name===ctx.town);
   const years=core.years(ctx.data,ctx.office),yearValues=years.map(y=>[String(y),y+'年']);
-  if(year&&!years.includes(year))yearValues.unshift([String(year),year+'年（目录未收录）']);
+  if(year&&!years.includes(year))yearValues.push([String(year),year+'年（目录未收录）']);
+  yearValues.sort((a,b)=>Number(b[0])-Number(a[0]));
   select('byElectionYear','选举年份',yearValues,year,v=>{ctx.year=Number(v);ctx.county='';choose('')});
   if(ctx.office==='council'){const types=new Set(yearBatch.map(c=>c.electorate||'unknown'));if(types.size>1)select('byElectionElectorate','选举类型',[['all',electorateLabels.all],...Object.entries(electorateLabels).filter(([k])=>types.has(k))],ctx.electorate,v=>{ctx.electorate=v;ctx.county='';ctx.level=null;choose('')})}
-  const counties=[...new Set(all.map(c=>n(c.county)))],countyOptions=[['','所有县市'],...counties.map(c=>[c,c])];
-  if(ctx.county&&!counties.includes(ctx.county))countyOptions.push([ctx.county,ctx.county+'（当前目录未收录）']);
+  const counties=[...new Set(all.map(c=>n(c.county)))],countyOptions=[['','所有县市'],...window.HistoryCore.orderedCountyNames([...counties,...(ctx.county?[ctx.county]:[])]).map(c=>[c,counties.includes(c)?c:c+'（当前目录未收录）'])];
   select('byElectionContest','补选场次',batch.length?[['',ctx.county?ctx.county+'全年汇总':'全年汇总'],...batch.map(c=>[c.id,contestText(c)])]:[],ctx.id,v=>choose(v));
   ctx.level=ctx.level||'district';if(!townRows(selected).length&&ctx.level==='town')ctx.level='district';select('byElectionLevel','地图层级',[['district',ctx.office==='mayor'?'县市':ctx.office==='township'?'乡镇市区':'选举区'],...(townRows(selected).length?[['town','乡镇市区']]:[])],ctx.level,v=>{ctx.level=v;ctx.town='';draw();notify()});select('byElectionCounty','地图范围',countyOptions,ctx.county,v=>{ctx.county=v;const matching=all.filter(c=>n(c.county)===v);choose(matching.length===1?matching[0].id:'')});if(townRows(selected).length){if(ctx.level==='town')select('byElectionTown','乡镇市区范围',[['','全部乡镇市区'],...townRows(selected).map(t=>[t.name,townLabel(t)+(partialTown(t)?'（部分资料）':'')])],ctx.town,v=>choose(ctx.id,v));}
   select('byElectionMetric','地图显示内容',[['party',ctx.level==='town'?'各乡镇市区最高票候选人':'当选政党／席次'],['share','得票率'],['votes','得票数']],ctx.metric,v=>{ctx.metric=v;ctx.candidate='';ctx.party='';draw();notify()});

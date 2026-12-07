@@ -119,6 +119,12 @@
  const COUNTY_ORDER=['台北市','新北市','台北县','桃园市','桃园县','台中市','台中县','台南市','台南县','高雄市','高雄县','新竹县','苗栗县','彰化县','南投县','云林县','嘉义县','屏东县','宜兰县','花莲县','台东县','澎湖县','基隆市','新竹市','嘉义市','金门县','连江县'];
  const ELECTORATE_ORDER=['regional','plains','mountain','indigenous'];
  const naturalCompare=(a,b)=>String(a||'').localeCompare(String(b||''),'zh',{numeric:true});
+ function compareCountyNames(a,b){
+  const key=v=>String(v??'').replace(/^原/,'').replaceAll('臺','台').replaceAll('縣','县').replaceAll('連','连').replaceAll('門','门').replaceAll('義','义').replaceAll('雲','云').replaceAll('蘭','兰').replaceAll('東','东').replaceAll('澎','澎').replaceAll('蓮','莲').replaceAll('園','园').replaceAll('灣','湾').replaceAll('彰','彰');
+  const rank=v=>{const k=key(v),i=COUNTY_ORDER.indexOf(k);if(i>=0)return i;if(k.includes('金门县')&&k.includes('连江县'))return COUNTY_ORDER.indexOf('金门县');return COUNTY_ORDER.length};
+  return rank(a)-rank(b)||naturalCompare(a,b);
+ }
+ function orderedCountyNames(names){return [...new Set(names)].sort(compareCountyNames)}
  function compareResultRows(a,b,office='council'){
   const county=row=>String(row.county??row.county_name??'');
   const district=row=>String(row.district??row.district_name??row.contest_name??'');
@@ -693,6 +699,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   }
   return keys.size;
  }
- const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,compareCountyNames,orderedCountyNames,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
