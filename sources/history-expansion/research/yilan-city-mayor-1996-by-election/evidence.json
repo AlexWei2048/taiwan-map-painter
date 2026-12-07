@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "existingTaskIds": [],
+  "taskNote": "正式目录与本轮任务库均无此场次；使用候选场次 ID 供验收。",
+  "sources": {
+    "newspaper": {
+      "type": "contemporary-cna-dispatch-in-digitized-newspaper",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+      "indexUrl": "https://ens.phlib.nat.gov.tw/paper/index-1.asp?Parser=99,4,21,,,,19960422",
+      "locator": "《建國日報》1996-04-22，第1版头条，中央社驻宜兰记者通讯，导语与跨栏正文",
+      "sha256": "9d4d835041d40d0835c81145c314b8aa4670a0564c64ab309d970f9ca3dfdbeb",
+      "local": "yl1996.jpg"
+    },
+    "city-register": {
+      "type": "official-city-officeholder-register",
+      "url": "https://yilan.e-land.gov.tw/cp.aspx?n=18724",
+      "locator": "第十二届及第十二届（补选）两行"
+    },
+    "chronology": {
+      "type": "historical-chronology",
+      "url": "https://twstudy.iis.sinica.edu.tw/Twht/General/MPeopleTwht.php?People=&page=203",
+      "locator": "1996-04-21条"
+    },
+    "party-release": {
+      "type": "contemporary-party-announcement",
+      "url": "https://www.dpp.org.tw/content_print/media/2346",
+      "locator": "1996-04-18党部新闻，确认两位提名和投票日；非选委会公报",
+      "sha256": "cd975a938983aa67bed9f1d21becd93742c0773372cb6c511e1f85c7306d2a40",
+      "local": "yldpp.html"
+    },
+    "kwok-other-election": {
+      "type": "official-same-person-gender-crosscheck-only",
+      "url": "https://web.cec.gov.tw/api/file/c652eb55-4a8c-4be7-bf96-ec7a2b33648a.pdf#page=1",
+      "locator": "1994-01-29第十二届定期选举结果清册第1页宜兰市，郭時南",
+      "sha256": "fa311560a6bbbe7dbc57de5b5f8cd8d1edacdf3d59d21fc9d14dda47b19dd94a",
+      "local": "yl12.pdf"
+    },
+    "wu-other-election": {
+      "type": "official-same-person-gender-crosscheck-only",
+      "url": "https://web.cec.gov.tw/api/file/84855d82-9d32-4a12-ba73-feda7c3eadef.pdf#page=1",
+      "locator": "1986年第十届定期选举结果清册第1页宜兰市，吳攀龍，与市公所历任表第十届相符；仅用于识别同人和性别",
+      "sha256": "df5024eacacf240000e655e452c30a3b938b772aae14b99c7d81450f79bd429b",
+      "local": "yl10.pdf"
+    }
+  },
+  "contests": [
+    {
+      "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "date": "1996-04-21",
+      "office": "township",
+      "nature": "by-election",
+      "term": 12,
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "districtNumber": null,
+      "electorate": "regional",
+      "seats": 1,
+      "researchStatus": "contemporary_result_official_announcement_pending",
+      "candidates": [
+        {"number":null,"name":"郭時南","gender":"男","party":"民主進步黨","votes":15243,"elected":true,"incumbent":null},
+        {"number":null,"name":"吳攀龍","gender":"男","party":"中國國民黨","votes":14072,"elected":false,"incumbent":null}
+      ],
+      "turnout": {"electorate":59837,"ballots":null,"valid":null,"invalid":null},
+      "reportedPrecincts":61,
+      "arithmeticOnly": {"candidateVoteSum":29315,"winnerMargin":1171},
+      "fieldEvidence": {
+        "date_and_term":["newspaper","chronology","city-register","party-release"],
+        "candidate_roster_and_reported_party_nomination":["newspaper","party-release"],
+        "candidate_votes":["newspaper"],
+        "elected":["newspaper","city-register","chronology"],
+        "gender":["kwok-other-election","wu-other-election"],
+        "electorate_and_precinct_count":["newspaper"]
+      }
+    }
+  ]
+}
