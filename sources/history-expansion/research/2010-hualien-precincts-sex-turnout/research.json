@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "status": "research_only",
+  "poll_date": "2010-02-27",
+  "sources": {
+    "hl-v": {
+      "url": "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+      "sha256": "d84ad029c3413bc114735e918aa9aa7845f75aa735fe584d176925ce27f6938f"
+    },
+    "hl": {
+      "url": "https://web.cec.gov.tw/api/file/0c9e6c9b-bcc1-4c37-8095-49e57bf509e0.pdf",
+      "sha256": "e4ab55805261556aaf7e2d1dac75f44bfcb9a4ced63e8a19f17908857eca85d3"
+    },
+    "hs": {
+      "url": "https://web.cec.gov.tw/api/file/248a890d-c34b-4aa9-9567-35c0c2491c46.pdf",
+      "sha256": "e1d652944399241a2e4ecfa6ac3bd839cd82812134333d35ec920527a132185f"
+    },
+    "ty": {
+      "url": "https://web.cec.gov.tw/api/file/8e225cb3-4362-4797-a70f-9a94f362e62d.pdf",
+      "sha256": "477e82b07eaf71712de1cb1c9fefb99f544442abb912b9e5f03a960b28a4fb83"
+    }
+  },
+  "hualien": {
+    "contest_id": "by:legislative:2010-02-27:花蓮县:all",
+    "candidate_order": [
+      "施勝郎",
+      "蕭美琴",
+      "王廷升"
+    ],
+    "station_files": [
+      "hualien-stations-001-093.json",
+      "hualien-stations-094-186.json",
+      "hualien-stations-187-277.json"
+    ],
+    "village_groups_file": "hualien-village-groups.json"
+  },
+  "sex_turnout": [
+    {
+      "contest_id": "by:legislative:2010-02-27:新竹县:all",
+      "source_id": "hs",
+      "district_total_printed": {
+        "town": "總計",
+        "pdf_page": 1,
+        "registered_male": 184181,
+        "registered_female": 174673,
+        "registered_total": 358854,
+        "voted_male": 67213,
+        "voted_female": 61964,
+        "voted_total": 129177,
+        "source_reported_percentage": {
+          "male_share_registered": "51.32%",
+          "female_share_registered": "48.68%",
+          "male_share_voted": "52.03%",
+          "female_share_voted": "47.97%",
+          "male_turnout": "36.49%",
+          "female_turnout": "35.47%"
+        },
+        "main_cast_ballots": 129177,
+        "reported_voters_minus_cast_ballots": 0
+      },
+      "town_rows": [
+        {
+          "town": "竹北市",
+          "pdf_page": 1,
+          "registered_male": 46711,
+          "registered_female": 47801,
+          "registered_total": 94512,
+          "voted_male": 15287,
+          "voted_female": 14950,
+          "voted_total": 30237,
+          "source_reported_percentage": {
+            "male_share_registered": "49.42%",
+            "female_share_registered": "50.58%",
+            "male_share_voted": "50.56%",
+            "female_share_voted": "49.44%",
+            "male_turnout": "32.73%",
+            "female_turnout": "31.28%"
+          },
+          "main_cast_ballots": 30237,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "竹東鎮",
+          "pdf_page": 1,
+          "registered_male": 33946,
+          "registered_female": 33538,
+          "registered_total": 67484,
+          "voted_male": 12255,
+          "voted_female": 12367,
+          "voted_total": 24622,
+          "source_reported_percentage": {
+            "male_share_registered": "50.30%",
+            "female_share_registered": "49.70%",
+            "male_share_voted": "49.77%",
+            "female_share_voted": "50.23%",
+            "male_turnout": "36.10%",
+            "female_turnout": "36.87%"
+          },
+          "main_cast_ballots": 24622,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "新埔鎮",
+          "pdf_page": 1,
+          "registered_male": 14880,
+          "registered_female": 13137,
+          "registered_total": 28017,
+          "voted_male": 6119,
+          "voted_female": 5303,
+          "voted_total": 11422,
+          "source_reported_percentage": {
+            "male_share_registered": "53.11%",
+            "female_share_registered": "46.89%",
+            "male_share_voted": "53.57%",
+            "female_share_voted": "46.43%",
+            "male_turnout": "41.12%",
+            "female_turnout": "40.37%"
+          },
+          "main_cast_ballots": 11422,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "關西鎮",
+          "pdf_page": 1,
+          "registered_male": 13209,
+          "registered_female": 11358,
+          "registered_total": 24567,
+          "voted_male": 5407,
+          "voted_female": 4488,
+          "voted_total": 9895,
+          "source_reported_percentage": {
+            "male_share_registered": "53.77%",
+            "female_share_registered": "46.23%",
+            "male_share_voted": "54.64%",
+            "female_share_voted": "45.36%",
+            "male_turnout": "40.93%",
+            "female_turnout": "39.51%"
+          },
+          "main_cast_ballots": 9895,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "湖口鄉",
+          "pdf_page": 1,
+          "registered_male": 27584,
+          "registered_female": 26585,
+          "registered_total": 54169,
+          "voted_male": 9746,
+          "voted_female": 9289,
+          "voted_total": 19035,
+          "source_reported_percentage": {
+            "male_share_registered": "50.92%",
+            "female_share_registered": "49.08%",
+            "male_share_voted": "51.20%",
+            "female_share_voted": "48.80%",
+            "male_turnout": "35.33%",
+            "female_turnout": "34.94%"
+          },
+          "main_cast_ballots": 19035,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "新豐鄉",
+          "pdf_page": 1,
+          "registered_male": 19277,
+          "registered_female": 18261,
+          "registered_total": 37538,
+          "voted_male": 6917,
+          "voted_female": 6193,
+          "voted_total": 13110,
+          "source_reported_percentage": {
+            "male_share_registered": "51.35%",
+            "female_share_registered": "48.65%",
+            "male_share_voted": "52.76%",
+            "female_share_voted": "47.24%",
+            "male_turnout": "35.88%",
+            "female_turnout": "33.91%"
+          },
+          "main_cast_ballots": 13110,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "芎林鄉",
+          "pdf_page": 1,
+          "registered_male": 8435,
+          "registered_female": 7465,
+          "registered_total": 15900,
+          "voted_male": 3526,
+          "voted_female": 3136,
+          "voted_total": 6662,
+          "source_reported_percentage": {
+            "male_share_registered": "53.05%",
+            "female_share_registered": "46.95%",
+            "male_share_voted": "52.93%",
+            "female_share_voted": "47.07%",
+            "male_turnout": "41.80%",
+            "female_turnout": "42.01%"
+          },
+          "main_cast_ballots": 6662,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "橫山鄉",
+          "pdf_page": 1,
+          "registered_male": 6284,
+          "registered_female": 5213,
+          "registered_total": 11497,
+          "voted_male": 2498,
+          "voted_female": 2084,
+          "voted_total": 4582,
+          "source_reported_percentage": {
+            "male_share_registered": "54.66%",
+            "female_share_registered": "45.34%",
+            "male_share_voted": "54.52%",
+            "female_share_voted": "45.48%",
+            "male_turnout": "39.75%",
+            "female_turnout": "39.98%"
+          },
+          "main_cast_ballots": 4582,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "北埔鄉",
+          "pdf_page": 1,
+          "registered_male": 4379,
+          "registered_female": 3628,
+          "registered_total": 8007,
+          "voted_male": 1808,
+          "voted_female": 1376,
+          "voted_total": 3184,
+          "source_reported_percentage": {
+            "male_share_registered": "54.69%",
+            "female_share_registered": "45.31%",
+            "male_share_voted": "56.78%",
+            "female_share_voted": "43.22%",
+            "male_turnout": "41.29%",
+            "female_turnout": "37.93%"
+          },
+          "main_cast_ballots": 3184,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "寶山鄉",
+          "pdf_page": 1,
+          "registered_male": 5880,
+          "registered_female": 4809,
+          "registered_total": 10689,
+          "voted_male": 2222,
+          "voted_female": 1693,
+          "voted_total": 3915,
+          "source_reported_percentage": {
+            "male_share_registered": "55.01%",
+            "female_share_registered": "44.99%",
+            "male_share_voted": "56.76%",
+            "female_share_voted": "43.24%",
+            "male_turnout": "37.79%",
+            "female_turnout": "35.20%"
+          },
+          "main_cast_ballots": 3915,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "峨眉鄉",
+          "pdf_page": 1,
+          "registered_male": 2815,
+          "registered_female": 2208,
+          "registered_total": 5023,
+          "voted_male": 1178,
+          "voted_female": 893,
+          "voted_total": 2071,
+          "source_reported_percentage": {
+            "male_share_registered": "56.04%",
+            "female_share_registered": "43.96%",
+            "male_share_voted": "56.88%",
+            "female_share_voted": "43.12%",
+            "male_turnout": "41.85%",
+            "female_turnout": "40.44%"
+          },
+          "main_cast_ballots": 2071,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "尖石鄉",
+          "pdf_page": 1,
+          "registered_male": 570,
+          "registered_female": 473,
+          "registered_total": 1043,
+          "voted_male": 185,
+          "voted_female": 141,
+          "voted_total": 326,
+          "source_reported_percentage": {
+            "male_share_registered": "54.65%",
+            "female_share_registered": "45.35%",
+            "male_share_voted": "56.75%",
+            "female_share_voted": "43.25%",
+            "male_turnout": "32.46%",
+            "female_turnout": "29.81%"
+          },
+          "main_cast_ballots": 326,
+          "reported_voters_minus_cast_ballots": 0
+        },
+        {
+          "town": "五峰鄉",
+          "pdf_page": 1,
+          "registered_male": 211,
+          "registered_female": 197,
+          "registered_total": 408,
+          "voted_male": 65,
+          "voted_female": 51,
+          "voted_total": 116,
+          "source_reported_percentage": {
+            "male_share_registered": "51.72%",
+            "female_share_registered": "48.28%",
+            "male_share_voted": "56.03%",
+            "female_share_voted": "43.97%",
+            "male_turnout": "30.81%",
+            "female_turnout": "25.89%"
+          },
+          "main_cast_ballots": 116,
+          "reported_voters_minus_cast_ballots": 0
+        }
+      ]
+    },
+    {
+      "contest_id": "by:legislative:2010-02-27:桃園县:3",
+      "source_id": "ty",
+      "district_total_printed": null,
+      "town_rows": [
+        {
+          "town": "中壢市",
+          "pdf_page": 1,
+          "registered_male": 114965,
+          "registered_female": 118151,
+          "registered_total": 233116,
+          "voted_male": 47522,
+          "voted_female": 48927,
+          "voted_total": 96449,
+          "source_reported_percentage": {
+            "male_share_registered": "49.32%",
+            "female_share_registered": "50.68%",
+            "male_share_voted": "49.27%",
+            "female_share_voted": "50.73%",
+            "male_turnout": "41.34%",
+            "female_turnout": "41.41%"
+          },
+          "main_cast_ballots": 96449,
+          "reported_voters_minus_cast_ballots": 0
+        }
+      ]
+    }
+  ]
+}
