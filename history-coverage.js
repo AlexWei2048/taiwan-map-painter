@@ -3239,6 +3239,32 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
  all.coverageNotes.push('两届平地、山地少数民族不适用该届妇保条款，不填零或计入缺档分母。法定妇保与实际女性当选数、当选标记分别保存。');return result;
 }
 
+ const provincial94RosterPath='reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json';
+ function appendProvincial94Roster(out,raw,overlay,proof,norm=defaultNorm){
+  const fail=()=>{throw Error('1994省议员区域独立名录核验失败')},prefix='provincial-council:1994:regional:',key=x=>x.districtCode+':'+x.number,hash=x=>/^[a-f0-9]{64}$/.test(x||''),src=proof?.sources,rs=proof?.rows,vs=proof?.nameVariants;
+  if(out.office!=='provincial-council'||out.year!==1994||proof?.office!==out.office||proof.date!=='1994-12-03'||src?.length!==21||rs?.length!==166||vs?.length!==4||new Set(src.map(s=>s.districtCode)).size!==21||src.some(s=>!hash(s.sha256)||s.pdfPage!==1||!s.url.startsWith('https://bulletin.cec.gov.tw/'))||!hash(proof.winnerSource?.sha256)||proof.winners?.length!==12)fail();
+  const cs=raw.candidacies.filter(c=>c.contest_id.startsWith(prefix)),by=new Map(cs.map(c=>[c.candidacy_id,c])),g=new Map(overlay.decisions.filter(x=>x.field==='gender').map(x=>[x.id,x])),vm=new Map(vs.map(x=>[key(x),x])),seen=new Set(),pending=new Set();
+  let exact=0,named=0,none=0,blank=0;
+  if(cs.length!==166||by.size!==166||vm.size!==4)fail();
+  for(const x of rs){
+   const id=prefix+key(x),c=by.get(id),s=src.find(s=>s.pr===x.pr&&s.key===x.sourceKey&&s.districtCode===x.districtCode),v=vm.get(key(x)),gg=g.get(id);
+   if(!s||!c||seen.has(id)||Number(c.ballot_number)!==x.number||x.gender!==(gg?.newValue??c.gender)||gg&&(gg.oldValue!==c.gender||gg.sha256!==s.sha256))fail();
+   seen.add(id);
+   if(c.candidate_name===x.name){if(v)fail();exact++}else{if(!v||v.current!==c.candidate_name||v.bulletin!==x.name)fail();if(v.status==='unresolved')pending.add(x.districtCode);else if(v.secondOfficial!==proof.winnerSource.url||x.districtCode!=='01|001'||!proof.winners.some(w=>w.number===x.number&&w.name===x.name&&w.votes===c.votes))fail();}
+   if(x.party==='')blank++;else if(x.party==='無'){if(!['无党籍','無黨籍','無'].includes(c.party_name))fail();none++;}else{if(c.party_name!==x.party)fail();named++;}
+  }
+  const ws=proof.winners,actual=cs.filter(c=>c.contest_id===prefix+'01|001'&&c.elected_official);
+  if(seen.size!==166||exact!==162||named!==112||none!==4||blank!==50||pending.size!==2||!pending.has('01|003')||!pending.has('01|004')||actual.length!==12||new Set(ws.map(w=>w.number)).size!==12||ws.some(w=>{const c=actual.find(c=>Number(c.ballot_number)===w.number);return !c||c.votes!==w.votes||w.name!==(vm.get('01|001:'+w.number)?.bulletin??c.candidate_name)}))fail();
+  for(const s of src){
+   const d=raw.contests.find(c=>c.contest_id===prefix+s.districtCode),e=out.counties.find(e=>e.county===countyKey(norm(s.county),1994)),part=rs.filter(r=>r.districtCode===s.districtCode),actual=cs.filter(c=>c.contest_id===prefix+s.districtCode),ok=!pending.has(s.districtCode);
+   if(!d||!e||countyKey(norm(d.county_name),1994)!==e.county||part.length!==actual.length||!part.length)fail();
+   if(ok){e.rosterVerified=true;e.rosterCountVerified=true;e.evidenceDimensions={...(e.evidenceDimensions||{}),roster:true};}
+   const note=ok?'独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。':'全区号次及性别已匹配；仍有一处姓名异文待裁定，不提升独立名录维度。';
+   addArchiveReview(e,[{group:'identity',label:'当届公报名录逐号核验',complete:part.length,total:part.length},{group:'identity',label:'原印姓名精确相符',complete:part.filter(x=>!vm.has(key(x))).length,total:part.length}],note+' 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。',[provincial94RosterPath],{title:'1994年区域省议员独立公报名录',headers:['号次','公报姓名','原印性别','原印推荐','当前姓名'],rows:part.map(x=>[x.number,norm(x.name),x.gender,x.party?norm(x.party):'原印空白',norm(by.get(prefix+key(x)).candidate_name)]),links:[['当届公报第1页',s.url],...(s.districtCode==='01|001'?[['正式当选公告',proof.winnerSource.url]]:[])]});
+  }
+  addArchiveReview(out.all,[{group:'identity',label:'区域公报名录逐号核验',complete:166,total:166},{group:'coverage',label:'区域县市独立名录验收',complete:19,total:21},{group:'identity',label:'台北县正式当选名单与得票核验',complete:12,total:12}],'21份区域公报共166人；162原字一致、4姓名异文，其中2有第二当届原件支持，2待裁定。112明印推荐、4明确无、50空白。少数民族及全省独立名录维度不升级。',[provincial94RosterPath]);
+  return out;
+ }
  async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
   const {office,year}=result;
   const archive=n=>readPath('sources/history-expansion/'+n+'.json');
@@ -3260,7 +3286,7 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
   }
   if(office==='provincial-council'){
    const d=year===1994?await readPath('assets/history-provincial-council-1994.json'):await archive('provincial-council-1989-secondary-staging');
-   if(year===1994){appendPenghuLaterReview(result,d,await readPath(penghuLaterReviewPath),norm);appendProvincial1994Direct(result,d,await readPath(provincialNccu1994Path),await readPath('assets/history-provincial-council-1994-adjudications.json'),norm);}
+   if(year===1994){const adj=await readPath('assets/history-provincial-council-1994-adjudications.json');appendPenghuLaterReview(result,d,await readPath(penghuLaterReviewPath),norm);appendProvincial1994Direct(result,d,await readPath(provincialNccu1994Path),adj,norm);appendProvincial94Roster(result,d,adj,await readPath(provincial94RosterPath),norm);}
    for(const e of result.counties)quota(e,d.contests.filter(c=>c.electorate==='regional'&&key(c.county_name||c.county)===e.county),'regional');
    add(result.all,'minority_town_returns','少数民族选区完整县市及乡镇候选人票',0,null,'geography','unverified');
    add(result.all,'minority_turnout','少数民族县市及乡镇四项投票统计',0,null,'statistics','unverified');
