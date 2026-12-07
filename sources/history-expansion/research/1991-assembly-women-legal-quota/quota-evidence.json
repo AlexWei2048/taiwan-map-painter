@@ -45,7 +45,7 @@
       "taskId": "366fddef21c9de752c74af3d",
       "seats": 28,
       "womenReservedSeatsDerived": 2,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -63,7 +63,68 @@
           "seats": 10,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 21,
+          "pdfPages": {
+            "regional": [
+              1
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "台北市",
+        "printedPage": 21,
+        "printedWomenMinimum": 2,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 10,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "北投區",
+              "士林區",
+              "中山區",
+              "大同區"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 8,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "松山區",
+              "信義區",
+              "南港區",
+              "內湖區"
+            ]
+          },
+          {
+            "number": 3,
+            "seats": 10,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "大安區",
+              "中正區",
+              "萬華區",
+              "文山區"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:高雄市",
@@ -72,7 +133,7 @@
       "taskId": "1d5fc9f24d5dc6cf89dbe264",
       "seats": 14,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -85,7 +146,59 @@
           "seats": 7,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 21,
+          "pdfPages": {
+            "regional": [
+              1
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "高雄市",
+        "printedPage": 21,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 7,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "鹽埕區",
+              "鼓山區",
+              "旗津區",
+              "左營區",
+              "楠梓區",
+              "三民區"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 7,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "新興區",
+              "前金區",
+              "苓雅區",
+              "前鎮區",
+              "小港區"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:臺北縣",
@@ -148,9 +261,117 @@
             "plains": 5,
             "mountain": 6
           }
+        },
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 21,
+          "pdfPages": {
+            "regional": [
+              1
+            ]
+          }
         }
       ],
-      "originalTranscription": "sources/history-expansion/national-assembly-taipei-1991-official.json"
+      "originalTranscription": "sources/history-expansion/national-assembly-taipei-1991-official.json",
+      "originalNotice": {
+        "countyRaw": "台北縣",
+        "printedPage": 21,
+        "printedWomenMinimum": 3,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 4,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "三峽鎮",
+              "鶯歌鎮",
+              "樹林鎮",
+              "土城鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 6,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "板橋市"
+            ]
+          },
+          {
+            "number": 3,
+            "seats": 5,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "三重市",
+              "蘆洲鄉",
+              "八里鄉"
+            ]
+          },
+          {
+            "number": 4,
+            "seats": 4,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "新莊市",
+              "泰山鄉",
+              "林口鄉",
+              "五股鄉"
+            ]
+          },
+          {
+            "number": 5,
+            "seats": 6,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "永和市",
+              "中和市"
+            ]
+          },
+          {
+            "number": 6,
+            "seats": 3,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "新店市",
+              "深坑鄉",
+              "石碇鄉",
+              "坪林鄉",
+              "烏來鄉"
+            ]
+          },
+          {
+            "number": 7,
+            "seats": 3,
+            "printedPage": 21,
+            "scopeType": "listed",
+            "townsRaw": [
+              "淡水鎮",
+              "石門鄉",
+              "三芝鄉",
+              "金山鄉",
+              "萬里鄉",
+              "貢寮鄉",
+              "瑞芳鎮",
+              "雙溪鄉",
+              "平溪鄉",
+              "汐止鎮"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:基隆市",
@@ -159,7 +380,7 @@
       "taskId": "33e49ea50ebbb6712dfe2510",
       "seats": 4,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -167,7 +388,39 @@
           "seats": 4,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "基隆市",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 4,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:宜蘭縣",
@@ -200,9 +453,60 @@
             3
           ],
           "evidence": "official source images previously visually checked"
+        },
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
         }
       ],
-      "originalTranscription": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json"
+      "originalTranscription": "sources/history-expansion/national-assembly-yilan-1991-1996-official.json",
+      "originalNotice": {
+        "countyRaw": "宜蘭縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 2,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "宜蘭市",
+              "頭城鎮",
+              "壯圍鄉",
+              "員山鄉",
+              "礁溪鄉",
+              "大同鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "羅東鎮",
+              "蘇澳鎮",
+              "冬山鄉",
+              "三星鄉",
+              "五結鄉",
+              "南澳鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:桃園縣",
@@ -211,7 +515,7 @@
       "taskId": "2b1ab348e676fbb5c1672c54",
       "seats": 14,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -239,7 +543,85 @@
           "seats": 3,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "桃園縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "桃園市"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "中壢市"
+            ]
+          },
+          {
+            "number": 3,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "八德鄉",
+              "大溪鎮",
+              "復興鄉",
+              "龜山鄉"
+            ]
+          },
+          {
+            "number": 4,
+            "seats": 2,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "蘆竹鄉",
+              "大園鄉",
+              "觀音鄉",
+              "新屋鄉"
+            ]
+          },
+          {
+            "number": 5,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "楊梅鎮",
+              "平鎮鄉",
+              "龍潭鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:新竹縣",
@@ -248,7 +630,7 @@
       "taskId": "3f28db27a2ac00bd612ad7b5",
       "seats": 4,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -256,7 +638,39 @@
           "seats": 4,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "新竹縣",
+        "printedPage": 22,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 4,
+            "printedPage": 22,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:新竹市",
@@ -265,7 +679,7 @@
       "taskId": "2316f13941d244364e2f6390",
       "seats": 4,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -273,7 +687,39 @@
           "seats": 4,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "新竹市",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 4,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:苗栗縣",
@@ -282,7 +728,7 @@
       "taskId": "28ea20bd5b7dbe206643ed5a",
       "seats": 6,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -295,7 +741,66 @@
           "seats": 2,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "苗栗縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 4,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "苗栗市",
+              "頭屋鄉",
+              "公館鄉",
+              "銅鑼鄉",
+              "三義鄉",
+              "大湖鄉",
+              "卓蘭鎮",
+              "獅潭鄉",
+              "泰安鄉",
+              "頭份鎮",
+              "三灣鄉",
+              "南庄鄉",
+              "造橋鄉",
+              "西湖鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 2,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "竹南鎮",
+              "後龍鎮",
+              "通霄鎮",
+              "苑裡鎮"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:臺中縣",
@@ -352,9 +857,85 @@
           "page": 1,
           "sha256": "7859438fb60a88fa09eb514206cd5df75f5b9df9bfd73375cd33f19caac38783",
           "type": "official_pre_election_bulletin"
+        },
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
         }
       ],
-      "originalTranscription": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json"
+      "originalTranscription": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+      "originalNotice": {
+        "countyRaw": "台中縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 4,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "豐原市",
+              "潭子鄉",
+              "神岡鄉",
+              "東勢鎮",
+              "大雅鄉",
+              "石岡鄉",
+              "新社鄉",
+              "和平鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 2,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "大甲鎮",
+              "大安鄉",
+              "外埔鄉",
+              "后里鄉"
+            ]
+          },
+          {
+            "number": 3,
+            "seats": 4,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "沙鹿鎮",
+              "龍井鄉",
+              "大肚鄉",
+              "烏日鄉",
+              "梧棲鎮",
+              "清水鎮"
+            ]
+          },
+          {
+            "number": 4,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "太平鄉",
+              "大里鄉",
+              "霧峰鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:臺中市",
@@ -363,7 +944,7 @@
       "taskId": "3a9b8a943d3dcb1b51470589",
       "seats": 8,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -376,7 +957,56 @@
           "seats": 3,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "台中市",
+        "printedPage": 23,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 5,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "中區",
+              "東區",
+              "西區",
+              "南區",
+              "北區"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "西屯區",
+              "南屯區",
+              "北屯區"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:彰化縣",
@@ -385,7 +1015,7 @@
       "taskId": "ae5bd5b96dad4b871ba6cc8c",
       "seats": 13,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -408,7 +1038,90 @@
           "seats": 3,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "彰化縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 4,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "彰化市",
+              "和美鎮",
+              "花壇鄉",
+              "伸港鄉",
+              "芬園鄉",
+              "線西鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "鹿港鎮",
+              "溪湖鎮",
+              "福興鄉",
+              "埔心鄉",
+              "秀水鄉",
+              "埔鹽鄉"
+            ]
+          },
+          {
+            "number": 3,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "員林鎮",
+              "田中鎮",
+              "大村鄉",
+              "社頭鄉",
+              "永靖鄉",
+              "二水鄉"
+            ]
+          },
+          {
+            "number": 4,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "北斗鎮",
+              "二林鎮",
+              "溪州鄉",
+              "竹塘鄉",
+              "田尾鄉",
+              "大城鄉",
+              "埤頭鄉",
+              "芳苑鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:南投縣",
@@ -417,7 +1130,7 @@
       "taskId": "f257fe706b6b68658c319d51",
       "seats": 6,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -430,7 +1143,61 @@
           "seats": 3,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "南投縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "南投市",
+              "名間鄉",
+              "竹山鎮",
+              "鹿谷鄉",
+              "集集鎮",
+              "水里鄉",
+              "信義鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "草屯鎮",
+              "中寮鄉",
+              "國姓鄉",
+              "埔里鎮",
+              "魚池鄉",
+              "仁愛鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:雲林縣",
@@ -439,7 +1206,7 @@
       "taskId": "25636cafe7a826a70a348423",
       "seats": 8,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -452,7 +1219,68 @@
           "seats": 4,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "雲林縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 4,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "斗六市",
+              "莿桐鄉",
+              "林內鄉",
+              "斗南鎮",
+              "古坑鄉",
+              "大埤鄉",
+              "西螺鎮",
+              "崙背鄉",
+              "二崙鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 4,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "虎尾鎮",
+              "土庫鎮",
+              "褒忠鄉",
+              "口湖鄉",
+              "元長鄉",
+              "麥寮鄉",
+              "東勢鄉",
+              "台西鄉",
+              "四湖鄉",
+              "北港鎮",
+              "水林鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:嘉義縣",
@@ -461,7 +1289,7 @@
       "taskId": "0b25f6144bb9de43d22326b5",
       "seats": 6,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -474,7 +1302,66 @@
           "seats": 3,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 22,
+          "pdfPages": {
+            "regional": [
+              2
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "嘉義縣",
+        "printedPage": 22,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "太保市",
+              "鹿草鄉",
+              "水上鄉",
+              "大林鎮",
+              "竹崎鄉",
+              "番路鄉",
+              "溪口鄉",
+              "梅山鄉",
+              "中埔鄉",
+              "大埔鄉",
+              "阿里山鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 22,
+            "scopeType": "listed",
+            "townsRaw": [
+              "民雄鄉",
+              "新港鄉",
+              "朴子鎮",
+              "東石鄉",
+              "六腳鄉",
+              "布袋鎮",
+              "義竹鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:嘉義市",
@@ -483,7 +1370,7 @@
       "taskId": "6df6d342cc671bc0488788fa",
       "seats": 3,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -491,7 +1378,39 @@
           "seats": 3,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "嘉義市",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 3,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:臺南縣",
@@ -500,7 +1419,7 @@
       "taskId": "a73e96aacb4e6b7c4a28904c",
       "seats": 11,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -513,7 +1432,79 @@
           "seats": 5,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "台南縣",
+        "printedPage": 23,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 6,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "新營市",
+              "鹽水鎮",
+              "柳營鄉",
+              "後壁鄉",
+              "東山鄉",
+              "麻豆鎮",
+              "下營鄉",
+              "六甲鄉",
+              "官田鄉",
+              "大內鄉",
+              "佳里鎮",
+              "學甲鎮",
+              "白河鎮",
+              "西港鄉",
+              "七股鄉",
+              "將軍鄉",
+              "北門鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 5,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "新化鎮",
+              "善化鎮",
+              "新市鄉",
+              "安定鄉",
+              "玉井鄉",
+              "山上鄉",
+              "楠西鄉",
+              "南化鄉",
+              "左鎮鄉",
+              "仁德鄉",
+              "歸仁鄉",
+              "關廟鄉",
+              "龍崎鄉",
+              "永康鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:臺南市",
@@ -522,7 +1513,7 @@
       "taskId": "7a2c0222fea0dcda64e26d83",
       "seats": 7,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -535,7 +1526,55 @@
           "seats": 3,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "台南市",
+        "printedPage": 23,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 4,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "東區",
+              "南區",
+              "中區",
+              "安平區"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "北區",
+              "西區",
+              "安南區"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:高雄縣",
@@ -585,9 +1624,91 @@
             17,
             27
           ]
+        },
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
         }
       ],
-      "originalTranscription": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json"
+      "originalTranscription": "sources/history-expansion/national-assembly-kaohsiung-1991-official.json",
+      "originalNotice": {
+        "countyRaw": "高雄縣",
+        "printedPage": 23,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 3,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "鳳山市"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 3,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "鳥松鄉",
+              "仁武鄉",
+              "大社鄉",
+              "大樹鄉",
+              "林園鄉",
+              "大寮鄉"
+            ]
+          },
+          {
+            "number": 3,
+            "seats": 4,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "岡山鎮",
+              "梓官鄉",
+              "彌陀鄉",
+              "橋頭鄉",
+              "燕巢鄉",
+              "阿蓮鄉",
+              "田寮鄉",
+              "永安鄉",
+              "茄萣鄉",
+              "路竹鄉",
+              "湖內鄉"
+            ]
+          },
+          {
+            "number": 4,
+            "seats": 2,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "旗山鎮",
+              "美濃鎮",
+              "六龜鄉",
+              "內門鄉",
+              "杉林鄉",
+              "甲仙鄉",
+              "三民鄉",
+              "茂林鄉",
+              "桃源鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:屏東縣",
@@ -596,7 +1717,7 @@
       "taskId": "881195dec2e45441e32b7d16",
       "seats": 9,
       "womenReservedSeatsDerived": 1,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": true,
       "districts": [
         {
@@ -609,7 +1730,81 @@
           "seats": 4,
           "independentDistrictQuota": null
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "屏東縣",
+        "printedPage": 23,
+        "printedWomenMinimum": 1,
+        "blankBelowThreshold": false,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": 1,
+            "seats": 5,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "屏東市",
+              "萬丹鄉",
+              "長治鄉",
+              "麟洛鄉",
+              "里港鄉",
+              "九如鄉",
+              "高樹鄉",
+              "鹽埔鄉",
+              "內埔鄉",
+              "三地鄉",
+              "霧台鄉",
+              "瑪家鄉"
+            ]
+          },
+          {
+            "number": 2,
+            "seats": 4,
+            "printedPage": 23,
+            "scopeType": "listed",
+            "townsRaw": [
+              "潮州鎮",
+              "新埤鄉",
+              "竹田鄉",
+              "萬巒鄉",
+              "東港鎮",
+              "新園鄉",
+              "林邊鄉",
+              "崁頂鄉",
+              "南州鄉",
+              "琉球鄉",
+              "枋寮鄉",
+              "佳冬鄉",
+              "枋山鄉",
+              "恆春鎮",
+              "滿州鄉",
+              "車城鄉",
+              "來義鄉",
+              "泰武鄉",
+              "春日鄉",
+              "獅子鄉",
+              "牡丹鄉"
+            ]
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:花蓮縣",
@@ -618,7 +1813,7 @@
       "taskId": "228257359b41fe3ed91a583a",
       "seats": 4,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -626,7 +1821,39 @@
           "seats": 4,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "花蓮縣",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 4,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:臺東縣",
@@ -635,7 +1862,7 @@
       "taskId": "3e3eb1318b1c2d07dabca1b1",
       "seats": 3,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -643,7 +1870,39 @@
           "seats": 3,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "台東縣",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 3,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:澎湖縣",
@@ -652,7 +1911,7 @@
       "taskId": "fc302abdbf0fb7e2718f4d56",
       "seats": 2,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -660,7 +1919,39 @@
           "seats": 2,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "澎湖縣",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 2,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:金門縣",
@@ -669,7 +1960,7 @@
       "taskId": "c080faea0f08c13f30769e85",
       "seats": 2,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -677,7 +1968,39 @@
           "seats": 2,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "金門縣",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 2,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     },
     {
       "groupId": "1991:assembly:regional:連江縣",
@@ -686,7 +2009,7 @@
       "taskId": "8aa5255b8d8892167a10c8e0",
       "seats": 2,
       "womenReservedSeatsDerived": 0,
-      "status": "quota-derived-from-secondary-seat-input-pending-original",
+      "status": "quota-derived-from-official-seat-source",
       "sharedCountyGroup": false,
       "districts": [
         {
@@ -694,7 +2017,39 @@
           "seats": 2,
           "independentDistrictQuota": 0
         }
-      ]
+      ],
+      "originalSources": [
+        {
+          "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+          "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+          "noticeNumber": "八十中選一字第三六四七五號",
+          "noticeDate": "1991-10-22",
+          "publication": "司法院公報第33卷第12期",
+          "printedPage": 23,
+          "pdfPages": {
+            "regional": [
+              3
+            ]
+          }
+        }
+      ],
+      "originalNotice": {
+        "countyRaw": "連江縣",
+        "printedPage": 23,
+        "printedWomenMinimum": null,
+        "blankBelowThreshold": true,
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "districts": [
+          {
+            "number": null,
+            "seats": 2,
+            "printedPage": 23,
+            "scopeType": "whole_county_city",
+            "townsRaw": []
+          }
+        ]
+      }
     }
   ],
   "regionalCalculationSummary": {
@@ -703,15 +2058,10 @@
     "seats": 219,
     "womenReservedSeatsDerivedTotal": 19,
     "statusBreakdown": {
-      "quota-derived-from-secondary-seat-input-pending-original": [
-        21,
-        39,
-        13
-      ],
       "quota-derived-from-official-seat-source": [
-        4,
-        17,
-        6
+        25,
+        56,
+        19
       ]
     },
     "statusBreakdownOrder": [
@@ -719,7 +2069,7 @@
       "districts",
       "womenReservedSeatsDerived"
     ],
-    "totalStatus": "provisional-mixed-sources"
+    "totalStatus": "official-regional-notice-verified-list-input-pending"
   },
   "lists": {
     "taskId": "a508c0b256f4175d4cc7fd06",
@@ -776,7 +2126,20 @@
     "availability": "book holdings, not full original table online"
   },
   "notes": [
-    "现仅4个县的席次输入由地方选委会结果或同期正式公报全组独立支持；其他21组虽可计算，但等逐县逐区复核，不直接将其审计标记为完全。",
+    "1991-10-22原始选举公告支持25县市56区的219席；16组明印19个妇保席，9组原印留白且不足5席，依法确认无最低名额。名单席次来源仍待独立核验。",
     "共享名额不预分至区，也不替代正式当选标记。无数据不标零；不从投票数或女性当选人数倒推保障。"
-  ]
+  ],
+  "originalRegionalNotice": {
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+    "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+    "noticeNumber": "八十中選一字第三六四七五號",
+    "noticeDate": "1991-10-22",
+    "publication": "司法院公報第33卷第12期",
+    "transcription": "sources/history-expansion/research/1991-assembly-official-election-notice/districts.tsv",
+    "groups": "sources/history-expansion/research/1991-assembly-official-election-notice/groups.tsv",
+    "comparison": "sources/history-expansion/research/1991-assembly-official-election-notice/comparison.json",
+    "sourceMetadata": "sources/history-expansion/research/1991-assembly-official-election-notice/source.json",
+    "checkedOn": "2026-12-08",
+    "scope": "法定行政区归属；非历史几何"
+  }
 }
