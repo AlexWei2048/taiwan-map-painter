@@ -222,5 +222,71 @@
       "url": "https://web.cec.gov.tw/api/file/377a0523-8ff0-41bd-b63c-a77fa05d3b0f.pdf",
       "note": "县选委会2005-05-14原表。网页文字转换列错位，PDF截图接口未能读取；暂不计作独立通过。需原图逐项核对。"
     }
+  },
+  "nominationReview": {
+    "file": "sources/history-expansion/national-assembly-2005-nomination-review-20050429.json",
+    "sourceDate": "2005-04-29",
+    "transcribedEntries": 686,
+    "groups": 12,
+    "exactOfficialWinnerNameMatches": 297,
+    "unmatchedOfficialWinnerNames": 3,
+    "independentlyCorroboratedNominationRanks": 20,
+    "status": "partial; final roster, gender, name variants and original-image review pending",
+    "note": "审查阶段名录与正式公告存在至少两处资格差异；不得据暂存名录标记全量完整。"
+  },
+  "additionalCountyCrossCheck": {
+    "checkedAt": "2026-12-07",
+    "dataBlob": "75335ad5fb14c3462d61abc28737ba938b7d3b34",
+    "matchedFieldCount": 31,
+    "checks": [
+      {
+        "county": "臺北縣",
+        "source": "https://web.cec.gov.tw/api/file/b663c32f-7fa5-40aa-9f48-1e76e5a012b4.pdf#page=1",
+        "type": "县选委会结果清册文本；原图截图失败",
+        "votes": [
+          40737,
+          1332,
+          9127,
+          1700,
+          42285,
+          8064,
+          1521,
+          248905,
+          1178,
+          228503,
+          14439,
+          1444
+        ]
+      },
+      {
+        "county": "連江縣",
+        "source": "https://www.matsu-news.gov.tw/news/article/38577",
+        "type": "同期马祖日报引县选委会结果；附件原图未能读取",
+        "votes": [
+          8,
+          66,
+          28,
+          4,
+          300,
+          30,
+          4,
+          227,
+          9,
+          1561,
+          19,
+          1
+        ],
+        "valid_votes": 2257,
+        "invalid_votes": 33,
+        "rates": {
+          "南竿鄉": 32.03,
+          "北竿鄉": 24.6,
+          "莒光鄉": 20.97,
+          "東引鄉": 41.63,
+          "": 29.97
+        }
+      }
+    ],
+    "note": "不将局部票表文本及同期报道代替完整县乡原图核验；投票率是派生量。"
   }
 }
