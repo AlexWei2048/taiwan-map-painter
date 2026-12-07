@@ -1918,7 +1918,7 @@ function appendAssembly1996RegistrationReview(out,regional,winners,proof,norm=de
  const metric=(label,complete,total)=>({group:'identity',label,complete,total});
  for(const a of proof.counties){const ds=regional.districts.filter(d=>d.county===a.county),cs=ds.flatMap(d=>d.candidates),e=out.counties.find(e=>e.county===countyKey(norm(a.county),1996)),part=by.get(a.county);
   if(!e||!part||cs.length!==a.count||part.length!==a.registrationRows||a.previousWinners!==(a.county==='臺北縣'?33:0)||a.registrationRows+a.previousWinners!==a.count||ds.map(d=>d.code).join()!==a.districts.join()||ds.some(d=>d.candidates.some(c=>!seen.has(d.code+':'+c.number))))fail(a.county);
-  e.rosterVerified=true;e.rosterCountVerified=true;
+  e.rosterVerified=true;e.rosterCountVerified=true;e.evidenceDimensions={...(e.evidenceDimensions||{}),roster:true};
   addArchiveReview(e,[metric('独立登记及既有当选名录成员核验',a.count,a.count)],'当届登记原件转录与当前姓名、号次逐键相符；原台北县另复用既有33名当选人。仅名录成员核验，不认证完整票表、现任、推荐或历史边界；宜兰张庆文性别异文继续保留。',[assembly1996RegistrationPath],{title:'1996年当届登记名录核验',headers:['选区代码','号次','姓名','原印性别','原印党栏'],rows:part.map(a=>[a.code,a.number,norm(a.name),a.gender,a.printed_party==null?'原印空白':norm(a.printed_party)]),links:[...new Set(part.map(a=>a.source))].map((s,i)=>['登记公报 '+(i+1),s])});
  }
  addArchiveReview(out.all,[metric('本批16县市独立名录成员核验',229,229)],'六批登记196人及原台北县既有33名当选人逐键对账；仅16县市，未认证全域、少数民族或旧制名单。',[assembly1996RegistrationPath]);return out;
