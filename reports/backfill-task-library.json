@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "c594da5685769437ae31a17604b39118ae6c9779",
-  "taskCount": 6252,
+  "revision": "b578e8296ef48c8899bf6b466357af28929bc139",
+  "taskCount": 6251,
   "byPriority": {
     "P0": 528,
     "P1": 377,
     "P2": 177,
-    "P3": 4138,
+    "P3": 4137,
     "P4": 1032
   },
   "byYear": {
@@ -34,12 +34,12 @@
     "2020": 135,
     "2022": 183,
     "2024": 135,
-    "2026": 183
+    "2026": 182
   },
   "byOffice": {
     "legislative": 1106,
     "provincial-council": 324,
-    "council": 2035,
+    "council": 2034,
     "township": 865,
     "national-assembly": 577,
     "governor": 91,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 71,
     "missing": 1375,
-    "unverified": 4558,
+    "unverified": 4557,
     "partial": 248
   },
   "records": [
@@ -127613,30 +127613,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "40f55dda09d013b0ab47e60d",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
