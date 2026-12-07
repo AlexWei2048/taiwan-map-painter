@@ -2719,6 +2719,10 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     const cs=ds.flatMap(d=>members.get(d.contest_id)||[]);
     return cs.length?cs.map(c=>[c.candidacy_id,sourceText(c.candidate_name),String(Number(c.ballot_number)),party(c.party_name),c.gender,c.incumbent_at_election,c.elected_official,c.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
    }
+   if(kind==='council_town_vote_cells'){
+    const rr=(snapshot.rows||[]).filter(r=>r.type==='council'&&r.level==='town'&&r.electorate==='regional'&&countyKey(norm(r.county),year)===county);
+    return office==='council'&&rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
+   }
    if(kind==='regional_town_vote_cells'){
     const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&r.electorate==='regional'&&countyKey(norm(r.county),year)===county);
     return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
@@ -2726,6 +2730,12 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    if(kind==='town_candidate_votes'){
     const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&(office==='legislative'?!!r.electorate:r.type===office)&&(!e.electorate||r.electorate===e.electorate)&&(county===null||countyKey(norm(r.county),year)===county));
     return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),norm(r.name||r.candidate),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
+   }
+   if(kind==='formal_winner_roster'){
+    if(year!==2026||!['mayor','council','township'].includes(office)||county===null)return null;
+    const canonical=v=>String(v??'').normalize('NFKC').replace(/\s+/g,'').replace(/[‧．.]/g,'·').replace(/’/g,"'").replace(/啓/g,'啟').replace(/吴/g,'吳');
+    const ds=[...contestById.values()].filter(d=>countyKey(norm(d.county_name),year)===county);
+    return ds.flatMap(d=>(members.get(d.contest_id)||[]).filter(c=>c.elected_official===true).map(c=>[d.contest_id,c.candidacy_id,canonical(c.candidate_name_official),norm(c.party_name),c.gender,c.votes,c.elected_official])).sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:0);
    }
    if(kind==='council_winner_identity'){
     const d=contestById.get(e.contest_id);if(office!=='council'||!d||countyKey(norm(d.county_name),year)!==county)return null;
@@ -3029,7 +3039,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    checks.push({...meta,contest_id:id,kind:'council_town_profiles',label:'金门第'+district+'区原表乡镇四项统计',expected:ts.map(t=>[canonicalTown(t.town),...fields.map(f=>t.original_stats[f])]).sort(sort)});
   }
   if(townCount!==83||districtCount!==34||!fields.every(f=>sum(ds.map(d=>d[f]))===proof.countyAndDistricts?.county_total?.[f]))return fail();
-  checks.push({...meta,kind:'regional_town_vote_cells',label:'金门六乡镇83笔原表候选票',expected:proof.towns.flatMap(t=>Object.entries(t.candidate_votes_by_ballot).map(([n,v])=>[canonicalTown(t.town),Number(n),v])).sort(sort)});
+  checks.push({...meta,kind:'council_town_vote_cells',label:'金门六乡镇83笔原表候选票',expected:proof.towns.flatMap(t=>Object.entries(t.candidate_votes_by_ballot).map(([n,v])=>[canonicalTown(t.town),Number(n),v])).sort(sort)});
   checks.push({...meta,kind:'council_profile',label:'金门县表8-2四项合计',source:proof.sources[1].url,expected:fields.map(f=>proof.countyAndDistricts.county_total[f])});
   const entries=(base.entries||[]).map(e=>Number(e.year)===2026&&e.office==='council'&&e.county==='金门县'&&e.rosterVerified===true&&!e.sourceConflict?{...e,geographyVerified:true,townVerificationReport:report,note:[e.note,'金门县原表6乡镇83笔候选票及四项统计完整核验；未核验法定历史边界。'].filter(Boolean).join('；')}:e);
   const old=(base.verifiedChecks||[]).filter(e=>e.report!==report);
@@ -3071,6 +3081,33 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
      }
     }
    }catch{/* unavailable supplementary evidence must not be counted */}
+  }
+  // The published 2026 winner notices already contain the full roster. Compare
+  // all elected rows by stable IDs, not the older partial text extraction.
+  if(Number(snapshot.year)===2026&&['mayor','council','township'].includes(office)&&services.fetcher&&options.evidence){
+   const report='assets/history-2026-winner-notices.json';
+   try{
+    const response=await services.fetcher(report,{cache:'no-cache'});
+    if(response.ok){
+     const r=await response.json(),ns=r.winnerNotices;
+     if(r.schemaVersion!==1||r.year!==2026||!Array.isArray(ns)||ns.length!==61||new Set(ns.map(x=>x.office+'|'+x.county)).size!==61)throw Error('2026正式当选公告证据格式错误');
+     const all=ns.flatMap(x=>x.winners||[]);
+     if(all.length!==1145||new Set(all.map(x=>x.candidateId)).size!==1145)throw Error('2026正式当选名录重复或缺失');
+     const previous=options.evidence.verifiedChecks||[],seen=new Set(previous.map(e=>JSON.stringify([e.year,e.office,e.county,e.kind]))),add=[];
+     const canonical=v=>String(v??'').normalize('NFKC').replace(/\s+/g,'').replace(/[‧．.]/g,'·').replace(/’/g,"'").replace(/啓/g,'啟').replace(/吴/g,'吳');
+     for(const x of ns.filter(x=>x.office===office)){
+      if(!x.county||!x.pdfUrl||!/^https:\/\//.test(x.pdfUrl)||!/^[0-9a-f]{64}$/.test(x.sha256||'')||!x.winners.length)throw Error('2026公告来源错误');
+      const expected=x.winners.map(w=>{
+       if(!w.candidateId||!w.contestId||!w.name||!['男','女'].includes(w.gender)||!w.party||!Number.isSafeInteger(w.votes)||w.votes<0||!Number.isInteger(w.page)||w.page<1)throw Error('2026正式当选公告字段错误');
+       return [w.contestId,w.candidateId,canonical(w.openingNameAsStored||w.name),w.party,w.gender,w.votes,true];
+      }).sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:0);
+      const c={year:2026,office,county:x.county,kind:'formal_winner_roster',expected,source:x.pdfUrl,report,label:'正式当选公告：全部当选人逐键核对',note:'当选名录非全部候选人票表；姓名原文及原库异文另存，不能替代全量来源、地理或边界核验。'};
+      if(office==='council'&&x.county==='台北市')c.note+='第2、8区用印原图与文字、当届公报名异文见 sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json；不改现行姓名。';
+      const key=JSON.stringify([c.year,c.office,c.county,c.kind]);if(!seen.has(key)){seen.add(key);add.push(c)}
+     }
+     options.evidence={...options.evidence,verifiedChecks:[...previous,...add]};
+    }
+   }catch{/* unavailable or malformed supplementary proof is not counted */}
   }
   if(office==='council'&&Number(snapshot.year)===1994&&services.fetcher&&(snapshot.contests||[]).some(d=>d.election_id==='1994-council-counties'&&d.county_name==='花莲县')){
    const response=await services.fetcher(hualien1994WinnerProofPath,{cache:'no-cache'});
