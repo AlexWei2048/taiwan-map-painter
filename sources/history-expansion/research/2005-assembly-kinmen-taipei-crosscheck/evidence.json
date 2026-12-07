@@ -1,0 +1,31 @@
+{
+  "status":"research_only",
+  "checked_on":"2026-12-05",
+  "election_date":"2005-05-14",
+  "office":"national-assembly",
+  "electorate":"party",
+  "baseline":{"main":"ff182b5585bda9be0e309e36182109e5a31f9bef","audit_input":"18e509799786c6d649af6ae27168a63233bf7925","task_count":6343},
+  "kinmen":{
+    "sources":{
+      "126518":{"url":"https://www.kmdn.gov.tw/1117/1271/1272/126518/?cprint=pt","date":"2005-05-15","type":"next-day county hall reporting referencing county election commission, not the signed table"},
+      "126523":{"url":"https://www.kmdn.gov.tw/1117/1271/1272/126523","date":"2005-05-15","type":"next-day reporting by township, with some tallies attributed directly to township election centers"}
+    },
+    "source_task_id":"ca08076e3af18b23384a3e48",
+    "geography_task_id":"4079d6b0b27619d0b09bf33a",
+    "matches":{"vote_cells":72,"mandatory_statistics":22},
+    "conflict":{"scope":"金門縣","field":"ballots_cast","reported":12991,"current":12990,"valid_votes":12820,"invalid_votes":170,"possible_scope_difference":"金沙鎮 reported 2322 issued, 2321 deposited, and one issued-but-not-cast. That one ballot accounts for the arithmetic difference if it is the same item. No direct county paperwork proves this; retain both, keep current 12990."},
+    "label_variants":[{"scope":"金湖鎮","list_number":11,"press":"張正中等一五O人聯盟","final_bulletin":"張亞中等150人聯盟","basis":"same all-region slate, aligned by original formal list and matching no.11 tally; county press paragraph uses the proper name"}],
+    "optional_context":{"lieyu_printed_turnout_pct":30.4,"wuqiu_printed_turnout_pct":13.04,"jinsha_ballots_issued":2322,"jinsha_issued_not_cast":1},
+    "limits":"烈嶼鄉 registered voters not printed in the article; 烏坵鄉 turnout rate only in county article; do not derive exact counts from percentages or differences. No independently located 2005 signed county return in the searched materials."
+  },
+  "taipei_county":{
+    "url":"https://web.cec.gov.tw/api/file/9ef97230-0f2d-4fd5-a3b3-c7dbd844a50c.pdf#page=24",
+    "issuer":"新北市選舉委員會",
+    "document_date":"2010-08-26",
+    "sha256":"5986b81df5cf95d9d5cea5abc34cb3697402ffe5a6c930e7ec1fb18786ac2996",
+    "locator":"PDF p24, printed p23, 民國94年國民大會代表選舉 column block",
+    "source_task_id":"89943e3cebf41e323041deee",
+    "matched_vote_cells":12,
+    "limits":"Retrospective official county-level totals; no independent township values or turnout data from this table."
+  }
+}
