@@ -1,7 +1,7 @@
 {
   "office": "national-assembly",
   "year": 2005,
-  "status": "arithmetic-verified-not-published",
+  "status": "runtime-nominations-integrated; geographic independent review pending",
   "source": {
     "repository": "MISNUK/CECDataSet",
     "folder": "data/2005_94年任務型國大代表選舉/",
@@ -90,10 +90,10 @@
     "mutated town vote rejected"
   ],
   "remaining": [
-    "full nomination roster and nomination order",
-    "full image verification of official name transcription",
-    "frontend integration",
-    "browser regression"
+    "independent original county and township vote/statistics verification",
+    "historical boundary verification",
+    "original-image recheck of name transcription discrepancies",
+    "live deployment/browser verification of this audit round"
   ],
   "sourceDiscovery": [
     "https://db.cec.gov.tw/ElecTable/Election?type=NationalAssembly",
@@ -231,8 +231,8 @@
     "exactOfficialWinnerNameMatches": 297,
     "unmatchedOfficialWinnerNames": 3,
     "independentlyCorroboratedNominationRanks": 20,
-    "status": "partial; final roster, gender, name variants and original-image review pending",
-    "note": "审查阶段名录与正式公告存在至少两处资格差异；不得据暂存名录标记全量完整。"
+    "status": "earlier review-stage record retained as provenance; superseded by runtime final gazette roster",
+    "note": "审查阶段名录与正式公告存在至少两处资格差异；不得据暂存名录标记全量完整。 2026-12-07复核：正式运行资产已完整收录686人，早期暂存并非网站缺口。"
   },
   "additionalCountyCrossCheck": {
     "checkedAt": "2026-12-07",
@@ -288,5 +288,192 @@
       }
     ],
     "note": "不将局部票表文本及同期报道代替完整县乡原图核验；投票率是派生量。"
+  },
+  "historicalAuditStatus": "arithmetic-verified-not-published (original staging audit; superseded for runtime roster)",
+  "runtimeRoster": {
+    "path": "assets/history-national-assembly-2005.json",
+    "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+    "status": "final-gazette-transcribed-and-certified-winners-reconciled",
+    "nominees": 686,
+    "rankFields": 686,
+    "genderFields": 686,
+    "certifiedWinners": 300,
+    "byList": [
+      50,
+      22,
+      4,
+      30,
+      83,
+      26,
+      1,
+      150,
+      3,
+      147,
+      150,
+      20
+    ],
+    "sourcePRs": [
+      134,
+      136,
+      138,
+      140,
+      141,
+      143
+    ],
+    "note": "These fields were integrated before this round; no new runtime records or fields are claimed. Existing authoritative transcriptions take precedence over lower-quality indexed text."
+  },
+  "gazetteIndexCrossCheck": {
+    "path": "sources/history-expansion/national-assembly-2005-gazette-index-review.json",
+    "rows": 258,
+    "exactNameRankGender": 240,
+    "nameDiscrepancies": 18,
+    "genderDiscrepancies": 0,
+    "discrepancies": [
+      {
+        "number": 1,
+        "rank": 4,
+        "runtimeName": "辜王美琇",
+        "indexName": "章玉美瑛",
+        "runtimeGender": "女",
+        "indexGender": "女"
+      },
+      {
+        "number": 1,
+        "rank": 6,
+        "runtimeName": "陳惠凰",
+        "indexName": "陳惠鳳",
+        "runtimeGender": "女",
+        "indexGender": "女"
+      },
+      {
+        "number": 1,
+        "rank": 20,
+        "runtimeName": "吳琪銘",
+        "indexName": "吳瑛銘",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 1,
+        "rank": 23,
+        "runtimeName": "黃萬閎",
+        "indexName": "黃萬閔",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 1,
+        "rank": 26,
+        "runtimeName": "王至劭",
+        "indexName": "王至勛",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 1,
+        "rank": 29,
+        "runtimeName": "林庭瑄",
+        "indexName": "林庭瑤",
+        "runtimeGender": "女",
+        "indexGender": "女"
+      },
+      {
+        "number": 1,
+        "rank": 32,
+        "runtimeName": "劉建曄",
+        "indexName": "劉建暉",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 1,
+        "rank": 35,
+        "runtimeName": "蘇淑眞",
+        "indexName": "蘇淑貞",
+        "runtimeGender": "女",
+        "indexGender": "女"
+      },
+      {
+        "number": 4,
+        "rank": 3,
+        "runtimeName": "顏寬恆",
+        "indexName": "顏寬恒",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 8,
+        "rank": 16,
+        "runtimeName": "周綉珍",
+        "indexName": "周綺珍",
+        "runtimeGender": "女",
+        "indexGender": "女"
+      },
+      {
+        "number": 8,
+        "rank": 27,
+        "runtimeName": "許金鈍",
+        "indexName": "許金銳",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 8,
+        "rank": 33,
+        "runtimeName": "打赫史達印改擺刨",
+        "indexName": "打赫史達印改擺創",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 8,
+        "rank": 35,
+        "runtimeName": "夷將‧拔路兒Icyang‧Parod",
+        "indexName": "Icyang．Parod",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 8,
+        "rank": 55,
+        "runtimeName": "蔡豊武",
+        "indexName": "蔡豐武",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 8,
+        "rank": 101,
+        "runtimeName": "林怜妍",
+        "indexName": "林怡妍",
+        "runtimeGender": "女",
+        "indexGender": "女"
+      },
+      {
+        "number": 8,
+        "rank": 107,
+        "runtimeName": "黃烱明",
+        "indexName": "黃炯明",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 8,
+        "rank": 113,
+        "runtimeName": "塗榮立",
+        "indexName": "涂榮立",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      },
+      {
+        "number": 8,
+        "rank": 121,
+        "runtimeName": "溫永銘",
+        "indexName": "温永銘",
+        "runtimeGender": "男",
+        "indexGender": "男"
+      }
+    ],
+    "disposition": "retain runtime names pending original-image verification; not a proven runtime error"
   }
 }
