@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "baseEvidence": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/evidence.json",
+  "priorOfficialTranscription": "sources/history-expansion/research/1990-hualien-council-elected/transcription.tsv",
+  "priorBlob": "0489e0b06dfe771d859cbfc33c74db70700f8ba5",
+  "pollingDate": "1994-01-29",
+  "method": "exact district-name-gender match to 1990 elected roster and both 1993/1994 official rolls; current missing tasks only",
+  "records": [
+    {
+      "recordId": "1994-council-counties:花莲县:plains:第5选举区:5",
+      "district": 5,
+      "electorate": "plains",
+      "ballot": 5,
+      "name": "林德華",
+      "gender": "男",
+      "votes": 1335,
+      "elected": true,
+      "priorPrintedPage": 52,
+      "before": null,
+      "after": true
+    },
+    {
+      "recordId": "1994-council-counties:花莲县:plains:第6选举区:3",
+      "district": 6,
+      "electorate": "plains",
+      "ballot": 3,
+      "name": "張政治",
+      "gender": "男",
+      "votes": 1254,
+      "elected": true,
+      "priorPrintedPage": 52,
+      "before": null,
+      "after": true
+    },
+    {
+      "recordId": "1994-council-counties:花莲县:plains:第6选举区:7",
+      "district": 6,
+      "electorate": "plains",
+      "ballot": 7,
+      "name": "高金萬",
+      "gender": "男",
+      "votes": 1009,
+      "elected": false,
+      "priorPrintedPage": 52,
+      "before": null,
+      "after": true
+    },
+    {
+      "recordId": "1994-council-counties:花莲县:plains:第7选举区:4",
+      "district": 7,
+      "electorate": "plains",
+      "ballot": 4,
+      "name": "林文賢",
+      "gender": "男",
+      "votes": 1033,
+      "elected": false,
+      "priorPrintedPage": 52,
+      "before": null,
+      "after": true
+    },
+    {
+      "recordId": "1994-council-counties:花莲县:plains:第7选举区:5",
+      "district": 7,
+      "electorate": "plains",
+      "ballot": 5,
+      "name": "周福生",
+      "gender": "男",
+      "votes": 880,
+      "elected": false,
+      "priorPrintedPage": 52,
+      "before": null,
+      "after": true
+    },
+    {
+      "recordId": "1994-council-counties:花莲县:mountain:第9选举区:1",
+      "district": 9,
+      "electorate": "mountain",
+      "ballot": 1,
+      "name": "溫木水",
+      "gender": "男",
+      "votes": 1363,
+      "elected": false,
+      "priorPrintedPage": 53,
+      "before": null,
+      "after": true
+    }
+  ],
+  "limitations": "No image reinspection in this integration; reuse existing archival transcriptions with source fingerprints. No negative incumbency inferred."
+}
