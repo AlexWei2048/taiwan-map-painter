@@ -112,7 +112,8 @@
   const towns=names.map(name=>findTown(areas,c.county,name));
   if(!towns.length||towns.some(t=>!t)||new Set(towns.map(t=>t.id)).size!==towns.length)return null;
   const box=bounds(towns),d=HistoryCore.mergePaths(towns.map(t=>t.d));
-  return {d,box,name:c.district,county:c.county,coverageOnly,scopeNames:names};
+  const unresolved=towns.some(t=>HistoryCore.historicalBoundaryStatus(t)==='unresolved');
+  return {d,box,name:c.district,county:c.county,coverageOnly,scopeNames:names,historicalBoundaryQuality:unresolved?'incomplete':'modern-outline'};
  }
  async function regional(c,county){
   if(c.electorate!=='regional')return null;
@@ -462,7 +463,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    const areas=await areasFor(date),counties=areas.counties;
    const latest=selected?[selected]:core.latestForMap(batch);
    const shapes=await Promise.all(latest.map(async c=>{
-    try{return {c,f:await shapeFor(c,await countiesFor(c.date))}}
+    try{const f=await shapeFor(c,await countiesFor(c.date));const boundary=HistoryCore.historicalBoundaryStatus(f||{});return {c,f:boundary==='unresolved'?null:f,boundary}}
     catch{return {c,f:null}}
    }));
    if(token!==drawToken)return;
@@ -472,7 +473,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    if(selected&&f&&ctx.level==='town'&&townRows(selected).length&&['mayor','legislative','council'].includes(local)){
     for(const tr of townRows(selected)){
      const base=tr.reporting_group?null:findTown(areas,selected.county,tr.name);
-     const feature=base&&(local==='legislative'||local==='council'&&selected.electorate==='regional'?HistoryTownGeometry.intersection(base,f):base);
+     const feature=base&&HistoryCore.historicalBoundaryStatus(base)!=='unresolved'&&(local==='legislative'||local==='council'&&selected.electorate==='regional'?HistoryTownGeometry.intersection(base,f):base);
      if(!feature)continue;
      const rank=partialTown(tr)?[]:candidateRows(selected,tr)||[],leaders=rank[0]?.votes>0?HistoryCore.voteLeaders(rank):[],top=leaders.length===1?party(leaders[0].party):null;
      townShapes.push({tr,feature,top,leaders});
@@ -573,7 +574,8 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    else if(town&&!focus)description.append(' 所选乡镇市区历史边界待核实，地图保留选区范围。');
    if(local==='council'&&shapes.some(z=>z.f?.coverageOnly))description.append(' 虚线为少数民族选区涵盖的行政区，不代表排他的地域边界。');
    if(local==='council'&&metric==='party'&&latest.some(c=>c.seats>1))description.append(' 多席补选每枚党徽代表一席。');
-   if(shown<latest.length)description.append(' '+(latest.length-shown)+' 场选区范围待核实，点位仅为位置示意。');
+   if(shown<latest.length)description.append(' '+(latest.length-shown)+' 场选区范围待核实，点位仅为位置示意，不表示票表缺失。');
+   if(shapes.some(z=>z.f&&z.boundary==='approximate')||showTown.length)description.append(' 行政区轮廓为近似重建，并非当届精确测绘边界。');
    if(badges.querySelector('[data-by-contest-marker]'))description.append(' 圆环仅用于标示较小的补选选区位置，不代表选区范围。');
    const mapCaption=el('p',insets.length?'金门、马祖及澎湖采用移位示意，非实际相对位置':shiftedInFocus?'离岛地图单独显示':'','by-election-map-caption');
    if(selected&&townShapes.length&&townShapes.length<townRows(selected).length)description.append(' 有些乡镇市区仅有票表，尚未匹配边界。');
