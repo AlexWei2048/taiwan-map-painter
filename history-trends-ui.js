@@ -480,7 +480,7 @@ function legislativeParliamentBreakdown(snapshot,previous,year,priorYear,total,p
 function priorParliament(row,conf){
  const years=yearsFor(conf.office),previous=years[years.indexOf(row.year)-1],snapshot=baselineModels.get(previous)?.snapshot;
  if(!snapshot)return null;
- const candidates=conf.office==='legislative'?legislativeTrendCache.read(snapshot,conf,History2022View.snapshot?.()).seats:T.councilBallotRows(snapshot,conf).map(r=>({...r,parties:r.seats}));
+ const candidates=conf.office==='legislative'?legislativeTrendCache.read(snapshot,conf,History2022View.snapshot?.()).seats:T.councilBallotRows(snapshot,conf).map(T.councilSeatRow);
  return candidates.find(r=>r.complete&&(r.county||'')===(row.county||'')&&(r.scopeSeries||'')===(row.scopeSeries||''))||null;
 }
 function parliamentSvg(row,conf,totalLeg){
@@ -704,17 +704,17 @@ function renderLegislativePart(conf,anchor,out,nested=false){
  const effective=T.trendEffectiveSelection(conf),allSeats=isLeg&&ballot==='all'&&national;
  const prepared=isLeg?new Map(models.filter(item=>item.snapshot).map(item=>[item,legislativeTrendCache.read(item.snapshot,conf,anchor)])):null;
  let seatRows=seatBallot?models.flatMap(item=>{
-  if(item.summary&&!isLeg)return item.summary[ballot].map(r=>({...r,parties:r.seats}));
+  if(item.summary&&!isLeg)return item.summary[ballot].map(T.councilSeatRow);
   if(!item.snapshot)return[{year:item.year,label:String(item.year),complete:false,reason:item.error,status:'error',parties:{},values:{}}];
   if(isLeg)return prepared.get(item).seats;
-  return T.councilBallotRows(item.snapshot,{...conf,electorate:ballot}).map(r=>({...r,parties:r.seats}));
+  return T.councilBallotRows(item.snapshot,{...conf,electorate:ballot}).map(T.councilSeatRow);
  }):[];
  let voteRows=models.flatMap(item=>item.summary&&!isLeg?item.summary[ballot]:item.snapshot?isLeg?prepared.get(item).votes:T.councilBallotRows(item.snapshot,conf):[{year:item.year,label:String(item.year),complete:false,reason:item.error,status:'error',parties:{},votes:{},valid:null}]);
  const omitted=new Set([...seatRows,...voteRows].filter(r=>r.status==='na').map(r=>r.year+'|'+(r.county||''))).size;
  seatRows=applicableTrendRows(seatRows);voteRows=applicableTrendRows(voteRows);
  if(!seatRows.length&&!voteRows.length){legislativeExport={seatRows:[],seatSeries:[],voteRows:[],voteSeries:[],ballot,seatBallot};lastRows=[];$('trendCsv').disabled=true;if(!nested){$('trendStatus').textContent='所选届次及范围均未设置该类型选举。';out.append(node('p','data-help','没有适用的届次；请选择其他选举类别或地区。'));}return false;}
  const allRows=[...seatRows,...voteRows],missing=allRows.filter(r=>!r.complete);
- $('trendStatus').textContent=new Set(allRows.map(r=>r.year)).size+' 届适用 · '+(allRows.length-missing.length)+' 条完整指标结果'+(omitted?' · 已排除 '+omitted+' 条未设置该类型选举的地区/届次':'')+(missing.length?' · '+missing.map(r=>r.label+(r.scopeLabel?' '+r.scopeLabel:'')+'：'+r.reason).join('；'):'');
+ $('trendStatus').textContent=new Set(allRows.map(r=>r.year)).size+' 届适用 · '+(allRows.length-missing.length)+' 条完整指标结果'+(omitted?' · 已排除 '+omitted+' 条未设置该类型选举的地区/届次':'')+(missing.length?' · '+missing.map(r=>r.label+(r.scopeLabel?' '+r.scopeLabel:'')+' '+(seatRows.includes(r)?'席次':'得票率')+'：'+r.reason).join('；'):'');
  if(T.historicalCountyFamily(conf.county).length>1)out.append(node('p','data-help','升格前的原县、原市分别统计；合并后显示新的直辖市，跨边界不连线。'));
  let seatSeries=[];
  if(seatBallot&&seatRows.length){

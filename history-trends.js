@@ -466,18 +466,29 @@ function councilBallotRows(snapshot,selection){
   const dates=electionDates(snapshot,'council',actualCounty,normalize),years=[...new Set(dates.map(d=>d.slice(0,4)))];
   const oldPair=merged&&(family.length>1&&actualCounty===family[0]||snapshot.year<2010);
   const base={year:snapshot.year,label:years.join('/')||String(snapshot.year),dates,county:actualCounty,scopeLabel:family.length>1?actualCounty:'',scopeSeries:merged?(oldPair?'旧'+actualCounty:'合并后'+actualCounty):family[0]};
-  const result=aggregate(snapshot,{office:'council',electorate,county:actualCounty,unified:false,normalize});
   const coverage=councilBallotStatus(snapshot,actualCounty,electorate,normalize);
-  if(coverage||!result.complete||!result.valid)return{...base,complete:false,status:coverage?.status||'missing',reason:coverage?.reason||result.reason||'该票种当前范围没有可核实的得票记录',seats:{},parties:{},valid:null};
+  if(coverage)return{...base,electorate,complete:false,seatComplete:false,status:coverage.status,reason:coverage.reason,seatReason:coverage.reason,seats:{},parties:{},valid:null};
   const ids=electionIds(snapshot,'council');
   const selected=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&(!actualCounty||normalize(String(c.county_name||''))===actualCounty)&&(electorate==='all'||Core.identity(c.electorate)===electorate));
-  const selectedIds=new Set(selected.map(c=>c.contest_id)),byContest=new Map();
-  for(const c of snapshot.candidacies||[])if(selectedIds.has(c.contest_id)){const arr=byContest.get(c.contest_id)||[];arr.push(c);byContest.set(c.contest_id,arr)}
-  if(selected.some(c=>{const arr=byContest.get(c.contest_id)||[];return !arr.length||arr.some(p=>typeof p.elected_official!=='boolean')||Number.isSafeInteger(c.seats)&&arr.filter(p=>p.elected_official===true).length!==c.seats}))return{...base,complete:false,status:'missing',reason:'正式当选人数与选区名额未能对账',seats:{},parties:{},valid:null};
-  const seats=Object.fromEntries(Object.entries(result.parties).map(([party,p])=>[party,p.seats||0]));
-  const parties=Object.fromEntries(Object.entries(result.parties).map(([party,p])=>[party,p.votes/result.valid*100]));
-  return{...base,complete:true,reason:'',electorate,seats,parties,valid:result.valid};
+  const selectedIds=new Set(selected.map(c=>c.contest_id)),byContest=new Map(selected.map(c=>[c.contest_id,[]]));
+  const records=(snapshot.candidacies||[]).filter(c=>selectedIds.has(c.contest_id));
+  for(const c of records)byContest.get(c.contest_id).push(c);
+  // Independently verify elected seats and candidate vote totals.
+  const party=p=>Core.partyIdentity(Core.historicalParty(p,normalize));
+  const seatCheck=Core.seatCoverage(selected.map(c=>Core.contestSeatBlock(c,byContest.get(c.contest_id))),{requireParty:true});
+  const seatComplete=selectedIds.size===selected.length&&seatCheck.complete&&records.filter(c=>c.elected_official===true).every(c=>party(c.party_name)!=='政党资料缺失');
+  const seats=Object.create(null),parties=Object.create(null);
+  if(seatComplete)for(const c of records){const k=party(c.party_name);if(k!=='政党资料缺失')seats[k]=(seats[k]||0)+Number(c.elected_official===true)}
+  const voteCheck=directContestVotes(selected,records,normalize),complete=voteCheck.complete&&voteCheck.valid>0;
+  if(complete)for(const c of records){const k=party(c.party_name);parties[k]=(parties[k]||0)+c.votes}
+  if(complete)for(const k of Object.keys(parties))parties[k]=parties[k]/voteCheck.valid*100;
+  return{...base,electorate,complete,seatComplete,reason:complete?'':voteCheck.complete?'该票种有效票为零':'正式选区有效票、候选人票表或推荐政党未逐区对账',seatReason:seatComplete?'':'正式当选人数、身份、推荐政党或选区名额未能对账',seats,parties,valid:complete?voteCheck.valid:null};
  });
+}
+// Adapt the same row to the seat chart, parliament detail and CSV.
+function councilSeatRow(r){
+ const complete=r.seatComplete??r.complete;
+ return {...r,complete,reason:r.seatReason??r.reason,parties:complete?r.seats:{}};
 }
 // NCCU https://vote.nccu.edu.tw/cec/D2018635.PDF publishes the 2018 Taipei
 // district party totals. Its 12 rows reconcile exactly with the five candidate
@@ -792,7 +803,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,councilSeatRow,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);
