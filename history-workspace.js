@@ -224,11 +224,11 @@
    (office==='township'?[...indexed.contestsById.values()].find(c=>
     c.county_name===county&&c.election_id===year+'-mayor'):null);
   let query={year,office,electorate:office==='council'?(selection.electorate||'all'):'all'};
-  if(scope!=='all'){
-   if(!countyContest)return null;
-   query.countyId=countyContest.county_id;
-  }
   const scopeStatus=office==='township'&&scope!=='all'?Core.townshipScopeStatus({snapshot:indexed.snapshot,county,normalize:csvSimplify}):'';
+  if(scope!=='all'){
+   if(!countyContest&&scopeStatus!=='not-held')return null;
+   query.countyId=countyContest?.county_id||'__no_local_election__';
+  }
   let noElection=scopeStatus==='not-held';
   if(scope==='district'||(scope==='town'&&office==='township')){
    if(!all.contests.some(c=>c.contest_id===area&&c.county_name===county)){
@@ -239,7 +239,7 @@
   }
   const result=Core.filter(indexed,query);
   let overview=Core.overview(result),townVotesVerified=false,tallyBasis='';
-  if(office==='township'&&!result.contests.length){overview={...overview,hidePeopleMetrics:true,peopleComparison:false,peopleNote:noElection?'当届未举行此类选举，投票统计不适用。':'当前范围没有可核实场次，不能推定为零。'};}
+  if(office==='township'&&!result.contests.length){overview={...overview,hidePeopleMetrics:true,peopleComparison:false,notHeld:noElection,peopleNote:noElection?'当届未举行此类选举，投票统计不适用。':'当前范围没有可核实场次，不能推定为零。'};}
   if(year===1994&&office==='council'&&scope==='county'){
    const profile=(indexed.snapshot.verifiedCouncilCountyProfiles||[]).find(p=>
     p.county===county||p.county===countyContest?.county_name_official);
@@ -327,12 +327,13 @@
  // Separate ballots intentionally lack a combined denominator. Inspect
  // each actual ballot group instead of treating the absent aggregate as a gap.
  function overviewMissingStats(overview){
-  if(!overview)return [];
+  if(!overview||overview.notHeld)return [];
   const fields=[['registeredVoters','选举人数'],['ballotsCast','投票人数'],['validVotes','有效票'],['invalidVotes','无效票']];
   const groups=separateOverviewBallots(overview)?overview.turnoutGroups:[overview];
   return fields.filter(([key])=>groups.some(g=>!countKnown(g[key])||g.partial?.[key])).map(([,label])=>label);
  }
  function overviewCards(overview={}){
+  if(overview.notHeld)return [{label:'选举状态',value:'当批未举行选举',group:'scope',detail:'投票与当选统计不适用'}];
   const value=n=>countKnown(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
   const percent=(n,denominator)=>denominator===0?'不适用':Number.isFinite(n)&&n>=0&&n<=100?n.toFixed(2)+'%':'暂无资料';
   const detail=(key,fallback)=>overview.partial?.[key]||fallback;
@@ -360,6 +361,7 @@
   return Math.min(100,Math.max(0,part/total*100));
  }
  function overviewCharts(overview={},selection={}){
+  if(overview.notHeld)return [];
   const groups=turnoutCards(overview,selection);
   const separated=groups.length>1;
   const breakdown=(title,part,other,total,firstLabel,secondLabel)=>{

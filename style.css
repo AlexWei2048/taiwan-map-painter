@@ -1510,3 +1510,9 @@ body.history-mode .save-status,body.history-mode .sidebar .sidebar-save-note{dis
 #labels text[data-label]{paint-order:stroke;stroke-linejoin:round;fill:#203d30;stroke:#fff}
 #labels [data-history-county-name]{font-weight:650}
 body.history-mode .map-topbar #scopeTitle{line-height:1.45;overflow-wrap:anywhere}
+
+/* Overview scope status is a single full-width statement, not a missing metric. */
+.history-overview-card[data-group="scope"]{grid-column:1/-1}
+.history-overview-card[data-group="scope"]>strong{font-size:16px;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+.map-data-rail .map-rail-all-metrics .history-overview-card.map-rail-rate>small{display:block!important;flex-basis:100%}
+.map-data-rail .map-rail-all-metrics .history-overview-card.map-rail-rate{flex-wrap:wrap}
