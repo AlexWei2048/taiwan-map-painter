@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "baseline_main": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "date": "1990-01-20",
+  "county": "臺中縣",
+  "stage": "research_only_partial",
+  "sources": {
+    "tp": {
+      "title": "《太平市志》政事篇及大事纪",
+      "url": "https://www.taichung.gov.tw/media/267744/353015572671.pdf",
+      "bytes": 51568905,
+      "sha256": "cfb3dabf7f308d29fb8399a3a4f67ecbfc377b4a4fc08a8ac80f28144cddfd74",
+      "review_pdf_pages": [
+        404,
+        406,
+        444,
+        445,
+        1300
+      ],
+      "source_class": "later_official_local_gazette"
+    },
+    "wq": {
+      "title": "《梧棲鎮志》政事篇",
+      "url": "https://www.taichung.gov.tw/media/267833/38919444071.pdf",
+      "bytes": 81902180,
+      "sha256": "c527bef6662ec20349d1d247b8d60972e4265cd9e98c0e2a304447ba597322c5",
+      "review_pdf_pages": [
+        8
+      ],
+      "source_class": "later_official_local_gazette"
+    },
+    "lj": {
+      "title": "《龍井百年志》政事篇和大事纪",
+      "url": "https://www.taichung.gov.tw/media/267771/661416535671.pdf",
+      "bytes": 25705004,
+      "sha256": "35990af77e4f65904bf7a8c9e7bc40561054704fdbcaca99c063593dc2987f52",
+      "review_pdf_pages": [
+        75,
+        89,
+        258
+      ],
+      "source_class": "later_official_local_gazette"
+    }
+  },
+  "task_ids": {
+    "township": [
+      "209dea10f1ca17f5544b5ee8",
+      "187688f60f9a018ceb386f6a",
+      "f00f5ac2dce0619989d4047e"
+    ],
+    "council": [
+      "45cbaca82893504400cdc81a",
+      "67ab5fd8b9e9d4cca96ba1e7",
+      "c1b8ded51618f35fdac8b529"
+    ]
+  },
+  "known_data": {
+    "township_county_summary": [
+      728178,
+      594868,
+      573014,
+      21854
+    ],
+    "township_previous_local_evidence": [
+      "清水鎮",
+      "龍井鄉",
+      "大里鄉"
+    ],
+    "pending_external_pr": 415
+  },
+  "observations": {
+    "太平鄉": "印404第十一届当届投票叙述列两人及当选；表4-2-3印406列李樹生第10届1986-03-01至1990-03-01，余振瑩1990-03-01起及其男性栏目。以覆盖投票日的任期佐证两名列名参选者非现任；未得逐日任免簿。",
+    "梧棲鎮": "表一明确第10及11届民选同为王瑞宏，第10届1986-03-01至1990-02-28；只是届期入选者线索、非当届开票或当选公告。1994尤碧鈴已有记录，不另提。",
+    "龍井鄉": "新字段仅性别与投票日非乡长现任：印88社区代表会名单明确男，记其当选第11届乡长后辞去副主席；印74确定投票日相应乡长为石江林。已有劉瑞龍当选不重提。",
+    "第七選區": "1990当选六人已在既有县议会届期名单。本批只给这六个人的当选、历史选区、性别的地方志证据，不增加县级人数；國民黨列只为地方志党籍，不是正式推荐。未据名单上其他人的缺席补负值。何泗聰与林耀欽表内履历列前届，不将此单独视为投票日现任选项。"
+  },
+  "closed_tasks": [],
+  "unknown": [
+    "所有本批逐人票数、号次、当届推荐、乡镇四项投票统计",
+    "第七选区正式票表、法定范围细则、性别和党籍以外的其余候选人元数据"
+  ],
+  "rows": [
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "township",
+      "contest": "太平鄉",
+      "name": "余振瑩",
+      "gender": "男",
+      "incumbent_at_election": false,
+      "election_outcome": "gazette_elected",
+      "officeholding_party_label": null,
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "404;406",
+      "printed_pages": "404;406"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "township",
+      "contest": "太平鄉",
+      "name": "李文峰",
+      "gender": null,
+      "incumbent_at_election": false,
+      "election_outcome": "gazette_not_elected",
+      "officeholding_party_label": null,
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "404;406",
+      "printed_pages": "404;406"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "township",
+      "contest": "梧棲鎮",
+      "name": "王瑞宏",
+      "gender": null,
+      "incumbent_at_election": true,
+      "election_outcome": "elected_term_roster_only",
+      "officeholding_party_label": null,
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "wq",
+      "pdf_pages": "8",
+      "printed_pages": "208"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "township",
+      "contest": "龍井鄉",
+      "name": "劉瑞龍",
+      "gender": "男",
+      "incumbent_at_election": false,
+      "election_outcome": null,
+      "officeholding_party_label": null,
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "lj",
+      "pdf_pages": "75;89;258",
+      "printed_pages": "74;88;257"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "council",
+      "contest": "第七選區",
+      "name": "何泗聰",
+      "gender": "男",
+      "incumbent_at_election": null,
+      "election_outcome": "gazette_elected",
+      "officeholding_party_label": "國民黨",
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "444;1300",
+      "printed_pages": "444;1301"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "council",
+      "contest": "第七選區",
+      "name": "廖淑琬",
+      "gender": "女",
+      "incumbent_at_election": null,
+      "election_outcome": "gazette_elected",
+      "officeholding_party_label": "國民黨",
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "445;1300",
+      "printed_pages": "445;1301"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "council",
+      "contest": "第七選區",
+      "name": "黃裕洋",
+      "gender": "男",
+      "incumbent_at_election": null,
+      "election_outcome": "gazette_elected",
+      "officeholding_party_label": "國民黨",
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "445;1300",
+      "printed_pages": "445;1301"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "council",
+      "contest": "第七選區",
+      "name": "謝祖恩",
+      "gender": "男",
+      "incumbent_at_election": null,
+      "election_outcome": "gazette_elected",
+      "officeholding_party_label": "國民黨",
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "445;1300",
+      "printed_pages": "445;1301"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "council",
+      "contest": "第七選區",
+      "name": "林耀欽",
+      "gender": "男",
+      "incumbent_at_election": null,
+      "election_outcome": "gazette_elected",
+      "officeholding_party_label": "國民黨",
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "445;1300",
+      "printed_pages": "445;1301"
+    },
+    {
+      "date": "1990-01-20",
+      "county": "臺中縣",
+      "office": "council",
+      "contest": "第七選區",
+      "name": "陳俊哲",
+      "gender": "男",
+      "incumbent_at_election": null,
+      "election_outcome": "gazette_elected",
+      "officeholding_party_label": "國民黨",
+      "ballot_number": null,
+      "votes": null,
+      "party_recommendation": null,
+      "source_id": "tp",
+      "pdf_pages": "445;1300",
+      "printed_pages": "445;1301"
+    }
+  ]
+}
