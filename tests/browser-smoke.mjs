@@ -4970,3 +4970,30 @@ test('History special archive failure locks the detached desktop map rail and re
  assert.equal(await page.locator('#mapDataRail').getAttribute('inert'),null);
  assert.equal(await page.locator('#map').getAttribute('inert'),null);
 });
+
+
+test('History township finder binds once and rejects a loading or hidden scope',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
+ await page.locator('#historyCounty').selectOption('新北市');
+ await openHistoryMapSettings(page);
+ await page.locator('#historyScale').selectOption('town');
+ const select=page.locator('#historyTownFocus'),trigger=page.locator('[data-find-select="historyTownFocus"]'),dialog=page.locator('#optionFinderDialog');
+ await trigger.waitFor({state:'visible'});
+ assert.equal(await trigger.count(),1);
+ await trigger.click();
+ await page.locator('#optionFinderQuery').fill('三重区');
+ await page.locator('#optionFinderResults button').filter({hasText:'三重区'}).click();
+ assert.equal(await select.inputValue(),'三重区');
+ await trigger.click();
+ await select.evaluate(e=>e.setAttribute('inert',''));
+ await dialog.waitFor({state:'hidden'});
+ assert.equal(await select.inputValue(),'三重区');
+ await select.evaluate(e=>e.removeAttribute('inert'));
+ await trigger.click();
+ await select.evaluate(e=>e.parentElement.hidden=true);
+ await dialog.waitFor({state:'hidden'});
+ await select.evaluate(e=>e.parentElement.hidden=false);
+ assert.equal(await trigger.count(),1);
+});
