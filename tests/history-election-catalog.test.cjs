@@ -20,3 +20,9 @@ test('early regular workspace choices group the 1989/1990 council cycle without 
 });
 
 test('legacy 1989 council links resolve to the merged display cycle only',()=>{const L=require('../history-local.js');assert.equal(L.cycleYear(1989,'council'),1990);assert.equal(L.cycleYear(1989,'mayor'),1989);assert.equal(L.yearLabel(1990,'council'),'1989/1990');assert.equal(L.yearLabel(1990,'council','-'),'1989-1990');assert.equal(L.yearLabel(1990,'township'),'1990');});
+
+test('selection years are newest first without changing chronological audit and trend data',()=>{
+ for(const office of Object.keys(C.offices))for(const published of [false,true])for(const analysis of [false,true]){const years=C.workspaceYears(office,published,analysis);assert.deepEqual(C.selectionYears(office,published,analysis),[...years].sort((a,b)=>b-a));assert.deepEqual(years,[...years].sort((a,b)=>a-b));}
+ assert.equal(C.selectionYears('mayor',true)[0],2026);assert.equal(C.selectionYears('council').at(-1),1990);assert.equal(C.label('council',1990),'1989/1990');
+});
+test('all scope selectors share canonical historical county ordering without changing labels',()=>{const H=require('../history-core.js');assert.deepEqual(H.orderedCountyNames(['连江县','原台南县','基隆市','台北县','台北市','原台南市','金门县','台中市','台北市','未知县']),['台北市','台北县','台中市','原台南市','原台南县','基隆市','金门县','连江县','未知县']);});
