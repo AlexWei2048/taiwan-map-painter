@@ -446,3 +446,29 @@ test('Mobile map shortcut jumps to the active by-election map rather than the hi
   return r.top>=header.bottom-1&&r.bottom<nav.top&&document.activeElement===title&&document.scrollingElement.scrollTop>0;
  });
 });
+
+
+test('By-election bookmarks retain unrecorded years and counties rather than displaying another election',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const manifest=JSON.parse(await readFile(new URL('../assets/history-by-elections.json',import.meta.url),'utf8'));
+ const years=new Set(manifest.contests.filter(c=>c.office==='mayor').map(c=>Number(c.date.slice(0,4))));
+ const missing=Array.from({length:39},(_,i)=>1988+i).find(y=>!years.has(y));
+ assert.ok(missing);
+ await page.goto(base+'#/history/mayor/'+missing+'?nature=by-election');
+ await page.locator('#byElectionTitle').waitFor();
+ assert.equal(await page.locator('#byElectionYear').inputValue(),String(missing));
+ assert.match(await page.locator('#byElectionPane').textContent(),/不能据此认定未举行/);
+ assert.equal(await page.locator('#byElectionMapWithKey').count(),0);
+ await page.reload();await page.locator('#byElectionTitle').waitFor();
+ assert.equal(await page.locator('#byElectionYear').inputValue(),String(missing));
+ await page.goto(base+'#/history/mayor/2020/'+encodeURIComponent('台北市')+'?nature=by-election&byContest=missing');
+ await page.locator('#byElectionTitle').waitFor();
+ assert.equal(await page.locator('#byElectionCounty').inputValue(),'台北市');
+ assert.match(await page.locator('#byElectionPane').textContent(),/补选场次未在所选年份/);
+ assert.equal(await page.locator('#byElectionMapWithKey').count(),0);
+ await page.locator('#byElectionCounty').selectOption('');
+ assert.equal(await page.locator('#byElectionCounty').inputValue(),'');
+ await page.locator('#byElectionMapWithKey').waitFor();
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+});
