@@ -1,0 +1,722 @@
+{
+  "schemaVersion": 1,
+  "pr": 308,
+  "head": "1cd1690626fb46048a0148dbd8bcbedf6f323150",
+  "base": "5b841917d0d6406fa720dab24cb98c5663d50c1c",
+  "findings": {
+    "baseline": "bfd20154da7d86dd9cc2c40adf362f024b8bbb6a",
+    "fields": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "sources": {
+      "profiles_D_hl": {
+        "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/8264e79befb42f8d0f93d1f0ad609407/D/01_009_00_000_0000.json",
+        "sha256": "a2b6c5d8e04b7f1ac17c1783bd65851c90f86e562cc2166df9b5f63ce582d6e0"
+      },
+      "profiles_A_hl": {
+        "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T2/8264e79befb42f8d0f93d1f0ad609407/A/01_009_00_000_0000.json",
+        "sha256": "d428dd8615ab3fcb27b420d31ac5abbaa2df7355c50146b8c16988d6ea5ee7e7"
+      },
+      "tickets_D_hl": {
+        "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T2/T2/8264e79befb42f8d0f93d1f0ad609407/D/01_009_00_000_0000.json",
+        "sha256": "27069ae6e068a81d8f186c8fcd28fecf7cbe835fa3323d8f9e4c9737e3f4483b"
+      },
+      "profiles_D_hc": {
+        "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T3/0d8aa15b66488c2fbff4deabe4a760a3/D/01_004_00_000_0000.json",
+        "sha256": "a9f671634fbe6a879c3783aa90b7ac212dd0945196c77200dcd1efee103389ea"
+      }
+    },
+    "nccu_sources": {
+      "6": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=O9AA%40J%3E%3A9%3D8%3E888888",
+      "7": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=O9AA%40J%3E%3A9%3D8%3F888888"
+    },
+    "districts": {
+      "6": {
+        "contest_id": "1998-council:花莲县:plains:第6选举区",
+        "raw_web_group": "01_009_06_000_0000",
+        "direct_town_sum": [
+          14408,
+          8369,
+          8234,
+          135
+        ],
+        "official_district": [
+          14496,
+          8417,
+          8273,
+          144
+        ],
+        "direct_town_sum_minus_district": [
+          -88,
+          -48,
+          -39,
+          -9
+        ],
+        "nccu_town_valid_votes": {
+          "鳳林鎮": 658,
+          "壽豐鄉": 2379,
+          "光復鄉": 3232,
+          "豐濱鄉": 1965,
+          "萬榮鄉": 39
+        },
+        "nccu_candidate_town_rows": 45,
+        "runtime_scope_names": [
+          "丰滨乡",
+          "光复乡",
+          "凤林镇",
+          "寿丰乡"
+        ]
+      },
+      "7": {
+        "contest_id": "1998-council:花莲县:plains:第7选举区",
+        "raw_web_group": "01_009_07_000_0000",
+        "direct_town_sum": [
+          10626,
+          5455,
+          5294,
+          161
+        ],
+        "official_district": [
+          10538,
+          5407,
+          5255,
+          152
+        ],
+        "direct_town_sum_minus_district": [
+          88,
+          48,
+          39,
+          9
+        ],
+        "nccu_town_valid_votes": {
+          "玉里鎮": 2939,
+          "瑞穗鄉": 1744,
+          "富里鄉": 517,
+          "卓溪鄉": 55
+        },
+        "nccu_candidate_town_rows": 28,
+        "runtime_scope_names": [
+          "万荣乡",
+          "卓溪乡",
+          "富里乡",
+          "玉里镇",
+          "瑞穗乡"
+        ]
+      }
+    },
+    "wanrong": {
+      "cec_profile_group": "07",
+      "cec_ticket_group": null,
+      "nccu_candidate_vote_group": 6,
+      "department": "009",
+      "ris_department": "120",
+      "counts": [
+        88,
+        48,
+        39,
+        9
+      ]
+    },
+    "baoshang": {
+      "known_conflict_task": "5404403b7f47ff179ee5a9a5",
+      "raw_counts": [
+        6,
+        7,
+        5,
+        2
+      ],
+      "warning": "7 votes cast exceeds 6 registered; do not adopt denominator"
+    }
+  },
+  "rows": [
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "01",
+      "votes": "3",
+      "vote_share": "0.46%",
+      "nccu_text_line": "3"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "02",
+      "votes": "61",
+      "vote_share": "9.27%",
+      "nccu_text_line": "4"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "03",
+      "votes": "14",
+      "vote_share": "2.13%",
+      "nccu_text_line": "5"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "04",
+      "votes": "16",
+      "vote_share": "2.43%",
+      "nccu_text_line": "6"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "05",
+      "votes": "18",
+      "vote_share": "2.74%",
+      "nccu_text_line": "7"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "06",
+      "votes": "375",
+      "vote_share": "56.99%",
+      "nccu_text_line": "8"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "07",
+      "votes": "41",
+      "vote_share": "6.23%",
+      "nccu_text_line": "9"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "08",
+      "votes": "114",
+      "vote_share": "17.33%",
+      "nccu_text_line": "10"
+    },
+    {
+      "district": "6",
+      "town": "鳳林鎮",
+      "ballot": "09",
+      "votes": "16",
+      "vote_share": "2.43%",
+      "nccu_text_line": "11"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "01",
+      "votes": "451",
+      "vote_share": "18.96%",
+      "nccu_text_line": "12"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "02",
+      "votes": "1185",
+      "vote_share": "49.81%",
+      "nccu_text_line": "13"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "03",
+      "votes": "108",
+      "vote_share": "4.54%",
+      "nccu_text_line": "14"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "04",
+      "votes": "60",
+      "vote_share": "2.52%",
+      "nccu_text_line": "15"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "05",
+      "votes": "28",
+      "vote_share": "1.18%",
+      "nccu_text_line": "16"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "06",
+      "votes": "122",
+      "vote_share": "5.13%",
+      "nccu_text_line": "17"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "07",
+      "votes": "249",
+      "vote_share": "10.47%",
+      "nccu_text_line": "18"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "08",
+      "votes": "41",
+      "vote_share": "1.72%",
+      "nccu_text_line": "19"
+    },
+    {
+      "district": "6",
+      "town": "壽豐鄉",
+      "ballot": "09",
+      "votes": "135",
+      "vote_share": "5.67%",
+      "nccu_text_line": "20"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "01",
+      "votes": "18",
+      "vote_share": "0.56%",
+      "nccu_text_line": "21"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "02",
+      "votes": "134",
+      "vote_share": "4.15%",
+      "nccu_text_line": "22"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "03",
+      "votes": "54",
+      "vote_share": "1.67%",
+      "nccu_text_line": "23"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "04",
+      "votes": "124",
+      "vote_share": "3.84%",
+      "nccu_text_line": "24"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "05",
+      "votes": "775",
+      "vote_share": "23.98%",
+      "nccu_text_line": "25"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "06",
+      "votes": "229",
+      "vote_share": "7.09%",
+      "nccu_text_line": "26"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "07",
+      "votes": "824",
+      "vote_share": "25.5%",
+      "nccu_text_line": "27"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "08",
+      "votes": "159",
+      "vote_share": "4.92%",
+      "nccu_text_line": "28"
+    },
+    {
+      "district": "6",
+      "town": "光復鄉",
+      "ballot": "09",
+      "votes": "915",
+      "vote_share": "28.31%",
+      "nccu_text_line": "29"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "01",
+      "votes": "20",
+      "vote_share": "1.02%",
+      "nccu_text_line": "30"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "02",
+      "votes": "162",
+      "vote_share": "8.24%",
+      "nccu_text_line": "31"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "03",
+      "votes": "761",
+      "vote_share": "38.73%",
+      "nccu_text_line": "32"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "04",
+      "votes": "595",
+      "vote_share": "30.28%",
+      "nccu_text_line": "33"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "05",
+      "votes": "13",
+      "vote_share": "0.66%",
+      "nccu_text_line": "34"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "06",
+      "votes": "43",
+      "vote_share": "2.19%",
+      "nccu_text_line": "35"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "07",
+      "votes": "236",
+      "vote_share": "12.01%",
+      "nccu_text_line": "36"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "08",
+      "votes": "14",
+      "vote_share": "0.71%",
+      "nccu_text_line": "37"
+    },
+    {
+      "district": "6",
+      "town": "豐濱鄉",
+      "ballot": "09",
+      "votes": "121",
+      "vote_share": "6.16%",
+      "nccu_text_line": "38"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "01",
+      "votes": "7",
+      "vote_share": "17.95%",
+      "nccu_text_line": "39"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "02",
+      "votes": "15",
+      "vote_share": "38.46%",
+      "nccu_text_line": "40"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "03",
+      "votes": "0",
+      "vote_share": "0%",
+      "nccu_text_line": "41"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "04",
+      "votes": "1",
+      "vote_share": "2.56%",
+      "nccu_text_line": "42"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "05",
+      "votes": "1",
+      "vote_share": "2.56%",
+      "nccu_text_line": "43"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "06",
+      "votes": "4",
+      "vote_share": "10.26%",
+      "nccu_text_line": "44"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "07",
+      "votes": "6",
+      "vote_share": "15.38%",
+      "nccu_text_line": "45"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "08",
+      "votes": "2",
+      "vote_share": "5.13%",
+      "nccu_text_line": "46"
+    },
+    {
+      "district": "6",
+      "town": "萬榮鄉",
+      "ballot": "09",
+      "votes": "3",
+      "vote_share": "7.69%",
+      "nccu_text_line": "47"
+    },
+    {
+      "district": "7",
+      "town": "玉里鎮",
+      "ballot": "01",
+      "votes": "736",
+      "vote_share": "25.04%",
+      "nccu_text_line": "3"
+    },
+    {
+      "district": "7",
+      "town": "玉里鎮",
+      "ballot": "02",
+      "votes": "886",
+      "vote_share": "30.15%",
+      "nccu_text_line": "4"
+    },
+    {
+      "district": "7",
+      "town": "玉里鎮",
+      "ballot": "03",
+      "votes": "61",
+      "vote_share": "2.08%",
+      "nccu_text_line": "5"
+    },
+    {
+      "district": "7",
+      "town": "玉里鎮",
+      "ballot": "04",
+      "votes": "677",
+      "vote_share": "23.04%",
+      "nccu_text_line": "6"
+    },
+    {
+      "district": "7",
+      "town": "玉里鎮",
+      "ballot": "05",
+      "votes": "35",
+      "vote_share": "1.19%",
+      "nccu_text_line": "7"
+    },
+    {
+      "district": "7",
+      "town": "玉里鎮",
+      "ballot": "06",
+      "votes": "120",
+      "vote_share": "4.08%",
+      "nccu_text_line": "8"
+    },
+    {
+      "district": "7",
+      "town": "玉里鎮",
+      "ballot": "07",
+      "votes": "424",
+      "vote_share": "14.43%",
+      "nccu_text_line": "9"
+    },
+    {
+      "district": "7",
+      "town": "瑞穗鄉",
+      "ballot": "01",
+      "votes": "266",
+      "vote_share": "15.25%",
+      "nccu_text_line": "10"
+    },
+    {
+      "district": "7",
+      "town": "瑞穗鄉",
+      "ballot": "02",
+      "votes": "268",
+      "vote_share": "15.37%",
+      "nccu_text_line": "11"
+    },
+    {
+      "district": "7",
+      "town": "瑞穗鄉",
+      "ballot": "03",
+      "votes": "397",
+      "vote_share": "22.76%",
+      "nccu_text_line": "12"
+    },
+    {
+      "district": "7",
+      "town": "瑞穗鄉",
+      "ballot": "04",
+      "votes": "67",
+      "vote_share": "3.84%",
+      "nccu_text_line": "13"
+    },
+    {
+      "district": "7",
+      "town": "瑞穗鄉",
+      "ballot": "05",
+      "votes": "69",
+      "vote_share": "3.96%",
+      "nccu_text_line": "14"
+    },
+    {
+      "district": "7",
+      "town": "瑞穗鄉",
+      "ballot": "06",
+      "votes": "569",
+      "vote_share": "32.63%",
+      "nccu_text_line": "15"
+    },
+    {
+      "district": "7",
+      "town": "瑞穗鄉",
+      "ballot": "07",
+      "votes": "108",
+      "vote_share": "6.19%",
+      "nccu_text_line": "16"
+    },
+    {
+      "district": "7",
+      "town": "富里鄉",
+      "ballot": "01",
+      "votes": "165",
+      "vote_share": "31.91%",
+      "nccu_text_line": "17"
+    },
+    {
+      "district": "7",
+      "town": "富里鄉",
+      "ballot": "02",
+      "votes": "163",
+      "vote_share": "31.53%",
+      "nccu_text_line": "18"
+    },
+    {
+      "district": "7",
+      "town": "富里鄉",
+      "ballot": "03",
+      "votes": "33",
+      "vote_share": "6.38%",
+      "nccu_text_line": "19"
+    },
+    {
+      "district": "7",
+      "town": "富里鄉",
+      "ballot": "04",
+      "votes": "38",
+      "vote_share": "7.35%",
+      "nccu_text_line": "20"
+    },
+    {
+      "district": "7",
+      "town": "富里鄉",
+      "ballot": "05",
+      "votes": "5",
+      "vote_share": "0.97%",
+      "nccu_text_line": "21"
+    },
+    {
+      "district": "7",
+      "town": "富里鄉",
+      "ballot": "06",
+      "votes": "38",
+      "vote_share": "7.35%",
+      "nccu_text_line": "22"
+    },
+    {
+      "district": "7",
+      "town": "富里鄉",
+      "ballot": "07",
+      "votes": "75",
+      "vote_share": "14.51%",
+      "nccu_text_line": "23"
+    },
+    {
+      "district": "7",
+      "town": "卓溪鄉",
+      "ballot": "01",
+      "votes": "12",
+      "vote_share": "21.82%",
+      "nccu_text_line": "24"
+    },
+    {
+      "district": "7",
+      "town": "卓溪鄉",
+      "ballot": "02",
+      "votes": "9",
+      "vote_share": "16.36%",
+      "nccu_text_line": "25"
+    },
+    {
+      "district": "7",
+      "town": "卓溪鄉",
+      "ballot": "03",
+      "votes": "3",
+      "vote_share": "5.45%",
+      "nccu_text_line": "26"
+    },
+    {
+      "district": "7",
+      "town": "卓溪鄉",
+      "ballot": "04",
+      "votes": "14",
+      "vote_share": "25.45%",
+      "nccu_text_line": "27"
+    },
+    {
+      "district": "7",
+      "town": "卓溪鄉",
+      "ballot": "05",
+      "votes": "3",
+      "vote_share": "5.45%",
+      "nccu_text_line": "28"
+    },
+    {
+      "district": "7",
+      "town": "卓溪鄉",
+      "ballot": "06",
+      "votes": "7",
+      "vote_share": "12.73%",
+      "nccu_text_line": "29"
+    },
+    {
+      "district": "7",
+      "town": "卓溪鄉",
+      "ballot": "07",
+      "votes": "7",
+      "vote_share": "12.73%",
+      "nccu_text_line": "30"
+    }
+  ],
+  "verificationScript": "\"\"\"Verify the transcribed NCCU named rows and CEC digital-source cross-tab.\npython3 verify.py /tmp/cec-1998 --fetch    # omit --fetch with prepared source files\n\"\"\"\nimport csv\nimport hashlib\nimport json\nimport subprocess\nimport sys\nfrom collections import Counter\nfrom decimal import Decimal, ROUND_HALF_UP\nfrom pathlib import Path\n\nhere = Path(__file__).resolve().parent\nroot = here.parents[3]\ncache = Path(sys.argv[1])\ncache.mkdir(parents=True, exist_ok=True)\ndb = 'https://db.cec.gov.tw/static/elections/data'\nhl = 'ELC/T2/T2/8264e79befb42f8d0f93d1f0ad609407'\nhc = 'ELC/T2/T3/0d8aa15b66488c2fbff4deabe4a760a3'\nsources = {}\ndef fetch(name, path):\n    url = f'{db}/{path}.json'\n    file = cache / f'{name}.json'\n    if '--fetch' in sys.argv[2:] and not file.exists():\n        subprocess.run(['curl', '-fsSL', '--retry', '2', '--max-time', '20', '-o', str(file), url], check=True)\n    raw = file.read_bytes()\n    sources[name] = dict(url=url, sha256=hashlib.sha256(raw).hexdigest())\n    return json.loads(raw)\n\nprof_d = fetch('profiles_D_hl', f'profiles/{hl}/D/01_009_00_000_0000')\nprof_a = fetch('profiles_A_hl', f'profiles/{hl}/A/01_009_00_000_0000')\nticket_d = fetch('tickets_D_hl', f'tickets/{hl}/D/01_009_00_000_0000')\nbao = fetch('profiles_D_hc', f'profiles/{hc}/D/01_004_00_000_0000')\nf = ['registered_voters','ballots_cast','valid_votes','invalid_votes']\nu = ['votable_population','vote_ticket','valid_ticket','invalid_ticket']\nwith (here/'nccu-town-votes.csv').open(encoding='utf-8') as h:\n    nccu = list(csv.DictReader(h))\ndef rkey(r):\n    return r['town'], int(r['ballot']), int(r['votes'])\njs = \"\"\"const fs=require('fs'),l=require('./history-local.js');\nconst f=async u=>{const p=u.split('?')[0];return {ok:fs.existsSync(p),json:async()=>JSON.parse(fs.readFileSync(p,'utf8'))}};\n(async()=>{const s=await l.load(1998,f);console.log(JSON.stringify({contests:s.contests,by:await l.loadCouncilTownArchive(s,f)}));})().catch(e=>{console.error(e);process.exit(1)});\"\"\"\nbl = json.loads(subprocess.check_output(['node','-e',js], cwd=root, text=True))\nactive = {c['contest_id']:c for c in bl['contests']}\nreport = {}\nwan = [88,48,39,9]\nfor d in (6,7):\n    cid = f'1998-council:花莲县:plains:第{d}选举区'\n    contest = active[cid]\n    n = [a for a in nccu if int(a['district']) == d]\n    by = bl['by'][cid]\n    target = [(a['town_official'],int(a['ballot_number']),a['votes']) for a in by['rows']]\n    assert len({(a['town'],a['ballot']) for a in n}) == len(n) == len(target) == (45 if d==6 else 28)\n    assert Counter(map(rkey,n)) == Counter(target)\n    v = Counter()\n    for a in n:\n        v[a['town']]+=int(a['votes'])\n    for a in n:\n        pct = Decimal(a['vote_share'].rstrip('%'))\n        assert (Decimal(100*int(a['votes']))/v[a['town']]).quantize(Decimal('.01'), rounding=ROUND_HALF_UP) == pct\n    assert sum(v.values()) == contest['valid_votes']\n    g = f'01_009_0{d}_000_0000'\n    rsum = [sum(a[k] for a in prof_d[g]) for k in u]\n    ap = next(x for x in prof_a['01_009_00_000_0000'] if int(x['area_code']) == d)\n    total = [ap[k] for k in u]\n    assert total == [contest[k] for k in f]\n    assert [sum(a[k] for a in by['town_profiles']) for k in f] == total\n    delta = [a-b for a,b in zip(rsum,total)]\n    assert delta == [(-1 if d==6 else 1)*x for x in wan]\n    assert all(a['area_name']!='萬榮鄉' for a in ticket_d[g])\n    assert sum(a['ticket_num'] for a in ticket_d[g]) == total[2] - (wan[2] if d==6 else 0)\n    report[str(d)] = dict(contest_id=cid, raw_web_group=g, direct_town_sum=rsum, official_district=total,\n                          direct_town_sum_minus_district=delta, nccu_town_valid_votes=dict(v),\n                          nccu_candidate_town_rows=len(n), runtime_scope_names=contest['scope_names'])\nwb = next(x for x in prof_d['01_009_07_000_0000'] if x['area_name']=='萬榮鄉')\nassert [wb[k] for k in u] == wan and wb['ris_dept_code']=='120' and wb['dept_code']=='009'\nassert [int(a['votes']) for a in nccu if a['town']=='萬榮鄉'] == [7,15,0,1,1,4,6,2,3]\np = next(x for x in bao['01_004_11_000_0000'] if x['area_name']=='寶山鄉')\nassert [p[k] for k in u] == [6,7,5,2]\nprint(json.dumps(dict(baseline=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip(),\n fields=f, sources=sources, nccu_sources={\n   '6':'https://vote.nccu.edu.tw/cec/vote31.asp?pass1=O9AA%40J%3E%3A9%3D8%3E888888',\n   '7':'https://vote.nccu.edu.tw/cec/vote31.asp?pass1=O9AA%40J%3E%3A9%3D8%3F888888'},\n districts=report, wanrong=dict(cec_profile_group=wb['area_code'],cec_ticket_group=None,\n    nccu_candidate_vote_group=6,department=wb['dept_code'],ris_department=wb['ris_dept_code'],counts=wan),\n baoshang=dict(known_conflict_task='5404403b7f47ff179ee5a9a5',raw_counts=[p[k] for k in u],\n     warning='7 votes cast exceeds 6 registered; do not adopt denominator')), ensure_ascii=False, indent=2))\n",
+  "limitations": "原始网页未重取；不认证法定边界，不改票数及统计。"
+}
