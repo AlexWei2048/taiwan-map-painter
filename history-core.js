@@ -634,6 +634,23 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   if(level==='district')return '个选区';
   return '个县市';
  }
- const api={archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ // Count electoral reporting units, never background polygons or candidates.
+ function panelScopeCount(records,{level='county',electorate='',county='',normalize=String,splitJoint=false}={}){
+  const keys=new Set(),clean=v=>normalize(String(v??'')).trim();
+  for(const r of records||[]){
+   if(electorate&&identity(r.electorate||r.ballot)!==electorate)continue;
+   const name=clean(r.county??r.county_name);
+   if(!name)continue;
+   const names=splitJoint&&level==='county'?name.split(/[、，,]/).map(clean).filter(Boolean):[name];
+   for(const c of names){
+    if(county&&c!==clean(county))continue;
+    const area=level==='town'?clean(r.town):level==='district'?clean(r.district??r.district_name??r.name??r.number):'';
+    if(level!=='county'&&!area)continue;
+    keys.add(JSON.stringify([c,area]));
+   }
+  }
+  return keys.size;
+ }
+ const api={panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
