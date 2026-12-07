@@ -2720,6 +2720,10 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     const cs=ds.flatMap(d=>members.get(d.contest_id)||[]);
     return cs.length?cs.map(c=>[c.candidacy_id,sourceText(c.candidate_name),String(Number(c.ballot_number)),party(c.party_name),c.gender,c.incumbent_at_election,c.elected_official,c.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0):null;
    }
+   if(kind==='council_town_vote_cells'){
+    const rr=(snapshot.rows||[]).filter(r=>r.type==='council'&&r.level==='town'&&r.electorate==='regional'&&countyKey(norm(r.county),year)===county);
+    return office==='council'&&rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
+   }
    if(kind==='regional_town_vote_cells'){
     const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&r.electorate==='regional'&&countyKey(norm(r.county),year)===county);
     return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
@@ -3012,6 +3016,36 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    return {...e,sourceVerified:true,voteVerificationReport:pingtungFivePath,...(office==='mayor'?{geographyVerified:true,townVerificationReport:pingtungFivePath}:{}),note:[e.note,r.note].filter(Boolean).join('；')};
   })};
  }
+ const kinmen2026OriginalPath='sources/history-expansion/research/2026-kinmen-council-county-original/evidence.json';
+ function appendKinmen2026Original(snapshot,evidence,archive,proof){
+  const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],ids=['council:09020:01','council:09020:02','council:09020:03'],same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),sum=a=>a.reduce((n,v)=>n+v,0),sort=(a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:Number(a[1])-Number(b[1]);
+  const base=evidence||{},fail=()=>base;
+  if(Number(snapshot.year)!==2026||proof?.county!=='金门县'||proof.pollingDate!=='2026-11-28'||proof.towns?.length!==6||proof.sources?.length!==2||proof.precinctCount!==101||proof.sources.some(s=>!/^https:\/\//.test(s.url)||!(/^[a-f0-9]{64}$/).test(s.sha256)))return fail();
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2026-council'&&d.county_name==='金门县'),rr=(snapshot.rows||[]).filter(r=>r.type==='council'&&r.county==='金门县');
+  if(!same(ds.map(d=>d.contest_id).sort(),ids)||rr.length!==117)return fail();
+  const stations=proof.towns.flatMap(t=>t.precinct_ids||[]);
+  if(stations.length!==101||new Set(stations).size!==101||!same(stations.map(Number).sort((a,b)=>a-b),Array.from({length:101},(_,i)=>i+1)))return fail();
+  const checks=[],source=proof.sources[0].url,report=kinmen2026OriginalPath,meta={year:2026,office:'council',county:'金门县',electorate:'regional',source,report,note:'金门县选委会县表3-2、8-2；原表乡镇及选区统计与当前运行数据逐键核对，不认证历史边界、姓名、现任或正式发布状态。'};
+  let townCount=0,districtCount=0;
+  for(const d of ds){
+   const id=d.contest_id,ts=proof.towns.filter(t=>t.contest_id===id),a=archive?.[id],district=Number(id.slice(-2)),dr=rr.filter(r=>r.level==='district'&&r.district.includes('第'+district+'选举区'));
+   if(!ts.length||!a?.town_profiles?.length||ts.length!==a.town_profiles.length||new Set(ts.map(t=>t.town)).size!==ts.length||dr.length!==[19,11,4][district-1])return fail();
+   for(const t of ts){
+    const tr=rr.filter(r=>r.level==='town'&&r.town===t.town&&r.district.includes('第'+district+'选举区')),p=a.town_profiles.find(p=>canonicalTown(p.town)===canonicalTown(t.town)),v=t.candidate_votes_by_ballot||{},s=t.original_stats||{};
+    if(!p||!same(fields.map(f=>p[f]),fields.map(f=>s[f]))||tr.length!==dr.length||Object.keys(v).length!==tr.length||new Set(tr.map(r=>r.number)).size!==tr.length||tr.some(r=>v[r.number]!==r.votes)||sum(Object.values(v))!==s.valid_votes||s.ballots_cast!==s.valid_votes+s.invalid_votes||s.registered_voters<s.ballots_cast)return fail();
+    townCount+=tr.length;
+   }
+   if(!fields.every(f=>d[f]===proof.countyAndDistricts?.[id.slice(-2)]?.[f]&&d[f]===sum(ts.map(t=>t.original_stats[f])))||dr.some(r=>r.votes!==sum(ts.map(t=>t.candidate_votes_by_ballot[r.number]))))return fail();
+   districtCount+=dr.length;
+   checks.push({...meta,contest_id:id,kind:'council_town_profiles',label:'金门第'+district+'区原表乡镇四项统计',expected:ts.map(t=>[canonicalTown(t.town),...fields.map(f=>t.original_stats[f])]).sort(sort)});
+  }
+  if(townCount!==83||districtCount!==34||!fields.every(f=>sum(ds.map(d=>d[f]))===proof.countyAndDistricts?.county_total?.[f]))return fail();
+  checks.push({...meta,kind:'council_town_vote_cells',label:'金门六乡镇83笔原表候选票',expected:proof.towns.flatMap(t=>Object.entries(t.candidate_votes_by_ballot).map(([n,v])=>[canonicalTown(t.town),Number(n),v])).sort(sort)});
+  checks.push({...meta,kind:'council_profile',label:'金门县表8-2四项合计',source:proof.sources[1].url,expected:fields.map(f=>proof.countyAndDistricts.county_total[f])});
+  const entries=(base.entries||[]).map(e=>Number(e.year)===2026&&e.office==='council'&&e.county==='金门县'&&e.rosterVerified===true&&!e.sourceConflict?{...e,geographyVerified:true,townVerificationReport:report,note:[e.note,'金门县原表6乡镇83笔候选票及四项统计完整核验；未核验法定历史边界。'].filter(Boolean).join('；')}:e);
+  const old=(base.verifiedChecks||[]).filter(e=>e.report!==report);
+  return {...base,entries,verifiedChecks:[...old,...checks]};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   if(services.fetcher&&[1994,1998,2002].includes(Number(snapshot.year))&&['mayor','township'].includes(office)){try{const response=await services.fetcher(pingtungFivePath,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtungFive(snapshot,office,options.evidence,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
@@ -3084,6 +3118,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(office==='council'&&services.local?.loadCouncilTownArchive){try{options.councilTown=await services.local.loadCouncilTownArchive(snapshot,services.fetcher)}catch(e){options.archiveError='待补齐或读取失败'}}
   if(office==='council'&&Number(snapshot.year)===2026&&services.fetcher){
    try{const fetcher=services.fetcher,response=await fetcher(districtNoticeFile,{cache:'no-cache'});if(response.ok)options.councilDistrictNotice=await response.json()}catch{/* supplemental evidence is optional */}
+   if(options.councilTown)try{const response=await services.fetcher(kinmen2026OriginalPath,{cache:'no-cache'});if(response.ok)options.evidence=appendKinmen2026Original(snapshot,options.evidence,options.councilTown,await response.json());}catch{/* unavailable or invalid evidence is not counted */}
   }
   if(office==='legislative'&&Number(snapshot.year)===1998&&services.fetcher){
    const response=await services.fetcher(eastGazettePath,{cache:'no-cache'});if(!response.ok)throw Error('花莲县志核验档案读取失败');
