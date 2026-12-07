@@ -150,6 +150,7 @@ const MAP_STATUS_STYLES=Object.freeze({
  unresolved:{label:'历史边界未能匹配',fill:'url(#map-boundary-hatch)'},
  unselected:{label:'暂无指定对象得票',fill:'#edf1e9'},
  'no-seat':{label:'指定政党零席',fill:'#fff'},
+ 'zero-votes':{label:'已收录零票（得票率不适用）',fill:'#f5ecda'},
  'no-category':{label:'未收录该类别选区',fill:'#edf1e9'}
 });
 function mapStatusFill(status){
