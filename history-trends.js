@@ -803,7 +803,17 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,councilSeatRow,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+// Human-readable ballot labels in trend CSV; distinguish old calculation votes from independent party ballots.
+function trendCsvBallotLabel(office,ballot,year,metric,county=''){
+ if(office==='legislative'&&['all','party'].includes(ballot)){
+  if(metric==='得票率')return year<2008?'旧制席次计算票':'不分区政党票';
+  if(ballot==='all')return county?'区域民代':'全部民代类型';
+  return year<2008?'不分区及侨选':'不分区民代';
+ }
+ if(office==='council'&&ballot==='all')return '全部议员';
+ return ({regional:office==='council'?'区域议员':office==='legislative'?'区域民代':'候选人票',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',minority:'少数民族'})[ballot]||ballot;
+}
+const api={trendCsvBallotLabel,legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,councilSeatRow,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);

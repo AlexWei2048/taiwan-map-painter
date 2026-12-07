@@ -12,7 +12,7 @@ function key(conf){
 function compatible(payload,conf,local,trends,presidential){const source=conf.office==='president'?presidential:local;return payload?.schemaVersion===1&&payload.office===conf.office&&payload.county===(conf.county||'')&&payload.sourceVersion===source?.trendSummarySourceVersion()&&payload.algorithmVersion===trends.summaryAlgorithmVersion&&payload.years&&typeof payload.years==='object'}
 function rowsValid(rows){return Array.isArray(rows)&&rows.length>0&&rows.every(r=>r&&typeof r.complete==='boolean'&&Number.isInteger(r.year)&&r.parties&&typeof r.parties==='object')}
 function yearValid(data,conf){
- if(conf.office==='council')return ballots.every(b=>rowsValid(data?.[b])&&data[b].every(r=>r.seats&&typeof r.seats==='object'));
+ if(conf.office==='council')return ballots.every(b=>rowsValid(data?.[b])&&data[b].every(r=>r.electorate===b&&typeof r.seatComplete==='boolean'&&typeof r.seatReason==='string'&&r.seats&&typeof r.seats==='object'&&!Array.isArray(r.seats)));
  return ['county','town'].every(level=>['party','share','votes','voteRows'].every(metric=>rowsValid(data?.[level]?.[metric])));
 }
 const summaryYears=(office,years)=>office==='president'?years:years.filter(y=>y<2022);

@@ -28,3 +28,25 @@ test('non-applicable township years are omitted, not converted to zero or a buil
  assert.equal(JSON.parse(result.get('assets/history-trend-summary-v1/township-1.json')).years[1994].county.party[0].complete,false);
  await assert.rejects(build({...config,Trends:{...fake,historicalScopeRows:()=>[]}}),/Invalid summary township 甲县 1994/);
 });
+
+test('council summaries must explicitly carry independent seat verification',()=>{
+ const make=()=>Object.fromEntries(Summary.ballots.map(b=>[b,[{year:1994,electorate:b,complete:false,seatComplete:true,seatReason:'',parties:{},seats:{甲党:1}}]]));
+ const conf={office:'council'};
+ assert.equal(Summary.yearValid(make(),conf),true);
+ for(const [field,value] of [['seatComplete',undefined],['seatReason',undefined],['electorate','all'],['seats',[]]]){
+  const x=make();x.regional[0][field]=value;assert.equal(Summary.yearValid(x,conf),false,field);
+ }
+});
+test('trend CSV labels use ballot and office names rather than internal keys',()=>{
+ const label=Trends.trendCsvBallotLabel;
+ assert.equal(label('council','regional',1994,'正式当选席次'),'区域议员');
+ assert.equal(label('council','all',1994,'得票率'),'全部议员');
+ assert.equal(label('council','indigenous',1994,'得票率'),'少数民族（合设）');
+ assert.equal(label('legislative','plains',1992,'得票率'),'平地少数民族');
+ assert.equal(label('legislative','all',2004,'得票率'),'旧制席次计算票');
+ assert.equal(label('legislative','party',2008,'得票率'),'不分区政党票');
+ assert.equal(label('legislative','party',2004,'正式当选席次'),'不分区及侨选');
+ assert.equal(label('legislative','all',2024,'正式当选席次','台北市'),'区域民代');
+ assert.equal(label('legislative','all',2024,'正式当选席次'),'全部民代类型');
+ assert.equal(label('mayor','regional',2022,'得票率'),'候选人票');
+});
