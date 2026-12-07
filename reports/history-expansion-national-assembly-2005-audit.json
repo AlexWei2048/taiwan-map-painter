@@ -113,5 +113,114 @@
     "subsequentReplacementEvents": 9,
     "source": "https://web.cec.gov.tw/api/file/9fa90602-f646-406f-b114-03ffb9a32784.pdf",
     "transcriptionImageReview": "partial"
+  },
+  "localContemporaryCrossCheck": {
+    "checkedAt": "2026-12-07",
+    "dataBlob": "75335ad5fb14c3462d61abc28737ba938b7d3b34",
+    "method": "按县乡和正式名单号次逐字段核对网页索引可读的同期报道；不把二手报道等同官方原始票表。未能打开全文，县级独立核验及历史边界不关闭。",
+    "matchedFieldCount": 24,
+    "checks": [
+      {
+        "county": "金門縣",
+        "town": "金寧鄉",
+        "source": "https://kmfinance.kinmen.gov.tw/news.aspx?Create=1&PageSize=20&n=55FDE4EAE7CDA1E6&page=22014&sms=4FEFD09995C4BB81",
+        "sourceType": "同期金门日报转载，报道引金宁选务中心统计",
+        "observed": {
+          "valid_votes": 2211,
+          "votes": [
+            21,
+            18,
+            38,
+            10,
+            401,
+            175,
+            9,
+            88,
+            12,
+            1396,
+            29,
+            14
+          ]
+        },
+        "scope": "12组名单得票及有效票；不据此独立核实其余统计",
+        "matchedFields": [
+          "valid_votes",
+          "list_1",
+          "list_2",
+          "list_3",
+          "list_4",
+          "list_5",
+          "list_6",
+          "list_7",
+          "list_8",
+          "list_9",
+          "list_10",
+          "list_11",
+          "list_12"
+        ],
+        "status": "partial-corroboration"
+      },
+      {
+        "county": "金門縣",
+        "town": "金城鎮",
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/126523",
+        "sourceType": "同期金门日报，2005-05-15",
+        "observed": {
+          "eligible_voters": 16750,
+          "ballots_cast": 4076,
+          "valid_votes": 4024,
+          "votesByNumber": {
+            "2": 12,
+            "5": 674,
+            "10": 2433,
+            "12": 12
+          }
+        },
+        "scope": "3项明确刊载统计及4组名单票；无效票52为差额，非独立原印",
+        "matchedFields": [
+          "eligible_voters",
+          "ballots_cast",
+          "valid_votes",
+          "list_2",
+          "list_5",
+          "list_10",
+          "list_12"
+        ],
+        "status": "partial-corroboration"
+      },
+      {
+        "county": "金門縣",
+        "town": "",
+        "source": "https://www.kmdn.gov.tw/1117/1271/1272/126518/?cprint=pt",
+        "sourceType": "同期金门日报，2005-05-15，引县选委会统计",
+        "observed": {
+          "eligible_voters": 50572,
+          "valid_votes": 12820,
+          "invalid_votes": 170,
+          "votesByNumber": {
+            "8": 737
+          },
+          "reported_people_voting": 12991
+        },
+        "scope": "已核3项统计及1组名单票；报道12991人与现库12990实投票差1，可能是领票未投或报道误差，原表未获，不裁定",
+        "matchedFields": [
+          "eligible_voters",
+          "valid_votes",
+          "invalid_votes",
+          "list_8"
+        ],
+        "unresolved": {
+          "reported_people_voting": 12991,
+          "stored_ballots_cast": 12990,
+          "delta": 1
+        },
+        "status": "partial-corroboration"
+      }
+    ],
+    "additionalLead": {
+      "county": "高雄縣",
+      "url": "https://web.cec.gov.tw/api/file/377a0523-8ff0-41bd-b63c-a77fa05d3b0f.pdf",
+      "note": "县选委会2005-05-14原表。网页文字转换列错位，PDF截图接口未能读取；暂不计作独立通过。需原图逐项核对。"
+    }
   }
 }
