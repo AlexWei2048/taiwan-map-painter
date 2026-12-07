@@ -88,7 +88,7 @@ test('Historical county mayors and councils use five shared election cycles with
    assert.equal(archive.reduce((sum,c)=>sum+c.seats,0),867);
    const sourced=council.candidacies.filter(c=>c.contest_id.startsWith('1994-council-counties:')&&typeof c.incumbent_at_election==='boolean');
    const rawArchive=require('../assets/history-local-1994-council.json');
-   const sourceArchive=Local.applyHualien1994CouncilEvidence(Local.applyHsinchu1994CouncilEvidence(rawArchive));
+   const sourceArchive=Local.applyLienchiang1994CouncilEvidence(Local.applyHualien1994CouncilEvidence(Local.applyHsinchu1994CouncilEvidence(rawArchive)));
    assert.equal(sourceArchive.districts.filter(d=>d.county==='新竹市').flatMap(d=>Object.values(d.incumbent_sources||{})).filter(s=>s.method==='contemporaneous_registration_occupation').length,4);
    const sourceEntries=sourceArchive.districts.flatMap(d=>d.candidates.map(c=>d.incumbent_sources?.[String(c[0])])).filter(s=>typeof s?.value==='boolean');
    assert.ok(sourceEntries.length>=546,'verified incumbency coverage must not regress');
@@ -103,7 +103,8 @@ test('Historical county mayors and councils use five shared election cycles with
    assert.equal(council.candidacies.filter(c=>c.incumbent_source?.method==='prior_election_winner_exact_identity_compatible_district'&&c.incumbent_at_election===true).length,19);
    const lienchiang=council.candidacies.filter(c=>c.contest_id.startsWith('1994-council-counties:连江县:'));
    assert.equal(lienchiang.filter(c=>c.incumbent_at_election===true).length,9);
-   assert.equal(lienchiang.find(c=>c.candidate_name==='陈书建').incumbent_at_election,null);
+   assert.equal(lienchiang.find(c=>c.candidate_name==='陈书建').incumbent_at_election,false);
+   assert.equal(lienchiang.find(c=>c.candidate_name==='陈书建').incumbent_source.method,'complete_term_roster_identity_disambiguation');
    assert.equal(lienchiang.find(c=>c.candidate_name==='刘美官').incumbent_at_election,true);
    assert.ok(council.candidacies.some(c=>c.candidate_name==='黄宣乾'));
    const taipei=councilRows.filter(c=>c.county_name==='台北县');

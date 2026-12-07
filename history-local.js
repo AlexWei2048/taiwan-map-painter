@@ -81,6 +81,13 @@
   for(const x of p.derivedStatistics){if(keys.some(k=>sum(ds.filter(d=>x.source_constituencies.includes(d.number)),d=>d[k])!==x.statistics[k]))fail();}
   return {...archive,districts:archive.districts.map(d=>patched.get(d)||d)};
  }
+ function applyLienchiang1994CouncilEvidence(archive){
+  const ds=archive.districts.filter(d=>d.county==='連江縣'&&d.number===1&&d.electorate==='regional');
+  const d=ds[0],c=d?.candidates.find(c=>c[0]===6);
+  if(ds.length!==1||!c||c[1]!=='陳書建'||c[2]!==295||c[5]!==true||d.candidates.length!==7||d.seats!==5||d.valid_votes!==1595||d.candidates.reduce((n,c)=>n+c[2],0)!==1595||d.candidates.filter(c=>c[5]).length!==5||d.incumbent_sources?.[6]?.value===true)throw Error('1994连江县议员身份原件对账失败');
+  const proof={"value":false,"source_url":"https://www.mtcc.gov.tw/ch/content/7231?mcid=108570","secondary_source":"https://www.mtcc.gov.tw/ch/content/7229","additional_source":"https://client.matsu.idv.tw/gov/council/meeting/ZD_0102.pdf#page=5","source_report":"sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json","method":"complete_term_roster_identity_disambiguation","confidence":"official_roster_crosscheck","source_locator":"临时县议会12人简历陈书平条；第一届县议会陈书建简历。不同生年及履历，首届当选名册明确陈书建。","limitation":"沿用完整过渡期临时议员名录口径，非投票日逐日任免名册；本轮复阅两份县议会网页，未重新取得议事录PDF。","election_date":"1994-01-29","original_name":"陳書建","ballot_number":6,"votes":295};
+  return {...archive,districts:archive.districts.map(x=>x===d?{...x,incumbent_sources:{...x.incumbent_sources,6:x.incumbent_sources?.[6]??proof}}:x)};
+ }
  function applyHualien1994CouncilEvidence(archive){
   const ds=archive.districts.filter(d=>d.county==='花蓮縣'&&d.number===5&&d.electorate==='plains');
   const d=ds[0],c=d?.candidates.find(c=>c[0]===2);
@@ -111,7 +118,7 @@
    if(existing.length>1||existing.some(p=>['registered_voters','ballots_cast','valid_votes','invalid_votes','candidate_count','male_candidates','female_candidates','elected_count','male_elected','female_elected'].some(k=>p[k]!==changhua[k])))throw Error('1994彰化县议员县级统计来源冲突');
    archive.verified_county_profiles=existing.length?profiles:[...profiles,changhua];
    const refs=await Promise.allSettled([load(1998,fetcher),load(2002,fetcher)]);
-   return enrichLegacyGender(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(archive)),refs.map(r=>r.status==='fulfilled'?r.value:null));
+   return enrichLegacyGender(applyLienchiang1994CouncilEvidence(applyHualien1994CouncilEvidence(applyHsinchu1994CouncilEvidence(archive))),refs.map(r=>r.status==='fulfilled'?r.value:null));
   })().catch(error=>{legacyCouncilRequest=null;throw error});
   return legacyCouncilRequest;
  }
@@ -1076,7 +1083,7 @@
   }
   return [...new Set(names.filter(n=>typeof n==='string'&&n.trim()).map(normalize))];
  }
- const api={applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);
