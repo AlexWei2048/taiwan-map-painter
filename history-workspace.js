@@ -364,25 +364,27 @@
    for(const group of groups){
     const field=(name,key)=>name+' '+summaryFormat(group[key])+(group.partial?.[key]?'（部分）':'');
     const clean=key=>group.partial?.[key]?null:group[key];
+    const turnoutTotal=group.partial?.turnout?null:clean('registeredVoters'),validTotal=group.partial?.validRate?null:clean('ballotsCast');
     result.push({type:'electorate',title:group.title,eyebrow:'分组选举统计',
      subtitle:[field('选举人数','registeredVoters'),field('投票人数','ballotsCast'),field('有效票','validVotes'),field('无效票','invalidVotes')].join(' · '),
      bars:[
       breakdown('投票率',clean('ballotsCast'),
        countKnown(clean('registeredVoters'))&&countKnown(clean('ballotsCast'))?clean('registeredVoters')-clean('ballotsCast'):null,
-       clean('registeredVoters'),'已投票','未投票'),
-      breakdown('有效率',clean('validVotes'),clean('invalidVotes'),clean('ballotsCast'),'有效票','无效票')
+       turnoutTotal,'已投票','未投票'),
+      breakdown('有效率',clean('validVotes'),clean('invalidVotes'),validTotal,'有效票','无效票')
      ]});
    }
   }else{
    const g=groups[0]||overview,group={...g};for(const k of ['registeredVoters','ballotsCast','validVotes','invalidVotes'])if(g.partial?.[k])group[k]=null;
+   const turnoutTotal=g.partial?.turnout?null:group.registeredVoters,validTotal=g.partial?.validRate?null:group.ballotsCast;
    result.push({type:'participation',title:'投票参与',eyebrow:'投票情况',
     subtitle:'选举人数 '+summaryFormat(group.registeredVoters),
     bars:[breakdown('投票率',group.ballotsCast,
      Number.isFinite(group.registeredVoters)&&Number.isFinite(group.ballotsCast)?group.registeredVoters-group.ballotsCast:null,
-     group.registeredVoters,'已投票','未投票')]});
+     turnoutTotal,'已投票','未投票')]});
    result.push({type:'ballots',title:'选票有效情况',eyebrow:'选票结构',
     subtitle:'投票人数 '+summaryFormat(group.ballotsCast),
-    bars:[breakdown('有效率',group.validVotes,group.invalidVotes,group.ballotsCast,'有效票','无效票')]});
+    bars:[breakdown('有效率',group.validVotes,group.invalidVotes,validTotal,'有效票','无效票')]});
   }
   const candidates=Number.isFinite(overview.candidateCount)?overview.candidateCount:null;
   const elected=Number.isFinite(overview.electedCount)?overview.electedCount:null;

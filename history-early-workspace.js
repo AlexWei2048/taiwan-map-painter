@@ -3,30 +3,30 @@
 'use strict';
 const safe=v=>Number.isSafeInteger(v)&&v>=0,finite=v=>typeof v==='number'&&Number.isFinite(v),sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0);
 const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
-const key=r=>JSON.stringify([r.ballot||'regional',r.county||'',r.district||'']);
+const key=r=>JSON.stringify([r.year??null,r.ballot||'regional',r.county||'',r.district||'']);
 const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
 const cleanParty=(p,normalize=String)=>Core.archiveParty(p,normalize);
 function contests(rows){const groups=new Map();for(const r of rows){const k=key(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}
- return [...groups.values()].map(rs=>{const profile=rs.find(r=>r.statistics)?.statistics||{},stats=Object.fromEntries(fields.map(f=>[f,safe(profile[f])?profile[f]:null]));return {rows:rs,statistics:stats,county:rs[0].county,district:rs[0].district,ballot:rs[0].ballot}});}
-function overview(rows){const cs=contests(rows),stats={};for(const f of fields){const known=cs.filter(c=>safe(c.statistics[f]));stats[f]={value:known.length?sum(known,c=>c.statistics[f]):null,known:known.length,total:cs.length}}
+ return [...groups.values()].map(rs=>{const stats={},conflicts=[];for(const f of fields){const values=[...new Set(rs.map(r=>r.statistics?.[f]).filter(safe))];stats[f]=values.length===1?values[0]:null;if(values.length>1)conflicts.push(f)}return {rows:rs,statistics:stats,conflicts,county:rs[0].county,district:rs[0].district,ballot:rs[0].ballot}});}
+function overview(rows){const cs=contests(rows),stats={};for(const f of fields){const known=cs.filter(c=>safe(c.statistics[f]));stats[f]={value:known.length?sum(known,c=>c.statistics[f]):null,known:known.length,total:cs.length,conflicts:cs.filter(c=>c.conflicts.includes(f)).length}}
  const elected=rows.filter(r=>r.elected===true),listed=rows.filter(r=>r.elected===true||r.elected==null&&r.reportedElected===true),parties=new Map();for(const r of listed){const p=cleanParty(r.party)||'政党待核',q=parties.get(p)||{party:p,listed:0,confirmed:0};q.listed++;if(r.elected===true)q.confirmed++;parties.set(p,q)}
- const pair=(a,b)=>cs.length>0&&cs.every(c=>safe(c.statistics[a])&&safe(c.statistics[b]))&&stats[b].value>0?100*stats[a].value/stats[b].value:null;
- return {contests:cs.length,candidates:rows.length,confirmed:elected.length,listed:listed.length,statistics:stats,turnout:pair('ballots_cast','registered_voters'),validRate:pair('valid_votes','ballots_cast'),parties:[...parties.values()].sort((a,b)=>b.listed-a.listed||a.party.localeCompare(b.party,'zh-CN'))};}
+ const pair=(a,b)=>cs.length>0&&cs.every(c=>safe(c.statistics[a])&&safe(c.statistics[b])&&c.statistics[a]<=c.statistics[b])&&stats[b].value>0?100*stats[a].value/stats[b].value:null;
+ return {contests:cs.length,candidates:rows.length,confirmed:elected.length,listed:listed.length,statistics:stats,turnout:pair('ballots_cast','registered_voters'),validRate:cs.every(c=>safe(c.statistics.invalid_votes)&&safe(c.statistics.valid_votes)&&safe(c.statistics.ballots_cast)&&c.statistics.valid_votes+c.statistics.invalid_votes===c.statistics.ballots_cast)?pair('valid_votes','ballots_cast'):null,parties:[...parties.values()].sort((a,b)=>b.listed-a.listed||a.party.localeCompare(b.party,'zh-CN'))};}
 // Adapt archived statistics to the common overview without promoting
 // partially known sums or table-listed winners into certified totals.
 function earlyOverviewModel(rows){
  const o=overview(rows),keys={registered_voters:'registeredVoters',ballots_cast:'ballotsCast',valid_votes:'validVotes',invalid_votes:'invalidVotes'};
  const stats=q=>{
   const fieldsOut={},partial={};
-  for(const [key,name] of Object.entries(keys)){const s=q.statistics[key];fieldsOut[name]=s.value;if(s.known&&s.known<s.total)partial[name]=s.known+'/'+s.total+'个已收录选区（部分合计）';}
-  if(partial.registeredVoters||partial.ballotsCast)partial.turnout='资料不完整，不计算汇总投票率';
-  if(partial.validVotes||partial.ballotsCast||partial.invalidVotes)partial.validRate='资料不完整，不计算汇总有效率';
+  for(const [key,name] of Object.entries(keys)){const s=q.statistics[key];fieldsOut[name]=s.value;if(s.known&&s.known<s.total)partial[name]=s.known+'/'+s.total+'个已收录选区（部分合计）';if(s.conflicts)partial[name]=(partial[name]?partial[name]+'；':'')+s.conflicts+'个选区统计值冲突，待核';}
+  if(partial.registeredVoters||partial.ballotsCast||q.turnout===null&&q.statistics.registered_voters.value!==0)partial.turnout='资料缺失、冲突或分母为零，不计算汇总投票率';
+  if(partial.validVotes||partial.ballotsCast||partial.invalidVotes||q.validRate===null&&q.statistics.ballots_cast.value!==0)partial.validRate='资料缺失、冲突或分母为零，不计算汇总有效率';
   return {...fieldsOut,turnout:q.turnout,partial};
  };
- const allTypes=[...new Set(rows.map(r=>r.ballot||'regional'))],direct=rows.filter(r=>!r.selectionOnly),names={regional:'区域选举',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',occupation:'职业团体',party:'名单',unknown:'选区类型待核'};
- const groups=allTypes.filter(b=>b!=='overseas').map(b=>({electorate:b,title:names[b]||b,...stats(overview(rows.filter(r=>(r.ballot||'regional')===b)))}));
- const separated=allTypes.length>1;
- return {...stats(o),...(separated?{registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null}:{}),turnoutGroups:groups,separateBallots:separated&&groups.length>1,hidePeopleMetrics:false,peopleComparison:false,candidateCount:direct.length,electedCount:o.listed,peopleMetrics:[{label:'候选人数',value:direct.length,detail:'已收录直选候选人'},{label:'表列当选人数',value:o.listed,detail:'已独立核实 '+o.confirmed+'席；非正式完整名录'}]};
+ const direct=rows.filter(r=>!r.selectionOnly),names={regional:'区域选举',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',occupation:'职业团体',party:'名单',unknown:'选区类型待核'};
+ const voting=rows.filter(r=>!r.selectionOnly&&r.ballot!=='overseas'),groups=[...new Set(voting.map(r=>r.ballot||'regional'))].map(b=>({electorate:b,title:names[b]||b,...stats(overview(voting.filter(r=>(r.ballot||'regional')===b)))}));
+ const separated=groups.length>1;
+ return {...stats(overview(voting)),...(separated?{registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null}:{}),turnoutGroups:groups,separateBallots:separated,hidePeopleMetrics:false,peopleComparison:false,candidateCount:direct.length,electedCount:o.listed,peopleMetrics:[{label:'候选人数',value:direct.length,detail:'已收录直选候选人'},{label:'表列当选人数',value:o.listed,detail:'已独立核实 '+o.confirmed+'席；非正式完整名录'}]};
 }
 // Only closed candidate tallies support quantitative coloring. A known
 // independent valid-vote total takes precedence over rounded row shares.
@@ -56,7 +56,7 @@ function earlyVoteLead(rows,{aggregateParty=false}={}){
  if(!aggregateParty&&groups.length!==1||new Set(groups.map(g=>g.ballot)).size!==1)return null;
  for(const g of groups){
   const total=sum(g.rows,r=>r.votes),valid=g.statistics.valid_votes;
-  if(!total)return null;
+  if(!total||g.conflicts.includes('valid_votes'))return null;
   if(valid!==null){if(total!==valid)return null;}
   else if(!g.rows.every(r=>finite(r.share)&&r.share>=0&&r.share<=100&&Math.abs(r.share-100*r.votes/total)<=.011)||Math.abs(sum(g.rows,r=>r.share)-100)>.011*g.rows.length)return null;
  }

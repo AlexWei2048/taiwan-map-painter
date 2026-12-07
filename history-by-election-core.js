@@ -211,6 +211,36 @@
   const valid=contest.turnout?.valid??contest.candidates.reduce((n,r)=>n+r.votes,0);
   return [...contest.candidates].sort((a,b)=>b.votes-a.votes||(a.number??Number.MAX_SAFE_INTEGER)-(b.number??Number.MAX_SAFE_INTEGER)||a.name.localeCompare(b.name)).map(r=>({...r,share:valid>0?r.votes/valid*100:null}));
  }
+ // A partial source is not an independently certified aggregate. Preserve its
+ // reported counts with explicit field labels, but do not combine provisional
+ // statistics into an ordinary turnout or valid-ballot percentage.
+ function overviewData(batch,town=null){
+  const selectedRows=batch.map(c=>candidateRows(town?{...c,candidates:town.candidates,turnout:town.turnout}:c));
+  const summary=batch.length===1&&!town?batch[0].citywide_summary:null;
+  const stats=batch.map(c=>town?town.turnout:(c.turnout||c.partial_turnout||summary));
+  const pending=batch.map(c=>town?town.sourceStatus==='mirror-votes-official-electorate':!c.turnout&&['secondary-conflict-pending','secondary-primary-pending'].includes(c.partial_turnout?.status));
+  const sum=k=>stats.length&&stats.every(x=>isCount(x?.[k]))?stats.reduce((v,x)=>v+x[k],0):null;
+  const fields={electorate:'registeredVoters',ballots:'ballotsCast',valid:'validVotes',invalid:'invalidVotes'},partial={},values={};
+  for(const [key,name] of Object.entries(fields)){
+   values[name]=sum(key);
+   const provisional=stats.filter((x,i)=>pending[i]&&isCount(x?.[key])&&(!town||key!=='electorate')).length;
+   if(provisional)partial[name]=provisional+'场统计含待核来源；非正式完整统计';
+  }
+  const {registeredVoters,ballotsCast,validVotes,invalidVotes}=values;
+  const rate=registeredVoters>0&&isCount(ballotsCast)&&ballotsCast<=registeredVoters?ballotsCast/registeredVoters*100:null;
+  const reported=batch.length===1?stats[0]?.reportedTurnoutPercent:null;
+  let turnout=rate;
+  if(rate===null&&Number.isFinite(reported)&&reported>=0&&reported<=100){
+   if(pending[0])partial.turnout='报道投票率 '+reported.toFixed(2)+'%；原表待核，不作为核实比例';
+   else {turnout=reported;}
+  }
+  if(partial.registeredVoters||partial.ballotsCast)partial.turnout=partial.turnout||'含待核统计，不计算核实汇总投票率';
+  if(partial.validVotes||partial.ballotsCast||partial.invalidVotes)partial.validRate='含待核统计，不计算核实汇总有效率';
+  if(partial.turnout)turnout=null;
+  const complete=batch.length>0&&selectedRows.every(Boolean),all=selectedRows.flatMap(x=>x||[]);
+  const overview={...values,partial,accumulated:batch.length>1,hidePeopleMetrics:!!town,peopleComparison:!town,turnout,candidateCount:complete?all.length:summary?.candidateCounts?.candidates??null,electedCount:complete?all.filter(r=>r.elected).length:summary?.candidateCounts?.elected??null};
+  return {stats,complete,all,overview,summary};
+ }
  function coverage(manifest,office){
   const c=manifest.contests.filter(x=>x.office===office);
   return {catalogCoverage:manifest.catalogCoverage[office]??"unverified",knownContests:c.length,districtResults:c.filter(x=>x.status==="district-results").length,pendingResults:c.filter(x=>x.status==="catalog-only").length};
@@ -270,5 +300,5 @@
   const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||r.sourceReview==='pending'||['number','gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};
  }
- return {scopeStart,inScope,activeManifest,offices,validate,years,contestsFor,latestForMap,candidateRows,coverage,mapStatus,completeness,coverageSelection};
+ return {scopeStart,inScope,activeManifest,offices,validate,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection};
 });
