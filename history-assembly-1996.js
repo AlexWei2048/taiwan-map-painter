@@ -5,7 +5,7 @@ function createAPI(root){
  const OFFICE='national-assembly',YEAR=1996,DATE='1996-03-23',fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=x=>Number.isSafeInteger(x)&&x>=0,unique=a=>new Set(a).size===a.length,clone=x=>JSON.parse(JSON.stringify(x));
  const names=['national-assembly-1996-regional-raw-reconciled','national-assembly-1996-minority-raw-reconciled','national-assembly-1996-list-roster-staging','national-assembly-yilan-1991-1996-official','national-assembly-1996-list-election-evidence'];
  const incumbentConflictCounties=new Set(["臺北縣","宜蘭縣","桃園縣","新竹縣","苗栗縣","臺中縣","彰化縣","南投縣","雲林縣","嘉義縣","臺南縣","高雄縣","屏東縣","基隆市","新竹市","臺南市","高雄市"]); // C1996004 elected-profile reconciliation; preserve original flags in source.
- const incumbentEvidencePaths=['sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json','sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json'];
+ const incumbentEvidencePaths=['sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json','sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json','reports/research-handoffs/20261207-assembly96-incumbency-34.json'];
  const incumbentConflict=d=>d.electorate==='mountain'||(d.electorate==='regional'&&incumbentConflictCounties.has(d.county));
  const aliases={'03|021|02|005|0000':'西區','03|021|02|006|0000':'北區','03|010|01|011|0000':'阿里山鄉','03|013|01|010|0000':'三地門鄉'},sourceAliases={'03|021|02|005|0000':'區西區','03|021|02|006|0000':'區北區','03|010|01|011|0000':'里山鄉','03|013|01|010|0000':'地門鄉'},omitted=new Set(['03|013|01|011|0000:2','03|013|01|011|0000:3','03|013|02|031|0000:6']);
  const tainanSource='https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7';
@@ -51,9 +51,9 @@ function createAPI(root){
  // historical term membership alone. Preserve all original mirror values.
  function incumbentAdjudications(regional,proofs){
   if(!proofs)return new Map();
-  if(!Array.isArray(proofs)||proofs.length!==2)throw Error('1996现任证据范围错误');
+  if(!Array.isArray(proofs)||![2,3].includes(proofs.length))throw Error('1996现任证据范围错误');
   const expected=new Map([['03|007|01:2','吳綺美'],['03|007|03:5','陳麗伶'],['03|011|01:4','劉輝雄'],['03|011|01:7','翁興旺']]),out=new Map();
-  for(const [i,p] of proofs.entries()){
+  for(const [i,p] of proofs.slice(0,2).entries()){
    if(p.year!==YEAR||p.polling_date!==DATE||p.candidates?.length!==[25,33][i])throw Error('1996现任证据名录范围错误');
    for(const x of p.candidates.filter(c=>c.proposed_incumbent===true)){
     const key=x.district_code+':'+x.number,d=regional.districts.find(d=>d.code===x.district_code),c=d?.candidates.find(c=>c.number===x.number),s=p.sources[x.bulletin_source_key],extraKey=x.additional_term_source_key||x.additional_source_key,extra=extraKey?p.sources[extraKey]:null;
@@ -62,14 +62,25 @@ function createAPI(root){
    }
   }
   if(out.size!==expected.size)throw Error('1996现任裁定人数不符');
+  if(proofs.length===3){
+   const batch=proofs[2];
+   if(batch.schemaVersion!==1||batch.year!==YEAR||batch.polling_date!==DATE||batch.records?.length!==34||batch.pending?.length!==1||batch.research?.length!==6)throw Error('1996新增现任证据范围错误');
+   const required=new Map([['03|013|02:1','廖婉汝'],['03|005|01:1','陳運棟'],['03|005|01:5','羅鍾澄枝'],['03|008|02:5','李宏裕'],['03|009|02:2','黃德鴻'],['03|010|01:3','王蘭芬'],['03|012|01:4','陳三思'],['03|012|02:2','吳光訓'],['03|012|03:6','盧文峰'],['03|017|01:4','陳亦文'],['03|003|01:3','陳宗仁'],['03|003|04:3','張建隆'],['03|018|01:3','呂學樟'],['03|018|01:6','蔡仁堅'],['03|004|01:6','吳俊岸'],['03|006|01:3','林嫦茹'],['03|006|02:1','劉德成'],['03|002|01:3','張川田'],['03|002|02:2','陳金德'],['03|001|01:1','黃明聰'],['03|001|01:8','簡德源'],['03|001|02:2','李文忠'],['03|001|02:6','江惠貞'],['03|001|02:8','廖榮清'],['03|001|03:8','朱俊曉'],['03|001|03:9','李先仁'],['03|001|04:1','林阿仁'],['03|001|04:6','康國鋒'],['03|001|05:6','賴勁麟'],['03|001|07:1','曾炳煌'],['03|001|07:7','劉一德'],['03|014|01:4','張甲長'],['03|015|01:7','虞會璋'],['02|000|01:4','劉憲同']]);
+   for(const x of batch.records){
+    const key=x.district_code+':'+x.number,d=regional.districts.find(d=>d.code===x.district_code),c=d?.candidates.find(c=>c.number===x.number);
+    if(out.has(key)||required.get(key)!==x.name||c?.name!==x.name||d.county!==x.county||c.gender!==x.gender||c.elected!==x.elected||c.incumbent!==false||x.raw_incumbent!==false||x.nccu_incumbent!==true||x.proposed_incumbent!==true||x.page!==1||!x.locator||!x.original_text||!x.source?.url?.startsWith('https://bulletin.cec.gov.tw/')||!/^[a-f0-9]{64}$/.test(x.source.sha256)||!batch.research.some(r=>r.pr===x.pr))throw Error('1996新增现任逐人裁定不符：'+key);
+    out.set(key,{incumbent_source_variant:false,incumbent_verification:'bulletin-transcription-nccu-crosschecked',incumbent_source:x.source.url,incumbent_evidence:x.original_text+'（'+x.locator+'；研究PR #'+x.pr+'）',incumbent_evidence_path:incumbentEvidencePaths[2],...(x.additional_source?{incumbent_additional_source:x.additional_source}:{})});
+   }
+   if(out.size!==38||batch.pending[0].proposed_incumbent!==null||out.has(batch.pending[0].district_code+':'+batch.pending[0].number))throw Error('1996新增现任裁定数量错误');
+  }
   return out;
  }
  // Preserve registration bulletin fields separately from the result party.
  function bulletinIdentityReview(regional,proofs){
   if(!proofs)return new Map();
-  if(proofs.length!==2)throw Error('1996公报名录批次错误');
+  if(![2,3].includes(proofs.length))throw Error('1996公报名录批次错误');
   const result=new Map(),expected=['彰化縣','臺南市','臺南縣'];
-  for(const [i,p] of proofs.entries()){
+  for(const [i,p] of proofs.slice(0,2).entries()){
    if(p.year!==YEAR||p.polling_date!==DATE||p.candidates?.length!==[25,33][i])throw Error('1996公报名录范围错误');
    for(const x of p.candidates){
     const key=x.district_code+':'+x.number,d=regional.districts.find(d=>d.code===x.district_code),r=d?.candidates.find(c=>c.number===x.number),src=p.sources[x.bulletin_source_key],printed=x.bulletin_name_raw||x.name,canonical=x.existing_name||x.name,party=x.bulletin_party_raw??null,variant=printed!==canonical;
