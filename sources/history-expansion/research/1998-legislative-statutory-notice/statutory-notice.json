@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": 1,
+  "baseRevision": "63fe5b857720e95147f62a8b33cafb0c6df2a9ff",
+  "pollDate": "1998-12-05",
+  "office": "legislative",
+  "nature": "regular",
+  "term": 4,
+  "notice": {
+    "issuer": "中央選舉委員會",
+    "number": "八十七中選一字第七九一〇一號",
+    "date": "1998-09-30",
+    "gazette": "司法院公報 第40卷第11期",
+    "pdf": "https://www.judicial.gov.tw/tw/communique/dl-33506-8ed6d30d03b0406b8d87fccd75bfc5c3.html",
+    "sha256": "37fdffb628b3f325882cd9dc35c6adb4b051e510626b002bc5bf6812a8580652",
+    "gazette_page_to_pdf_page": {
+      "102": 1,
+      "103": 2,
+      "104": 3,
+      "105": 4
+    },
+    "extraction": "visual_transcription",
+    "exclusions": "p105 后半属另一号公告；竞选经费不在本批字段范围"
+  },
+  "corroboration": {
+    "type": "当届中选会第247次会议第五案通过稿",
+    "url": "https://web.cec.gov.tw/api/file/b2be5c91-63a2-438d-8c90-811ec2d32ddb.pdf",
+    "sha256": "ba87aed284213da31f2dcf644cd97ea42945cd03c37663ae31d32518cd6e2ae1",
+    "printed_pages": [
+      94,
+      95
+    ],
+    "note": "同机构原始会议记录，并非独立第二机构。证实原台北县重划三区、1998-01-12已有变更公告、应选总数与分制。未获取1月原公告。"
+  },
+  "regional_contests": [
+    {
+      "county_raw": "台北市",
+      "district_key": "台北市第1选区",
+      "seats": 10,
+      "gazette_page": 102,
+      "scope_kind": "enumerated_towns",
+      "scope_raw": [
+        "北投區",
+        "士林區",
+        "松山區",
+        "信義區",
+        "內湖區",
+        "南港區"
+      ],
+      "scope_names": [
+        "北投区",
+        "士林区",
+        "松山区",
+        "信义区",
+        "内湖区",
+        "南港区"
+      ],
+      "women_quota_group": "台北市",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台北市",
+      "district_key": "台北市第2选区",
+      "seats": 10,
+      "gazette_page": 102,
+      "scope_kind": "enumerated_towns",
+      "scope_raw": [
+        "中山區",
+        "大同區",
+        "大安區",
+        "中正區",
+        "萬華區",
+        "文山區"
+      ],
+      "scope_names": [
+        "中山区",
+        "大同区",
+        "大安区",
+        "中正区",
+        "万华区",
+        "文山区"
+      ],
+      "women_quota_group": "台北市",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "高雄市",
+      "district_key": "高雄市第1选区",
+      "seats": 6,
+      "gazette_page": 102,
+      "scope_kind": "enumerated_towns",
+      "scope_raw": [
+        "鹽埕區",
+        "鼓山區",
+        "旗津區",
+        "左營區",
+        "楠梓區",
+        "三民區"
+      ],
+      "scope_names": [
+        "盐埕区",
+        "鼓山区",
+        "旗津区",
+        "左营区",
+        "楠梓区",
+        "三民区"
+      ],
+      "women_quota_group": "高雄市",
+      "prior_scope_evidence_pr": 208
+    },
+    {
+      "county_raw": "高雄市",
+      "district_key": "高雄市第2选区",
+      "seats": 5,
+      "gazette_page": 102,
+      "scope_kind": "enumerated_towns",
+      "scope_raw": [
+        "新興區",
+        "前金區",
+        "苓雅區",
+        "前鎮區",
+        "小港區"
+      ],
+      "scope_names": [
+        "新兴区",
+        "前金区",
+        "苓雅区",
+        "前镇区",
+        "小港区"
+      ],
+      "women_quota_group": "高雄市",
+      "prior_scope_evidence_pr": 208
+    },
+    {
+      "county_raw": "台北縣",
+      "district_key": "台北县第1选区",
+      "seats": 8,
+      "gazette_page": 103,
+      "scope_kind": "enumerated_towns",
+      "scope_raw": [
+        "板橋市",
+        "土城市",
+        "鶯歌鎮",
+        "樹林鎮",
+        "三峽鎮"
+      ],
+      "scope_names": [
+        "板桥市",
+        "土城市",
+        "莺歌镇",
+        "树林镇",
+        "三峡镇"
+      ],
+      "women_quota_group": "台北县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台北縣",
+      "district_key": "台北县第2选区",
+      "seats": 10,
+      "gazette_page": 103,
+      "scope_kind": "enumerated_towns",
+      "scope_raw": [
+        "三重市",
+        "蘆洲市",
+        "新莊市",
+        "五股鄉",
+        "泰山鄉",
+        "林口鄉",
+        "淡水鎮",
+        "八里鄉",
+        "三芝鄉",
+        "石門鄉",
+        "金山鄉",
+        "萬里鄉"
+      ],
+      "scope_names": [
+        "三重市",
+        "芦洲市",
+        "新庄市",
+        "五股乡",
+        "泰山乡",
+        "林口乡",
+        "淡水镇",
+        "八里乡",
+        "三芝乡",
+        "石门乡",
+        "金山乡",
+        "万里乡"
+      ],
+      "women_quota_group": "台北县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台北縣",
+      "district_key": "台北县第3选区",
+      "seats": 9,
+      "gazette_page": 103,
+      "scope_kind": "enumerated_towns",
+      "scope_raw": [
+        "中和市",
+        "永和市",
+        "新店市",
+        "深坑鄉",
+        "石碇鄉",
+        "坪林鄉",
+        "烏來鄉",
+        "汐止鎮",
+        "瑞芳鎮",
+        "平溪鄉",
+        "雙溪鄉",
+        "貢寮鄉"
+      ],
+      "scope_names": [
+        "中和市",
+        "永和市",
+        "新店市",
+        "深坑乡",
+        "石碇乡",
+        "坪林乡",
+        "乌来乡",
+        "汐止镇",
+        "瑞芳镇",
+        "平溪乡",
+        "双溪乡",
+        "贡寮乡"
+      ],
+      "women_quota_group": "台北县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "宜蘭縣",
+      "district_key": "宜兰县选举区",
+      "seats": 4,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "宜蘭縣"
+      ],
+      "scope_names": [
+        "宜兰县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "桃園縣",
+      "district_key": "桃园县选举区",
+      "seats": 12,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "桃園縣"
+      ],
+      "scope_names": [
+        "桃园县"
+      ],
+      "women_quota_group": "桃园县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "新竹縣",
+      "district_key": "新竹县选举区",
+      "seats": 3,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "新竹縣"
+      ],
+      "scope_names": [
+        "新竹县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "苗栗縣",
+      "district_key": "苗栗县选举区",
+      "seats": 4,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "苗栗縣"
+      ],
+      "scope_names": [
+        "苗栗县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台中縣",
+      "district_key": "台中县选举区",
+      "seats": 11,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "台中縣"
+      ],
+      "scope_names": [
+        "台中县"
+      ],
+      "women_quota_group": "台中县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "彰化縣",
+      "district_key": "彰化县选举区",
+      "seats": 10,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "彰化縣"
+      ],
+      "scope_names": [
+        "彰化县"
+      ],
+      "women_quota_group": "彰化县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "南投縣",
+      "district_key": "南投县选举区",
+      "seats": 4,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "南投縣"
+      ],
+      "scope_names": [
+        "南投县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "雲林縣",
+      "district_key": "云林县选举区",
+      "seats": 6,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "雲林縣"
+      ],
+      "scope_names": [
+        "云林县"
+      ],
+      "women_quota_group": "云林县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "嘉義縣",
+      "district_key": "嘉义县选举区",
+      "seats": 4,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "嘉義縣"
+      ],
+      "scope_names": [
+        "嘉义县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台南縣",
+      "district_key": "台南县选举区",
+      "seats": 9,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "台南縣"
+      ],
+      "scope_names": [
+        "台南县"
+      ],
+      "women_quota_group": "台南县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "高雄縣",
+      "district_key": "高雄县选举区",
+      "seats": 9,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "高雄縣"
+      ],
+      "scope_names": [
+        "高雄县"
+      ],
+      "women_quota_group": "高雄县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "屏東縣",
+      "district_key": "屏东县选举区",
+      "seats": 7,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "屏東縣"
+      ],
+      "scope_names": [
+        "屏东县"
+      ],
+      "women_quota_group": "屏东县",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台東縣",
+      "district_key": "台东县选举区",
+      "seats": 1,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "台東縣"
+      ],
+      "scope_names": [
+        "台东县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "花蓮縣",
+      "district_key": "花莲县选举区",
+      "seats": 2,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "花蓮縣"
+      ],
+      "scope_names": [
+        "花莲县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "澎湖縣",
+      "district_key": "澎湖县选举区",
+      "seats": 1,
+      "gazette_page": 103,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "澎湖縣"
+      ],
+      "scope_names": [
+        "澎湖县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "基隆市",
+      "district_key": "基隆市选举区",
+      "seats": 3,
+      "gazette_page": 104,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "基隆市"
+      ],
+      "scope_names": [
+        "基隆市"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "新竹市",
+      "district_key": "新竹市选举区",
+      "seats": 3,
+      "gazette_page": 104,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "新竹市"
+      ],
+      "scope_names": [
+        "新竹市"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台中市",
+      "district_key": "台中市选举区",
+      "seats": 7,
+      "gazette_page": 104,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "台中市"
+      ],
+      "scope_names": [
+        "台中市"
+      ],
+      "women_quota_group": "台中市",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "嘉義市",
+      "district_key": "嘉义市选举区",
+      "seats": 2,
+      "gazette_page": 104,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "嘉義市"
+      ],
+      "scope_names": [
+        "嘉义市"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "台南市",
+      "district_key": "台南市选举区",
+      "seats": 6,
+      "gazette_page": 104,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "台南市"
+      ],
+      "scope_names": [
+        "台南市"
+      ],
+      "women_quota_group": "台南市",
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "金門縣",
+      "district_key": "金门县选举区",
+      "seats": 1,
+      "gazette_page": 104,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "金門縣"
+      ],
+      "scope_names": [
+        "金门县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    },
+    {
+      "county_raw": "連江縣",
+      "district_key": "连江县选举区",
+      "seats": 1,
+      "gazette_page": 104,
+      "scope_kind": "whole_historical_county",
+      "scope_raw": [
+        "連江縣"
+      ],
+      "scope_names": [
+        "连江县"
+      ],
+      "women_quota_group": null,
+      "prior_scope_evidence_pr": null
+    }
+  ],
+  "regional_quota_groups": [
+    {
+      "county_raw": "台北市",
+      "group_key": "台北市",
+      "district_keys": [
+        "台北市第1选区",
+        "台北市第2选区"
+      ],
+      "group_seats": 20,
+      "women_reserved_seats_printed": 2,
+      "women_quota_evidence": "announced",
+      "group_is_shared": true,
+      "gazette_page": 102
+    },
+    {
+      "county_raw": "高雄市",
+      "group_key": "高雄市",
+      "district_keys": [
+        "高雄市第1选区",
+        "高雄市第2选区"
+      ],
+      "group_seats": 11,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": true,
+      "gazette_page": 102
+    },
+    {
+      "county_raw": "台北縣",
+      "group_key": "台北县",
+      "district_keys": [
+        "台北县第1选区",
+        "台北县第2选区",
+        "台北县第3选区"
+      ],
+      "group_seats": 27,
+      "women_reserved_seats_printed": 2,
+      "women_quota_evidence": "announced",
+      "group_is_shared": true,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "宜蘭縣",
+      "group_key": "宜兰县",
+      "district_keys": [
+        "宜兰县选举区"
+      ],
+      "group_seats": 4,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "桃園縣",
+      "group_key": "桃园县",
+      "district_keys": [
+        "桃园县选举区"
+      ],
+      "group_seats": 12,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "新竹縣",
+      "group_key": "新竹县",
+      "district_keys": [
+        "新竹县选举区"
+      ],
+      "group_seats": 3,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "苗栗縣",
+      "group_key": "苗栗县",
+      "district_keys": [
+        "苗栗县选举区"
+      ],
+      "group_seats": 4,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "台中縣",
+      "group_key": "台中县",
+      "district_keys": [
+        "台中县选举区"
+      ],
+      "group_seats": 11,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "彰化縣",
+      "group_key": "彰化县",
+      "district_keys": [
+        "彰化县选举区"
+      ],
+      "group_seats": 10,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "南投縣",
+      "group_key": "南投县",
+      "district_keys": [
+        "南投县选举区"
+      ],
+      "group_seats": 4,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "雲林縣",
+      "group_key": "云林县",
+      "district_keys": [
+        "云林县选举区"
+      ],
+      "group_seats": 6,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "嘉義縣",
+      "group_key": "嘉义县",
+      "district_keys": [
+        "嘉义县选举区"
+      ],
+      "group_seats": 4,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "台南縣",
+      "group_key": "台南县",
+      "district_keys": [
+        "台南县选举区"
+      ],
+      "group_seats": 9,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "高雄縣",
+      "group_key": "高雄县",
+      "district_keys": [
+        "高雄县选举区"
+      ],
+      "group_seats": 9,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "屏東縣",
+      "group_key": "屏东县",
+      "district_keys": [
+        "屏东县选举区"
+      ],
+      "group_seats": 7,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "台東縣",
+      "group_key": "台东县",
+      "district_keys": [
+        "台东县选举区"
+      ],
+      "group_seats": 1,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "花蓮縣",
+      "group_key": "花莲县",
+      "district_keys": [
+        "花莲县选举区"
+      ],
+      "group_seats": 2,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "澎湖縣",
+      "group_key": "澎湖县",
+      "district_keys": [
+        "澎湖县选举区"
+      ],
+      "group_seats": 1,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 103
+    },
+    {
+      "county_raw": "基隆市",
+      "group_key": "基隆市",
+      "district_keys": [
+        "基隆市选举区"
+      ],
+      "group_seats": 3,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 104
+    },
+    {
+      "county_raw": "新竹市",
+      "group_key": "新竹市",
+      "district_keys": [
+        "新竹市选举区"
+      ],
+      "group_seats": 3,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 104
+    },
+    {
+      "county_raw": "台中市",
+      "group_key": "台中市",
+      "district_keys": [
+        "台中市选举区"
+      ],
+      "group_seats": 7,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 104
+    },
+    {
+      "county_raw": "嘉義市",
+      "group_key": "嘉义市",
+      "district_keys": [
+        "嘉义市选举区"
+      ],
+      "group_seats": 2,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 104
+    },
+    {
+      "county_raw": "台南市",
+      "group_key": "台南市",
+      "district_keys": [
+        "台南市选举区"
+      ],
+      "group_seats": 6,
+      "women_reserved_seats_printed": 1,
+      "women_quota_evidence": "announced",
+      "group_is_shared": false,
+      "gazette_page": 104
+    },
+    {
+      "county_raw": "金門縣",
+      "group_key": "金门县",
+      "district_keys": [
+        "金门县选举区"
+      ],
+      "group_seats": 1,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 104
+    },
+    {
+      "county_raw": "連江縣",
+      "group_key": "连江县",
+      "district_keys": [
+        "连江县选举区"
+      ],
+      "group_seats": 1,
+      "women_reserved_seats_printed": null,
+      "women_quota_evidence": "blank_in_notice_below_statutory_threshold",
+      "group_is_shared": false,
+      "gazette_page": 104
+    }
+  ],
+  "nonregional": [
+    {
+      "electorate": "plains",
+      "scope_raw": "自由地區平地原住民",
+      "seats": 4,
+      "gazette_page": 104,
+      "printed_women_quota": null,
+      "quota_evidence": "blank_in_notice",
+      "separate_direct_ballot": true
+    },
+    {
+      "electorate": "mountain",
+      "scope_raw": "自由地區山地原住民",
+      "seats": 4,
+      "gazette_page": 104,
+      "printed_women_quota": null,
+      "quota_evidence": "blank_in_notice",
+      "separate_direct_ballot": true
+    },
+    {
+      "electorate": "overseas",
+      "scope_raw": "僑居國外國民",
+      "seats": 8,
+      "gazette_page": 104,
+      "printed_women_quota": null,
+      "quota_evidence": "per_party_rule",
+      "women_rule": {
+        "denominator": "party_allocated_overseas_seats",
+        "minimum_threshold": 5,
+        "minimum_at_threshold": 1
+      },
+      "separate_direct_ballot": false
+    },
+    {
+      "electorate": "national",
+      "scope_raw": "全國不分區",
+      "seats": 41,
+      "gazette_page": 104,
+      "printed_women_quota": null,
+      "quota_evidence": "per_party_rule",
+      "women_rule": {
+        "denominator": "party_allocated_national_seats",
+        "range_5_through_10_minimum": 1,
+        "above_10_full_10_minimum": 1
+      },
+      "separate_direct_ballot": false
+    }
+  ],
+  "relatedBoundaryTasks": [
+    {
+      "taskId": "002da145ca3ebc3cf1c2225e",
+      "county": "澎湖县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "061544ce770c255118ff2e1b",
+      "county": "宜兰县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "1453325e56152e26f0afab66",
+      "county": "原台中县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "1d77c7bf50179159b12c4ec9",
+      "county": "原台南市",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "438b98af9122888530cf4ab4",
+      "county": "金门县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "527e73876e365f6c9c125543",
+      "county": "新竹市",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "7243606cc67f0d467b485cb7",
+      "county": "原高雄市",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "7260c229f6eb394a2f2ba376",
+      "county": "全部地区",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "7a5361fc93041b3cb1068976",
+      "county": "台东县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "88378a9b02dffdad986f32b8",
+      "county": "花莲县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "9ba9a06712d9a6cf1a6f7036",
+      "county": "南投县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "9c7f729e07e2cf469e8cb91c",
+      "county": "原台南县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "9d0cbaea7c5468d3bfc59aaa",
+      "county": "屏东县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "9d7807db299706c07b41497a",
+      "county": "基隆市",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "a5a4fd696785ec24562f6bb4",
+      "county": "云林县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "b27370fdb1e03481b9303524",
+      "county": "嘉义县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "b4c6a4717c8ce776672d8b88",
+      "county": "原高雄县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "b995eea57854b8b7a88e95bc",
+      "county": "新竹县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "bc97313f750211a941294a79",
+      "county": "桃园市／桃园县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "c654a481d60027cede55c432",
+      "county": "新北市／台北县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "debe7427adeb98aaa2c2507f",
+      "county": "连江县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "e2e9a190f0371060137b90c7",
+      "county": "嘉义市",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "e4c2db675dedf091272d0285",
+      "county": "苗栗县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "ed39f238895b904e3ee4dead",
+      "county": "彰化县",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "f00c2a79f4db1c7027b0d6de",
+      "county": "台北市",
+      "field": "boundary_verification"
+    },
+    {
+      "taskId": "ff28fa8ec49b2b559eb792cd",
+      "county": "原台中市",
+      "field": "boundary_verification"
+    }
+  ],
+  "limitations": [
+    "行政隶属不等于矢量核验或投票统计核验。任务关联不代表结案。",
+    "法定妇保不是实际以妇保当选数；空白保留null，名单仅转录规则，非逐党分配。"
+  ]
+}
