@@ -239,6 +239,7 @@
   }
   const result=Core.filter(indexed,query);
   let overview=Core.overview(result),townVotesVerified=false,tallyBasis='';
+  if(office==='township'&&!result.contests.length){overview={...overview,hidePeopleMetrics:true,peopleComparison:false,peopleNote:noElection?'当届未举行此类选举，投票统计不适用。':'当前范围没有可核实场次，不能推定为零。'};}
   if(year===1994&&office==='council'&&scope==='county'){
    const profile=(indexed.snapshot.verifiedCouncilCountyProfiles||[]).find(p=>
     p.county===county||p.county===countyContest?.county_name_official);
@@ -323,6 +324,14 @@
    .sort((a,b)=>Core.compareResultRows(a,b,filters.office||'council'));
  }
  function separateOverviewBallots(overview={}){return overview.separateBallots===true&&(overview.turnoutGroups||[]).length>1;}
+ // Separate ballots intentionally lack a combined denominator. Inspect
+ // each actual ballot group instead of treating the absent aggregate as a gap.
+ function overviewMissingStats(overview){
+  if(!overview)return [];
+  const fields=[['registeredVoters','选举人数'],['ballotsCast','投票人数'],['validVotes','有效票'],['invalidVotes','无效票']];
+  const groups=separateOverviewBallots(overview)?overview.turnoutGroups:[overview];
+  return fields.filter(([key])=>groups.some(g=>!countKnown(g[key])||g.partial?.[key])).map(([,label])=>label);
+ }
  function overviewCards(overview={}){
   const value=n=>countKnown(n)?Number(n).toLocaleString('zh-CN'):'暂无资料';
   const percent=(n,denominator)=>denominator===0?'不适用':Number.isFinite(n)&&n>=0&&n<=100?n.toFixed(2)+'%':'暂无资料';
@@ -471,7 +480,7 @@
   }
   return '\uFEFF'+output.map(row=>row.map(csvCell).join(',')).join('\r\n');
  }
- const api={csvScopeSelection,townExportRows,separateOverviewBallots,focusedOverviewTarget,governorChoices,governorRegionData,governorCsv,councilTownResult,councilTownCsv,normalizeSelection,yearsForOffice,levelOptions,electorateOptions,legislativeBallotLabel,readableElectionName,turnoutCards,overviewRegionChoices,overviewRegionData,featurePresentation,badgeFallback,candidateRows,overviewCards,overviewCharts,drilldownSelection,exportStem,historyCsv,presidentialTownCsv,mayorTownCsv};
+ const api={overviewMissingStats,csvScopeSelection,townExportRows,separateOverviewBallots,focusedOverviewTarget,governorChoices,governorRegionData,governorCsv,councilTownResult,councilTownCsv,normalizeSelection,yearsForOffice,levelOptions,electorateOptions,legislativeBallotLabel,readableElectionName,turnoutCards,overviewRegionChoices,overviewRegionData,featurePresentation,badgeFallback,candidateRows,overviewCards,overviewCharts,drilldownSelection,exportStem,historyCsv,presidentialTownCsv,mayorTownCsv};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 
  const doc=root.document;
@@ -720,8 +729,9 @@
     const result=data?.result||null;
     return {result,overview:data?.overview||null};
    }
-   const countyId=state.county?[...indexed.contestsById.values()].find(contest=>contest.county_name===state.county)?.county_id:'';
-   const result=root.HistoryCore.filter(indexed,{year:state.year,office:state.office,electorate:state.electorate,countyId});
+   // Never fall back to all counties when the chosen historical county is absent.
+   if(state.county)return overviewRegionData(indexed,{...state,scope:'county'});
+   const result=root.HistoryCore.filter(indexed,{year:state.year,office:state.office,electorate:state.electorate});
    return {result,overview:root.HistoryCore.overview(result)};
   });
  }
@@ -877,14 +887,14 @@
   for(const view of VIEWS){if(view==='trends'&&root.HistoryObservation)continue;const button=el('historyView'+view[0].toUpperCase()+view.slice(1));if(button){const selected=state.view===view;button.classList.toggle('active',selected);button.setAttribute('aria-pressed',String(selected))}}
   syncTrends();
   if(el('historyOpenTrends'))el('historyOpenTrends').hidden=['governor','national-assembly','provincial-council'].includes(state.office);
-  if(el('historyExportCsv'))el('historyExportCsv').textContent=state.view==='trends'?'导出历史趋势 CSV':'导出当前结果 CSV';
+  if(el('historyExportCsv')){const csv=el('historyExportCsv');csv.textContent=state.view==='trends'?'导出历史趋势 CSV':'导出当前结果 CSV';csv.title=state.view==='trends'?'导出当前趋势范围':'导出当前选举范围的完整结果，不受候选人搜索、政党筛选或分页影响';csv.disabled=!currentResult&&state.view!=='trends';}
   renderTurnoutCards();const coverage=el('historyCoverage');
-  if(coverage&&!currentResult)coverage.textContent='正在载入当前选举资料…';
+  if(coverage&&!currentResult)coverage.textContent=Number(indexed?.snapshot?.year)===state.year&&indexed.snapshot.elections?.some(e=>e.office===state.office)?'当前范围暂无可核实选举资料。':'正在载入当前选举资料…';
   if(coverage&&currentResult){coverage.textContent=state.office==='provincial-council'?'区域省议员：县市为法定选区，少数民族结果另列。台北县原表支持现有县级票数；政大汇总仍差180票。':state.office==='national-assembly'?(state.year===1996?'区域代表：228席；少数民族6席、旧制名单100席另列。':'名单票：12组名单，300席仅全部地区分配。'):state.office==='legislative'?'当前票种：'+(root.HistoryLegislative?.ballots(state.year).find(x=>x.value===state.electorate)?.label||'立法机构民代')+' · '+currentResult.contests.length+'个统计区域 · '+currentResult.candidacies.length+'条结果。':'当前范围：'+currentResult.contests.length+'个选举区 · '+currentResult.candidacies.length+'条候选人记录。';
-   const missing=currentOverview?[[currentOverview.registeredVoters,'选举人数'],[currentOverview.ballotsCast,'投票人数'],[currentOverview.validVotes,'有效票'],[currentOverview.invalidVotes,'无效票']].filter(([v])=>!Number.isFinite(v)).map(([,name])=>name):[];
+   const missing=overviewMissingStats(currentOverview);
    if(scoped?.noElection)coverage.textContent='该地区当届未举行此类选举，不适用投票统计。';
    else if(scoped?.scopeStatus==='unverified')coverage.textContent='当前县市选举目录或历史范围待核，不能认定未举行选举。';
-   else if(missing.length)coverage.append(' 暂无可核实统计：'+missing.join('、')+'。缺值不按0计算。');
+   else if(missing.length)coverage.append((separateOverviewBallots(currentOverview)?' 部分票种统计待补或待核：':' 统计待补或待核：')+missing.join('、')+'。缺值不按0计算。');
   }emit();return{...state};
  }
  function restoreRouteView(route){
