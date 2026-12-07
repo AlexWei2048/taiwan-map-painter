@@ -112,7 +112,8 @@
   if(!primary&&!unknown&&value!=='不适用')extra=true;
   if(!/^\d+(?:\.\d+)?%$/.test(value)||card.querySelector('.map-stat-track'))continue;const bar=rateBar(parseFloat(value));if(bar)card.append(bar)}
   node.querySelector('.map-rail-metric-note')?.remove();
-  const notes=[...(separateBallots?['各票种投票统计分别列示']:[]),...(missing?['部分统计待核']:[]),...(peopleNote?[peopleNote.replace(/。$/,'')]:[])];
+  node.classList.toggle('map-rail-separated-ballots',separateBallots);
+  const notes=[...(separateBallots?['投票统计按票种分别列示']:[]),...(missing?['部分统计待核']:[]),...(peopleNote?[peopleNote.replace(/。$/,'')]:[])];
   if(notes.length)node.append(create('p','map-rail-metric-note',notes.join('；')+'。'));
   return extra;
  }

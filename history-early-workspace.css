@@ -9,3 +9,6 @@
 
 .early-history-mode #mapWithKey.map-rail-open #earlyHistoryLegend{display:none!important}
 .early-history-mode #earlyHistoryMap [data-early-seat-badges]{pointer-events:none}
+
+/* The detailed overview retains the scope card; the dock uses its shorter explanatory note. */
+.map-data-rail .map-rail-separated-ballots .history-overview-card[data-group="scope"]{display:none}

@@ -25,3 +25,5 @@ test('1989 repeated county clicks open local details instead of returning to the
  assert.equal(W.countyClick1989('宜兰县','宜兰县',{town:true}),'none');
  assert.equal(W.countyClick1989('宜兰县',''),'none');
 });
+
+test('early result party tally consolidates explicit labels and keeps unidentified seats visible',()=>{const rows=['无','无党籍','中国国民党','中国国民党推荐','〃','工党'].map(party=>({party,elected:true}));const o=W.overview(rows);assert.equal(o.listed,6);assert.deepEqual(Object.fromEntries(o.parties.map(p=>[p.party,p.listed])),{'中国国民党':2,'无党籍':2,'政党待核':1,'工党':1});});

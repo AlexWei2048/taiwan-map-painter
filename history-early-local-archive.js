@@ -12,7 +12,7 @@ function records(result,n=norm){
  function add(county,district,p){
   const unknown=!p.name||p.nameUnclear===true;
   const party=n(p.recommendation||p.listed||'');
-  out.push({office,year,routeYear:year,ballot:p.ballot||'regional',county:countyName(county,n),district:n(district),name:p.name?n(p.name):'姓名待核（'+p.number+'号）',nameUnclear:unknown,number:safe(p.number)?p.number:null,party,listedParty:!p.recommendation&&!!party,votes:safe(p.votes)?p.votes:null,share:Number.isFinite(p.share)?p.share:null,elected:yn(p.elected),reportedElected:yn(p.reportedElected??p.elected),gender:p.gender||null,incumbent:null,sourceStatus:p.note,statistics:p.statistics||null,archiveOnly:true,...(p.derivedSingleCandidate?{derivedSingleCandidate:true,source:p.source,registeredVoters:p.registeredVoters,ballotsCast:p.ballotsCast,validVotes:p.validVotes,invalidVotes:p.invalidVotes}: {})});
+  out.push({office,year,routeYear:year,ballot:p.ballot||'regional',county:countyName(county,n),district:n(district),name:p.name?n(p.name):'姓名待核（'+p.number+'号）',nameUnclear:unknown,number:safe(p.number)?p.number:null,party,reportedParty:p.rawParty??p.listed??p.recommendation??null,listedParty:!p.recommendation&&!!party,votes:safe(p.votes)?p.votes:null,share:Number.isFinite(p.share)?p.share:null,elected:yn(p.elected),reportedElected:yn(p.reportedElected??p.elected),gender:p.gender||null,incumbent:null,sourceStatus:p.note,statistics:p.statistics||null,archiveOnly:true,...(p.derivedSingleCandidate?{derivedSingleCandidate:true,source:p.source,registeredVoters:p.registeredVoters,ballotsCast:p.ballotsCast,validVotes:p.validVotes,invalidVotes:p.invalidVotes}: {})});
  }
  for(const e of result.counties){
   const c=e.county;
@@ -29,7 +29,7 @@ function records(result,n=norm){
    const closed=safe(valid)&&valid>0&&profile.candidates?.total===d.candidates.length&&d.candidates.every(p=>safe(p.votes))&&d.candidates.reduce((sum,p)=>sum+p.votes,0)===valid;
    for(const p of d.candidates){
    const rec=p.nomination||p.nomination_as_printed;
-   add(c,'第'+d.number+'选区',{ballot:d.electorate||'unknown',number:p.number,name:p.name,nameUnclear:p.nameUnclear,gender:p.gender,recommendation:rec,listed:p.party_cell_resolved||p.party_cell_as_printed||p.affiliation_as_printed,votes:p.votes,share:closed?100*p.votes/valid:null,statistics:profile?.statistics||null,elected:p.elected,reportedElected:p.elected_as_printed,note:'当届原表；'+(p.elected==null?'当选状态冲突，保留原印标记；':'')+(closed?'得票率以独立选区概况有效票计算；':'')+'推荐、统计及边界依完整度核验'});
+   add(c,'第'+d.number+'选区',{ballot:d.electorate||'unknown',number:p.number,name:p.name,nameUnclear:p.nameUnclear,gender:p.gender,recommendation:rec,listed:Object.hasOwn(p,'party_cell_resolved')?p.party_cell_resolved:(p.party_cell_as_printed||p.affiliation_as_printed),rawParty:p.party_cell_as_printed??p.affiliation_as_printed,votes:p.votes,share:closed?100*p.votes/valid:null,statistics:profile?.statistics||null,elected:p.elected,reportedElected:p.elected_as_printed,note:'当届原表；'+(p.elected==null?'当选状态冲突，保留原印标记；':'')+(closed?'得票率以独立选区概况有效票计算；':'')+'推荐、统计及边界依完整度核验'});
    }
   }
   if(office==='council'&&e.hsinchu1990Returns){

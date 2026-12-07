@@ -11,3 +11,6 @@ test('shared hemicycle uses one dot per seat and majority only for reconciled se
  assert.equal(C.seatLegendSummary(entries,null).majority,null);
  assert.equal(C.parliamentPoints(61).length,61);assert.deepEqual(C.parliamentPoints(61),T.parliamentPoints(61));
 });
+
+test('shared seat chart keeps captions and bar below the dot arc at all supported sizes',()=>{for(const [width,height,font] of [[320,120,12],[340,160,14],[420,210,18],[600,300,25]]){const q=C.seatLegendGeometry({width,height,font});assert(q.cy<q.totalY-font*.6);assert(q.totalY<q.majorityY);assert(q.majorityY<q.barY);assert(q.barY+q.barH<=height);}});
+test('archive party display merges explicit aliases only and does not interpret ditto as a party',()=>{for(const p of ['無','无','无党籍','無黨籍','连署'])assert.equal(C.archiveParty(p),'无党籍');for(const p of ['中國國民黨推薦','中国国民党推荐','国民党','中国国民党'])assert.equal(C.archiveParty(p),'中国国民党');for(const p of ['〃','″','同上','',null,'政党资料缺失'])assert.equal(C.archiveParty(p),'');assert.equal(C.archiveParty('工党'),'工党');assert.equal(C.archiveParty('劳动党'),'劳动党');});

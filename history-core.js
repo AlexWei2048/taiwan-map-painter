@@ -39,10 +39,19 @@
   if(typeof value!=='number'&&(typeof value!=='string'||!/^\d+$/.test(value.trim())))return null;
   const n=Number(value);return Number.isSafeInteger(n)&&n>=0?n:null;
  }
+ // Presentation only: preserve source cells, and never resolve ditto marks without evidence.
+ function archiveParty(value,normalize=String){
+  const raw=normalize(String(value??'')).trim();
+  const p=raw.replaceAll('國','国').replaceAll('黨','党').replaceAll('無','无').replaceAll('進','进').replaceAll('薦','荐').replaceAll('臺','台').replaceAll('灣','湾').replaceAll('連','连');
+  if(!p||/^(?:〃|″|”|“|["']+|同上|同前|[—–-]+|未知|不详|缺失|暂无资料|政党资料缺失|政党待核|待核)$/.test(p))return '';
+  if(/^(?:无|无党籍|无党派|连署|未经政党推荐|无党籍及未经政党推荐|无党籍[（(]连署[）)])$/.test(p))return '无党籍';
+  if(/^(?:中国国民党|国民党|KMT)(?:\s*[（(]?推荐[）)]?)?$/i.test(p))return '中国国民党';
+  if(/^(?:民主进步党|民进党|DPP)(?:\s*[（(]?推荐[）)]?)?$/i.test(p))return '民主进步党';
+  return p;
+ }
  function historicalParty(value,normalize=String){
-  const name=normalize(String(value??'')).trim();
-  if(!name||/^(?:—|–|-|未知|不详|缺失|暂无资料|政党资料缺失)$/.test(name))return '政党资料缺失';
-  if(name==='无'||name==='無'||name.includes('无党籍及未经政党推荐')||name.includes('无党籍及未经政党推薦'))return '无党籍';
+  const name=archiveParty(value,normalize);
+  if(!name)return '政党资料缺失';
   return name;
  }
  // An explicitly listed contest with a missing result must not become a non-election.
@@ -595,6 +604,11 @@ function parliamentOrder(parties){
   const rate=e=>typeof e.share==='string'&&/^\d+(?:\.\d+)?%$/.test(e.share)?parseFloat(e.share):-1;
   return [...entries].sort((a,b)=>b.count-a.count||rate(b)-rate(a)||String(a.party).localeCompare(String(b.party),'zh-CN')||String(a.name||'').localeCompare(String(b.name||''),'zh-CN'));
  }
+ // The seat dots, captions and composition bar occupy disjoint vertical bands.
+ function seatLegendGeometry({x=0,y=0,width,height,font}){
+  const radius=Math.max(1,Math.min(width*.40,height-font*3.8-12)),cx=x+width/2,cy=y+radius+4;
+  return {radius,cx,cy,totalY:cy+font*1.35,barX:x+width*.12,barW:width*.76,barY:y+height-font*.85,barH:font*.60,majorityY:cy+font*2.45};
+ }
  function seatLegendSummary(entries,expected){
   const known=entries.reduce((n,e)=>n+(Number.isSafeInteger(e.count)&&e.count>0?e.count:0),0);
   const complete=Number.isSafeInteger(expected)&&expected>0&&known===expected;
@@ -620,6 +634,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   if(level==='district')return '个选区';
   return '个县市';
  }
- const api={allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
