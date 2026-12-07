@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "f9bae5f1f26345b46f112b48aba292259160e8aa",
-  "taskCount": 6252,
+  "revision": "f792c304c1c71b3f1db5f4216e9afc2183987878",
+  "taskCount": 6250,
   "byPriority": {
     "P0": 528,
     "P1": 377,
     "P2": 177,
-    "P3": 4138,
+    "P3": 4136,
     "P4": 1032
   },
   "byYear": {
@@ -34,12 +34,12 @@
     "2020": 135,
     "2022": 183,
     "2024": 135,
-    "2026": 183
+    "2026": 181
   },
   "byOffice": {
     "legislative": 1106,
     "provincial-council": 324,
-    "council": 2035,
+    "council": 2033,
     "township": 865,
     "national-assembly": 577,
     "governor": 91,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 71,
     "missing": 1375,
-    "unverified": 4558,
+    "unverified": 4556,
     "partial": 248
   },
   "records": [
@@ -127627,30 +127627,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "40f55dda09d013b0ab47e60d",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "金门县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "455d53ce012349001589e575",
       "year": 2026,
       "office": "council",
@@ -127925,30 +127901,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8fe86dcea2b86391af9e575b",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
