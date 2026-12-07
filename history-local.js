@@ -315,7 +315,14 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   return reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))))));
+   const loaded=reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))))));
+   // #308: correct report grouping only; the historical legal geometry is still unverified.
+   if(year!==1998)return loaded;
+   const six=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第6选举区'),seven=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第7选举区');
+   const match=(d,names,counts)=>d&&JSON.stringify(d.scope_names)===JSON.stringify(names)&&['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>d[k]===counts[i]);
+   if(!match(six,['丰滨乡','光复乡','凤林镇','寿丰乡'],[14496,8417,8273,144])||!match(seven,['万荣乡','卓溪乡','富里乡','玉里镇','瑞穗乡'],[10538,5407,5255,152]))return loaded;
+   const source='reports/research-handoffs/20261207-hualien98-wanrong-scope.json';
+   return {...loaded,contests:loaded.contests.map(d=>d===six?{...d,scope_names:[...d.scope_names,'万荣乡'].sort(),scope_names_original:d.scope_names,scope_correction_source:source}:d===seven?{...d,scope_names:d.scope_names.filter(t=>t!=='万荣乡'),scope_names_original:d.scope_names,scope_correction_source:source}:d)};
   });
  }
  function geometry(shard,map,reference,normalize,mergePaths,modernCounty,baseTown){
