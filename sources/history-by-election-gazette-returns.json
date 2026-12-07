@@ -20127,5 +20127,197 @@
       "researchReport": "reports/research-handoffs/20261207-legislative-by-election-20100109-acceptance.json"
     },
     "source_notes": "2010年1月9日当届原档补证：候选名册、当选公告及应选1席核对一致；选区文字范围：臺東縣。历史地图几何仍须独立核验。 台东168所原表逐所重算，16乡镇48项得票、64项必需统计与现库相符；选举人数男女分项另存研究底档。"
+  },
+  "by:legislative:2010-02-27:桃園县:3": {
+    "status": "district-results",
+    "seats": 1,
+    "candidates": [
+      {
+        "number": 1,
+        "name": "陳學聖",
+        "gender": "男",
+        "party": "中國國民黨",
+        "votes": 42600,
+        "elected": false,
+        "incumbent": false
+      },
+      {
+        "number": 2,
+        "name": "吳餘東",
+        "gender": "男",
+        "party": "無黨籍及未經政黨推薦",
+        "votes": 4424,
+        "elected": false,
+        "incumbent": false
+      },
+      {
+        "number": 3,
+        "name": "黃仁杼",
+        "gender": "男",
+        "party": "民主進步黨",
+        "votes": 45363,
+        "elected": true,
+        "incumbent": false
+      },
+      {
+        "number": 4,
+        "name": "林香美",
+        "gender": "女",
+        "party": "無黨籍及未經政黨推薦",
+        "votes": 3617,
+        "elected": false,
+        "incumbent": false
+      }
+    ],
+    "turnout": {
+      "electorate": 233116,
+      "ballots": 96449,
+      "valid": 96004,
+      "invalid": 445
+    },
+    "geometry": null,
+    "town_results": [
+      {
+        "name": "中壢市",
+        "code": "020",
+        "candidates": [
+          {
+            "number": 1,
+            "name": "陳學聖",
+            "gender": "男",
+            "party": "中國國民黨",
+            "votes": 42600,
+            "elected": false,
+            "incumbent": false
+          },
+          {
+            "number": 2,
+            "name": "吳餘東",
+            "gender": "男",
+            "party": "無黨籍及未經政黨推薦",
+            "votes": 4424,
+            "elected": false,
+            "incumbent": false
+          },
+          {
+            "number": 3,
+            "name": "黃仁杼",
+            "gender": "男",
+            "party": "民主進步黨",
+            "votes": 45363,
+            "elected": true,
+            "incumbent": false
+          },
+          {
+            "number": 4,
+            "name": "林香美",
+            "gender": "女",
+            "party": "無黨籍及未經政黨推薦",
+            "votes": 3617,
+            "elected": false,
+            "incumbent": false
+          }
+        ],
+        "turnout": {
+          "electorate": 233116,
+          "ballots": 96449,
+          "valid": 96004,
+          "invalid": 445
+        }
+      }
+    ],
+    "result_source": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/74996d7fd4d0d59a84ea9b8fa56e4c05/A/01_000_00_000_0000.json",
+    "turnout_source": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/74996d7fd4d0d59a84ea9b8fa56e4c05/A/01_000_00_000_0000.json",
+    "town_result_source": "https://db.cec.gov.tw/static/elections/data/tickets/BEL/L0/L1/74996d7fd4d0d59a84ea9b8fa56e4c05/D/01_000_00_000_0000.json",
+    "town_turnout_source": "https://db.cec.gov.tw/static/elections/data/profiles/BEL/L0/L1/74996d7fd4d0d59a84ea9b8fa56e4c05/D/01_000_00_000_0000.json",
+    "legal_scope_evidence": {
+      "source": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=154",
+      "documentNumber": "0983100401",
+      "whole": [],
+      "partialCity": "中壢市",
+      "partialVillages": [
+        "石頭里",
+        "青埔里",
+        "華愛里",
+        "龍昌里",
+        "三民里",
+        "光明里",
+        "信義里",
+        "新明里",
+        "龍東里",
+        "山東里",
+        "仁義里",
+        "成功里",
+        "後寮里",
+        "新街里",
+        "龍德里",
+        "仁福里",
+        "自立里",
+        "洽溪里",
+        "新興里",
+        "龍興里",
+        "中央里",
+        "自治里",
+        "振興里",
+        "過嶺里",
+        "舊明里",
+        "內定里",
+        "健行里",
+        "福德里",
+        "中建里",
+        "內厝里",
+        "至善里",
+        "莊敬里",
+        "德義里",
+        "中原里",
+        "內壢里",
+        "和平里",
+        "復華里",
+        "文化里",
+        "幸福里",
+        "復興里",
+        "中榮里",
+        "月眉里",
+        "忠孝里",
+        "普仁里",
+        "興和里",
+        "中壢里",
+        "水尾里",
+        "忠義里",
+        "普忠里",
+        "興南里",
+        "五福里",
+        "正義里",
+        "忠福里",
+        "普強里",
+        "興國里",
+        "五權里",
+        "永光里",
+        "明德里",
+        "普義里",
+        "龍平里",
+        "永福里",
+        "東興里",
+        "普慶里",
+        "仁美里",
+        "永興里",
+        "芝芭里",
+        "龍岡里",
+        "中興里",
+        "興平里",
+        "龍慈里",
+        "自信里",
+        "林森里",
+        "金華里"
+      ],
+      "seats": 1,
+      "originalNoticeSource": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=154",
+      "originalNoticeNumber": "0983100401",
+      "supplementSource": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=158",
+      "supplementNoticeNumber": "0990000003",
+      "verification": "official-text-scope; historical geometry not independently verified",
+      "researchReport": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json"
+    },
+    "source_notes": "2010年2月27日桃园县第3区补选范围为中壢市部分73里（原公告69里，2010年1月1日析设4里，补充公告未改变选区实质范围）。158所原表与73里名单逐项对账。不可视为中壢市全境或历史地图几何已经独立核验。"
   }
 }
