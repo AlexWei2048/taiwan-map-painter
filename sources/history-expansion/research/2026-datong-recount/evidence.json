@@ -1,0 +1,34 @@
+{
+  "contestId": "township:10002:10002110",
+  "electionDate": "2026-11-28",
+  "office": "township",
+  "county": "宜兰县",
+  "town": "大同乡",
+  "source": {
+    "authority": "臺灣宜蘭地方法院",
+    "date": "2026-12-07",
+    "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+    "locator": "重新計票結果（一）至（五）",
+    "retrievedOn": "2026-12-07",
+    "htmlSha256": "5d5487ed8489c6c5c20e396a016aa81b1bced2df51b99be5e627ef851017eee9",
+    "precinctFirst": 420,
+    "precinctLast": 429,
+    "precinctCount": 10
+  },
+  "priorSource": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html",
+  "baselineMain": "8843d80e37198c5841c24b8402941848633e8cfe",
+  "candidates": [
+    {"ballotNumber": "1", "courtName": "胡文聰", "priorVotes": 1934, "recountVotes": 1932, "electedUnchangedValue": false},
+    {"ballotNumber": "2", "courtName": "賴正蘭", "priorVotes": 1936, "recountVotes": 1934, "electedUnchangedValue": true}
+  ],
+  "turnout": {
+    "prior": {"registered_voters": 4796, "ballots_cast": 3936, "valid_votes": 3870, "invalid_votes": 66},
+    "recount": {"registered_voters": 4796, "ballots_cast": 3936, "valid_votes": 3866, "invalid_votes": 70},
+    "courtReportedUnused": 860,
+    "courtReportedIssuedNotCast": 0,
+    "basis": "Court reports both candidate votes, invalid votes, unused ballots and zero issued but uncast. Valid and cast are arithmetic sums, and the electorate is the unchanged prior CEC figure."
+  },
+  "status": "court_recount_verified_commission_revision_not_found",
+  "taskId": null,
+  "taskKey": "court-recount:2026-12-07:township:10002:10002110"
+}
