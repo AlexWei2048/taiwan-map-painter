@@ -1331,3 +1331,17 @@ test('Direct contest vote evidence preserves true zero and does not net mismatch
  assert.equal(T.directContestVotes(contests,[records[0]]).complete,false);
  assert.equal(T.directContestVotes([...contests,contests[0]],records).complete,false);
 });
+
+
+test('History dropdowns use descending years and one county order without changing archive chronology',()=>{
+ const catalog=require('./history-election-catalog.js');
+ for(const office of Object.keys(catalog.offices))for(const analysis of [true,false]){
+  const years=catalog.workspaceYears(office,true,analysis);
+  assert.deepEqual(catalog.displayYears(office,true,analysis),[...years].sort((a,b)=>b-a));
+  assert.deepEqual(catalog.workspaceYears(office,true,analysis),[...years].sort((a,b)=>a-b));
+ }
+ assert.deepEqual(catalog.displayYears('mayor',true).slice(0,3),[2026,2022,2018]);
+ assert.deepEqual(catalog.sortCountyOptions(['连江县','原台中县','高雄市','台北县','台北市','新竹县','桃园县','原台中市','金门县','台北市']),['台北市','台北县','桃园县','原台中市','原台中县','高雄市','新竹县','金门县','连江县']);
+ for(const file of ['history-2022.js','history-workspace.js','history-early-workspace.js'])assert.match(read(file),/\.displayYears\(/);
+ for(const file of ['history-2022.js','history-early-workspace.js','history-by-election-ui.js'])assert.match(read(file),/\.sortCountyOptions\(/);
+});
