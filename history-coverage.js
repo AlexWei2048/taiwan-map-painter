@@ -3352,13 +3352,14 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   function entry(county,cs,all=false){
    const people=cs.flatMap(c=>c.candidates),sum=c=>c.candidates.reduce((n,x)=>n+(valid(x.votes)?x.votes:0),0),conflicts=cs.filter(c=>!c.candidates.every(x=>valid(x.votes))||sum(c)!==c.statistics?.valid_votes);
    const profiles=cs.filter(c=>Object.keys(fields).every(k=>valid(c.statistics?.[k]))&&c.statistics.registered_voters>=c.statistics.ballots_cast&&c.statistics.valid_votes+c.statistics.invalid_votes===c.statistics.ballots_cast).length;
-   return {county,status:conflicts.length?'conflict':'partial_verified',dataStatus:'partial',verificationStatus:conflicts.length?'conflict':'partial',sourceState:conflicts.length?'conflict':'archive_checked',rosterVerified:false,contests:cs.length,candidates:people.length,towns:0,townRows:0,metrics:[
+   const research=raw.localResearch||{},districts=new Set(cs.map(c=>c.district)),countyNames=new Set(cs.flatMap(c=>String(c.county||'').split('、'))),townGroups=(research.townGroups||[]).filter(g=>districts.has(g.district)),localStats=(research.localStats||[]).filter(g=>all||countyNames.has(g.county)),verified=(research.verifiedKeys||[]).filter(k=>cs.some(c=>c.candidates.some(p=>c.district+':'+p.number===k))),townRows=townGroups.reduce((n,g)=>n+g.towns.reduce((m,t)=>m+t.candidates.length,0),0),townCount=townGroups.reduce((n,g)=>n+g.towns.length,0);
+   return {county,status:conflicts.length?'conflict':'partial_verified',dataStatus:'partial',verificationStatus:conflicts.length?'conflict':'partial',sourceState:conflicts.length?'conflict':'archive_checked',rosterVerified:false,contests:cs.length,candidates:people.length,towns:townCount,townRows,legislative1989LocalResearch:{townGroups,localStats},metrics:[
     metric('coverage','已收录选区票表（应有目录待核）',cs.length,null),metric('coverage','已收录候选人（应有名录待核）',people.length,null),
     metric('core','选区内部候选人票数对账',cs.length-conflicts.length,cs.length),metric('statistics','选区四项投票统计内部对账',profiles,cs.length),
     metric('identity','候选人号次',people.filter(c=>valid(c.number)).length,people.length),metric('identity','正式推荐政党',people.filter(c=>typeof c.nomination==='string'&&c.nomination.trim()).length,people.length),
     metric('identity','候选人性别',people.filter(c=>['男','女'].includes(c.gender)).length,people.length),metric('identity','当届现任身份',people.filter(c=>typeof c.incumbent==='boolean').length,people.length),metric('identity','正式当选标记独立核实',0,people.length),
-    metric('geography','分乡镇得票及投票统计',0,null)],
-    verificationReports:[legislative1989Audit,legislative1989Path],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
+    metric('geography','新增分乡镇候选票格（部分档案）',townRows,null),metric('statistics','新增地方非区域票四项统计（非全域票）',localStats.length*4,null),metric('identity','原计票清册候选与当选标记核对',verified.length,people.length)],
+    verificationReports:[legislative1989Audit,legislative1989Path,...(research.source?[research.source]:[])],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
   }
   return {office:'legislative',year:1989,all:entry('全部地区',raw.contests,true),counties:[...groups].map(([k,v])=>entry(k,v))};
  }
@@ -3526,9 +3527,17 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   if(entry.earlyLegislative1989){
    const panel=element('details',undefined,'region-trend-disclosure'),wrap=element('div',undefined,'coverage-scroll'),t=element('table',undefined,'history-candidate-table'),head=element('thead'),hr=element('tr'),body=element('tbody'),norm=typeof simplify==='function'?simplify:defaultNorm;
    panel.append(element('summary','查看1989年已存候选人票表（待原件核验）'),element('p','保留原始表列党别和当选状态，未裁定的票数差额不修补。非地域票种不画地图。','data-help'));
-   for(const k of ['选区','号次','姓名','表列政党','得票','表列当选'])hr.append(element('th',k));head.append(hr);t.append(head,body);
-   for(const c of entry.earlyLegislative1989)for(const p of [...c.candidates].sort((a,b)=>b.votes-a.votes)){const tr=element('tr');for(const v of [norm(c.district),p.number??'待核',norm(p.name),p.party_as_listed?norm(p.party_as_listed):'待核',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核',p.elected_as_listed===true?'表列当选':p.elected_as_listed===false?'—':'待核'])tr.append(element('td',String(v)));body.append(tr)}
+   for(const k of ['选区','号次','姓名','表列政党','正式推荐','性别','现任','得票','表列当选'])hr.append(element('th',k));head.append(hr);t.append(head,body);
+   for(const c of entry.earlyLegislative1989)for(const p of [...c.candidates].sort((a,b)=>b.votes-a.votes)){const tr=element('tr');for(const v of [norm(c.district),p.number??'待核',norm(p.name),p.party_as_listed?norm(p.party_as_listed):'待核',p.nomination?norm(p.nomination):'待核',p.gender??'待核',p.incumbent===true?'是':p.incumbent===false?'否':'待核',valid(p.votes)?p.votes.toLocaleString('zh-CN'):'待核',p.elected_as_listed===true?'表列当选':p.elected_as_listed===false?'—':'待核'])tr.append(element('td',String(v)));body.append(tr)}
    wrap.append(t);panel.append(wrap);detail.append(panel);
+   const local=entry.legislative1989LocalResearch;
+   if(local?.townGroups.length||local?.localStats.length){
+    const d=element('details',undefined,'region-trend-disclosure');d.append(element('summary','查看1989年新增地方档案（部分覆盖）'),element('p','分乡票只列已取得的绝对票数；地方团体票统计不作为全域票或新增席次。','data-help'));
+    const table=(headers,rows)=>{const w=element('div',undefined,'coverage-scroll'),t=element('table',undefined,'history-candidate-table'),h=element('thead'),hr=element('tr'),b=element('tbody');for(const k of headers)hr.append(element('th',k));h.append(hr);for(const values of rows){const tr=element('tr');for(const v of values)tr.append(element('td',String(v??'待核')));b.append(tr)}t.append(h,b);w.append(t);d.append(w)};
+    for(const g of local.townGroups){d.append(element('p',norm(g.county)+' · '+norm(g.district),'data-help'));table(['乡镇','号次','姓名','得票'],g.towns.flatMap(t=>t.candidates.map(c=>[norm(t.town),c.number,norm(c.name),c.votes])));if(g.countyStatistics)table(['范围','选举人数','投票人数','有效票','无效票'],[[norm(g.county),g.countyStatistics.registered_voters,g.countyStatistics.ballots_cast,g.countyStatistics.valid_votes,g.countyStatistics.invalid_votes]]);}
+    if(local.localStats.length)table(['县市','票种','选举人数','投票人数','有效票','无效票'],local.localStats.map(s=>[norm(s.county),norm(s.ballot),s.registered_voters,s.ballots_cast,s.valid_votes,s.invalid_votes]));
+    detail.append(d);
+   }
   }
   if(entry.turnoutArchive){
    const {source,companion,countyTotal,groups}=entry.turnoutArchive, panel=element('details',undefined,'region-trend-disclosure');
