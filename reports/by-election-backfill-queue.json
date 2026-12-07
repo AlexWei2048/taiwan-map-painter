@@ -3276,6 +3276,23 @@
         "acceptance": "与最新库逐键复核；不认证整场票表、推荐、边界或投票统计。"
       },
       "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:2022-01-09:台中市:2#candidate-name-332",
+      "research": {
+        "date": "2026-12-07",
+        "state": "resolved",
+        "findings": "第1号張煥春更正为張烱春，选区及五行政区同步，337票及其他字段不变。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/371a9cbe-8ba8-472f-9cf6-4a938db09121.pdf#page=1",
+          "https://web.cec.gov.tw/api/file/6c58cafe-9622-4d33-a1c6-793a61bc19d2.pdf#page=1",
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/334"
+        ],
+        "researchPR": 332,
+        "report": "reports/research-handoffs/20261207-334-name-acceptance.json",
+        "acceptance": "公报文本、表8第一页截图直接复阅；清册异文保留；未验收逐所票表。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
     }
   ],
   "limitations": [
