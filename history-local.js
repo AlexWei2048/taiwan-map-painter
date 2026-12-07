@@ -19,7 +19,7 @@
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
  const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1993?'20261205-hsinchu-incumbent1':year===1994?'73':year===2018?'7':year===2002?'8':year===2006?'6':'5');
- const legacyCouncilUrl='assets/history-local-1994-council.json?v=75-nantou',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6';
+ const legacyCouncilUrl='assets/history-local-1994-council.json?v=75-nantou',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261207-metro-quota-v7';
  // The 1993 Hsinchu incumbent-only correction changes candidate identity metadata, not any cached trend projection. Keep its aggregate input version unchanged; the full regression compares every generated summary.
  // Nantou 1994 adds county-only turnout evidence; no candidate votes, seats, or party trend inputs change. Keep the aggregate projection version stable; regression tests compare actual generated summaries.
  const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(y=>y===1993?localUrl(y).replace('20261205-hsinchu-incumbent1','5'):localUrl(y)).concat([legacyCouncilUrl.replace('75-nantou','74'),legacyProfileUrl,supplementUrl]));
@@ -188,7 +188,7 @@
    const group=shared.get(contest.contest_id);
    if(group)return {...contest,reserved_seats:group.reserved===0?0:null,reserved_seats_group:group,reserved_seats_source:group.source,reserved_seats_method:group.method==='statutory'?'statutory_shared_group':'official_shared_group'};
    const source=addition.quotaSources?.[contest.contest_id];
-   return Object.hasOwn(quotas,contest.contest_id)?{...contest,reserved_seats:quotas[contest.contest_id],...(source?{reserved_seats_source:source,reserved_seats_method:'statutory'}:{})}:contest;
+   return Object.hasOwn(quotas,contest.contest_id)?{...contest,reserved_seats:quotas[contest.contest_id],...(source?{reserved_seats_source:source,reserved_seats_method:addition.quotaMethods?.[contest.contest_id]||'statutory'}:{})}:contest;
   }),councilDistrictGeometry:Object.fromEntries(
    Object.entries(addition.districts||{}).map(([id,entry])=>[id,{...supplement.paths[entry.path],villages:entry.villages,
     boundaryNote:entry.boundaryNote,source:entry.source}]))};
