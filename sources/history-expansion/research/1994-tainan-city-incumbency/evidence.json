@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "status": "research_only",
+  "baseline": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "electionDate": "1994-01-29",
+  "county": "臺南市",
+  "office": "council",
+  "districtCoverage": [
+    {
+      "district": 1,
+      "candidateCount": 20,
+      "validVotes": 71270,
+      "seats": 10
+    },
+    {
+      "district": 2,
+      "candidateCount": 14,
+      "validVotes": 62954,
+      "seats": 8
+    },
+    {
+      "district": 3,
+      "candidateCount": 13,
+      "validVotes": 46864,
+      "seats": 6
+    },
+    {
+      "district": 4,
+      "candidateCount": 17,
+      "validVotes": 57573,
+      "seats": 7
+    },
+    {
+      "district": 5,
+      "candidateCount": 12,
+      "validVotes": 67930,
+      "seats": 8
+    },
+    {
+      "district": 6,
+      "candidateCount": 6,
+      "validVotes": 12457,
+      "seats": 2
+    }
+  ],
+  "evidenceSources": {
+    "octchart": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-12-08/008c-12-08-0916.jpg",
+      "printedPage": 874,
+      "sha256": "ca5a176a9a5dd5776cc18da51be5aeadb16c7525d49fe3daeffececbf2118ab9",
+      "locator": "第12届第14次临时大会座次图",
+      "dateSpan": [
+        "1993-10-05",
+        "1993-10-07"
+      ]
+    },
+    "octdate": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-12-08/008c-12-08-0911.jpg",
+      "printedPage": 869,
+      "sha256": "fd3eba7f25fed81530a2f893984b503dd0629601086e60f383b14a4dd279ba3d",
+      "locator": "第12届第14次临时大会议事日程表",
+      "dateSpan": [
+        "1993-10-05",
+        "1993-10-07"
+      ]
+    },
+    "winterchart": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-12-08/008c-12-08-0502.jpg",
+      "printedPage": 476,
+      "sha256": "59e009396802695c1267e74edb61d1373d6f3dbc96920f14176902f613a494ef",
+      "locator": "第12届第8次定期大会座次图",
+      "dateSpan": [
+        "1993-11-30",
+        "1993-12-23"
+      ]
+    },
+    "dec": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-12-08/008c-12-08-0067.jpg",
+      "printedPage": 49,
+      "sha256": "f9eee04ca4996f59bee0e6775dab7071ee0fd2d7b64ae55244fb7cb2d63cfc09",
+      "locator": "第12届第8次定期大会第22次会议出席名单",
+      "dateSpan": [
+        "1993-12-23",
+        "1993-12-23"
+      ]
+    },
+    "opening": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-13-01/008c-13-01-0043.jpg",
+      "printedPage": 5,
+      "sha256": "a2a51fff3d6c8c1fd94b919f7775f9f5f202b5ecc9a92bf2a8feeeac29ed7d53",
+      "locator": "第13届宣誓典礼纪要",
+      "dateSpan": [
+        "1994-03-01",
+        "1994-03-01"
+      ]
+    },
+    "oath": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-13-01/008c-13-01-0044.jpg",
+      "printedPage": 6,
+      "sha256": "65311de2fcd8bb78edad1bb1877895947a15be45d94e85c9795de5c6ce54d114",
+      "locator": "第13届宣誓人数",
+      "dateSpan": [
+        "1994-03-01",
+        "1994-03-01"
+      ]
+    },
+    "mar": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-13-01/008c-13-01-0051.jpg",
+      "printedPage": 11,
+      "sha256": "81e0b9025dcad3891434f05f68d0f4d407d7020dcad231f740ce93207bcd1f1d",
+      "locator": "第13届首次座谈会定座位表",
+      "dateSpan": [
+        "1994-03-09",
+        "1994-03-09"
+      ]
+    },
+    "newchart": {
+      "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-13-01/008c-13-01-0057.jpg",
+      "printedPage": 17,
+      "sha256": "20115097810d42f3998ac964aa59ee26a74ad2b55d7cb20208ac36e8023e0d0a",
+      "locator": "第13届首次座谈会议员座位表",
+      "dateSpan": [
+        "1994-03-09",
+        "1994-03-09"
+      ]
+    }
+  },
+  "recommendedFieldUpdates": [
+    {
+      "taskId": "d75c0bca5ce83ee64e3f0fe7",
+      "recordId": "1994-council-counties:台南市:regional:第1选举区:3",
+      "district": 1,
+      "ballotNumber": 3,
+      "candidateName": "王淑美",
+      "originalName": "王淑美",
+      "votesMatchOnly": 2182,
+      "electedMatchOnly": false,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 9,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "bf6a34c521abb52833f1fcf6",
+      "recordId": "1994-council-counties:台南市:regional:第1选举区:13",
+      "district": 1,
+      "ballotNumber": 13,
+      "candidateName": "楊信雄",
+      "originalName": "楊信雄",
+      "votesMatchOnly": 4563,
+      "electedMatchOnly": true,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 17,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "7352d9eb38a9cd8756247971",
+      "recordId": "1994-council-counties:台南市:regional:第1选举区:15",
+      "district": 1,
+      "ballotNumber": 15,
+      "candidateName": "陳崇南",
+      "originalName": "陳崇南",
+      "votesMatchOnly": 6069,
+      "electedMatchOnly": true,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 38,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "dbcf41308dfb3e27f50b7151",
+      "recordId": "1994-council-counties:台南市:regional:第1选举区:20",
+      "district": 1,
+      "ballotNumber": 20,
+      "candidateName": "陳復輝",
+      "originalName": "陳復輝",
+      "votesMatchOnly": 4252,
+      "electedMatchOnly": false,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 33,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "6f512fc8929c1efa7838500c",
+      "recordId": "1994-council-counties:台南市:regional:第2选举区:1",
+      "district": 2,
+      "ballotNumber": 1,
+      "candidateName": "郭榮豐",
+      "originalName": "郭榮豐",
+      "votesMatchOnly": 3486,
+      "electedMatchOnly": false,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 19,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "f81907b60ee2291a4b893558",
+      "recordId": "1994-council-counties:台南市:regional:第2选举区:2",
+      "district": 2,
+      "ballotNumber": 2,
+      "candidateName": "薛瑞源",
+      "originalName": "薛瑞源",
+      "votesMatchOnly": 4530,
+      "electedMatchOnly": true,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 32,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "2978d53809b23ddadd64953e",
+      "recordId": "1994-council-counties:台南市:regional:第2选举区:14",
+      "district": 2,
+      "ballotNumber": 14,
+      "candidateName": "蘇囿戩",
+      "originalName": "蘇囿戩",
+      "votesMatchOnly": 6646,
+      "electedMatchOnly": true,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 23,
+      "evidence": [
+        "octchart",
+        "winterchart"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "94b6ca58ad4e5126f7fbdaea",
+      "recordId": "1994-council-counties:台南市:regional:第3选举区:7",
+      "district": 3,
+      "ballotNumber": 7,
+      "candidateName": "蔡武義",
+      "originalName": "蔡武義",
+      "votesMatchOnly": 5321,
+      "electedMatchOnly": true,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 12,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "27d4e4af0ca731a621e49a21",
+      "recordId": "1994-council-counties:台南市:regional:第4选举区:1",
+      "district": 4,
+      "ballotNumber": 1,
+      "candidateName": "黃鎗",
+      "originalName": "黃鎗",
+      "votesMatchOnly": 3995,
+      "electedMatchOnly": false,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 26,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "c42a0f84f65276f0b61b4507",
+      "recordId": "1994-council-counties:台南市:regional:第4选举区:5",
+      "district": 4,
+      "ballotNumber": 5,
+      "candidateName": "陳佳照",
+      "originalName": "陳佳照",
+      "votesMatchOnly": 3141,
+      "electedMatchOnly": false,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 34,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    },
+    {
+      "taskId": "3050e22e3dff5e1d5c98462d",
+      "recordId": "1994-council-counties:台南市:regional:第4选举区:8",
+      "district": 4,
+      "ballotNumber": 8,
+      "candidateName": "吳名芳",
+      "originalName": "吳名芳",
+      "votesMatchOnly": 5351,
+      "electedMatchOnly": true,
+      "field": "incumbent_at_election",
+      "currentValue": null,
+      "suggestedValue": true,
+      "role": "原臺南市第十二届市议员",
+      "preElectionSeat": 24,
+      "evidence": [
+        "octchart",
+        "winterchart",
+        "dec"
+      ],
+      "classification": "same_term_documented_pre_election_continuity_suggestion"
+    }
+  ],
+  "derivedChecks": {
+    "candidateCount": 82,
+    "validVotes": 319048,
+    "seats": 41
+  },
+  "withheldAndCrosschecks": [
+    {
+      "candidateName": "蘇囿戩",
+      "note": "十月及冬季座次同一人；1993-12-23出席名单未列，并非离任证明。1994-03-09第13届座次35号同名。双座次可供主项目验收；不是投票日直接证据。",
+      "sources": [
+        "octchart",
+        "winterchart",
+        "dec",
+        "newchart"
+      ]
+    },
+    {
+      "candidateName": "謝艷德",
+      "district": 5,
+      "ballotNumber": 4,
+      "note": "现有初次当选表第5区4号，7,808票。1994-03-01典礼第5页明确为新当选人且此前数日身故；第6页为40人宣誓，3月9日仅40个座位。未取得递补公告；不改初次已当选标记，不从座次空缺推出落选。",
+      "sources": [
+        "opening",
+        "oath",
+        "mar",
+        "newchart"
+      ]
+    }
+  ],
+  "limitations": [
+    "两次第12届座次、10人在距投票37天的会议出席，不是1994-01-29任免簿。建议以当期职务连续性审查；不能从座次未列推非现任。",
+    "不从议会名册推当届推荐。正式候选人票表、推荐关系及六区投票统计仍待1994地方选务总报告；成大论文书目只作定位。"
+  ],
+  "thirteenthTermSeatChart": {
+    "source": "newchart",
+    "namesInSeatOrder": [
+      "方金海",
+      "陳崇南",
+      "翁朝正",
+      "杜政良",
+      "王家貞",
+      "郭朝武",
+      "錢林慧君",
+      "吳明山",
+      "黃玉雲",
+      "吳美杏",
+      "黃郁文",
+      "邱文明",
+      "李雲溥",
+      "周明德",
+      "蔡淑惠",
+      "徐富美",
+      "趙廣生",
+      "葉俊良",
+      "林易煌",
+      "劉益昌",
+      "蔡武義",
+      "姜榮慶",
+      "馬崇喜",
+      "陳海水",
+      "唐瑞明",
+      "薛瑞源",
+      "陳進義",
+      "陳勳明",
+      "蔣明東",
+      "翁榮一",
+      "洪玉鳳",
+      "李天佑",
+      "楊信雄",
+      "郭和元",
+      "蘇囿戩",
+      "吳名芳",
+      "黃丁川",
+      "許至椿",
+      "吳振福",
+      "吳清遊"
+    ],
+    "missingVersusInitialWinners": [
+      "謝艷德"
+    ],
+    "classification": "legislative_membership_crosscheck_not_official_election_result"
+  }
+}
