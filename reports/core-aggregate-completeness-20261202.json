@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "6bac957f99fc2c92b7b065fee7fd4760a23a5f98",
+  "revision": "4d2511a5733c1962b6996903d567937655bf3537",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -1754,15 +1754,7 @@
       "conflictNote": "区域名录已逐县核验；平地、山地少数民族按原始名录核对姓名、号次及当选标记；旧制政党计算票由原始推荐政党名录与候选人得票逐项复算，不是独立政党票。不替代历史边界、身份及乡镇统计核验。",
       "coverageGaps": [],
       "coreGaps": [],
-      "otherGaps": [
-        {
-          "key": "scope",
-          "label": "选区划分范围",
-          "group": "geography",
-          "complete": 0,
-          "total": 29
-        }
-      ],
+      "otherGaps": [],
       "conflicts": [],
       "geographicConflicts": [],
       "countyBlockers": []
