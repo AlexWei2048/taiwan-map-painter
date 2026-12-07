@@ -1,0 +1,89 @@
+{
+  "scope": "臺北市，非臺北縣；第3屆區域國大代表定期選舉",
+  "electionDate": "1996-03-23",
+  "checkedAt": "2026-12-05",
+  "baseMain": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "bulletinIssueDate": "1996-03-13",
+  "bulletinPartyFieldLabel": "黨籍（推薦之政黨）",
+  "districtBulletins": [
+    {
+      "district": 1,
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "87623b41f5a7bb1143131f546422ef0a7a412bd221ddfc382e3d2c01cbd15d01",
+      "pdfPage": 1,
+      "adminAreas": [
+        "北投區",
+        "士林區",
+        "中山區",
+        "大同區"
+      ]
+    },
+    {
+      "district": 2,
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/02%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "fb73ae7a8b31a61a8119858b09c6f9c6b51295bf33e8806e9e9ef6186b98ed86",
+      "pdfPage": 1,
+      "adminAreas": [
+        "松山區",
+        "信義區",
+        "南港區",
+        "內湖區"
+      ]
+    },
+    {
+      "district": 3,
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/01%E8%87%BA%E5%8C%97%E5%B8%82/03%E5%8F%B0%E5%8C%97%E5%B8%82%E7%AC%AC3%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "caa8506da13d6e732280403eb5c861ccb01247ea28f82df934fb5ae643635539",
+      "pdfPage": 1,
+      "adminAreas": [
+        "大安區",
+        "中正區",
+        "萬華區",
+        "文山區"
+      ]
+    }
+  ],
+  "resultSource": {
+    "url": "https://web.cec.gov.tw/api/file/8a10703d-ba43-49b7-8293-7ba18d0d01cb.pdf#page=2",
+    "sha256": "5ad031ddf9df6b7f859db14da37522b80e542974d50dc82a65b704bba8f29cb8",
+    "locator": "臺灣省選務實錄表十二續一，PDF第2頁，印刷266頁，表頁3。上半無市名和區名，按9組號次、姓名與得票唯一對應臺北市第2區8–16號；下半表頭為第3選舉區，17名候選人全對應。第1頁為原高雄市，已在#180處理。",
+    "district3SeatsAsPrinted": 10,
+    "coverage": {
+      "2": [
+        8,
+        16
+      ],
+      "3": [
+        1,
+        17
+      ]
+    }
+  },
+  "anomaly": {
+    "district": 2,
+    "number": 5,
+    "name": "楊厚任",
+    "raw": "電視節目主持人",
+    "meaning": "職業文字印在政黨欄，非政黨；不映射為政黨，不據此更改現庫無／無黨籍分組；正式推薦仍不可由這格判定。"
+  },
+  "counts": {
+    "candidates": 50,
+    "explicitParties": 42,
+    "explicitNone": 2,
+    "blankPartyCells": 5,
+    "nonPartyText": 1,
+    "verifiedTownMemberships": 12,
+    "resultVotesCompared": 26,
+    "winnerMarksCompared": 15
+  },
+  "taskIds": [
+    "189ea2099c4b80c15e8f2bd5",
+    "84433eb26fd15173cb5f99f1",
+    "e5200d5e63ac53078f1c094e"
+  ],
+  "limits": [
+    "只核公報所列行政區歸屬，未確認歷史幾何。",
+    "本資料未處理婦保法定名額或任職證明，不以履歷曾任或男女當選實績推定。",
+    "尚缺實錄原印265頁與獨立投票概況、完整當選公告，不把原印266頁擴至其餘24人。"
+  ]
+}

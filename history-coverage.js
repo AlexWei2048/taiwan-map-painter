@@ -1925,17 +1925,17 @@ function appendAssembly1996RegistrationReview(out,regional,winners,proof,norm=de
 }
 const assembly96AdditionalRosterPath='reports/research-handoffs/20261207-assembly96-four-additional-rosters.json';
 function appendAssembly96AdditionalRosters(out,regional,proof,norm=defaultNorm){
- const fail=()=>{throw Error('1996代表追加独立名录核验错误')},expected={'臺東縣':5,'花蓮縣':7,'彰化縣':25,'臺南縣':18};
- if(out.office!=='national-assembly'||out.year!==1996||proof?.schemaVersion!==1||proof.office!==out.office||proof.date!=='1996-03-23'||proof.rows?.length!==55||proof.counties?.length!==4||new Set(proof.counties.map(x=>x.county)).size!==4)fail();
+ const fail=()=>{throw Error('1996代表追加独立名录核验错误')},expected={'臺東縣':5,'花蓮縣':7,'彰化縣':25,'臺南縣':18,'臺北市':50,'高雄市':29,'屏東縣':16};
+ if(out.office!=='national-assembly'||out.year!==1996||proof?.schemaVersion!==1||proof.office!==out.office||proof.date!=='1996-03-23'||proof.rows?.length!==150||proof.counties?.length!==7||new Set(proof.counties.map(x=>x.county)).size!==7)fail();
  const seen=new Set(),accepted=[];
  for(const x of proof.counties){const ds=regional.districts.filter(d=>d.county===x.county),actual=ds.flatMap(d=>d.candidates.map(c=>({...c,code:d.code}))),part=proof.rows.filter(r=>ds.some(d=>d.code===r.code)),e=out.counties.find(e=>e.county===countyKey(norm(x.county),1996));
   if(!e||expected[x.county]!==x.count||actual.length!==x.count||part.length!==x.count)fail();
   for(const r of part){const k=r.code+':'+r.number,c=actual.find(x=>x.code===r.code&&x.number===r.number);if(!c||seen.has(k)||c.name!==r.name||c.gender!==r.gender||r.printedParty!==null&&r.printedParty!==c.party||!/^https:\/\/bulletin\.cec\.gov\.tw\//.test(r.source)||!/^[a-f0-9]{64}$/.test(r.sha256)||r.page!==1)fail();seen.add(k);}
   accepted.push({e,part});
  }
- if(seen.size!==55)fail();
- for(const {e,part} of accepted){e.rosterVerified=true;e.rosterCountVerified=true;e.evidenceDimensions={...(e.evidenceDimensions||{}),roster:true};addArchiveReview(e,[{group:'identity',label:'当届独立登记名录逐号核验',complete:part.length,total:part.length}],'姓名、号次、性别与原始名录相符；原印推荐空白保留，不认证当届现任、全量来源或历史边界。',[assembly96AdditionalRosterPath],{title:'1996年追加独立登记名录',headers:['选区代码','号次','姓名','原印性别','原印推荐'],rows:part.map(r=>[r.code,r.number,norm(r.name),r.gender,r.printedParty===null?'原印空白':norm(r.printedParty)]),links:[...new Set(part.map(r=>r.source))].map((u,i)=>['公报 '+(i+1),u])});}
- addArchiveReview(out.all,[{group:'identity',label:'追加四县独立登记名录',complete:55,total:55}],'仅核验四县区域候选成员，不提升全国独立名录。',[assembly96AdditionalRosterPath]);return out;
+ if(seen.size!==150||proof.rows.filter(r=>r.nonPartyText!==undefined).length!==1||!proof.rows.some(r=>r.code==='01|000|02'&&r.number===5&&r.name==='楊厚任'&&r.nonPartyText==='電視節目主持人'&&r.printedParty===null))fail();
+ for(const {e,part} of accepted){e.rosterVerified=true;e.rosterCountVerified=true;e.evidenceDimensions={...(e.evidenceDimensions||{}),roster:true};addArchiveReview(e,[{group:'identity',label:'当届独立登记名录逐号核验',complete:part.length,total:part.length}],'姓名、号次、性别与原始名录相符；原印推荐空白和非政党文字保留，不认证当届现任、全量来源或历史边界。',[assembly96AdditionalRosterPath],{title:'1996年追加独立登记名录',headers:['选区代码','号次','姓名','原印性别','原印推荐'],rows:part.map(r=>[r.code,r.number,norm(r.name),r.gender,r.nonPartyText?'非政党原文：'+norm(r.nonPartyText):r.printedParty===null?'原印空白':norm(r.printedParty)]),links:[...new Set(part.map(r=>r.source))].map((u,i)=>['公报 '+(i+1),u])});}
+ addArchiveReview(out.all,[{group:'identity',label:'追加七县市独立登记名录',complete:150,total:150}],'仅核验七县市区域候选成员，不提升全国独立名录。',[assembly96AdditionalRosterPath]);return out;
 }
 function assembly1996IncumbentEvidence(out,regional,proofs,norm=defaultNorm){
  const A=typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):root.HistoryAssembly1996;
