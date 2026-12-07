@@ -151,6 +151,7 @@ const MAP_STATUS_STYLES=Object.freeze({
  unselected:{label:'暂无指定对象得票',fill:'#edf1e9'},
  'no-seat':{label:'指定政党零席',fill:'#fff'},
  'zero-votes':{label:'已收录零票（得票率不适用）',fill:'#f5ecda'},
+ 'partial-seats':{label:'当选席次待核',fill:'#d5ddd7'},
  'no-category':{label:'未收录该类别选区',fill:'#edf1e9'}
 });
 function mapStatusFill(status){
@@ -3062,7 +3063,7 @@ function appendSeatLegendChart(root,entries,{x,y,width,height,font,expected,colo
  for(const [party,count] of parties){const part=svgEl('g',{'data-seat-party':party,...partyAttrs(party)});const title=svgEl('title',{});title.textContent=party+' '+count+'席';part.append(title);for(let j=0;j<count;j++){const p=points[i++];part.append(svgEl('circle',{cx:cx+p.x*radius,cy:cy+p.y*radius,r:dot,fill:color(party),'data-seat-dot':'1'}))}g.append(part)}
  g.append(txt((summary.complete?'':partialLabel+' ')+total+'席',{x:cx,y:totalY,'text-anchor':'middle','font-size':font*1.03,'font-weight':700,fill:'#294a3a','data-seat-caption':'total'}));
  let cumulative=0;
- for(const [party,count] of parties){const seg=svgEl('rect',{x:barX+barW*cumulative/total,y:barY,width:barW*count/total,height:barH,fill:color(party),'data-legend-composition':count,'data-seat-share':100*count/total,...partyAttrs(party)});const title=svgEl('title',{});title.textContent=party+'：'+count+'席（席次占比 '+(100*count/total).toFixed(2)+'%）';seg.append(title);g.append(seg);cumulative+=count}
+ for(const [party,count] of parties){const seg=svgEl('rect',{x:barX+barW*cumulative/total,y:barY,width:barW*count/total,height:barH,fill:color(party),'data-legend-composition':count,'data-seat-share':100*count/total,...(!summary.complete?{'data-seat-share-scope':'recorded'}:{}),...partyAttrs(party)});const title=svgEl('title',{});title.textContent=party+'：'+count+'席（'+(summary.complete?'席次占比':'已收录席次占比')+' '+(100*count/total).toFixed(2)+'%）';seg.append(title);g.append(seg);cumulative+=count}
  if(summary.complete&&majorityApplicable){const mx=barX+barW*summary.majority/total;g.append(svgEl('line',{x1:mx,x2:mx,y1:barY-font*.25,y2:barY+barH+font*.25,stroke:'#9a4938','stroke-width':1.5,'data-majority-seats':summary.majority}),txt('过半 '+summary.majority+'席',{x:cx,y:majorityY,'text-anchor':'middle','font-size':font*.82,'font-weight':600,fill:'#9a4938'}))}
  // No majority claim for incomplete archives; the total caption already states coverage.
  root.append(g);

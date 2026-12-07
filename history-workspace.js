@@ -329,7 +329,7 @@
   const detail=(key,fallback)=>overview.partial?.[key]||fallback;
   const countValue=(key)=>value(overview[key])+(countKnown(overview[key])&&overview.partial?.[key]?'（部分）':'');
   const isSeparated=separateOverviewBallots(overview),acc=overview.accumulated===true,pre=acc?'累计':'';
-  const people=overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:pre+'候选人数',value:value(overview.candidateCount),group:'people',detail:acc?'按场次累计，未按人去重':'本范围候选人'},{label:pre+'当选人数',value:value(overview.electedCount),group:'people',detail:acc?'按场次累计的正式当选记录':'当选人数'}];
+  const people=overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:pre+'候选人数',value:value(overview.candidateCount),group:'people',detail:acc?'按场次累计，未按人去重':'本范围候选人'},{label:overview.partial?.electedCount?'已收录当选人数':pre+'当选人数',value:countValue('electedCount'),group:'people',detail:detail('electedCount',acc?'按场次累计的正式当选记录':'当选人数')}];
   if(isSeparated)return[
    {label:'投票统计',value:'按票种分别统计',group:'scope',detail:'不同票种不合并为选民人数；详见分票种统计'},
    ...people
@@ -388,7 +388,7 @@
   }
   const candidates=Number.isFinite(overview.candidateCount)?overview.candidateCount:null;
   const elected=Number.isFinite(overview.electedCount)?overview.electedCount:null;
-  if(!overview.hidePeopleMetrics&&overview.peopleComparison!==false)result.push({type:'candidates',title:'候选与当选对比',eyebrow:'参选结果',
+  if(!overview.hidePeopleMetrics&&overview.peopleComparison!==false&&!overview.partial?.electedCount)result.push({type:'candidates',title:'候选与当选对比',eyebrow:'参选结果',
    candidates,elected,percent:portion(elected,candidates),candidateLabel:overview.peopleMetrics?.[0]?.label||(overview.accumulated?'累计候选人数':undefined),electedLabel:overview.peopleMetrics?.[1]?.label||(overview.accumulated?'累计当选人数':undefined)});
   return result;
  }

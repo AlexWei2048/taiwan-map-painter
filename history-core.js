@@ -250,6 +250,19 @@
   };
  }
 
+ // Compare every legal contest independently. Opposite discrepancies in
+ // different constituencies must never cancel out in a seat total.
+ function seatCoverage(blocks=[],{requireParty=false,scopeComplete=true}={}){
+  const count=v=>Number.isSafeInteger(v)&&v>=0,known=blocks.reduce((n,b)=>n+(count(b.known)?b.known:0),0);
+  const expected=blocks.length&&blocks.every(b=>count(b.expected))?blocks.reduce((n,b)=>n+b.expected,0):null;
+  const complete=scopeComplete&&blocks.length>0&&expected!==null&&blocks.every(b=>count(b.known)&&b.known===b.expected&&b.flagsComplete!==false&&(!requireParty||b.partyComplete!==false));
+  return {known,expected,complete};
+ }
+ function contestSeatBlock(contest,rows=[]){
+  const winners=rows.filter(r=>r.elected_official===true),ids=new Set();
+  const unique=winners.every(r=>{const id=r.candidacy_id||r.candidate_id||[r.ballot_number??'',r.candidate_name??''].join('|');if(ids.has(id))return false;ids.add(id);return true});
+  return {expected:contest.seats,known:winners.length,flagsComplete:rows.length>0&&rows.every(r=>typeof r.elected_official==='boolean')&&unique,partyComplete:winners.every(r=>historicalParty(r.party_name)!=='政党资料缺失')};
+ }
  function overview(result){
   if(result.selection?.office==='president'){
     // A single selected county/contest uses its own verified turnout record,
@@ -303,6 +316,10 @@
    }
   }
   const elected=result.candidacies.filter(item=>item.elected_official===true);
+  const office=result.selection?.office,seatApplicable=['mayor','council','township'].includes(office)||office==='legislative'&&['regional','plains','mountain','indigenous'].includes(result.selection.electorate);
+  const scopeComplete=!!result.selection?.contestId||(!snapshot?.elections?.some(e=>e.office===office&&e.coverage==='partial')&&snapshot?.completeness!=='partial'&&!(office==='council'&&snapshot?.year===1994&&(!result.selection?.countyId||result.contests.some(c=>c.county_name==='金门县'))));
+  const coverage=seatApplicable&&result.summaries.length?seatCoverage(result.summaries.map(x=>contestSeatBlock(x.contest,x.candidacies)),{scopeComplete}):null;
+  const incompleteSeats=coverage&&!coverage.complete;
   const gender={};
   for(const item of result.candidacies)gender[item.gender||'未提供']=(gender[item.gender||'未提供']||0)+1;
   const electedGender={};
@@ -312,6 +329,8 @@
    validVotes:combined.validVotes,invalidVotes:combined.invalidVotes,
    turnout:combined.turnout,turnoutGroups,
    candidateCount:result.candidacies.length,electedCount:elected.length,
+   ...(coverage?{seatCoverage:coverage}:{}),
+   ...(incompleteSeats?{partial:{electedCount:'已收录正式当选 '+coverage.known+' 席'+(coverage.expected===null?'；法定名额待核':'／已知应选 '+coverage.expected+' 席')+'；范围或逐选区结果尚不完整'},peopleComparison:false}:{}),
    gender,electedGender,
    incumbentCount:result.candidacies.some(item=>typeof item.incumbent_at_election==='boolean')?
     result.candidacies.filter(item=>item.incumbent_at_election===true).length:null
@@ -614,12 +633,15 @@ function parliamentOrder(parties){
 const LEGISLATIVE_TOTALS={1992:161,1995:164,1998:225,2001:225,2004:225,2008:113,2012:113,2016:113,2020:113,2024:113};
 function allLegislativeSeats(snapshot,listModel,normalize=String){
  const year=snapshot.year,expected=LEGISLATIVE_TOTALS[year],ids=new Set((snapshot.elections||[]).filter(e=>e.office==='legislative').map(e=>e.election_id));
- const contests=new Set((snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&['regional','plains','mountain','indigenous'].includes(identity(c.electorate))).map(c=>c.contest_id));
- const parties=Object.create(null),add=(party,n)=>{const k=partyIdentity(normalize(String(party||'无党籍')).replaceAll('臺','台').replace(/^無黨籍.*$/,'无党籍').replace(/^无党籍.*$/,'无党籍'));parties[k]=(parties[k]||0)+n};
+ const direct=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&['regional','plains','mountain','indigenous'].includes(identity(c.electorate))),contests=new Set(direct.map(c=>c.contest_id)),rows=new Map();
+ for(const c of snapshot.candidacies||[]){if(!contests.has(c.contest_id))continue;if(!rows.has(c.contest_id))rows.set(c.contest_id,[]);rows.get(c.contest_id).push(c)}
+ const incomplete=reason=>({year,label:String(year),complete:false,reason,parties:{},values:{},total:null});
+ if(!seatCoverage(direct.map(c=>contestSeatBlock(c,rows.get(c.contest_id)||[])),{requireParty:true}).complete)return incomplete('区域或少数民族选区的应选席次、当选状态或推荐政党未逐区核对');
+ const parties=Object.create(null),add=(party,n)=>{const k=partyIdentity(historicalParty(party,normalize));parties[k]=(parties[k]||0)+n};
  const seen=new Set();
  for(const c of snapshot.candidacies||[]){if(!contests.has(c.contest_id)||c.elected_official!==true)continue;const k=c.candidacy_id||[c.contest_id,c.ballot_number,c.candidate_name].join('|');if(seen.has(k))continue;seen.add(k);add(c.party_name,1)}
  if(!listModel?.matchesOfficial||!expected)return{year,label:String(year),complete:false,reason:'不分区及侨选席次尚未通过核对',parties:{},values:{},total:null};
- for(const p of listModel.parties||[])if(Number.isInteger(p.seats)&&p.seats>0)add(p.party,p.seats);
+ for(const p of listModel.parties||[])if(Number.isInteger(p.seats)&&p.seats>0){if(historicalParty(p.party,normalize)==='政党资料缺失')return incomplete('名单当选政党待核');add(p.party,p.seats);}
  const total=Object.values(parties).reduce((n,v)=>n+v,0);
  if(total!==expected)return{year,label:String(year),complete:false,reason:'已核验席次 '+total+' / 法定总席次 '+expected+'，暂不绘制不完整构成',parties:{},values:{},total:null};
  return{year,label:String(year),complete:true,reason:'',parties,values:{},total};
@@ -648,6 +670,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   }
   return keys.size;
  }
- const api={panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
