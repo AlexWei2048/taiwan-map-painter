@@ -2669,6 +2669,88 @@
         "acceptance": "历史地图几何需独立核验。"
       },
       "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:2010-02-27:花蓮县:all#precinct-return-archive-319",
+      "research": {
+        "date": "2026-12-07",
+        "state": "resolved",
+        "findings": "277所13乡镇及县总计98个核心字段逐键吻合；171独立村里及3跨里组合保留原标签，不拆票。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+          "https://web.cec.gov.tw/api/file/0c9e6c9b-bcc1-4c37-8095-49e57bf509e0.pdf",
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/319"
+        ],
+        "researchPR": 319,
+        "report": "reports/research-handoffs/20261207-byelection-319-320-acceptance.md",
+        "acceptance": "仅研究转录逐键复算及归档已验收；本轮未重取原始PDF，不认证未核地理、正式推荐或缺失性别实投。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:2010-02-27:新竹县:all#sex-turnout-archive-319",
+      "research": {
+        "date": "2026-12-07",
+        "state": "resolved",
+        "findings": "13乡镇及县合计28个男女实际投票人数；登记与实际投票合计与现库一致。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/248a890d-c34b-4aa9-9567-35c0c2491c46.pdf",
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/319"
+        ],
+        "researchPR": 319,
+        "report": "reports/research-handoffs/20261207-byelection-319-320-acceptance.md",
+        "acceptance": "仅研究转录逐键复算及归档已验收；本轮未重取原始PDF，不认证未核地理、正式推荐或缺失性别实投。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:2010-02-27:桃園县:3#sex-turnout-archive-319",
+      "research": {
+        "date": "2026-12-07",
+        "state": "resolved",
+        "findings": "中坜部分选区男女实际投票47522/48927；不重复#314登记人数或票数，不扩展到全市。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/8e225cb3-4362-4797-a70f-9a94f362e62d.pdf",
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/319"
+        ],
+        "researchPR": 319,
+        "report": "reports/research-handoffs/20261207-byelection-319-320-acceptance.md",
+        "acceptance": "仅研究转录逐键复算及归档已验收；本轮未重取原始PDF，不认证未核地理、正式推荐或缺失性别实投。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:2010-02-27:新竹县:all#precinct-return-archive-320",
+      "research": {
+        "date": "2026-12-07",
+        "state": "resolved",
+        "findings": "345所13乡镇及县总计84个核心字段逐键吻合；187原标签组中3组名称待核。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/23dce3e8-bf89-446c-b96d-637d40d3d44f.pdf",
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/320"
+        ],
+        "researchPR": 320,
+        "report": "reports/research-handoffs/20261207-byelection-319-320-acceptance.md",
+        "acceptance": "仅研究转录逐键复算及归档已验收；本轮未重取原始PDF，不认证未核地理、正式推荐或缺失性别实投。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:2010-02-27:嘉義县:2#precinct-return-archive-320",
+      "research": {
+        "date": "2026-12-07",
+        "state": "resolved",
+        "findings": "240所10乡镇及选区总计66核心字段吻合；178原标签组，4所另有当届分配公告佐证；85079实投、85081发出分开。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/f226f535-3dff-42c7-a035-41303e38c7aa.pdf",
+          "https://web.cec.gov.tw/api/file/fcf2a702-5456-45ab-b772-c439ec837734.pdf",
+          "https://github.com/AlexWei2048/taiwan-map-painter/pull/320"
+        ],
+        "researchPR": 320,
+        "report": "reports/research-handoffs/20261207-byelection-319-320-acceptance.md",
+        "acceptance": "仅研究转录逐键复算及归档已验收；本轮未重取原始PDF，不认证未核地理、正式推荐或缺失性别实投。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
     }
   ],
   "limitations": [
