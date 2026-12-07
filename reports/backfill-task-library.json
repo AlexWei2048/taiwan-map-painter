@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": "b578e8296ef48c8899bf6b466357af28929bc139",
-  "taskCount": 6251,
+  "revision": "f792c304c1c71b3f1db5f4216e9afc2183987878",
+  "taskCount": 6250,
   "byPriority": {
     "P0": 528,
     "P1": 377,
     "P2": 177,
-    "P3": 4137,
+    "P3": 4136,
     "P4": 1032
   },
   "byYear": {
@@ -34,12 +34,12 @@
     "2020": 135,
     "2022": 183,
     "2024": 135,
-    "2026": 182
+    "2026": 181
   },
   "byOffice": {
     "legislative": 1106,
     "provincial-council": 324,
-    "council": 2034,
+    "council": 2033,
     "township": 865,
     "national-assembly": 577,
     "governor": 91,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 71,
     "missing": 1375,
-    "unverified": 4557,
+    "unverified": 4556,
     "partial": 248
   },
   "records": [
@@ -127901,30 +127901,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "8fe86dcea2b86391af9e575b",
-      "year": 2026,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
