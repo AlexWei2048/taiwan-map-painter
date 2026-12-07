@@ -66,6 +66,7 @@
  Object.assign(versions,{'history-observation-core.js':'20261207-observation-map-status1','history-observation-ui.js':'20261207-observation-map-status1'});
  Object.assign(versions,{'history-workspace.js':'20261207-rail-state1','history-by-election-ui.js':'20261207-rail-state1'});
  Object.assign(versions,{'history-core.js':'20261207-observation-scope2','history-observation-core.js':'20261207-observation-scope2','history-observation-ui.js':'20261207-observation-scope2','history-compare.js':'20261207-observation-scope2'});
+ Object.assign(versions,{'history-trends-ui.js':'20261207-trend-map-scope1'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
