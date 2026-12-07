@@ -341,8 +341,9 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   const nums=new Map(numbered.map((q,i)=>[q,String(i+1)])),ordered=[...items].sort((a,b)=>Number(!!b.external)-Number(!!a.external)||extent(b)-extent(a));
   for(const q of ordered.filter(q=>q.island&&!q.external)){
    const [w,h]=size(q),box=project(q.island.box),x=q.island.label[0]*t.scale+t.tx;
-   let found=false;for(const y of [box[3]+h/2+5,box[1]-h/2-5]){const rect=[x-w/2,y-h/2,x+w/2,y+h/2];
-    if(rect[0]<area.left||rect[2]>area.right||rect[1]<area.top||rect[3]>area.bottom||[...placed,...frames,...land].some(b=>leaderOverlap(b,rect)))continue;
+   let found=false;for(const y of [box[3]-h/2-7,box[3]+h/2+5,box[1]-h/2-5]){const rect=[x-w/2,y-h/2,x+w/2,y+h/2];
+    const ownFrame=rect[0]>=box[0]+4&&rect[2]<=box[2]-4&&rect[1]>=box[1]+4&&rect[3]<=box[3]-4;
+    if(rect[0]<area.left||rect[2]>area.right||rect[1]<area.top||rect[3]>area.bottom||placed.some(b=>leaderOverlap(b,rect))||frames.some(b=>leaderOverlap(b,rect)&&!(ownFrame&&b.every((v,i)=>v===box[i])))||frame.some(f=>mapLabelRectOnLand(f,rect,t)))continue;
     placed.push(rect);texts.append(bindMapLabel(mapText(x,y,q.label,font,{'data-placement':'inset-bottom'}),q));found=true;break;
    }if(!found&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
   }

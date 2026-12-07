@@ -66,6 +66,7 @@
  Object.assign(versions,{'history-observation-core.js':'20261207-observation-map-status1','history-observation-ui.js':'20261207-observation-map-status1'});
  Object.assign(versions,{'history-workspace.js':'20261207-rail-state1','history-by-election-ui.js':'20261207-by-route-scope1'});
  Object.assign(versions,{'history-core.js':'20261207-observation-scope2','history-observation-core.js':'20261207-observation-scope2','history-observation-ui.js':'20261207-observation-scope2','history-compare.js':'20261207-observation-scope2'});
+ Object.assign(versions,{'history-early-workspace.js':'20261207-shared-map-scene1','history-early-workspace.css':'20261207-shared-map-scene1','history-by-election-ui.js':'20261207-shared-map-scene1'});
  Object.assign(versions,{'history-trends-ui.js':'20261207-trend-csv9','history-trends.js':'20261207-trend-csv9','history-trend-summary.js':'20261207-trend-csv9','history-legislative-turnout.js':'20261207-leg-local-profile7'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.

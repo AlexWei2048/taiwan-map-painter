@@ -21,3 +21,14 @@ test('insets follow historical geographic scope and disappear for scoped offshor
  assert.deepEqual(W.earlyMapFrames(fs,frames,'澎湖县'),[]);
  assert.deepEqual(W.earlyMapBounds(fs,W.earlyMapFrames(fs,frames)),[0,0,50,65]);
 });
+
+test('early scenes and regular maps share standard dimensions, type and fitting',()=>{
+ const source=require('node:fs').readFileSync('app.js','utf8'),start=source.indexOf('function standardGeographicScene('),end=source.indexOf('function sceneSpec()',start);
+ const {standardGeographicScene:scene,standardGeographicTransform:fit}=new Function(source.slice(start,end)+';return {standardGeographicScene,standardGeographicTransform}')();
+ assert.deepEqual(scene(true),{width:1400,height:1700,pad:160,font:25});
+ assert.deepEqual(scene(false),{width:1200,height:900,pad:110,font:18});
+ assert.equal(scene(false,35).height,1080);assert.equal(scene(false,27).height,1025);assert.equal(scene(false,18).height,960);
+ const area={left:40,right:1360,top:105,bottom:1600},t=fit([20,20,620,900],area,160);
+ assert.ok(t.scale>0);assert.ok(20*t.scale+t.tx>=200-1e-8);assert.ok(620*t.scale+t.tx<=1200+1e-8);assert.ok(900*t.scale+t.ty<=1600+1e-8);
+ const early=require('node:fs').readFileSync('history-early-workspace.js','utf8');assert.match(early,/standardGeographicTransform\(\[x,y,x2,y2\],area,spec.pad\)/);assert.match(early,/townNameLabelLayout\(named,layout,font,area,null\)/);assert.doesNotMatch(early,/data-label-fallback/);
+});

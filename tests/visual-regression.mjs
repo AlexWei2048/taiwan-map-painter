@@ -22,6 +22,9 @@ const scenarios=[
  {id:'free-taitung-mobile',viewport:mobile,kind:'free',layer:'town',county:'台东县'},
  {id:'history-2004-taipei-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市'},
  {id:'history-2024-national-mobile',viewport:mobile,kind:'history',year:2024},
+ {id:'early-1989-mayor-desktop',viewport:desktop,kind:'early',office:'mayor',year:1989},
+ {id:'early-1989-legislative-desktop',viewport:desktop,kind:'early',office:'legislative',year:1989},
+ {id:'early-1990-council-desktop',viewport:desktop,kind:'early',office:'council',year:1990},
  {id:'early-1989-province-desktop',viewport:desktop,kind:'early',office:'provincial-council',year:1989},
  {id:'early-1989-province-taipei-export',viewport:desktop,kind:'early',office:'provincial-council',year:1989,county:'台北县',export:true},
  {id:'early-1991-assembly-mobile',viewport:mobile,kind:'early',office:'national-assembly',year:1991,county:'台北市'},
@@ -73,7 +76,7 @@ async function capture(base,scenario,suffix){
   await page.locator('#canvas').scrollIntoViewIfNeeded();
   const layout=await page.evaluate(early=>{
    const countyNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-county-label-layer] text')];
-   const townNames=[...document.querySelectorAll('#earlyHistoryMap > g[pointer-events="none"] > text')].filter(n=>/[乡镇市区]$/.test(n.textContent.trim()));
+   const townNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-town-label-layer] text,#earlyHistoryMap > g[pointer-events="none"] > text')].filter(n=>/[乡镇市区]$/.test(n.textContent.trim()));
    const names=early?(countyNames.length?countyNames:townNames):[...document.querySelectorAll('#labels [data-label]')];
    return {
    regions:document.querySelectorAll(early?'#earlyHistoryMap path[data-map-status]':'#regions path[data-region]').length,
