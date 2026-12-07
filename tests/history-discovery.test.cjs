@@ -40,3 +40,15 @@ test('Combined search separates overlapping county and office, exact polling yea
  assert.equal(D.searchCycleMatches(D.parseQuery('1989年议员'),1990,'council',()=>1990),true);
  assert.equal(D.scopedSearchRows(rows,D.parseQuery('2022台北市长不存在'),'all').length,0);
 });
+
+test('Combined search retains punctuation in personal names and normalizes party aliases once per search',()=>{
+ const rows=[{name:"阿美·A'ci",party:'甲党',county:'花莲县',year:2022},{name:"阿美·A'ci",party:'乙党',county:'花莲县',year:2022}];
+ const presets=[['甲党','甲简称'],['乙党','乙简称']];
+ const q=D.parseQuery("2022年花莲县议员 甲简称 阿美·A'ci");
+ assert.equal(q.keyword,"甲简称阿美·a'ci");
+ assert.deepEqual(D.scopedSearchRows(rows,q,'all',String,presets),[rows[0]]);
+ assert.deepEqual(D.scopedSearchRows(rows,D.parseQuery("2022年花莲县议员 阿美·A'ci"),'candidate',String,presets),rows);
+ let calls=0;const n=v=>{if(v==='甲简称')calls++;return v};
+ assert.equal(D.searchRows(Array.from({length:100},()=>rows[0]),'阿美','candidate',n,[],presets).length,100);
+ assert.equal(calls,1);
+});

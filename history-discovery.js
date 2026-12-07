@@ -10,7 +10,7 @@ function countyMatches(county,year){if(['新北市','桃园市'].includes(county
 function partition(county,year){return family.has(county)&&year<2010?'合并前市':family.has(county)?'合并后市':['台中县','台南县','高雄县'].includes(county)?'合并前县':''}
 // Extract overlapping place and office names (台北市长 = 台北市 + 市长).
 function parseQuery(raw,n=String){
- let q=normalized(raw,n).replace(/^[“”"'「」]+|[“”"'「」]+$/g,'');
+ let q=normalized(raw,n).replace(/^[“”"「」]+|[“”"「」]+$/g,'');
  const m=q.match(/((?:19|20)\d{2})(?:年)?(?:[\/／]((?:19|20)\d{2})(?:年)?)?/),year=m?Number(m[1]):null,cycleYears=m?.[2]?[year,Number(m[2])]:null;
  if(m)q=q.slice(0,m.index)+q.slice(m.index+m[0].length);
  const original=q,spans=[];let office='';
@@ -21,21 +21,29 @@ function parseQuery(raw,n=String){
  const options={governor:['台湾省长','省长'],'provincial-council':['台湾省议员','省议员'],'national-assembly':['国大代表','国民大会代表','国大'],mayor:['县市长','市长','县长'],council:['县市议员','市议员','县议员','议员'],township:['乡镇市区长','乡镇市长','乡长','镇长','区长'],president:['台湾地区领导人','领导人'],legislative:['立法机构民代','区域民代','民代']};
  const choices=Object.entries(options).flatMap(([o,aliases])=>aliases.map(a=>[o,a])).sort((a,b)=>b[1].length-a[1].length);
  for(const [o,a] of choices){const i=original.indexOf(a);if(i>=0){office=o;spans.push([i,i+a.length]);break}}
- q=original.split('').map((ch,i)=>spans.some(([a,b])=>i>=a&&i<b)?'':ch).join('').replace(/[“”"'「」·、，,]/g,'');
+ q=original.split('').map((ch,i)=>spans.some(([a,b])=>i>=a&&i<b)?'':ch).join('').replace(/[“”"「」、，,]/g,'');
  return {year,office,county,keyword:q,...(cycleYears?{cycleYears}:{})};
 }
-function matchRecord(r,q,kind,n=String,aliases=[],presets=[]){
- const key=normalized(q,n);if(!key)return false;
- const name=normalized(r.name,n),party=normalized(r.party,n),names=new Set([party]);
- for(const group of [aliases,...presets]){
+// Normalize each party alias group once per query, rather than once per candidate.
+function searchAliasIndex(groups,n){
+ const index=new Map();
+ for(const group of groups){
   const vals=(group||[]).map(a=>normalized(a,n)).filter(Boolean);
-  if(vals.includes(party))for(const a of vals)names.add(a);
+  for(const v of vals){let set=index.get(v);if(!set){set=new Set();index.set(v,set)}for(const a of vals)set.add(a)}
  }
+ return index;
+}
+function matchRecord(r,key,kind,n,index){
+ if(!key)return false;
+ const name=normalized(r.name,n),party=normalized(r.party,n),names=new Set([party,...(index.get(party)||[])]);
  if(kind!=='party'&&name.includes(key)||kind!=='candidate'&&[...names].some(p=>p&&p.includes(key)))return true;
  if(kind==='party')return false;
  return [...names].some(p=>p&&(key.startsWith(p)&&key.length>p.length&&name.includes(key.slice(p.length))||key.endsWith(p)&&key.length>p.length&&name.includes(key.slice(0,-p.length))));
 }
-function searchRows(records,q,kind,n=String,aliases=[],presets=[]){return records.filter(r=>matchRecord(r,q,kind,n,aliases,presets)).sort((a,b)=>Number(normalized(b.name,n)===normalized(q,n))-Number(normalized(a.name,n)===normalized(q,n))||b.year-a.year||String(a.name).localeCompare(String(b.name),'zh-CN'))}
+function searchRows(records,q,kind,n=String,aliases=[],presets=[]){
+ const key=normalized(q,n),index=searchAliasIndex([aliases,...presets],n);
+ return records.filter(r=>matchRecord(r,key,kind,n,index)).sort((a,b)=>Number(normalized(b.name,n)===key)-Number(normalized(a.name,n)===key)||b.year-a.year||String(a.name).localeCompare(String(b.name),'zh-CN'));
+}
 function scopedSearchRows(records,query,kind,n=String,presets=[]){
  const years=query.cycleYears||(query.year?[query.year]:[]);
  const scoped=records.filter(r=>(!query.county||normalized(r.county,n)===normalized(query.county,n))&&(!years.length||years.includes(Number(r.year)))&&(kind!=='candidate'||r.ballot!=='party'||r.listCandidate));
