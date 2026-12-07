@@ -69,7 +69,7 @@ const trendDataKey=conf=>[conf.office,S.key(conf),range(conf).join(','),range(co
 async function loadSummary(conf){
  const key=S.key(conf);if(!key)return null;
  return summaryCache.get(key,async()=>{
-  const response=await fetch('assets/history-trend-summary-v1/'+key+'.json?v='+(['president','township'].includes(conf.office)?'20261126-v102':'20261126-v101'));if(!response.ok)throw Error('summary unavailable');
+  const response=await fetch('assets/history-trend-summary-v1/'+key+'.json?v='+('algorithm-'+T.summaryAlgorithmVersion));if(!response.ok)throw Error('summary unavailable');
   const payload=await response.json();return S.compatible(payload,conf,HistoryLocal,T,HistoryPresidential)?payload:null;
  }).catch(()=>null);
 }
@@ -768,34 +768,7 @@ function trendMapRosterMatches(a,b){
 }
 // Use the published valid-vote field for the same geographic grain. A partial
 // candidate table is not an independent denominator; official winners remain separate.
-function trendMapEvidence(shard,conf){
- const office=conf.office,town=office==='township'||conf.level==='town',key=(c,t)=>norm(c)+'|'+(town?norm(t):'');
- const ids=new Set((shard.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
- const contests=new Map(),profiles=new Map(),candidates=new Map();
- const add=(m,k,r)=>{if(!m.has(k))m.set(k,[]);m.get(k).push(r)};
- for(const c of shard.contests||[])if(ids.has(c.election_id))add(contests,key(c.county_name,office==='township'?c.district_name:''),c);
- for(const c of shard.candidacies||[])add(candidates,c.contest_id,c);
- if(town&&office!=='township')for(const r of shard.townProfiles||[])if(r.office===office)add(profiles,key(r.county||r.county_name,r.town||r.town_name),r);
- const rowId=r=>JSON.stringify([String(r.number??r.ballot_number??''),norm(r.name??r.candidate_name)]);
- const vote=v=>Number.isSafeInteger(v)&&v>=0;
- return (county,area,rows)=>{
-  const local=contests.get(key(county,office==='township'?area:''))||[],c=local.length===1?local[0]:null;
-  const roster=c?candidates.get(c.contest_id)||[]:[];
-  const got=new Set(rows.map(rowId)),wanted=new Set(roster.map(rowId));
-  const unique=got.size===rows.length,rosterOK=unique&&roster.length>0&&wanted.size===roster.length&&got.size===wanted.size&&[...got].every(k=>wanted.has(k));
-  const source=town&&office!=='township'?profiles.get(key(county,area))||[]:local;
-  const expected=source.length===1&&vote(source[0].valid_votes)?source[0].valid_votes:null;
-  const total=unique&&rows.length&&rows.every(r=>vote(r.votes))?rows.reduce((n,r)=>n+r.votes,0):null;
-  // T.trendCandidateRows deliberately uses the documented election-day 2018
-  // Taipei district table, not the later city/county recount. Its fixed five
-  // columns must match the candidate roster; never mix a recount denominator.
-  const electionDay=office==='mayor'&&town&&Number(shard.year)===2018&&county==='台北市'&&rows.length===5&&rosterOK&&source.length===1&&source[0].tally_basis==='certified_recount';
-  const valid=total!==null&&rosterOK&&(electionDay||expected===total)?total:null;
-  const winners=c?.seats===1&&roster.every(r=>typeof r.elected_official==='boolean')?roster.filter(r=>r.elected_official):[];
-  const winner=winners.length===1?rowId(winners[0]):null;
-  return {valid,winner,electionDay};
- };
-}
+function trendMapEvidence(shard,conf){return T.localVoteEvidence(shard,conf,norm)}
 function trendMapGroups(shard,conf){
  const town=conf.office==='township'||conf.level==='town',grain=town?'town':'county';
  const rows=T.trendCandidateRows(shard,conf.office,grain,'','',norm),groups=new Map(),evidence=trendMapEvidence(shard,conf);
@@ -1075,7 +1048,7 @@ function render(){
  const body=node('tbody');for(const r of rows){const tr=node('tr');tr.append(node('td','',r.label));if(showCounty)tr.append(node('td','',r.county||conf.county));tr.append(node('td','',r.dates?.join(' / ')||'—'));for(const s of series)tr.append(node('td','',fmt(s.get(r),pct)));if(showTotal)tr.append(node('td','',r.complete?fmt(Object.values(r.parties).reduce((n,v)=>n+v,0)):'—'));body.append(tr)}table.append(body);wrap.append(table);out.append(wrap);
  const voteRows=models.flatMap(item=>item.summary?item.summary[conf.level].voteRows:item.snapshot?T.localPartyVoteShares(item.snapshot,conf):[{year:item.year,label:label(item.year,conf.office),complete:false,reason:item.error,status:'error',parties:{},valid:null}]).map(T.mergePresidentialIndependents);
  const voteSeries=partySeries(voteRows),voteTitle='候选人票得票率趋势（按所属政党汇总）';
- const voteNote='按当前选举类别和地图范围汇总候选人得票，再除以同范围有效票；同届多组无党籍候选人合并为同一类别，悬停可查看各候选人。'+(conf.office==='president'?'无党籍与连署统一为无党籍。':'')+(conf.office==='mayor'&&conf.level==='town'&&models.some(item=>item.year===2018)?'2018年台北市区级采用政大刊载的投票日资料，市级采用重计结果。':'');
+ const voteNote='按当前选举类别和地图范围核对候选人票数及有效票；资料不全的地区或届次不计算总体比例；同届多组无党籍候选人合并为同一类别，悬停可查看各候选人。'+(conf.office==='president'?'无党籍与连署统一为无党籍。':'')+(conf.office==='mayor'&&conf.level==='town'&&models.some(item=>item.year===2018)?'2018年台北市区级采用政大刊载的投票日资料，市级采用重计结果。':'');
  appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true},conf.county);
  const voteWrap=node('div','history-table-wrap'),voteTable=node('table','history-candidate-table'),voteHead=node('thead'),voteHeader=node('tr');
  for(const heading of ['届次','当届县市','投票日期',...voteSeries.map(s=>s.name),'合计'])voteHeader.append(node('th','',heading));voteHead.append(voteHeader);voteTable.append(voteHead);

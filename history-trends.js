@@ -426,6 +426,72 @@ function trendCandidateRows(snapshot,office,grain,county,focus,norm){
   return Number.isInteger(votes)?{...r,votes}: {...r,votes:null};
  });
 }
+function localVoteEvidence(shard,conf,normalize=String){
+ const norm=v=>normalize(String(v??''));
+ const office=conf.office,town=office==='township'||conf.level==='town',key=(c,t)=>norm(c)+'|'+(town?norm(t):'');
+ const ids=new Set((shard.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
+ const contests=new Map(),profiles=new Map(),candidates=new Map();
+ const add=(m,k,r)=>{if(!m.has(k))m.set(k,[]);m.get(k).push(r)};
+ for(const c of shard.contests||[])if(ids.has(c.election_id))add(contests,key(c.county_name,office==='township'?c.district_name:''),c);
+ for(const c of shard.candidacies||[])add(candidates,c.contest_id,c);
+ if(town&&office!=='township')for(const r of shard.townProfiles||[])if(r.office===office)add(profiles,key(r.county||r.county_name,r.town||r.town_name),r);
+ const rowId=r=>JSON.stringify([String(r.number??r.ballot_number??''),norm(r.name??r.candidate_name)]);
+ const vote=v=>Number.isSafeInteger(v)&&v>=0;
+ return (county,area,rows)=>{
+  const local=contests.get(key(county,office==='township'?area:''))||[],c=local.length===1?local[0]:null;
+  const roster=c?candidates.get(c.contest_id)||[]:[];
+  const got=new Set(rows.map(rowId)),wanted=new Set(roster.map(rowId));
+  const unique=got.size===rows.length,rosterOK=unique&&roster.length>0&&wanted.size===roster.length&&got.size===wanted.size&&[...got].every(k=>wanted.has(k));
+  const source=town&&office!=='township'?profiles.get(key(county,area))||[]:local;
+  const expected=source.length===1&&vote(source[0].valid_votes)?source[0].valid_votes:null;
+  const total=unique&&rows.length&&rows.every(r=>vote(r.votes))?rows.reduce((n,r)=>n+r.votes,0):null;
+  // T.trendCandidateRows deliberately uses the documented election-day 2018
+  // Taipei district table, not the later city/county recount. Its fixed five
+  // columns must match the candidate roster; never mix a recount denominator.
+  const electionDay=office==='mayor'&&town&&Number(shard.year)===2018&&county==='台北市'&&rows.length===5&&rosterOK&&source.length===1&&source[0].tally_basis==='certified_recount';
+  const valid=total!==null&&rosterOK&&(electionDay||expected===total)?total:null;
+  const winners=c?.seats===1&&roster.every(r=>typeof r.elected_official==='boolean')?roster.filter(r=>r.elected_official):[];
+  const winner=winners.length===1?rowId(winners[0]):null;
+  return {valid,winner,electionDay,rosterOK,total,expected};
+ };
+}
+// Validate a geographic aggregate before computing a complete historical trend.
+function localTrendCoverage(snapshot,{office,grain,county='',focus='',normalize=String},rows){
+ if(!['mayor','president','township'].includes(office))return '';
+ const norm=v=>normalize(String(v??'')),town=grain==='town';
+ const ids=electionIds(snapshot,office),elections=(snapshot.elections||[]).filter(e=>ids.has(e.election_id));
+ const relevant=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&(!county||norm(c.county_name)===county)&&(!focus||office!=='township'||norm(c.district_name)===focus));
+ const key=(c,t)=>JSON.stringify([norm(c),town?norm(t):'']);
+ const groups=new Map();
+ for(const r of rows){const k=key(r.county,r.town);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}
+ if(!relevant.length||!groups.size)return '缺少同范围选区或候选人名录';
+ if(office==='township'&&!focus&&elections.some(e=>e.coverage==='partial')){
+  const partialCounties=new Set((snapshot.partialTownshipReturns||[]).map(r=>norm(r.county)));
+  if(!county||partialCounties.has(county)||!elections.some(e=>(e.counties||[]).some(c=>norm(c)===county)))return '当届乡镇市区长档案仅部分收录，不能计算完整范围趋势';
+ }
+ if(office==='township'||!town){
+  const expected=new Set(relevant.map(c=>key(c.county_name,office==='township'?c.district_name:'')));
+  if(expected.size!==relevant.length||expected.size!==groups.size||[...expected].some(k=>!groups.has(k)))return '当届选区票表缺失或重复';
+ }
+ const evidence=localVoteEvidence(snapshot,{office,level:town?'town':'county'},normalize),totals=new Map();
+ for(const [k,rs] of groups){
+  const [c,t]=JSON.parse(k),check=evidence(c,t,rs);
+  if(!check.rosterOK||!Number.isSafeInteger(check.total))return '候选人名录或票数未能对账';
+  if(check.valid===null&&(!town||office==='township'||focus||check.expected!==null))return '同范围有效票未能对账';
+  totals.set(c,(totals.get(c)||0)+check.total);
+ }
+ if(town&&office!=='township'){
+  const profiles=(snapshot.townProfiles||[]).filter(r=>r.office===office&&(!county||norm(r.county||r.county_name)===county)&&(!focus||norm(r.town||r.town_name)===focus));
+  if(profiles.some(r=>!groups.has(key(r.county||r.county_name,r.town||r.town_name))))return '当届乡镇市区票表缺失';
+  if(!focus)for(const c of relevant){
+   const name=norm(c.county_name),actual=totals.get(name);
+   const day=office==='mayor'&&Number(snapshot.year)===2018&&name==='台北市';
+   const expected=day?Object.values(TAIPEI_2018_TOWN_VOTES).flat().reduce((a,v)=>a+v,0):c.valid_votes;
+   if(!Number.isSafeInteger(expected)||actual!==expected)return '乡镇市区票数与县市有效票未能对账';
+  }
+ }
+ return '';
+}
 // Normalize independent party presentation after raw or cached aggregation. Preserve v1 archive summaries.
 function presidentialIndependentKey(p){
  return /^(?:无党籍|無黨籍|连署|連署)(?:[（(].*[）)])?$/.test(String(p||'').trim())?'无党籍':p;
@@ -452,6 +518,7 @@ function localPartyVoteShares(snapshot,selection){
   const rows=trendCandidateRows(snapshot,office,grain,actualCounty,focus,norm);
   if(!rows.length)return empty('当前范围没有可核实的得票记录');
   if(rows.some(r=>!Number.isFinite(r.votes)||r.votes<0))return empty('得票资料不完整');
+  const coverage=localTrendCoverage(snapshot,{office,grain,county:actualCounty,focus,normalize},rows);if(coverage)return empty(coverage);
   const valid=rows.reduce((n,r)=>n+r.votes,0);
   if(!valid)return empty('有效票为零');
   const votes=Object.create(null),partyMeta=Object.create(null),candidateGroups=Object.create(null);
@@ -503,6 +570,7 @@ function mapTrend(snapshot,selection,anchor){
   rows=(snapshot.rows||[]).filter(r=>r.type===office&&identity(r.electorate)===electorate&&r.level==='national');
  if(!rows.length)return empty('所选范围无可核实的当届记录');
  if(rows.some(r=>!Number.isFinite(r.votes)||r.votes<0))return empty('得票资料不完整');
+ const coverage=localTrendCoverage(snapshot,{office,grain,county,focus,normalize},rows);if(coverage)return empty(coverage);
  const participatingParties=[...new Set(rows.map(r=>partyName(r.party)).filter(p=>p&&!/缺失|未知|待核/.test(p)))].sort((a,b)=>a.localeCompare(b,'zh-CN'));
  const groups=new Map();
  for(const r of rows){
@@ -587,7 +655,7 @@ function createLegislativeTrendCache({normalize=String,buildList,maxScopes=64}={
  }
  return{read,clear(){cache=new WeakMap();lists=new WeakMap()}};
 }
-const api={townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:3,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);
