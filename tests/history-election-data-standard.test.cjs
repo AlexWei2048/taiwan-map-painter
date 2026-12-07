@@ -18,12 +18,15 @@ test('all six expansion cycles share the browser loader and generate actionable 
   const scan=scanExpansionCoverage(r);
   assert.ok(scan.issues.some(x=>x.fields==='source_verification'));
   assert.ok(scan.issues.every(x=>x.year===year&&x.office===office&&x.status!=='missing'));
-  if(office==='governor')assert.ok(!scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
+  if(office==='governor'||office==='national-assembly'&&year===2005)assert.ok(!scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
   else assert.ok(scan.issues.some(x=>x.fields.startsWith('reserved_seats')));
   if(office==='provincial-council'||office==='national-assembly'&&year!==2005)assert.ok(scan.issues.some(x=>x.fields==='minority_town_returns'&&x.status==='unverified'));
   if(office==='national-assembly'&&year===2005){
    assert.equal(r.all.metrics.find(m=>m.key==='nomination_rank').total,686);
-   assert.equal(r.all.metrics.find(m=>m.key==='nominee_gender').complete,90);
+   assert.equal(r.all.metrics.find(m=>m.key==='nominee_gender').complete,686);
+   assert.equal(r.all.metrics.find(m=>m.key==='nomination_rank').complete,686);
+   assert.equal(r.all.metrics.find(m=>m.key==='reserved_seats_list').complete,12);
+   assert.ok(!scan.issues.some(x=>['nomination_rank','nominee_gender','reserved_seats_list'].includes(x.fields)));
   }
  }
 });

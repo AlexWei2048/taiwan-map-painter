@@ -1,7 +1,7 @@
 'use strict';
 /* 2005 task-based assembly: list votes only, one legal seat allocation. Shared historical workbench adapter. */
 (function(root){
- const OFFICE='national-assembly',YEARS=Object.freeze([2005]),URL='assets/history-national-assembly-2005.json?v=20261205-schema2';
+ const OFFICE='national-assembly',YEARS=Object.freeze([2005]),URL='assets/history-national-assembly-2005.json?v=20261207-final-nominations1';
  function validate(d){
  const err=[],fail=s=>err.push(s),sum=(a,f)=>a.reduce((n,x)=>n+f(x),0),safe=x=>Number.isSafeInteger(x)&&x>=0,unique=a=>new Set(a).size===a.length,fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
  if(!d||d.schemaVersion!==2||d.office!=='national-assembly'||d.year!==2005||d.electorate!=='party-list'||d.electionDate!=='2005-05-14'||d.seats!==300)return ['选举识别错误'];
@@ -9,6 +9,15 @@
  const ids=d.lists.map(l=>l.number),m=d.lists.flatMap(l=>l.members||[]);
  if(ids.length!==12||!unique(ids)||ids.some(i=>!Number.isInteger(i)||i<1||i>12)||sum(d.lists,l=>l.seats)!==300||m.length!==300||!unique(m.map(x=>x.name)))fail('名单或席次错误');
  if(d.lists.some(l=>!l.name||!safe(l.votes)||!safe(l.seats)||!Array.isArray(l.members)||l.members.length!==l.seats||l.members.some((x,i)=>!x.name||x.announcementOrder!==i+1||x.nominationRank!==null)))fail('当选名录错误');
+ if(d.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled'){
+  const counts=[50,22,4,30,83,26,1,150,3,147,150,20],aliases={"8|蔡豊武":"蔡豐武","8|溫永銘":"温永銘"};
+  for(const l of d.lists){
+   const ns=l.nominees;if(!Array.isArray(ns)||ns.length!==counts[l.number-1]||!unique(ns.map(n=>n.name))){fail('最终提名人数不符：'+l.number);continue}
+   if(ns.some((n,i)=>!n.name||n.nominationRank!==i+1||!['男','女'].includes(n.gender)||typeof n.elected!=='boolean'||![134,136,138,140,141,143].includes(n.sourcePR)||!Number.isInteger(n.bulletinPdfPage)||n.bulletinPdfPage<1))fail('最终提名字段不符：'+l.number);
+   const winners=ns.filter(n=>n.elected);if(winners.length!==l.seats||!unique(winners.map(n=>n.officialAnnouncementOrder))||ns.some(n=>{const m=l.members.find(x=>x.name===(aliases[l.number+'|'+n.name]||n.name));return n.elected?(!m||n.announcementName!==m.name||n.officialAnnouncementOrder!==m.announcementOrder||(n.gender==='女')!==(m.genderMarker==='女')):!!m||n.announcementName!==null||n.officialAnnouncementOrder!==null;}))fail('最终提名与公告当选人不符：'+l.number);
+   if(l.reserved_seats!==Math.floor(l.seats/4)||l.minority_reserved_seats!==Math.floor(l.seats/30)||l.reserved_seats_source!=='https://www.president.gov.tw/Page/294/36434'||l.minority_reserved_seats_source!=='https://www.president.gov.tw/Page/294/36434')fail('名单法定保障席次不符：'+l.number);
+  }
+ }else if(d.lists.some(l=>l.nominees))fail('未核验的最终提名资料');
  if(d.counties.length!==25||d.towns.length!==368||!unique(d.counties.map(c=>c.county))||!unique(d.towns.map(t=>JSON.stringify([t.county,t.town]))))fail('地区覆盖错误');
  const countySet=new Set(d.counties.map(c=>c.county)),value=(p,n)=>p.votes?.find(v=>v.number===n)?.votes;
  if(d.towns.some(t=>!countySet.has(t.county)||!t.town)||d.counties.some(c=>!c.county||c.town))fail('地区层级错误');

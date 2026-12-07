@@ -1868,6 +1868,7 @@ function assembly2005NominationCoverage(out,report,snapshot){
  const all=gs.flatMap(g=>g.nominees);if(t.exactAnnouncementMatches!==297||all.filter(n=>n.elected===true).length!==297||t.explicitFemaleMarkers!==178||all.filter(n=>n.femaleMarker==='女').length!==178||gs.find(g=>g.number===4).nominees.some(n=>n.correctedTextName==='王志豐')||gs.find(g=>g.number===11).nominees[70].correctedTextName!=='陳福誠'||!gs.find(g=>g.number===5).nominees.some(n=>n.nameAsExtracted==='葉是民'&&n.correctedTextName==='蔡是民'))throw Error('2005代表提名修正不符');
  const metric=out.all.metrics.find(m=>m.label==='完整提名名录及提名顺序');if(metric)metric.total=686;
  out.all.stagedNomination={nominees:686,groups:12,exactAnnouncementMatches:297,unmatchedOfficialMembers:3,explicitFemaleMarkers:178,finalRankVerified:0};
+ if(out.all.rosterVerified){out.all.coverageNotes.push('此前公告前提名档案保留为历史证据；最终提名以正式公报686条和正式当选公告300人为准。');out.all.verificationReports.push('reports/assembly2005-final-nominations-integration.md');return out;}
  out.all.coverageNotes.push('已暂存12组686条公告前提名资料，人数与公报馆藏一致；297位与正式当选名录姓名完全相同，3处异文待原图核验，178条明确女性标记。公告前顺序不是最终提名顺序；不改变300名正式当选者，也不推定其他人落选。');
  out.all.verificationReports.push('sources/history-expansion/national-assembly-2005-nomination-text-staging.json');return out;
 }
@@ -2336,13 +2337,13 @@ function assemblyTaipei1996OriginalCoverage(out,a,snapshot,normalize=defaultNorm
 function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  const provider=options.nationalAssemblyProvider||root.HistoryNationalAssembly||(typeof module!=='undefined'&&module.exports?require('./history-national-assembly.js'):null);
  if(!provider)throw Error('代表名单票校验组件未载入');
- const errors=provider.validate(snapshot),metric=(group,label,complete,total)=>({group,label,complete,total});
+ const errors=provider.validate(snapshot),verified=!errors.length&&snapshot.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled',metric=(group,label,complete,total)=>({group,label,complete,total});
  function entry(county,profiles,all=false){
   const towns=all?snapshot.towns:snapshot.towns.filter(t=>normalize(t.county)===normalize(profiles[0].county)),n=towns.length;
-  return {county,status:errors.length?'conflict':all?'partial':'core',dataStatus:errors.length?'conflict':all?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:false,rosterCountVerified:all&&!errors.length,
+  return {county,status:errors.length?'conflict':all&&!verified?'partial':'core',dataStatus:errors.length?'conflict':all&&!verified?'partial':'complete',verificationStatus:errors.length?'conflict':'partial',sourceState:errors.length?'conflict':'archive_checked',rosterVerified:all&&verified,rosterCountVerified:all&&!errors.length,
    contests:all?1:0,candidates:all?12:0,countyRows:profiles.length*12,townRows:n*12,towns:n,
-   metrics:[...(all?[metric('coverage','法定名单席次分配范围',1,1),metric('coverage','政党及联盟名单',12,12),metric('core','名单分配席次',300,300),metric('identity','正式公告当选人名录',snapshot.lists.reduce((n,l)=>n+l.members.length,0),300),metric('identity','完整提名名录及提名顺序',0,null)]:[]),metric('geography','县市名单票',profiles.length,all?25:1),metric('geography','乡镇市区名单票',n,all?368:n),metric('statistics','县市投票统计',profiles.length,all?25:1),metric('statistics','乡镇市区投票统计',n,all?368:n)],
-   coverageNotes:[all?'2005年为全域唯一名单席次分配范围，12组名单、300席。完整提名名录及提名顺序尚未取得，部分姓名尚待原件逐字复核。':'本县市为名单票的报告范围，不分配县市或乡镇当选席次。','逐级票数与投票统计及名单席次算术核对通过；当届原始测绘边界及部分原始资料仍待核。',...errors.slice(0,5)],
+   metrics:[...(all?[metric('coverage','法定名单席次分配范围',1,1),metric('coverage','政党及联盟名单',12,12),metric('core','名单分配席次',300,300),metric('identity','正式公告当选人名录',snapshot.lists.reduce((n,l)=>n+l.members.length,0),300),metric('identity','完整提名名录及提名顺序',verified?686:0,verified?686:null)]:[]),metric('geography','县市名单票',profiles.length,all?25:1),metric('geography','乡镇市区名单票',n,all?368:n),metric('statistics','县市投票统计',profiles.length,all?25:1),metric('statistics','乡镇市区投票统计',n,all?368:n)],
+   coverageNotes:[all?(verified?'2005年全域12组正式提名686人，与300名当选人逐组核对；县市、乡镇不另分配席次。':'2005年为全域唯一名单席次分配范围，12组名单、300席。完整提名名录及提名顺序尚未取得，部分姓名尚待原件逐字复核。'):'本县市为名单票的报告范围，不分配县市或乡镇当选席次。','逐级票数与投票统计及名单席次算术核对通过；当届原始测绘边界及部分原始资料仍待核。',...errors.slice(0,5)],
    verificationReports:['reports/history-expansion-national-assembly-2005-audit.json']};
  }
  return {office:'national-assembly',year:2005,all:entry('全部地区',snapshot.counties,true),counties:snapshot.counties.map(p=>entry(countyKey(normalize(p.county),2005),[p]))};
@@ -3074,8 +3075,33 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   const entries=(base.entries||[]).map(e=>Number(e.year)===2026&&e.office==='council'&&e.county==='澎湖县'&&e.rosterVerified===true&&!e.sourceConflict?{...e,geographyVerified:true,townVerificationReport:penghu2026OriginalPath,note:[e.note,'澎湖原表核对6乡镇、36笔乡镇候选票及24项统计；不认证历史边界。'].filter(Boolean).join('；')}:e);
   return {...base,entries,verifiedChecks:[...(base.verifiedChecks||[]).filter(e=>e.report!==penghu2026OriginalPath),...checks]};
  }
+
+ const penghu2024Path='sources/history-expansion/research/2024-penghu-five-ballots/evidence.json';
+ function appendPenghu2024FiveBallots(snapshot,office,evidence,turnout,proof){
+  const county='澎湖县',kinds=office==='president'?['president']:office==='legislative'?['regional','party','plains','mountain']:[],fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],towns=['','马公市','湖西乡','白沙乡','西屿乡','望安乡','七美乡'],counts={president:3,regional:3,party:16,plains:9,mountain:10},sum=a=>a.reduce((x,y)=>x+y,0),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+  if(Number(snapshot.year)!==2024||!kinds.length||proof?.county!==county||proof.electionDate!=='2024-01-13'||proof.schemaVersion!==1)return evidence;
+  for(const kind of kinds){
+   const b=proof.ballots?.[kind],n=counts[kind],key=r=>kind==='party'?r.party:String(r.number),keys=kind==='party'?proof.party_order:Array.from({length:n},(_,i)=>String(i+1));
+   if(!b||!/^https:\/\/web\.cec\.gov\.tw\/api\/file\//.test(b.url)||!/^[a-f0-9]{64}$/.test(b.sha256)||!Array.isArray(b.pages)||!b.pages.length||!Array.isArray(keys)||keys.length!==n||new Set(keys).size!==n||b.rows?.length!==7||!same(b.rows.map(r=>r.town).sort(),[...towns].sort()))return evidence;
+   const el=kind==='president'?'regional':kind;
+   const relevant=(snapshot.rows||[]).filter(r=>r.county===county&&r.electorate===el&&['town','county'].includes(r.level));
+   if(relevant.length!==7*n)return evidence;
+   for(const row of b.rows){
+    const rr=relevant.filter(r=>r.town===row.town&&r.level===(row.town?'town':'county')),v=row.votes_in_ballot_order,s=row.statistics;
+    if(rr.length!==n||new Set(rr.map(key)).size!==n||v?.length!==n||v.some(x=>!Number.isSafeInteger(x)||x<0)||!s||fields.some(f=>!Number.isSafeInteger(s[f])||s[f]<0)||sum(v)!==s.valid_votes||s.ballots_cast!==s.valid_votes+s.invalid_votes||s.registered_voters<s.ballots_cast||keys.some((k,i)=>rr.find(r=>key(r)===k)?.votes!==v[i]))return evidence;
+    const profiles=kind==='president'?(row.town?(snapshot.townProfiles||[]).filter(r=>r.county===county&&r.town===row.town):(snapshot.contests||[]).filter(r=>r.county_name===county)):null;
+    const actual=kind==='president'?(profiles.length===1?fields.map(f=>profiles[0][f]):null):(row.town?turnout?.ballots?.[kind]?.town?.[county]?.[row.town]:turnout?.ballots?.[kind]?.county?.[county]);
+    if(!same(actual,fields.map(f=>s[f])))return evidence;
+   }
+   const total=b.rows.find(r=>!r.town),local=b.rows.filter(r=>r.town);
+   if(fields.some(f=>total.statistics[f]!==sum(local.map(r=>r.statistics[f])))||total.votes_in_ballot_order.some((v,i)=>v!==sum(local.map(r=>r.votes_in_ballot_order[i]))))return evidence;
+  }
+  const base=evidence||{};
+  return {...base,entries:(base.entries||[]).map(e=>Number(e.year)===2024&&e.office===office&&e.county===county&&e.rosterVerified===true&&!e.sourceConflict?{...e,geographyVerified:true,townVerificationReport:penghu2024Path,note:[e.note,'澎湖县选委会2024年同届分乡原表：本票种全部县乡得票与四项投票统计逐键核对；不认证候选人身份、全量来源或历史边界。'].filter(Boolean).join('；')}:e)};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  if(services.fetcher&&Number(snapshot.year)===2024&&['president','legislative'].includes(office)){try{const response=await services.fetcher(penghu2024Path,{cache:'no-cache'});if(response.ok)options.evidence=appendPenghu2024FiveBallots(snapshot,office,options.evidence,options.turnout,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
   if(services.fetcher&&[1994,1998,2002].includes(Number(snapshot.year))&&['mayor','township'].includes(office)){try{const response=await services.fetcher(pingtungFivePath,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtungFive(snapshot,office,options.evidence,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
   if(services.fetcher&&((Number(snapshot.year)===2006&&['mayor','council'].includes(office))||(Number(snapshot.year)===2005&&office==='township'))){try{const response=await services.fetcher(pingtung2005Path,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtung2005(snapshot,office,options.evidence,await response.json());}catch{/* unavailable evidence is not counted */}}
   if(services.fetcher&&[1998,2002,2005,2006].includes(Number(snapshot.year))&&['mayor','council','township'].includes(office)){try{const response=await services.fetcher(yilanLocalAcceptancePath,{cache:'no-cache'});if(response.ok)options.evidence=appendYilanLocalAcceptance(snapshot,office,options.evidence,await response.json());}catch{/* unavailable evidence is not counted */}}
@@ -3337,6 +3363,32 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
  all.coverageNotes.push('两届平地、山地少数民族不适用该届妇保条款，不填零或计入缺档分母。法定妇保与实际女性当选数、当选标记分别保存。');return result;
 }
 
+ const provincial94RosterPath='reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json';
+ function appendProvincial94Roster(out,raw,overlay,proof,norm=defaultNorm){
+  const fail=()=>{throw Error('1994省议员区域独立名录核验失败')},prefix='provincial-council:1994:regional:',key=x=>x.districtCode+':'+x.number,hash=x=>/^[a-f0-9]{64}$/.test(x||''),src=proof?.sources,rs=proof?.rows,vs=proof?.nameVariants;
+  if(out.office!=='provincial-council'||out.year!==1994||proof?.office!==out.office||proof.date!=='1994-12-03'||src?.length!==21||rs?.length!==166||vs?.length!==4||new Set(src.map(s=>s.districtCode)).size!==21||src.some(s=>!hash(s.sha256)||s.pdfPage!==1||!s.url.startsWith('https://bulletin.cec.gov.tw/'))||!hash(proof.winnerSource?.sha256)||proof.winners?.length!==12)fail();
+  const cs=raw.candidacies.filter(c=>c.contest_id.startsWith(prefix)),by=new Map(cs.map(c=>[c.candidacy_id,c])),g=new Map(overlay.decisions.filter(x=>x.field==='gender').map(x=>[x.id,x])),vm=new Map(vs.map(x=>[key(x),x])),seen=new Set(),pending=new Set();
+  let exact=0,named=0,none=0,blank=0;
+  if(cs.length!==166||by.size!==166||vm.size!==4)fail();
+  for(const x of rs){
+   const id=prefix+key(x),c=by.get(id),s=src.find(s=>s.pr===x.pr&&s.key===x.sourceKey&&s.districtCode===x.districtCode),v=vm.get(key(x)),gg=g.get(id);
+   if(!s||!c||seen.has(id)||Number(c.ballot_number)!==x.number||x.gender!==(gg?.newValue??c.gender)||gg&&(gg.oldValue!==c.gender||gg.sha256!==s.sha256))fail();
+   seen.add(id);
+   if(c.candidate_name===x.name){if(v)fail();exact++}else{if(!v||v.current!==c.candidate_name||v.bulletin!==x.name)fail();if(v.status==='unresolved')pending.add(x.districtCode);else if(v.secondOfficial!==proof.winnerSource.url||x.districtCode!=='01|001'||!proof.winners.some(w=>w.number===x.number&&w.name===x.name&&w.votes===c.votes))fail();}
+   if(x.party==='')blank++;else if(x.party==='無'){if(!['无党籍','無黨籍','無'].includes(c.party_name))fail();none++;}else{if(c.party_name!==x.party)fail();named++;}
+  }
+  const ws=proof.winners,actual=cs.filter(c=>c.contest_id===prefix+'01|001'&&c.elected_official);
+  if(seen.size!==166||exact!==162||named!==112||none!==4||blank!==50||pending.size!==2||!pending.has('01|003')||!pending.has('01|004')||actual.length!==12||new Set(ws.map(w=>w.number)).size!==12||ws.some(w=>{const c=actual.find(c=>Number(c.ballot_number)===w.number);return !c||c.votes!==w.votes||w.name!==(vm.get('01|001:'+w.number)?.bulletin??c.candidate_name)}))fail();
+  for(const s of src){
+   const d=raw.contests.find(c=>c.contest_id===prefix+s.districtCode),e=out.counties.find(e=>e.county===countyKey(norm(s.county),1994)),part=rs.filter(r=>r.districtCode===s.districtCode),actual=cs.filter(c=>c.contest_id===prefix+s.districtCode),ok=!pending.has(s.districtCode);
+   if(!d||!e||countyKey(norm(d.county_name),1994)!==e.county||part.length!==actual.length||!part.length)fail();
+   if(ok){e.rosterVerified=true;e.rosterCountVerified=true;e.evidenceDimensions={...(e.evidenceDimensions||{}),roster:true};}
+   const note=ok?'独立当届公报覆盖全部区域候选号次及身份；台北两处姓名字形另有正式当选公告支持。':'全区号次及性别已匹配；仍有一处姓名异文待裁定，不提升独立名录维度。';
+   addArchiveReview(e,[{group:'identity',label:'当届公报名录逐号核验',complete:part.length,total:part.length},{group:'identity',label:'原印姓名精确相符',complete:part.filter(x=>!vm.has(key(x))).length,total:part.length}],note+' 推荐空栏不等于无党籍；不认证现任、全票表或历史边界。',[provincial94RosterPath],{title:'1994年区域省议员独立公报名录',headers:['号次','公报姓名','原印性别','原印推荐','当前姓名'],rows:part.map(x=>[x.number,norm(x.name),x.gender,x.party?norm(x.party):'原印空白',norm(by.get(prefix+key(x)).candidate_name)]),links:[['当届公报第1页',s.url],...(s.districtCode==='01|001'?[['正式当选公告',proof.winnerSource.url]]:[])]});
+  }
+  addArchiveReview(out.all,[{group:'identity',label:'区域公报名录逐号核验',complete:166,total:166},{group:'coverage',label:'区域县市独立名录验收',complete:19,total:21},{group:'identity',label:'台北县正式当选名单与得票核验',complete:12,total:12}],'21份区域公报共166人；162原字一致、4姓名异文，其中2有第二当届原件支持，2待裁定。112明印推荐、4明确无、50空白。少数民族及全省独立名录维度不升级。',[provincial94RosterPath]);
+  return out;
+ }
  async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
   const {office,year}=result;
   const archive=n=>readPath('sources/history-expansion/'+n+'.json');
@@ -3358,7 +3410,7 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
   }
   if(office==='provincial-council'){
    const d=year===1994?await readPath('assets/history-provincial-council-1994.json'):await archive('provincial-council-1989-secondary-staging');
-   if(year===1994){appendPenghuLaterReview(result,d,await readPath(penghuLaterReviewPath),norm);appendProvincial1994Direct(result,d,await readPath(provincialNccu1994Path),await readPath('assets/history-provincial-council-1994-adjudications.json'),norm);}
+   if(year===1994){const adj=await readPath('assets/history-provincial-council-1994-adjudications.json');appendPenghuLaterReview(result,d,await readPath(penghuLaterReviewPath),norm);appendProvincial1994Direct(result,d,await readPath(provincialNccu1994Path),adj,norm);appendProvincial94Roster(result,d,adj,await readPath(provincial94RosterPath),norm);}
    for(const e of result.counties)quota(e,d.contests.filter(c=>c.electorate==='regional'&&key(c.county_name||c.county)===e.county),'regional');
    add(result.all,'minority_town_returns','少数民族选区完整县市及乡镇候选人票',0,null,'geography','unverified');
    add(result.all,'minority_turnout','少数民族县市及乡镇四项投票统计',0,null,'statistics','unverified');
@@ -3400,9 +3452,9 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
    add(result.all,'nomination_rank','旧制正式提名名录及排序核验',0,160,'identity','unverified');
    add(result.all,'nominee_gender','旧制名单逐人性别核验',0,160,'identity','unverified');
   }else if(office==='national-assembly'&&year===2005){
-   const d=await readPath('assets/history-national-assembly-2005.json'),ns=await archive('national-assembly-2005-nomination-text-staging'),people=d.lists.flatMap(g=>g.members);
-   add(result.all,'nominee_gender','正式当选者性别（明确标记）',people.filter(c=>['男','女'].includes(c.gender||c.genderMarker)).length,people.length,'identity','unverified');
-   add(result.all,'nomination_rank','最终提名顺序核验',ns.totals.finalRankVerified,ns.totals.finalCountReference,'identity','unverified');
+   const d=await readPath('assets/history-national-assembly-2005.json'),ns=await archive('national-assembly-2005-nomination-text-staging'),people=d.lists.flatMap(g=>result.all.rosterVerified?g.nominees:g.members);
+   add(result.all,'nominee_gender',result.all.rosterVerified?'正式提名者性别':'正式当选者性别（明确标记）',people.filter(c=>['男','女'].includes(c.gender||c.genderMarker)).length,people.length,'identity','unverified');
+   add(result.all,'nomination_rank','最终提名顺序核验',result.all.rosterVerified?686:ns.totals.finalRankVerified,ns.totals.finalCountReference,'identity','unverified');
    add(result.all,'reserved_seats_list','名单妇女保障制度及法定名额',d.lists.filter(g=>valid(g.reserved_seats)&&g.reserved_seats_source).length,d.lists.length,'statistics','unverified');
   }
   if(office==='national-assembly'&&[1991,1996].includes(year)){const early=year===1991,[q,r,l,m]=await Promise.all([readPath(assemblyQuotaPaths[year]),archive(early?'national-assembly-1991-seat-distribution-staging':'national-assembly-1996-regional-raw-reconciled'),early?null:archive('national-assembly-1996-list-roster-staging'),early?null:archive('national-assembly-1996-minority-raw-reconciled')]);assemblyLegalQuota(result,q,r,l,m,norm);}
@@ -3485,7 +3537,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  }
  async function loadLegislative1989Coverage(norm=defaultNorm,fetcher=root.fetch){const res=await fetcher(legislative1989Path,{cache:'no-cache'});if(!res.ok)throw Error('1989民代档案读取失败');return legislative1989Coverage(await res.json(),norm)}
 
- const api={appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
