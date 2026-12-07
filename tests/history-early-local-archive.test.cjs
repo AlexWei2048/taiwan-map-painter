@@ -19,3 +19,14 @@ test('1990 township map includes 50 individual township contests, never county w
  assert(m.counties.every(g=>g.seats===1));assert.equal(r.filter(x=>x.nameUnclear).length,4);assert(C.years('township').includes(1990));
  assert.equal(M.townKey('台北县','板桥市'),M.townKey('台北县','板桥区'));
 });
+
+test('combined council cycle preserves all actual archive rows, original year, source status and distinct counties',async()=>{
+ const [first,second]=await Promise.all([1989,1990].map(async year=>A.records(await H.loadEarlyLocalCoverage('council',year,undefined,fetcher))));
+ const merged=A.combineCouncilCycle(first,second),W=require('../history-early-workspace.js');
+ assert.equal(merged.length,first.length+second.length);assert.deepEqual(merged.map(r=>r.year),[...first,...second].map(r=>r.year));assert(merged.every(r=>r.routeYear===1990));
+ assert.deepEqual(merged.map(({routeYear,...r})=>r),[...first,...second].map(({routeYear,...r})=>r));
+ assert.equal(W.overview(merged).listed,W.overview(first).listed+W.overview(second).listed);
+ assert.throws(()=>A.combineCouncilCycle(first,[{...first[0],year:1990}]),/范围重叠/);
+ assert.equal(H.matrixEntry({},'金门县',1990,'council').status,'na');assert.equal(H.matrixEntry({},'连江县',1990,'council').status,'na');
+ const csv=require('../history-export-core.js').archiveCsv(merged);assert(csv.includes('"1989","县市议员"'));assert(csv.includes('"1990","县市议员"'));
+});
