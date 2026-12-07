@@ -4875,15 +4875,23 @@ test('Historical 1989 county clicks stay in the selected ballot; map titles cann
  await page.locator('#historyYear').selectOption('1989');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:1989})&&document.querySelector('#earlyHistoryMap [data-1989-geographic-panel="mountain"] [data-1989-county="宜兰县"]'),{},{timeout:45000});
  const clickFilledPath=async locator=>{
+  // An SVG point can lie inside its geometry but outside the viewport or under
+  // another element. Scroll first, then choose a genuinely hit-tested point;
+  // still use a real browser mouse click, never dispatch a synthetic click.
+  await locator.scrollIntoViewIfNeeded();
   const point=await locator.evaluate(node=>{
-   const b=node.getBBox();
+   const b=node.getBBox(),matrix=node.getScreenCTM(),points=[];
+   if(!matrix)return null;
    for(let iy=1;iy<30;iy++)for(let ix=1;ix<30;ix++){
     const x=b.x+b.width*ix/30,y=b.y+b.height*iy/30,p=new DOMPoint(x,y);
-    if(node.isPointInFill(p)){const s=p.matrixTransform(node.getScreenCTM());return{x:s.x,y:s.y}}
+    if(!node.isPointInFill(p))continue;
+    const s=p.matrixTransform(matrix),hit=document.elementFromPoint(s.x,s.y);
+    if(hit===node||node.contains(hit))points.push({x:s.x,y:s.y,dist:(ix-15)**2+(iy-15)**2});
    }
-   return null;
+   points.sort((a,b)=>a.dist-b.dist);
+   return points[0]||null;
   });
-  assert.ok(point,'A clickable point exists inside the selected county path');
+  assert.ok(point,'The selected county path has a visible, unobstructed clickable point');
   await page.mouse.click(point.x,point.y);
  };
  const mountain=page.locator('#earlyHistoryMap [data-1989-geographic-panel="mountain"] [data-1989-county="宜兰县"]');
