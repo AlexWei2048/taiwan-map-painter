@@ -22,7 +22,7 @@
   if(regions.has(year))return regions.get(year);
   if(loading.has(year))return loading.get(year);
   const promise=(async()=>{
-   const response=await fetcher('assets/history-legislative-turnout-'+year+'.json?v='+(Number(year)===1998?'20261201-lienchiang-plains-reconciled':Number(year)===2004?'20261201-plains-geography2':'20261127-national-crosscheck-v14'),{cache:'default'});
+   const response=await fetcher('assets/history-legislative-turnout-'+year+'.json?v='+(Number(year)===1998?'20261201-lienchiang-plains-reconciled':Number(year)===2004?'20261201-plains-geography2':Number(year)===2024?'20261207-split-town1':'20261127-national-crosscheck-v14'),{cache:'default'});
    if(!response.ok)throw Error('历史选举概况资料 HTTP '+response.status);
    const content=await response.json();
    if(content.schemaVersion!==1||content.year!==year||!content.ballots)
@@ -85,7 +85,12 @@
     (selection.contests===1?verified(local?.county?.[county],overview):null)||
     (selection.contests===1?verified(COUNTY[year]?.[electorate]?.[county],overview):null);
   }else if(scope==='town'){
-   record=verified(local?.town?.[county]?.[area],overview);
+   const district=String(selection.districtNumber||'').replace(/^0+(?=\d)/,'');
+   const split=local?.splitTown?.[county]?.[area];
+   if(electorate==='regional'&&district&&split){
+    record=verified(split[district],overview);
+    source=record?local?.splitTownSources?.[county]?.[area]?.[district]?.url:null;
+   }else record=verified(local?.town?.[county]?.[area],overview);
   }
   if(year===1992&&isNation&&['plains','mountain'].includes(electorate)&&record)source='https://vote.nccu.edu.tw/cec/B1992005.PDF';
   if(!record)return{...overview,historicalOverall:isNation?overall(year):null};
