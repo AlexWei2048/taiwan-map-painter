@@ -1125,7 +1125,7 @@ test('Historical snapshot cache and exports carry schema and provenance metadata
  assert.match(historyView,/assets\/history-2022\.json\?v=20261115-chiayi-rerun-v3/);
  assert.match(historyView,/obj\.schemaVersion!==2/);
  assert.doesNotMatch(historyView,/officialWinnerCorrections/);
- assert.match(historyView,/exportMetadata/);assert.match(historyView,/行政区边界版本/);
+ assert.match(historyView,/exportMetadata/);assert.match(historyView,/行政区范围口径/);assert.doesNotMatch(historyView,/行政区边界版本/);
  assert.doesNotMatch(app,/data-export-history-metadata|appendHistoryExportMetadata|History2022View\.exportMetadata/);
  assert.doesNotMatch(app,/if\(metadata\.length\)height\+=/);
 });

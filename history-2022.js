@@ -720,8 +720,8 @@
   const headerHeight=Math.max(52,headingBaseline+(titleLines.length-1)*(font+1)*1.3+22)+(seatChart?chartHeight+8:composition?font*2.25+12:0);
   const statuses=historicalStatusRows().map(status=>({status,text:status==='vote-tie'?(voteMetric()?'最高票并列（同一渐变标尺）':usesPartyAggregate()?'政党得票并列':'最高票并列（不同政党交错）'):MAP_STATUS_STYLES[status].label}));
   const seatNote=combinedSeats?.complete?(typeof county!=='undefined'&&county?'全台正式席次；下方得票率为当前地图范围。':legislativeYear<2008?'正式席次含区域、少数民族及名单；旧制无独立政党票。':'正式席次含区域、少数民族及名单；得票率分票种。'):combinedSeats?'总席次待核，不绘制席次构成。':'';
-  const boundaries=(currentItems()||[]).map(HistoryCore.historicalBoundaryStatus),boundaryNote=boundaries.includes('unresolved')?'斜线：历史范围或边界待核；不表示选举结果缺失。':boundaries.includes('approximate')?'历史轮廓为近似重建，并非当届精确测绘边界。':'';
-  const seatNoteLines=[seatNote,boundaryNote].filter(Boolean).flatMap(note=>legendTextLines(note,width-36,font*.85));
+  const boundaries=new Set((currentItems()||[]).map(HistoryCore.historicalBoundaryStatus)),boundaryNotes=[boundaries.has('unresolved')?'斜线：历史范围或边界待核；不表示选举结果缺失。':'',boundaries.has('approximate')?'历史轮廓为近似重建，并非当届精确测绘边界。':''];
+  const seatNoteLines=[seatNote,...boundaryNotes].filter(Boolean).flatMap(note=>legendTextLines(note,width-36,font*.85));
   if(kind==='township'&&(historyItems()||[]).some(noElection))statuses.unshift({status:'no-election',text:'无乡镇市区长选举'});
   for(const row of statuses){row.lines=legendTextLines(row.text,width-46-font,font*.9);row.height=Math.max(font*1.85,row.lines.length*font*1.25+8)}
   const noteHeight=seatNoteLines.length?seatNoteLines.length*font*1.2+8:0;
