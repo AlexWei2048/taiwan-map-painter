@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "nature": "regular",
+  "electionDate": "1991-12-21",
+  "status": "research-only; primary election notice, visually transcribed",
+  "baseMain": "035583dade7d3b084787d62cb0b6e96ccd680dbd",
+  "checkedAt": "2026-12-07",
+  "publication": {
+    "publisher": "中央選舉委員會",
+    "noticeDate": "1991-10-22",
+    "noticeNumber": "八十中選一字第三六四七五號",
+    "publication": "司法院公報第33卷第12期",
+    "publicationIssue": "1991-12",
+    "indexUrl": "https://www.judicial.gov.tw/tw/lp-1386-1-240-60.html",
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+    "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+    "pdfPageToPrinted": {
+      "1": 21,
+      "2": 22,
+      "3": 23,
+      "4": 24,
+      "5": 25
+    },
+    "coverage": "印21–23頁：當屆區域法定範圍、分區應選及縣市共享婦保；印24頁：兩類少數民族、全國不分區及僑選合計和分黨婦保門檻。印24–25頁另載競選經費上限，非本批欄位。印25頁末接另一公告，勿混。"
+  },
+  "nonregionalSeats": [
+    {
+      "ballot": "plains",
+      "rawElectorate": "自由地區平地山胞",
+      "seats": 3,
+      "printedPage": 24
+    },
+    {
+      "ballot": "mountain",
+      "rawElectorate": "自由地區山地山胞",
+      "seats": 3,
+      "printedPage": 24
+    },
+    {
+      "ballot": "overseas",
+      "rawElectorate": "僑居國外國民",
+      "seats": 20,
+      "printedPage": 24,
+      "womenMinimumPerParty": "5–10名至少1人；超過10名，每滿10名增1人；無逐黨席次"
+    },
+    {
+      "ballot": "national",
+      "rawElectorate": "全國不分區",
+      "seats": 80,
+      "printedPage": 24,
+      "womenMinimumPerParty": "5–10名至少1人；超過10名，每滿10名增1人；無逐黨席次"
+    }
+  ],
+  "groupQuotaRule": "1991-05-01 增修條文第1條第2項；不足5席無法定女性最低額，5–10席1名，11席以上每滿10席1名。以縣市共享組計，不複製至下屬分區。",
+  "groupQuotaLaw": "https://www.president.gov.tw/Page/294/40726",
+  "scopeCautions": [
+    "整縣市組只原印縣市名稱，district_no及towns_raw留空；不據後屆翻填1991年鄉鎮名。",
+    "印刷備註留白原樣保存；資料核對時得依法確認不足5席未達門檻，不能聲稱公告明印0。",
+    "公告證行政區法定組成，不是歷史測繪多邊形，也不是開票票表或正式當選公告。",
+    "1996數位彙編僅用作比較；不把1991年法定名稱或席次原封帶入1996。"
+  ],
+  "taskMapping": [
+    {
+      "county_raw": "台北市",
+      "audit_area": "台北市",
+      "historical_boundary_task": "6fbb2af25af496ca35304ba0",
+      "reserved_seats_task": "366fddef21c9de752c74af3d",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "高雄市",
+      "audit_area": "原高雄市",
+      "historical_boundary_task": "42ef3ef85da6e429c1cb5516",
+      "reserved_seats_task": "1d5fc9f24d5dc6cf89dbe264",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "台北縣",
+      "audit_area": "新北市／台北县",
+      "historical_boundary_task": "64982e32f8f80ccd31854546",
+      "reserved_seats_task": "b594c3df9ad64affb10ad37c",
+      "reserved_seats_open_in_base": false
+    },
+    {
+      "county_raw": "基隆市",
+      "audit_area": "基隆市",
+      "historical_boundary_task": "af5a436c4418b4f6031f40ff",
+      "reserved_seats_task": "33e49ea50ebbb6712dfe2510",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "宜蘭縣",
+      "audit_area": "宜兰县",
+      "historical_boundary_task": "9b528d04c55f332d622bc95b",
+      "reserved_seats_task": "dfc1058c00d385fe547ecbcd",
+      "reserved_seats_open_in_base": false
+    },
+    {
+      "county_raw": "桃園縣",
+      "audit_area": "桃园市／桃园县",
+      "historical_boundary_task": "50c59fabe2f4755b19858fa5",
+      "reserved_seats_task": "2b1ab348e676fbb5c1672c54",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "新竹縣",
+      "audit_area": "新竹县",
+      "historical_boundary_task": "b355c62bae3ce6431e1d08c8",
+      "reserved_seats_task": "3f28db27a2ac00bd612ad7b5",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "新竹市",
+      "audit_area": "新竹市",
+      "historical_boundary_task": "cb8dc9325cffbf37659a93ac",
+      "reserved_seats_task": "2316f13941d244364e2f6390",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "苗栗縣",
+      "audit_area": "苗栗县",
+      "historical_boundary_task": "6ddc5c448b04540457a6d1ae",
+      "reserved_seats_task": "28ea20bd5b7dbe206643ed5a",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "台中縣",
+      "audit_area": "原台中县",
+      "historical_boundary_task": "f783b05b31fae24d3dcba20a",
+      "reserved_seats_task": "80b42ffdc4792f1a8c8dedc8",
+      "reserved_seats_open_in_base": false
+    },
+    {
+      "county_raw": "台中市",
+      "audit_area": "原台中市",
+      "historical_boundary_task": "feb4ae875139c634fd944868",
+      "reserved_seats_task": "3a9b8a943d3dcb1b51470589",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "彰化縣",
+      "audit_area": "彰化县",
+      "historical_boundary_task": "cce8f5ca0f7a00928c5e7761",
+      "reserved_seats_task": "ae5bd5b96dad4b871ba6cc8c",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "南投縣",
+      "audit_area": "南投县",
+      "historical_boundary_task": "ede2277ebc2b00668ba98d3b",
+      "reserved_seats_task": "f257fe706b6b68658c319d51",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "雲林縣",
+      "audit_area": "云林县",
+      "historical_boundary_task": "e714481c7c6dee303810b6af",
+      "reserved_seats_task": "25636cafe7a826a70a348423",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "嘉義縣",
+      "audit_area": "嘉义县",
+      "historical_boundary_task": "780cf625417d44ddf67bf043",
+      "reserved_seats_task": "0b25f6144bb9de43d22326b5",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "嘉義市",
+      "audit_area": "嘉义市",
+      "historical_boundary_task": "025f4cf2f7f3aea84882903d",
+      "reserved_seats_task": "6df6d342cc671bc0488788fa",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "台南縣",
+      "audit_area": "原台南县",
+      "historical_boundary_task": "664967b3aad79bf9aa57ab30",
+      "reserved_seats_task": "a73e96aacb4e6b7c4a28904c",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "台南市",
+      "audit_area": "原台南市",
+      "historical_boundary_task": "086b0a86760f18e9b23b2dfe",
+      "reserved_seats_task": "7a2c0222fea0dcda64e26d83",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "高雄縣",
+      "audit_area": "原高雄县",
+      "historical_boundary_task": "a9ae3f0d8d1477610ec401df",
+      "reserved_seats_task": "9adf02703bc16153820368c1",
+      "reserved_seats_open_in_base": false
+    },
+    {
+      "county_raw": "屏東縣",
+      "audit_area": "屏东县",
+      "historical_boundary_task": "1ba355c3a6ba73550b79d0b6",
+      "reserved_seats_task": "881195dec2e45441e32b7d16",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "花蓮縣",
+      "audit_area": "花莲县",
+      "historical_boundary_task": "bec987731b82c57458ff0f05",
+      "reserved_seats_task": "228257359b41fe3ed91a583a",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "台東縣",
+      "audit_area": "台东县",
+      "historical_boundary_task": "24e8592770b1a48e9a7fb6a1",
+      "reserved_seats_task": "3e3eb1318b1c2d07dabca1b1",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "澎湖縣",
+      "audit_area": "澎湖县",
+      "historical_boundary_task": "20abc181024f19a6f97faff5",
+      "reserved_seats_task": "fc302abdbf0fb7e2718f4d56",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "金門縣",
+      "audit_area": "金门县",
+      "historical_boundary_task": "ace347997292bea94e1fa301",
+      "reserved_seats_task": "c080faea0f08c13f30769e85",
+      "reserved_seats_open_in_base": true
+    },
+    {
+      "county_raw": "連江縣",
+      "audit_area": "连江县",
+      "historical_boundary_task": "5fff7d2e8ab78596701ed731",
+      "reserved_seats_task": "8aa5255b8d8892167a10c8e0",
+      "reserved_seats_open_in_base": true
+    }
+  ],
+  "totalGeometryTask": "a879e4b75586064855a041ca"
+}

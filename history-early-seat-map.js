@@ -110,7 +110,7 @@ function assemblySummary(m,quota,lists,normalize=norm){
   if(!raw||!g||byCounty.has(key)||q.seats!==g.seats||q.districts?.length!==g.districts||q.shared_across_districts!==(g.districts>1)||q.shared_across_districts&&q.districts.some(d=>d.reserved_seats!==null))throw Error('1991县市共享组与席次不符：'+key);
   byCounty.set(key,q);
  }
- if(m.counties.length!==25||sum(m.counties,g=>g.seats)!==219||sum(m.special,g=>g.seats)!==6||sum([...byCounty.values()],q=>q.reserved_seats??q.provisional_reserved_seats)!==19||sum([...byCounty.values()],q=>q.reserved_seats??0)!==6)throw Error('1991区域及少数民族席次汇总不符');
+ if(m.counties.length!==25||sum(m.counties,g=>g.seats)!==219||sum(m.special,g=>g.seats)!==6||sum([...byCounty.values()],q=>q.reserved_seats??q.provisional_reserved_seats)!==19||sum([...byCounty.values()],q=>q.reserved_seats??0)!==19||[...byCounty.values()].some(q=>q.reserved_seats===null))throw Error('1991区域及少数民族席次汇总不符');
  const rows=lists.groups.map(g=>{
   const q=quota.lists.find(q=>q.ballot===g.ballot&&normalize(q.party)===normalize(g.party));
   if(g.seats>0&&(!q||q.seats!==g.seats)||g.seats===0&&q)throw Error('1991名单配额与政党席次不符');
