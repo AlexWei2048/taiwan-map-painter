@@ -568,6 +568,19 @@ function parliamentSvg(row,conf,totalLeg){
  return g;
 }
 let parliamentDisplay='full';const parliamentSources=new WeakMap();
+function parliamentModes(summaryAvailable){
+ return [['chart','仅半圆图（含过半刻度）'],...(summaryAvailable?[['summary','半圆图＋简洁统计（合计表）']]:[]),['full','半圆图＋完整统计']];
+}
+function parliamentMode(value,summaryAvailable){return parliamentModes(summaryAvailable).some(([key])=>key===value)?value:'full';}
+function parliamentModeTitle(value){return ({chart:'半圆图',summary:'简洁统计',full:'完整统计'})[value]||'完整统计';}
+function applyParliamentMode(cards,mode){
+ for(const card of cards){
+  const shown=card.querySelector('svg[data-seat-only-height]'),original=parliamentSources.get(shown);
+  if(!original)continue;
+  const next=parliamentDisplayGraph(original,mode);
+  shown.replaceChildren(...next.childNodes);shown.setAttribute('viewBox',next.getAttribute('viewBox'));shown.setAttribute('aria-label',next.getAttribute('aria-label'));
+ }
+}
 function parliamentDisplayGraph(original,mode){
  const clone=original.cloneNode(true),height=Number(clone.dataset.seatOnlyHeight),marker=clone.querySelector('[data-seat-scale="linear"]');
  if(!marker||!Number.isFinite(height))return clone;
@@ -583,13 +596,9 @@ function parliamentDisplayGraph(original,mode){
 }
 function renderParliaments(out,rows,conf,totalLeg){
  const section=node('section','trend-parliament-section');
- section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席；民进党居左、国民党居右，明确的传统亲绿或亲蓝政党邻近排列，其余政党和无党籍居中。下方横向席次条按政党席次比例排列，标记为达到过半所需的最少席次（不表示政党结盟）。表格仅列本届参选政党及无党籍；所有民代视图分区域、山地少数民族、平地少数民族及不分区（旧制含侨选）四表，分别统计票数、得票率、候选人数、当选人数及席次变化；底部按党汇总人数及席次变化。为完整显示变化，保留上届有席但本届未参选的政党；— 表示未参选相应票种或资料未核实。政党更名按同一政党统计。席次变化为本届减上届，合计含上届有席但本届未参选的政党，因此可能与可见行变化之和不同；未勾选的上届仍参与计算；缺档、首届或辖区不可比显示 —。合并前原县与原市分别计算。'));
- const toolbar=node('div','trend-actions'),modeLabel=node('label','','显示内容：'),mode=node('select');mode.setAttribute('aria-label','席次图显示内容');
- mode.append(new Option('仅席次图','chart'),...(totalLeg?[new Option('简洁统计（合计表）','summary')]:[]),new Option('完整统计','full'));mode.value=totalLeg||parliamentDisplay!=='summary'?parliamentDisplay:'full';
- modeLabel.append(mode);toolbar.append(modeLabel,node('span','data-help','单图导出与当前显示一致；合并导出仍可独立选择完整表格。'));section.append(toolbar);
+ section.append(node('h4','','历届席次分布'),node('p','data-help','每个圆点代表一席，横条标记过半所需的最少席次；政党排列不表示结盟。'+(totalLeg?'完整统计按四类民代分别列示，合计表仅汇总候选人数、当选人数和席次变化。':'统计表列示本届参选政党及无党籍。')+' 席次变化与上一届可比选举比较；缺档、首届或辖区不可比显示 —。政党更名合并统计；原县、原市分别计算。'));
+ section.dataset.seatSummary=String(!!totalLeg);
  const grid=node('div','trend-parliament-grid');section.append(grid);
- const displays=[];function applyMode(){for(const update of displays)update(mode.value)}
- mode.onchange=()=>{parliamentDisplay=mode.value;applyMode()};
  const groups=new Map();for(const row of rows){if(!groups.has(row.year))groups.set(row.year,[]);groups.get(row.year).push(row)}
  if([...groups.values()].some(list=>list.length>1))grid.classList.add('trend-parliament-paired-grid');
  for(const list of groups.values()){
@@ -599,14 +608,12 @@ function renderParliaments(out,rows,conf,totalLeg){
    if(graph){
     // Keep one detached source for batch exports; never duplicate SVG IDs in the live document.
     const shown=item.querySelector('svg[data-seat-only-height]');parliamentSources.set(shown,graph);
-    displays.push(value=>{
-     const next=parliamentDisplayGraph(graph,value);shown.replaceChildren(...next.childNodes);shown.setAttribute('viewBox',next.getAttribute('viewBox'));shown.setAttribute('aria-label',next.getAttribute('aria-label'));
-    });
+
    }
    item.classList.add('trend-parliament-card');item.dataset.seatYear=String(row.year);item.dataset.seatTitle=row.label+(row.scopeLabel?' · '+row.scopeLabel:'');item.dataset.seatCategory=({all:conf.office==='council'?'所有议员':'所有民代',regional:conf.office==='council'?'区域议员':'区域民代',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',party:'不分区民代'})[conf.electorate]||'';item.dataset.seatMissing=graph?'':(row.reason||'无完整席次资料');if(list.length>1)item.classList.add('trend-parliament-pair');grid.append(item);
   }
  }
- applyMode();out.append(section);
+ out.append(section);
 }
 // Keep the two predecessor jurisdictions in one chronological grid cell.
 function parliamentExportGroups(cards){
@@ -620,20 +627,15 @@ function parliamentExportGroups(cards){
  return groups;
 }
 // Assemble selected seat cards as one vector image, without rasterizing each card.
-function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
+function combinedParliamentGraph(cards,conf,mode,requestedColumns){
  const groups=parliamentExportGroups(cards),gap=18,padding=24,cardWidth=590,inset=10,tileWidth=cardWidth+2*inset,columns=Math.min(groups.length,requestedColumns|| (groups.length<=4?2:groups.length<=9?3:4));
  const width=padding*2+columns*tileWidth+(columns-1)*gap;
  const tiles=groups.map(group=>group.map(card=>{
   const visible=card.querySelector('svg[data-seat-only-height]'),original=parliamentSources.get(visible)||visible,category=card.dataset.seatCategory||'';
   let graph,height;
   if(original){
-   graph=original.cloneNode(true);const box=graph.getAttribute('viewBox').split(/\s+/).map(Number);height=box[3];
-   if(!withTables){
-    const marker=graph.querySelector('[data-seat-scale="linear"]');if(!marker)throw Error('席次图结构异常');
-    while(marker.nextSibling)marker.nextSibling.remove();
-    height=Number(graph.dataset.seatOnlyHeight);
-    graph.setAttribute('viewBox','0 0 '+cardWidth+' '+height);graph.firstElementChild.setAttribute('height',height);
-   }
+   graph=parliamentDisplayGraph(original,mode);
+   height=Number(graph.getAttribute('viewBox').split(/\s+/)[3]);
    if(conf.electorate==='minority'){const heading=graph.querySelector('[data-seat-year]');if(heading)heading.textContent+=' · '+category;}
   }else{
    height=180;graph=svg('svg',{viewBox:'0 0 '+cardWidth+' '+height,'font-family':'Arial, Microsoft YaHei, sans-serif'});
@@ -647,14 +649,14 @@ function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
  const category=conf.electorate==='minority'?'少数民族'+(conf.office==='council'?'议员':'民代'):(cards[0].dataset.seatCategory||'');
  const head=96;
  // A shared party-color key makes the graph-only version readable without tables.
- const legend=new Map();if(!withTables)for(const card of cards)for(const rect of card.querySelectorAll('[data-seat-bar-party]')){const party=rect.getAttribute('data-seat-bar-party');if(!legend.has(party))legend.set(party,rect.getAttribute('fill'));}
+ const legend=new Map();if(mode==='chart')for(const card of cards)for(const rect of card.querySelectorAll('[data-seat-bar-party]')){const party=rect.getAttribute('data-seat-bar-party');if(!legend.has(party))legend.set(party,rect.getAttribute('fill'));}
  const legendItems=[];let lx=padding,ly=0;
  for(const [party,color] of legend){const itemWidth=26+Array.from(party).reduce((n,ch)=>n+(/[^\x00-\x7f]/.test(ch)?13:7),0);if(lx+itemWidth>width-padding){lx=padding;ly+=23}legendItems.push({party,color,x:lx,y:ly});lx+=itemWidth;}
  const contentHeight=Math.max(...tiles.flat().map(t=>t.height)),tileHeight=contentHeight+2*inset;
  const bodyHeight=rows.length*tileHeight+(rows.length-1)*gap;
  const height=head+bodyHeight+(legendItems.length?ly+54:0)+padding;
  const out=svg('svg',{viewBox:'0 0 '+width+' '+height,role:'img','aria-label':title,'font-family':'Arial, Microsoft YaHei, sans-serif',fill:'#31473e'});
- out.append(svg('rect',{width,height,fill:'#f5f7f5'}),svg('rect',{x:padding,y:14,width:width-2*padding,height:65,rx:8,fill:'#fff'}),svg('text',{x:width/2,y:44,'text-anchor':'middle','font-size':25,'font-weight':700,fill:'#24483b'},title),svg('text',{x:width/2,y:65,'text-anchor':'middle','font-size':14,fill:'#63766b'},category+' · '+(withTables?'席次图与统计表':'半圆席次图')));
+ out.append(svg('rect',{width,height,fill:'#f5f7f5'}),svg('rect',{x:padding,y:14,width:width-2*padding,height:65,rx:8,fill:'#fff'}),svg('text',{x:width/2,y:44,'text-anchor':'middle','font-size':25,'font-weight':700,fill:'#24483b'},title),svg('text',{x:width/2,y:65,'text-anchor':'middle','font-size':14,fill:'#63766b'},category+' · '+parliamentModeTitle(mode)));
  let y=head;
  function place(t,x,y,w,h){t.graph.setAttribute('x',x);t.graph.setAttribute('y',y);t.graph.setAttribute('width',w);t.graph.setAttribute('height',h);out.append(t.graph);}
  for(const row of rows){
@@ -681,12 +683,17 @@ function combinedParliamentGraph(cards,conf,withTables,requestedColumns){
 function addParliamentBatchExport(out,conf){
  const sections=[...out.querySelectorAll('.trend-parliament-section')];if(!sections.length)return;
  const cards=[...out.querySelectorAll('.trend-parliament-card')].sort((a,b)=>Number(a.dataset.seatYear)-Number(b.dataset.seatYear));if(!cards.length)return;
- const toolbar=node('div','trend-parliament-export'),title=node('strong','','历届席次图一键导出'),controls=node('div','trend-parliament-export-controls'),formatLabel=node('label','','导出内容'),format=node('select'),columnsLabel=node('label','','排列列数'),columns=node('select');
- format.append(new Option('仅半圆图（含过半刻度）','chart'),new Option('半圆图＋统计表','full'));format.value='full';
+ const toolbar=node('div','trend-parliament-export'),title=node('strong','','历届席次图显示与导出'),controls=node('div','trend-parliament-export-controls'),formatLabel=node('label','','显示与导出内容'),format=node('select'),columnsLabel=node('label','','排列列数'),columns=node('select');
+ const summaryAvailable=sections.some(section=>section.dataset.seatSummary==='true');
+ format.id='parliamentDisplayMode';
+ for(const [value,label] of parliamentModes(summaryAvailable))format.append(new Option(label,value));
+ format.value=parliamentMode(parliamentDisplay,summaryAvailable);
+ function update(){parliamentDisplay=format.value;applyParliamentMode(cards,format.value)}
+ format.onchange=update;update();
  for(const [value,text] of [['0','自动'],['1','1列'],['2','2列'],['3','3列'],['4','4列']])columns.append(new Option(text,value));columns.value='0';
  formatLabel.append(format);columnsLabel.append(columns);controls.append(formatLabel,columnsLabel);
  const status=node('p','data-help'),missing=cards.filter(c=>c.dataset.seatMissing).length,summary=new Set(cards.map(c=>c.dataset.seatYear)).size+' 届 · '+parliamentExportGroups(cards).length+' 个拼图单元（'+cards.length+' 张原图）'+(missing?'（含 '+missing+' 张缺档提示）':'');status.textContent=summary;status.setAttribute('role','status');
- for(const ext of ['SVG','PNG','PDF']){const b=node('button','button quiet','合并导出 '+ext);b.type='button';b.onclick=async()=>{const inputs=[...controls.querySelectorAll('button,select')];inputs.forEach(i=>i.disabled=true);status.textContent=summary;try{const graph=combinedParliamentGraph(cards,conf,format.value==='full',Number(columns.value));await chartExport(graph,(conf.county||'所有县市')+'-历届席次分布-'+(format.value==='full'?'附表格':'半圆图'),ext==='PDF'?'PDF':ext==='PNG',{status});}catch(e){status.textContent=e.message||'导出失败，请重试'}finally{inputs.forEach(i=>i.disabled=false)}};controls.append(b);}
+ for(const ext of ['SVG','PNG','PDF']){const b=node('button','button quiet','合并导出 '+ext);b.type='button';b.onclick=async()=>{const inputs=[...controls.querySelectorAll('button,select')];inputs.forEach(i=>i.disabled=true);status.textContent=summary;try{const graph=combinedParliamentGraph(cards,conf,format.value,Number(columns.value));await chartExport(graph,(conf.county||'所有县市')+'-历届席次分布-'+parliamentModeTitle(format.value),ext==='PDF'?'PDF':ext==='PNG',{status});}catch(e){status.textContent=e.message||'导出失败，请重试'}finally{inputs.forEach(i=>i.disabled=false)}};controls.append(b);}
  toolbar.append(title,controls,status);sections[0].before(toolbar);
 }
 function partySeries(rows,listMode=false,allLegislativeParties=false,retainDemocraticAlliance=false){
