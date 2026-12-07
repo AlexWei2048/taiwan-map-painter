@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07",
+  "sources": {
+    "taipei_villages": {
+      "url": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf",
+      "sha256": "e468f7f015d4d1f9d0e96d163683709df4d6b91ad62a59c170e3e931527b8686"
+    },
+    "taipei_gazette": {
+      "url": "https://web.cec.gov.tw/api/file/ef3d577e-7cf5-497f-afa4-d88488c1524b.pdf",
+      "sha256": "14de0b886c8aa208ec1efe87823fca831d748690bb2f5e70889b5b4d032557f9"
+    },
+    "kaohsiung_electorate": {
+      "url": "https://web.cec.gov.tw/api/file/02376b52-e8ed-456b-bb18-6aac4f68ac5b.pdf",
+      "sha256": "105b0664e3aec17c56ef448b792f1392d682a34b739f68e3b52d117f643a1980"
+    },
+    "kaohsiung_stations": {
+      "url": "https://web.cec.gov.tw/api/file/441811e8-6284-4bc9-9280-5f8d6b95be42.pdf",
+      "sha256": "f677ed538f7828f4e8c31e981f3fb39866da8fbb4581329e35171bab03724b9d"
+    }
+  },
+  "contests": [
+    {
+      "id": "by:legislative:2023-01-08:台北市:3",
+      "villageRows": 62,
+      "stationScopeRows": 233,
+      "stationVoteRows": 0,
+      "archiveSummaryCountFieldsMatched": 30,
+      "existingCoreCountFieldsMatched": 24,
+      "legalVotersScopeNote": "中山區42里；松山區限這屆選區20里。投票所名錄不等於逐所票表。",
+      "candidateOrder": [
+        {
+          "number": 1,
+          "name": "吳怡農",
+          "party": "民主進步黨"
+        },
+        {
+          "number": 2,
+          "name": "王鴻薇",
+          "party": "中國國民黨"
+        },
+        {
+          "number": 3,
+          "name": "蕭赫麟",
+          "party": "無"
+        }
+      ]
+    },
+    {
+      "id": "by:legislative:2011-03-05:高雄市:4",
+      "notice": "高市選二字第1003250012號",
+      "registryAreas": 4,
+      "registeredTotal": 228805,
+      "stationScopeCount": 204,
+      "stationVoteRows": 0,
+      "openQuestion": "性別實際投票合計77,731，開票票數77,730；尚無發出票或已領未投原件足以裁定。"
+    }
+  ]
+}
