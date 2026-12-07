@@ -6224,11 +6224,12 @@
       "acceptance": "按实际运行及自动审计确认；原高雄市与原高雄县分开，少数民族市级统计不分摊、不计席次。"
     },
     "14130cecac8d9396690fe631": {
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "state": "unresolved",
       "researchPR": 180,
       "researchPRs": [
-        180
+        180,
+        284
       ],
       "checkedSources": [
         {
@@ -6248,9 +6249,27 @@
           "locator": "《高雄市行政概況》表15，印刷35頁（PDF 45）；民政局數據。兩屆區域的選舉人數／實投：1991年875075／627839；1996年934369／729099。只做市級對帳。",
           "sha256": "2016a9addb6752c390196e32ac43a7148ccc27f701eacc14bf312a11d416f8d1",
           "access": "研究转录及指纹"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/24%E8%87%BA%E6%9D%B1%E7%B8%A3/01%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人4號職業欄",
+          "sha256": "4a9ad9d8e060133654ae4207776491e540621e010bb73c49c28b0d049afc0d0a",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/20%E8%8A%B1%E8%93%AE%E7%B8%A3/01%E8%8A%B1%E8%93%AE%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人7號經歷第4項",
+          "sha256": "df03cd2aaad38eb12ab488dd0bb5139d9068a65570bbbae6bbbebd19bdd2188f",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；北區區域候選人4號經歷",
+          "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
         }
       ],
-      "decision": "1996年两区8、7席且共同妇女保障名额1席，原表明确；个人现任冲突仍待核。",
+      "decision": "1996年两区8、7席且共同妇女保障名额1席，原表明确；个人现任冲突仍待核。；本批仅逐人现任裁定；#284 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
       "acceptance": "按实际运行及自动审计确认；原高雄市与原高雄县分开，少数民族市级统计不分摊、不计席次。"
     },
     "0e329119ea89d06b646bac0e": {
@@ -7777,6 +7796,691 @@
       "decision": "书面地域不等同历史矢量，边界继续待核。",
       "acceptance": "不关闭未核维度。",
       "evidence": "reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json"
+    },
+    "4ae48d96c1a3010ffe845d78": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        279
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/01%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；PDF第1页下半、第二选区1号、学经历第4项",
+          "sha256": "476f6f2d01ddf8208fe649d146f2989d2a8840fd95668f9fbacd0b47038f6fc8",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#279 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "41686ae7991bb6eaff0c51b0": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        279
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/01%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；PDF第1页下半、第二选区1号、学经历第4项",
+          "sha256": "476f6f2d01ddf8208fe649d146f2989d2a8840fd95668f9fbacd0b47038f6fc8",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#279 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "67d18716f3ba6f05d5b51849": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        280
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/12%E8%8B%97%E6%A0%97%E7%B8%A3/01%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/02%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#280 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "3994bda15b3100fd2b2be9c4": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        280
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/12%E8%8B%97%E6%A0%97%E7%B8%A3/01%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/02%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#280 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "833b10d06954187f952d88d9": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        280
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/12%E8%8B%97%E6%A0%97%E7%B8%A3/01%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/02%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#280 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "da8d9f96f6fa0081330ebc61": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        280
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/12%E8%8B%97%E6%A0%97%E7%B8%A3/01%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/02%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#280 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "e2064b8377a0261acee9e17e": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        280
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/12%E8%8B%97%E6%A0%97%E7%B8%A3/01%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/02%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#280 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "6d81f94f144d35b0dd28b592": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        280
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/12%E8%8B%97%E6%A0%97%E7%B8%A3/01%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "1d22fa5acbe8617c505b46b4c0484e3ad6556b7b900e88d598c23fec2d5cc37e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/16%E5%8D%97%E6%8A%95%E7%B8%A3/02%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "05b18b451a49b13f517e62d51b8d9897f26e06899925245c9dbc10ce79056405",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/17%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；公报逐人职业／经历栏",
+          "sha256": "96b48319847cb0a9c710c6df800700d55e1b71df1e00838b49ee9cc5d93e8c54",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#280 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "c381542989ae104f6e8cba79": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        281
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/19%E5%98%89%E7%BE%A9%E7%B8%A3/01%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人第一選區3號學經歷末項",
+          "sha256": "9d8beec16024dfd2a1e857ca7cb119b44f3269f54103114abedc939f345e9ad2",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/01%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人第二選區2號學經歷第二項",
+          "sha256": "ba00d839c08d8f3dfeb2d3ecfc996faff208e972147f1ac6b0867bab3d283888",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/02%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人第三選區6號學經歷第七項",
+          "sha256": "84f358ba38f017ebca97cec0194de76d14a9f34dd9682c772e1536dff6694f6e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#281 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "7f3d8387dfd7f2d8172f06d1": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        281
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/19%E5%98%89%E7%BE%A9%E7%B8%A3/01%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人第一選區3號學經歷末項",
+          "sha256": "9d8beec16024dfd2a1e857ca7cb119b44f3269f54103114abedc939f345e9ad2",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/01%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人第二選區2號學經歷第二項",
+          "sha256": "ba00d839c08d8f3dfeb2d3ecfc996faff208e972147f1ac6b0867bab3d283888",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/22%E9%AB%98%E9%9B%84%E7%B8%A3/02%E9%AB%98%E9%9B%84%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人第三選區6號學經歷第七項",
+          "sha256": "84f358ba38f017ebca97cec0194de76d14a9f34dd9682c772e1536dff6694f6e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#281 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "8ddfcef0cecb793eea85ec1c": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        282
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人4號現任欄",
+          "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號經歷第三項",
+          "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業與經歷第五項",
+          "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號職業欄",
+          "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號經歷現任段",
+          "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號學經歷",
+          "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人1號職業；學經歷第四項",
+          "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業；經歷首項",
+          "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/02%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人2號職業；經歷末項",
+          "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "d3e0424495502ef9170b9d10": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        282
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人4號現任欄",
+          "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號經歷第三項",
+          "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業與經歷第五項",
+          "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號職業欄",
+          "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號經歷現任段",
+          "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號學經歷",
+          "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人1號職業；學經歷第四項",
+          "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業；經歷首項",
+          "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/02%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人2號職業；經歷末項",
+          "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "1919a56cd415889905a772e1": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        282
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人4號現任欄",
+          "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號經歷第三項",
+          "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業與經歷第五項",
+          "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號職業欄",
+          "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號經歷現任段",
+          "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號學經歷",
+          "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人1號職業；學經歷第四項",
+          "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業；經歷首項",
+          "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/02%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人2號職業；經歷末項",
+          "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "13348c0eac3fbc88d5edc981": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        282
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人4號現任欄",
+          "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號經歷第三項",
+          "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業與經歷第五項",
+          "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號職業欄",
+          "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號經歷現任段",
+          "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號學經歷",
+          "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人1號職業；學經歷第四項",
+          "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業；經歷首項",
+          "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/02%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人2號職業；經歷末項",
+          "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "ef9f725683a9c7b069dc27ea": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        282
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人4號現任欄",
+          "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號經歷第三項",
+          "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業與經歷第五項",
+          "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號職業欄",
+          "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號經歷現任段",
+          "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號學經歷",
+          "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人1號職業；學經歷第四項",
+          "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業；經歷首項",
+          "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/02%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人2號職業；經歷末項",
+          "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "8d851991ec3857138c2e426a": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        282
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/08%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%9F%BA%E9%9A%86%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人4號現任欄",
+          "sha256": "57e3bff03cefe6b9ab707464f8ef9665b67b456fdc3315b3bfd5cab7f30defbc",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/01%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號經歷第三項",
+          "sha256": "65610f0d58902fe2045567c3085ba83f3bc53c67330770072dd8c94f85d9b573",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/09%E6%A1%83%E5%9C%92%E7%B8%A3/04%E6%A1%83%E5%9C%92%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業與經歷第五項",
+          "sha256": "55e852135621eb9480b7190bd9f05ff8d93212d6f43398ba164b361554bf3cee",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/10%E6%96%B0%E7%AB%B9%E5%B8%82/01%E6%96%B0%E7%AB%B9%E5%B8%82%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號職業欄",
+          "sha256": "370fd2ed258ad9735d8f4487c5b219d0422439cac63f594b813760f28abeb6ed",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/11%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人6號經歷現任段",
+          "sha256": "91164927ed889dac08e5e8a9609331527fd9f53c2920a5a9d8848216f8411462",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號學經歷",
+          "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人1號職業；學經歷第四項",
+          "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人3號職業；經歷首項",
+          "sha256": "0442d7fbe8639353ce57c126d61a0bf771b84e6590901042cec1105d918f95c9",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/26%E5%AE%9C%E8%98%AD%E7%B8%A3/02%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；區域候選人2號職業；經歷末項",
+          "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+    },
+    "016cdcaf2c9acd8e91f423ed": {
+      "checkedAt": "2026-12-07",
+      "state": "unresolved",
+      "researchPRs": [
+        283
+      ],
+      "checkedSources": [
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/01%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；下半頁8號職業與經歷",
+          "sha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/02%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC3%E3%80%814%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；下半頁6號現任欄",
+          "sha256": "a8ccb086ba4edc6f29168444cdd2e8df999fe195762650a9c8bb69a547a90a14",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/03%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC5%E3%80%816%E3%80%817%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；上半頁7號職業與經歷末項",
+          "sha256": "3f2ef4e9c77e948e3f5e9394586a3cf492eb06f1b10350339c17088b20319586",
+          "access": "蛋卷研究原件转录；本轮未重取原件"
+        }
+      ],
+      "decision": "本批仅逐人现任裁定；#283 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
     }
   }
 }
