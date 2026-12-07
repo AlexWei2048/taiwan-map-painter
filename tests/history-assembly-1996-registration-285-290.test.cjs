@@ -18,7 +18,7 @@ test('runtime coverage and task library agree on the sixteen accepted county ros
  const matrix={revision:'test',offices:{'national-assembly':{rows,all:[{year:1996,...result.all}],errors:[]}}};
  const q=B.buildTaskLibrary(audit,matrix,require('../sources/backfill-priority.json'));
  for(const county of accepted){assert.ok(!q.records.some(t=>t.county===county&&t.field==='independent_roster'),county);for(const field of ['source_verification','geography_verification','boundary_verification'])assert.ok(q.records.some(t=>t.county===county&&t.field===field),county+' '+field);}
- // Eight further county rosters now have independent source evidence.
- assert.equal(q.records.filter(t=>t.field==='independent_roster'&&t.level==='county').length,1);
+ // Nine further county rosters now have independent source evidence.
+ assert.equal(q.records.filter(t=>t.field==='independent_roster'&&t.level==='county').length,0);
  assert.ok(q.records.some(t=>t.field==='independent_roster'&&t.level==='national'));
 });
