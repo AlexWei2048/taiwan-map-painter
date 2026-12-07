@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "baseline_main": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "office": "township",
+  "date": "1994-01-29",
+  "county": "南投縣",
+  "stage": "research_only_partial",
+  "source": {
+    "title": "《續修南投縣志》卷四政事志",
+    "publisher": "南投縣政府",
+    "gpn": "1010801814",
+    "index_url": "https://www.nantou.gov.tw/big5/hotpic.php?cid=2625&dptid=376480000",
+    "reader_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/index.html",
+    "pages": [
+      {"printed_page":119,"ebook_page":145,"url":"https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/145.jpg","sha256":"8f54775c879c26a6127cc2120c73af7931e2c9955c7cadb33fe28f605cbadbb8","scope":"date, 13 candidate counts, affiliations overall, county tally; cites county committee 1994 real record pp37–45"},
+      {"printed_page":123,"ebook_page":149,"url":"https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg","sha256":"c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e","scope":"tables 1-99 and 1-100; cites province committee 1994 real record p658 and pp680–683 in order"}
+    ],
+    "tier": "municipal_gazette_explicitly_citing_contemporary_originals",
+    "access": "original gazette page images visually checked, plus public text layer; original 1994 books not obtained"
+  },
+  "county_as_printed": {"registered_voters":358703,"ballots_cast":274818,"turnout_pct":"76.61","valid_votes":null,"invalid_votes":null,"candidate_count":34,"contest_count":13,"candidate_recommendations":{"中國國民黨":13,"民主進步黨":2,"無黨籍":19},"elected_recommendations":{"中國國民黨":9,"無黨籍":4}},
+  "conflicts": {
+    "竹山鎮":{"ballots_cast_raw":61681,"registered_voters":41571,"turnout_raw":"76..21","published_total_minus_other_raw_cells":31701,"cast_for_import":null,"decision":"该格超过选举人数；候选人得票和推荐在另一张表中独立刊载。残差31701不是实投证据，亦不以投票率反推。"},
+    "rate_mismatches":{"埔里鎮":{"published":"75.79","calculated":"75.78"},"草屯鎮":{"published":"79.97","calculated":"79.96"},"名間鄉":{"published":"82.00","calculated":"81.93"}},
+    "county_cast":{"sum_of_all_13_literal_rows":304798,"printed":274818,"decision":"保留县志正文和表合计都给出的原值，作为县汇总来源主张，不当作所有乡镇已对账。"}
+  },
+  "unresolved":["其余21名参选人逐人资料","正式原始开票表及正式当选公告","所有号次、有效票、无效票及未确认的性别、现任","竹山镇实投、三处原印投票率差异"],
+  "policy":"保留候选人、票数、推荐的来源等级；不新造候选人、不替换旧票、不确认全场完整。水里与信义为书上所载单候选人，但本包仍不计算有效/无效票。"
+}
