@@ -1,0 +1,31 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),T=require('../history-trends.js'),P=require('../history-legislative-turnout.js');
+const n=(party,votes,county='')=>({type:'legislative',electorate:'party',level:county?'county':'national',county,party,votes});
+const rows=[n('甲党',60),n('乙党',40),n('甲党',30,'甲县'),n('乙党',20,'甲县'),n('甲党',30,'乙县'),n('乙党',20,'乙县')];
+const list={year:2024,elections:[{office:'legislative',election_id:'e'}],contests:[{contest_id:'p',election_id:'e',electorate:'party',valid_votes:100}],rows};
+const conf={office:'legislative',electorate:'party',county:'甲县'};
+test('county list vote totals cannot offset independent profile discrepancies',async()=>{
+ const profile={schemaVersion:1,year:2024,ballots:{party:{county:{甲县:[80,52,50,2],乙县:[80,52,50,2]}}}};
+ await P.load(2024,async()=>({ok:true,json:async()=>profile}));
+ assert.equal(T.legislativeVoteShares(list,conf)[0].valid,50);
+ const shifted=rows.map((r,i)=>i===2?{...r,votes:29}:i===4?{...r,votes:31}:r);
+ assert.equal(T.legislativeVoteShares({...list,rows:shifted},conf)[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...list,rows:shifted},{...conf,county:'乙县'})[0].complete,false);
+ assert.equal(T.legislativeVoteShares({...list,rows:shifted},{...conf,county:''})[0].valid,100);
+ assert.equal(T.legislativeVoteEvidence(list,'party','甲县','',rows.filter(r=>r.county==='乙县')).complete,true);
+ const wrong=rows.filter(r=>r.county==='甲县').map((r,i)=>({...r,votes:i?21:29}));
+ assert.equal(T.legislativeVoteEvidence(list,'party','甲县','',wrong).complete,false);
+ assert.equal(T.legislativeVoteShares({...list,year:2004,geographicProfiles:{party:{county:{甲县:[80,52,49,3]}}}},conf)[0].valid,50);
+});
+test('regional county and district profiles are checked at their own geographic grain',()=>{
+ const contests=[1,2].map(i=>({contest_id:'r'+i,election_id:'e',electorate:'regional',county_name:'甲县',district_name:'甲县第'+i+'选区',seats:1,valid_votes:50}));
+ const candidacies=contests.map((c,i)=>({contest_id:c.contest_id,ballot_number:1,candidate_name:'人'+i,party_name:'甲党',votes:50}));
+ const rr=contests.map((c,i)=>({type:'legislative',electorate:'regional',level:'county',county:'甲县',district:c.district_name,number:1,name:'人'+i,party:'甲党',votes:50}));
+ const snapshot={year:2024,elections:list.elections,contests,candidacies,rows:rr,geographicProfiles:{regional:{county:{甲县:[120,102,100,2]},district:{甲县:{'1':[60,51,50,1]}}}}};
+ assert.equal(T.legislativeVoteEvidence(snapshot,'regional','甲县','',rr).valid,100);
+ assert.equal(T.legislativeVoteEvidence(snapshot,'regional','甲县','1',rr.slice(0,1)).valid,50);
+ const bad={...snapshot,geographicProfiles:{regional:{county:{甲县:[120,102,99,3]},district:{甲县:{'1':[60,51,49,2]}}}}};
+ assert.equal(T.legislativeVoteEvidence(bad,'regional','甲县','',rr).complete,false);
+ assert.equal(T.legislativeVoteEvidence(bad,'regional','甲县','1',rr.slice(0,1)).complete,false);
+ assert.equal(T.legislativeVoteEvidence(bad,'regional','甲县','2',rr.slice(1)).valid,50);
+});

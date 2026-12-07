@@ -2,6 +2,7 @@
 (function(root){
 'use strict';
 const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
+const Turnout=typeof module!=='undefined'&&module.exports?require('./history-legislative-turnout.js'):root.HistoryLegislativeTurnout;
 const MERGED={'台北县':'新北市','桃园县':'桃园市','台中县':'台中市','台南县':'台南市','高雄县':'高雄市'};
 const modern=n=>MERGED[n]||n;
 const sum=(rows,key)=>rows.length&&rows.every(r=>Number.isFinite(r[key]))?rows.reduce((s,r)=>s+r[key],0):null;
@@ -295,6 +296,17 @@ function legislativeVoteEvidence(snapshot,ballot,county,focus,rows,normalize=Str
  const shown=map(rows,rawKey);
  if(!shown||!rows.length)return fail('得票记录缺失、重复或推荐政党待核');
  const sum=m=>[...m.values()].reduce((n,v)=>n+v,0);
+ // A county or district profile is independent of the displayed candidate
+ // rows. Do not use a whole-county denominator for one of several districts,
+ // nor an ordinary voter profile for pre-2008 calculated list votes.
+ const checkedLocal=(valid,district='',wholeCounty=false)=>{
+  if(!county||ballot==='party'&&old)return ok(valid);
+  const profiles=snapshot.geographicProfiles?.[ballot];
+  const records=district?[profiles?.district?.[county]?.[district]]:[profiles?.county?.[county]];
+  const values=[...records.map(r=>r?.[2]),...(Turnout?.voteDenominators?.(snapshot.year,ballot,county,district)||[])];
+  if(district&&wholeCounty)values.push(profiles?.county?.[county]?.[2],...(Turnout?.voteDenominators?.(snapshot.year,ballot,county)||[]));
+  return values.some(n=>Number.isSafeInteger(n)&&n>=0&&n!==valid)?fail('地方独立有效票统计与得票记录不一致'):ok(valid);
+ };
  const direct=(cs,list)=>{
   const wantedIds=new Set(cs.map(c=>c.contest_id)),records=(snapshot.candidacies||[]).filter(c=>wantedIds.has(c.contest_id)),byId=new Map(cs.map(c=>[c.contest_id,c]));
   const evidence=directContestVotes(cs,records,normalize);
@@ -307,7 +319,12 @@ function legislativeVoteEvidence(snapshot,ballot,county,focus,rows,normalize=Str
   if(!county){const year=Number(snapshot.year),quotas=year===1992?[119,3,3]:year===1995?[122,3,3]:[1998,2001,2004].includes(year)?[168,4,4]:[2008,2012,2016,2020,2024].includes(year)?[73,3,3]:null,expected=quotas?.[['regional','plains','mountain'].indexOf(ballot)];
    if(!Number.isSafeInteger(expected)||cs.some(c=>!Number.isSafeInteger(c.seats)||c.seats<=0)||cs.reduce((n,c)=>n+c.seats,0)!==expected)return fail('当届法定选区目录尚未核全');
   }
-  return direct(cs,shown);
+  const evidence=direct(cs,shown);
+  if(!evidence.complete)return evidence;
+  const number=focus?String(Core.districtNumber(focus)||''):'';
+  // A focus without a recognized number cannot use a whole-county total.
+  if(focus&&!number)return evidence;
+  return checkedLocal(evidence.valid,number,!!focus&&all.filter(c=>norm(c.county_name)===county).length===1);
  }
  const nationalRows=(snapshot.rows||[]).filter(r=>r.type==='legislative'&&r.electorate===ballot&&r.level==='national');
  const national=map(nationalRows,rawKey);
@@ -327,7 +344,10 @@ function legislativeVoteEvidence(snapshot,ballot,county,focus,rows,normalize=Str
  }
  if(!same(rollup,national))return fail('县市汇总与全国逐项票数未对账');
  if((ballot!=='party'||!old)&&shown.size!==national.size)return fail('地方候选人或政党名录不完整');
- return ok(sum(shown));
+ // Match the requested county itself as well as the national roll-up.
+ const local=map(countyRows.filter(r=>norm(r.county)===county),rawKey);
+ if(!same(local,shown))return fail('展示票表与当届县市记录不一致');
+ return checkedLocal(sum(shown));
 }
 // Party shares come from one ballot and one geographic grain. The combined
 // national view uses the party-list allocation vote, never adds four ballots.

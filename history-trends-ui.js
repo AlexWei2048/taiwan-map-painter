@@ -94,7 +94,12 @@ async function load(){
    try{
     const derived=!needsParticipation&&S.summaryYears(conf.office,[year]).length?summary?.years?.[year]:null;
     if(S.yearValid(derived,conf))result[i]={year,summary:derived};
-    else result[i]={year,snapshot:await snapshot(conf.office,year)}
+    else {
+     // Load the already-published independent ballot profiles before caching
+     // county trends; unavailable profiles do not invent a denominator.
+     const [shard]=await Promise.all([snapshot(conf.office,year),conf.office==='legislative'&&conf.county?window.HistoryLegislativeTurnout?.load(year).catch(()=>null):null]);
+     result[i]={year,snapshot:shard};
+    }
    }catch(e){result[i]={year,error:e.message}}
    if(token!==request)return;
    $('trendStatus').textContent='已载入 '+(++finished)+' / '+loadYears.length+' 届（含上届对比资料）…';

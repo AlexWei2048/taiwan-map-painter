@@ -94,7 +94,14 @@
   return{...overview,...record,turnoutGroups:groups,historicalOverall:null,
    turnoutSource:source||(year===1992?SOURCES[year]:year>=2020?'https://github.com/kiang/db.cec.gov.tw':'https://github.com/MISNUK/CECDataSet')};
  }
- const api={NATIONAL,WHOLE_ELECTION,COUNTY,national,overall,load,enrich};
+ // Expose independent denominators without filtering disagreements against the
+ // candidate tally first. Missing profiles remain unknown, not zero.
+ function voteDenominators(year,electorate,county,district=''){
+  const local=regions.get(Number(year))?.ballots?.[electorate];
+  const records=district?[local?.district?.[county]?.[district]]:[local?.county?.[county],COUNTY[Number(year)]?.[electorate]?.[county]];
+  return [...new Set(records.map(r=>r?.[2]).filter(n=>Number.isSafeInteger(n)&&n>=0))];
+ }
+ const api={NATIONAL,WHOLE_ELECTION,COUNTY,national,overall,load,enrich,voteDenominators};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLegislativeTurnout=api;
 })(typeof window==='undefined'?{}:window);
