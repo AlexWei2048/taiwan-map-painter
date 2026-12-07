@@ -1,0 +1,54 @@
+{
+  "edition": 1,
+  "date": "1989-12-02",
+  "office": "legislative",
+  "electorate": "regional",
+  "baseMain": "0a12daa35270dd97b8c1aecd6c8de2627d1a38bd",
+  "sources": {
+    "ntpc": {
+      "publisher": "新北市政府主計處",
+      "title": "新北市統計要覽・行政組織",
+      "url": "https://www.bas.ntpc.gov.tw/uploaddowndoc?dis=bas22&file=bas22%2F201910081453432.pdf&filedisplay=3-%E8%A1%8C%E6%94%BF%E7%B5%84%E7%B9%94.pdf&flag=doc",
+      "pdfPages": [14, 15],
+      "printedPages": ["3-14", "3-15"],
+      "table": "3-7",
+      "sha256": "2522731e1932162bd3a291dee7423c91b4c757b8664b8f790a9a359432f47ba8",
+      "record": "第01屆增額 78/12/02",
+      "attribution": "新北市選舉委員會、中央選舉委員會"
+    },
+    "klcg": {
+      "publisher": "基隆市政府主計處",
+      "title": "基隆市統計要覽・行政組織",
+      "url": "https://www.klcg.gov.tw/wSite/public/Attachment/02203/f1729125789434.pdf",
+      "pdfPages": [29, 30],
+      "printedPages": ["3-28", "3-29"],
+      "table": "3-7",
+      "sha256": "4df899db4034c09f6ef5f0648b6348b0a113b8bbcf29bbab2b521f93f049500b",
+      "record": "第一屆 78 12 02",
+      "attribution": "中央選舉委員會"
+    },
+    "tncg": {
+      "publisher": "臺南市政府主計處",
+      "title": "臺南市統計要覽・行政組織",
+      "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
+      "pdfPages": [160, 161],
+      "table": "3-7",
+      "sha256": "09fb323c6fae286f92905e64ea2fa6c1155098ab6f91b974555d995c6a819381",
+      "record": "第 1 屆(增額) 78/12/02",
+      "attribution": "中文頁印台南市選委會；英文續表印 Eelection Commission of Tainan County",
+      "caveat": "同表長註提 75/12/06 大選區，該日不同於本行明印 78/12/02；不把前屆地域套在本行。"
+    }
+  },
+  "comparison": {
+    "staging": "sources/history-expansion/legislative-1989-secondary-staging.json",
+    "matchingCoreFields": 10,
+    "fieldsInConflict": 2,
+    "conflicts": [
+      {"county": "臺南縣", "field": "ballots_cast", "yearbook": 419947, "staging": 417947, "difference": 2000},
+      {"county": "臺南縣", "field": "valid_votes", "yearbook": 405675, "staging": 403675, "difference": 2000}
+    ],
+    "decision": "retain_both_pending_candidate_returns",
+    "scope": "county aggregates and printed demographic counts only, not independent verification of individual ballots or names",
+    "taskIds": ["4abaaf0422b764d1ef2808cd", "4d9ae4f6f635f8f722738d7f", "ecea9e7821483db9b047272d"]
+  }
+}
