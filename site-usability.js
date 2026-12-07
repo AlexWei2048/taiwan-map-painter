@@ -21,9 +21,23 @@
  retry.className='button quiet';retry.type='button';retry.textContent='重试';retry.hidden=true;
  overlay.append(message,retry);canvas.append(overlay);
  const results=get('historyResultSection'),resultsJump=get('mobileResultsJump');
- const blockedControls=[get('map'),get('mapNumberKey'),results,resultsJump,
+ // The map legend can move outside the canvas, and early archives create their own
+ // SVG and legend. Resolve controls at each transition instead of freezing the list.
+ const blockedControls=()=>[get('map'),get('mapNumberKey'),results,resultsJump,
+  get('mapDataRail'),get('earlyHistoryMap'),get('earlyHistoryLegend'),get('early1989SpecialNav'),
   get('skipMap'),get('returnParentMap'),get('returnTaiwanMap'),canvas.querySelector('.zoom-controls'),
-  document.querySelector('.header-menu.export-menu'),document.querySelector('.regions-panel')].filter(Boolean);
+  document.querySelector('.header-menu.export-menu'),document.querySelector('.regions-panel'),
+  document.querySelector('.map-rail-toggle'),document.querySelector('.map-rail-splitter')].filter(Boolean);
+ const ownedLocks=new Set();let ownsJumpDisabled=false;
+ function syncLocks(elements,blocked){
+  const next=new Set(blocked?elements:[]);
+  for(const element of ownedLocks)if(!next.has(element)){element.removeAttribute('inert');ownedLocks.delete(element)}
+  for(const element of next)if(!element.hasAttribute('inert')){element.setAttribute('inert','');ownedLocks.add(element)}
+  if(resultsJump){
+   if(blocked&&!resultsJump.disabled){resultsJump.disabled=true;ownsJumpDisabled=true}
+   else if(!blocked&&ownsJumpDisabled){resultsJump.disabled=false;ownsJumpDisabled=false}
+  }
+ }
  // Only the office and year selectors may remain interactive while their dependent data is stale.
  const dependentIds=['historyElectorate','historyScale','historyCounty','historyFocus','historyTownFocus','historyTownBoundaries','historyMetric','historyParty','historyCandidateScope','historyCandidate','historyResetFilters'];
  function dependentControls(){
@@ -35,8 +49,11 @@
  };
  function sync(){
   const current=status.textContent.trim();
-  const archive=document.body.classList.contains('history-mode')&&!status.hidden;
-  const busy=archive&&current.startsWith('正在'),failed=archive&&/载入失败|未能载入/.test(current);
+  const classes=document.body.classList;
+  const archive=(classes.contains('history-mode')||classes.contains('early-history-mode'))&&!classes.contains('by-election-mode')&&!status.hidden;
+  // All archive loaders use this status exclusively for loading or failure.
+  // Unknown nonempty states fail closed rather than exposing the prior election.
+  const busy=archive&&current.startsWith('正在'),failed=archive&&!!current&&!busy;
   const blocked=busy||failed;
   const restoreFocus=!blocked&&overlay.contains(document.activeElement);
   canvas.classList.toggle('history-loading',blocked);
@@ -46,15 +63,16 @@
   retry.hidden=!failed;
   message.textContent=failed?'选举资料暂时无法载入。':'正在载入所选选举…';
   get('map')?.setAttribute('aria-busy',String(busy));
-  const dependent=dependentControls();
-  if(blocked&&dependent.some(element=>element===document.activeElement))get('historyYear')?.focus({preventScroll:true});
-  for(const element of [...blockedControls,...dependent])element.toggleAttribute('inert',blocked);
-  if(resultsJump)resultsJump.disabled=blocked;
+  const elements=[...blockedControls(),...dependentControls()];
+  if(blocked&&elements.some(element=>element===document.activeElement||element.contains?.(document.activeElement)))get('historyYear')?.focus({preventScroll:true});
+  syncLocks(elements,blocked);
  }
  new MutationObserver(sync).observe(status,{attributes:true,attributeFilter:['hidden'],childList:true,subtree:true,characterData:true});
  new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});
  // Township controls and option-finder buttons can be created after loading starts.
  const controls=get('historyControls');if(controls)new MutationObserver(sync).observe(controls,{childList:true,subtree:true});
+ const mapWrapper=get('mapWithKey');if(mapWrapper)new MutationObserver(sync).observe(mapWrapper,{childList:true});
+ new MutationObserver(sync).observe(canvas,{childList:true});
  sync();
 })();
 

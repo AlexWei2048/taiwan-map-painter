@@ -4950,3 +4950,23 @@ test('Early historical province and assembly map geometry, badges and fitted SVG
  assert.ok(await page.locator('#earlyHistoryMap path[data-map-status]').count()>1);
  assert.equal(await page.locator('#earlyHistoryMap [data-decoration="scale-bar"]').count(),1);
 });
+
+
+test('History special archive failure locks the detached desktop map rail and retries',async t=>{
+ const page=await pageFor(t,{width:1760,height:1000});
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
+ await page.locator('#mapDataRail').waitFor({state:'visible'});
+ await page.route('**/assets/history-provincial-council-1994.json*',route=>route.fulfill({status:503,body:'Unavailable'}),{times:1});
+ await page.locator('#historyOffice').selectOption('provincial-council');
+ const retry=page.locator('#canvas').getByRole('button',{name:'重试',exact:true});
+ await retry.waitFor({state:'visible'});
+ assert.match(await page.locator('#historyLoadStatus').textContent(),/读取失败/);
+ assert.equal(await page.locator('#mapDataRail').getAttribute('inert'),'');
+ assert.equal(await page.locator('#mapDataRail').isVisible(),false);
+ assert.equal(await page.locator('#map').getAttribute('inert'),'');
+ await retry.click();
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'provincial-council',year:1994}),{},{timeout:60000});
+ assert.equal(await page.locator('#mapDataRail').getAttribute('inert'),null);
+ assert.equal(await page.locator('#map').getAttribute('inert'),null);
+});
