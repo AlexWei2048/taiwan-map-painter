@@ -602,6 +602,21 @@
    if(!validProfile(summary.national,sums[2])||summary.national.some((v,i)=>v!==sums[i]))throw Error('1992年区域全区投票概况未能对账');
    profile.national=summary.national;
   }
+  // Official notice establishes whole-county legal scope, not historical geometry.
+  const islandNotice=archive.islandLegalScopeNotice;
+  if(islandNotice){
+   if(!islandNotice.source||!islandNotice.reference||!islandNotice.sha256||islandNotice.districts?.length!==2)
+    throw Error('1992年金门连江法定范围公告不全');
+   for(const [county,number,componentsRaw] of [['金门县',1,'金門縣'],['连江县',2,'連江縣']]){
+    const matches=islandNotice.districts.filter(d=>d.county===county&&d.number===number&&d.componentsRaw===componentsRaw&&d.seats===1);
+    const cs=enriched.filter(c=>c.electorate==='regional'&&c.county_name===county&&c.district_name===county&&c.seats===1);
+    if(matches.length!==1||cs.length!==1)throw Error('1992年法定范围与选区不符：'+county);
+   }
+   enriched=enriched.map(c=>{
+    const d=islandNotice.districts.find(d=>c.electorate==='regional'&&c.county_name===d.county&&c.district_name===d.county);
+    return d?{...c,scope_names:[d.county],scope_evidence:{kind:'verified-historical-legal-text',source:islandNotice.source,reference:islandNotice.reference,components_raw:d.componentsRaw,sha256:islandNotice.sha256,geometryVerified:false}}:c;
+   });
+  }
   const inventory=archive.kinmenPollingStationInventory;
   const verifiedRegionalScopes=[];
   if(inventory?.source&&inventory.stationCount===38&&inventory.polls?.length===38){
@@ -688,7 +703,7 @@
    const [response,local]=await Promise.all([
 
     fetcher('assets/history-legislative-'+year+'.json?v='+(Number(year)===2004?'20261201-plains-geography2':'20261124-vote-reconciliation-v4'),{cache:'default'}),
-    [1992,2001].includes(year)?fetcher('assets/history-legislative-'+year+'-local.json?v='+(year===1992?'9':'1')).then(response=>{
+    [1992,2001].includes(year)?fetcher('assets/history-legislative-'+year+'-local.json?v='+(year===1992?'10':'1')).then(response=>{
      if(!response.ok)throw Error(year+'年地方得票资料 HTTP '+response.status);
      return response.json();
     }):null,
