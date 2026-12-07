@@ -1,0 +1,535 @@
+{
+  "baseline": "bfd20154da7d86dd9cc2c40adf362f024b8bbb6a",
+  "fields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "totals": {
+    "counties": 23,
+    "districts": 149,
+    "towns": 348,
+    "matching_fields": 1365
+  },
+  "national_index": {
+    "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/C/00_000_00_000_0000.json",
+    "sha256": "2da138290910a04dda656750d1a2e681c3fe77dce2fdad9bb2593a19caa7986a"
+  },
+  "scope": "2002-01-26 regional county and provincial-city councils",
+  "counties": [
+    {
+      "county": "臺北縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_001_00_000_0000.json",
+      "sha256": "f8c896a43657f65164badaa9b2af558f93325d6baa2981688a772002ecf17e86",
+      "counties": 1,
+      "districts": 10,
+      "towns": 29,
+      "matching_fields": 114
+    },
+    {
+      "county": "宜蘭縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_002_00_000_0000.json",
+      "sha256": "54dfed1094f0896c17352a5b0231c4a82f225ffafcac0a13960c94f681b4c0a9",
+      "counties": 1,
+      "districts": 10,
+      "towns": 12,
+      "matching_fields": 48
+    },
+    {
+      "county": "桃園縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_003_00_000_0000.json",
+      "sha256": "e9ebd0b794e4af585a0fabdfd66f2379bcf39c4a73bc4fbbce5fdb73017fee04",
+      "counties": 1,
+      "districts": 12,
+      "towns": 13,
+      "matching_fields": 51
+    },
+    {
+      "county": "新竹縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_004_00_000_0000.json",
+      "sha256": "2ee5e41dcff7342ffd7c0a5ff656121ebbf2f8e6129cefc83570cb3842034231",
+      "counties": 1,
+      "districts": 9,
+      "towns": 13,
+      "matching_fields": 52
+    },
+    {
+      "county": "苗栗縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_005_00_000_0000.json",
+      "sha256": "8c728b6353bd16b511e859cca87b8e83bda8fe4ab05e78d291bb9a59f6950de1",
+      "counties": 1,
+      "districts": 6,
+      "towns": 18,
+      "matching_fields": 72
+    },
+    {
+      "county": "臺中縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_006_00_000_0000.json",
+      "sha256": "4e9910b450b7acf3d8eda7b77ba6ef21b3a0e15a40ba3aa745478c6790223cef",
+      "counties": 1,
+      "districts": 8,
+      "towns": 21,
+      "matching_fields": 84
+    },
+    {
+      "county": "彰化縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_007_00_000_0000.json",
+      "sha256": "b244b21e0ccd23fffeeef037b95f184a127e2d072c2587cca620985d369b2bcd",
+      "counties": 1,
+      "districts": 8,
+      "towns": 26,
+      "matching_fields": 104
+    },
+    {
+      "county": "南投縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_008_00_000_0000.json",
+      "sha256": "bf8b15e569b2dceaf247659f1f9de4427ffc0fcadea9cd10e2d743ae4a83172e",
+      "counties": 1,
+      "districts": 5,
+      "towns": 13,
+      "matching_fields": 44
+    },
+    {
+      "county": "雲林縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_009_00_000_0000.json",
+      "sha256": "dacec815a6a0b7f98cf93aa8e94ce75563ae786ec07b235fc61590d08295ee7e",
+      "counties": 1,
+      "districts": 6,
+      "towns": 20,
+      "matching_fields": 80
+    },
+    {
+      "county": "嘉義縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_010_00_000_0000.json",
+      "sha256": "9dc49d3622722d7a4cc50a4ff2d478e8ad2bf7040c4132005e20ca2b206685a5",
+      "counties": 1,
+      "districts": 6,
+      "towns": 18,
+      "matching_fields": 72
+    },
+    {
+      "county": "臺南縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_011_00_000_0000.json",
+      "sha256": "f64adb616f03374ffcee905b5783f093729d72653ab5243599dc96e402e904c7",
+      "counties": 1,
+      "districts": 10,
+      "towns": 31,
+      "matching_fields": 124
+    },
+    {
+      "county": "高雄縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_012_00_000_0000.json",
+      "sha256": "970bcc54e3255f5c09a73ce61c1d616b0ee879d60de547757f66926d56b39171",
+      "counties": 1,
+      "districts": 6,
+      "towns": 27,
+      "matching_fields": 108
+    },
+    {
+      "county": "屏東縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_013_00_000_0000.json",
+      "sha256": "e379c07b166b011e9e76a8c9a00e9ddba8d4d86a49886d35f3d7d82c3342235e",
+      "counties": 1,
+      "districts": 7,
+      "towns": 33,
+      "matching_fields": 132
+    },
+    {
+      "county": "臺東縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_014_00_000_0000.json",
+      "sha256": "87ee97b74f56dbfad6a8a203260a8286bcaa6d1118742cf925e6fa8b4b368153",
+      "counties": 1,
+      "districts": 5,
+      "towns": 16,
+      "matching_fields": 64
+    },
+    {
+      "county": "花蓮縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_015_00_000_0000.json",
+      "sha256": "5ec1c509ac430b593838046a312c6dfa578561959898c6b38f8d49bfd330b330",
+      "counties": 1,
+      "districts": 4,
+      "towns": 13,
+      "matching_fields": 52
+    },
+    {
+      "county": "澎湖縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_016_00_000_0000.json",
+      "sha256": "f54d82a7bc69dc3ace8e9fe5c5a3bfa7b43a4b4da42f51cc8d2d4648ffbebacc",
+      "counties": 1,
+      "districts": 6,
+      "towns": 6,
+      "matching_fields": 24
+    },
+    {
+      "county": "連江縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_023_00_000_0000.json",
+      "sha256": "6ee05b65b1457e1b7d56f03d1602def800bc8269c12f87fbf1123581326b4304",
+      "counties": 1,
+      "districts": 4,
+      "towns": 4,
+      "matching_fields": 0
+    },
+    {
+      "county": "金門縣",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_022_00_000_0000.json",
+      "sha256": "4ced1ffbe90656540e61836a326a960a72b7486a4771c8052b596eb043a51f2b",
+      "counties": 1,
+      "districts": 1,
+      "towns": 6,
+      "matching_fields": 24
+    },
+    {
+      "county": "基隆市",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_017_00_000_0000.json",
+      "sha256": "a454f76e87caa5c41b93474d4775864be6355592395040e23ca0d95b408e7a89",
+      "counties": 1,
+      "districts": 7,
+      "towns": 7,
+      "matching_fields": 28
+    },
+    {
+      "county": "新竹市",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_018_00_000_0000.json",
+      "sha256": "1a8d923a480873829bbe3d5d9001a10b3aca8b7975bca42c64a7397196ccc345",
+      "counties": 1,
+      "districts": 5,
+      "towns": 5,
+      "matching_fields": 20
+    },
+    {
+      "county": "臺中市",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_019_00_000_0000.json",
+      "sha256": "8a9796ccb863af7bd4719ca5b37613b62c7ceca30c4201c0a8b68b5225c73d7e",
+      "counties": 1,
+      "districts": 6,
+      "towns": 8,
+      "matching_fields": 32
+    },
+    {
+      "county": "嘉義市",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_020_00_000_0000.json",
+      "sha256": "2cf50ac704e9af70f05195cf898deb3e23f2b94d60babe718a73c4c9dac4227b",
+      "counties": 1,
+      "districts": 2,
+      "towns": 2,
+      "matching_fields": 8
+    },
+    {
+      "county": "臺南市",
+      "url": "https://db.cec.gov.tw/static/elections/data/profiles/ELC/T2/T1/8178fcf3d7aabd51203614f208b75031/D/01_021_00_000_0000.json",
+      "sha256": "f9738bfb67d049f009b883e90bcfd81491d0026a32bb222271c69ca9b13073f1",
+      "counties": 1,
+      "districts": 6,
+      "towns": 7,
+      "matching_fields": 28
+    }
+  ],
+  "raw_differences": [
+    {
+      "contest_id": "2002-council:台北县:regional:第3选举区",
+      "town": "永和市",
+      "source_town": "永和市",
+      "source_group": "01_001_03_000_0000",
+      "source_dept": "003",
+      "cec_web": [
+        163865,
+        62264,
+        61511,
+        753
+      ],
+      "runtime": [
+        163865,
+        62260,
+        61511,
+        749
+      ],
+      "runtime_source": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O%3A88%3AI%3E%3A898%3B8888"
+    },
+    {
+      "contest_id": "2002-council:桃园县:regional:第6选举区",
+      "town": "大溪镇",
+      "source_town": "大溪鎮",
+      "source_group": "01_003_06_000_0000",
+      "source_dept": "006",
+      "cec_web": [
+        57694,
+        30335,
+        29958,
+        377
+      ],
+      "runtime": [
+        54935,
+        30335,
+        29958,
+        377
+      ],
+      "runtime_source": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O:88:I>:8;8>8888"
+    },
+    {
+      "contest_id": "2002-council:南投县:regional:第3选举区",
+      "town": "水里乡",
+      "source_town": "水里鄉",
+      "source_group": "01_008_03_000_0000",
+      "source_dept": "006",
+      "cec_web": [
+        13429,
+        8402,
+        8323,
+        79
+      ],
+      "runtime": [
+        16606,
+        10206,
+        10110,
+        96
+      ],
+      "runtime_source": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O%3A88%3AI%3E%3A8%408%3B8888"
+    },
+    {
+      "contest_id": "2002-council:南投县:regional:第3选举区",
+      "town": "鱼池乡",
+      "source_town": "魚池鄉",
+      "source_group": "01_008_03_000_0000",
+      "source_dept": "007",
+      "cec_web": [
+        16606,
+        10206,
+        10110,
+        96
+      ],
+      "runtime": [
+        13429,
+        8402,
+        8323,
+        79
+      ],
+      "runtime_source": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O%3A88%3AI%3E%3A8%408%3B8888"
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第1选举区",
+      "town": "南竿乡",
+      "source_town": "南竿鄉",
+      "source_group": "01_023_01_000_0000",
+      "source_dept": "001",
+      "cec_web": [
+        2752,
+        49,
+        2801,
+        3923
+      ],
+      "runtime": [
+        3923,
+        2801,
+        2752,
+        49
+      ],
+      "runtime_source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv"
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第2选举区",
+      "town": "北竿乡",
+      "source_town": "北竿鄉",
+      "source_group": "01_023_02_000_0000",
+      "source_dept": "002",
+      "cec_web": [
+        476,
+        48,
+        524,
+        1426
+      ],
+      "runtime": [
+        1426,
+        524,
+        476,
+        48
+      ],
+      "runtime_source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv"
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第3选举区",
+      "town": "莒光乡",
+      "source_town": "莒光鄉",
+      "source_group": "01_023_03_000_0000",
+      "source_dept": "003",
+      "cec_web": [
+        411,
+        4,
+        415,
+        647
+      ],
+      "runtime": [
+        647,
+        415,
+        411,
+        4
+      ],
+      "runtime_source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv"
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第4选举区",
+      "town": "东引乡",
+      "source_town": "東引鄉",
+      "source_group": "01_023_04_000_0000",
+      "source_dept": "004",
+      "cec_web": [
+        459,
+        8,
+        467,
+        592
+      ],
+      "runtime": [
+        592,
+        467,
+        459,
+        8
+      ],
+      "runtime_source": "https://github.com/MISNUK/CECDataSet/blob/master/data/2002_91年區域縣市議員選舉/VoteRegionProfile.csv"
+    }
+  ],
+  "district_differences": [
+    {
+      "contest_id": "2002-council:台北县:regional:第3选举区",
+      "cec_town_sum": [
+        163865,
+        62264,
+        61511,
+        753
+      ],
+      "runtime_district": [
+        163865,
+        62260,
+        61511,
+        749
+      ]
+    },
+    {
+      "contest_id": "2002-council:桃园县:regional:第6选举区",
+      "cec_town_sum": [
+        60453,
+        31977,
+        31558,
+        419
+      ],
+      "runtime_district": [
+        57694,
+        31977,
+        31558,
+        419
+      ]
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第1选举区",
+      "cec_town_sum": [
+        2752,
+        49,
+        2801,
+        3923
+      ],
+      "runtime_district": [
+        3923,
+        2801,
+        2752,
+        49
+      ]
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第2选举区",
+      "cec_town_sum": [
+        476,
+        48,
+        524,
+        1426
+      ],
+      "runtime_district": [
+        1426,
+        524,
+        476,
+        48
+      ]
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第3选举区",
+      "cec_town_sum": [
+        411,
+        4,
+        415,
+        647
+      ],
+      "runtime_district": [
+        647,
+        415,
+        411,
+        4
+      ]
+    },
+    {
+      "contest_id": "2002-council:连江县:regional:第4选举区",
+      "cec_town_sum": [
+        459,
+        8,
+        467,
+        592
+      ],
+      "runtime_district": [
+        592,
+        467,
+        459,
+        8
+      ]
+    }
+  ],
+  "tainan_county_conflicts": {
+    "新化镇": {
+      "contest_id": "2002-council:台南县:regional:第6选举区",
+      "source_group": "01_011_06_000_0000",
+      "source_dept": "018",
+      "cec_web": [
+        32468,
+        20254,
+        20008,
+        246
+      ],
+      "runtime": [
+        32468,
+        20254,
+        20008,
+        246
+      ],
+      "county_report_registered": 32558,
+      "county_report_minus_cec": 90,
+      "runtime_district": [
+        48190,
+        31895,
+        31485,
+        410
+      ]
+    },
+    "安定乡": {
+      "contest_id": "2002-council:台南县:regional:第7选举区",
+      "source_group": "01_011_07_000_0000",
+      "source_dept": "021",
+      "cec_web": [
+        20911,
+        12700,
+        12537,
+        163
+      ],
+      "runtime": [
+        20911,
+        12700,
+        12537,
+        163
+      ],
+      "county_report_registered": 21631,
+      "county_report_minus_cec": 720,
+      "runtime_district": [
+        51460,
+        29129,
+        28744,
+        385
+      ]
+    }
+  }
+}
