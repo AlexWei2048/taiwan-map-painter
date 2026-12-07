@@ -219,7 +219,8 @@
    if(!sources.length&&!splits.length)continue;
    // Village-split constituencies can share a township in historical returns.
    // Township data alone cannot recreate the precise old village boundary.
-   const approximate=[...townNames].some(town=>[...membership].some(([other,names])=>
+   const verifiedSplitNames=new Set(splits.map(s=>norm(baseTown(s.town))));
+   const approximate=[...townNames].some(town=>!verifiedSplitNames.has(town)&&[...membership].some(([other,names])=>
     other!==key&&other.startsWith(norm(row.county)+'|')&&names.has(town)));
    const parts=[...sources.map(f=>({d:f.d,box:f.box})),...splits];
    const box=parts.reduce((b,f)=>[Math.min(b[0],f.box[0]),Math.min(b[1],f.box[1]),Math.max(b[2],f.box[2]),Math.max(b[3],f.box[3])],[Infinity,Infinity,-Infinity,-Infinity]);

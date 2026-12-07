@@ -643,7 +643,7 @@
   return HistoryCore.seatCoverage(blocks,{requireParty:true});
  }
  function historicalStatus(feature){
-  if(feature.unresolvedHistorical||['__2022_unmatched__','__split_town__'].includes(featureKey(feature)))return 'unresolved';
+  if(HistoryCore.historicalBoundaryStatus(feature)==='unresolved'||['__2022_unmatched__','__split_town__'].includes(featureKey(feature)))return 'unresolved';
   if(noElection(feature))return 'no-election';
   if(!currentResult)return '';
   const region=mapResultRegion(feature);
@@ -720,7 +720,8 @@
   const headerHeight=Math.max(52,headingBaseline+(titleLines.length-1)*(font+1)*1.3+22)+(seatChart?chartHeight+8:composition?font*2.25+12:0);
   const statuses=historicalStatusRows().map(status=>({status,text:status==='vote-tie'?(voteMetric()?'最高票并列（同一渐变标尺）':usesPartyAggregate()?'政党得票并列':'最高票并列（不同政党交错）'):MAP_STATUS_STYLES[status].label}));
   const seatNote=combinedSeats?.complete?(typeof county!=='undefined'&&county?'全台正式席次；下方得票率为当前地图范围。':legislativeYear<2008?'正式席次含区域、少数民族及名单；旧制无独立政党票。':'正式席次含区域、少数民族及名单；得票率分票种。'):combinedSeats?'总席次待核，不绘制席次构成。':'';
-  const seatNoteLines=seatNote?legendTextLines(seatNote,width-36,font*.85):[];
+  const boundaries=(currentItems()||[]).map(HistoryCore.historicalBoundaryStatus),boundaryNote=boundaries.includes('unresolved')?'斜线：历史范围或边界待核；不表示选举结果缺失。':boundaries.includes('approximate')?'历史轮廓为近似重建，并非当届精确测绘边界。':'';
+  const seatNoteLines=[seatNote,boundaryNote].filter(Boolean).flatMap(note=>legendTextLines(note,width-36,font*.85));
   if(kind==='township'&&(historyItems()||[]).some(noElection))statuses.unshift({status:'no-election',text:'无乡镇市区长选举'});
   for(const row of statuses){row.lines=legendTextLines(row.text,width-46-font,font*.9);row.height=Math.max(font*1.85,row.lines.length*font*1.25+8)}
   const noteHeight=seatNoteLines.length?seatNoteLines.length*font*1.2+8:0;
@@ -730,7 +731,7 @@
  function legendHeight(result){return historyLegendLayout(result).height}
  const partyLinkKey=(party,name='')=>name?'history-candidate:'+party+'|'+name:'history-party:'+party;
  function historyPartyKeys(f){
-  if(f.unresolvedHistorical||featureKey(f)==='__2022_unmatched__'||noElection(f))return [];
+  if(HistoryCore.historicalBoundaryStatus(f)==='unresolved'||featureKey(f)==='__2022_unmatched__'||noElection(f))return [];
   let counts=null;
   const region=mapResultRegion(f);
   if(oldRegionalCountyVote()&&(!allLegislative()||f.electorate==='regional'))return region?[...new Set(region.voteLeaders.map(v=>partyLinkKey(v.party)))]:[];
@@ -749,7 +750,7 @@
  }
  function drawLegend(result){
   const root=el('legend');if(!root)return;root.replaceChildren();delete root.dataset.historyBox;delete root.dataset.partyCollapseCount;if(!state.legend.show)return;
-  const {entries,visibleEntries,canCollapse,columnHeaderHeight,gradients,statuses,font,width,height,geometry,titleLines,headingBaseline,headerHeight,composition,seatChart,chartHeight,voteSegments,combinedSeats,seatNoteLines,noteHeight}=historyLegendLayout(result);if(canCollapse)root.dataset.partyCollapseCount=String(entries.length-5);if(!entries.length&&!gradients.length&&!statuses.length)return;
+  const {entries,visibleEntries,canCollapse,columnHeaderHeight,gradients,statuses,font,width,height,geometry,titleLines,headingBaseline,headerHeight,composition,seatChart,chartHeight,voteSegments,combinedSeats,seatNoteLines,noteHeight}=historyLegendLayout(result);if(canCollapse)root.dataset.partyCollapseCount=String(entries.length-5);if(!entries.length&&!gradients.length&&!statuses.length&&!seatNoteLines.length)return;
   const spec=sceneSpec(),x=spec.width-width-25,y=spec.height-furnitureFooterHeight()+20;
   const svg=(tag,attrs)=>{const node=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs||{}))node.setAttribute(k,v);return node};
   root.dataset.historyBox=[x,y,width,height].join(',');
@@ -2042,7 +2043,7 @@
   const source=provinceMode()?'中选会资料镜像、政大政党汇总及台北县选委会原表；汇总仍差180票':assembly1996Mode()?'中选会原始资料镜像；政大直接原表待核':assemblyMode()?'中选会名单票资料及2005年5月20日当选公告':governorMode()?'中选会逐乡镇开票资料、政大逐乡镇原始票表（1,677条明确票数逐项核对，3条零票另经中选会资料确认）':snapshotData?.year===2026?mainlandTerms(election?.source_name||'台湾地区选举事务主管机构及地方选委会公开选举结果'):partialTownship()?'地方选举委员会原始清册、地方志、统计年报及同期报纸':
    archivedCouncil()?'选举事务主管机构公开资料、地方选务档案转录':
    mainlandTerms(election?.source_name||'台湾地区选举事务主管机构公开资料')+(legislativeMode&&legislativeYear===1992?'（政治大学选举研究数据库）':'（经 taiwanvotes.tw 整理）');
-  const metadata=['资料来源：'+source,'行政区边界版本：'+(snapshotData?.cycleYears?yearLabel():election?.boundary_version||yearLabel()),'历史数据架构版本：'+(snapshotData?.schemaVersion||2)];
+  const metadata=['资料来源：'+source,'行政区范围口径：'+(snapshotData?.cycleYears?yearLabel():election?.boundary_version||yearLabel()),'历史数据架构版本：'+(snapshotData?.schemaVersion||2)];
   if(snapshotData?.year===2026){
    if(publicationLabel())metadata.push('发布阶段：'+publicationLabel());
    const dates=[...new Set((snapshotData?.provenance?.sourceLinks||[]).map(item=>item.sourceDate).filter(day=>/^\d{4}-\d{2}-\d{2}$/.test(day||'')))].sort();
@@ -2052,6 +2053,7 @@
    metadata[0]='资料来源：中央选举委员会、政大选举研究中心';
    metadata.push(mayorTownView()?'台北市全市及12区计票版本：法院重计结果。':'台北市全市计票版本：法院重计结果。');
   }
+  const boundaries=(historyItems()||[]).map(HistoryCore.historicalBoundaryStatus);if(boundaries.includes('unresolved'))metadata.push('地图含范围或边界待核区域；选举票表独立保留。');if(boundaries.includes('approximate'))metadata.push('历史轮廓采用现行或沿革对应图形近似重建，并非当届精确测绘边界。');
   return metadata;
  }
  function syncOverviewMap({scope='all',county:selectedCounty='',area='',districtName=''}={}){
@@ -2279,13 +2281,15 @@
   const region=currentResult?.regions.get(featureKey(feature));
   return !region?'#edf1e9':!voteMetric()&&region.tie?seatTiePatternFill(seatTieLeaderColors(region.partyCounts,partyColor)):region.party?tone(partyColor(region.party),metric==='votes'?region.top?.votes||0:region.share,currentResult.range):'#edf1e9';
  };
- const defaultDetail=regionDetail;regionDetail=function(feature){if(!active)return defaultDetail(feature);if(noElection(feature))return yearLabel()+'年本区域不举行乡镇市区长选举';if(historicalStatus(feature)==='zero-votes')return '已收录票数为0；得票率不适用，无得票领先者';if(historicalStatus(feature)==='partial-seats'){const c=councilFeatureSeatCoverage(feature,currentResult);return '席次待核：已收录 '+c.known+' 席'+(c.expected===null?'':'／已知应选 '+c.expected+' 席')+'；暂不判断完整席次分布';}if(feature.unresolvedHistorical&&feature.partialTown)return feature.historicalBoundaryNote||'部分里边界尚待核实';if(historicalStatus(feature)==='vote-tie'){const r=mapResultRegion(feature);return (r.voteLeaders[0].partyAggregate?'政党得票并列':'最高票并列')+' · '+r.voteLeaders.map(v=>v.partyAggregate?v.party:displayedCandidateName(v)+'（'+v.party+'）').join('、')+' · 各 '+r.voteLeaders[0].votes.toLocaleString('zh-CN')+' 票 · '+historyShareText(r.share)}if(oldRegionalCountyVote()&&(!allLegislative()||feature.electorate==='regional')){const r=mapResultRegion(feature);return r?.top?(r.top.partyAggregate?r.top.party+'（同党得票合计）':r.top.name+'（'+r.top.party+'）')+' · '+r.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(r.share):'暂无该县市已核实得票'}if(townshipCountySummary()||regionalCountySummary()&&(!allLegislative()||feature.electorate==='regional')){const counts=currentResult?.countySeats.get(feature.county||feature.name);return counts?.size?[...counts].sort((a,b)=>b[1]-a[1]).map(([p,n])=>p+' '+n+'席').join('、')+' · 点击县市查看选区':'暂无可核实的当选席次'}if(legislativeMode&&(metric==='candidate'||usesPartyAggregate())&&(!allLegislative()||legislativeTownView()||feature.electorate!=='regional')){const r=mapResultRegion(feature);return r?.top?(r.top.partyAggregate?r.top.party+'（同党得票合计）':r.top.name+'（'+r.top.party+'）')+' · '+r.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(r.share):'暂无该地区已核实得票'}if(allLegislative()){const region=currentResult?.regions.get(featureKey(feature));return feature.electorate==='regional'&&!legislativeTownView()&&region?.partyCounts.size?'当选结果 · '+[...region.partyCounts].map(([p,n])=>p+' '+n+'席').join('、'):region?.top?region.top.name+' · '+region.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(region.share):'暂无该地区已核实数据'}if(allCouncil()&&!county&&!councilTownView()){const counts=currentResult?.panelSeats.get(feature.electorate+'|'+feature.county);return counts?.size?[...counts].map(([p,n])=>p+' '+n+'席').join('、'):'暂无该类别当选席次'}if(metric==='seats'){const counts=county?currentResult?.regions.get(featureKey(feature))?.partyCounts:currentResult?.countySeats.get(feature.county);return counts?selectedParty+' · '+(counts.get(selectedParty)||0)+'席':'暂无该层级数据'}if(nationwideHistoricalSeatColors()){
+ const defaultDetail=regionDetail;regionDetail=function(feature){if(!active)return defaultDetail(feature);if(noElection(feature))return yearLabel()+'年本区域不举行乡镇市区长选举';if(historicalStatus(feature)==='zero-votes')return '已收录票数为0；得票率不适用，无得票领先者';if(historicalStatus(feature)==='partial-seats'){const c=councilFeatureSeatCoverage(feature,currentResult);return '席次待核：已收录 '+c.known+' 席'+(c.expected===null?'':'／已知应选 '+c.expected+' 席')+'；暂不判断完整席次分布';}if(HistoryCore.historicalBoundaryStatus(feature)==='unresolved')return (feature.historicalBoundaryNote||'历史选区范围或边界尚待核实')+' · 当选及得票资料请查结果表';if(historicalStatus(feature)==='vote-tie'){const r=mapResultRegion(feature);return (r.voteLeaders[0].partyAggregate?'政党得票并列':'最高票并列')+' · '+r.voteLeaders.map(v=>v.partyAggregate?v.party:displayedCandidateName(v)+'（'+v.party+'）').join('、')+' · 各 '+r.voteLeaders[0].votes.toLocaleString('zh-CN')+' 票 · '+historyShareText(r.share)}if(oldRegionalCountyVote()&&(!allLegislative()||feature.electorate==='regional')){const r=mapResultRegion(feature);return r?.top?(r.top.partyAggregate?r.top.party+'（同党得票合计）':r.top.name+'（'+r.top.party+'）')+' · '+r.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(r.share):'暂无该县市已核实得票'}if(townshipCountySummary()||regionalCountySummary()&&(!allLegislative()||feature.electorate==='regional')){const counts=currentResult?.countySeats.get(feature.county||feature.name);return counts?.size?[...counts].sort((a,b)=>b[1]-a[1]).map(([p,n])=>p+' '+n+'席').join('、')+' · 点击县市查看选区':'暂无可核实的当选席次'}if(legislativeMode&&(metric==='candidate'||usesPartyAggregate())&&(!allLegislative()||legislativeTownView()||feature.electorate!=='regional')){const r=mapResultRegion(feature);return r?.top?(r.top.partyAggregate?r.top.party+'（同党得票合计）':r.top.name+'（'+r.top.party+'）')+' · '+r.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(r.share):'暂无该地区已核实得票'}if(allLegislative()){const region=currentResult?.regions.get(featureKey(feature));return feature.electorate==='regional'&&!legislativeTownView()&&region?.partyCounts.size?'当选结果 · '+[...region.partyCounts].map(([p,n])=>p+' '+n+'席').join('、'):region?.top?region.top.name+' · '+region.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(region.share):'暂无该地区已核实数据'}if(allCouncil()&&!county&&!councilTownView()){const counts=currentResult?.panelSeats.get(feature.electorate+'|'+feature.county);return counts?.size?[...counts].map(([p,n])=>p+' '+n+'席').join('、'):'暂无该类别当选席次'}if(metric==='seats'){const counts=county?currentResult?.regions.get(featureKey(feature))?.partyCounts:currentResult?.countySeats.get(feature.county);return counts?selectedParty+' · '+(counts.get(selectedParty)||0)+'席':'暂无该层级数据'}if(nationwideHistoricalSeatColors()){
    const leader=countySeatLeader(feature.county||feature.name);
    if(!leader.counts)return '本县市无可核实的当选席次';
    const detail=[...leader.counts].sort((a,b)=>b[1]-a[1]).map(([party,seats])=>party+' '+seats+'席').join('、');
    return(leader.tied?'当选席次并列最多':leader.party+'当选席次最多')+' · '+detail;
   }
   if(kind==='council'&&!councilTownView()&&metric==='party')return featurePresentation(feature).tooltip;if(legislativeMultiView())return featurePresentation(feature).tooltip;if(historyOverview()&&kind!=='township'){return '点击查看'+feature.county+yearLabel()+'年结果'}if(noElection(feature))return yearLabel()+'年本区域不举行乡镇市区长选举';const region=currentResult?.regions.get(featureKey(feature));if(voteMetric())return region?.top?region.top.name+' · '+(metric==='votes'?region.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(region.share):historyShareText(region.share)+' · '+region.top.votes.toLocaleString('zh-CN')+'票'):'暂无该候选人得票数据';if(areaLeading())return region?.top?region.top.name+' · 得票领先 · '+region.top.votes.toLocaleString('zh-CN')+'票 · '+historyShareText(region.share)+(feature.historicalBoundaryNote?' · '+feature.historicalBoundaryNote:''):'暂无本地区得票资料';return !region?'历史数据未匹配':region.tie?'各党当选席次并列':region.party+' · '+region.seatCount+'席'};
+ // Retain a visible approximation warning on hover and accessible map labels.
+ const historicalDetail=regionDetail;regionDetail=function(feature){const detail=historicalDetail(feature);if(!active||HistoryCore.historicalBoundaryStatus(feature)!=='approximate')return detail;const note=feature.historicalBoundaryNote||'历史行政区轮廓为近似重建';return detail.includes(note)?detail:detail+' · '+note;};
  const defaultPushHistory=pushHistory;pushHistory=function(){if(!active)return defaultPushHistory()};
  const defaultPaint=paint;paint=function(feature){if(!active)return defaultPaint(feature);if(allLegislative()){if(legislativeTownView()){openHistoryRegion(feature);return}if(!county){county=feature.county;el('historyCounty').value=county;switchMode();render();return}openHistoryRegion(feature);return}if(legislativeMode){
    if(legislativeTownView()&&!county){county=feature.county;legislativeFocus='';townFocus='';el('historyCounty').value=county;switchMode();render();openHistoryRegion(feature);return}

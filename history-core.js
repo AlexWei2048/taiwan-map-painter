@@ -55,6 +55,12 @@
   return name;
  }
  // The legal directory, not missing candidate votes, determines non-election.
+ // Boundary confidence is independent of the official candidate returns.
+ function historicalBoundaryStatus(feature={}){
+  if(feature.unresolvedHistorical||['county-fallback','incomplete','cross-year','town-split'].includes(feature.historicalBoundaryQuality))return 'unresolved';
+  if(feature.boundaryApproximate||feature.historicalBoundaryQuality==='modern-outline'||feature.historicalBoundaryNote)return 'approximate';
+  return '';
+ }
  function townshipScopeStatus({snapshot,county,town='',hasVotes=false,normalize=String}={}){
   if(hasVotes)return 'recorded';
   if(!snapshot||!county)return 'unverified';
@@ -673,6 +679,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   }
   return keys.size;
  }
- const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
