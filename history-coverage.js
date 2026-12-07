@@ -2727,6 +2727,13 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     const rr=(snapshot.rows||[]).filter(r=>r.level==='town'&&(office==='legislative'?!!r.electorate:r.type===office)&&(!e.electorate||r.electorate===e.electorate)&&(county===null||countyKey(norm(r.county),year)===county));
     return rr.length?rr.map(r=>[canonicalTown(norm(r.town)),Number(r.number),norm(r.name||r.candidate),r.votes]).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[1]-b[1]):null;
    }
+   if(kind==='formal_winner_record'){
+    if(year!==2026||!['mayor','council'].includes(office))return null;
+    const d=contestById.get(e.contest_id);if(!d||countyKey(norm(d.county_name),year)!==county)return null;
+    const cs=(members.get(d.contest_id)||[]).filter(c=>c.candidacy_id===e.candidacy_id);
+    if(cs.length!==1)return null;
+    const c=cs[0];return [c.candidate_name_official,norm(c.party_name),c.gender,c.votes,c.elected_official];
+   }
    if(kind==='council_winner_identity'){
     const d=contestById.get(e.contest_id);if(office!=='council'||!d||countyKey(norm(d.county_name),year)!==county)return null;
     const cs=(members.get(d.contest_id)||[]).filter(c=>c.candidate_name_official===arg);
@@ -3041,6 +3048,24 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
      }
     }
    }catch{/* unavailable supplementary evidence must not be counted */}
+  }
+  // First batch of the actual 2026-12-04 notice, not a media paraphrase.
+  if(Number(snapshot.year)===2026&&['mayor','council'].includes(office)&&services.fetcher&&options.evidence){
+   const report='reports/2026-12-07-formal-winner-original-batch1.json';
+   try{
+    const response=await services.fetcher(report,{cache:'no-cache'});
+    if(response.ok){
+     const r=await response.json(),rows=r.rows;
+     if(r.schemaVersion!==1||r.year!==2026||r.documentNumber!=='中選務字第1153150417號'||typeof r.source!=='string'||!Array.isArray(rows)||rows.length!==83||new Set(rows.map(x=>x.candidacyId)).size!==83)throw Error('2026正式当选公告证据格式错误');
+     const previous=options.evidence.verifiedChecks||[],seen=new Set(previous.map(e=>JSON.stringify([e.year,e.office,e.county,e.kind]))),add=[];
+     for(const x of rows.filter(x=>x.office===office&&x.nameMatch===true)){
+      if(!x.candidacyId||!x.contestId||!x.name||!x.currentName||!['男','女'].includes(x.gender)||!x.party||!Number.isSafeInteger(x.votes)||x.votes<0||x.elected!==true)throw Error('2026正式当选公告字段错误');
+      const c={year:2026,office,county:x.county,kind:'formal_winner_record:'+x.currentName,contest_id:x.contestId,candidacy_id:x.candidacyId,expected:[x.name,x.party,x.gender,x.votes,true],source:r.source,report,label:x.currentName+'：12月4日正式当选公告原文核对'};
+      const key=JSON.stringify([c.year,c.office,c.county,c.kind]);if(!seen.has(key)){seen.add(key);add.push(c)}
+     }
+     options.evidence={...options.evidence,verifiedChecks:[...previous,...add]};
+    }
+   }catch{/* unavailable or malformed supplementary proof is not counted */}
   }
   if(office==='council'&&Number(snapshot.year)===1994&&services.fetcher&&(snapshot.contests||[]).some(d=>d.election_id==='1994-council-counties'&&d.county_name==='花莲县')){
    const response=await services.fetcher(hualien1994WinnerProofPath,{cache:'no-cache'});
