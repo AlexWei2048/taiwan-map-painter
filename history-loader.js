@@ -48,6 +48,7 @@
  Object.assign(versions,{'history-coverage.js':'20261206-early-adjudication2','history-by-election-core.js':'20261206-joint-return1','history-by-election-ui.js':'20261206-joint-return1'});
  Object.assign(versions,{'history-assembly-1996.js':'20261207-incumbent-34','history-coverage.js':'20261207-incumbent-34'});
  Object.assign(versions,{'history-coverage.js':'20261207-pingtung-five-returns'});
+ Object.assign(versions,{'history-local.js':'20261207-wanrong-scope1'});
  Object.assign(versions,{'history-coverage.js':'20261207-legislative1989-local-evidence1'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
