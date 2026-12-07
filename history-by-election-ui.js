@@ -360,7 +360,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
  function buildByLegend(entries,title,metric,maxValue,maxWidth,seatInfo=null,voteRows=[],docked=false){
   const font=Math.max(docked?15:11,Math.min(22,Number(state.legend.fontSize)||12)),g=legendRowGeometry(font);
   const width=docked?maxWidth:Math.min(maxWidth,Math.max(300,g.labelX+font*9+18)),titles=legendTextLines(title,width-36,font+1),voteSegments=metric==='party'?HistoryCore.voteLegendComposition(voteRows,entries.filter(e=>e.party)):[],composition=voteSegments.length>0,chartHeight=seatInfo?Math.max(font*8.5,width*.45+font*2.5):0,header=Math.max(48,24+titles.length*(font+1)*1.3)+(seatInfo?chartHeight+8:composition?font*2.25+12:0);
-  const rows=entries.map(e=>{const x=e.party?g.labelX:font+28,seatColumns=!!seatInfo&&!!e.party&&!e.name,lines=legendTextLines(seatColumns?e.party:e.label,Math.max(font*4,width-x-14-(seatColumns?font*7.4:0)),font);return {...e,x,lines,seatColumns,h:Math.max(e.party?g.rowHeight:font*1.85,lines.length*font*1.4+8)+(e.party&&metric!=='party'?font*3.2:0)};});
+  const rows=entries.map(e=>{const x=e.party?g.labelX:font+28,seatRow=!!seatInfo&&!!e.party&&!e.name,available=width-x-14,seatColumns=seatRow&&available-font*7.4>=font*6,lines=legendTextLines(seatRow?e.party:e.label,Math.max(font*3,available-(seatColumns?font*7.4:0)),font),detail=seatRow&&!seatColumns?legendTextLines(e.count+'席 · '+(e.share==='得票率暂无资料'?'得票率待核':e.share),available,font*.88):[];return {...e,x,lines,detail,seatColumns,h:Math.max(e.party?g.rowHeight:font*1.85,lines.length*font*1.4+detail.length*font*1.25+8)+(e.party&&metric!=='party'?font*3.2:0)};});
   const height=header+12+rows.reduce((a,e)=>a+e.h,0),root=svg('svg',{width,height,viewBox:`0 0 ${width} ${height}`,role:'group','aria-label':'地图图例','data-by-legend':''});
   root.append(svg('rect',{x:.5,y:.5,width:width-1,height:height-1,rx:12,fill:'#fff',stroke:'#dce5df'}));
   appendLegendLines(root,svg('text',{x:18,y:24,'font-size':font+1,'font-weight':600,fill:'#294a3a'}),titles,18,(font+1)*1.3);
@@ -373,6 +373,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    if(e.color||e.tieColors){const chip=svg('rect',{x:18,y:y+3,width:font,height:font,rx:3,fill:e.tieColors?voteTieLegendFill(row,e.tieColors):e.color,stroke:e.party?'none':'#9eaaa2'});row.append(chip);if(e.hatch){for(let k=3;k<font;k+=4)row.append(svg('path',{d:`M${18+k},${y+3}l-${k},${k} M${18+font},${y+3+k}l-${font-k},${font-k}`,stroke:'#9da8a4','stroke-width':.8}));}}
    if(e.party){const logo=party(e.party).logo;if(logo)appendCircularPartyLogo(row,logo,g.logoX,y,g.logoSize);}
    appendLegendLines(row,svg('text',{x:e.x,y:y+font+1,'font-size':font,fill:'#426052'}),e.lines,e.x,font*1.4);
+   if(e.detail.length)appendLegendLines(row,svg('text',{x:e.x,y:y+font+1+e.lines.length*font*1.4,'font-size':font*.88,fill:'#526c60'}),e.detail,e.x,font*1.25);
    if(e.seatColumns){row.append(svg('text',{x:width-14-font*4.1,y:y+font+1,'text-anchor':'end','font-size':font*.94,fill:'#426052'},e.count+'席'),svg('text',{x:width-14,y:y+font+1,'text-anchor':'end','font-size':font*.94,fill:'#426052'},e.share==='得票率暂无资料'?'—':e.share));}
    if(e.party&&metric!=='party'){
     const gy=y+e.h-font*2.8,bw=width-36,id='by-election-gradient-'+(++byGradientSequence)+'-'+i,defs=svg('defs'),gradient=svg('linearGradient',{id,x1:'0%',x2:'100%',y1:'0%',y2:'0%'});
