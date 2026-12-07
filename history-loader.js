@@ -116,7 +116,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=Promise.all([loadByElectionCore(),(async()=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261207-partial-identity336',{cache:refresh?'reload':'no-cache'});
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261207-name334',{cache:refresh?'reload':'no-cache'});
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      return r.json();
     })()]).then(([core,manifest])=>{const errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return core.activeManifest(manifest)});
