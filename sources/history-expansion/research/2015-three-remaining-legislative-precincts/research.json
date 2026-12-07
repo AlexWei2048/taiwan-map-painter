@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "status": "research_only",
+  "contests": {
+    "tm": {
+      "contest_id": "by:legislative:2015-02-07:台中市:6",
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/7002c994-c9d7-439c-b9bd-d62577510d5e.pdf",
+        "pdf_pages": [
+          4,
+          10
+        ],
+        "sha256": "11b116c91fe34f0daec57117f89b14acb0ac49bad5255f7606a1ff48f5081045"
+      },
+      "candidate_order": [
+        "黃國書",
+        "蕭家淇"
+      ],
+      "columns": {
+        "stations": [
+          "station",
+          "town",
+          "village_source_label",
+          "candidate_1",
+          "candidate_2",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "source_turnout_pct",
+          "pdf_page"
+        ],
+        "villages": [
+          "town",
+          "village_source_label",
+          "station_ids",
+          "candidate_1",
+          "candidate_2",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "village_coverage"
+        ]
+      },
+      "totals": {
+        "總計": {
+          "candidate_1": 45143,
+          "candidate_2": 32917,
+          "valid": 78060,
+          "invalid": 435,
+          "ballots": 78495,
+          "issued_not_cast": 0,
+          "issued": 78495,
+          "unused": 176708,
+          "electorate": 255203
+        },
+        "西區": {
+          "candidate_1": 16305,
+          "candidate_2": 11844,
+          "valid": 28149,
+          "invalid": 144,
+          "ballots": 28293,
+          "issued_not_cast": 0,
+          "issued": 28293,
+          "unused": 61023,
+          "electorate": 89316
+        },
+        "中區": {
+          "candidate_1": 2618,
+          "candidate_2": 1829,
+          "valid": 4447,
+          "invalid": 34,
+          "ballots": 4481,
+          "issued_not_cast": 0,
+          "issued": 4481,
+          "unused": 9818,
+          "electorate": 14299
+        },
+        "東區": {
+          "candidate_1": 11241,
+          "candidate_2": 7767,
+          "valid": 19008,
+          "invalid": 115,
+          "ballots": 19123,
+          "issued_not_cast": 0,
+          "issued": 19123,
+          "unused": 40494,
+          "electorate": 59617
+        },
+        "南區": {
+          "candidate_1": 14979,
+          "candidate_2": 11477,
+          "valid": 26456,
+          "invalid": 142,
+          "ballots": 26598,
+          "issued_not_cast": 0,
+          "issued": 26598,
+          "unused": 65373,
+          "electorate": 91971
+        }
+      },
+      "station_count": 183,
+      "village_rows": 72,
+      "station_file": "tm-stations.json",
+      "village_file": "tm-villages.json"
+    },
+    "m3": {
+      "contest_id": "by:legislative:2015-02-07:彰化县:4",
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/0f640e7c-8668-4ab0-b43a-dd78d460bf93.pdf",
+        "pdf_pages": [
+          4,
+          14
+        ],
+        "sha256": "17f9625e1a249d10304f103f3a44e8be7d278596cbdceb8692c1591ba4ece1a3"
+      },
+      "candidate_order": [
+        "陳素月",
+        "洪麗娜",
+        "卓伯源",
+        "張春男"
+      ],
+      "columns": {
+        "stations": [
+          "station",
+          "town",
+          "village_source_label",
+          "candidate_1",
+          "candidate_2",
+          "candidate_3",
+          "candidate_4",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "source_turnout_pct",
+          "pdf_page"
+        ],
+        "villages": [
+          "town",
+          "village_source_label",
+          "station_ids",
+          "candidate_1",
+          "candidate_2",
+          "candidate_3",
+          "candidate_4",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "village_coverage"
+        ]
+      },
+      "totals": {
+        "總計": {
+          "candidate_1": 51907,
+          "candidate_2": 9774,
+          "candidate_3": 34707,
+          "candidate_4": 443,
+          "valid": 96831,
+          "invalid": 766,
+          "ballots": 97597,
+          "issued_not_cast": 1,
+          "issued": 97598,
+          "unused": 162218,
+          "electorate": 259816
+        },
+        "員林鎮": {
+          "candidate_1": 20105,
+          "candidate_2": 1735,
+          "candidate_3": 12415,
+          "candidate_4": 195,
+          "valid": 34450,
+          "invalid": 251,
+          "ballots": 34701,
+          "issued_not_cast": 0,
+          "issued": 34701,
+          "unused": 61361,
+          "electorate": 96062
+        },
+        "大村鄉": {
+          "candidate_1": 6004,
+          "candidate_2": 456,
+          "candidate_3": 4084,
+          "candidate_4": 35,
+          "valid": 10579,
+          "invalid": 65,
+          "ballots": 10644,
+          "issued_not_cast": 0,
+          "issued": 10644,
+          "unused": 18691,
+          "electorate": 29335
+        },
+        "永靖鄉": {
+          "candidate_1": 7205,
+          "candidate_2": 487,
+          "candidate_3": 4129,
+          "candidate_4": 64,
+          "valid": 11885,
+          "invalid": 93,
+          "ballots": 11978,
+          "issued_not_cast": 0,
+          "issued": 11978,
+          "unused": 18229,
+          "electorate": 30207
+        },
+        "田中鎮": {
+          "candidate_1": 5126,
+          "candidate_2": 3848,
+          "candidate_3": 5111,
+          "candidate_4": 31,
+          "valid": 14116,
+          "invalid": 137,
+          "ballots": 14253,
+          "issued_not_cast": 0,
+          "issued": 14253,
+          "unused": 19968,
+          "electorate": 34221
+        },
+        "社頭鄉": {
+          "candidate_1": 6892,
+          "candidate_2": 1866,
+          "candidate_3": 3912,
+          "candidate_4": 61,
+          "valid": 12731,
+          "invalid": 99,
+          "ballots": 12830,
+          "issued_not_cast": 0,
+          "issued": 12830,
+          "unused": 21856,
+          "electorate": 34686
+        },
+        "二水鄉": {
+          "candidate_1": 2604,
+          "candidate_2": 799,
+          "candidate_3": 1795,
+          "candidate_4": 17,
+          "valid": 5215,
+          "invalid": 37,
+          "ballots": 5252,
+          "issued_not_cast": 0,
+          "issued": 5252,
+          "unused": 7949,
+          "electorate": 13201
+        },
+        "田尾鄉": {
+          "candidate_1": 3971,
+          "candidate_2": 583,
+          "candidate_3": 3261,
+          "candidate_4": 40,
+          "valid": 7855,
+          "invalid": 84,
+          "ballots": 7939,
+          "issued_not_cast": 1,
+          "issued": 7940,
+          "unused": 14164,
+          "electorate": 22104
+        }
+      },
+      "station_count": 275,
+      "village_rows": 164,
+      "station_file": "m3-stations.json",
+      "village_file": "m3-villages.json"
+    },
+    "tc2": {
+      "contest_id": "by:legislative:2015-02-07:苗栗县:2",
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/cd85decd-4598-42de-ac2c-9807501aee27.pdf",
+        "pdf_pages": [
+          4,
+          12
+        ],
+        "sha256": "f8bb1f99f6a8bf8f6ca089cd32cd067d93b12dfcae0b838e76863bd328f95a62"
+      },
+      "candidate_order": [
+        "吳宜臻",
+        "徐志榮",
+        "陳淑芬"
+      ],
+      "columns": {
+        "stations": [
+          "station",
+          "town",
+          "village_source_label",
+          "candidate_1",
+          "candidate_2",
+          "candidate_3",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "source_turnout_pct",
+          "pdf_page"
+        ],
+        "villages": [
+          "town",
+          "village_source_label",
+          "station_ids",
+          "candidate_1",
+          "candidate_2",
+          "candidate_3",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "village_coverage"
+        ]
+      },
+      "totals": {
+        "總計": {
+          "candidate_1": 32966,
+          "candidate_2": 47105,
+          "candidate_3": 851,
+          "valid": 80922,
+          "invalid": 508,
+          "ballots": 81430,
+          "issued_not_cast": 0,
+          "issued": 81430,
+          "unused": 150254,
+          "electorate": 231684
+        },
+        "頭份鎮": {
+          "candidate_1": 10127,
+          "candidate_2": 12046,
+          "candidate_3": 262,
+          "valid": 22435,
+          "invalid": 130,
+          "ballots": 22565,
+          "issued_not_cast": 0,
+          "issued": 22565,
+          "unused": 54589,
+          "electorate": 77154
+        },
+        "三灣鄉": {
+          "candidate_1": 882,
+          "candidate_2": 1470,
+          "candidate_3": 35,
+          "valid": 2387,
+          "invalid": 17,
+          "ballots": 2404,
+          "issued_not_cast": 0,
+          "issued": 2404,
+          "unused": 3502,
+          "electorate": 5906
+        },
+        "南庄鄉": {
+          "candidate_1": 873,
+          "candidate_2": 1678,
+          "candidate_3": 26,
+          "valid": 2577,
+          "invalid": 16,
+          "ballots": 2593,
+          "issued_not_cast": 0,
+          "issued": 2593,
+          "unused": 4588,
+          "electorate": 7181
+        },
+        "苗栗市": {
+          "candidate_1": 10410,
+          "candidate_2": 14837,
+          "candidate_3": 298,
+          "valid": 25545,
+          "invalid": 152,
+          "ballots": 25697,
+          "issued_not_cast": 0,
+          "issued": 25697,
+          "unused": 45647,
+          "electorate": 71344
+        },
+        "頭屋鄉": {
+          "candidate_1": 1471,
+          "candidate_2": 2297,
+          "candidate_3": 39,
+          "valid": 3807,
+          "invalid": 31,
+          "ballots": 3838,
+          "issued_not_cast": 0,
+          "issued": 3838,
+          "unused": 5586,
+          "electorate": 9424
+        },
+        "獅潭鄉": {
+          "candidate_1": 503,
+          "candidate_2": 1115,
+          "candidate_3": 14,
+          "valid": 1632,
+          "invalid": 12,
+          "ballots": 1644,
+          "issued_not_cast": 0,
+          "issued": 1644,
+          "unused": 2340,
+          "electorate": 3984
+        },
+        "公館鄉": {
+          "candidate_1": 3990,
+          "candidate_2": 7638,
+          "candidate_3": 88,
+          "valid": 11716,
+          "invalid": 84,
+          "ballots": 11800,
+          "issued_not_cast": 0,
+          "issued": 11800,
+          "unused": 15698,
+          "electorate": 27498
+        },
+        "大湖鄉": {
+          "candidate_1": 1786,
+          "candidate_2": 2887,
+          "candidate_3": 46,
+          "valid": 4719,
+          "invalid": 31,
+          "ballots": 4750,
+          "issued_not_cast": 0,
+          "issued": 4750,
+          "unused": 7901,
+          "electorate": 12651
+        },
+        "泰安鄉": {
+          "candidate_1": 168,
+          "candidate_2": 385,
+          "candidate_3": 5,
+          "valid": 558,
+          "invalid": 3,
+          "ballots": 561,
+          "issued_not_cast": 0,
+          "issued": 561,
+          "unused": 1082,
+          "electorate": 1643
+        },
+        "卓蘭鎮": {
+          "candidate_1": 2756,
+          "candidate_2": 2752,
+          "candidate_3": 38,
+          "valid": 5546,
+          "invalid": 32,
+          "ballots": 5578,
+          "issued_not_cast": 0,
+          "issued": 5578,
+          "unused": 9321,
+          "electorate": 14899
+        }
+      },
+      "station_count": 244,
+      "village_rows": 143,
+      "station_assignment": {
+        "url": "https://web.cec.gov.tw/api/file/d9414eb6-ecea-4ff9-b618-8f0ddf8f8b9f.pdf",
+        "pdf_page": 2,
+        "sha256": "063183d326abbb671a1a8294d59b356fca224645fc43792fbd54bb50b34698d2",
+        "243": {
+          "villages": [
+            "坪林里",
+            "西坪里"
+          ],
+          "neighborhoods": {
+            "坪林里": "12–17",
+            "西坪里": "1–2"
+          }
+        },
+        "244": {
+          "villages": [
+            "景山里"
+          ]
+        }
+      },
+      "station_file": "tc2-stations.json",
+      "village_file": "tc2-villages.json"
+    }
+  },
+  "official_notices": {
+    "source_url": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf",
+    "sha256": "945a4bda5865ef59253b8d349ecb47453a3a469cf5a51f4dcf1c9e4fb4a0079c",
+    "winners": {
+      "number": "1043150044",
+      "date": "2015-02-12",
+      "pdf_page": 37,
+      "records": [
+        {
+          "contest_id": "by:legislative:2015-02-07:台中市:6",
+          "name": "黃國書",
+          "gender": "男",
+          "recommendation": "民主進步黨",
+          "votes": 45143
+        },
+        {
+          "contest_id": "by:legislative:2015-02-07:彰化县:4",
+          "name": "陳素月",
+          "gender": "女",
+          "recommendation": "民主進步黨",
+          "votes": 51907
+        },
+        {
+          "contest_id": "by:legislative:2015-02-07:苗栗县:2",
+          "name": "徐志榮",
+          "gender": "男",
+          "recommendation": "中國國民黨",
+          "votes": 47105
+        },
+        {
+          "contest_id": "by:legislative:2015-02-07:南投县:2",
+          "name": "許淑華",
+          "gender": "女",
+          "recommendation": "中國國民黨",
+          "votes": 38694
+        },
+        {
+          "contest_id": "by:legislative:2015-02-07:屏东县:3",
+          "name": "莊瑞雄",
+          "gender": "男",
+          "recommendation": "民主進步黨",
+          "votes": 42988
+        }
+      ]
+    },
+    "pingtung_registration_only": {
+      "number": "10432500161",
+      "date": "2015-02-03",
+      "contest_id": "by:legislative:2015-02-07:屏东县:3",
+      "pdf_pages": [
+        34,
+        35,
+        36
+      ],
+      "not_turnout": true,
+      "records": [
+        {
+          "area": "東港鎮",
+          "total": 37300,
+          "male": 18742,
+          "female": 18558,
+          "pdf_page": 35
+        },
+        {
+          "area": "恆春鎮",
+          "total": 23545,
+          "male": 12128,
+          "female": 11417,
+          "pdf_page": 35
+        },
+        {
+          "area": "新埤鄉",
+          "total": 8650,
+          "male": 4656,
+          "female": 3994,
+          "pdf_page": 35
+        },
+        {
+          "area": "枋寮鄉",
+          "total": 20738,
+          "male": 10882,
+          "female": 9856,
+          "pdf_page": 35
+        },
+        {
+          "area": "新園鄉",
+          "total": 29781,
+          "male": 15425,
+          "female": 14356,
+          "pdf_page": 35
+        },
+        {
+          "area": "崁頂鄉",
+          "total": 11843,
+          "male": 5981,
+          "female": 5862,
+          "pdf_page": 35
+        },
+        {
+          "area": "林邊鄉",
+          "total": 15856,
+          "male": 8170,
+          "female": 7686,
+          "pdf_page": 35
+        },
+        {
+          "area": "南州鄉",
+          "total": 9312,
+          "male": 4777,
+          "female": 4535,
+          "pdf_page": 35
+        },
+        {
+          "area": "佳冬鄉",
+          "total": 16845,
+          "male": 8783,
+          "female": 8062,
+          "pdf_page": 35
+        },
+        {
+          "area": "琉球鄉",
+          "total": 10234,
+          "male": 5726,
+          "female": 4508,
+          "pdf_page": 35
+        },
+        {
+          "area": "車城鄉",
+          "total": 7419,
+          "male": 4052,
+          "female": 3367,
+          "pdf_page": 35
+        },
+        {
+          "area": "滿州鄉",
+          "total": 5148,
+          "male": 2814,
+          "female": 2334,
+          "pdf_page": 36
+        },
+        {
+          "area": "枋山鄉",
+          "total": 4564,
+          "male": 2431,
+          "female": 2133,
+          "pdf_page": 36
+        },
+        {
+          "area": "來義鄉",
+          "total": 190,
+          "male": 92,
+          "female": 98,
+          "pdf_page": 36
+        },
+        {
+          "area": "春日鄉",
+          "total": 200,
+          "male": 116,
+          "female": 84,
+          "pdf_page": 36
+        },
+        {
+          "area": "獅子鄉",
+          "total": 203,
+          "male": 86,
+          "female": 117,
+          "pdf_page": 36
+        },
+        {
+          "area": "牡丹鄉",
+          "total": 301,
+          "male": 142,
+          "female": 159,
+          "pdf_page": 36
+        },
+        {
+          "area": "總計",
+          "total": 202129,
+          "male": 105003,
+          "female": 97126,
+          "pdf_page": 36
+        }
+      ]
+    }
+  }
+}

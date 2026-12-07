@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "status": "research_only",
+  "contests": {
+    "yl": {
+      "contest_id": "by:legislative:2009-09-26:云林县:2",
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/4c7e8830-90b2-4559-82dc-99bf2f8ec3ff.pdf",
+        "pdf_pages": [
+          1,
+          11
+        ],
+        "sha256": "855801457ace51b6edfe2be6b4543d40dbffe13e1183a2e0bbe359a2434f21c5"
+      },
+      "candidate_order": [
+        "張輝元",
+        "張艮輝",
+        "劉建國"
+      ],
+      "columns": {
+        "stations": [
+          "station",
+          "town",
+          "village_source_label",
+          "candidate_1",
+          "candidate_2",
+          "candidate_3",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "source_turnout_pct",
+          "pdf_page"
+        ],
+        "villages": [
+          "town",
+          "village_source_label",
+          "station_ids",
+          "candidate_1",
+          "candidate_2",
+          "candidate_3",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "village_coverage"
+        ]
+      },
+      "totals": {
+        "總計": {
+          "candidate_1": 22747,
+          "candidate_2": 29278,
+          "candidate_3": 74272,
+          "valid": 126297,
+          "invalid": 1186,
+          "ballots": 127483,
+          "issued_not_cast": 2,
+          "issued": 127485,
+          "unused": 152369,
+          "electorate": 279854
+        },
+        "崙背鄉": {
+          "candidate_1": 1267,
+          "candidate_2": 2409,
+          "candidate_3": 5181,
+          "valid": 8857,
+          "invalid": 99,
+          "ballots": 8956,
+          "issued_not_cast": 0,
+          "issued": 8956,
+          "unused": 12907,
+          "electorate": 21863
+        },
+        "二崙鄉": {
+          "candidate_1": 1447,
+          "candidate_2": 3069,
+          "candidate_3": 6558,
+          "valid": 11074,
+          "invalid": 85,
+          "ballots": 11159,
+          "issued_not_cast": 0,
+          "issued": 11159,
+          "unused": 12573,
+          "electorate": 23732
+        },
+        "西螺鎮": {
+          "candidate_1": 3036,
+          "candidate_2": 3810,
+          "candidate_3": 9724,
+          "valid": 16570,
+          "invalid": 147,
+          "ballots": 16717,
+          "issued_not_cast": 0,
+          "issued": 16717,
+          "unused": 19946,
+          "electorate": 36663
+        },
+        "莿桐鄉": {
+          "candidate_1": 3875,
+          "candidate_2": 1273,
+          "candidate_3": 7240,
+          "valid": 12388,
+          "invalid": 132,
+          "ballots": 12520,
+          "issued_not_cast": 0,
+          "issued": 12520,
+          "unused": 11266,
+          "electorate": 23786
+        },
+        "林內鄉": {
+          "candidate_1": 2105,
+          "candidate_2": 1216,
+          "candidate_3": 4467,
+          "valid": 7788,
+          "invalid": 75,
+          "ballots": 7863,
+          "issued_not_cast": 0,
+          "issued": 7863,
+          "unused": 7624,
+          "electorate": 15487
+        },
+        "斗六市": {
+          "candidate_1": 5143,
+          "candidate_2": 9149,
+          "candidate_3": 20993,
+          "valid": 35285,
+          "invalid": 317,
+          "ballots": 35602,
+          "issued_not_cast": 0,
+          "issued": 35602,
+          "unused": 42963,
+          "electorate": 78565
+        },
+        "大埤鄉": {
+          "candidate_1": 1343,
+          "candidate_2": 1706,
+          "candidate_3": 4065,
+          "valid": 7114,
+          "invalid": 69,
+          "ballots": 7183,
+          "issued_not_cast": 0,
+          "issued": 7183,
+          "unused": 9761,
+          "electorate": 16944
+        },
+        "斗南鎮": {
+          "candidate_1": 2246,
+          "candidate_2": 4493,
+          "candidate_3": 8839,
+          "valid": 15578,
+          "invalid": 156,
+          "ballots": 15734,
+          "issued_not_cast": 2,
+          "issued": 15736,
+          "unused": 20403,
+          "electorate": 36139
+        },
+        "古坑鄉": {
+          "candidate_1": 2285,
+          "candidate_2": 2153,
+          "candidate_3": 7205,
+          "valid": 11643,
+          "invalid": 106,
+          "ballots": 11749,
+          "issued_not_cast": 0,
+          "issued": 11749,
+          "unused": 14926,
+          "electorate": 26675
+        }
+      },
+      "station_count": 258,
+      "village_rows": 178,
+      "text_layer_repairs": {
+        "437": {
+          "pdf_page": 7,
+          "village": "崙峯里",
+          "note": "Text-layer omission; transcribed visually with contemporary official place-name corroboration. Source 2008 station number is not a 2009 station identifier."
+        },
+        "438": {
+          "pdf_page": 7,
+          "village": "崙峯里",
+          "note": "Text-layer omission; transcribed visually with contemporary official place-name corroboration. Source 2008 station number is not a 2009 station identifier."
+        }
+      },
+      "mixed_village_station_ids": [],
+      "scope_notice": {
+        "url": "https://web.cec.gov.tw/api/file/798cdeb8-7f69-4d66-a590-cdbd8dbe0e19.pdf",
+        "sha256": "1807f14c2c64323ae83ab3392608f1d90fd7078a8f780b6992e0c719fbf38ee3",
+        "pdf_page": 1,
+        "printed_page": 14,
+        "number": "0983100204",
+        "seats": 1,
+        "poll_date": "2009-09-26",
+        "towns_as_printed": [
+          "崙背鄉",
+          "二崙鄉",
+          "西螺鎮",
+          "莿桐鄉",
+          "林內鄉",
+          "斗六市",
+          "大埤鄉",
+          "斗南鎮",
+          "古坑鄉"
+        ]
+      },
+      "winner_notice": {
+        "url": "https://web.cec.gov.tw/api/file/61a0c74b-4d4d-4b16-aa8d-662a7857f5ab.pdf",
+        "sha256": "cc850dade6a0682ddc58f7351fa4c00f07c9cfa1646306281971fd421a807313",
+        "pdf_page": 1,
+        "printed_page": 19,
+        "number": "0983100274",
+        "published_date": "2009-10-02",
+        "name": "劉建國",
+        "gender": "男",
+        "party": "民主進步黨",
+        "votes": 74272
+      },
+      "village_spelling_corroboration": "https://web.cec.gov.tw/api/file/ff6d7e9f-8fe1-4e6f-875e-986a9d2fb14c.pdf#page=312",
+      "station_file": "yl-stations.json",
+      "village_file": "yl-villages.json"
+    },
+    "nt": {
+      "contest_id": "by:legislative:2009-12-05:南投县:1",
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+        "pdf_pages": [
+          1,
+          10
+        ],
+        "sha256": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc"
+      },
+      "candidate_order": [
+        "馬文君",
+        "林耘生"
+      ],
+      "columns": {
+        "stations": [
+          "station",
+          "town",
+          "village_source_label",
+          "candidate_1",
+          "candidate_2",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "source_turnout_pct",
+          "pdf_page"
+        ],
+        "villages": [
+          "town",
+          "village_source_label",
+          "station_ids",
+          "candidate_1",
+          "candidate_2",
+          "valid",
+          "invalid",
+          "ballots",
+          "issued_not_cast",
+          "issued",
+          "unused",
+          "electorate",
+          "village_coverage"
+        ]
+      },
+      "totals": {
+        "總計": {
+          "candidate_1": 65922,
+          "candidate_2": 53362,
+          "valid": 119284,
+          "invalid": 3956,
+          "ballots": 123240,
+          "issued_not_cast": 8,
+          "issued": 123248,
+          "unused": 62570,
+          "electorate": 185818
+        },
+        "埔里鎮": {
+          "candidate_1": 23565,
+          "candidate_2": 15424,
+          "valid": 38989,
+          "invalid": 1405,
+          "ballots": 40394,
+          "issued_not_cast": 7,
+          "issued": 40401,
+          "unused": 23445,
+          "electorate": 63846
+        },
+        "草屯鎮": {
+          "candidate_1": 24841,
+          "candidate_2": 26034,
+          "valid": 50875,
+          "invalid": 1533,
+          "ballots": 52408,
+          "issued_not_cast": 1,
+          "issued": 52409,
+          "unused": 23094,
+          "electorate": 75503
+        },
+        "中寮鄉": {
+          "candidate_1": 5303,
+          "candidate_2": 4430,
+          "valid": 9733,
+          "invalid": 338,
+          "ballots": 10071,
+          "issued_not_cast": 0,
+          "issued": 10071,
+          "unused": 3308,
+          "electorate": 13379
+        },
+        "魚池鄉": {
+          "candidate_1": 4855,
+          "candidate_2": 3462,
+          "valid": 8317,
+          "invalid": 314,
+          "ballots": 8631,
+          "issued_not_cast": 0,
+          "issued": 8631,
+          "unused": 4940,
+          "electorate": 13571
+        },
+        "國姓鄉": {
+          "candidate_1": 6289,
+          "candidate_2": 3478,
+          "valid": 9767,
+          "invalid": 317,
+          "ballots": 10084,
+          "issued_not_cast": 0,
+          "issued": 10084,
+          "unused": 6683,
+          "electorate": 16767
+        },
+        "仁愛鄉": {
+          "candidate_1": 1069,
+          "candidate_2": 534,
+          "valid": 1603,
+          "invalid": 49,
+          "ballots": 1652,
+          "issued_not_cast": 0,
+          "issued": 1652,
+          "unused": 1100,
+          "electorate": 2752
+        }
+      },
+      "station_count": 212,
+      "village_rows": 120,
+      "text_layer_repairs": {},
+      "mixed_village_station_ids": [
+        "326"
+      ],
+      "station_file": "nt-stations.json",
+      "village_file": "nt-villages.json"
+    }
+  }
+}
