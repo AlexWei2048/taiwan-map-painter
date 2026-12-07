@@ -52,3 +52,15 @@ test('Combined search retains punctuation in personal names and normalizes party
  assert.equal(D.searchRows(Array.from({length:100},()=>rows[0]),'阿美','candidate',n,[],presets).length,100);
  assert.equal(calls,1);
 });
+
+
+test('Explicit by-election search uses actual dates and contest routes without manufacturing candidates',()=>{
+ const B=require('../history-by-election-core.js'),manifest=B.activeManifest(require('../assets/history-by-elections.json'));
+ const q=D.parseQuery('2020年高雄市长补选');assert.deepEqual(q,{year:2020,office:'mayor',county:'高雄市',keyword:'',nature:'by-election'});
+ const found=D.byElectionSearch(manifest,q,'all',['mayor'],String,[],B.candidateRows);assert.equal(found.contests.length,1);assert.equal(found.rows.length,3);assert.ok(found.rows.every(r=>r.year===2020&&r.byContest===found.contests[0].byContest));assert.equal(D.searchResultRoutes(found.rows[0]).detail.nature,'by-election');assert.equal(D.searchResultRoutes(found.rows[0]).detail.byContest,found.contests[0].byContest);
+ const missing=D.byElectionSearch({contests:[{id:'x',date:'1999-01-01',office:'township',county:'甲县',district:'乙乡',status:'catalog-only'}]},D.parseQuery('1999乙乡补选'),'all',['township'],String,[],B.candidateRows);assert.equal(missing.contests.length,1);assert.equal(missing.rows.length,0);
+});
+test('Township legal constituency can qualify a name or party search without assigning local votes to other offices',()=>{
+ const a={office:'township',county:'甲县',district:'乙乡',year:2022,name:'甲乙',party:'甲党'},z={...a,district:'丙乡'},p=[['甲党','简称']];
+ assert.deepEqual(D.localSearchRows([a,z],D.parseQuery('2022乙乡乡长简称甲乙'),'all',String,p),[a]);assert.deepEqual(D.localSearchRows([a,z],D.parseQuery('2022乙乡乡长'),'all'),[a]);assert.deepEqual(D.localSearchRows([{...a,office:'council'}],D.parseQuery('2022乙乡议员'),'all'),[]);
+});
