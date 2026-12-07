@@ -2946,8 +2946,26 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
    return {...e,note:[e.note,r.notes].filter(Boolean).join('；'),voteVerificationReport:yilanLocalAcceptancePath,...(permitted&&!e.sourceConflict?{sourceVerified:true}:{}),...(r.year===1998&&office==='council'?{sourceConflict:true,sourceConflictReference:yilanLocalAcceptancePath,conflictNote:[e.conflictNote,r.notes].filter(Boolean).join('；')}: {})};
   })};
  }
+ const pingtung2005Path='reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json';
+ function appendPingtung2005(snapshot,office,evidence,proof){
+  const spec={council:[2006,16,93,true],township:[2005,33,92,false],mayor:[2006,1,4,true]}[office];
+  if(!spec||Number(snapshot.year)!==spec[0])return evidence;
+  if(proof?.schemaVersion!==1||proof.county!=='屏东县'||proof.actualElectionDate!=='2005-12-03'||proof.records?.length!==3)throw Error('屏东2005核验凭据格式错误');
+  const r=proof.records.find(x=>x.office===office);
+  if(!r||r.auditYear!==spec[0]||r.dimensions?.source!==true||r.dimensions?.geography!==spec[3]||r.rows?.length!==spec[2]||r.contests?.length!==spec[1])return evidence;
+  const ds=(snapshot.contests||[]).filter(d=>d.election_id==='2005-'+office&&defaultNorm(d.county_name)==='屏东县'&&d.election_date===proof.actualElectionDate),ids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id)),byId=new Map(cs.map(c=>[c.candidacy_id,c]));
+  if(ds.length!==spec[1]||cs.length!==spec[2]||!exactIds(r.contestIds,ids)||!exactIds(r.candidateIds,new Set(byId.keys()))||new Set(r.rows.map(x=>x.id)).size!==cs.length||new Set(r.contests.map(x=>x.id)).size!==ds.length)return evidence;
+  for(const p of r.contests){const d=ds.find(x=>x.contest_id===p.id);if(!d||['seats','registered_voters','ballots_cast','valid_votes','invalid_votes'].some(k=>d[k]!==p[k]))return evidence;}
+  const fields=['candidate_name_official','gender','party_name_official','votes','elected_official',...(office==='township'?[]:['incumbent_at_election'])];
+  for(const p of r.rows){const c=byId.get(p.id);if(!c||String(c.ballot_number)!==String(p.ballot_number)||fields.some(k=>c[k]!==p[k]))return evidence;}
+  return {...evidence,entries:(evidence?.entries||[]).map(e=>{
+   if(e.office!==office||defaultNorm(e.county_name??e.county)!=='屏东县'||Number(e.electionYear??e.year)!==2005||e.referenceOnly||e.sourceConflict||e.rosterVerified!==true||!exactIds(e.contestIds,ids)||!exactIds(e.candidateIds,new Set(byId.keys())))return e;
+   return {...e,sourceVerified:true,voteVerificationReport:pingtung2005Path,...(spec[3]?{geographyVerified:true,townVerificationReport:pingtung2005Path}:{}),note:[e.note,r.note].filter(Boolean).join('；')};
+  })};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  if(services.fetcher&&((Number(snapshot.year)===2006&&['mayor','council'].includes(office))||(Number(snapshot.year)===2005&&office==='township'))){try{const response=await services.fetcher(pingtung2005Path,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtung2005(snapshot,office,options.evidence,await response.json());}catch{/* unavailable evidence is not counted */}}
   if(services.fetcher&&[1998,2002,2005,2006].includes(Number(snapshot.year))&&['mayor','council','township'].includes(office)){try{const response=await services.fetcher(yilanLocalAcceptancePath,{cache:'no-cache'});if(response.ok)options.evidence=appendYilanLocalAcceptance(snapshot,office,options.evidence,await response.json());}catch{/* unavailable evidence is not counted */}}
   if(services.fetcher&&office==='mayor'&&Number(snapshot.year)===2006){try{const response=await services.fetcher(chiayi2005MayorPath,{cache:'no-cache'});if(response.ok)options.evidence=appendChiayi2005Mayor(snapshot,office,options.evidence,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
   if(services.fetcher&&((office==='council'&&Number(snapshot.year)===2006)||(office==='township'&&Number(snapshot.year)===2005))){try{const response=await services.fetcher(local2005ChiayiPath,{cache:'no-cache'});if(response.ok)options.evidence=appendLocal2005Chiayi(snapshot,office,options.evidence,await response.json());}catch{/* unavailable supplemental evidence is not counted */}}
