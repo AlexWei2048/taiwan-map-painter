@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07",
+  "baseline": "6bac957f99fc2c92b7b065fee7fd4760a23a5f98",
+  "status": "research-only-no-runtime-changes",
+  "records": [
+    {
+      "year": 1998,
+      "office": "council",
+      "county": "宜兰县",
+      "district": "第10选举区",
+      "status": "unresolved",
+      "findings": [
+        {
+          "source": "https://govtw.org/election/1998-T1/%E5%AE%9C%E8%98%AD%E7%B8%A3",
+          "type": "secondary-derived",
+          "note": "列林正標4269票未当选、陳正男4250票当选，与政大标记一致；声称来自中选会，不能视为独立原始公告。"
+        },
+        {
+          "source": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf#page=3",
+          "type": "already-known-official-result-roster",
+          "note": "相反的当选标记；此次图像读取失败，未获首次签章公告或后续裁定。"
+        }
+      ],
+      "decision": "保留冲突，不改当选标记"
+    },
+    {
+      "year": 1998,
+      "office": "township",
+      "county": "新竹县",
+      "district": "尖石乡",
+      "status": "unresolved",
+      "findings": [
+        {
+          "source": "https://www.taiwanvotes.tw/%E6%96%B0%E7%AB%B9%E7%B8%A3/%E5%B0%96%E7%9F%B3%E9%84%89/",
+          "type": "secondary-derived",
+          "note": "保留初始曾效忠1424票当选，不能证明重行审定结果。"
+        }
+      ],
+      "decision": "仍缺重行公告及修订投票统计，不混合两版数据"
+    },
+    {
+      "year": 1996,
+      "office": "national-assembly",
+      "county": "南投县",
+      "districtCode": "03|008|01",
+      "number": 1,
+      "name": "吳國重",
+      "status": "pending",
+      "findings": [
+        {
+          "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+          "type": "already-known-nccu",
+          "note": "1996年同一选区1号36456票、当选及现任均为Y。"
+        },
+        {
+          "source": "https://www.president.gov.tw/Page/294/40712?SearchBy=%E7%9B%A3%E5%AF%9F%E5%A7%94%E5%93%A1",
+          "type": "official-term-rule",
+          "note": "第二届任期至1996-05-19；投票日1996-03-23在任期内。但法定任期不证明个人持续在任。"
+        },
+        {
+          "source": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%B0%91%E5%A4%A7%E6%9C%83%E4%BB%A3%E8%A1%A8%E9%81%B8%E8%89%89%E6%8A%95%E7%A5%A8%E7%B5%90%E6%9E%9C%E5%88%97%E8%A1%A8",
+          "type": "secondary",
+          "note": "1991年南投第一选区1号29069票当选。仅作线索。"
+        },
+        {
+          "source": "https://tm.ncl.edu.tw/article?u=006_001_0000394053",
+          "type": "archive-catalogue",
+          "note": "1997年南投县志卷三政事志选举篇，馆内限制阅览，未读全文。"
+        },
+        {
+          "source": "https://twlld.nmth.gov.tw/literal-detail/232/12/1",
+          "type": "archive-catalogue",
+          "note": "1993年吴金标南投县第二届国大代表选举记要，第147–149页，目录未提供全文内容。"
+        }
+      ],
+      "decision": "新增任期法源及地方文献线索；仍欠个人投票日现任直接证据，保留null。"
+    }
+  ],
+  "limitations": "1998宝山乡选举人数、屏东县妇保共享名额未找到新增原件；原图请求失败；不关闭任务、不改变完整度、不声称上线。"
+}
