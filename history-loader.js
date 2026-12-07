@@ -70,7 +70,7 @@
  Object.assign(versions,{'history-trends-ui.js':'20261207-seat-display-export1','history-trends.js':'20261207-trend-csv9','history-trend-summary.js':'20261207-trend-csv9','history-legislative-turnout.js':'20261207-leg-local-profile7'});
   Object.assign(versions,{'history-coverage.js':'20261207-kinmen-council-ballot-isolation2'});
   Object.assign(versions,{'history-coverage.js':'20261207-kinmen-penghu-original2'});
- Object.assign(versions,{'history-legislative-turnout.js':'20261207-split-town1'});
+ Object.assign(versions,{'history-legislative-turnout.js':'20261207-split-town2'});
  Object.assign(versions,{'history-national-assembly.js':'20261207-final-nominations1','history-candidate-archive.js':'20261207-final-nominations1','history-coverage.js':'20261207-combined-roster-geography4'});
  Object.assign(versions,{'history-coverage.js':'20261207-combined-assembly96-roster5'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
