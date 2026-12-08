@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-12-08",
+  "baseMain": "4a061d1c3da9dd6d7b9541d384d4d3ce4a39e165",
+  "kind": "scope-and-catalog-research-only",
+  "sources": [
+    {
+      "key": "cec_tainan",
+      "url": "https://web.cec.gov.tw/tnec/article/13439",
+      "type": "official published election schedule",
+      "locator": "第11项：投票日；第13项：拟公告当选人名册"
+    },
+    {
+      "key": "post_vote_roundup",
+      "url": "https://talk.ltn.com.tw/article/paper/210686",
+      "type": "contemporary commentary listing contests already held, not official results",
+      "locator": "2008-05-12，列举基層補選地区的段落"
+    },
+    {
+      "key": "liuying_history",
+      "url": "https://zh.wikipedia.org/wiki/柳營區",
+      "type": "secondary roster lead",
+      "locator": "历任首长／第15届补选"
+    },
+    {
+      "key": "liuying_2008_service",
+      "url": "https://www.5ch.com.tw/news.php?act=view&id=6160",
+      "type": "contemporary reporting of service in office",
+      "locator": "2008-07-20 视察报道；不直接记载补选赢家"
+    },
+    {
+      "key": "chenggong_cna",
+      "url": "https://n.yam.com/Article/20120318311267",
+      "type": "CNA interview and retrospective electoral reporting",
+      "locator": "第15届辞职后再参加补选当选，未列投票日"
+    },
+    {
+      "key": "chenggong_web_date",
+      "url": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉#臺東縣成功鎮長補選",
+      "type": "low-confidence secondary date and candidacy lead",
+      "locator": "成功镇长补选段；所附2006年来源不能证实2007年结果"
+    },
+    {
+      "key": "renai_mjib",
+      "url": "https://www.mjib.gov.tw/FileUploads/eBooks/ff2ae3000d684aa5aefd419d21534cca/Book_file/56486d5fe7464a66a2e8760d8075e7a5.pdf#page=91",
+      "type": "official retrospective government account",
+      "locator": "PDF索引91，明载2007年5月第15届补选实际举行，不载日"
+    },
+    {
+      "key": "renai_pts",
+      "url": "https://news.pts.org.tw/article/208104",
+      "type": "retrospective broadcast reporting",
+      "locator": "2007年第15届补选张子孝当选"
+    },
+    {
+      "key": "renai_thesis",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/116001/1/900401.pdf#page=165",
+      "type": "historical study",
+      "locator": "PDF索引165，表列2007-05-25补选就职，不是投票日"
+    },
+    {
+      "key": "chenggong_cy_2006",
+      "url": "https://www-ws.cy.gov.tw/Download.ashx?icon=..pdf&n=MDk2MDAwMDA0MjU3NCjlhagpLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvQ3lPbGRGaWxlL09wX1VwbG9hZC9lRG9jL%2BWFrOWgsS85Ni8wOTYwMDAwMDQyNTc0KOWFqCkucGRm#page=43",
+      "type": "official public chronicle, indexed OCR",
+      "locator": "PDF 43页，民国95年12月26日公布第6至8期会计报告；列民国95年成功镇镇长出缺补选、侯武成1人",
+      "sha256": null,
+      "retrievalNote": "搜索索引可读；直接下载403，未核图像与原件指纹。不得将财务报告份数等同正式候选人数。"
+    },
+    {
+      "key": "chenggong_cy_2007",
+      "url": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/%E5%87%BA%E7%89%88%E5%93%81/96/0960000101009602059p.pdf#page=119",
+      "type": "official annual report, financial filings table, indexed OCR",
+      "locator": "PDF 119页，印刷页107：第15届成功镇镇长出缺补选行列有1件相关申报",
+      "sha256": null,
+      "retrievalNote": "搜索索引可读；直接下载403。只作同机关佐证，非独立的选举结果源。"
+    },
+    {
+      "key": "chenggong_udn_repost",
+      "url": "https://www.ptt.cc/bbs/Taitung/M.1299762118.A.940.html",
+      "originalUrl": "http://udn.com/NEWS/SOCIETY/SOC6/6201521.shtml",
+      "type": "archived repost of 2011 United Daily News retrospective",
+      "locator": "正文第六段：就职遭停职、辞任，约两个月后投入补选并当选；未载投票日",
+      "sha256": "04eed302877b399fb8cc45b920753ce852bf5287eb41fa4c2eaf5ab8c1b07b03",
+      "hashScope": "retrieved repost HTML bytes, not newspaper original"
+    }
+  ],
+  "records": [
+    {
+      "caseId": "by:township:2007-12-01:台南县:柳營鄉",
+      "status": "recommend-catalog-only",
+      "date": "2007-12-01",
+      "dateBasis": "official schedule item 11 and subsequent evidence the contest took place; completed result notice not yet recovered",
+      "scheduledResultNoticeDate": "2007-12-08",
+      "county": "台南县",
+      "district": "柳營鄉",
+      "term": 15,
+      "numberOfSeats": 1,
+      "formalBallot": null,
+      "confirmedElected": null,
+      "winnerLead": {
+        "name": "吳金松",
+        "sourceKeys": [
+          "liuying_history",
+          "liuying_2008_service"
+        ],
+        "note": "secondary roster identifies him, independent report identifies him in office by July 2008, not an official elected notice"
+      },
+      "sourceKeys": [
+        "cec_tainan",
+        "post_vote_roundup"
+      ]
+    },
+    {
+      "caseId": null,
+      "status": "hold-for-polling-date-conflict",
+      "date": null,
+      "dateLead": "2007-04-22",
+      "dateLeadSource": "chenggong_web_date",
+      "county": "台东县",
+      "district": "成功鎮",
+      "term": 15,
+      "numberOfSeats": 1,
+      "formalBallot": null,
+      "confirmedElected": "侯武成",
+      "sourceKeys": [
+        "chenggong_cna",
+        "post_vote_roundup",
+        "chenggong_cy_2006",
+        "chenggong_cy_2007",
+        "chenggong_udn_repost",
+        "chenggong_web_date"
+      ],
+      "remaining": "县选委会实际投票日期、正式提名／名录、得票、投票统计；查民国95年台东县选委会4至5月档案及监院第6至8期原刊",
+      "dateLeadStatus": "conflicts-with-2006-official-finance-publication-and-retrospective-chronology-do-not-import",
+      "yearEvidence": {
+        "preferredResearchYear": 2006,
+        "opposingSecondaryYear": 2007,
+        "officialPublicationDate": "2006-12-26",
+        "basis": "监院民国95年公报已列该次补选会计申报；《联合报》转载的回顾亦将再选置于2006年3月就职、辞职后约两个月。两项皆不直接载投票日。"
+      }
+    },
+    {
+      "caseId": null,
+      "status": "hold-for-polling-date-source",
+      "date": null,
+      "confirmedMonth": "2007-05",
+      "swearingDateObserved": "2007-05-25",
+      "county": "南投县",
+      "district": "仁愛鄉",
+      "term": 15,
+      "numberOfSeats": 1,
+      "formalBallot": null,
+      "confirmedElected": "張子孝",
+      "sourceKeys": [
+        "renai_mjib",
+        "renai_pts",
+        "renai_thesis"
+      ],
+      "remaining": "actual polling day, candidate list, votes, turnout, party recommendation"
+    }
+  ],
+  "latestRecheckMain": "9758b20b1f8acecdc57933c5b4a7fd6d4277065b"
+}
