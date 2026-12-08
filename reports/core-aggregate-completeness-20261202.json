@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "38e58d9212dcef74862d32afc233a37646ec72a1",
+  "revision": "1710ed3ac5e91ef7040776945aa45794e92438c6",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -1062,7 +1062,7 @@
           "key": "contest_coverage",
           "label": "选区覆盖",
           "group": "coverage",
-          "complete": 102,
+          "complete": 104,
           "total": 319,
           "reference": true
         },
@@ -1070,7 +1070,7 @@
           "key": "candidate_coverage",
           "label": "候选人／政党记录覆盖",
           "group": "coverage",
-          "complete": 229,
+          "complete": 231,
           "total": null,
           "reference": true
         }
@@ -1080,8 +1080,8 @@
           "key": "party",
           "label": "推荐政党",
           "group": "core",
-          "complete": 202,
-          "total": 229
+          "complete": 204,
+          "total": 231
         }
       ],
       "otherGaps": [
@@ -1089,43 +1089,43 @@
           "key": "registered_voters",
           "label": "选举人数",
           "group": "statistics",
-          "complete": 73,
-          "total": 102
+          "complete": 75,
+          "total": 104
         },
         {
           "key": "ballots_cast",
           "label": "投票人数",
           "group": "statistics",
-          "complete": 71,
-          "total": 102
+          "complete": 73,
+          "total": 104
         },
         {
           "key": "invalid_votes",
           "label": "无效票",
           "group": "statistics",
-          "complete": 71,
-          "total": 102
+          "complete": 73,
+          "total": 104
         },
         {
           "key": "profile",
           "label": "完整投票概况",
           "group": "statistics",
-          "complete": 71,
-          "total": 102
+          "complete": 73,
+          "total": 104
         },
         {
           "key": "gender",
           "label": "候选人性别",
           "group": "identity",
-          "complete": 221,
-          "total": 229
+          "complete": 222,
+          "total": 231
         },
         {
           "key": "incumbent",
           "label": "当届现任身份",
           "group": "identity",
-          "complete": 218,
-          "total": 229
+          "complete": 220,
+          "total": 231
         }
       ],
       "conflicts": [],

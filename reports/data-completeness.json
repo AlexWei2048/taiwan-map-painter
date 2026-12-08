@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "revision": "38e58d9212dcef74862d32afc233a37646ec72a1",
+  "revision": "1710ed3ac5e91ef7040776945aa45794e92438c6",
   "counts": {
     "unverified": 813,
     "conflict": 71,
-    "partial": 241,
-    "missing": 1051,
+    "partial": 239,
+    "missing": 1052,
     "not_applicable": 6
   },
   "fieldCounts": {
-    "gender": 191,
+    "gender": 192,
     "elected": 74,
     "independent_roster": 75,
     "incumbent_at_election": 774,
@@ -26,7 +26,7 @@
     "reserved_seats_mountain": 2,
     "reserved_seats_plains": 2,
     "ballot_number": 8,
-    "candidate_results": 247,
+    "candidate_results": 245,
     "district_scope": 8,
     "ballots_cast": 92,
     "invalid_votes": 92,
@@ -88,9 +88,9 @@
       "year": 1994,
       "office": "township",
       "electorate": "regional",
-      "contests": 102,
-      "candidateRecords": 229,
-      "counties": 10,
+      "contests": 104,
+      "candidateRecords": 231,
+      "counties": 11,
       "source": "assets/history-local-1994.json"
     },
     {
@@ -1907,11 +1907,11 @@
       "year": 1994,
       "office": "township",
       "electorate": "provisional_roster",
-      "contests": 102,
+      "contests": 104,
       "source": "reports/1994-township-backfill-queue.json",
       "geographyGroups": {
         "provisionalExpectedContests": 319,
-        "missingCompleteReturns": 217
+        "missingCompleteReturns": 215
       }
     },
     {
@@ -26712,6 +26712,20 @@
       "township",
       "regional",
       "candidate",
+      "南投县",
+      "水里乡",
+      "1994-township:南投县:regional:水里乡:1",
+      "沈吉田",
+      "missing",
+      "gender",
+      "assets/history-local-1994.json",
+      ""
+    ],
+    [
+      1994,
+      "township",
+      "regional",
+      "candidate",
       "台东县",
       "兰屿乡",
       "1994-township:台东县:regional:兰屿乡:1",
@@ -27567,20 +27581,6 @@
       "regional",
       "town",
       "南投縣",
-      "信義鄉",
-      "南投縣|信義鄉",
-      "",
-      "partial",
-      "candidate_results",
-      "reports/1994-township-backfill-queue.json",
-      "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
-    ],
-    [
-      1994,
-      "township",
-      "regional",
-      "town",
-      "南投縣",
       "南投市",
       "南投縣|南投市",
       "",
@@ -27625,20 +27625,6 @@
       "南投縣",
       "埔里鎮",
       "南投縣|埔里鎮",
-      "",
-      "partial",
-      "candidate_results",
-      "reports/1994-township-backfill-queue.json",
-      "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
-    ],
-    [
-      1994,
-      "township",
-      "regional",
-      "town",
-      "南投縣",
-      "水里鄉",
-      "南投縣|水里鄉",
       "",
       "partial",
       "candidate_results",
@@ -32561,9 +32547,9 @@
     ]
   ],
   "geographicCorrespondence": {
-    "records": 23881,
+    "records": 23883,
     "series": 3859,
-    "comparableTriples": 12448,
+    "comparableTriples": 12450,
     "scannedScopes": [
       {
         "office": "mayor",
@@ -35132,6 +35118,12 @@
         "year": 1994,
         "county": "澎湖县",
         "records": 6
+      },
+      {
+        "office": "township",
+        "year": 1994,
+        "county": "南投县",
+        "records": 2
       },
       {
         "office": "township",

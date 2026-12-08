@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "38e58d9212dcef74862d32afc233a37646ec72a1",
-  "taskCount": 6135,
+  "revision": "1710ed3ac5e91ef7040776945aa45794e92438c6",
+  "taskCount": 6134,
   "byPriority": {
     "P0": 506,
-    "P1": 403,
+    "P1": 401,
     "P2": 177,
     "P3": 4083,
-    "P4": 966
+    "P4": 967
   },
   "byYear": {
     "1989": 619,
     "1990": 221,
     "1991": 283,
     "1992": 116,
-    "1994": 1964,
+    "1994": 1963,
     "1995": 78,
     "1996": 232,
     "1998": 282,
@@ -40,7 +40,7 @@
     "legislative": 1105,
     "provincial-council": 305,
     "council": 1930,
-    "township": 907,
+    "township": 906,
     "national-assembly": 544,
     "governor": 91,
     "mayor": 688,
@@ -48,9 +48,9 @@
   },
   "byAuditStatus": {
     "conflict": 71,
-    "missing": 1321,
+    "missing": 1322,
     "unverified": 4501,
-    "partial": 242
+    "partial": 240
   },
   "records": [
     {
@@ -14437,30 +14437,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "2adccd71c8d5212c330874b0",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "南投縣",
-      "district": "水里鄉",
-      "recordId": "南投縣|水里鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "2b0ad849e3b605e392cc308d",
       "year": 1994,
       "office": "township",
@@ -17959,30 +17935,6 @@
       ],
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "908460c7ddce6ec983c935de",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "南投縣",
-      "district": "信義鄉",
-      "recordId": "南投縣|信義鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
       "research": null,
@@ -150776,6 +150728,28 @@
       "district": "七美乡",
       "recordId": "1994-township:澎湖县:regional:七美乡:3",
       "name": "陈万允",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "988952f0ce5f6ab1132415ea",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "南投县",
+      "district": "水里乡",
+      "recordId": "1994-township:南投县:regional:水里乡:1",
+      "name": "沈吉田",
       "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
