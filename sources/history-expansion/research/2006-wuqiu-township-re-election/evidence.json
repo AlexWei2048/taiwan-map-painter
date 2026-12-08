@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "base": "8bc07c030961cc217690ca305badb726c4775a7b",
+  "taskRef": "sources/history-by-election-independent-audit-20261203.json → 2006-12-23金门县第7届乌坵乡长重行选举（该条不纳入补选任务库，无补选 taskId）",
+  "contest": {
+    "courtTriggeredReElection": true,
+    "nature": "re-election",
+    "date": "2006-12-23",
+    "term": 7,
+    "county": "金門縣",
+    "district": "烏坵鄉",
+    "office": "township",
+    "seats": 1,
+    "electorate": "regional",
+    "excludeFromByElectionCatalog": true,
+    "excludeFromByElectionDenominator": true
+  },
+  "sources": {
+    "result": {
+      "url": "https://web.cec.gov.tw/api/file/e0e3ddba-dbc4-42c4-b12a-c51d7793cd40.pdf#page=1",
+      "publisher": "金門縣選舉委員會",
+      "page": 1,
+      "sha256": "76ebeb46fd3cbf761a42af444e547fd194f5e44f177005e7d05f5d7fe825ec02"
+    },
+    "count": {
+      "url": "https://web.cec.gov.tw/api/file/c41de3cd-79b7-4329-84d4-b1f7b848a9d0.pdf#page=1",
+      "publisher": "金門縣選舉委員會",
+      "page": 1,
+      "sha256": "557a2a3cbd0b4afdd405507f34df9ceaf301a55390dc8eb0c6e685ce941613c9"
+    },
+    "notice": {
+      "url": "https://web.cec.gov.tw/api/file/ced571f7-4bd5-4138-99bb-b495ab484a94.pdf#page=1",
+      "documentNumber": "金選一字第09526500314號",
+      "date": "2006-12-29",
+      "page": 1,
+      "sha256": "9266e20ab62839f30a8442306d8c8c0a9035460d25372853e5d7ac30cd420ad4"
+    },
+    "acting": {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/136777/",
+      "locator": "报道转述县府依地方制度法第82条第1项核派黃奕焮，2006-10-17起代理至重行选举当选人宣誓就职"
+    },
+    "oath": {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/137774",
+      "locator": "2007-01-05陳興坵宣誓就职并与代理乡长黃奕焮交接"
+    },
+    "contemporary": {
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/137545/h",
+      "locator": "2006-12-24报道前一日投开票，复核县选委会现场结果与司法原因"
+    }
+  },
+  "candidateSource": "result",
+  "incumbentSources": [
+    "acting",
+    "oath"
+  ],
+  "candidates": [
+    {
+      "number": 1,
+      "name": "李毅強",
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 26,
+      "elected": false,
+      "incumbent": false
+    },
+    {
+      "number": 2,
+      "name": "陳興坵",
+      "gender": "男",
+      "party": "中國國民黨",
+      "votes": 65,
+      "elected": true,
+      "incumbent": false
+    }
+  ],
+  "statisticsSource": "count",
+  "statistics": [
+    {
+      "station": null,
+      "area": "烏坵鄉",
+      "candidateVotes": [
+        26,
+        65
+      ],
+      "registeredVoters": 355,
+      "ballotsCast": 92,
+      "validVotes": 91,
+      "invalidVotes": 1,
+      "turnoutPrinted": "25.92%"
+    },
+    {
+      "station": 1,
+      "area": "大坵村",
+      "candidateVotes": [
+        21,
+        14
+      ],
+      "registeredVoters": 173,
+      "ballotsCast": 35,
+      "validVotes": 35,
+      "invalidVotes": 0,
+      "turnoutPrinted": "20.23%"
+    },
+    {
+      "station": 2,
+      "area": "小坵村",
+      "candidateVotes": [
+        5,
+        51
+      ],
+      "registeredVoters": 182,
+      "ballotsCast": 57,
+      "validVotes": 56,
+      "invalidVotes": 1,
+      "turnoutPrinted": "31.32%"
+    }
+  ],
+  "delta": {
+    "newCandidateFields": [
+      "两人的性别",
+      "两人的正式推荐政党",
+      "两人的投票日现任状态"
+    ],
+    "newCountCoverage": "2站逐票数、四项投票统计及投票率原表",
+    "reverified": "既有2票数、2号次、2当选标记及全乡四项统计，无数值改动"
+  },
+  "limitations": [
+    "村级开票仅存对账证据，不新增必需公开层级。",
+    "不以这场结果覆盖2005-12-03原选票；保留司法裁定、重行投票和常规定期统计各自口径。",
+    "清册第2页含非项目所需个人资料，不转录、不附原PDF；精确原件链接与哈希已保留。"
+  ]
+}

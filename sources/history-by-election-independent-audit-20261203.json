@@ -127,24 +127,26 @@
       "term": 7,
       "nature": "re-election",
       "source": "https://web.cec.gov.tw/kmec/article/16466",
-      "resultSource": "https://www.kmdn.gov.tw/1117/1271/1272/137545/h",
-      "sourceStatus": "official result attachment not retrieved; contemporaneous county newspaper quotes election commission figures",
+      "resultSource": "https://web.cec.gov.tw/api/file/e0e3ddba-dbc4-42c4-b12a-c51d7793cd40.pdf#page=1",
+      "sourceStatus": "official result and count table text independently reviewed; candidate and turnout fields reconciled; appointment and oath reporting reviewed",
       "candidates": [
         {
           "number": 1,
           "name": "李毅強",
-          "gender": null,
-          "party": null,
+          "gender": "男",
+          "party": "中國國民黨",
           "votes": 26,
-          "elected": false
+          "elected": false,
+          "incumbent": false
         },
         {
           "number": 2,
           "name": "陳興坵",
-          "gender": null,
-          "party": null,
+          "gender": "男",
+          "party": "中國國民黨",
           "votes": 65,
-          "elected": true
+          "elected": true,
+          "incumbent": false
         }
       ],
       "turnout": {
@@ -154,7 +156,38 @@
         "invalid": 1
       },
       "status": "separate re-election evidence; excluded from by-election catalog and completeness denominator",
-      "note": "原当选无效导致重行选举；不作为缺额补选。91+1=92，26+65=91；投票率25.92%。性别、政党及原件待核。"
+      "note": "原当选无效导致重行选举；不作为缺额补选。91+1=92，26+65=91；投票率25.92%。性别、政党及原件待核。 2026-12-08：#450 正式结果清册及开票统计表可读正文复核；截图及独立公告附件本轮未取得，沿用研究原件指纹。金门日报核派及交接报道支持两人均非现任。单独保留重行选举，不纳入补选分母或覆盖2005。",
+      "previousResultSource": "https://www.kmdn.gov.tw/1117/1271/1272/137545/h",
+      "countSource": "https://web.cec.gov.tw/api/file/c41de3cd-79b7-4329-84d4-b1f7b848a9d0.pdf#page=1",
+      "evidenceReport": "sources/history-expansion/research/2006-wuqiu-township-re-election/evidence.json",
+      "precinctReturns": [
+        {
+          "station": 1,
+          "area": "大坵村",
+          "candidateVotes": [
+            21,
+            14
+          ],
+          "registeredVoters": 173,
+          "ballotsCast": 35,
+          "validVotes": 35,
+          "invalidVotes": 0,
+          "turnoutPrinted": "20.23%"
+        },
+        {
+          "station": 2,
+          "area": "小坵村",
+          "candidateVotes": [
+            5,
+            51
+          ],
+          "registeredVoters": 182,
+          "ballotsCast": 57,
+          "validVotes": 56,
+          "invalidVotes": 1,
+          "turnoutPrinted": "31.32%"
+        }
+      ]
     }
   ]
 }
