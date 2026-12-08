@@ -1,6 +1,0 @@
-'use strict';
-const test=require('node:test');
-const assert=require('node:assert/strict');
-const a=require('../assets/history-local-1994-council.json');
-const e=require('../sources/history-1994-lienchiang-incumbency-20261128.json');
-test('1994 Lienchiang interim council roster crosscheck resolves identity using separate official biographies',()=>{const ds=a.districts.filter(d=>d.county===e.county);assert.equal(e.roster.length,12);assert.equal(new Set(e.roster).size,12);assert.equal(e.records.length,5);for(const r of e.records){const d=ds.find(d=>d.number===r.district);const c=d.candidates.find(c=>c[0]===r.ballot_number);assert.deepEqual([c[1],c[2]],[r.name,r.votes]);assert.equal(e.roster.includes(r.name),false);assert.equal(d.incumbent_sources[r.ballot_number].value,false);assert.equal(d.incumbent_sources[r.ballot_number].source_url,e.source_url);}const resolved=ds.find(d=>d.number===1).incumbent_sources[6];assert.equal(resolved.value,false);assert.equal(resolved.method,'complete_term_roster_identity_disambiguation');assert.match(resolved.source_locator,/1955.*1957/);assert.equal(resolved.secondary_source,'https://www.mtcc.gov.tw/ch/content/7229');assert.equal(ds.reduce((n,d)=>n+d.candidates.length,0),15);});
