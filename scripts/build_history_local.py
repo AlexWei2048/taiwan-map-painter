@@ -707,11 +707,23 @@ def add_1994_township(snapshot, audit):
                     incumbent_evidence[normalized_county, norm(item['town']), str(number or '')] = {
                         **at_election, 'value': value,
                     }
+            individual_evidence = item.get('candidate_incumbency_evidence', {})
+            if not set(individual_evidence) <= {row[1] for row in candidates}:
+                raise ValueError(f'1994 {normalized_county} {item["town"]} individual incumbent name does not match')
+            for number, name, *_ in candidates:
+                if name in individual_evidence:
+                    proof = individual_evidence[name]
+                    key = normalized_county, norm(item['town']), str(number or '')
+                    if (proof.get('name') != name or type(proof.get('value')) is not bool
+                            or not proof.get('source_url', '').startswith('https://')
+                            or key in incumbent_evidence):
+                        raise ValueError(f'1994 {normalized_county} {item["town"]} invalid or conflicting individual incumbent evidence')
+                    incumbent_evidence[key] = proof
             roster = [
                 {'number': str(number) if number is not None else '', 'name': name,
                  'party': party if party is not None else '政黨資料缺失', 'gender': gender,
                  'votes': votes, 'mark': '*' if elected else '',
-                 'incumbent': name == at_election['name'] if at_election else True if name in incumbents else None,
+                 'incumbent': incumbent_evidence.get((normalized_county, norm(item['town']), str(number or '')), {}).get('value', True if name in incumbents else None),
                  'candidate_mark': '*' if elected else '', 'winner_source': results_url}
                 for number, name, party, gender, votes, elected in candidates
             ]

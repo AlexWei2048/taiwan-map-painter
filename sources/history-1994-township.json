@@ -3928,6 +3928,268 @@
           "issued_not_cast": 2
         }
       ]
+    },
+    {
+      "county": "澎湖縣",
+      "results_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+      "profile_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+      "source_locator": "《建國日報》1994-01-30第3版右側候選人開票表；第2版縣合計及當選人性別。同期報紙，選委會原件待核。",
+      "source_sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+      "contest_count": 6,
+      "candidate_count": 14,
+      "profile_totals": [
+        null,
+        null,
+        44187,
+        null
+      ],
+      "profile_discrepancy": "縣合計另存，不分配至鄉市；官方原表待核。",
+      "districts": [
+        {
+          "town": "馬公市",
+          "profile": [
+            null,
+            null,
+            24138,
+            null
+          ],
+          "candidates": [
+            [
+              1,
+              "謝明璋",
+              null,
+              null,
+              10838,
+              false
+            ],
+            [
+              2,
+              "楊國夫",
+              null,
+              "男",
+              13300,
+              true
+            ]
+          ],
+          "candidate_incumbency_evidence": {
+            "楊國夫": {
+              "name": "楊國夫",
+              "source_url": "https://zh.wikipedia.org/wiki/馬公市",
+              "source_locator": "歷任市長表第4、5屆，1990–1998；第5屆1994年3月1日就任。",
+              "method": "historical_successive_term_roster_inference",
+              "value": true,
+              "limitation": "既有歷任首長名錄核對，非逐日任免證明。"
+            }
+          },
+          "gender_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg"
+        },
+        {
+          "town": "湖西鄉",
+          "profile": [
+            null,
+            null,
+            6688,
+            null
+          ],
+          "candidates": [
+            [
+              1,
+              "吳明浩",
+              null,
+              "男",
+              5255,
+              true
+            ],
+            [
+              2,
+              "李春氣",
+              null,
+              null,
+              1433,
+              false
+            ]
+          ],
+          "candidate_incumbency_evidence": {
+            "吳明浩": {
+              "name": "吳明浩",
+              "source_url": "https://www.huxi.gov.tw/ch/home.jsp?id=20",
+              "source_locator": "湖西鄉公所歷任鄉長，民選第十一、十二屆",
+              "method": "successive_term_roster",
+              "value": true,
+              "limitation": "既有歷任首長名錄核對，非逐日任免證明。"
+            }
+          },
+          "gender_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg"
+        },
+        {
+          "town": "白沙鄉",
+          "profile": [
+            null,
+            null,
+            4912,
+            null
+          ],
+          "candidates": [
+            [
+              1,
+              "宋國進",
+              null,
+              null,
+              2124,
+              false
+            ],
+            [
+              2,
+              "鄭英治",
+              null,
+              null,
+              581,
+              false
+            ],
+            [
+              3,
+              "魏長源",
+              null,
+              "男",
+              2207,
+              true
+            ]
+          ],
+          "candidate_incumbency_evidence": {
+            "魏長源": {
+              "name": "魏長源",
+              "source_url": "https://zh.wikipedia.org/wiki/白沙鄉_(台灣)",
+              "source_locator": "歷任鄉長表第10、11屆鄭武雄，第12屆魏長源；議會紀錄確認魏曾任兩屆鄉長。",
+              "method": "historical_successive_term_roster_inference",
+              "value": false,
+              "limitation": "既有歷任首長名錄核對，非逐日任免證明。"
+            }
+          },
+          "gender_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg"
+        },
+        {
+          "town": "西嶼鄉",
+          "profile": [
+            null,
+            null,
+            4722,
+            null
+          ],
+          "candidates": [
+            [
+              1,
+              "楊石龍",
+              null,
+              null,
+              2186,
+              false
+            ],
+            [
+              2,
+              "呂正黨",
+              null,
+              "男",
+              2536,
+              true
+            ]
+          ],
+          "candidate_incumbency_evidence": {
+            "呂正黨": {
+              "name": "呂正黨",
+              "source_url": "https://zh.wikipedia.org/wiki/西嶼鄉",
+              "source_locator": "歷任鄉長表第11、12屆呂正黨；澎湖知識服務平台《西嶼鄉誌》條目確認1995年任職。",
+              "method": "historical_successive_term_roster_inference",
+              "value": true,
+              "limitation": "既有歷任首長名錄核對，非逐日任免證明。"
+            }
+          },
+          "gender_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg"
+        },
+        {
+          "town": "望安鄉",
+          "profile": [
+            null,
+            null,
+            1948,
+            null
+          ],
+          "candidates": [
+            [
+              1,
+              "許有竹",
+              null,
+              null,
+              946,
+              false
+            ],
+            [
+              2,
+              "許龍富",
+              null,
+              "男",
+              1002,
+              true
+            ]
+          ],
+          "candidate_incumbency_evidence": {
+            "許龍富": {
+              "name": "許龍富",
+              "source_url": "https://election.ltn.com.tw/2022/news/breakingnews/4138140",
+              "source_locator": "報導確認第11至14屆許有竹、許龍富交替任職；第12屆名錄一致。",
+              "method": "historical_successive_term_roster_inference",
+              "value": false,
+              "limitation": "既有歷任首長名錄核對，非逐日任免證明。"
+            }
+          },
+          "gender_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg"
+        },
+        {
+          "town": "七美鄉",
+          "profile": [
+            null,
+            null,
+            1779,
+            null
+          ],
+          "candidates": [
+            [
+              1,
+              "許福存",
+              null,
+              "男",
+              873,
+              true
+            ],
+            [
+              2,
+              "呂明廣",
+              null,
+              null,
+              626,
+              false
+            ],
+            [
+              3,
+              "陳萬允",
+              null,
+              null,
+              280,
+              false
+            ]
+          ],
+          "candidate_incumbency_evidence": {
+            "許福存": {
+              "name": "許福存",
+              "source_url": "https://zh.wikipedia.org/wiki/七美鄉_(台灣)",
+              "source_locator": "歷任鄉長表第11、12屆許福存；澎湖知識服務平台《七美許姓》確認曾任鄉長。",
+              "method": "historical_successive_term_roster_inference",
+              "value": true,
+              "limitation": "既有歷任首長名錄核對，非逐日任免證明。"
+            }
+          },
+          "gender_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg"
+        }
+      ]
     }
   ],
   "profile_columns": [
@@ -11779,6 +12041,34 @@
         }
       ],
       "validation_note": "仅补当届投票统计及候选人数，原始逐人候选票表仍缺，不推号次、正式推荐、落选者得票或当届现任。"
+    },
+    {
+      "county": "澎湖縣",
+      "election_date": "1994-01-29",
+      "source_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg",
+      "source_locator": "《建國日報》1994-01-30第2版鄉鎮市長全縣合計",
+      "source_sha256": "5f69177d1a6945c18c542a16de1ac6b3c21fc010e76042f4464dfe4c595243e2",
+      "summary_scope": "county",
+      "profile_totals": [
+        64068,
+        46170,
+        44187,
+        1983
+      ],
+      "profiles": [
+        {
+          "town": "全縣合計",
+          "registered_voters": 64068,
+          "ballots_cast": 46170,
+          "valid_votes": 44187,
+          "invalid_votes": 1983,
+          "candidate_count": 14
+        }
+      ],
+      "profile_method": "投票數為有效與無效票相加；其餘三數為原報印數。",
+      "reported_turnout_pct": 72.07,
+      "computed_turnout_pct": 72.06,
+      "validation_note": "報載率與復算差0.01百分點，保留原數。"
     }
   ],
   "reviewed_backfill_notes": [
