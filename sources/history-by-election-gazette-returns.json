@@ -12193,17 +12193,18 @@
         ]
       }
     ],
-    "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 补选史料明确两党对决；性别由中选会同一选区其他届次候选人记录核对。号次仍待查。 https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選 https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC",
+    "source_notes": "候选人得票与当选结果取自中选会会议纪要。纪要未列号次、推荐政党及完整投票统计。 补选史料明确两党对决；性别由中选会同一选区其他届次候选人记录核对。号次仍待查。 https://zh.wikipedia.org/wiki/1997年嘉義市選舉區立法委員缺額補選 https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=020&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=03&subjectId=L0&themeId=dbf33acb7a3fdbef8add05a981734a75&typeId=ELC 2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
     "partial_turnout": {
-      "status": "partial-derived-valid-from-candidate-totals",
-      "electorate": null,
-      "ballots": null,
+      "status": "secondary-primary-pending",
+      "electorate": 177171,
+      "ballots": 118243,
       "valid": 114417,
-      "invalid": null,
+      "invalid": 3826,
       "sources": [
+        "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
         "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
       ],
-      "notes": "中选会审定议事录明确列出本场全部候选人票数；有效票为这些票数的精确加总，并非单独选举概况原表。选举人数、实际投票人数、无效票仍待原表；不作推算。",
+      "notes": "2026-12-08：研究PR #449转录中央社当日电第88则（选举人数177171、无效票3826、报道投票率66.74%）。主聊天复阅中选会第234次会议印118页可读文字，确认两人票数63801、50616，合计114417；实投118243由有效及无效票精确相加。同期转载及PDF截图本轮无法重新打开，统计暂录为次级待原件复核，不关闭投票统计任务。",
       "validSource": {
         "method": "sum_complete_candidate_votes",
         "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
@@ -12213,8 +12214,17 @@
         ],
         "scope": "same election and existing count version"
       },
-      "reportedTurnoutPercent": null
-    }
+      "reportedTurnoutPercent": 66.74,
+      "fieldProvenance": {
+        "electorate": "cna-reported-exact",
+        "valid": "cna-reported-exact-and-cec-candidate-sum",
+        "invalid": "cna-reported-exact",
+        "ballots": "derived-exact-valid-plus-invalid",
+        "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+      },
+      "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-legislative-by-election-turnout/evidence.json"
+    },
+    "turnout_source": "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY"
   },
   "by:legislative:1998-01-24:新竹县:all": {
     "catalog": {
