@@ -12068,8 +12068,233 @@
     ],
     "turnout": null,
     "result_source": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf#page=13",
-    "source_notes": "蔡明惠《民主转型中的澎湖地方政治生态》（《选举研究》11卷2期，第145页）载明两人票数；《续修澎湖县志·政事志》第91页明确候选人号次、政党与当选人：https://penghu.info/OB8D8A4C7101D65799F2；县政府历任县长名录确认高植澎补选当选：https://www.penghu.gov.tw/ch/home.jsp?id=10052。高植澎性别取政大其他届次同人资料。完整官方票表及投票统计待核。",
-    "result_source_status": "secondary-primary-pending"
+    "source_notes": "蔡明惠《民主转型中的澎湖地方政治生态》（《选举研究》11卷2期，第145页）载明两人票数；《续修澎湖县志·政事志》第91页明确候选人号次、政党与当选人：https://penghu.info/OB8D8A4C7101D65799F2；县政府历任县长名录确认高植澎补选当选：https://www.penghu.gov.tw/ch/home.jsp?id=10052。高植澎性别取政大其他届次同人资料。完整官方票表及投票统计待核。 1993-02-28《建国日报》第2版所载县级选举人数63,902与县志县栏一致，实投41,035、无效651及候选票40,384闭合，原印64.22%可复算；六乡合计64,172仍差270人。县级63,902及64.22%作为待原件复核的县级资料单列，不用来覆盖乡级值或认定正式分母。原报及县志原图本轮无法重新打开，沿用研究转录及指纹。",
+    "result_source_status": "secondary-primary-pending",
+    "partial_turnout": {
+      "status": "electorate-conflict-ballots-verified",
+      "electorate": null,
+      "ballots": 41035,
+      "valid": 40384,
+      "invalid": 651,
+      "reportedTurnoutPercent": null,
+      "electorateConflict": {
+        "countyAsPrinted": 63902,
+        "townSum": 64172
+      },
+      "sources": [
+        "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+        "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_095.jpg",
+        "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+        "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg"
+      ],
+      "notes": "全县实投、有效、无效均与六乡及候选人得票对账；选举人数县栏63,902、六乡合计64,172，暂不采用任一分母。 1993-02-28《建国日报》第2版所载县级选举人数63,902与县志县栏一致，实投41,035、无效651及候选票40,384闭合，原印64.22%可复算；六乡合计64,172仍差270人。县级63,902及64.22%作为待原件复核的县级资料单列，不用来覆盖乡级值或认定正式分母。原报及县志原图本轮无法重新打开，沿用研究转录及指纹。",
+      "countyLevelReview": {
+        "electorate": 63902,
+        "reportedTurnoutPercent": 64.22,
+        "status": "county-level-corroborated-primary-pending",
+        "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+        "corroboration": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+        "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json",
+        "researchPR": 423
+      }
+    },
+    "partial_town_results": [
+      {
+        "name": "馬公市",
+        "turnout": {
+          "electorate": 34805,
+          "ballots": 23660,
+          "valid": 23200,
+          "invalid": 460
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "鄭永發",
+            "party": "中國國民黨",
+            "gender": "男",
+            "elected": false,
+            "incumbent": false,
+            "votes": 8908
+          },
+          {
+            "number": 2,
+            "name": "高植澎",
+            "party": "民主進步黨",
+            "gender": "男",
+            "elected": true,
+            "incumbent": false,
+            "votes": 14292
+          }
+        ],
+        "sourceStatus": "gazetteer-votes-electorate-conflict",
+        "ticketSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+        "profileSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
+      },
+      {
+        "name": "湖西鄉",
+        "turnout": {
+          "electorate": 10412,
+          "ballots": 6338,
+          "valid": 6256,
+          "invalid": 82
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "鄭永發",
+            "party": "中國國民黨",
+            "gender": "男",
+            "elected": false,
+            "incumbent": false,
+            "votes": 2414
+          },
+          {
+            "number": 2,
+            "name": "高植澎",
+            "party": "民主進步黨",
+            "gender": "男",
+            "elected": true,
+            "incumbent": false,
+            "votes": 3842
+          }
+        ],
+        "sourceStatus": "gazetteer-votes-electorate-conflict",
+        "ticketSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+        "profileSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
+      },
+      {
+        "name": "白沙鄉",
+        "turnout": {
+          "electorate": 6837,
+          "ballots": 4235,
+          "valid": 4201,
+          "invalid": 34
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "鄭永發",
+            "party": "中國國民黨",
+            "gender": "男",
+            "elected": false,
+            "incumbent": false,
+            "votes": 2411
+          },
+          {
+            "number": 2,
+            "name": "高植澎",
+            "party": "民主進步黨",
+            "gender": "男",
+            "elected": true,
+            "incumbent": false,
+            "votes": 1790
+          }
+        ],
+        "sourceStatus": "gazetteer-votes-electorate-conflict",
+        "ticketSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+        "profileSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
+      },
+      {
+        "name": "西嶼鄉",
+        "turnout": {
+          "electorate": 6620,
+          "ballots": 4142,
+          "valid": 4101,
+          "invalid": 41
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "鄭永發",
+            "party": "中國國民黨",
+            "gender": "男",
+            "elected": false,
+            "incumbent": false,
+            "votes": 1575
+          },
+          {
+            "number": 2,
+            "name": "高植澎",
+            "party": "民主進步黨",
+            "gender": "男",
+            "elected": true,
+            "incumbent": false,
+            "votes": 2526
+          }
+        ],
+        "sourceStatus": "gazetteer-votes-electorate-conflict",
+        "ticketSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+        "profileSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
+      },
+      {
+        "name": "望安鄉",
+        "turnout": {
+          "electorate": 2867,
+          "ballots": 1445,
+          "valid": 1421,
+          "invalid": 24
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "鄭永發",
+            "party": "中國國民黨",
+            "gender": "男",
+            "elected": false,
+            "incumbent": false,
+            "votes": 815
+          },
+          {
+            "number": 2,
+            "name": "高植澎",
+            "party": "民主進步黨",
+            "gender": "男",
+            "elected": true,
+            "incumbent": false,
+            "votes": 606
+          }
+        ],
+        "sourceStatus": "gazetteer-votes-electorate-conflict",
+        "ticketSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+        "profileSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
+      },
+      {
+        "name": "七美鄉",
+        "turnout": {
+          "electorate": 2631,
+          "ballots": 1215,
+          "valid": 1205,
+          "invalid": 10
+        },
+        "candidates": [
+          {
+            "number": 1,
+            "name": "鄭永發",
+            "party": "中國國民黨",
+            "gender": "男",
+            "elected": false,
+            "incumbent": false,
+            "votes": 831
+          },
+          {
+            "number": 2,
+            "name": "高植澎",
+            "party": "民主進步黨",
+            "gender": "男",
+            "elected": true,
+            "incumbent": false,
+            "votes": 374
+          }
+        ],
+        "sourceStatus": "gazetteer-votes-electorate-conflict",
+        "ticketSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+        "profileSource": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
+      }
+    ],
+    "turnout_source": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+    "town_result_source": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_096.jpg",
+    "town_turnout_source": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg"
   },
   "by:legislative:1990-08-18:嘉义市:all": {
     "catalog": {
