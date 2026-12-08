@@ -1,29 +1,29 @@
 # 数据完整性审计
 
-数据基准：`48a6ca9801fd60bb5f7e89e98fc1e860e8ae10ba`。行数为任务记录数，非缺失候选人总数。
+数据基准：`d4fa8795a65a834299e7dc448a25c957381ba54b`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 813
 - conflict: 71
-- partial: 247
-- missing: 1031
+- partial: 241
+- missing: 1051
 - not_applicable: 6
 
 ## 字段
 
-- incumbent_at_election: 766
-- candidate_results: 253
-- gender: 183
-- party: 158
+- incumbent_at_election: 774
+- candidate_results: 247
+- gender: 191
+- party: 172
 - source_verification: 144
 - council_town_returns: 134
-- ballots_cast: 86
-- invalid_votes: 86
+- ballots_cast: 92
+- invalid_votes: 92
 - independent_roster: 75
+- registered_voters: 75
 - elected: 74
 - town_returns: 74
-- registered_voters: 69
 - historical_boundary: 60
 - source_conflict: 53
 - turnout: 48
@@ -58,7 +58,7 @@
 | 1994 | council | regional | 156 | 1937 | {} |
 | 1994 | council | indigenous | 2 | 13 | {} |
 | 1994 | mayor | regional | 2 | 9 | {} |
-| 1994 | township | regional | 96 | 215 | {} |
+| 1994 | township | regional | 102 | 229 | {} |
 | 1994 | council | plains | 13 | 66 | {} |
 | 1994 | council | mountain | 26 | 65 | {} |
 | 1997 | mayor | regional | 23 | 80 | {} |
@@ -234,7 +234,7 @@
 | 2026 | council | mountain | 37 | 112 | {} |
 | 2026 | township | regional | 204 | 475 | {} |
 | 2026 | council | town_statistics | 221 | — | {"expectedTownProfiles":1053,"completeTownProfiles":1053,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":1053,"ballots_cast":1053,"valid_votes":1053,"invalid_votes":1053}} |
-| 1994 | township | provisional_roster | 96 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":223} |
+| 1994 | township | provisional_roster | 102 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":217} |
 | 1989 | legislative | secondary_staging | 34 | 302 | {} |
 | 1994 | governor | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
 | 1989 | provincial-council | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |

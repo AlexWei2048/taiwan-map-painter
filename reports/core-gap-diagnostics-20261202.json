@@ -3184,7 +3184,13 @@
       "county": "澎湖县",
       "year": 1994,
       "status": "partial",
-      "coreGaps": [],
+      "coreGaps": [
+        [
+          "party",
+          0,
+          14
+        ]
+      ],
       "rosterVerified": false,
       "direct": [],
       "evidence": [],
@@ -3202,12 +3208,53 @@
       },
       "metrics": [
         {
-          "key": "contest_coverage",
-          "label": "选区覆盖",
-          "group": "coverage",
+          "key": "registered_voters",
+          "label": "选举人数",
+          "group": "statistics",
           "complete": 0,
-          "total": 6,
-          "reference": true
+          "total": 6
+        },
+        {
+          "key": "ballots_cast",
+          "label": "投票人数",
+          "group": "statistics",
+          "complete": 0,
+          "total": 6
+        },
+        {
+          "key": "invalid_votes",
+          "label": "无效票",
+          "group": "statistics",
+          "complete": 0,
+          "total": 6
+        },
+        {
+          "key": "profile",
+          "label": "完整投票概况",
+          "group": "statistics",
+          "complete": 0,
+          "total": 6
+        },
+        {
+          "key": "party",
+          "label": "推荐政党",
+          "group": "core",
+          "complete": 0,
+          "total": 14
+        },
+        {
+          "key": "gender",
+          "label": "候选人性别",
+          "group": "identity",
+          "complete": 6,
+          "total": 14
+        },
+        {
+          "key": "incumbent",
+          "label": "当届现任身份",
+          "group": "identity",
+          "complete": 6,
+          "total": 14
         }
       ],
       "verificationConflicts": []

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "48a6ca9801fd60bb5f7e89e98fc1e860e8ae10ba",
+  "revision": "d4fa8795a65a834299e7dc448a25c957381ba54b",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -1066,7 +1066,7 @@
           "key": "contest_coverage",
           "label": "选区覆盖",
           "group": "coverage",
-          "complete": 96,
+          "complete": 102,
           "total": 319,
           "reference": true
         },
@@ -1074,7 +1074,7 @@
           "key": "candidate_coverage",
           "label": "候选人／政党记录覆盖",
           "group": "coverage",
-          "complete": 215,
+          "complete": 229,
           "total": null,
           "reference": true
         }
@@ -1085,7 +1085,7 @@
           "label": "推荐政党",
           "group": "core",
           "complete": 202,
-          "total": 215
+          "total": 229
         }
       ],
       "otherGaps": [
@@ -1094,35 +1094,42 @@
           "label": "选举人数",
           "group": "statistics",
           "complete": 73,
-          "total": 96
+          "total": 102
         },
         {
           "key": "ballots_cast",
           "label": "投票人数",
           "group": "statistics",
           "complete": 71,
-          "total": 96
+          "total": 102
         },
         {
           "key": "invalid_votes",
           "label": "无效票",
           "group": "statistics",
           "complete": 71,
-          "total": 96
+          "total": 102
         },
         {
           "key": "profile",
           "label": "完整投票概况",
           "group": "statistics",
           "complete": 71,
-          "total": 96
+          "total": 102
+        },
+        {
+          "key": "gender",
+          "label": "候选人性别",
+          "group": "identity",
+          "complete": 221,
+          "total": 229
         },
         {
           "key": "incumbent",
           "label": "当届现任身份",
           "group": "identity",
-          "complete": 212,
-          "total": 215
+          "complete": 218,
+          "total": 229
         }
       ],
       "conflicts": [],

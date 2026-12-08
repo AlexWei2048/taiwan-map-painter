@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "48a6ca9801fd60bb5f7e89e98fc1e860e8ae10ba",
-  "taskCount": 6094,
+  "revision": "d4fa8795a65a834299e7dc448a25c957381ba54b",
+  "taskCount": 6136,
   "byPriority": {
     "P0": 507,
-    "P1": 377,
+    "P1": 403,
     "P2": 177,
     "P3": 4083,
-    "P4": 950
+    "P4": 966
   },
   "byYear": {
     "1989": 619,
     "1990": 221,
     "1991": 283,
     "1992": 116,
-    "1994": 1923,
+    "1994": 1965,
     "1995": 78,
     "1996": 232,
     "1998": 282,
@@ -40,7 +40,7 @@
     "legislative": 1105,
     "provincial-council": 305,
     "council": 1931,
-    "township": 865,
+    "township": 907,
     "national-assembly": 544,
     "governor": 91,
     "mayor": 688,
@@ -48,9 +48,9 @@
   },
   "byAuditStatus": {
     "conflict": 71,
-    "missing": 1273,
+    "missing": 1321,
     "unverified": 4502,
-    "partial": 248
+    "partial": 242
   },
   "records": [
     {
@@ -12843,6 +12843,28 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "0590d0701831c7548c7eea82",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "望安乡",
+      "recordId": "1994-township:澎湖县:regional:望安乡",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "06ba128177a49cf9525d99f9",
       "year": 1994,
       "office": "township",
@@ -13031,30 +13053,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "0e45b76f39d82f326431b795",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "澎湖縣",
-      "district": "西嶼鄉",
-      "recordId": "澎湖縣|西嶼鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "0e4b13e5327442bbac058a82",
       "year": 1994,
       "office": "township",
@@ -13173,30 +13171,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "10ea849d0b8ecbbc10e575e3",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "澎湖縣",
-      "district": "白沙鄉",
-      "recordId": "澎湖縣|白沙鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "10ea8d4fd4de2a2f6e42110d",
       "year": 1994,
       "office": "township",
@@ -13245,6 +13219,28 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "11c7bb3b975ca972ded89a6f",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "133420d7eb3be329a8e61891",
       "year": 1994,
       "office": "township",
@@ -13264,6 +13260,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "13622ea4cec0a1fe1bec2576",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "望安乡",
+      "recordId": "1994-township:澎湖县:regional:望安乡:1",
+      "name": "许有竹",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -13444,6 +13462,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "16dcc0287639e6baa4de1a43",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "马公市",
+      "recordId": "1994-township:澎湖县:regional:马公市",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -13649,6 +13689,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "1af1844eb0e11b9f2e690fdc",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "西屿乡",
+      "recordId": "1994-township:澎湖县:regional:西屿乡:1",
+      "name": "杨石龙",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "1b46542a9a99b03a929b80b7",
       "year": 1994,
       "office": "township",
@@ -13781,6 +13843,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "1ecf1bce6ac2c4c2319aa6d3",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡:3",
+      "name": "陈万允",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "1eda8579a651211c6200c4c7",
       "year": 1994,
       "office": "township",
@@ -13800,6 +13884,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "1edbb938791c2e304d39eeda",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "湖西乡",
+      "recordId": "1994-township:澎湖县:regional:湖西乡:1",
+      "name": "吴明浩",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -13901,6 +14007,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "21323b596a6784d98cb60954",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "湖西乡",
+      "recordId": "1994-township:澎湖县:regional:湖西乡",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "21352ad09958163a97b348b6",
       "year": 1994,
       "office": "township",
@@ -13920,6 +14048,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "21d0c0a263e1f31a8998524c",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -13968,6 +14118,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "239f8bc66ab491e4db7a743a",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "湖西乡",
+      "recordId": "1994-township:澎湖县:regional:湖西乡",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -14120,6 +14292,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "264f01d3cefd8b7e6b4fa6a0",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "望安乡",
+      "recordId": "1994-township:澎湖县:regional:望安乡",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -14382,6 +14576,50 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "2c030abb8436cc2899667150",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "2cdf5ec787dfa75916fb010e",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "西屿乡",
+      "recordId": "1994-township:澎湖县:regional:西屿乡",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -15761,6 +15999,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "576bc79904f61181bc1dd26a",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "西屿乡",
+      "recordId": "1994-township:澎湖县:regional:西屿乡",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "578375f62001c4d20f88325d",
       "year": 1994,
       "office": "township",
@@ -16086,6 +16346,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "60d3a1e273cecc217227e53e",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "西屿乡",
+      "recordId": "1994-township:澎湖县:regional:西屿乡",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -16509,30 +16791,6 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "6a8e54bf69c9eb4f36acd2f8",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "澎湖縣",
-      "district": "湖西鄉",
-      "recordId": "澎湖縣|湖西鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "6b2c41af311fc72365c4be4f",
       "year": 1994,
       "office": "township",
@@ -16747,6 +17005,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "70bd7a94c02453c345ed8762",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "马公市",
+      "recordId": "1994-township:澎湖县:regional:马公市",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "72f2063e9089f2688fa5cc19",
       "year": 1994,
       "office": "township",
@@ -16766,6 +17046,28 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "730c0374e9c6b50f573466ed",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -17385,6 +17687,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "87748e0b3a434beaba5c87c0",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡:2",
+      "name": "吕明广",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "883ac361c32edc89aca3b74c",
       "year": 1994,
       "office": "township",
@@ -17419,6 +17743,28 @@
       "recordId": "1994-township:新竹县:regional:尖石乡",
       "name": "",
       "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "891624417ea6791198ee75c4",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡:1",
+      "name": "许福存",
+      "field": "party",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -17807,6 +18153,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "94c44b727f8c5600500e9200",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡:2",
+      "name": "郑英治",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "94d6b525dd74b3cc3338a574",
       "year": 1994,
       "office": "township",
@@ -18055,30 +18423,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "9980823e5dab492c4b01caed",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "澎湖縣",
-      "district": "望安鄉",
-      "recordId": "澎湖縣|望安鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "99c4027c1ddc9b869a4a1bc4",
       "year": 1994,
       "office": "township",
@@ -18113,6 +18457,28 @@
       "recordId": "1994-township:新竹县:regional:竹北市",
       "name": "",
       "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "9b89af05dd60adccb487c219",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "马公市",
+      "recordId": "1994-township:澎湖县:regional:马公市",
+      "name": "",
+      "field": "ballots_cast",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -18585,6 +18951,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "a416db8e3863812205cc82b5",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡:3",
+      "name": "魏长源",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "a48ad2b613dc6517ae16cdde",
       "year": 1994,
       "office": "township",
@@ -18667,6 +19055,28 @@
       "recordId": "1994-township:新竹县:regional:横山乡",
       "name": "",
       "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "a901888b9a7c1d0d853da114",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "湖西乡",
+      "recordId": "1994-township:澎湖县:regional:湖西乡",
+      "name": "",
+      "field": "ballots_cast",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -18981,6 +19391,28 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "b06f028db7de667491937e58",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "西屿乡",
+      "recordId": "1994-township:澎湖县:regional:西屿乡:2",
+      "name": "吕正党",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "b0ecc4598a8bcb220bdb0708",
       "year": 1994,
       "office": "township",
@@ -18989,30 +19421,6 @@
       "county": "南投縣",
       "district": "中寮鄉",
       "recordId": "南投縣|中寮鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "b1e38369159d586212356877",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "澎湖縣",
-      "district": "馬公市",
-      "recordId": "澎湖縣|馬公市",
       "name": "",
       "field": "candidate_results",
       "auditStatus": "partial",
@@ -19347,6 +19755,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "bf7d8d7cff47dc0ff239ffd9",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "湖西乡",
+      "recordId": "1994-township:澎湖县:regional:湖西乡:2",
+      "name": "李春气",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "c0153c09a3388b6b1f99fcfd",
       "year": 1994,
       "office": "township",
@@ -19380,6 +19810,28 @@
       "district": "芬园乡",
       "recordId": "1994-township:彰化县:regional:芬园乡:1",
       "name": "洪庆章",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "c0f697fa0c6c580b22e15159",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "马公市",
+      "recordId": "1994-township:澎湖县:regional:马公市:2",
+      "name": "杨国夫",
       "field": "party",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -20041,6 +20493,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "d51f52ce8b0f112c52b21b02",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "d54f0397655724905befd1bb",
       "year": 1994,
       "office": "township",
@@ -20393,6 +20867,28 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "dd366886dad04c53ec47eb70",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "望安乡",
+      "recordId": "1994-township:澎湖县:regional:望安乡",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "dd879dbb43e5b0651138727e",
       "year": 1994,
       "office": "township",
@@ -20595,6 +21091,28 @@
       "priority": "P1",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e4f214976018b58fe216d2c7",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "马公市",
+      "recordId": "1994-township:澎湖县:regional:马公市:1",
+      "name": "谢明璋",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "e526f2b9da194218b21d929f",
@@ -21485,6 +22003,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "f8e86336e4c79d17f71592dc",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡:1",
+      "name": "宋国进",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "f96c30746ea244288dc10868",
       "year": 1994,
       "office": "township",
@@ -21529,6 +22069,28 @@
       "priority": "P1",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "fa31fce86e31227382c10343",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "望安乡",
+      "recordId": "1994-township:澎湖县:regional:望安乡:2",
+      "name": "许龙富",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "fa5556b77321c9cfbeaf4377",
@@ -21603,30 +22165,6 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
-      "taskId": "fbf973ceea199def10d5b811",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "澎湖縣",
-      "district": "七美鄉",
-      "recordId": "澎湖縣|七美鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
       "taskId": "fd006441cd580dc57174efb5",
       "year": 1994,
       "office": "township",
@@ -21673,6 +22211,28 @@
       "priority": "P1",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "fde3fdc22a0fe5be5a80965a",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "fea7f1a464aebbabb9509ae2",
@@ -150033,6 +150593,182 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "0721a5eeb8fa7b42de022829",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡:2",
+      "name": "吕明广",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "082e14e74dfff9f0e74f7da3",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "湖西乡",
+      "recordId": "1994-township:澎湖县:regional:湖西乡:2",
+      "name": "李春气",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "1a155a37e01e1118a5362213",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "西屿乡",
+      "recordId": "1994-township:澎湖县:regional:西屿乡:1",
+      "name": "杨石龙",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "1b1fa14702699c3eab1e031a",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "望安乡",
+      "recordId": "1994-township:澎湖县:regional:望安乡:1",
+      "name": "许有竹",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "36a8585b2be14e36f85df383",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡:1",
+      "name": "宋国进",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "4eb255455b8a9e857da9be74",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "马公市",
+      "recordId": "1994-township:澎湖县:regional:马公市:1",
+      "name": "谢明璋",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "583fbd4362c1e3cf8ea68c3f",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡:2",
+      "name": "吕明广",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "819f623692ba165ba83d87c1",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡:2",
+      "name": "郑英治",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "8ec4665e2086eb6e915ba509",
       "year": 1994,
       "office": "township",
@@ -150055,6 +150791,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "90eefdf8f686a225023c9378",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡:3",
+      "name": "陈万允",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "ad21807c2330fd27f2b719eb",
       "year": 1994,
       "office": "township",
@@ -150065,6 +150823,160 @@
       "recordId": "1994-township:台北县:regional:莺歌镇:1",
       "name": "许荣举",
       "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "c66cba58aadafd004c4a9c96",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡:1",
+      "name": "宋国进",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "d8d049e28c13cc888f6a3803",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "望安乡",
+      "recordId": "1994-township:澎湖县:regional:望安乡:1",
+      "name": "许有竹",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "daa876b4cbc898ef23dea162",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "马公市",
+      "recordId": "1994-township:澎湖县:regional:马公市:1",
+      "name": "谢明璋",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "eb8e1962f9a6ea6291effb25",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "湖西乡",
+      "recordId": "1994-township:澎湖县:regional:湖西乡:2",
+      "name": "李春气",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f6fdaa3f36ef9565064e544b",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "七美乡",
+      "recordId": "1994-township:澎湖县:regional:七美乡:3",
+      "name": "陈万允",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "f99a875720cfc2cf108e6330",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "西屿乡",
+      "recordId": "1994-township:澎湖县:regional:西屿乡:1",
+      "name": "杨石龙",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ff98dc7659d7040afbc6417f",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "澎湖县",
+      "district": "白沙乡",
+      "recordId": "1994-township:澎湖县:regional:白沙乡:2",
+      "name": "郑英治",
+      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
