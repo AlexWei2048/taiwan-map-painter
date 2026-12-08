@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "de7593320d64b003a712d9b67b47951ac0cc5b66",
+  "revision": "85a328874df848aaae2242bb70c4dd40402d9a8c",
   "taskCount": 6162,
   "byPriority": {
     "P0": 508,
@@ -12976,10 +12976,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11 第35行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -13046,10 +13062,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11-1 第11行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -14024,10 +14056,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11 第10行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -14116,10 +14164,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11 第23行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -17911,10 +17975,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11-1 第47行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -19039,10 +19119,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11 第17行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -19431,10 +19527,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11-1 第17行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -19887,10 +19999,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11 第41行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -20135,10 +20263,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11-1 第23行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -20837,10 +20981,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、ballots_cast、profile_record、complete_turnout_profile、candidate_count、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11-1 第29行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -20931,10 +21091,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、other_candidate_record、winner_votes、winner_party_recommendation、registered_voters、candidate_count_as_printed、profile_record、complete_turnout_profile、candidate_count、ballots_cast、valid_votes、invalid_votes、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11 第29行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "四项统计已补，保留县志异文与原印投票率；未补造逐人票数。",
+        "acceptance": "完整候选人票表任务继续开放。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -157042,6 +157218,48 @@
         ],
         "decision": "完整登记姓名号次与当前镜像逐人匹配；原台北县另复用已核33名当选人。只认证名录成员，不认证全字段。",
         "acceptance": "独立名录覆盖通过逐键回归后结案，其他字段和异文保留。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "2adccd71c8d5212c330874b0",
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "resolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11-1 第35行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "与已收录完整票表投票统计完全一致，不新增记录。",
+        "acceptance": "统计核验通过；其他候选人身份任务独立保留。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "908460c7ddce6ec983c935de",
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "resolved",
+        "researchPRs": [
+          476
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "3-11-1 第41行",
+            "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+            "access": "蛋卷原始工作簿转录；本轮独立复算与既有县志对照，RAR未重取"
+          }
+        ],
+        "decision": "与已收录完整票表投票统计完全一致，不新增记录。",
+        "acceptance": "统计核验通过；其他候选人身份任务独立保留。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
