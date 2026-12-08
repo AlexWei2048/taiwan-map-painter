@@ -3,7 +3,7 @@
   "checked": "2026-12-08",
   "reference_status": "provisional_expected_districts_pending_original_1994_notice",
   "base_archive": "sources/history-1994-township.json",
-  "base_archive_blob": "26e3409cb991d604f6bd63d7a603bfc32186c346",
+  "base_archive_blob": "93a4abaa7fec8c0aa1d3e8b02cb2911da30b0908",
   "expected": 319,
   "with_candidate_returns": 104,
   "missing_complete_candidate_returns": 215,
@@ -5825,7 +5825,8 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "candidate_count"
       ],
       "partial_archive_indices": [
         87
@@ -5841,7 +5842,17 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_partial_profile": {
+        "research_pr": 497,
+        "source_report": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+        "registered_voters_as_printed": 2937,
+        "registered_voters_status": "provisional",
+        "male_candidates": 5,
+        "female_candidates": 0,
+        "conflict": "1994三项票数及投票率疑串1998，不采纳",
+        "complete_turnout_profile": false
+      }
     },
     {
       "county": "金門縣",
@@ -6006,7 +6017,7 @@
     "winner_vote_record": 21,
     "profile_record": 66,
     "complete_turnout_profile": 66,
-    "candidate_count": 66,
+    "candidate_count": 67,
     "other_candidate_record": 10,
     "unverified_winner_lead": 1,
     "complete_candidate_roster": 3,
@@ -6092,7 +6103,7 @@
       "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
     }
   ],
-  "runtime_asset_blob": "a3304b253eaadf707513371eae6ffbe69abf6596",
+  "runtime_asset_blob": "01b939065802e9a40ea3a3c31bcd25dadb58aef5",
   "reconciliation_note": "All six candidate sums equal valid ballots and valid + invalid equals ballots cast; one winner each. No new source vote data entered by this audit. Original source scan not independently re-read.",
   "evidence_reconciliation_report": "reports/1994-township-evidence-reconciliation-20261202.json",
   "changhua_gender_counts_review": {
