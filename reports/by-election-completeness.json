@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 119,
+    "supplemental": 120,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 166,
+    "known": 167,
     "tickets": {
       "checked": 133,
-      "expected": 166
+      "expected": 167
     },
     "turnout": {
       "checked": 118,
-      "expected": 166
+      "expected": 167
     },
     "town": {
       "checked": 45,
@@ -61,12 +61,12 @@
     },
     "sourceReviewPending": 12,
     "partialRoster": {
-      "contests": 27,
-      "candidates": 88,
+      "contests": 28,
+      "candidates": 89,
       "knownWinners": 34,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 13,
+    "partialTurnoutContests": 14,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -90,7 +90,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 105
+    "pendingTasks": 106
   },
   "offices": {
     "legislative": {
@@ -231,14 +231,14 @@
       "pendingTasks": 39
     },
     "township": {
-      "known": 88,
+      "known": 89,
       "tickets": {
         "checked": 73,
-        "expected": 88
+        "expected": 89
       },
       "turnout": {
         "checked": 65,
-        "expected": 88
+        "expected": 89
       },
       "town": {
         "checked": 0,
@@ -246,12 +246,12 @@
       },
       "sourceReviewPending": 8,
       "partialRoster": {
-        "contests": 14,
-        "candidates": 28,
+        "contests": 15,
+        "candidates": 29,
         "knownWinners": 13,
         "completeRosters": 5
       },
-      "partialTurnoutContests": 7,
+      "partialTurnoutContests": 8,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
@@ -273,7 +273,7 @@
         "checked": 208,
         "expected": 239
       },
-      "pendingTasks": 48
+      "pendingTasks": 49
     }
   },
   "records": [
@@ -6141,6 +6141,49 @@
       }
     },
     {
+      "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+      "office": "township",
+      "year": 1992,
+      "date": "1992-10-03",
+      "county": "南投县",
+      "district": "鹿谷鄉",
+      "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "partialRoster": {
+        "count": 1,
+        "expected": 4,
+        "complete": false,
+        "knownWinners": 0,
+        "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565"
+      },
+      "partialTurnout": true,
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:township:1992-03-28:金门县:金城鎮",
       "office": "township",
       "year": 1992,
@@ -6585,6 +6628,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/cycec/article/15378"
+    },
+    {
+      "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+      "office": "township",
+      "date": "1992-10-03",
+      "county": "南投县",
+      "district": "鹿谷鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565"
     },
     {
       "id": "by:township:1992-03-28:金门县:金城鎮",

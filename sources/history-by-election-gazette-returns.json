@@ -21647,5 +21647,57 @@
         "evidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
       }
     }
+  },
+  "by:township:1992-10-03:南投县:鹿谷鄉": {
+    "catalog": {
+      "id": "by:township:1992-10-03:南投县:鹿谷鄉",
+      "county": "南投县",
+      "district": "鹿谷鄉",
+      "office": "township",
+      "nature": "by-election",
+      "term": 11,
+      "date": "1992-10-03",
+      "scheduledSeats": 1,
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+      "catalogSourceType": "supplemental-official-return",
+      "source_notes": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": 4,
+        "notes": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。",
+        "rows": [
+          {
+            "number": null,
+            "name": "林民政",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "incumbent": null,
+            "source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "reportedElected": true,
+            "winnerSource": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "winnerSourceStatus": "official-retrospective-summary-formal-notice-pending",
+            "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json"
+          }
+        ]
+      },
+      "partial_turnout": {
+        "status": "official-retrospective-summary",
+        "electorate": 15181,
+        "ballots": 9709,
+        "valid": 9582,
+        "invalid": 127,
+        "reportedTurnoutPercent": 63.95,
+        "sources": [
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565"
+        ],
+        "notes": "县级官方统计要览所载乡级四项完整，已复算票数等式；候选人总票待原始票表复核，不升级核心完整。",
+        "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json"
+      },
+      "turnout_source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565"
+    }
   }
 }
