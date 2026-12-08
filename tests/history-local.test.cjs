@@ -279,7 +279,7 @@ test('The partial 1994 township archive reconciles all 104 contests across eleve
  const extra=shard.partialTownshipReturns.slice(2);
  assert.deepEqual(extra.filter(r=>r.summary_scope==='county').map(r=>r.county),['桃園縣','臺中縣','苗栗縣','彰化縣','臺南縣','澎湖縣']);
  assert.deepEqual(extra.flatMap(r=>(r.profiles||[]).map(p=>p.winner_name).filter(Boolean)),
-  ['邱一郎','李仁生','鍾明祥','蘇青山','陳振恭','蘇金煌','簡錦全','林中禮','許裕欽','曾文敬','曾忠義','葉滿盈','李棟樑','陳添發','黃正義','蔡居男','林進興','陳濱樹','唐鎮林','洪慶章','蔡教義','楊宗華','謝友吉','賴錫卿','許金虎','張榮昌','邱榮昌','蕭景田','鄭阿月','洪參民','洪仁欽','鄭家吉','蘇來看','陳諸讚','許先助','劉重華','廖豐志','張世和','鍾合郎','許瑞貴','林俊梧','張鴻銘','賴忠政','許文欽','林明溱','李柏松','林民政','陳耀崇','謝明謀','莫健明','沈明德','吳欽棋','黃燦昭','蘇晉卿']);
+  ['邱一郎','李仁生','鍾明祥','蘇青山','陳振恭','蘇金煌','簡錦全','林中禮','許裕欽','曾文敬','曾忠義','葉滿盈','李棟樑','陳添發','黃正義','蔡居男','林進興','陳濱樹','唐鎮林','洪慶章','蔡教義','楊宗華','謝友吉','賴錫卿','許金虎','張榮昌','邱榮昌','蕭景田','鄭阿月','洪參民','洪仁欽','鄭家吉','蘇來看','陳諸讚','許先助','劉重華','廖豐志','張世和','鍾合郎','許瑞貴','林俊梧','張鴻銘','賴忠政','許文欽','林明溱','李柏松','林民政','陳耀崇','謝明謀','莫健明','沈明德','吳欽棋','黃燦昭','蘇晉卿','林勝國','林金城']);
  const luzhu=extra.find(r=>r.county==='桃園縣'&&r.profiles?.some(p=>p.town==='蘆竹鄉'));
  assert.deepEqual(luzhu.profile_totals,[61718,39776,38308,1468]);
  assert.deepEqual(luzhu.profiles.map(p=>[p.candidate_count,p.male_candidates,p.female_candidates,p.winner_name,p.turnout_pct]),[[2,2,0,'曾文敬',64.45]]);
@@ -294,6 +294,7 @@ test('The partial 1994 township archive reconciles all 104 contests across eleve
   ['斗南鎮',30951,24399,23904,495],['西螺鎮',33754,26078,25737,341],
   ['水林鄉',25077,18426,18180,246],
   ['麥寮鄉',21012,18178,17834,344],['虎尾鎮',43985,33293,32341,952],['二崙鄉',23468,17002,16735,267],['土庫鎮',22102,17487,17221,266],['古坑鄉',25487,19345,18846,499],['北港鎮',33054,24736,24160,576],
+  ['東勢鄉',13765,11316,11134,182],['臺西鄉',21269,17612,17291,321],
  ]);
  const qingshui=extra.find(r=>r.winners?.some(w=>w.town==='清水鎮')).winners;
  assert.deepEqual(qingshui.map(w=>({town:w.town,name:w.name})),[{town:'清水鎮',name:'吳金生'}]);

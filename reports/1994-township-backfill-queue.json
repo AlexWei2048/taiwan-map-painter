@@ -3,7 +3,7 @@
   "checked": "2026-12-08",
   "reference_status": "provisional_expected_districts_pending_original_1994_notice",
   "base_archive": "sources/history-1994-township.json",
-  "base_archive_blob": "db0d772173200f80e502d654aec97b8f199c5267",
+  "base_archive_blob": "8ee59cd9ae280f0c845e7b554cb240f51068779d",
   "expected": 319,
   "with_candidate_returns": 104,
   "missing_complete_candidate_returns": 215,
@@ -2887,10 +2887,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        69
+        69,
+        232
       ],
       "required": [
         "complete_candidate_roster",
@@ -2903,7 +2907,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -2912,10 +2917,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        99
+        99,
+        233
       ],
       "required": [
         "complete_candidate_roster",
@@ -2928,7 +2937,8 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "reviewed_profile_source": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -5989,9 +5999,9 @@
   "evidence_coverage": {
     "winner_record": 214,
     "winner_vote_record": 21,
-    "profile_record": 63,
-    "complete_turnout_profile": 63,
-    "candidate_count": 63,
+    "profile_record": 65,
+    "complete_turnout_profile": 65,
+    "candidate_count": 65,
     "other_candidate_record": 10,
     "unverified_winner_lead": 1,
     "complete_candidate_roster": 3,
@@ -6077,7 +6087,7 @@
       "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
     }
   ],
-  "runtime_asset_blob": "46ccac68612906e074eafa366b0707581316cc16",
+  "runtime_asset_blob": "c6d8397567a7b6c079945ac76f889efeda9bd387",
   "reconciliation_note": "All six candidate sums equal valid ballots and valid + invalid equals ballots cast; one winner each. No new source vote data entered by this audit. Original source scan not independently re-read.",
   "evidence_reconciliation_report": "reports/1994-township-evidence-reconciliation-20261202.json",
   "accepted_returns": [

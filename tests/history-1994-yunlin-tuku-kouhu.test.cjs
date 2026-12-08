@@ -14,3 +14,16 @@ test('1994 Yunlin links the Erlun turnout profile and records the Gukeng winner 
  a.deepEqual([profile.registered_voters,profile.ballots_cast,profile.valid_votes,profile.invalid_votes],[23468,17002,16735,267]);
  a.equal(erlun.status,'missing_complete_candidate_returns');
 });
+
+test('1994 Dongshi and Taixi have verified turnout while their individual vote tables remain pending',()=>{
+ for(const [town,expected] of [['東勢鄉',[13765,11316,11134,182]],['臺西鄉',[21269,17612,17291,321]]]){
+  const task=q.tasks.find(row=>row.county==='雲林縣'&&row.town===town);
+  const profiles=task.partial_archive_indices.flatMap(index=>s.partial_counties[index].profiles||[]).filter(row=>row.town===town);
+  a.equal(profiles.length,1);
+  const profile=profiles[0];
+  a.deepEqual([profile.registered_voters,profile.ballots_cast,profile.valid_votes,profile.invalid_votes],expected);
+  a.equal(profile.male_candidates,3);
+  a.equal(task.status,'missing_complete_candidate_returns');
+  a.ok(task.known.includes('complete_turnout_profile'));
+ }
+});
