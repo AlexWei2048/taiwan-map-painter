@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "scope": "research_only",
+  "base_main": "50bf0b8dc270e98ddd52ce0d88fab94136374128",
+  "election_date": "1994-01-29",
+  "sources": {
+    "hsieh1990": {
+      "date": "1990-01-15",
+      "issue": 90,
+      "printed_page": 16,
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_16.jpg&imgFolder=rb19900115_90",
+      "sha256": "f40fbbb3e35919c3becfc71aa2d006b258c409b69595a636aa4cc2831eb403d2",
+      "type": "1990 period published council candidate roster"
+    },
+    "hsieh1996": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/27%E6%BE%8E%E6%B9%96%E7%B8%A3/01%E6%BE%8E%E6%B9%96%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "5832bd504bd27d671a70e982a7638628fdb35b72ffc69b55ee493736d9fc8038",
+      "type": "1996 original CEC candidate bulletin",
+      "pdf_page": 1,
+      "locator": "Penghu regional number 2"
+    },
+    "hsu1990": {
+      "date": "1990-01-15",
+      "issue": 90,
+      "printed_page": 18,
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19900115_18.jpg&imgFolder=rb19900115_90",
+      "sha256": "0473b06bd58d76fbba7c954ef39ab372122e127cea57f29be7ed762d51da291e",
+      "type": "1990 period published township candidate roster"
+    },
+    "cec": {
+      "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "type": "CEC machine-readable archive"
+    },
+    "li_tenure": {
+      "url": "https://www.huxi.gov.tw/ch/home.jsp?id=20",
+      "type": "Huxi official term roster",
+      "locator": "第九、十屆 李春氣; identity linkage only"
+    },
+    "song2018": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/107%E5%B9%B4/17%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC6%E9%81%B8%E8%88%89%E5%8D%80%E7%B8%A3%E8%AD%B0%E5%93%A1.pdf",
+      "pdf_page": 1,
+      "type": "official candidate bulletin",
+      "locator": "第三選區4號，履歷列白沙鄉第十四、十五屆鄉長"
+    },
+    "yang2005": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/27%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC4%E3%80%815%E3%80%816%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "pdf_page": 2,
+      "type": "official township candidate bulletin",
+      "locator": "西嶼三號"
+    }
+  },
+  "additions": [
+    {
+      "candidate_id": "1994-township:澎湖县:regional:马公市:1",
+      "official_name": "謝明璋",
+      "old_gender": null,
+      "proposed_gender": "男",
+      "method": "cross-election explicit field; not a 1994 registration scan",
+      "task_id": "daa876b4cbc898ef23dea162",
+      "support_asset_year": null,
+      "support_candidate_id": null,
+      "sources": [
+        "hsieh1990",
+        "hsieh1996"
+      ],
+      "identity_link": "同一姓名、同縣；1990馬公市議員候選資料與1996澎湖區域公報的性別均一致。"
+    },
+    {
+      "candidate_id": "1994-township:澎湖县:regional:湖西乡:2",
+      "official_name": "李春氣",
+      "old_gender": null,
+      "proposed_gender": "男",
+      "method": "cross-election explicit field; not a 1994 registration scan",
+      "task_id": "082e14e74dfff9f0e74f7da3",
+      "support_asset_year": 2002,
+      "support_candidate_id": "2002-council:澎湖县:regional:第2选举区:1",
+      "sources": [
+        "cec",
+        "li_tenure"
+      ],
+      "identity_link": "同縣、同名；2002縣議員第2區是湖西，湖西鄉公所的第9–10屆鄉長名錄提供地方身分旁證。"
+    },
+    {
+      "candidate_id": "1994-township:澎湖县:regional:白沙乡:1",
+      "official_name": "宋國進",
+      "old_gender": null,
+      "proposed_gender": "男",
+      "method": "cross-election explicit field; not a 1994 registration scan",
+      "task_id": "c66cba58aadafd004c4a9c96",
+      "support_asset_year": 2005,
+      "support_candidate_id": "2005-township:澎湖县:regional:白沙乡:1",
+      "sources": [
+        "cec",
+        "song2018"
+      ],
+      "identity_link": "同鄉同名同職；2018縣議員公報同列男性及白沙鄉長經歷。"
+    },
+    {
+      "candidate_id": "1994-township:澎湖县:regional:西屿乡:1",
+      "official_name": "楊石龍",
+      "old_gender": null,
+      "proposed_gender": "男",
+      "method": "cross-election explicit field; not a 1994 registration scan",
+      "task_id": "1a155a37e01e1118a5362213",
+      "support_asset_year": 1998,
+      "support_candidate_id": "1998-township:澎湖县:regional:西屿乡:1",
+      "sources": [
+        "cec",
+        "yang2005"
+      ],
+      "identity_link": "同鄉同名同職；1998選舉資料及2005西嶼鄉長公報相符。"
+    },
+    {
+      "candidate_id": "1994-township:澎湖县:regional:望安乡:1",
+      "official_name": "許有竹",
+      "old_gender": null,
+      "proposed_gender": "男",
+      "method": "cross-election explicit field; not a 1994 registration scan",
+      "task_id": "d8d049e28c13cc888f6a3803",
+      "support_asset_year": 1998,
+      "support_candidate_id": "1998-township:澎湖县:regional:望安乡:1",
+      "sources": [
+        "cec",
+        "hsu1990"
+      ],
+      "identity_link": "同鄉同名同職；1990望安鄉長候選名錄與1998同職性別相符。"
+    },
+    {
+      "candidate_id": "1994-township:澎湖县:regional:七美乡:2",
+      "official_name": "呂明廣",
+      "old_gender": null,
+      "proposed_gender": "男",
+      "method": "cross-election explicit field; not a 1994 registration scan",
+      "task_id": "0721a5eeb8fa7b42de022829",
+      "support_asset_year": 1998,
+      "support_candidate_id": "1998-township:澎湖县:regional:七美乡:2",
+      "sources": [
+        "cec"
+      ],
+      "identity_link": "同鄉同名同職；2002(3號)和2005(1號)同鄉長資料也列男。"
+    }
+  ],
+  "open": [
+    "鄭英治",
+    "陳萬允"
+  ],
+  "not_inferred": [
+    "party_recommendation",
+    "incumbent_at_election"
+  ]
+}

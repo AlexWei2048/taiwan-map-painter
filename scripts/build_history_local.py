@@ -666,6 +666,7 @@ def add_chiayi_rerun(contests):
 def add_1994_township(snapshot, audit):
     archive = json.loads((ROOT / 'sources/history-1994-township.json').read_text(encoding='utf-8'))
     contests, evidence, profiles, incumbent_evidence, ballot_evidence, nomination_evidence = [], {}, {}, {}, {}, {}
+    gender_evidence = {}
     for county in archive['counties']:
         districts = county['districts']
         normalized_county = norm(county['county'])
@@ -725,6 +726,13 @@ def add_1994_township(snapshot, audit):
                             or key in incumbent_evidence):
                         raise ValueError(f'1994 {normalized_county} {item["town"]} invalid or conflicting individual incumbent evidence')
                     incumbent_evidence[key] = proof
+            for name, proof in item.get('candidate_gender_evidence', {}).items():
+                matched = [row for row in candidates if row[1] == name]
+                if (len(matched) != 1 or proof.get('name') != name or proof.get('value') != matched[0][3]
+                        or proof.get('value') not in ('男', '女')
+                        or not proof.get('source_url', '').startswith('https://')):
+                    raise ValueError(f'1994 {normalized_county} {item["town"]} invalid individual gender evidence')
+                gender_evidence[normalized_county, norm(item['town']), str(matched[0][0] or '')] = proof
             roster = [
                 {'number': str(number) if number is not None else '', 'name': name,
                  'party': party if party is not None else '政黨資料缺失', 'gender': gender,
@@ -759,6 +767,8 @@ def add_1994_township(snapshot, audit):
             candidate['ballot_number_source'] = source
         if source := nomination_evidence.get(key):
             candidate['party_recommendation_evidence'] = source
+        if source := gender_evidence.get(key):
+            candidate['gender_source'] = source
         if candidate['party_name_official'] == '政黨資料缺失':
             candidate['party_name_official'] = None
     for key in ('elections', 'contests', 'candidacies', 'rows'):

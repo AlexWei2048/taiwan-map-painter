@@ -3,6 +3,7 @@ const assert=require('node:assert/strict');
 const archive=require('../sources/history-1994-township.json');
 const asset=require('../assets/history-local-1994.json');
 const queue=require('../reports/1994-township-backfill-queue.json');
+const genderProof=require('../sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json');
 const evidence=require('../sources/history-expansion/research/1994-penghu-township-contemporary-returns/evidence.json');
 test('1994 Penghu six complete contemporary candidate returns preserve unknowns',()=>{
  const source=archive.counties.find(c=>c.county==='澎湖縣');
@@ -18,7 +19,16 @@ test('1994 Penghu six complete contemporary candidate returns preserve unknowns'
   assert.deepEqual(rows.map(r=>[+r.ballot_number,r.candidate_name_official,r.votes,r.elected_official]),d.candidates.map(r=>[r.number,r.name,r.votes,r.elected]));
   assert.equal(rows.reduce((s,r)=>s+r.votes,0),c.valid_votes);
   assert.ok(rows.every(r=>r.party_name_official===null&&r.party_name==='政党资料缺失'));
-  assert.ok(rows.filter(r=>!r.elected_official).every(r=>r.gender===null&&r.incumbent_at_election===null));
+  assert.ok(rows.filter(r=>!r.elected_official).every(r=>r.incumbent_at_election===null));
+  for(const r of rows.filter(r=>!r.elected_official)){
+   const expected=genderProof.additions.find(x=>x.candidate_id===r.candidacy_id);
+   assert.equal(r.gender,expected?'男':null);
+   if(expected){assert.equal(r.gender_source.source_report,'sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json');assert.equal(r.gender_source.name,r.candidate_name_official);assert.equal(r.gender_source.method,'cross_election_explicit_gender_identity_linkage');}
+   const sourceRow=source.districts.find(x=>x.town===d.town).candidates.find(x=>x[1]===r.candidate_name_official);
+   assert.equal(sourceRow[3],r.gender);
+   const mirror=asset.rows.find(x=>x.type==='township'&&x.county==='澎湖县'&&x.town===c.district_name&&x.number===r.ballot_number);
+   assert.equal(mirror.gender,r.gender);
+  }
   const winner=rows.find(r=>r.elected_official);
   const old=archive.partial_counties.flatMap(p=>p.county==='澎湖縣'?(p.winners||[]):[]).find(w=>w.town===d.town&&w.name===winner.candidate_name_official);
   assert.equal(winner.incumbent_at_election,old.incumbent_at_election);
@@ -31,3 +41,5 @@ test('1994 Penghu six complete contemporary candidate returns preserve unknowns'
  assert.equal(queue.missing_complete_candidate_returns,215);
  assert.ok(!queue.tasks.some(t=>t.county==='澎湖縣'));
 });
+
+test('1994 Penghu exactly six nonwinner genders supplemented; two remain unknown',()=>{const rs=asset.candidacies.filter(x=>x.candidacy_id.startsWith('1994-township:澎湖县:')&&!x.elected_official);assert.equal(rs.length,8);assert.equal(rs.filter(x=>x.gender==='男').length,6);assert.deepEqual(rs.filter(x=>x.gender===null).map(x=>x.candidate_name_official),genderProof.open);});

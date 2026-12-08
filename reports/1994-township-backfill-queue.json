@@ -3,7 +3,7 @@
   "checked": "2026-12-08",
   "reference_status": "provisional_expected_districts_pending_original_1994_notice",
   "base_archive": "sources/history-1994-township.json",
-  "base_archive_blob": "d2499a03cb50106dba3679f842aa8a4d7ccf7a3c",
+  "base_archive_blob": "bb72ad09416d560d19cc1c5e0064227c01dfdc53",
   "expected": 319,
   "with_candidate_returns": 104,
   "missing_complete_candidate_returns": 215,
@@ -6092,7 +6092,7 @@
       "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
     }
   ],
-  "runtime_asset_blob": "ff31f42933d9f1d2cd27eebd4236ffc1bd25b7b4",
+  "runtime_asset_blob": "2493122a679de31730c77e3e60d6e56441680f8d",
   "reconciliation_note": "All six candidate sums equal valid ballots and valid + invalid equals ballots cast; one winner each. No new source vote data entered by this audit. Original source scan not independently re-read.",
   "evidence_reconciliation_report": "reports/1994-township-evidence-reconciliation-20261202.json",
   "accepted_returns": [
@@ -6116,7 +6116,17 @@
         "incumbency_nonwinners",
         "district_turnout_profile",
         "official_original"
-      ]
+      ],
+      "gender_nonwinners_review": {
+        "research_pr": 492,
+        "completed": 6,
+        "remaining": 2,
+        "remaining_names": [
+          "鄭英治",
+          "陳萬允"
+        ],
+        "source_report": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/evidence.json"
+      }
     },
     {
       "county": "南投縣",
