@@ -3,7 +3,7 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const L=require('../history-local.js'),source=read('sources/history-1994-official-term-nonmatches-20261201.json');
 const archive=read('assets/history-local-1994-council.json');
-test('62 official-roster nonmatches fill only reviewed missing identities; ambiguous or potentially former incumbents stay unknown',()=>{
+test('62 official-roster nonmatches fill only reviewed missing identities; held incumbents remain unknown unless individually resolved by later reviewed evidence',()=>{
  assert.deepEqual(source.counties.map(c=>[c.rosterCount,c.newRecords.length,c.heldRecords.length]),[[37,43,17],[25,19,10]]);
  for(const county of source.counties){
   assert.equal(new Set(county.officialRosterNames).size,county.rosterCount);
@@ -11,7 +11,7 @@ test('62 official-roster nonmatches fill only reviewed missing identities; ambig
   for(const row of [...county.newRecords,...county.heldRecords]){
    const d=archive.districts.find(d=>d.county===row.county&&d.number===row.district),c=d.candidates.find(c=>c[0]===row.ballot),proof=d.incumbent_sources?.[String(row.ballot)];
    assert.deepEqual([c[1],c[2]],[row.name,row.votes]);
-   if(county.heldRecords.includes(row)){assert.equal(proof,undefined,row.name);continue}
+   if(county.heldRecords.includes(row)){const reviewed=read('reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json').applied.find(x=>x.county===row.county&&x.number===row.district&&x.ballot===row.ballot&&x.name===row.name&&x.votes===row.votes);if(reviewed){assert.equal(reviewed.n,409);assert.equal(proof.value,true);assert.equal(proof.original_name,row.name);assert.equal(proof.votes,row.votes);assert.equal(proof.source_report,'sources/history-expansion/research/1994-nantou-council-incumbency/evidence.json');assert.match(proof.source_sha256,/^[a-f0-9]{64}$/);}else assert.equal(proof,undefined,row.name);continue}
    assert.equal(proof.value,false);assert.equal(proof.confidence,'inferred_from_official_complete_prior_term_roster');
    assert.equal(proof.source_report,'sources/history-1994-official-term-nonmatches-20261201.json');
    assert.equal(proof.election_date,'1994-01-29');assert.equal(county.officialRosterNames.includes(row.name),false);
