@@ -5,6 +5,58 @@
   "status": "source-staging-not-public",
   "records": [
     {
+      "date": "1990-06-16",
+      "county": "新竹縣",
+      "district": "新竹縣選舉區",
+      "seats": null,
+      "statistics": {
+        "registered_voters": null,
+        "ballots_cast": null,
+        "valid_votes": null,
+        "invalid_votes": null
+      },
+      "candidates": [],
+      "reportedWinners": [
+        {
+          "researchId": "national-assembly:by-election:1990-06-16:新竹县",
+          "office": "national-assembly",
+          "nature": "by-election",
+          "county": "新竹縣",
+          "district": "新竹縣選舉區",
+          "kind": "增額代表出缺補選",
+          "date": "1990-06-16",
+          "election_notice_date": "1990-05-01",
+          "reported_winners": [
+            {
+              "name": "陳濬全",
+              "party_reported": "中國國民黨",
+              "party_formal": null,
+              "elected_reported": true,
+              "elected_official": null,
+              "votes": null,
+              "ballot_number": null
+            }
+          ],
+          "seat_count": null,
+          "statistics": null,
+          "townVotes": null,
+          "evidence": [
+            "cec90",
+            "journal90"
+          ]
+        }
+      ],
+      "rosterComplete": false,
+      "sources": [
+        "https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401042112.pdf#page=28",
+        "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=5"
+      ],
+      "verification": "official-chronicle-polling-date; reported-winner-pending-original-result",
+      "towns": null,
+      "townVotes": null,
+      "evidenceReport": "sources/history-expansion/research/1990-hsinchu-county-assembly-by-election/evidence.json"
+    },
+    {
       "date": "1993-10-02",
       "county": "臺中縣",
       "district": "第三選舉區",
@@ -15,11 +67,32 @@
         "valid_votes": null,
         "invalid_votes": null
       },
-      "candidates": [],
-      "sources": [
-        "https://zh.wikipedia.org/wiki/1993年臺中縣第三選舉區國民大會代表缺額補選"
+      "candidates": [
+        {
+          "number": null,
+          "name": "蘇秀姃",
+          "party": "中國國民黨",
+          "gender": "女",
+          "incumbent": null,
+          "votes": 36278,
+          "elected": true
+        },
+        {
+          "number": null,
+          "name": "周家齊",
+          "party": "民主進步黨",
+          "gender": "男",
+          "incumbent": null,
+          "votes": 34566,
+          "elected": true
+        }
       ],
-      "verification": "secondary-directory-only",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/1993年臺中縣第三選舉區國民大會代表缺額補選",
+        "https://www.judicial.gov.tw/tw/communique/dl-48175-ae175dd061a741ff82e7492d591de5f0.html",
+        "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6"
+      ],
+      "verification": "official-winner-announcement-research-transcription; secondary-vote-crosscheck; original-image-recheck-pending",
       "towns": [
         "沙鹿鎮",
         "龍井鄉",
@@ -28,7 +101,10 @@
         "梧棲鎮",
         "清水鎮"
       ],
-      "townVotes": null
+      "townVotes": null,
+      "rosterComplete": false,
+      "evidenceReport": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
+      "townsVerification": "secondary-only"
     },
     {
       "date": "1998-04-25",
@@ -208,8 +284,9 @@
     }
   ],
   "notes": [
-    "1999三场票数及当选人由第257次会议记录正文第32–33页确认；原件截图服务失败，文本可读。1998候选人资格记录为原始资料；票数与统计来自引用第242次会议记录的二手表，原PDF暂不可读。1993仅二手场次与范围，完整票表待查。",
+    "1999三场票数及当选人由第257次会议记录正文第32–33页确认；原件截图服务失败，文本可读。1998候选人资格记录为原始资料；票数与统计来自引用第242次会议记录的二手表，原PDF暂不可读。1993已收录原公告研究转录的两名当选人及票数，二手票表交叉一致；原图待独立复阅，完整票表及统计待查。",
     "不得将政党党籍等同推荐政党。钱林慧君未获政党推荐，有建国党党籍，保留两个字段。",
-    "未知选举人数、无效票、性别、现任与乡镇票保留空值；不推定为零。"
+    "未知选举人数、无效票、性别、现任与乡镇票保留空值；不推定为零。",
+    "1990新竹县增额代表补选场次由中选会大事记独立确认；当选人报道待原始结果核验，不作正式当选或推荐政党认定。本档继续仅为历史扩展暂存，不进入公开完整度分母。"
   ]
 }
