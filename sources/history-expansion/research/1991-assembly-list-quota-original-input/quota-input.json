@@ -1,0 +1,61 @@
+{
+  "year": 1991,
+  "date": "1991-12-21",
+  "office": "national-assembly",
+  "taskId": "a508c0b256f4175d4cc7fd06",
+  "scope": "Original seat-input reconciliation only. Four positive-allocation party-by-ballot groups; no new individual election results.",
+  "inputCsvCommit": "3d2b6af98e1e94bf286174dd0951d8962a0223da",
+  "inputCsvPath": "sources/history-expansion/research/1991-assembly-original-elected-notice/initial-elected.csv",
+  "inputCsvSha256": "4559d515f47d1f55aa4fcf752ee91f9d9423267674ced27fc274ef473f3dcd48",
+  "announcement": {
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+    "number": "八十中選一字第三八一五七號",
+    "date": "1991-12-28",
+    "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+    "printedPages": [55, 56, 57, 58]
+  },
+  "law": {
+    "url": "https://www.president.gov.tw/Page/294/40726",
+    "number": 5403,
+    "locators": ["第1條第1項第3、4款", "第1條第2項"],
+    "method": "Compute the minimum separately for each ballot and positively allocated party, from its elected seats, not from women initially elected."
+  },
+  "groups": [
+    {"ballot": "national", "party": "中國國民黨", "existingSeatAllocation": 60, "initialElectedCount": 60, "pdfPageCounts": {"9": 3, "10": 30, "11": 27}, "womenReservedSeatsDerived": 6, "womenInitiallyElected": 6},
+    {"ballot": "national", "party": "民主進步黨", "existingSeatAllocation": 20, "initialElectedCount": 20, "pdfPageCounts": {"11": 5, "12": 15}, "womenReservedSeatsDerived": 2, "womenInitiallyElected": 2},
+    {"ballot": "overseas", "party": "中國國民黨", "existingSeatAllocation": 15, "initialElectedCount": 15, "pdfPageCounts": {"9": 15}, "womenReservedSeatsDerived": 1, "womenInitiallyElected": 2},
+    {"ballot": "overseas", "party": "民主進步黨", "existingSeatAllocation": 5, "initialElectedCount": 5, "pdfPageCounts": {"9": 5}, "womenReservedSeatsDerived": 1, "womenInitiallyElected": 1}
+  ],
+  "separateQuotaAnnouncementLocated": false,
+  "nameRereads": [
+    {
+      "ballot": "national",
+      "party": "中國國民黨",
+      "nominationRank": 33,
+      "nominationPriorTranscription": "胡僑業",
+      "nominationImageReread": "胡僑榮",
+      "electedNotice": "胡僑榮",
+      "electedNoticePdfPage": 10,
+      "reason": "尾字可见上部双火、下部木，两份原件同为榮。"
+    },
+    {
+      "ballot": "national",
+      "party": "中國國民黨",
+      "nominationRank": 44,
+      "oldTextLayer": "劉裕敬",
+      "nominationPriorTranscription": "劉裕獻",
+      "noticePriorTranscription": "劉裕獻",
+      "nominationImageReread": "劉裕猷",
+      "electedNoticeImageReread": "劉裕猷",
+      "electedNoticePdfPage": 11,
+      "independentOfficialSpelling": "劉裕猷",
+      "independentOfficialSource": "https://www.president.gov.tw/NEWS/3916",
+      "reason": "提名、当选图像尾字左部近酋、右部犬；总统府另件亦作猷。保留此前两种转录，供验收者复判。"
+    }
+  ],
+  "nominationBulletin": {
+    "url": "https://web.cec.gov.tw/api/file/2a2a7ab1-5fb9-4752-b579-33107a02831d.pdf#page=1",
+    "sha256": "08df962164da9c6acf363c69900745c42380324c83039330dadd2a84b26c8fb5",
+    "pdfPage": 1
+  }
+}
