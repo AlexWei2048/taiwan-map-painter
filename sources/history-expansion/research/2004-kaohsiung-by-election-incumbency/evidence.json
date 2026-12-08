@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "eb4e2d7d2eb63d6ddebcd88cf88d66cdeeedb547",
+  "date": "2004-07-17",
+  "county": "高雄市",
+  "office": "council",
+  "sources": {
+    "councilRoster": {
+      "url": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+      "locator": "「直轄市高雄市議會第六屆議員」；议长、副议长姓名栏、议员栏及「補選」标签",
+      "sha256": "e4c1e83f052a705d6ffee83bb5ccd32be3ebd952ea1070b07f4306a78da80551"
+    },
+    "regularReturns": {
+      "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "repoPath": "assets/history-local-2002.json",
+      "locator": "2002-council:高雄市:* 六选区，elected_official=true，candidate_name_official"
+    },
+    "qualification": {
+      "url": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11",
+      "locator": "第333次会议第11页起，资格审查名录；沿用主库姓名，不宣称取得最终票表"
+    },
+    "vacancySummary": {
+      "url": "https://web.cec.gov.tw/api/file/53162617-4ecf-4b50-b4c5-d27cbdc16e41.pdf#page=2",
+      "locator": "第343次会议 PDF第2页，第一组关于93年下半年地方公职人员补选的统计；只证18席、17人解职及第3选区李昆澤辞职原因",
+      "sha256": "a7f8027279ce5b0bf81e9baf341253cec8bb8b5cbe3b6eb1072d055aef2c9310"
+    },
+    "cityHandbook": {
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221666/19de2986-24f6-4707-8e17-ad4ef04b2e72.pdf#page=35",
+      "locator": "PDF第35页，印刷第30页，第（二）节市议员选举正文及表16；统计已在主库",
+      "sha256": "b59b88fa283d9915a0a6bea81d249292746cdd38c5189d29e0eba67285a439d6"
+    }
+  },
+  "rosterCheck": {
+    "beforeByElection": [
+      "劉少春",
+      "吳林淑敏",
+      "吳益政",
+      "周玲妏",
+      "康裕成",
+      "張清泉",
+      "張省吾",
+      "戴德銘",
+      "曹明輝",
+      "曾長發",
+      "朱安雄",
+      "朱文慶",
+      "李喬如",
+      "李復興",
+      "李昆澤",
+      "李榮宗",
+      "林壽山",
+      "林宛蓉",
+      "林崑山",
+      "楊定國",
+      "楊敏郎",
+      "楊色玉",
+      "江振陸",
+      "王齡嬌",
+      "章玟琇",
+      "童燕珍",
+      "簡金城",
+      "葉津鈴",
+      "蔡慶源",
+      "蔡松雄",
+      "蔡見興",
+      "蔡長根",
+      "藍星木",
+      "許崑源",
+      "詹永龍",
+      "趙天麟",
+      "鄭新助",
+      "陳乃靜",
+      "陳漢昇",
+      "陳雲龍",
+      "高宗英",
+      "黃添財",
+      "黃石龍",
+      "黃芳仁"
+    ],
+    "addedByElection": [
+      "俄鄧‧殷艾",
+      "周鍾㴴",
+      "朱挺珊",
+      "李順進",
+      "林國正",
+      "林武忠",
+      "莊啟旺",
+      "蔡武男",
+      "藍健菖",
+      "郭建盟",
+      "鄭光峰",
+      "陳信瑜",
+      "陳玫娟",
+      "陳玲俐",
+      "陳英燦",
+      "陳麗娜",
+      "黃柏霖",
+      "黃淑美"
+    ],
+    "method": "从议会全届名录排除18条带补选标签的新增，补入表头单列的议长、副议长，再和2002当届全部44名正式当选者严格逐名取集合。两集合一致；与47名补选候选人的交集为空。此处不是依赖上一届当选推断。既有名录中最晚离职者不按全篇标签机械重算投票日人数。"
+  },
+  "districtSummary": [
+    {
+      "contestId": "by:council:2004-07-17:高雄市:indigenous",
+      "taskId": "by:council:2004-07-17:高雄市:indigenous#tickets",
+      "n": 5
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "taskId": "by:council:2004-07-17:高雄市:5#tickets",
+      "n": 18
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "taskId": "by:council:2004-07-17:高雄市:4#tickets",
+      "n": 8
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "taskId": "by:council:2004-07-17:高雄市:3#tickets",
+      "n": 7
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "taskId": "by:council:2004-07-17:高雄市:2#tickets",
+      "n": 9
+    }
+  ],
+  "candidateFieldUpdates": [
+    {
+      "contestId": "by:council:2004-07-17:高雄市:indigenous",
+      "name": "古浪‧沙薩克",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:indigenous",
+      "name": "俄鄧‧殷艾",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:indigenous",
+      "name": "林國權",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:indigenous",
+      "name": "張正信",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:indigenous",
+      "name": "高玉生",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "陳信瑜",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "蔡武男",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "王育彬",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "趙麗文",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "鄭光峰",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "李順進",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "陳文人",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "蘇峻照",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "周嵩祿",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "林景元",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "王友蘭",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "朱挺珊",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "簡吉輝",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "林國正",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "陳麗娜",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "蔡媽福",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "顏瑞興",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:5",
+      "name": "魏耀乾",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "陳銘瑞",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "陳恣意",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "蕭永達",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "陳玲俐",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "郭建盟",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "莊啟旺",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "李志宏",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:4",
+      "name": "陳伯宇",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "name": "黃淑美",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "name": "陳英燦",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "name": "林武忠",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "name": "韓芙英",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "name": "黃柏霖",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "name": "曾俊傑",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:3",
+      "name": "黃文成",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "蕭雅娟",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "陳德良",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "藍健菖",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "林美玲",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "周鍾㴴",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "楊林宏",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "陳玫娟",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "孫健萍",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    },
+    {
+      "contestId": "by:council:2004-07-17:高雄市:2",
+      "name": "謝天助",
+      "incumbent": false,
+      "basis": "council-sixth-term-roll-and-full-2002-result-crosscheck"
+    }
+  ],
+  "dateConflict": {
+    "asPrinted": "93年7月16日",
+    "proposed": null,
+    "ruling": "保持2004-07-17。选前法定公告和该日开票报道、议会沿革相符，市府概况此版正文异值仅记录。不能把7月16日当另一场。",
+    "notice": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=0933100182&rtype=E",
+    "councilHistory": "https://www.kcc.gov.tw/cp.aspx?n=33&s=45",
+    "contemporary": "https://news.tvbs.com.tw/life/484671"
+  },
+  "remaining": [
+    "逐人正式得票",
+    "各选区有效与无效票、登记与实投",
+    "尚未有正式证据的候选号次与推荐政党",
+    "少数民族妇女保障空栏的适用性未在本批裁定"
+  ]
+}

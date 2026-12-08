@@ -12553,8 +12553,47 @@
           "楠西乡",
           "玉井乡"
         ],
-        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
-      }
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。",
+        "contestScopeCrosscheck": {
+          "scopeNames": [
+            "南化乡",
+            "左镇乡",
+            "楠西乡",
+            "玉井乡"
+          ],
+          "source": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0017.jpg",
+          "secondarySource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-1744.jpg",
+          "method": "contemporaneous-council-and-budget-records",
+          "geometryVerified": false,
+          "evidenceReport": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json"
+        }
+      },
+      "source_notes": "2026-12-08：采纳研究 #441 同期县议会宣誓记录与县府提案转录，确认江仲祥当选、补选一席、四乡镇范围；2010公报仅核性别与身份，不移用号次或推荐。投票日为缺额席位非现任。正式票表、完整候选人及统计仍待核；原件指纹继承研究交接，本轮未独立重取。",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "同期议会宣誓原图确认江仲祥当选；县府补选前预算案确认补选一席。不是正式逐人开票清册，其他候选人、号次、票数、正式推荐仍待核。",
+        "rows": [
+          {
+            "number": null,
+            "name": "江仲祥",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "incumbent": false,
+            "source": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0015.jpg",
+            "winnerSource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0016.jpg",
+            "winnerSourceStatus": "contemporaneous-council-oath",
+            "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/04%E8%87%BA%E5%8D%97%E5%B8%82/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC8%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+            "genderSourceStatus": "cross-checked-other-records",
+            "incumbentSource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-1744.jpg",
+            "incumbentSourceStatus": "vacated-seat-contemporaneous-record",
+            "evidenceReport": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json"
+          }
+        ]
+      },
+      "scheduledSeats": 1
     }
   },
   "by:council:1999-06-26:台东县:2": {
@@ -13003,11 +13042,11 @@
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 3,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额0席；未获得完整票表，不推定当选人。",
+      "source_notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额0席；未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 8,
-        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。 2026-12-03：同期完整登记报道逐区列出女性姓名且与男女总人数相符，47人性别据此录入；推荐政党仅录报道明确标注者，其余可能为未获推荐或其他政党，保留未知。议会官方补选当选名录和同期完整当选名单一致，未列入18名当选者的登记人标记未当选；不表示已获得最终正式票表。郭建盟同期登记及开票报道均列台联党，文化记忆库回顾文案称民进党，保留冲突来源，待正式公报。",
+        "notes": "应补选 3 席。当届选区范围：新興區、前金區、苓雅區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额0席；未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
         "rows": [
           {
             "number": null,
@@ -13020,7 +13059,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -13033,7 +13076,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -13048,7 +13095,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-reported",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -13062,7 +13113,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -13078,7 +13133,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-crosschecked-primary-pending",
             "partyConflictSource": "https://tcmb.culture.tw/zh-tw/detail?id=733044&indexCode=Culture_Object",
-            "partyCrosscheck": "https://news.cts.com.tw/cts/politics/200407/200407170150234.html"
+            "partyCrosscheck": "https://news.cts.com.tw/cts/politics/200407/200407170150234.html",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -13092,7 +13151,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": 3,
@@ -13109,7 +13172,11 @@
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
             "numberSource": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
-            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending"
+            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -13122,7 +13189,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           }
         ]
       },
@@ -15396,11 +15467,11 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 3,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额1席；未获得完整票表，不推定当选人。",
+      "source_notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额1席；未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 9,
-        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。 2026-12-03：同期完整登记报道逐区列出女性姓名且与男女总人数相符，47人性别据此录入；推荐政党仅录报道明确标注者，其余可能为未获推荐或其他政党，保留未知。议会官方补选当选名录和同期完整当选名单一致，未列入18名当选者的登记人标记未当选；不表示已获得最终正式票表。郭建盟同期登记及开票报道均列台联党，文化记忆库回顾文案称民进党，保留冲突来源，待正式公报。",
+        "notes": "应补选 3 席。当届选区范围：左營區、楠梓區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额1席；未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
         "rows": [
           {
             "number": null,
@@ -15415,7 +15486,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-reported",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15428,7 +15503,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15442,7 +15521,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15457,7 +15540,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-reported",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15471,7 +15558,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": 5,
@@ -15488,7 +15579,11 @@
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
             "numberSource": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
-            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending"
+            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15502,7 +15597,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15515,7 +15614,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15528,7 +15631,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           }
         ]
       },
@@ -15557,11 +15664,11 @@
       "source_url": "https://web.cec.gov.tw/api/file/b5afda3c-7c41-44ff-978b-3ff9fce61a71.pdf#page=13",
       "scheduledSeats": 4,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额0席；5月26日仅修订应选席次为4及经费。未获得完整票表，不推定当选人。",
+      "source_notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额0席；5月26日仅修订应选席次为4及经费。未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 7,
-        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。 2026-12-03：同期完整登记报道逐区列出女性姓名且与男女总人数相符，47人性别据此录入；推荐政党仅录报道明确标注者，其余可能为未获推荐或其他政党，保留未知。议会官方补选当选名录和同期完整当选名单一致，未列入18名当选者的登记人标记未当选；不表示已获得最终正式票表。郭建盟同期登记及开票报道均列台联党，文化记忆库回顾文案称民进党，保留冲突来源，待正式公报。",
+        "notes": "应补选 4 席。当届选区范围：三民區。中选会更正公告由3席改为4席。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：原公告妇女保障名额0席；5月26日仅修订应选席次为4及经费。未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
         "rows": [
           {
             "number": null,
@@ -15575,7 +15682,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15589,7 +15700,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15603,7 +15718,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15616,7 +15735,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15630,7 +15753,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": 4,
@@ -15647,7 +15774,11 @@
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
             "numberSource": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
-            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending"
+            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15660,7 +15791,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           }
         ]
       },
@@ -15694,11 +15829,11 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 7,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-03重新读取第333次会议PDF第10页文本，明确列蘇峻照；与同期登记报道的蘇○照对应，补录第18人，字形原图待核。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10 2004-07-18同期報道及全市當選政黨席次核對，補入第五選區3名無黨籍當選人；來源：https://www.epochtimes.com/b5/news414_14288.htm；https://www.fhl.net/nbg/netopics/netopics1021593.html；https://news.tvbs.com.tw/life/484671；https://www.epochtimes.com/b5/news414_14350.htm。不補推票數。 2026-12-08：原公告妇女保障名额0席；未获得完整票表，不推定当选人。",
+      "source_notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-03重新读取第333次会议PDF第10页文本，明确列蘇峻照；与同期登记报道的蘇○照对应，补录第18人，字形原图待核。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10 2004-07-18同期報道及全市當選政黨席次核對，補入第五選區3名無黨籍當選人；來源：https://www.epochtimes.com/b5/news414_14288.htm；https://www.fhl.net/nbg/netopics/netopics1021593.html；https://news.tvbs.com.tw/life/484671；https://www.epochtimes.com/b5/news414_14350.htm。不補推票數。 2026-12-08：原公告妇女保障名额0席；未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 18,
-        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。另1名姓名原文转录不一致，暂不录入。 另1名候选人官方资格审定文本作蘇峻照，暂录此字形，原图待核；名录覆盖指资格审定人数，不等同最终票表。 2026-12-03：同期完整登记报道逐区列出女性姓名且与男女总人数相符，47人性别据此录入；推荐政党仅录报道明确标注者，其余可能为未获推荐或其他政党，保留未知。议会官方补选当选名录和同期完整当选名单一致，未列入18名当选者的登记人标记未当选；不表示已获得最终正式票表。郭建盟同期登记及开票报道均列台联党，文化记忆库回顾文案称民进党，保留冲突来源，待正式公报。 2026-12-03：蔡武男、朱挺珊由同期報道明確核為無黨籍；李順進以全部18席當選名單及6/6/3/3政黨席次對賬核為無黨籍，屬次級資料交叉核對，當屆正式推薦清冊待核。",
+        "notes": "应补选 7 席。当届选区范围：前鎮區、小港區。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-03重新读取第333次会议PDF第10页文本，明确列蘇峻照；与同期登记报道的蘇○照对应，补录第18人，字形原图待核。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10 2004-07-18同期報道及全市當選政黨席次核對，補入第五選區3名無黨籍當選人；來源：https://www.epochtimes.com/b5/news414_14288.htm；https://www.fhl.net/nbg/netopics/netopics1021593.html；https://news.tvbs.com.tw/life/484671；https://www.epochtimes.com/b5/news414_14350.htm。不補推票數。 2026-12-08：原公告妇女保障名额0席；未获得完整票表，不推定当选人。 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
         "rows": [
           {
             "number": null,
@@ -15712,7 +15847,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15728,7 +15867,11 @@
             "partySource": "https://www.epochtimes.com/b5/news414_14288.htm",
             "partySourceStatus": "secondary-contemporaneous-explicit",
             "partyCrosscheck": "https://www.fhl.net/nbg/netopics/netopics1021593.html",
-            "partySourceNote": "2004-07-18同期報道明確為無黨籍參選，另一同期評論交叉核對；正式清冊仍待核。"
+            "partySourceNote": "2004-07-18同期報道明確為無黨籍參選，另一同期評論交叉核對；正式清冊仍待核。",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15743,7 +15886,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-reported",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15758,7 +15905,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-reported",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15772,7 +15923,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15788,7 +15943,11 @@
             "partySource": "https://news.tvbs.com.tw/life/484671",
             "partySourceStatus": "secondary-winner-party-total-reconciled",
             "partyCrosscheck": "https://www.epochtimes.com/b5/news414_14350.htm",
-            "partySourceNote": "同期完整18名當選人與政黨席次6/6/3/3相互核對：其餘15名已有明確國民黨6、民進黨6、台聯3；另兩名無黨籍蔡武男、朱挺珊有同期直接報道，因此第三名無黨籍為李順進。當屆正式推薦清冊仍待核。"
+            "partySourceNote": "同期完整18名當選人與政黨席次6/6/3/3相互核對：其餘15名已有明確國民黨6、民進黨6、台聯3；另兩名無黨籍蔡武男、朱挺珊有同期直接報道，因此第三名無黨籍為李順進。當屆正式推薦清冊仍待核。",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15801,7 +15960,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15815,7 +15978,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15828,7 +15995,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15841,7 +16012,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15856,7 +16031,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-reported",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15872,7 +16051,11 @@
             "partySource": "https://www.epochtimes.com/b5/news414_14288.htm",
             "partySourceStatus": "secondary-contemporaneous-explicit",
             "partyCrosscheck": "https://www.fhl.net/nbg/netopics/netopics1021593.html",
-            "partySourceNote": "2004-07-18同期報道明確為無黨籍參選，另一同期評論交叉核對；正式清冊仍待核。"
+            "partySourceNote": "2004-07-18同期報道明確為無黨籍參選，另一同期評論交叉核對；正式清冊仍待核。",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": 11,
@@ -15889,7 +16072,11 @@
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
             "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
             "numberSource": "https://www.pfp.org.tw/TW/News/ugC_News_Detail.asp?hidNewsCatID=4&hidNewsID=567",
-            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending"
+            "numberSourceStatus": "contemporaneous-party-notice-official-roster-pending",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15903,7 +16090,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15917,7 +16108,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15930,7 +16125,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15943,7 +16142,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -15956,7 +16159,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           }
         ]
       },
@@ -15985,11 +16192,11 @@
       "source_url": "https://web.cec.gov.tw/api/file/264ff432-b413-484b-bb9c-750da6adac3e.pdf#page=19",
       "scheduledSeats": 1,
       "winner_source": "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
-      "source_notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+      "source_notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 5,
-        "notes": "中选会第333次会议资格审定记录与同期登记名录交叉核对，议会历届名录确认当选人；并非最终抽签号次或正式票表。 2026-12-03：同期完整登记报道逐区列出女性姓名且与男女总人数相符，47人性别据此录入；推荐政党仅录报道明确标注者，其余可能为未获推荐或其他政党，保留未知。议会官方补选当选名录和同期完整当选名单一致，未列入18名当选者的登记人标记未当选；不表示已获得最终正式票表。郭建盟同期登记及开票报道均列台联党，文化记忆库回顾文案称民进党，保留冲突来源，待正式公报。",
+        "notes": "应补选 1 席。按当年少数民族合设选区单列。已核对开票日期和选区，完整候选人票表及投票概况待核。 已另存市府全市统计、同期登记名录及开票报道当选名单于 sources/history-by-election-partial-2004-kaohsiung.json；分区票数与投票统计仍未取得，不计为完整票表。 2026-12-03接入候选人部分资料：中选会第333次会议审定名录与同期登记报道交叉核对；高雄市议会历史名录逐名标注18名补选当选议员，正式字形采用周鍾㴴、俄鄧‧殷艾。未获得完整原票表，不以名录顺序作号次，不推断落选票数。https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=11；https://sp.kcc.gov.tw/parliament/index.asp?pn=4；https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001 2026-12-08：#445 同届议会名录与2002年44位正式当选者逐人对账，47位补选候选人均不在同届原任名单，18位新当选者另行核对；补缺席位口径记非现任。原始票表、正式推荐及统计仍待核。",
         "rows": [
           {
             "number": null,
@@ -16004,7 +16211,11 @@
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "partySourceStatus": "secondary-registration-reported",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -16018,7 +16229,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "partySource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
-            "partySourceStatus": "secondary-registration-reported"
+            "partySourceStatus": "secondary-registration-reported",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -16031,7 +16246,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -16044,7 +16263,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -16057,7 +16280,11 @@
             "genderSource": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
             "genderSourceStatus": "secondary-registration-count-reconciled",
             "winnerSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
-            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671"
+            "winnerCrosscheck": "https://news.tvbs.com.tw/life/484671",
+            "incumbent": false,
+            "incumbentSource": "https://sp.kcc.gov.tw/parliament/index.asp?pn=4",
+            "incumbentSourceStatus": "same-term-council-roll-and-official-returns-crosscheck",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2004-kaohsiung-by-election-incumbency/evidence.json"
           }
         ]
       }
@@ -18520,11 +18747,11 @@
       "source_url": "https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "国家档案索引列民国82年3月13日新店市长补选员工投票公假通知；区公所历任首长确认郑三元4月1日就任，1993年10月15日《远见》明确同年3月国民党候选人郑三元参选；2016年民报人物报道明确许曹德代表民进党参选并落选。依同届1990台北县第11届乡镇市长正式目录定届次。两人性别由跨届选举记录及出版社人物资料核对。国家档案目录检索文字可读，原档未取得；未见当届正式推荐及完整票表，不宣称名录完整或填猜测票数。 届次：https://web.cec.gov.tw/tpcec/article/16620",
+      "source_notes": "国家档案索引列民国82年3月13日新店市长补选员工投票公假通知；区公所历任首长确认郑三元4月1日就任，1993年10月15日《远见》明确同年3月国民党候选人郑三元参选；2016年民报人物报道明确许曹德代表民进党参选并落选。依同届1990台北县第11届乡镇市长正式目录定届次。两人性别由跨届选举记录及出版社人物资料核对。国家档案目录检索文字可读，原档未取得；未见当届正式推荐及完整票表，不宣称名录完整或填猜测票数。 届次：https://web.cec.gov.tw/tpcec/article/16620 2026-12-08：#443 新店区公所历届首长任期表（本轮重新核对）确认投票日盧慶忠代理，两位已知候选人均非现任；正式票表仍待核。",
       "partial_candidate_returns": {
         "rosterComplete": false,
         "expectedCandidates": null,
-        "notes": "国家档案索引列民国82年3月13日新店市长补选员工投票公假通知；区公所历任首长确认郑三元4月1日就任，1993年10月15日《远见》明确同年3月国民党候选人郑三元参选；2016年民报人物报道明确许曹德代表民进党参选并落选。依同届1990台北县第11届乡镇市长正式目录定届次。两人性别由跨届选举记录及出版社人物资料核对。国家档案目录检索文字可读，原档未取得；未见当届正式推荐及完整票表，不宣称名录完整或填猜测票数。",
+        "notes": "国家档案索引列民国82年3月13日新店市长补选员工投票公假通知；区公所历任首长确认郑三元4月1日就任，1993年10月15日《远见》明确同年3月国民党候选人郑三元参选；2016年民报人物报道明确许曹德代表民进党参选并落选。依同届1990台北县第11届乡镇市长正式目录定届次。两人性别由跨届选举记录及出版社人物资料核对。国家档案目录检索文字可读，原档未取得；未见当届正式推荐及完整票表，不宣称名录完整或填猜测票数。 届次：https://web.cec.gov.tw/tpcec/article/16620 2026-12-08：#443 新店区公所历届首长任期表（本轮重新核对）确认投票日盧慶忠代理，两位已知候选人均非现任；正式票表仍待核。",
         "rows": [
           {
             "number": null,
@@ -18536,7 +18763,11 @@
             "source": "https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17",
             "winnerSource": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
             "partySource": "https://www.gvm.com.tw/article/3185",
-            "genderSource": "https://votetw.com/data/candidate/%E9%84%AD%E4%B8%89%E5%85%83"
+            "genderSource": "https://votetw.com/data/candidate/%E9%84%AD%E4%B8%89%E5%85%83",
+            "incumbent": false,
+            "incumbentSource": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+            "incumbentSourceStatus": "official-tenure-register",
+            "incumbentEvidenceReport": "sources/history-expansion/research/1993-xindian-by-election-incumbency/evidence.json"
           },
           {
             "number": null,
@@ -18548,7 +18779,11 @@
             "source": "https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17",
             "winnerSource": "https://www.peoplemedia.tw/news/484c1ea8-722d-433d-930b-6b8e681b9e47",
             "partySource": "https://www.peoplemedia.tw/news/484c1ea8-722d-433d-930b-6b8e681b9e47",
-            "genderSource": "https://www.sanmin.com.tw/product/index/006769972"
+            "genderSource": "https://www.sanmin.com.tw/product/index/006769972",
+            "incumbent": false,
+            "incumbentSource": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+            "incumbentSourceStatus": "official-tenure-register",
+            "incumbentEvidenceReport": "sources/history-expansion/research/1993-xindian-by-election-incumbency/evidence.json"
           }
         ]
       }
