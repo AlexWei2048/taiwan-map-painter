@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "f0b53103ce627be688ca18329d70b8df38c4cf8f",
+  "contestId": "by:township:2007-07-22:台北县:林口鄉",
+  "relatedTaskIds": [
+    "by:township:2007-07-22:台北县:林口鄉#tickets"
+  ],
+  "sources": {
+    "leaders": {
+      "url": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+      "sha256": "e2ce695f0f44d1a830991bf5022eb05241f15b5022337dd3e70149774217c888",
+      "locator": "臺北縣林口鄉歷任鄉長，黃世榮、陳建財、蔡宗一条"
+    },
+    "merit": {
+      "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=55407",
+      "sha256": "699021be509703ed331de77eb895a994f93384d495da68d85cb07c1530764056",
+      "locator": "2007-07-23《地方采風》，北縣条"
+    },
+    "roster": {
+      "url": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf",
+      "sha256": "fc5896438d1ceb7350372653c14fd8fe92067680fdd5d1c87949f507a19f0ad0",
+      "locator": "PDF p1"
+    },
+    "plan": {
+      "url": "https://web.cec.gov.tw/api/file/a8298be2-1bf4-46fc-9466-f26c579828fd.pdf",
+      "sha256": "3200455921e870617ee96cc991243df2af1629a50da7211114aed1b6d386a91c",
+      "locator": "PDF p3，第三案第2至4点"
+    },
+    "returns": {
+      "url": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf",
+      "sha256": "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0",
+      "locator": "PDF p3，第三案第2至4点"
+    }
+  },
+  "newCandidateFields": [
+    {
+      "number": 1,
+      "candidate": "陳建財",
+      "field": "incumbent",
+      "oldValue": null,
+      "value": false,
+      "evidence": [
+        "leaders",
+        "roster",
+        "returns"
+      ],
+      "status": "verified-local-official-tenure"
+    },
+    {
+      "number": 2,
+      "candidate": "王忠廉",
+      "field": "incumbent",
+      "oldValue": null,
+      "value": false,
+      "evidence": [
+        "leaders",
+        "roster",
+        "returns"
+      ],
+      "status": "verified-local-official-tenure"
+    },
+    {
+      "number": 3,
+      "candidate": "蔡宗一",
+      "field": "incumbent",
+      "oldValue": null,
+      "value": false,
+      "evidence": [
+        "leaders",
+        "roster",
+        "returns"
+      ],
+      "status": "verified-local-official-tenure"
+    }
+  ],
+  "officeTimeline": {
+    "pollDate": "2007-07-22",
+    "actualActingHolder": {
+      "name": "黃世榮",
+      "from": "2006-06-16",
+      "through": "2007-07-31"
+    },
+    "winnerStart": "2007-08-01",
+    "formerChenThrough": "2006-02-28"
+  },
+  "ancillaryEvidence": {
+    "officialPlannedPollingPlaces": 34,
+    "reportedActualBallotBoxes": 34,
+    "reportedVillages": 17,
+    "plannedHunanPollingPlaces": 2,
+    "plannedHunanVenue": "林口國中",
+    "caveat": "选委会决议计划与记者实际所述票箱数一致；未取得逐所表，不作投票人数或票数。"
+  },
+  "unresolved": [
+    "陳建財、王忠廉候选人票数",
+    "选举人数、投票人数、有效和无效票",
+    "三人的当届正式推荐",
+    "34所位置完整原附件"
+  ]
+}
