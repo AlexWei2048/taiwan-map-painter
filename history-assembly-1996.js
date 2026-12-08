@@ -100,19 +100,21 @@ function createAPI(root){
   const p=regional.taipeiIncumbencyReview,out=new Map();if(!p)return out;
   const expected=new Map([['01|000|01:3','蔡重吉'],['01|000|01:5','曾憲棨'],['01|000|03:2','吳茂雄']]);
   if(p.office!==OFFICE||p.year!==YEAR||p.polling_date!==DATE||p.county!=='臺北市'||p.records?.length!==10||regional.districts.filter(d=>d.county==='臺北市').flatMap(d=>d.candidates).length!==50)throw Error('台北市现任核验范围错误');
-  let corrected=0,pending=0,corroborated=0;
+  let corrected=0,negative=0,pending=0,corroborated=0;
   for(const x of p.records){
    const key=x.district_code+':'+x.ballot_number,d=regional.districts.find(d=>d.code===x.district_code),c=d?.candidates.find(c=>c.number===x.ballot_number),src=p.sources[x.source_keys.find(k=>k.startsWith('bulletin_'))],nc=p.sources.nccu;
    if(out.has(key)||d?.county!=='臺北市'||c?.name!==x.candidate_name||c.incumbent!==x.baseline_incumbent||!src?.url?.startsWith('https://bulletin.cec.gov.tw/')||!nc?.url?.startsWith('https://vote.nccu.edu.tw/')||![src.sha256,nc.sha256].every(h=>/^[a-f0-9]{64}$/.test(h))||!x.note)throw Error('台北市现任证据逐键不符：'+key);
    const meta={incumbent_source_variant:c.incumbent,incumbent_evidence_path:taipeiReviewPath,incumbent_nccu_source:nc.url,incumbent_nccu_variant:x.nccu_incumbent_raw==='Y'};
    if(x.proposed_incumbent===true&&expected.get(key)===c.name&&c.incumbent===false&&x.nccu_incumbent_raw==='Y'&&['confirmed_current','corroborated_reelection'].includes(x.status)){
     corrected++;out.set(key,{value:true,meta:{...meta,incumbent_verification:x.status==='confirmed_current'?'original-bulletin-adjudicated':'reelection-crosschecked',incumbent_source:src.url,incumbent_evidence:x.note,incumbent_additional_source:nc.url}});
+    }else if(key==='01|000|03:5'&&c.name==='莊勝榮'&&x.status==='confirmed_nonincumbent'&&x.proposed_incumbent===false&&c.incumbent===true&&x.nccu_incumbent_raw==='N'&&x.followup_evidence_path==='sources/history-expansion/research/1996-assembly-taipei-city-incumbency/followup-20261208.json'&&p.sources.official_resume?.url==='https://www.president.gov.tw/File/Doc/73444547-a5d9-4c9f-8f9b-ff8f1071c1e4'&&p.sources.official_autobiography?.url==='https://www.president.gov.tw/File/Doc/0523c30d-1ac1-4763-99cb-e67e30820425'){
+    negative++;out.set(key,{value:false,meta:{...meta,incumbent_evidence_path:x.followup_evidence_path,incumbent_verification:'official-term-crosschecked',incumbent_source:p.sources.official_resume.url,incumbent_evidence:x.note,incumbent_additional_source:p.sources.official_autobiography.url}});
    }else if(x.status==='unresolved'&&x.proposed_incumbent===null&&c.incumbent===true&&x.nccu_incumbent_raw==='N'){
     pending++;out.set(key,{value:null,meta:{...meta,incumbent_verification:'source-conflict'}});
    }else if(x.status==='existing_corroborated'&&c.name==='劉正文'&&c.incumbent===true&&x.nccu_incumbent_raw==='Y'){corroborated++;out.set(key,{value:true,meta:{...meta,incumbent_verification:'corroborated-existing',incumbent_source:src.url}});}
    else throw Error('台北市现任裁定不符：'+key);
   }
-  if(corrected!==3||pending!==6||corroborated!==1)throw Error('台北市现任裁定人数不符');return out;
+  if(corrected!==3||negative!==1||pending!==5||corroborated!==1)throw Error('台北市现任裁定人数不符');return out;
  }
  const listRetrospectivePath='sources/history-expansion/research/1996-assembly-initial-results-cec-retrospective/evidence.json';
  function retrospectiveListReview(lists){
