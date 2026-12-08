@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "defa82231bf509680109efcfb855fec2d0bc32a9",
+  "scope": "research-only",
+  "office": "township",
+  "nature": "regular",
+  "county": "南投县",
+  "date": "1990-01-20",
+  "taskIds": [
+    "775315ba31334cd04aab9708",
+    "129a54f459e2dc9482d1706a"
+  ],
+  "source": {
+    "publisher": "南投县政府主计处，原表注明资料来自县选委会",
+    "title": "南投縣96年統計要覽",
+    "url": "https://www.nantou.gov.tw/upload/100565_1.rar",
+    "catalogUrl": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+    "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+    "workbooks": [
+      {
+        "member": "96年/原始檔/3行政組織/3-11.xls",
+        "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb"
+      },
+      {
+        "member": "96年/原始檔/3行政組織/行政組織彙整表.xls",
+        "sha256": "44643004baf78653647e1252566176599abff6dbbce4dd2469f6a79c489e7457"
+      }
+    ],
+    "printedPages": "3-26 至 3-29",
+    "notes": "两个 XLS 为同一出版物副本，用于提取检查，不是独立来源。"
+  },
+  "rows": [
+    {
+      "district": "南投市",
+      "termLabel": "第4屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11",
+        "row": 9
+      },
+      "candidatesReported": 3,
+      "winnerReported": "魏清彬",
+      "sourcePartyCells": [
+        "",
+        "－"
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 59422,
+        "ballots": 45747,
+        "valid": 43565,
+        "invalid": 2182,
+        "printedPercent": 76.99
+      },
+      "proposedTurnout": {
+        "electorate": 59422,
+        "ballots": 45747,
+        "valid": 43565,
+        "invalid": 2182
+      },
+      "calculatedPercentForCrosscheck": 76.99,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "埔里鎮",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11",
+        "row": 16
+      },
+      "candidatesReported": 3,
+      "winnerReported": "蔡和憲",
+      "sourcePartyCells": [
+        "",
+        "Kmt"
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 53754,
+        "ballots": 40049,
+        "valid": 39176,
+        "invalid": 873,
+        "printedPercent": 74.5
+      },
+      "proposedTurnout": {
+        "electorate": 53754,
+        "ballots": 40049,
+        "valid": 39176,
+        "invalid": 873
+      },
+      "calculatedPercentForCrosscheck": 74.5,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "草屯鎮",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11",
+        "row": 22
+      },
+      "candidatesReported": 2,
+      "winnerReported": "莊萬振",
+      "sourcePartyCells": [
+        "",
+        77.81
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 55230,
+        "ballots": 42972,
+        "valid": 41561,
+        "invalid": 1411,
+        "printedPercent": 77.81
+      },
+      "proposedTurnout": {
+        "electorate": 55230,
+        "ballots": 42972,
+        "valid": 41561,
+        "invalid": 1411
+      },
+      "calculatedPercentForCrosscheck": 77.81,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "竹山鎮",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11",
+        "row": 28
+      },
+      "candidatesReported": 3,
+      "winnerReported": "張明雄",
+      "sourcePartyCells": [
+        "",
+        74.03
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 39542,
+        "ballots": 29272,
+        "valid": 28693,
+        "invalid": 579,
+        "printedPercent": 74.03
+      },
+      "proposedTurnout": {
+        "electorate": 39542,
+        "ballots": 29272,
+        "valid": 28693,
+        "invalid": 579
+      },
+      "calculatedPercentForCrosscheck": 74.03,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "集集鎮",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11",
+        "row": 34
+      },
+      "candidatesReported": 2,
+      "winnerReported": "黃炎明",
+      "sourcePartyCells": [
+        "",
+        77.53
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 8808,
+        "ballots": 6829,
+        "valid": 6741,
+        "invalid": 88,
+        "printedPercent": 77.53
+      },
+      "proposedTurnout": {
+        "electorate": 8808,
+        "ballots": 6829,
+        "valid": 6741,
+        "invalid": 88
+      },
+      "calculatedPercentForCrosscheck": 77.53,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "名間鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11",
+        "row": 40
+      },
+      "candidatesReported": 2,
+      "winnerReported": "李柏松",
+      "sourcePartyCells": [
+        "",
+        78.99
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 26569,
+        "ballots": 20986,
+        "valid": 20615,
+        "invalid": 371,
+        "printedPercent": 78.99
+      },
+      "proposedTurnout": {
+        "electorate": 26569,
+        "ballots": 20986,
+        "valid": 20615,
+        "invalid": 371
+      },
+      "calculatedPercentForCrosscheck": 78.99,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "鹿谷鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11-1",
+        "row": 9
+      },
+      "candidatesReported": 3,
+      "winnerReported": "陳調槐",
+      "sourcePartyCells": [
+        ""
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 14906,
+        "ballots": 10949,
+        "valid": 10793,
+        "invalid": 210,
+        "printedPercent": 73.45
+      },
+      "proposedTurnout": {
+        "electorate": 14906,
+        "ballots": null,
+        "valid": null,
+        "invalid": null
+      },
+      "calculatedPercentForCrosscheck": 73.45,
+      "arithmeticConflict": "原表有效票与无效票相加不等于实投；后三项留空，不反算。",
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "中寮鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11-1",
+        "row": 16
+      },
+      "candidatesReported": 2,
+      "winnerReported": "廖文章",
+      "sourcePartyCells": [
+        ""
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 13763,
+        "ballots": 10739,
+        "valid": 10574,
+        "invalid": 165,
+        "printedPercent": 78.03
+      },
+      "proposedTurnout": {
+        "electorate": 13763,
+        "ballots": 10739,
+        "valid": 10574,
+        "invalid": 165
+      },
+      "calculatedPercentForCrosscheck": 78.03,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "魚池鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11-1",
+        "row": 22
+      },
+      "candidatesReported": 2,
+      "winnerReported": "黃宋華",
+      "sourcePartyCells": [
+        ""
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 12627,
+        "ballots": 8336,
+        "valid": 8169,
+        "invalid": 167,
+        "printedPercent": 66.02
+      },
+      "proposedTurnout": {
+        "electorate": 12627,
+        "ballots": 8336,
+        "valid": 8169,
+        "invalid": 167
+      },
+      "calculatedPercentForCrosscheck": 66.02,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "國姓鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11-1",
+        "row": 28
+      },
+      "candidatesReported": 3,
+      "winnerReported": "莫健明",
+      "sourcePartyCells": [
+        ""
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 17376,
+        "ballots": 12304,
+        "valid": 12088,
+        "invalid": 216,
+        "printedPercent": 70.81
+      },
+      "proposedTurnout": {
+        "electorate": 17376,
+        "ballots": 12304,
+        "valid": 12088,
+        "invalid": 216
+      },
+      "calculatedPercentForCrosscheck": 70.81,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "水里鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11-1",
+        "row": 34
+      },
+      "candidatesReported": 2,
+      "winnerReported": "沈吉田",
+      "sourcePartyCells": [
+        ""
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 17369,
+        "ballots": 11695,
+        "valid": 11290,
+        "invalid": 405,
+        "printedPercent": 67.33
+      },
+      "proposedTurnout": {
+        "electorate": 17369,
+        "ballots": 11695,
+        "valid": 11290,
+        "invalid": 405
+      },
+      "calculatedPercentForCrosscheck": 67.33,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "信義鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11-1",
+        "row": 40
+      },
+      "candidatesReported": 5,
+      "winnerReported": "全文盛",
+      "sourcePartyCells": [
+        ""
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 10946,
+        "ballots": 7589,
+        "valid": 7424,
+        "invalid": 165,
+        "printedPercent": 69.33
+      },
+      "proposedTurnout": {
+        "electorate": 10946,
+        "ballots": 7589,
+        "valid": 7424,
+        "invalid": 165
+      },
+      "calculatedPercentForCrosscheck": 69.33,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    },
+    {
+      "district": "仁愛鄉",
+      "termLabel": "第11屆",
+      "date": "1990-01-20",
+      "locator": {
+        "sheet": "3-11-1",
+        "row": 46
+      },
+      "candidatesReported": 2,
+      "winnerReported": "沈明德",
+      "sourcePartyCells": [
+        ""
+      ],
+      "partyRecommendation": null,
+      "originalTurnout": {
+        "electorate": 9379,
+        "ballots": 6397,
+        "valid": 6284,
+        "invalid": 113,
+        "printedPercent": 68.21
+      },
+      "proposedTurnout": {
+        "electorate": 9379,
+        "ballots": 6397,
+        "valid": 6284,
+        "invalid": 113
+      },
+      "calculatedPercentForCrosscheck": 68.21,
+      "arithmeticConflict": null,
+      "candidateVotes": null,
+      "formalElectionNotice": null
+    }
+  ],
+  "verifiedCounts": {
+    "districts": 13,
+    "winnersReported": 13,
+    "candidatesReported": 34,
+    "completeTurnoutRows": 12,
+    "pendingTurnoutRows": 1
+  },
+  "remaining": [
+    "34人完整姓名、逐人票数、号次、正式推荐、性别和当届现任；原表只列13名当选人。",
+    "需当届当选公告、法定范围；先用县选委会供数之汇编作为统计证据，不替代正式公告。",
+    "鹿谷乡1990年有效无效与实投不闭合；不使用1992年同乡补选覆盖。"
+  ]
+}
