@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "baseRevision": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "source": {
+    "title": "《外埔鄉誌》上冊（五）第六篇政事",
+    "publisher": "臺中縣外埔鄉公所",
+    "host": "臺中市政府",
+    "url": "https://www.taichung.gov.tw/media/268294/472514495371.pdf#page=34",
+    "catalogUrl": "https://www.taichung.gov.tw/402379/EBookList?PageSize=30&type=08",
+    "pdfPage": 34,
+    "printedPages": [391],
+    "locator": "第十二屆段落正上方的第十一屆鄉長選舉段",
+    "evidenceTier": "official_local_gazetteer_text",
+    "pdfSha256": null,
+    "transcriptionSha256": "710fd6fd852c2e9a5d71d32bf11089bf8a7f7b3085895138adaab98bbefdacdf",
+    "limitation": "公开 PDF 文字可读，下载正本和截图未成功；哈希是本批数值转录的，不是原件。1990 段落尾标註九，页下注十才列 1990 年选务实录，不能宣称已核到原表。"
+  },
+  "tasks": {
+    "town_turnout": "aef5b6277ec6e7709f901a2a",
+    "candidate_results": "209dea10f1ca17f5544b5ee8",
+    "unresolved_1994": "bb16257672f458ba69568ea9"
+  },
+  "interpretation": {
+    "dateReference": "https://web.cec.gov.tw/central/article/18789",
+    "collisionCheck": "1989-1990-taichung 交接为全县汇总和清水/龙井/大里点状证据，未提供外埔乡四项数字或姚應龍的这场得票。",
+    "turnoutStatus": "printed_conflicts_with_recalculation",
+    "candidateCoverage": "两人参选；只记当选人和当选人的 7,779 票。另一人姓名、号次、得票、两人的当届推荐和现任字段不填。总票差不作为落选者的正式得票。",
+    "excluded1994": {
+      "existingReview": "reports/1994-waipu-source-reconciliation-20261130.json",
+      "reason": "1994 乡志该段票数不自洽，和既存报告重叠；不导入其票数或宣布已裁定。"
+    }
+  }
+}

@@ -77,7 +77,7 @@
  Object.assign(versions,{'history-local.js':'20261208-three-county-roll-nantou-turnout1'});
  Object.assign(versions,{'history-core.js':'20261208-result-legend1','history-2022.js':'20261208-result-legend1','history-by-election-ui.js':'20261208-result-legend1','history-early-workspace.js':'20261208-result-legend1'});
  Object.assign(versions,{'history-by-election-ui.js':'20261208-by-legend-dock1','history-by-election.css':'20261208-by-legend-dock1'});
- Object.assign(versions,{'history-assembly-1996.js':'20261208-taipei-incumbency2','history-coverage.js':'20261208-taipei-incumbency2'});
+ Object.assign(versions,{'history-assembly-1996.js':'20261208-taipei-incumbency2','history-coverage.js':'20261208-taichung1990-followup1'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
