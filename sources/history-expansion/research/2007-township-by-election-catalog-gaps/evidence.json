@@ -57,6 +57,31 @@
       "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/116001/1/900401.pdf#page=165",
       "type": "historical study",
       "locator": "PDF索引165，表列2007-05-25补选就职，不是投票日"
+    },
+    {
+      "key": "chenggong_cy_2006",
+      "url": "https://www-ws.cy.gov.tw/Download.ashx?icon=..pdf&n=MDk2MDAwMDA0MjU3NCjlhagpLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvQ3lPbGRGaWxlL09wX1VwbG9hZC9lRG9jL%2BWFrOWgsS85Ni8wOTYwMDAwMDQyNTc0KOWFqCkucGRm#page=43",
+      "type": "official public chronicle, indexed OCR",
+      "locator": "PDF 43页，民国95年12月26日公布第6至8期会计报告；列民国95年成功镇镇长出缺补选、侯武成1人",
+      "sha256": null,
+      "retrievalNote": "搜索索引可读；直接下载403，未核图像与原件指纹。不得将财务报告份数等同正式候选人数。"
+    },
+    {
+      "key": "chenggong_cy_2007",
+      "url": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/%E5%87%BA%E7%89%88%E5%93%81/96/0960000101009602059p.pdf#page=119",
+      "type": "official annual report, financial filings table, indexed OCR",
+      "locator": "PDF 119页，印刷页107：第15届成功镇镇长出缺补选行列有1件相关申报",
+      "sha256": null,
+      "retrievalNote": "搜索索引可读；直接下载403。只作同机关佐证，非独立的选举结果源。"
+    },
+    {
+      "key": "chenggong_udn_repost",
+      "url": "https://www.ptt.cc/bbs/Taitung/M.1299762118.A.940.html",
+      "originalUrl": "http://udn.com/NEWS/SOCIETY/SOC6/6201521.shtml",
+      "type": "archived repost of 2011 United Daily News retrospective",
+      "locator": "正文第六段：就职遭停职、辞任，约两个月后投入补选并当选；未载投票日",
+      "sha256": "04eed302877b399fb8cc45b920753ce852bf5287eb41fa4c2eaf5ab8c1b07b03",
+      "hashScope": "retrieved repost HTML bytes, not newspaper original"
     }
   ],
   "records": [
@@ -87,7 +112,7 @@
     },
     {
       "caseId": null,
-      "status": "hold-for-polling-date-source",
+      "status": "hold-for-polling-date-conflict",
       "date": null,
       "dateLead": "2007-04-22",
       "dateLeadSource": "chenggong_web_date",
@@ -99,9 +124,20 @@
       "confirmedElected": "侯武成",
       "sourceKeys": [
         "chenggong_cna",
-        "post_vote_roundup"
+        "post_vote_roundup",
+        "chenggong_cy_2006",
+        "chenggong_cy_2007",
+        "chenggong_udn_repost",
+        "chenggong_web_date"
       ],
-      "remaining": "polling date confirmed by contemporary schedule or return, candidate list, votes, turnout, party recommendation"
+      "remaining": "县选委会实际投票日期、正式提名／名录、得票、投票统计；查民国95年台东县选委会4至5月档案及监院第6至8期原刊",
+      "dateLeadStatus": "conflicts-with-2006-official-finance-publication-and-retrospective-chronology-do-not-import",
+      "yearEvidence": {
+        "preferredResearchYear": 2006,
+        "opposingSecondaryYear": 2007,
+        "officialPublicationDate": "2006-12-26",
+        "basis": "监院民国95年公报已列该次补选会计申报；《联合报》转载的回顾亦将再选置于2006年3月就职、辞职后约两个月。两项皆不直接载投票日。"
+      }
     },
     {
       "caseId": null,
@@ -122,5 +158,6 @@
       ],
       "remaining": "actual polling day, candidate list, votes, turnout, party recommendation"
     }
-  ]
+  ],
+  "latestRecheckMain": "9758b20b1f8acecdc57933c5b4a7fd6d4277065b"
 }
