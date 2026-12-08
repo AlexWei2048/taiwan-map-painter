@@ -287,7 +287,7 @@ test('Unlisted by-election is not applicable and candidate party filtering follo
 test('Council by-election constituency type is filterable without reclassifying unknown records',{timeout:90000},async t=>{const browser=await chromium.launch({headless:true});t.after(()=>browser.close());const page=await browser.newPage();await page.goto(base+'#/history/council/2024?nature=by-election');const filter=page.locator('#byElectionElectorate');await filter.waitFor();await filter.selectOption('regional');assert.match(await page.locator('#byElectionTitle').textContent(),/区域/);await page.waitForFunction(()=>location.hash.includes('electorate=regional'));await page.reload();await filter.waitFor();assert.equal(await filter.inputValue(),'regional');});
 
 
-test('Mobile shows the 2000 Kaohsiung approved candidate roster without invented votes',{timeout:65000},async t=>{
+test('Mobile shows the 2000 Kaohsiung reported candidate votes without invented official fields',{timeout:65000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:844}});
  const id='by:council:2000-11-19:高雄市:indigenous';
@@ -295,8 +295,11 @@ test('Mobile shows the 2000 Kaohsiung approved candidate roster without invented
  const result=page.locator('#byElectionResult');
  await result.getByText('高玉生',{exact:true}).waitFor();
  await result.getByText('曾福三',{exact:true}).waitFor();
- assert.match(await result.textContent(),/已确认场次，候选人票表待补/);
- assert.deepEqual(await result.locator('tbody tr').evaluateAll(rs=>rs.map(r=>r.cells[5].textContent)),['—','—']);
+ assert.match(await result.textContent(),/候选人票表（次级资料，原表待核）/);
+ assert.match(await result.textContent(),/投票统计待补/);
+ assert.deepEqual(await result.locator('tbody tr').evaluateAll(rs=>rs.map(r=>[r.cells[0].textContent.trim(),r.cells[1].textContent.trim(),r.cells[4].textContent.trim(),r.cells[5].textContent.trim(),r.cells[6].textContent.trim()])),[['—','曾福三','政党资料缺失','1,168','56.51%'],['—','高玉生','政党资料缺失','899','43.49%']]);
+ assert.equal(await result.locator('tbody tr').filter({hasText:'曾福三'}).locator('img[alt="当选"]').count(),1);
+ assert.equal(await result.locator('tbody tr').filter({hasText:'高玉生'}).locator('img[alt="当选"]').count(),0);
 });
 
 test('Mobile opens the newly verified 2007 Yuanli ballot table without invented turnout totals',{timeout:70000},async t=>{

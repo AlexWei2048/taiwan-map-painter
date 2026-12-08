@@ -353,22 +353,23 @@ test('2011 Wangan keeps its exact returns; Changhua Huatan and Yuanlin match the
 
 test('1993 Xindian national archive is an exact partial-catalog exception',()=>{const c=manifest.contests.find(x=>x.id==="by:township:1993-03-13:台北县:新店市");assert.equal(c.term,11);assert.equal(c.status,'catalog-only');assert.deepEqual(c.partial_candidate_returns.rows.map(r=>[r.name,r.party,r.votes,r.elected]),[['鄭三元','中國國民黨',null,true],['許曹德','民主進步黨',null,false]]);assert.equal(core.candidateRows(c),null);assert.deepEqual(require('../sources/history-by-election-gazette-returns.json')[c.id].catalog.partial_candidate_returns,c.partial_candidate_returns);assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);const bad=structuredClone(c);bad.source_url='https://example.com/';assert.ok(core.validate({...manifest,contests:[bad]}).length);const badRow=structuredClone(c);badRow.partial_candidate_returns.rows[0].source='https://example.com/';assert.ok(core.validate({...manifest,contests:[badRow]}).length);assert.ok(core.validate({...manifest,contests:[{...c,id:'other'}]}).length);});
 
-test('2000 Kaohsiung council by-election preserves the official two-person roster separately from unverified votes',()=>{
+test('2000 Kaohsiung council by-election reconciles contemporary two-person votes to the official roster, retains unknown numbers',()=>{
  const c=manifest.contests.find(r=>r.id==='by:council:2000-11-19:高雄市:indigenous');
  assert.ok(c,'the CEC chronicle confirms the election was held');
  assert.equal(c.term,5);
  assert.equal(c.scheduledSeats,1);
  assert.equal(c.electorate,'indigenous');
- assert.equal(c.status,'catalog-only');
- assert.equal(c.candidates,null);
+ assert.equal(c.status,'district-results');
+ assert.deepEqual(c.candidates.map(r=>[r.name,r.number,r.votes,r.elected,r.party]),[['曾福三',null,1168,true,'政党资料缺失'],['高玉生',null,899,false,'政党资料缺失']]);
  assert.equal(c.turnout,null);
- const p=c.partial_candidate_returns;
+ const p=c.prior_roster_evidence;
  assert.equal(p.rosterComplete,true);
  assert.equal(p.expectedCandidates,2);
  assert.deepEqual(p.rows.map(r=>r.name),['高玉生','曾福三']);
  assert.ok(p.rows.every(r=>r.votes===null&&/44939745/.test(r.source)));
  const a=core.completeness(manifest);
- assert.ok(a.tasks.some(t=>t.id===c.id&&t.field==='tickets'));
+ assert.ok(!a.tasks.some(t=>t.id===c.id&&t.field==='tickets'));
+ for(const field of ['number','party','primary-source','turnout','town'])assert.ok(a.tasks.some(t=>t.id===c.id&&t.field===field));
  assert.equal(a.records.find(r=>r.id===c.id).town,'pending');
 });
 

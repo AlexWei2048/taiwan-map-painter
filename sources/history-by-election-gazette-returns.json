@@ -18453,36 +18453,109 @@
       "electorate": "indigenous",
       "source_url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12",
       "scheduledSeats": 1,
-      "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3",
-      "partial_candidate_returns": {
-        "rosterComplete": true,
-        "expectedCandidates": 2,
-        "notes": "中选会第281次会议第四案审定两人资格（印刷页171—172）。两人性别据1998年同一届、同一选区正式资料核对；当届补选号次、正式推荐政党、当选结果及得票待原件，不能沿用1998年的票数、号次或正式推荐。",
-        "rows": [
-          {
-            "number": null,
-            "name": "高玉生",
-            "gender": "男",
-            "party": null,
-            "votes": null,
-            "elected": null,
-            "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
-            "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
-            "genderSourceStatus": "same-term-regular-election-crosscheck"
-          },
-          {
-            "number": null,
-            "name": "曾福三",
-            "gender": "男",
-            "party": null,
-            "votes": null,
-            "elected": null,
-            "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
-            "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
-            "genderSourceStatus": "same-term-regular-election-crosscheck"
-          }
-        ]
+      "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3"
+    },
+    "status": "district-results",
+    "seats": 1,
+    "candidates": [
+      {
+        "number": null,
+        "name": "曾福三",
+        "gender": "男",
+        "party": "政党资料缺失",
+        "votes": 1168,
+        "elected": true,
+        "incumbent": false,
+        "gender_sources": [
+          "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+        ],
+        "gender_source_status": "same-term-regular-election-crosscheck",
+        "reported_party_recommendation": "中國國民黨",
+        "party_source_status": "contemporary-report-formal-recommendation-pending"
+      },
+      {
+        "number": null,
+        "name": "高玉生",
+        "gender": "男",
+        "party": "政党资料缺失",
+        "votes": 899,
+        "elected": false,
+        "incumbent": false,
+        "gender_sources": [
+          "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+        ],
+        "gender_source_status": "same-term-regular-election-crosscheck",
+        "reported_party_recommendation": "親民黨",
+        "party_source_status": "contemporary-report-formal-recommendation-pending"
       }
+    ],
+    "turnout": null,
+    "geometry": null,
+    "result_source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+    "result_source_status": "secondary-primary-pending",
+    "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3 2026-12-08：同期《路與橋》第221期印13页列曾福三1168票、高玉生899票，二人与官方资格名单一致。报道推荐并非正式公告；原计票、号次及四项统计待核。",
+    "prior_roster_evidence": {
+      "rosterComplete": true,
+      "expectedCandidates": 2,
+      "notes": "中选会第281次会议第四案审定两人资格（印刷页171—172）。两人性别据1998年同一届、同一选区正式资料核对；当届补选号次、正式推荐政党、当选结果及得票待原件，不能沿用1998年的票数、号次或正式推荐。",
+      "rows": [
+        {
+          "number": null,
+          "name": "高玉生",
+          "gender": "男",
+          "party": null,
+          "votes": null,
+          "elected": null,
+          "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+          "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "genderSourceStatus": "same-term-regular-election-crosscheck"
+        },
+        {
+          "number": null,
+          "name": "曾福三",
+          "gender": "男",
+          "party": null,
+          "votes": null,
+          "elected": null,
+          "source": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+          "genderSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+          "genderSourceStatus": "same-term-regular-election-crosscheck"
+        }
+      ]
+    },
+    "research_evidence": {
+      "source_report": "sources/history-expansion/research/kaohsiung-2000-indigenous-by-election/evidence.json",
+      "reportedTurnoutPct": 48.79,
+      "sources": [
+        {
+          "id": "magazine-p13",
+          "kind": "contemporary_count_report_citing_city_election_commission",
+          "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+          "index": "https://ens.phlib.nat.gov.tw/rb/index-1.asp?Parser=99,8,23,,,,20001218,221,,,4",
+          "locator": "澎湖县政府文化局藏《路與橋》第221期，2000-12-18，印刷第13页右侧竖排报道，开头及结尾均有逐人得票",
+          "sha256": "086b1dd7af37afb718430d05fad7f0494aaea7dcff473c6ef3fb2037c994731b"
+        },
+        {
+          "id": "cec-roster",
+          "kind": "official_candidate_eligibility",
+          "url": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+          "locator": "中选会第281次会议第四案，PDF第3–4页，印刷171–172页，资格审定两人；其后另行抽签和公告",
+          "sha256": "22a49ed64983c42cf8b92231f752e3b278553397f6251d3b34c86635db020f54"
+        },
+        {
+          "id": "cec-contest",
+          "kind": "official_election_announcement",
+          "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E",
+          "locator": "（89）中選一字第8901039號；合设选区、1席、投票日期"
+        },
+        {
+          "id": "cec-cause",
+          "kind": "official_minutes",
+          "url": "https://web.cec.gov.tw/api/file/881e223c-8bf7-4cc6-90c3-b8e749bff7ce.pdf#page=2",
+          "locator": "第283次会议第2页，更正补选原因为当选无效；不载逐人票数",
+          "sha256": "8f0428bc569a7064a63155eb7c933b6c4a060a86007b6f7fe289721c50af7f8a"
+        }
+      ]
     }
   },
   "by:township:2007-04-15:彰化县:線西鄉": {
@@ -20331,5 +20404,200 @@
       "researchReport": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json"
     },
     "source_notes": "2010年2月27日桃园县第3区补选范围为中壢市部分73里（原公告69里，2010年1月1日析设4里，补充公告未改变选区实质范围）。158所原表与73里名单逐项对账。不可视为中壢市全境或历史地图几何已经独立核验。"
+  },
+  "by:council:2007-01-27:澎湖县:3": {
+    "catalog": {
+      "id": "by:council:2007-01-27:澎湖县:3",
+      "office": "council",
+      "nature": "by-election",
+      "term": 16,
+      "date": "2007-01-27",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "districtNumber": 3,
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+      "catalogSourceType": "supplemental-official-return"
+    },
+    "status": "district-results",
+    "seats": 1,
+    "candidates": [
+      {
+        "number": 1,
+        "name": "陳富厚",
+        "votes": 1817,
+        "elected": true,
+        "gender": null,
+        "party": "政党资料缺失",
+        "incumbent": false
+      },
+      {
+        "number": 2,
+        "name": "洪榮郎",
+        "votes": 595,
+        "elected": false,
+        "gender": null,
+        "party": "政党资料缺失",
+        "incumbent": false
+      }
+    ],
+    "turnout": null,
+    "geometry": null,
+    "result_source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+    "turnout_source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20070226_295/rb20070226_06.jpg",
+    "source_notes": "四项统计原表未取得；选民与实投仅为同期报道原印数，正式有效及无效票留空。2008再补选并不改写2007当选公告。 当届正式推荐及性别未核，政党资料缺失不等同无党籍；补选现任按缺额席位口径。",
+    "research_evidence": {
+      "source_report": "sources/history-expansion/research/penghu-2007-2008-baisha-council-by-elections/evidence.json",
+      "fieldEvidence": {
+        "date_and_votes": [
+          "cec376",
+          "rb07"
+        ],
+        "number_and_elected": [
+          "cec184",
+          "cec376",
+          "rb07"
+        ],
+        "electorate_ballots_reported": [
+          "rb07"
+        ],
+        "legal_scope": [
+          "rb07"
+        ]
+      },
+      "source_hashes": {
+        "cec184": "39da0b2235d4687fd5cd4a773dca7f16ef69dddcc0c0034b859ce6dd7a7a7f8b",
+        "cec376": "c2b559ac26b50081b548037dc4bf162a9290b4aab355daf0fec6b9f4a7c36d9c",
+        "cec377": "69bc309abf6c4f511d743c2ad9d274807a0f13d7b7667b78f700e209112f2f90",
+        "phreturn": "598ec2019ea3bb21a50ebf88163a713e7f92cf38c0e71ff52fc815b1335cee97",
+        "phlaw": "dc998b5ced613c1bf62de7654bbc288a8b7dbf37401dd75d86f04a8a2f20bc34",
+        "rb07": "429c4cdaa9467d6b81b31dcde3ff358ce15c26c98b76d2792fe09bc609bdc636"
+      },
+      "scopeEvidenceLevel": "contemporary_reporting_confirmed_local_scope_formal_boundary_notice_pending"
+    },
+    "partial_turnout": {
+      "status": "reported-electorate-ballots-only",
+      "electorate": 7271,
+      "ballots": 2467,
+      "valid": null,
+      "invalid": null,
+      "reportedTurnoutPercent": 33.93,
+      "sources": [
+        "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20070226_295/rb20070226_06.jpg"
+      ],
+      "notes": "同期地方报道直接载明选举人数及实投；有效、无效票原表未得，不用候选票差额推填。"
+    },
+    "winner_source": "https://web.cec.gov.tw/api/file/58330285-ff0e-4006-887f-95c1f1546ec0.pdf#page=1"
+  },
+  "by:council:2008-04-12:澎湖县:3": {
+    "catalog": {
+      "id": "by:council:2008-04-12:澎湖县:3",
+      "office": "council",
+      "nature": "by-election",
+      "term": 16,
+      "date": "2008-04-12",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "districtNumber": 3,
+      "electorate": "regional",
+      "source_url": "https://web.cec.gov.tw/api/file/cf582128-072d-4545-b6fc-cf52bd3ee4d7.pdf#page=2",
+      "catalogSourceType": "supplemental-official-return"
+    },
+    "status": "district-results",
+    "seats": 1,
+    "candidates": [
+      {
+        "number": 1,
+        "name": "胡清旗",
+        "votes": 1555,
+        "elected": false,
+        "gender": null,
+        "party": "政党资料缺失",
+        "incumbent": false
+      },
+      {
+        "number": 2,
+        "name": "陳定國",
+        "votes": 2006,
+        "elected": true,
+        "gender": null,
+        "party": "政党资料缺失",
+        "incumbent": false
+      }
+    ],
+    "turnout": {
+      "electorate": 7308,
+      "ballots": 3616,
+      "valid": 3561,
+      "invalid": 55
+    },
+    "geometry": null,
+    "result_source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
+    "turnout_source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
+    "source_notes": "白沙乡是整场法定范围，乡级与选区系同一统计，不重复累加。 当届正式推荐及性别未核，政党资料缺失不等同无党籍；补选现任按缺额席位口径。",
+    "research_evidence": {
+      "source_report": "sources/history-expansion/research/penghu-2007-2008-baisha-council-by-elections/evidence.json",
+      "fieldEvidence": {
+        "date_and_elected": [
+          "cec377"
+        ],
+        "seats_legal_scope": [
+          "phlaw"
+        ],
+        "candidates": [
+          "cec376",
+          "phreturn"
+        ],
+        "number_votes_and_turnout": [
+          "phreturn"
+        ]
+      },
+      "source_hashes": {
+        "cec184": "39da0b2235d4687fd5cd4a773dca7f16ef69dddcc0c0034b859ce6dd7a7a7f8b",
+        "cec376": "c2b559ac26b50081b548037dc4bf162a9290b4aab355daf0fec6b9f4a7c36d9c",
+        "cec377": "69bc309abf6c4f511d743c2ad9d274807a0f13d7b7667b78f700e209112f2f90",
+        "phreturn": "598ec2019ea3bb21a50ebf88163a713e7f92cf38c0e71ff52fc815b1335cee97",
+        "phlaw": "dc998b5ced613c1bf62de7654bbc288a8b7dbf37401dd75d86f04a8a2f20bc34",
+        "rb07": "429c4cdaa9467d6b81b31dcde3ff358ce15c26c98b76d2792fe09bc609bdc636"
+      },
+      "scopeEvidenceLevel": "official_current_contest_announcement"
+    },
+    "town_results": [
+      {
+        "name": "白沙鄉",
+        "code": null,
+        "candidates": [
+          {
+            "number": 1,
+            "name": "胡清旗",
+            "votes": 1555,
+            "elected": false,
+            "gender": null,
+            "party": "政党资料缺失",
+            "incumbent": false
+          },
+          {
+            "number": 2,
+            "name": "陳定國",
+            "votes": 2006,
+            "elected": true,
+            "gender": null,
+            "party": "政党资料缺失",
+            "incumbent": false
+          }
+        ],
+        "turnout": {
+          "electorate": 7308,
+          "ballots": 3616,
+          "valid": 3561,
+          "invalid": 55
+        }
+      }
+    ],
+    "town_result_source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
+    "town_turnout_source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
+    "town_scope_source": "https://laws.gov.taipei/law/Interpretation/ContentExport/FE000991?type=5#page=1",
+    "winner_source": "https://web.cec.gov.tw/api/file/cf582128-072d-4545-b6fc-cf52bd3ee4d7.pdf#page=2",
+    "announcedDate": "2008-04-18"
   }
 }

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "taskId": "by:council:2000-11-19:高雄市:indigenous#tickets",
+  "contestId": "by:council:2000-11-19:高雄市:indigenous",
+  "pollingDate": "2000-11-19",
+  "region": "原高雄市",
+  "electorate": "indigenous",
+  "seats": 1,
+  "candidateCount": 2,
+  "sourceStatus": "contemporary-count-report_with-official-roster",
+  "candidateResultSource": "magazine-p13",
+  "candidateRows": [
+    {"name": "曾福三", "number": null, "votes": 1168, "elected": true, "reportedRecommendation": "中國國民黨", "formalRecommendationPendingNotice": true},
+    {"name": "高玉生", "number": null, "votes": 899, "elected": false, "reportedRecommendation": "親民黨", "formalRecommendationPendingNotice": true}
+  ],
+  "reportedTurnoutPct": 48.79,
+  "reportedPrecinctCount": 20,
+  "turnout": {"electorate": null, "ballots": null, "valid": null, "invalid": null},
+  "arithmeticOnly": {"candidateVoteSum": 2067, "winnerMargin": 269},
+  "sources": [
+    {
+      "id": "magazine-p13",
+      "kind": "contemporary_count_report_citing_city_election_commission",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+      "index": "https://ens.phlib.nat.gov.tw/rb/index-1.asp?Parser=99,8,23,,,,20001218,221,,,4",
+      "locator": "澎湖县政府文化局藏《路與橋》第221期，2000-12-18，印刷第13页右侧竖排报道，开头及结尾均有逐人得票",
+      "sha256": "086b1dd7af37afb718430d05fad7f0494aaea7dcff473c6ef3fb2037c994731b"
+    },
+    {
+      "id": "cec-roster",
+      "kind": "official_candidate_eligibility",
+      "url": "https://web.cec.gov.tw/api/file/44939745-b01c-4863-af2e-8153c579a586.pdf#page=3",
+      "locator": "中选会第281次会议第四案，PDF第3–4页，印刷171–172页，资格审定两人；其后另行抽签和公告",
+      "sha256": "22a49ed64983c42cf8b92231f752e3b278553397f6251d3b34c86635db020f54"
+    },
+    {
+      "id": "cec-contest",
+      "kind": "official_election_announcement",
+      "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E",
+      "locator": "（89）中選一字第8901039號；合设选区、1席、投票日期"
+    },
+    {
+      "id": "cec-cause",
+      "kind": "official_minutes",
+      "url": "https://web.cec.gov.tw/api/file/881e223c-8bf7-4cc6-90c3-b8e749bff7ce.pdf#page=2",
+      "locator": "第283次会议第2页，更正补选原因为当选无效；不载逐人票数",
+      "sha256": "8f0428bc569a7064a63155eb7c933b6c4a060a86007b6f7fe289721c50af7f8a"
+    }
+  ]
+}

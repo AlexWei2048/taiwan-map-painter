@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
-  "sourceUpdated": "2026-12-06",
-  "taskCount": 86,
-  "affectedContests": 58,
+  "sourceUpdated": "2026-12-08",
+  "taskCount": 96,
+  "affectedContests": 60,
   "byOffice": {
     "township": 39,
-    "council": 29,
+    "council": 39,
     "legislative": 14,
     "mayor": 4
   },
@@ -21,12 +21,12 @@
     "1997": 5,
     "1998": 7,
     "1999": 7,
-    "2000": 3,
+    "2000": 7,
     "2003": 3,
     "2004": 8,
     "2006": 2,
-    "2007": 18,
-    "2008": 8,
+    "2007": 22,
+    "2008": 10,
     "2011": 5,
     "2016": 1,
     "2019": 1,
@@ -34,19 +34,19 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 32,
-    "primary-source": 9,
-    "turnout": 11,
-    "town": 13,
-    "gender": 6,
-    "party": 12,
-    "number": 3
+    "tickets": 31,
+    "primary-source": 10,
+    "turnout": 13,
+    "town": 15,
+    "gender": 8,
+    "party": 15,
+    "number": 4
   },
   "byPriority": {
-    "1": 32,
-    "2": 20,
-    "3": 13,
-    "4": 21
+    "1": 31,
+    "2": 23,
+    "3": 15,
+    "4": 27
   },
   "catalog": {
     "universe": "unknown",
@@ -82,7 +82,7 @@
         "count": 10
       }
     ],
-    "supplemental": 113,
+    "supplemental": 115,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -91,51 +91,51 @@
     }
   },
   "total": {
-    "known": 160,
+    "known": 162,
     "tickets": {
-      "checked": 128,
-      "expected": 160
+      "checked": 131,
+      "expected": 162
     },
     "turnout": {
-      "checked": 117,
-      "expected": 160
+      "checked": 118,
+      "expected": 162
     },
     "town": {
-      "checked": 44,
-      "expected": 76
+      "checked": 45,
+      "expected": 78
     },
-    "sourceReviewPending": 9,
+    "sourceReviewPending": 10,
     "partialRoster": {
-      "contests": 22,
-      "candidates": 82,
+      "contests": 21,
+      "candidates": 80,
       "knownWinners": 32,
-      "completeRosters": 11
+      "completeRosters": 10
     },
-    "partialTurnoutContests": 10,
+    "partialTurnoutContests": 11,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
       "complete": 0,
       "partial": 0
     },
-    "townRecords": 297,
+    "townRecords": 298,
     "number": {
-      "checked": 415,
-      "expected": 422
+      "checked": 419,
+      "expected": 428
     },
     "gender": {
-      "checked": 416,
-      "expected": 422
+      "checked": 418,
+      "expected": 428
     },
     "incumbent": {
-      "checked": 422,
-      "expected": 422
+      "checked": 428,
+      "expected": 428
     },
     "party": {
       "checked": 393,
-      "expected": 422
+      "expected": 428
     },
-    "pendingTasks": 86
+    "pendingTasks": 96
   },
   "offices": {
     "legislative": {
@@ -231,49 +231,49 @@
       "pendingTasks": 4
     },
     "council": {
-      "known": 35,
+      "known": 37,
       "tickets": {
-        "checked": 17,
-        "expected": 35
+        "checked": 20,
+        "expected": 37
       },
       "turnout": {
-        "checked": 16,
-        "expected": 35
+        "checked": 17,
+        "expected": 37
       },
       "town": {
-        "checked": 10,
-        "expected": 35
+        "checked": 11,
+        "expected": 37
       },
-      "sourceReviewPending": 1,
+      "sourceReviewPending": 2,
       "partialRoster": {
-        "contests": 8,
-        "candidates": 55,
+        "contests": 7,
+        "candidates": 53,
         "knownWinners": 19,
-        "completeRosters": 7
+        "completeRosters": 6
       },
-      "partialTurnoutContests": 1,
+      "partialTurnoutContests": 2,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
       },
-      "townRecords": 22,
+      "townRecords": 23,
       "number": {
-        "checked": 53,
-        "expected": 53
+        "checked": 57,
+        "expected": 59
       },
       "gender": {
-        "checked": 52,
-        "expected": 53
+        "checked": 54,
+        "expected": 59
       },
       "incumbent": {
-        "checked": 53,
-        "expected": 53
+        "checked": 59,
+        "expected": 59
       },
       "party": {
         "checked": 52,
-        "expected": 53
+        "expected": 59
       },
-      "pendingTasks": 29
+      "pendingTasks": 39
     },
     "township": {
       "known": 84,
@@ -644,22 +644,6 @@
         ],
         "acceptance": "取得正式或独立可信逐人票数，完成全区票表对账。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
-    },
-    {
-      "taskId": "by:council:2000-11-19:高雄市:indigenous#tickets",
-      "nature": "by-election",
-      "contestId": "by:council:2000-11-19:高雄市:indigenous",
-      "year": 2000,
-      "date": "2000-11-19",
-      "office": "council",
-      "county": "高雄市",
-      "district": "少数民族（合设）",
-      "field": "tickets",
-      "priority": 1,
-      "missingCount": null,
-      "source": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12",
-      "research": null,
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {
@@ -1239,6 +1223,22 @@
       "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
+      "taskId": "by:council:2007-01-27:澎湖县:3#turnout",
+      "nature": "by-election",
+      "contestId": "by:council:2007-01-27:澎湖县:3",
+      "year": 2007,
+      "date": "2007-01-27",
+      "office": "council",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "turnout",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20070226_295/rb20070226_06.jpg",
+      "research": null,
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+    },
+    {
       "taskId": "by:township:2006-11-04:花莲县:壽豐鄉#primary-source",
       "nature": "by-election",
       "contestId": "by:township:2006-11-04:花莲县:壽豐鄉",
@@ -1294,6 +1294,38 @@
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
       "research": null,
       "acceptance": "取得独立可靠原件并核实已有结果"
+    },
+    {
+      "taskId": "by:council:2000-11-19:高雄市:indigenous#primary-source",
+      "nature": "by-election",
+      "contestId": "by:council:2000-11-19:高雄市:indigenous",
+      "year": 2000,
+      "date": "2000-11-19",
+      "office": "council",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "primary-source",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+      "research": null,
+      "acceptance": "取得独立可靠原件并核实已有结果"
+    },
+    {
+      "taskId": "by:council:2000-11-19:高雄市:indigenous#turnout",
+      "nature": "by-election",
+      "contestId": "by:council:2000-11-19:高雄市:indigenous",
+      "year": 2000,
+      "date": "2000-11-19",
+      "office": "council",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "turnout",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+      "research": null,
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
       "taskId": "by:legislative:1998-01-24:基隆市:all#turnout",
@@ -1522,6 +1554,22 @@
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
+      "taskId": "by:council:2007-01-27:澎湖县:3#town",
+      "nature": "by-election",
+      "contestId": "by:council:2007-01-27:澎湖县:3",
+      "year": 2007,
+      "date": "2007-01-27",
+      "office": "council",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "town",
+      "priority": 3,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+      "research": null,
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+    },
+    {
       "taskId": "by:council:2004-02-21:宜兰县:2#town",
       "nature": "by-election",
       "contestId": "by:council:2004-02-21:宜兰县:2",
@@ -1559,6 +1607,22 @@
       "priority": 3,
       "missingCount": null,
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
+      "research": null,
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+    },
+    {
+      "taskId": "by:council:2000-11-19:高雄市:indigenous#town",
+      "nature": "by-election",
+      "contestId": "by:council:2000-11-19:高雄市:indigenous",
+      "year": 2000,
+      "date": "2000-11-19",
+      "office": "council",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "town",
+      "priority": 3,
+      "missingCount": null,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
       "research": null,
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
@@ -1759,6 +1823,38 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
+      "taskId": "by:council:2008-04-12:澎湖县:3#party",
+      "nature": "by-election",
+      "contestId": "by:council:2008-04-12:澎湖县:3",
+      "year": 2008,
+      "date": "2008-04-12",
+      "office": "council",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:council:2008-04-12:澎湖县:3#gender",
+      "nature": "by-election",
+      "contestId": "by:council:2008-04-12:澎湖县:3",
+      "year": 2008,
+      "date": "2008-04-12",
+      "office": "council",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "gender",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
       "taskId": "by:township:2007-10-20:台中县:清水鎮#party",
       "nature": "by-election",
       "contestId": "by:township:2007-10-20:台中县:清水鎮",
@@ -1899,6 +1995,38 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
+      "taskId": "by:council:2007-01-27:澎湖县:3#party",
+      "nature": "by-election",
+      "contestId": "by:council:2007-01-27:澎湖县:3",
+      "year": 2007,
+      "date": "2007-01-27",
+      "office": "council",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:council:2007-01-27:澎湖县:3#gender",
+      "nature": "by-election",
+      "contestId": "by:council:2007-01-27:澎湖县:3",
+      "year": 2007,
+      "date": "2007-01-27",
+      "office": "council",
+      "county": "澎湖县",
+      "district": "第3选区",
+      "field": "gender",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
       "taskId": "by:township:2006-11-04:花莲县:壽豐鄉#party",
       "nature": "by-election",
       "contestId": "by:township:2006-11-04:花莲县:壽豐鄉",
@@ -1952,6 +2080,38 @@
       "priority": 4,
       "missingCount": 1,
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:council:2000-11-19:高雄市:indigenous#number",
+      "nature": "by-election",
+      "contestId": "by:council:2000-11-19:高雄市:indigenous",
+      "year": 2000,
+      "date": "2000-11-19",
+      "office": "council",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "number",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:council:2000-11-19:高雄市:indigenous#party",
+      "nature": "by-election",
+      "contestId": "by:council:2000-11-19:高雄市:indigenous",
+      "year": 2000,
+      "date": "2000-11-19",
+      "office": "council",
+      "county": "高雄市",
+      "district": "少数民族（合设）",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
       "research": null,
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
