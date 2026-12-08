@@ -33,6 +33,26 @@
       ],
       "locator": "印刷页3-124，表3-9-7、3-9-8第11届",
       "sha256": "9ee9b33b21d6e6eab6ff1e1b1e0ab9a4df368baf3914c1c48a37c2abf186dc93"
+    },
+    "dongshi113": {
+      "title": "东势乡113年统计年报",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/510/relfile/14630/281524/07b2cd27-f12e-4e9a-9254-8c8304fc61fd.pdf",
+      "pdfPages": [
+        65,
+        66
+      ],
+      "locator": "印刷页44–45，表3-6第11届",
+      "sha256": "5609ec4fd1a7ceb7093c2e91cbbfa6b0cdf24aeef0273b29c88bd70b7dce510c"
+    },
+    "taixi113": {
+      "title": "台西乡113年统计年报",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/501/relfile/22030/572329/0dcf62a1-867d-4e81-b596-805cc8d520f7.pdf",
+      "pdfPages": [
+        61,
+        62
+      ],
+      "locator": "印刷页44–45，表3-6第11届",
+      "sha256": "955dee726212e2ca636b128eab5a610645b2fad51526592df89d9e6724546731"
     }
   },
   "profiles": [
@@ -67,6 +87,38 @@
         "invalid_votes": null
       },
       "turnoutAsPrinted": null
+    },
+    {
+      "source": "dongshi113",
+      "town": "東勢鄉",
+      "reportedWinner": "黃水木",
+      "reportedWinnerGender": null,
+      "candidateCount": null,
+      "maleCount": null,
+      "femaleCountAsPrinted": "—",
+      "turnout": {
+        "registered_voters": null,
+        "ballots_cast": null,
+        "valid_votes": null,
+        "invalid_votes": null
+      },
+      "turnoutAsPrinted": null
+    },
+    {
+      "source": "taixi113",
+      "town": "臺西鄉",
+      "reportedWinner": "吳國勝",
+      "reportedWinnerGender": null,
+      "candidateCount": null,
+      "maleCount": null,
+      "femaleCountAsPrinted": "-",
+      "turnout": {
+        "registered_voters": null,
+        "ballots_cast": null,
+        "valid_votes": null,
+        "invalid_votes": null
+      },
+      "turnoutAsPrinted": null
     }
   ],
   "kouhuRoster": [
@@ -89,5 +141,5 @@
       "rosterRawTag": "無"
     }
   ],
-  "notes": "古坑年报第11届同一行4名参选均为男，胜者可对应。土库第11届仅存年报当选栏，统计原印省略号。口湖三人名录与选委会供数的三名男候选人数相符，派系原印不视为正式推荐；正式票表、号次、正式当选公告及当届选区边界待查。"
+  "notes": "古坑年报第11届同一行4名参选均为男，胜者可对应。土库第11届仅存年报当选栏，统计原印省略号。口湖三人名录与选委会供数的三名男候选人数相符，派系原印不视为正式推荐；正式票表、号次、正式当选公告及当届选区边界待查。 东势、台西1990年同由县选委会供数的两份公所年报支持当选栏，统计原印横线。"
 }
