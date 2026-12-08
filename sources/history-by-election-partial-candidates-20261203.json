@@ -19,7 +19,11 @@
           "genderSource": "https://web.cec.gov.tw/api/file/a83030d2-cf74-45e6-96a2-c3f5cdbe1a46.pdf#page=2",
           "genderCrosscheck": "https://votetw.com/data/candidate/%E9%99%B3%E5%BB%BA%E8%B2%A1",
           "genderSourceStatus": "cross-checked-other-records",
-          "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a"
+          "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "incumbent": false,
+          "incumbentSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "incumbentSourceStatus": "official-local-tenure",
+          "incumbentEvidenceReport": "sources/history-expansion/research/2007-linkou-by-election-incumbency/evidence.json"
         },
         {
           "number": 2,
@@ -31,7 +35,11 @@
           "source": "https://web.cec.gov.tw/api/file/b9ffba3b-2ea7-48d4-8e22-c897074e9c20.pdf#page=1",
           "genderSource": "https://web.cec.gov.tw/api/file/aae48554-07a0-4f9e-8790-83836a20f1cd.pdf#page=28",
           "genderSourceStatus": "cross-checked-other-records",
-          "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a"
+          "winnerSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "incumbent": false,
+          "incumbentSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "incumbentSourceStatus": "official-local-tenure",
+          "incumbentEvidenceReport": "sources/history-expansion/research/2007-linkou-by-election-incumbency/evidence.json"
         },
         {
           "number": 3,
@@ -46,7 +54,11 @@
           "genderCrosscheck": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
           "genderSourceStatus": "cross-checked-other-records",
           "winnerCrosscheck": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
-          "voteSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3"
+          "voteSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+          "incumbent": false,
+          "incumbentSource": "https://www.linkou.ntpc.gov.tw/home.jsp?id=b7fc60457a0ec35a",
+          "incumbentSourceStatus": "official-local-tenure",
+          "incumbentEvidenceReport": "sources/history-expansion/research/2007-linkou-by-election-incumbency/evidence.json"
         }
       ],
       "verifiedWinnerVoteEvidence": {
@@ -70,24 +82,35 @@
           "name": "游盛政",
           "gender": "男",
           "party": "中國國民黨",
-          "votes": null,
+          "votes": 9355,
           "elected": false,
           "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
           "partySource": "https://news.tvbs.com.tw/politics/318679",
           "genderSource": "https://web.cec.gov.tw/api/file/1cefbc0f-0e81-4772-aadc-149f6432c1a2.pdf#page=116",
           "genderCrosscheck": "https://web.cec.gov.tw/api/file/361fa073-103f-44a4-8b2b-0f4b9338bc27.pdf#page=52",
           "genderSourceStatus": "cross-checked-other-records",
-          "winnerSource": "https://news.tvbs.com.tw/politics/318679"
+          "winnerSource": "https://news.tvbs.com.tw/politics/318679",
+          "voteSource": "https://web.archive.org/web/20250408212626id_/https://news.ltn.com.tw/news/politics/paper/140224",
+          "voteSourceStatus": "contemporaneous-reported-margin-derived-official-return-pending",
+          "voteEvidenceReport": "sources/history-expansion/research/2007-yingge-by-election-new-vote/evidence.json",
+          "voteDerivation": {
+            "winnerVotes": 13663,
+            "reportedMargin": 4308
+          }
         },
         {
           "number": 2,
-          "name": "蘇利吟",
+          "name": "蘇利昀",
           "gender": null,
           "party": null,
           "votes": null,
           "elected": false,
           "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
-          "winnerSource": "https://news.tvbs.com.tw/politics/318679"
+          "winnerSource": "https://news.tvbs.com.tw/politics/318679",
+          "nameSource": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
+          "nameSourceStatus": "official-pdf-visual-and-meeting-crosscheck",
+          "nameEvidenceReport": "sources/history-expansion/research/2007-yingge-by-election-new-vote/evidence.json",
+          "previousName": "蘇利吟"
         },
         {
           "number": 3,
@@ -104,7 +127,11 @@
           "partyCrosscheck": "https://news.tvbs.com.tw/politics/318679",
           "partySourceStatus": "secondary-primary-pending",
           "winnerCrosscheck": "https://news.tvbs.com.tw/politics/318679",
-          "voteSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3"
+          "voteSource": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
+          "incumbent": false,
+          "incumbentSource": "https://web.archive.org/web/20250408212626id_/https://news.ltn.com.tw/news/politics/paper/140224",
+          "incumbentSourceStatus": "contemporaneous-resignation-before-polling",
+          "incumbentEvidenceReport": "sources/history-expansion/research/2007-yingge-by-election-new-vote/evidence.json"
         }
       ],
       "verifiedWinnerVoteEvidence": {
@@ -131,7 +158,11 @@
           "votes": 1443,
           "elected": true,
           "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
-          "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/02%E6%96%B0%E5%8C%97%E5%B8%82/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC11%2C12%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1"
+          "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/02%E6%96%B0%E5%8C%97%E5%B8%82/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC11%2C12%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+          "incumbent": false,
+          "incumbentSource": "https://www.wulai.ntpc.gov.tw/userfiles/3291100/files/4_%E7%AC%AC%E4%B8%89%E7%AF%87_%E5%9C%B0%E6%96%B9%E8%87%AA%E6%B2%BB%E8%88%87%E8%A1%8C%E6%94%BF(1).pdf#page=21",
+          "incumbentSourceStatus": "official-local-tenure",
+          "incumbentEvidenceReport": "sources/history-expansion/research/2008-taipei-ruifang-wulai-by-election/evidence.json"
         },
         {
           "number": null,
@@ -140,7 +171,11 @@
           "party": null,
           "votes": null,
           "elected": null,
-          "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+          "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
+          "incumbent": false,
+          "incumbentSource": "https://www.wulai.ntpc.gov.tw/userfiles/3291100/files/4_%E7%AC%AC%E4%B8%89%E7%AF%87_%E5%9C%B0%E6%96%B9%E8%87%AA%E6%B2%BB%E8%88%87%E8%A1%8C%E6%94%BF(1).pdf#page=21",
+          "incumbentSourceStatus": "official-local-tenure",
+          "incumbentEvidenceReport": "sources/history-expansion/research/2008-taipei-ruifang-wulai-by-election/evidence.json"
         }
       ]
     },
