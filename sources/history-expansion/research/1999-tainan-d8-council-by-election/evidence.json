@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "checkedMain": "8ead3aeb77232355c803aa82ee46756770ec129a",
+  "checkedDate": "2026-12-08",
+  "taskId": "by:council:1999-04-17:台南县:8#tickets",
+  "contestId": "by:council:1999-04-17:台南县:8",
+  "sources": {
+    "record": {
+      "type": "同期议会宣誓记录原图，非正式票表",
+      "title": "臺南縣議會第十四屆第三次定期大會第六、七次臨時會議事錄",
+      "catalog": "009c-14-03-020100-0006",
+      "catalogUrl": "https://tncc.digital.th.gov.tw/query.php?act=display&view=90708cf566103b937b17955fdc94f8ad",
+      "date": "1999-04-30",
+      "images": [
+        {
+          "file": "0015",
+          "page": 1,
+          "sha256": "8818665db6c0f325465b7617bc21bac959c8b4ef3209a0b0e7d44280b04e3536",
+          "locator": "会议日期及议长报告，明记新当选议员江仲祥",
+          "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0015.jpg"
+        },
+        {
+          "file": "0016",
+          "page": 2,
+          "sha256": "f383018abbd3ea82acf7fcd366c88cf8c191a818d847a2a3333f3c41c34b0bad",
+          "locator": "正文第七项和誓词，宣誓人江仲祥，1999-04-30",
+          "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0016.jpg"
+        },
+        {
+          "file": "0017",
+          "page": 3,
+          "sha256": "a515c1c0bbec5c7c508ae945551fe2d654c1ff0633447015a77867f14073117d",
+          "locator": "正文第八项：县议会第14届第8区之当选议员，直接列四乡镇",
+          "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0017.jpg"
+        }
+      ]
+    },
+    "budget": {
+      "type": "同期县府文书、议会通过原图",
+      "catalog": "009c-14-03-050602-0371",
+      "catalogUrl": "https://tncc.digital.th.gov.tw/query.php?act=display&view=b7149029d15fe384111a3afbe628b50a",
+      "document": "八八府民行字第二五○二三號",
+      "date": "1999-02-08",
+      "image": {
+        "file": "1744",
+        "page": 1624,
+        "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-1744.jpg",
+        "sha256": "d64d7fc1a94fe5775608a79fffe178405fa6f656e4af4bca26f0fa7a26a55861",
+        "locator": "补选前政府预算案：原有两席，周五六已离任，应补选一席，列四乡镇"
+      }
+    },
+    "timeline": {
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+      "page": 11,
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "locator": "88.03.07 公告／88.04.17 投票，涉及第14届第8区"
+    },
+    "samePersonBulletin": {
+      "type": "后届中选会正式公报原图，只用于性别及身份匹配",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/04%E8%87%BA%E5%8D%97%E5%B8%82/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC8%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+      "page": 1,
+      "sha256": "1dde6451c5006f6ce390ef25f58bee6b1019c6da3d346a0d5a495a846f629057",
+      "locator": "2010 第8区 1号江仲祥性别男，自报历任第14、16届原台南县议员；不迁移号次、政党。"
+    }
+  },
+  "preview": {
+    "date": "1999-04-17",
+    "term": 14,
+    "districtNumber": 8,
+    "electorate": "regional",
+    "scheduledSeats": 1,
+    "scopeNames": [
+      "南化乡",
+      "左镇乡",
+      "楠西乡",
+      "玉井乡"
+    ],
+    "scopeAsRendered": [
+      "左鎮",
+      "南化",
+      "楠西",
+      "玉井"
+    ],
+    "swornInDate": "1999-04-30",
+    "departure": {
+      "name": "周五六",
+      "reason": "当选第4届立法机构民代后辞去县议员",
+      "resignationDate": null,
+      "knownBy": "1999-02-08",
+      "newOfficeOathDate": "1999-02-01"
+    },
+    "partialCandidateReturns": {
+      "rosterComplete": false,
+      "expectedCandidates": null,
+      "rows": [
+        {
+          "name": "江仲祥",
+          "gender": "男",
+          "elected": true,
+          "incumbent": false,
+          "votes": null,
+          "number": null,
+          "party": null,
+          "sourceByField": {
+            "name": [
+              "record"
+            ],
+            "elected": [
+              "record",
+              "timeline",
+              "budget"
+            ],
+            "gender": [
+              "samePersonBulletin",
+              "record"
+            ],
+            "incumbent": [
+              "record",
+              "budget",
+              "samePersonBulletin"
+            ]
+          },
+          "incumbencyBasis": "该补选的一席为周五六原席，出缺；江仲祥为新任，在投票后4月30日首次就任此补选席。非把定期落选名单作判据。"
+        }
+      ]
+    }
+  },
+  "remaining": [
+    "所有候选人和正式号次",
+    "本届推荐政党",
+    "逐人票数和投票统计",
+    "当届选委会公告原件"
+  ],
+  "note": "同期议会宣誓原图验证具体补选当选，不冒充选委会当选清册。常规任期两席不转作补选席次。四乡镇范围由两份当届原始记录确认，不声称已取得当届矢量。"
+}
