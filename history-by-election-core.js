@@ -130,6 +130,13 @@
        !isCount(e?.countyAsPrinted)||!isCount(e?.townSum)||e.countyAsPrinted===e.townSum||Math.min(e.countyAsPrinted,e.townSum)<p.ballots||
        p.sources[0]!==c.turnout_source||c.candidates.reduce((n,r)=>n+r.votes,0)!==p.valid||!c.partial_town_results?.length)
       issue("县乡选举人数冲突或已核实投票统计无法对账");
+     const review=p.countyLevelReview;
+     if(review!==undefined&&(!review||review.status!=="county-level-corroborated-primary-pending"||
+       review.electorate!==e?.countyAsPrinted||!Number.isFinite(review.reportedTurnoutPercent)||
+       Math.abs(100*p.ballots/review.electorate-review.reportedTurnoutPercent)>0.0051||
+       !p.sources.includes(review.source)||!p.sources.includes(review.corroboration)||
+       typeof review.evidenceReport!=="string"||!review.evidenceReport.startsWith("sources/history-expansion/research/")))
+      issue("县级补证分母、投票率或来源无法对账");
     }else if(p.status==="partial-derived-valid-from-candidate-totals"){
      const proof=p.validSource,sections=p.sourceSections,counts=c.candidates.map(r=>r.votes);
      if(p.ballots!==null||p.invalid!==null||!isCount(p.valid)||p.valid!==counts.reduce((a,b)=>a+b,0)||
