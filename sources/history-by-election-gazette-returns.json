@@ -21571,5 +21571,73 @@
         "officialResultPending": true
       }
     }
+  },
+  "by:township:1992-03-28:金门县:金城鎮": {
+    "catalog": {
+      "id": "by:township:1992-03-28:金门县:金城鎮",
+      "office": "township",
+      "nature": "by-election",
+      "term": 5,
+      "date": "1992-03-28",
+      "county": "金门县",
+      "district": "金城鎮",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+      "catalogSourceType": "supplemental-official-return",
+      "scheduledSeats": 1,
+      "source_notes": "2026-12-08：采纳研究 #453（与 #125 重叠）。县志大事记第116页明确1992年3月28日两人参选、許永鎮当选；县志政事志第283页原图核得3,281票；镇公所历届镇长表载徐文理病故、陳世基代理至1992年4月7日，兩人均非现任。許金象性别由1994县志记录交叉支持。未取得当届正式清册、另一人得票、号次、推荐政党及投票统计；县志党籍不作为正式推荐。",
+      "partial_candidate_returns": {
+        "rosterComplete": true,
+        "expectedCandidates": 2,
+        "notes": "2026-12-08：采纳研究 #453（与 #125 重叠）。县志大事记第116页明确1992年3月28日两人参选、許永鎮当选；县志政事志第283页原图核得3,281票；镇公所历届镇长表载徐文理病故、陳世基代理至1992年4月7日，兩人均非现任。許金象性别由1994县志记录交叉支持。未取得当届正式清册、另一人得票、号次、推荐政党及投票统计；县志党籍不作为正式推荐。",
+        "rows": [
+          {
+            "number": null,
+            "name": "許永鎮",
+            "gender": "男",
+            "party": null,
+            "votes": 3281,
+            "elected": true,
+            "incumbent": false,
+            "source": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+            "winnerSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+            "voteSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=63",
+            "genderSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=63",
+            "incumbentSource": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+            "incumbentSourceStatus": "vacancy-and-officeholder-cross-checked",
+            "incumbentEvidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+          },
+          {
+            "number": null,
+            "name": "許金象",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": false,
+            "incumbent": false,
+            "source": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+            "winnerSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+            "genderSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/c035945e-0950-4aa7-aacc-1e2e1d815dc9.pdf#page=64",
+            "genderSourceStatus": "cross-checked-other-records",
+            "genderEvidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+            "incumbentSource": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+            "incumbentSourceStatus": "vacancy-and-officeholder-cross-checked",
+            "incumbentEvidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+          }
+        ]
+      },
+      "catalogVerification": {
+        "winnerSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+        "winnerLocator": "县志大事记 PDF第116页",
+        "voteDateSource": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=116",
+        "voteDateLocator": "第116页两名参选人及实际投票日期",
+        "termSource": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+        "termLocator": "第五届及代理镇长任期",
+        "voteDateSourceSha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+        "assumedCandidateCount": false,
+        "evidenceReport": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      }
+    }
   }
 }
