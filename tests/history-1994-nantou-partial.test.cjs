@@ -20,7 +20,7 @@ test('1994 Nantou six additional term-roster winners preserve raw-vote uncertain
  }
  assert.equal(new Set(original.map(w=>w.town)).size,expect.size);
  assert.equal(new Set(winners.map(w=>w.town)).size,winners.length);
- assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,96);
+ assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,102);
  assert.ok(source.partial_counties.some(x=>x.county==='南投縣'&&x.winners?.some(w=>w.town==='集集鎮'&&w.name==='林明溱')));
 });
 

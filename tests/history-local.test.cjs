@@ -277,7 +277,7 @@ test('The partial 1994 township archive reconciles all 102 contests across ten c
   ['陈文光',6791,100,true,null]);
  assert.ok(geometry.towns.some(t=>t.county==='花莲县'&&t.name==='光复乡'));
  const extra=shard.partialTownshipReturns.slice(2);
- assert.deepEqual(extra.filter(r=>r.summary_scope==='county').map(r=>r.county),['桃園縣','臺中縣','苗栗縣','彰化縣','臺南縣']);
+ assert.deepEqual(extra.filter(r=>r.summary_scope==='county').map(r=>r.county),['桃園縣','臺中縣','苗栗縣','彰化縣','臺南縣','澎湖縣']);
  assert.deepEqual(extra.flatMap(r=>(r.profiles||[]).map(p=>p.winner_name).filter(Boolean)),
   ['邱一郎','李仁生','鍾明祥','蘇青山','陳振恭','蘇金煌','簡錦全','林中禮','許裕欽','曾文敬','曾忠義','葉滿盈','李棟樑','陳添發','黃正義','蔡居男','林進興','陳濱樹','唐鎮林','洪慶章','蔡教義','楊宗華','謝友吉','賴錫卿','許金虎','張榮昌','邱榮昌','蕭景田','鄭阿月','洪參民','洪仁欽','鄭家吉','蘇來看','陳諸讚','許先助','劉重華','廖豐志','張世和','鍾合郎','許瑞貴']);
  const luzhu=extra.find(r=>r.county==='桃園縣'&&r.profiles?.some(p=>p.town==='蘆竹鄉'));
