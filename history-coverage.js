@@ -3116,6 +3116,31 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  if(services.fetcher&&Number(snapshot.year)===1994&&office==='council'&&options.evidence){
+   try{
+    const report='sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json',response=await services.fetcher(report,{cache:'no-cache'});
+    if(response.ok){
+     const p=await response.json(),ds=(snapshot.contests||[]).filter(d=>d.election_id==='1994-council-counties'&&d.county_name==='澎湖县'),ids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id));
+     if(p.date!=='1994-01-29'||p.county!=='澎湖縣'||p.office!=='council'||p.districts?.length!==6||p.source?.pages?.length!==2||!p.source.pages.every(x=>x.url.startsWith('https://')&&/^[a-f0-9]{64}$/.test(x.sha256))||ds.length!==6||cs.length!==42||new Set(p.districts.map(d=>d.district)).size!==6)throw Error('澎湖同期名录范围不符');
+     let winners=0,reelected=0,variants=0;
+     for(const pd of p.districts){
+      const d=ds.find(d=>Number(d.district_number)===pd.district),rows=cs.filter(c=>c.contest_id===d?.contest_id);
+      if(!d||rows.length!==pd.candidates.length||new Set(pd.candidates.map(c=>c.number)).size!==rows.length||d.valid_votes!==pd.printedSubtotal||pd.candidates.reduce((s,c)=>s+c.votes,0)!==d.valid_votes)throw Error('澎湖选区对账不符');
+      for(const x of pd.candidates){
+       const c=rows.find(c=>Number(c.ballot_number)===x.number);
+       if(!c||c.votes!==x.votes||c.elected_official!==x.elected)throw Error('澎湖候选结果不符');
+       if(c.candidate_name_official!==x.printedName){if(pd.district!==4||x.number!==2||c.candidate_name_official!=='莊双喜'||x.printedName!=='莊雙喜')throw Error('澎湖候选姓名不符');variants++}
+       if(x.elected){if(!['△','○'].includes(x.marker)||c.incumbent_at_election!==(x.marker==='△'))throw Error('澎湖现任标记不符');winners++;if(x.marker==='△')reelected++}
+      }
+     }
+     const totals=['registered_voters','valid_votes','invalid_votes','ballots_cast'].map(k=>ds.reduce((s,d)=>s+d[k],0));
+     if(winners!==19||reelected!==11||variants!==1||totals.join(',')!=='64330,45729,632,46361')throw Error('澎湖县合计不符');
+     const entries=options.evidence.entries||[],matches=entries.filter(e=>Number(e.year)===1994&&e.office==='council'&&['澎湖縣','澎湖县'].includes(e.county));
+     if(matches.length!==1||matches[0].sourceConflict)throw Error('澎湖核验目标不唯一或仍冲突');
+     options.evidence={...options.evidence,entries:entries.map(e=>e===matches[0]?{...e,rosterVerified:true,referenceOnly:false,expectedContests:6,expectedCandidates:42,contestIds:[...ids].sort(),candidateIds:cs.map(c=>c.candidacy_id).sort(),source:p.source.pages.map(x=>x.url).join('；'),rosterVerificationReport:report,note:[e.note,'1994-01-30《建国日报》第3版独立同期完整结果名录42人，号次、得票、当选标记一致；保留莊雙喜／莊双喜原字异文。19名当选者11连任8新任；第2版县合计一致。未认证正式推荐、落选者现任、法定应选名额、分乡镇统计或历史边界。'].filter(Boolean).join('；')}:e)};
+    }
+   }catch{/* unavailable or mismatched evidence is not counted */}
+  }
   if(services.fetcher&&Number(snapshot.year)===2024&&['president','legislative'].includes(office)){try{const response=await services.fetcher(penghu2024Path,{cache:'no-cache'});if(response.ok)options.evidence=appendPenghu2024FiveBallots(snapshot,office,options.evidence,options.turnout,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
   if(services.fetcher&&[1994,1998,2002].includes(Number(snapshot.year))&&['mayor','township'].includes(office)){try{const response=await services.fetcher(pingtungFivePath,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtungFive(snapshot,office,options.evidence,await response.json());}catch{/* unavailable or invalid evidence is not counted */}}
   if(services.fetcher&&((Number(snapshot.year)===2006&&['mayor','council'].includes(office))||(Number(snapshot.year)===2005&&office==='township'))){try{const response=await services.fetcher(pingtung2005Path,{cache:'no-cache'});if(response.ok)options.evidence=appendPingtung2005(snapshot,office,options.evidence,await response.json());}catch{/* unavailable evidence is not counted */}}
