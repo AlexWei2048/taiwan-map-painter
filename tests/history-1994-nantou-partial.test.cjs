@@ -3,7 +3,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const source=require('../sources/history-1994-township.json');
 const published=require('../assets/history-local-1994.json');
-test('1994 Nantou six additional term-roster winners preserve raw-vote uncertainty',()=>{
+test('1994 Nantou six additional term-roster winners preserve identity and receive gazette votes',()=>{
  assert.deepEqual(source.partial_counties,published.partialTownshipReturns);
  const batch=source.partial_counties.filter(x=>x.county==='南投縣'&&x.supplement_type==='historical_term_roster_winners_only');
  const expect=new Map([['南投市','林俊梧'],['草屯鎮','賴忠政'],['埔里鎮','張鴻銘'],['竹山鎮','許文欽'],['鹿谷鄉','林民政'],['仁愛鄉','沈明德']]);
@@ -13,7 +13,8 @@ test('1994 Nantou six additional term-roster winners preserve raw-vote uncertain
  for(const w of original){
   assert.equal(w.name,expect.get(w.town),w.town);
   assert.ok(w.source_url.startsWith('https://'));
-  for(const field of ['votes','ballot_number','party_recommendation'])assert.equal(w[field],null,w.town+' '+field);
+  assert.equal(w.ballot_number,null,w.town+' ballot');
+  assert.ok(w.votes>0);assert.ok(w.party_recommendation);
   assert.equal(w.gender,w.town==='仁愛鄉'?null:'男',w.town+' gender');
   if(w.gender){assert.match(w.gender_source_url,/^https:/);assert.ok(w.gender_source_locator);assert.ok(w.gender_method);}
   assert.ok([true,false,null].includes(w.incumbent_at_election));
@@ -37,4 +38,13 @@ test('1994 Taichung Longjing incumbent and Qingshui incumbent have original gaze
  assert.equal(qingshui.incumbent_at_election,true);
  assert.ok(qingshui.incumbent_source_url.includes('taichung.gov.tw'));
  assert.deepEqual(source.partial_counties,published.partialTownshipReturns);
+});
+
+test('1994 Nantou gazette: 13 winners only, 34 reported candidates, unknown ballots preserved',()=>{
+ const rows=source.partial_counties.filter(x=>x.county==='南投縣').flatMap(x=>x.winners||[]).filter(w=>w.returns_evidence_tier==='municipal_gazette_explicitly_citing_contemporary_originals');
+ assert.equal(rows.length,13);assert.equal(rows.reduce((n,w)=>n+w.candidate_count_as_printed,0),34);
+ const expected=[["南投市","林俊梧",21234,"無黨籍",48999],["埔里鎮","張鴻銘",17604,"無黨籍",43254],["草屯鎮","賴忠政",18584,"無黨籍",47502],["竹山鎮","許文欽",16310,"中國國民黨",null],["集集鎮","林明溱",5228,"中國國民黨",6920],["名間鄉","李柏松",11603,"中國國民黨",23334],["鹿谷鄉","林民政",6965,"中國國民黨",12165],["中寮鄉","陳耀崇",4869,"中國國民黨",11649],["魚池鄉","謝明謀",3300,"中國國民黨",9685],["國姓鄉","莫健明",5130,"中國國民黨",13008],["水里鄉","沈吉田",10624,"無黨籍",11792],["信義鄉","全文盛",7403,"中國國民黨",8095],["仁愛鄉","沈明德",3624,"中國國民黨",6714]];
+ for(const [town,name,votes,party,cast] of expected){const w=rows.find(x=>x.town===town);assert.equal(w.name,name);assert.equal(w.votes,votes);assert.equal(w.party_recommendation,party);assert.equal(w.ballot_number??null,null);assert.equal(w.partial_turnout.ballots_cast,cast);assert.equal(w.partial_turnout.valid_votes,null);assert.equal(w.partial_turnout.invalid_votes,null);assert.ok(w.partial_turnout.registered_voters>=votes);assert.match(w.votes_source_sha256,/^[a-f0-9]{64}$/);}
+ assert.equal(rows.find(x=>x.town==='竹山鎮').partial_turnout.ballots_cast_as_printed,61681);
+ assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,102);assert.deepEqual(source.partial_counties,published.partialTownshipReturns);
 });

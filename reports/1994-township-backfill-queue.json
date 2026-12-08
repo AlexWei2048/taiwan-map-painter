@@ -2018,83 +2018,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        58
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "南投縣",
-      "town": "埔里鎮",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        58
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "南投縣",
-      "town": "草屯鎮",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
-        "winner_record"
-      ],
-      "partial_archive_indices": [
-        58
-      ],
-      "required": [
-        "complete_candidate_roster",
-        "individual_votes",
-        "ballot_numbers",
-        "party_recommendation",
-        "gender",
-        "incumbency_at_election",
-        "elected_status",
-        "district_turnout_profile"
-      ],
-      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
-    },
-    {
-      "county": "南投縣",
-      "town": "竹山鎮",
-      "year": 1994,
-      "office": "township",
-      "status": "missing_complete_candidate_returns",
-      "known": [
         "winner_record",
-        "other_candidate_record"
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         58
@@ -2111,7 +2040,125 @@
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
       "priority": "full_candidate_returns",
-      "reviewed_campaign_candidate_source": "reports/1994-judicial-candidate-evidence-20261202.json"
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "林俊梧",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
+    },
+    {
+      "county": "南投縣",
+      "town": "埔里鎮",
+      "year": 1994,
+      "office": "township",
+      "status": "missing_complete_candidate_returns",
+      "known": [
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
+      ],
+      "partial_archive_indices": [
+        58
+      ],
+      "required": [
+        "complete_candidate_roster",
+        "individual_votes",
+        "ballot_numbers",
+        "party_recommendation",
+        "gender",
+        "incumbency_at_election",
+        "elected_status",
+        "district_turnout_profile"
+      ],
+      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "張鴻銘",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "printed_rate_mismatch"
+      }
+    },
+    {
+      "county": "南投縣",
+      "town": "草屯鎮",
+      "year": 1994,
+      "office": "township",
+      "status": "missing_complete_candidate_returns",
+      "known": [
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
+      ],
+      "partial_archive_indices": [
+        58
+      ],
+      "required": [
+        "complete_candidate_roster",
+        "individual_votes",
+        "ballot_numbers",
+        "party_recommendation",
+        "gender",
+        "incumbency_at_election",
+        "elected_status",
+        "district_turnout_profile"
+      ],
+      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "賴忠政",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "printed_rate_mismatch"
+      }
+    },
+    {
+      "county": "南投縣",
+      "town": "竹山鎮",
+      "year": 1994,
+      "office": "township",
+      "status": "missing_complete_candidate_returns",
+      "known": [
+        "winner_record",
+        "other_candidate_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed"
+      ],
+      "partial_archive_indices": [
+        58
+      ],
+      "required": [
+        "complete_candidate_roster",
+        "individual_votes",
+        "ballot_numbers",
+        "party_recommendation",
+        "gender",
+        "incumbency_at_election",
+        "elected_status",
+        "district_turnout_profile"
+      ],
+      "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
+      "priority": "full_candidate_returns",
+      "reviewed_campaign_candidate_source": "reports/1994-judicial-candidate-evidence-20261202.json",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "許文欽",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "blocked_cast_exceeds_electorate"
+      }
     },
     {
       "county": "南投縣",
@@ -2120,7 +2167,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         33
@@ -2136,7 +2188,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "林明溱",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "南投縣",
@@ -2145,7 +2204,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         63
@@ -2161,7 +2225,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "李柏松",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "printed_rate_mismatch"
+      }
     },
     {
       "county": "南投縣",
@@ -2170,7 +2241,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         58
@@ -2186,7 +2262,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "林民政",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "南投縣",
@@ -2195,7 +2278,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         134
@@ -2211,7 +2299,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "陳耀崇",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "南投縣",
@@ -2220,7 +2315,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         60
@@ -2236,7 +2336,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "謝明謀",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "南投縣",
@@ -2245,7 +2352,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         211
@@ -2261,7 +2373,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "莫健明",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "南投縣",
@@ -2270,7 +2389,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         64
@@ -2286,7 +2410,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "沈吉田",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "南投縣",
@@ -2295,7 +2426,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         131
@@ -2311,7 +2447,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "全文盛",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "南投縣",
@@ -2320,7 +2463,12 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "winner_votes",
+        "winner_party_recommendation",
+        "registered_voters",
+        "candidate_count_as_printed",
+        "ballots_cast"
       ],
       "partial_archive_indices": [
         58
@@ -2336,7 +2484,14 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "full_candidate_returns",
+      "accepted_partial_evidence": {
+        "research_pr": 417,
+        "source": "sources/history-expansion/research/1994-nantou-township-winner-turnout-gazette/returns.csv",
+        "winner": "沈明德",
+        "remaining": "完整候选人票表及号次、有效无效票；投票统计原件待核",
+        "turnout_review": "arithmetic_match"
+      }
     },
     {
       "county": "雲林縣",
