@@ -1,5 +1,5 @@
 {
-  "revision": "be8073ee9302ba38e0f6055d994d9af1040cf324",
+  "revision": "de7593320d64b003a712d9b67b47951ac0cc5b66",
   "remaining": [
     {
       "office": "mayor",
@@ -647,9 +647,15 @@
       "office": "township",
       "county": "南投县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null
+      "status": "conflict",
+      "coreGaps": [
+        [
+          null,
+          0,
+          13
+        ]
+      ],
+      "rosterVerified": false
     },
     {
       "office": "township",

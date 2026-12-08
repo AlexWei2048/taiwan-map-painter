@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "be8073ee9302ba38e0f6055d994d9af1040cf324",
+  "revision": "de7593320d64b003a712d9b67b47951ac0cc5b66",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -919,6 +919,12 @@
           "label": "金门已录候选人得票（非完整票表）",
           "complete": 5,
           "total": 9
+        },
+        {
+          "group": "core",
+          "label": "南投县完整逐人票表",
+          "complete": 0,
+          "total": 13
         }
       ],
       "otherGaps": [
@@ -1035,6 +1041,30 @@
           "label": "金门县级四项投票统计",
           "complete": 2,
           "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "南投县投票人数",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "南投县有效票",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "南投县无效票",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "南投县四项闭合投票统计",
+          "complete": 12,
+          "total": 13
         }
       ],
       "conflicts": [],
@@ -1074,7 +1104,7 @@
         },
         {
           "county": "南投县",
-          "status": "unknown"
+          "status": "conflict"
         },
         {
           "county": "云林县",

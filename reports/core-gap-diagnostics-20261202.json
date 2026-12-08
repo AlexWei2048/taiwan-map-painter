@@ -2739,14 +2739,51 @@
       "office": "township",
       "county": "南投县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null,
+      "status": "conflict",
+      "coreGaps": [
+        [
+          null,
+          0,
+          13
+        ]
+      ],
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "core",
+          "label": "南投县完整逐人票表",
+          "complete": 0,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "南投县投票人数",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "南投县有效票",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "南投县无效票",
+          "complete": 12,
+          "total": 13
+        },
+        {
+          "group": "statistics",
+          "label": "南投县四项闭合投票统计",
+          "complete": 12,
+          "total": 13
+        }
+      ],
       "verificationConflicts": []
     },
     {

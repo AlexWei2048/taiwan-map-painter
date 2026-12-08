@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "be8073ee9302ba38e0f6055d994d9af1040cf324",
-  "taskCount": 6151,
+  "revision": "de7593320d64b003a712d9b67b47951ac0cc5b66",
+  "taskCount": 6162,
   "byPriority": {
-    "P0": 507,
+    "P0": 508,
     "P1": 401,
-    "P2": 181,
-    "P3": 4093,
-    "P4": 969
+    "P2": 182,
+    "P3": 4100,
+    "P4": 971
   },
   "byYear": {
     "1989": 619,
-    "1990": 238,
+    "1990": 249,
     "1991": 283,
     "1992": 116,
     "1994": 1963,
@@ -40,16 +40,16 @@
     "legislative": 1105,
     "provincial-council": 305,
     "council": 1930,
-    "township": 923,
+    "township": 934,
     "national-assembly": 544,
     "governor": 91,
     "mayor": 688,
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 72,
-    "missing": 1333,
-    "unverified": 4506,
+    "conflict": 73,
+    "missing": 1339,
+    "unverified": 4510,
     "partial": 240
   },
   "records": [
@@ -274,6 +274,30 @@
       ],
       "notes": [
         "旧表6人与五个有票数当选者的口径待核"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "d5cf877feedc1ab53ff0d6ba",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "鹿谷乡",
+      "recordId": "source_conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "鹿谷原表10949实投，10793有效+210无效=11003，相差54"
       ],
       "priority": "P0",
       "research": null,
@@ -24365,6 +24389,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "68c6f9b4259ac34b5291829b",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "鹿谷乡",
+      "recordId": "turnout",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "鹿谷仅选举人数可录，实投及有效无效待查"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "9ef958511ae518502af526bb",
       "year": 1990,
       "office": "township",
@@ -40564,7 +40612,23 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          474
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "表3-11，印3-26至3-29页；13行定位见 sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+            "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+            "access": "官方目录复阅；蛋卷工作簿转录和指纹，本轮未重新取得RAR"
+          }
+        ],
+        "decision": "接受13地汇编当选姓名及参选总数、49个闭合或可单独核实的统计字段；鹿谷54票冲突不裁定。",
+        "acceptance": "仍需34人完整票表、正式公告、鹿谷后三项统计及其他适用身份字段；任务不结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -41144,6 +41208,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "574370227325418dff324ed4",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "source_verification",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "官方汇编已获研究原档，正式选举原表及独立原件仍待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "59abfe28a954dcdb3dbfec83",
       "year": 1990,
       "office": "township",
@@ -41436,7 +41524,23 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          474
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+            "locator": "表3-11，印3-26至3-29页；13行定位见 sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+            "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+            "access": "官方目录复阅；蛋卷工作簿转录和指纹，本轮未重新取得RAR"
+          }
+        ],
+        "decision": "接受13地汇编当选姓名及参选总数、49个闭合或可单独核实的统计字段；鹿谷54票冲突不裁定。",
+        "acceptance": "仍需34人完整票表、正式公告、鹿谷后三项统计及其他适用身份字段；任务不结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -41608,6 +41712,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "8a0216a9f78197e1a77c0de0",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "elected",
+      "name": "",
+      "field": "elected",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "汇编当选姓名13人；正式当选公告待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "8dd781bf51464917f8a29d79",
       "year": 1990,
       "office": "township",
@@ -41626,6 +41754,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "8f863e57d70100b8c5e79404",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "historical_boundary",
+      "name": "",
+      "field": "historical_boundary",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "当届法定范围与历史边界待核"
       ],
       "priority": "P3",
       "research": null,
@@ -41872,6 +42024,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "a80010b4519524aab5980fd7",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "ballot_number",
+      "name": "",
+      "field": "ballot_number",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "34人号次待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "a976abc8edf4d60909ddec50",
       "year": 1990,
       "office": "township",
@@ -42010,6 +42186,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "bb56be1df3031cbfbdc4eab1",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "independent_roster",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "正式登记清册及当选公告待核"
       ],
       "priority": "P3",
       "research": null,
@@ -42304,6 +42504,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "dd698882ac53805727be2f28",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "34人正式推荐待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "df4c583b316d9118c86f772d",
       "year": 1990,
       "office": "township",
@@ -42350,6 +42574,30 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "e0d4a8b482fbd11fde85321e",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "34人完整名录和逐人得票待查"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "e5bd4b0b70a240fc36485f01",
@@ -132688,6 +132936,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "44f8436a5b4e2799f21701c6",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "34人投票日现任待核"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "5bdaca37a9b53c33f73a988c",
       "year": 1990,
       "office": "township",
@@ -132706,6 +132978,30 @@
       ],
       "notes": [
         "投票日在任待核"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "796218b7dde73d54b1826323",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "南投县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json"
+      ],
+      "notes": [
+        "34人性别待核"
       ],
       "priority": "P4",
       "research": null,
