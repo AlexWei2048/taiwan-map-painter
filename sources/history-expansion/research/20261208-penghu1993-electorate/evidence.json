@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-12-08",
+  "baseMain": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "contestId": "by:mayor:1993-02-27:澎湖县:all",
+  "taskIds": [
+    "by:mayor:1993-02-27:澎湖县:all#turnout",
+    "by:mayor:1993-02-27:澎湖县:all#primary-source",
+    "by:mayor:1993-02-27:澎湖县:all#town"
+  ],
+  "scope": "county electorate adjudication and existing town candidate vote corroboration; research only",
+  "evidence": [
+    {
+      "key": "press2",
+      "title": "建國日報 1993-02-28 地方新聞",
+      "page": 2,
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+      "sha256": "7ac5c27d8e4fab46e50fc4efd409bd50793e8ee77a695a452cb2f72e41d78606",
+      "kind": "contemporaneous local reporting; not a formal return"
+    },
+    {
+      "key": "press3",
+      "title": "建國日報 1993-02-28 鄉市輿情",
+      "page": 3,
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg",
+      "sha256": "99b62eb981528f70071c109fb776258a1b68ad4ecf4fb058dbfbf22904d6799d",
+      "kind": "contemporaneous published tally; disclaimer defers to election commission"
+    },
+    {
+      "key": "countyGazette",
+      "title": "續修澎湖縣志·政事志",
+      "printedPage": 88,
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+      "kind": "retrospective county gazetteer compilation"
+    }
+  ],
+  "countyObservation": {
+    "source": "press2",
+    "registeredVoters": 63902,
+    "ballotsCast": 41035,
+    "invalidVotes": 651,
+    "validVotesPrinted": null,
+    "reportedTurnoutPercent": 64.22,
+    "candidateVotes": [
+      {
+        "number": 1,
+        "name": "鄭永發",
+        "votes": 16954
+      },
+      {
+        "number": 2,
+        "name": "高植澎",
+        "votes": 23430
+      }
+    ],
+    "winner": "高植澎"
+  },
+  "conflict": {
+    "countyGazettePrinted": 63902,
+    "existingTownElectorateSum": 64172,
+    "discrepancy": 270,
+    "recommendCountyRegisteredVoters": 63902,
+    "recommendCountyStatus": "supported by county-level agreement; official return still pending",
+    "townElectorates": "retain source observations and discrepancy; do not reallocate or overwrite"
+  },
+  "derivedChecks": {
+    "candidateVotesSum": 40384,
+    "ballotsMinusInvalid": 40384,
+    "turnoutWithCountyNumberRounded": 64.22,
+    "turnoutWithTownSumRounded": 63.95
+  },
+  "townObservations": {
+    "source": "press3",
+    "purpose": "independent corroboration only; do not duplicate accepted records",
+    "printedSubtotals": [
+      {
+        "name": "馬公市",
+        "votesByBallotNumber": {
+          "1": 8908,
+          "2": 14292
+        }
+      },
+      {
+        "name": "湖西鄉",
+        "votesByBallotNumber": {
+          "1": 2414,
+          "2": 3842
+        }
+      },
+      {
+        "name": "白沙鄉",
+        "votesByBallotNumber": {
+          "1": 2411,
+          "2": 1790
+        }
+      },
+      {
+        "name": "西嶼鄉",
+        "votesByBallotNumber": {
+          "1": 1575,
+          "2": 2526
+        }
+      },
+      {
+        "name": "望安鄉",
+        "votesByBallotNumber": {
+          "1": 815,
+          "2": 606
+        }
+      },
+      {
+        "name": "七美鄉",
+        "votesByBallotNumber": {
+          "1": 831,
+          "2": 374
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "No original stamped election-return page yet; do not close original-source task.",
+    "Which township electorate figure(s) cause the 270-person difference remains unresolved.",
+    "This packet does not transcribe polling-station returns or change published data."
+  ]
+}
