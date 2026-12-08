@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "revision": "e163436233b4bbf192ecccf900e03f124b82d18d",
-  "taskCount": 6155,
+  "revision": "27502fd52470c158129aa6fee54aec0a83680a90",
+  "taskCount": 6154,
   "byPriority": {
     "P0": 508,
     "P1": 401,
     "P2": 182,
-    "P3": 4100,
+    "P3": 4099,
     "P4": 964
   },
   "byYear": {
     "1989": 619,
     "1990": 248,
     "1991": 283,
-    "1992": 116,
+    "1992": 115,
     "1994": 1957,
     "1995": 78,
     "1996": 232,
@@ -37,7 +37,7 @@
     "2026": 181
   },
   "byOffice": {
-    "legislative": 1105,
+    "legislative": 1104,
     "provincial-council": 305,
     "council": 1930,
     "township": 927,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 73,
     "missing": 1332,
-    "unverified": 4510,
+    "unverified": 4509,
     "partial": 240
   },
   "records": [
@@ -534,7 +534,7 @@
       "collectionState": "not_determined",
       "verificationState": "conflict",
       "sources": [
-        "reports/coverage-evidence-v2.json"
+        "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3AI8888888888iii%28%28"
       ],
       "notes": [
         "原始票表尚待复核：候选人票数对调及统计差额。"
@@ -49735,30 +49735,6 @@
       "recordId": "",
       "name": "",
       "field": "source_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "6ce3486bb9e39da4ac033cbf",
-      "year": 1992,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",

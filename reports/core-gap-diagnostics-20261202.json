@@ -4538,21 +4538,27 @@
       "year": 1992,
       "status": "conflict",
       "coreGaps": [],
-      "rosterVerified": false,
+      "rosterVerified": true,
       "direct": [],
       "evidence": [
         {
           "year": 1992,
+          "rosterVerified": true,
+          "expectedContests": 1,
+          "expectedCandidates": 2,
+          "referenceOnly": false,
           "sourceConflict": true,
           "knownGap": "当届原始边界待补。",
-          "conflictNote": "原始票表尚待复核：候选人票数对调及统计差额。"
+          "conflictNote": "原始票表尚待复核：候选人票数对调及统计差额。",
+          "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3AI8888888888iii%28%28",
+          "note": "政大原始区域民代逐人查询表按县市、选区、号次、姓名、票数及当选标记逐人核对；不等于独立底层来源或党籍、身份、历史边界认证。"
         }
       ],
       "rosterDifferences": {
-        "missingContests": null,
-        "extraContests": null,
-        "missingCandidates": null,
-        "extraCandidates": null
+        "missingContests": [],
+        "extraContests": [],
+        "missingCandidates": [],
+        "extraCandidates": []
       },
       "verificationSummary": {
         "passed": 1,

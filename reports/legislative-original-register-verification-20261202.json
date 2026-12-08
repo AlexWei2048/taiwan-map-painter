@@ -994,7 +994,8 @@
       "incompatible": false,
       "sourceConflict": true,
       "conflictingIds": false,
-      "eligible": false
+      "eligible": true,
+      "geographicConflictOnly": true
     },
     {
       "year": 1995,
@@ -9527,8 +9528,8 @@
   "summary": {
     "counties": 238,
     "matched": 238,
-    "eligible": 237,
+    "eligible": 238,
     "candidates": 3451,
-    "matchedCandidates": 3449
+    "matchedCandidates": 3451
   }
 }
