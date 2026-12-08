@@ -386,7 +386,10 @@ test('Mobile Xizhou shows the audited 2008 date and winning votes without invent
  assert.match(await result.textContent(),/2008-01-19/);
  assert.match(await result.textContent(),/5,331/);
  assert.match(await result.textContent(),/候选人票表待补/);
- assert.deepEqual(await result.locator('tbody tr').evaluateAll(rows=>rows.map(r=>r.cells[5].textContent)),['5,331','—']);
+ // Main already retains the third reported participation lead (江淑芬)
+ // without certifying the roster or inventing votes for either incomplete row.
+ assert.equal(await result.getByText('江淑芬',{exact:true}).count(),1);
+ assert.deepEqual(await result.locator('tbody tr').evaluateAll(rows=>rows.map(r=>r.cells[5].textContent)),['5,331','—','—']);
 });
 
 
