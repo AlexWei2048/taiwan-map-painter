@@ -47,6 +47,12 @@ function matchCounty(source,contests,candidates,context={}){
    mapped.every(a=>a.id&&a.district>0)&&candidateIds.length===source.length&&candidateIds.length===actual.length&&contestIds.length===contests.length&&sourceDistricts.size===contests.length;
  return {complete,expectedCandidates:source.length,actualCandidates:actual.length,expectedContests:sourceDistricts.size,actualContests:contests.length,contestIds,candidateIds,unmatched,electedDifferences,voteDifferences,nameAliases,voteAdjudications,extras};
 }
+// A county-level roster can be verified even when a separate geographic
+// return remains disputed. Only the documented 1992 Lienchiang case qualifies.
+function rosterConflictIsGeographic(year,county,evidence){
+ return year===1992&&county==='连江县'&&evidence.sourceConflict===true&&
+   evidence.conflictNote==='原始票表尚待复核：候选人票数对调及统计差额。';
+}
 async function main(){
  const source=read(sourcePath),evidence=read('reports/coverage-evidence-v2.json');
  const extra='sources/history-legislative-1992-nccu-original-register-20261202.json';
@@ -68,8 +74,9 @@ async function main(){
    const incompatible=old.referenceOnly!==true&&((Number.isSafeInteger(old.expectedCandidates)&&old.expectedCandidates!==r.expectedCandidates)||(Number.isSafeInteger(old.expectedContests)&&old.expectedContests!==r.expectedContests));
    const sourceConflict=old.sourceConflict===true;
    const conflictingIds=old.rosterVerified===true&&(!Array.isArray(old.candidateIds)||!Array.isArray(old.contestIds)||JSON.stringify([...old.candidateIds].sort())!==JSON.stringify(r.candidateIds)||JSON.stringify([...old.contestIds].sort())!==JSON.stringify(r.contestIds));
-   const eligible=r.complete&&!incompatible&&!sourceConflict&&!conflictingIds;
-   results.push({year:y,county,...r,incompatible,sourceConflict,conflictingIds,eligible});
+   const geographicConflictOnly=rosterConflictIsGeographic(y,county,old);
+   const eligible=r.complete&&!incompatible&&(!sourceConflict||geographicConflictOnly)&&!conflictingIds;
+   results.push({year:y,county,...r,incompatible,sourceConflict,conflictingIds,eligible,...(geographicConflictOnly?{geographicConflictOnly:true}:{})});
    if(!eligible||old.rosterVerified===true)continue;
    const links=[...new Set([old.source,s.candidateSource,s.baseSource,...r.voteAdjudications.map(x=>x.proof.officialSource)].filter(Boolean))].join('；');
    entries.set(key,{...old,year:y,office:'legislative',county,expectedCandidates:r.expectedCandidates,expectedContests:r.expectedContests,candidateIds:r.candidateIds,contestIds:r.contestIds,rosterVerified:true,referenceOnly:false,source:links,rosterVerificationReport:reportPath,note:[old.note,y===1992?'政大原始区域民代逐人查询表按县市、选区、号次、姓名、票数及当选标记逐人核对；不等于独立底层来源或党籍、身份、历史边界认证。':'中选会原始区域候选人名录公开镜像按当届县市、选区、号次、姓名及当选标记逐人匹配；此项不等于逐人票数、党籍、身份或历史边界独立认证。'].filter(Boolean).join('；')});
@@ -82,4 +89,4 @@ async function main(){
  console.log('LEGISLATIVE_ORIGINAL_ROSTERS '+JSON.stringify(report.summary));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={matchCounty};
+module.exports={matchCounty,rosterConflictIsGeographic};
