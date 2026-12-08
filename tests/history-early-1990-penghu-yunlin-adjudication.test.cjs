@@ -20,3 +20,19 @@ test('1990 Yunlin official town evidence does not infer candidates or complete c
  a.ok(rs.slice(1).every(r=>r.registered_voters===null&&r.ballots_cast===null&&r.valid_votes===null&&r.invalid_votes===null));
  a.equal(e.earlyResearch.data.kouhu.valid_votes,14409);a.notEqual(e.rosterVerified,true);a.equal(e.candidates,0);
 });
+
+test('1990 Yunlin displays Gukeng turnout, Tuku reported winner and the Kouhu roster in the archive',async()=>{
+ const out=await H.loadEarlyLocalCoverage('township',1990,norm,fetcher);
+ const county=out.counties.find(row=>row.county==='云林县');
+ const profile=county.centralEarlySections.find(section=>section.title==='1990古坑、土库乡镇长选举概况');
+ a.deepEqual(profile.rows.map(row=>row.slice(2)),[
+  ['男',4,24436,18128,17805,323],
+  ['待核','待核','待核','待核','待核','待核'],
+ ]);
+ a.match(profile.rows[1][1],/颜安乐/);
+ const roster=county.centralEarlySections.find(section=>section.title==='1990口湖乡长候选名录（乡志）');
+ a.deepEqual(roster.rows.map(row=>row.slice(0,3)),[['杨保雄','男','是'],['王文祥','男','否'],['林明登','男','否']]);
+ a.ok(roster.rows.every(row=>row.slice(3).every(value=>value==='待核')));
+ a.equal(county.rosterVerified,false);
+ a.ok(county.earlyAuditGaps.some(gap=>gap.field==='candidate_results'));
+});

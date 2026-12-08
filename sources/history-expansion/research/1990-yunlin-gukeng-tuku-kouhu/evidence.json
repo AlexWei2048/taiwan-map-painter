@@ -1,0 +1,93 @@
+{
+  "date": "1990-01-20",
+  "county": "雲林縣",
+  "office": "township",
+  "nature": "regular",
+  "term": 11,
+  "sources": {
+    "gukeng": {
+      "title": "古坑乡113年统计年报",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/518/relfile/15275/295261/d2fa5b9a-6015-4254-9f5f-eb6abff54ead.pdf",
+      "pdfPages": [
+        54,
+        55
+      ],
+      "locator": "印刷页30–31，表3-6第11届",
+      "sha256": "f3ca642b19a6b993c2dab05f178f9928742b8c4db55ca102527441171b315780"
+    },
+    "tuku": {
+      "title": "土库镇113年统计年报",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/512/relfile/16236/576023/4c5619be-e370-4a4d-ac54-2d32006baf3f.pdf",
+      "pdfPages": [
+        63,
+        64
+      ],
+      "locator": "印刷页42–43，表3-6第11届",
+      "sha256": "487e312684e34aec23d63576e6035dcf4f5a3eaad5b886abd5c4c926209e96d5"
+    },
+    "kouhu": {
+      "title": "《口湖乡志》政事篇",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/609/ebook/ebook_366292/pdf/full.pdf",
+      "pdfPages": [
+        124
+      ],
+      "locator": "印刷页3-124，表3-9-7、3-9-8第11届",
+      "sha256": "9ee9b33b21d6e6eab6ff1e1b1e0ab9a4df368baf3914c1c48a37c2abf186dc93"
+    }
+  },
+  "profiles": [
+    {
+      "source": "gukeng",
+      "town": "古坑鄉",
+      "reportedWinner": "黃燦昭",
+      "reportedWinnerGender": "男",
+      "candidateCount": 4,
+      "maleCount": 4,
+      "femaleCountAsPrinted": "-",
+      "turnout": {
+        "registered_voters": 24436,
+        "ballots_cast": 18128,
+        "valid_votes": 17805,
+        "invalid_votes": 323
+      },
+      "turnoutAsPrinted": "74.19"
+    },
+    {
+      "source": "tuku",
+      "town": "土庫鎮",
+      "reportedWinner": "顏安樂",
+      "reportedWinnerGender": null,
+      "candidateCount": null,
+      "maleCount": null,
+      "femaleCountAsPrinted": "…",
+      "turnout": {
+        "registered_voters": null,
+        "ballots_cast": null,
+        "valid_votes": null,
+        "invalid_votes": null
+      },
+      "turnoutAsPrinted": null
+    }
+  ],
+  "kouhuRoster": [
+    {
+      "name": "楊保雄",
+      "gender": "男",
+      "reportedElected": true,
+      "rosterRawTag": "元"
+    },
+    {
+      "name": "王文祥",
+      "gender": "男",
+      "reportedElected": false,
+      "rosterRawTag": "民"
+    },
+    {
+      "name": "林明登",
+      "gender": "男",
+      "reportedElected": false,
+      "rosterRawTag": "無"
+    }
+  ],
+  "notes": "古坑年报第11届同一行4名参选均为男，胜者可对应。土库第11届仅存年报当选栏，统计原印省略号。口湖三人名录与选委会供数的三名男候选人数相符，派系原印不视为正式推荐；正式票表、号次、正式当选公告及当届选区边界待查。"
+}
