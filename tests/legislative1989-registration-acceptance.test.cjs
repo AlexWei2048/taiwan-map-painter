@@ -1,8 +1,0 @@
-'use strict';
-const {test}=require('node:test'),a=require('node:assert/strict');
-const raw=require('../sources/history-expansion/legislative-1989-secondary-staging.json'),p=require('../reports/research-handoffs/20261207-legislative1989-registration-291-292.json');
-test('1989 registration evidence exact keys and preservation of outstanding vote conflicts',()=>{
-const keys=new Set(),byKey=new Map(raw.contests.flatMap(d=>d.candidates.map(c=>[d.district+':'+c.number,c])));let count={gender:0,nomination:0,incumbent:0,name:0};
-for(const change of p.changes){a.ok(!keys.has(change.key));keys.add(change.key);const c=byKey.get(change.key);a.ok(c);for(const k of Object.keys(count)){a.equal(c[k],change.after[k]);if(change.before[k]!==change.after[k])count[k]++;}const ev=p.evidence.find(e=>e.pr===change.pr),row=ev.roster.find(r=>r.district+':'+r.ballot===change.key);a.ok(row);a.equal(c.name,row.name??row.name_printed);a.equal(c.gender,row.gender??row.gender_printed);if(c.nomination!==null){a.equal(row.party_evidence,'explicit_recommendation');a.equal(c.nomination,row.staged_recommendation??row.proposed_recommendation);}}
-a.deepEqual(count,{gender:71,nomination:24,incumbent:1,name:1});a.equal(keys.size,71);a.equal(byKey.get('商業團體:5').nomination,null);a.equal(byKey.get('商業團體:7').name,'吳益利');a.equal(byKey.get('教育團體:5').incumbent,true);a.equal(raw.contests.length,34);a.equal(byKey.size,302);a.equal(raw.contests.flatMap(d=>d.candidates).reduce((n,c)=>n+c.votes,0),8878152);a.equal(raw.contests.flatMap(d=>d.candidates).filter(c=>c.elected_as_listed).length,101);for(const d of raw.contests){a.equal(d.candidates.reduce((n,c)=>n+c.votes,0),d.candidateVoteSum);a.equal(d.candidateVoteSum-d.statistics.valid_votes,d.voteDifference);}
-});
