@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2075b4a18f54185f04c1df74047091a655db04a0",
+  "revision": "48a6ca9801fd60bb5f7e89e98fc1e860e8ae10ba",
   "counts": {
     "unverified": 813,
     "conflict": 71,
@@ -38630,7 +38630,7 @@
           "count": 10
         }
       ],
-      "supplemental": 113,
+      "supplemental": 115,
       "coverage": {
         "legislative": "partial",
         "mayor": "partial",
@@ -38639,51 +38639,51 @@
       }
     },
     "total": {
-      "known": 160,
+      "known": 162,
       "tickets": {
-        "checked": 128,
-        "expected": 160
+        "checked": 131,
+        "expected": 162
       },
       "turnout": {
-        "checked": 117,
-        "expected": 160
+        "checked": 118,
+        "expected": 162
       },
       "town": {
-        "checked": 44,
-        "expected": 76
+        "checked": 45,
+        "expected": 78
       },
-      "sourceReviewPending": 9,
+      "sourceReviewPending": 10,
       "partialRoster": {
-        "contests": 22,
-        "candidates": 82,
+        "contests": 21,
+        "candidates": 80,
         "knownWinners": 32,
-        "completeRosters": 11
+        "completeRosters": 10
       },
-      "partialTurnoutContests": 10,
+      "partialTurnoutContests": 11,
       "electorateConflictContests": 1,
       "partialTownVoteRecords": 12,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
       },
-      "townRecords": 297,
+      "townRecords": 298,
       "number": {
-        "checked": 415,
-        "expected": 422
+        "checked": 419,
+        "expected": 428
       },
       "gender": {
-        "checked": 416,
-        "expected": 422
+        "checked": 418,
+        "expected": 428
       },
       "incumbent": {
-        "checked": 422,
-        "expected": 422
+        "checked": 428,
+        "expected": 428
       },
       "party": {
         "checked": 393,
-        "expected": 422
+        "expected": 428
       },
-      "pendingTasks": 86
+      "pendingTasks": 96
     },
     "offices": {
       "legislative": {
@@ -38779,49 +38779,49 @@
         "pendingTasks": 4
       },
       "council": {
-        "known": 35,
+        "known": 37,
         "tickets": {
-          "checked": 17,
-          "expected": 35
+          "checked": 20,
+          "expected": 37
         },
         "turnout": {
-          "checked": 16,
-          "expected": 35
+          "checked": 17,
+          "expected": 37
         },
         "town": {
-          "checked": 10,
-          "expected": 35
+          "checked": 11,
+          "expected": 37
         },
-        "sourceReviewPending": 1,
+        "sourceReviewPending": 2,
         "partialRoster": {
-          "contests": 8,
-          "candidates": 55,
+          "contests": 7,
+          "candidates": 53,
           "knownWinners": 19,
-          "completeRosters": 7
+          "completeRosters": 6
         },
-        "partialTurnoutContests": 1,
+        "partialTurnoutContests": 2,
         "citywideSummaries": {
           "complete": 0,
           "partial": 0
         },
-        "townRecords": 22,
+        "townRecords": 23,
         "number": {
-          "checked": 53,
-          "expected": 53
+          "checked": 57,
+          "expected": 59
         },
         "gender": {
-          "checked": 52,
-          "expected": 53
+          "checked": 54,
+          "expected": 59
         },
         "incumbent": {
-          "checked": 53,
-          "expected": 53
+          "checked": 59,
+          "expected": 59
         },
         "party": {
           "checked": 52,
-          "expected": 53
+          "expected": 59
         },
-        "pendingTasks": 29
+        "pendingTasks": 39
       },
       "township": {
         "known": 84,
@@ -38869,7 +38869,7 @@
         "pendingTasks": 39
       }
     },
-    "taskCount": 86,
+    "taskCount": 96,
     "specializedProvincial": {
       "report": "reports/provincial-council-by-election-completeness.json",
       "known": 2,
