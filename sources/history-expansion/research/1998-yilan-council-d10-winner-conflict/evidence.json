@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "7a071a347b540b27fc6c48c0473fd00023e94f30",
+  "taskId": "840241e5a281f732301bc10c",
+  "contestId": "1998-council:宜兰县:regional:第10选举区",
+  "pollDate": "1998-01-24",
+  "officialLocalReturn": {
+    "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf#page=3",
+    "file": "yl-1998.pdf",
+    "sha256": "58b415a8887b7e538718679d6df2648e0c8154e8aacfe679c1e9f7f40a6dd88c",
+    "pdfPage": 3
+  },
+  "newSources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/e377321a-a4fe-40e4-919a-f46bbaef4011.pdf#page=1",
+      "file": "yl-2009.pdf",
+      "sha256": "d419dfd92a8a7fa363cfd3cc905b20465cb3bbedd77fbbbc3be4f3a7b617adca",
+      "pdfPage": 1,
+      "locator": "第17届议员选举公报，区域第十选举区1号陈正男经历栏",
+      "reportedCountyCouncilTerms": [
+        13,
+        15,
+        16
+      ],
+      "type": "candidate-reported biography printed in county election commission bulletin; original PDF image visually inspected"
+    },
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/103%E5%B9%B4/19%E5%AE%9C%E8%98%AD%E7%B8%A3/%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%AC%AC13%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+      "file": "yl-2014.pdf",
+      "sha256": "ef9050ecf980eb3019ba13eb2739b231b3c76344826a1566aad24b7d128a7f7e",
+      "pdfPage": 1,
+      "locator": "第18届议员选举公报，区域第十选举区2号陈正男经历栏",
+      "reportedCountyCouncilTerms": [
+        13,
+        15,
+        16,
+        17
+      ],
+      "type": "same candidate's later self-report printed in county election commission bulletin; not an independent witness from the 2009 entry"
+    }
+  ],
+  "officialRows": [
+    {
+      "ballot": 1,
+      "name": "林棋山",
+      "votes": 4275,
+      "elected": true
+    },
+    {
+      "ballot": 2,
+      "name": "李德發",
+      "votes": 2999,
+      "elected": false
+    },
+    {
+      "ballot": 3,
+      "name": "王明輝",
+      "votes": 2510,
+      "elected": false
+    },
+    {
+      "ballot": 4,
+      "name": "陳金麟",
+      "votes": 4937,
+      "elected": true
+    },
+    {
+      "ballot": 5,
+      "name": "林正標",
+      "votes": 4269,
+      "elected": true
+    },
+    {
+      "ballot": 6,
+      "name": "陳正男",
+      "votes": 4250,
+      "elected": false
+    }
+  ],
+  "priorNccuReportedConflict": [
+    {
+      "ballot": 5,
+      "elected": false
+    },
+    {
+      "ballot": 6,
+      "elected": true
+    }
+  ],
+  "effect": {
+    "newVotes": 0,
+    "newCandidates": 0,
+    "productionChanges": 0
+  },
+  "recommendation": "维持县选委会清册与 main：林正标当选、陈正男未当选。保留政大标记异文、候选人自报性质及待见原签章公告。两份公报均列陈正男第十三及第十五届，但均不列第十四届，支持而不单独证明清册。",
+  "remaining": "待查1998年首次签章当选公告、如有更正的原件及第14届成立名单；国家文献馆宜兰议事录公开影像从第15届起，不反复在该入口寻找第14届。"
+}
