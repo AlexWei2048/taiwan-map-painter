@@ -4774,7 +4774,7 @@
             "蘇青山",
             "王文祥",
             "王茂三",
-            "李印緞"
+            "李印綬"
           ],
           "male_candidates": 4,
           "female_candidates": 0,
@@ -4784,20 +4784,27 @@
             "蘇青山": "男",
             "王文祥": "男",
             "王茂三": "男",
-            "李印緞": "男"
+            "李印綬": "男"
           },
           "candidate_incumbency": {
             "蘇青山": false,
             "王文祥": false,
             "王茂三": false,
-            "李印緞": false
+            "李印綬": false
           }
         }
       ],
       "source_sha256": "97482a3d333ec95a83a18e5b12aababff7c0e8907d1b9deb4725ee571d1080a4",
       "candidate_roster_source": {
         "source_url": "https://ws.yunlin.gov.tw/001/Upload/609/ebook/ebook_366292/pdf/full.pdf",
-        "source_locator": "《口湖鄉志》政事篇表3-9-8，第12屆"
+        "source_locator": "《口湖鄉志》政事篇表3-9-8，第12屆",
+        "name_correction": {
+          "previous": "李印緞",
+          "accepted": "李印綬",
+          "source_locator": "表3-9-8印刷3-124页、梧北村名录交叉字形；正式登记册待核",
+          "source_sha256": "9ee9b33b21d6e6eab6ff1e1b1e0ab9a4df368baf3914c1c48a37c2abf186dc93",
+          "evidence_report": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/evidence.json"
+        }
       },
       "winners": [
         {
@@ -12773,6 +12780,99 @@
       "validation_note": "县政府96年统计要览表3-11，县选委会供数；13乡镇四项闭合，与县志当选者、参选人数及县级选举人数/实投合计对读。原始RAR本轮未独立重取，采用蛋卷两份同源工作簿转录及指纹。竹山实投61681→31681，名间23334→23354；保留原印及两处投票率0.01百分点异文。",
       "evidence_report": "sources/history-expansion/research/1994-nantou-township-yearbook-turnout/evidence.json",
       "scope": "11 incomplete-return districts; waterli and xinyi already verified"
+    },
+    {
+      "county": "雲林縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://ws.yunlin.gov.tw/001/Upload/512/relfile/16236/576023/4c5619be-e370-4a4d-ac54-2d32006baf3f.pdf",
+      "source_locator": "113年统计年报表3-6，PDF63–64页",
+      "source_sha256": "487e312684e34aec23d63576e6035dcf4f5a3eaad5b886abd5c4c926209e96d5",
+      "profile_totals": [
+        22102,
+        17487,
+        17221,
+        266
+      ],
+      "profiles": [
+        {
+          "town": "土庫鎮",
+          "registered_voters": 22102,
+          "ballots_cast": 17487,
+          "valid_votes": 17221,
+          "invalid_votes": 266,
+          "candidate_count": 2,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "winner_name": "吳欽棋",
+          "turnout_pct_as_printed": 79.12,
+          "recomputed_turnout_pct": 79.12
+        }
+      ],
+      "validation_note": "蛋卷原图转录与指纹；本轮未重取原件。统计闭合且当选姓名与现库一致；未取得逐人票表。",
+      "evidence_report": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/evidence.json"
+    },
+    {
+      "county": "雲林縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://ws.yunlin.gov.tw/001/Upload/518/relfile/15275/295261/d2fa5b9a-6015-4254-9f5f-eb6abff54ead.pdf",
+      "source_locator": "113年统计年报表3-6，PDF54–55页",
+      "source_sha256": "f3ca642b19a6b993c2dab05f178f9928742b8c4db55ca102527441171b315780",
+      "profile_totals": [
+        25487,
+        19345,
+        18846,
+        499
+      ],
+      "profiles": [
+        {
+          "town": "古坑鄉",
+          "registered_voters": 25487,
+          "ballots_cast": 19345,
+          "valid_votes": 18846,
+          "invalid_votes": 499,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "黃燦昭",
+          "turnout_pct_as_printed": 75.9,
+          "recomputed_turnout_pct": 75.9
+        }
+      ],
+      "validation_note": "蛋卷原图转录与指纹；本轮未重取原件。统计闭合且当选姓名与现库一致；未取得逐人票表。",
+      "evidence_report": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json"
+    },
+    {
+      "county": "雲林縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://ws.yunlin.gov.tw/001/Upload/498/relfile/21004/577055/aa72d2fd-adfd-442b-87d8-35d614a13a43.pdf",
+      "source_locator": "113年统计年报表3-6，PDF55–56页",
+      "source_sha256": "f815258c5160cb4478087960b958f29eaaff04f165e8ae59d258ae216b341928",
+      "profile_totals": [
+        33054,
+        24736,
+        24160,
+        576
+      ],
+      "profiles": [
+        {
+          "town": "北港鎮",
+          "registered_voters": 33054,
+          "ballots_cast": 24736,
+          "valid_votes": 24160,
+          "invalid_votes": 576,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "蘇晉卿",
+          "turnout_pct_as_printed": 74.84,
+          "recomputed_turnout_pct": 74.84
+        }
+      ],
+      "validation_note": "蛋卷原图转录与指纹；本轮未重取原件。统计闭合且当选姓名与现库一致；未取得逐人票表。",
+      "evidence_report": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json"
     }
   ],
   "reviewed_backfill_notes": [

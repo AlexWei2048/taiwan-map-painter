@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "scope": "research_only",
+  "checked_at": "2026-12-08",
+  "base_main": "61445a849e43a8bd39c32937fc48a11254187c47",
+  "sources": [
+    {
+      "source_id": "gukeng113",
+      "filename": "gukeng113.pdf",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/518/relfile/15275/295261/d2fa5b9a-6015-4254-9f5f-eb6abff54ead.pdf",
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "printed_pages": [
+        30,
+        31
+      ],
+      "table": "3-6",
+      "attributed_to": "雲林縣統計年報",
+      "sha256": "f3ca642b19a6b993c2dab05f178f9928742b8c4db55ca102527441171b315780"
+    },
+    {
+      "source_id": "beigang113",
+      "filename": "bg113.pdf",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/498/relfile/21004/577055/aa72d2fd-adfd-442b-87d8-35d614a13a43.pdf",
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "printed_pages": [
+        38,
+        39
+      ],
+      "table": "3-6",
+      "attributed_to": "雲林縣選舉委員會",
+      "sha256": "f815258c5160cb4478087960b958f29eaaff04f165e8ae59d258ae216b341928"
+    },
+    {
+      "source_id": "beigang109",
+      "filename": "bg109.pdf",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/498/relfile/21004/470008/97704aec-dd3f-4a13-b110-35538b68d285.pdf",
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "printed_pages": [
+        38,
+        39
+      ],
+      "table": "3-6",
+      "attributed_to": "雲林縣選舉委員會",
+      "sha256": "89994fb1357ee0fe2e638a32c51ba222a04f7c76d3360ae6b12495bc41c32ab6"
+    }
+  ],
+  "profiles": [
+    {
+      "town": "古坑鄉",
+      "election_date": "1990-01-20",
+      "term": 11,
+      "candidate_count": 4,
+      "candidate_count_male": 4,
+      "candidate_count_female_raw": "-",
+      "registered_voters": 24436,
+      "ballots_cast": 18128,
+      "valid_votes": 17805,
+      "invalid_votes": 323,
+      "winner": "黃燦昭",
+      "turnout_percent_raw": "74.19",
+      "source_id": "gukeng113",
+      "county": "雲林縣",
+      "office": "township",
+      "electorate": "regional",
+      "nature": "regular",
+      "task_id": "c6f7b7cd81d6db9167c88da5",
+      "winner_gender": "男",
+      "winner_gender_basis": "表列所有候選人均為男性（候選人數等於男性數），且原表明列當選人。",
+      "candidate_level_limit": "原表只列當選人及候選人數，沒有其他候選人姓名、任何個人得票、號次、推薦或投票日現任。",
+      "additional_task_ids": [
+        "771d8130bb3ff29df4b27abe",
+        "83ba7f0aaba63a5e524cb222"
+      ]
+    },
+    {
+      "town": "古坑鄉",
+      "election_date": "1994-01-29",
+      "term": 12,
+      "candidate_count": 3,
+      "candidate_count_male": 3,
+      "candidate_count_female_raw": "-",
+      "registered_voters": 25487,
+      "ballots_cast": 19345,
+      "valid_votes": 18846,
+      "invalid_votes": 499,
+      "winner": "黃燦昭",
+      "turnout_percent_raw": "75.90",
+      "source_id": "gukeng113",
+      "county": "雲林縣",
+      "office": "township",
+      "electorate": "regional",
+      "nature": "regular",
+      "task_id": "444a2950cf2e9858c03e6958",
+      "winner_gender": "男",
+      "winner_gender_basis": "表列所有候選人均為男性（候選人數等於男性數），且原表明列當選人。",
+      "candidate_level_limit": "原表只列當選人及候選人數，沒有其他候選人姓名、任何個人得票、號次、推薦或投票日現任。"
+    },
+    {
+      "town": "北港鎮",
+      "election_date": "1994-01-29",
+      "term": 12,
+      "candidate_count": 3,
+      "candidate_count_male": 3,
+      "candidate_count_female_raw": "-",
+      "registered_voters": 33054,
+      "ballots_cast": 24736,
+      "valid_votes": 24160,
+      "invalid_votes": 576,
+      "winner": "蘇晉卿",
+      "turnout_percent_raw": "74.84",
+      "source_id": "beigang113",
+      "county": "雲林縣",
+      "office": "township",
+      "electorate": "regional",
+      "nature": "regular",
+      "task_id": "72f2063e9089f2688fa5cc19",
+      "winner_gender": "男",
+      "winner_gender_basis": "表列所有候選人均為男性（候選人數等於男性數），且原表明列當選人。",
+      "candidate_level_limit": "原表只列當選人及候選人數，沒有其他候選人姓名、任何個人得票、號次、推薦或投票日現任。",
+      "corroborating_edition": "beigang109"
+    }
+  ],
+  "excluded": [
+    {
+      "town": "北港鎮",
+      "date": "1990-01-20",
+      "reason": "两版原表该届统计均为省略号，不计零"
+    },
+    {
+      "towns": [
+        "古坑鄉",
+        "北港鎮"
+      ],
+      "date": "1998-01-24",
+      "reason": "主库已有完整票表与四项统计，逐项对上；不提交重复数据"
+    }
+  ]
+}
