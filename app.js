@@ -2849,7 +2849,7 @@ function exportContextKey(){
 }
 // Export never uses an incomplete lazy-loaded layer or a blank initial map.
 async function ensureExportMapReady(){
- if(globalThis.HistoryByElection?.active()){if(!globalThis.HistoryByElection.exportReady())throw Error('补选地图尚未载入，请稍后重试');if(state.exportSettings.winnerTable&&!exportElectedMark){const response=await fetch('assets/elected-mark.png');if(!response.ok)throw Error('当选图标载入失败');const bytes=new Uint8Array(await response.arrayBuffer());exportElectedMark='data:image/png;base64,'+btoa(String.fromCharCode(...bytes))}return}
+ if(globalThis.HistoryByElection?.active()){if(!globalThis.HistoryByElection.exportReady())throw Error('补选地图尚未载入，请稍后重试');if((state.exportSettings.winnerTable||state.legend.show!==false)&&!exportElectedMark){const response=await fetch('assets/elected-mark.png');if(!response.ok)throw Error('当选图标载入失败');const bytes=new Uint8Array(await response.arrayBuffer());exportElectedMark='data:image/png;base64,'+btoa(String.fromCharCode(...bytes))}return}
  const startingState=state,startingKey=exportContextKey();
  const verify=()=>{
   if(startingState!==state||startingKey!==exportContextKey())throw Error('地图范围或方案已变更，请重新导出');

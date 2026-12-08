@@ -475,3 +475,24 @@ test('By-election bookmarks retain unrecorded years and counties rather than dis
  await page.locator('#byElectionMapWithKey').waitFor();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
 });
+
+test('Single-seat by-election legend uses the elected mark and split ballots dock in the right rail',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1750,height:950}});t.after(()=>page.close());
+ await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent('by:mayor:2020-08-15:高雄市:all'));
+ const rail=page.locator('#byElectionDataRail .map-rail-legend'),legend=rail.locator('[data-by-legend]');
+ await legend.locator('[data-by-elected-mark]').waitFor();
+ assert.equal(await legend.locator('[data-by-elected-mark]').count(),1);
+ assert.doesNotMatch(await legend.textContent(),/1席/);
+ assert.match(await legend.textContent(),/70\.03%/);
+ assert.match(await legend.locator('[data-by-elected-mark]').locator('..').textContent(),/陈其迈/);
+ await page.locator('#historyOffice').selectOption('council');
+ await page.locator('#byElectionYear').selectOption('2024');
+ await page.locator('#byElectionElectorate').selectOption('all');
+ await page.waitForFunction(()=>document.querySelectorAll('#byElectionDataRail .map-rail-legend [data-by-legend]').length>=2);
+ assert.equal(await page.locator('.by-election-panel-map .regular-history-legend:visible').count(),0);
+ assert.match(await rail.textContent(),/区域/);
+ assert.match(await rail.textContent(),/平地少数民族/);
+ assert.match(await rail.textContent(),/1席/,'aggregate seats remain numeric');
+ assert.equal(await rail.locator('[data-by-elected-mark]').count(),1);
+});

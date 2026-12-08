@@ -104,3 +104,6 @@
 .by-election-map-stage [data-by-contest-marker]:hover,.by-election-map-stage [data-by-contest-marker]:focus-visible{stroke:#a65a17;stroke-width:3;outline:none}
 .by-election-panel>h3{font-size:17px}
 .by-election-map-stage .canvas-bottom{flex-wrap:wrap;gap:6px;font-size:11px}
+
+/* Keep split-ballot result cards separate in the shared right data rail. */
+#byElectionDataRail .map-rail-legend:not(:empty){display:grid;gap:12px;min-width:0}
