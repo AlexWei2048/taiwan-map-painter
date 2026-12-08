@@ -25314,8 +25314,47 @@
           "楠西乡",
           "玉井乡"
         ],
-        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
-      }
+        "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。",
+        "contestScopeCrosscheck": {
+          "scopeNames": [
+            "南化乡",
+            "左镇乡",
+            "楠西乡",
+            "玉井乡"
+          ],
+          "source": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0017.jpg",
+          "secondarySource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-1744.jpg",
+          "method": "contemporaneous-council-and-budget-records",
+          "geometryVerified": false,
+          "evidenceReport": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json"
+        }
+      },
+      "scheduledSeats": 1,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "同期议会宣誓原图确认江仲祥当选；县府补选前预算案确认补选一席。不是正式逐人开票清册，其他候选人、号次、票数、正式推荐仍待核。",
+        "rows": [
+          {
+            "number": null,
+            "name": "江仲祥",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": true,
+            "incumbent": false,
+            "source": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0015.jpg",
+            "winnerSource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-0016.jpg",
+            "winnerSourceStatus": "contemporaneous-council-oath",
+            "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/099%E5%B9%B4/04%E8%87%BA%E5%8D%97%E5%B8%82/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC8%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+            "genderSourceStatus": "cross-checked-other-records",
+            "incumbentSource": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=009c-14-03/009c-14-03-1744.jpg",
+            "incumbentSourceStatus": "vacated-seat-contemporaneous-record",
+            "evidenceReport": "sources/history-expansion/research/1999-tainan-d8-council-by-election/evidence.json"
+          }
+        ]
+      },
+      "source_notes": "2026-12-08：采纳研究 #441 同期县议会宣誓记录与县府提案转录，确认江仲祥当选、补选一席、四乡镇范围；2010公报仅核性别与身份，不移用号次或推荐。投票日为缺额席位非现任。正式票表、完整候选人及统计仍待核；原件指纹继承研究交接，本轮未独立重取。"
     },
     {
       "id": "by:legislative:1998-01-24:新竹县:all",
