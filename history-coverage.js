@@ -1202,7 +1202,7 @@ function appendYunlin1990Followup(out, evidence, norm) {
  const recordedWinner=roster.filter(candidate=>candidate.reportedElected);
  if(evidence.date!=='1990-01-20'||evidence.office!=='township'||evidence.nature!=='regular'||evidence.term!==11||
     !kouhu||gukeng.town!=='古坑鄉'||gukeng.source!=='gukeng'||
-    winnerOnly.map(profile=>profile.town).join('|')!=='土庫鎮|東勢鄉|臺西鄉'||
+    winnerOnly.map(profile=>profile.town).join('|')!=='土庫鎮|東勢鄉|臺西鄉|崙背鄉'||
     winnerOnly.some(profile=>!profile.reportedWinner||profile.reportedWinnerGender!==null||profile.candidateCount!==null||
      voteFields.some(field=>profile.turnout[field]!==null))||
     voteFields.some(field=>!Number.isSafeInteger(turnout[field])||turnout[field]<0)||
@@ -1218,17 +1218,17 @@ function appendYunlin1990Followup(out, evidence, norm) {
   const source=evidence.sources[key];
   return [source.title,source.url+'#page='+source.pdfPages[0]];
  });
- const note='古坑四项投票统计已与年报原图对账。土库、东势、台西年报载当选人，四项统计原印省略。口湖乡志核实两名新增参选者及三名参选者性别，逐人得票、号次和正式推荐待查。';
+ const note='古坑四项投票统计已与年报原图对账。土库、东势、台西、仑背年报载当选人，四项统计原印省略。口湖乡志核实两名新增参选者及三名参选者性别，逐人得票、号次和正式推荐待查。';
  const metrics=[
   {group:'statistics',label:'古坑乡四项投票统计',complete:4,total:4},
-  {group:'identity',label:'古坑、土库、东势、台西年报当选人姓名',complete:evidence.profiles.length,total:evidence.profiles.length},
+  {group:'identity',label:'云林乡镇长年报当选人姓名',complete:evidence.profiles.length,total:evidence.profiles.length},
   {group:'identity',label:'口湖乡志候选姓名及性别',complete:roster.length,total:kouhu.candidate_count},
  ];
  for(const row of [county,out.all])addArchiveReview(row,metrics,note,[yunlin1990FollowupPath]);
  county.centralEarlySections=[
   ...county.centralEarlySections,
   {
-   title:'1990古坑、土库、东势、台西乡镇长选举概况',
+   title:'1990云林乡镇长选举概况（年报）',
    headers:['乡镇','年报所载当选人','当选人性别','参选人数','选举人数','投票人数','有效票','无效票'],
    rows:evidence.profiles.map(profile=>[
     norm(profile.town),norm(profile.reportedWinner),profile.reportedWinnerGender??'待核',

@@ -53,6 +53,16 @@
       ],
       "locator": "印刷页44–45，表3-6第11届",
       "sha256": "955dee726212e2ca636b128eab5a610645b2fad51526592df89d9e6724546731"
+    },
+    "lunbei113": {
+      "title": "仑背乡113年统计年报",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/490/relfile/16233/593141/165ce27b-8f66-41da-9d6d-4b31ac2cebf7.pdf",
+      "pdfPages": [
+        63,
+        64
+      ],
+      "locator": "表3-6，印刷44–45页第11届",
+      "sha256": "530a8a23527fe0c5759fa571278942b826ceeab46b57273e094762fae04c1459"
     }
   },
   "profiles": [
@@ -119,6 +129,22 @@
         "invalid_votes": null
       },
       "turnoutAsPrinted": null
+    },
+    {
+      "source": "lunbei113",
+      "town": "崙背鄉",
+      "reportedWinner": "林明和",
+      "reportedWinnerGender": null,
+      "candidateCount": null,
+      "maleCount": null,
+      "femaleCountAsPrinted": "-",
+      "turnout": {
+        "registered_voters": null,
+        "ballots_cast": null,
+        "valid_votes": null,
+        "invalid_votes": null
+      },
+      "turnoutAsPrinted": null
     }
   ],
   "kouhuRoster": [
@@ -141,5 +167,5 @@
       "rosterRawTag": "無"
     }
   ],
-  "notes": "古坑年报第11届同一行4名参选均为男，胜者可对应。土库第11届仅存年报当选栏，统计原印省略号。口湖三人名录与选委会供数的三名男候选人数相符，派系原印不视为正式推荐；正式票表、号次、正式当选公告及当届选区边界待查。 东势、台西1990年同由县选委会供数的两份公所年报支持当选栏，统计原印横线。"
+  "notes": "古坑年报第11届同一行4名参选均为男，胜者可对应。土库第11届仅存年报当选栏，统计原印省略号。口湖三人名录与选委会供数的三名男候选人数相符，派系原印不视为正式推荐；正式票表、号次、正式当选公告及当届选区边界待查。 东势、台西1990年同由县选委会供数的两份公所年报支持当选栏，统计原印横线。 仑背1990年当选者另与112年年报同一行对读，统计原印横线。"
 }

@@ -12937,6 +12937,39 @@
       ],
       "validation_note": "復閱原始PDF表3-6跨頁，四項投票數及投票率對帳，姓名與本庫既有當選人一致。逐位候選人名冊及得票仍待查。",
       "evidence_report": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json"
+    },
+    {
+      "county": "雲林縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "reviewed_turnout_profile_only",
+      "source_url": "https://ws.yunlin.gov.tw/001/Upload/490/relfile/16233/593141/165ce27b-8f66-41da-9d6d-4b31ac2cebf7.pdf#page=63",
+      "source_locator": "崙背鄉113年統計年報表3-6，第12屆，印刷44–45頁（PDF 63–64）。",
+      "source_sha256": "530a8a23527fe0c5759fa571278942b826ceeab46b57273e094762fae04c1459",
+      "crosscheck_url": "https://ws.yunlin.gov.tw/001/Upload/490/relfile/16233/515226/60d5ff45-b89f-4739-befe-cd265f3d2610.pdf#page=63",
+      "crosscheck_sha256": "02b5a1a63e6d2054c1ad8cd137cfbdb41d3b04d6a774eeda2e51d3176aaf5508",
+      "profile_totals": [
+        20340,
+        15079,
+        14883,
+        196
+      ],
+      "profiles": [
+        {
+          "town": "崙背鄉",
+          "registered_voters": 20340,
+          "ballots_cast": 15079,
+          "valid_votes": 14883,
+          "invalid_votes": 196,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "李合同",
+          "turnout_pct_as_printed": 74.13,
+          "recomputed_turnout_pct": 74.13
+        }
+      ],
+      "validation_note": "復閱112、113年年報原圖，兩版同源且原值一致。票數和投票率閉合，當選姓名與既有資料一致。逐人票表未取得。",
+      "evidence_report": "sources/history-expansion/research/1990-1994-yunlin-lunbei/evidence.json"
     }
   ],
   "reviewed_backfill_notes": [
