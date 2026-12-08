@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-08",
-  "taskCount": 96,
-  "affectedContests": 60,
+  "taskCount": 103,
+  "affectedContests": 62,
   "byOffice": {
-    "township": 39,
+    "township": 46,
     "council": 39,
     "legislative": 14,
     "mayor": 4
@@ -17,12 +17,12 @@
     "1990": 1,
     "1993": 5,
     "1995": 4,
-    "1996": 2,
+    "1996": 6,
     "1997": 5,
     "1998": 7,
     "1999": 7,
     "2000": 7,
-    "2003": 3,
+    "2003": 6,
     "2004": 8,
     "2006": 2,
     "2007": 22,
@@ -35,18 +35,18 @@
   },
   "byField": {
     "tickets": 31,
-    "primary-source": 10,
-    "turnout": 13,
+    "primary-source": 12,
+    "turnout": 15,
     "town": 15,
     "gender": 8,
-    "party": 15,
-    "number": 4
+    "party": 17,
+    "number": 5
   },
   "byPriority": {
     "1": 31,
-    "2": 23,
+    "2": 27,
     "3": 15,
-    "4": 27
+    "4": 30
   },
   "catalog": {
     "universe": "unknown",
@@ -82,7 +82,7 @@
         "count": 10
       }
     ],
-    "supplemental": 115,
+    "supplemental": 117,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -91,27 +91,27 @@
     }
   },
   "total": {
-    "known": 162,
+    "known": 164,
     "tickets": {
-      "checked": 131,
-      "expected": 162
+      "checked": 133,
+      "expected": 164
     },
     "turnout": {
       "checked": 118,
-      "expected": 162
+      "expected": 164
     },
     "town": {
       "checked": 45,
       "expected": 78
     },
-    "sourceReviewPending": 10,
+    "sourceReviewPending": 12,
     "partialRoster": {
       "contests": 21,
       "candidates": 80,
       "knownWinners": 32,
       "completeRosters": 10
     },
-    "partialTurnoutContests": 11,
+    "partialTurnoutContests": 13,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -120,22 +120,22 @@
     },
     "townRecords": 298,
     "number": {
-      "checked": 419,
-      "expected": 428
+      "checked": 422,
+      "expected": 433
     },
     "gender": {
-      "checked": 418,
-      "expected": 428
+      "checked": 423,
+      "expected": 433
     },
     "incumbent": {
-      "checked": 428,
-      "expected": 428
+      "checked": 433,
+      "expected": 433
     },
     "party": {
       "checked": 393,
-      "expected": 428
+      "expected": 433
     },
-    "pendingTasks": 96
+    "pendingTasks": 103
   },
   "offices": {
     "legislative": {
@@ -276,49 +276,49 @@
       "pendingTasks": 39
     },
     "township": {
-      "known": 84,
+      "known": 86,
       "tickets": {
-        "checked": 71,
-        "expected": 84
+        "checked": 73,
+        "expected": 86
       },
       "turnout": {
         "checked": 65,
-        "expected": 84
+        "expected": 86
       },
       "town": {
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 6,
+      "sourceReviewPending": 8,
       "partialRoster": {
         "contests": 13,
         "candidates": 26,
         "knownWinners": 12,
         "completeRosters": 4
       },
-      "partialTurnoutContests": 5,
+      "partialTurnoutContests": 7,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
       },
       "townRecords": 0,
       "number": {
-        "checked": 234,
-        "expected": 234
+        "checked": 237,
+        "expected": 239
       },
       "gender": {
-        "checked": 230,
-        "expected": 234
+        "checked": 235,
+        "expected": 239
       },
       "incumbent": {
-        "checked": 234,
-        "expected": 234
+        "checked": 239,
+        "expected": 239
       },
       "party": {
         "checked": 208,
-        "expected": 234
+        "expected": 239
       },
-      "pendingTasks": 39
+      "pendingTasks": 46
     }
   },
   "records": [
@@ -1296,6 +1296,38 @@
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
     {
+      "taskId": "by:township:2003-06-28:金门县:金湖鎮#primary-source",
+      "nature": "by-election",
+      "contestId": "by:township:2003-06-28:金门县:金湖鎮",
+      "year": 2003,
+      "date": "2003-06-28",
+      "office": "township",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "field": "primary-source",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "research": null,
+      "acceptance": "取得独立可靠原件并核实已有结果"
+    },
+    {
+      "taskId": "by:township:2003-06-28:金门县:金湖鎮#turnout",
+      "nature": "by-election",
+      "contestId": "by:township:2003-06-28:金门县:金湖鎮",
+      "year": 2003,
+      "date": "2003-06-28",
+      "office": "township",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "field": "turnout",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "research": null,
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+    },
+    {
       "taskId": "by:council:2000-11-19:高雄市:indigenous#primary-source",
       "nature": "by-election",
       "contestId": "by:council:2000-11-19:高雄市:indigenous",
@@ -1390,6 +1422,38 @@
       "priority": 2,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+      "research": null,
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+    },
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#primary-source",
+      "nature": "by-election",
+      "contestId": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "year": 1996,
+      "date": "1996-04-21",
+      "office": "township",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "primary-source",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+      "research": null,
+      "acceptance": "取得独立可靠原件并核实已有结果"
+    },
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#turnout",
+      "nature": "by-election",
+      "contestId": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "year": 1996,
+      "date": "1996-04-21",
+      "office": "township",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "turnout",
+      "priority": 2,
+      "missingCount": null,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
       "research": null,
       "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
@@ -2084,6 +2148,22 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
+      "taskId": "by:township:2003-06-28:金门县:金湖鎮#party",
+      "nature": "by-election",
+      "contestId": "by:township:2003-06-28:金门县:金湖鎮",
+      "year": 2003,
+      "date": "2003-06-28",
+      "office": "township",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 3,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
       "taskId": "by:council:2000-11-19:高雄市:indigenous#number",
       "nature": "by-election",
       "contestId": "by:council:2000-11-19:高雄市:indigenous",
@@ -2186,6 +2266,38 @@
       "priority": 4,
       "missingCount": 2,
       "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#number",
+      "nature": "by-election",
+      "contestId": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "year": 1996,
+      "date": "1996-04-21",
+      "office": "township",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "number",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+      "research": null,
+      "acceptance": "取得当届候选人字段直接证据并重审"
+    },
+    {
+      "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#party",
+      "nature": "by-election",
+      "contestId": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "year": 1996,
+      "date": "1996-04-21",
+      "office": "township",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "party",
+      "priority": 4,
+      "missingCount": 2,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
       "research": null,
       "acceptance": "取得当届候选人字段直接证据并重审"
     },

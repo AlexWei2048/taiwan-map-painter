@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 115,
+    "supplemental": 117,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,27 +46,27 @@
     }
   },
   "total": {
-    "known": 162,
+    "known": 164,
     "tickets": {
-      "checked": 131,
-      "expected": 162
+      "checked": 133,
+      "expected": 164
     },
     "turnout": {
       "checked": 118,
-      "expected": 162
+      "expected": 164
     },
     "town": {
       "checked": 45,
       "expected": 78
     },
-    "sourceReviewPending": 10,
+    "sourceReviewPending": 12,
     "partialRoster": {
       "contests": 21,
       "candidates": 80,
       "knownWinners": 32,
       "completeRosters": 10
     },
-    "partialTurnoutContests": 11,
+    "partialTurnoutContests": 13,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -75,22 +75,22 @@
     },
     "townRecords": 298,
     "number": {
-      "checked": 419,
-      "expected": 428
+      "checked": 422,
+      "expected": 433
     },
     "gender": {
-      "checked": 418,
-      "expected": 428
+      "checked": 423,
+      "expected": 433
     },
     "incumbent": {
-      "checked": 428,
-      "expected": 428
+      "checked": 433,
+      "expected": 433
     },
     "party": {
       "checked": 393,
-      "expected": 428
+      "expected": 433
     },
-    "pendingTasks": 96
+    "pendingTasks": 103
   },
   "offices": {
     "legislative": {
@@ -231,49 +231,49 @@
       "pendingTasks": 39
     },
     "township": {
-      "known": 84,
+      "known": 86,
       "tickets": {
-        "checked": 71,
-        "expected": 84
+        "checked": 73,
+        "expected": 86
       },
       "turnout": {
         "checked": 65,
-        "expected": 84
+        "expected": 86
       },
       "town": {
         "checked": 0,
         "expected": 0
       },
-      "sourceReviewPending": 6,
+      "sourceReviewPending": 8,
       "partialRoster": {
         "contests": 13,
         "candidates": 26,
         "knownWinners": 12,
         "completeRosters": 4
       },
-      "partialTurnoutContests": 5,
+      "partialTurnoutContests": 7,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
       },
       "townRecords": 0,
       "number": {
-        "checked": 234,
-        "expected": 234
+        "checked": 237,
+        "expected": 239
       },
       "gender": {
-        "checked": 230,
-        "expected": 234
+        "checked": 235,
+        "expected": 239
       },
       "incumbent": {
-        "checked": 234,
-        "expected": 234
+        "checked": 239,
+        "expected": 239
       },
       "party": {
         "checked": 208,
-        "expected": 234
+        "expected": 239
       },
-      "pendingTasks": 39
+      "pendingTasks": 46
     }
   },
   "records": [
@@ -5136,6 +5136,42 @@
       }
     },
     {
+      "id": "by:township:2003-06-28:金门县:金湖鎮",
+      "office": "township",
+      "year": 2003,
+      "date": "2003-06-28",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "source": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "turnoutSource": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "partial",
+      "tickets": "verified",
+      "turnout": "pending",
+      "town": "na",
+      "partialTurnout": true,
+      "towns": 0,
+      "number": {
+        "checked": 3,
+        "expected": 3
+      },
+      "gender": {
+        "checked": 3,
+        "expected": 3
+      },
+      "incumbent": {
+        "checked": 3,
+        "expected": 3
+      },
+      "party": {
+        "checked": 0,
+        "expected": 3
+      }
+    },
+    {
       "id": "by:council:2000-11-19:高雄市:indigenous",
       "office": "council",
       "year": 2000,
@@ -5801,6 +5837,42 @@
       "party": {
         "checked": 0,
         "expected": 0
+      }
+    },
+    {
+      "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "office": "township",
+      "year": 1996,
+      "date": "1996-04-21",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "source": "https://yilan.e-land.gov.tw/cp.aspx?n=18724",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+      "turnoutSource": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+      "townSource": null,
+      "sourceReview": "pending",
+      "status": "partial",
+      "tickets": "verified",
+      "turnout": "pending",
+      "town": "na",
+      "partialTurnout": true,
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 2
+      },
+      "gender": {
+        "checked": 2,
+        "expected": 2
+      },
+      "incumbent": {
+        "checked": 2,
+        "expected": 2
+      },
+      "party": {
+        "checked": 0,
+        "expected": 2
       }
     },
     {
@@ -6573,6 +6645,26 @@
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806"
     },
     {
+      "id": "by:township:2003-06-28:金门县:金湖鎮",
+      "office": "township",
+      "date": "2003-06-28",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+    },
+    {
+      "id": "by:township:2003-06-28:金门县:金湖鎮",
+      "office": "township",
+      "date": "2003-06-28",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+    },
+    {
       "id": "by:council:2000-11-19:高雄市:indigenous",
       "office": "council",
       "date": "2000-11-19",
@@ -6621,6 +6713,26 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+    },
+    {
+      "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "office": "township",
+      "date": "1996-04-21",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "primary-source",
+      "priority": 2,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+    },
+    {
+      "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "office": "township",
+      "date": "1996-04-21",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "turnout",
+      "priority": 2,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
     },
     {
       "id": "by:legislative:1995-03-12:花莲县:all",
@@ -7003,6 +7115,16 @@
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806"
     },
     {
+      "id": "by:township:2003-06-28:金门县:金湖鎮",
+      "office": "township",
+      "date": "2003-06-28",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "field": "party",
+      "priority": 4,
+      "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+    },
+    {
       "id": "by:council:2000-11-19:高雄市:indigenous",
       "office": "council",
       "date": "2000-11-19",
@@ -7061,6 +7183,26 @@
       "field": "number",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+    },
+    {
+      "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "office": "township",
+      "date": "1996-04-21",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "number",
+      "priority": 4,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+    },
+    {
+      "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "office": "township",
+      "date": "1996-04-21",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "field": "party",
+      "priority": 4,
+      "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
     },
     {
       "id": "by:legislative:1995-03-12:花莲县:all",
