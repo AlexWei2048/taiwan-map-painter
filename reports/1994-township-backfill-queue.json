@@ -3,7 +3,7 @@
   "checked": "2026-12-08",
   "reference_status": "provisional_expected_districts_pending_original_1994_notice",
   "base_archive": "sources/history-1994-township.json",
-  "base_archive_blob": "0f6a5bc8dcdb32163c955c3d6f58a0a526e9582e",
+  "base_archive_blob": "1b982df1b5ea7f5785a588dce2f5b8f2de1752c8",
   "expected": 319,
   "with_candidate_returns": 104,
   "missing_complete_candidate_returns": 215,
@@ -2626,10 +2626,18 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count",
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
       ],
       "partial_archive_indices": [
-        93
+        93,
+        229
       ],
       "required": [
         "complete_candidate_roster",
@@ -2642,7 +2650,15 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "candidate_roster_and_votes",
+      "accepted_partial_evidence": {
+        "research_pr": 483,
+        "source": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/evidence.json",
+        "winner": "吳欽棋",
+        "remaining": "正式候选名录、逐人票数、号次及推荐仍缺",
+        "turnout_review": "yearbook_closed_crosschecked"
+      },
+      "reviewed_profile_source": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -2651,10 +2667,18 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count",
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
       ],
       "partial_archive_indices": [
-        94
+        94,
+        231
       ],
       "required": [
         "complete_candidate_roster",
@@ -2667,7 +2691,15 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "candidate_roster_and_votes",
+      "accepted_partial_evidence": {
+        "research_pr": 484,
+        "source": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json",
+        "winner": "蘇晉卿",
+        "remaining": "正式候选名录、逐人票数、号次及推荐仍缺",
+        "turnout_review": "yearbook_closed_crosschecked"
+      },
+      "reviewed_profile_source": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -2676,10 +2708,18 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count",
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
       ],
       "partial_archive_indices": [
-        95
+        95,
+        230
       ],
       "required": [
         "complete_candidate_roster",
@@ -2692,7 +2732,15 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "candidate_roster_and_votes",
+      "accepted_partial_evidence": {
+        "research_pr": 484,
+        "source": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json",
+        "winner": "黃燦昭",
+        "remaining": "正式候选名录、逐人票数、号次及推荐仍缺",
+        "turnout_review": "yearbook_closed_crosschecked"
+      },
+      "reviewed_profile_source": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -2957,7 +3005,13 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "candidate_vote_table_only"
+      "priority": "candidate_vote_table_only",
+      "reviewed_candidate_name_correction": {
+        "research_pr": 483,
+        "source": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/evidence.json",
+        "previous": "李印緞",
+        "accepted": "李印綬"
+      }
     },
     {
       "county": "雲林縣",
@@ -6018,7 +6072,7 @@
       "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
     }
   ],
-  "runtime_asset_blob": "1322ec46f4f1a1e4ffe687dd22a4c7b32799539c",
+  "runtime_asset_blob": "8ade02dd51d9447f2a15f8821bac562632d6ad63",
   "reconciliation_note": "All six candidate sums equal valid ballots and valid + invalid equals ballots cast; one winner each. No new source vote data entered by this audit. Original source scan not independently re-read.",
   "evidence_reconciliation_report": "reports/1994-township-evidence-reconciliation-20261202.json",
   "accepted_returns": [
