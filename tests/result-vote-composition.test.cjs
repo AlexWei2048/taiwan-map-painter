@@ -16,3 +16,9 @@ test('same-party candidates stay distinct and no vote is double counted',()=>{
  const result=C.voteLegendComposition(rows,[{party:'无党籍',name:'甲',number:1},{party:'无党籍',name:'乙',number:2}]);
  assert.deepEqual(result.map(s=>s.share),[70,30]);
 });
+
+test('remainder legend uses real vote totals and keeps independent and unresolved votes distinct',()=>{
+ const segments=C.voteLegendComposition([{party:'甲',votes:80},{party:'乙',votes:7},{party:'丙',votes:3},{party:'无党籍',votes:6},{party:'政党资料缺失',votes:4}],[{party:'甲',count:1}]);
+ assert.deepEqual(C.voteLegendRemainders(segments).map(s=>[s.label,s.text,s.votes]),[['无党籍','无党籍（6.00%）',6],['政党待核','政党待核（4.00%）',4],['其他政党','其他政党（10.00%）',10]]);
+ assert.equal(segments.reduce((sum,s)=>sum+s.share,0),100);
+});

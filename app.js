@@ -3086,9 +3086,9 @@ function dockedLegendSize(){
 function appendVoteLegendBar(root,segments,{x,y,width,font,color,label,attrs=()=>({}),caption='得票率'}){
  if(!segments.length)return;
  const group=svgEl('g',{'data-vote-composition':'','aria-label':caption+'，按已收录有效票计算'});
- const text=svgEl('text',{x,y:y-font*.45,'font-size':font*.85,fill:'#526c60','font-weight':600});text.textContent=caption+(segments.some(s=>!s.entry)?'（灰色：其他得票）':'');group.append(text);
- let pos=x;
- for(const s of segments){const w=width*s.share/100,e=s.entry,seg=svgEl('rect',{x:pos,y,width:w,height:font*.86,fill:e?color(e):'#b4bcb8',stroke:'#fff','stroke-width':.5,'data-vote-share':s.share,'data-vote-count':s.votes,...(e?attrs(e):{})});const title=svgEl('title',{});title.textContent=(e?label(e):'其他候选人／政党')+'：'+s.share.toFixed(2)+'%';seg.append(title);group.append(seg);pos+=w;}
+ const text=svgEl('text',{x,y:y-font*.45,'font-size':font*.85,fill:'#526c60','font-weight':600});text.textContent=caption;group.append(text);
+ let pos=x;const remainder=HistoryCore.voteLegendRemainders(segments);
+ for(const s of segments){const w=width*s.share/100,e=s.entry,other=remainder.find(r=>r.kind===s.kind),seg=svgEl('rect',{x:pos,y,width:w,height:font*.86,fill:e?color(e):other.color,stroke:'#fff','stroke-width':.5,'data-vote-share':s.share,'data-vote-count':s.votes,...(e?attrs(e):{'data-vote-remainder':s.kind||'other'})});const title=svgEl('title',{});title.textContent=(e?label(e):other.label)+'：'+s.share.toFixed(2)+'%';seg.append(title);group.append(seg);pos+=w;}
  root.append(group);
 }
 function legendMetrics(entries=legendEntries()){

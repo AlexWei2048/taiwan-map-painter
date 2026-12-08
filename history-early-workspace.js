@@ -130,7 +130,8 @@ function countyClick1989(currentCounty,targetCounty,{town=false}={}){
  if(town||!targetCounty)return 'none';
  return currentCounty===targetCounty?'detail':'drilldown';
 }
-const api={contests,overview,seatPresentation,earlySeatLeaders,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames,earlyOverviewModel,earlyMapStatus,earlyStatusEntries,earlyExportViewBox,earlyRectOverlap,earlyBadgePlacement,earlyExpandedFit};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+function representativeSeatLegend(office){return ['council','legislative','national-assembly','provincial-council'].includes(office);}
+const api={contests,overview,representativeSeatLegend,seatPresentation,earlySeatLeaders,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames,earlyOverviewModel,earlyMapStatus,earlyStatusEntries,earlyExportViewBox,earlyRectOverlap,earlyBadgePlacement,earlyExpandedFit};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 const doc=root.document,$=id=>doc.getElementById(id),n=v=>typeof simplify==='function'?simplify(String(v??'')):String(v??''),fmt=v=>safe(v)?v.toLocaleString('zh-CN'):'—',pct=v=>finite(v)?v.toFixed(2)+'%':'—';
 const el=(tag,t,cls)=>{const a=doc.createElement(tag);if(t!==undefined)a.textContent=t;if(cls)a.className=cls;return a},svg=(tag,attrs,t)=>{const a=doc.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs||{}))a.setAttribute(k,String(v));if(t!==undefined)a.textContent=t;return a};
 const partyColorOf=p=>p&&p!=='政党待核'?(typeof partyMatch==='function'?partyMatch(p)?.color:null)||((p==='无党籍'||p==='无')?'#333333':'#87988e'):'#d9dfdc';
@@ -265,19 +266,21 @@ function drawLegend(){
  root.IslandMapLayout?.refresh();return}
  const rs=filtered(),o=overview(rs),entries=o.parties.map(p=>({party:p.party,count:p.listed})),dock=typeof dockedLegendSize==='function'?dockedLegendSize():null,font=dock?.font||14,w=dock?.width||340;
  const titles=legendTextLines(title(),w-32,font+1),scopeLines=legendTextLines(scopeName()+' · '+(ctx.ballot==='all'?'全部票种':ballots[ctx.ballot]||ctx.ballot),w-32,font*.85);
- const heading=17+(titles.length)*(font+1)*1.3+scopeLines.length*font*1.2,chartH=o.listed?Math.max(font*9,w*.40+font*3):0,top=heading+chartH+12;
+ const seatChart=o.listed>0&&representativeSeatLegend(ctx.office),voteSegments=!representativeSeatLegend(ctx.office)&&earlyVoteLead(rs,{aggregateParty:true})?Core.voteLegendComposition(rs,entries):[],remainders=Core.voteLegendRemainders(voteSegments);
+ const heading=17+(titles.length)*(font+1)*1.3+scopeLines.length*font*1.2,chartH=seatChart?Math.max(font*9,w*.40+font*3):voteSegments.length?font*2.25+12:0,top=heading+chartH+12;
  const statusRows=visibleStatuses(),canCollapse=!!dock&&o.parties.length>5,visible=canCollapse&&!root.IslandMapLayout?.showAllParties?.()?o.parties.slice(0,5):o.parties;
  if(canCollapse)node.dataset.partyCollapseCount=String(o.parties.length-5);
- const rowModels=visible.map(p=>{const lines=legendTextLines(p.party,w-82-font*4,font);return {...p,lines,height:Math.max(font*2.15,lines.length*font*1.35+10)}});
+ const rowModels=[...visible.map(p=>{const share=voteSegments.length?Core.resultLegendShare(rs,p):null;const label=p.party+(share?'（'+share+'）':'');const lines=legendTextLines(label,w-82-font*4,font);return {...p,lines,height:Math.max(font*2.15,lines.length*font*1.35+10)}}),...remainders.map(r=>{const lines=legendTextLines(r.text,w-82,font);return {...r,lines,height:Math.max(font*2.15,lines.length*font*1.35+10)}})];
  const notes=legendTextLines(o.listed?'当选状态已核 '+o.confirmed+' / '+o.listed+' 席；政党及名录完整度另行核查。':'当前范围暂无当选记录；并非零席。',w-32,font*.8);
  const height=top+rowModels.reduce((n,p)=>n+p.height,0)+notes.length*font*1.2+22+statusRows.length*22;
  node.dataset.historyBox=[0,0,w,height].join(',');
  node.append(svg('rect',{x:0,y:0,width:w,height,rx:12,fill:'#fff',stroke:'#dce5df'}));
  appendLegendLines(node,svg('text',{x:16,y:font+12,'font-size':font+1,'font-weight':700,fill:'#294a3a'}),titles,16,(font+1)*1.3);
  appendLegendLines(node,svg('text',{x:16,y:font+14+titles.length*(font+1)*1.3,'font-size':font*.85,fill:'#526c60'}),scopeLines,16,font*1.2);
- if(o.listed&&typeof appendSeatLegendChart==='function')appendSeatLegendChart(node,entries,{x:10,y:heading,width:w-20,height:chartH,font,expected:null,color:partyColorOf,majorityApplicable:false,partyAttrs:p=>({'data-history-party-filter':p})});
+ if(seatChart&&typeof appendSeatLegendChart==='function')appendSeatLegendChart(node,entries,{x:10,y:heading,width:w-20,height:chartH,font,expected:null,color:partyColorOf,majorityApplicable:false,partyAttrs:p=>({'data-history-party-filter':p})});
+ else if(voteSegments.length&&typeof appendVoteLegendBar==='function')appendVoteLegendBar(node,voteSegments,{x:16,y:heading+font*1.25,width:w-32,font,color:e=>partyColorOf(e.party),label:e=>e.party,attrs:e=>({'data-history-party-filter':e.party})});
  let y=top;
- for(const p of rowModels){const g=svg('g',{'data-history-party-filter':p.party,tabindex:0,'aria-label':p.party+' '+p.listed+'席'}),baseline=y+font+3;g.append(svg('rect',{x:16,y:baseline-font+1,width:font,height:font,rx:2,fill:partyColorOf(p.party)}));badge(g,p.party,40+font*.25,baseline-font*.38,font*1.35);appendLegendLines(g,svg('text',{x:58+font*.2,y:baseline,'font-size':font,fill:'#426052'}),p.lines,58+font*.2,font*1.35);g.append(svg('text',{x:w-16,y:baseline,'font-size':font,'text-anchor':'end',fill:'#426052'},p.listed+'席'));node.append(g);y+=p.height}
+ for(const p of rowModels){if(p.kind){const g=svg('g',{'data-vote-remainder-legend':p.kind,'aria-label':p.text}),baseline=y+font+3;g.append(svg('rect',{x:16,y:baseline-font+1,width:font,height:font,rx:2,fill:p.color}));appendLegendLines(g,svg('text',{x:58+font*.2,y:baseline,'font-size':font,fill:'#426052'}),p.lines,58+font*.2,font*1.35);node.append(g);y+=p.height;continue;}const g=svg('g',{'data-history-party-filter':p.party,tabindex:0,'aria-label':p.party+' '+p.listed+'席'}),baseline=y+font+3;g.append(svg('rect',{x:16,y:baseline-font+1,width:font,height:font,rx:2,fill:partyColorOf(p.party)}));badge(g,p.party,40+font*.25,baseline-font*.38,font*1.35);appendLegendLines(g,svg('text',{x:58+font*.2,y:baseline,'font-size':font,fill:'#426052'}),p.lines,58+font*.2,font*1.35);g.append(svg('text',{x:w-16,y:baseline,'font-size':font,'text-anchor':'end',fill:'#426052'},p.listed+'席'));node.append(g);y+=p.height}
  appendLegendLines(node,svg('text',{x:16,y:y+font*.8+3,'font-size':font*.8,fill:'#526c60'}),notes,16,font*1.2);y+=notes.length*font*1.2+12;
  statusRows.forEach((r,i)=>{const yy=y+i*22;node.append(svg('rect',{x:16,y:yy,width:12,height:12,fill:r.color,stroke:'#9eaaa2'}),svg('text',{x:34,y:yy+11,'font-size':font*.82,fill:'#526c60'},r.label))});
  root.IslandMapLayout?.refresh();

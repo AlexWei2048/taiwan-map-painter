@@ -29,3 +29,8 @@ test('1989 repeated county clicks open local details instead of returning to the
 test('early result party tally consolidates explicit labels and keeps unidentified seats visible',()=>{const rows=['无','无党籍','中国国民党','中国国民党推荐','〃','工党'].map(party=>({party,elected:true}));const o=W.overview(rows);assert.equal(o.listed,6);assert.deepEqual(Object.fromEntries(o.parties.map(p=>[p.party,p.listed])),{'中国国民党':2,'无党籍':2,'政党待核':1,'工党':1});});
 
 test('unknown winner party suppresses the early map plurality but preserves the seat records',()=>{const rs=[{party:'中国国民党',elected:true},{party:'中国国民党',elected:true},{party:'政党资料缺失',elected:true}];const v=W.seatPresentation(rs,{office:'council',county:'台北市'});assert.deepEqual(v.leaders,[]);assert.equal(v.seats,3);assert.equal(v.badges,true);assert.equal(v.parties.find(p=>p.party==='政党待核').listed,1);assert.deepEqual(W.earlySeatLeaders(W.overview(rs.slice(0,2))),['中国国民党']);});
+
+test('executive elections never use a representative hemicycle, including early incomplete archives',()=>{
+ for(const office of ['mayor','township','governor','president'])assert.equal(W.representativeSeatLegend(office),false);
+ for(const office of ['council','legislative','national-assembly','provincial-council'])assert.equal(W.representativeSeatLegend(office),true);
+});

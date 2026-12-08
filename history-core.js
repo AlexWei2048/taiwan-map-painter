@@ -579,19 +579,22 @@
  }
  // Assign each recorded valid vote once. Keep unlisted parties in the denominator.
  function voteLegendComposition(rows,entries){
-  const segments=entries.map(e=>({entry:e,votes:0}));let total=0,other=0;
+  const segments=entries.map(e=>({entry:e,votes:0}));let total=0;const residual=new Map();
   for(const r of rows||[]){
    if(!Number.isFinite(r.votes)||r.votes<0)continue;
    total+=r.votes;
    const match=e=>e.party===r.party&&(!e.name||e.name===r.name&&(e.number==null||String(e.number)===String(r.number)));
    const segment=segments.find(s=>s.entry.name&&match(s.entry))||segments.find(s=>!s.entry.name&&match(s.entry));
-   if(segment)segment.votes+=r.votes;else other+=r.votes;
+   if(segment)segment.votes+=r.votes;else {const party=archiveParty(r.party),kind=!party?'unknown':party==='无党籍'?'independent':'other';residual.set(kind,(residual.get(kind)||0)+r.votes);}
   }
   if(!total)return [];
-  if(other)segments.push({entry:null,votes:other});
+  for(const [kind,votes] of residual)if(votes)segments.push({entry:null,kind,votes});
   return segments.filter(s=>s.votes>0).map(s=>({...s,share:100*s.votes/total}))
-   // The unlisted-vote remainder is not a party; keep it after the ordered parties.
-   .sort((a,b)=>Number(!a.entry)-Number(!b.entry)||compareChartParties(a.entry?.party,b.entry?.party)||b.votes-a.votes);
+   // Keep remainder categories after the ordered parties, with other parties last.
+   .sort((a,b)=>Number(!a.entry)-Number(!b.entry)||(a.entry&&b.entry?compareChartParties(a.entry.party,b.entry.party)||b.votes-a.votes:['independent','unknown','other'].indexOf(a.kind)-['independent','unknown','other'].indexOf(b.kind)));
+ }
+ function voteLegendRemainders(segments){
+  return segments.filter(s=>!s.entry).map(s=>({...s,label:s.kind==='independent'?'无党籍':s.kind==='unknown'?'政党待核':'其他政党',color:s.kind==='independent'?'#000000':s.kind==='unknown'?'#87988e':'#b4bcb8',text:(s.kind==='independent'?'无党籍':s.kind==='unknown'?'政党待核':'其他政党')+'（'+s.share.toFixed(2)+'%）'}));
  }
  function resultLegendLabel(entry,share,unit=''){
   const name=entry.name?entry.name+'｜'+entry.party:entry.party;
@@ -693,6 +696,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   }
   return keys.size;
  }
- const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,voteLegendRemainders,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);

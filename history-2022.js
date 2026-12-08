@@ -713,6 +713,7 @@
   const voteSegments=!gradients.length&&!mixed&&typeof HistoryCore!=='undefined'&&HistoryCore.voteLegendComposition?HistoryCore.voteLegendComposition(result.rows,entries):[];
   const composition=voteSegments.length>0;
   const seatChart=(seatMode||combinedSeats?.complete)&&entries.reduce((n,e)=>n+e.count,0)>1&&entries.every(e=>!e.name);
+  const remainderRows=seatChart?[]:HistoryCore.voteLegendRemainders(voteSegments).map(r=>{const lines=legendTextLines(r.text,width-geometry.labelX-18,font);return {...r,lines,height:Math.max(geometry.rowHeight,lines.length*font*1.4+10)}});
   const chartHeight=seatChart?Math.max(font*8.5,width*.45+font*2.5):0;
   const canCollapse=!!dock&&seatChart&&entries.length>5&&!gradients.length;
   const visibleEntries=canCollapse&&!window.IslandMapLayout?.showAllParties?.()?entries.slice(0,5):entries;
@@ -725,8 +726,8 @@
   if(kind==='township'&&(historyItems()||[]).some(noElection))statuses.unshift({status:'no-election',text:'无乡镇市区长选举'});
   for(const row of statuses){row.lines=legendTextLines(row.text,width-46-font,font*.9);row.height=Math.max(font*1.85,row.lines.length*font*1.25+8)}
   const noteHeight=seatNoteLines.length?seatNoteLines.length*font*1.2+8:0;
-  const height=headerHeight+18+noteHeight+columnHeaderHeight+visibleEntries.reduce((n,e)=>n+e.height,0)+statuses.reduce((n,e)=>n+e.height,0)+(gradients.length?gradients.reduce((n,e)=>n+font*4.3+e.extra,0)+font*2.3:0);
-  return {font,width,geometry,titleLines,headingBaseline,headerHeight,entries,visibleEntries,canCollapse,columnHeaderHeight,gradients,statuses,height,composition,seatChart,chartHeight,voteSegments,combinedSeats,seatNoteLines,noteHeight};
+  const height=headerHeight+18+noteHeight+columnHeaderHeight+visibleEntries.reduce((n,e)=>n+e.height,0)+remainderRows.reduce((n,e)=>n+e.height,0)+statuses.reduce((n,e)=>n+e.height,0)+(gradients.length?gradients.reduce((n,e)=>n+font*4.3+e.extra,0)+font*2.3:0);
+  return {font,width,geometry,titleLines,headingBaseline,headerHeight,entries,visibleEntries,canCollapse,columnHeaderHeight,gradients,statuses,height,composition,seatChart,chartHeight,voteSegments,remainderRows,combinedSeats,seatNoteLines,noteHeight};
  }
  function legendHeight(result){return historyLegendLayout(result).height}
  const partyLinkKey=(party,name='')=>name?'history-candidate:'+party+'|'+name:'history-party:'+party;
@@ -750,7 +751,7 @@
  }
  function drawLegend(result){
   const root=el('legend');if(!root)return;root.replaceChildren();delete root.dataset.historyBox;delete root.dataset.partyCollapseCount;if(!state.legend.show)return;
-  const {entries,visibleEntries,canCollapse,columnHeaderHeight,gradients,statuses,font,width,height,geometry,titleLines,headingBaseline,headerHeight,composition,seatChart,chartHeight,voteSegments,combinedSeats,seatNoteLines,noteHeight}=historyLegendLayout(result);if(canCollapse)root.dataset.partyCollapseCount=String(entries.length-5);if(!entries.length&&!gradients.length&&!statuses.length&&!seatNoteLines.length)return;
+  const {entries,visibleEntries,canCollapse,columnHeaderHeight,gradients,statuses,font,width,height,geometry,titleLines,headingBaseline,headerHeight,composition,seatChart,chartHeight,voteSegments,remainderRows,combinedSeats,seatNoteLines,noteHeight}=historyLegendLayout(result);if(canCollapse)root.dataset.partyCollapseCount=String(entries.length-5);if(!entries.length&&!gradients.length&&!statuses.length&&!seatNoteLines.length)return;
   const spec=sceneSpec(),x=spec.width-width-25,y=spec.height-furnitureFooterHeight()+20;
   const svg=(tag,attrs)=>{const node=document.createElementNS(NS,tag);for(const [k,v]of Object.entries(attrs||{}))node.setAttribute(k,v);return node};
   root.dataset.historyBox=[x,y,width,height].join(',');
@@ -808,6 +809,7 @@
    if(entry.ballotRates){if(entry.ballotLayout){const cellWidth=(width-geometry.labelX-18)/entry.ballotColumns;for(const cell of entry.ballotLayout){const px=x+geometry.labelX+cell.col*cellWidth,t=svg('text',{x:px,y:rowY+font+1+entry.lines.length*font*1.4+cell.offset,'font-size':entry.ballotFont,fill:'#526c60'});appendLegendLines(group,t,cell.lines,px,entry.ballotFont*1.45);}}else{const cellWidth=(width-geometry.labelX-18)/2;entry.ballotRates.forEach((value,i)=>{const t=svg('text',{x:x+geometry.labelX+(i%2)*cellWidth,y:rowY+font+1+entry.lines.length*font*1.4+Math.floor(i/2)*font*1.25,'font-size':font*.82,fill:'#526c60'});t.textContent=value;group.append(t)});}const title=svg('title',{});title.textContent=legendLabel(entry)+'：'+entry.share;group.append(title)}
    root.append(group);rowY+=entry.height;
   }
+  for(const r of remainderRows){const g=svg('g',{'data-vote-remainder-legend':r.kind||'other','aria-label':r.text});g.append(svg('rect',{x:x+18,y:rowY+3,width:font,height:font,rx:3,fill:r.color}));appendLegendLines(g,svg('text',{x:x+geometry.labelX,y:rowY+font+1,'font-size':font,fill:'#426052'}),r.lines,x+geometry.labelX,font*1.4);root.append(g);rowY+=r.height;}
   for(const row of statuses){
    const {status}=row,g=svg('g',status==='no-election'?{'data-no-township-election-legend':'true'}:{'data-map-status-legend':status});
    g.append(svg('rect',{x:x+18,y:rowY+3,width:font,height:font,fill:status==='no-election'?'#fff':status==='vote-tie'?voteTieLegendFill(g,([...result.regions.values()].find(r=>r.voteTie)?.voteLeaders||[]).map(v=>({id:v.party,color:ticketMapColor(v.party,v.name)}))):mapStatusFill(status),stroke:'#9eaaa2'}));
