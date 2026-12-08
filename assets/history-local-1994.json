@@ -24236,7 +24236,12 @@
           "name": "蘇來看",
           "incumbent_at_election": true,
           "election_result_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
-          "election_result_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。"
+          "election_result_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。",
+          "gender": "男",
+          "gender_source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "gender_source_locator": "83年彰化縣統計要覽第44期，表3-14，印刷頁122–123（PDF第163–164頁），同鄉鎮男性候選人數等於總數且當選人姓名一致。",
+          "gender_method": "official_same_election_unanimous_candidate_gender_counts",
+          "gender_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         }
       ]
     },
@@ -28672,7 +28677,7 @@
         {
           "town": "和美鎮",
           "name": "陳添發",
-          "gender": null,
+          "gender": "男",
           "incumbent_at_election": true,
           "incumbent_method": "secondary_term_roster_inference",
           "previous_term_holder": "陳添發",
@@ -28684,7 +28689,11 @@
           "incumbent_source_locator": "歷任首長表第11、12屆均明列陳添發及1990–1998連續任期。",
           "incumbent_limitation": "依相鄰任期、公開履歷或前次當選記錄核對，並非逐日任免證明；若有代理、停職或補選資料須再核。",
           "election_result_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
-          "election_result_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。"
+          "election_result_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。",
+          "gender_source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "gender_source_locator": "83年彰化縣統計要覽第44期，表3-14，印刷頁122–123（PDF第163–164頁），同鄉鎮男性候選人數等於總數且當選人姓名一致。",
+          "gender_method": "official_same_election_unanimous_candidate_gender_counts",
+          "gender_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         }
       ]
     },
@@ -29998,7 +30007,7 @@
         {
           "town": "大城鄉",
           "name": "許先助",
-          "gender": null,
+          "gender": "男",
           "incumbent_at_election": true,
           "incumbent_method": "historical_successive_term_roster_inference",
           "previous_term_holder": "許先助",
@@ -30007,7 +30016,11 @@
           "party_recommendation": null,
           "source_url": "https://zh.wikipedia.org/wiki/大城鄉",
           "election_result_source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
-          "election_result_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。"
+          "election_result_source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。",
+          "gender_source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "gender_source_locator": "83年彰化縣統計要覽第44期，表3-14，印刷頁122–123（PDF第163–164頁），同鄉鎮男性候選人數等於總數且當選人姓名一致。",
+          "gender_method": "official_same_election_unanimous_candidate_gender_counts",
+          "gender_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         }
       ]
     },
@@ -30366,7 +30379,10 @@
           "invalid_votes": 4014,
           "candidate_count": 3,
           "winner_name": "葉滿盈",
-          "issued_not_cast": 1
+          "issued_not_cast": 1,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "鹿港鎮",
@@ -30376,7 +30392,10 @@
           "invalid_votes": 893,
           "candidate_count": 2,
           "winner_name": "李棟樑",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "和美鎮",
@@ -30386,7 +30405,10 @@
           "invalid_votes": 1215,
           "candidate_count": 3,
           "winner_name": "陳添發",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "線西鄉",
@@ -30396,7 +30418,10 @@
           "invalid_votes": 206,
           "candidate_count": 3,
           "winner_name": "黃正義",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "伸港鄉",
@@ -30406,7 +30431,10 @@
           "invalid_votes": 1344,
           "candidate_count": 1,
           "winner_name": "蔡居男",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "福興鄉",
@@ -30416,7 +30444,10 @@
           "invalid_votes": 621,
           "candidate_count": 2,
           "winner_name": "林進興",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "秀水鄉",
@@ -30426,7 +30457,10 @@
           "invalid_votes": 523,
           "candidate_count": 2,
           "winner_name": "陳濱樹",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "花壇鄉",
@@ -30436,7 +30470,10 @@
           "invalid_votes": 376,
           "candidate_count": 4,
           "winner_name": "唐鎮林",
-          "issued_not_cast": 1
+          "issued_not_cast": 1,
+          "male_candidates": 3,
+          "female_candidates": 1,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "芬園鄉",
@@ -30446,7 +30483,10 @@
           "invalid_votes": 2211,
           "candidate_count": 1,
           "winner_name": "洪慶章",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "員林鎮",
@@ -30456,7 +30496,10 @@
           "invalid_votes": 2801,
           "candidate_count": 2,
           "winner_name": "蔡教義",
-          "issued_not_cast": 1
+          "issued_not_cast": 1,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "溪湖鎮",
@@ -30466,7 +30509,10 @@
           "invalid_votes": 658,
           "candidate_count": 2,
           "winner_name": "楊宗華",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "田中鎮",
@@ -30476,7 +30522,10 @@
           "invalid_votes": 3920,
           "candidate_count": 1,
           "winner_name": "謝友吉",
-          "issued_not_cast": 2
+          "issued_not_cast": 2,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "大村鄉",
@@ -30486,7 +30535,10 @@
           "invalid_votes": 323,
           "candidate_count": 2,
           "winner_name": "賴錫卿",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "埔鹽鄉",
@@ -30496,7 +30548,10 @@
           "invalid_votes": 565,
           "candidate_count": 1,
           "winner_name": "許金虎",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "埔心鄉",
@@ -30506,7 +30561,10 @@
           "invalid_votes": 1386,
           "candidate_count": 1,
           "winner_name": "張榮昌",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "永靖鄉",
@@ -30516,7 +30574,10 @@
           "invalid_votes": 997,
           "candidate_count": 4,
           "winner_name": "邱榮昌",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 4,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "社頭鄉",
@@ -30526,7 +30587,10 @@
           "invalid_votes": 3357,
           "candidate_count": 1,
           "winner_name": "蕭景田",
-          "issued_not_cast": 2
+          "issued_not_cast": 2,
+          "male_candidates": 1,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "二水鄉",
@@ -30536,7 +30600,10 @@
           "invalid_votes": 210,
           "candidate_count": 2,
           "winner_name": "鄭阿月",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 1,
+          "female_candidates": 1,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "北斗鎮",
@@ -30546,7 +30613,10 @@
           "invalid_votes": 414,
           "candidate_count": 3,
           "winner_name": "洪參民",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "二林鎮",
@@ -30556,7 +30626,10 @@
           "invalid_votes": 1006,
           "candidate_count": 2,
           "winner_name": "洪仁欽",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "田尾鄉",
@@ -30567,7 +30640,10 @@
           "candidate_count": 2,
           "winner_name": "鄭家吉",
           "issued_not_cast": 0,
-          "source_correction": "原印投票數16,464；有效14,053+無效411=14,464，與77.71%及全縣643,674票一致，校正為14,464。"
+          "source_correction": "原印投票數16,464；有效14,053+無效411=14,464，與77.71%及全縣643,674票一致，校正為14,464。",
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "埤頭鄉",
@@ -30577,7 +30653,10 @@
           "invalid_votes": 337,
           "candidate_count": 3,
           "winner_name": "蘇來看",
-          "issued_not_cast": 1
+          "issued_not_cast": 1,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "芳苑鄉",
@@ -30587,7 +30666,10 @@
           "invalid_votes": 485,
           "candidate_count": 2,
           "winner_name": "陳諸讚",
-          "issued_not_cast": 5
+          "issued_not_cast": 5,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "大城鄉",
@@ -30597,7 +30679,10 @@
           "invalid_votes": 223,
           "candidate_count": 2,
           "winner_name": "許先助",
-          "issued_not_cast": 1
+          "issued_not_cast": 1,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "竹塘鄉",
@@ -30607,7 +30692,10 @@
           "invalid_votes": 185,
           "candidate_count": 2,
           "winner_name": "劉重華",
-          "issued_not_cast": 0
+          "issued_not_cast": 0,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         },
         {
           "town": "溪州鄉",
@@ -30617,7 +30705,10 @@
           "invalid_votes": 454,
           "candidate_count": 2,
           "winner_name": "廖豐志",
-          "issued_not_cast": 1
+          "issued_not_cast": 1,
+          "male_candidates": 2,
+          "female_candidates": 0,
+          "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         }
       ],
       "validation_note": "26鄉鎮四欄及候選人數逐項加總與全縣合計一致；已領未投15票另列，不計入投票數。六個單一候選人選區之個人票數等於有效票；無原始號次及推薦政黨，不推定。",
@@ -30630,9 +30721,15 @@
           "party_recommendation": null,
           "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276",
           "source_locator": "83年彰化縣統計要覽第44期（1995年10月），表3-14，印刷頁122–123（PDF第163–164頁）；彰化縣選委會提供資料。使用者上傳完整官方掃描件。",
-          "evidence_type": "official_contemporaneous_winner"
+          "evidence_type": "official_contemporaneous_winner",
+          "gender": "男",
+          "gender_source_url": "https://ctrl.chcg.gov.tw/files/83%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD_16_1081217_2025.pdf",
+          "gender_source_locator": "83年彰化縣統計要覽第44期，表3-14，印刷頁122–123（PDF第163–164頁），同鄉鎮男性候選人數等於總數且當選人姓名一致。",
+          "gender_method": "official_same_election_unanimous_candidate_gender_counts",
+          "gender_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
         }
-      ]
+      ],
+      "gender_counts_source_report": "sources/history-expansion/research/1994-changhua-township-gender/evidence.json"
     },
     {
       "county": "雲林縣",
