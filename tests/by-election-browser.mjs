@@ -494,5 +494,8 @@ test('Single-seat by-election legend uses the elected mark and split ballots doc
  assert.match(await rail.textContent(),/区域/);
  assert.match(await rail.textContent(),/平地少数民族/);
  assert.match(await rail.textContent(),/1席/,'aggregate seats remain numeric');
- assert.equal(await rail.locator('[data-by-elected-mark]').count(),1);
+ // The 2024 regional panel aggregates two contests; plains and mountain each have one elected candidate.
+ assert.equal(await rail.locator('[data-by-elected-mark]').count(),2);
+ const marked=await rail.locator('[data-by-elected-mark]').evaluateAll(nodes=>nodes.map(n=>n.parentElement.textContent));
+ assert(marked.some(s=>s.includes('吴建德')));assert(marked.some(s=>s.includes('董昌华')));
 });
