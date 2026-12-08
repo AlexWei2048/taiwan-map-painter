@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "office": "governor",
+  "nature": "regular",
+  "electionDate": "1994-12-03",
+  "countyPrinted": "臺北縣",
+  "candidateNumbers": {"1":"蔡正治","2":"朱高正","3":"宋楚瑜","4":"吳梓","5":"陳定南"},
+  "taskIds": ["86464cc5797703bdd1a6ffc2","b3740deac675f4d39c0a89cb"],
+  "source": {
+    "index": "https://web.cec.gov.tw/tpcec/article/17316",
+    "url": "https://web.cec.gov.tw/api/file/b5ced640-9d09-4eba-b7ad-1814b1a41c5d.pdf",
+    "sha256": "2f888fd9800bb9b21df4d00149dac3c6412a3d684ec58a4b6d857ebcf7dc148b",
+    "pdfPage": 1,
+    "printedPageMark": "三○三",
+    "verification": "visual inspection of scanned table",
+    "pageTwo": "Printed 304, partial same-document party aggregation; excluded from independent counts."
+  },
+  "historicalLabels": {"樹林鎮":"樹林市","汐止鎮":"汐止市","蘆洲鄉":"蘆洲市"},
+  "variants": [
+    {"townPrinted":"林口鄉","field":"registered_voters","printed":25352,"existing":24352,"reconciled":24352,"status":"printed variant retained; no formal erratum obtained"},
+    {"townPrinted":"深坑鄉","field":"ballots_issued","printed":8505,"existing":null,"reconciled":8050,"status":"arithmetic check only; no formal erratum obtained"}
+  ]
+}
