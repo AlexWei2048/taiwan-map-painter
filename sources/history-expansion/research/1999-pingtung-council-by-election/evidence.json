@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "eb4e2d7d2eb63d6ddebcd88cf88d66cdeeedb547",
+  "electionDate": "1999-09-26",
+  "announcementDateReportedByCouncil": "1999-10-03",
+  "swornInDate": "1999-10-07",
+  "eventStatus": "partial-winner-roster",
+  "sources": {
+    "council": {
+      "url": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
+      "publisher": "屏東縣議會",
+      "locator": "第14屆議會概況表：第5/7/8/9區列、第10、11、12次臨時會；議會同期紀事與屆次名錄兩種記錄",
+      "sha256": "0c25aab463c0cd147e4e43ec862549fd81c23d31d9e7361cb84c3657b64e7d83"
+    },
+    "cec264": {
+      "url": "https://web.cec.gov.tw/api/file/9f07a6fd-5435-42a6-84b1-12010718c3fc.pdf#page=1",
+      "locator": "PDF第1頁，第一組報告第3項；紀錄備查當選公告，不載名單",
+      "sha256": "004a3860eebd98f3d06de4f6543873accda7005e1016a8d8f50077d166bfe43b"
+    },
+    "officialChronology": {
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=11",
+      "locator": "PDF第11頁，88.08.20及88.09.26；已有場次依據，不重複統計"
+    },
+    "regularSources": {
+      "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "repoPaths": [
+        "assets/history-local-1998.json",
+        "assets/history-local-2002.json"
+      ],
+      "identityOnly": true
+    },
+    "linLinbian": {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P%3A88%3A8%3E%3A9%3B888888iii%28%28",
+      "locator": "91年林邊鄉長，林蓮祥行，性別M；同名同鄉僅供身分對照；不移植定期票數或政黨"
+    }
+  },
+  "contests": [
+    {
+      "contestId": "by:council:1999-09-26:屏东县:5",
+      "taskId": "by:council:1999-09-26:屏东县:5#tickets",
+      "districtNumber": 5,
+      "electorate": "regional",
+      "observedElectedCount": 2,
+      "documentedVacancyCount": 2,
+      "previousSeatHolders": [
+        "蔡侑展",
+        "柯清水"
+      ],
+      "knownCandidates": [
+        {
+          "name": "林蓮祥",
+          "elected": true,
+          "incumbent": false,
+          "gender": "男",
+          "genderEvidence": {
+            "year": 2002,
+            "contestId": "2002-township:屏东县:regional:林边乡",
+            "scope": "identity-only"
+          },
+          "number": null,
+          "party": null,
+          "votes": null
+        },
+        {
+          "name": "楊嘉慶",
+          "elected": true,
+          "incumbent": false,
+          "gender": "男",
+          "genderEvidence": {
+            "year": 2002,
+            "contestId": "2002-council:屏东县:regional:第5选举区",
+            "scope": "identity-only"
+          },
+          "number": null,
+          "party": null,
+          "votes": null
+        }
+      ],
+      "sameTermScopeReference": {
+        "contestId": "1998-council:屏东县:regional:第5选举区",
+        "scopeNames": [
+          "佳冬乡",
+          "南州乡",
+          "崁顶乡",
+          "林边乡"
+        ],
+        "status": "reference-not-legal-by-election-proof"
+      },
+      "rosterComplete": false
+    },
+    {
+      "contestId": "by:council:1999-09-26:屏东县:7",
+      "taskId": "by:council:1999-09-26:屏东县:7#tickets",
+      "districtNumber": 7,
+      "electorate": "regional",
+      "observedElectedCount": 1,
+      "documentedVacancyCount": 1,
+      "previousSeatHolders": [
+        "王新展"
+      ],
+      "knownCandidates": [
+        {
+          "name": "陳惠琴",
+          "elected": true,
+          "incumbent": false,
+          "gender": "女",
+          "genderEvidence": {
+            "year": 2002,
+            "contestId": "2002-council:屏东县:regional:第7选举区",
+            "scope": "identity-only"
+          },
+          "number": null,
+          "party": null,
+          "votes": null
+        }
+      ],
+      "sameTermScopeReference": {
+        "contestId": "1998-council:屏东县:regional:第7选举区",
+        "scopeNames": [
+          "琉球乡"
+        ],
+        "status": "reference-not-legal-by-election-proof"
+      },
+      "rosterComplete": false
+    },
+    {
+      "contestId": "by:council:1999-09-26:屏东县:8",
+      "taskId": "by:council:1999-09-26:屏东县:8#tickets",
+      "districtNumber": 8,
+      "electorate": "plains",
+      "observedElectedCount": 1,
+      "documentedVacancyCount": 1,
+      "previousSeatHolders": [
+        "潘健一"
+      ],
+      "knownCandidates": [
+        {
+          "name": "潘裕隆",
+          "elected": true,
+          "incumbent": false,
+          "gender": "男",
+          "genderEvidence": {
+            "year": 2002,
+            "contestId": "2002-council:屏东县:plains:第8选举区",
+            "scope": "identity-only"
+          },
+          "number": null,
+          "party": null,
+          "votes": null
+        }
+      ],
+      "sameTermScopeReference": {
+        "contestId": "1998-council:屏东县:plains:第8选举区",
+        "scopeNames": [
+          "万丹乡",
+          "万峦乡",
+          "三地门乡",
+          "东港镇",
+          "九如乡",
+          "佳冬乡",
+          "内埔乡",
+          "南州乡",
+          "屏东市",
+          "崁顶乡",
+          "恒春镇",
+          "新园乡",
+          "新埤乡",
+          "春日乡",
+          "来义乡",
+          "枋寮乡",
+          "枋山乡",
+          "林边乡",
+          "泰武乡",
+          "满州乡",
+          "潮州镇",
+          "牡丹乡",
+          "狮子乡",
+          "玛家乡",
+          "琉球乡",
+          "盐埔乡",
+          "竹田乡",
+          "车城乡",
+          "里港乡",
+          "长治乡",
+          "雾台乡",
+          "高树乡",
+          "麟洛乡"
+        ],
+        "status": "reference-not-legal-by-election-proof"
+      },
+      "rosterComplete": false
+    },
+    {
+      "contestId": "by:council:1999-09-26:屏东县:9",
+      "taskId": "by:council:1999-09-26:屏东县:9#tickets",
+      "districtNumber": 9,
+      "electorate": "mountain",
+      "observedElectedCount": 1,
+      "documentedVacancyCount": 1,
+      "previousSeatHolders": [
+        "許阿桃"
+      ],
+      "knownCandidates": [
+        {
+          "name": "包金蓮",
+          "elected": true,
+          "incumbent": false,
+          "gender": "女",
+          "genderEvidence": {
+            "year": 1998,
+            "contestId": "1998-council:屏东县:mountain:第9选举区",
+            "scope": "identity-only"
+          },
+          "number": null,
+          "party": null,
+          "votes": null
+        }
+      ],
+      "sameTermScopeReference": {
+        "contestId": "1998-council:屏东县:mountain:第9选举区",
+        "scopeNames": [
+          "三地门乡",
+          "九如乡",
+          "盐埔乡",
+          "里港乡",
+          "高树乡"
+        ],
+        "status": "reference-not-legal-by-election-proof"
+      },
+      "rosterComplete": false
+    }
+  ],
+  "stillMissing": [
+    "正式公告原附件",
+    "完整候選人票表及各級得票",
+    "各区投票四项",
+    "当届推荐政党",
+    "号次",
+    "法定应补名额、妇保与法定范围"
+  ],
+  "rawCaveat": "議會附註四十八位，另表列55/47；不將議會總人數誤作本次當選、應選名額，不據此重建計票。"
+}
