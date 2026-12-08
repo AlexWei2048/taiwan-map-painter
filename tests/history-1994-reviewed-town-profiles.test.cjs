@@ -6,7 +6,7 @@ test('reviewed 1994 turnout remains partial and can be replayed without changing
  const a=apply(archive,runtime,queue,proof);
  assert.equal(a.summary.newFields,0);assert.equal(a.summary.newProfiles,0);
  assert.deepEqual(a.archive,archive);assert.deepEqual(a.runtime,runtime);assert.deepEqual(a.queue,queue);
- assert.equal(a.queue.missing_complete_candidate_returns,217);
+ assert.equal(a.queue.missing_complete_candidate_returns,215);
  for(const r of proof.records){
   const p=a.archive.partial_counties.filter(c=>c.county===r.county).flatMap(c=>c.profiles||[]).find(p=>p.town===r.town);
   assert(p&&p.ballots_cast===p.valid_votes+p.invalid_votes);

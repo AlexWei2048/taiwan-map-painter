@@ -4190,6 +4190,144 @@
           "gender_url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_02.jpg"
         }
       ]
+    },
+    {
+      "county": "南投縣",
+      "results_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+      "profile_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+      "contest_count": 2,
+      "candidate_count": 2,
+      "profile_totals": [
+        28592,
+        19887,
+        18027,
+        1860
+      ],
+      "coverage_note": "僅水里及信義二個同額競選鄉；合計僅所收錄兩鄉，不是全縣數字。",
+      "districts": [
+        {
+          "town": "水里鄉",
+          "profile": [
+            17232,
+            11792,
+            10624,
+            1168
+          ],
+          "candidates": [
+            [
+              1,
+              "沈吉田",
+              "無黨籍",
+              null,
+              10624,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [
+            "沈吉田"
+          ],
+          "incumbency_at_election": {
+            "name": "沈吉田",
+            "source_url": "https://zh.wikipedia.org/wiki/水里鄉",
+            "source_locator": "相鄰任期及在職記錄交叉佐證；1994投票日原始清冊未取得。",
+            "method": "historical_successive_term_roster_inference",
+            "value": true,
+            "limitation": "原有現任證據，非投票日逐日任免名冊"
+          },
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+            "contest_source_locator": "《續修南投縣志》印刷頁123，表1-100明列候選人數1；沿用同屆彰化同額競選的歷史條文核驗口徑。"
+          },
+          "turnout_derivation": {
+            "method": "single_candidate_vote_sum_and_ballot_difference",
+            "source_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+            "source_sha256": "c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e",
+            "source_locator": "印刷頁123，表1-99及表1-100",
+            "candidate_count": 1,
+            "registered_voters": 17232,
+            "ballots_cast": 11792,
+            "candidate_votes": 10624,
+            "valid_votes": 10624,
+            "invalid_votes": 1168,
+            "limitation": "唯一候選人得票即有效票，無效票為投票數減有效票；推導值非原印統計。"
+          },
+          "party_recommendation_evidence": {
+            "value": "無黨籍",
+            "source_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+            "source_locator": "印刷頁123，表1-100",
+            "source_sha256": "c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e",
+            "as_printed": "－",
+            "interpretation": "無黨籍及未經政黨推薦",
+            "method": "previously_accepted_gazette_transcription"
+          }
+        },
+        {
+          "town": "信義鄉",
+          "profile": [
+            11360,
+            8095,
+            7403,
+            692
+          ],
+          "candidates": [
+            [
+              1,
+              "全文盛",
+              "中國國民黨",
+              "男",
+              7403,
+              true
+            ]
+          ],
+          "confirmed_incumbents": [
+            "全文盛"
+          ],
+          "incumbency_at_election": {
+            "name": "全文盛",
+            "source_url": "https://www.ly.gov.tw/EngPages/List.aspx?nodeid=701",
+            "source_locator": "相鄰兩屆任期名錄及既有履歷交叉核實",
+            "method": "historical_successive_term_roster_inference",
+            "value": true,
+            "limitation": "原有現任證據，非投票日逐日任免名冊"
+          },
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+            "contest_source_locator": "《續修南投縣志》印刷頁123，表1-100明列候選人數1；沿用同屆彰化同額競選的歷史條文核驗口徑。"
+          },
+          "turnout_derivation": {
+            "method": "single_candidate_vote_sum_and_ballot_difference",
+            "source_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+            "source_sha256": "c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e",
+            "source_locator": "印刷頁123，表1-99及表1-100",
+            "candidate_count": 1,
+            "registered_voters": 11360,
+            "ballots_cast": 8095,
+            "candidate_votes": 7403,
+            "valid_votes": 7403,
+            "invalid_votes": 692,
+            "limitation": "唯一候選人得票即有效票，無效票為投票數減有效票；推導值非原印統計。"
+          },
+          "party_recommendation_evidence": {
+            "value": "中國國民黨",
+            "source_url": "https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/149.jpg",
+            "source_locator": "印刷頁123，表1-100",
+            "source_sha256": "c00c391ecb203cc5dea46d73e9e7a78047d44d0aeff9e236cb04f738e4a0923e",
+            "as_printed": "中國國民黨",
+            "interpretation": "中國國民黨",
+            "method": "previously_accepted_gazette_transcription"
+          }
+        }
+      ]
     }
   ],
   "profile_columns": [

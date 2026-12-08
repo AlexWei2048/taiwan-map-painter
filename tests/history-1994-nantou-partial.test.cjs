@@ -21,7 +21,7 @@ test('1994 Nantou six additional term-roster winners preserve identity and recei
  }
  assert.equal(new Set(original.map(w=>w.town)).size,expect.size);
  assert.equal(new Set(winners.map(w=>w.town)).size,winners.length);
- assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,102);
+ assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,104);
  assert.ok(source.partial_counties.some(x=>x.county==='南投縣'&&x.winners?.some(w=>w.town==='集集鎮'&&w.name==='林明溱')));
 });
 
@@ -46,5 +46,5 @@ test('1994 Nantou gazette: 13 winners only, 34 reported candidates, unknown ball
  const expected=[["南投市","林俊梧",21234,"無黨籍",48999],["埔里鎮","張鴻銘",17604,"無黨籍",43254],["草屯鎮","賴忠政",18584,"無黨籍",47502],["竹山鎮","許文欽",16310,"中國國民黨",null],["集集鎮","林明溱",5228,"中國國民黨",6920],["名間鄉","李柏松",11603,"中國國民黨",23334],["鹿谷鄉","林民政",6965,"中國國民黨",12165],["中寮鄉","陳耀崇",4869,"中國國民黨",11649],["魚池鄉","謝明謀",3300,"中國國民黨",9685],["國姓鄉","莫健明",5130,"中國國民黨",13008],["水里鄉","沈吉田",10624,"無黨籍",11792],["信義鄉","全文盛",7403,"中國國民黨",8095],["仁愛鄉","沈明德",3624,"中國國民黨",6714]];
  for(const [town,name,votes,party,cast] of expected){const w=rows.find(x=>x.town===town);assert.equal(w.name,name);assert.equal(w.votes,votes);assert.equal(w.party_recommendation,party);assert.equal(w.ballot_number??null,null);assert.equal(w.partial_turnout.ballots_cast,cast);assert.equal(w.partial_turnout.valid_votes,null);assert.equal(w.partial_turnout.invalid_votes,null);assert.ok(w.partial_turnout.registered_voters>=votes);assert.match(w.votes_source_sha256,/^[a-f0-9]{64}$/);}
  assert.equal(rows.find(x=>x.town==='竹山鎮').partial_turnout.ballots_cast_as_printed,61681);
- assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,102);assert.deepEqual(source.partial_counties,published.partialTownshipReturns);
+ assert.equal(published.contests.filter(x=>x.election_id==='1994-township').length,104);assert.deepEqual(source.partial_counties,published.partialTownshipReturns);
 });

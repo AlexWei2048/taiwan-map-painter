@@ -665,7 +665,7 @@ def add_chiayi_rerun(contests):
 
 def add_1994_township(snapshot, audit):
     archive = json.loads((ROOT / 'sources/history-1994-township.json').read_text(encoding='utf-8'))
-    contests, evidence, profiles, incumbent_evidence = [], {}, {}, {}
+    contests, evidence, profiles, incumbent_evidence, ballot_evidence, nomination_evidence = [], {}, {}, {}, {}, {}
     for county in archive['counties']:
         districts = county['districts']
         normalized_county = norm(county['county'])
@@ -693,6 +693,12 @@ def add_1994_township(snapshot, audit):
                 'source_url': results_url,
                 'profile_source': item.get('profile_url', county['profile_url']),
             }
+            if item.get('turnout_derivation'):
+                profiles[normalized_county, norm(item['town'])]['turnout_derivation'] = item['turnout_derivation']
+            if item.get('ballot_number_evidence'):
+                ballot_evidence[normalized_county, norm(item['town']), str(numbers[0] or '')] = item['ballot_number_evidence']
+            if item.get('party_recommendation_evidence'):
+                nomination_evidence[normalized_county, norm(item['town']), str(numbers[0] or '')] = item['party_recommendation_evidence']
             incumbents = set(item.get('confirmed_incumbents', []))
             if not incumbents <= {row[1] for row in candidates}:
                 raise ValueError(f'1994 {normalized_county} {item["town"]} incumbent name does not match')
@@ -749,6 +755,10 @@ def add_1994_township(snapshot, audit):
         key = contest['county_name'], contest['district_name'], candidate['ballot_number']
         if source := incumbent_evidence.get(key):
             candidate['incumbent_source'] = source
+        if source := ballot_evidence.get(key):
+            candidate['ballot_number_source'] = source
+        if source := nomination_evidence.get(key):
+            candidate['party_recommendation_evidence'] = source
         if candidate['party_name_official'] == '政黨資料缺失':
             candidate['party_name_official'] = None
     for key in ('elections', 'contests', 'candidacies', 'rows'):
