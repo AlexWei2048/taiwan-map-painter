@@ -75,5 +75,5 @@ test('v2 does not exempt legislative identity fields or presidential elected sta
 });
 test('v2 exposes provisional 1994 township denominator and missing returns',()=>{
  const e=require('../reports/coverage-evidence-v2.json'),s=require('../assets/history-local-1994.json'),r=C.analyze(s,'township',String,{evidence:e});
- const m=r.all.metrics.find(x=>x.key==='contest_coverage');assert.deepEqual([m.complete,m.total,m.reference],[102,319,true]);assert.equal(r.all.rosterVerified,false);
+ const m=r.all.metrics.find(x=>x.key==='contest_coverage');assert.deepEqual([m.complete,m.total,m.reference],[104,319,true]);assert.equal(r.all.rosterVerified,false);
 });

@@ -11,7 +11,7 @@ test('Taiping later official gazette restores three named candidates without cla
  assert.equal(x.gazette_named_candidate_count,3);assert.equal(x.candidate_roster_complete,false);assert.equal(x.individual_votes_complete,false);
  assert.deepEqual(x.other_candidates.map(c=>c.name),['洪皇琳','謝扶憲']);
  for(const candidate of x.other_candidates){assert.equal(candidate.elected,false);assert.equal(candidate.incumbent_at_election,false);for(const f of ['votes','ballot_number','party_recommendation'])assert.equal(candidate[f],null);assert.equal(candidate.gender,candidate.name==='謝扶憲'&&p.subsequent_after_entry?'男':null)}
- assert.equal(r.contests.filter(c=>c.election_id==='1994-township').length,102);
+ assert.equal(r.contests.filter(c=>c.election_id==='1994-township').length,104);
  const task=q.tasks.find(t=>t.county===p.county&&t.town===p.town);assert(task.known.includes('other_candidate_record'));assert.equal(task.status,'missing_complete_candidate_returns');
 });
 test('Taiping replay preserves all unrelated values and refuses later changed source evidence',()=>{
