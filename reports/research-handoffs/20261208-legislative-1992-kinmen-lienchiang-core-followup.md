@@ -6,12 +6,12 @@
 `reports/legislative-original-register-verification-20261202.json` 连江记录 complete=true，2/2候选人、1/1选区、无姓名、票数或当选标记差异；eligible=false 仅因 sourceConflict=true。名录维度与分乡票表冲突应独立记录，不得将名录未核实误报为缺口，也不得取消冲突。政大原始查询 https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3AI8888888888iii%28%28 。运行：
 
 ```sh
-python scripts/repair_1992_lienchiang_roster_evidence.py --check
-python scripts/repair_1992_lienchiang_roster_evidence.py
+node --test tests/history-legislative-original-registers.test.cjs
+node scripts/import_legislative_original_rosters.cjs
 git diff -- reports/coverage-evidence-v2.json
 ```
 
-本轮以实际 JSON 和核验报告进行 JS 同构补丁检查，确认仅改目标条目，其他记录不变。5.8 MB 完整文件通过连接器写入失败（h2 protocol error），读回 SHA 仍为 e1aa39fded038c4474744da0e10998fc0b297c35。因此脚本待在仓库环境执行，未宣称生产证据写入或全套测试通过。
+本轮以实际 JSON 和核验报告进行 JS 同构补丁检查，确认仅改目标条目，其他记录不变。5.8 MB 完整文件通过连接器写入失败（h2 protocol error），读回 SHA 仍为 e1aa39fded038c4474744da0e10998fc0b297c35。因此导入器待在仓库环境执行，未宣称生产证据写入或全套测试通过。
 
 ## 仍须取得原件
 - 金门：区域候选人三人县级票数 10926、9048、557 已有；《金门县志》https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=121 可作县级参考，不提供分乡票；该处投票日期记载与12月19日正式投票日期不一致，勿据其更改日期。金门日报旧档 https://archive.kmdn.gov.tw/search.aspx 未成功访问；查1992-12-20、21刊载开票表。
@@ -24,7 +24,7 @@ git diff -- reports/coverage-evidence-v2.json
 
 ## 同日接续：自动入库和原始档案定位
 
-已修改现有 scripts/import_legislative_original_rosters.cjs：只有 1992 连江县且原有冲突说明精确等于已知分乡票表冲突时，允许已逐人完全匹配的县级名录进入证据库；保留 sourceConflict、conflictNote、knownGap，其他年份/县市/名录冲突不放宽。新增单元测试。现有主分支完整度刷新工作流会重跑该导入器。先前 Python 脚本仅作复现备份，不再作为正式入库入口。
+已修改现有 scripts/import_legislative_original_rosters.cjs：只有 1992 连江县且原有冲突说明精确等于已知分乡票表冲突时，允许已逐人完全匹配的县级名录进入证据库；保留 sourceConflict、conflictNote、knownGap，其他年份/县市/名录冲突不放宽。新增单元测试。现有主分支完整度刷新工作流会重跑该导入器。先前独立 Python 脚本已由现有导入器替代并移除，避免重复入库。
 
 新增资料定位（均非已取得票表）：
 - 连江县选举委员会：《二屆立委選務繳出漂亮成績單》，《今日馬祖》第55期（1992年12月），印页14–19，https://twlld.nmth.gov.tw/literal-detail/304/8/1 。另有《二屆立委選舉圓滿成功》，同刊印页9–13，https://twlld.nmth.gov.tw/literal-detail/304/7/1 。索引可见，但全文入口本轮无法打开；优先调阅前者，可能包含选务分乡统计，尚未证实。
