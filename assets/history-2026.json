@@ -17013,8 +17013,8 @@
       "electorate": "regional",
       "registered_voters": 4796,
       "ballots_cast": 3936,
-      "valid_votes": 3870,
-      "invalid_votes": 66,
+      "valid_votes": 3866,
+      "invalid_votes": 70,
       "registered_voters_source": {
         "kind": "official_station_electorate_partial_transcription",
         "url": "https://web.cec.gov.tw/api/file/afd839fc-6d2f-492a-b69d-c88c20afbdf7.pdf",
@@ -17027,18 +17027,38 @@
         "coverage": "partial_county"
       },
       "turnout_source": {
-        "kind": "official_cec_counting_overview",
-        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10002000000000000.html",
-        "sourceDate": "2026-12-04",
+        "kind": "court_recount_with_prior_cec_overview",
+        "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+        "sourceDate": "2026-12-07",
         "retrievedOn": "2026-12-07",
-        "sourceTimeLiteral": "12/04 13:02",
+        "priorOfficialOverview": {
+          "kind": "official_cec_counting_overview",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SD/10002000000000000.html",
+          "sourceDate": "2026-12-04",
+          "retrievedOn": "2026-12-07",
+          "sourceTimeLiteral": "12/04 13:02",
+          "pendingOfficialTable": false,
+          "verifiedAgainst": [
+            "existing_registered_voters",
+            "candidate_valid_votes",
+            "valid_plus_invalid"
+          ],
+          "sha256": "ddb2fd47e33ff3871ab3298c33c47e36372de4d1ff6f8d28689adb460ee9a266"
+        },
+        "priorValues": {
+          "registered_voters": 4796,
+          "ballots_cast": 3936,
+          "valid_votes": 3870,
+          "invalid_votes": 66
+        },
+        "commissionRevisionPending": true,
         "pendingOfficialTable": false,
         "verifiedAgainst": [
-          "existing_registered_voters",
-          "candidate_valid_votes",
+          "court_candidate_votes",
+          "court_invalid_votes",
+          "prior_registered_voters",
           "valid_plus_invalid"
-        ],
-        "sha256": "ddb2fd47e33ff3871ab3298c33c47e36372de4d1ff6f8d28689adb460ee9a266"
+        ]
       },
       "registered_voters_male": 2596,
       "registered_voters_female": 2200
@@ -51817,8 +51837,8 @@
       "party_id": null,
       "party_name": "中国国民党",
       "party_name_official": "中国国民党",
-      "votes": 1934,
-      "vote_share": 49.97416,
+      "votes": 1932,
+      "vote_share": 49.974133,
       "elected_official": false,
       "elected_mark": ""
     },
@@ -51834,8 +51854,8 @@
       "party_id": null,
       "party_name": "无党籍",
       "party_name_official": "无党籍",
-      "votes": 1936,
-      "vote_share": 50.02584,
+      "votes": 1934,
+      "vote_share": 50.025867,
       "elected_official": true,
       "elected_mark": "*"
     },
@@ -123449,7 +123469,7 @@
       "name": "胡文聪 watan silan",
       "party": "中国国民党",
       "gender": "男",
-      "votes": 1934,
+      "votes": 1932,
       "elected": false,
       "incumbent": false,
       "level": "town",
@@ -123465,7 +123485,7 @@
       "name": "赖正兰",
       "party": "无党籍",
       "gender": "女",
-      "votes": 1936,
+      "votes": 1934,
       "elected": true,
       "incumbent": false,
       "level": "town",
@@ -200270,9 +200290,13 @@
       {
         "url": "https://news.nextapple.com/politics/20261201/57E8F068DBCFEC4CD1717F130706DB55",
         "sourceDate": "2026-12-01"
+      },
+      {
+        "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+        "sourceDate": "2026-12-07"
       }
     ],
-    "recordDigest": "c55fe02c215a63bd86f473bb4de56328301363ac20013565daea2b405c14c82e",
+    "recordDigest": "901abb60389e25c8423605deefb68653e9c04507c6da3a7cd8f11d230fbd7cd0",
     "builtAt": "2026-11-29T03:49:56.618976+00:00",
     "officialWinnerMarksOnly": true,
     "forecastsUnaffected": true,
@@ -212681,6 +212705,53 @@
         }
       ],
       "note": "Source-only correction; archived hashes inherited from research PR. No candidate, vote, boundary, or publication status changes."
+    },
+    "datongCourtRecount20261207": {
+      "researchPR": 377,
+      "source": {
+        "authority": "臺灣宜蘭地方法院",
+        "date": "2026-12-07",
+        "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+        "locator": "重新計票結果（一）至（五）",
+        "retrievedOn": "2026-12-07",
+        "htmlSha256": "5d5487ed8489c6c5c20e396a016aa81b1bced2df51b99be5e627ef851017eee9",
+        "precinctFirst": 420,
+        "precinctLast": 429,
+        "precinctCount": 10
+      },
+      "priorSource": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html",
+      "priorTurnout": {
+        "registered_voters": 4796,
+        "ballots_cast": 3936,
+        "valid_votes": 3870,
+        "invalid_votes": 66
+      },
+      "recountTurnout": {
+        "registered_voters": 4796,
+        "ballots_cast": 3936,
+        "valid_votes": 3866,
+        "invalid_votes": 70
+      },
+      "changes": [
+        {
+          "id": "township:10002:10002110:001",
+          "before": 1934,
+          "after": 1932,
+          "voteShare": 49.974133,
+          "elected": false
+        },
+        {
+          "id": "township:10002:10002110:002",
+          "before": 1936,
+          "after": 1934,
+          "voteShare": 50.025867,
+          "elected": true
+        }
+      ],
+      "previousRecordDigest": "c55fe02c215a63bd86f473bb4de56328301363ac20013565daea2b405c14c82e",
+      "previousSnapshotSha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+      "commissionRevisionPending": true,
+      "notes": "法院2026-12-07重新计票结果；尚未取得选委会修订公告。保留初次计票，不修改正式当选人标记。"
     }
   },
   "countyElectorateProfiles": [
