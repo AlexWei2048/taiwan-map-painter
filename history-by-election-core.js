@@ -109,7 +109,7 @@
    const splitElectorate=c.partial_turnout?.status==="electorate-conflict-ballots-verified";
    if(c.partial_turnout!==undefined){
     const p=c.partial_turnout,noDenominator=(splitElectorate||p?.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null&&p.reportedTurnoutPercent===null;
-    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals","electorate-conflict-ballots-verified"].includes(p.status)||
+    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals","electorate-conflict-ballots-verified","reported-electorate-ballots-only"].includes(p.status)||
       !(isCount(p.electorate)||((splitElectorate||p.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
       (!noDenominator&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
@@ -130,6 +130,8 @@
        proof.values.length!==counts.length||proof.values.some((v,i)=>v!==counts[i])||
        (sections&&(typeof sections.electorate!=="string"||typeof sections.rate!=="string"||!sections.electorate.trim()||!sections.rate.trim()||sections.electorate===sections.rate)))
        issue("官方部分统计：候选人有效票加总或来源无法核对");
+    }else if(p.status==="reported-electorate-ballots-only"){
+     if(!p.electorate||!isCount(p.ballots)||p.ballots>p.electorate||p.valid!==null||p.invalid!==null||c.candidates.reduce((n,r)=>n+r.votes,0)>p.ballots||p.sources.length!==1||p.sources[0]!==c.turnout_source||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.02)issue("同期报道选举人数及实投无法对账");
     }else if(p.status==="official-electorate-rate-only"){
      const sections=p.sourceSections;
      const sameOfficialMinutes=p.sources.length===1&&p.sources[0]===c.result_source&&
@@ -218,7 +220,7 @@
   const selectedRows=batch.map(c=>candidateRows(town?{...c,candidates:town.candidates,turnout:town.turnout}:c));
   const summary=batch.length===1&&!town?batch[0].citywide_summary:null;
   const stats=batch.map(c=>town?town.turnout:(c.turnout||c.partial_turnout||summary));
-  const pending=batch.map(c=>town?town.sourceStatus==='mirror-votes-official-electorate':!c.turnout&&['secondary-conflict-pending','secondary-primary-pending'].includes(c.partial_turnout?.status));
+  const pending=batch.map(c=>town?town.sourceStatus==='mirror-votes-official-electorate':!c.turnout&&['secondary-conflict-pending','secondary-primary-pending','reported-electorate-ballots-only'].includes(c.partial_turnout?.status));
   const sum=k=>stats.length&&stats.every(x=>isCount(x?.[k]))?stats.reduce((v,x)=>v+x[k],0):null;
   const fields={electorate:'registeredVoters',ballots:'ballotsCast',valid:'validVotes',invalid:'invalidVotes'},partial={},values={};
   for(const [key,name] of Object.entries(fields)){
