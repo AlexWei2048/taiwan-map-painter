@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-08",
-  "taskCount": 106,
+  "taskCount": 104,
   "affectedContests": 65,
   "byOffice": {
-    "township": 49,
+    "township": 47,
     "council": 39,
     "legislative": 14,
     "mayor": 4
@@ -28,7 +28,7 @@
     "2006": 2,
     "2007": 23,
     "2008": 10,
-    "2011": 5,
+    "2011": 3,
     "2016": 1,
     "2019": 1,
     "2020": 3,
@@ -37,17 +37,17 @@
   "byField": {
     "tickets": 34,
     "primary-source": 12,
-    "turnout": 15,
+    "turnout": 14,
     "town": 15,
-    "gender": 8,
+    "gender": 7,
     "party": 17,
     "number": 5
   },
   "byPriority": {
     "1": 34,
-    "2": 27,
+    "2": 26,
     "3": 15,
-    "4": 30
+    "4": 29
   },
   "catalog": {
     "universe": "unknown",
@@ -98,7 +98,7 @@
       "expected": 167
     },
     "turnout": {
-      "checked": 118,
+      "checked": 119,
       "expected": 167
     },
     "town": {
@@ -112,7 +112,7 @@
       "knownWinners": 34,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 14,
+    "partialTurnoutContests": 13,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -125,7 +125,7 @@
       "expected": 433
     },
     "gender": {
-      "checked": 423,
+      "checked": 424,
       "expected": 433
     },
     "incumbent": {
@@ -136,7 +136,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 106
+    "pendingTasks": 104
   },
   "offices": {
     "legislative": {
@@ -283,7 +283,7 @@
         "expected": 89
       },
       "turnout": {
-        "checked": 65,
+        "checked": 66,
         "expected": 89
       },
       "town": {
@@ -297,7 +297,7 @@
         "knownWinners": 13,
         "completeRosters": 5
       },
-      "partialTurnoutContests": 8,
+      "partialTurnoutContests": 7,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
@@ -308,7 +308,7 @@
         "expected": 239
       },
       "gender": {
-        "checked": 235,
+        "checked": 236,
         "expected": 239
       },
       "incumbent": {
@@ -319,7 +319,7 @@
         "checked": 208,
         "expected": 239
       },
-      "pendingTasks": 49
+      "pendingTasks": 47
     }
   },
   "records": [
@@ -1291,42 +1291,21 @@
       "missingCount": null,
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
       "research": {
-        "date": "2026-12-04",
+        "date": "2026-12-08",
         "state": "pending",
-        "findings": "正式名单核实三人姓名及号次；正式当选公告核实严鸿邦2079票及当选，另两人正式票表仍待补。",
+        "findings": "2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
         "sources": [
           "https://web.cec.gov.tw/ntec/article/2492",
           "https://web.cec.gov.tw/ntec/article/4086",
-          "https://web.cec.gov.tw/ntec/article/52224"
+          "https://web.cec.gov.tw/ntec/article/52224",
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571"
         ],
-        "acceptance": "仍需独立官方全票表，未关闭。"
+        "acceptance": "正式逐人开票清册仍待取得，保留核验任务。",
+        "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+        "researchPR": 478
       },
       "acceptance": "取得独立可靠原件并核实已有结果"
-    },
-    {
-      "taskId": "by:township:2011-09-17:南投县:集集鎮#turnout",
-      "nature": "by-election",
-      "contestId": "by:township:2011-09-17:南投县:集集鎮",
-      "year": 2011,
-      "date": "2011-09-17",
-      "office": "township",
-      "county": "南投县",
-      "district": "集集鎮",
-      "field": "turnout",
-      "priority": 2,
-      "missingCount": null,
-      "source": "https://web.cec.gov.tw/ntec/article/2514",
-      "research": {
-        "date": "2026-12-04",
-        "state": "pending",
-        "findings": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。",
-        "sources": [
-          "https://web.cec.gov.tw/ntec/article/2514",
-          "https://web.cec.gov.tw/ntec/article/52224"
-        ],
-        "acceptance": "仍需满足原任务验收条件，未关闭。"
-      },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
       "taskId": "by:township:2008-05-11:台北县:瑞芳鎮#primary-source",
@@ -2093,22 +2072,6 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
-      "taskId": "by:township:2011-09-17:南投县:集集鎮#gender",
-      "nature": "by-election",
-      "contestId": "by:township:2011-09-17:南投县:集集鎮",
-      "year": 2011,
-      "date": "2011-09-17",
-      "office": "township",
-      "county": "南投县",
-      "district": "集集鎮",
-      "field": "gender",
-      "priority": 4,
-      "missingCount": 1,
-      "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
-      "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
-    },
-    {
       "taskId": "by:township:2011-03-05:澎湖县:望安鄉#party",
       "nature": "by-election",
       "contestId": "by:township:2011-03-05:澎湖县:望安鄉",
@@ -2589,6 +2552,25 @@
     }
   ],
   "inactiveLedger": [
+    {
+      "taskId": "by:township:2011-09-17:南投县:集集鎮#turnout",
+      "research": {
+        "date": "2026-12-08",
+        "state": "resolved",
+        "findings": "2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
+        "sources": [
+          "https://web.cec.gov.tw/ntec/article/2514",
+          "https://web.cec.gov.tw/ntec/article/52224",
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571",
+          "https://web.cec.gov.tw/ntec/article/2492"
+        ],
+        "acceptance": "年报原始整数、正式名录及现库票数对账，接受该字段；正式逐人原表独立待核。",
+        "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+        "researchPR": 478
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
     {
       "taskId": "by:township:2011-10-01:彰化县:花壇鄉#turnout",
       "research": {
@@ -3903,6 +3885,23 @@
         "researchPR": 332,
         "report": "reports/research-handoffs/20261207-byelection-330-332-acceptance.json",
         "acceptance": "仅转录与正式库逐级对账；不重复录票，不将2019台中表2当逐所表，不认证历史几何。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2011-09-17:南投县:集集鎮#gender",
+      "research": {
+        "date": "2026-12-08",
+        "state": "resolved",
+        "findings": "2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
+        "sources": [
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571",
+          "https://web.cec.gov.tw/ntec/article/2492"
+        ],
+        "acceptance": "年报原始整数、正式名录及现库票数对账，接受该字段；正式逐人原表独立待核。",
+        "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+        "researchPR": 478
       },
       "state": "not_in_current_audit_needs_acceptance"
     }

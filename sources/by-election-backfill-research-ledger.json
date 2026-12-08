@@ -3,14 +3,19 @@
   "nature": "by-election",
   "tasks": {
     "by:township:2011-09-17:南投县:集集鎮#turnout": {
-      "date": "2026-12-04",
-      "state": "pending",
-      "findings": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。",
+      "date": "2026-12-08",
+      "state": "resolved",
+      "findings": "2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
       "sources": [
         "https://web.cec.gov.tw/ntec/article/2514",
-        "https://web.cec.gov.tw/ntec/article/52224"
+        "https://web.cec.gov.tw/ntec/article/52224",
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571",
+        "https://web.cec.gov.tw/ntec/article/2492"
       ],
-      "acceptance": "仍需满足原任务验收条件，未关闭。"
+      "acceptance": "年报原始整数、正式名录及现库票数对账，接受该字段；正式逐人原表独立待核。",
+      "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+      "researchPR": 478
     },
     "by:township:2011-10-01:彰化县:花壇鄉#turnout": {
       "date": "2026-12-04",
@@ -156,15 +161,19 @@
       "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。"
     },
     "by:township:2011-09-17:南投县:集集鎮#primary-source": {
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "state": "pending",
-      "findings": "正式名单核实三人姓名及号次；正式当选公告核实严鸿邦2079票及当选，另两人正式票表仍待补。",
+      "findings": "2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
       "sources": [
         "https://web.cec.gov.tw/ntec/article/2492",
         "https://web.cec.gov.tw/ntec/article/4086",
-        "https://web.cec.gov.tw/ntec/article/52224"
+        "https://web.cec.gov.tw/ntec/article/52224",
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571"
       ],
-      "acceptance": "仍需独立官方全票表，未关闭。"
+      "acceptance": "正式逐人开票清册仍待取得，保留核验任务。",
+      "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+      "researchPR": 478
     },
     "by:township:2011-10-01:彰化县:花壇鄉#primary-source": {
       "date": "2026-12-04",
@@ -1601,6 +1610,19 @@
       "acceptance": "取得当届完整票表、正式当选公告及选区范围，现有部分名录不结案。",
       "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
       "researchPR": 447
+    },
+    "by:township:2011-09-17:南投县:集集鎮#gender": {
+      "date": "2026-12-08",
+      "state": "resolved",
+      "findings": "2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
+      "sources": [
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571",
+        "https://web.cec.gov.tw/ntec/article/2492"
+      ],
+      "acceptance": "年报原始整数、正式名录及现库票数对账，接受该字段；正式逐人原表独立待核。",
+      "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+      "researchPR": 478
     }
   }
 }

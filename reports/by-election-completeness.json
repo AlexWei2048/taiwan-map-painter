@@ -52,7 +52,7 @@
       "expected": 167
     },
     "turnout": {
-      "checked": 118,
+      "checked": 119,
       "expected": 167
     },
     "town": {
@@ -66,7 +66,7 @@
       "knownWinners": 34,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 14,
+    "partialTurnoutContests": 13,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -79,7 +79,7 @@
       "expected": 433
     },
     "gender": {
-      "checked": 423,
+      "checked": 424,
       "expected": 433
     },
     "incumbent": {
@@ -90,7 +90,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 106
+    "pendingTasks": 104
   },
   "offices": {
     "legislative": {
@@ -237,7 +237,7 @@
         "expected": 89
       },
       "turnout": {
-        "checked": 65,
+        "checked": 66,
         "expected": 89
       },
       "town": {
@@ -251,7 +251,7 @@
         "knownWinners": 13,
         "completeRosters": 5
       },
-      "partialTurnoutContests": 8,
+      "partialTurnoutContests": 7,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
@@ -262,7 +262,7 @@
         "expected": 239
       },
       "gender": {
-        "checked": 235,
+        "checked": 236,
         "expected": 239
       },
       "incumbent": {
@@ -273,7 +273,7 @@
         "checked": 208,
         "expected": 239
       },
-      "pendingTasks": 49
+      "pendingTasks": 47
     }
   },
   "records": [
@@ -2877,21 +2877,20 @@
       "source": "https://web.cec.gov.tw/ntec/article/52224",
       "catalogSourceType": "supplemental-official-return",
       "resultSource": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
-      "turnoutSource": "https://web.cec.gov.tw/ntec/article/2514",
+      "turnoutSource": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
       "townSource": null,
       "sourceReview": "pending",
-      "status": "partial",
+      "status": "core",
       "tickets": "verified",
-      "turnout": "pending",
+      "turnout": "verified",
       "town": "na",
-      "partialTurnout": true,
       "towns": 0,
       "number": {
         "checked": 3,
         "expected": 3
       },
       "gender": {
-        "checked": 2,
+        "checked": 3,
         "expected": 3
       },
       "incumbent": {
@@ -6731,16 +6730,6 @@
       "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
     },
     {
-      "id": "by:township:2011-09-17:南投县:集集鎮",
-      "office": "township",
-      "date": "2011-09-17",
-      "county": "南投县",
-      "district": "集集鎮",
-      "field": "turnout",
-      "priority": 2,
-      "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
-    },
-    {
       "id": "by:township:2008-05-11:台北县:瑞芳鎮",
       "office": "township",
       "date": "2008-05-11",
@@ -7129,16 +7118,6 @@
       "field": "gender",
       "priority": 4,
       "source": "https://web.cec.gov.tw/api/file/28eda0c9-9170-4a05-a1c5-851fcca16540.pdf#page=2"
-    },
-    {
-      "id": "by:township:2011-09-17:南投县:集集鎮",
-      "office": "township",
-      "date": "2011-09-17",
-      "county": "南投县",
-      "district": "集集鎮",
-      "field": "gender",
-      "priority": 4,
-      "source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選"
     },
     {
       "id": "by:township:2011-03-05:澎湖县:望安鄉",

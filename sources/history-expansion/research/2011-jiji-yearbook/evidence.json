@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "ee50727093378b16e7440759039b09c23af26b98",
+  "contestId": "by:township:2011-09-17:南投县:集集鎮",
+  "taskIds": ["by:township:2011-09-17:南投县:集集鎮#turnout", "by:township:2011-09-17:南投县:集集鎮#gender"],
+  "sourceRecords": [
+    {
+      "label": "南投縣政府100年統計要覽",
+      "catalogUrl": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+      "url": "https://www.nantou.gov.tw/upload/100570_1.rar",
+      "archiveSha256": "7f86147182dc0ccfb719dd668aae5aad76d46456813b78d084323b3d44606160",
+      "workbookPath": "100年/3行政組織/3-11.xls",
+      "workbookSha256": "792710a2363a540bbb9f914a56a8b91d63bf1c5d39b29cd76a68c3c88da29784"
+    },
+    {
+      "label": "南投縣政府101年統計年報",
+      "catalogUrl": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571",
+      "url": "https://www.nantou.gov.tw/upload/100571_1.rar",
+      "archiveSha256": "27b06692b0d2d9d580390a2e98095f7c35f0d8cea9a605268ed5577e65ed9023",
+      "workbookPath": "101年/101/03行政組織/3-11.xls",
+      "workbookSha256": "95a71f93231e3cfdd651cbd2d7904bbb5d6de09f10641f714592e081efcd42c9"
+    }
+  ],
+  "sourceLocator": {
+    "table": "3-11 鄉鎮市長選舉概況",
+    "worksheet": "3-11",
+    "headerRows": [4, 5, 6],
+    "row": 36,
+    "rawCells": {"A": "第16屆", "B": "補選      A Supplement of 16th", "C": 100, "D": 9, "E": 17, "F": 9473, "G": 3, "H": 3, "I": "-", "J": 5619, "K": 5512, "L": 107, "N": "嚴鴻邦", "Q": 59.32}
+  },
+  "proposedTurnout": {"electorate": 9473, "ballots": 5619, "valid": 5512, "invalid": 107},
+  "newTurnoutFields": ["ballots", "valid", "invalid"],
+  "rosterSource": "https://web.cec.gov.tw/ntec/article/2492",
+  "rosterDocumentNumber": "投選一字第1003150145號",
+  "proposedCandidateField": {"number": 3, "name": "蔡鋒河", "gender": "男", "evidenceClass": "deduced-from-exhaustive-official-count-and-official-roster", "candidatesTotal": 3, "candidatesMale": 3, "candidatesFemaleRaw": "-"},
+  "unresolved": "仍未取得列出两位落选者逐人票数的正式开票清册；现有2079、1397、2036与独立公布的有效票总数相符，但加总对账不能代替逐人原件。"
+}

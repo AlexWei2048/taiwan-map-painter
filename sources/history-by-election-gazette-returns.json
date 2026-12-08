@@ -9628,7 +9628,7 @@
       {
         "number": 3,
         "name": "蔡鋒河",
-        "gender": null,
+        "gender": "男",
         "party": "無黨籍",
         "votes": 2036,
         "elected": false,
@@ -9637,27 +9637,37 @@
           "https://web.archive.org/web/20160305015216id_/http://www.taiwannews.com.tw/etn/news_content.php?id=1709741"
         ],
         "vote_source_status": "contemporaneous-administrative-count-relayed-by-CNA",
-        "vote_evidence_report": "sources/history-expansion/research/2011-jiji-by-election-returns-provenance/evidence.json"
+        "vote_evidence_report": "sources/history-expansion/research/2011-jiji-by-election-returns-provenance/evidence.json",
+        "gender_sources": [
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571",
+          "https://web.cec.gov.tw/ntec/article/2492"
+        ],
+        "gender_evidence": {
+          "source": "https://web.cec.gov.tw/ntec/article/2492",
+          "documentNumber": "投選一字第1003150145號",
+          "candidatesTotal": 3,
+          "candidatesMale": 3,
+          "candidatesFemaleRaw": "-",
+          "method": "deduced-from-exhaustive-official-count-and-official-roster",
+          "sourceReports": [
+            "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+            "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571"
+          ],
+          "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json"
+        }
       }
     ],
-    "turnout": null,
+    "turnout": {
+      "electorate": 9473,
+      "ballots": 5619,
+      "valid": 5512,
+      "invalid": 107
+    },
     "result_source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
     "winner_source": "https://web.cec.gov.tw/ntec/article/4086",
-    "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。投選一字第1003150145號公告核实全三人姓名及号次；当届选前报道确认三人均未获政党推荐。陈荣森性别保留既有2022年同镇同人公告证据；蔡锋河性别未获直接证据。其余两人既有票数来自次级资料，待核官方全票表。2011年9月9日正式公告确认选举人数9,473，第258次会议确认投票率59.32%，两者分开留源，不推算三项缺失票数。 2026-12-08：#437 中央社2011-09-17当日引镇公所开票统计，三人票数一致，落选两人增加同期来源；正式原票表仍待核，不把5512作正式有效票。",
-    "partial_turnout": {
-      "electorate": 9473,
-      "ballots": null,
-      "valid": null,
-      "invalid": null,
-      "reportedTurnoutPercent": 59.32,
-      "status": "official-electorate-rate-only",
-      "sources": [
-        "https://web.cec.gov.tw/ntec/article/2514",
-        "https://web.cec.gov.tw/ntec/article/52224"
-      ],
-      "notes": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。"
-    },
-    "turnout_source": "https://web.cec.gov.tw/ntec/article/2514",
+    "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。投選一字第1003150145號公告核实全三人姓名及号次；当届选前报道确认三人均未获政党推荐。陈荣森性别保留既有2022年同镇同人公告证据；蔡锋河此前性别未获直接证据，后续据官方全员统计与名录合证。其余两人既有票数来自次级资料，待核官方全票表。2011年9月9日正式公告确认选举人数9,473，第258次会议确认投票率59.32%，两者分开留源，不推算三项缺失票数。 2026-12-08：#437 中央社2011-09-17当日引镇公所开票统计，三人票数一致，落选两人增加同期来源；正式原票表仍待核，不把5512作正式有效票。 2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
+    "turnout_source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
     "candidate_roster_evidence": {
       "source": "https://web.cec.gov.tw/ntec/article/2492",
       "documentNumber": "投選一字第1003150145號",
@@ -9675,6 +9685,29 @@
           "蔡鋒河"
         ]
       ]
+    },
+    "previous_partial_turnout": {
+      "electorate": 9473,
+      "ballots": null,
+      "valid": null,
+      "invalid": null,
+      "reportedTurnoutPercent": 59.32,
+      "status": "official-electorate-rate-only",
+      "sources": [
+        "https://web.cec.gov.tw/ntec/article/2514",
+        "https://web.cec.gov.tw/ntec/article/52224"
+      ],
+      "notes": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。"
+    },
+    "turnout_evidence": {
+      "method": "official-yearbook-exact-tally",
+      "sources": [
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571"
+      ],
+      "locator": "表3-11第36行",
+      "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+      "reportedTurnoutPercent": 59.32
     }
   },
   "by:mayor:2007-05-12:基隆市:all": {
