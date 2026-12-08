@@ -127,11 +127,78 @@
       "sources": [
         "https://zh.wikipedia.org/wiki/1998年新竹市選舉區國民大會代表缺額補選",
         "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf",
-        "https://www.dpp.org.tw/content_print/media/3849"
+        "https://www.dpp.org.tw/content_print/media/3849",
+        "https://web.cec.gov.tw/central/article/17480",
+        "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf"
       ],
       "verification": "candidate-registration-primary; returns-secondary",
       "towns": null,
-      "townVotes": null
+      "townVotes": null,
+      "officialReturnEvidence": {
+        "status": "research-primary-transcription-crosschecked; independent-original-review-pending",
+        "researchPR": 502,
+        "evidenceReport": "sources/history-expansion/research/20261208-hsinchu-city-1998-na-by-election-official/evidence.json",
+        "source": {
+          "landingUrl": "https://web.cec.gov.tw/central/article/17480",
+          "pdfUrl": "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf",
+          "meeting": 242,
+          "meetingDate": "1998-04-30",
+          "pdfPages": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "printedPages": [
+            37,
+            39,
+            40,
+            41
+          ],
+          "sha256": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109",
+          "bytes": 340537,
+          "locator": "甲第三项第一组选举概况；乙第三案审定当选人；第四案通过公告稿",
+          "method": "直接取得中选会附件，文字提取并对读印刷第37、40页原图"
+        },
+        "directStatistics": {
+          "registered_voters": 234589,
+          "ballots_cast": 35240,
+          "turnout_percent_printed": 15.02
+        },
+        "calculatedStatistics": {
+          "valid_votes": {
+            "value": 34525,
+            "rule": "全部两名候选人票数相加"
+          },
+          "invalid_votes": {
+            "value": 715,
+            "rule": "实投人数减全部候选人票数合计"
+          }
+        },
+        "candidateCount": 2,
+        "winnerCount": 2,
+        "minimumVotesToWin": 11730,
+        "candidateResults": [
+          {
+            "name": "李榮勝",
+            "votes": 22363,
+            "elected": true
+          },
+          {
+            "name": "魏秀珍",
+            "votes": 12162,
+            "elected": true
+          }
+        ],
+        "remaining": [
+          "ballot_number",
+          "party",
+          "gender",
+          "incumbent",
+          "townVotes"
+        ],
+        "reviewNotes": "主聊天逐人及四项统计对账通过；官方附件及发布入口本轮访问失败，原件页图与指纹沿用蛋卷研究；不提升公开完整度或修改正式核验状态。"
+      }
     },
     {
       "date": "1999-03-27",
@@ -274,6 +341,7 @@
     "1999三场票数及当选人由第257次会议记录正文第32–33页确认；原件截图服务失败，文本可读。1998候选人资格记录为原始资料；票数与统计来自引用第242次会议记录的二手表，原PDF暂不可读。1993已收录原公告研究转录的两名当选人及票数，二手票表交叉一致；原图待独立复阅，完整票表及统计待查。",
     "不得将政党党籍等同推荐政党。钱林慧君未获政党推荐，有建国党党籍，保留两个字段。",
     "未知选举人数、无效票、性别、现任与乡镇票保留空值；不推定为零。",
-    "1990新竹县增额代表补选场次由中选会大事记独立确认；当选人报道待原始结果核验，不作正式当选或推荐政党认定。本档继续仅为历史扩展暂存，不进入公开完整度分母。"
+    "1990新竹县增额代表补选场次由中选会大事记独立确认；当选人报道待原始结果核验，不作正式当选或推荐政党认定。本档继续仅为历史扩展暂存，不进入公开完整度分母。",
+    "1998新竹市补选新增第242次会议官方原件的研究转录，暂存票数、当选及四项统计全部一致；有效和无效票为精确对账值。主聊天未重新取得附件，维持原核验状态，待独立原件复阅；不计入公开完整度。"
   ]
 }
