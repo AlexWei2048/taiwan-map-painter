@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "f0b53103ce627be688ca18329d70b8df38c4cf8f",
+  "contestId": "by:township:2007-07-08:台北县:鶯歌鎮",
+  "relatedTaskIds": [
+    "by:township:2007-07-08:台北县:鶯歌鎮#tickets",
+    "by:township:2007-07-22:台北县:林口鄉#tickets"
+  ],
+  "newFields": [
+    {
+      "number": 1,
+      "candidate": "游盛政",
+      "field": "votes",
+      "previousValue": null,
+      "proposedValue": 9355,
+      "verification": "contemporaneous-reported-margin-derived-official-return-pending",
+      "calculation": {
+        "winner": "蘇有仁",
+        "winnerVotes": 13663,
+        "winnerVotesSources": [
+          "minutes271",
+          "press"
+        ],
+        "margin": 4308,
+        "marginSource": "press",
+        "operation": "winnerVotes - margin"
+      }
+    },
+    {
+      "number": 2,
+      "field": "name",
+      "previousValue": "蘇利吟",
+      "proposedValue": "蘇利昀",
+      "verification": "official-pdf-visual-and-text-with-independent-meeting-crosscheck",
+      "sources": [
+        "roster",
+        "minutes270"
+      ],
+      "rejectedIndexValues": [
+        "蘇利吟",
+        "蘇利明"
+      ]
+    },
+    {
+      "number": 3,
+      "candidate": "蘇有仁",
+      "field": "incumbent",
+      "previousValue": null,
+      "proposedValue": false,
+      "verification": "contemporaneous-resignation-before-polling",
+      "sources": [
+        "press"
+      ]
+    }
+  ],
+  "sources": {
+    "press": {
+      "url": "https://web.archive.org/web/20250408212626id_/https://news.ltn.com.tw/news/politics/paper/140224",
+      "originalUrl": "https://news.ltn.com.tw/news/politics/paper/140224",
+      "published": "2007-07-09",
+      "reporter": "鄭淑婷",
+      "sha256": "27f72f203aa3732b143536ead1211ec1cc50f57eda74fc3f5ea36e66eeb5a118"
+    },
+    "roster": {
+      "url": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf",
+      "pdfPage": 1,
+      "sha256": "a036c0636bee2c9f3c528c9618bb63ba1307589ac43adc0c4dd534ad99b0b03d"
+    },
+    "minutes270": {
+      "url": "https://web.cec.gov.tw/api/file/a8298be2-1bf4-46fc-9466-f26c579828fd.pdf",
+      "pdfPage": 3,
+      "sha256": "3200455921e870617ee96cc991243df2af1629a50da7211114aed1b6d386a91c"
+    },
+    "minutes271": {
+      "url": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf",
+      "pdfPage": 3,
+      "sha256": "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0"
+    }
+  },
+  "missing": {
+    "candidate2": [
+      "votes",
+      "gender",
+      "party"
+    ],
+    "turnout": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "officialFullReturn": true
+  },
+  "notForImport": {
+    "turnoutApproximatePercent": 38,
+    "reason": "报道约数，不还原选民、投票人数或有效票。"
+  }
+}
