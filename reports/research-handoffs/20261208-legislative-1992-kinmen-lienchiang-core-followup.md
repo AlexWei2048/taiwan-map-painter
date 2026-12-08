@@ -21,3 +21,14 @@ git diff -- reports/coverage-evidence-v2.json
 - 正式161名当选公告与27区域选区法定名额的既有研究见 20261207-legislative-1992-original-notices.md 和 20261207-legislative-1992-first-regional-winners.md，不重复计为新增。
 
 本轮不改变核心完整判定、生产票表或全站审计口径。完整度不能由92%写成100%。
+
+## 同日接续：自动入库和原始档案定位
+
+已修改现有 scripts/import_legislative_original_rosters.cjs：只有 1992 连江县且原有冲突说明精确等于已知分乡票表冲突时，允许已逐人完全匹配的县级名录进入证据库；保留 sourceConflict、conflictNote、knownGap，其他年份/县市/名录冲突不放宽。新增单元测试。现有主分支完整度刷新工作流会重跑该导入器。先前 Python 脚本仅作复现备份，不再作为正式入库入口。
+
+新增资料定位（均非已取得票表）：
+- 连江县选举委员会：《二屆立委選務繳出漂亮成績單》，《今日馬祖》第55期（1992年12月），印页14–19，https://twlld.nmth.gov.tw/literal-detail/304/8/1 。另有《二屆立委選舉圓滿成功》，同刊印页9–13，https://twlld.nmth.gov.tw/literal-detail/304/7/1 。索引可见，但全文入口本轮无法打开；优先调阅前者，可能包含选务分乡统计，尚未证实。
+- 金门县113年度总决算审核报告，印页乙-75（PDF第139页索引）：旧报纸影像已扫描，但未全部建立索引及在线查阅系统。来源 https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=MTEz5bm05bqm6YeR6ZaA57ij57i95rG6566X5pqo6ZmE5bGs5Zau5L2N5rG6566X5Y%2BK57ac6KiI6KGo5a%2Bp5qC45aCx5ZGKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzExL3JlbGZpbGUvMTE5NTkvNzgyODcyLzliNmM1ZGE2LWM1NTYtNDQ3Ny05ZDUxLWE2MjJkNmYyYTg4Yi5wZGY%3D#page=139 。PDF文本可读，截图请求失败。并非1992年选举原表，不能据此补票；建议索取1992-12-20至21日的扫描件。
+- 1992至2008年无效票的乡镇研究（https://jestw.nccu.edu.tw/uploads/paper/tw/%E5%BB%A2%E7%A5%A8%E7%82%BA%E4%BD%95%E7%99%BC%E7%94%9F%EF%BC%9F%E5%85%BC%E8%AB%96%E8%87%BA%E7%81%A3%E9%81%B8%E8%88%89%E7%84%A1%E6%95%88%E7%A5%A8%E4%B9%8B%E7%A9%BA%E9%96%93%E6%95%88%E6%87%89%EF%BC%8C1992-2008.pdf#page=15 ）说明样本含358乡镇，不含金马；可作为原高雄市统计资料的进一步追查线索，未取得原始数据集。
+
+本轮新增票数0；不清除任何真实冲突。
