@@ -1,0 +1,36 @@
+{
+ "schema_version": 1,
+ "baseline_main": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+ "office": "council",
+ "county": "南投縣",
+ "date": "1994-01-29",
+ "source": {
+  "reader": "https://www.nantou.gov.tw/nantouEbook/04/ebook/index.html",
+  "title": "續修南投縣志，卷四政事志",
+  "gpn": "1010801814",
+  "page_images": [
+   {"printed":72,"ebook":98,"url":"https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/98.jpg","sha256":"17ae064476b21e041f9290ac41371a44d274585af436451a822e2015b6fddc26","role":"date, scope, caveated statutory seat discussion"},
+   {"printed":73,"ebook":99,"url":"https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/99.jpg","sha256":"3d40a98cc5f4cedcb475fc6b2a3cc5af3bb68593176b67eba57605e65a499218","role":"continuation of 1994 result; ignore 1998 section"},
+   {"printed":78,"ebook":104,"url":"https://www.nantou.gov.tw/nantouEbook/04/ebook/files/large/104.jpg","sha256":"d0a98abd8d7ec2dbb4e9794fb03c7be44f5544d746a3e02357e46c33e341a5b9","role":"table 1-57 raw township cells; cites 1994 county electoral commission real record pp290–353"}
+  ],
+  "source_level": "later_official_county_gazette_citing_original_returns",
+  "method": "原图旋转后逐乡逐票种抄录；当届选委会原书未取得"
+ },
+ "scope": {
+  "1":["南投市","名間鄉"],"2":["草屯鎮","中寮鄉"],"3":["集集鎮","魚池鄉","水里鄉","信義鄉"],"4":["竹山鎮","鹿谷鄉"],"5":["埔里鎮","國姓鄉","仁愛鄉"],
+  "6":["魚池鄉","竹山鎮","集集鎮","名間鄉","鹿谷鄉","水里鄉","信義鄉"],"7":["埔里鎮","草屯鎮","中寮鄉","南投市","國姓鄉","仁愛鄉"]
+ },
+ "county_columns_electorate_cast": {
+  "table_as_printed":{"regional":[360037,275659],"mountain":[13501,9396],"combined":[373538,285055]},
+  "sum_from_13_town_cells":{"regional":[346536,266263],"mountain":[13501,9396],"combined":[360037,275659]},
+  "interpretation":"把县合计重建为13乡镇分项之和，而非照抄表末栏。表末区域数恰等于实际全县；表末全县又加一次山地选票，重复13,501选民、9,396实投。现库年报县合计已用正确口径的360,037、275,659，不覆盖。"
+ },
+ "rates_and_seats": {
+  "county_regional_rate_as_printed":"75.56",
+  "county_counted_rate_expected":"76.56",
+  "county_combined_rate_as_printed":"76.31",
+  "note":"地区百分比仅存原印，复算使用整数；不以县志前段8、5席改现库第2／4区7、6席，也不据该段更改妇保。印72同页后段结果与现库席次相符。"
+ },
+ "unresolved":["分乡候选人得票及有效、无效票","县志印刷席次及妇保文字冲突；须当届原件裁定","三种县志县级印刷率不作为正式率"],
+ "dedupe":"已入库县汇总不重复；#409为议员现任，#417为乡镇市长，非本选举；本批只提交研究证据。"
+}
