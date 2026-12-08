@@ -11,7 +11,7 @@ test('1990 township archives keep each county and source party-column definition
  assert.equal(e.archiveTownships[11].candidates[0].gender,'男');
  assert.equal(L.years('township',true).includes(1990),false);
  const metric=Object.fromEntries(e.metrics.map(m=>[m.label,[m.complete,m.total]]));
- assert.deepEqual(metric['性别'],[32,33]);assert.deepEqual(metric['明示推荐政党'],[12,33]);assert.deepEqual(metric['四项独立投票统计'],[0,12]);
+ assert.deepEqual(metric['性别'],[32,33]);assert.deepEqual(metric['现任身份'],[3,33]);assert.deepEqual(metric['明示推荐政党'],[12,33]);assert.deepEqual(metric['四项独立投票统计'],[0,12]);
 });
 test('1990 Yilan township statistics cannot be conflated with same-day council district 4',()=>{
  const r=C.yilanTownship1990Coverage(y), ro=y.towns[1];
@@ -22,4 +22,10 @@ test('1990 Yilan township statistics cannot be conflated with same-day council d
   a=>{a.towns[11].candidates[0].pdf_page=1},a=>{a.date='1986-02-01'}]){
   const a=structuredClone(y);modify(a);assert.throws(()=>C.yilanTownship1990Coverage(a));
  }
+});
+
+test('Luodong 1990 incumbent fields use exact historical term and three unchanged official rows',()=>{
+ const A=require('../history-early-local-archive.js'), e=C.yilanTownship1990Coverage(y), rows=A.records({office:'township',year:1990,counties:[e]}), target=rows.filter(x=>x.district==='罗东镇');
+ assert.equal(rows.length,33);assert.equal(target.length,3);assert.deepEqual(target.map(x=>x.votes),[5493,9245,8548]);assert(target.every(x=>x.incumbent===false&&x.incumbentSource.officeholder==='黃義聯'));assert.equal(rows.filter(x=>x.incumbent!==null).length,3);
+ const copy=structuredClone(y);copy.luodong_chronicle.incumbent_review.officeholder='陳國賢';assert.throws(()=>C.yilanTownship1990Coverage(copy));
 });

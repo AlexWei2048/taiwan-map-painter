@@ -1085,13 +1085,15 @@ function yilanTownship1990Coverage(a,normalize=defaultNorm){
  }
  const cs=ts.flatMap(t=>t.candidates);
  if(sum(cs,c=>c.votes)!==189642||cs.filter(c=>c.nomination_as_printed==='中國國民黨').length!==12||cs.filter(c=>c.gender!==null).length!==32||ts[1].candidates.find(c=>c.elected)?.name!==proof.elected_name||ts[1].candidate_vote_sum!==23286||proof.ballots_cast<ts[1].candidate_vote_sum)throw Error('宜兰逐人档案合计不符');
+ const review=proof.incumbent_review;
+ if(review?.source_url!==proof.url||review.printed_page!==179||review.table!=='4.3.13'||review.election_date!==a.date||review.officeholder!=='黃義聯'||review.term!=='1982.3–1990.3'||review.incumbent!==false||review.method!=='published_town_term_roster_crosschecked_with_complete_official_candidate_register'||review.candidate_names?.join('|')!=='林玉惠|陳國賢|黃壁楨'||ts[1].candidates.map(c=>c.name).join('|')!==review.candidate_names.join('|')||ts[1].candidates.some(c=>c.name===review.officeholder))throw Error('宜兰罗东镇长现任证据不符');
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  const county=countyKey(normalize(a.county).replace('蘭','兰'),year);
- const archiveTownships=ts.map(t=>({...t,town:normalize(t.town),candidates:t.candidates.map(c=>({...c,name:normalize(c.name),nomination_as_printed:c.nomination_as_printed==null?null:normalize(c.nomination_as_printed)}))}));
+ const archiveTownships=ts.map(t=>({...t,town:normalize(t.town),candidates:t.candidates.map(c=>({...c,name:normalize(c.name),nomination_as_printed:c.nomination_as_printed==null?null:normalize(c.nomination_as_printed),...(t.town===proof.town?{incumbent:false,incumbentSource:review}: {})}))}));
  return {county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'partial_verified',rosterVerified:true,contests:12,candidates:33,townRows:0,towns:0,
-  metrics:[metric('coverage','原宜兰县已录乡镇市选区',12,12),metric('core','原表候选人票数',33,33),metric('identity','候选人姓名与号次',33,33),metric('identity','性别',32,33),metric('identity','明示推荐政党',12,33),metric('identity','原表当选席次',12,12),metric('identity','现任身份',0,33),metric('statistics','已获选举人数、投票人数的乡镇市选区',1,12),metric('statistics','四项独立投票统计',0,12)],
+  metrics:[metric('coverage','原宜兰县已录乡镇市选区',12,12),metric('core','原表候选人票数',33,33),metric('identity','候选人姓名与号次',33,33),metric('identity','性别',32,33),metric('identity','明示推荐政党',12,33),metric('identity','原表当选席次',12,12),metric('identity','现任身份',3,33),metric('statistics','已获选举人数、投票人数的乡镇市选区',1,12),metric('statistics','四项独立投票统计',0,12)],
   verificationReports:[yilanTownship1990Path],archiveTownships,archiveSource:src.url,archiveSecondarySource:proof.url+'#page='+proof.pdf_page,archiveDisplay:{title:'查看宜兰县逐选区候选人结果',secondary:'查看罗东镇志（当届镇长投票资料）',party:'推荐政党',partyField:'nomination_as_printed'},
-  coverageNotes:['1990-01-20 宜兰县选委会原件第1–2页。名录推荐政党原印空白21处；壮围第1号陈富莲性别未载，不作推断。','《罗东镇志》印179：镇长选举人数 '+proof.registered_voters.toLocaleString('zh-CN')+'、投票人数 '+proof.ballots_cast.toLocaleString('zh-CN')+'、公布投票率 '+proof.published_turnout_percent+'%。不与同日县议员第四区概况混用。','未取得独立有效票、无效票、其他乡镇投票概况或当届现任原件，不以候选人票差倒填。不使用现代地图。']};
+  coverageNotes:['1990-01-20 宜兰县选委会原件第1–2页。名录推荐政党原印空白21处；壮围第1号陈富莲性别未载，不作推断。','《罗东镇志》印179：镇长选举人数 '+proof.registered_voters.toLocaleString('zh-CN')+'、投票人数 '+proof.ballots_cast.toLocaleString('zh-CN')+'、公布投票率 '+proof.published_turnout_percent+'%。不与同日县议员第四区概况混用。','罗东镇志表4.3.13记黄义联任期1982.3–1990.3，三名正式候选人均非在任镇长，现任字段3项另据镇志核验；其余30人待核。未取得独立有效票、无效票及其他乡镇投票概况，不以候选人票差倒填。不使用现代地图。']};
 }
 const penghu1990ChroniclePath='sources/history-expansion/penghu-1990-review.json';
 function penghu1990ChronicleEntry(a,office,normalize){
