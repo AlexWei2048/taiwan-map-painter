@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "baseRevision": "90b7668f52c9b9c283c7880e4513702612d608d2",
+  "pollDate": "1998-12-05",
+  "nature": "regular",
+  "office": "legislative",
+  "taskIds": {"新北市／台北县": "822e7c52c23152c704dd09c6", "新竹市": "4957a99558a034b7077257a1"},
+  "sources": [
+    {"file":"tpcounty98results.pdf", "issuer":"臺北縣選舉委員會", "documentType":"地方原始选举结果清册", "url":"https://web.cec.gov.tw/api/file/e18cb648-287c-49e6-914f-c6f7ae1a1e5b.pdf", "pdfPages":[1,2,3], "printedPages":[298,299,300], "sha256":"b053dbb2775ec0bbcf6dd1338d30c99787d5794f662b1d8bdb6bfe24b524360e"},
+    {"file":"nccu98regional.html", "issuer":"政大选举研究中心", "documentType":"逐人历史票表（非签章公告）", "url":"https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%40I8888888888iii%28%28", "sha256":"33acb5438508afdfc7bae3ba50b8db3b767f26bf8ed1b362b6fcaad55b03b29e"},
+    {"file":"minutes250.pdf", "issuer":"中央選舉委員會", "documentType":"第250次会议第4案及临时动议", "url":"https://web.cec.gov.tw/api/file/9d96673d-a43b-4396-911b-e1249d531936.pdf", "pdfPages":[4,5,13,14,15], "printedPages":[150,151,159,160,161], "sha256":"822d24ed41778ffea3144e7ce89f2edc7cccc17d5e8da516d3506f8c2ba5206d"},
+    {"file":"li2009.pdf", "issuer":"中央選舉委員會", "documentType":"撤销公告第0983100049号", "url":"https://web.cec.gov.tw/api/file/bd973813-32bc-461d-9525-935b14d7b407.pdf", "pdfPages":[1,2], "sha256":"89a0155ed8ee9086cdf05575a745b82a7d28ff764d9da1b8d74fa82434f16dee"}
+  ],
+  "specificFindings":[
+    {"name":"简吉元","contestId":"legislative:1998:regional:台北县:台北县第2选区","number":25,"votes":723,"electedInitially":false,"partyRaw":"中國青年黨","evidence":"地方原表 PDF 2、印299页及政大逐人表；验证政大汇总人数漏计，保留原台北县67人"},
+    {"name":"黄建源","contestId":"legislative:1998:regional:台北市:台北市第2选区","number":26,"votes":342,"electedInitially":false,"partyRaw":"國家民主黨","evidence":"政大逐人表；该党未列入政大席次汇总的政党列"},
+    {"name":"高成炎","contestId":"legislative:1998:regional:台北市:台北市第2选区","number":29,"votes":8089,"electedInitially":false,"partyRaw":"綠色本土清新黨","evidence":"政大逐人表与现库全名一致，政大汇总得票表列綠黨；保留两种原值，台北市正式推荐原件仍待核"},
+    {"name":"李庆安","contestId":"legislative:1998:regional:台北市:台北市第2选区","number":15,"votes":86878,"electedInitially":true,"laterStatus":"original_announcement_annulled","laterStatusDate":"2009-02-13","laterAnnouncementNumber":"中選一字第0983100049號","evidence":"政大逐人表、2009撤销原件第2页回引1998-12-11中選一字第81241號；不改初次当选史实"}
+  ],
+  "withdrawal":{
+    "nameRaw":"曾如美","district":"新竹市","ballotNumber":3,"decisionDate":"1998-11-30","decision":"voting_eligibility_revoked_before_poll",
+    "ballotTreatment":"保留空白号次，其余号次原序不变；不计有效候选人，不填0票或落选。",
+    "votes":null,"electedOfficial":null,"evidence":"中选会第250次会议印159–161页，政大逐人表与现库均无第3号有效候选。该人其他届合法参选与本届无关。"
+  },
+  "firstNationwideWinnerNotice":{"date":"1998-12-11","number":"中選一字第81241號","status":"date_and_reference_verified_full_notice_not_obtained"},
+  "limitations":["地方清册不证明少数民族全域当选。","原图性别及政党推荐可核，不含投票日现任、四项投票统计或矢量范围。","本批不重复既有1998两类全国名单选举公报性别整理，未取得名单正式当选原件。"]
+}
