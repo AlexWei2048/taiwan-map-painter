@@ -17,6 +17,10 @@ for contest in (k,):
     assert len({c['name'] for c in contest['candidates']}) == len(contest['candidates'])
     assert all(set(refs) <= ids for refs in contest['fieldEvidence'].values())
     assert contest['turnout']['valid'] is None and contest['turnout']['invalid'] is None
+assert all(c['incumbent'] is False and c['name'] != k['officeholderOnPollingDay']['name'] for c in k['candidates'])
+assert k['officeholderOnPollingDay']['acting'] and k['officeholderOnPollingDay']['source'] in ids
+assert all(c['party'] == '中國國民黨' for c in k['candidates'])
+assert {c['partySource'] for c in k['candidates'] if c['number'] > 1} == set(k['fieldEvidence']['challenger_recommendation'])
 with (here / 'kinhu-2003-precincts-raw.csv').open(encoding='utf8', newline='') as f:
     rows = list(csv.DictReader(f))
 assert len(rows) == len({row['label_as_reported'] for row in rows}) == 10
@@ -39,4 +43,8 @@ if len(sys.argv) == 3:
     for id_, local_file in {'news-results':'news03.html'}.items():
         ref = next(s for s in packet['sources'] if s['id']==id_)
         assert hashlib.sha256((Path(sys.argv[2]) / local_file).read_bytes()).hexdigest() == ref['sha256']
+if len(sys.argv) >= 4:
+    for id_, local_file in {'cna-chen-zhqiang-registration':'cna515.html','kmdn-chen-yongcai-registration':'kinmen484.html','kinhu-acting-office':'tenure.html'}.items():
+        ref = next(s for s in packet['sources'] if s['id']==id_)
+        assert hashlib.sha256((Path(sys.argv[3]) / local_file).read_bytes()).hexdigest() == ref['sha256']
 print('PASS: 1 contest, 3 candidates, 10 raw precinct rows, known +10 discrepancy isolated')

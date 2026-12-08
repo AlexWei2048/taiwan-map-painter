@@ -47,6 +47,27 @@
       "level": "contemporary_reporting",
       "url": "https://www.kmdn.gov.tw/1117/1271/1272/113445/",
       "locator": "登记报道；三名参选人为男性；报道中的个人党籍不得视为正式推荐关系"
+    },
+    {
+      "id": "cna-chen-zhqiang-registration",
+      "level": "contemporary_registration_report_explicit_recommendation",
+      "url": "https://www.matsu-news.gov.tw/news/article/165515",
+      "locator": "中央社2003-05-12首日登记，当届县选委会受理登记；正文明确陳志強获中国国民党推荐",
+      "sha256": "5677826e453cfbd04c1c05648e0cda4bf93b3278b1ea673bb7a24d6cd1ba6182"
+    },
+    {
+      "id": "kmdn-chen-yongcai-registration",
+      "level": "contemporary_registration_report_explicit_recommendation",
+      "url": "https://www.kmdn.gov.tw/1117/1271/1272/113484/?cprint=pt",
+      "locator": "金门日报2003-05-14正文，陳永財、李成義前一日赴选委会完成登记，各列中国国民党推荐",
+      "sha256": "fe1fc1efbdc4f3b8beb6c380cd82a1bdd4c8fc5ce95c99506b5e163abe2f8e7e"
+    },
+    {
+      "id": "kinhu-acting-office",
+      "level": "official_town_history",
+      "url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+      "locator": "第八届沿革：陳雲軒2003-03-01起代理，至2003-07-11李成義就任，覆盖6月28日投票日",
+      "sha256": "27ddedf77350a1498ee7f84bebcf1fb0b4de2f54d63be166dfa32d61fbf762b7"
     }
   ],
   "contests": [
@@ -69,25 +90,32 @@
           "gender": "男",
           "party": "中國國民黨",
           "elected": true,
-          "incumbent": null
+          "incumbent": false,
+          "incumbentSource": "kinhu-acting-office"
         },
         {
           "name": "陳志強",
           "number": 2,
           "votes": 1246,
           "gender": "男",
-          "party": null,
+          "party": "中國國民黨",
           "elected": false,
-          "incumbent": null
+          "incumbent": false,
+          "incumbentSource": "kinhu-acting-office",
+          "partySource": "cna-chen-zhqiang-registration",
+          "partySourceStatus": "contemporaneous-registration-report-original-pending"
         },
         {
           "name": "陳永財",
           "number": 3,
           "votes": 1403,
           "gender": "男",
-          "party": null,
+          "party": "中國國民黨",
           "elected": false,
-          "incumbent": null
+          "incumbent": false,
+          "incumbentSource": "kinhu-acting-office",
+          "partySource": "kmdn-chen-yongcai-registration",
+          "partySourceStatus": "contemporaneous-registration-report-original-pending"
         }
       ],
       "turnout": {
@@ -127,6 +155,13 @@
         ],
         "reported_turnout_pct": [
           "news-results"
+        ],
+        "challenger_recommendation": [
+          "cna-chen-zhqiang-registration",
+          "kmdn-chen-yongcai-registration"
+        ],
+        "incumbent": [
+          "kinhu-acting-office"
         ]
       },
       "reportedTurnoutPct": 46.8,
@@ -140,10 +175,24 @@
         "reportedContestAggregate": 1657,
         "difference": 10,
         "disposition": "withhold_precinct_dataset"
+      },
+      "officeholderOnPollingDay": {
+        "name": "陳雲軒",
+        "acting": true,
+        "source": "kinhu-acting-office"
       }
     }
   ],
   "relatedOpenPrsExcluded": [
     125
-  ]
+  ],
+  "incrementalReview": {
+    "baseMain": "9758b20b1f8acecdc57933c5b4a7fd6d4277065b",
+    "previousResearchHead": "0fd9a3f120de645d69b448c7d021c4895a0db1ad",
+    "newFields": {
+      "party": 2,
+      "incumbent": 3
+    },
+    "scope": "Only field delta; existing result rows and aggregate figures unchanged."
+  }
 }
