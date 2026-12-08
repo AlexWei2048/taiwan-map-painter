@@ -531,7 +531,7 @@ test('Xizhou 2008 actually voted and the proven winner is partial data, not a co
  assert.equal(c.scheduledSeats,1);assert.equal(c.candidates,null);assert.equal(c.turnout,null);
  assert.equal(c.partial_candidate_returns.rosterComplete,false);
  assert.equal(c.partial_candidate_returns.expectedCandidates,3);
- assert.deepEqual(c.partial_candidate_returns.rows.map(x=>[x.name,x.number,x.votes,x.elected]),[['呂炉山',null,5331,true],['林連堂',null,null,false]]);
+ assert.deepEqual(c.partial_candidate_returns.rows.map(x=>[x.name,x.number,x.votes,x.elected]),[['呂炉山',null,5331,true],['林連堂',null,null,false],['江淑芬',null,null,null]]);
  assert.deepEqual(c.partial_candidate_returns,source.partial_candidate_returns);
  assert.equal(c.partial_candidate_returns.verifiedWinnerVoteEvidence.meeting,254);
 });
