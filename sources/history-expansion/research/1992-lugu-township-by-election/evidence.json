@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "scope": "research-only",
+  "baselineMain": "09200754c2484f4e91abeae33d303229ef0c04bb",
+  "proposedContestId": "by:township:1992-10-03:南投县:鹿谷鄉",
+  "taskRefs": {
+    "existing": [],
+    "proposed": [
+      "by:township:1992-10-03:南投县:鹿谷鄉#tickets"
+    ]
+  },
+  "evidenceStatus": "official-retrospective-summary",
+  "contest": {
+    "county": "南投县",
+    "district": "鹿谷鄉",
+    "office": "township",
+    "nature": "by-election",
+    "term": 11,
+    "date": "1992-10-03",
+    "scheduledSeats": 1
+  },
+  "source": {
+    "publisher": "南投县政府主计处（数据注明来自南投县选委会）",
+    "title": "南投縣96年統計要覽",
+    "url": "https://www.nantou.gov.tw/upload/100565_1.rar",
+    "catalogUrl": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
+    "archiveSha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+    "member": "96年/原始檔/3行政組織/3-11.xls",
+    "memberSha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb",
+    "siblingMember": "96年/原始檔/3行政組織/行政組織彙整表.xls",
+    "siblingMemberSha256": "44643004baf78653647e1252566176599abff6dbbce4dd2469f6a79c489e7457",
+    "locator": "表3-11、工作表3-11-1、第10行，印刷页3-28；第8行鹿谷鄉。另存汇整表相同行，非独立来源。"
+  },
+  "original": {
+    "label": "第11屆補選",
+    "minguoDate": [
+      81,
+      10,
+      3
+    ],
+    "electorate": 15181,
+    "candidates": 4,
+    "ballots": 9709,
+    "valid": 9582,
+    "invalid": 127,
+    "winnerAsPrinted": "林民政",
+    "partyAsPrinted": "",
+    "reportedTurnoutPercent": 63.95
+  },
+  "verified": {
+    "electorate": 15181,
+    "ballots": 9709,
+    "valid": 9582,
+    "invalid": 127,
+    "expectedCandidates": 4,
+    "winnerReported": "林民政"
+  },
+  "remaining": {
+    "electionBulletin": null,
+    "formalElectedNotice": null,
+    "candidateRoster": null,
+    "individualVotes": null,
+    "partyRecommendation": null,
+    "incumbency": null,
+    "formalBoundarySource": null
+  },
+  "decision": "接受县级官方汇编逐乡镇统计作为场次、统计和所载当选人证据；正式当选公告、完整名录与得票原表另核。网页任期日期不作投票日，定期选举票表不用于填补。"
+}
