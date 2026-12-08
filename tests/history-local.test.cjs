@@ -160,16 +160,16 @@ test('1998 council legal women quotas use the pre-1999 five-seat threshold, with
  assert.equal(contests[0].reserved_seats,null,'original snapshots remain immutable');
 });
 
-test('The partial 1994 township archive reconciles all 96 contests across nine counties',()=>{
+test('The partial 1994 township archive reconciles all 102 contests across ten counties',()=>{
  const shard=data(1994);
  const election=shard.elections.find(e=>e.office==='township');
  assert.equal(election.coverage,'partial');
- assert.deepEqual(election.counties,['台北县','高雄县','新竹县','连江县','台东县','云林县','宜兰县','花莲县','彰化县']);
+ assert.deepEqual(election.counties,['台北县','高雄县','新竹县','连江县','台东县','云林县','宜兰县','花莲县','彰化县','澎湖县']);
  const townshipContests=shard.contests.filter(c=>c.election_id===election.election_id);
- assert.equal(townshipContests.length,96);
- assert.equal(new Set(townshipContests.map(c=>c.contest_id)).size,96);
- assert.equal(townshipContests.flatMap(c=>contestants(shard,c)).length,215);
- assert.deepEqual(Object.fromEntries(election.counties.map(county=>[county,townshipContests.filter(c=>c.county_name===county).length])),{'台北县':29,'高雄县':27,'新竹县':13,'连江县':4,'台东县':2,'云林县':2,'宜兰县':12,'花莲县':1,'彰化县':6});
+ assert.equal(townshipContests.length,102);
+ assert.equal(new Set(townshipContests.map(c=>c.contest_id)).size,102);
+ assert.equal(townshipContests.flatMap(c=>contestants(shard,c)).length,229);
+ assert.deepEqual(Object.fromEntries(election.counties.map(county=>[county,townshipContests.filter(c=>c.county_name===county).length])),{'台北县':29,'高雄县':27,'新竹县':13,'连江县':4,'台东县':2,'云林县':2,'宜兰县':12,'花莲县':1,'彰化县':6,'澎湖县':6});
  const changhua=townshipContests.filter(c=>c.county_name==='彰化县');
  const expectedChanghua={'伸港乡':13932,'芬园乡':12474,'田中镇':19517,'埔盐乡':18043,'埔心乡':15089,'社头乡':18481};
  assert.deepEqual(Object.fromEntries(changhua.map(c=>[c.district_name,c.valid_votes])),expectedChanghua);
@@ -277,7 +277,7 @@ test('The partial 1994 township archive reconciles all 96 contests across nine c
   ['陈文光',6791,100,true,null]);
  assert.ok(geometry.towns.some(t=>t.county==='花莲县'&&t.name==='光复乡'));
  const extra=shard.partialTownshipReturns.slice(2);
- assert.deepEqual(extra.filter(r=>r.summary_scope==='county').map(r=>r.county),['桃園縣','臺中縣','苗栗縣','彰化縣','臺南縣']);
+ assert.deepEqual(extra.filter(r=>r.summary_scope==='county').map(r=>r.county),['桃園縣','臺中縣','苗栗縣','彰化縣','臺南縣','澎湖縣']);
  assert.deepEqual(extra.flatMap(r=>(r.profiles||[]).map(p=>p.winner_name).filter(Boolean)),
   ['邱一郎','李仁生','鍾明祥','蘇青山','陳振恭','蘇金煌','簡錦全','林中禮','許裕欽','曾文敬','曾忠義','葉滿盈','李棟樑','陳添發','黃正義','蔡居男','林進興','陳濱樹','唐鎮林','洪慶章','蔡教義','楊宗華','謝友吉','賴錫卿','許金虎','張榮昌','邱榮昌','蕭景田','鄭阿月','洪參民','洪仁欽','鄭家吉','蘇來看','陳諸讚','許先助','劉重華','廖豐志','張世和','鍾合郎','許瑞貴']);
  const luzhu=extra.find(r=>r.county==='桃園縣'&&r.profiles?.some(p=>p.town==='蘆竹鄉'));
