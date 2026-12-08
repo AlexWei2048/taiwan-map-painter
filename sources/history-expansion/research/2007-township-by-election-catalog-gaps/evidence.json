@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "checkedDate": "2026-12-08",
+  "baseMain": "4a061d1c3da9dd6d7b9541d384d4d3ce4a39e165",
+  "kind": "scope-and-catalog-research-only",
+  "sources": [
+    {
+      "key": "cec_tainan",
+      "url": "https://web.cec.gov.tw/tnec/article/13439",
+      "type": "official published election schedule",
+      "locator": "第11项：投票日；第13项：拟公告当选人名册"
+    },
+    {
+      "key": "post_vote_roundup",
+      "url": "https://talk.ltn.com.tw/article/paper/210686",
+      "type": "contemporary commentary listing contests already held, not official results",
+      "locator": "2008-05-12，列举基層補選地区的段落"
+    },
+    {
+      "key": "liuying_history",
+      "url": "https://zh.wikipedia.org/wiki/柳營區",
+      "type": "secondary roster lead",
+      "locator": "历任首长／第15届补选"
+    },
+    {
+      "key": "liuying_2008_service",
+      "url": "https://www.5ch.com.tw/news.php?act=view&id=6160",
+      "type": "contemporary reporting of service in office",
+      "locator": "2008-07-20 视察报道；不直接记载补选赢家"
+    },
+    {
+      "key": "chenggong_cna",
+      "url": "https://n.yam.com/Article/20120318311267",
+      "type": "CNA interview and retrospective electoral reporting",
+      "locator": "第15届辞职后再参加补选当选，未列投票日"
+    },
+    {
+      "key": "chenggong_web_date",
+      "url": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉#臺東縣成功鎮長補選",
+      "type": "low-confidence secondary date and candidacy lead",
+      "locator": "成功镇长补选段；所附2006年来源不能证实2007年结果"
+    },
+    {
+      "key": "renai_mjib",
+      "url": "https://www.mjib.gov.tw/FileUploads/eBooks/ff2ae3000d684aa5aefd419d21534cca/Book_file/56486d5fe7464a66a2e8760d8075e7a5.pdf#page=91",
+      "type": "official retrospective government account",
+      "locator": "PDF索引91，明载2007年5月第15届补选实际举行，不载日"
+    },
+    {
+      "key": "renai_pts",
+      "url": "https://news.pts.org.tw/article/208104",
+      "type": "retrospective broadcast reporting",
+      "locator": "2007年第15届补选张子孝当选"
+    },
+    {
+      "key": "renai_thesis",
+      "url": "https://ah.lib.nccu.edu.tw/bitstream/140.119/116001/1/900401.pdf#page=165",
+      "type": "historical study",
+      "locator": "PDF索引165，表列2007-05-25补选就职，不是投票日"
+    }
+  ],
+  "records": [
+    {
+      "caseId": "by:township:2007-12-01:台南县:柳營鄉",
+      "status": "recommend-catalog-only",
+      "date": "2007-12-01",
+      "dateBasis": "official schedule item 11 and subsequent evidence the contest took place; completed result notice not yet recovered",
+      "scheduledResultNoticeDate": "2007-12-08",
+      "county": "台南县",
+      "district": "柳營鄉",
+      "term": 15,
+      "numberOfSeats": 1,
+      "formalBallot": null,
+      "confirmedElected": null,
+      "winnerLead": {
+        "name": "吳金松",
+        "sourceKeys": [
+          "liuying_history",
+          "liuying_2008_service"
+        ],
+        "note": "secondary roster identifies him, independent report identifies him in office by July 2008, not an official elected notice"
+      },
+      "sourceKeys": [
+        "cec_tainan",
+        "post_vote_roundup"
+      ]
+    },
+    {
+      "caseId": null,
+      "status": "hold-for-polling-date-source",
+      "date": null,
+      "dateLead": "2007-04-22",
+      "dateLeadSource": "chenggong_web_date",
+      "county": "台东县",
+      "district": "成功鎮",
+      "term": 15,
+      "numberOfSeats": 1,
+      "formalBallot": null,
+      "confirmedElected": "侯武成",
+      "sourceKeys": [
+        "chenggong_cna",
+        "post_vote_roundup"
+      ],
+      "remaining": "polling date confirmed by contemporary schedule or return, candidate list, votes, turnout, party recommendation"
+    },
+    {
+      "caseId": null,
+      "status": "hold-for-polling-date-source",
+      "date": null,
+      "confirmedMonth": "2007-05",
+      "swearingDateObserved": "2007-05-25",
+      "county": "南投县",
+      "district": "仁愛鄉",
+      "term": 15,
+      "numberOfSeats": 1,
+      "formalBallot": null,
+      "confirmedElected": "張子孝",
+      "sourceKeys": [
+        "renai_mjib",
+        "renai_pts",
+        "renai_thesis"
+      ],
+      "remaining": "actual polling day, candidate list, votes, turnout, party recommendation"
+    }
+  ]
+}
