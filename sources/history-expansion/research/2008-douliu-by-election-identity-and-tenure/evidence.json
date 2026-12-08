@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "56dcc17ee0517960c74e54b270a95b22dc45fcc4",
+  "contestId": "by:township:2008-01-26:云林县:斗六市",
+  "taskIds": [
+    "by:township:2008-01-26:云林县:斗六市#tickets"
+  ],
+  "sources": {
+    "cec2002": {
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2002%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89/elcand.csv",
+      "sha256": "f717951a3e1f0c78782faaf87b3ddf14e30686eb600b2c00ff67221133a10e1e",
+      "locator": "第436行，云林县斗六市，第9列性别码1"
+    },
+    "cna2008": {
+      "url": "https://web.archive.org/web/20250322013558id_/https://www.epochtimes.com/b5/8/1/26/n1991637.htm",
+      "sha256": "9a0c5a4196b8da5a8f9d44d0d1cb77dd09f200b5a145313c6a20ec605c43316f",
+      "locator": "中央社叶子纲当日开票报道，结果段；既有票数不重报"
+    },
+    "civilJudgment": {
+      "url": "https://lawplayer.com/valuable-judgment/646b8323c3e2a9cc78b3ff72",
+      "locator": "云林地院95年度简上字49号，事实及理由二；引云林县政府95年9月8日府民行字第0950089262号函，张和平9月11日起停止市长职务，由林某代理",
+      "sha256": "91cf2a265f9e2b796c8e86b22f33439efefe4fe8b412977a8204c44ffcfeed99"
+    },
+    "contemporaneousTenure": {
+      "url": "https://www.npf.org.tw/1/3895",
+      "sha256": "1d5fd669e858adaa21df080a1d8a52b2b85ae958438e48e19e51240feac3811a",
+      "locator": "2008-02-04文章第三段：张和平2007年11月辞职，2008-01-26再参选"
+    },
+    "countyMinutes": {
+      "url": "https://web.cec.gov.tw/api/file/82bdd506-2d02-4e53-9f7e-ba842b0b0d7b.pdf#page=2",
+      "sha256": "b02a6c2ac73a817fad92a473a49bb70bd2c4796b7f92d782ff692e3a30173244",
+      "locator": "PDF第2页，审定结果清册与当选人名录；网络版无附件"
+    },
+    "countyBiography": {
+      "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=212775",
+      "locator": "2015年县府履历明确林源泉曾任斗六代理市长，未列具体起讫"
+    }
+  },
+  "suggestions": [
+    {
+      "candidate": "陳慶興",
+      "field": "gender",
+      "existingValue": null,
+      "value": "男",
+      "status": "cross-checked-other-records",
+      "evidence": [
+        "cec2002",
+        "cna2008"
+      ],
+      "identity": "2002与2005均与张和平同场竞选同县同市同职务，2002原始表及main 2005正式记录性别一致；2008同期报道证实同市同职参选。不移用旧号次、党别或得票。"
+    },
+    {
+      "candidate": "張和平",
+      "field": "incumbent_at_election",
+      "existingValue": null,
+      "value": false,
+      "status": "court-and-contemporaneous-cross-check",
+      "evidence": [
+        "civilJudgment",
+        "contemporaneousTenure",
+        "cna2008"
+      ],
+      "reason": "法院载有停职和派代；同期明确2007年11月辞职，补选前并未履职；不可把过往当选或补选连任当作投票日在任。"
+    }
+  ],
+  "unresolved": [
+    "当届原始公报和完整结果清册、全部号次、正式推荐、投票四项",
+    "其余三人的投票日现任字段暂不提出变更，待取得覆盖具体任期的派代或交接原件"
+  ],
+  "unrelatedBlocker": {
+    "taskId": "7953adec0ae98e28ecc1e904",
+    "contestId": "1998-council:新竹县:mountain:第11选举区",
+    "scope": "宝山乡",
+    "status": "source-conflict-not-for-import",
+    "source": {
+      "url": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/%E5%B1%B1%E5%8E%9F/elprof.csv",
+      "sha256": "cdcbdf7ba243279cc1e685e6e3a2ee9e1e7ebbe3c10dd9c907ea107c9ffcc044",
+      "locator": "县004，区11，乡011；第7到10列依次为有效、无效、投票、选举人数"
+    },
+    "valuesAsPrinted": {
+      "valid": 5,
+      "invalid": 2,
+      "ballots": 7,
+      "registered": 6
+    },
+    "districtRegistered": 4018,
+    "otherTownsRegisteredSum": 4012,
+    "note": "4018−4012=6，仅重现同源异常，不能修为7。TaiwanVotes也不展示这场宝山乡投票率；政大学位论文参考书目指向新竹县／市选委会历届选举实录，未取得当届正式分乡表。",
+    "nextSource": "https://thesis.lib.nccu.edu.tw/thesis/detail/c6ecc093ede47e0de9dc045e6177e52b/?seq=6"
+  }
+}
