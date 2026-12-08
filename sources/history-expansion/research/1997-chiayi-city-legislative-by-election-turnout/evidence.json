@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "d38a24951f1b78e960010501f254e7ba9271da37",
+  "contestId": "by:legislative:1997-11-29:嘉义市:all",
+  "taskId": "by:legislative:1997-11-29:嘉义市:all#turnout",
+  "electionDate": "1997-11-29",
+  "office": "legislative",
+  "term": 3,
+  "county": "嘉义市",
+  "level": "contest",
+  "sources": {
+    "cna": {
+      "url": "https://groups.google.com/g/alt.chinese.text.big5/c/nAKjwo4DKKY",
+      "file": "cna97.html",
+      "sha256": "ca2f06cc570939fdc152848a046588e83e63fd67fb6ebd0fed819f713a622d7d",
+      "type": "contemporary-wire-republication",
+      "locator": "《九七年十一月廿九日 民主進步黨相關新聞 之四》第88则，中央社馮昭嘉义市11月29日电；不是同日市长票"
+    },
+    "cec234": {
+      "url": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
+      "file": "cec97.pdf",
+      "sha256": "2395b5647109ab936db61502ddd5ea2518f41e693277efe71e8f7fe914b7dbf4",
+      "type": "official-minutes-on-results",
+      "locator": "第234次会议 PDF第2页、印刷第118页，讨论事项第2、3案"
+    },
+    "cec231": {
+      "url": "https://web.cec.gov.tw/api/file/bf63867b-58d1-42fc-b2f3-d07b74b3db2f.pdf#page=18",
+      "file": "cec232.pdf",
+      "sha256": "b11a06c4b647b5d73554444fb4b897996a42ecdab006a5e874cf87dcffae7c7e",
+      "type": "official-minutes-on-election-notice",
+      "locator": "合并PDF第18–19页（印刷92–93页、第231次会议第4案，并非封面检索所示第232次会议）"
+    }
+  },
+  "turnout": {
+    "electorate": 177171,
+    "ballots": 118243,
+    "valid": 114417,
+    "invalid": 3826,
+    "reportedTurnoutPercent": 66.74
+  },
+  "fieldProvenance": {
+    "electorate": "cna-reported-exact",
+    "valid": "cna-reported-exact-and-cec-candidate-sum",
+    "invalid": "cna-reported-exact",
+    "ballots": "derived-exact-valid-plus-invalid",
+    "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+  },
+  "candidatesCrosscheck": [
+    {
+      "name": "蔡同榮",
+      "party": "民主進步黨",
+      "votes": 63801,
+      "elected": true
+    },
+    {
+      "name": "黃敏惠",
+      "party": "中國國民黨",
+      "votes": 50616,
+      "elected": false
+    }
+  ],
+  "designation": {
+    "nameOriginal": "台灣省第二十選舉區嘉義市",
+    "historicalNumber": 20,
+    "publicationOfElectionNoticeScheduled": "1997-09-29",
+    "publicationOfWinnerNoticeScheduled": "1997-12-04",
+    "previousHolder": "蕭萬長",
+    "resignedDate": "1997-09-01",
+    "status": "official-minutes-no-contest-id-change"
+  },
+  "remaining": [
+    "省选委会正式统计原件",
+    "两名候选号次",
+    "嘉义市分区和分所得票"
+  ]
+}
