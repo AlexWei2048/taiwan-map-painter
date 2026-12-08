@@ -1,0 +1,4 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),H=require('../history-coverage.js'),A=require('../history-early-local-archive.js');
+const fetcher=async p=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(__dirname,'..',p),'utf8'))});
+test('1990 Kinmen verified partial winners and county figures never impersonate a complete return',async()=>{const r=await H.loadEarlyLocalCoverage('township',1990,undefined,fetcher),c=r.counties.find(x=>x.county==='金门县');assert.equal(c.status,'partial_verified');assert.equal(c.rosterVerified,false);assert.deepEqual(c.kinmen1990PartialReturns.winners.map(x=>x.votes),[6306,3266,2909,2240,1246]);assert.equal(c.kinmen1990PartialReturns.countyProfile.candidateCount,9);assert.equal(c.kinmen1990PartialReturns.countyProfile.validVotes,null);assert(!A.records(r).some(x=>x.county==='金门县'));});
