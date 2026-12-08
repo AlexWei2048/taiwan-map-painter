@@ -25,7 +25,7 @@ test('1990 Yilan township statistics cannot be conflated with same-day council d
 });
 
 test('Luodong 1990 incumbent fields use exact historical term and three unchanged official rows',()=>{
- const A=require('../history-early-local-archive.js'), e=C.yilanTownship1990Coverage(y), rows=A.records({office:'township',year:1990,counties:[e]}), target=rows.filter(x=>x.district==='罗东镇');
+ const A=require('../history-early-local-archive.js'), e=C.yilanTownship1990Coverage(y), rows=A.records({office:'township',year:1990,counties:[e]}), target=rows.filter(x=>/^[羅罗]东镇$/.test(x.district));
  assert.equal(rows.length,33);assert.equal(target.length,3);assert.deepEqual(target.map(x=>x.votes),[5493,9245,8548]);assert(target.every(x=>x.incumbent===false&&x.incumbentSource.officeholder==='黃義聯'));assert.equal(rows.filter(x=>x.incumbent!==null).length,3);
  const copy=structuredClone(y);copy.luodong_chronicle.incumbent_review.officeholder='陳國賢';assert.throws(()=>C.yilanTownship1990Coverage(copy));
 });
