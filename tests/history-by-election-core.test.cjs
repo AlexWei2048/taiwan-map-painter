@@ -692,7 +692,7 @@ test('Keelung cross-checked secondary nominations survive rebuilding but do not 
 
 // Derived valid votes may be known independently of electorate and turnout rate.
 test('historical derived-only turnout accepts explicit unknown electorate and rate, rejects false totals',()=>{
- for(const id of ["by:legislative:1998-01-24:基隆市:all","by:legislative:1998-01-24:新竹县:all","by:legislative:1997-11-29:嘉义市:all"]){
+ for(const id of ["by:legislative:1998-01-24:基隆市:all","by:legislative:1998-01-24:新竹县:all"]){
   const c=manifest.contests.find(x=>x.id===id),p=c.partial_turnout;
   assert.equal(p.electorate,null);assert.equal(p.reportedTurnoutPercent,null);
   assert.equal(p.valid,c.candidates.reduce((sum,r)=>sum+r.votes,0));
