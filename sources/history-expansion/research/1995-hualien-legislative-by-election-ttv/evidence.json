@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "8b08e5562a1338697714926797c8ea414d1bbf23",
+  "contestId": "by:legislative:1995-03-12:花莲县:all",
+  "taskId": "by:legislative:1995-03-12:花莲县:all#primary-source",
+  "evidence": {
+    "nomination": {
+      "url": "https://web.archive.org/web/20181214070553id_/http://memory.ncl.edu.tw/tm_cgi/hypage.cgi?HYPAGE=toolbox_vnews_detail.hpg&dtd_id=8&project_id=news&subject_name=%E8%87%BA%E7%81%A3%E6%96%B0%E8%81%9E%E5%BD%B1%E9%9F%B3%E8%B3%87%E6%96%99&xml_id=0000112237",
+      "locator": "新闻内容，1995-02-07，登记 ttv084074",
+      "sourceKind": "国图所藏同期台视新闻编目摘要",
+      "sha256": "aca7967004063b38b3c74b5d865ec36e7496c3c49ea94b603accfede4111f373"
+    },
+    "result": {
+      "url": "https://web.archive.org/web/20161013220710id_/http://dava.ncl.edu.tw/MetadataInfo.aspx?funtype=0&id=388249",
+      "locator": "内容简介，1995-03-12，国图数字影音档号388249",
+      "sourceKind": "国图所藏同期台视新闻编目摘要",
+      "sha256": "66c0b5de6c92ded21717a65299f5e670e2d60c333808a18cdebee52d9ae2180e"
+    },
+    "chronology": {
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=8",
+      "locator": "PDF第8页，84.01.20和84.03.12",
+      "sourceKind": "中选会大事纪",
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e"
+    },
+    "officialVolumeIndex": {
+      "url": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=2",
+      "locator": "PDF第2页，编号14",
+      "sourceKind": "花莲县选委会选举实录索引",
+      "sha256": "664247da59a9c9862ccec2ce9e23fe5529d0b85e74fab0ae332b0ad6363c7ef6"
+    }
+  },
+  "announcementDate": "1995-01-20",
+  "pollingDate": "1995-03-12",
+  "officialVolumeTitle": "台灣省第15選舉區花蓮縣選出之第2屆立法委員補選",
+  "candidateFieldEvidence": [
+    {
+      "number": 3,
+      "name": "吳國棟",
+      "field": "party",
+      "existingValue": "中國國民黨",
+      "evidenceIds": [
+        "nomination"
+      ],
+      "finding": "同期摘要直接称该人是国民党提名人；非正式签章推荐书。"
+    },
+    {
+      "number": 2,
+      "name": "張偉",
+      "field": "elected",
+      "existingValue": true,
+      "evidenceIds": [
+        "result"
+      ],
+      "finding": "当天台视报道明确当选；不代替正式审定。"
+    },
+    {
+      "number": 2,
+      "name": "張偉",
+      "field": "party",
+      "existingValue": "無黨籍",
+      "evidenceIds": [
+        "nomination",
+        "result"
+      ],
+      "finding": "同期确认违纪参选、选举报道提及被开除党籍，与已有无党推荐记录相符；并非完整正式推荐清册。"
+    }
+  ],
+  "nonImport": [
+    "不增改已有票数、号次、统计、性别或正式状态。",
+    "两份台视材料仅核查公开编目摘要，未核查影像本身；同一媒体不计两个独立报道机构。",
+    "黄钦群的民进党提名已由党务公告证实，非新增。"
+  ],
+  "remaining": [
+    "正式当选公告和完整逐人选票清册",
+    "13乡镇市分项票数和统计",
+    "1号黄钦群性别"
+  ]
+}
