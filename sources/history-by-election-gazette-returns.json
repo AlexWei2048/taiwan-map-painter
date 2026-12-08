@@ -9628,7 +9628,7 @@
       {
         "number": 3,
         "name": "蔡鋒河",
-        "gender": null,
+        "gender": "男",
         "party": "無黨籍",
         "votes": 2036,
         "elected": false,
@@ -9637,27 +9637,37 @@
           "https://web.archive.org/web/20160305015216id_/http://www.taiwannews.com.tw/etn/news_content.php?id=1709741"
         ],
         "vote_source_status": "contemporaneous-administrative-count-relayed-by-CNA",
-        "vote_evidence_report": "sources/history-expansion/research/2011-jiji-by-election-returns-provenance/evidence.json"
+        "vote_evidence_report": "sources/history-expansion/research/2011-jiji-by-election-returns-provenance/evidence.json",
+        "gender_sources": [
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+          "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571",
+          "https://web.cec.gov.tw/ntec/article/2492"
+        ],
+        "gender_evidence": {
+          "source": "https://web.cec.gov.tw/ntec/article/2492",
+          "documentNumber": "投選一字第1003150145號",
+          "candidatesTotal": 3,
+          "candidatesMale": 3,
+          "candidatesFemaleRaw": "-",
+          "method": "deduced-from-exhaustive-official-count-and-official-roster",
+          "sourceReports": [
+            "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+            "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571"
+          ],
+          "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json"
+        }
       }
     ],
-    "turnout": null,
+    "turnout": {
+      "electorate": 9473,
+      "ballots": 5619,
+      "valid": 5512,
+      "invalid": 107
+    },
     "result_source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
     "winner_source": "https://web.cec.gov.tw/ntec/article/4086",
-    "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。投選一字第1003150145號公告核实全三人姓名及号次；当届选前报道确认三人均未获政党推荐。陈荣森性别保留既有2022年同镇同人公告证据；蔡锋河性别未获直接证据。其余两人既有票数来自次级资料，待核官方全票表。2011年9月9日正式公告确认选举人数9,473，第258次会议确认投票率59.32%，两者分开留源，不推算三项缺失票数。 2026-12-08：#437 中央社2011-09-17当日引镇公所开票统计，三人票数一致，落选两人增加同期来源；正式原票表仍待核，不把5512作正式有效票。",
-    "partial_turnout": {
-      "electorate": 9473,
-      "ballots": null,
-      "valid": null,
-      "invalid": null,
-      "reportedTurnoutPercent": 59.32,
-      "status": "official-electorate-rate-only",
-      "sources": [
-        "https://web.cec.gov.tw/ntec/article/2514",
-        "https://web.cec.gov.tw/ntec/article/52224"
-      ],
-      "notes": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。"
-    },
-    "turnout_source": "https://web.cec.gov.tw/ntec/article/2514",
+    "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。投選一字第1003150145號公告核实全三人姓名及号次；当届选前报道确认三人均未获政党推荐。陈荣森性别保留既有2022年同镇同人公告证据；蔡锋河此前性别未获直接证据，后续据官方全员统计与名录合证。其余两人既有票数来自次级资料，待核官方全票表。2011年9月9日正式公告确认选举人数9,473，第258次会议确认投票率59.32%，两者分开留源，不推算三项缺失票数。 2026-12-08：#437 中央社2011-09-17当日引镇公所开票统计，三人票数一致，落选两人增加同期来源；正式原票表仍待核，不把5512作正式有效票。 2026-12-08：#478 南投县政府100、101年统计要览/年报表3-11第36行原件转录，两版同一发布机构。主聊天复阅两版出版入口，未重新下载RAR；按原始单元格转录与当前三人票数精确对账。三项统计直接记载，非投票率反推；完整官方名单三人与年报候选3男0女合证蔡鋒河为男，非按姓名或逐人公报推测。两笔落选票仍为同期报道来源，正式开票清册待核。",
+    "turnout_source": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
     "candidate_roster_evidence": {
       "source": "https://web.cec.gov.tw/ntec/article/2492",
       "documentNumber": "投選一字第1003150145號",
@@ -9675,6 +9685,29 @@
           "蔡鋒河"
         ]
       ]
+    },
+    "previous_partial_turnout": {
+      "electorate": 9473,
+      "ballots": null,
+      "valid": null,
+      "invalid": null,
+      "reportedTurnoutPercent": 59.32,
+      "status": "official-electorate-rate-only",
+      "sources": [
+        "https://web.cec.gov.tw/ntec/article/2514",
+        "https://web.cec.gov.tw/ntec/article/52224"
+      ],
+      "notes": "投選一字第10031501681號确认选举人数9,473；第258次会议确认投票率59.32%。投票人数、有效票、无效票原表未取得，不从四舍五入的投票率反推。"
+    },
+    "turnout_evidence": {
+      "method": "official-yearbook-exact-tally",
+      "sources": [
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+        "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100571"
+      ],
+      "locator": "表3-11第36行",
+      "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
+      "reportedTurnoutPercent": 59.32
     }
   },
   "by:mayor:2007-05-12:基隆市:all": {
@@ -12489,7 +12522,51 @@
       "districtNumber": 5,
       "electorate": "unknown",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第11届第5区名录同列两人；第7次临时会之后的纪事明确标为补选议员并记宣誓。相邻的第2区陈淑玲离任不作为第5区出缺。两人性别对照2005同选区正式资料。",
+        "rows": [
+          {
+            "number": null,
+            "name": "王啟敏",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "incumbent": null,
+            "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
+            "identitySources": [
+              "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "genderSource": "assets/history-local-2005.json",
+            "reportedElected": true,
+            "winnerSource": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json"
+          },
+          {
+            "number": null,
+            "name": "陳長源",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "incumbent": null,
+            "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
+            "identitySources": [
+              "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "genderSource": "assets/history-local-2005.json",
+            "reportedElected": true,
+            "winnerSource": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json"
+          }
+        ]
+      },
+      "source_notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第11届第5区名录同列两人；第7次临时会之后的纪事明确标为补选议员并记宣誓。相邻的第2区陈淑玲离任不作为第5区出缺。两人性别对照2005同选区正式资料。"
     }
   },
   "by:council:1988-08-06:屏东县:13": {
@@ -12504,7 +12581,34 @@
       "districtNumber": 13,
       "electorate": "unknown",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第14次临时会明称补选议员柯炳炎宣誓；同一网页的第13区名录作柯柄炎；采用宣誓段原字，并用1994年同区候选人原名及性别核对，不输入精确宣誓日期。",
+        "rows": [
+          {
+            "number": null,
+            "name": "柯炳炎",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "incumbent": null,
+            "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=4",
+            "identitySources": [
+              "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "genderSource": "assets/history-local-1994-council.json",
+            "reportedElected": true,
+            "winnerSource": "https://web.archive.org/web/20220621024806id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=30b6d2c3-7f3f-800a-dbaf-46cbc6f563a5",
+            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
+            "sourceVariant": "柯柄炎"
+          }
+        ]
+      },
+      "source_notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 第14次临时会明称补选议员柯炳炎宣誓；同一网页的第13区名录作柯柄炎；采用宣誓段原字，并用1994年同区候选人原名及性别核对，不输入精确宣誓日期。"
     }
   },
   "by:council:1995-09-23:台东县:13": {
@@ -12534,7 +12638,33 @@
       "districtNumber": 16,
       "electorate": "unknown",
       "source_url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=9",
-      "catalogSourceType": "supplemental-official-return"
+      "catalogSourceType": "supplemental-official-return",
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 中选会报告确认第16区投票与省选委会公告日期；县议会载杜靜男去世、沙本賞宣誓，正好与同届第16区唯一席次易主吻合。1994定期清册同区提供原姓名、性别、席位及山地霧臺鄉身份线索，不搬运票数和党籍。",
+        "rows": [
+          {
+            "number": null,
+            "name": "沙本賞",
+            "gender": "男",
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "incumbent": null,
+            "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=9",
+            "identitySources": [
+              "https://web.archive.org/web/20220621024757id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=f28cae16-dcd0-465e-296a-278e286a53dd",
+              "https://data.cec.gov.tw/選舉資料庫/votedata.zip"
+            ],
+            "genderSource": "assets/history-local-1994-council.json",
+            "reportedElected": true,
+            "winnerSource": "https://web.archive.org/web/20220621024757id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=f28cae16-dcd0-465e-296a-278e286a53dd",
+            "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json"
+          }
+        ]
+      },
+      "source_notes": "2026-12-08：采纳研究 #447 的屏东县议会第11/13届概况及宣誓纪事转录；本轮无法独立重新打开网页存档，故仅记已报道的当选人姓名，不将其视为正式当选公告。性别按最新主线1994或2005同县同区原始候选资料逐人复核。正式当选、现任、得票、号次、推荐、应补席次及补选法定范围留待当届原件。 中选会报告确认第16区投票与省选委会公告日期；县议会载杜靜男去世、沙本賞宣誓，正好与同届第16区唯一席次易主吻合。1994定期清册同区提供原姓名、性别、席位及山地霧臺鄉身份线索，不搬运票数和党籍。"
     }
   },
   "by:council:1999-04-17:台南县:8": {
