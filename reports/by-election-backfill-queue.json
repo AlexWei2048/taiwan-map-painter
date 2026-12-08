@@ -3,10 +3,10 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-08",
-  "taskCount": 103,
-  "affectedContests": 62,
+  "taskCount": 104,
+  "affectedContests": 63,
   "byOffice": {
-    "township": 46,
+    "township": 47,
     "council": 39,
     "legislative": 14,
     "mayor": 4
@@ -25,7 +25,7 @@
     "2003": 6,
     "2004": 8,
     "2006": 2,
-    "2007": 22,
+    "2007": 23,
     "2008": 10,
     "2011": 5,
     "2016": 1,
@@ -34,7 +34,7 @@
     "2024": 1
   },
   "byField": {
-    "tickets": 31,
+    "tickets": 32,
     "primary-source": 12,
     "turnout": 15,
     "town": 15,
@@ -43,7 +43,7 @@
     "number": 5
   },
   "byPriority": {
-    "1": 31,
+    "1": 32,
     "2": 27,
     "3": 15,
     "4": 30
@@ -82,7 +82,7 @@
         "count": 10
       }
     ],
-    "supplemental": 117,
+    "supplemental": 118,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -91,14 +91,14 @@
     }
   },
   "total": {
-    "known": 164,
+    "known": 165,
     "tickets": {
       "checked": 133,
-      "expected": 164
+      "expected": 165
     },
     "turnout": {
       "checked": 118,
-      "expected": 164
+      "expected": 165
     },
     "town": {
       "checked": 45,
@@ -135,7 +135,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 103
+    "pendingTasks": 104
   },
   "offices": {
     "legislative": {
@@ -276,14 +276,14 @@
       "pendingTasks": 39
     },
     "township": {
-      "known": 86,
+      "known": 87,
       "tickets": {
         "checked": 73,
-        "expected": 86
+        "expected": 87
       },
       "turnout": {
         "checked": 65,
-        "expected": 86
+        "expected": 87
       },
       "town": {
         "checked": 0,
@@ -318,7 +318,7 @@
         "checked": 208,
         "expected": 239
       },
-      "pendingTasks": 46
+      "pendingTasks": 47
     }
   },
   "records": [
@@ -403,6 +403,22 @@
         ],
         "acceptance": "候选人2/3姓名以及正式当选票获同届证据；查阅实录或正式开票表以核第3人、全数和投票概况，不据竞选报道补齐。"
       },
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+    },
+    {
+      "taskId": "by:township:2007-12-01:台南县:柳營鄉#tickets",
+      "nature": "by-election",
+      "contestId": "by:township:2007-12-01:台南县:柳營鄉",
+      "year": 2007,
+      "date": "2007-12-01",
+      "office": "township",
+      "county": "台南县",
+      "district": "柳營鄉",
+      "field": "tickets",
+      "priority": 1,
+      "missingCount": null,
+      "source": "https://web.cec.gov.tw/tnec/article/13439",
+      "research": null,
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
     {

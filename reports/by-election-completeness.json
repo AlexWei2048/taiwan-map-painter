@@ -37,7 +37,7 @@
         "count": 10
       }
     ],
-    "supplemental": 117,
+    "supplemental": 118,
     "coverage": {
       "legislative": "partial",
       "mayor": "partial",
@@ -46,14 +46,14 @@
     }
   },
   "total": {
-    "known": 164,
+    "known": 165,
     "tickets": {
       "checked": 133,
-      "expected": 164
+      "expected": 165
     },
     "turnout": {
       "checked": 118,
-      "expected": 164
+      "expected": 165
     },
     "town": {
       "checked": 45,
@@ -90,7 +90,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 103
+    "pendingTasks": 104
   },
   "offices": {
     "legislative": {
@@ -231,14 +231,14 @@
       "pendingTasks": 39
     },
     "township": {
-      "known": 86,
+      "known": 87,
       "tickets": {
         "checked": 73,
-        "expected": 86
+        "expected": 87
       },
       "turnout": {
         "checked": 65,
-        "expected": 86
+        "expected": 87
       },
       "town": {
         "checked": 0,
@@ -273,7 +273,7 @@
         "checked": 208,
         "expected": 239
       },
-      "pendingTasks": 46
+      "pendingTasks": 47
     }
   },
   "records": [
@@ -4150,6 +4150,41 @@
       }
     },
     {
+      "id": "by:township:2007-12-01:台南县:柳營鄉",
+      "office": "township",
+      "year": 2007,
+      "date": "2007-12-01",
+      "county": "台南县",
+      "district": "柳營鄉",
+      "source": "https://web.cec.gov.tw/tnec/article/13439",
+      "catalogSourceType": "supplemental-official-return",
+      "resultSource": null,
+      "turnoutSource": null,
+      "townSource": null,
+      "sourceReview": "na",
+      "status": "missing",
+      "tickets": "pending",
+      "turnout": "pending",
+      "town": "na",
+      "towns": 0,
+      "number": {
+        "checked": 0,
+        "expected": 0
+      },
+      "gender": {
+        "checked": 0,
+        "expected": 0
+      },
+      "incumbent": {
+        "checked": 0,
+        "expected": 0
+      },
+      "party": {
+        "checked": 0,
+        "expected": 0
+      }
+    },
+    {
       "id": "by:township:2007-11-10:高雄县:鳥松鄉",
       "office": "township",
       "year": 2007,
@@ -6213,6 +6248,16 @@
       "field": "tickets",
       "priority": 1,
       "source": "https://web.cec.gov.tw/api/file/e0133a30-db76-48df-83ca-496878a58d93.html"
+    },
+    {
+      "id": "by:township:2007-12-01:台南县:柳營鄉",
+      "office": "township",
+      "date": "2007-12-01",
+      "county": "台南县",
+      "district": "柳營鄉",
+      "field": "tickets",
+      "priority": 1,
+      "source": "https://web.cec.gov.tw/tnec/article/13439"
     },
     {
       "id": "by:township:2007-11-10:高雄县:鳥松鄉",
