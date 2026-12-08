@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "66a5f59b74fb6591de7353d98c99291940fc9c3b",
+  "contestId": "by:township:2007-07-08:台北县:鶯歌鎮",
+  "taskId": "by:township:2007-07-08:台北县:鶯歌鎮#tickets",
+  "date": "2007-07-08",
+  "office": "township",
+  "nature": "by-election",
+  "county": "臺北縣",
+  "district": "鶯歌鎮",
+  "term": 15,
+  "sources": {
+    "candidateList": {
+      "url": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
+      "page": 1,
+      "sha256": "a036c0636bee2c9f3c528c9618bb63ba1307589ac43adc0c4dd534ad99b0b03d",
+      "method": "PDF 原页目视校对姓名及号次，非搜索摘要"
+    },
+    "terms": {
+      "url": "https://www.yingge.ntpc.gov.tw/home.jsp?id=c20ffc1064376a3a",
+      "locator": "組織沿革及歷屆首長一覽表／臺北縣鶯歌鎮公所，毛嘉奇及前后蘇有仁任期三行",
+      "sha256": "aadfe107f17d8e8d39858f64e8e575460108795ac1a74f5b4d734a0712a059f6",
+      "sha256Scope": "2026-12-08 fetched HTML; dynamic template may change"
+    }
+  },
+  "officeholderAtPoll": {
+    "name": "毛嘉奇",
+    "statusOriginal": "代理鎮長",
+    "periodOriginal": "96.04.24-96.07.15",
+    "start": "2007-04-24",
+    "endInclusive": "2007-07-15",
+    "incoming": {
+      "name": "蘇有仁",
+      "startOriginal": "96.07.16",
+      "start": "2007-07-16"
+    }
+  },
+  "candidateFieldUpdates": [
+    {
+      "number": 1,
+      "name": "游盛政",
+      "field": "incumbent",
+      "current": null,
+      "proposed": false
+    },
+    {
+      "number": 2,
+      "name": "蘇利昀",
+      "field": "incumbent",
+      "current": null,
+      "proposed": false
+    }
+  ],
+  "reverified": [
+    {
+      "number": 3,
+      "name": "蘇有仁",
+      "field": "incumbent",
+      "current": false,
+      "proposed": false,
+      "existingResearchPR": 433
+    }
+  ],
+  "limitations": [
+    "只核投票日是否实际担任镇长；不改变原票数、正式当选标记和此前姓名裁定。",
+    "第三人票数及全镇四项统计仍待原表；不关闭 #tickets 任务。"
+  ]
+}
