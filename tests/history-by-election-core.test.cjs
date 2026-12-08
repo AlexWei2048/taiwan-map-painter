@@ -515,7 +515,8 @@ test('Taipei County meeting 271 supplies only two by-election winners and their 
   assert.equal(p.rows.length,3);
   const w=p.rows.find(x=>x.elected===true);
   assert.deepEqual([w.name,w.votes],[name,votes]);
-  assert.ok(p.rows.filter(x=>x!==w).every(x=>x.votes===null&&x.elected===false));
+  assert.ok(p.rows.filter(x=>x!==w).every(x=>x.elected===false));
+  for(const r of p.rows.filter(x=>x!==w)){if(id.includes('鶯歌')&&r.name==='游盛政'){assert.equal(r.votes,9355);assert.deepEqual(r.voteDerivation,{winnerVotes:13663,reportedMargin:4308});assert.match(r.voteSourceStatus,/derived-official-return-pending/);}else assert.equal(r.votes,null);}
   assert.match(w.voteSource,/0793a8a9-.+#page=3$/);
   assert.deepEqual(p,copy[id].catalog.partial_candidate_returns);
   assert.ok(a.tasks.some(x=>x.id===id&&x.field==='tickets'));
@@ -617,7 +618,7 @@ test('2000 Linxi council and court evidence adds a contest without inventing tic
  const c=manifest.contests.find(row=>row.id===key),p=c.partial_candidate_returns;
  assert.equal(c.term,13);assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);assert.equal(c.turnout,null);
  assert.equal(p.rosterComplete,false);assert.equal(p.expectedCandidates,null);
- assert.deepEqual(p.rows.map(r=>[r.name,r.elected,r.number,r.votes,r.party,r.gender]),[['黃漢鉛',true,null,null,null,null]]);
+ assert.deepEqual(p.rows.map(r=>[r.name,r.elected,r.number,r.votes,r.party,r.gender]),[['黃漢鉛',true,null,null,null,'男']]);
  const evidence=require('../sources/history-by-election-gazette-returns.json')[key].catalog;
  assert.deepEqual(evidence.catalogVerification,c.catalogVerification);
  assert.deepEqual(core.validate({...manifest,contests:[c]}),[]);

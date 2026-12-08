@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "17abdd48bbf08dd66d422e23d9d8ed9a9c6a4a3e",
+  "contestId": "by:council:2007-04-15:彰化县:9",
+  "taskId": "by:council:2007-04-15:彰化县:9#tickets",
+  "date": "2007-04-15",
+  "district": {
+    "name": "第9选举区",
+    "electorate": "plains",
+    "seats": 1,
+    "regularContestId": "2005-council:彰化县:plains:第9选举区"
+  },
+  "sources": {
+    "registration": {
+      "file": "243.html",
+      "url": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+      "sha256": "793546086a73adf04004f5ba68e0a4ebebfa94231fc44db97b18c7ffb4c5120a",
+      "locator": "第243次会议捌一（一）、玖第一案，五名登记者和资格审定；列名顺序不是号次"
+    },
+    "election": {
+      "file": "244.html",
+      "url": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+      "sha256": "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+      "locator": "第244次会议捌一（一）（二）、玖第二案，2007-04-15完成投票"
+    },
+    "tenure": {
+      "file": "timeline.html",
+      "url": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+      "sha256": "31b05e3055040b8f5624341a964de321ed52ffc5b3474c0905a1310daf355f6a",
+      "locator": "第16届沿革，张新男2006-12-13解除职权，陈荣妹2007-04-26接任；‘递补’仅沿革用语，投票性质据同时代会议"
+    },
+    "roster": {
+      "file": "roster.html",
+      "url": "https://www.chcc.gov.tw/form/Details.aspx?Parser=2%2C4%2C34%2C%2C%2C%2C40",
+      "sha256": "96b091036cad1255225e766c9da4ca7341cae913092ff39ddddac300d9796efc",
+      "locator": "第16届议员名录，张新男离任栏及陈荣妹名录"
+    },
+    "regularBulletin": {
+      "file": "bulletin.pdf",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/15%E5%BD%B0%E5%8C%96%E7%B8%A3/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC3%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+      "sha256": "08c3882db6bdd33367348eb4dfe95d4cf87ee6f9ef510958c26b865aee9e59a6",
+      "locator": "PDF第1页同时印有第3及第9选区；只使用右侧第9区候选人表第5号卡照．撒都的性别栏"
+    }
+  },
+  "changes": [
+    {
+      "candidate": "陳榮妹",
+      "field": "incumbent",
+      "previous": null,
+      "proposed": false,
+      "basis": [
+        "registration",
+        "tenure",
+        "roster"
+      ],
+      "method": "same-seat documented vacancy; not a prior-winner inference"
+    },
+    {
+      "candidate": "林清和",
+      "field": "incumbent",
+      "previous": null,
+      "proposed": false,
+      "basis": [
+        "registration",
+        "tenure",
+        "roster"
+      ],
+      "method": "same-seat documented vacancy; not a prior-winner inference"
+    },
+    {
+      "candidate": "卡照‧撒都",
+      "field": "incumbent",
+      "previous": null,
+      "proposed": false,
+      "basis": [
+        "registration",
+        "tenure",
+        "roster"
+      ],
+      "method": "same-seat documented vacancy; not a prior-winner inference"
+    },
+    {
+      "candidate": "林信美",
+      "field": "incumbent",
+      "previous": null,
+      "proposed": false,
+      "basis": [
+        "registration",
+        "tenure",
+        "roster"
+      ],
+      "method": "same-seat documented vacancy; not a prior-winner inference"
+    },
+    {
+      "candidate": "高明亮",
+      "field": "incumbent",
+      "previous": null,
+      "proposed": false,
+      "basis": [
+        "registration",
+        "tenure",
+        "roster"
+      ],
+      "method": "same-seat documented vacancy; not a prior-winner inference"
+    },
+    {
+      "candidate": "卡照‧撒都",
+      "field": "gender",
+      "previous": null,
+      "proposed": "男",
+      "basis": [
+        "registration",
+        "regularBulletin"
+      ],
+      "method": "same term, district, office and exact name after punctuation normalization; cross-election verification"
+    }
+  ],
+  "remaining": [
+    "四位落选者票数、全员号码和当届登记推荐、投开票四项、独立省级正式书面结果",
+    "林清和、林信美、高明亮性别无可靠同一人且直接字段，保持空白"
+  ],
+  "excluded": "线西同日补选的已交PR #429 不纳入本批；不迁移2005年号次、推荐政党或得票。"
+}

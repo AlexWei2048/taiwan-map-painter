@@ -13960,7 +13960,12 @@
           "incumbent": false,
           "gender_sources": [
             "https://web.cec.gov.tw/api/file/3088c8fd-7b47-4598-8257-f9ec9d9c1fcb.pdf#page=5"
-          ]
+          ],
+          "vote_sources": [
+            "https://web.archive.org/web/20160305015216id_/http://www.taiwannews.com.tw/etn/news_content.php?id=1709741"
+          ],
+          "vote_source_status": "contemporaneous-administrative-count-relayed-by-CNA",
+          "vote_evidence_report": "sources/history-expansion/research/2011-jiji-by-election-returns-provenance/evidence.json"
         },
         {
           "number": 3,
@@ -13969,14 +13974,19 @@
           "party": "無黨籍",
           "votes": 2036,
           "elected": false,
-          "incumbent": false
+          "incumbent": false,
+          "vote_sources": [
+            "https://web.archive.org/web/20160305015216id_/http://www.taiwannews.com.tw/etn/news_content.php?id=1709741"
+          ],
+          "vote_source_status": "contemporaneous-administrative-count-relayed-by-CNA",
+          "vote_evidence_report": "sources/history-expansion/research/2011-jiji-by-election-returns-provenance/evidence.json"
         }
       ],
       "turnout": null,
       "geometry": null,
       "result_source": "https://zh.wikipedia.org/wiki/2011年中華民國鄉鎮市長補選",
       "winner_source": "https://web.cec.gov.tw/ntec/article/4086",
-      "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。投選一字第1003150145號公告核实全三人姓名及号次；当届选前报道确认三人均未获政党推荐。陈荣森性别保留既有2022年同镇同人公告证据；蔡锋河性别未获直接证据。其余两人既有票数来自次级资料，待核官方全票表。2011年9月9日正式公告确认选举人数9,473，第258次会议确认投票率59.32%，两者分开留源，不推算三项缺失票数。",
+      "source_notes": "南投县选委会正式公告确认嚴鴻邦当选、2079票、男、无政党推荐。投選一字第1003150145號公告核实全三人姓名及号次；当届选前报道确认三人均未获政党推荐。陈荣森性别保留既有2022年同镇同人公告证据；蔡锋河性别未获直接证据。其余两人既有票数来自次级资料，待核官方全票表。2011年9月9日正式公告确认选举人数9,473，第258次会议确认投票率59.32%，两者分开留源，不推算三项缺失票数。 2026-12-08：#437 中央社2011-09-17当日引镇公所开票统计，三人票数一致，落选两人增加同期来源；正式原票表仍待核，不把5512作正式有效票。",
       "partial_turnout": {
         "electorate": 9473,
         "ballots": null,
@@ -21072,11 +21082,11 @@
         ],
         "notes": "同届县市、选区编号唯一匹配，确认定期选举身份；不以此推定补选实际地图边界或票数。"
       },
-      "source_notes": "彰化县选委会第243次会议总干事报告列全部5名候选人；第244次会议总干事报告记2007-04-15实际投票，陳榮妹获283票当选、公布投票率60.79%，讨论第2案通过。县选委会审查通过并函报省选委会审定；县议会沿革使用「递补」措辞，择取同届选务实证认定为实际投票补选，省级公告原张仍待取。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。",
+      "source_notes": "彰化县选委会第243次会议总干事报告列全部5名候选人；第244次会议总干事报告记2007-04-15实际投票，陳榮妹获283票当选、公布投票率60.79%，讨论第2案通过。县选委会审查通过并函报省选委会审定；县议会沿革使用「递补」措辞，择取同届选务实证认定为实际投票补选，省级公告原张仍待取。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。 2026-12-08：#438 核实5位参选人在补选日均非该缺额席位现任，卡照‧撒都性别由2005年同区正式公报交叉核实；完整票表、正式推荐及统计仍待核。",
       "partial_candidate_returns": {
         "rosterComplete": true,
         "expectedCandidates": 5,
-        "notes": "彰化县选委会第243次会议总干事报告列全部5名候选人；第244次会议总干事报告记2007-04-15实际投票，陳榮妹获283票当选、公布投票率60.79%，讨论第2案通过。县选委会审查通过并函报省选委会审定；县议会沿革使用「递补」措辞，择取同届选务实证认定为实际投票补选，省级公告原张仍待取。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。",
+        "notes": "彰化县选委会第243次会议总干事报告列全部5名候选人；第244次会议总干事报告记2007-04-15实际投票，陳榮妹获283票当选、公布投票率60.79%，讨论第2案通过。县选委会审查通过并函报省选委会审定；县议会沿革使用「递补」措辞，择取同届选务实证认定为实际投票补选，省级公告原张仍待取。完整逐人开票表、候选人号次/当届推荐及投票统计原件尚缺，不从投票率推算。 2026-12-08：#438 核实5位参选人在补选日均非该缺额席位现任，卡照‧撒都性别由2005年同区正式公报交叉核实；完整票表、正式推荐及统计仍待核。",
         "rows": [
           {
             "number": null,
@@ -21095,7 +21105,11 @@
             "winnerCrosscheck": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
             "winnerSourceStatus": "county-commission-meeting",
             "voteSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
-            "genderSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html"
+            "genderSource": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+            "incumbent": false,
+            "incumbentSource": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+            "incumbentSourceStatus": "same-seat-documented-vacancy",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json"
           },
           {
             "number": null,
@@ -21104,16 +21118,27 @@
             "party": null,
             "votes": null,
             "elected": false,
-            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+            "incumbent": false,
+            "incumbentSource": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+            "incumbentSourceStatus": "same-seat-documented-vacancy",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json"
           },
           {
             "number": null,
             "name": "卡照‧撒都",
-            "gender": null,
+            "gender": "男",
             "party": null,
             "votes": null,
             "elected": false,
-            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+            "incumbent": false,
+            "incumbentSource": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+            "incumbentSourceStatus": "same-seat-documented-vacancy",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json",
+            "genderSource": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/15%E5%BD%B0%E5%8C%96%E7%B8%A3/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%AC%AC3%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+            "genderSourceStatus": "cross-checked-other-records",
+            "genderEvidenceReport": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json"
           },
           {
             "number": null,
@@ -21122,7 +21147,11 @@
             "party": null,
             "votes": null,
             "elected": false,
-            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+            "incumbent": false,
+            "incumbentSource": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+            "incumbentSourceStatus": "same-seat-documented-vacancy",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json"
           },
           {
             "number": null,
@@ -21131,7 +21160,11 @@
             "party": null,
             "votes": null,
             "elected": false,
-            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html"
+            "source": "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
+            "incumbent": false,
+            "incumbentSource": "https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28",
+            "incumbentSourceStatus": "same-seat-documented-vacancy",
+            "incumbentEvidenceReport": "sources/history-expansion/research/2007-changhua-d9-by-election-tenure/evidence.json"
           }
         ],
         "verifiedWinnerVoteEvidence": {
