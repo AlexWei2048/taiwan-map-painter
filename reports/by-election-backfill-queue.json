@@ -503,14 +503,15 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
       "research": {
-        "date": "2026-12-04",
+        "date": "2026-12-08",
         "state": "pending",
-        "findings": "台北县选委会第271次会议第3页，第三案第2、3点确认当届莺歌补选蘇有仁以13,663票当选，已依法公告当选名单。另两人票数及整场投票统计未在公开纪要中刊出，保持缺档。",
+        "findings": "台北县选委会第271次会议第3页，第三案第2、3点确认当届莺歌补选蘇有仁以13,663票当选，已依法公告当选名单。另两人票数及整场投票统计未在公开纪要中刊出，保持缺档。 2026-12-08：研究 #467；莺歌区公所历届首长表原网页复阅确认毛嘉奇2007-04-24至07-15代理镇长，投票日07-08位于该任期内。按既有官方候选名录1号游盛政、2号蘇利昀补非现任，3号原非现任不重复；本轮名单PDF未能独立重取，保留蛋卷原图指纹及前次主线核验。完整票表与四项统计仍缺。",
         "sources": [
           "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
-          "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1"
+          "https://web.cec.gov.tw/api/file/f9a2ebcd-2591-4c50-941a-4128d4333b92.pdf#page=1",
+          "https://www.yingge.ntpc.gov.tw/home.jsp?id=c20ffc1064376a3a"
         ],
-        "acceptance": "缺两名落选人得票及全场统计，不关闭票表任务。",
+        "acceptance": "仍缺第三位候选人得票、完整正式票表与投票统计；游盛政得票为同期报道差额推导，不当作原表。保持票表任务开放。",
         "verifiedWinnerVoteEvidence": {
           "source": "https://web.cec.gov.tw/api/file/0793a8a9-29d9-4de3-9549-ab2838dd4eb3.pdf#page=3",
           "sha256": "b7dd4a3e7e1dbf2d646a15abdeb257f05b9371ad1f7a928393e3cc07cbdfc4c0",
@@ -520,6 +521,13 @@
           "name": "蘇有仁",
           "votes": 13663,
           "date": "2007-07-08"
+        },
+        "incumbencyReview": {
+          "researchPR": 467,
+          "fields": 2,
+          "source": "https://www.yingge.ntpc.gov.tw/home.jsp?id=c20ffc1064376a3a",
+          "evidence": "sources/history-expansion/research/2007-yingge-by-election-incumbency/evidence.json",
+          "independentRecheck": "officeholder original webpage; roster already matched in main; PDF unavailable in current review"
         }
       },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
