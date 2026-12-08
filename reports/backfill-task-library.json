@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "efa5864bde2becec96a718e63d3ce317eec3c8ed",
+  "revision": "d2bd52332c2e5e43a921847e399f82cac4d8ff37",
   "taskCount": 6162,
   "byPriority": {
     "P0": 508,
@@ -13428,7 +13428,23 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          483
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/609/ebook/ebook_366292/pdf/full.pdf",
+            "locator": "表3-9-8 印刷3-124",
+            "sha256": "9ee9b33b21d6e6eab6ff1e1b1e0ab9a4df368baf3914c1c48a37c2abf186dc93",
+            "access": "蛋卷原图转录；本轮原件未重取，现库匹配与算术复算"
+          }
+        ],
+        "decision": "验收姓名异文校正，名录及两个身份字典同步；正式候选公告待取。",
+        "acceptance": "正式完整候选票表及适用身份字段仍待核，任务不结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -15536,10 +15552,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count、registered_voters、ballots_cast、valid_votes、invalid_votes；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          484
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/518/relfile/15275/295261/d2fa5b9a-6015-4254-9f5f-eb6abff54ead.pdf",
+            "locator": "表3-6 PDF54–55",
+            "sha256": "f3ca642b19a6b993c2dab05f178f9928742b8c4db55ca102527441171b315780",
+            "access": "蛋卷原图转录；本轮原件未重取，现库匹配与算术复算"
+          }
+        ],
+        "decision": "验收四项统计、候选总数及男女汇总，保留逐人票空缺，不重复既有当选人。",
+        "acceptance": "正式完整候选票表及适用身份字段仍待核，任务不结案。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -17150,10 +17182,26 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count、registered_voters、ballots_cast、valid_votes、invalid_votes；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          484
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/498/relfile/21004/577055/aa72d2fd-adfd-442b-87d8-35d614a13a43.pdf",
+            "locator": "表3-6 PDF55–56",
+            "sha256": "f815258c5160cb4478087960b958f29eaaff04f165e8ae59d258ae216b341928",
+            "access": "蛋卷原图转录；本轮原件未重取，现库匹配与算术复算"
+          }
+        ],
+        "decision": "验收四项统计、候选总数及男女汇总，保留逐人票空缺，不重复既有当选人。",
+        "acceptance": "正式完整候选票表及适用身份字段仍待核，任务不结案。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
@@ -18642,7 +18690,7 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count、registered_voters、ballots_cast、valid_votes、invalid_votes；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
       "research": null,
@@ -19927,7 +19975,23 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          483
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/512/relfile/16236/576023/4c5619be-e370-4a4d-ac54-2d32006baf3f.pdf",
+            "locator": "表3-6 PDF63–64",
+            "sha256": "487e312684e34aec23d63576e6035dcf4f5a3eaad5b886abd5c4c926209e96d5",
+            "access": "蛋卷原图转录；本轮原件未重取，现库匹配与算术复算"
+          }
+        ],
+        "decision": "验收四项统计、候选总数及男女汇总，保留逐人票空缺，不重复既有当选人。",
+        "acceptance": "正式完整候选票表及适用身份字段仍待核，任务不结案。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
