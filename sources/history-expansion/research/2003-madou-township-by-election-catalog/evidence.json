@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "researchId": "catalog-review:township:2003-2004:台南县:麻豆鎮",
+  "checkedMain": "71e1f314a7f6cdf71aab918b825d3d37ccd7dabd",
+  "contest": {
+    "nature": "by-election",
+    "office": "township",
+    "county": "臺南縣",
+    "district": "麻豆鎮",
+    "term": 14,
+    "seats": 1,
+    "pollingDate": null,
+    "bestSupportedPollingPeriod": "2003年底（同期回述；并非正式日期）",
+    "existsState": "confirmed_by_official_election_record_catalog_and_contemporaneous_reporting",
+    "officialContestId": null,
+    "registered_voters": null,
+    "ballots_cast": null,
+    "valid_votes": null,
+    "invalid_votes": null
+  },
+  "candidateEvidence": [
+    {
+      "candidate_name": "陳彰茂",
+      "reported_winner": true,
+      "elected_official": null,
+      "ballot_number": null,
+      "party_name": null,
+      "gender": "男",
+      "incumbent_at_election": null,
+      "votes": null,
+      "vote_share": null,
+      "sourceIds": [
+        "same-era-news",
+        "cec-2005-cross-identity"
+      ],
+      "genderEvidence": "cross_election_identity_same_town_2005_incumbent"
+    }
+  ],
+  "sources": [
+    {
+      "id": "official-book-catalog",
+      "url": "https://catalog.digitalarchives.tw/item/00/31/08/5a.html",
+      "kind": "official_election_commission_book_bibliographic_record",
+      "issuer": "臺南縣選舉委員會",
+      "controlNumber": "0000716507",
+      "publicationYear": 2004,
+      "extentPages": 348,
+      "pageLocator": "书目标题首项；正文页码未知",
+      "sha256": null,
+      "finding": "书目标题明确载麻豆镇第十四届镇长补选，亦列柳营乡八翁村村长补选；后者不是第十五届柳营乡长补选。公开页面只有书目，不用出版年代替投票年。"
+    },
+    {
+      "id": "same-era-news",
+      "url": "https://a2013.pori.hk/chinese/tw04/private/newsclips/20040308_275_TW.htm",
+      "kind": "contemporaneous_report_in_archived_press_clipping",
+      "reporter": "黃緒勳",
+      "pageLocator": "2004-03-08 剪报页面，黄绪勋麻豆报道段落",
+      "sha256": null,
+      "finding": "报道说陈彰茂于去年底当选麻豆镇补选镇长。未载投票日、正式公告、候选人数和票数。检索索引可读该段落，原站未能取到有效字节。"
+    },
+    {
+      "id": "court-time-boundary",
+      "url": "https://lawbot.tw/judgment/TNHV_95_%E9%81%B8%E4%B8%8A_14_20061205_1",
+      "kind": "published_copy_of_court_judgment",
+      "pageLocator": "台湾高等法院台南分院95年度选上字第14号，2006-12-05判决，法院查阅90–94年中秋采购签文段落",
+      "sha256": null,
+      "finding": "关于2005年第十五届选举的判决提及被上诉人于民国93年接任；这里的动作是接任，不是补选投票。与2004年3月报道回述2003年底胜选不能强行合并为同一日期；确切就职或交接时间仍待核。"
+    },
+    {
+      "id": "cec-2005-cross-identity",
+      "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "kind": "official_source_normalized_in_latest_main",
+      "pageLocator": "assets/history-local-2005.json — 2005-township:台南县:regional:麻豆镇:2",
+      "sha256": null,
+      "finding": "2005年同镇、同名且当届现任，明确列男。仅用于性别旁证，号次、推荐、得票、当届现任及法定当选标记不移用。"
+    }
+  ],
+  "acceptance": "入目录研究台账：确认存在，并保存媒体胜者和时间口径；暂不创建需精确投票日的生产场次，不补正式当选或候选人票数。",
+  "remaining": [
+    "请优先查书目 0000716507 所指选举实录中麻豆镇第十四届部分，找公告、实际投票日、候选人清册、投开票表及法定投票范围。",
+    "如书无法扫描，查原台南县选委会2003年底至2004年初审定会议纪要、选举公告或档案目录；现行数据库不能以出版年替代实投日期。"
+  ]
+}
