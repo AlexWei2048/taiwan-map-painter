@@ -3280,6 +3280,26 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  // Shared expansion loader: browser and generated audit consume the same reviewed sources.
 
 const assemblyKaohsiungCityReturnsPath='sources/history-expansion/research/1991-1996-assembly-kaohsiung-city-returns/evidence.json';
+const assembly1991LienchiangPath="sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json";
+function appendAssembly1991Lienchiang(out,p,stage,norm=defaultNorm){
+ const bad=()=>{throw Error('1991连江分乡票表凭据不符')},county=out.counties.find(x=>x.county===countyKey(norm('連江縣'),1991)),s=stage?.districts?.find(d=>d.county==='連江縣'&&d.ballot==='regional'),ts=p?.towns,st=p?.stations,cols=p?.candidateColumnOrder,ct=p?.county;
+ const names=['南竿鄉','北竿鄉','莒光鄉','東引鄉'],counts=[6,4,2,1],votes=[[854,256,223],[117,347,33],[107,101,34],[198,126,19]],iscount=x=>Number.isSafeInteger(x)&&x>=0;
+ if(out.office!=='national-assembly'||out.year!==1991||!county||!s||s.townReturns!==null||county.assembly1991LienchiangLocalReturns||p?.schemaVersion!==1||p.contest?.date!=='1991-12-21'||p.contest.county!=='連江縣'||p.contest.ballot!=='regional'||p.contest.office!=='national-assembly'||p.contest.seats!==2||p.source?.sha256!=='f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890'||ts?.length!==4||st?.length!==13||cols?.length!==3||JSON.stringify(cols.map(c=>c.number))!=='[2,3,1]'||new Set(st.map(x=>x.asPrintedScope)).size!==13)bad();
+ for(const [i,t] of ts.entries()){
+  const rows=st.filter(x=>x.town===t.town);
+  if(t.town!==names[i]||rows.length!==counts[i]||JSON.stringify(t.candidateVotes)!==JSON.stringify(votes[i])||t.candidateVotes.some((x,j)=>x!==rows.reduce((n,r)=>n+r.candidateVotes[j],0))||t.validVotes!==t.candidateVotes.reduce((n,v)=>n+v,0)||[t.ballotsCast,t.registeredVoters,t.invalidVotes].some(v=>v!==null))bad();
+ }
+ let derived=0;
+ for(const r of st){if(r.rawCandidateVotes?.length!==3||r.candidateVotes?.length!==3||r.candidateVotes.some(v=>!iscount(v)))bad();for(let j=0;j<3;j++){if(r.rawCandidateVotes[j]===null){if(r.asPrintedScope!=='橋仔'||r.town!=='北竿鄉'||j!==2||r.candidateVotes[j]!==0)bad();derived++;}else if(r.rawCandidateVotes[j]!==r.candidateVotes[j])bad();}}
+ if(derived!==1||p.borrowedOrDerived?.length!==1||p.borrowedOrDerived[0].raw!==null||p.borrowedOrDerived[0].value!==0||ct.validVotes!==2415||ct.ballotsCast!==2445||ct.invalidVotes!==30||ct.registeredVoters!==3162||ct.validVotes+ct.invalidVotes!==ct.ballotsCast||ct.turnoutPrintedPct!==77.33||Number((100*ct.ballotsCast/ct.registeredVoters).toFixed(2))!==77.32)bad();
+ for(const [i,c] of cols.entries()){const r=s.candidates.find(x=>x.number===c.number&&x.name===c.name);if(!r||r.votes!==ct.candidateVotes[i]||r.votes!==ts.reduce((n,t)=>n+t.candidateVotes[i],0))bad();}
+ if(['registered_voters','ballots_cast','valid_votes','invalid_votes'].some((k,i)=>s.statistics[k]!==[ct.registeredVoters,ct.ballotsCast,ct.validVotes,ct.invalidVotes][i]))bad();
+ const note='1991连江四乡12格候选票、13所39格（38原报转录＋桥仔1格闭合推导0），均回加至现行县级三人票。县志独立支持县级得票及当选；同期报纸扫描未能由主聊天复阅，故作为待核实来源档案，不升格为正式分乡票表，不增加县级候选人数或席次。县级报道投票率77.33%，按人数复算77.32%，原值并存。四乡选举人数、实投及无效票均缺，不借用县级统计。';
+ const metrics=[{group:'geography',label:'连江分乡候选票（同期报道待原页复核）',complete:12,total:12},{group:'geography',label:'连江投开票所票格（38转录＋1推导）',complete:39,total:39},{group:'statistics',label:'连江分乡有效票（逐人票和）',complete:4,total:4},{group:'statistics',label:'连江分乡其余三项投票统计',complete:0,total:12}];
+ for(const e of [county,out.all])addArchiveReview(e,metrics,note,[assembly1991LienchiangPath],e===county?{title:'1991连江四乡候选人得票（待复阅原报）',headers:['乡镇',...cols.map(c=>norm(c.name)),'有效票（票和）'],rows:ts.map(t=>[norm(t.town),...t.candidateVotes,t.validVotes]),links:[['同期马祖日报第2版',p.source.url],['县志公开转录','https://board.matsu.idv.tw/board_view.php?board=142&link=69967&pid=69967&start=14']]}:null);
+ county.assembly1991LienchiangLocalReturns={status:'secondary-primary-pending',towns:ts,stations:st,source:p.source,derived:p.borrowedOrDerived};return out;
+}
+
 function appendAssemblyKaohsiungCityReturns(out,proof,stage,norm=defaultNorm){
  const fail=()=>{throw Error('原高雄市代表原表核验失败')},year=out.year,ds=stage?.districts?.filter(d=>d.county==='高雄市'),city=out.counties.find(x=>x.county===countyKey(norm('高雄市'),year)),p=proof?.turnout1991,fs=proof?.turnoutFields;
  if(out.office!=='national-assembly'||![1991,1996].includes(year)||stage?.year!==year||ds?.length!==2||!city||proof?.dates?.[year]!==stage.date||fs?.join()!=='registered_voters,ballots_cast,valid_votes,invalid_votes,received_not_cast'||Object.values(proof.sources).filter(x=>x.sha256).some(x=>!/^[a-f0-9]{64}$/.test(x.sha256)))fail();
@@ -3318,6 +3338,7 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
    throw Error('扩展选举档案不支持');
   })();
   if(office==='national-assembly'&&[1991,1996].includes(year))appendAssemblyKaohsiungCityReturns(result,await readPath(assemblyKaohsiungCityReturnsPath),await readPath(year===1991?assembly1991KaohsiungCityStage:'sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json'),norm);
+  if(office==='national-assembly'&&year===1991)appendAssembly1991Lienchiang(result,await readPath(assembly1991LienchiangPath),await readPath("sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json"),norm);
   return applyExpansionStandard(result,config,readPath,norm);
  }
  // Unknown statutory rules are verification tasks, never guessed zero quotas.

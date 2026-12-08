@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "base": "71e1f314a7f6cdf71aab918b825d3d37ccd7dabd",
+  "contest": {
+    "office": "national-assembly",
+    "ballot": "regional",
+    "date": "1991-12-21",
+    "county": "連江縣",
+    "seats": 2
+  },
+  "source": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf#page=43",
+    "date": "1991-12-22",
+    "pdfPage": 43,
+    "printedPage": 2,
+    "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
+    "locators": [
+      "中段“三候選人各鄉村得票統計出爐”，逐列轉錄",
+      "左下投票率報導，引用縣選委會的人數、實投及無效票"
+    ],
+    "method": "visual transcription from contemporary newspaper reporting county election commission tabulation"
+  },
+  "geographySource": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf#page=41",
+    "date": "1991-12-21",
+    "pdfPage": 41,
+    "printedPage": 2,
+    "locator": "同日投票公告报道，明列十三所，南竿六所、北竿四所、莒光兩所、東引一所"
+  },
+  "candidateColumnOrder": [
+    {
+      "number": 2,
+      "name": "楊綏生"
+    },
+    {
+      "number": 3,
+      "name": "王慈官"
+    },
+    {
+      "number": 1,
+      "name": "劉秋貴"
+    }
+  ],
+  "candidateOrderSource": "现有县级名单；本报未以文章顺序替代号次",
+  "stations": [
+    {
+      "town": "南竿鄉",
+      "asPrintedScope": "介壽村",
+      "rawCandidateVotes": [
+        354,
+        61,
+        84
+      ],
+      "candidateVotes": [
+        354,
+        61,
+        84
+      ]
+    },
+    {
+      "town": "南竿鄉",
+      "asPrintedScope": "復興村",
+      "rawCandidateVotes": [
+        189,
+        12,
+        18
+      ],
+      "candidateVotes": [
+        189,
+        12,
+        18
+      ]
+    },
+    {
+      "town": "南竿鄉",
+      "asPrintedScope": "經澤村",
+      "rawCandidateVotes": [
+        55,
+        102,
+        15
+      ],
+      "candidateVotes": [
+        55,
+        102,
+        15
+      ]
+    },
+    {
+      "town": "南竿鄉",
+      "asPrintedScope": "清水村",
+      "rawCandidateVotes": [
+        59,
+        23,
+        10
+      ],
+      "candidateVotes": [
+        59,
+        23,
+        10
+      ]
+    },
+    {
+      "town": "南竿鄉",
+      "asPrintedScope": "仁愛、津沙村",
+      "rawCandidateVotes": [
+        96,
+        23,
+        27
+      ],
+      "candidateVotes": [
+        96,
+        23,
+        27
+      ]
+    },
+    {
+      "town": "南竿鄉",
+      "asPrintedScope": "馬祖、珠螺、四維",
+      "rawCandidateVotes": [
+        101,
+        35,
+        69
+      ],
+      "candidateVotes": [
+        101,
+        35,
+        69
+      ]
+    },
+    {
+      "town": "北竿鄉",
+      "asPrintedScope": "塘岐、后沃",
+      "rawCandidateVotes": [
+        81,
+        186,
+        15
+      ],
+      "candidateVotes": [
+        81,
+        186,
+        15
+      ]
+    },
+    {
+      "town": "北竿鄉",
+      "asPrintedScope": "橋仔",
+      "rawCandidateVotes": [
+        1,
+        56,
+        null
+      ],
+      "candidateVotes": [
+        1,
+        56,
+        0
+      ]
+    },
+    {
+      "town": "北竿鄉",
+      "asPrintedScope": "芹壁",
+      "rawCandidateVotes": [
+        9,
+        39,
+        3
+      ],
+      "candidateVotes": [
+        9,
+        39,
+        3
+      ]
+    },
+    {
+      "town": "北竿鄉",
+      "asPrintedScope": "坂里、白沙",
+      "rawCandidateVotes": [
+        26,
+        66,
+        15
+      ],
+      "candidateVotes": [
+        26,
+        66,
+        15
+      ]
+    },
+    {
+      "town": "莒光鄉",
+      "asPrintedScope": "西莒",
+      "rawCandidateVotes": [
+        64,
+        41,
+        28
+      ],
+      "candidateVotes": [
+        64,
+        41,
+        28
+      ]
+    },
+    {
+      "town": "莒光鄉",
+      "asPrintedScope": "東莒",
+      "rawCandidateVotes": [
+        43,
+        60,
+        6
+      ],
+      "candidateVotes": [
+        43,
+        60,
+        6
+      ]
+    },
+    {
+      "town": "東引鄉",
+      "asPrintedScope": "東引",
+      "rawCandidateVotes": [
+        198,
+        126,
+        19
+      ],
+      "candidateVotes": [
+        198,
+        126,
+        19
+      ]
+    }
+  ],
+  "towns": [
+    {
+      "town": "南竿鄉",
+      "candidateVotes": [
+        854,
+        256,
+        223
+      ],
+      "validVotes": 1333,
+      "ballotsCast": null,
+      "registeredVoters": null,
+      "invalidVotes": null
+    },
+    {
+      "town": "北竿鄉",
+      "candidateVotes": [
+        117,
+        347,
+        33
+      ],
+      "validVotes": 497,
+      "ballotsCast": null,
+      "registeredVoters": null,
+      "invalidVotes": null
+    },
+    {
+      "town": "莒光鄉",
+      "candidateVotes": [
+        107,
+        101,
+        34
+      ],
+      "validVotes": 242,
+      "ballotsCast": null,
+      "registeredVoters": null,
+      "invalidVotes": null
+    },
+    {
+      "town": "東引鄉",
+      "candidateVotes": [
+        198,
+        126,
+        19
+      ],
+      "validVotes": 343,
+      "ballotsCast": null,
+      "registeredVoters": null,
+      "invalidVotes": null
+    }
+  ],
+  "county": {
+    "registeredVoters": 3162,
+    "ballotsCast": 2445,
+    "invalidVotes": 30,
+    "validVotes": 2415,
+    "validVotesMethod": "sum(candidate votes); crosscheck against cast minus invalid",
+    "candidateVotes": [
+      1276,
+      830,
+      309
+    ],
+    "turnoutPrintedPct": 77.33,
+    "turnoutCalculatedPct": 77.32447817836811,
+    "turnoutRoundingNote": "报载77.33%，据人数四舍五入77.32%；保留原值与差异，不倒算人口。"
+  },
+  "borrowedOrDerived": [
+    {
+      "field": "橋仔·劉秋貴",
+      "raw": null,
+      "value": 0,
+      "method": "北竿報載列全鄉劉秋貴33票；同篇其他三所15+3+15已足額；橋仔欄正文僅列楊、王，故對帳為0，非原印0。"
+    }
+  ],
+  "limitations": [
+    "不从乡镇候选票推乡镇实投、无效票或选举人数。",
+    "联合投票所原样留存，不拆给辖下各村；不新增站级公开层级。",
+    "全县三人票数及全县统计已在现有项目；本批只新增地方票格、地理对应与独立来源；不改县级基数。"
+  ]
+}
