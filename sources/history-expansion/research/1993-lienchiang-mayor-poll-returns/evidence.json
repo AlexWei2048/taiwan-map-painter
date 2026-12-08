@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "scope": "research_only",
+  "election": {
+    "date": "1993-11-27",
+    "office": "mayor",
+    "county": "连江县",
+    "nature": "regular",
+    "contestId": "1993-mayor:连江县:regional:连江县",
+    "candidate": "曹常順",
+    "candidateBallotNumber": 1
+  },
+  "source": {
+    "label": "1993-11-28《馬祖日報》第2版，連江縣第一屆縣長選舉候選人得票結果統計表",
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf#page=55",
+    "pdfPage": 55,
+    "printedPage": 2,
+    "sha256": "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+    "type": "同期报纸刊印开票统计表；同期报道引县选委会选务中心",
+    "method": "逐格核读扫描；按投开票所、乡、县三个层级对账"
+  },
+  "columnOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes",
+    "unused_ballots",
+    "turnout_percent_as_printed"
+  ],
+  "polls": [
+    {
+      "number": 1,
+      "town": "南竿乡",
+      "printed": [
+        1327,
+        878,
+        779,
+        99,
+        449,
+        66.16
+      ]
+    },
+    {
+      "number": 2,
+      "town": "南竿乡",
+      "printed": [
+        670,
+        427,
+        387,
+        40,
+        243,
+        63.73
+      ]
+    },
+    {
+      "number": 3,
+      "town": "北竿乡",
+      "printed": [
+        491,
+        311,
+        244,
+        67,
+        180,
+        63.34
+      ]
+    },
+    {
+      "number": 4,
+      "town": "北竿乡",
+      "printed": [
+        233,
+        134,
+        98,
+        36,
+        99,
+        57.51
+      ]
+    },
+    {
+      "number": 5,
+      "town": "莒光乡",
+      "printed": [
+        207,
+        139,
+        120,
+        19,
+        68,
+        67.15
+      ]
+    },
+    {
+      "number": 6,
+      "town": "莒光乡",
+      "printed": [
+        162,
+        95,
+        88,
+        7,
+        67,
+        58.64
+      ]
+    },
+    {
+      "number": 7,
+      "town": "东引乡",
+      "printed": [
+        425,
+        301,
+        285,
+        16,
+        124,
+        70.82
+      ]
+    }
+  ],
+  "townTotalsAsPrinted": {
+    "南竿乡": [
+      1977,
+      1305,
+      1166,
+      139,
+      692,
+      65.35
+    ],
+    "北竿乡": [
+      724,
+      445,
+      342,
+      103,
+      279,
+      61.46
+    ],
+    "莒光乡": [
+      369,
+      234,
+      208,
+      26,
+      135,
+      63.41
+    ],
+    "东引乡": [
+      425,
+      301,
+      285,
+      16,
+      124,
+      70.82
+    ]
+  },
+  "countyTotalAsPrinted": [
+    3515,
+    2285,
+    2001,
+    284,
+    1230,
+    65.01
+  ],
+  "discrepancies": [
+    {
+      "town": "南竿乡",
+      "field": "registered_voters",
+      "rawPrintedSubtotal": 1977,
+      "summedStations": 1997,
+      "productionValue": 1997,
+      "recommendation": "保留现库1997；原表两个站及实投加用余均闭合，1305/1997≈65.35%，县合计亦支持。不以错误小计覆盖生产。"
+    }
+  ],
+  "publicationScope": "七所为新存档的底层证据；乡、县栏已有，不提交生产覆盖，不新增公开投票所层级。",
+  "relatedChecks": [
+    {
+      "year": 1994,
+      "office": "council",
+      "taskIds": [
+        "b3c5ce8396863f24b8577484",
+        "2b03187ec5a592b34d2c467e"
+      ],
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf#page=53",
+      "pdfPage": 53,
+      "note": "1993-11-27第2版刊福建省选委会公告内容。首届县议员四区对应南竿、北竿、莒光、东引，各5（妇女保障1）/2/1/1席，与现库一致；无投票或候选人性别资料。"
+    },
+    {
+      "year": 1994,
+      "office": "council",
+      "taskIds": [
+        "2b03187ec5a592b34d2c467e"
+      ],
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_07.pdf#page=33",
+      "pdfPage": 33,
+      "sha256": "f730d13747462643c211df70643870a7c430aa43be7f6ae9393f1f1205e398a0",
+      "note": "1994-07-17第2版乡民代表统计表列同名陳鳳儀69票当选，但无性别栏；属7月乡民代表选举，东引306实投/15无效不是1月县议员选举。性别任务继续留空。"
+    }
+  ]
+}
