@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "d2bd52332c2e5e43a921847e399f82cac4d8ff37",
+  "revision": "73d5f3e86cd3cf01db4291162d5d3e9b20c5ccb6",
   "taskCount": 6162,
   "byPriority": {
     "P0": 508,
@@ -24739,11 +24739,13 @@
       ],
       "priority": "P2",
       "research": {
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-08",
         "state": "unresolved",
         "researchPR": 238,
         "researchPRs": [
-          238
+          238,
+          483,
+          484
         ],
         "checkedSources": [
           {
@@ -24766,9 +24768,21 @@
             "locator": "3-6 Excel第6行",
             "sha256": "a13a73fa11c6ef5c255ba9567a2c476b6e3056234e984a4095c0ea4bca0d1c30",
             "access": "original_workbook"
+          },
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/518/relfile/15275/295261/d2fa5b9a-6015-4254-9f5f-eb6abff54ead.pdf",
+            "locator": "印刷页30–31，表3-6第11届",
+            "sha256": "f3ca642b19a6b993c2dab05f178f9928742b8c4db55ca102527441171b315780",
+            "access": "重新下载原件，核对指纹与跨页原图"
+          },
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/512/relfile/16236/576023/4c5619be-e370-4a4d-ac54-2d32006baf3f.pdf",
+            "locator": "印刷页42–43，表3-6第11届",
+            "sha256": "487e312684e34aec23d63576e6035dcf4f5a3eaad5b886abd5c4c926209e96d5",
+            "access": "重新下载原件，核对指纹与跨页原图"
           }
         ],
-        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。",
+        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。 古坑四项统计、土库年报当选人及口湖名录增量接入早期资料。",
         "acceptance": "仅验收已取得点状证据，不关闭全县来源、名册或地理任务，不推个人票数。"
       },
       "acceptance": "取得适用字段、保留来源并通过重审"
@@ -41702,11 +41716,13 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-08",
         "state": "unresolved",
         "researchPR": 238,
         "researchPRs": [
-          238
+          238,
+          483,
+          484
         ],
         "checkedSources": [
           {
@@ -41729,9 +41745,27 @@
             "locator": "3-6 Excel第6行",
             "sha256": "a13a73fa11c6ef5c255ba9567a2c476b6e3056234e984a4095c0ea4bca0d1c30",
             "access": "original_workbook"
+          },
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/518/relfile/15275/295261/d2fa5b9a-6015-4254-9f5f-eb6abff54ead.pdf",
+            "locator": "印刷页30–31，表3-6第11届",
+            "sha256": "f3ca642b19a6b993c2dab05f178f9928742b8c4db55ca102527441171b315780",
+            "access": "重新下载原件，核对指纹与跨页原图"
+          },
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/512/relfile/16236/576023/4c5619be-e370-4a4d-ac54-2d32006baf3f.pdf",
+            "locator": "印刷页42–43，表3-6第11届",
+            "sha256": "487e312684e34aec23d63576e6035dcf4f5a3eaad5b886abd5c4c926209e96d5",
+            "access": "重新下载原件，核对指纹与跨页原图"
+          },
+          {
+            "url": "https://ws.yunlin.gov.tw/001/Upload/609/ebook/ebook_366292/pdf/full.pdf",
+            "locator": "印刷页3-124，表3-9-7、3-9-8第11届",
+            "sha256": "9ee9b33b21d6e6eab6ff1e1b1e0ab9a4df368baf3914c1c48a37c2abf186dc93",
+            "access": "重新下载原件，核对指纹与跨页原图"
           }
         ],
-        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。",
+        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。 古坑四项统计、土库年报当选人及口湖名录增量接入早期资料。",
         "acceptance": "仅验收已取得点状证据，不关闭全县来源、名册或地理任务，不推个人票数。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
