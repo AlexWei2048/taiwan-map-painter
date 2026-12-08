@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "d5ed67000e83e8fefc28069c220bd0401f9d167f",
+  "revision": "02dba9e587326999ce25378e5e4067ea5e8062ed",
   "taskCount": 6151,
   "byPriority": {
     "P0": 507,
@@ -14529,7 +14529,32 @@
         "参照名录待当届公告核定；已有证据：winner_record、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-08",
+        "state": "unresolved",
+        "researchPRs": [
+          465
+        ],
+        "checkedSources": [
+          {
+            "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=130",
+            "locator": "縣志大事志PDF130、158–159頁",
+            "access": "文字及蛋卷轉錄交叉核對"
+          },
+          {
+            "url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+            "locator": "第五至七屆歷任表",
+            "access": "原網頁復閱"
+          },
+          {
+            "url": "https://kinhu.kinmen.gov.tw/cp.aspx?Create=1&n=C4535D8A265F96AD",
+            "locator": "83年1月30日及3月4日條目",
+            "access": "檢索原文及蛋卷轉錄"
+          }
+        ],
+        "decision": "接受蔡福祿非現任的任期交叉判定；不增加票數，不把黨籍視為推薦。保留兩處年份異文及逐日任免證據限制。",
+        "acceptance": "金湖鎮完整候選人票表、號次、推薦政黨及鎮級四項統計尚缺，任務不結案。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
