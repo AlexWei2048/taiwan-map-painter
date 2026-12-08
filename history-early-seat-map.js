@@ -34,7 +34,7 @@ function model(records,office,normalize=norm){
   if(r.office!==office||!r.name)throw Error('历史席次名录类别错误');
   const county=normalize(r.county),district=normalize(r.district),ballot=r.ballot;
   if(ballot==='regional'&&!county)throw Error('区域候选人缺少县市');
-  const id=JSON.stringify([ballot,county,district,r.number]);if(seen.has(id))throw Error('历史席次名录重复：'+id);seen.add(id);
+  const id=JSON.stringify([ballot,county,district,r.number===null&&r.unknownNumberEvidence?r.name:r.number]);if(seen.has(id))throw Error('历史席次名录重复：'+id);seen.add(id);
   const local=office==='council'||office==='township',town=office==='township',mapped=local||ballot==='regional';
   const groups=mapped?counties:special,key=town?townKey(county,district,normalize):mapped?county:ballot+'|'+district;
   if(!groups.has(key))groups.set(key,{name:town?county+' · '+district:mapped?county:district,ballot:mapped?'regional':ballot,geographicKey:town?key:null,rows:[]});

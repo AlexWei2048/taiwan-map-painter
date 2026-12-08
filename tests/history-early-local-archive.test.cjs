@@ -12,9 +12,9 @@ test('1990 council map includes only existing candidate tables, not term rosters
  assert(!r.some(x=>x.county.includes('／')));assert(!r.some(x=>x.county==='南投县'||x.county==='云林县'));
  const k=r.filter(x=>x.county==='高雄县'&&x.district==='第3选区'&&[7,8].includes(x.number));assert.equal(k.length,2);assert(k.every(x=>x.elected===null));assert(C.years('council').includes(1990));
 });
-test('1990 township map includes 50 individual township contests, never county winner totals',async()=>{
+test('1990 township map includes 54 individual township contests, never county winner totals',async()=>{
  const r=A.records(await H.loadEarlyLocalCoverage('township',1990,undefined,fetcher)),m=M.model(r,'township');
- assert.equal(r.length,127);assert.equal(m.counties.length,50);assert.equal(r.filter(x=>x.county==='台北县').length,78);assert(r.filter(x=>!x.derivedSingleCandidate).every(x=>x.share===null));assert.equal(M.geographicLookup(m).size,50);
+ assert.equal(r.length,132);assert.equal(m.counties.length,54);assert.equal(r.filter(x=>x.county==='台北县').length,78);assert(r.filter(x=>!x.derivedSingleCandidate&&!x.unknownNumberEvidence).every(x=>x.share===null));assert.equal(M.geographicLookup(m).size,54);
  const east=r.filter(x=>x.derivedSingleCandidate);assert.equal(east.length,3);assert.deepEqual(east.map(x=>x.votes),[4266,1253,1276]);assert(east.every(x=>x.number===null&&!x.party&&x.incumbent===null&&x.share===100&&x.elected===true));assert(!r.some(x=>x.county==='台东县'&&x.district==='鹿野乡'));
  assert(m.counties.every(g=>g.seats===1));assert.equal(r.filter(x=>x.nameUnclear).length,4);assert(C.years('township').includes(1990));
  assert.equal(M.townKey('台北县','板桥市'),M.townKey('台北县','板桥区'));
@@ -30,3 +30,5 @@ test('combined council cycle preserves all actual archive rows, original year, s
  assert.equal(H.matrixEntry({},'金门县',1990,'council').status,'na');assert.equal(H.matrixEntry({},'连江县',1990,'council').status,'na');
  const csv=require('../history-export-core.js').archiveCsv(merged);assert(csv.includes('"1989","县市议员"'));assert(csv.includes('"1990","县市议员"'));
 });
+
+test('1990 Lienchiang four complete candidate lists retain unknown ballot numbers and partial turnout',async()=>{const x=await H.loadEarlyLocalCoverage('township',1990,undefined,fetcher),e=x.counties.find(c=>c.county==='连江县'),r=A.records(x).filter(c=>c.county==='连江县');assert.equal(e.contests,4);assert.equal(r.length,5);assert.equal(r.reduce((n,c)=>n+c.votes,0),2471);assert.equal(r.filter(c=>c.elected).length,4);assert(r.every(c=>c.number===null&&!c.party&&c.gender===null&&typeof c.incumbent==='boolean'));assert.deepEqual(r.map(c=>c.incumbent),[false,false,false,true,true]);assert.equal(M.model(r,'township').counties.length,4);assert.equal(r.find(c=>c.district==='东引乡').statistics.ballots_cast,391);assert.equal(e.rosterVerified,false);assert(e.earlyAuditGaps.some(g=>g.field==='ballot_number'));});
