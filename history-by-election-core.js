@@ -15,6 +15,7 @@
  const isXindianArchive=(c,url)=>c.id==="by:township:1993-03-13:台北县:新店市"&&c.catalogSourceType==="supplemental-official-return"&&c.status==="catalog-only"&&url==="https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17";
  // The council's term history verifies the 2000 Linxi winner, not a vote table.
  const isLinxiCouncilRecord=(c,url)=>c.id==="by:township:2000-03-18:彰化县:線西鄉"&&c.catalogSourceType==="supplemental-official-return"&&c.status==="catalog-only"&&url==="https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28";
+ const verifiedLocalTownHistory=(c,url)=>c.catalogSourceType==="supplemental-official-return"&&c.office==="township"&&c.status==="district-results"&&((c.id==="by:township:2003-06-28:金门县:金湖鎮"&&url==="https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B")||(c.id==="by:township:1996-04-21:宜兰县:宜蘭市"&&url==="https://yilan.e-land.gov.tw/cp.aspx?n=18724"));
  const incorporationCatalogUrl="https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MTA05bm05YWn5pS%2F57Wx6KiI5bm05aCx6Zu75a2Q5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS82NTA5LzEwNOW5tOWFp%2BaUv%2Be1seioiOW5tOWgsembu%2BWtkOabuC5wZGY%3D#page=72";
  // Official investiture rolls attest only the supplemental winners, not the entire attendance roster or vote return.
  const supplementalWinnerScans={"by:council:1982-09-18:新竹市:city-summary":{"source":"https://htcc.digital.th.gov.tw/application.php?act=getimg&file=015z-01-01/015z-01-01-0378.jpg","catalog":"https://htcc.digital.th.gov.tw/query.php?act=display&view=a0e6dd791dbb376a6c9ce6bf9bb7fb2a","archiveCode":"015z-01-01-020100-0199","page":366,"sha256":"bd8018e2ec47732939bbcbd9a28d72a69d1f4bff4996904d9ac09c97963bb529","names":["呂仁觀","鄭成光","洪金塗","魏秀珍","吳敬法","陳憲聰","方應臣"]},"by:council:1982-09-18:嘉义市:city-summary":{"source":"https://cycc.digital.th.gov.tw/application.php?act=getimg&file=021z-01-01/021z-01-01-0049.jpg","catalog":"https://cycc.digital.th.gov.tw/query.php?act=display&view=c00be64d6ec52a7417a68dc679bae091","archiveCode":"021z-01-01-020100-0036","page":3,"sha256":"10dbe8c1dfff4afe71f981250cb4081ec4264aecfbebf6203359fa096f5febb5","names":["張東坤","張榮藏","吳陳滿","鄭俊亨","蕭清玉","戴建三","呂博文","楊崇山"]}};
@@ -79,7 +80,7 @@
    if(!offices.includes(c.office)||c.nature!=="by-election"||!c.county||!c.district||!Number.isInteger(c.term)||c.term<1||(!(c.status==='catalog-only'&&c.seats===null)&&(!isCount(c.seats)||c.seats<1)))issue("场次基本信息无效");
    if(!/^\d{4}-\d{2}-\d{2}$/.test(c.date)||!Number.isFinite(Date.parse(c.date))||new Date(c.date).toISOString().slice(0,10)!==c.date)issue("投票日期无效");
    // Exact official municipal archive exception for the 2003 Taichung result release.
-   if(typeof c.source_url!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(c.source_url)&&!(c.catalogSourceType==="supplemental-official-return"&&c.source_url==="https://www.taichung.gov.tw/8868/8872/9962/920806")&&!isXindianArchive(c,c.source_url)&&!isLinxiCouncilRecord(c,c.source_url)&&!citywideSummary(c)))issue("缺少官方来源");
+   if(typeof c.source_url!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(c.source_url)&&!(c.catalogSourceType==="supplemental-official-return"&&c.source_url==="https://www.taichung.gov.tw/8868/8872/9962/920806")&&!isXindianArchive(c,c.source_url)&&!isLinxiCouncilRecord(c,c.source_url)&&!verifiedLocalTownHistory(c,c.source_url)&&!citywideSummary(c)))issue("缺少官方来源");
    if((c.citywide_summary!==undefined||c.subtype==='incorporation-supplementary')&&!citywideSummary(c))issue("增额补选全市统计无法对账");
    if(c.official_induction_evidence!==undefined&&!verifiedHualienInduction(c,c.partial_candidate_returns?.rows?.[0]))issue("当届宣誓记录无法对账");
    if(c.status==="catalog-only"){if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");const p=c.partial_candidate_returns;if(p!==undefined){const nums=new Set(),names=new Set();
@@ -108,10 +109,10 @@
    }
    const splitElectorate=c.partial_turnout?.status==="electorate-conflict-ballots-verified";
    if(c.partial_turnout!==undefined){
-    const p=c.partial_turnout,noDenominator=(splitElectorate||p?.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null&&p.reportedTurnoutPercent===null;
-    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals","electorate-conflict-ballots-verified","reported-electorate-ballots-only"].includes(p.status)||
+    const p=c.partial_turnout,electorateOnly=p?.status==="reported-electorate-only",noDenominator=(splitElectorate||p?.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null&&p.reportedTurnoutPercent===null;
+    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals","electorate-conflict-ballots-verified","reported-electorate-ballots-only","reported-electorate-only"].includes(p.status)||
       !(isCount(p.electorate)||((splitElectorate||p.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
-      (!noDenominator&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
+      (!noDenominator&&!electorateOnly&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
@@ -130,6 +131,8 @@
        proof.values.length!==counts.length||proof.values.some((v,i)=>v!==counts[i])||
        (sections&&(typeof sections.electorate!=="string"||typeof sections.rate!=="string"||!sections.electorate.trim()||!sections.rate.trim()||sections.electorate===sections.rate)))
        issue("官方部分统计：候选人有效票加总或来源无法核对");
+    }else if(electorateOnly){
+     if(!p.electorate||p.ballots!==null||p.valid!==null||p.invalid!==null||p.reportedTurnoutPercent!==null||p.sources.length!==1||p.sources[0]!==c.turnout_source||c.candidates.reduce((n,r)=>n+r.votes,0)>p.electorate)issue("同期报道选举人数无法对账");
     }else if(p.status==="reported-electorate-ballots-only"){
      if(!p.electorate||!isCount(p.ballots)||p.ballots>p.electorate||p.valid!==null||p.invalid!==null||c.candidates.reduce((n,r)=>n+r.votes,0)>p.ballots||p.sources.length!==1||p.sources[0]!==c.turnout_source||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.02)issue("同期报道选举人数及实投无法对账");
     }else if(p.status==="official-electorate-rate-only"){
@@ -220,7 +223,7 @@
   const selectedRows=batch.map(c=>candidateRows(town?{...c,candidates:town.candidates,turnout:town.turnout}:c));
   const summary=batch.length===1&&!town?batch[0].citywide_summary:null;
   const stats=batch.map(c=>town?town.turnout:(c.turnout||c.partial_turnout||summary));
-  const pending=batch.map(c=>town?town.sourceStatus==='mirror-votes-official-electorate':!c.turnout&&['secondary-conflict-pending','secondary-primary-pending','reported-electorate-ballots-only'].includes(c.partial_turnout?.status));
+  const pending=batch.map(c=>town?town.sourceStatus==='mirror-votes-official-electorate':!c.turnout&&['secondary-conflict-pending','secondary-primary-pending','reported-electorate-ballots-only','reported-electorate-only'].includes(c.partial_turnout?.status));
   const sum=k=>stats.length&&stats.every(x=>isCount(x?.[k]))?stats.reduce((v,x)=>v+x[k],0):null;
   const fields={electorate:'registeredVoters',ballots:'ballotsCast',valid:'validVotes',invalid:'invalidVotes'},partial={},values={};
   for(const [key,name] of Object.entries(fields)){

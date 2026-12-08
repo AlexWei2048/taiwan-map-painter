@@ -24392,6 +24392,264 @@
       }
     },
     {
+      "id": "by:township:2003-06-28:金门县:金湖鎮",
+      "office": "township",
+      "nature": "by-election",
+      "term": 8,
+      "date": "2003-06-28",
+      "county": "金门县",
+      "district": "金湖鎮",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+      "catalogSourceType": "supplemental-official-return",
+      "status": "district-results",
+      "seats": 1,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "李成義",
+          "votes": 1657,
+          "elected": true,
+          "gender": "男",
+          "party": "中國國民黨",
+          "incumbent": false,
+          "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending",
+          "party_sources": [
+            "https://www.kmdn.gov.tw/1117/1271/1272/114070/?cprint=pt"
+          ],
+          "incumbent_source": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B"
+        },
+        {
+          "number": 2,
+          "name": "陳志強",
+          "votes": 1246,
+          "elected": false,
+          "gender": "男",
+          "party": "中國國民黨",
+          "incumbent": false,
+          "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending",
+          "party_sources": [
+            "https://www.kmdn.gov.tw/1117/1271/1272/114070/?cprint=pt"
+          ],
+          "incumbent_source": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B"
+        },
+        {
+          "number": 3,
+          "name": "陳永財",
+          "votes": 1403,
+          "elected": false,
+          "gender": "男",
+          "party": "中國國民黨",
+          "incumbent": false,
+          "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending",
+          "party_sources": [
+            "https://www.kmdn.gov.tw/1117/1271/1272/114070/?cprint=pt"
+          ],
+          "incumbent_source": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B"
+        }
+      ],
+      "turnout": null,
+      "geometry": null,
+      "result_source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "result_source_status": "secondary-primary-pending",
+      "turnout_source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+      "partial_turnout": {
+        "status": "reported-electorate-ballots-only",
+        "electorate": 9342,
+        "ballots": 4372,
+        "valid": null,
+        "invalid": null,
+        "reportedTurnoutPercent": 46.8,
+        "sources": [
+          "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt"
+        ],
+        "notes": "同期报道的选民及实投；有效和无效票原表待核；逐所票有差异，不用差额推填。"
+      },
+      "source_notes": "镇公所历任表确认日期及当选者；同期报道确认三人号次、推荐与逐人得票；原始正式票表及投票统计待核，逐所票数与总票差10，不导入逐所数据。",
+      "research_evidence": {
+        "source_report": "sources/history-expansion/research/kinhu-2003-township-by-election/evidence.json",
+        "research_pr": 419,
+        "source_record": {
+          "id": "by:township:2003-06-28:金门县:金湖鎮",
+          "office": "township",
+          "nature": "by-election",
+          "term": 8,
+          "date": "2003-06-28",
+          "county": "金门县",
+          "district": "金湖鎮",
+          "districtNumber": null,
+          "electorate": "regional",
+          "seats": 1,
+          "candidates": [
+            {
+              "name": "李成義",
+              "number": 1,
+              "votes": 1657,
+              "gender": "男",
+              "party": "中國國民黨",
+              "elected": true,
+              "incumbent": false,
+              "incumbentSource": "kinhu-acting-office"
+            },
+            {
+              "name": "陳志強",
+              "number": 2,
+              "votes": 1246,
+              "gender": "男",
+              "party": "中國國民黨",
+              "elected": false,
+              "incumbent": false,
+              "incumbentSource": "kinhu-acting-office",
+              "partySource": "cna-chen-zhqiang-registration",
+              "partySourceStatus": "contemporaneous-registration-report-original-pending"
+            },
+            {
+              "name": "陳永財",
+              "number": 3,
+              "votes": 1403,
+              "gender": "男",
+              "party": "中國國民黨",
+              "elected": false,
+              "incumbent": false,
+              "incumbentSource": "kinhu-acting-office",
+              "partySource": "kmdn-chen-yongcai-registration",
+              "partySourceStatus": "contemporaneous-registration-report-original-pending"
+            }
+          ],
+          "turnout": {
+            "electorate": 9342,
+            "ballots": 4372,
+            "valid": null,
+            "invalid": null
+          },
+          "researchStatus": "aggregate_reported_original_return_pending",
+          "fieldEvidence": {
+            "date_and_winner": [
+              "kinhu-tenures",
+              "cna-result"
+            ],
+            "aggregate_candidate_votes": [
+              "news-results"
+            ],
+            "winner_vote_crosscheck": [
+              "cna-result"
+            ],
+            "candidate_numbers": [
+              "news-roster",
+              "cna-roster"
+            ],
+            "candidate_gender": [
+              "news-registration"
+            ],
+            "winner_recommendation": [
+              "county-notice-report"
+            ],
+            "electorate": [
+              "news-results",
+              "cna-roster"
+            ],
+            "ballots": [
+              "news-results"
+            ],
+            "reported_turnout_pct": [
+              "news-results"
+            ],
+            "challenger_recommendation": [
+              "cna-chen-zhqiang-registration",
+              "kmdn-chen-yongcai-registration"
+            ],
+            "incumbent": [
+              "kinhu-acting-office"
+            ]
+          },
+          "reportedTurnoutPct": 46.8,
+          "arithmeticOnly": {
+            "candidateVoteSum": 4306,
+            "ballotsLessCandidateVoteSum": 66
+          },
+          "precinctConflict": {
+            "candidateNumber": 1,
+            "sumOfTranscribedPrecinctRows": 1667,
+            "reportedContestAggregate": 1657,
+            "difference": 10,
+            "disposition": "withhold_precinct_dataset"
+          },
+          "officeholderOnPollingDay": {
+            "name": "陳雲軒",
+            "acting": true,
+            "source": "kinhu-acting-office"
+          }
+        },
+        "sources": [
+          {
+            "id": "kinhu-tenures",
+            "level": "official_town_history",
+            "url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+            "locator": "第八届及补选镇长条目"
+          },
+          {
+            "id": "news-results",
+            "level": "contemporary_reporting_quoting_county_election_commission",
+            "url": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
+            "locator": "2003-06-29《金門日報》开票报道正文；文末指向当期印刷第3版正式统计表（未取得）；指纹为打印版HTML",
+            "sha256": "8d4440703608d34da60686771cd35041026ab5cb612e0432ee4e6cf74c164a00"
+          },
+          {
+            "id": "news-roster",
+            "level": "contemporary_reporting_quoting_candidate_list",
+            "url": "https://www.kmdn.gov.tw/1117/1271/1272/114142/",
+            "locator": "2003-06-18号次报道"
+          },
+          {
+            "id": "cna-roster",
+            "level": "contemporary_reporting",
+            "url": "https://www.matsu-news.gov.tw/news/article/165246",
+            "locator": "中央社投票日报道；三名候选人号次及更正后的选举人数"
+          },
+          {
+            "id": "cna-result",
+            "level": "contemporary_reporting",
+            "url": "https://www.matsu-news.gov.tw/news/article/165133",
+            "locator": "中央社就职报道；独立核对投票日期、当选人及1,657票"
+          },
+          {
+            "id": "county-notice-report",
+            "level": "contemporary_reporting_quoting_official_winner_notice",
+            "url": "https://kmfinance.kinmen.gov.tw/news.aspx?PageSize=20&n=952CB9373DDFC708&page=22783&sms=4FEFD09995C4BB81",
+            "locator": "金门县政府财政处转载，当选公告引述；当选人的性别及推荐政党"
+          },
+          {
+            "id": "news-registration",
+            "level": "contemporary_reporting",
+            "url": "https://www.kmdn.gov.tw/1117/1271/1272/113445/",
+            "locator": "登记报道；三名参选人为男性；报道中的个人党籍不得视为正式推荐关系"
+          },
+          {
+            "id": "cna-chen-zhqiang-registration",
+            "level": "contemporary_registration_report_explicit_recommendation",
+            "url": "https://www.matsu-news.gov.tw/news/article/165515",
+            "locator": "中央社2003-05-12首日登记，当届县选委会受理登记；正文明确陳志強获中国国民党推荐",
+            "sha256": "5677826e453cfbd04c1c05648e0cda4bf93b3278b1ea673bb7a24d6cd1ba6182"
+          },
+          {
+            "id": "kmdn-chen-yongcai-registration",
+            "level": "contemporary_registration_report_explicit_recommendation",
+            "url": "https://www.kmdn.gov.tw/1117/1271/1272/113484/?cprint=pt",
+            "locator": "金门日报2003-05-14正文，陳永財、李成義前一日赴选委会完成登记，各列中国国民党推荐",
+            "sha256": "fe1fc1efbdc4f3b8beb6c380cd82a1bdd4c8fc5ce95c99506b5e163abe2f8e7e"
+          },
+          {
+            "id": "kinhu-acting-office",
+            "level": "official_town_history",
+            "url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+            "locator": "第八届沿革：陳雲軒2003-03-01起代理，至2003-07-11李成義就任，覆盖6月28日投票日",
+            "sha256": "27ddedf77350a1498ee7f84bebcf1fb0b4de2f54d63be166dfa32d61fbf762b7"
+          }
+        ]
+      }
+    },
+    {
       "id": "by:council:2000-11-19:高雄市:indigenous",
       "office": "council",
       "nature": "by-election",
@@ -25933,6 +26191,185 @@
       }
     },
     {
+      "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+      "office": "township",
+      "nature": "by-election",
+      "term": 12,
+      "date": "1996-04-21",
+      "county": "宜兰县",
+      "district": "宜蘭市",
+      "districtNumber": null,
+      "electorate": "regional",
+      "source_url": "https://yilan.e-land.gov.tw/cp.aspx?n=18724",
+      "catalogSourceType": "supplemental-official-return",
+      "status": "district-results",
+      "seats": 1,
+      "candidates": [
+        {
+          "number": null,
+          "name": "郭時南",
+          "votes": 15243,
+          "elected": true,
+          "gender": "男",
+          "party": "民主進步黨",
+          "incumbent": false,
+          "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending",
+          "party_sources": [
+            "https://www.dpp.org.tw/content_print/media/2346"
+          ],
+          "incumbent_source_status": "vacant-seat-convention"
+        },
+        {
+          "number": null,
+          "name": "吳攀龍",
+          "votes": 14072,
+          "elected": false,
+          "gender": "男",
+          "party": "中國國民黨",
+          "incumbent": false,
+          "party_source_status": "secondary-by-election-nomination-crosschecked-primary-pending",
+          "party_sources": [
+            "https://www.dpp.org.tw/content_print/media/2346"
+          ],
+          "incumbent_source_status": "vacant-seat-convention"
+        }
+      ],
+      "turnout": null,
+      "geometry": null,
+      "result_source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+      "result_source_status": "secondary-primary-pending",
+      "turnout_source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+      "partial_turnout": {
+        "status": "reported-electorate-only",
+        "electorate": 59837,
+        "ballots": null,
+        "valid": null,
+        "invalid": null,
+        "reportedTurnoutPercent": null,
+        "sources": [
+          "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
+        ],
+        "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。"
+      },
+      "source_notes": "市公所历任表、历史年表确认补选及当选者；同期中央社报道两人票数，党部新闻交叉核对提名。号次、正式原票表和公告待核，不推算投票人数或无效票。",
+      "research_evidence": {
+        "source_report": "sources/history-expansion/research/yilan-city-mayor-1996-by-election/evidence.json",
+        "research_pr": 422,
+        "source_record": {
+          "id": "by:township:1996-04-21:宜兰县:宜蘭市",
+          "date": "1996-04-21",
+          "office": "township",
+          "nature": "by-election",
+          "term": 12,
+          "county": "宜兰县",
+          "district": "宜蘭市",
+          "districtNumber": null,
+          "electorate": "regional",
+          "seats": 1,
+          "researchStatus": "contemporary_result_official_announcement_pending",
+          "candidates": [
+            {
+              "number": null,
+              "name": "郭時南",
+              "gender": "男",
+              "party": "民主進步黨",
+              "votes": 15243,
+              "elected": true,
+              "incumbent": null
+            },
+            {
+              "number": null,
+              "name": "吳攀龍",
+              "gender": "男",
+              "party": "中國國民黨",
+              "votes": 14072,
+              "elected": false,
+              "incumbent": null
+            }
+          ],
+          "turnout": {
+            "electorate": 59837,
+            "ballots": null,
+            "valid": null,
+            "invalid": null
+          },
+          "reportedPrecincts": 61,
+          "arithmeticOnly": {
+            "candidateVoteSum": 29315,
+            "winnerMargin": 1171
+          },
+          "fieldEvidence": {
+            "date_and_term": [
+              "newspaper",
+              "chronology",
+              "city-register",
+              "party-release"
+            ],
+            "candidate_roster_and_reported_party_nomination": [
+              "newspaper",
+              "party-release"
+            ],
+            "candidate_votes": [
+              "newspaper"
+            ],
+            "elected": [
+              "newspaper",
+              "city-register",
+              "chronology"
+            ],
+            "gender": [
+              "kwok-other-election",
+              "wu-other-election"
+            ],
+            "electorate_and_precinct_count": [
+              "newspaper"
+            ]
+          }
+        },
+        "sources": {
+          "newspaper": {
+            "type": "contemporary-cna-dispatch-in-digitized-newspaper",
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+            "indexUrl": "https://ens.phlib.nat.gov.tw/paper/index-1.asp?Parser=99,4,21,,,,19960422",
+            "locator": "《建國日報》1996-04-22，第1版头条，中央社驻宜兰记者通讯，导语与跨栏正文",
+            "sha256": "9d4d835041d40d0835c81145c314b8aa4670a0564c64ab309d970f9ca3dfdbeb",
+            "local": "yl1996.jpg"
+          },
+          "city-register": {
+            "type": "official-city-officeholder-register",
+            "url": "https://yilan.e-land.gov.tw/cp.aspx?n=18724",
+            "locator": "第十二届及第十二届（补选）两行"
+          },
+          "chronology": {
+            "type": "historical-chronology",
+            "url": "https://twstudy.iis.sinica.edu.tw/Twht/General/MPeopleTwht.php?People=&page=203",
+            "locator": "1996-04-21条"
+          },
+          "party-release": {
+            "type": "contemporary-party-announcement",
+            "url": "https://www.dpp.org.tw/content_print/media/2346",
+            "locator": "1996-04-18党部新闻，确认两位提名和投票日；非选委会公报",
+            "sha256": "cd975a938983aa67bed9f1d21becd93742c0773372cb6c511e1f85c7306d2a40",
+            "local": "yldpp.html"
+          },
+          "kwok-other-election": {
+            "type": "official-same-person-gender-crosscheck-only",
+            "url": "https://web.cec.gov.tw/api/file/c652eb55-4a8c-4be7-bf96-ec7a2b33648a.pdf#page=1",
+            "locator": "1994-01-29第十二届定期选举结果清册第1页宜兰市，郭時南",
+            "sha256": "fa311560a6bbbe7dbc57de5b5f8cd8d1edacdf3d59d21fc9d14dda47b19dd94a",
+            "local": "yl12.pdf"
+          },
+          "wu-other-election": {
+            "type": "official-same-person-gender-crosscheck-only",
+            "url": "https://web.cec.gov.tw/api/file/84855d82-9d32-4a12-ba73-feda7c3eadef.pdf#page=1",
+            "locator": "1986年第十届定期选举结果清册第1页宜兰市，吳攀龍，与市公所历任表第十届相符；仅用于识别同人和性别",
+            "sha256": "df5024eacacf240000e655e452c30a3b938b772aae14b99c7d81450f79bd429b",
+            "local": "yl10.pdf"
+          }
+        }
+      }
+    },
+    {
       "id": "by:council:1995-09-23:台东县:13",
       "office": "council",
       "nature": "by-election",
@@ -27081,5 +27518,5 @@
       "count": 10
     }
   },
-  "supplementalCatalogCount": 121
+  "supplementalCatalogCount": 123
 }
