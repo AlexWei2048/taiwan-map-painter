@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "231ba1699801e71e527dac760d487432082c9500",
-  "taskCount": 6134,
+  "revision": "c64b493d72aa3fabe360beccf5071f2562e38d4f",
+  "taskCount": 6151,
   "byPriority": {
-    "P0": 506,
+    "P0": 507,
     "P1": 401,
-    "P2": 177,
-    "P3": 4083,
-    "P4": 967
+    "P2": 181,
+    "P3": 4093,
+    "P4": 969
   },
   "byYear": {
     "1989": 619,
-    "1990": 221,
+    "1990": 238,
     "1991": 283,
     "1992": 116,
     "1994": 1963,
@@ -40,16 +40,16 @@
     "legislative": 1105,
     "provincial-council": 305,
     "council": 1930,
-    "township": 906,
+    "township": 923,
     "national-assembly": 544,
     "governor": 91,
     "mayor": 688,
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 71,
-    "missing": 1322,
-    "unverified": 4501,
+    "conflict": 72,
+    "missing": 1333,
+    "unverified": 4506,
     "partial": 240
   },
   "records": [
@@ -250,6 +250,30 @@
       ],
       "notes": [
         "鹿野乡当选姓名县志龚有恆／乡年报李仁生，待同届正式公告；4,156票不归属姓名。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "57c0248f62fb709e589e9269",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "source_conflict",
+      "name": "",
+      "field": "source_conflict",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "旧表6人与五个有票数当选者的口径待核"
       ],
       "priority": "P0",
       "research": null,
@@ -24218,6 +24242,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "08a3d24e06238d38852a4ef1",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "invalid_votes",
+      "name": "",
+      "field": "invalid_votes",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "南竿、北竿、莒光无效票待核"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "378d2370301ce213e9937bec",
       "year": 1990,
       "office": "township",
@@ -24236,6 +24284,30 @@
       ],
       "notes": [
         "六乡市各四项独立投票统计待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "3fad6f2a6e54cdb7cb771b6c",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "turnout",
+      "name": "",
+      "field": "turnout",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "县级有效无效票及各乡四项统计待核"
       ],
       "priority": "P2",
       "research": null,
@@ -24262,6 +24334,30 @@
       "notes": [
         "逐乡完整票表和身份仍待原件。",
         "全县汇总已补，13乡镇个别统计仍待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "9ef958511ae518502af526bb",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "registered_voters",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "4乡选举人数待核"
       ],
       "priority": "P2",
       "research": null,
@@ -24366,6 +24462,30 @@
       ],
       "notes": [
         "八个乡镇市四项已补；其余八乡镇统计仍待核。"
+      ],
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ffef09cec1fd767bf45f074f",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "ballots_cast",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "南竿、北竿、莒光实投待核"
       ],
       "priority": "P2",
       "research": null,
@@ -41023,6 +41143,54 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "5cd67b62bcb5cc058d55fa28",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "source_verification",
+      "name": "",
+      "field": "source_verification",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "同期报纸扫描与县选委会原表待复阅"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "6442f784eadc269c976d37ee",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "independent_roster",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "当届正式登记清册待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "664acc890e3c6795821ec57e",
       "year": 1990,
       "office": "township",
@@ -41655,6 +41823,30 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "a6d25390dd8a3f95651963ce",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "ballot_number",
+      "name": "",
+      "field": "ballot_number",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "5人号次待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "a976abc8edf4d60909ddec50",
       "year": 1990,
       "office": "township",
@@ -41889,6 +42081,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "c1a00f5b887eda744fb07e0b",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "historical_boundary",
+      "name": "",
+      "field": "historical_boundary",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "当届历史边界待核"
       ],
       "priority": "P3",
       "research": null,
@@ -42191,6 +42407,78 @@
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
+      "taskId": "e7bc76d3a6d7dbfe4835be6f",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "candidate_results",
+      "name": "",
+      "field": "candidate_results",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "其余4人姓名和得票、完整各乡票表待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ead06716724d2f7cdc73a9d0",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "historical_boundary",
+      "name": "",
+      "field": "historical_boundary",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "当届历史边界待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "eaf915845a7750cc82c41640",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "5人当届正式推荐待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "ed55edf9a644a69183bde428",
       "year": 1990,
       "office": "township",
@@ -42209,6 +42497,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "edc6f9bd0e24a8391ee78984",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "independent_roster",
+      "name": "",
+      "field": "independent_roster",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "正式登记清册待核"
       ],
       "priority": "P3",
       "research": null,
@@ -42309,6 +42621,54 @@
       "priority": "P3",
       "research": null,
       "acceptance": "独立证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "fea295ecaf4beaa0ed9a1a78",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "ballot_number",
+      "name": "",
+      "field": "ballot_number",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "9人号次待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "ff5a83e5108f20a60e0e5cc1",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "party",
+      "name": "",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "党籍不等于推荐，9人正式推荐待核"
+      ],
+      "priority": "P3",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
       "taskId": "025f4cf2f7f3aea84882903d",
@@ -132207,6 +132567,30 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "09ecbc212dd2bb9fdd321cb9",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "连江县",
+      "district": "",
+      "recordId": "gender",
+      "name": "",
+      "field": "gender",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "notes": [
+        "5人性别待核"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "0dabb0e143f533afad6ca6a5",
       "year": 1990,
       "office": "township",
@@ -132273,6 +132657,30 @@
       ],
       "notes": [
         "逐乡完整票表和身份仍待原件。"
+      ],
+      "priority": "P4",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "5bdaca37a9b53c33f73a988c",
+      "year": 1990,
+      "office": "township",
+      "electorate": "",
+      "level": "county",
+      "county": "金门县",
+      "district": "",
+      "recordId": "incumbent_at_election",
+      "name": "",
+      "field": "incumbent_at_election",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "notes": [
+        "投票日在任待核"
       ],
       "priority": "P4",
       "research": null,

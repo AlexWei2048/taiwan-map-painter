@@ -1,5 +1,5 @@
 {
-  "revision": "231ba1699801e71e527dac760d487432082c9500",
+  "revision": "c64b493d72aa3fabe360beccf5071f2562e38d4f",
   "remaining": [
     {
       "office": "mayor",
@@ -791,9 +791,15 @@
       "office": "township",
       "county": "金门县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null
+      "status": "partial_verified",
+      "coreGaps": [
+        [
+          null,
+          5,
+          9
+        ]
+      ],
+      "rosterVerified": false
     },
     {
       "office": "township",
@@ -807,9 +813,9 @@
       "office": "township",
       "county": "连江县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null
+      "rosterVerified": false
     },
     {
       "office": "township",

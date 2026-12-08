@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "231ba1699801e71e527dac760d487432082c9500",
+  "revision": "c64b493d72aa3fabe360beccf5071f2562e38d4f",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -913,7 +913,14 @@
           "total": null
         }
       ],
-      "coreGaps": [],
+      "coreGaps": [
+        {
+          "group": "core",
+          "label": "金门已录候选人得票（非完整票表）",
+          "complete": 5,
+          "total": 9
+        }
+      ],
       "otherGaps": [
         {
           "group": "identity",
@@ -968,6 +975,66 @@
           "label": "澎湖投票日现任身份",
           "complete": 0,
           "total": 13
+        },
+        {
+          "group": "identity",
+          "label": "连江候选号次",
+          "complete": 0,
+          "total": 5
+        },
+        {
+          "group": "identity",
+          "label": "连江性别",
+          "complete": 0,
+          "total": 5
+        },
+        {
+          "group": "identity",
+          "label": "连江正式推荐政党",
+          "complete": 0,
+          "total": 5
+        },
+        {
+          "group": "statistics",
+          "label": "连江选举人数",
+          "complete": 0,
+          "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "连江投票人数",
+          "complete": 1,
+          "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "连江无效票",
+          "complete": 1,
+          "total": 4
+        },
+        {
+          "group": "identity",
+          "label": "金门候选号次",
+          "complete": 0,
+          "total": 9
+        },
+        {
+          "group": "identity",
+          "label": "金门正式推荐政党",
+          "complete": 0,
+          "total": 9
+        },
+        {
+          "group": "identity",
+          "label": "金门现任身份",
+          "complete": 0,
+          "total": 9
+        },
+        {
+          "group": "statistics",
+          "label": "金门县级四项投票统计",
+          "complete": 2,
+          "total": 4
         }
       ],
       "conflicts": [],
@@ -1039,11 +1106,11 @@
         },
         {
           "county": "金门县",
-          "status": "unknown"
+          "status": "partial_verified"
         },
         {
           "county": "连江县",
-          "status": "unknown"
+          "status": "partial_verified"
         }
       ]
     },

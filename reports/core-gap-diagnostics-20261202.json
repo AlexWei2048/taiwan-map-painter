@@ -3238,14 +3238,51 @@
       "office": "township",
       "county": "金门县",
       "year": 1990,
-      "status": "unknown",
-      "coreGaps": [],
-      "rosterVerified": null,
+      "status": "partial_verified",
+      "coreGaps": [
+        [
+          null,
+          5,
+          9
+        ]
+      ],
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "core",
+          "label": "金门已录候选人得票（非完整票表）",
+          "complete": 5,
+          "total": 9
+        },
+        {
+          "group": "identity",
+          "label": "金门候选号次",
+          "complete": 0,
+          "total": 9
+        },
+        {
+          "group": "identity",
+          "label": "金门正式推荐政党",
+          "complete": 0,
+          "total": 9
+        },
+        {
+          "group": "identity",
+          "label": "金门现任身份",
+          "complete": 0,
+          "total": 9
+        },
+        {
+          "group": "statistics",
+          "label": "金门县级四项投票统计",
+          "complete": 2,
+          "total": 4
+        }
+      ],
       "verificationConflicts": []
     },
     {
@@ -3285,14 +3322,51 @@
       "office": "township",
       "county": "连江县",
       "year": 1990,
-      "status": "unknown",
+      "status": "partial_verified",
       "coreGaps": [],
-      "rosterVerified": null,
+      "rosterVerified": false,
       "direct": [],
       "evidence": [],
       "rosterDifferences": null,
       "verificationSummary": null,
-      "metrics": [],
+      "metrics": [
+        {
+          "group": "identity",
+          "label": "连江候选号次",
+          "complete": 0,
+          "total": 5
+        },
+        {
+          "group": "identity",
+          "label": "连江性别",
+          "complete": 0,
+          "total": 5
+        },
+        {
+          "group": "identity",
+          "label": "连江正式推荐政党",
+          "complete": 0,
+          "total": 5
+        },
+        {
+          "group": "statistics",
+          "label": "连江选举人数",
+          "complete": 0,
+          "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "连江投票人数",
+          "complete": 1,
+          "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "连江无效票",
+          "complete": 1,
+          "total": 4
+        }
+      ],
       "verificationConflicts": []
     },
     {
