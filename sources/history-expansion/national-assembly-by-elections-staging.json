@@ -71,7 +71,9 @@
       "sources": [
         "https://zh.wikipedia.org/wiki/1993年臺中縣第三選舉區國民大會代表缺額補選",
         "https://www.judicial.gov.tw/tw/communique/dl-48175-ae175dd061a741ff82e7492d591de5f0.html",
-        "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6"
+        "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6",
+        "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html#page=2",
+        "https://www.judicial.gov.tw/tw/communique/dl-48204-e8df484a5cdc472dbf4bc1bc0b0facd9.html#page=1"
       ],
       "verification": "official-winner-announcement-image-rechecked; partial-candidate-returns",
       "winnerNotice": {
@@ -91,7 +93,24 @@
       "townVotes": null,
       "rosterComplete": false,
       "evidenceReport": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
-      "townsVerification": "secondary-only"
+      "townsVerification": "same-term-official-regular-scope-linked-by-original-byelection-district-id; not a precinct plan",
+      "townsEvidence": {
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html#page=2",
+        "printedPage": 22,
+        "pdfPage": 2,
+        "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+        "geometryVerified": false,
+        "report": "sources/history-expansion/research/1993-taichung-na-d3-registration-scope/evidence.json"
+      },
+      "registrationNotice": {
+        "date": "1993-08-30",
+        "number": "八十二中選二字第四八一四一號",
+        "opens": "1993-09-02",
+        "closes": "1993-09-06",
+        "source": "https://www.judicial.gov.tw/tw/communique/dl-48204-e8df484a5cdc472dbf4bc1bc0b0facd9.html#page=1",
+        "printedPage": 23,
+        "sha256": "fafb0fa0c1e36804cfafcbffac90131a5f0bbecc47dae47e61ab5e0f54e1df24"
+      }
     },
     {
       "date": "1998-04-25",

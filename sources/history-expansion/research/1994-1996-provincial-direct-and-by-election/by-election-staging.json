@@ -27,7 +27,7 @@
           "name": "林正二",
           "number": null,
           "party": null,
-          "gender": null,
+          "gender": "男",
           "incumbent": null,
           "votes": null,
           "vote_share": null,
@@ -39,13 +39,20 @@
             "cec225": [
               2
             ]
+          },
+          "genderEvidence": {
+            "method": "cross-election official bulletin; same candidate corroborated",
+            "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/24%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf#page=1",
+            "page": 1,
+            "sha256": "b86f5e577608632b4be39658e86ada8fd457ebf42dc6f564c28611da1d9b74e9",
+            "report": "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/evidence.json"
           }
         },
         {
           "name": "鄭玉昌",
           "number": null,
           "party": null,
-          "gender": null,
+          "gender": "男",
           "incumbent": null,
           "votes": null,
           "vote_share": null,
@@ -58,6 +65,13 @@
             "cec225": [
               2
             ]
+          },
+          "genderEvidence": {
+            "method": "cross-election official bulletin; same candidate corroborated",
+            "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/091%E5%B9%B4/02%E9%AB%98%E9%9B%84%E5%B8%82/%E9%AB%98%E9%9B%84%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+            "page": 1,
+            "sha256": "bff9db55c2c3cfeb71d12662ee43c14540c8b7175b046c9efebc6e4491999697",
+            "report": "sources/history-expansion/research/1996-provincial-plains-south-candidate-evidence/evidence.json"
           }
         }
       ],
@@ -77,7 +91,7 @@
       "scopeEvidenceStatus": "1996 official decision notice list corroborates geographic reach but is not a full legal boundary proclamation.",
       "sourceStatus": "official minutes confirm poll, turnout, winner and both candidate names; not original candidate vote return",
       "remaining": [
-        "正式當選公告原件及其得票、性别、推荐栏",
+        "正式當選公告原件及其得票、推荐栏",
         "完整結果清冊及候选人号次",
         "县市及乡镇投票统计",
         "妇保条款及法定选区范围原件",
