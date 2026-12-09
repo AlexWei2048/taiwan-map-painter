@@ -1,0 +1,26 @@
+'use strict';
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const asset=JSON.parse(fs.readFileSync(path.join(__dirname,'../assets/history-by-elections.json'),'utf8'));
+const report=JSON.parse(fs.readFileSync(path.join(__dirname,'../reports/by-election-completeness.json'),'utf8'));
+test('secondary by-election totals remain provisional and are never treated as complete turnout',()=>{
+ const cases=[
+ ['by:township:2008-05-11:台北县:瑞芳鎮',14115],
+ ['by:council:2000-11-19:高雄市:indigenous',2067],
+ ['by:township:1996-04-21:宜兰县:宜蘭市',29315]
+ ];
+ for(const [id,total] of cases){
+  const rows=asset.contests.filter(c=>c.id===id);assert.equal(rows.length,1);const c=rows[0],p=c.partial_turnout;
+  assert.equal(c.candidates.reduce((s,v)=>s+v.votes,0),total);
+  assert.equal(p.valid,total);assert.equal(p.validSource.primaryVerified,false);
+  assert.equal(c.turnout,null);assert.equal(p.ballots,null);assert.equal(p.invalid,null);
+  const a=report.records.find(x=>x.id===id);assert.equal(a.turnout,'pending');assert.equal(a.partialTurnout,true);assert.notEqual(a.status,'core');
+ }
+ const k=asset.contests.find(c=>c.id==='by:township:2003-06-28:金门县:金湖鎮');assert.equal(k.partial_turnout.valid,null);assert.equal(k.partial_turnout.invalid,null);
+});
+test('Pingtung later service sources do not certify the initial by-election result',()=>{
+ for(const [district,name] of [[5,'楊嘉慶'],[8,'潘裕隆'],[9,'包金蓮']]){
+  const c=asset.contests.find(c=>c.id==='by:council:1999-09-26:屏东县:'+district);
+  const x=c.partial_candidate_returns.rows.find(x=>x.name===name);assert.equal(x.laterServiceCorroboration.researchPR,561);
+  for(const key of ['elected','votes','number','party','incumbent'])assert.equal(x[key],null);
+ }
+});
