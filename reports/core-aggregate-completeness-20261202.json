@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "74004ed6e502edddb8fdf569f809bb748b89d8e8",
+  "revision": "be3111956fcf388fd1b752120f4105f572c5f0fb",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -2344,15 +2344,8 @@
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "许家琛公报推荐／二手无党籍异文；杨荆生公报登记／投票前撤销线索待正式公告。；南投第1选区6号：公报原印朱柯銚／二手票表朱阿銚；号次相同，待当届最终清册裁定，不覆盖姓名或推定两人。；原台南市第1区10号涂韶芳／凃韶芳，原台南县第1区10号涂昇佐／凃昇佐、第2区2号宋照光／宋煦光；屏东第2区8号曹啓鴻／曹啟鴻字形异文",
-      "coverageGaps": [
-        {
-          "group": "coverage",
-          "label": "不分区／侨选提名记录",
-          "complete": 0,
-          "total": null
-        }
-      ],
+      "conflictNote": "许家琛公报推荐／二手无党籍异文；杨荆生公报登记／投票前撤销线索待正式公告。；南投第1选区6号：公报原印朱柯銚／二手票表朱阿銚；号次相同，待当届最终清册裁定，不覆盖姓名或推定两人。；原台南市第1区10号涂韶芳／凃韶芳，原台南县第1区10号涂昇佐／凃昇佐、第2区2号宋照光／宋煦光；屏东第2区8号曹啓鴻／曹啟鴻字形异文；云林当选公告与登记公报性别异文：许恒慈、苏治洋；保留两版，正式性别空值。",
+      "coverageGaps": [],
       "coreGaps": [
         {
           "group": "core",
@@ -2371,7 +2364,7 @@
         {
           "group": "identity",
           "label": "区域当选人姓名",
-          "complete": 74,
+          "complete": 135,
           "total": 219
         },
         {
@@ -2385,18 +2378,6 @@
           "label": "当届原始选区边界",
           "complete": 0,
           "total": 56
-        },
-        {
-          "group": "identity",
-          "label": "少数民族当选人姓名",
-          "complete": 0,
-          "total": 6
-        },
-        {
-          "group": "identity",
-          "label": "不分区／侨选当选人姓名",
-          "complete": 0,
-          "total": 100
         },
         {
           "group": "identity",
@@ -2472,24 +2453,6 @@
           "group": "statistics",
           "auditField": "reserved_seats_list",
           "auditState": "unverified"
-        },
-        {
-          "key": "nomination_rank",
-          "label": "旧制正式提名名录及排序核验",
-          "complete": 0,
-          "total": 160,
-          "group": "identity",
-          "auditField": "nomination_rank",
-          "auditState": "unverified"
-        },
-        {
-          "key": "nominee_gender",
-          "label": "旧制名单逐人性别核验",
-          "complete": 0,
-          "total": 160,
-          "group": "identity",
-          "auditField": "nominee_gender",
-          "auditState": "unverified"
         }
       ],
       "conflicts": [],
@@ -2541,7 +2504,7 @@
         },
         {
           "county": "云林县",
-          "status": "partial"
+          "status": "conflict"
         },
         {
           "county": "嘉义县",
