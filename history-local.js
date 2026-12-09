@@ -322,6 +322,38 @@
   const party_source={method:'nccu_candidate_and_contemporary_election_report',source_url:'https://vote.nccu.edu.tw/cec/vote3.asp?pass1=M:88:J><88888888iii((',corroboration:'https://www.nsysu.edu.tw/p/404-1000-51741.php?Lang=zh-tw',source_date:'2002-11-22'};
   return {...shard,candidacies:shard.candidacies.map(c=>c.candidacy_id===id?{...c,party_name:'台湾团结联盟',party_name_official:'台灣團結聯盟',party_source}:c),rows:shard.rows.map(r=>r.type==='council'&&r.county==='高雄市'&&r.electorate==='indigenous'&&Number(r.number)===5&&(r.name||r.candidate)==='洪林雨萍'?{...r,party:'台湾团结联盟'}:r)};
  }
+ // PR #535: candidate metadata only; raw mirror and original false values remain intact.
+ const lien1998Evidence='sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json';
+ const lien1998Pre='https://client.matsu.idv.tw/literature/matsunews/1997_12.pdf#page=30';
+ const lien1998Council='https://www.mtcc.gov.tw/ch/content/7229?mcid=108559';
+ const lien1998Dongyin='https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270';
+ function enrich1998LienchiangIncumbency(shard){
+  if(shard.year!==1998)return shard;
+  const fixes=[
+   ['council','第1选举区',4,'葉世福','叶世福',113,lien1998Pre,'投票前报道记载时任议员，第一届县议会名录同人'],
+   ['council','第1选举区',9,'陳書建','陈书建',300,lien1998Pre,'投票前报道明确为现任议员'],
+   ['council','第1选举区',10,'陳振清','陈振清',481,lien1998Council,'第二届就职记录记载上届议长以竞选连任身份主持'],
+   ['council','第2选举区',2,'陳功漢','陈功汉',323,lien1998Pre,'投票前报道明确为两名获提名谋求连任的在任议员之一'],
+   ['council','第2选举区',3,'陳貴忠','陈贵忠',384,lien1998Pre,'投票前报道明确为两名获提名谋求连任的在任议员之一'],
+   ['council','第3选举区',1,'陳寶官','陈宝官',394,lien1998Pre,'投票前报道明确为副议长，第一届任职资料吻合'],
+   ['council','第4选举区',2,'陳杭輝','陈杭辉',155,lien1998Pre,'投票前报道明确称现任议员'],
+   ['township','东引乡',1,'林日福','林日福',328,lien1998Dongyin,'乡公所历任表记1994-03-01至2001-06-20连续任职，覆盖投票日']
+  ];
+  const corrections=new Map(),rowCorrections=new Map();
+  for(const [office,district,number,originalName,name,votes,source,note] of fixes){
+   const id='1998-'+office+':连江县:regional:'+district+':'+number;
+   const matches=shard.candidacies.filter(c=>c.candidacy_id===id);
+   const rs=shard.rows.filter(r=>r.type===office&&r.county==='连江县'&&r.electorate==='regional'&&r.name===name&&Number(r.number)===number&&(office==='township'?r.town===district:r.district===district));
+   if(matches.length!==1||rs.length!==1||matches[0].candidate_name_official!==originalName||matches[0].votes!==votes||matches[0].incumbent_at_election!==false||rs[0].votes!==votes||rs[0].incumbent!==false)throw Error('1998连江现任证据与原始快照不符：'+id);
+   corrections.set(id,{incumbent_at_election:true,incumbent_at_election_original:false,incumbent_source:{source_url:source,source_report:lien1998Evidence,corroboration_url:office==='township'?lien1998Pre:lien1998Council,method:'contemporary_officeholder_and_term_crosscheck',election_date:'1998-01-24',note,limitation:office==='township'?'主聊天重阅官方连续任期表':'同期报纸或议会就职记录依据研究转录；本轮主聊天未能重取原页，不以两届当选名单推现任'}});
+   rowCorrections.set(rs[0],true);
+  }
+  const quotaId='1998-council:连江县:regional:第1选举区';
+  const quota=shard.contests.find(c=>c.contest_id===quotaId);
+  if(!quota||quota.seats!==5||quota.reserved_seats!==1)throw Error('1998南竿妇保证据与法定推导不符');
+  return {...shard,candidacies:shard.candidacies.map(c=>corrections.has(c.candidacy_id)?{...c,...corrections.get(c.candidacy_id)}:c),rows:shard.rows.map(r=>rowCorrections.has(r)?{...r,incumbent:true}:r),contests:shard.contests.map(c=>c===quota?{...c,reserved_seats_corroboration:{source_url:lien1998Pre,source_report:lien1998Evidence,method:'contemporary_explicit_quota_report',original_notice_verified:false}}:c)};
+ }
+
  async function load(year,fetcher=root.fetch){
   if(!Object.values(YEARS).some(list=>list.includes(year))||year===2022)throw Error('不支持的地方选举年份');
   return pending.get(year,async()=>{
@@ -333,7 +365,7 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   const loaded=reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))))));
+   const loaded=enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))))));
    // #308: correct report grouping only; the historical legal geometry is still unverified.
    if(year!==1998)return loaded;
    const six=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第6选举区'),seven=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第7选举区');

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "year": 1998,
+  "electionDate": "1998-01-24",
+  "office": "council",
+  "checkedMain": "d377e888d4d6cb6b98d3dbdf7aafa12d24e3c84f",
+  "generated": "2026-12-09",
+  "taskIds": [
+    "9883def5f1f2387798c17769",
+    "f6405ffa20eb87c7f89598bb",
+    "aed8e840e1ac1766151e6e21",
+    "438eea7de1dca14896040380"
+  ],
+  "sources": {
+    "lienCouncil": {
+      "url": "https://www.mtcc.gov.tw/ch/content/7229?mcid=108559",
+      "rawSha256": "ffec813a930c29788b570ccc056a6449f07d549a832c409d12dfcc49c964050d",
+      "locator": "第二届议员选举区及人数图表；1998-03-01 宣誓就职及正副议长选举记录，主任秘书发言第三项。"
+    },
+    "lienMap": {
+      "url": "https://www.mtcc.gov.tw/attached/image/20260302/20260302114459_4377.jpg",
+      "rawSha256": "7ce54b55a3c43a5c5f49ddcf0676ad4d8b8bc7dbf8cdafcbd9b837a44f021aee",
+      "locator": "完整580×625图，肉眼复核四区及九人，网页文字与图片是同一资料，不作两独立证据。"
+    },
+    "wrongAttachment": {
+      "url": "https://web.cec.gov.tw/api/file/d1b78f48-6c7a-4251-ad4a-d274a731ec5b.pdf#page=1",
+      "rawSha256": "0ff5162e805fa9b198c916abacb251cf3e912ebd68820a9f1cadd084b6d36fba",
+      "locator": "PDF第1页内文实际为第一届当选人；网页附件标题为第二届。只可作第一届证据。"
+    },
+    "rdec": {
+      "url": "https://ws.ndc.gov.tw/001/administrator/10/relfile/5644/3015/0058545_1.pdf#page=79",
+      "published": "2001-12",
+      "title": "行政區劃與鄉鎮市自治問題之研究",
+      "id": "RDEC-RES-090-019",
+      "locator": "表3-6，印刷页64花莲县第6区，65–66连江四区；表末说明汇编所据为台湾省选委会及金门、连江县政府资料。",
+      "view": "可检索官方存档文本；直接PDF无法重新下载，不填原件字节指纹。作为后出汇编，不能代替当届正式公告。"
+    },
+    "hualienPrimaryComparison": {
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/308",
+      "locator": "73笔分乡票归属已经审核，本轮不重新提交票数，只补一条独立区划旁证。"
+    },
+    "nankan": {
+      "url": "https://www.nankan.gov.tw/chhtml/Detail/2417?mcid=33001",
+      "locator": "县议员选举沿革，第二届，南竿应选五人、十人参选，李金梅按妇女保障当选。不是法定妇保席次公告。"
+    }
+  },
+  "findings": {
+    "lien": [
+      {
+        "districtNumber": 1,
+        "scope": "南竿乡",
+        "ndcScope": "北竿乡",
+        "electedNames": [
+          "陳振清",
+          "李金梅",
+          "林貽祥",
+          "曹以雄",
+          "陳書建"
+        ],
+        "valid_votes": 2390,
+        "contestId": "1998-council:连江县:regional:第1选举区"
+      },
+      {
+        "districtNumber": 2,
+        "scope": "北竿乡",
+        "ndcScope": "南竿乡",
+        "electedNames": [
+          "陳貴忠",
+          "謝承春"
+        ],
+        "valid_votes": 1088,
+        "contestId": "1998-council:连江县:regional:第2选举区"
+      },
+      {
+        "districtNumber": 3,
+        "scope": "莒光乡",
+        "ndcScope": "东引乡",
+        "electedNames": [
+          "劉榮華"
+        ],
+        "valid_votes": 822,
+        "contestId": "1998-council:连江县:regional:第3选举区"
+      },
+      {
+        "districtNumber": 4,
+        "scope": "东引乡",
+        "ndcScope": "莒光乡",
+        "electedNames": [
+          "劉家國"
+        ],
+        "valid_votes": 388,
+        "contestId": "1998-council:连江县:regional:第4选举区"
+      }
+    ],
+    "hualien": {
+      "contestId": "1998-council:花莲县:plains:第6选举区",
+      "historicalScope": [
+        "寿丰乡",
+        "凤林镇",
+        "万荣乡",
+        "光复乡",
+        "丰滨乡"
+      ],
+      "wanrongVoteSum": 39,
+      "valid_votes": 8273,
+      "decision": "表3-6与分乡候选票一致；仅支撑第6区的独立区划核验。第7区未列为平地选区，后续山地行号与正式结果相差一位，不能据此抄写其他选区。"
+    },
+    "candidateCorrection": {
+      "candidateId": "1998-council:连江县:regional:第1选举区:10",
+      "candidateName": "陳振清",
+      "field": "incumbent_at_election",
+      "mainValue": false,
+      "suggestedValue": true,
+      "sourceKeys": [
+        "lienCouncil",
+        "wrongAttachment"
+      ],
+      "basis": "第二届首次会议记载先由竞选连任的上届议长或副议长主持，并立即点名上届议长陈振清主持；不同于仅比较两届当选名单。第1届清册内文身份、第二届四区当选图同人。"
+    }
+  },
+  "limitations": [
+    "没有新增票数；已有票表只用于复算。连江四区为一手县议会历史图表所证的范围；花莲旁证并非当届划区公告。",
+    "南竿李金梅的妇女保障标记已存在，未取得1998年法定名额公告，reserved_seats不提新值。",
+    "连江其他同名候选人的投票日现任状态、1996–2007补选原表仍待查，不从一次当选推现任。",
+    "RDEC表中连江番号与县议会图完全相反，不批量导入其余各县；台东12–14等疑点另待当届原件。"
+  ]
+}
