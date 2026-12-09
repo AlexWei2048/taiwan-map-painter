@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "base_main_commit": "f0dd7ff7dbb77ef2ee3ff509370852c8b528c211",
+  "county": "新竹市",
+  "office": "national-assembly",
+  "nature": "regular",
+  "election_date": "1991-12-21",
+  "source": {
+    "url": "https://tcmb.culture.tw/zh-tw/detail?id=167263&indexCode=Culture_Object",
+    "title": "續修新竹市志中冊，卷四選舉志，國民大會代表選舉",
+    "tier": "official_local_gazetteer_transcription_of_contemporaneous_election_records_not_the_original_returns",
+    "scans": [
+      {
+        "printed_page": 842,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/6c37e9bf-adc1-4021-8f5b-c35ccb2be033/6b31d2f7-2518-4209-8997-0cae5eb30a3f.jpg",
+        "sha256": "8c9898b7c84227e1e21a7bb8e31b12e25b13ee01e15c976303e6a1e3e7578dbb",
+        "locator": "表4-1、4-2；選務實錄第289頁"
+      },
+      {
+        "printed_page": 843,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/2d506fec-9942-4244-808f-2713099e8788/24992215-26df-448d-b610-298c4ba70458.jpg",
+        "sha256": "1a4b44c53ba261280e66b3646cf01421994cb2f6ffb4ff28a73cf5d200b17380",
+        "locator": "表4-3、4-4；選務實錄第290頁"
+      },
+      {
+        "printed_page": 844,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/42ca0da2-ac37-498f-be4a-91bbae2133dd/37e069fe-3247-4748-bc6d-3cd8abe31e7c.jpg",
+        "sha256": "12144969de75ba4ef2b2b4239f9aaf5ad2bd23c55dcdb2324d9fce96c223e452",
+        "locator": "區別敘述"
+      },
+      {
+        "printed_page": 845,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/3987de01-9222-4d80-98e5-589eed1f2f8c/adf56d38-13b0-4be8-9369-c6c36b6d4a76.jpg",
+        "sha256": "594f19e1c6cd1fa65e870ce236307e3274c7caf279b0f9fdd5c6a60853dcc4e5",
+        "locator": "表4-5、4-6；後表引選務實錄第292頁"
+      },
+      {
+        "printed_page": 846,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/11deb6b2-e1bb-4635-bd52-89774c86cbf0/1a9e7fb9-9a68-4183-ac88-464af706d28f.jpg",
+        "sha256": "0ca0abd57a1e733a5dca81d22f4fabee1e5c747955ffc5e61cfb534223ed9e8f",
+        "locator": "表4-7；選務實錄第293頁"
+      }
+    ]
+  },
+  "task_ids": {
+    "candidate_results": "fd01285c781a63f1c07d9ad3",
+    "turnout": "a498eb7bd81311db8a3d8bb0",
+    "town_returns": "9c43e022004b6ad99dc6bd03"
+  },
+  "baseline_path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+  "results": {
+    "regional_candidates": [
+      {
+        "number": 1,
+        "name": "郭方修",
+        "votes": 16233,
+        "elected": false
+      },
+      {
+        "number": 2,
+        "name": "呂學樟",
+        "votes": 18395,
+        "elected": true
+      },
+      {
+        "number": 3,
+        "name": "蔡仁堅",
+        "votes": 40309,
+        "elected": true
+      },
+      {
+        "number": 4,
+        "name": "張一熙",
+        "votes": 36275,
+        "elected": true
+      },
+      {
+        "number": 5,
+        "name": "任富勇",
+        "votes": 20138,
+        "elected": true
+      },
+      {
+        "number": 6,
+        "name": "謝治",
+        "votes": 4143,
+        "elected": false
+      }
+    ],
+    "city_regional_statistics": {
+      "registered_voters": 207786,
+      "ballots_cast": 137964,
+      "valid_votes": 135493,
+      "invalid_votes": 2471,
+      "issued_not_cast": 4,
+      "printed_turnout_table_4_2": 65.21,
+      "printed_turnout_table_4_5": 66.4,
+      "calculated_turnout_percent": 66.4
+    },
+    "regional_towns": [
+      {
+        "town": "東區",
+        "printed_votes_by_number": [
+          6125,
+          12839,
+          17137,
+          19510,
+          7347,
+          2333
+        ],
+        "proposed_votes_by_number": [
+          6125,
+          12839,
+          17137,
+          19510,
+          7347,
+          2333
+        ],
+        "registered_voters": 100028,
+        "ballots_cast": 66440,
+        "valid_votes_as_printed": 65291,
+        "valid_votes_supported_for_import": 65291,
+        "invalid_votes": 1149,
+        "turnout_printed_percent": 66.42,
+        "valid_votes_arithmetic_only": null
+      },
+      {
+        "town": "北區",
+        "printed_votes_by_number": [
+          6835,
+          4031,
+          16328,
+          14035,
+          6999,
+          1336
+        ],
+        "proposed_votes_by_number": [
+          6839,
+          4031,
+          16328,
+          14035,
+          6999,
+          1336
+        ],
+        "registered_voters": 76477,
+        "ballots_cast": 50487,
+        "valid_votes_as_printed": 49568,
+        "valid_votes_supported_for_import": 49568,
+        "invalid_votes": 919,
+        "turnout_printed_percent": 66.02,
+        "valid_votes_arithmetic_only": null
+      },
+      {
+        "town": "香山區",
+        "printed_votes_by_number": [
+          3265,
+          1525,
+          6844,
+          2730,
+          5792,
+          474
+        ],
+        "proposed_votes_by_number": [
+          3269,
+          1525,
+          6844,
+          2730,
+          5792,
+          474
+        ],
+        "registered_voters": 31281,
+        "ballots_cast": 21037,
+        "valid_votes_as_printed": 20643,
+        "valid_votes_supported_for_import": null,
+        "invalid_votes": 403,
+        "turnout_printed_percent": 67.25,
+        "valid_votes_arithmetic_only": 20634
+      }
+    ],
+    "minority_city_subtotals": [
+      {
+        "electorate": "plains",
+        "registered_voters": 180,
+        "ballots_cast": 62,
+        "valid_votes": 59,
+        "invalid_votes": 3,
+        "turnout_printed_percent": 34.44,
+        "candidates": [
+          {
+            "ballot_number": 1,
+            "name": "張有德",
+            "recommendation_as_printed": null,
+            "votes": 5
+          },
+          {
+            "ballot_number": 2,
+            "name": "林榮輝",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 31
+          },
+          {
+            "ballot_number": 3,
+            "name": "林正二",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 15
+          },
+          {
+            "ballot_number": 4,
+            "name": "林忠信",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 8
+          }
+        ]
+      },
+      {
+        "electorate": "mountain",
+        "registered_voters": 185,
+        "ballots_cast": 70,
+        "valid_votes": 68,
+        "invalid_votes": 2,
+        "turnout_printed_percent": 37.84,
+        "candidates": [
+          {
+            "ballot_number": 1,
+            "name": "江吉明",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 13
+          },
+          {
+            "ballot_number": 2,
+            "name": "孔欽海",
+            "recommendation_as_printed": "中華社會民主黨",
+            "votes": 7
+          },
+          {
+            "ballot_number": 3,
+            "name": "翁文德",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 33
+          },
+          {
+            "ballot_number": 4,
+            "name": "謝正福",
+            "recommendation_as_printed": "全國民主非政黨聯盟",
+            "votes": 5
+          },
+          {
+            "ballot_number": 5,
+            "name": "陳正德",
+            "recommendation_as_printed": "中國國民黨",
+            "votes": 10
+          }
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "regional town candidate #1",
+      "town": "北區",
+      "table_p845": 6835,
+      "prose_p844": 6839,
+      "recommendation": "采用正文6839，同时吻合分区有效票、市级候选人总票和两位小数得票率；保留表格原值。"
+    },
+    {
+      "field": "regional town candidate #1",
+      "town": "香山區",
+      "table_p845": 3265,
+      "prose_p844": 3269,
+      "recommendation": "采用正文3269，同时吻合分区实投减无效、市级候选人总票与印刷得票率；保留表格原值。"
+    },
+    {
+      "field": "regional town valid_votes",
+      "town": "香山區",
+      "table_p845": 20643,
+      "arithmetically_reconciled": 20634,
+      "recommendation": "两个独立算式同为20634，但没有直接原印20634；仅列算术候选值，现阶段不标为正式统计。"
+    },
+    {
+      "field": "regional city turnout",
+      "table_p842": 65.21,
+      "table_p845": 66.4,
+      "recommendation": "选择66.40%，与137964/207786一致。"
+    },
+    {
+      "field": "regional candidate #1 party",
+      "table_4_1": "無",
+      "table_4_3": "中國國民黨",
+      "contemporary_bulletin": "中國國民黨推薦",
+      "recommendation": "当届选举公报明确推荐；保持现状，不能用同一地方志的前后矛盾覆盖原件。"
+    },
+    {
+      "field": "mountain city registered voters",
+      "prose_p845": 180,
+      "table_4_6": 185,
+      "recommendation": "表格185与70/185=37.84%及两类合计365一致。"
+    }
+  ],
+  "limits": [
+    "3个行政区是新竹市区域选举区内统计单元，不是3个法定选举区。",
+    "少数民族2组是全国票种在新竹市的地方贡献；不追加候选人、不写本市法定席次或本市当选。",
+    "6条市级票数和胜负、4项市级投票统计与暂存相同，为独立出版佐证，不计为新值。",
+    "仍需当届新竹市选委会《國民大會第二屆國民代表選舉台灣省新竹市選務實錄》原页289–293，直接裁定两处候选票及香山有效票。"
+  ]
+}
