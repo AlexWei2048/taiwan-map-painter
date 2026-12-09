@@ -275,12 +275,20 @@
           "number": 1,
           "name": "蘇清榮",
           "reportedParty": "中國國民黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "中國國民黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 34461,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 2,
@@ -308,12 +316,20 @@
           "number": 4,
           "name": "翁興旺",
           "reportedParty": "中國國民黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "中國國民黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 34787,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 5,
@@ -330,34 +346,58 @@
           "number": 6,
           "name": "陳明吉",
           "reportedParty": "中國國民黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "中國國民黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 33905,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 7,
           "name": "顏耀星",
           "reportedParty": "中國國民黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "中國國民黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 38839,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 8,
           "name": "李碧梅",
           "reportedParty": "中國國民黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "中國國民黨",
+          "gender": "女",
           "incumbent": null,
           "votes": 31612,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 9,
@@ -385,12 +425,20 @@
           "number": 11,
           "name": "劉輝雄",
           "reportedParty": "民主進步黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "民主進步黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 32168,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         }
       ],
       "partySeats": [
@@ -430,7 +478,13 @@
       "officialTownScope": null,
       "townReturns": null,
       "officialRosterStatus": "pending",
-      "officialStatisticsStatus": "pending"
+      "officialStatisticsStatus": "pending",
+      "officialWinnerRoster": {
+        "count": 6,
+        "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+        "status": "complete-winners-only-not-complete-candidate-roster",
+        "printedPage": 49
+      }
     },
     {
       "county": "臺南縣",
@@ -1139,11 +1193,13 @@
     "districts": 8,
     "candidates": 74,
     "elected": 35,
-    "validVotes": 1504043
+    "validVotes": 1504043,
+    "officialWinnerNoticeRows": 6
   },
   "notes": [
     "逐人票及席次与同源二手合计闭合，不视为独立官方核验。",
     "原台南市中区、西区属于不同法定选区的二手线索；不将现代中西区直接归入任一区。",
-    "唐碧娥妇女保障按来源标注。正式推荐、性别、现任、分乡镇票及法定边界待核。"
+    "唐碧娥妇女保障按来源标注。正式推荐、性别、现任、分乡镇票及法定边界待核。",
+    "2026-12-09：仅本批正式当选公告所列6人补录性别、明确推荐及当选证据；主聊天按现库逐键复核，原图本轮不可访问。原号次来自二手表，落选者、完整逐人票表、统计、范围及现任仍按原状态，不提升整区原件票表核验。"
   ]
 }
