@@ -2,8 +2,8 @@ name: Refresh conflict audit reports
 on:
   push:
     branches: [audit/conflict-resolution-scope-20261209]
-    paths:
-      - '.github/workflows/refresh-conflict-audit-20261209.yml'
+    paths-ignore:
+      - 'reports/**'
   workflow_dispatch:
 permissions:
   contents: write
