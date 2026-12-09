@@ -152,6 +152,13 @@ out.json=JSON.stringify(result,null,2)+'\n';out.md+='\n另列台湾省议员已�
 await fs.writeFile(path.join(root,'reports/provincial-council-by-election-completeness.json'),JSON.stringify(provincialSpecialized,null,2)+'\n');
 // The standalone by-election generator owns its report and task queue.
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');
+ // Keep the county-level outstanding list on the same audited revision.
+ const remaining=[];
+ for(const [office,table] of Object.entries(matrix.offices))for(const row of table.rows)for(const cell of row.years){
+  if(['core','recorded','na'].includes(cell.status))continue;
+  remaining.push({office,county:row.county,year:cell.year,status:cell.status,conflictScope:cell.conflictScope||null,coreGaps:(cell.metrics||[]).filter(x=>x.group==='core'&&x.complete<x.total).map(x=>[x.key||null,x.complete,x.total]),rosterVerified:cell.rosterVerified??null});
+ }
+ await fs.writeFile(path.join(root,'reports/core-completeness-remaining-20261202.json'),JSON.stringify({revision:matrix.revision,remaining},null,2)+'\n');
 console.log('Administrative coverage matrix: '+JSON.stringify(Object.fromEntries(Object.entries(matrix.offices).map(([k,v])=>[k,v.counts]))));
 await fs.mkdir(path.join(root,'reports'),{recursive:true});for(const [ext,data] of Object.entries(out))await fs.writeFile(path.join(root,'reports/data-completeness.'+ext),data);
 console.log(JSON.stringify({counts:result.counts,errors:result.errors},null,2));if(result.errors.length)process.exitCode=2;
