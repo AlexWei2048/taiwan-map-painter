@@ -2475,7 +2475,7 @@ function appendAssembly1991TaipeiCityAdditionalBulletins(out,proof,stage,norm=de
  return out;
 }
 
-function appendPenghuLaterReview(out,snapshot,proof,norm=defaultNorm){
+function appendPenghuLaterReview(out,snapshot,proof,norm=defaultNorm,baishaDecision=null){
  const fail=()=>{throw Error('澎湖1993—1994同期刊物核验失败')},office=out.office,rs=proof?.town_candidate_vote_comparisons,reg=proof?.town_registration_comparisons,county=proof?.county_vote_totals,inc=proof?.first_day_township_officeholders,src=proof?.sources;
  if(proof?.schema_version!==1||proof.county!=='澎湖縣'||rs?.length!==54||reg?.length!==12||county?.length!==3||inc?.length!==6||Object.keys(src||{}).length!==6||Object.values(src).some(x=>!(/^[a-f0-9]{64}$/).test(x.sha256)||!x.url.startsWith('https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?'))||rs.filter(x=>x.status==='exact').length!==43||rs.filter(x=>x.status==='subtotal_conflict').length!==11||reg.filter(x=>x.periodical_printed_eligible===x.repo_eligible).length!==7||inc.filter(x=>x.periodical_evidence_for_incumbency===true).length!==4)fail();
  const e=out.counties.find(x=>x.county==='澎湖县'),all=out.all;if(!e)fail();
@@ -2494,11 +2494,13 @@ function appendPenghuLaterReview(out,snapshot,proof,norm=defaultNorm){
  const sums=actual.filter(x=>x.level===(office==='provincial-council'?'district':'county')).sort((a,b)=>Number(a.number)-Number(b.number)).map(x=>x.votes);
  if(JSON.stringify(sums)!==JSON.stringify(ct.repository_county_total_by_ballot_number)||JSON.stringify(sums)!==JSON.stringify(ct.reported_county_total_by_ballot_number))fail();
  for(const x of ps){const p=(snapshot.townProfiles||[]).filter(y=>y.office===office&&isCounty(y)&&town(y.town)===town(x.town)&&(office!=='provincial-council'||y.electorate==='regional'));if(p.length!==1||p[0].registered_voters!==x.repo_eligible)fail();}
- const exact=xs.filter(x=>x.status==='exact'),adjudicated=xs.filter(x=>x.status==='subtotal_conflict'&&x.selected_precinct_arithmetic===x.repo_value),pending=xs.filter(x=>x.status==='subtotal_conflict'&&x.selected_precinct_arithmetic!==x.repo_value),regPending=ps.filter(x=>x.periodical_printed_eligible!==x.repo_eligible);
- if(exact.length!==({mayor:12,governor:27,'provincial-council':4})[office]||adjudicated.length!==(office==='governor'?2:0)||pending.length!==({mayor:0,governor:1,'provincial-council':8})[office]||regPending.length!==(office==='provincial-council'?5:0))fail();
- const note='澎湖同期刊物：县级'+sums.length+'个候选人总票一致，分乡'+exact.length+'格相同；'+adjudicated.length+'格经逐所累加支持现行值，'+pending.length+'格票数异文待核。'+(ps.length?'分乡选举人数'+(ps.length-regPending.length)+'格一致、'+regPending.length+'格异文。':'')+'保留现行已收录票数，不把同期刊物小计直接覆盖正式档。';
+ const baishaResolved=x=>office==='governor'&&baishaDecision?.status==='adopted'&&town(x.town)==='白沙乡'&&x.ballot_number===2&&x.repo_value===baishaDecision.preferredVotes&&x.periodical_printed_subtotal===baishaDecision.periodicalVotesRetained;
+ const supported=x=>x.selected_precinct_arithmetic===x.repo_value||baishaResolved(x);
+ const exact=xs.filter(x=>x.status==='exact'),adjudicated=xs.filter(x=>x.status==='subtotal_conflict'&&supported(x)),pending=xs.filter(x=>x.status==='subtotal_conflict'&&!supported(x)),regPending=ps.filter(x=>x.periodical_printed_eligible!==x.repo_eligible);
+ if(exact.length!==({mayor:12,governor:27,'provincial-council':4})[office]||adjudicated.length!==(office==='governor'?3:0)||pending.length!==({mayor:0,governor:0,'provincial-council':8})[office]||regPending.length!==(office==='provincial-council'?5:0))fail();
+ const note='澎湖同期刊物：县级'+sums.length+'个候选人总票一致，分乡'+exact.length+'格相同；'+adjudicated.length+'格据逐级对账支持现行值，'+pending.length+'格票数异文待核。'+(ps.length?'分乡选举人数'+(ps.length-regPending.length)+'格一致、'+regPending.length+'格异文。':'')+'保留现行已收录票数，不把同期刊物小计直接覆盖正式档。';
  for(const v of [e,all]){
-  addArchiveReview(v,[m('core','澎湖同期刊物县级候选人得票核验',sums.length,sums.length),m('geography','澎湖同期刊物分乡票数核验（含逐所复算）',exact.length+adjudicated.length,xs.length),...(ps.length?[m('statistics','澎湖同期刊物分乡选举人数核验',ps.length-regPending.length,ps.length)]:[])],note,[penghuLaterReviewPath],v===e?{title:'澎湖同期刊物分乡票表核验',headers:['乡镇市','号次','候选人','刊物小计','现行值','逐所复算','核验结果'],rows:xs.map(x=>[norm(x.town),x.ballot_number,norm(x.source_candidate_name),x.periodical_printed_subtotal,x.repo_value,x.selected_precinct_arithmetic,x.status==='exact'?'相同':x.selected_precinct_arithmetic===x.repo_value?'复算支持现值':'待裁定']),links:links(xs.map(x=>x.source_locator))}:null);
+  addArchiveReview(v,[m('core','澎湖同期刊物县级候选人得票核验',sums.length,sums.length),m('geography','澎湖同期刊物分乡票数核验（含逐所复算）',exact.length+adjudicated.length,xs.length),...(ps.length?[m('statistics','澎湖同期刊物分乡选举人数核验',ps.length-regPending.length,ps.length)]:[])],note,[penghuLaterReviewPath],v===e?{title:'澎湖同期刊物分乡票表核验',headers:['乡镇市','号次','候选人','刊物小计','现行值','逐所复算','核验结果'],rows:xs.map(x=>[norm(x.town),x.ballot_number,norm(x.source_candidate_name),x.periodical_printed_subtotal,x.repo_value,x.selected_precinct_arithmetic,x.status==='exact'?'相同':baishaResolved(x)?'依政大及中选会资料裁定':x.selected_precinct_arithmetic===x.repo_value?'复算支持现值':'待裁定']),links:links(xs.map(x=>x.source_locator))}:null);
  }
  if(ps.length)e.centralEarlySections.push({title:'澎湖分乡选举人数对账',headers:['乡镇市','原印人数','现行人数','结果'],rows:ps.map(x=>[norm(x.town),x.periodical_printed_eligible,x.repo_eligible,x.periodical_printed_eligible===x.repo_eligible?'相同':'待核']),links:links(ps.map(x=>x.source_locator))});
  if(pending.length||regPending.length){
@@ -3726,7 +3728,15 @@ function appendGovernor1994Direct(out,snapshot,review,proof,norm=defaultNorm){
  addArchiveReview(all,[{group:'identity',label:'政大直接逐人总表核验',complete:5,total:5},{group:'geography',label:'政大直接原印候选人分乡票核验',complete:1677,total:1677}],'21县市336乡镇1677个政大原印候选票与现档一致，3个未印零仍按既有官方证据处理；不重复入库票数，不宣称政大直接核查全部地方四项统计。',[governorNccu1994Path,governorNccu1994Evidence],{title:'1994年省长政大直接分乡核验',headers:['县市','乡镇市区','原印票格相符','政大未印零'],rows:gs.map(x=>[k(x.county),x.towns,x.printed,x.omitted]),links:[['政大逐乡镇票表',nc.url],['政大候选人总表',nat.url]]});
  const hs=out.counties.find(x=>x.county==='新竹市'),hp=snapshot.townProfiles.filter(x=>k(x.county)==='新竹市');if(!hs||hp.length!==3)fail();
  for(const e of [hs,all])addArchiveReview(e,[{group:'geography',label:'新竹市志县市及分区票格核验',complete:20,total:20},{group:'statistics',label:'新竹市志四项投票统计核验',complete:16,total:16}],'新竹市志转录市级与东、北、香山三区的20个票格、16项统计相符；未重取底本选务实录。',[governorNccu1994Evidence]);
- const ph=out.counties.find(x=>x.county==='澎湖县');for(const e of [ph,all]){e.coverageNotes.push('白沙乡朱高正：政大68票、同源15村累加68，支持现值；同期刊物65票异文继续待认证开票表，不作两个独立计票来源。');}
+ const ph=out.counties.find(x=>x.county==='澎湖县'),decision=proof.baisha.adjudication;
+ const baishaRows=rows.filter(r=>norm(r.county)==='澎湖县'&&canonicalTown(norm(r.town))==='白沙乡');
+ const baishaProfile=snapshot.townProfiles.find(r=>norm(r.county)==='澎湖县'&&canonicalTown(norm(r.town))==='白沙乡');
+ const mirrors=Object.values(decision?.cecRawMirror||{});
+ if(decision?.status!=='adopted'||decision.preferredVotes!==baisha.votes||decision.periodicalVotesRetained!==65||mirrors.length!==3||mirrors.some(x=>!x.url.startsWith('https://raw.githubusercontent.com/MISNUK/CECDataSet/')||!/^[a-f0-9]{64}$/.test(x.sha256))||
+    baishaRows.length!==5||baishaRows.some(r=>decision.cecCandidateVotes?.[Number(r.number)-1]!==r.votes)||Object.keys(fields).some(f=>decision.cecTownStatistics?.[f]!==baishaProfile?.[f])||
+    sum(baishaRows,r=>r.votes)!==baishaProfile.valid_votes||baishaProfile.valid_votes-baisha.votes+65!==decision.sumIfPeriodicalValueUsed)fail();
+ const baishaNccu=src.find(x=>x.filename==='nccu-baisha.html');
+ for(const e of [ph,all])addArchiveReview(e,[],'白沙乡朱高正采用68票；政大15村累加与中选会资料镜像一致，五名候选票合计3,969与有效票闭合。同期刊物65票原值继续留档。',[governorNccu1994Evidence],e===ph?{title:'1994年省长白沙乡票数裁定',headers:['候选人','政大逐村合计','中选会资料镜像','同期刊物','采用'],rows:[['朱高正',68,68,65,68]],links:[['政大逐村票',baishaNccu.url],['中选会票表镜像',decision.cecRawMirror['elctks.csv'].url],['同期刊物',proof.baisha.source_gazette]]}:null);
  return out;
 }
 function appendProvincial1994Direct(out,snapshot,q,adjudications,norm=defaultNorm){
@@ -3852,7 +3862,9 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
    if(!x||d.candidacies.filter(c=>norm(c.candidate_name)===x.candidateName&&c.incumbent_at_election===x.incumbent_at_election).length!==1)throw Error('1994省长现任裁定与正式数据不符');
    result.all.coverageNotes.push('宋楚瑜投票前担任台湾省政府主席，按项目确认的同级行政首长职务承继口径计为现任，不称此前已任民选省长。');
    result.all.verificationReports=[...new Set([...(result.all.verificationReports||[]),'config/election-data-requirements.json'])];
-   return appendGovernor1994Direct(appendPenghuLaterReview(result,d,await readPath(penghuLaterReviewPath),norm),d,await readPath(governorNccu1994Path),await readPath(governorNccu1994Evidence),norm);
+   const directEvidence=await readPath(governorNccu1994Evidence);
+   appendPenghuLaterReview(result,d,await readPath(penghuLaterReviewPath),norm,directEvidence.baisha.adjudication);
+   return appendGovernor1994Direct(result,d,await readPath(governorNccu1994Path),directEvidence,norm);
   }
   if(office==='provincial-council'){
    const d=year===1994?await readPath('assets/history-provincial-council-1994.json'):await archive('provincial-council-1989-secondary-staging');
