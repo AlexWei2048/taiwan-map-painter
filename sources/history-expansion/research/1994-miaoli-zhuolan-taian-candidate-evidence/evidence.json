@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-09",
+  "baseSha": "64812767cf28cd7514589096df4a4d4a8ad4873b",
+  "election": {
+    "date": "1994-01-29",
+    "office": "township",
+    "nature": "regular",
+    "county": "苗栗縣"
+  },
+  "tasks": [
+    {
+      "town": "卓蘭鎮",
+      "priority": "full_candidate_returns",
+      "status": "missing_complete_candidate_returns",
+      "partialArchiveIndices": [
+        11
+      ]
+    },
+    {
+      "town": "泰安鄉",
+      "priority": "full_candidate_returns",
+      "status": "missing_complete_candidate_returns",
+      "partialArchiveIndices": [
+        53
+      ]
+    }
+  ],
+  "sources": {
+    "zhuolan": {
+      "url": "https://gozhuolan.com.tw/wp-content/uploads/2023/09/13%E4%BA%BA%E7%89%A9%E7%AF%87.pdf",
+      "sha256": "487804752a87f9bae4189eba096dc395313e8e7a4da3dd8240c46b569b87e834",
+      "verifiedBy": "PDF文字层、PDF第28页原图直接比对",
+      "locators": {
+        "name": {
+          "pdfPage": 28,
+          "printedPage": 958,
+          "section": "詹豐治傳"
+        },
+        "incumbent": {
+          "pdfPage": 94,
+          "printedPage": 1024,
+          "section": "卓蘭鎮歷屆鎮長、副首長名錄"
+        },
+        "existingWinner": {
+          "pdfPage": 21,
+          "printedPage": 951
+        }
+      }
+    },
+    "taianCourt": {
+      "url": "https://lawplayer.com/valuable-judgment/646b3d0fc3e2a9cc78b30793",
+      "type": "published_court_decision_transcription",
+      "document": "臺灣高等法院85年度上更（一）字第477號刑事判決",
+      "locator": "理由四（五）；刑事裁判書彙編85年第2期第2冊1493–1503页",
+      "limitation": "法院判决正文转录，不是选委会提名清册"
+    }
+  },
+  "proposedUpdates": [
+    {
+      "town": "卓蘭鎮",
+      "rowMatch": {
+        "name": "詹程",
+        "elected": false
+      },
+      "replace": {
+        "name": "詹程皓",
+        "incumbent_at_election": false
+      },
+      "keepNull": [
+        "gender",
+        "votes",
+        "ballot_number",
+        "party_recommendation"
+      ],
+      "evidence": "第958页确认全名和当届参选；第1024页载陆庆助第11届任期至1994-02-28，对投票日1994-01-29在任职务有直接任期证据。不新增第二条同名候选人。"
+    }
+  ],
+  "corroborationOnly": [
+    {
+      "town": "泰安鄉",
+      "name": "黃津",
+      "field": "party_recommendation",
+      "existingValue": "中國國民黨",
+      "limitation": "原字段已录，不计新增；判决原文转录载该届提名，非选委会推荐清册"
+    }
+  ],
+  "remaining": "不从地方志叙事认定三人即为完整名录；两镇乡完整票表、号次及各级统计仍缺。"
+}
