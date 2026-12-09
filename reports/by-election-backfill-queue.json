@@ -1285,7 +1285,18 @@
       "priority": 2,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/28eda0c9-9170-4a05-a1c5-851fcca16540.pdf#page=2",
-      "research": null,
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "findings": "会议执行记录实载2020-05-23已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-05-22单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/2947d467-1432-44ce-91d7-a205ac8d782e.pdf#page=2",
+          "https://web.cec.gov.tw/api/file/9633bb98-9a97-41b6-b33c-67fd4b9afc2b.pdf#page=4"
+        ],
+        "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。",
+        "researchPR": 537,
+        "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
+      },
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
     {
@@ -1301,7 +1312,18 @@
       "priority": 2,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4",
-      "research": null,
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "findings": "会议执行记录实载2020-03-27已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-03-27单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c6a339c6-e1a0-4077-aaa8-cbd27a5820b5.pdf#page=2",
+          "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4"
+        ],
+        "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。",
+        "researchPR": 537,
+        "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
+      },
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
     {
@@ -1863,7 +1885,17 @@
       "priority": 3,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/03a08e80-bb30-4451-bfe3-374ea9c7af79.pdf",
-      "research": null,
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "findings": "补当选公告日期2019-10-30及文号中選務字第1083150478號；不代表分乡票表已取得。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/fc37aafe-1c62-4815-90c7-a0b82197ec36.pdf#page=1"
+        ],
+        "acceptance": "适用乡镇候选票和四项统计仍待原表，不关闭。",
+        "researchPR": 539,
+        "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
+      },
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
@@ -1879,7 +1911,17 @@
       "priority": 3,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/891103cd-581b-49ce-9aef-e005bad6ee3d.pdf",
-      "research": null,
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "findings": "补当选公告日期2016-06-28及文号中選務字第1053150132號；不代表分乡票表已取得。",
+        "sources": [
+          "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022122/ch02/type3/gov15/num3/Eg.pdf#page=1"
+        ],
+        "acceptance": "适用乡镇候选票和四项统计仍待原表，不关闭。",
+        "researchPR": 539,
+        "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
+      },
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
@@ -1895,7 +1937,17 @@
       "priority": 3,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/791c74a2-9b79-42df-8a7e-cdfa95dc24d2.pdf",
-      "research": null,
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "findings": "补当选公告日期2011-10-14及文号中選務字第1003150345號；不代表分乡票表已取得。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/628095fa-0472-4132-8869-585ee5e81f7d.pdf#page=1"
+        ],
+        "acceptance": "适用乡镇候选票和四项统计仍待原表，不关闭。",
+        "researchPR": 539,
+        "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
+      },
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
@@ -3954,6 +4006,36 @@
         "acceptance": "年报原始整数、正式名录及现库票数对账，接受该字段；正式逐人原表独立待核。",
         "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
         "researchPR": 478
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2016-04-09:屏东县:三地門鄉#winner-announcement",
+      "research": {
+        "date": "2026-12-09",
+        "state": "resolved",
+        "findings": "新增公告日期、文号及当选人字段的研究证据，原图由蛋卷核读；主聊天与现库一致。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/dcc7fd11-bf29-4715-bbaa-14a0e400b738.pdf#page=1"
+        ],
+        "acceptance": "公告来源留档；不改其他已核字段。",
+        "researchPR": 539,
+        "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2016-05-28:屏东县:里港鄉#winner-announcement",
+      "research": {
+        "date": "2026-12-09",
+        "state": "resolved",
+        "findings": "新增公告日期、文号及当选人字段的研究证据，原图由蛋卷核读；主聊天与现库一致。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/5dd46469-6e36-4158-85b6-4fd5a94f5c5c.pdf#page=1"
+        ],
+        "acceptance": "公告来源留档；不改其他已核字段。",
+        "researchPR": 539,
+        "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
