@@ -120,8 +120,31 @@
           "party": "民主進步黨",
           "votes": 12162,
           "elected": true,
-          "gender": null,
-          "incumbent": null
+          "gender": "女",
+          "incumbent": null,
+          "genderEvidence": {
+            "method": "cross-election documented gender and corroborated identity; not original by-election registration",
+            "source": "https://web.cec.gov.tw/api/file/3abd1248-569e-49f5-ba9b-455ad77fea4d.pdf#page=1",
+            "report": "sources/history-expansion/research/1998-1999-assembly-byelection-gender-followup/evidence.json",
+            "references": [
+              {
+                "id": "2005-council:新竹市:regional:第2选举区:5",
+                "blob": "4c86be7e87201f5334503a177874580bc9040bc5",
+                "gender": "女",
+                "file": "assets/history-local-2005.json"
+              },
+              {
+                "id": "2009-council:新竹市:regional:第2选举区:5",
+                "blob": "6a21144cf2028bcea8183e9e75f920e99cc189c3",
+                "gender": "女",
+                "file": "assets/history-local-2009.json"
+              }
+            ],
+            "corroboration": [
+              "https://www.dpp.org.tw/content_print/media/3849",
+              "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf"
+            ]
+          }
         }
       ],
       "sources": [
@@ -129,7 +152,8 @@
         "https://web.cec.gov.tw/api/file/5d1c781a-2da6-48dd-9cd0-df7b2d83ef1b.pdf",
         "https://www.dpp.org.tw/content_print/media/3849",
         "https://web.cec.gov.tw/central/article/17480",
-        "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf"
+        "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf",
+        "https://web.cec.gov.tw/api/file/3abd1248-569e-49f5-ba9b-455ad77fea4d.pdf#page=1"
       ],
       "verification": "candidate-registration-primary; returns-secondary",
       "towns": null,
@@ -438,15 +462,40 @@
           "party": "民主進步黨",
           "votes": 5786,
           "elected": false,
-          "gender": null,
-          "incumbent": null
+          "gender": "女",
+          "incumbent": null,
+          "genderEvidence": {
+            "method": "cross-election documented gender and corroborated identity; not original by-election registration",
+            "source": "https://hre.pro.edu.tw/experts/223",
+            "report": "sources/history-expansion/research/1998-1999-assembly-byelection-gender-followup/evidence.json",
+            "references": [
+              {
+                "file": "assets/history-national-assembly-2005.json",
+                "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+                "group": "台灣團結聯盟",
+                "rank": 42,
+                "gender": "女"
+              }
+            ],
+            "corroboration": [
+              "https://ws.tycg.gov.tw/Download.ashx?n=MjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvODAvUmVsRmlsZS8xMTU3My85NjA4NjQvMjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D#page=2",
+              "https://enews.url.com.tw/enews/33176",
+              "https://msntw.com/1328/",
+              "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=2"
+            ]
+          }
         }
       ],
       "sources": [
         "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
         "https://zh.wikipedia.org/wiki/1999年中華民國國民大會代表缺額補選",
         "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=10",
-        "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7"
+        "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7",
+        "https://hre.pro.edu.tw/experts/223",
+        "https://ws.tycg.gov.tw/Download.ashx?n=MjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvODAvUmVsRmlsZS8xMTU3My85NjA4NjQvMjAyMjA1MTgg5bmz5qyK5YWx5aW95oCn5Yil5Li75rWB5YyW6JSj5pyI55C0LnBkZg%3D%3D#page=2",
+        "https://enews.url.com.tw/enews/33176",
+        "https://msntw.com/1328/",
+        "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=2"
       ],
       "verification": "official-votes-and-winners; other-fields-secondary",
       "towns": [
@@ -547,6 +596,7 @@
     "未知选举人数、无效票、性别、现任与乡镇票保留空值；不推定为零。",
     "1990新竹县增额代表补选场次由中选会大事记独立确认；当选人报道待原始结果核验，不作正式当选或推荐政党认定。本档继续仅为历史扩展暂存，不进入公开完整度分母。",
     "1998新竹市补选新增第242次会议官方原件的研究转录，暂存票数、当选及四项统计全部一致；有效和无效票为精确对账值。主聊天未重新取得附件，维持原核验状态，待独立原件复阅；不计入公开完整度。",
-    "2026-12-09：#562，原台南市第一区东、南、中、安平四区范围经两次中选会会议文字复核；五名候选人性别以1998正式档案同县唯一原名交叉核验。金门两人登记仅留研究旁证。原票数、统计、现任及乡镇票不改；专项暂存、不计公开完整度。"
+    "2026-12-09：#562，原台南市第一区东、南、中、安平四区范围经两次中选会会议文字复核；五名候选人性别以1998正式档案同县唯一原名交叉核验。金门两人登记仅留研究旁证。原票数、统计、现任及乡镇票不改；专项暂存、不计公开完整度。",
+    "2026-12-09：专项后续补录1998新竹市魏秀珍、1999原台南市蔣月琴性别，均为跨届正式名录及公开履历交叉核验，李榮勝仍空。所有票数、当选、推荐、现任、统计不动，继续暂存。"
   ]
 }
