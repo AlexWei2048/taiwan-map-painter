@@ -33,3 +33,11 @@ test('by-election queue cannot silently lose tasks or mix unrelated contest IDs'
  assert.throws(()=>buildQueue({...a,tasks:a.tasks.slice(1)}),/total differs/);
  assert.throws(()=>buildQueue({...a,tasks:[{...a.tasks[0],id:'1994:regular'},...a.tasks.slice(1)]}),/identity/);
 });
+
+// Local history is not a formal election return.
+test('1995 Taitung D13 gazetteer lead remains partial and cannot award official seats',()=>{
+ const id="by:council:1995-09-23:台东县:13",c=manifest.contests.find(c=>c.id===id),p=c.partial_candidate_returns,r=p.rows[0];
+ assert.equal(r.name,'林忠平');assert.equal(r.reportedElected,true);assert.equal(r.elected,null);assert.equal(r.votes,null);assert.equal(c.seats,null);assert.equal(c.candidates,null);assert.equal(c.turnout,null);assert.equal(p.rosterComplete,false);
+ const report=By.completeness(By.activeManifest(manifest)),entry=report.records.find(r=>r.id===id);assert.equal(entry.tickets,'pending');assert.equal(entry.partialRoster.knownWinners,0);assert.ok(report.tasks.some(t=>t.id===id&&t.field==='tickets'));
+ const wrong=structuredClone(manifest);wrong.contests.find(c=>c.id===id).partial_candidate_returns.rows[0].elected=true;assert.ok(By.validate(By.activeManifest(wrong)).some(x=>x.includes(id)));
+});

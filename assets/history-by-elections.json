@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "nature": "by-election",
   "catalogCoverage": {
     "legislative": "partial",
@@ -27114,7 +27114,29 @@
       "seats": null,
       "candidates": null,
       "turnout": null,
-      "geometry": null
+      "geometry": null,
+      "partial_candidate_returns": {
+        "rosterComplete": false,
+        "expectedCandidates": null,
+        "notes": "2026-12-09：#544 台东县志数字条目载林忠平补选当选，同书宣誓条目互证；主聊天复查检索索引取得宣誓条目文字，结果条目正文及中选会大事纪原页本轮未重取。仅记地方志所载当选线索，正式当选公告、候选名录、得票、性别、推荐、当届现任、法定范围、席次和投票统计仍待核；1998同名同区资料不移填。",
+        "rows": [
+          {
+            "number": null,
+            "name": "林忠平",
+            "gender": null,
+            "party": null,
+            "votes": null,
+            "elected": null,
+            "incumbent": null,
+            "reportedElected": true,
+            "source": "https://tm.ncl.edu.tw/article?u=017_039_0000410931",
+            "winnerSource": "https://tm.ncl.edu.tw/article?u=017_039_0000410952",
+            "winnerSourceStatus": "county-history-reported-primary-pending",
+            "evidenceReport": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json"
+          }
+        ]
+      },
+      "source_notes": "2026-12-09：#544 台东县志数字条目载林忠平补选当选，同书宣誓条目互证；主聊天复查检索索引取得宣誓条目文字，结果条目正文及中选会大事纪原页本轮未重取。仅记地方志所载当选线索，正式当选公告、候选名录、得票、性别、推荐、当届现任、法定范围、席次和投票统计仍待核；1998同名同区资料不移填。"
     },
     {
       "id": "by:legislative:1995-03-12:花莲县:all",
