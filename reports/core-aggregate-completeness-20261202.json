@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "0ffe6402fb7ef1b909ffdb136a654ecaedfc27ed",
+  "revision": "86af34923ecee15b96f78b2e1d55721021ca8ec8",
   "scope": "所有县市",
   "before": {
-    "conflict": 14,
-    "core": 29,
+    "conflict": 13,
+    "core": 30,
     "partial_verified": 12,
     "partial": 1
   },
   "after": {
-    "conflict": 14,
-    "core": 41,
+    "conflict": 13,
+    "core": 42,
     "partial": 1
   },
   "conflictScopeCounts": {
-    "core": 14,
+    "core": 13,
     "ancillary": 0,
     "unclassified": 0
   },
@@ -2296,35 +2296,23 @@
       "office": "governor",
       "year": 1994,
       "scope": "所有县市",
-      "before": "conflict",
-      "status": "conflict",
-      "conflictScope": "core",
+      "before": "core",
+      "status": "core",
+      "conflictScope": null,
       "conflictBreakdown": {
-        "core": 2,
+        "core": 0,
         "ancillary": 0
       },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "澎湖：白沙乡朱高正刊物65／现行68",
+      "conflictNote": "",
       "coverageGaps": [],
       "coreGaps": [],
-      "otherGaps": [
-        {
-          "group": "geography",
-          "label": "澎湖同期刊物分乡票数核验（含逐所复算）",
-          "complete": 29,
-          "total": 30
-        }
-      ],
+      "otherGaps": [],
       "conflicts": [],
       "geographicConflicts": [],
-      "countyBlockers": [
-        {
-          "county": "澎湖县",
-          "status": "conflict"
-        }
-      ]
+      "countyBlockers": []
     },
     {
       "office": "provincial-council",
