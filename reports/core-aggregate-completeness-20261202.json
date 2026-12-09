@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "22c926bc7b549c3f0dba76998fb6a9e04e9c7ef7",
+  "revision": "8d9e33ff11ea7a993a5db4ada49bc371ebfef123",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -355,6 +355,15 @@
           "label": "原高雄市市级四项独立统计",
           "complete": 2,
           "total": 4
+        },
+        {
+          "key": "reserved_seats_original_notice",
+          "auditField": "reserved_seats_original_notice",
+          "auditState": "unverified",
+          "group": "statistics",
+          "label": "原高雄市妇保原公告独立核验",
+          "complete": 0,
+          "total": 6
         }
       ],
       "conflicts": [],
@@ -2114,15 +2123,6 @@
           "total": 157
         },
         {
-          "key": "reserved_seats_regional",
-          "label": "法定妇女保障名额及适用制度（regional）",
-          "complete": 0,
-          "total": 21,
-          "group": "statistics",
-          "auditField": "reserved_seats_regional",
-          "auditState": "unverified"
-        },
-        {
           "key": "reserved_seats_plains",
           "label": "法定妇女保障名额及适用制度（plains）",
           "complete": 0,
@@ -2139,6 +2139,15 @@
           "group": "statistics",
           "auditField": "reserved_seats_mountain",
           "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_original_notice",
+          "auditField": "reserved_seats_original_notice",
+          "auditState": "unverified",
+          "group": "statistics",
+          "label": "区域妇保原公告独立核验",
+          "complete": 0,
+          "total": 21
         }
       ],
       "conflicts": [],
@@ -2275,15 +2284,6 @@
           "total": 6
         },
         {
-          "key": "reserved_seats_regional",
-          "label": "法定妇女保障名额及适用制度（regional）",
-          "complete": 0,
-          "total": 21,
-          "group": "statistics",
-          "auditField": "reserved_seats_regional",
-          "auditState": "unverified"
-        },
-        {
           "key": "reserved_seats_plains",
           "label": "法定妇女保障名额及适用制度（plains）",
           "complete": 0,
@@ -2300,6 +2300,15 @@
           "group": "statistics",
           "auditField": "reserved_seats_mountain",
           "auditState": "unverified"
+        },
+        {
+          "key": "reserved_seats_original_notice",
+          "auditField": "reserved_seats_original_notice",
+          "auditState": "unverified",
+          "group": "statistics",
+          "label": "区域妇保原公告独立核验",
+          "complete": 0,
+          "total": 21
         }
       ],
       "conflicts": [],
