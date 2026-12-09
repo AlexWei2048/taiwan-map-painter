@@ -3520,6 +3520,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   const columns=report?.columns||[],idx=Object.fromEntries(columns.map((k,i)=>[k,i]));
   const readable=Array.isArray(report?.issues)&&['year','office','county','status','fields','district','note','source','electorate'].every(k=>Number.isInteger(idx[k]));
   const findings=readable?report.issues.filter(r=>Number(r[idx.year])===Number(year)&&r[idx.office]===office&&String(r[idx.fields]).startsWith('geographic_')).map(r=>({county:r[idx.county],district:r[idx.district],electorate:r[idx.electorate],status:r[idx.status],field:r[idx.fields],note:r[idx.note],source:r[idx.source]})):[];
+  const scopedConflicts=readable&&Number.isInteger(idx.conflictScope)?report.issues.filter(r=>Number(r[idx.year])===Number(year)&&r[idx.office]===office&&r[idx.status]==='conflict'):null;
   const scopes=(report?.geographicCorrespondence?.scannedScopes||[]).filter(s=>Number(s.year)===Number(year)&&s.office===office);
   const key=c=>countyKey(defaultNorm(c),Number(year));
   const attach=(entry,all=false)=>{
@@ -3532,6 +3533,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(conflict){out.status='conflict';out.verificationStatus='conflict';if(subset.some(f=>['geographic_parent_child_totals','geographic_duplicate_profile','geographic_scope_mismatch'].includes(f.field)))out.dataStatus='conflict'}
     else if(subset.length){if(entry.verificationStatus==='verified')out.verificationStatus='partial';if(entry.status==='recorded')out.status='partial_verified'}
    }
+   if(scopedConflicts){const rows=scopedConflicts.filter(r=>all||key(r[idx.county])===key(entry.county));out.conflictBreakdown={core:rows.filter(r=>r[idx.conflictScope]==='core').length,ancillary:rows.filter(r=>r[idx.conflictScope]==='ancillary').length};out.conflictScope=out.conflictBreakdown.core?'core':out.conflictBreakdown.ancillary?'ancillary':out.status==='conflict'?'unclassified':null;}
    return out;
   };
   return {...result,all:attach(result.all,true),counties:(result.counties||[]).map(e=>attach(e))};
