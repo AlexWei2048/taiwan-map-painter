@@ -19268,7 +19268,7 @@
       "source_url": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
       "catalogSourceType": "supplemental-official-return",
       "scheduledSeats": 1,
-      "source_notes": "台北县选委会第283次会议确认本次4名候选人登记及顏世雄7040票当选。地方历史整理页列四人号次及票数，次级资料其余3人尚待原表；周翁美鈴按官方会议记录，地方整理页作周翁美玲。候选人票数合计14115，不倒推投票统计。政党不以其他届次或个人党籍替代。 顏世雄性别由同期及后续报道指称先生/丈夫核对：https://n.yam.com/Article/20140915551192 。",
+      "source_notes": "台北县选委会第283次会议确认本次4名候选人登记及顏世雄7040票当选。地方历史整理页列四人号次及票数，次级资料其余3人尚待原表；周翁美鈴按官方会议记录，地方整理页作周翁美玲。候选人票数合计14115，不倒推投票统计。政党不以其他届次或个人党籍替代。 顏世雄性别由同期及后续报道指称先生/丈夫核对：https://n.yam.com/Article/20140915551192 。 2026-12-09：补存次级候选票合计14115（正式有效票原表待核），不变更候选票及当选。复阅地方大事纪2008-05-11条；台北县选委会第283次会议PDF第2/3页文本确认4人及胜选7040票，截图不可用；另三人仍仅次级来源。",
       "geometry": null,
       "status": "district-results",
       "seats": 1,
@@ -19323,7 +19323,31 @@
       "turnout": null,
       "result_source": "https://rueifang.com/xuite-153262515/",
       "result_source_status": "secondary-primary-pending",
-      "winner_source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
+      "winner_source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
+      "partial_turnout": {
+        "electorate": null,
+        "ballots": null,
+        "invalid": null,
+        "reportedTurnoutPercent": null,
+        "sources": [
+          "https://rueifang.com/xuite-153262515/"
+        ],
+        "valid": 14115,
+        "status": "secondary-derived-valid-primary-pending",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://rueifang.com/xuite-153262515/",
+          "values": [
+            3468,
+            7040,
+            3092,
+            515
+          ],
+          "scope": "same election and existing count version; secondary returns, primary pending",
+          "primaryVerified": false
+        },
+        "notes": " 2026-12-09：现有全部候选票精确相加，暂存有效票计算值14115；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。复阅地方大事纪2008-05-11条；台北县选委会第283次会议PDF第2/3页文本确认4人及胜选7040票，截图不可用；另三人仍仅次级来源。"
+      }
     },
     {
       "id": "by:township:2008-05-11:台北县:烏來鄉",
@@ -25241,7 +25265,7 @@
       "electorate": "indigenous",
       "source_url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=12",
       "scheduledSeats": 1,
-      "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3 2026-12-08：同期《路與橋》第221期印13页列曾福三1168票、高玉生899票，二人与官方资格名单一致。报道推荐并非正式公告；原计票、号次及四项统计待核。",
+      "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3 2026-12-08：同期《路與橋》第221期印13页列曾福三1168票、高玉生899票，二人与官方资格名单一致。报道推荐并非正式公告；原计票、号次及四项统计待核。 2026-12-09：补存次级候选票合计2067（正式有效票原表待核），不变更候选票及当选。沿用已采纳同期《路與橋》第221期第13页转录及正式资格名单；本轮未重取原扫描。",
       "status": "district-results",
       "seats": 1,
       "candidates": [
@@ -25342,6 +25366,28 @@
             "sha256": "8f0428bc569a7064a63155eb7c933b6c4a060a86007b6f7fe289721c50af7f8a"
           }
         ]
+      },
+      "partial_turnout": {
+        "electorate": null,
+        "ballots": null,
+        "invalid": null,
+        "reportedTurnoutPercent": null,
+        "sources": [
+          "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg"
+        ],
+        "valid": 2067,
+        "status": "secondary-derived-valid-primary-pending",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+          "values": [
+            1168,
+            899
+          ],
+          "scope": "same election and existing count version; secondary returns, primary pending",
+          "primaryVerified": false
+        },
+        "notes": " 2026-12-09：现有全部候选票精确相加，暂存有效票计算值2067；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期《路與橋》第221期第13页转录及正式资格名单；本轮未重取原扫描。"
       }
     },
     {
@@ -25583,7 +25629,15 @@
             "genderSource": "assets/history-local-1998.json",
             "reportedElected": true,
             "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
-            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json"
+            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
+            "laterServiceCorroboration": {
+              "researchPR": 561,
+              "source": "https://ianthro.ioe.sinica.edu.tw/wp-content/uploads/2018/05/etf025-003.pdf#page=23",
+              "locator": "《核心部落、核心家族、人群互動關係與整合》PDF 23页、印刷67页，注11",
+              "reportedTerms": "14、15",
+              "scope": "later service only; not initial election result",
+              "mainReview": "research transcription; original unavailable"
+            }
           }
         ]
       },
@@ -25671,7 +25725,15 @@
             "genderSource": "assets/history-local-2002.json",
             "reportedElected": true,
             "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
-            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json"
+            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
+            "laterServiceCorroboration": {
+              "researchPR": 561,
+              "source": "https://eebulletin.cec.gov.tw/103/14%E5%B1%8F%E6%9D%B1%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC08%E3%80%8109%E3%80%8110%E3%80%8111%E3%80%8112%E3%80%8113%E3%80%8114%E3%80%8115%E3%80%8116%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+              "locator": "2014 公报 PDF 1页，第8区1号，候选人自报经历第1项",
+              "reportedTerms": "14、15、16、17",
+              "scope": "later service only; not initial election result",
+              "mainReview": "PDF text and page image"
+            }
           }
         ]
       },
@@ -25804,7 +25866,15 @@
             "genderSource": "assets/history-local-2002.json",
             "reportedElected": true,
             "winnerSource": "https://web.archive.org/web/20220621024754id_/https://www.ptcc.gov.tw/?Page=MakeThingDetail&Guid=7ea8d59e-aab8-547c-339b-244d786d9865",
-            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json"
+            "evidenceReport": "sources/history-expansion/research/1999-pingtung-council-by-election/evidence.json",
+            "laterServiceCorroboration": {
+              "researchPR": 561,
+              "source": "https://eebulletin.cec.gov.tw/103/14%E5%B1%8F%E6%9D%B1%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC05%E3%80%8106%E3%80%8107%E9%81%B8%E8%88%89%E5%8D%80.pdf#page=1",
+              "locator": "2014 公报 PDF 1页，第5区5号，候选人自报经历第3项",
+              "reportedTerms": "14、16、17",
+              "scope": "later service only; not initial election result",
+              "mainReview": "PDF text; screenshot failed"
+            }
           }
         ]
       },
@@ -27047,18 +27117,28 @@
       "result_source_status": "secondary-primary-pending",
       "turnout_source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
       "partial_turnout": {
-        "status": "reported-electorate-only",
+        "status": "secondary-derived-valid-primary-pending",
         "electorate": 59837,
         "ballots": null,
-        "valid": null,
+        "valid": 29315,
         "invalid": null,
         "reportedTurnoutPercent": null,
         "sources": [
           "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
         ],
-        "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。"
+        "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。 2026-12-09：现有全部候选票精确相加，暂存有效票计算值29315；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+          "values": [
+            15243,
+            14072
+          ],
+          "scope": "same election and existing count version; secondary returns, primary pending",
+          "primaryVerified": false
+        }
       },
-      "source_notes": "市公所历任表、历史年表确认补选及当选者；同期中央社报道两人票数，党部新闻交叉核对提名。号次、正式原票表和公告待核，不推算投票人数或无效票。",
+      "source_notes": "市公所历任表、历史年表确认补选及当选者；同期中央社报道两人票数，党部新闻交叉核对提名。号次、正式原票表和公告待核，不推算投票人数或无效票。 2026-12-09：补存次级候选票合计29315（正式有效票原表待核），不变更候选票及当选。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。",
       "research_evidence": {
         "source_report": "sources/history-expansion/research/yilan-city-mayor-1996-by-election/evidence.json",
         "research_pr": 422,
