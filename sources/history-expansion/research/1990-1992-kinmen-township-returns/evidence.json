@@ -201,5 +201,92 @@
     "1990县级有效／无效票及另外4名候选人的得票、号次仍缺。五名当选者之和不是有效票。",
     "1992補選只新增許永鎮確數、兩人名單及當選標記等，未取得許金象票數或選舉統計。",
     "1994同源四项及既有名单不重复交付。"
-  ]
+  ],
+  "incumbencyReview": {
+    "schemaVersion": 1,
+    "baselineMain": "058b5b925f328c0d82bea800fd81ec4a837cc900",
+    "baselinePath": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+    "office": "township",
+    "nature": "regular",
+    "county": "金門縣",
+    "date": "1990-01-20",
+    "taskId": "5bdaca37a9b53c33f73a988c",
+    "sources": {
+      "jincheng": {
+        "url": "https://jincheng.kinmen.gov.tw/cp.aspx?n=C2339A8CEBE6FB41",
+        "sha256": "99e14f3ee3ed423084d993a7c37d3f82ba68c11951d981530a46d53b48f5d141",
+        "locator": "歷屆鎮長簡介、末尾表第3、4及第5屆兩行"
+      },
+      "kinhu": {
+        "url": "https://kinhu.kinmen.gov.tw/cp.aspx?n=B0C5E5929338887B",
+        "sha256": "2c0e688ecdf7ec0cb3220cabfa043d7e5f7852f9b1e4a4144880fc964e5500c6",
+        "locator": "歷屆鎮長、表第四與第五屆兩行"
+      },
+      "kinsha": {
+        "url": "https://kinsha.kinmen.gov.tw/cp.aspx?n=8F975A25CF6E91F4",
+        "sha256": "ffd525c94cee72b70d27071d7f07b4c07c931919925b7909f00347d0c7f1e931",
+        "locator": "歷年鎮長、陳佳結任期行"
+      },
+      "chronicle": {
+        "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=106",
+        "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+        "locator": "PDF第106頁（印312頁），七十九年元月二十日"
+      }
+    },
+    "rows": [
+      {
+        "district": "金城鎮",
+        "name": "徐文理",
+        "incumbent": false,
+        "officeholderOnPollDay": "鄭慶利",
+        "tenureHolderFrom": "1982-02-01",
+        "tenureHolderTo": "1990-01-31",
+        "winningCandidateTookOffice": "1990-02-01",
+        "source": "jincheng",
+        "rawTenure": [
+          "71/2/1",
+          "79/1/31",
+          "79/2/1"
+        ]
+      },
+      {
+        "district": "金湖鎮",
+        "name": "陳永財",
+        "incumbent": false,
+        "officeholderOnPollDay": "陳雲軒",
+        "tenureHolderFrom": "1986-02-01",
+        "tenureHolderTo": "1990-01-31",
+        "winningCandidateTookOffice": "1990-02-01",
+        "source": "kinhu",
+        "rawTenure": [
+          "75/2/1",
+          "79/1/31",
+          "79/2/1"
+        ]
+      },
+      {
+        "district": "金沙鎮",
+        "name": "陳佳結",
+        "incumbent": true,
+        "officeholderOnPollDay": "陳佳結",
+        "tenureHolderFrom": "1986-02-01",
+        "tenureHolderTo": "1994-02-28",
+        "source": "kinsha",
+        "rawTenure": [
+          "75/2/1",
+          "83/2/28"
+        ]
+      }
+    ],
+    "limitations": [
+      "只补投票日在任，不把当选、就职、历届任职混同。",
+      "金宁、烈屿尚无可确定跨投票日的任期条目，不按上届当选推在任。",
+      "不推定4名落选人的姓名、身份或任何得票，不变更核心完整度。"
+    ],
+    "acceptance": {
+      "date": "2026-12-09",
+      "researchPR": 557,
+      "reviewMethod": "主聊天复阅金沙公所原网页；金城、金湖公所原页无法直接打开，以官方网页搜索索引及研究原件转录、指纹核对。未重新下载四件原始文件，不冒称独立字节核验。"
+    }
+  }
 }
