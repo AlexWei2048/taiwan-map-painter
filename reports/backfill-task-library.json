@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "835eb63e8dd7e05ae654e4567d3dd5c23f60389e",
+  "revision": "954c36fd3050221b97f107740f9b4831a9fc83b8",
   "taskCount": 6119,
   "byPriority": {
     "P0": 511,
@@ -15033,7 +15033,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          554
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf#page=9",
+            "locator": "1994-02-05《马祖日报》印刷第2版、PDF第9页；四乡乡长当选名单",
+            "sha256": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+            "access": "蛋卷原件转录及指纹；主聊天此次无法重取PDF，四名候选人与当前main逐键对账通过；南竿、莒光公所乡志可读并佐证当选。"
+          }
+        ],
+        "decision": "四名已存当选人、两名连任两名新任与同期公告报道完全一致；公告日期报道为1994-02-05，非签章原件。仅附加来源，未填入新票数、号次、正式推荐或投票统计，未关闭独立名录或完整来源核验。",
+        "acceptance": "取得当届完整候选人票表、正式推荐及选委会公告；南竿、莒光实投与无效票仍待补。",
+        "evidenceReport": "sources/history-expansion/research/1994-lienchiang-township-announcement/evidence.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -22525,7 +22542,24 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P1",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          554
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf#page=9",
+            "locator": "1994-02-05《马祖日报》印刷第2版、PDF第9页；四乡乡长当选名单",
+            "sha256": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+            "access": "蛋卷原件转录及指纹；主聊天此次无法重取PDF，四名候选人与当前main逐键对账通过；南竿、莒光公所乡志可读并佐证当选。"
+          }
+        ],
+        "decision": "四名已存当选人、两名连任两名新任与同期公告报道完全一致；公告日期报道为1994-02-05，非签章原件。仅附加来源，未填入新票数、号次、正式推荐或投票统计，未关闭独立名录或完整来源核验。",
+        "acceptance": "取得当届完整候选人票表、正式推荐及选委会公告；南竿、莒光实投与无效票仍待补。",
+        "evidenceReport": "sources/history-expansion/research/1994-lienchiang-township-announcement/evidence.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
