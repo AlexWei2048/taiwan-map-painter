@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "baseline_main": "2e18430db2fe3a0de1aa24a2c4165f545ed4854d",
+  "rows": [
+    {
+      "contest_id": "by:council:2011-10-08:屏东县:15",
+      "announcement_date": "2011-10-14",
+      "document_number": "中選務字第1003150345號",
+      "evidence_level": "publication-confirmed-by-minutes",
+      "source": {
+        "file": "p11exec.pdf",
+        "sha256": "fca851c009d47793e0bb58f0cfd5a72b693c990d8c75ee8296b1e89155c4f41e",
+        "url": "https://web.cec.gov.tw/api/file/628095fa-0472-4132-8869-585ee5e81f7d.pdf#page=1",
+        "pdf_page": 1,
+        "locator": "第362次会议印第1页执行表；中选会网页只见公告标题和元资料，无可下载名单。",
+        "listing": "https://web.cec.gov.tw/central/article/13557"
+      },
+      "winner_as_printed": null
+    },
+    {
+      "contest_id": "by:township:2016-04-09:屏东县:三地門鄉",
+      "announcement_date": "2016-04-16",
+      "document_number": "屏選一字第10531502141號",
+      "evidence_level": "original-notice",
+      "source": {
+        "file": "sandi.pdf",
+        "sha256": "2e0885d439336ecffde5254292f19ab15d46539a30262f85d0d3c958fd2a72f2",
+        "url": "https://web.cec.gov.tw/api/file/dcc7fd11-bf29-4715-bbaa-14a0e400b738.pdf#page=1",
+        "pdf_page": 1,
+        "locator": "原公告表；不与6月县议员补选混用。",
+        "listing": "https://web.cec.gov.tw/ptec/article/54347"
+      },
+      "winner_as_printed": {
+        "name": "歸曉惠",
+        "votes": 1419,
+        "gender": "女",
+        "party_recommendation": "無"
+      }
+    },
+    {
+      "contest_id": "by:township:2016-05-28:屏东县:里港鄉",
+      "announcement_date": "2016-06-03",
+      "document_number": "屏選一字第10531502761號",
+      "evidence_level": "original-notice",
+      "source": {
+        "file": "lig.pdf",
+        "sha256": "beed55bd96f31b42dfca2aa866cd2db057ffe7436f18dff51f6fae9a700419a1",
+        "url": "https://web.cec.gov.tw/api/file/5dd46469-6e36-4158-85b6-4fd5a94f5c5c.pdf#page=1",
+        "pdf_page": 1,
+        "locator": "原公告表；不与县议员第9区覆盖的里港乡分乡结果混用。",
+        "listing": "https://web.cec.gov.tw/ptec/article/3842"
+      },
+      "winner_as_printed": {
+        "name": "林秀琴",
+        "votes": 7136,
+        "gender": "女",
+        "party_recommendation": "無"
+      }
+    },
+    {
+      "contest_id": "by:council:2016-06-25:屏东县:9",
+      "announcement_date": "2016-06-28",
+      "document_number": "中選務字第1053150132號",
+      "evidence_level": "gazetted-original-notice",
+      "source": {
+        "file": "p16notice.pdf",
+        "sha256": "13eddc8d12e8a362540e7c58d4b88a4be77708835faf5bb62b42993d78bf5227",
+        "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg022122/ch02/type3/gov15/num3/Eg.pdf#page=1",
+        "pdf_page": 1,
+        "locator": "公报第22卷第122期刊登日2016-07-01，和原公告发文日区分。采用全区1533，不将媒体1495解释或移作三地门小计。",
+        "listing": null
+      },
+      "winner_as_printed": {
+        "name": "車牧勒薩以．拉勒格安 Cemelesai Ljaljegan",
+        "votes": 1533,
+        "gender": "男",
+        "party_recommendation": "無"
+      },
+      "gazette_issue_date": "2016-07-01",
+      "alternate_report": {
+        "source": "https://www.youtube.com/watch?v=ebjZOWQRY8U",
+        "votes": 1495,
+        "scope": "not_verified",
+        "decision": "2016年6月25日原视报道；不可视为三地门乡分乡数字，不覆盖中央正式公告或区级正式清册。"
+      }
+    },
+    {
+      "contest_id": "by:council:2019-10-26:花莲县:8",
+      "announcement_date": "2019-10-30",
+      "document_number": "中選務字第1083150478號",
+      "evidence_level": "sealed-original-notice",
+      "source": {
+        "file": "h19notice.pdf",
+        "sha256": "9f4e739d2054ce252022d9af572408d3ba6f1919fda5ed61ef824398248234e3",
+        "url": "https://web.cec.gov.tw/api/file/fc37aafe-1c62-4815-90c7-a0b82197ec36.pdf#page=1",
+        "pdf_page": 1,
+        "locator": "用印版原公告；不是第8选区五乡镇分乡开票统计。",
+        "listing": "https://web.cec.gov.tw/central/article/45413"
+      },
+      "winner_as_printed": {
+        "name": "田韻馨",
+        "votes": 3308,
+        "gender": "女",
+        "party_recommendation": "無"
+      }
+    }
+  ],
+  "remaining_task_ids": [
+    "by:council:2011-10-08:屏东县:15#town",
+    "by:council:2016-06-25:屏东县:9#town",
+    "by:council:2019-10-26:花莲县:8#town"
+  ],
+  "notes": "补5个发文/发布日期与可追溯的公告证据；四例核对原公告的人名、性别、推荐、得票，第五例只有执行纪要与网页元资料。缺分乡票表，不关任务，不更改正式票数。"
+}
