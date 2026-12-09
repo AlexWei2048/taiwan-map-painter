@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "nature": "research-only",
+  "baselineMain": "683b62ba5283347e4f3dd41c9ea14de684393081",
+  "taskId": "by:council:1999-06-26:台东县:2#tickets",
+  "contestId": "by:council:1999-06-26:台东县:2",
+  "date": "1999-06-26",
+  "term": 14,
+  "taskAcceptanceMet": false,
+  "rosterComplete": false,
+  "candidateEvidence": [
+    {
+      "name": "張清忠",
+      "electedReported": true,
+      "electedOfficial": null,
+      "resultSource": "ncl-event",
+      "gender": "男",
+      "genderStatus": "cross-cycle corroboration, not contemporary by-election register",
+      "genderSource": [
+        "cec-1998",
+        "cec-2009"
+      ],
+      "number": null,
+      "party": null,
+      "votes": null,
+      "voteShare": null,
+      "incumbent": null
+    }
+  ],
+  "sources": [
+    {
+      "key": "ncl-event",
+      "kind": "county-history-digital-transcription",
+      "url": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
+      "archiveItem": "017_042_0000426499",
+      "collection": "002372232",
+      "title": "臺東縣史‧大事篇（下冊）",
+      "printedPage": null,
+      "htmlSnapshotSha256": "20c9b343e8fef2ac03b0d4ff335ce365853015d8d8d956f5d7f013d9ec8fcbfe",
+      "dateIndex": {
+        "url": "https://tm.ncl.edu.tw/today?date=06/26",
+        "dateFromEntry": "1999-06-26",
+        "publicResponseSha256": "e4391f635c1107361ea8868675766cc685426cdf25746b5da03119aa476a0e90"
+      },
+      "readout": "縣議員第二選區補選，投票結果張清忠當選。"
+    },
+    {
+      "key": "cec-minutes-258",
+      "kind": "contemporaneous-official-minutes",
+      "url": "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=1",
+      "pdfPage": 1,
+      "sha256": "09a2ec32ce4233d7ac8f147cd244cd1247fdfd680a558953b7bd9f6636699d96",
+      "readout": "第十四屆第二選舉區缺額補選排定6月26日投票，准予備查；不載當選結果。"
+    },
+    {
+      "key": "cec-chronicle",
+      "kind": "official-chronicle",
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+      "pdfPage": 11,
+      "rawPollingDate": "88.06.26",
+      "rawElectionAnnouncementDate": "88.05.10",
+      "sha256": null
+    },
+    {
+      "key": "cec-1998",
+      "kind": "official-return-other-election",
+      "url": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=57",
+      "pdfPage": 57,
+      "sha256": "7985ae01261e9cc43e41b83e7cb42f9175453099adb10181d564654b226c86df",
+      "matchedName": "張清忠",
+      "genderRaw": "M",
+      "disposition": "性别旁证；不得移填票数、号次或政党。"
+    },
+    {
+      "key": "cec-2009",
+      "kind": "official-return-other-election",
+      "url": "https://web.cec.gov.tw/api/file/ef1c140e-72f0-4fa1-a579-cd6eb212a078.pdf#page=29",
+      "pdfPage": 29,
+      "sha256": "7a6c979a7a4d827db0b9ae9eb20da01d098a720731f8972d66b612b495f162d4",
+      "matchedName": "張清忠",
+      "genderRaw": "男",
+      "disposition": "同县同职同编号选区性别旁证。"
+    }
+  ],
+  "remaining": [
+    "正式当选公告",
+    "完整候选名录及号次",
+    "逐人票数",
+    "正式推荐政党",
+    "当届现任",
+    "法定范围、名额及四项投票统计"
+  ]
+}
