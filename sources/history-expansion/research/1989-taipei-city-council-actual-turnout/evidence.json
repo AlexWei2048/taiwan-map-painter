@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "baseline": "ffc24bafabe523ee36e1fe46f5878fe695c54ea5",
+  "electionDate": "1989-12-02",
+  "office": "council",
+  "term": 6,
+  "county": "臺北市",
+  "status": "research-only",
+  "taskIds": [
+    "early|1989|council|台北市|actual_ballots_cast",
+    "early|1989|council|台北市|turnout_numerator_difference"
+  ],
+  "sources": {
+    "commission": {
+      "url": "https://web.cec.gov.tw/api/file/0bd135b0-3804-4b6a-8c6f-baddd330bc07.pdf#page=1",
+      "pdfPage": 1,
+      "sha256": "24db1c925111f2310cd87c3f3ef94333e65caf7c0aab4cbda98b87ad533a61b6",
+      "title": "台北市市議員選舉概況統計表",
+      "note": "全表屆別欄誤標「立委」而表題及備註都明确是議員；78.12.2列51名議員。由同會的中央民代表交叉區分，不把該誤標當作選舉類別。"
+    },
+    "commissionLegislativeControl": {
+      "url": "https://web.cec.gov.tw/api/file/6ad1d358-fcb2-4e46-b0bf-2b707b2df7e5.pdf#page=1",
+      "pdfPage": 1,
+      "scope": "同日中央民代是另一表，明載1,519,847名選舉人、1,064,880名投票者。"
+    },
+    "cityStats": {
+      "url": "https://data.taipei/dataset/detail?id=56b8fc82-d1c1-4ac7-8dd9-90b179b941be",
+      "scope": "市級及五個選區，已存於前批研究"
+    },
+    "beitou": {
+      "url": "https://www-ws.gov.taipei/001/Upload/331/relfile/15166/3701/968dc2bc-0aa3-4c59-99bc-4d32d842cdc3.pdf#page=127",
+      "pdfPage": 127,
+      "printedPage": 99,
+      "scope": "既有北投區志，證實該區投票數與發出票數分列、差2張；不得當作第1選區或全市差額證明。"
+    },
+    "cityPoliceHistory": {
+      "url": "https://www-ws.gov.taipei/001/Upload/430/relfile/41653/7561488/97e7b171-3985-4a8d-8464-656bbac0438c.pdf#page=112",
+      "pdfPage": 112,
+      "scope": "市志轉述選務名冊，市議員記1,753,905；是與市主計表相符的旁證。"
+    }
+  },
+  "printedRecord": {
+    "dateRaw": "78.12.2",
+    "termRaw": "第六屆立委",
+    "registeredColumnRaw": "選舉人選",
+    "registeredReported": 1753983,
+    "ballotsCastReported": 1215160,
+    "turnoutPctReported": 69.28,
+    "electedCouncillors": 51,
+    "validVotes": null,
+    "invalidVotes": null
+  },
+  "crosscheck": {
+    "commissionCastEqualsPriorFiveDistrictSecondarySum": true,
+    "previousSecondaryDistrictSummary": {
+      "valid": 1179883,
+      "invalid": 35277,
+      "cast": 1215160,
+      "city": 1215198,
+      "registered": 1753905,
+      "delta": [
+        6,
+        20,
+        3,
+        7,
+        2
+      ]
+    },
+    "publishedCityNumeratorVsCommissionCast": 38,
+    "publishedRegisteredSourcesDifferBy": 78,
+    "suggestedTreatment": "可採選委會明列的1,215,160人及已核對的口徑；仍保留主計表1,215,198為該來源自身分子。不把差38直接入庫為已領未投，不靠差額反推有效或無效。登記人數1,753,983／1,753,905兩值並列，覆核原實錄後再裁定。"
+  },
+  "unresolved": [
+    {
+      "field": "registered",
+      "reason": "兩個官方來源差78，未取得當屆表裁定。"
+    },
+    {
+      "field": "valid_invalid_candidate_votes",
+      "reason": "市選委會概況表不列，仍需《臺北市議會第六屆議員選舉實錄》印854–857及各區候選票表。"
+    },
+    {
+      "field": "gazette_5180",
+      "reason": "國圖目錄D8904193官方鏈接403，存檔只有查詢介面，無原頁；此公報原本只可能補當選證據而非完整投票統計。",
+      "url": "https://gaz.ncl.edu.tw/browse.jsp?jid=D8904193"
+    }
+  ]
+}
