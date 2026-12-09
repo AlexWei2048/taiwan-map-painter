@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "6a72751bdd7438da7ad3cfda7552538e203fb980",
+  "revision": "9992053fa704ca0de7d9a4692e2387f0b7fb3124",
   "taskCount": 6136,
   "byPriority": {
     "P0": 512,
@@ -40946,7 +40946,7 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-09",
         "state": "unresolved",
         "researchPRs": [
           474
@@ -40957,10 +40957,15 @@
             "locator": "表3-11，印3-26至3-29页；13行定位见 sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
             "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
             "access": "官方目录复阅；蛋卷工作簿转录和指纹，本轮未重新取得RAR"
+          },
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/230/74/1",
+            "locator": "吴金标，《南投文献丛辑》第36卷，1990-06-01，316–327页，《南投縣第十二屆縣議員暨第十一屆(南投市第四屆)鄉鎮市長選舉紀要》",
+            "access": "台湾地方文献资料库公开书目，未取得正文"
           }
         ],
-        "decision": "接受13地汇编当选姓名及参选总数、49个闭合或可单独核实的统计字段；鹿谷54票冲突不裁定。",
-        "acceptance": "仍需34人完整票表、正式公告、鹿谷后三项统计及其他适用身份字段；任务不结案。"
+        "decision": "接受13地汇编当选姓名及参选总数、49个闭合或可单独核实的统计字段；鹿谷54票冲突不裁定。；新增当届选举纪要书目；可能含全县逐人票表，但未读正文，不据书目补票。",
+        "acceptance": "取得316–327页原文，核对13乡镇候选名册、个人得票及四项统计后重审。"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -42949,7 +42954,19 @@
         "34人完整名录和逐人得票待查"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/230/74/1",
+            "locator": "吴金标，《南投文献丛辑》第36卷，1990-06-01，316–327页，《南投縣第十二屆縣議員暨第十一屆(南投市第四屆)鄉鎮市長選舉紀要》",
+            "access": "台湾地方文献资料库公开书目，未取得正文"
+          }
+        ],
+        "decision": "新增当届选举纪要书目；可能含全县逐人票表，但未读正文，不据书目补票。",
+        "acceptance": "取得316–327页原文，核对13乡镇候选名册、个人得票及四项统计后重审。"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
