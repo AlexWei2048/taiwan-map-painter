@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": "dba3d8eb063809efe2290c59fe8b8c5ae089ca6d",
-  "taskCount": 6114,
+  "revision": "1e062aa81a9b4a78878850162d86a713ab6e2920",
+  "taskCount": 6113,
   "byPriority": {
-    "P0": 493,
+    "P0": 492,
     "P1": 395,
     "P2": 195,
     "P3": 4079,
     "P4": 952
   },
   "byYear": {
-    "1989": 629,
+    "1989": 628,
     "1990": 250,
     "1991": 260,
     "1992": 115,
@@ -39,7 +39,7 @@
   "byOffice": {
     "council": 1928,
     "legislative": 1104,
-    "mayor": 691,
+    "mayor": 690,
     "provincial-council": 306,
     "township": 920,
     "national-assembly": 511,
@@ -47,13 +47,13 @@
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 61,
+    "conflict": 60,
     "missing": 1315,
     "unverified": 4498,
     "partial": 240
   },
   "conflictBreakdown": {
-    "core": 41,
+    "core": 40,
     "ancillary": 20
   },
   "records": [
@@ -214,31 +214,6 @@
         "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。；#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
         "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
       },
-      "acceptance": "取得原始资料并对账，解决来源冲突"
-    },
-    {
-      "taskId": "4389e2dc813bd6817df50ff0",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "苗栗县",
-      "district": "",
-      "recordId": "1989-mayor:張榮顯",
-      "name": "张荣显",
-      "field": "votes",
-      "auditStatus": "conflict",
-      "collectionState": "conflict",
-      "verificationState": "conflict",
-      "sources": [
-        "sources/history-expansion/mayor-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "张荣显：原暂存 14253／另一来源 96288票；逐人原表待核，不覆盖已存结果。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": null,
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "dba3d8eb063809efe2290c59fe8b8c5ae089ca6d",
+  "revision": "1e062aa81a9b4a78878850162d86a713ab6e2920",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -27,7 +27,7 @@
       "status": "conflict",
       "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 3,
+        "core": 2,
         "ancillary": 0
       },
       "composedCountyRoster": false,
@@ -135,7 +135,7 @@
         },
         {
           "county": "苗栗县",
-          "status": "conflict"
+          "status": "partial_verified"
         },
         {
           "county": "彰化县",
