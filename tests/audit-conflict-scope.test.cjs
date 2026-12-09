@@ -27,14 +27,14 @@ test('audit output and task library preserve scopes without inventing closures',
 const fs=require('node:fs/promises'),path=require('node:path'),C=require('../history-coverage.js'),norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
 const fetcher=async p=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(__dirname,'..',p.split('?')[0]),'utf8'))});
 test('early local archive conflicts are represented by field-level tasks without resurrecting resolved variants',async()=>{
- const cases=[['mayor',1989,2],['council',1989,6],['council',1990,2]];
+ const cases=[['mayor',1989,[]],['council',1989,['1989-kaohsiung-city-council:2:7','1989-kaohsiung-city-council:5:4']],['council',1990,['1990-kaohsiung-county-council:3:7','1990-kaohsiung-county-council:3:8']]];
  for(const [office,year,expected] of cases){
   const r=await C.loadEarlyLocalCoverage(office,year,norm,fetcher);
   const rows=r.counties.flatMap(c=>(c.earlyAuditGaps||[]).filter(g=>g.status==='conflict'&&/^19(89|90)-/.test(g.id||'')).map(g=>({...g,office,year,county:c.county,level:'county',fields:g.field})));
-  assert.equal(rows.length,expected);
-  assert.equal(new Set(rows.map(x=>x.id)).size,expected);
-  if(office==='mayor')assert.deepEqual(rows.map(x=>x.county).sort(),['原台南县','新竹市'].sort());
-  if(office==='council'&&year===1989){assert.equal(rows.filter(x=>classifyConflict(x)==='ancillary').length,2);assert.equal(rows.filter(x=>classifyConflict(x)==='core').length,4);}
+  assert.deepEqual(rows.map(x=>x.id).sort(),expected.slice().sort());
+  assert.equal(new Set(rows.map(x=>x.id)).size,expected.length);
+  if(office==='mayor')assert.ok(r.all.earlyMayor1989.some(x=>x.county==='臺南縣'&&x.candidates.some(c=>c.name==='李宗藩'&&c.votes===234237)));
+  if(office==='council'&&year===1989)assert.ok(rows.every(x=>x.field==='votes'&&classifyConflict(x)==='core'));
   if(year===1990)assert.ok(rows.every(x=>x.field==='elected'&&x.district==='第3选区'&&classifyConflict(x)==='core'));
  }
 });
