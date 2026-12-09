@@ -218,8 +218,14 @@
           "party": "中國國民黨",
           "votes": 21924,
           "elected": true,
-          "gender": null,
-          "incumbent": null
+          "gender": "男",
+          "incumbent": null,
+          "genderEvidence": {
+            "source": "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf#page=1",
+            "pdfPage": 1,
+            "researchPR": 148,
+            "method": "official-pdf-text-crosschecked"
+          }
         },
         {
           "number": 2,
@@ -227,17 +233,140 @@
           "party": "民主進步黨",
           "votes": 17697,
           "elected": false,
-          "gender": null,
-          "incumbent": null
+          "gender": "女",
+          "incumbent": null,
+          "genderEvidence": {
+            "source": "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf#page=1",
+            "pdfPage": 1,
+            "researchPR": 148,
+            "method": "official-pdf-text-crosschecked"
+          }
         }
       ],
       "sources": [
         "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
-        "https://zh.wikipedia.org/wiki/1999年中華民國國民大會代表缺額補選"
+        "https://zh.wikipedia.org/wiki/1999年中華民國國民大會代表缺額補選",
+        "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf#page=1"
       ],
       "verification": "official-votes-and-winners; other-fields-secondary",
-      "towns": null,
-      "townVotes": null
+      "towns": [
+        "宜蘭市",
+        "頭城鎮",
+        "礁溪鄉",
+        "壯圍鄉",
+        "員山鄉",
+        "大同鄉"
+      ],
+      "townVotes": [
+        {
+          "town": "宜蘭市",
+          "candidates": [
+            {
+              "number": 1,
+              "name": "尤松雄",
+              "votes": 7308
+            },
+            {
+              "number": 2,
+              "name": "黃玲娜",
+              "votes": 7455
+            }
+          ]
+        },
+        {
+          "town": "頭城鎮",
+          "candidates": [
+            {
+              "number": 1,
+              "name": "尤松雄",
+              "votes": 5838
+            },
+            {
+              "number": 2,
+              "name": "黃玲娜",
+              "votes": 1764
+            }
+          ]
+        },
+        {
+          "town": "礁溪鄉",
+          "candidates": [
+            {
+              "number": 1,
+              "name": "尤松雄",
+              "votes": 3859
+            },
+            {
+              "number": 2,
+              "name": "黃玲娜",
+              "votes": 3079
+            }
+          ]
+        },
+        {
+          "town": "壯圍鄉",
+          "candidates": [
+            {
+              "number": 1,
+              "name": "尤松雄",
+              "votes": 2544
+            },
+            {
+              "number": 2,
+              "name": "黃玲娜",
+              "votes": 2126
+            }
+          ]
+        },
+        {
+          "town": "員山鄉",
+          "candidates": [
+            {
+              "number": 1,
+              "name": "尤松雄",
+              "votes": 2238
+            },
+            {
+              "number": 2,
+              "name": "黃玲娜",
+              "votes": 3171
+            }
+          ]
+        },
+        {
+          "town": "大同鄉",
+          "candidates": [
+            {
+              "number": 1,
+              "name": "尤松雄",
+              "votes": 137
+            },
+            {
+              "number": 2,
+              "name": "黃玲娜",
+              "votes": 102
+            }
+          ]
+        }
+      ],
+      "officialReturnEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf#page=1",
+        "researchPR": 148,
+        "report": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/evidence.json",
+        "pdfPage": 1,
+        "method": "official-pdf-text-crosschecked",
+        "imageReview": "unavailable",
+        "sourceHash": "recorded by research PR, not independently rehashed",
+        "fields": [
+          "candidate gender",
+          "town candidate votes"
+        ],
+        "limitations": [
+          "turnout statistics remain secondary",
+          "incumbency unknown",
+          "staging only; public coverage not promoted"
+        ]
+      }
     },
     {
       "date": "1999-03-27",
