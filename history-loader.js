@@ -77,6 +77,7 @@
  Object.assign(versions,{'history-local.js':'20261209-tainan-incumbency1'});
  Object.assign(versions,{'history-core.js':'20261208-result-legend1','history-2022.js':'20261208-result-legend1','history-by-election-ui.js':'20261208-result-legend1','history-early-workspace.js':'20261208-result-legend1'});
  Object.assign(versions,{'history-by-election-ui.js':'20261208-by-legend-dock1','history-by-election.css':'20261208-by-legend-dock1'});
+ Object.assign(versions,{'history-2022.js':'20261209-district-town-detail1','history-by-election-ui.js':'20261209-district-town-detail1'});
  Object.assign(versions,{'history-assembly-1996.js':'20261208-taipei-incumbency2','history-coverage.js':'20261209-assembly1991-taipei-turnout1'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
