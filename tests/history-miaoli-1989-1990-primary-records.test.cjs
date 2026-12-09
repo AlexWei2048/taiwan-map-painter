@@ -4,11 +4,11 @@ const mayor=(b=mi)=>C.earlyLocalCoverage(r('mayor-1989-secondary-staging'),'mayo
 const council=(b=mi)=>C.council1990Coverage(r('council-yilan-1990-official'),r('council-taipei-1990-turnout'),undefined,r('council-kaohsiung-1990-official'),r('council-taipei-1990-official'),r('penghu-1990-review'),r('keelung-1989-1990-profiles-review'),r('tainan-1989-and-1990-yearbook-review'),r('keelung-1990-council-winners-review'),r('taitung-1990-local-winners-review'),r('tainan-1990-council-term-roster-review'),ch,b);
 const township=(b=mi)=>C.township1990Coverage(r('township-taipei-1990-official'),r('township-yilan-1990-official'),undefined,r('penghu-1990-review'),r('taitung-1990-local-winners-review'),ch,b);
 const county=o=>o.counties.find(x=>x.county==='苗栗县'),field=(o,label)=>o.metrics.find(x=>x.label===label);
-test('Miaoli mayor official county totals close without certifying an independent individual-vote conflict',()=>{
+test('Miaoli mayor official county totals and contemporary returns settle one conflict without certifying a full original return',()=>{
  const x=mayor(),before=mayor(null),row=county(x),p=row.miaoliEarlyEvidence.profile;
- a.equal(p.valid_votes+p.invalid_votes,p.ballots_cast);a.equal(p.valid_votes,249646);a.equal(row.status,'conflict');
+ a.equal(p.valid_votes+p.invalid_votes,p.ballots_cast);a.equal(p.valid_votes,249646);a.equal(row.status,'partial_verified');a.equal(row.rosterVerified??false,false);a.equal(county(before).status,'conflict');
  a.equal(field(x.all,'县市完整投票统计').complete,1+field(before.all,'县市完整投票统计').complete);
- a.equal(x.all.candidates,before.all.candidates);a.match(row.coverageNotes.join(' '),/14253 \/ 96288/);
+ a.equal(x.all.candidates,before.all.candidates);a.match(row.coverageNotes.join(' '),/14,253票；96,288票异文/);a.equal(row.earlyAuditGaps.length,0);a.equal(x.all.status,'conflict');
 });
 test('Miaoli district evidence and 34 personal fields are not counted as vote returns or formal nominations',()=>{
  const x=council(),b=council(null),row=county(x),r=row.miaoliEarlyEvidence.roster;
@@ -26,6 +26,6 @@ test('Reject mis-scoped county tables, duplicate identities, padded fields and i
  for(const [f,alter] of [[mayor,r=>r.profiles.mayor.valid_votes++],[council,r=>r.profiles.council.valid_votes=1],
    [council,r=>r.council_archive.districts[0].names_as_printed[0]=r.council_archive.districts[0].names_as_printed[1]],
    [council,r=>r.council_archive.biographies[0].nomination='中國國民黨'],[township,r=>r.profiles.township.date='1994-01-29']]){
-  const x=structuredClone(mi);alter(x);a.throws(()=>f(x),/苗栗早期选举原表或名册核验失败/);
+  const x=structuredClone(mi);alter(x);a.throws(()=>f(x),/苗栗早期选举原表或名册核验失败|苗栗1989县长得票裁定证据不符/);
  }
 });

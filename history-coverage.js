@@ -954,8 +954,9 @@ function appendMiaoliEarly(out,a,office,normalize,snapshot=null){
  const previous=out.counties.find(x=>x.county===county);
  let row=previous;
  const m=metric('statistics',({mayor:'苗栗县长',council:'苗栗县议员',township:'苗栗乡镇市长'})[office]+'县级投票统计',office==='mayor'?4:2,4);
+ const decision=a.mayorVoteAdjudication;
  const notes={
-  mayor:'县统计年报：选举347,892、实投260,513、有效249,646、无效10,867。现有三位候选人票数合计等于原印有效票；14,253／96,288 异文不由总表当作逐人官方票数裁定。',
+  mayor:'县统计年报：选举347,892、实投260,513、有效249,646、无效10,867。现有三位候选人票数合计等于原印有效票；14,253／96,288 异文另查同期逐人报道。',
   council:'县统计年报：选举348,495、实投260,018；92人参选，38人当选。第十二届原议事录列八区38人；34人有原印性别及任内党籍，党籍不是选时推荐。未取得候选人票表或有效／无效票。',
   township:'县统计年报：选举343,902、实投257,560；35名候选人。仅补全县两项，不把当选比例倒推为名单，也没有分区票表或有效／无效票。'
  };
@@ -999,6 +1000,7 @@ function appendMiaoliEarly(out,a,office,normalize,snapshot=null){
    metric('identity','苗栗县当届议员原印性别',34,38),metric('identity','苗栗县当届议员原印党籍（不是推荐）',34,38));
  }
  for(const t of [out.all,row]){t.metrics.push(m);t.coverageNotes.push(notes[office]);t.verificationReports.push(miaoliEarlyPath);}
+ if(office==='mayor'&&decision)addArchiveReview(row,[],'《建国日报》第7版中选后报道给出张秋华147,760票、陈秀龙87,633票。三人合计闭合有效票249,646，采用张荣显14,253票；96,288票异文会使三人合计超过实投，原值留档，正式逐人开票清册仍待核。',[decision.source],{title:'1989年苗栗县长选举票数核验',headers:['候选人','得票','依据'],rows:[...decision.otherCandidates.map(c=>[normalize(c.candidate),c.votes,'同期报道']),[normalize(decision.candidate),decision.acceptedVotes,'与县统计年报及同期报道对账']],links:[['同期新闻第7版',decision.report.url],['苗栗县统计年报',s.url]]});
  return office==='mayor'?out:{...out,counties:[...out.counties.filter(x=>x.county!==county),row]};
 }
  function earlyLocalCoverage(snapshot,office,normalize=defaultNorm,taipeiBulletin=null,kaohsiungOriginal=null,yilanOriginal=null,taipeiOriginal=null,provincialWinners=null,pingtungOriginal=null,incumbentProof=null,penghuProof=null,localWinners=null,finalWinners=null,keelung=null,tainan=null,changhua=null,miaoli=null){
@@ -1021,6 +1023,20 @@ function appendMiaoliEarly(out,a,office,normalize,snapshot=null){
  if(finalWinners)snapshot=adjudicateMayor1989FinalWinners(snapshot,finalWinners);
  if(keelung)snapshot=adjudicateKeelungMayor1989(snapshot,keelung);
  if(tainan)snapshot=adjudicateTainanMayor1989(snapshot,tainan);
+ const decision=miaoli?.mayorVoteAdjudication;
+ if(decision){
+  const fail=()=>{throw Error('苗栗1989县长得票裁定证据不符')};
+  const contest=snapshot.contests.find(c=>c.county==='苗栗縣'),p=miaoli.profiles?.mayor;
+  const conflicts=snapshot.conflicts.filter(r=>r.county==='苗栗縣'&&r.candidate===decision.candidate&&r.sourceVotes===decision.acceptedVotes&&r.otherVotes===decision.rejectedVotes);
+  const others=contest?.candidates.filter(c=>c.name!==decision.candidate)||[];
+  if(decision.status!=='adopted-with-reconciled-secondary-returns'||decision.candidate!=='張榮顯'||decision.report?.page!==7||
+     !decision.report?.url.startsWith('https://ens.phlib.nat.gov.tw/')||!/^[a-f0-9]{64}$/.test(decision.report.sha256)||conflicts.length!==1||others.length!==2||decision.otherCandidates?.length!==2||
+     decision.otherCandidates.some(c=>!others.some(x=>x.name===c.candidate&&x.votes===c.votes))||new Set(decision.otherCandidates.map(c=>c.candidate)).size!==2||
+     contest.candidates.find(c=>c.name===decision.candidate)?.votes!==decision.acceptedVotes)fail();
+  const otherVotes=others.reduce((n,c)=>n+c.votes,0);
+  if(otherVotes+decision.acceptedVotes!==p?.valid_votes||otherVotes+decision.rejectedVotes<=p?.ballots_cast)fail();
+  snapshot={...snapshot,conflicts:snapshot.conflicts.filter(r=>r!==conflicts[0])};
+ }
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
