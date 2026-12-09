@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-09",
+  "baseSha": "4f8b5e74b2f032824e56fa7947c181b033c0d523",
+  "electionDate": "1989-12-02",
+  "office": "mayor",
+  "nature": "regular",
+  "field": "candidate_name",
+  "stagingPath": "sources/history-expansion/mayor-1989-secondary-staging.json",
+  "sources": {
+    "cec": {
+      "url": "https://web.cec.gov.tw/api/file/a361d0db-46e6-42c4-ac7b-a1df5c5967da.pdf",
+      "title": "中央選舉委員會第272次會議議事錄",
+      "page": 18,
+      "locator": "印页47，第三项末段；PDF第11页另见同名",
+      "sha256": "99b898a616bb4603e2366f08461a0ff47a83a05864f1b23f966dc3a32996b5bd",
+      "type": "official_retrospective_minutes"
+    },
+    "nccu": {
+      "url": "https://jestw.nccu.edu.tw/uploads/paper/tw/1994%20%E4%BD%95%E9%87%91%E9%8A%98%E3%80%88%E5%80%99%E9%81%B8%E4%BA%BA%E5%8B%9D%E9%81%B8%E5%9B%A0%E7%B4%A0%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E5%88%9D%E6%8E%A2%EF%BC%9A%E7%AC%AC%E5%8D%81%E4%B8%80%E5%B1%86%E7%B8%A3%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E7%9A%84%E5%80%8B%E6%A1%88%E7%A0%94%E7%A9%B6%E3%80%89.pdf",
+      "title": "何金銘，第十一屆縣市長選舉的個案研究",
+      "sha256": "26bc6d222bbae1dd24dfc02af53affc63d4e116c353ef895d171df2b73048b4f",
+      "type": "published_academic_table"
+    },
+    "court": {
+      "url": "https://lawplayer.com/valuable-judgment/646b2fe4c3e2a9cc78b188cb",
+      "officialLocator": "《司法院公報》第35卷7期65页，最高法院82年度台上字第200號，1993-02-12，理由",
+      "type": "public_mirror_of_judgment",
+      "sha256": null
+    },
+    "ntu": {
+      "url": "https://ntupoli.s3.amazonaws.com/wp-content/uploads/2014/07/finalP01322008.pdf",
+      "page": 35,
+      "locator": "第三届新竹市长选举段落",
+      "sha256": "92d4070818644b538783b9a48f6c49df4fee0757a694dcfd10ef32cf959733b6",
+      "type": "academic_narrative"
+    },
+    "gazetteer": {
+      "url": "https://tcmb.culture.tw/zh-tw/detail?id=167272&indexCode=Culture_Object",
+      "locator": "已采纳研究 #100，市志印页877、879转录",
+      "type": "previously_accepted_city_gazetteer_transcription"
+    },
+    "periodical": {
+      "url": "https://dl.lib.ntu.edu.tw/s/chilin/item/1629367",
+      "locator": "1989-07-07《進步》篇名；仅复核公开目录",
+      "type": "contemporary_catalog_title"
+    }
+  },
+  "records": [
+    {
+      "taskId": "aa0dde83bccce5722e07e6f7",
+      "county": "臺南縣",
+      "existingName": "李宗潘",
+      "candidateVotesAnchor": 234237,
+      "proposedName": "李宗藩",
+      "status": "recommend_adoption_name_only",
+      "preserveVariants": [
+        "李宗潘"
+      ],
+      "readings": [
+        {
+          "source": "cec",
+          "page": 18,
+          "name": "李宗藩"
+        },
+        {
+          "source": "court",
+          "name": "李宗藩"
+        },
+        {
+          "source": "nccu",
+          "page": 10,
+          "printedPage": 120,
+          "name": "李宗藩",
+          "votes": 234237
+        }
+      ],
+      "limitations": "姓名证据不等于当届选务底本；不改得票、当选、正式推荐或其他字段。"
+    },
+    {
+      "taskId": "68f0e709707d493e6295102f",
+      "county": "新竹市",
+      "existingName": "施姬美",
+      "candidateVotesAnchor": 12744,
+      "proposedName": null,
+      "status": "retain_existing_pending_original_registration",
+      "preserveVariants": [
+        "莊姬美"
+      ],
+      "readings": [
+        {
+          "source": "gazetteer",
+          "name": "施姬美",
+          "votes": 12744
+        },
+        {
+          "source": "nccu",
+          "page": 11,
+          "printedPage": 121,
+          "name": "施姬美",
+          "votes": 12744
+        },
+        {
+          "source": "ntu",
+          "page": 35,
+          "name": "莊姬美"
+        },
+        {
+          "source": "periodical",
+          "name": "莊姬美"
+        }
+      ],
+      "limitations": "不把媒体或本人通用称呼当作候选登记字样；不推断冠姓理由。等待原始公报、登记清册或选务实录原页。"
+    }
+  ]
+}
