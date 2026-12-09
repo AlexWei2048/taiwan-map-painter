@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "baseline_main": "2e18430db2fe3a0de1aa24a2c4165f545ed4854d",
+  "authority": "苗栗縣選舉委員會",
+  "archive_article": "https://web.cec.gov.tw/mlec/article/31636",
+  "sources": [
+    {
+      "id": "nanz",
+      "meeting": 376,
+      "pdf_page": 4,
+      "printed_page": 3,
+      "url": "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4",
+      "sha256": "57179ef498b6b2330c275888b44a944fb2c4669c289821460bada09c9df94d22"
+    },
+    {
+      "id": "t377",
+      "meeting": 377,
+      "pdf_page": 2,
+      "printed_page": 1,
+      "url": "https://web.cec.gov.tw/api/file/c6a339c6-e1a0-4077-aaa8-cbd27a5820b5.pdf#page=2",
+      "sha256": "754e1083928ecef55bfbfe6c78f7e916d175ade26a43818dfb68f9a7534ab63e"
+    },
+    {
+      "id": "t378",
+      "meeting": 378,
+      "pdf_page": 4,
+      "printed_page": 3,
+      "url": "https://web.cec.gov.tw/api/file/9633bb98-9a97-41b6-b33c-67fd4b9afc2b.pdf#page=4",
+      "sha256": "908bc37ac647e8514ee07cefac114653d4f040659137f42903062f9ba3a298ca"
+    },
+    {
+      "id": "t379",
+      "meeting": 379,
+      "pdf_page": 2,
+      "printed_page": 1,
+      "url": "https://web.cec.gov.tw/api/file/2947d467-1432-44ce-91d7-a205ac8d782e.pdf#page=2",
+      "sha256": "02c81486260467f343f2741d73e3b9823bbcbaac8b2f2ac47d05446094aa2235"
+    }
+  ],
+  "rows": [
+    {
+      "contestId": "by:township:2020-03-21:苗栗县:南庄鄉",
+      "taskId": "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+      "district": "南庄鄉",
+      "polling_date": "2020-03-21",
+      "planned_publication_date": "2020-03-27",
+      "confirmed_publication_date": "2020-03-27",
+      "reported_turnout_percent": 52.74,
+      "decision_source": "nanz",
+      "execution_source": "t377",
+      "candidate_votes_as_listed": [
+        {
+          "number": 1,
+          "name": "黃順源",
+          "votes": 1501
+        },
+        {
+          "number": 2,
+          "name": "羅春蓮",
+          "votes": 2233
+        },
+        {
+          "number": 3,
+          "name": "徐沐蘭",
+          "votes": 605
+        }
+      ],
+      "independent_signed_announcement_obtained": false
+    },
+    {
+      "contestId": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "taskId": "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+      "district": "銅鑼鄉",
+      "polling_date": "2020-05-16",
+      "planned_publication_date": "2020-05-22",
+      "confirmed_publication_date": "2020-05-23",
+      "reported_turnout_percent": 52.04,
+      "decision_source": "t378",
+      "execution_source": "t379",
+      "candidate_votes_as_listed": [
+        {
+          "number": 1,
+          "name": "古素馨",
+          "votes": 3078
+        },
+        {
+          "number": 2,
+          "name": "謝昌年",
+          "votes": 3411
+        },
+        {
+          "number": 3,
+          "name": "劉彥村",
+          "votes": 1118
+        }
+      ],
+      "independent_signed_announcement_obtained": false
+    }
+  ],
+  "unchanged_unverified": [
+    "候選人正式推薦、銅鑼劉彥村性別、正式投開票附表、公告原張",
+    "不以領票當實投；不覆蓋既有票券統計；不得由百分比反推票券數"
+  ]
+}
