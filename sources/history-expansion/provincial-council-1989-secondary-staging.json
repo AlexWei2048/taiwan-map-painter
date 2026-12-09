@@ -2147,11 +2147,132 @@
       "tableVotes": 20575,
       "alternateVotes": 20567,
       "alternateSource": "總統府公報（據二手表註3）"
+    },
+    {
+      "district": "澎湖縣",
+      "candidate": "許素葉",
+      "tableVotes": 25657,
+      "alternateVotes": 25647,
+      "alternateSource": "1989-12-03 建國日報第7版（研究轉錄，正式計票原件待核）",
+      "sourcePaths": [
+        "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json",
+        "sources/history-expansion/research/20261209-penghu-1989-baisha-xiyu-returns/evidence.json",
+        "sources/history-expansion/research/20261209-penghu-1989-huxi-returns/evidence.json"
+      ]
     }
   ],
   "notes": [
     "政黨照表列載，只有明確標注推薦者記錄推薦，未標注不推定為正式推薦或無推薦。",
     "原黨籍欄空白的註釋獨立保留。",
     "當選標記照二手表，不用票數排序推定；性別、現任與鄉鎮分票缺值。"
-  ]
+  ],
+  "localResearch": {
+    "townGroups": [
+      {
+        "district": "澎湖縣",
+        "county": "澎湖縣",
+        "pr": 569,
+        "researchPRs": [
+          569,
+          570,
+          571
+        ],
+        "level": "contemporary press transcription; partial geographic coverage; original election report pending",
+        "sourcePaths": [
+          "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json",
+          "sources/history-expansion/research/20261209-penghu-1989-baisha-xiyu-returns/evidence.json",
+          "sources/history-expansion/research/20261209-penghu-1989-huxi-returns/evidence.json"
+        ],
+        "towns": [
+          {
+            "town": "望安鄉",
+            "sourcePR": 569,
+            "precincts": 9,
+            "candidates": [
+              {
+                "number": 1,
+                "name": "許素葉",
+                "votes": 1243
+              },
+              {
+                "number": 2,
+                "name": "許麗音",
+                "votes": 308
+              }
+            ]
+          },
+          {
+            "town": "七美鄉",
+            "sourcePR": 569,
+            "precincts": 6,
+            "candidates": [
+              {
+                "number": 1,
+                "name": "許素葉",
+                "votes": 799
+              },
+              {
+                "number": 2,
+                "name": "許麗音",
+                "votes": 398
+              }
+            ]
+          },
+          {
+            "town": "白沙鄉",
+            "sourcePR": 570,
+            "precincts": 15,
+            "candidates": [
+              {
+                "number": 1,
+                "name": "許素葉",
+                "votes": 2392
+              },
+              {
+                "number": 2,
+                "name": "許麗音",
+                "votes": 1999
+              }
+            ]
+          },
+          {
+            "town": "西嶼鄉",
+            "sourcePR": 570,
+            "precincts": 12,
+            "candidates": [
+              {
+                "number": 1,
+                "name": "許素葉",
+                "votes": 2902
+              },
+              {
+                "number": 2,
+                "name": "許麗音",
+                "votes": 1060
+              }
+            ]
+          },
+          {
+            "town": "湖西鄉",
+            "sourcePR": 571,
+            "precincts": 22,
+            "candidates": [
+              {
+                "number": 1,
+                "name": "許素葉",
+                "votes": 4748
+              },
+              {
+                "number": 2,
+                "name": "許麗音",
+                "votes": 1369
+              }
+            ]
+          }
+        ],
+        "countyStatistics": null,
+        "derivedCandidateVoteSum": 17218
+      }
+    ]
+  }
 }
