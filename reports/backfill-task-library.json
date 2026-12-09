@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "dd414672b9ab358bc09f796734ed9d06cd96745f",
-  "taskCount": 6114,
+  "revision": "e3e59300f5e0175a57631024897a3cfb2d20f06e",
+  "taskCount": 6113,
   "byPriority": {
-    "P0": 493,
+    "P0": 492,
     "P1": 395,
     "P2": 196,
     "P3": 4079,
@@ -17,7 +17,7 @@
     "1994": 1938,
     "1995": 78,
     "1996": 222,
-    "1998": 282,
+    "1998": 281,
     "2000": 76,
     "2001": 78,
     "2002": 198,
@@ -37,7 +37,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1928,
+    "council": 1927,
     "legislative": 1104,
     "mayor": 690,
     "provincial-council": 307,
@@ -47,13 +47,13 @@
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 61,
+    "conflict": 60,
     "missing": 1315,
     "unverified": 4498,
     "partial": 240
   },
   "conflictBreakdown": {
-    "core": 41,
+    "core": 40,
     "ancillary": 20
   },
   "records": [
@@ -11806,74 +11806,6 @@
       "conflictScope": "core",
       "priority": "P0",
       "research": null,
-      "acceptance": "取得原始资料并对账，解决来源冲突"
-    },
-    {
-      "taskId": "840241e5a281f732301bc10c",
-      "year": 1998,
-      "office": "council",
-      "electorate": "",
-      "level": "evidence",
-      "county": "宜兰县",
-      "district": "",
-      "recordId": "declared-source-conflict",
-      "name": "",
-      "field": "source_conflict",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json"
-      ],
-      "notes": [
-        "69人原表与现库一致；政大第10区5、6号当选标记相反，未得首次签章公告或后续裁定，保留冲突。12区文字范围一致，非历史几何。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": {
-        "checkedAt": "2026-12-09",
-        "state": "unresolved",
-        "researchPRs": [
-          532
-        ],
-        "checkedSources": [
-          {
-            "url": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf",
-            "locator": "PDF126–129页",
-            "access": "研究转录、69条逐区得票率和当选数复核"
-          },
-          {
-            "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf#page=3",
-            "locator": "PDF第3页",
-            "access": "原表文本核对"
-          },
-          {
-            "url": "https://web.cec.gov.tw/api/file/e377321a-a4fe-40e4-919a-f46bbaef4011.pdf#page=1",
-            "locator": "2009年12月5日第17届县议员选举公报PDF1页，第十选举区1号陳正男经历栏",
-            "access": "官方PDF文本可读；截图不可用；候选人自填经历，非1998年签章公告",
-            "observed": "经历列明第十三、十五、十六届县议员，不列十四届；另列十三、十四届镇民代表，勿混淆。"
-          },
-          {
-            "url": "https://www.suao.gov.tw/News.aspx?PageSize=50&n=6512&page=1",
-            "locator": "《苏澳镇志》政治篇第三章 民意机构与政治选举",
-            "access": "镇公所目录已读；附件PDF浏览器读取失败、容器DNS失败；未核内页",
-            "observed": "找到可继续追查第10选区的地方志原件入口，不能据目录裁定当选。",
-            "attachmentUrl": "https://www-ws.e-land.gov.tw/Download.ashx?icon=.pdf&n=My3mlL%2Fmsrvnr4ct56ys5LiJ56ugIOawkeaEj%2Bapn%2Bani%2BiIh%2BaUv%2Bayu%2BmBuOiIiS5wZGY%3D&u=LzAwMS8yMDE1eWlsYW4vMjM1L1JlbEZpbGUvOTc5OC8xMTM1MjIvMy3mlL%2Fmsrvnr4ct56ys5LiJ56ugIOawkeaEj%2Bapn%2Bani%2BiIh%2BaUv%2Bayu%2BmBuOiIiS5wZGY%3D"
-          },
-          {
-            "url": "https://thesis.lib.nccu.edu.tw/detail/9a6d41680672bd80bc7068e71a4d2862/",
-            "locator": "参考文献：宜兰县选委会编，1998，《臺灣省宜蘭縣第十四屆議員第十三屆鄉鎮縣轄市長選務資料彙編》",
-            "access": "书目已读；选务汇编原件未取得",
-            "observed": "优先按准确书名追查原始当选公告或完整票表。"
-          }
-        ],
-        "decision": "69人、12区，两来源均34席，唯第10区5/6号当选标记相反；保留原值及冲突，不以票差裁定。；本轮新增2009公报自填经历，支持陳正男未任第十四届，但并非原始当选公告或司法裁定，保持冲突及原标记。 2026-12-09晚：县清册PDF3文字再次核对一致（截图失败，不重复计数）；新增苏澳镇志原件入口及1998县选委会选务汇编书目线索，未取得内页，仍不改变当选标记或审计等级。",
-        "acceptance": "取得当届签章当选公告、重审或递补文书。",
-        "evidenceReport": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json",
-        "additionalEvidenceReports": [
-          "sources/history-expansion/research/1998-yilan-council-d10-career-crosscheck/evidence.json"
-        ]
-      },
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
@@ -158324,6 +158256,60 @@
         "decision": "采纳6条法定妇保名额证据，同期公告转录及表列总数闭合；不当作公告原件，不覆盖票表。",
         "acceptance": "正式当届逐区配额公告仍待核；保留证据类型。",
         "evidenceReport": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "840241e5a281f732301bc10c",
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "resolved",
+        "researchPRs": [
+          532
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf",
+            "locator": "PDF126–129页",
+            "access": "研究转录、69条逐区得票率和当选数复核"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf#page=3",
+            "locator": "PDF第3页",
+            "access": "原表文本核对"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e377321a-a4fe-40e4-919a-f46bbaef4011.pdf#page=1",
+            "locator": "2009年12月5日第17届县议员选举公报PDF1页，第十选举区1号陳正男经历栏",
+            "access": "官方PDF文本可读；截图不可用；候选人自填经历，非1998年签章公告",
+            "observed": "经历列明第十三、十五、十六届县议员，不列十四届；另列十三、十四届镇民代表，勿混淆。"
+          },
+          {
+            "url": "https://www.suao.gov.tw/News.aspx?PageSize=50&n=6512&page=1",
+            "locator": "《苏澳镇志》政治篇第三章 民意机构与政治选举",
+            "access": "镇公所目录已读；附件PDF浏览器读取失败、容器DNS失败；未核内页",
+            "observed": "找到可继续追查第10选区的地方志原件入口，不能据目录裁定当选。",
+            "attachmentUrl": "https://www-ws.e-land.gov.tw/Download.ashx?icon=.pdf&n=My3mlL%2Fmsrvnr4ct56ys5LiJ56ugIOawkeaEj%2Bapn%2Bani%2BiIh%2BaUv%2Bayu%2BmBuOiIiS5wZGY%3D&u=LzAwMS8yMDE1eWlsYW4vMjM1L1JlbEZpbGUvOTc5OC8xMTM1MjIvMy3mlL%2Fmsrvnr4ct56ys5LiJ56ugIOawkeaEj%2Bapn%2Bani%2BiIh%2BaUv%2Bayu%2BmBuOiIiS5wZGY%3D"
+          },
+          {
+            "url": "https://thesis.lib.nccu.edu.tw/detail/9a6d41680672bd80bc7068e71a4d2862/",
+            "locator": "参考文献：宜兰县选委会编，1998，《臺灣省宜蘭縣第十四屆議員第十三屆鄉鎮縣轄市長選務資料彙編》",
+            "access": "书目已读；选务汇编原件未取得",
+            "observed": "优先按准确书名追查原始当选公告或完整票表。"
+          },
+          {
+            "url": "https://www.suao.gov.tw/cp.aspx?n=14771",
+            "locator": "第13、14届镇民代表名录",
+            "access": "本轮读取镇公所网页，确认履历所载镇代表届次并非县议员届次"
+          }
+        ],
+        "decision": "采用当届县选委会结果清册：5号林正标4269票当选、6号陈正男4250票未当选。政大优先为一般规则；本处原始选举结果清册、2002年现任字段及2009年自述经历同向支持现值，故例外采用县清册。保留政大及后期汇编反向标记，不推定异文成因、未声称取得签章公告或排除后续异动。",
+        "acceptance": "初始当选标记采用值已裁定；签章公告或后续异动原件可另补证。",
+        "evidenceReport": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json",
+        "additionalEvidenceReports": [
+          "sources/history-expansion/research/1998-yilan-council-d10-career-crosscheck/evidence.json"
+        ],
+        "adjudicationReport": "reports/research-handoffs/20261206-yilan-local-provincial-winner-acceptance.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },

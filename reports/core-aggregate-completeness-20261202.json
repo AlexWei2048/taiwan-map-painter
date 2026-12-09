@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "dd414672b9ab358bc09f796734ed9d06cd96745f",
+  "revision": "e3e59300f5e0175a57631024897a3cfb2d20f06e",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -14,8 +14,8 @@
     "partial": 1
   },
   "conflictScopeCounts": {
-    "core": 13,
-    "ancillary": 0,
+    "core": 12,
+    "ancillary": 1,
     "unclassified": 0
   },
   "rows": [
@@ -804,9 +804,9 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
-      "conflictScope": "core",
+      "conflictScope": "ancillary",
       "conflictBreakdown": {
-        "core": 1,
+        "core": 0,
         "ancillary": 1
       },
       "rosterVerified": false,
@@ -853,10 +853,6 @@
       "countyBlockers": [
         {
           "county": "新竹县",
-          "status": "conflict"
-        },
-        {
-          "county": "宜兰县",
           "status": "conflict"
         }
       ]
