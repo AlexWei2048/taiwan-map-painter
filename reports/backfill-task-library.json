@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "c325a3f93f5aa69513c10c076e946c29662769aa",
+  "revision": "dd414672b9ab358bc09f796734ed9d06cd96745f",
   "taskCount": 6114,
   "byPriority": {
     "P0": 493,
@@ -11852,9 +11852,22 @@
             "locator": "2009年12月5日第17届县议员选举公报PDF1页，第十选举区1号陳正男经历栏",
             "access": "官方PDF文本可读；截图不可用；候选人自填经历，非1998年签章公告",
             "observed": "经历列明第十三、十五、十六届县议员，不列十四届；另列十三、十四届镇民代表，勿混淆。"
+          },
+          {
+            "url": "https://www.suao.gov.tw/News.aspx?PageSize=50&n=6512&page=1",
+            "locator": "《苏澳镇志》政治篇第三章 民意机构与政治选举",
+            "access": "镇公所目录已读；附件PDF浏览器读取失败、容器DNS失败；未核内页",
+            "observed": "找到可继续追查第10选区的地方志原件入口，不能据目录裁定当选。",
+            "attachmentUrl": "https://www-ws.e-land.gov.tw/Download.ashx?icon=.pdf&n=My3mlL%2Fmsrvnr4ct56ys5LiJ56ugIOawkeaEj%2Bapn%2Bani%2BiIh%2BaUv%2Bayu%2BmBuOiIiS5wZGY%3D&u=LzAwMS8yMDE1eWlsYW4vMjM1L1JlbEZpbGUvOTc5OC8xMTM1MjIvMy3mlL%2Fmsrvnr4ct56ys5LiJ56ugIOawkeaEj%2Bapn%2Bani%2BiIh%2BaUv%2Bayu%2BmBuOiIiS5wZGY%3D"
+          },
+          {
+            "url": "https://thesis.lib.nccu.edu.tw/detail/9a6d41680672bd80bc7068e71a4d2862/",
+            "locator": "参考文献：宜兰县选委会编，1998，《臺灣省宜蘭縣第十四屆議員第十三屆鄉鎮縣轄市長選務資料彙編》",
+            "access": "书目已读；选务汇编原件未取得",
+            "observed": "优先按准确书名追查原始当选公告或完整票表。"
           }
         ],
-        "decision": "69人、12区，两来源均34席，唯第10区5/6号当选标记相反；保留原值及冲突，不以票差裁定。；本轮新增2009公报自填经历，支持陳正男未任第十四届，但并非原始当选公告或司法裁定，保持冲突及原标记。",
+        "decision": "69人、12区，两来源均34席，唯第10区5/6号当选标记相反；保留原值及冲突，不以票差裁定。；本轮新增2009公报自填经历，支持陳正男未任第十四届，但并非原始当选公告或司法裁定，保持冲突及原标记。 2026-12-09晚：县清册PDF3文字再次核对一致（截图失败，不重复计数）；新增苏澳镇志原件入口及1998县选委会选务汇编书目线索，未取得内页，仍不改变当选标记或审计等级。",
         "acceptance": "取得当届签章当选公告、重审或递补文书。",
         "evidenceReport": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json",
         "additionalEvidenceReports": [
