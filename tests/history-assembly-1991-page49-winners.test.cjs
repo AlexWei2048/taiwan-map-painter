@@ -23,6 +23,11 @@ test('1991 official winner notice increases only winner-name coverage for seven 
   assert.equal(e.metrics.find(m=>m.label==='区域当选人姓名').complete,n);
   assert.equal(e.metrics.find(m=>m.label==='区域候选人完整票表').complete,0);
   assert.equal(e.officialWinnerNoticeEvidence.winners,county==='南投县'?3:county==='原台南县'?6:n);
+  if(county==='云林县'){
+   assert.equal(e.officialWinnerNoticeEvidence.genderFields,8);
+   assert.equal(e.officialWinnerNoticeEvidence.genderConflicts,0);
+   assert.ok(e.coverageNotes.some(note=>note.includes('早期男值为转录误差')));
+  }
  }
 });
 test('winner notice refuses changed source votes',async()=>{

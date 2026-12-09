@@ -85,11 +85,12 @@
       "district": 1,
       "name": "許恒慈",
       "votes": 32355,
-      "gender": "男",
+      "gender": "女",
       "recommendedParty": "中國國民黨",
       "elected": true,
       "printedPage": 49,
-      "ballotNumberInReference": 4
+      "ballotNumberInReference": 4,
+      "previousGenderTranscription": "男"
     },
     {
       "county": "雲林縣",
@@ -140,11 +141,12 @@
       "district": 2,
       "name": "蘇治洋",
       "votes": 20153,
-      "gender": "男",
+      "gender": "女",
       "recommendedParty": "民主進步黨",
       "elected": true,
       "printedPage": 49,
-      "ballotNumberInReference": 2
+      "ballotNumberInReference": 2,
+      "previousGenderTranscription": "男"
     },
     {
       "county": "嘉義縣",
@@ -311,5 +313,43 @@
       "printedPage": 49,
       "ballotNumberInReference": 8
     }
-  ]
+  ],
+  "genderTranscriptionReview": {
+    "checkedOn": "2026-12-09",
+    "announcement": {
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "notice": "八十中選一字第三八一五七號",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb"
+    },
+    "registration": {
+      "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/17雲林縣/01雲林縣舉國大代表.pdf",
+      "sha256": "8b63b9c5250642f7cc428177b08ec72b8eda9ae1d4d1e988af7cf7b811b2c843",
+      "page": 1
+    },
+    "method": "重开同一份签章公告影像，按选区、人名与得票定位列，逐列核对 PDF 第5、6、8页共26人的性别栏；其中两条旧录男值均为误录。登记公报原印女，与当选公告一致。",
+    "corrections": [
+      {
+        "district": 1,
+        "ballot": 4,
+        "name": "許恒慈",
+        "votes": 32355,
+        "pdfPage": 5,
+        "printedPage": 51,
+        "previousTranscription": "男",
+        "announcementGender": "女",
+        "registrationGender": "女"
+      },
+      {
+        "district": 2,
+        "ballot": 2,
+        "name": "蘇治洋",
+        "votes": 20153,
+        "pdfPage": 6,
+        "printedPage": 52,
+        "previousTranscription": "男",
+        "announcementGender": "女",
+        "registrationGender": "女"
+      }
+    ]
+  }
 }
