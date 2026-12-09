@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "ed4b59376065c580624685f91eee4417380dfb60",
+  "checkedAt": "2026-12-09",
+  "contestId": "by:township:2008-01-19:彰化县:溪州鄉",
+  "taskIds": [
+    "by:township:2008-01-19:彰化县:溪州鄉#tickets"
+  ],
+  "candidateName": "林連堂",
+  "evidence": [
+    {
+      "field": "party_nomination_reported",
+      "value": "民主進步黨",
+      "status": "contemporaneous-reporter-at-party-announcement",
+      "nominationDate": "2007-11-23",
+      "source": "https://www.5ch.com.tw/news.php?act=view&id=267",
+      "sha256": "571b4a7de4578726b08d044c5a154c71dec69b6d30f81edd26005403b70c4094",
+      "locator": "李華峻，2007.11.23，正文第1及第3段",
+      "rawPhrase": "民進黨彰化縣黨部推徵林連堂參選"
+    },
+    {
+      "field": "registration",
+      "value": true,
+      "status": "official-committee-minutes",
+      "source": "https://web.cec.gov.tw/api/file/9c7e19e2-1cbb-4c2b-bfbd-1dd2a0dc7e91.html",
+      "sha256": "e57711767e8be2da47fc42b065ea4695ac5491a6d14d095a39b1cf476a19cb68",
+      "locator": "第252次会议，捌一（一）、玖第一案与第七案"
+    },
+    {
+      "field": "ballot_printing_schedule",
+      "value": [
+        "2008-01-17",
+        "2008-01-18"
+      ],
+      "status": "official-committee-minutes-schedule-only",
+      "source": "https://web.cec.gov.tw/api/file/12f69b95-a3ed-4860-bd76-610824773204.html",
+      "sha256": "20a20b354ba4f0d7fc3a041921969f0e6946fd51236bab69ca3b1fbec8fe2e6a",
+      "locator": "第253次会议，捌、监察小组召集人报告（三）"
+    }
+  ],
+  "decisions": {
+    "party_name": null,
+    "ballot_number": null,
+    "votes": null,
+    "note": "该场公开征召有报道，正式公告推荐栏待核。不给其他候选人填值，不改既有当选状态。"
+  },
+  "originalBook": {
+    "isbn": "978-986-01-5982-0",
+    "publication": "2008-11",
+    "source": "https://nclfile.ncl.edu.tw/nclhistory/public/Data/92310422571.pdf#page=407",
+    "locator": "PDF第407页，9711、彰化县选委会编，涵盖线西、溪州乡长及第16届议员第9区补选",
+    "availability": "目录已定位，原书未取得；不是票数证据。"
+  }
+}
