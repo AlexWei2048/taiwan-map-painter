@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "954c36fd3050221b97f107740f9b4831a9fc83b8",
+  "revision": "1db6aca0a4cb27219aec036b43a61c43d030f5bd",
   "taskCount": 6119,
   "byPriority": {
     "P0": 511,
@@ -24757,10 +24757,27 @@
         "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
       ],
       "notes": [
-        "4乡选举人数待核"
+        "南竿、北竿、东引已补；莒光及全县选举人数待核"
       ],
       "priority": "P2",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          558
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1990_01.pdf#page=43",
+            "locator": "右栏下方〈選舉後的深思與警惕〉上篇、乡长结果段括注；以原图目视转录",
+            "sha256": "6409f7dd0299e72e33d61a34c1d4f9d01e9b16246a13aa75ac9ab171e3009df7",
+            "access": "蛋卷原图目视转录及原档SHA-256；主聊天直接打开原PDF失败，核对既存同档指纹、三项原空值、逐人票数及东引实投无效票。"
+          }
+        ],
+        "decision": "接受南竿1742、北竿714、东引462三乡明确选举人数，原始县志研究档保留空值不覆盖，通过共享历史覆盖适配层读取；4乡覆盖从0/4增至3/4。不借用咨询代表分母，不推算莒光或全县总数。",
+        "acceptance": "取得莒光乡本届乡长选举人数及原始选务清册，继续核验全县分母；任务仍开放。",
+        "evidenceReport": "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json"
+      },
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
