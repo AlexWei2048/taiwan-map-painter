@@ -48,7 +48,10 @@ function apply(archive,evidence,proof){
  }
  for(const check of e.verifiedChecks)if(check.contest_id)check.contest_id=map(check.contest_id);
  const index={county:proof.county,election_date:proof.election_date,office:'council',status:'official_gazette_scope_and_elected_names_only',report,source_url:proof.source_url,source_locator:proof.source_locator,source_sha256:proof.source_sha256,verified:{scopes:3,elected_names:59},unmatched_names:unmatched,limitation:proof.limits.join('；')};
- a.independent_source_checks=a.independent_source_checks.filter(c=>c.report!==report);a.independent_source_checks.push(index);
+ // Replace the reviewed index in place, preserving subsequent independent evidence.
+ const existingIndex=a.independent_source_checks.findIndex(c=>c.report===report);
+ assert.ok(a.independent_source_checks.filter(c=>c.report===report).length<=1,'duplicate reviewed index');
+ if(existingIndex<0)a.independent_source_checks.push(index);else a.independent_source_checks[existingIndex]=index;
  // Verify every non-geographic candidate/statistic field is preserved.
  for(let i=0;i<archive.districts.length;i++){
   const before=structuredClone(archive.districts[i]),after=structuredClone(a.districts[i]);
