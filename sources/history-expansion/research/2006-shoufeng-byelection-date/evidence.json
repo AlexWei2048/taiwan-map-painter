@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "verifiedAgainstMain": "04699565b3078c2b3fddbfcc8384b182577783f3",
+  "checkedAt": "2026-12-09",
+  "contestId": "by:township:2006-11-04:花莲县:壽豐鄉",
+  "taskIds": [
+    "by:township:2006-11-04:花莲县:壽豐鄉#primary-source",
+    "by:township:2006-11-04:花莲县:壽豐鄉#party"
+  ],
+  "kind": "chronology-conflict-evidence",
+  "recommendation": {
+    "retainDate": "2006-11-04",
+    "dateStatus": "provisional-exact-day-original-return-not-read",
+    "rejectDate": "2007-01-20",
+    "reason": "2006-11-17的同期现场报道明确补选胜者已于报道前一日宣誓就职。2007-01-20不能是这次同一补选的投票日。",
+    "doNotCreateDuplicate": true
+  },
+  "observations": [
+    {
+      "url": "https://web.archive.org/web/20140319145531/http://www.libertytimes.com.tw/2006/new/nov/17/today-north5.htm",
+      "title": "壽豐鄉長邱美淑 走馬上任",
+      "author": "楊宜中",
+      "publisher": "自由時報",
+      "date": "2006-11-17",
+      "location": "北部新聞，該頁第3則",
+      "originalDateWording": "昨天",
+      "event": "補選鄉長交接，邱美淑宣誓就職",
+      "inferredEventDate": "2006-11-16",
+      "scope": "同期新闻证明已经举行及胜者，不当作正式选举公告。"
+    },
+    {
+      "url": "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4876&pid=9880",
+      "location": "正文末段",
+      "kind": "contemporary-pre-election-report",
+      "date": "2006-09-28",
+      "rawScheduledPollingDate": "十一月四日",
+      "scope": "据乡公所说法为计划投票日；未直接证明投票当日。末段党籍叙述不代替正式推荐。"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=3",
+      "kind": "county election commission index",
+      "page": 3,
+      "entry": 30,
+      "rawGroupedDate": "96.01.20",
+      "date": "2007-01-20",
+      "scope": "同一目录行列寿丰乡长与两场村里长补选，未逐案分列。不能据此另建一场寿丰乡长补选。"
+    }
+  ],
+  "originalReturn": {
+    "url": "https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+    "capture": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+    "publicCaptureTitle": "花蓮縣壽豐鄉第15屆鄉長出缺補選候選人得票數一覽表",
+    "readStatus": "catalog-title-visible-pdf-bytes-unavailable",
+    "sha256": null
+  },
+  "unchanged": {
+    "candidateVotes": [
+      3414,
+      4131
+    ],
+    "turnout": {
+      "electorate": 15323,
+      "ballots": 7642,
+      "valid": 7545,
+      "invalid": 97
+    },
+    "voteSourceStatus": "existing-secondary-not-upgraded",
+    "formalRecommendation": {
+      "candidate": "葉鯤璟",
+      "value": null
+    }
+  },
+  "pending": [
+    "当届原始得票数一览表和正式当选公告",
+    "实际投票日的直接证据",
+    "葉鯤璟当届正式推荐政党"
+  ]
+}
