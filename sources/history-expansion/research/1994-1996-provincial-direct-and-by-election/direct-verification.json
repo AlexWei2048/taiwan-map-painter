@@ -1048,5 +1048,197 @@
     "既有镜像不是独立原始来源；本批增加政大直接网页可重验出处，不重录既有票数或覆盖当届公报裁决。",
     "平地北、南候选票分别闭合，但直接概况仅列北南合计，不能视为已经独立核验北南分列四项统计。",
     "地名归一只对账，请保留历史地名；政大不显示的印刷零格仍按既有官方证据或算术口径区分。"
-  ]
+  ],
+  "penghuLocalAdjudication": {
+    "checkedOn": "2026-12-09",
+    "status": "adopted",
+    "contestId": "provincial-council:1994:regional:01|016",
+    "countyTicketGeoCode": [
+      "01",
+      "016",
+      "00",
+      "000",
+      "0000"
+    ],
+    "countyProfileGeoCode": [
+      "01",
+      "016",
+      "01",
+      "000",
+      "0000"
+    ],
+    "candidateNames": [
+      "許麗音",
+      "許素葉"
+    ],
+    "towns": [
+      {
+        "town": "馬公市",
+        "geoCode": [
+          "01",
+          "016",
+          "00",
+          "001",
+          "0000"
+        ],
+        "candidateVotes": [
+          10525,
+          12256
+        ],
+        "statistics": {
+          "registered_voters": 35324,
+          "ballots_cast": 23881,
+          "valid_votes": 22781,
+          "invalid_votes": 1100
+        }
+      },
+      {
+        "town": "湖西鄉",
+        "geoCode": [
+          "01",
+          "016",
+          "00",
+          "002",
+          "0000"
+        ],
+        "candidateVotes": [
+          2509,
+          3669
+        ],
+        "statistics": {
+          "registered_voters": 10152,
+          "ballots_cast": 6410,
+          "valid_votes": 6178,
+          "invalid_votes": 232
+        }
+      },
+      {
+        "town": "白沙鄉",
+        "geoCode": [
+          "01",
+          "016",
+          "00",
+          "003",
+          "0000"
+        ],
+        "candidateVotes": [
+          1537,
+          2396
+        ],
+        "statistics": {
+          "registered_voters": 6897,
+          "ballots_cast": 3993,
+          "valid_votes": 3933,
+          "invalid_votes": 60
+        }
+      },
+      {
+        "town": "西嶼鄉",
+        "geoCode": [
+          "01",
+          "016",
+          "00",
+          "004",
+          "0000"
+        ],
+        "candidateVotes": [
+          1606,
+          2017
+        ],
+        "statistics": {
+          "registered_voters": 6620,
+          "ballots_cast": 3712,
+          "valid_votes": 3623,
+          "invalid_votes": 89
+        }
+      },
+      {
+        "town": "望安鄉",
+        "geoCode": [
+          "01",
+          "016",
+          "00",
+          "005",
+          "0000"
+        ],
+        "candidateVotes": [
+          504,
+          655
+        ],
+        "statistics": {
+          "registered_voters": 2859,
+          "ballots_cast": 1198,
+          "valid_votes": 1159,
+          "invalid_votes": 39
+        }
+      },
+      {
+        "town": "七美鄉",
+        "geoCode": [
+          "01",
+          "016",
+          "00",
+          "006",
+          "0000"
+        ],
+        "candidateVotes": [
+          215,
+          871
+        ],
+        "statistics": {
+          "registered_voters": 2318,
+          "ballots_cast": 1117,
+          "valid_votes": 1086,
+          "invalid_votes": 31
+        }
+      }
+    ],
+    "countyCandidateVotes": [
+      16896,
+      21864
+    ],
+    "countyStatistics": {
+      "registered_voters": 64170,
+      "ballots_cast": 40311,
+      "valid_votes": 38760,
+      "invalid_votes": 1551
+    },
+    "nccuSources": [
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=M9AA%3CI%3E%3A9%3E88888888",
+        "sha256": "b4f4e20a065262a2791d620318f0f73ef5db54fb1f44b6686be667fec6b06068"
+      },
+      {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=M9AA%3CI%3E%3A9%3E888888",
+        "sha256": "aadd3e1b5b092b170fc176a87cec3115759ac5024350f04cdcdec22c545e22e5"
+      }
+    ],
+    "cecRawMirror": {
+      "elbase.csv": {
+        "url": "https://raw.githubusercontent.com/MISNUK/CECDataSet/66d041653d86e623f7f55f1eb83b08667927a991/data/1994_83%E5%B9%B4%E5%8D%80%E5%9F%9F%E8%87%BA%E7%81%A3%E7%9C%81%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89/RawData/elbase.csv",
+        "sha256": "ef83c7f7e74077c25669ea4c5219ca443edb1bab0f45a81f3de66311327f1f10"
+      },
+      "elctks.csv": {
+        "url": "https://raw.githubusercontent.com/MISNUK/CECDataSet/66d041653d86e623f7f55f1eb83b08667927a991/data/1994_83%E5%B9%B4%E5%8D%80%E5%9F%9F%E8%87%BA%E7%81%A3%E7%9C%81%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89/RawData/elctks.csv",
+        "sha256": "ff5ec0d7d69322983f54cf2321c931b15b87f3b48514e1bb14bf4770e36ed8e9"
+      },
+      "elprof.csv": {
+        "url": "https://raw.githubusercontent.com/MISNUK/CECDataSet/66d041653d86e623f7f55f1eb83b08667927a991/data/1994_83%E5%B9%B4%E5%8D%80%E5%9F%9F%E8%87%BA%E7%81%A3%E7%9C%81%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89/RawData/elprof.csv",
+        "sha256": "889cd7423792b97691ef273dc716ac09c40e3f06e24c4fc4a8705846d76a7753"
+      },
+      "elcand.csv": {
+        "url": "https://raw.githubusercontent.com/MISNUK/CECDataSet/66d041653d86e623f7f55f1eb83b08667927a991/data/1994_83%E5%B9%B4%E5%8D%80%E5%9F%9F%E8%87%BA%E7%81%A3%E7%9C%81%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89/RawData/elcand.csv",
+        "sha256": "2764ddf6b8f61cb555c5709193390f4b5b26bf1332ffb438807fdfc1e5db4749"
+      }
+    },
+    "periodicalElectorate": {
+      "countyPrinted": 64218,
+      "sumPrintedTowns": 64200
+    },
+    "periodicalCandidateTownSums": [
+      16924,
+      21803
+    ],
+    "method": "按当届行政代码、选区、候选号次和姓名对照政大原网页与中选会原始资料镜像。逐乡镇候选票合计等于有效票，实投等于有效票加无效票，全县四项和两位候选人总票由六乡镇闭合。仅裁定澎湖县区域票和选民差异，两类少数民族票另列。同期刊物各项原值保留。"
+  }
 }
