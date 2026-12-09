@@ -57,3 +57,9 @@ test('2008 Baisha accepts one gender with matching archive and town copy',()=>{
  assert.deepEqual(c.candidates,g.candidates);assert.deepEqual(c.town_results,g.town_results);assert.deepEqual(c.candidates.map(r=>r.votes),[1555,2006]);assert.deepEqual(c.candidates.map(r=>r.gender),[null,'男']);assert.ok(c.candidates.every(r=>r.party==='政党资料缺失'));assert.equal(c.turnout.valid,3561);assert.equal(c.turnout.invalid,55);
  const report=By.completeness(By.activeManifest(manifest)),record=report.records.find(r=>r.id===id);assert.deepEqual(record.gender,{checked:1,expected:2});assert.ok(report.tasks.some(t=>t.id===id&&t.field==='gender'));assert.equal(record.status,'core');
 });
+
+// Reported succession is not a certified candidate return.
+test('2007 Liuying preserves a reported succession lead without awarding a seat',()=>{
+ const id="by:township:2007-12-01:台南县:柳營鄉",c=manifest.contests.find(r=>r.id===id),p=c.partial_candidate_returns,r=p.rows[0];assert.equal(r.name,'吳金松');assert.equal(r.gender,'男');assert.equal(r.reportedElected,true);assert.equal(r.elected,null);assert.equal(r.votes,null);assert.equal(c.candidates,null);assert.equal(c.seats,null);assert.equal(p.rosterComplete,false);assert.deepEqual(require('../sources/history-by-election-gazette-returns.json')[id].catalog.partial_candidate_returns,p);
+ const a=By.completeness(By.activeManifest(manifest));assert.equal(a.records.find(r=>r.id===id).tickets,'pending');assert.equal(a.records.find(r=>r.id===id).partialRoster.knownWinners,0);const wrong=structuredClone(manifest);wrong.contests.find(c=>c.id===id).partial_candidate_returns.rows[0].elected=true;assert.ok(By.validate(wrong).some(e=>e.includes(id)));
+});

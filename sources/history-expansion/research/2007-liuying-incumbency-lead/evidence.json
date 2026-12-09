@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "baseline": "5b8d2baabc480fa98c4cb0e5b22b93f9734a62a3",
+  "contestId": "by:township:2007-12-01:台南县:柳營鄉",
+  "taskId": "by:township:2007-12-01:台南县:柳營鄉#tickets",
+  "status": "reported-succession-primary-return-pending",
+  "sources": [
+    {
+      "url": "https://web.cec.gov.tw/tnec/article/13439",
+      "kind": "official schedule",
+      "observed": "2007-12-01投票，2007-12-08拟公告，2007-12-12前拟就职；不视为实际公告"
+    },
+    {
+      "url": "https://kmfinance.kinmen.gov.tw/News.aspx?Create=1&PageSize=20&n=55FDE4EAE7CDA1E6&page=20920&sms=4FEFD09995C4BB81",
+      "kind": "government archive news listing",
+      "observed": "2008-05-09 金门日报转载报道记吴金松任柳营乡长",
+      "access": "搜索索引正文及日期可读，直开失败"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/%E6%9F%B3%E7%87%9F%E5%8D%80",
+      "kind": "secondary historical list",
+      "observed": "第15届黄国安解职，吴金松补选"
+    },
+    {
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/blob/5b8d2baabc480fa98c4cb0e5b22b93f9734a62a3/assets/history-local-2005.json",
+      "kind": "existing 2005 official candidate archive",
+      "observed": "同乡同职1号吴金松男、1948年生、当届未当选；不转填2007其他字段"
+    }
+  ],
+  "accepted": {
+    "reportedName": "吳金松",
+    "gender": "男"
+  },
+  "retained": [
+    "当届正式候选名单",
+    "正式当选标记",
+    "号次",
+    "正式推荐",
+    "票数",
+    "现任",
+    "四项投票统计"
+  ]
+}

@@ -132,15 +132,16 @@
       }
     },
     "by:council:2004-07-17:高雄市:indigenous#tickets": {
-      "date": "2026-12-03",
-      "state": "unresolved",
-      "findings": "维基人物条目称俄鄧‧殷艾获567票，镜像内容并非独立来源；同期开票报道及议会官方名录只确认当选，未取得独立票数。不填正式票数字段。第335次会议公告日期已在此前资料存档，不重复计入新成果。",
+      "date": "2026-12-09",
+      "state": "pending",
+      "findings": "维基人物条目称俄鄧‧殷艾获567票，镜像内容并非独立来源；同期开票报道及议会官方名录只确认当选，未取得独立票数。不填正式票数字段。第335次会议公告日期已在此前资料存档，不重复计入新成果。 #547：俄鄧‧殷艾：585 / 567。保留票数空白；林國權报道为无党籍只作为待核标签，不当作当届正式推荐。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
       "sources": [
         "https://zh.wikipedia.org/wiki/%E4%BF%84%E9%84%A7%C2%B7%E6%AE%B7%E8%89%BE",
         "https://news.tvbs.com.tw/life/484671",
-        "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11"
+        "https://web.cec.gov.tw/api/file/615ae906-d300-48ad-b3fd-c3c8b456ba1a.pdf#page=11",
+        "https://mil.news.sina.com.cn/2004-07-18/1107210988.html?from=wap"
       ],
-      "acceptance": "取得正式或独立可信逐人票数，完成全区票表对账。",
+      "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
       "checkedAt": "2026-12-08",
       "researchPRs": [
         445
@@ -152,7 +153,9 @@
           "access": "研究原HTML指纹及逐人复算；本轮未独立重取"
         }
       ],
-      "decision": "本批补齐5名参选人非现任；正式票表、统计、正式推荐待核。"
+      "decision": "本批补齐5名参选人非现任；正式票表、统计、正式推荐待核。",
+      "researchPR": 547,
+      "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
     },
     "by:council:2024-04-13:台中市:15#town": {
       "date": "2026-12-05",
@@ -1455,7 +1458,7 @@
     },
     "by:council:2004-07-17:高雄市:5#tickets": {
       "checkedAt": "2026-12-08",
-      "state": "unresolved",
+      "state": "pending",
       "researchPRs": [
         445
       ],
@@ -1467,11 +1470,19 @@
         }
       ],
       "decision": "本批补齐18名参选人非现任；正式票表、统计、正式推荐待核。",
-      "acceptance": "完整候选人名录、逐人票数及当选结果对账"
+      "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
+      "date": "2026-12-09",
+      "researchPR": 547,
+      "findings": "#547：朱挺珊：10153 / 8000多票。不填正式票；须取得第5区逐人、前镇与小港分项原表。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
+      "sources": [
+        "https://mil.news.sina.com.cn/2004-07-18/1107210988.html?from=wap",
+        "https://news.tvbs.com.tw/life/468359"
+      ],
+      "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
     },
     "by:council:2004-07-17:高雄市:4#tickets": {
       "checkedAt": "2026-12-08",
-      "state": "unresolved",
+      "state": "pending",
       "researchPRs": [
         445
       ],
@@ -1483,7 +1494,14 @@
         }
       ],
       "decision": "本批补齐8名参选人非现任；正式票表、统计、正式推荐待核。",
-      "acceptance": "完整候选人名录、逐人票数及当选结果对账"
+      "acceptance": "当届完整正式票表及四项统计；有分乡则按法定选区逐层对账。",
+      "date": "2026-12-09",
+      "researchPR": 547,
+      "findings": "#547：郭建盟：台聯候選人。作为独立的当届旁证，维持现值；不重复提交文宣裁定。 主聊天复阅民进党新闻稿；两篇票数报道直开失败，不升级为已独立核实。",
+      "sources": [
+        "https://www.dpp.org.tw/content_print/media/1469"
+      ],
+      "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
     },
     "by:council:2004-07-17:高雄市:3#tickets": {
       "checkedAt": "2026-12-08",
@@ -1860,6 +1878,19 @@
       ],
       "acceptance": "取得当届明确正式推荐资料；不将空白推为无党籍。",
       "evidenceReport": "sources/history-expansion/research/2011-wangan-by-election-certificate/evidence.json"
+    },
+    "by:township:2007-12-01:台南县:柳營鄉#tickets": {
+      "date": "2026-12-09",
+      "state": "pending",
+      "findings": "历任首长二手名录记为补选接任；金门县政府转载2008-05-09同期报道确认已任柳营乡长，2005同乡候选档确认姓名及性别。未获当届正式当选公告或登记名录，不作正式当选、不移填前届票数、号次及推荐。",
+      "sources": [
+        "https://web.cec.gov.tw/tnec/article/13439",
+        "https://kmfinance.kinmen.gov.tw/News.aspx?Create=1&PageSize=20&n=55FDE4EAE7CDA1E6&page=20920&sms=4FEFD09995C4BB81",
+        "https://zh.wikipedia.org/wiki/%E6%9F%B3%E7%87%9F%E5%8D%80",
+        "https://github.com/AlexWei2048/taiwan-map-painter/blob/5b8d2baabc480fa98c4cb0e5b22b93f9734a62a3/assets/history-local-2005.json"
+      ],
+      "acceptance": "取得当届正式候选人完整名册、当选公告及逐人票表；不得用在任报道替代。",
+      "evidenceReport": "sources/history-expansion/research/2007-liuying-incumbency-lead/evidence.json"
     }
   }
 }
