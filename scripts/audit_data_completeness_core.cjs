@@ -191,7 +191,7 @@ function classifyConflict(x){
   if(x.year===1990&&x.office==='township'&&x.county==='南投县'&&x.district==='鹿谷乡'&&x.note.startsWith('鹿谷原表10949实投'))return 'ancillary';
   if(x.year===1991&&x.office==='national-assembly'&&x.county==='云林县'&&x.note.startsWith('云林当选公告与登记公报性别异文'))return 'ancillary';
   if(x.year===1994&&x.office==='provincial-council'&&['原台中市','原台南县','原台南市','嘉义市','屏东县'].includes(x.county)&&/未裁定的原始非现任标记冲突 [1-9]/.test(x.note)&&!x.note.includes('未裁定：'))return 'ancillary';
-  if(x.year===1996&&x.office==='national-assembly'&&x.level==='county'&&!['原台南县','原台南市','新北市／台北县'].includes(x.county)&&(/现任数镜像/.test(x.note)||x.note.startsWith('新竹市少数民族地方票77票')))return 'ancillary';
+  if(x.year===1996&&x.office==='national-assembly'&&x.level==='county'&&!['原台南县','原台南市','新北市／台北县','新竹市','彰化县'].includes(x.county)&&/现任数镜像/.test(x.note))return 'ancillary';
   if(x.year===1998&&x.office==='council'&&x.county==='新竹县'&&x.note.includes('仅宝山乡选举人数留空'))return 'ancillary';
  }
  return 'core';
