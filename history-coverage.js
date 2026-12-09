@@ -4198,7 +4198,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
       const wrap=element('div',undefined,'discovery-table-wrap');wrap.append(t);detail.append(wrap);}
      else detail.append(element('p','完整候选人票表待补。','data-help'));
      if(r.townsEvidence?.report&&r.registrationNotice){
-      detail.append(element('p','历史选区范围：'+r.towns.map(defaultNorm).join('、')+'。候选人登记：'+r.registrationNotice.opens+' 至 '+r.registrationNotice.closes+'。','data-help'));
+      const normalize=typeof simplify==='function'?simplify:defaultNorm;
+      detail.append(element('p','历史选区范围：'+r.towns.map(normalize).join('、')+'。候选人登记：'+r.registrationNotice.opens+' 至 '+r.registrationNotice.closes+'。','data-help'));
      }
      if(root.HistoryEarlySeatMap?.renderByElection)root.HistoryEarlySeatMap.renderByElection(detail,r,typeof simplify==='function'?simplify:defaultNorm);
      const sources=element('p');for(const [i,url] of r.sources.entries()){if(!/^https:\/\//.test(url))continue;const a=link('来源 '+(i+1),url);a.target='_blank';a.rel='noopener noreferrer';sources.append(a,'　');}detail.append(sources);
