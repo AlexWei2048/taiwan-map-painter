@@ -296,7 +296,8 @@ test('Mobile shows the 2000 Kaohsiung reported candidate votes without invented 
  await result.getByText('高玉生',{exact:true}).waitFor();
  await result.getByText('曾福三',{exact:true}).waitFor();
  assert.match(await result.textContent(),/候选人票表（次级资料，原表待核）/);
- assert.match(await result.textContent(),/投票统计待补/);
+ assert.match(await result.textContent(),/投票统计待补：次级候选人票数合计，正式有效票原表待核/);
+ assert.deepEqual((await result.locator('.by-election-stats dd').allTextContents()).slice(0,6),['—','—','2,067','—','—','—']);
  assert.deepEqual(await result.locator('tbody tr').evaluateAll(rs=>rs.map(r=>[r.cells[0].textContent.trim(),r.cells[1].textContent.trim(),r.cells[4].textContent.trim(),r.cells[5].textContent.trim(),r.cells[6].textContent.trim()])),[['—','曾福三','政党资料缺失','1,168','56.51%'],['—','高玉生','政党资料缺失','899','43.49%']]);
  assert.equal(await result.locator('tbody tr').filter({hasText:'曾福三'}).locator('img[alt="当选"]').count(),1);
  assert.equal(await result.locator('tbody tr').filter({hasText:'高玉生'}).locator('img[alt="当选"]').count(),0);
