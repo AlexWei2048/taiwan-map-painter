@@ -12575,11 +12575,20 @@
           "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf#page=3",
           "locator": "PDF第3页",
           "access": "原表文本核对"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/e377321a-a4fe-40e4-919a-f46bbaef4011.pdf#page=1",
+          "locator": "2009年12月5日第17届县议员选举公报PDF1页，第十选举区1号陳正男经历栏",
+          "access": "官方PDF文本可读；截图不可用；候选人自填经历，非1998年签章公告",
+          "observed": "经历列明第十三、十五、十六届县议员，不列十四届；另列十三、十四届镇民代表，勿混淆。"
         }
       ],
-      "decision": "69人、12区，两来源均34席，唯第10区5/6号当选标记相反；保留原值及冲突，不以票差裁定。",
+      "decision": "69人、12区，两来源均34席，唯第10区5/6号当选标记相反；保留原值及冲突，不以票差裁定。；本轮新增2009公报自填经历，支持陳正男未任第十四届，但并非原始当选公告或司法裁定，保持冲突及原标记。",
       "acceptance": "取得当届签章当选公告、重审或递补文书。",
-      "evidenceReport": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json"
+      "evidenceReport": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json",
+      "additionalEvidenceReports": [
+        "sources/history-expansion/research/1998-yilan-council-d10-career-crosscheck/evidence.json"
+      ]
     },
     "9883def5f1f2387798c17769": {
       "checkedAt": "2026-12-09",
@@ -12802,6 +12811,30 @@
       "decision": "接受南竿1742、北竿714、东引462三乡明确选举人数，原始县志研究档保留空值不覆盖，通过共享历史覆盖适配层读取；4乡覆盖从0/4增至3/4。不借用咨询代表分母，不推算莒光或全县总数。",
       "acceptance": "取得莒光乡本届乡长选举人数及原始选务清册，继续核验全县分母；任务仍开放。",
       "evidenceReport": "sources/history-expansion/research/1990-lienchiang-township-electorate/evidence.json"
+    },
+    "2a65222ba787ac3010ba7344": {
+      "checkedAt": "2026-12-09",
+      "state": "unresolved",
+      "researchPRs": [
+        559
+      ],
+      "checkedSources": [
+        {
+          "url": "https://tdr.lib.ntu.edu.tw/retrieve/35d15a17-b78b-4052-9f47-c3bfca20ac68/ntu-113-1.pdf#page=251",
+          "locator": "印241页、PDF251页及注342",
+          "access": "主聊天独立复阅PDF文本层，截图不可用；法院原件未取得",
+          "observed": "论文明确记二审阶段原告撤回起诉，未失代表资格"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf#page=3",
+          "locator": "中选会第225次会议印13页",
+          "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+          "access": "既有核验记录"
+        }
+      ],
+      "decision": "接纳撤诉学术旁证，补入王智诉讼历程；维持初始当选，不以一审覆盖初始结果，不将报道日当撤诉日，不填法院最终裁定。名单组其他原件任务保留。",
+      "acceptance": "取得法院撤诉原件及完整首次当选公告，其他名单组席次核查继续。",
+      "evidenceReport": "sources/history-expansion/research/1996-assembly-wang-zhi-withdrawal/evidence.json"
     }
   }
 }

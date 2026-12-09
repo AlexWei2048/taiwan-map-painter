@@ -4064,8 +4064,9 @@ test('Historical search opens an exact year and region without editing saved pre
  const result=page.locator('#siteSearchResults a').filter({hasText:'2022'}).first();await result.waitFor({timeout:90000});await result.click();
  await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View?.routeSelection().county==='台北市'&&window.History2022View?.year()===2022);
  await page.locator('#categoryAnalysis').click();await page.locator('#observationRegionOpen').click();
+ assert.equal(await page.locator('#regionArchiveForm button[type=submit]').count(),0);
  await page.locator('#regionArchiveOffice').selectOption('mayor');
- await page.locator('#regionArchiveForm button[type=submit]').click();
+ await page.locator('#regionArchiveCounty').selectOption('台北市'); // automatic refresh on filter change
  await page.locator('#regionArchiveResults table').first().waitFor({timeout:90000});
  assert.match(await page.locator('#regionArchiveResults').textContent(),/2022/);
  assert.match(await page.locator('#regionArchiveResults').textContent(),/蒋万安/);

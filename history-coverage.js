@@ -1812,7 +1812,7 @@ function earlyAssemblyListOfficialCoverage(snapshot,archive,evidence,normalize=d
  const all=out.all,metric=(group,label,complete,total)=>({group,label,complete,total});
  const A=typeof module!=='undefined'&&module.exports?require('./history-assembly-1996.js'):root.HistoryAssembly1996,retro=A.retrospectiveListReview(snapshot.lists);
  all.metrics.push(metric('core','官方会议文本核对名单组席次',1+(retro?.groups||0),7),metric('identity','民进党侨选性别顺序已核',9,9));
- if(retro)addArchiveReview(all,[metric('identity','本批会议回述逐名原始当选证据',retro.named,retro.named)],'第254次会议回述四组83席及16名当选者，第225次另证王智初始当选、一审无效及拟上诉。17人非83人；终审未取得，保留初始结果，完整正式公告仍待核。',[retro.path]);
+ if(retro)addArchiveReview(all,[metric('identity','本批会议回述逐名原始当选证据',retro.named,retro.named)],'第254次会议回述四组83席及16名当选者，第225次另证王智初始当选、一审无效及拟上诉。17人非83人；另有2025年法学论文引1997年同期报道记二审阶段撤诉，法院原件待核；保留初始结果，完整正式公告仍待核。',[retro.path]);
  all.verificationReports.push(assemblyListEvidencePath);
  all.coverageNotes.push('第225次会议印刷16–17页回述当届民进党侨选6席，第7号女性保障当选，第6、8、9号未当选；9名候选人的性别顺序已核，截图与完整正式当选公告仍待取得。仅计原始选举结果，其余名单仍待核。');
  return out;

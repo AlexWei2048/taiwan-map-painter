@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "taskId": "840241e5a281f732301bc10c",
+  "baselineMain": "b1f4507d4d47304dc9a9f74946144f89cbd25ab7",
+  "electionDate": "1998-01-24",
+  "county": "宜蘭縣",
+  "district": 10,
+  "existingRows": [
+    {
+      "id": "1998-council:宜兰县:regional:第10选举区:1",
+      "name": "林棋山",
+      "votes": 4275,
+      "elected": true
+    },
+    {
+      "id": "1998-council:宜兰县:regional:第10选举区:2",
+      "name": "李德發",
+      "votes": 2999,
+      "elected": false
+    },
+    {
+      "id": "1998-council:宜兰县:regional:第10选举区:3",
+      "name": "王明輝",
+      "votes": 2510,
+      "elected": false
+    },
+    {
+      "id": "1998-council:宜兰县:regional:第10选举区:4",
+      "name": "陳金麟",
+      "votes": 4937,
+      "elected": true
+    },
+    {
+      "id": "1998-council:宜兰县:regional:第10选举区:5",
+      "name": "林正標",
+      "votes": 4269,
+      "elected": true
+    },
+    {
+      "id": "1998-council:宜兰县:regional:第10选举区:6",
+      "name": "陳正男",
+      "votes": 4250,
+      "elected": false
+    }
+  ],
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/e377321a-a4fe-40e4-919a-f46bbaef4011.pdf#page=1",
+    "locator": "2009年12月5日第17届县议员选举公报PDF1页，第十选举区1号陳正男经历栏",
+    "access": "官方PDF文本可读；截图不可用；候选人自填经历，非1998年签章公告",
+    "observed": "经历列明第十三、十五、十六届县议员，不列十四届；另列十三、十四届镇民代表，勿混淆。"
+  },
+  "officialReturn": {
+    "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf#page=3",
+    "locator": "第3页第十选区",
+    "observed": "5号林正標4269票，是；6号陳正男4250票，否"
+  },
+  "mirror": {
+    "url": "https://govtw.org/candidate/%E6%9E%97%E6%AD%A3%E6%A8%99",
+    "observed": "当选状态相反；票数一致，镜像并非独立选务原件"
+  },
+  "decision": "新证据支持目前清册当选标记，但自述履历缺载不能单独证明首次当选状态或有无递补；保留现值和来源冲突，等待1998年签章公告及后续裁定。"
+}
