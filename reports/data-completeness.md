@@ -1,10 +1,10 @@
 # 数据完整性审计
 
-数据基准：`d8a256849cf66867a8ce35d8b3911acea26a1cb7`。行数为任务记录数，非缺失候选人总数。
+数据基准：`4dbf45b3c4cc07d02de88a065574b01e5cb8bd60`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
-- conflict: 55
+- conflict: 54
 - unverified: 811
 - missing: 1063
 - partial: 239
@@ -12,7 +12,7 @@
 
 ## 未裁定数据冲突
 
-- 数据冲突：55
+- 数据冲突：54
 
 原始异文留档，已裁定项不应继续作为活跃冲突。
 
@@ -46,7 +46,6 @@
 - reserved_seats_mountain: 2
 - reserved_seats_plains: 2
 - regional_town_printed_vote_verification: 2
-- candidate_name: 1
 - valid_votes: 1
 - district_turnout: 1
 - reserved_seats_list: 1
