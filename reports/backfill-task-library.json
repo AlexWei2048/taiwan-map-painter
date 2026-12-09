@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2a54f3d7c977ac947da41a8ec7eaf0dc472ec855",
+  "revision": "b25a921eb5dad7776c39fa5532e9c8854dd40d00",
   "taskCount": 6154,
   "byPriority": {
     "P0": 508,
@@ -12664,7 +12664,23 @@
         "1998年新竹县尖石乡：现表保留初次开票票数与当选标记。二审判决重验1号曾效忠1422票、2号谢应隆931票、3号江瑞乾1423票，原当选无效。中选会第250次会议要求重行审定公告；县志第13届列江瑞乾。重行公告日期、原件及全乡修订票券统计待查，不混写两版票数。"
       ],
       "priority": "P0",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          413,
+          511
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/511",
+            "locator": "sources/history-1998-jianshi-township-recount-20261204.json",
+            "access": "已合并，12所48格及三版票数独立复算；原判决全文本轮未重新取得"
+          }
+        ],
+        "decision": "已验收司法重验统计：选举人数5301（继承原值）、实投3879、有效3776、无效103；原公告有效3781、无效98及当选标记保持。12所原始票格供独立对账。",
+        "acceptance": "取得正式重行公告及日期、正式修订统计；在此之前保留冲突，不升格核心完整。"
+      },
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
@@ -48849,7 +48865,22 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          510
+        ],
+        "checkedSources": [
+          {
+            "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/510",
+            "locator": "reports/research-handoffs/20261209-legislative-1992-taipei-county-winner-tally.md",
+            "access": "蛋卷逐行目视转录；主聊天核对现行29乡镇48名候选人票及第44991号公告既有16人转录，县选委会PDF截图本轮未能读取"
+          }
+        ],
+        "decision": "16名当选者公告转录与政大逐乡和全部一致；县选委会网页表第41号韩国瑜81845与公告及逐乡81885差40，保留现行81885与异文；全县票和1390498。",
+        "acceptance": "独立核验完整48人正式票表及适用统计，不能以16名当选人对照替代。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
