@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "baseline": "ac3b090efccac041d680f484b57112c638dd1d58",
+  "taskId": "4389e2dc813bd6817df50ff0",
+  "contest": {
+    "nature": "regular",
+    "office": "mayor",
+    "county": "苗栗县",
+    "term": 11,
+    "pollDate": "1989-12-02"
+  },
+  "sources": {
+    "report": {
+      "type": "contemporary-press-CNA-scan",
+      "published": "1989-12-04",
+      "dispatch": "1989-12-03",
+      "paper": "建國日報",
+      "page": 7,
+      "location": "〈台省縣市長選舉競爭激烈 當選人與落選人票差不多〉，題首左側、第一橫線上方苗栗縣段",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891204_07.jpg",
+      "sha256": "fff4c427ead0c8ad10917b7d7db5dc9a6c98d8310eda9e6f0a17d3f9188b1011"
+    },
+    "yearbook": {
+      "type": "county-government-statistics",
+      "url": "https://webws.miaoli.gov.tw/Download.ashx?icon=.pdf&n=MTEy5bm057Wx6KiI5bm05aCxICg3MykucGRm&u=LzAwMS9VcGxvYWQvNDE1L3JlbGZpbGUvOTczMi83ODg4NjUvMWUwOGIxN2ItZGI1My00ZDJkLWE5MDAtODA4YjlhMWNjYzRlLnBkZg%3D%3D",
+      "sha256": "ed9d9b32816f98901f8198ea24e21ac5ec6eda49116e4553c779e5b33f0abecb",
+      "table": "3-8",
+      "pdfPages": [
+        116,
+        117
+      ],
+      "printedPages": [
+        102,
+        103
+      ]
+    },
+    "gazette": {
+      "type": "provincial-election-commission-winner-announcement",
+      "url": "https://web.cec.gov.tw/api/file/6eec22c6-99c4-482b-94b5-7ee51e52cd41.pdf#page=1",
+      "printedPage": 411,
+      "sha256": "992d741ed229789225bd34a0a953533d88f28658e05b1310725e03432fca8"
+    },
+    "otherElection": {
+      "type": "scholarly-retrospective",
+      "url": "https://cloud.hakka.gov.tw/Attachment/1/921616313871.pdf#page=109",
+      "supportedYear": 1993,
+      "candidate": "張秋華",
+      "votes": 96288
+    },
+    "secondaryConflict": {
+      "type": "secondary",
+      "url": "https://zh.wikipedia.org/wiki/1989年中華民國縣市長選舉",
+      "candidate": "張榮顯",
+      "votes": 96288
+    }
+  },
+  "originalValues": {
+    "county": {
+      "registered": 347892,
+      "ballots": 260513,
+      "valid": 249646,
+      "invalid": 10867,
+      "numberOfCandidates": 3
+    },
+    "confirmedOtherCandidateVotes": [
+      {
+        "candidate": "張秋華",
+        "votes": 147760,
+        "elected": true,
+        "sourceKeys": [
+          "gazette",
+          "report"
+        ]
+      },
+      {
+        "candidate": "陳秀龍",
+        "votes": 87633,
+        "sourceKeys": [
+          "report"
+        ]
+      }
+    ]
+  },
+  "candidateVoteAdjudication": {
+    "name": "張榮顯",
+    "candidateVoteOriginalNotLocated": true,
+    "alreadyInProject": 14253,
+    "derivedFromOfficialTotalAndContemporaryOtherTwoVotes": 14253,
+    "rejectedAlternate": 96288,
+    "alternateSum": 331681,
+    "excessOverValid": 82035,
+    "alternateExceedsAllBallots": true,
+    "action": "retain 14253; recommend retiring active conflict as arithmetically excluded, not marking the complete official candidate return as acquired",
+    "alternatePotentialCrossYearMapping": "The same number belongs to 張秋華 in the 1993 election; this is a possible conflation, not proof of how the error arose."
+  }
+}
