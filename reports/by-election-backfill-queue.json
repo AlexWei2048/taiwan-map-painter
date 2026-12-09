@@ -3,12 +3,12 @@
   "nature": "by-election",
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-09",
-  "taskCount": 104,
+  "taskCount": 103,
   "affectedContests": 65,
   "byOffice": {
     "township": 47,
     "council": 39,
-    "legislative": 14,
+    "legislative": 13,
     "mayor": 4
   },
   "byYear": {
@@ -19,7 +19,7 @@
     "1993": 5,
     "1995": 4,
     "1996": 6,
-    "1997": 5,
+    "1997": 4,
     "1998": 7,
     "1999": 7,
     "2000": 7,
@@ -41,13 +41,13 @@
     "town": 15,
     "gender": 7,
     "party": 17,
-    "number": 5
+    "number": 4
   },
   "byPriority": {
     "1": 34,
     "2": 26,
     "3": 15,
-    "4": 29
+    "4": 28
   },
   "catalog": {
     "universe": "unknown",
@@ -121,7 +121,7 @@
     },
     "townRecords": 298,
     "number": {
-      "checked": 422,
+      "checked": 424,
       "expected": 433
     },
     "gender": {
@@ -136,7 +136,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 104
+    "pendingTasks": 103
   },
   "offices": {
     "legislative": {
@@ -167,7 +167,7 @@
       },
       "townRecords": 188,
       "number": {
-        "checked": 101,
+        "checked": 103,
         "expected": 108
       },
       "gender": {
@@ -182,7 +182,7 @@
         "checked": 106,
         "expected": 108
       },
-      "pendingTasks": 14
+      "pendingTasks": 13
     },
     "mayor": {
       "known": 7,
@@ -2734,22 +2734,6 @@
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
-      "taskId": "by:legislative:1997-11-29:嘉义市:all#number",
-      "nature": "by-election",
-      "contestId": "by:legislative:1997-11-29:嘉义市:all",
-      "year": 1997,
-      "date": "1997-11-29",
-      "office": "legislative",
-      "county": "嘉义市",
-      "district": "嘉义市",
-      "field": "number",
-      "priority": 4,
-      "missingCount": 2,
-      "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
-      "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
-    },
-    {
       "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#number",
       "nature": "by-election",
       "contestId": "by:township:1996-04-21:宜兰县:宜蘭市",
@@ -4179,6 +4163,22 @@
         "acceptance": "公告来源留档；不改其他已核字段。",
         "researchPR": 539,
         "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:legislative:1997-11-29:嘉义市:all#number",
+      "research": {
+        "date": "2026-12-09",
+        "state": "resolved",
+        "findings": "2026-12-09：采纳蛋卷研究 #555，当届嘉义市联合选举公报第1页右栏转录，蔡同榮1号、黃敏惠2号；姓名、推荐、性别、原票数与当前正式资产逐人核对。公报入口已复查，主聊天截图不可读取且容器无法下载，原图目视和SHA-256沿用研究交接；非主聊天独立重阅。该公报不载开票数字，既有票数、当选和暂存统计不变，投票统计及分区票表待核。",
+        "sources": [
+          "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+          "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2"
+        ],
+        "acceptance": "采用研究者当届原图转录及原件指纹，主聊天逐键复核两个号次；保留主聊天未能独立读取原图的限制。",
+        "researchPR": 555,
+        "evidenceReport": "sources/history-expansion/research/1997-chiayi-city-byelection-ballot-numbers/evidence.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
