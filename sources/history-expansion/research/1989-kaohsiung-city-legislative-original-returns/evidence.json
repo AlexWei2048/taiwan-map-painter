@@ -1,0 +1,43 @@
+{
+  "date": "1989-12-02",
+  "jurisdiction": "原高雄市",
+  "office": "legislative",
+  "baseMain": "493b9b61a6848eef0bfb92a11f7a918672cef1a6",
+  "source": {
+    "publisher": "高雄市選舉委員會",
+    "title": "高雄市選舉史",
+    "index": "https://web.cec.gov.tw/khec/article/37760",
+    "archive": "https://web.cec.gov.tw/api/file/7469c79a-1afe-4a28-8b7f-aeaac74df2f1.zip",
+    "archiveSha256": "75d168d6dbefb902d72c24ffe48b65f021e34b168c10a7f2aafa9082c4d48ce1",
+    "pdfMemberBasenamePrefix": "0781202",
+    "pdfSha256": "8748683acbfc5952763565e8a0a4290598acabdc0b2e215b3da24b839d3a0f66",
+    "transcriptionMethod": "manual visual check of scanned tables",
+    "pdfPages": {
+      "1": {"printedPage": 234, "cites": "七十八年增額立法委員選舉高雄市選舉概況表"},
+      "2": {"printedPage": 235, "cites": "七十八年增額立法委員選舉高雄市選舉結果清冊"}
+    }
+  },
+  "verification": {
+    "status": "source_verified_research_only",
+    "regional": {
+      "staging": "sources/history-expansion/legislative-1989-secondary-staging.json",
+      "identityNumberVotesStatusMatchedRows": 24,
+      "winnerRowsMatched": 8,
+      "districtTurnoutMatchedFields": 8
+    },
+    "localOnlyTurnout": {
+      "minorityBallots": 2,
+      "occupationBallots": 6,
+      "newLocalCoreFields": 32,
+      "note": "These are returns within the original city. Do not substitute for national ballot totals. Candidate counts refer to the ballot rosters, not the candidates resident in Kaohsiung. Blank winner columns are not recorded as zero."
+    },
+    "tasks": {
+      "0a726589e6809817046f1cb4": "24 of 24 district-level elected statuses",
+      "9790e9a4f880f314d87d3f71": "24 of 24 names and numbers, independent election commission return",
+      "ada4efa84655357c96755c95": "independent source with full two-district roster",
+      "ca19115aa99b89acb2820edd": "2 of 2 district returns",
+      "df7154e21dd4a535bfcc5d0a": "source verification limited to fields covered"
+    }
+  },
+  "notVerified": ["individual candidate gender", "formal party recommendation", "incumbency on voting day", "town-level regional statistics or results", "town-level minority statistics or results", "individual minority and occupational votes", "legally defined boundaries", "statutory reserved quotas"]
+}
