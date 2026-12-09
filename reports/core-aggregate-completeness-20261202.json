@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "ec3fbd992052dd682d0fff3ab248fe55765821d7",
+  "revision": "65281bb2dc176feeb03d1d6124990fc6fe5b6ae0",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -13,6 +13,11 @@
     "core": 41,
     "partial": 1
   },
+  "conflictScopeCounts": {
+    "core": 11,
+    "ancillary": 1,
+    "unclassified": 2
+  },
   "rows": [
     {
       "office": "mayor",
@@ -20,6 +25,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "unclassified",
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "composedCountyRoster": false,
       "source": null,
       "conflictNote": "",
@@ -183,6 +193,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://vote.nccu.edu.tw/cec/F1993005.PDF",
@@ -200,6 +215,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/MISNUK/CECDataSet/tree/master/data",
@@ -217,6 +237,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/MISNUK/CECDataSet/tree/master/data",
@@ -234,6 +259,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData",
@@ -251,6 +281,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData",
@@ -268,6 +303,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData/2014-103年地方公職人員選舉",
@@ -285,6 +325,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData/2018-107年地方公職人員選舉",
@@ -302,6 +347,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/data/2022",
@@ -319,6 +369,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "assets/election-2026.js",
@@ -336,6 +391,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "unclassified",
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -385,6 +445,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "ancillary",
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 1
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -555,6 +620,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 3,
+        "ancillary": 0
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -734,6 +804,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 1,
+        "ancillary": 1
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -792,6 +867,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -809,6 +889,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -826,6 +911,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -843,6 +933,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -860,6 +955,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -877,6 +977,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -894,6 +999,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "assets/election-2026.js",
@@ -911,6 +1021,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 3,
+        "ancillary": 1
+      },
       "composedCountyRoster": false,
       "source": null,
       "conflictNote": "",
@@ -1153,6 +1268,11 @@
       "scope": "所有县市",
       "before": "partial",
       "status": "partial",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": "reports/1994-township-backfill-queue.json",
@@ -1295,6 +1415,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 1,
+        "ancillary": 0
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -1334,6 +1459,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -1351,6 +1481,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -1368,6 +1503,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -1385,6 +1525,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -1402,6 +1547,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -1419,6 +1569,11 @@
       "scope": "所有县市",
       "before": "partial_verified",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": true,
       "source": "各当届县市独立名录核验凭据的无重复并集（详见县市行）",
@@ -1436,6 +1591,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "assets/election-2026.js",
@@ -1453,6 +1613,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://github.com/MISNUK/CECDataSet/blob/master/data/1996_第09任總統（副總統）選舉/RawData/elcand.csv",
@@ -1470,6 +1635,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
@@ -1487,6 +1657,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
@@ -1504,6 +1679,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
@@ -1521,6 +1701,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
@@ -1538,6 +1723,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
@@ -1555,6 +1745,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
@@ -1572,6 +1767,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229664/ch16.pdf",
@@ -1589,6 +1789,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 1,
+        "ancillary": 0
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -1754,6 +1959,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 2,
+        "ancillary": 0
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -1826,6 +2036,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/3%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
@@ -1851,6 +2066,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/4%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
@@ -1868,6 +2088,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/5%E5%B1%86%E7%AB%8B%E5%A7%94/%E5%8D%80%E5%9F%9F/elbase.csv",
@@ -1893,6 +2118,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2004%E7%AC%AC6%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/%E5%8D%80%E5%9F%9F/elbase.csv",
@@ -1918,6 +2148,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%8E%9F/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2008%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2008005.PDF",
@@ -1943,6 +2178,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/20120114-%E7%B8%BD%E7%B5%B1%E5%8F%8A%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2012005.PDF；https://votetw.com/data/election/20120101T4A2；https://electionsarchive.com/tw/2012-01-14-legislative/party-list",
@@ -1968,6 +2208,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand_T2.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand_T3.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand_T4.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2016%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2016005.PDF",
@@ -1993,6 +2238,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2020%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://vote.nccu.edu.tw/cec/B2020005.PDF#page=3；https://www.votetw.com/data/election/20200101T1A2；https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=N&dataType=tickets&deptCode=000&legisId=L4&liCode=0000&prvCode=00&subjectId=L0&themeId=e002307160cbb898376da0c9cbb9ba16&typeId=ELC",
@@ -2018,6 +2268,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": "https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B9%B3%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E5%B1%B1%E5%9C%B0%E7%AB%8B%E5%A7%94/elpaty.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elcand.csv；https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/2024%E7%B8%BD%E7%B5%B1%E7%AB%8B%E5%A7%94/%E4%B8%8D%E5%88%86%E5%8D%80%E6%94%BF%E9%BB%A8/elpaty.csv；https://votetw.com/data/election/20240101T1A2；https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=000&dataLevel=N&dataType=tickets&deptCode=000&legisId=L4&liCode=0000&prvCode=00&subjectId=L0&themeId=e753a8e7a7bcc09fa51d1aea0024a843&typeId=ELC",
@@ -2043,6 +2298,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 2,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": null,
@@ -2072,6 +2332,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 4,
+        "ancillary": 0
+      },
       "composedCountyRoster": false,
       "source": null,
       "conflictNote": "",
@@ -2245,6 +2510,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 3,
+        "ancillary": 5
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -2350,10 +2620,15 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 9,
+        "ancillary": 1
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "许家琛公报推荐／二手无党籍异文；杨荆生公报登记／投票前撤销线索待正式公告。；南投第1选区6号：公报原印朱柯銚／二手票表朱阿銚；号次相同，待当届最终清册裁定，不覆盖姓名或推定两人。；原台南市第1区10号涂韶芳／凃韶芳，原台南县第1区10号涂昇佐／凃昇佐、第2区2号宋照光／宋煦光；屏东第2区8号曹啓鴻／曹啟鴻字形异文；云林当选公告与登记公报性别异文：许恒慈、苏治洋；保留两版，正式性别空值。；当选公告姓名异文：林熺厚／林厚、林金泗／林金洒、陈启吉／陈启吉；两版保存，不改原姓名。",
+      "conflictNote": "许家琛公报推荐／二手无党籍异文；杨荆生公报登记／投票前撤销线索待正式公告。；南投第1选区6号：公报原印朱柯銚／二手票表朱阿銚；号次相同，待当届最终清册裁定，不覆盖姓名或推定两人。；原台南市第1区10号涂韶芳／凃韶芳，原台南县第1区10号涂昇佐／凃昇佐、第2区2号宋照光／宋煦光；云林当选公告与登记公报性别异文：许恒慈、苏治洋；保留两版，正式性别空值。；当选公告姓名异文：林熺厚／林厚、林金泗／林金洒、陈启吉／陈启吉；两版保存，不改原姓名。",
       "coverageGaps": [],
       "coreGaps": [
         {
@@ -2435,12 +2710,6 @@
           "label": "原台南市县公报明确登记推荐",
           "complete": 34,
           "total": 37
-        },
-        {
-          "group": "identity",
-          "label": "屏东及原高雄市公报姓名号次一致",
-          "complete": 49,
-          "total": 50
         },
         {
           "group": "identity",
@@ -2539,7 +2808,7 @@
         },
         {
           "county": "屏东县",
-          "status": "conflict"
+          "status": "partial"
         },
         {
           "county": "宜兰县",
@@ -2585,6 +2854,11 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
+      "conflictScope": "core",
+      "conflictBreakdown": {
+        "core": 6,
+        "ancillary": 10
+      },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
@@ -2689,14 +2963,6 @@
           "status": "conflict"
         },
         {
-          "county": "桃园市／桃园县",
-          "status": "conflict"
-        },
-        {
-          "county": "原台中县",
-          "status": "conflict"
-        },
-        {
           "county": "原台南市",
           "status": "conflict"
         },
@@ -2709,43 +2975,11 @@
           "status": "conflict"
         },
         {
-          "county": "原高雄县",
-          "status": "conflict"
-        },
-        {
-          "county": "新竹县",
-          "status": "conflict"
-        },
-        {
-          "county": "苗栗县",
-          "status": "conflict"
-        },
-        {
           "county": "彰化县",
           "status": "conflict"
         },
         {
           "county": "南投县",
-          "status": "conflict"
-        },
-        {
-          "county": "云林县",
-          "status": "conflict"
-        },
-        {
-          "county": "嘉义县",
-          "status": "conflict"
-        },
-        {
-          "county": "屏东县",
-          "status": "conflict"
-        },
-        {
-          "county": "宜兰县",
-          "status": "conflict"
-        },
-        {
-          "county": "基隆市",
           "status": "conflict"
         },
         {
@@ -2760,6 +2994,11 @@
       "scope": "所有县市",
       "before": "core",
       "status": "core",
+      "conflictScope": null,
+      "conflictBreakdown": {
+        "core": 0,
+        "ancillary": 0
+      },
       "rosterVerified": true,
       "composedCountyRoster": false,
       "source": null,
