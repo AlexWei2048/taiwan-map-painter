@@ -41,3 +41,12 @@ test('1995 Taitung D13 gazetteer lead remains partial and cannot award official 
  const report=By.completeness(By.activeManifest(manifest)),entry=report.records.find(r=>r.id===id);assert.equal(entry.tickets,'pending');assert.equal(entry.partialRoster.knownWinners,0);assert.ok(report.tasks.some(t=>t.id===id&&t.field==='tickets'));
  const wrong=structuredClone(manifest);wrong.contests.find(c=>c.id===id).partial_candidate_returns.rows[0].elected=true;assert.ok(By.validate(By.activeManifest(wrong)).some(x=>x.includes(id)));
 });
+
+// Exact candidate sum is not an independently printed turnout statistic.
+test('2007 Baisha derived valid votes preserve incomplete coverage',()=>{
+ const id="by:council:2007-01-27:澎湖县:3",c=manifest.contests.find(c=>c.id===id),g=require('../sources/history-by-election-gazette-returns.json')[id];
+ assert.deepEqual(c.candidates,g.candidates);assert.deepEqual(c.partial_turnout,g.partial_turnout);assert.equal(c.candidates[0].gender,'男');assert.equal(c.candidates[1].gender,null);assert.equal(c.partial_turnout.valid,c.candidates.reduce((n,r)=>n+r.votes,0));assert.equal(c.partial_turnout.invalid,null);assert.equal(c.turnout,null);
+ const report=By.completeness(By.activeManifest(manifest));assert.equal(report.records.find(r=>r.id===id).turnout,'pending');assert.ok(report.tasks.some(t=>t.id===id&&t.field==='gender'));assert.ok(report.tasks.some(t=>t.id===id&&t.field==='turnout'));
+ const wrong=structuredClone(manifest);wrong.contests.find(c=>c.id===id).partial_turnout.valid++;assert.ok(By.validate(wrong).some(x=>x.includes(id)));
+ const tair=manifest.contests.find(c=>c.id==='by:council:1995-09-23:台东县:13'),archive=require('../sources/history-by-election-gazette-returns.json')[tair.id];assert.deepEqual(archive.catalog.partial_candidate_returns,tair.partial_candidate_returns);
+});

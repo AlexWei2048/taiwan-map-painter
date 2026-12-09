@@ -149,7 +149,9 @@
     }else if(electorateOnly){
      if(!p.electorate||p.ballots!==null||p.valid!==null||p.invalid!==null||p.reportedTurnoutPercent!==null||p.sources.length!==1||p.sources[0]!==c.turnout_source||c.candidates.reduce((n,r)=>n+r.votes,0)>p.electorate)issue("同期报道选举人数无法对账");
     }else if(p.status==="reported-electorate-ballots-only"){
-     if(!p.electorate||!isCount(p.ballots)||p.ballots>p.electorate||p.valid!==null||p.invalid!==null||c.candidates.reduce((n,r)=>n+r.votes,0)>p.ballots||p.sources.length!==1||p.sources[0]!==c.turnout_source||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.02)issue("同期报道选举人数及实投无法对账");
+     const v=p.validSource,counts=c.candidates.map(r=>r.votes);
+     const knownValid=p.valid===null?v===undefined:c.id==="by:council:2007-01-27:澎湖县:3"&&p.valid===2412&&v?.method==="sum_complete_candidate_votes"&&v.source===c.result_source&&v.scope==="same election and existing count version"&&v.corroboration==="https://www.penghu.gov.tw/uploaddowndoc?file=govpaper%2F201602260928210.pdf&filedisplay=960202%282%29.pdf&flag=pdf#page=92"&&v.evidenceReport==="sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"&&Array.isArray(v.values)&&v.values.length===counts.length&&v.values.every((n,i)=>n===counts[i])&&p.valid===counts.reduce((a,b)=>a+b,0);
+     if(!p.electorate||!isCount(p.ballots)||p.ballots>p.electorate||!knownValid||p.invalid!==null||counts.reduce((n,r)=>n+r,0)>p.ballots||p.sources.length!==1||p.sources[0]!==c.turnout_source||Math.abs(100*p.ballots/p.electorate-p.reportedTurnoutPercent)>0.02)issue("同期报道选举人数及实投无法对账");
     }else if(p.status==="official-electorate-rate-only"){
      const sections=p.sourceSections;
      const sameOfficialMinutes=p.sources.length===1&&p.sources[0]===c.result_source&&

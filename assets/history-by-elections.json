@@ -21766,9 +21766,15 @@
           "name": "陳富厚",
           "votes": 1817,
           "elected": true,
-          "gender": null,
+          "gender": "男",
           "party": "政党资料缺失",
-          "incumbent": false
+          "incumbent": false,
+          "gender_sources": [
+            "https://github.com/AlexWei2048/taiwan-map-painter/blob/683b62ba5283347e4f3dd41c9ea14de684393081/assets/history-local-2005.json",
+            "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12"
+          ],
+          "gender_source_status": "cross-checked-other-records",
+          "gender_source_note": "2005同县同区正式性别；第376次会议确认两届同人。"
         },
         {
           "number": 2,
@@ -21784,7 +21790,7 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
       "turnout_source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20070226_295/rb20070226_06.jpg",
-      "source_notes": "四项统计原表未取得；选民与实投仅为同期报道原印数，正式有效及无效票留空。2008再补选并不改写2007当选公告。 当届正式推荐及性别未核，政党资料缺失不等同无党籍；补选现任按缺额席位口径。",
+      "source_notes": "四项统计原表未取得；选民与实投仅为同期报道原印数，正式有效及无效票留空。2008再补选并不改写2007当选公告。 当届正式推荐及性别未核，政党资料缺失不等同无党籍；补选现任按缺额席位口径。 2026-12-09：补陈富厚性别及完整候选票合计有效票2412；县政府公报旁证选民与票数；原页截图失败。洪榮郎身份及推荐、无效票、分乡原表仍待核。",
       "research_evidence": {
         "source_report": "sources/history-expansion/research/penghu-2007-2008-baisha-council-by-elections/evidence.json",
         "fieldEvidence": {
@@ -21818,13 +21824,24 @@
         "status": "reported-electorate-ballots-only",
         "electorate": 7271,
         "ballots": 2467,
-        "valid": null,
+        "valid": 2412,
         "invalid": null,
         "reportedTurnoutPercent": 33.93,
         "sources": [
           "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20070226_295/rb20070226_06.jpg"
         ],
-        "notes": "同期地方报道直接载明选举人数及实投；有效、无效票原表未得，不用候选票差额推填。"
+        "notes": "同期地方报道直接载明选举人数及实投；有效、无效票原表未得，不用候选票差额推填。 2026-12-09：官方完整两人候选票相加得2412，县政府公报复核；非原统计格。无效票仍空。",
+        "validSource": {
+          "method": "sum_complete_candidate_votes",
+          "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
+          "scope": "same election and existing count version",
+          "values": [
+            1817,
+            595
+          ],
+          "corroboration": "https://www.penghu.gov.tw/uploaddowndoc?file=govpaper%2F201602260928210.pdf&filedisplay=960202%282%29.pdf&flag=pdf#page=92",
+          "evidenceReport": "sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"
+        }
       },
       "winner_source": "https://web.cec.gov.tw/api/file/58330285-ff0e-4006-887f-95c1f1546ec0.pdf#page=1"
     },
