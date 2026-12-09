@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "checkedMain": "69c360970cc11c7278552cd01c0f3a2868501d1d",
+  "checkedDate": "2026-12-08",
+  "contestId": "1998-council:台东县:regional:第1选举区",
+  "taskScope": "同届票数与号次冲突证据；核对当轮任务库，未见本区票数专项条目。稳定键用 candidacy_id，不关闭缺口、不修改正式库",
+  "status": "official-return-preserved-judicial-recount-separate",
+  "sources": {
+    "cec": {
+      "url": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=56",
+      "type": "中选会同届公布统计资料",
+      "document": "87年1月24日第14屆縣(市)議員選舉-參選人及當選人政黨性別比例統計表",
+      "page": 56,
+      "sha256": "7985ae01261e9cc43e41b83e7cb42f9175453099adb10181d564654b226c86df",
+      "method": "PDF原图和文本双核",
+      "locator": "臺東縣第一選區，李建智3号 1891，涂成財20号 2091，施向青24号 1893"
+    },
+    "trial": {
+      "url": "https://lawplayer.com/valuable-judgment/646b40b3c3e2a9cc78b3583c",
+      "secondaryAccess": "https://lawbot.tw/judgment/AAAB_87_%E9%81%B8_1_19980915_1",
+      "type": "法院裁判正文的公开重刊，非选委会更正公报",
+      "court": "台湾台东地方法院",
+      "caseNo": "87年度選字第1號",
+      "date": "1998-09-15",
+      "printedPages": [
+        116,
+        124
+      ],
+      "locator": "理由二(1)–(5)、三；全文首部诉讼双方",
+      "downloadedHtmlSha256": "7756c624518e3e7500c7b699b6ad04b0b424ed4351277ba103267f7f045167f3"
+    },
+    "appeal": {
+      "url": "https://lawplayer.com/valuable-judgment/646b3ba1c3e2a9cc78b2dd17",
+      "type": "法院终审裁判正文的公开重刊",
+      "court": "台湾高等法院花莲分院",
+      "caseNo": "87年度選上字第90號",
+      "date": "1999-03-17",
+      "printedPages": [
+        28,
+        40
+      ],
+      "locator": "主文、理由二(一)至(五)、三；所引县选委会87东选一字第1891号原函尚未取得",
+      "downloadedHtmlSha256": "5f063c006a75034f1234a71f3ccb5846e480f32c03c3fef8308dd6919252f7cc"
+    }
+  },
+  "baseline": {
+    "registeredVoters": 67219,
+    "ballotsCast": 45635,
+    "validVotes": 44828,
+    "invalidVotes": 807,
+    "seats": 10
+  },
+  "changes": [
+    {
+      "town": "台东市",
+      "station": 24,
+      "ballotNumber": 24,
+      "name": "施向青",
+      "originalStationVotes": 21,
+      "judicialStationVotes": 20,
+      "voteDelta": -1,
+      "validDelta": 0,
+      "invalidDelta": 0,
+      "transferTo": "陳瀅瑄",
+      "locator": "终审理由二(一)"
+    },
+    {
+      "town": "台东市",
+      "station": 24,
+      "ballotNumber": 25,
+      "name": "陳瀅瑄",
+      "originalStationVotes": 20,
+      "judicialStationVotes": 21,
+      "voteDelta": 1,
+      "validDelta": 0,
+      "invalidDelta": 0,
+      "transferFrom": "施向青",
+      "locator": "终审理由二(一)"
+    },
+    {
+      "town": "绿岛乡",
+      "station": 179,
+      "ballotNumber": 3,
+      "name": "李建智",
+      "voteDelta": 1,
+      "validDelta": 1,
+      "invalidDelta": -1,
+      "locator": "终审理由二(二)"
+    },
+    {
+      "town": "台东市",
+      "station": 50,
+      "ballotNumber": 24,
+      "name": "施向青",
+      "voteDelta": 2,
+      "validDelta": 2,
+      "invalidDelta": -2,
+      "locator": "终审理由二(四)，此段号次文字不一致，见 conflicts"
+    },
+    {
+      "town": "台东市",
+      "station": 1,
+      "ballotNumber": 3,
+      "name": "李建智",
+      "voteDelta": -1,
+      "validDelta": -1,
+      "invalidDelta": 1,
+      "locator": "终审理由二(五)"
+    }
+  ],
+  "selectedUnchangedStationResults": [
+    {
+      "town": "台东市",
+      "station": 7,
+      "candidateName": "李建智",
+      "votes": 25
+    },
+    {
+      "town": "台东市",
+      "station": 56,
+      "candidateName": "李建智",
+      "votes": 12
+    },
+    {
+      "town": "台东市",
+      "station": 63,
+      "candidateName": "李建智",
+      "votes": 31
+    }
+  ],
+  "candidateTotals": [
+    {
+      "ballotNumber": 3,
+      "name": "李建智",
+      "official": 1891,
+      "recount": 1891,
+      "elected": false,
+      "basis": "终审直接载明"
+    },
+    {
+      "ballotNumber": 24,
+      "name": "施向青",
+      "official": 1893,
+      "recount": 1894,
+      "elected": true,
+      "basis": "终审直接载明"
+    },
+    {
+      "ballotNumber": 25,
+      "name": "陳瀅瑄",
+      "official": 2612,
+      "recount": 2613,
+      "elected": true,
+      "basis": "正式总数加终审第24所对调1票，推导，非裁判直载总数"
+    }
+  ],
+  "derivedTotals": {
+    "validVotes": 44830,
+    "invalidVotes": 805,
+    "ballotsCast": 45635,
+    "registeredVoters": 67219,
+    "basis": "现库公告统计叠加裁判列出的三次有效/无效转换净额；非官方更新票表"
+  },
+  "conflicts": [
+    {
+      "field": "ballotNumber",
+      "name": "施向青",
+      "courtText": 20,
+      "cec": 24,
+      "cecNumber20": "涂成財",
+      "recommendation": "沿用票表24号；保留裁判异文，不把裁判认定的2票加给涂成財；取得原始公报、投开票所底表或卷内票样前不作该处占位替换。"
+    }
+  ],
+  "recommendation": "保留原公告票数、候选号次及当选结果；另挂法院勘验差异并标出3笔总数中两笔裁判直载、一笔推导。没有证据证明选委会换发清册，票数与投票统计推导不覆盖正式数据。",
+  "otherChecked": [
+    {
+      "item": "2004 原高雄市议员补选妇保",
+      "result": "同项已在开放 PR #412，核对后未重复提交。第335次记录仅见 7 月 23 日公告完成，未见所引当选人附表。"
+    },
+    {
+      "item": "2003 线西乡长补选",
+      "result": "县府旧网址六个档案记录无有效正文已有 PR #429；2026年乡志公开阅览通知只有海报，无线上乡志正文，不据此给日期、当选或票数。"
+    }
+  ]
+}
