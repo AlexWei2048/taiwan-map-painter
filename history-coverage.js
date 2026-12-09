@@ -3877,7 +3877,21 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
   return out;
  }
 
- async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
+ function appendPenghu1989ProvincialLocal(out,raw,norm=defaultNorm){
+ const groups=raw.localResearch?.townGroups||[],ge=raw.localResearch?.genderEvidence||[];
+ if(!groups.length&&!ge.length)return out;
+ const c=raw.contests.find(x=>x.district==='澎湖縣'&&x.electorate==='regional'),e=out.counties.find(x=>x.county===countyKey(norm('澎湖縣'),1989)),g=groups.find(x=>x.district==='澎湖縣'),fail=()=>{throw Error('1989澎湖省议员部分档案不符')};
+ if(!c||!e||!g||g.towns.length!==5||new Set(g.towns.map(t=>t.town)).size!==5||g.towns.reduce((n,t)=>n+t.precincts,0)!==64||g.countyStatistics!==null||g.towns.some(t=>t.candidates.length!==c.candidates.length||new Set(t.candidates.map(v=>v.number)).size!==c.candidates.length||t.candidates.some(v=>!Number.isSafeInteger(v.votes)||v.votes<0||!c.candidates.some(x=>x.name===v.name&&x.number===v.number)))||g.towns.flatMap(t=>t.candidates).reduce((n,v)=>n+v.votes,0)!==g.derivedCandidateVoteSum||c.candidates.some(v=>g.towns.reduce((n,t)=>n+t.candidates.find(x=>x.number===v.number).votes,0)>v.votes))fail();
+ if(ge.length!==2||new Set(ge.map(x=>x.number)).size!==2||ge.some(x=>x.district!==c.district||!['男','女'].includes(x.gender)||!x.sourceReport||!c.candidates.some(v=>v.name===x.candidate&&v.number===x.number&&v.gender===null)))fail();
+ const note='1989澎湖五乡64所同期报载省议员候选票，10个乡级票格，马公未补。许素叶25,657／25,647异文未裁定，四项乡镇投票统计及原始清册待核；跨届公开性别资料不代替当届登记。';
+ for(const z of [out.all,e]){
+  const m=z.metrics.find(x=>x.label==='候选人性别');if(!m)fail();m.complete+=ge.length;
+  addArchiveReview(z,[{group:'geography',label:'澎湖已存分乡候选票（报载，待正式原件）',complete:10,total:12,auditField:'town_returns',auditState:'unverified'}],note,[...g.sourcePaths,...ge.map(x=>x.sourceReport)],z===e?{title:'1989澎湖省议员分乡得票（报载，部分覆盖）',headers:['乡镇','号次','姓名','性别（跨届证据）','得票'],rows:g.towns.flatMap(t=>t.candidates.map(v=>[norm(t.town),v.number,norm(v.name),ge.find(x=>x.number===v.number)?.gender??'待核',v.votes])),links:[['同期报纸第7版','https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg'],...ge.map(x=>[norm(x.candidate)+'性别来源',x.source])]}:null);
+ }
+ return out;
+}
+
+async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
   const {office,year}=result;
   const archive=n=>readPath('sources/history-expansion/'+n+'.json');
   const add=(e,key,label,complete,total,group='identity',state='partial')=>{
@@ -3900,6 +3914,7 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
   }
   if(office==='provincial-council'){
    const d=year===1994?await readPath('assets/history-provincial-council-1994.json'):await archive('provincial-council-1989-secondary-staging');
+   if(year===1989)appendPenghu1989ProvincialLocal(result,d,norm);
    if(year===1994){
     const adj=await readPath('assets/history-provincial-council-1994-adjudications.json'),direct=await readPath(provincialNccu1994Path);
     appendProvincial1994Direct(result,d,direct,adj,norm);
@@ -4108,6 +4123,12 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  const legislative1989Path='sources/history-expansion/legislative-1989-secondary-staging.json';
  const legislative1989Audit='reports/history-expansion-legislative-1989-audit.json';
  function legislative1989Coverage(raw,norm=defaultNorm){
+  const ge=raw?.localResearch?.genderEvidence||[];
+  if(ge.length){
+   const seenGender=new Set();
+   for(const g of ge){const c=raw.contests.find(x=>x.district===g.district),v=c?.candidates.find(x=>x.number===g.number&&x.name===g.candidate),k=g.district+':'+g.number;if(!v||v.gender!==null||!['男','女'].includes(g.gender)||seenGender.has(k)||!g.source?.startsWith('https://')||!g.sourceReport)throw Error('1989民代性别证据不符');seenGender.add(k);}
+   raw={...raw,contests:raw.contests.map(c=>({...c,candidates:c.candidates.map(v=>{const g=ge.find(x=>x.district===c.district&&x.number===v.number);return g?{...v,gender:g.gender,genderEvidence:g}:v})}))};
+  }
   if(raw?.office!=='legislative'||raw.year!==1989||raw.date!=='1989-12-02'||!Array.isArray(raw.contests)||!raw.contests.length)throw Error('1989民代档案结构错误');
   const groups=new Map(),seen=new Set();
   for(const c of raw.contests){
@@ -4127,7 +4148,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
     metric('identity','候选人号次',people.filter(c=>valid(c.number)).length,people.length),metric('identity','正式推荐政党',people.filter(c=>typeof c.nomination==='string'&&c.nomination.trim()).length,people.length),
     metric('identity','候选人性别',people.filter(c=>['男','女'].includes(c.gender)).length,people.length),metric('identity','当届现任身份',people.filter(c=>typeof c.incumbent==='boolean').length,people.length),metric('identity','正式当选标记独立核实',0,people.length),
     metric('geography','新增分乡镇候选票格（部分档案）',townRows,null),metric('statistics','新增地方非区域票四项统计（非全域票）',localStats.length*4,null),metric('identity','原计票清册候选与当选标记核对',verified.length,people.length)],
-    verificationReports:[legislative1989Audit,legislative1989Path,...(research.source?[research.source]:[])],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
+    verificationReports:[legislative1989Audit,legislative1989Path,...(research.source?[research.source]:[]),...townGroups.flatMap(g=>g.sourcePaths||[]),...ge.filter(g=>districts.has(g.district)).map(g=>g.sourceReport)],coverageNotes:['二手票表暂存；内部对账不等于正式选务原件核验。表列政党不等于正式推荐，表列当选不等于独立确认。','职业团体不绘制地域地图；1989年金门、马祖为共同选区（原称福建省选举区），应选1席；候选人票数和席次只统计一次，不视为两场县级选举。两地各自的分地区得票仍待原表核查。',...(all?['侨选名录与适用范围仍待确认；应有场次及名录分母未知。']:[]),...conflicts.map(c=>norm(c.district)+'：候选票合计 '+sum(c)+'，表列有效票 '+c.statistics?.valid_votes+'，差 '+(sum(c)-c.statistics?.valid_votes)+'；待原件裁定。')],earlyLegislative1989:cs};
   }
   return {office:'legislative',year:1989,all:entry('全部地区',raw.contests,true),counties:[...groups].map(([k,v])=>entry(k,v))};
  }
