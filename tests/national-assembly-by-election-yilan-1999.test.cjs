@@ -19,3 +19,5 @@ test('1999 Yilan assembly by-election original return reconciles without promoti
   assert.equal(row.verification,'official-votes-and-winners; other-fields-secondary');
   assert.ok(row.townVotes.every(t => !('statistics' in t)));
 });
+
+test('1999 Yilan town evidence is displayed in coverage, not counted twice or upgraded to full original statistics',()=>{const C=require('../history-coverage.js'),v=C.assemblyByElectionCoverage(archive),year=v.results[v.years.indexOf(1999)],row=v.records.find(r=>r.county==='宜蘭縣');assert.equal(row.town,'verified');assert.equal(row.sourceReview,'pending');assert.equal(year.all.townRows,12);assert.equal(year.all.metrics.find(x=>x.label==='分乡镇候选人票表').complete,1);assert.equal(year.all.metrics.find(x=>x.label==='公告核对文字选区范围').complete,2);assert.equal(year.all.status,'partial');assert.equal(v.records.find(r=>r.county==='臺南市').town,'pending');const bad=JSON.parse(JSON.stringify(archive));bad.records.find(r=>r.county==='宜蘭縣').townVotes[0].candidates[0].votes++;assert.throws(()=>C.assemblyByElectionCoverage(bad),/分乡候选票/);});
