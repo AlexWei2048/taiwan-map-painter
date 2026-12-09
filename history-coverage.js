@@ -2398,6 +2398,21 @@ function appendAssembly1991PingtungKaohsiung(out,proof,stages,norm=defaultNorm){
  return out;
 }
 
+const assembly1991TaipeiCityD2BulletinPath='sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json';
+function appendAssembly1991TaipeiCityD2Bulletin(out,p,stage,norm=defaultNorm){
+ const fail=()=>{throw Error('1991台北市第二区公报核验失败')},ds=stage?.districts?.filter(d=>d.county==='臺北市'&&d.ballot==='regional'),d=ds?.find(d=>d.number===2),e=out.counties.find(x=>x.county===countyKey(norm('臺北市'),1991)),rs=p?.records;
+ if(out.office!=='national-assembly'||out.year!==1991||stage?.year!==1991||!e||ds?.length!==3||ds.reduce((n,d)=>n+d.candidates.length,0)!==62||d?.candidates.length!==12||e.taipeiCityD2BulletinRecords||p?.schemaVersion!==1||p.office!==out.office||p.year!==1991||p.electionDate!=='1991-12-21'||p.county!=='臺北市'||p.district!==2||p.ballot!=='regional'||p.source?.type!=='official_pre_election_bulletin'||p.source.url!=='https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/02台北市第2選區選舉國大代表.pdf'||p.source.page!==1||p.source.sha256!==null||rs?.length!==12||new Set(rs.map(r=>r.number)).size!==12||rs.filter(r=>r.gender==='女').length!==3||JSON.stringify(p.townScope)!==JSON.stringify(d.reportedTownScope))fail();
+ for(const r of rs){const c=d.candidates.find(c=>c.number===r.number);if(!c||c.name!==r.name||c.reportedParty!==r.recommendedParty||c.gender!==null||c.recommendedParty!==null||r.partyAsPrinted!==r.recommendedParty+'推薦'||!['男','女'].includes(r.gender))fail();}
+ const parties={'中國國民黨':7,'民主進步黨':3,'中華社會民主黨':2};if(Object.entries(parties).some(([k,v])=>rs.filter(r=>r.recommendedParty===k).length!==v))fail();
+ const note='1991台北市第二区当届公报原页直接目视核验：12名区域候选人姓名号次、性别、明示政党推荐全部相符（3女9男），覆盖全市62名暂存候选人的12名；公报确认松山、信义、南港、内湖四区组成。非最终票表，不核实得票、当选、现任、投票统计或几何边界；未取得原PDF字节指纹。';
+ const metrics=[{group:'identity',label:'台北市第二区公报姓名号次',complete:12,total:12},{group:'identity',label:'台北市第二区公报原印性别',complete:12,total:12},{group:'identity',label:'台北市第二区公报明确推荐',complete:12,total:12},{group:'geography',label:'台北市第二区公报选区组成',complete:4,total:4}];
+ e.taipeiCityD2BulletinRecords=out.all.taipeiCityD2BulletinRecords=12;
+ addArchiveReview(e,[...metrics,{group:'identity',label:'台北市区域公报登记覆盖',complete:12,total:62}],note,[assembly1991TaipeiCityD2BulletinPath],{title:'1991台北市第二区区域代表原始公报',headers:['选区','号次','原印姓名','性别','原印推荐','核验'],rows:rs.map(r=>['第2选区',r.number,r.name,r.gender,norm(r.partyAsPrinted),'姓名号次与暂存表一致']),links:[['原始选举公报第1页',p.source.url]]});
+ addArchiveReview(out.all,metrics,note,[assembly1991TaipeiCityD2BulletinPath]);
+ if(e.verificationStatus==='unverified')e.verificationStatus='partial';
+ return out;
+}
+
 function appendPenghuLaterReview(out,snapshot,proof,norm=defaultNorm){
  const fail=()=>{throw Error('澎湖1993—1994同期刊物核验失败')},office=out.office,rs=proof?.town_candidate_vote_comparisons,reg=proof?.town_registration_comparisons,county=proof?.county_vote_totals,inc=proof?.first_day_township_officeholders,src=proof?.sources;
  if(proof?.schema_version!==1||proof.county!=='澎湖縣'||rs?.length!==54||reg?.length!==12||county?.length!==3||inc?.length!==6||Object.keys(src||{}).length!==6||Object.values(src).some(x=>!(/^[a-f0-9]{64}$/).test(x.sha256)||!x.url.startsWith('https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?'))||rs.filter(x=>x.status==='exact').length!==43||rs.filter(x=>x.status==='subtotal_conflict').length!==11||reg.filter(x=>x.periodical_printed_eligible===x.repo_eligible).length!==7||inc.filter(x=>x.periodical_evidence_for_incumbency===true).length!==4)fail();
@@ -3542,6 +3557,7 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
   })();
   if(office==='national-assembly'&&[1991,1996].includes(year))appendAssemblyKaohsiungCityReturns(result,await readPath(assemblyKaohsiungCityReturnsPath),await readPath(year===1991?assembly1991KaohsiungCityStage:'sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json'),norm);
   if(office==='national-assembly'&&year===1991)appendAssembly1991Lienchiang(result,await readPath(assembly1991LienchiangPath),await readPath("sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json"),norm);
+  if(office==='national-assembly'&&year===1991)appendAssembly1991TaipeiCityD2Bulletin(result,await readPath(assembly1991TaipeiCityD2BulletinPath),await readPath(assembly1991KaohsiungCityStage),norm);
   return applyExpansionStandard(result,config,readPath,norm);
  }
  // Unknown statutory rules are verification tasks, never guessed zero quotas.
