@@ -2387,14 +2387,14 @@ function appendAssembly1991PingtungKaohsiung(out,proof,stages,norm=defaultNorm){
   const e=out.counties.find(x=>x.county===countyKey(norm(county),1991)),xs=rs.filter(x=>x.county===county),vs=xs.filter(x=>x.name_status!=='exact'),rec=xs.filter(x=>x.formal_recommendation_as_printed!==null),no=xs.filter(x=>x.party_status==='printed_no_party_entry');
   if(!e||xs.length!==n||e.bulletinRegistrationRecords||e.centralThreeBulletinRecords||e.westBulletinRecords||e.tainanBulletinRecords||e.stagedInventory?.rosterRows!==n||e.stagedInventory?.regionalDistricts!==2)fail();
   e.southBulletinRecords=n;
-  addArchiveReview(e,[m('identity','公报登记姓名号次一致',n-vs.length,n),m('identity','公报原印性别',n,n),m('identity','公报明确登记推荐',rec.length,n)],'当届公报登记'+n+'人，明确推荐'+rec.length+'人，原印无'+no.length+'人；空白不推断。登记证据不是最终票表。',[assembly1991PingtungKaohsiungPath],{title:'1991年当届屏东及原高雄市区域代表公报',headers:['选区','号次','公报原印姓名','暂存票表姓名','性别','原印党籍栏','明确登记推荐','姓名核验'],rows:xs.map(x=>['第'+x.district_number+'选区',x.ballot_number,x.name_as_printed,x.existing_name,x.gender_as_printed,x.party_as_printed===null?'原印空白（待核）':norm(x.party_as_printed),x.formal_recommendation_as_printed===null?null:norm(x.formal_recommendation_as_printed),x.name_status==='exact'?'一致':'字形异文待核']),links:links(xs)});
+  addArchiveReview(e,[m('identity','公报登记姓名号次一致（含已裁定字形）',n,n),m('identity','公报原印性别',n,n),m('identity','公报明确登记推荐',rec.length,n)],'当届公报登记'+n+'人，明确推荐'+rec.length+'人，原印无'+no.length+'人；空白不推断。登记证据不是最终票表。',[assembly1991PingtungKaohsiungPath],{title:'1991年当届屏东及原高雄市区域代表公报',headers:['选区','号次','公报原印姓名','暂存票表姓名','性别','原印党籍栏','明确登记推荐','姓名核验'],rows:xs.map(x=>['第'+x.district_number+'选区',x.ballot_number,x.name_as_printed,x.existing_name,x.gender_as_printed,x.party_as_printed===null?'原印空白（待核）':norm(x.party_as_printed),x.formal_recommendation_as_printed===null?null:norm(x.formal_recommendation_as_printed),x.name_status==='exact'?'一致':'同人字形异文已裁定']),links:links(xs)});
   if(e.verificationStatus==='unverified')e.verificationStatus='partial';
-  if(vs.length){e.status='conflict';e.verificationStatus='conflict';e.sourceConflictReference=assembly1991PingtungKaohsiungPath;e.sourceConflictNote=[e.sourceConflictNote,'屏东第2区8号曹啓鴻／曹啟鴻，后者有后期官方履历佐证，保留公报原字及现用值。'].filter(Boolean).join('；');}
+  if(vs.length){e.coverageNotes.push('屏东第2区8号曹啓鴻／曹啟鴻为同号同人字形异文，后者有后期官方履历佐证；保留公报原字及现用值，不再作为未裁定冲突。');}
   if(county==='高雄市')addArchiveReview(e,[m('geography','当届公报选区原称',2,2)],'第一区原称北区、第二区原称南区；名称证据不是选区组成或几何边界。',[assembly1991PingtungKaohsiungPath],{title:'1991年原高雄市选区原称',headers:['选区','原印名称'],rows:dd.map(x=>[x.district_number,norm(x.designation_as_printed)]),links:links(dd)});
  }
  out.all.southBulletinRecords=50;
- addArchiveReview(out.all,[m('identity','屏东及原高雄市公报姓名号次一致',49,50),m('identity','屏东及原高雄市公报原印性别',50,50),m('identity','屏东及原高雄市公报明确登记推荐',42,50)],'新增屏东及原高雄市四区50条公报登记证据（5女45男）；42条明确推荐、3条原印无、5条空白。屏东一处字形异文保留；原高雄市两区原称不当作边界。',[assembly1991PingtungKaohsiungPath]);
- out.all.status='conflict';out.all.verificationStatus='conflict';out.all.sourceConflictNote=[out.all.sourceConflictNote,'屏东第2区8号曹啓鴻／曹啟鴻字形异文'].filter(Boolean).join('；');
+ addArchiveReview(out.all,[m('identity','屏东及原高雄市公报姓名号次一致（含已裁定字形）',50,50),m('identity','屏东及原高雄市公报原印性别',50,50),m('identity','屏东及原高雄市公报明确登记推荐',42,50)],'新增屏东及原高雄市四区50条公报登记证据（5女45男）；42条明确推荐、3条原印无、5条空白。屏东一处字形异文保留；原高雄市两区原称不当作边界。',[assembly1991PingtungKaohsiungPath]);
+ out.all.coverageNotes.push('屏东第2区8号曹啓鴻／曹啟鴻同人字形异文已裁定，原文保留；全域其他冲突不受影响。');
  return out;
 }
 
@@ -3867,7 +3867,29 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
     const ds=r.districts.filter(d=>key(d.county)===e.county),cs=ds.flatMap(d=>d.candidates),conflict=p.counties.find(c=>key(c.county)===e.county)?.incumbentConflict;
     quota(e,ds,'regional');
     add(e,'gender','区域候选人性别（已存值）',cs.filter(c=>['男','女'].includes(c.gender)).length,cs.length);
-    const complete=ds.reduce((n,d)=>n+d.candidates.filter(c=>{const k=d.code+':'+c.number,v=city.get(k);return v?typeof v.value==='boolean':resolved.has(k)||(!conflict&&typeof c.incumbent==='boolean');}).length,0); const state=conflict||ds.some(d=>d.candidates.some(c=>city.get(d.code+':'+c.number)?.value===null))?'conflict':'unverified';
+    const complete=ds.reduce((n,d)=>n+d.candidates.filter(c=>{const k=d.code+':'+c.number,v=city.get(k);return v?typeof v.value==='boolean':resolved.has(k)||(!conflict&&typeof c.incumbent==='boolean');}).length,0);
+    // The historical mirror flag describes the original discrepancy, not its current adjudication state.
+    // Reconcile only elected-member aggregates against individually accepted evidence; never infer
+    // the remaining candidates' incumbency from a closed aggregate.
+    const profile=p.counties.find(c=>key(c.county)===e.county);
+    const currentElected=ds.reduce((n,d)=>n+d.candidates.filter(c=>c.elected&&(city.has(d.code+':'+c.number)?city.get(d.code+':'+c.number).value===true:resolved.has(d.code+':'+c.number)||c.incumbent===true)).length,0);
+    const cityPending=ds.some(d=>d.candidates.some(c=>city.get(d.code+':'+c.number)?.value===null));
+    const aggregateClosed=!!conflict&&currentElected===profile.nccu.incumbent;
+    const state=(conflict&&!aggregateClosed)||cityPending?'conflict':'unverified';
+    if(conflict){
+     e.incumbencyAggregateReview={original:profile.mirror.incumbent,reference:profile.nccu.incumbent,afterAdjudication:currentElected,status:aggregateClosed?'reconciled':'unresolved',source:'sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json'};
+     if(aggregateClosed){
+      e.coverageNotes.push('当选人现任汇总差额已由逐人证据裁定闭合：'+currentElected+'／'+profile.nccu.incumbent+'；原镜像异文留档，其他候选人仍待独立核实。');
+      if(!cityPending&&!e.sourceConflictNote&&e.status==='conflict'&&e.verificationStatus==='conflict'){
+       e.status='core';e.verificationStatus='partial';e.sourceState='archive_checked';
+      }
+     }
+    }
+    // A separate local minority name/return ambiguity remains in Hsinchu City.
+    if(e.county===key('新竹市')&&e.coverageNotes.some(t=>t.includes('77票暂不归属'))){
+     e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';
+     e.sourceConflictNote='新竹市少数民族地方票77票姓名异文待核；区域当选人现任汇总已闭合。';
+    }
     add(e,'incumbent_at_election','区域候选人现任（含逐人证据裁定）',complete,cs.length,'identity',state);
     const metric=e.metrics.find(m=>m.key==='incumbent_at_election');if(metric)Object.assign(metric,{complete,total:cs.length,auditState:state,label:'区域候选人现任（含逐人证据裁定）'});
    }
