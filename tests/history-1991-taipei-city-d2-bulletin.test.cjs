@@ -27,3 +27,23 @@ test('1991 Taipei city registration archive covers all three districts without c
  a.ok(section.rows.some(row=>row[1]===23&&row[2]===norm('楊裕瀨')&&row[5].includes('楊裕灝')));
  a.ok(!['core','recorded'].includes(county.status));
 });
+test('1991 Taipei city turnout verifies three districts independently of the candidate vote tables',async()=>{
+ const result=await C.loadExpansionCoverage('national-assembly',1991,norm,fetcher);
+ const city=result.counties.find(row=>row.county==='台北市');
+ const metric=label=>city.metrics.find(entry=>entry.label===label).complete;
+ a.equal(metric('区域选区投票统计'),3);
+ a.equal(metric('区域候选人完整票表'),0);
+ const section=city.centralEarlySections.find(row=>row.title==='1991台北市区域选区投票统计');
+ a.deepEqual(section.rows.at(-1),['台北市区域合计',1788330,1085836,1065155,20681,'60.72%']);
+ a.match(section.links[0][1],/#page=278$/);
+ const bad=async filename=>{
+  const response=await fetcher(filename);
+  if(!filename.endsWith('/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json'))return response;
+  const proof=await response.json();
+  proof.districts[0].registered_voters+=1;
+  proof.regionalTotal.registered_voters+=1;
+  return {ok:true,json:async()=>proof};
+ };
+ await a.rejects(()=>C.loadExpansionCoverage('national-assembly',1991,norm,bad),/区域投票统计原表对账失败/);
+
+});

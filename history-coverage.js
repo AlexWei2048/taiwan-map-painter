@@ -3576,6 +3576,51 @@ function appendAssembly1991Lienchiang(out,p,stage,norm=defaultNorm){
  county.assembly1991LienchiangLocalReturns={status:'secondary-primary-pending',towns:ts,stations:st,source:p.source,derived:p.borrowedOrDerived};return out;
 }
 
+const assembly1991TaipeiTurnoutPath='sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/regional-turnout.json';
+function appendAssembly1991TaipeiTurnout(result,proof,stage,bulletinRecords,norm){
+ const city=result.counties.find(row=>row.county===countyKey(norm('臺北市'),1991));
+ const fail=()=>{throw Error('1991台北市区域投票统计原表对账失败');};
+ const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ const counts=['population','registered_candidates_male','registered_candidates_female','elected_male','elected_female'];
+ const districts=proof?.districts;
+ const source=proof?.source;
+ const total=proof?.regionalTotal;
+ const sum=(rows,read)=>rows.reduce((n,row)=>n+read(row),0);
+ const valid=row=>[...fields,...counts].every(key=>Number.isSafeInteger(row[key])&&row[key]>=0)&&
+  row.registered_voters>=row.ballots_cast&&row.ballots_cast===row.valid_votes+row.invalid_votes&&
+  Number((100*row.ballots_cast/row.registered_voters).toFixed(2))===row.published_turnout_pct;
+ if(!city||proof?.office!==result.office||proof.year!==result.year||proof.electionDate!==stage?.date||
+    proof.county!=='臺北市'||proof.ballot!=='regional'||districts?.length!==3||
+    source?.pdfPage!==278||source.printedPage!==264||source.reproductionOf?.page!==797||
+    !/^[a-f0-9]{64}$/.test(source.sha256)||!total||!valid(total))fail();
+ for(const [i,row] of districts.entries()){
+  const district=stage.districts.find(d=>d.county===proof.county&&d.ballot==='regional'&&d.number===row.number);
+  const registered=bulletinRecords.get(row.number);
+  if(row.number!==i+1||!district||district.officialStatisticsSource!==assembly1991TaipeiTurnoutPath||
+     district.officialStatisticsStatus!=='verified-city-gazette-reproduction'||!valid(row)||
+     fields.some(key=>row[key]!==district.statistics[key])||
+     sum(district.candidates,c=>c.votes)!==row.valid_votes||
+     sum(district.candidates,c=>Number(c.elected))!==row.elected_male+row.elected_female||
+     registered?.length!==row.registered_candidates_male+row.registered_candidates_female||
+     registered.filter(c=>c.gender==='女').length!==row.registered_candidates_female||
+     !exactIds(row.townScopeAsPrinted,new Set(district.reportedTownScope)))fail();
+ }
+ if([...fields,...counts].some(key=>sum(districts,d=>d[key])!==total[key]))fail();
+ const note='《续修台北市志》印264页转录台北市选委会实录第797页，台北市三个区域选区四项投票统计逐项一致。区域合计选举人数1,788,330、实投1,085,836、有效1,065,155、无效20,681；区域口径只含这三个选区。逐人正式计票清册及分区下辖行政区投票数据待核。';
+ for(const entry of [city,result.all]){
+  const metric=entry.metrics.find(row=>row.label==='区域选区投票统计');
+  if(!metric||metric.complete+districts.length>metric.total)fail();
+  metric.complete+=districts.length;
+  addArchiveReview(entry,[],note,[assembly1991TaipeiTurnoutPath],entry===city?{
+   title:'1991台北市区域选区投票统计',
+   headers:['选区','选举人数','实投','有效票','无效票','投票率'],
+   rows:[...districts.map(row=>['第'+row.number+'选区',...fields.map(key=>row[key]),row.published_turnout_pct.toFixed(2)+'%']),
+    ['台北市区域合计',...fields.map(key=>total[key]),total.published_turnout_pct.toFixed(2)+'%']],
+   links:[['《续修台北市志》印264页',source.url]]
+  }:null);
+ }
+}
+
 function appendAssemblyKaohsiungCityReturns(out,proof,stage,norm=defaultNorm){
  const fail=()=>{throw Error('原高雄市代表原表核验失败')},year=out.year,ds=stage?.districts?.filter(d=>d.county==='高雄市'),city=out.counties.find(x=>x.county===countyKey(norm('高雄市'),year)),p=proof?.turnout1991,fs=proof?.turnoutFields;
  if(out.office!=='national-assembly'||![1991,1996].includes(year)||stage?.year!==year||ds?.length!==2||!city||proof?.dates?.[year]!==stage.date||fs?.join()!=='registered_voters,ballots_cast,valid_votes,invalid_votes,received_not_cast'||Object.values(proof.sources).filter(x=>x.sha256).some(x=>!/^[a-f0-9]{64}$/.test(x.sha256)))fail();
@@ -3616,9 +3661,11 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
   if(office==='national-assembly'&&[1991,1996].includes(year))appendAssemblyKaohsiungCityReturns(result,await readPath(assemblyKaohsiungCityReturnsPath),await readPath(year===1991?assembly1991KaohsiungCityStage:'sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json'),norm);
   if(office==='national-assembly'&&year===1991)appendAssembly1991Lienchiang(result,await readPath(assembly1991LienchiangPath),await readPath("sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json"),norm);
   if(office==='national-assembly'&&year===1991){
-   const [district2,otherDistricts,stage]=await Promise.all([assembly1991TaipeiCityD2BulletinPath,assembly1991TaipeiCityAdditionalBulletinsPath,assembly1991KaohsiungCityStage].map(readPath));
+   const [district2,otherDistricts,stage,turnout]=await Promise.all([assembly1991TaipeiCityD2BulletinPath,assembly1991TaipeiCityAdditionalBulletinsPath,assembly1991KaohsiungCityStage,assembly1991TaipeiTurnoutPath].map(readPath));
    appendAssembly1991TaipeiCityD2Bulletin(result,district2,stage,norm);
    appendAssembly1991TaipeiCityAdditionalBulletins(result,otherDistricts,stage,norm);
+   const registrations=new Map([[2,district2.records],...otherDistricts.districts.map(d=>[d.district,d.records])]);
+   appendAssembly1991TaipeiTurnout(result,turnout,stage,registrations,norm);
   }
   return applyExpansionStandard(result,config,readPath,norm);
  }
