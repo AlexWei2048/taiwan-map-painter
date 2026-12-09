@@ -6,8 +6,7 @@ test('secondary by-election totals remain provisional and are never treated as c
  const B=require('../history-by-election-core.js'),g=require('../sources/history-by-election-gazette-returns.json');
  const cases=[
  ['by:township:2008-05-11:台北县:瑞芳鎮',14115],
- ['by:council:2000-11-19:高雄市:indigenous',2067],
- ['by:township:1996-04-21:宜兰县:宜蘭市',29315]
+ ['by:council:2000-11-19:高雄市:indigenous',2067]
  ];
  for(const [id,total] of cases){
   const rows=asset.contests.filter(c=>c.id===id);assert.equal(rows.length,1);const c=rows[0],p=c.partial_turnout;
@@ -21,6 +20,10 @@ test('secondary by-election totals remain provisional and are never treated as c
   }
   const a=report.records.find(x=>x.id===id);assert.equal(a.turnout,'pending');assert.equal(a.partialTurnout,true);assert.notEqual(a.status,'core');
  }
+ const y=asset.contests.find(c=>c.id==='by:township:1996-04-21:宜兰县:宜蘭市'),p=y.partial_turnout;
+ assert.equal(y.turnout,null);assert.equal(p.status,'secondary-primary-pending');assert.equal(p.ballots,29582);assert.equal(p.valid,29315);assert.equal(p.invalid,267);assert.equal(p.valid+p.invalid,p.ballots);assert.equal(p.mainIndependentVisualReview,false);
+ assert.deepEqual(p,g[y.id].partial_turnout);assert.deepEqual(B.validate({...asset,contests:[y]}),[]);
+ const ya=B.completeness({...asset,contests:[y]}).records[0];assert.equal(ya.turnout,'pending');assert.equal(ya.sourceReview,'pending');assert.notEqual(ya.status,'core');
  const k=asset.contests.find(c=>c.id==='by:township:2003-06-28:金门县:金湖鎮');assert.equal(k.partial_turnout.valid,null);assert.equal(k.partial_turnout.invalid,null);
 });
 test('Pingtung later service sources do not certify the initial by-election result',()=>{
