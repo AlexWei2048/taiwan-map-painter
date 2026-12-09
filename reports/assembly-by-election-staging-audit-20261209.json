@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-09",
+  "scope": "national-assembly by-election staging only; excluded from public audit denominators",
+  "asset": "sources/history-expansion/national-assembly-by-elections-staging.json",
+  "previousBlob": "b1f7993352780cd472f4f21dd4c1b43eada10986",
+  "knownContests": 6,
+  "storedCandidateRows": 12,
+  "genderKnownBefore": 9,
+  "genderKnownAfter": 11,
+  "records": [
+    {
+      "id": "1990-06-16|新竹縣|新竹縣選舉區",
+      "candidates": 0,
+      "genderKnown": 0,
+      "missingGender": [],
+      "missingIncumbent": [],
+      "missingStatistics": [
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
+      ],
+      "townVotes": false,
+      "rosterExplicitlyIncomplete": true,
+      "verification": "official-chronicle-polling-date; reported-winner-pending-original-result"
+    },
+    {
+      "id": "1993-10-02|臺中縣|第三選舉區",
+      "candidates": 2,
+      "genderKnown": 2,
+      "missingGender": [],
+      "missingIncumbent": [
+        "蘇秀姃",
+        "周家齊"
+      ],
+      "missingStatistics": [
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
+      ],
+      "townVotes": false,
+      "rosterExplicitlyIncomplete": true,
+      "verification": "official-winner-announcement-image-rechecked; partial-candidate-returns"
+    },
+    {
+      "id": "1998-04-25|新竹市|新竹市選舉區",
+      "candidates": 2,
+      "genderKnown": 1,
+      "missingGender": [
+        "李榮勝"
+      ],
+      "missingIncumbent": [
+        "李榮勝",
+        "魏秀珍"
+      ],
+      "missingStatistics": [],
+      "townVotes": false,
+      "rosterExplicitlyIncomplete": false,
+      "verification": "candidate-registration-primary; returns-secondary"
+    },
+    {
+      "id": "1999-03-27|宜蘭縣|第一選舉區",
+      "candidates": 2,
+      "genderKnown": 2,
+      "missingGender": [],
+      "missingIncumbent": [
+        "尤松雄",
+        "黃玲娜"
+      ],
+      "missingStatistics": [],
+      "townVotes": true,
+      "rosterExplicitlyIncomplete": false,
+      "verification": "official-votes-and-winners; other-fields-secondary"
+    },
+    {
+      "id": "1999-03-27|臺南市|第一選舉區",
+      "candidates": 4,
+      "genderKnown": 4,
+      "missingGender": [],
+      "missingIncumbent": [
+        "褚顯明",
+        "錢林慧君",
+        "蔡啟新",
+        "蔣月琴"
+      ],
+      "missingStatistics": [],
+      "townVotes": false,
+      "rosterExplicitlyIncomplete": false,
+      "verification": "official-votes-and-winners; other-fields-secondary"
+    },
+    {
+      "id": "1999-03-27|金門縣|金門縣選舉區",
+      "candidates": 2,
+      "genderKnown": 2,
+      "missingGender": [],
+      "missingIncumbent": [
+        "王水彰",
+        "李沃士"
+      ],
+      "missingStatistics": [
+        "registered_voters",
+        "ballots_cast",
+        "invalid_votes"
+      ],
+      "townVotes": false,
+      "rosterExplicitlyIncomplete": false,
+      "verification": "official-votes-and-winners; other-fields-secondary"
+    }
+  ],
+  "openTasks": [
+    {
+      "date": "1998-04-25",
+      "county": "新竹市",
+      "name": "李榮勝",
+      "reason": "当届原件不载性别，后年医生履历及转载关系称谓不够独立；保留空值"
+    }
+  ],
+  "limitations": [
+    "PDF文字可读，截图失败；未重新下载或计算原件SHA-256。跨届身份核验，不替代当届原始性别栏。",
+    "不改号次、推荐、当选、票数、现任或统计；未提升核验等级。",
+    "专项暂存不纳入公开补选完整度分母。"
+  ],
+  "evidence": "sources/history-expansion/research/1998-1999-assembly-byelection-gender-followup/evidence.json"
+}
