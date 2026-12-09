@@ -358,34 +358,58 @@
           "number": 1,
           "name": "蔡啟芳",
           "reportedParty": "民主進步黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "民主進步黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 20114,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 2,
           "name": "江義雄",
           "reportedParty": "中國國民黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "中國國民黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 36733,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 3,
           "name": "張炳文",
           "reportedParty": "中國國民黨",
-          "recommendedParty": null,
-          "gender": null,
+          "recommendedParty": "中國國民黨",
+          "gender": "男",
           "incumbent": null,
           "votes": 17555,
           "elected": true,
-          "electedVerification": "secondary-only"
+          "electedVerification": "official-winner-notice-transcription",
+          "officialWinnerNotice": {
+            "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+            "printedPage": 49,
+            "notice": "八十中選一字第四四八二一號",
+            "noticeDate": "1991-12-27",
+            "referenceNumberOnly": true,
+            "verification": "research-transcription-crosschecked-with-current-secondary-row"
+          }
         },
         {
           "number": 4,
@@ -416,7 +440,13 @@
       ],
       "townReturns": null,
       "officialRosterStatus": "pending",
-      "officialStatisticsStatus": "pending"
+      "officialStatisticsStatus": "pending",
+      "officialWinnerRoster": {
+        "count": 3,
+        "source": "sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json",
+        "status": "complete-winners-only-not-complete-candidate-roster",
+        "printedPage": 49
+      }
     },
     {
       "county": "澎湖縣",
@@ -503,13 +533,15 @@
     "districts": 5,
     "candidates": 33,
     "elected": 17,
-    "validVotes": 591574
+    "validVotes": 591574,
+    "officialWinnerNoticeRows": 3
   },
   "notes": [
     "逐人票数与各区公布有效票闭合，政党席次与现有二手席次档案一致；两项来源均为维基百科，不构成独立外部验证。",
     "原报性别、当届推荐政党、现任及分乡镇票未知，全部保留为空；不得将二手党籍栏当作正式推荐政党。",
     "仅待核档案，不直接纳入正式历史地图、完整度已核实计数或原始结果。",
-    "已定位基隆市和嘉义市官方公报，但页面图像无法取得，基隆公报网页转录存在姓名和政党错误风险；尚不能据此补齐正式字段。"
+    "已定位基隆市和嘉义市官方公报，但页面图像无法取得，基隆公报网页转录存在姓名和政党错误风险；尚不能据此补齐正式字段。",
+    "2026-12-09：仅本批正式当选公告所列3人补录性别、明确推荐及当选证据；主聊天按现库逐键复核，原图本轮不可访问。原号次来自二手表，落选者、完整逐人票表、统计、范围及现任仍按原状态，不提升整区原件票表核验。"
   ],
   "nextSources": [
     {
