@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only-pending-main-review",
+  "baseline": "51b78e525d1bab8a90dae488dca6d3fd08e82916",
+  "checked_on": "2026-12-09",
+  "task_id": "by:provincial-council:1996-05-12:plains-south",
+  "office": "provincial-council",
+  "date": "1996-05-12",
+  "term": 10,
+  "electorate": "plains-south",
+  "source_staging": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+  "candidates": [
+    {
+      "name": "林正二",
+      "gender_proposed": "男",
+      "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/24%E8%87%BA%E6%9D%B1%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf#page=1",
+      "page": 1,
+      "source_sha256": "b86f5e577608632b4be39658e86ada8fd457ebf42dc6f564c28611da1d9b74e9",
+      "read": "实际下载并目视核对姓名、性别。1994年同职同届同类正式公报，台东县分发版；与1996年第223及225次会议吻合。",
+      "limitations": "1994号次、推荐及得票不移填。"
+    },
+    {
+      "name": "鄭玉昌",
+      "gender_proposed": "男",
+      "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/05%E7%9B%B4%E8%BD%84%E5%B8%82%E8%AD%B0%E5%93%A1/091%E5%B9%B4/02%E9%AB%98%E9%9B%84%E5%B8%82/%E9%AB%98%E9%9B%84%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+      "page": 1,
+      "source_sha256": "bff9db55c2c3cfeb71d12662ee43c14540c8b7175b046c9efebc6e4491999697",
+      "additionalSource": "https://web.cec.gov.tw/api/file/65eba12f-d1e2-4e19-a751-e346f56f47ca.pdf#page=3",
+      "read": "实际下载并目视核对2002年高雄市议员少数民族候选人8号姓名、性别；1980年选务实录印刷112页为另一同名平地选举身份旁证，只复核网页转录。",
+      "limitations": "候选人身份属跨届交叉，仍待1996原始名册。不移用2002号次、推荐或得票。"
+    }
+  ],
+  "incumbent_context": {
+    "person": "林正二",
+    "proposed_value": null,
+    "source": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique/final/pdf/97/53/LCIDC01_975301_00011.pdf#page=36",
+    "printed_page": 416,
+    "method": "议事录公开文本：李乙廷发言回顾林正二原省议员当选无效后登记并再次当选。可与第223次会议第三案及单一出缺席次互证；PDF直取403，未重算哈希。",
+    "limit": "不是判决书、解职命令或当日任职名册，不使用二手判决日期，不作刑事结论；不直接回填任职字段。"
+  },
+  "registration_notice_date": {
+    "value": "1996-03-18",
+    "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=9",
+    "limit": "这是补选公告发布日期，不是候选人登记起日，更不是当选公告日期。"
+  },
+  "unchanged": [
+    "1996-05-12投票日、1席、2名候选人及唯一当选者均已在暂存。",
+    "选举人数44337、实投16507、投票率37.23%不新增。候选人票数、号次、推荐、现任、有效/无效票、下级统计和法定范围仍待当届原件。"
+  ]
+}
