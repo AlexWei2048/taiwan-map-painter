@@ -2401,15 +2401,73 @@ function appendAssembly1991PingtungKaohsiung(out,proof,stages,norm=defaultNorm){
 const assembly1991TaipeiCityD2BulletinPath='sources/history-expansion/research/1991-assembly-taipei-city-d2-bulletin/evidence.json';
 function appendAssembly1991TaipeiCityD2Bulletin(out,p,stage,norm=defaultNorm){
  const fail=()=>{throw Error('1991台北市第二区公报核验失败')},ds=stage?.districts?.filter(d=>d.county==='臺北市'&&d.ballot==='regional'),d=ds?.find(d=>d.number===2),e=out.counties.find(x=>x.county===countyKey(norm('臺北市'),1991)),rs=p?.records;
- if(out.office!=='national-assembly'||out.year!==1991||stage?.year!==1991||!e||ds?.length!==3||ds.reduce((n,d)=>n+d.candidates.length,0)!==62||d?.candidates.length!==12||e.taipeiCityD2BulletinRecords||p?.schemaVersion!==1||p.office!==out.office||p.year!==1991||p.electionDate!=='1991-12-21'||p.county!=='臺北市'||p.district!==2||p.ballot!=='regional'||p.source?.type!=='official_pre_election_bulletin'||p.source.url!=='https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/02台北市第2選區選舉國大代表.pdf'||p.source.page!==1||p.source.sha256!==null||rs?.length!==12||new Set(rs.map(r=>r.number)).size!==12||rs.filter(r=>r.gender==='女').length!==3||JSON.stringify(p.townScope)!==JSON.stringify(d.reportedTownScope))fail();
+ if(out.office!=='national-assembly'||out.year!==1991||stage?.year!==1991||!e||ds?.length!==3||ds.reduce((n,d)=>n+d.candidates.length,0)!==62||d?.candidates.length!==12||e.taipeiCityD2BulletinRecords||p?.schemaVersion!==1||p.office!==out.office||p.year!==1991||p.electionDate!=='1991-12-21'||p.county!=='臺北市'||p.district!==2||p.ballot!=='regional'||p.source?.type!=='official_pre_election_bulletin'||p.source.url!=='https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/02台北市第2選區選舉國大代表.pdf'||p.source.page!==1||!(/^[0-9a-f]{64}$/).test(p.source.sha256)||rs?.length!==12||new Set(rs.map(r=>r.number)).size!==12||rs.filter(r=>r.gender==='女').length!==3||JSON.stringify(p.townScope)!==JSON.stringify(d.reportedTownScope))fail();
  for(const r of rs){const c=d.candidates.find(c=>c.number===r.number);if(!c||c.name!==r.name||c.reportedParty!==r.recommendedParty||c.gender!==null||c.recommendedParty!==null||r.partyAsPrinted!==r.recommendedParty+'推薦'||!['男','女'].includes(r.gender))fail();}
  const parties={'中國國民黨':7,'民主進步黨':3,'中華社會民主黨':2};if(Object.entries(parties).some(([k,v])=>rs.filter(r=>r.recommendedParty===k).length!==v))fail();
- const note='1991台北市第二区当届公报原页直接目视核验：12名区域候选人姓名号次、性别、明示政党推荐全部相符（3女9男），覆盖全市62名暂存候选人的12名；公报确认松山、信义、南港、内湖四区组成。非最终票表，不核实得票、当选、现任、投票统计或几何边界；未取得原PDF字节指纹。';
+ const note='1991台北市第二区当届公报原页直接目视核验：12名区域候选人姓名号次、性别、明示政党推荐全部相符（3女9男），覆盖全市62名暂存候选人的12名；公报确认松山、信义、南港、内湖四区组成。非最终票表，不核实得票、当选、现任、投票统计或几何边界；已下载原PDF并记录指纹。';
  const metrics=[{group:'identity',label:'台北市第二区公报姓名号次',complete:12,total:12},{group:'identity',label:'台北市第二区公报原印性别',complete:12,total:12},{group:'identity',label:'台北市第二区公报明确推荐',complete:12,total:12},{group:'geography',label:'台北市第二区公报选区组成',complete:4,total:4}];
  e.taipeiCityD2BulletinRecords=out.all.taipeiCityD2BulletinRecords=12;
  addArchiveReview(e,[...metrics,{group:'identity',label:'台北市区域公报登记覆盖',complete:12,total:62}],note,[assembly1991TaipeiCityD2BulletinPath],{title:'1991台北市第二区区域代表原始公报',headers:['选区','号次','原印姓名','性别','原印推荐','核验'],rows:rs.map(r=>['第2选区',r.number,r.name,r.gender,norm(r.partyAsPrinted),'姓名号次与暂存表一致']),links:[['原始选举公报第1页',p.source.url]]});
  addArchiveReview(out.all,metrics,note,[assembly1991TaipeiCityD2BulletinPath]);
  if(e.verificationStatus==='unverified')e.verificationStatus='partial';
+ return out;
+}
+
+const assembly1991TaipeiCityAdditionalBulletinsPath='sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json';
+function appendAssembly1991TaipeiCityAdditionalBulletins(out,proof,stage,norm=defaultNorm){
+ const county=out.counties.find(row=>row.county===countyKey(norm('臺北市'),1991));
+ const fail=()=>{throw Error('1991台北市第一、三区公报核验失败')};
+ const districts=proof?.districts;
+ if(!county||county.taipeiCityD2BulletinRecords!==12||proof?.schemaVersion!==1||
+    proof.office!==out.office||proof.year!==out.year||proof.electionDate!=='1991-12-21'||
+    proof.county!=='臺北市'||proof.ballot!=='regional'||districts?.length!==2)fail();
+ const records=[];
+ for(const [index,proofDistrict] of districts.entries()){
+  const district=index===0?1:3;
+  const observed=stage.districts.find(row=>row.county===proof.county&&row.number===district&&row.ballot==='regional');
+  const {source,townScope}=proofDistrict;
+  const url='https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/01臺北市/0'+district+'台北市第'+district+'選區選舉國大代表.pdf';
+  if(proofDistrict.district!==district||source?.url!==url||source.type!=='official_pre_election_bulletin'||
+     !/^[a-f0-9]{64}$/.test(source.sha256)||JSON.stringify(source.pdfPages)!==JSON.stringify(district===1?[1]:[1,2])||
+     !observed||JSON.stringify(townScope)!==JSON.stringify(observed.reportedTownScope)||
+     proofDistrict.records?.length!==observed.candidates.length||proofDistrict.records.length!==(district===1?21:29))fail();
+  for(const [i,row] of proofDistrict.records.entries()){
+   const candidate=observed.candidates.find(item=>item.number===row.number);
+   const variant=district===3&&row.number===23;
+   const page=district===3&&row.number>20?2:1;
+   if(row.number!==i+1||!candidate||row.pdfPage!==page||!['男','女'].includes(row.gender)||
+      (variant?(row.name!=='楊裕瀨'||row.resultNameVariant!=='楊裕灝'||candidate.name!==row.resultNameVariant):
+       (row.name!==candidate.name||row.resultNameVariant!=null)))fail();
+   if(row.recommendedParty===null){
+    if(![null,'無'].includes(row.partyAsPrinted)||candidate.reportedParty!=='無黨籍')fail();
+   }else if(row.partyAsPrinted!==row.recommendedParty+'推薦'||row.recommendedParty!==candidate.reportedParty)fail();
+   records.push({...row,district});
+  }
+ }
+ const named=records.filter(row=>!row.resultNameVariant).length;
+ const recommended=records.filter(row=>row.recommendedParty!==null).length;
+ const explicitNone=records.filter(row=>row.partyAsPrinted==='無').length;
+ const blank=records.filter(row=>row.partyAsPrinted===null).length;
+ if(named!==49||recommended!==41||explicitNone!==4||blank!==5||records.filter(row=>row.gender==='女').length!==3)fail();
+ const metric=(group,label,complete,total)=>({group,label,complete,total});
+ const metrics=[
+  metric('identity','台北市第1、3区公报名录逐人复核',50,50),
+  metric('identity','台北市第1、3区公报姓名号次一致',named,50),
+  metric('identity','台北市第1、3区公报原印性别',50,50),
+  metric('identity','台北市第1、3区公报明确推荐',recommended,50),
+  metric('geography','台北市第1、3区公报选区组成',8,8)
+ ];
+ const note='复阅台北市第1、3区选前公报：50人原印性别，41人明示政党推荐，4栏原印无、5栏空白；第3区23号公报原印楊裕瀨、二手结果表楊裕灝，两值保留。三区公报合计62人，正式计票清册仍待核。';
+ county.metrics.find(row=>row.label==='台北市区域公报登记覆盖').complete+=records.length;
+ addArchiveReview(county,metrics,note,[assembly1991TaipeiCityAdditionalBulletinsPath],{
+  title:'1991台北市第1、3区区域代表原始公报',
+  headers:['选区','号次','公报原印姓名','性别','原印推荐','核验'],
+  rows:records.map(row=>['第'+row.district+'选区',row.number,norm(row.name),row.gender,
+   row.partyAsPrinted===null?'原印空白（待核）':norm(row.partyAsPrinted),
+   row.resultNameVariant?'二手票表原记'+row.resultNameVariant:'姓名号次一致']),
+  links:districts.flatMap(({district,source})=>source.pdfPages.map(page=>['第'+district+'选区公报第'+page+'页',source.url+'#page='+page]))
+ });
+ addArchiveReview(out.all,metrics,note,[assembly1991TaipeiCityAdditionalBulletinsPath]);
  return out;
 }
 
@@ -3557,7 +3615,11 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
   })();
   if(office==='national-assembly'&&[1991,1996].includes(year))appendAssemblyKaohsiungCityReturns(result,await readPath(assemblyKaohsiungCityReturnsPath),await readPath(year===1991?assembly1991KaohsiungCityStage:'sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json'),norm);
   if(office==='national-assembly'&&year===1991)appendAssembly1991Lienchiang(result,await readPath(assembly1991LienchiangPath),await readPath("sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json"),norm);
-  if(office==='national-assembly'&&year===1991)appendAssembly1991TaipeiCityD2Bulletin(result,await readPath(assembly1991TaipeiCityD2BulletinPath),await readPath(assembly1991KaohsiungCityStage),norm);
+  if(office==='national-assembly'&&year===1991){
+   const [district2,otherDistricts,stage]=await Promise.all([assembly1991TaipeiCityD2BulletinPath,assembly1991TaipeiCityAdditionalBulletinsPath,assembly1991KaohsiungCityStage].map(readPath));
+   appendAssembly1991TaipeiCityD2Bulletin(result,district2,stage,norm);
+   appendAssembly1991TaipeiCityAdditionalBulletins(result,otherDistricts,stage,norm);
+  }
   return applyExpansionStandard(result,config,readPath,norm);
  }
  // Unknown statutory rules are verification tasks, never guessed zero quotas.

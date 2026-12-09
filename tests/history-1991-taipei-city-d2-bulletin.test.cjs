@@ -11,3 +11,19 @@ test('1991 Taipei city district 2 rejects altered source transcription',async()=
  const bad=async p=>{const res=await fetcher(p);if(p.split('?')[0]!==evidence)return res;const j=await res.json();j.records[0].recommendedParty='民主進步黨';return {ok:true,json:async()=>j};};
  await a.rejects(()=>C.loadExpansionCoverage('national-assembly',1991,norm,bad),/1991台北市第二区公报核验失败/);
 });
+test('1991 Taipei city registration archive covers all three districts without certifying final counts',async()=>{
+ const r=await C.loadExpansionCoverage('national-assembly',1991,norm,fetcher);
+ const county=r.counties.find(row=>row.county==='台北市');
+ const metric=label=>county.metrics.find(row=>row.label===label)?.complete;
+ a.equal(metric('台北市区域公报登记覆盖'),62);
+ a.equal(metric('台北市第1、3区公报姓名号次一致'),49);
+ a.equal(metric('台北市第1、3区公报原印性别'),50);
+ a.equal(metric('台北市第1、3区公报明确推荐'),41);
+ const section=county.centralEarlySections.find(row=>row.title==='1991台北市第1、3区区域代表原始公报');
+ a.equal(section.rows.length,50);
+ a.equal(section.links.length,3);
+ a.equal(section.rows.filter(row=>row[4]==='原印空白（待核）').length,5);
+ a.equal(section.rows.filter(row=>row[4]==='无').length,4);
+ a.ok(section.rows.some(row=>row[1]===23&&row[2]===norm('楊裕瀨')&&row[5].includes('楊裕灝')));
+ a.ok(!['core','recorded'].includes(county.status));
+});
