@@ -694,8 +694,9 @@ def add_1994_township(snapshot, audit):
                 'source_url': results_url,
                 'profile_source': item.get('profile_url', county['profile_url']),
             }
-            if item.get('turnout_derivation'):
-                profiles[normalized_county, norm(item['town'])]['turnout_derivation'] = item['turnout_derivation']
+            for key in ('turnout_derivation', 'registered_voters_evidence'):
+                if item.get(key):
+                    profiles[normalized_county, norm(item['town'])][key] = item[key]
             if item.get('ballot_number_evidence'):
                 ballot_evidence[normalized_county, norm(item['town']), str(numbers[0] or '')] = item['ballot_number_evidence']
             if item.get('party_recommendation_evidence'):
