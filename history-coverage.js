@@ -2375,7 +2375,25 @@ function appendPenghuLaterReview(out,snapshot,proof,norm=defaultNorm){
 function assembly1991ListTextCoverage(out,report){
  const t=report?.totals,gs=report?.groups;
  if(out.office!=='national-assembly'||out.year!==1991||report.year!==1991||gs?.length!==6||t?.expected!==160||t.groupedTextPositions!==146||t.newGroupedTextPositions!==129||t.officialNamesVerified!==0||report.source.screenshotVerified!==false||gs.reduce((n,g)=>n+g.rows.length,0)!==146||gs.some(g=>g.rows.length!==g.expected||g.rows.some((r,i)=>r.rankText!==i+1||!r.nameText||r.candidateName!==null||r.nominationRank!==null||r.gender!==null||r.elected!==null||r.votes!==null))||report.ambiguousUnassignedRows.length!==13)throw Error('1991代表名单文字核查档案错误');
- out.all.coverageNotes.push('名单公报文字暂存：6组146条可定位提名位置（新增129条），其中侨选24条；另13条文字含重复，未分配政党。原始扫描读取失败，所有正式姓名、顺序、当选及个人票字段保持待核或不适用；不计入原件核验。');out.all.verificationReports.push('sources/history-expansion/national-assembly-1991-list-text-review.json');return out;
+ out.all.coverageNotes.push('名单公报文字暂存：6组146条可定位提名位置（新增129条），其中侨选24条；另13条文字含重复，未分配政党。原始扫描读取失败，原始文字行的正式姓名、顺序、当选及个人票字段仍保持待核或不适用；另列当选公告补证，不把文字转录计入原件核验。');out.all.verificationReports.push('sources/history-expansion/national-assembly-1991-list-text-review.json');
+ const proof=report.officialOverseasWinnerEvidence,rs=proof?.records,overseas=gs.filter(g=>g.ballot==='overseas'),path='sources/history-expansion/research/1991-assembly-overseas-official-winners/evidence.json';
+ if(proof?.sourcePath!==path||proof.source?.printedPage!==55||proof.source?.noticeDate!=='1991-12-27'||proof.completeWinnerRoster!==true||proof.completeCandidateRoster!==false||proof.originalImageReopenedByReviewer!==false||proof.verifiedWinnerCount!==20||proof.verifiedNominationRanks!==0||rs?.length!==20||new Set(rs.map(r=>r.recommendedParty+'|'+r.candidateName)).size!==20||rs.filter(r=>r.gender==='女').length!==3||overseas.length!==3||overseas.some(g=>rs.filter(r=>r.recommendedParty===g.partyReference).length!==g.seatsReference)||rs.some(r=>r.elected!==true||r.nominationRank!==null||r.votes!==null||!['男','女'].includes(r.gender)||overseas.filter(g=>g.partyReference===r.recommendedParty&&g.rows.some(x=>x.nameText===r.candidateName&&x.genderText===r.gender&&x.rankText===r.referenceNominationRankUnverified)).length!==1))throw Error('1991代表侨选当选公告补证不符');
+ const m=out.all.metrics.find(m=>m.label==='不分区／侨选当选人姓名');if(!m||m.complete!==0||m.total!==100)throw Error('1991代表名单当选覆盖基准不符');
+ m.complete=20;out.all.officialOverseasWinnerEvidence=proof;
+ out.all.coverageNotes.push('侨选20名正式当选者公告研究转录与原有提名文本姓名、性别及政党逐键对照一致：国民党15、民进党5，女性3；仅计20名当选人姓名，不计正式提名排序、未当选者或不分区80席。旧制个人票不适用，保留空值。原图本轮未独立重阅。');
+ out.all.verificationReports.push(path);
+ const nat=report.officialNationalWinnerEvidence,nr=nat?.records,ng=gs.filter(g=>g.ballot==='national'),np='sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json';
+ const bad=()=>{throw Error('1991代表不分区当选公告补证不符')};
+ if(nat?.sourcePath!==np||nat.source?.noticeDate!=='1991-12-27'||JSON.stringify(nat.source?.printedPages)!=='[55,56,57,58]'||nat.source.sha256!==proof.source.sha256||nat.completeWinnerRoster!==true||nat.completeCandidateRoster!==false||nat.originalImageReopenedByReviewer!==false||nat.verifiedWinnerCount!==80||nat.verifiedNominationRanks!==0||nr?.length!==80||new Set(nr.map(r=>r.recommendedParty+'|'+r.candidateName)).size!==80||nr.filter(r=>r.gender==='女').length!==8||ng.some(g=>nr.filter(r=>r.recommendedParty===g.partyReference).length!==g.seatsReference)||nat.nameTextDifferences?.length!==6)bad();
+ let exact=0,gender=0,missing=0,unmatched=0,positionDiff=0;
+ for(const r of nr){const g=ng.find(g=>g.partyReference===r.recommendedParty);if(!g||r.elected!==true||r.nominationRank!==null||r.votes!==null||!['男','女'].includes(r.gender)||![55,56,57,58].includes(r.printedPage)||!r.candidateName)bad();const t=g.rows.filter(t=>t.nameText===r.candidateName);if(t.length>1)bad();
+ if(t.length===1){const x=t[0];exact++;if(x.rankText!==r.referenceNominationRankUnverified)bad();if(x.rankText!==r.announcementPositionInParty)positionDiff++;if(x.genderText===null)missing++;else if(x.genderText===r.gender)gender++;else bad();}
+ else{unmatched++;if(r.referenceNominationRankUnverified!==null||nat.nameTextDifferences.filter(v=>v.announcement===r.candidateName&&g.rows.some(x=>x.nameText===v.priorUnverifiedText&&x.rankText===v.priorTextPosition)).length!==1)bad();}}
+ if(exact!==74||gender!==54||missing!==20||unmatched!==6||positionDiff!==3||nat.exactNameMatches!==exact||nat.explicitTextGenderMatches!==gender||nat.previousGenderTextMissing!==missing||ng.some(g=>nr.filter(r=>r.recommendedParty===g.partyReference).some((r,i)=>r.announcementPositionInParty!==i+1)))bad();
+ m.complete+=80;out.all.officialNationalWinnerEvidence=nat;
+ out.all.officialListWinnerEvidence={winners:100,genderFields:100,exactNomineeNameMatches:94,unresolvedNameVariants:6,completeWinnerRoster:true,completeCandidateRoster:false,verifiedNominationRanks:0};
+ out.all.coverageNotes.push('不分区80名首次公告当选者补证：国民党60、民进党20，女性8；74名与提名文字同名，其中54名性别文字相符、20名原性别文字缺失；6处姓名异文、3处公告位置与提名参考位置差异分别保留。不将当选顺序当提名排序。连同侨选20名，旧制名单当选名录100/100，完整提名名录与原图仍待核。');
+ out.all.verificationReports.push(np);return out;
 }
 function assembly1996PartyCountCoverage(out,report,snapshot){
  if(out.office!=='national-assembly'||out.year!==1996||report.year!==1996||report.checks?.length!==30||report.partyColumns?.length!==9||new Set(report.partyColumns).size!==9||report.totals?.comparedCells!==540||report.source.screenshotChineseLabelsReadable!==false)throw Error('1996代表政党席次数值核查范围错误');
@@ -3620,7 +3638,7 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
    add(result.all,'reserved_seats_minority','少数民族法定妇女保障名额及适用制度',0,2,'statistics','unverified');
    add(result.all,'reserved_seats_list','旧制名单妇女保障制度及法定名额',0,null,'statistics','unverified');
    add(result.all,'nomination_rank','旧制正式提名名录及排序核验',0,160,'identity','unverified');
-   add(result.all,'nominee_gender','旧制名单逐人性别核验',0,160,'identity','unverified');
+   add(result.all,'nominee_gender','旧制名单逐人性别核验',result.all.officialListWinnerEvidence?.exactNomineeNameMatches??0,160,'identity','unverified');
   }else if(office==='national-assembly'&&year===2005){
    const d=await readPath('assets/history-national-assembly-2005.json'),ns=await archive('national-assembly-2005-nomination-text-staging'),people=d.lists.flatMap(g=>result.all.rosterVerified?g.nominees:g.members);
    add(result.all,'nominee_gender',result.all.rosterVerified?'正式提名者性别':'正式当选者性别（明确标记）',people.filter(c=>['男','女'].includes(c.gender||c.genderMarker)).length,people.length,'identity','unverified');
