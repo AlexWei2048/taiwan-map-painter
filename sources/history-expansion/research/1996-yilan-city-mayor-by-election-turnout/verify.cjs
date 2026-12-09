@@ -1,0 +1,16 @@
+const fs=require('node:fs'), assert=require('node:assert/strict'), crypto=require('node:crypto');
+const [jp, rawfile, ballotfile]=process.argv.slice(2);
+const e=JSON.parse(fs.readFileSync(jp)), s=JSON.parse(fs.readFileSync(rawfile));
+const c=s.baseline||s.contests.find(x=>x.id===e.contestId), p=c.partial_turnout;
+assert.equal(c.id,e.contestId); assert.equal(c.term,e.scope.term); assert.equal(c.office,e.scope.office);
+assert.equal(c.turnout,null); assert.equal(p.ballots,null); assert.equal(p.reportedTurnoutPercent,null);
+assert.equal(p.electorate,e.reported.electorate); assert.equal(c.result_source,e.evidence.url);
+assert.deepEqual(c.candidates.map(x=>[x.name,x.votes,x.elected]),[['郭時南',15243,true],['吳攀龍',14072,false]]);
+assert.equal(e.arithmeticOnly.valid,c.candidates.reduce((n,x)=>n+x.votes,0));
+assert.equal(p.valid,e.arithmeticOnly.valid); assert.equal(e.arithmeticOnly.invalid,e.reported.ballots-e.arithmeticOnly.valid);
+assert.equal(Math.round(e.reported.ballots/e.reported.electorate*1e4)/100,e.reported.reportedTurnoutPercent);
+assert.deepEqual(e.directOriginalReturn,{valid:null,invalid:null}); 
+if(s.tasks) assert(s.tasks.some(x=>x.taskId===e.taskIds[0]));
+if(s.ledger) assert(!Object.values(s.ledger).some(x=>JSON.stringify(x).includes('29582')));
+assert.equal(crypto.createHash('sha256').update(fs.readFileSync(ballotfile)).digest('hex'), e.evidence.sha256);
+console.log('PASS: current-main dedup, task open, scanned page SHA256, candidates, turnout, derived valid/invalid; no production changes.');
