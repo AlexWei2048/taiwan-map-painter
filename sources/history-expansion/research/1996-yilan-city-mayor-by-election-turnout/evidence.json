@@ -1,0 +1,47 @@
+{
+  "contestId": "by:township:1996-04-21:宜兰县:宜蘭市",
+  "date": "1996-04-21",
+  "scope": {
+    "county": "宜兰县",
+    "district": "宜蘭市",
+    "office": "township",
+    "term": 12
+  },
+  "taskIds": [
+    "by:township:1996-04-21:宜兰县:宜蘭市#turnout",
+    "by:township:1996-04-21:宜兰县:宜蘭市#primary-source"
+  ],
+  "baselineMain": "15746e72674987e12317205a8bf6d69ea2be7ab7",
+  "relatedResearchPR": 422,
+  "evidence": {
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+    "publication": "《建國日報》1996-04-22，第1版",
+    "locator": "头条跨栏正文，照片左旁开头六竖栏；候选票在标题左侧续栏。",
+    "classification": "contemporary-newspaper-report-of-county-election-commission-statistics; not original return",
+    "sha256": "9d4d835041d40d0835c81145c314b8aa4670a0564c64ab309d970f9ca3dfdbeb"
+  },
+  "reported": {
+    "electorate": 59837,
+    "ballots": 29582,
+    "reportedTurnoutPercent": 49.44
+  },
+  "newReportedFields": [
+    "ballots",
+    "reportedTurnoutPercent"
+  ],
+  "arithmeticOnly": {
+    "valid": 29315,
+    "invalid": 267,
+    "method": "两个候选人得票之和；同篇报道实投减该和。无效票数非报纸直接公布。"
+  },
+  "directOriginalReturn": {
+    "valid": null,
+    "invalid": null
+  },
+  "stillOpen": [
+    "当届正式开票清册／当选公告",
+    "两人号次",
+    "选委会正式推荐名录"
+  ],
+  "unadoptedLead": "网络历任表另称郭時南曾代理，市公所历任表未列该段，未获当届任命令，不修改现任身份。"
+}
