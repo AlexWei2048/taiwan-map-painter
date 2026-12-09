@@ -3,8 +3,8 @@
   "office": "national-assembly",
   "year": 1991,
   "referenceYear": 1996,
-  "asOf": "2026-12-05",
-  "status": "reference-crosswalk-not-original-boundary",
+  "asOf": "2026-12-09",
+  "status": "official-scope-transcription-integrated-not-original-geometry",
   "sources": {
     "officialContinuity": {
       "url": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
@@ -19,7 +19,25 @@
       "summary": "第153次会议审议的1991年6月19日公告划分适用于第二、三届；第257次会议最终决定维持原划分。其1998年底人口试算席次并非1991或1996当届席次。"
     },
     "inventory": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
-    "reference1996": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
+    "reference1996": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+    "official1991": {
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html",
+      "title": "公告國民大會第二屆國民大會代表選舉之種類、名額、選舉區之劃分、投票日期、投票起止時間及競選經費最高限額等事項",
+      "gazette": "司法院公報第33卷第12期",
+      "printedPages": [
+        22,
+        23,
+        24
+      ],
+      "pdfPages": [
+        2,
+        3,
+        4
+      ],
+      "method": "公告影像逐格目视转录。",
+      "evidence": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+      "review": "蛋卷逐格目视转录；主聊天复核56区键、299个行政单位及1996原始参照，司法院PDF本轮访问失败，未独立复阅图像"
+    }
   },
   "totals": {
     "matchedDistricts": 56,
@@ -28,13 +46,21 @@
     "sameAfterNormalization": 30,
     "nameDifferences": 3,
     "notCompared": 23,
-    "exactOriginalGeometryVerified": 0
+    "exactOriginalGeometryVerified": 0,
+    "official1991ScopeRecords": 56,
+    "official1991EnumeratedDistricts": 47,
+    "official1991WholeCountyDistricts": 9,
+    "official1991ExplicitAdministrativeNames": 299,
+    "official1991To1996ExactNameGroups": 36,
+    "official1991To1996SuffixVariantGroups": 8,
+    "official1991To1996UnresolvedNameGroups": 3
   },
   "limitations": [
     "二手范围比较仅将台／臺与末尾行政单位类别归一，不宣称当时名称完全相同；保留两侧原字。",
     "1996原始乡镇记录作为待核范围参照，行政单位升格、名称变化、原始测绘边界须逐项核实；不把1996票数、席额、候选人或投票统计带入1991。",
     "本档仅供1991年地图范围补全工作，不直接开启地图，不更改完整度已核指标。",
-    "嘉义县、台南市、屏东县异文保留；不得自动改为当届名称。"
+    "嘉义县、台南市、屏东县异文保留；不得自动改为当届名称。",
+    "1991公告文字范围56区已从研究转录补录；不改变原有二手比较计数。原始图像本轮未复取，1996名称异文及历史几何仍待核；不自动开启地图或将1996名称改为1991名称。"
   ],
   "districts": [
     {
@@ -77,7 +103,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "基隆市",
+        "number": null,
+        "townNames": null,
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "新竹縣",
@@ -143,7 +183,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "新竹縣",
+        "number": null,
+        "townNames": null,
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "新竹市",
@@ -169,7 +223,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "新竹市",
+        "number": null,
+        "townNames": null,
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "嘉義市",
@@ -191,7 +259,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "嘉義市",
+        "number": null,
+        "townNames": null,
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "澎湖縣",
@@ -229,7 +311,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "澎湖縣",
+        "number": null,
+        "townNames": null,
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "花蓮縣",
@@ -295,7 +391,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "花蓮縣",
+        "number": null,
+        "townNames": null,
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺東縣",
@@ -373,7 +483,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "臺東縣",
+        "number": null,
+        "townNames": null,
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "金門縣",
@@ -411,7 +535,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "金門縣",
+        "number": null,
+        "townNames": null,
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "連江縣",
@@ -441,7 +579,21 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "whole-county-or-city",
+        "county": "連江縣",
+        "number": null,
+        "townNames": null,
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": null,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "苗栗縣",
@@ -526,7 +678,36 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "苗栗縣",
+        "number": 1,
+        "townNames": [
+          "苗栗市",
+          "頭份鎮",
+          "卓蘭鎮",
+          "大湖鄉",
+          "公館鄉",
+          "銅鑼鄉",
+          "南庄鄉",
+          "頭屋鄉",
+          "三義鄉",
+          "西湖鄉",
+          "造橋鄉",
+          "三灣鄉",
+          "獅潭鄉",
+          "泰安鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "苗栗縣",
@@ -561,7 +742,26 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "苗栗縣",
+        "number": 2,
+        "townNames": [
+          "苑裡鎮",
+          "通霄鎮",
+          "竹南鎮",
+          "後龍鎮"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "南投縣",
@@ -611,7 +811,29 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "南投縣",
+        "number": 1,
+        "townNames": [
+          "南投市",
+          "竹山鎮",
+          "集集鎮",
+          "名間鄉",
+          "鹿谷鄉",
+          "水里鄉",
+          "信義鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "南投縣",
@@ -656,7 +878,28 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "南投縣",
+        "number": 2,
+        "townNames": [
+          "埔里鎮",
+          "草屯鎮",
+          "中寮鄉",
+          "魚池鄉",
+          "國姓鄉",
+          "仁愛鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "雲林縣",
@@ -716,7 +959,31 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "雲林縣",
+        "number": 1,
+        "townNames": [
+          "斗六市",
+          "斗南鎮",
+          "西螺鎮",
+          "古坑鄉",
+          "大埤鄉",
+          "莿桐鄉",
+          "林內鄉",
+          "二崙鄉",
+          "崙背鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "雲林縣",
@@ -774,7 +1041,33 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "雲林縣",
+        "number": 2,
+        "townNames": [
+          "虎尾鎮",
+          "土庫鎮",
+          "北港鎮",
+          "麥寮鄉",
+          "東勢鄉",
+          "褒忠鄉",
+          "臺西鄉",
+          "元長鄉",
+          "四湖鄉",
+          "口湖鄉",
+          "水林鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "嘉義縣",
@@ -848,7 +1141,38 @@
         "里山鄉"
       ],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "嘉義縣",
+        "number": 1,
+        "townNames": [
+          "太保市",
+          "大林鎮",
+          "溪口鄉",
+          "鹿草鄉",
+          "水上鄉",
+          "中埔鄉",
+          "竹崎鄉",
+          "梅山鄉",
+          "番路鄉",
+          "大埔鄉",
+          "阿里山鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "阿里山鄉",
+            "里山鄉"
+          ]
+        ],
+        "normalizedMatch": false,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "嘉義縣",
@@ -898,7 +1222,34 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "嘉義縣",
+        "number": 2,
+        "townNames": [
+          "朴子鎮",
+          "布袋鎮",
+          "民雄鄉",
+          "新港鄉",
+          "六腳鄉",
+          "東石鄉",
+          "義竹鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "朴子鎮",
+            "朴子市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "桃園縣",
@@ -918,7 +1269,23 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "桃園縣",
+        "number": 1,
+        "townNames": [
+          "桃園市"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "桃園縣",
@@ -938,7 +1305,23 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "桃園縣",
+        "number": 2,
+        "townNames": [
+          "中壢市"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "桃園縣",
@@ -973,7 +1356,31 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "桃園縣",
+        "number": 3,
+        "townNames": [
+          "大溪鎮",
+          "龜山鄉",
+          "八德鄉",
+          "復興鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "八德鄉",
+            "八德市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "桃園縣",
@@ -1008,7 +1415,26 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "桃園縣",
+        "number": 4,
+        "townNames": [
+          "蘆竹鄉",
+          "大園鄉",
+          "新屋鄉",
+          "觀音鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "桃園縣",
@@ -1038,7 +1464,30 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "桃園縣",
+        "number": 5,
+        "townNames": [
+          "楊梅鎮",
+          "龍潭鄉",
+          "平鎮鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "平鎮鄉",
+            "平鎮市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺中縣",
@@ -1093,7 +1542,30 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺中縣",
+        "number": 1,
+        "townNames": [
+          "豐原市",
+          "東勢鎮",
+          "神岡鄉",
+          "潭子鄉",
+          "大雅鄉",
+          "新社鄉",
+          "石岡鄉",
+          "和平鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺中縣",
@@ -1128,7 +1600,26 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺中縣",
+        "number": 2,
+        "townNames": [
+          "大甲鎮",
+          "后里鄉",
+          "外埔鄉",
+          "大安鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺中縣",
@@ -1173,7 +1664,28 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺中縣",
+        "number": 3,
+        "townNames": [
+          "清水鎮",
+          "沙鹿鎮",
+          "梧棲鎮",
+          "烏日鄉",
+          "大肚鄉",
+          "龍井鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺中縣",
@@ -1203,7 +1715,34 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺中縣",
+        "number": 4,
+        "townNames": [
+          "霧峰鄉",
+          "太平鄉",
+          "大里鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "太平鄉",
+            "太平市"
+          ],
+          [
+            "大里鄉",
+            "大里市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "彰化縣",
@@ -1248,7 +1787,28 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "彰化縣",
+        "number": 1,
+        "townNames": [
+          "彰化市",
+          "和美鎮",
+          "線西鄉",
+          "伸港鄉",
+          "花壇鄉",
+          "芬園鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "彰化縣",
@@ -1293,7 +1853,28 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "彰化縣",
+        "number": 2,
+        "townNames": [
+          "鹿港鎮",
+          "福興鄉",
+          "秀水鄉",
+          "溪湖鎮",
+          "埔鹽鄉",
+          "埔心鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "彰化縣",
@@ -1338,7 +1919,28 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "彰化縣",
+        "number": 3,
+        "townNames": [
+          "員林鎮",
+          "田中鎮",
+          "大村鄉",
+          "永靖鄉",
+          "社頭鄉",
+          "二水鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "彰化縣",
@@ -1393,7 +1995,30 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "彰化縣",
+        "number": 4,
+        "townNames": [
+          "北斗鎮",
+          "二林鎮",
+          "田尾鄉",
+          "埤頭鄉",
+          "芳苑鄉",
+          "大城鄉",
+          "竹塘鄉",
+          "溪州鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺中市",
@@ -1433,7 +2058,27 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺中市",
+        "number": 1,
+        "townNames": [
+          "中區",
+          "東區",
+          "南區",
+          "西區",
+          "北區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺中市",
@@ -1463,7 +2108,25 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺中市",
+        "number": 2,
+        "townNames": [
+          "西屯區",
+          "南屯區",
+          "北屯區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺南縣",
@@ -1563,7 +2226,39 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺南縣",
+        "number": 1,
+        "townNames": [
+          "新營市",
+          "鹽水鎮",
+          "白河鎮",
+          "柳營鄉",
+          "後壁鄉",
+          "東山鄉",
+          "麻豆鎮",
+          "下營鄉",
+          "六甲鄉",
+          "官田鄉",
+          "大內鄉",
+          "佳里鎮",
+          "學甲鎮",
+          "西港鄉",
+          "七股鄉",
+          "將軍鄉",
+          "北門鄉"
+        ],
+        "printedPage": 23,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺南縣",
@@ -1648,7 +2343,41 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺南縣",
+        "number": 2,
+        "townNames": [
+          "新化鎮",
+          "善化鎮",
+          "新市鄉",
+          "安定鄉",
+          "山上鄉",
+          "玉井鄉",
+          "楠西鄉",
+          "南化鄉",
+          "左鎮鄉",
+          "仁德鄉",
+          "歸仁鄉",
+          "關廟鄉",
+          "龍崎鄉",
+          "永康鄉"
+        ],
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "永康鄉",
+            "永康市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺南市",
@@ -1683,7 +2412,26 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺南市",
+        "number": 1,
+        "townNames": [
+          "東區",
+          "南區",
+          "中區",
+          "安平區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺南市",
@@ -1719,7 +2467,34 @@
         "區北區"
       ],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺南市",
+        "number": 2,
+        "townNames": [
+          "西區",
+          "北區",
+          "安南區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "西區",
+            "區西區"
+          ],
+          [
+            "北區",
+            "區北區"
+          ]
+        ],
+        "normalizedMatch": false,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "屏東縣",
@@ -1798,7 +2573,39 @@
         "地門鄉"
       ],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "屏東縣",
+        "number": 1,
+        "townNames": [
+          "屏東市",
+          "萬丹鄉",
+          "長治鄉",
+          "麟洛鄉",
+          "九如鄉",
+          "里港鄉",
+          "鹽埔鄉",
+          "高樹鄉",
+          "內埔鄉",
+          "三地門鄉",
+          "霧臺鄉",
+          "瑪家鄉"
+        ],
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "三地門鄉",
+            "地門鄉"
+          ]
+        ],
+        "normalizedMatch": false,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "屏東縣",
@@ -1918,7 +2725,43 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "屏東縣",
+        "number": 2,
+        "townNames": [
+          "潮州鎮",
+          "東港鎮",
+          "恆春鎮",
+          "萬巒鄉",
+          "竹田鄉",
+          "新埤鄉",
+          "枋寮鄉",
+          "新園鄉",
+          "崁頂鄉",
+          "林邊鄉",
+          "南州鄉",
+          "佳冬鄉",
+          "琉球鄉",
+          "車城鄉",
+          "滿州鄉",
+          "枋山鄉",
+          "泰武鄉",
+          "來義鄉",
+          "春日鄉",
+          "獅子鄉",
+          "牡丹鄉"
+        ],
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北市",
@@ -1953,7 +2796,26 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北市",
+        "number": 1,
+        "townNames": [
+          "中山區",
+          "大同區",
+          "士林區",
+          "北投區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北市",
@@ -1988,7 +2850,26 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北市",
+        "number": 2,
+        "townNames": [
+          "松山區",
+          "信義區",
+          "南港區",
+          "內湖區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北市",
@@ -2023,7 +2904,26 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北市",
+        "number": 3,
+        "townNames": [
+          "大安區",
+          "中正區",
+          "萬華區",
+          "文山區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "高雄市",
@@ -2068,7 +2968,28 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "高雄市",
+        "number": 1,
+        "townNames": [
+          "鹽埕區",
+          "鼓山區",
+          "左營區",
+          "楠梓區",
+          "三民區",
+          "旗津區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "高雄市",
@@ -2108,7 +3029,27 @@
       "only1991Reported": [],
       "only1996Raw": [],
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "高雄市",
+        "number": 2,
+        "townNames": [
+          "新興區",
+          "前金區",
+          "苓雅區",
+          "前鎮區",
+          "小港區"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北縣",
@@ -2138,7 +3079,35 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北縣",
+        "number": 1,
+        "townNames": [
+          "樹林鎮",
+          "鶯歌鎮",
+          "三峽鎮",
+          "土城鄉"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "樹林鎮",
+            "樹林市"
+          ],
+          [
+            "土城鄉",
+            "土城市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北縣",
@@ -2156,7 +3125,23 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北縣",
+        "number": 2,
+        "townNames": [
+          "板橋市"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北縣",
@@ -2182,7 +3167,30 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北縣",
+        "number": 3,
+        "townNames": [
+          "三重市",
+          "蘆洲鄉",
+          "八里鄉"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "蘆洲鄉",
+            "蘆洲市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北縣",
@@ -2212,7 +3220,26 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北縣",
+        "number": 4,
+        "townNames": [
+          "新莊市",
+          "五股鄉",
+          "泰山鄉",
+          "林口鄉"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北縣",
@@ -2234,7 +3261,24 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北縣",
+        "number": 5,
+        "townNames": [
+          "中和市",
+          "永和市"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北縣",
@@ -2268,7 +3312,27 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北縣",
+        "number": 6,
+        "townNames": [
+          "新店市",
+          "深坑鄉",
+          "石碇鄉",
+          "坪林鄉",
+          "烏來鄉"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "臺北縣",
@@ -2322,7 +3386,37 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "臺北縣",
+        "number": 7,
+        "townNames": [
+          "淡水鎮",
+          "汐止鎮",
+          "瑞芳鎮",
+          "三芝鄉",
+          "石門鄉",
+          "平溪鄉",
+          "雙溪鄉",
+          "貢寮鄉",
+          "金山鄉",
+          "萬里鄉"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [
+          [
+            "汐止鎮",
+            "汐止市"
+          ]
+        ],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "高雄縣",
@@ -2340,7 +3434,23 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "高雄縣",
+        "number": 1,
+        "townNames": [
+          "鳳山市"
+        ],
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "高雄縣",
@@ -2378,7 +3488,28 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "高雄縣",
+        "number": 2,
+        "townNames": [
+          "林園鄉",
+          "大寮鄉",
+          "大樹鄉",
+          "大社鄉",
+          "仁武鄉",
+          "鳥松鄉"
+        ],
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "高雄縣",
@@ -2436,7 +3567,33 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "高雄縣",
+        "number": 3,
+        "townNames": [
+          "岡山鎮",
+          "橋頭鄉",
+          "燕巢鄉",
+          "田寮鄉",
+          "阿蓮鄉",
+          "路竹鄉",
+          "湖內鄉",
+          "茄萣鄉",
+          "永安鄉",
+          "彌陀鄉",
+          "梓官鄉"
+        ],
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "高雄縣",
@@ -2486,7 +3643,31 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "高雄縣",
+        "number": 4,
+        "townNames": [
+          "旗山鎮",
+          "美濃鎮",
+          "六龜鄉",
+          "甲仙鄉",
+          "杉林鄉",
+          "內門鄉",
+          "茂林鄉",
+          "桃源鄉",
+          "三民鄉"
+        ],
+        "printedPage": 24,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "宜蘭縣",
@@ -2524,7 +3705,28 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "宜蘭縣",
+        "number": 1,
+        "townNames": [
+          "宜蘭市",
+          "頭城鎮",
+          "礁溪鄉",
+          "壯圍鄉",
+          "員山鄉",
+          "大同鄉"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     },
     {
       "county": "宜蘭縣",
@@ -2562,7 +3764,28 @@
       "only1991Reported": null,
       "only1996Raw": null,
       "exact1991Geometry": null,
-      "official1991OriginalScope": null
+      "official1991OriginalScope": {
+        "kind": "enumerated-administrative-units",
+        "county": "宜蘭縣",
+        "number": 2,
+        "townNames": [
+          "羅東鎮",
+          "蘇澳鎮",
+          "冬山鄉",
+          "五結鄉",
+          "三星鄉",
+          "南澳鄉"
+        ],
+        "printedPage": 22,
+        "source": "sources/history-expansion/research/1991-1996-assembly-official-regional-scope/evidence.json",
+        "verification": "research-transcription-key-and-reference-checked-original-image-not-reopened"
+      },
+      "officialScopeComparison1996": {
+        "rawDifferences": [],
+        "normalizedMatch": true,
+        "scopeContinuitySource": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=13",
+        "geometryVerified": false
+      }
     }
   ]
 }
