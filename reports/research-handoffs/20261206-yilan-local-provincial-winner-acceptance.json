@@ -997,7 +997,7 @@
       ],
       "explicitRecommendations": 51,
       "winners": 34,
-      "notes": "69人原表与现库一致；政大第10区5、6号当选标记相反，未得首次签章公告或后续裁定，保留冲突。12区文字范围一致，非历史几何。"
+      "notes": "69人县选委会原表与现库一致；第10区5、6号当选标记异文已按当届清册及跨届旁证裁定采用原值。两版保留；首次签章公告及任内异动仍可补证，不再计作未裁定冲突。12区文字范围一致，非历史几何。"
     },
     {
       "year": 2005,
@@ -5353,5 +5353,52 @@
       }
     }
   ],
-  "limits2002": "仅原始候选结果及书面范围，非独立投票统计、现任、全区法定妇保或历史几何；研究指纹未重新计算。"
+  "limits2002": "仅原始候选结果及书面范围，非独立投票统计、现任、全区法定妇保或历史几何；研究指纹未重新计算。",
+  "adjudication1998": {
+    "status": "resolved",
+    "checkedAt": "2026-12-09",
+    "scope": "1998-01-24初始选举结果的来源裁定，非任内异动裁定",
+    "decision": "采用当届县选委会结果清册：5号林正标4269票当选、6号陈正男4250票未当选。政大优先为一般规则；本处原始选举结果清册、2002年现任字段及2009年自述经历同向支持现值，故例外采用县清册。保留政大及后期汇编反向标记，不推定异文成因、未声称取得签章公告或排除后续异动。",
+    "sources": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/3917cc1e-42bc-46e3-aec6-2c9c20b9246d.pdf#page=3",
+        "locator": "PDF第3页第10选区",
+        "access": "本轮重新读取PDF文本，截图请求失败"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/e377321a-a4fe-40e4-919a-f46bbaef4011.pdf#page=1",
+        "locator": "2009年公报陈正男经历栏，第13、15、16届县议员",
+        "access": "本轮重新读取文本，截图失败；自填经历为旁证"
+      },
+      {
+        "url": "https://www.suao.gov.tw/cp.aspx?n=14771",
+        "locator": "第13、14届镇民代表名录",
+        "access": "本轮读取镇公所网页，确认履历所载镇代表届次并非县议员届次"
+      },
+      {
+        "path": "assets/history-local-2002.json",
+        "locator": "2002年宜兰第10区林正标现任true、陈正男false",
+        "access": "现有政大候选人资料的旁证，不是独立当选公告"
+      },
+      {
+        "path": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json",
+        "locator": "反向标记保留"
+      }
+    ],
+    "originalDifference": [
+      {
+        "id": "1998-council:宜兰县:regional:第10选举区:5",
+        "original": true,
+        "nccu": false,
+        "votes": 4269
+      },
+      {
+        "id": "1998-council:宜兰县:regional:第10选举区:6",
+        "original": false,
+        "nccu": true,
+        "votes": 4250
+      }
+    ],
+    "limitations": "仅裁定该字段的采用值，不提升其他来源、历史边界或全部字段的独立核验状态。"
+  }
 }

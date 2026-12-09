@@ -3316,7 +3316,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   if(r.sourceVerified!==permitted)return evidence;
   return {...evidence,entries:(evidence?.entries||[]).map(e=>{
    if(e.office!==office||defaultNorm(e.county_name??e.county)!=='宜兰县'||Number(e.electionYear??e.year)!==r.year||e.referenceOnly||e.rosterVerified!==true||!exactIds(e.contestIds,ids)||!exactIds(e.candidateIds,new Set(byId.keys())))return e;
-   return {...e,note:[e.note,r.notes].filter(Boolean).join('；'),voteVerificationReport:yilanLocalAcceptancePath,...(permitted&&!e.sourceConflict?{sourceVerified:true}:{}),...(r.year===1998&&office==='council'?{sourceConflict:true,sourceConflictReference:yilanLocalAcceptancePath,conflictNote:[e.conflictNote,r.notes].filter(Boolean).join('；')}: {})};
+   return {...e,note:[e.note,r.notes].filter(Boolean).join('；'),voteVerificationReport:yilanLocalAcceptancePath,...(permitted&&!e.sourceConflict?{sourceVerified:true}:{}),...(r.year===1998&&office==='council'&&proof.adjudication1998?.status==='resolved'&&proof.conflict1998?.length===2&&proof.conflict1998.every(x=>{const c=byId.get(x.id);return c&&c.votes===x.votes&&c.elected_official===x.original&&x.original!==x.nccu;})&&!e.sourceConflict?{resolvedSourceConflict:proof.adjudication1998,sourceConflict:false}:r.year===1998&&office==='council'?{sourceConflict:true,sourceConflictReference:yilanLocalAcceptancePath,conflictNote:[e.conflictNote,r.notes].filter(Boolean).join('；')}: {})};
   })};
  }
  const pingtung2005Path='reports/research-handoffs/20261206-pingtung-2005-three-offices-acceptance.json';
@@ -4300,10 +4300,10 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   }
   return cache.get(key);
  }
- function coverageStatusLabel(entry){return entry.status==='conflict'?(entry.conflictScope==='ancillary'?'附属数据冲突':entry.conflictScope==='core'?'核心数据冲突':labels[entry.status]):labels[entry.status];}
+ function coverageStatusLabel(entry){return labels[entry.status];}
  function showDetail(entry,year,county,office){
   detail.replaceChildren(element('h4',(entry.byElection?year+'年补选':root.HistoryLocal.yearLabel(year,office))+' · '+(['governor','provincial-council'].includes(office)&&county==='全部地区'?'台湾省':countyLabel(county,year))+' · '+coverageStatusLabel(entry)));
-  if(entry.conflictBreakdown&&(entry.conflictBreakdown.core||entry.conflictBreakdown.ancillary))detail.append(element('p','未解除审计问题：核心数据冲突 '+entry.conflictBreakdown.core+' 项；附属数据冲突 '+entry.conflictBreakdown.ancillary+' 项。原始异文及裁定证据仍保留。','data-help'));
+  if(entry.conflictBreakdown&&(entry.conflictBreakdown.core||entry.conflictBreakdown.ancillary))detail.append(element('p','未裁定数据冲突 '+(entry.conflictBreakdown.core+entry.conflictBreakdown.ancillary)+' 项。原始异文及裁定证据仍保留。','data-help'));
   if(['error','na','missing','unknown'].includes(entry.status)&&!entry.contests&&!entry.countyRows&&!entry.townRows&&!entry.metrics?.length){
    detail.append(element('p',entry.status==='unknown'?(entry.reason||(entry.byElection?'目录尚未确认，不等于未举行。':'尚无对应记录或明确覆盖声明。')):entry.status==='error'?'资料读取失败，不作为缺档统计。':entry.status==='na'?(entry.reason||'当届未举行此类选举。'):'已确认应有选举结果，但当前未收录。'));return;
   }
