@@ -18463,7 +18463,31 @@
     "result_source": "https://rueifang.com/xuite-153262515/",
     "result_source_status": "secondary-primary-pending",
     "winner_source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
-    "source_notes": "台北县选委会第283次会议确认本次4名候选人登记及顏世雄7040票当选。地方历史整理页列四人号次及票数，次级资料其余3人尚待原表；周翁美鈴按官方会议记录，地方整理页作周翁美玲。候选人票数合计14115，不倒推投票统计。政党不以其他届次或个人党籍替代。 顏世雄性别由同期及后续报道指称先生/丈夫核对：https://n.yam.com/Article/20140915551192 。"
+    "source_notes": "台北县选委会第283次会议确认本次4名候选人登记及顏世雄7040票当选。地方历史整理页列四人号次及票数，次级资料其余3人尚待原表；周翁美鈴按官方会议记录，地方整理页作周翁美玲。候选人票数合计14115，不倒推投票统计。政党不以其他届次或个人党籍替代。 顏世雄性别由同期及后续报道指称先生/丈夫核对：https://n.yam.com/Article/20140915551192 。 2026-12-09：补存次级候选票合计14115（正式有效票原表待核），不变更候选票及当选。复阅地方大事纪2008-05-11条；台北县选委会第283次会议PDF第2/3页文本确认4人及胜选7040票，截图不可用；另三人仍仅次级来源。",
+    "partial_turnout": {
+      "electorate": null,
+      "ballots": null,
+      "invalid": null,
+      "reportedTurnoutPercent": null,
+      "sources": [
+        "https://rueifang.com/xuite-153262515/"
+      ],
+      "valid": 14115,
+      "status": "secondary-derived-valid-primary-pending",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://rueifang.com/xuite-153262515/",
+        "values": [
+          3468,
+          7040,
+          3092,
+          515
+        ],
+        "scope": "same election and existing count version; secondary returns, primary pending",
+        "primaryVerified": false
+      },
+      "notes": " 2026-12-09：现有全部候选票精确相加，暂存有效票计算值14115；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。复阅地方大事纪2008-05-11条；台北县选委会第283次会议PDF第2/3页文本确认4人及胜选7040票，截图不可用；另三人仍仅次级来源。"
+    }
   },
   "by:township:2007-04-21:苗栗县:頭份鎮": {
     "catalog": {
@@ -19494,7 +19518,7 @@
     "geometry": null,
     "result_source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
     "result_source_status": "secondary-primary-pending",
-    "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3 2026-12-08：同期《路與橋》第221期印13页列曾福三1168票、高玉生899票，二人与官方资格名单一致。报道推荐并非正式公告；原计票、号次及四项统计待核。",
+    "source_notes": "中选会大事纪第12页确认2000-11-19实际投票，第280次会议第三案及中选一字第8901039号公告确认当届合设选区、1席。第281次会议审定高玉生、曾福三两人；未取得最终票表与投票统计。高雄市议会第五届历任名录未单列补选结果，不将原任曾福三的名录记录当作补选当选证明。公告：https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%EF%BC%8889%EF%BC%89%E4%B8%AD%E9%81%B8%E4%B8%80&ecode=D00300&eno=8901039&rtype=E；会议：https://web.cec.gov.tw/api/file/a5b153dc-8dad-4b9f-b64c-356b076c5b8d.pdf#page=3 2026-12-08：同期《路與橋》第221期印13页列曾福三1168票、高玉生899票，二人与官方资格名单一致。报道推荐并非正式公告；原计票、号次及四项统计待核。 2026-12-09：补存次级候选票合计2067（正式有效票原表待核），不变更候选票及当选。沿用已采纳同期《路與橋》第221期第13页转录及正式资格名单；本轮未重取原扫描。",
     "prior_roster_evidence": {
       "rosterComplete": true,
       "expectedCandidates": 2,
@@ -19557,6 +19581,28 @@
           "sha256": "8f0428bc569a7064a63155eb7c933b6c4a060a86007b6f7fe289721c50af7f8a"
         }
       ]
+    },
+    "partial_turnout": {
+      "electorate": null,
+      "ballots": null,
+      "invalid": null,
+      "reportedTurnoutPercent": null,
+      "sources": [
+        "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg"
+      ],
+      "valid": 2067,
+      "status": "secondary-derived-valid-primary-pending",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
+        "values": [
+          1168,
+          899
+        ],
+        "scope": "same election and existing count version; secondary returns, primary pending",
+        "primaryVerified": false
+      },
+      "notes": " 2026-12-09：现有全部候选票精确相加，暂存有效票计算值2067；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期《路與橋》第221期第13页转录及正式资格名单；本轮未重取原扫描。"
     }
   },
   "by:township:2007-04-15:彰化县:線西鄉": {
@@ -21971,18 +22017,28 @@
     "result_source_status": "secondary-primary-pending",
     "turnout_source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
     "partial_turnout": {
-      "status": "reported-electorate-only",
+      "status": "secondary-derived-valid-primary-pending",
       "electorate": 59837,
       "ballots": null,
-      "valid": null,
+      "valid": 29315,
       "invalid": null,
       "reportedTurnoutPercent": null,
       "sources": [
         "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
       ],
-      "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。"
+      "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。 2026-12-09：现有全部候选票精确相加，暂存有效票计算值29315；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。",
+      "validSource": {
+        "method": "sum_complete_candidate_votes",
+        "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
+        "values": [
+          15243,
+          14072
+        ],
+        "scope": "same election and existing count version; secondary returns, primary pending",
+        "primaryVerified": false
+      }
     },
-    "source_notes": "市公所历任表、历史年表确认补选及当选者；同期中央社报道两人票数，党部新闻交叉核对提名。号次、正式原票表和公告待核，不推算投票人数或无效票。",
+    "source_notes": "市公所历任表、历史年表确认补选及当选者；同期中央社报道两人票数，党部新闻交叉核对提名。号次、正式原票表和公告待核，不推算投票人数或无效票。 2026-12-09：补存次级候选票合计29315（正式有效票原表待核），不变更候选票及当选。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。",
     "research_evidence": {
       "source_report": "sources/history-expansion/research/yilan-city-mayor-1996-by-election/evidence.json",
       "research_pr": 422,

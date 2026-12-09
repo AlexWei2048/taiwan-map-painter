@@ -117,10 +117,10 @@
    }
    const splitElectorate=c.partial_turnout?.status==="electorate-conflict-ballots-verified";
    if(c.partial_turnout!==undefined){
-    const p=c.partial_turnout,electorateOnly=p?.status==="reported-electorate-only",noDenominator=(splitElectorate||p?.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null&&p.reportedTurnoutPercent===null;
-    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals","electorate-conflict-ballots-verified","reported-electorate-ballots-only","reported-electorate-only"].includes(p.status)||
-      !(isCount(p.electorate)||((splitElectorate||p.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
-      (!noDenominator&&!electorateOnly&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
+    const p=c.partial_turnout,electorateOnly=p?.status==="reported-electorate-only",secondaryDerived=p?.status==="secondary-derived-valid-primary-pending",noDenominator=(splitElectorate||p?.status==="partial-derived-valid-from-candidate-totals")&&p.electorate===null&&p.reportedTurnoutPercent===null;
+    if(t!==null||!p||!["secondary-conflict-pending","secondary-primary-pending","official-electorate-rate-only","partial-derived-valid-from-candidate-totals","electorate-conflict-ballots-verified","reported-electorate-ballots-only","reported-electorate-only","secondary-derived-valid-primary-pending"].includes(p.status)||
+      !(isCount(p.electorate)||((splitElectorate||p.status==="partial-derived-valid-from-candidate-totals"||secondaryDerived)&&p.electorate===null))||!["ballots","valid","invalid"].every(k=>p[k]===null||isCount(p[k]))||
+      (!noDenominator&&!electorateOnly&&!secondaryDerived&&(!Number.isFinite(p.reportedTurnoutPercent)||p.reportedTurnoutPercent<0||p.reportedTurnoutPercent>100))||
       !Array.isArray(p.sources)||!p.sources.length||p.sources.some(u=>typeof u!=="string"||!u.startsWith("https://"))||!p.notes)issue("部分投票统计来源或字段无效");
     else if(p.status==="secondary-conflict-pending"){
      if(["ballots","valid","invalid"].some(k=>p[k]!==null))issue("冲突票数不得混入部分统计");
@@ -137,6 +137,13 @@
        !p.sources.includes(review.source)||!p.sources.includes(review.corroboration)||
        typeof review.evidenceReport!=="string"||!review.evidenceReport.startsWith("sources/history-expansion/research/")))
       issue("县级补证分母、投票率或来源无法对账");
+    }else if(secondaryDerived){
+     const proof=p.validSource,counts=c.candidates.map(r=>r.votes);
+     if(c.result_source_status!=="secondary-primary-pending"||p.ballots!==null||p.invalid!==null||p.reportedTurnoutPercent!==null||!isCount(p.valid)||p.valid!==counts.reduce((a,b)=>a+b,0)||
+       (p.electorate!==null&&(!p.electorate||p.valid>p.electorate||!p.sources.includes(c.turnout_source)))||
+       proof?.method!=="sum_complete_candidate_votes"||proof.scope!=="same election and existing count version; secondary returns, primary pending"||proof.primaryVerified!==false||proof.source!==c.result_source||!p.sources.includes(proof.source)||
+       !Array.isArray(proof.values)||proof.values.length!==counts.length||proof.values.some((v,i)=>v!==counts[i]))
+       issue("次级候选票合计仅可作待核部分统计，不得推算实投、无效票或投票率");
     }else if(p.status==="partial-derived-valid-from-candidate-totals"){
      const proof=p.validSource,sections=p.sourceSections,counts=c.candidates.map(r=>r.votes);
      if(p.ballots!==null||p.invalid!==null||!isCount(p.valid)||p.valid!==counts.reduce((a,b)=>a+b,0)||
@@ -240,7 +247,7 @@
   const selectedRows=batch.map(c=>candidateRows(town?{...c,candidates:town.candidates,turnout:town.turnout}:c));
   const summary=batch.length===1&&!town?batch[0].citywide_summary:null;
   const stats=batch.map(c=>town?town.turnout:(c.turnout||c.partial_turnout||summary));
-  const pending=batch.map(c=>town?town.sourceStatus==='mirror-votes-official-electorate':!c.turnout&&['secondary-conflict-pending','secondary-primary-pending','reported-electorate-ballots-only','reported-electorate-only'].includes(c.partial_turnout?.status));
+  const pending=batch.map(c=>town?town.sourceStatus==='mirror-votes-official-electorate':!c.turnout&&['secondary-conflict-pending','secondary-primary-pending','reported-electorate-ballots-only','reported-electorate-only','secondary-derived-valid-primary-pending'].includes(c.partial_turnout?.status));
   const sum=k=>stats.length&&stats.every(x=>isCount(x?.[k]))?stats.reduce((v,x)=>v+x[k],0):null;
   const fields={electorate:'registeredVoters',ballots:'ballotsCast',valid:'validVotes',invalid:'invalidVotes'},partial={},values={};
   for(const [key,name] of Object.entries(fields)){

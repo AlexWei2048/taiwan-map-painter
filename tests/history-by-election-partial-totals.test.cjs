@@ -3,6 +3,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const asset=JSON.parse(fs.readFileSync(path.join(__dirname,'../assets/history-by-elections.json'),'utf8'));
 const report=JSON.parse(fs.readFileSync(path.join(__dirname,'../reports/by-election-completeness.json'),'utf8'));
 test('secondary by-election totals remain provisional and are never treated as complete turnout',()=>{
+ const B=require('../history-by-election-core.js'),g=require('../sources/history-by-election-gazette-returns.json');
  const cases=[
  ['by:township:2008-05-11:台北县:瑞芳鎮',14115],
  ['by:council:2000-11-19:高雄市:indigenous',2067],
@@ -13,6 +14,11 @@ test('secondary by-election totals remain provisional and are never treated as c
   assert.equal(c.candidates.reduce((s,v)=>s+v.votes,0),total);
   assert.equal(p.valid,total);assert.equal(p.validSource.primaryVerified,false);
   assert.equal(c.turnout,null);assert.equal(p.ballots,null);assert.equal(p.invalid,null);
+  assert.deepEqual(p,g[id].partial_turnout);assert.deepEqual(B.validate({...asset,contests:[c]}),[]);
+  const overview=B.overviewData([c]).overview;assert.equal(overview.validVotes,total);assert.ok(overview.partial.validVotes);assert.equal(overview.turnout,null);assert.ok(overview.partial.validRate);
+  for(const mutate of [x=>x.partial_turnout.valid++,x=>x.partial_turnout.validSource.primaryVerified=true,x=>x.partial_turnout.invalid=0,x=>x.partial_turnout.ballots=total,x=>x.partial_turnout.reportedTurnoutPercent=50,x=>x.partial_turnout.validSource.values[0]++,x=>x.result_source_status='verified']){
+    const bad=structuredClone(c);mutate(bad);assert.ok(B.validate({...asset,contests:[bad]}).length);
+  }
   const a=report.records.find(x=>x.id===id);assert.equal(a.turnout,'pending');assert.equal(a.partialTurnout,true);assert.notEqual(a.status,'core');
  }
  const k=asset.contests.find(c=>c.id==='by:township:2003-06-28:金门县:金湖鎮');assert.equal(k.partial_turnout.valid,null);assert.equal(k.partial_turnout.invalid,null);
