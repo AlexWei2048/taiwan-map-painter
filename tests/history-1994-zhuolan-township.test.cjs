@@ -25,5 +25,15 @@ test('1994 Zhuolan must not be published as a complete constituency vote result'
  assert.equal(data.contests.some(x=>x.county_name==='苗栗县'&&x.district_name==='卓兰镇'),false);
  const part=data.partialTownshipReturns.filter(x=>x.county==='苗栗縣');
  assert.ok(part.some(x=>x.summary_scope==='county'));
- assert.ok(part.some(x=>x.winners?.some(w=>w.town==='卓蘭鎮'&&w.votes===4635)));
+ const zhuolan=part.find(x=>x.winners?.some(w=>w.town==='卓蘭鎮'&&w.votes===4635));
+ assert.ok(zhuolan);
+ const corrected=zhuolan.other_candidates.find(c=>c.name==='詹程皓');
+ assert.equal(corrected.source_name_before_correction,'詹程');
+ assert.equal(corrected.incumbent_at_election,false);
+ assert.equal(corrected.previous_term_holder,'陸慶助');
+ assert.deepEqual([corrected.ballot_number,corrected.votes,corrected.gender,corrected.party_recommendation],[null,null,null,null]);
+ assert.equal(zhuolan.other_candidates.some(c=>c.name==='詹程'),false);
+ const huang=part.flatMap(x=>x.other_candidates||[]).find(c=>c.town==='泰安鄉'&&c.name==='黃津');
+ assert.equal(huang.party_recommendation,'中國國民黨');
+ assert.match(huang.party_recommendation_evidence.source_locator,/四（一）/);
 });
