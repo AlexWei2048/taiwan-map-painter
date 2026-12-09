@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "e3e59300f5e0175a57631024897a3cfb2d20f06e",
+  "revision": "d8a256849cf66867a8ce35d8b3911acea26a1cb7",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -27,7 +27,7 @@
       "status": "conflict",
       "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 2,
+        "core": 1,
         "ancillary": 0
       },
       "composedCountyRoster": false,
@@ -179,7 +179,7 @@
         },
         {
           "county": "新竹市",
-          "status": "conflict"
+          "status": "partial_verified"
         },
         {
           "county": "嘉义市",
@@ -393,13 +393,13 @@
       "status": "conflict",
       "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 4,
-        "ancillary": 2
+        "core": 2,
+        "ancillary": 0
       },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "台北市选举人数两官方来源相差78；统计分子与选委会实际投票相差38，原因待核。",
+      "conflictNote": "",
       "coverageGaps": [],
       "coreGaps": [
         {
@@ -431,7 +431,7 @@
       "countyBlockers": [
         {
           "county": "台北市",
-          "status": "conflict"
+          "status": "partial"
         },
         {
           "county": "原高雄市",
